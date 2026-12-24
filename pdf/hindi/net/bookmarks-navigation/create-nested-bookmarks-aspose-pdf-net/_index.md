@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके नेस्टेड बुकमार्क कैसे बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -196,11 +189,3 @@ Aspose.PDF की क्षमताओं को और अधिक जान�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 अधिक प्रश्नों या सहायता के लिए सहायता फ़ोरम पर संपर्क करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

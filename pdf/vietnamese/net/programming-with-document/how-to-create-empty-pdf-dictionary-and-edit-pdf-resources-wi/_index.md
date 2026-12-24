@@ -48,10 +48,6 @@ title: Cách tạo từ điển PDF trống và chỉnh sửa tài nguyên PDF b
 url: /vi/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo từ điển PDF trống và chỉnh sửa tài nguyên PDF bằng Aspose.PDF trong C#
 
 Nếu bạn cần **tạo từ điển PDF trống** và sau đó **chỉnh sửa tài nguyên PDF** trong một ứng dụng C#, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, thêm một trạng thái đồ họa tùy chỉnh vào trang đầu tiên của một tệp PDF hiện có.
@@ -278,8 +274,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Tạo trạng thái đồ họa tùy chỉnh trong PDF bằng Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Cách tạo trạng thái đồ họa trống trong PDF với C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

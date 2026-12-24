@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgelerine Yorum Ekle
-
 
 ## PDF Belgelerine Yorum Eklemeye Giriş
 
@@ -91,11 +84,3 @@ Bir PDF belgesine ekleyebileceğiniz yorum sayısı, belgenin karmaşıklığı 
 ### PDF'den yorumları program aracılığıyla nasıl çıkarabilirim?
 
 Aspose.PDF for Java'yı kullanarak, belgenin açıklamaları arasında gezinerek bir PDF belgesinden yorumları çıkarabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

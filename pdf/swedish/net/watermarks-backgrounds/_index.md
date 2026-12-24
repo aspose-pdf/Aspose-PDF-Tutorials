@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handledning för vattenstämplar och bakgrunder för Aspose.PDF .NET
 
 Bemästra dokumentvarumärkesbyggande och -skydd med våra Aspose.PDF-handledningar för vattenstämplar och bakgrunder för .NET-utvecklare. Dessa praktiska guider visar hur du lägger till text- och bildvattenstämplar, implementerar anpassade bakgrunder, tillämpar siddekorationselement och kontrollerar transparens och positionering. Varje handledning innehåller fungerande C#-kodexempel som visar hur du förbättrar dina PDF-dokument med professionellt utseende vattenstämplar och bakgrunder för att indikera dokumentstatus, ägarskap eller konfidentialitet samtidigt som läsbarheten bibehålls.
@@ -54,11 +48,3 @@ Lär dig hur du enkelt extraherar vattenstämplar från PDF-filer med hjälp av 
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

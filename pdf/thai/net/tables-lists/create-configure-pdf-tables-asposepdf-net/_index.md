@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดค่าตาราง PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -146,11 +139,3 @@ double tableWidth = table.GetWidth();
 - **ดาวน์โหลด Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **การซื้อใบอนุญาต**: https://purchase.aspose.com/ซื้อ
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

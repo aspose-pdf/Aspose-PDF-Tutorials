@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε διαφανή ορθογώνια σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -187,12 +180,3 @@ doc.Save(dataDir);
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Κατακτώντας αυτές τις τεχνικές, είστε σε καλό δρόμο για να δημιουργήσετε δυναμικά και οπτικά πλούσια έγγραφα PDF. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

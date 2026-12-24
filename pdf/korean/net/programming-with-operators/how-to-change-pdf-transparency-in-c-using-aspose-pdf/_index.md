@@ -35,10 +35,6 @@ title: Aspose.Pdf를 사용하여 C#에서 PDF 투명도 변경하는 방법
 url: /ko/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Pdf를 사용하여 PDF 투명도 변경 방법
 
 .NET 프로젝트에서 **PDF 투명도 변경**이 필요하다면, 이 가이드는 Aspose.Pdf를 사용하여 정확히 어떻게 하는지 보여줍니다. PDF 불투명도를 수정하고, 블렌드 모드를 설정하며, 페이지의 그래픽 상태 사전을 업데이트하는 완전한 실행 가능한 예제를 확인할 수 있습니다.
@@ -157,15 +153,8 @@ PDF를 뷰어에서 열면 `GS0`를 참조하는 모든 콘텐츠가 정의된 �
 
 아래는 새 콘솔 앱 프로젝트에 복사‑붙여넣기 할 수 있는 전체 프로그램입니다. 필요한 모든 `using` 지시문, 오류 처리 및 주석이 포함되어 있습니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [Aspose.PDF로 PDF 불투명도 변경 – 완전한 C# 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

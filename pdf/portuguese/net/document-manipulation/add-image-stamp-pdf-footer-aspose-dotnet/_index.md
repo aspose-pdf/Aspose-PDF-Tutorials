@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um carimbo de imagem ao rodapé de um PDF usando Aspose.PDF .NET
 
 ## Introdução
@@ -170,12 +163,3 @@ Incentivamos você a tentar implementar esta solução em seus projetos e explor
 - **Fórum de suporte:** [Suporte da Comunidade Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada para aprimorar seus documentos PDF com o Aspose.PDF para .NET e aproveite seus poderosos recursos hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

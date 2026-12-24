@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zploštění formulářů v dokumentu PDF
 
 ## Zavedení
@@ -122,11 +116,3 @@ Komplexní dokumentaci pro .NET naleznete na Aspose.PDF. [zde](https://reference
 
 ### Co když narazím na problémy?
 Pokud narazíte na jakékoli problémy, neváhejte se obrátit na podporu na [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

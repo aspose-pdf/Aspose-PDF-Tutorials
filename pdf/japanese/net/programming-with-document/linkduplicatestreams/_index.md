@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 重複ストリームをリンクする
 
 ## 導入
@@ -129,11 +123,3 @@ Aspose.PDFはVisual StudioのNuGetパッケージマネージャーからイン�
 
 ### さらに詳しいドキュメントはどこで見つかりますか?
 Aspose.PDF for .NETに関する包括的なドキュメントが見つかります。 [ここ](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

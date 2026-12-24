@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить разрыв строки в файле PDF
 
 ## Введение
@@ -108,11 +102,3 @@ Aspose.PDF — мощная библиотека для создания, обр
 
 ### Могу ли я попробовать Aspose.PDF перед покупкой?
 Конечно! Вы можете запросить [бесплатная пробная версия](https://releases.aspose.com/) для тестирования возможностей библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen uit een PDF-bestand extraheren met Java
-
 
 In deze stapsgewijze handleiding leggen we uit hoe je afbeeldingen uit een PDF-bestand kunt extraheren met behulp van Java en de Aspose.PDF for Java-bibliotheek. Het extraheren van afbeeldingen uit PDF's kan een waardevolle taak zijn in diverse toepassingen, van inhoudsanalyse tot beeldmanipulatie. Aan het einde van deze tutorial kun je efficiënt afbeeldingen uit PDF's extraheren met behulp van Java.
 
@@ -88,11 +81,3 @@ Aspose.PDF voor Java ondersteunt diverse PDF-formaten en is compatibel met een b
 ### Waar kan ik meer bronnen en documentatie vinden?
 
 Uitgebreide documentatie, tutorials en voorbeelden voor Aspose.PDF voor Java vindt u op de website: [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

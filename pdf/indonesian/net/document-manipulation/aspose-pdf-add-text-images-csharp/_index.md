@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Teks & Gambar ke PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 Di era digital, membuat dokumen PDF yang dinamis dan menarik secara visual sangat penting di berbagai industri. Baik untuk dokumentasi hukum atau brosur pemasaran, pengembang sering kali perlu menambahkan fragmen teks dan gambar sebaris secara terprogram menggunakan C#. Dengan Aspose.PDF untuk .NET, Anda dapat mencapainya dengan presisi dan mudah.
@@ -185,11 +178,3 @@ Siap untuk meningkatkan keterampilan manipulasi PDF Anda ke tingkat berikutnya? 
 - **Forum Dukungan**: [Dapatkan Bantuan](https://forum.aspose.com/c/pdf/10)
 
 Dengan sumber daya ini dan pengetahuan baru Anda, Anda diperlengkapi dengan baik untuk meningkatkan kemampuan penanganan PDF dalam aplikasi .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

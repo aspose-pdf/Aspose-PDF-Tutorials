@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение настройки заголовков PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -191,11 +186,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - **Бесплатная пробная версия**: Попробуйте Aspose.PDF с бесплатной пробной версией, доступной на их веб-сайте.
 - **Временная лицензия**: Получите временную лицензию, чтобы разблокировать все функции на время разработки.
 - **Поддерживать**: По любым вопросам посетите [Форум Aspose PDF](https://forum.aspose.com/c/pdf/) за общественную поддержку и помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

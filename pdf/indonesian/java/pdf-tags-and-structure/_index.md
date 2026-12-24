@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tag dan Struktur PDF
 
 Tag dan struktur PDF berperan penting dalam menciptakan dokumen PDF yang mudah diakses dan terorganisasi dengan baik. Dalam rangkaian tutorial ini, kita akan membahas cara memanfaatkan kekuatan Aspose.PDF untuk Java agar dapat bekerja secara efisien dengan tag PDF dan elemen struktur. Tutorial ini dirancang untuk membantu pengembang pemula dan berpengalaman dalam memahami pentingnya aksesibilitas PDF dan cara mencapainya dengan mudah menggunakan Java.
@@ -42,11 +36,3 @@ Temukan cara membuat dan menyesuaikan tabel dalam dokumen PDF menggunakan Java d
 Pelajari cara mengatur nama tag khusus untuk dokumen PDF menggunakan Java dengan Aspose.PDF untuk Java.
 ### [Ilustrasi Elemen Struktur dalam PDF menggunakan Java](./illustration-structure-elements-in-pdf-using-java/)
 Pelajari cara membuat ilustrasi dan elemen struktur dalam file PDF menggunakan Java dengan Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

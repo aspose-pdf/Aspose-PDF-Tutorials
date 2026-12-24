@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルにPDFページスタンプを追加する
 
 ## 導入
@@ -158,11 +152,3 @@ PDF ドキュメントにテキスト スタンプ、画像スタンプ、また
 
 ### さらにサンプルやドキュメントはどこで入手できますか?  
 ぜひチェックしてみてください [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) 詳細と例についてはこちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

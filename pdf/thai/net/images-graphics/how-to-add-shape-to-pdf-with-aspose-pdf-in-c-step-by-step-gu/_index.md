@@ -44,10 +44,6 @@ title: วิธีเพิ่มรูปทรงลงใน PDF ด้ว�
 url: /th/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มรูปทรงลงใน PDF ด้วย Aspose.PDF ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเพิ่มรูปทรงลงใน PDF** โดยไม่ต้องจัดการกับสตรีมไบต์ระดับต่ำหรือไม่? ในหลายแอปพลิเคชันจริงคุณอาจต้องการไฮไลท์พื้นที่บางส่วน, ขีดเส้นใต้ข้อกำหนด, หรือเพียงแค่วาดกล่องกรอบสำหรับฟิลด์ลายเซ็นต์ ข่าวดีคือ Aspose.PDF ทำให้เรื่องนี้ง่ายดาย ในคู่มือนี้เราจะโหลดไฟล์ PDF ด้วย C#, วาดสี่เหลี่ยม, แล้วบันทึกผลลัพธ์—ไม่มีอะไรเพิ่มหรือลด
@@ -262,8 +258,3 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

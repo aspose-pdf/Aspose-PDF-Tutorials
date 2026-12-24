@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 從 PDF 中擷取段落：綜合指南
 
 ## 介紹
@@ -173,11 +166,3 @@ A5：提供的範例著重於文本。對於影像擷取，請參閱 Aspose.PDF 
 - **文件**： [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)
 - **下載**： [最新發布](https://releases.aspose.com/pdf/net/)
 - **購買**： [購買許可證](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

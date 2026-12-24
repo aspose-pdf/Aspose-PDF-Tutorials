@@ -67,10 +67,6 @@ title: Hogyan változtassuk meg a PDF átlátszóságát C#‑ban az Aspose.Pdf�
 url: /hu/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan változtassuk meg a PDF átlátszóságát C#‑ban az Aspose.Pdf‑vel – lépésről‑lépésre útmutató
 
 Ha konkrét elemek **PDF átlátszóságának módosítására** van szükséged, ez a tutorial egy teljes, futtatható megoldást mutat be. Meg fogod látni, hogyan szerkesztheted az ExtGState szótárat, állíthatod be a vonal és a kitöltés átlátszóságát, valamint választhatod ki a keverési módot – mindezt néhány egyszerű C# sorral.
@@ -250,8 +246,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [PDF átlátszóság módosítása Aspose.PDF‑vel – Teljes C# útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Hogyan változtassuk meg a PDF átlátszóságát C#‑ban az Aspose.Pdf használatával](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

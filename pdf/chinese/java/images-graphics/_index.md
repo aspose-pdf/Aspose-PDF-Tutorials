@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 的 PDF 图像和图形教程
 
 使用我们全面的 Aspose.PDF Java 教程，了解如何使用可视化元素增强 PDF 文档。这些分步指南将教您如何插入、提取和操作图像，创建和修改矢量图形，实现透明度和效果，以及如何使用色彩空间。每个教程都提供了常见图形操作的 Java 代码示例，帮助您构建视觉丰富的 PDF 文档，有效地结合文本和图形元素。
@@ -83,11 +78,3 @@
 - [下载 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

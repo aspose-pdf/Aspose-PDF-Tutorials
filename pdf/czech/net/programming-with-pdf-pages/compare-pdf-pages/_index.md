@@ -65,23 +65,11 @@ og_description: Zobrazte přesně, co se změnilo mezi dvěma PDF soubory pomoc�
 og_image_alt: Průvodce ukazující, jak porovnat stránky PDF vedle sebe a vytvořit zprávu o rozdílech pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnávejte stránky PDF stránka po stránce pomocí Aspose.Pdf pro .NET
 Tento tutoriál ukazuje, jak použít TextPdfComparer z Aspose.Pdf k provedení porovnání dvou PDF dokumentů stránka po stránce. Naučíte se, jak na každé stránce detekovat rozdíly a vygenerovat PDF zprávu o rozdílech, která zvýrazní tyto změny. Příklad krok za krokem načte zdrojové PDF, spustí porovnání a uloží vzniklou zprávu.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -119,12 +107,3 @@ A: Ukázka kontroluje existenci souboru relativně k aktuálnímu pracovnímu ad
 
 **Q: Mohu porovnávat PDF soubory chráněné heslem pomocí tohoto kódu?**  
 A: Ano, ale musíte načíst každý Document pomocí objektu LoadOptions, který obsahuje heslo (např. `new Document(path, new LoadOptions { Password = \"pwd\" })`) před voláním porovnávače.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat PDF Berlabel di C# – Panduan Lengkap Aspose PDF
 url: /id/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF Bertag di C# – Panduan Lengkap Aspose PDF
 
 Pernah membutuhkan untuk **membuat PDF bertag** tetapi tidak yakin harus mulai dari mana? Dalam banyak skenario kepatuhan—seperti PDF/UA atau Section 508—Anda harus **menandai PDF** agar pembaca layar dapat menavigasi kontennya.  
@@ -197,8 +193,3 @@ Anda kini tahu cara **membuat PDF bertag** dengan Aspose.PDF, **menandai elemen 
 Langkah selanjutnya? Coba ganti span dengan tag `/P` (paragraf), bereksperimen dengan teks multibahasa, atau menghasilkan daftar isi yang juga menghormati hierarki tag. Semakin sering Anda bermain dengan API **create tagged pdf**, semakin aksesibel dokumen Anda—tanpa biaya tambahan, hanya beberapa baris kode tambahan.
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika menemukan kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les propriétés de la boîte de dialogue d'impression
 
 ## Introduction
@@ -128,11 +122,3 @@ L'impression recto verso fait référence à l'impression sur les deux côtés d
 
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?
 Vous pouvez accéder au support via le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

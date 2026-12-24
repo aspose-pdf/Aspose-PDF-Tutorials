@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer plusieurs tableaux dans un document PDF
 
 ## Introduction
@@ -136,11 +130,3 @@ Oui, vous pouvez utiliser Aspose.PDF avec des fonctionnalités limitées ou dema
 
 ### Comment installer Aspose.PDF pour .NET ?
 Vous pouvez installer Aspose.PDF via NuGet dans Visual Studio ou le télécharger à partir du [Page de publication d'Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

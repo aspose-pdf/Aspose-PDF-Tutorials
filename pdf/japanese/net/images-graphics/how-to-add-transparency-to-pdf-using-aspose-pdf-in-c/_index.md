@@ -34,10 +34,6 @@ title: C#でAspose.PDFを使用してPDFに透明性を追加する方法
 url: /ja/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.PDF を使用して PDF に透明度を追加する方法
 
 PDF ファイルに **透明度を追加** したい場合は、このガイドで Aspose.PDF for .NET を使った明快なエンドツーエンドの解決策をご紹介します。**PDF リソースの編集**、カスタム グラフィックス ステートの作成、そして **変更した PDF の保存** を C# プロジェクト内だけで完結させる方法を学べます。
@@ -191,8 +187,6 @@ PDF ページはグラフィック オブジェクト（フォント、画像、
 
 ## 完全な実行可能サンプル
 
-
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
@@ -200,8 +194,3 @@ PDF ページはグラフィック オブジェクト（フォント、画像、
 - [Aspose.PDF で PDF に透明度を追加 – 完全 C# ガイド](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Aspose.PDF for .NET を使用した PDF へのページスタンプ追加方法 – 完全ガイド](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET を使用した PDF への画像追加方法 – 完全ガイド](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

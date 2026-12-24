@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek javítása jegyzetekkel az Aspose.PDF for .NET használatával: Átfogó útmutató
 ## Bevezetés
 A PDF dokumentumok informatív és vizuálisan lebilincselő megjegyzésekkel való kiegészítése jelentősen javíthatja azok érthetőségét és hasznosságát. Akár kulcsfontosságú pontokat emel ki, akár további kontextust biztosít, a kiemelt megjegyzések hatékony megoldást jelentenek. Ebben az oktatóanyagban végigvezetjük Önt az Aspose.PDF for .NET használatán, amellyel FreeTextAnnotations-t hozhat létre kiemelt megjegyzésekkel és importálhat XFDF megjegyzéseket.
@@ -161,12 +154,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk hozzá feliratozá
 ## GYIK szekció
 **K: Mi az Aspose.PDF for .NET használatának elsődleges célja?**
 V: Lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és lássanak el PDF-fájlokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Create PDF/X‑4 document C# – step‑by‑step guide
 url: /net/document-creation/create-pdf-x-4-document-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF/X‑4 document C# – step‑by‑step guide
 
 If you need to **create PDF/X‑4 document C#**, this tutorial shows you exactly how to do it. You’ll see how to convert a regular PDF to PDFX4, add a custom graphics state, and generate an AI‑driven summary—all with Aspose.Pdf for .NET.
@@ -265,16 +261,9 @@ Next, you might explore:
 
 Feel free to experiment with the code, adapt the graphics state values, or change the AI temperature to suit your project’s needs. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

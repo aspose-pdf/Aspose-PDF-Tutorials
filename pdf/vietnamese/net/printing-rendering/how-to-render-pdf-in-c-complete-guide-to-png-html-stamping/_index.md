@@ -23,10 +23,6 @@ title: Cách Render PDF trong C# – Hướng Dẫn Toàn Diện về PNG, HTML 
 url: /vi/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render PDF trong C# – Hướng Dẫn Đầy Đủ về PNG, HTML & Stamping
 
 Bạn đã bao giờ tự hỏi **cách render PDF** trong một ứng dụng .NET mà không mất một glyph nào chưa? Có thể bạn đã thử nhanh `PdfRenderer` nhưng lại thấy các ký tự bị thiếu, hoặc bạn cần một PNG sắc nét cho ảnh thu nhỏ nhưng kết quả lại răng rối. Theo kinh nghiệm của tôi, việc kết hợp đúng các tùy chọn render và xử lý phông chữ tạo nên sự khác biệt giữa một bản preview bị hỏng và một hình ảnh pixel‑perfect.
@@ -270,8 +266,3 @@ A: Hơi tăng một chút, vì Aspose phải quét từng luồng phông chữ. 
 A: Chắc chắn rồi. Chỉ cần lặp qua `sourcePdf.Pages` và gọi `pngDevice.Process(page, $"page{page.Number}.png")`. Đừng quên giải phóng mỗi `Document` nếu bạn mở chúng riêng biệt.
 
 **Q: What if
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # アノテーションを使ったプログラミング
 
 Aspose.PDF for .NET を使用して PDF ドキュメント内の注釈を操作する方法を紹介する包括的なチュートリアル集です。テキスト、線、円、四角形、多角形、ハイパーリンクなど、さまざまな種類の注釈を作成および操作する方法を示す幅広いコードスニペットが提供されています。各サンプルには、完全な C# コードに加え、コードの機能と期待される出力の詳細な説明が含まれています。Aspose.PDF を使用して PDF ドキュメント内の注釈を操作する方法を学習したい .NET 開発者にとって、これは優れたリソースです。
@@ -35,11 +29,3 @@ Aspose.PDF for .NET を使用して PDF ドキュメント内の注釈を操作�
 | [テキスト注釈の書式を自由に設定](./setfreetextannotationformatting/) このステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して PDF ドキュメントにフリー テキスト注釈の書式を設定する方法を学習します。 |  
 | [単語を消す](./strikeoutwords/) Aspose.PDF for .NET を使ってPDF内の単語に取り消し線を引く方法を、この包括的なステップバイステップガイドで学びましょう。ドキュメント編集スキルを向上させましょう。 |  
 | [フリーテキストPDF注釈の更新](./updatefreetextannotation/) このステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して PDF ドキュメント内のフリー テキスト注釈を更新する方法を学習します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

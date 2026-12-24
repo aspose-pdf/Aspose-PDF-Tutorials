@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rita en linje över sidan i PDF med Java
-
 
 ## Introduktion till att rita linjer över sidan i PDF med Java
 
@@ -137,11 +130,3 @@ För att lägga till text ovanför raden kan du använda `TextFragment` klass ti
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation och fler exempel på dokumentationssidan för Aspose.PDF för Java: [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

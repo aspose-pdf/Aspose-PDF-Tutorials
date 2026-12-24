@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้รูปแบบการนับเลขในส่วนหัวของ PDF โดยใช้ Java
-
 
 ## บทนำสู่ Aspose.PDF สำหรับ Java
 
@@ -123,11 +116,3 @@ Aspose.PDF สำหรับ Java นำเสนอเวอร์ชันท
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบอย่างครบถ้วน ตัวอย่างโค้ด และข้อมูลอ้างอิง API สำหรับ Aspose.PDF สำหรับ Java ได้ที่เว็บไซต์เอกสารประกอบที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

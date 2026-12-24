@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návody na manipulaci s PDF dokumenty pro Aspose.PDF .NET
 
 Zvládněte manipulaci s PDF dokumenty s našimi podrobnými tutoriály Aspose.PDF .NET. Tyto podrobné návody ukazují, jak pracovat se strukturou dokumentů, upravovat existující PDF soubory, rozdělovat a slučovat dokumenty, přidávat a odebírat stránky a programově organizovat obsah PDF. Každý tutoriál obsahuje funkční příklady kódu C#, poznámky k implementaci a osvědčené postupy, které vám pomohou vytvářet aplikace, které efektivně manipulují s PDF dokumenty pomocí čistého a snadno udržovatelného kódu.
 
 ## Dostupné tutoriály
-
-{{< tutorial-card link="./compare-pdfs/" title="Porovnejte PDF soubory a vytvořte zvýrazněný diff dokument pomocí Aspose.PDF pro .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Porovnejte PDF formuláře a vygenerujte JSON a vizuální diff pomocí Aspose.Pdf pro .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Porovnejte PDF soubory při ignorování konkrétních oblastí pomocí Aspose.Pdf pro .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Přidání datových a časových razítek do PDF pomocí Aspose.PDF pro .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Naučte se, jak efektivně přidávat datumová a časová razítka nebo anotace do dokumentů PDF pomocí Aspose.PDF pro .NET. Vylepšete správu dokumentů pomocí těchto snadno sledovatelných kroků.
@@ -43,7 +31,6 @@ Naučte se, jak přidat zalomení stránek do PDF dokumentů pomocí Aspose.PDF 
 
 ### [Přidání obdélníků a konfigurace stránek PDF pomocí Aspose.PDF .NET: Komplexní průvodce](./aspose-pdf-net-add-rectangles-configure-pages/)
 Zvládněte přidávání obdélníků a konfiguraci stránek v PDF pomocí Aspose.PDF pro .NET. Postupujte podle tohoto průvodce a naučte se efektivně techniky manipulace s dokumenty.
-
 
 ### [Aspose.PDF .NET: Nastavení okrajů PDF a úprava záhlaví/zápatí](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Zvládněte umění nastavování okrajů stránek a úpravy záhlaví/zápatí ve vašich PDF souborech s Aspose.PDF pro .NET. Postupujte podle tohoto podrobného návodu a vylepšete konzistenci rozvržení dokumentu.
@@ -240,7 +227,6 @@ Naučte se, jak vytvářet dynamické záhlaví PDF s tabulkami a obrázky pomoc
 ### [Zvládnutí zřetězení PDF s Aspose.PDF pro .NET: Komplexní průvodce](./mastering-pdf-concatenation-aspose-net-guide/)
 Naučte se, jak bezproblémově zřetězit více PDF souborů pomocí Aspose.PDF pro .NET. Tato příručka se zabývá nastavením, zřetězením a zpracováním poškozených souborů.
 
-
 ### [Zvládnutí manipulace s PDF: Komplexní průvodce používáním Aspose.PDF pro .NET](./aspose-pdf-net-manipulation-guide/)
 Naučte se, jak efektivně manipulovat s PDF soubory pomocí Aspose.PDF pro .NET. Tato příručka pokrývá vše, co potřebujete pro automatizaci dokumentů, od nastavení až po pokročilé funkce.
 
@@ -291,13 +277,11 @@ Naučte se, jak zploštit vrstvy PDF a exportovat nebo extrahovat jejich obsah p
 
 Naučte se, jak zploštit PDF soubory pomocí Aspose.PDF v tomto kompletním průvodci.
 
-
 ### [Jak uložit upravený PDF a přidat Batesovo číslování v C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Naučte se, jak pomocí Aspose.PDF pro .NET uložit změněný PDF soubor a přidat Batesovo číslování pomocí C#.
 
 ### [Ultimátní průvodce manipulací s PDF pomocí Aspose.PDF .NET: Efektivní načítání, ukládání a nahrazování textu](./master-pdf-manipulation-aspose-pdf-net/)
 Naučte se, jak zvládnout manipulaci s PDF pomocí Aspose.PDF pro .NET. Tato příručka se zabývá načítáním, ukládáním a nahrazováním textu v PDF souborech, což je ideální pro vývojáře, kteří hledají efektivitu.
-
 
 ### [Jak odstranit vložená písma v PDF – krok‑po‑kroku průvodce C#](./how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/)
 Naučte se, jak pomocí Aspose.PDF pro .NET v C# odstranit vložená písma z PDF souborů.
@@ -308,7 +292,6 @@ Naučte se, jak sloučit vrstvy PDF souborů pomocí Aspose.PDF pro .NET v jazyc
 ### [Jak opravit PDF soubory pomocí Aspose.PDF – Kompletní průvodce](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Naučte se, jak opravit poškozené PDF soubory pomocí Aspose.PDF v tomto podrobném průvodci.
 
-
 ## Další zdroje
 
 ### [Jak porovnat PDF soubory pomocí Aspose – krok za krokem průvodce](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
@@ -316,7 +299,6 @@ Naučte se, jak porovnat PDF dokumenty pomocí Aspose v podrobném krok za kroke
 
 ### [Jak opravit PDF v C# – rychle opravit poškozené PDF soubory](./how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/)
 Naučte se, jak rychle opravit poškozené PDF soubory v C# pomocí Aspose.PDF .NET.
-
 
 ## Další zdroje
 ### [Jak odstranit stránky z PDF pomocí Aspose.PDF .NET: Komplexní průvodce](./delete-pdf-pages-aspose-net/)
@@ -354,11 +336,3 @@ Naučte se, jak bez problémů přidat prázdnou stránku na konec PDF souboru p
 
 ### [Jak redigovat PDF v C# pomocí Aspose PDF – Kompletní průvodce](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
 Naučte se, jak pomocí Aspose PDF v C# provádět redakci PDF, odstraňovat citlivé informace a chránit dokumenty v tomto kompletním průvodci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

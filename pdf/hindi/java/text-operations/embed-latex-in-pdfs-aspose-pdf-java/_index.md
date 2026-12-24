@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF में LaTeX को कैसे एम्बेड करें: एक व्यापक डेवलपर गाइड
 
 ## परिचय
@@ -196,11 +191,3 @@ doc.save("output/Script_out.pdf");
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ आरंभ करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** समुदाय से सहायता प्राप्त करें [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Címkézett PDF-táblázatok létrehozása az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Következtetés
 Az útmutató követésével megtanultad, hogyan hozhatsz létre címkézett PDF-táblázatokat az Aspose.PDF for .NET segítségével. Ezek a technikák biztosítják, hogy dokumentumaid könnyen hozzáférhetőek és hatékonyan strukturáltak legyenek. Folytasd az Aspose.PDF funkcióinak felfedezését a dokumentumfeldolgozási képességeid fejlesztése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

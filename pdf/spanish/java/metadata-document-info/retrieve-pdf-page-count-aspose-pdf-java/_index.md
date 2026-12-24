@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar el número de páginas de un PDF con Aspose.PDF Java: una guía completa paso a paso
 
 ## Introducción
@@ -157,11 +152,3 @@ En esta guía, aprendió a recuperar el número de páginas de documentos PDF co
 - **Apoyo:** [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Sumérjase en el mundo del procesamiento de PDF con Aspose.PDF para Java y transforme la forma en que maneja las tareas relacionadas con documentos en sus proyectos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Улучшение полей PDF с помощью фасадов Aspose.PDF в .NET: пошаговое руководство
 
 ## Введение
@@ -202,11 +195,3 @@ Aspose предлагает [форум поддержки](https://forum.aspose
 - **Лицензия на покупку:** Купить лицензию для доступа к полному функционалу [здесь](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы проверить возможности [здесь](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** Получить расширенную пробную лицензию [здесь](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

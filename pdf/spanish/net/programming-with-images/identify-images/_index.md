@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificar imágenes en archivos PDF
 
 ## Introducción
@@ -155,11 +149,3 @@ Sí, Aspose.PDF admite otros espacios de color como CMYK.
 
 ### ¿Puedo usar Aspose.PDF para extraer imágenes y convertirlas a otro formato?  
 Sí, puedes extraer imágenes y guardarlas en diferentes formatos como PNG, JPEG, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

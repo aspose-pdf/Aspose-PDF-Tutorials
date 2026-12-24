@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스타일 테이블 요소
 
 ## 소개
@@ -198,11 +192,3 @@ Aspose.PDF for .NET을 사용하면 PDF 문서에서 표를 만들고 스타일�
 
 ### 태그가 달린 콘텐츠를 사용하면 어떤 이점이 있나요?
 태그가 지정된 콘텐츠는 문서 접근성을 개선하고 PDF/UA와 같은 표준을 준수하는 데 도움이 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

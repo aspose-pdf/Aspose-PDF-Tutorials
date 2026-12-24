@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozások célpontjainak beszerzése PDF fájlban
 
 ## Bevezetés
@@ -161,11 +155,3 @@ A C# vagy más .NET nyelven szerzett alapvető programozási ismeretek segítene
 
 ### Hol találok további támogatást és dokumentációt?
 Böngészhetsz a [dokumentáció](https://reference.aspose.com/pdf/net/) vagy a [támogatási fórum](https://forum.aspose.com/c/pdf/10) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

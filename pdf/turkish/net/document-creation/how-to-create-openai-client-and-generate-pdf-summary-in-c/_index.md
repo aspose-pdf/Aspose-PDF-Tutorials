@@ -38,10 +38,6 @@ title: C#'ta OpenAI istemcisi oluşturma ve PDF özeti oluşturma
 url: /tr/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OpenAI istemcisi oluşturma ve PDF özetini üretme
 
 Belge‑işleme görevleri için **OpenAI istemcisi oluşturmanız** gerektiğinde, bu kılavuz size uçtan uca bir çözüm sunar. Bir PDF dosyasını özlü bir özet haline nasıl dönüştüreceğinizi, özeti hem düz metin hem de yeni bir PDF olarak nasıl alacağınızı ve sonunda bu PDF özetini diske nasıl kaydedeceğinizi göreceksiniz.
@@ -202,8 +198,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

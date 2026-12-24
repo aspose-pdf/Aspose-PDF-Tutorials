@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar och infogar tomma sidor i PDF-filer med hjälp av .NET och Aspose.PDF
 
 ## Introduktion
@@ -177,11 +170,3 @@ Vi uppmuntrar dig att implementera den här lösningen i dina projekt och se hur
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Den här handledningen bör ge dig kunskapen för att effektivt implementera PDF-sammanfogning och infogning av tomma sidor med Aspose.PDF för .NET. Utforska fler funktioner, anpassa dina arbetsflöden och förbättra dina dokumentbehandlingsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

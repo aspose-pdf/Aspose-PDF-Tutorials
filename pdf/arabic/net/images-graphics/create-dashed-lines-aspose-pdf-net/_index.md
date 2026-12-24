@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء خطوط متقطعة في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +163,3 @@ doc.Save(dataDir + "DashLength_out.pdf");
 - **منتدى الدعم:** [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 لا تتردد في استكشاف هذه الموارد لمزيد من المعلومات التفصيلية والدعم أثناء مواصلة العمل مع Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

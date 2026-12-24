@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Links uit PDF-bestand extraheren
 
 ## Invoering
@@ -151,11 +145,3 @@ U kunt via hun gemeenschapsondersteuning krijgen [ondersteuningsforum](https://f
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.PDF krijgen?
 Als u een tijdelijke vergunning nodig heeft, kunt u deze via deze website aanvragen. [link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

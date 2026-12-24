@@ -51,10 +51,6 @@ title: Πώς να δημιουργήσετε σύνοψη από ένα PDF μ�
 url: /el/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε περίληψη από ένα PDF με Aspose.Pdf.AI
 
 Η δημιουργία περίληψης από ένα PDF είναι μια κοινή ανάγκη όταν πρέπει να εξάγετε την ουσία εκτενών αναφορών, συμβάσεων ή ερευνητικών εργασιών. Αυτός ο οδηγός σας δείχνει **πώς να δημιουργήσετε περίληψη** χρησιμοποιώντας το summary copilot του Aspose.Pdf.AI, μετατρέποντας οποιοδήποτε PDF σε ένα σύντομο κείμενο ή έγγραφο PDF. Θα μάθετε επίσης **πώς να συνοψίσετε pdf** αρχεία, **να μετατρέψετε pdf σε περίληψη**, και **να δημιουργήσετε summary copilot** αντικείμενα που αναλαμβάνουν το βαριά έργο για εσάς.
@@ -242,8 +238,3 @@ class Program
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

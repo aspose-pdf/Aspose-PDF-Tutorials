@@ -25,10 +25,6 @@ title: Hoe handtekening in PDF verifiëren met Aspose – Gids
 url: /nl/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe handtekening in PDF te verifiëren met Aspose – Gids
 
 Heb je je ooit afgevraagd **hoe je een handtekening** op een PDF kunt verifiëren zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *check pdf signature validity* moeten uitvoeren in een .NET-app, vooral wanneer de handtekening afhankelijk is van een Certificate Authority (CA) en OCSP‑responses.
@@ -235,8 +231,3 @@ We hebben **hoe je een handtekening** in een PDF kunt verifiëren met Aspose.Pdf
 Klaar voor de volgende stap? Probeer de OCSP‑URL te vervangen door je eigen CA, experimenteer met meerdere handtekeningen, of integreer de verificatielogica in een ASP.NET‑API die door gebruikers geüploade PDF’s ter plekke valideert. De concepten die je hier geleerd hebt—*digital signature verification pdf*, *check pdf signature validity*, en *how to validate signature*—zijn draagbaar over vele .NET‑projecten, dus je zult ze keer op keer nuttig vinden.
 
 Heb je meer vragen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

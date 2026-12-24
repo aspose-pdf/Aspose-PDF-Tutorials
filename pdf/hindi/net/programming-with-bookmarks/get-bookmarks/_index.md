@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बुकमार्क को PDF फ़ाइल में प्राप्त करें
 
 ## परिचय
@@ -114,11 +108,3 @@ foreach (OutlineItemCollection outlineItem in pdfDocument.Outlines)
 
 ### क्या Aspose.PDF खरीदना संभव है?
 हां, आप उनकी वेबसाइट से Aspose.PDF खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

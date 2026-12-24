@@ -23,10 +23,6 @@ title: Aspose PDF 변환에서 ICC 설정 방법 – 완전 가이드
 url: /ko/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF 변환에서 ICC 설정 방법 – 완전 가이드
 
 PDF를 Aspose로 변환할 때 **ICC를 어떻게 설정하는지** 궁금하셨나요? 브로셔를 내보낸 뒤 색상 변형 문제가 발생했거나, 고객이 인쇄용 PDF/X‑1a 준수를 요구할 때 말이죠. 올바른 옵션만 알면 해결 방법은 꽤 간단합니다.
@@ -199,8 +195,3 @@ class Program
 다음 단계가 궁금하신가요? ICC 프로파일을 다른 인쇄 표준으로 교체하거나, 아카이브용 PDF를 만들고 싶다면 `PdfFormat.PDF_A_2U` 를 시도해 보세요. 동일한 패턴을 유지하면서 `PdfFormat`만 바꾸고 적절한 프로파일을 제공하면 됩니다.
 
 문제가 발생하면 아래 댓글로 알려주시거나 Aspose.PDF 문서에서 색상 관리 관련 심화 내용을 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

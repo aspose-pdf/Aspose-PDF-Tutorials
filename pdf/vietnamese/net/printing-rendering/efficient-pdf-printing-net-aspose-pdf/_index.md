@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc in PDF .NET với Aspose.PDF: Cài đặt máy in mặc định và tùy chỉnh
 
 ## Giới thiệu
@@ -191,12 +184,3 @@ Hãy cân nhắc khám phá thêm các cơ hội tích hợp với các hệ th�
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tận dụng các tính năng mạnh mẽ của Aspose.PDF, bạn có thể nâng cao các ứng dụng .NET của mình với khả năng in PDF mạnh mẽ phù hợp với nhu cầu của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

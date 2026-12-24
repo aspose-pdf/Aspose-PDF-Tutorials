@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में रेगुलर एक्सप्रेशन पर टेक्स्ट बदलें
 
 ## परिचय
@@ -147,11 +141,3 @@ Console.WriteLine("\nText replaced successfully based on a regular expression.\n
 
 ### क्या मैं पीडीएफ फाइल में छवियों को बदल सकता हूँ?
 हां, .NET के लिए Aspose.PDF पीडीएफ दस्तावेजों के भीतर छवि प्रतिस्थापन और हेरफेर का भी समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

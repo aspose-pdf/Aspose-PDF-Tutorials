@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textjustering för tabellradinnehåll
 
 ## Introduktion
@@ -144,11 +138,3 @@ Ja, Aspose.PDF kan integreras sömlöst i webbapplikationer som körs på .NET-r
 
 ### Var kan jag få support för Aspose.PDF?
 Vid frågor eller problem kan du kontakta Aspose community support. [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

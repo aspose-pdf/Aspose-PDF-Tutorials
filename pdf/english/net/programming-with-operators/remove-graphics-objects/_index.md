@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-operators/remove-graphics-objects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Graphics Objects In PDF File
 
 ## Introduction
@@ -159,11 +153,3 @@ Yes, Aspose.PDF supports a wide range of image manipulation features, including 
 ### How do I contact support for Aspose.PDF?
 
 For technical support, visit [Aspose.PDF Support Forum](https://forum.aspose.com/c/pdf/10) to get help from the team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

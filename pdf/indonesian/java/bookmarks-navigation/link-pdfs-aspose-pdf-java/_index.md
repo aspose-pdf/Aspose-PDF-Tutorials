@@ -59,11 +59,6 @@ url: /id/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tambahkan tautan ke PDF dengan Aspose.PDF untuk Java – Panduan Cepat
 
 Di era digital saat ini, **menambahkan tautan ke PDF** secara programatis sangat penting untuk membuat dokumen interaktif yang membimbing pembaca ke sumber terkait. **aspose pdf tutorial java** ini menunjukkan secara tepat cara menyematkan hyperlink yang membuka PDF lain, lengkap dengan pengaturan, alur kode, dan tips praktik terbaik. Baik Anda membuat ringkasan hukum, laporan riset, atau modul e‑learning, langkah‑langkah di bawah ini akan membantu Anda memberikan pengalaman navigasi yang mulus.
@@ -211,12 +206,3 @@ Jelajahi sumber daya ini untuk memperdalam penguasaan Anda atas Aspose.PDF untuk
 - [Tutorial Aspose PDF Java - Ekstrak Hyperlink dari PDF](/pdf/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/)
 - [Cara Menambahkan Tautan dan Anotasi Teks Gratis dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Cara Menambahkan Nomor Halaman ke PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

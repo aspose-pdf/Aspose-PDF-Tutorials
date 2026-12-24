@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML exportálása PDF dokumentumokba
-
 
 ## XML exportálása PDF dokumentumokba Aspose.PDF for Java használatával
 
@@ -87,11 +80,3 @@ Igen, az Aspose.PDF for Java titkosítási és biztonsági funkciókat kínál a
 ### Átalakíthatok összetett szerkezetű XML fájlokat PDF-be?
 
 Természetesen! Az Aspose.PDF Java-hoz képes kezelni az összetett szerkezetű XML fájlokat. XML elemeket PDF elemekre képezhet le, és nagymértékben testreszabott PDF-elrendezéseket hozhat létre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penyelarasan Teks dalam Kotak Terapung PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -199,12 +192,3 @@ Untuk lebih jauh mengeksplorasi apa yang ditawarkan Aspose.PDF, pertimbangkan un
 - **Mendukung:** Untuk bantuan, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk menerapkan penyelarasan teks dalam kotak mengambang menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

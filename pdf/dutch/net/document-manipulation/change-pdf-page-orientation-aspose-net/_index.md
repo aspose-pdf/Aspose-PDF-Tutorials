@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De pagina-oriëntatie van een PDF wijzigen met Aspose.PDF in .NET: een complete handleiding
 
 ## Invoering
@@ -156,11 +149,3 @@ Ontdek de extra functionaliteiten van Aspose.PDF, zoals het samenvoegen, splitse
 - [Gratis proefversie](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

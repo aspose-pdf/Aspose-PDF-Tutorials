@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и стилизация таблиц PDF с помощью Aspose.PDF для Java: подробное руководство
 
 ## Введение
@@ -214,11 +209,3 @@ A4: Используйте такие методы, как `setColSpan()` и `se
 **В5: Могу ли я добавлять изображения в таблицы PDF?**
 
 A5: Да, вы можете вставлять изображения в ячейки таблицы с помощью API Aspose.PDF. Подробные инструкции по добавлению изображений см. в их документации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

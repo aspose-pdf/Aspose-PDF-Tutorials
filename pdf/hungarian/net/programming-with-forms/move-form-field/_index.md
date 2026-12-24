@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapmező áthelyezése
 
 ## Bevezetés
@@ -122,11 +116,3 @@ Igen, az Aspose.PDF licencet igényel a termelési használathoz, de szerezhet e
 
 ### Áthelyezhetek több űrlapmezőt egyszerre?
 Igen, az egyes űrlapmezők elérésével és azok módosításával `Rect` tulajdonsággal több mezőt is áthelyezhet egyszerre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

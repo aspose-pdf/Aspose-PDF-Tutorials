@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair texto de colunas em arquivo PDF
 
 ## Introdução
@@ -139,11 +133,3 @@ Sim, mas você precisará usar a tecnologia OCR (Reconhecimento Óptico de Carac
 
 ### Como lidar com arquivos PDF grandes com milhares de páginas?  
 Para PDFs grandes, processe o documento em partes, extraindo o texto de algumas páginas por vez, para evitar alto uso de memória.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

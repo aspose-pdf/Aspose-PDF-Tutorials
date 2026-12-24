@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasının Altbilgisindeki Metin
 
 ## giriiş
 
 .NET için Aspose.PDF kullanarak bir PDF dosyasının alt bilgisine özel metin eklemek mi istiyorsunuz? Doğru yerdesiniz! Sayfa numaraları, tarihler veya başka herhangi bir özel metin eklemek isteyip istemediğinize bakılmaksızın, bu eğitim sizi tüm süreçte yönlendirecektir. Sağlam bir PDF düzenleme kütüphanesi olan Aspose.PDF ile alt bilgi eklemek inanılmaz derecede kolaydır. Bu makalede, PDF dosyanızdaki her sayfanın alt bilgisine metin eklemek için adım adım süreci inceleyeceğiz. Hızlı, basit ve .NET uygulamalarında PDF özelleştirmelerini otomatikleştirmek isteyenler için mükemmeldir.
-
 
 ## Ön koşullar
 
@@ -143,11 +136,3 @@ Kesinlikle! Altbilginin olmasını istediğiniz sayfa numaralarını belirli bir
 
 ### Mevcut bir alt bilgiyi PDF'den nasıl kaldırabilirim?  
 Mevcut pulları kullanarak temizleyebilirsiniz. `Page.DeleteStampById` yöntem veya kullanarak `RemoveStamp` tüm pulları kaldırmak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

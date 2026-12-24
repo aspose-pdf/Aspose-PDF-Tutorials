@@ -25,10 +25,6 @@ title: Aspose PDF Dönüştürmede ICC Nasıl Ayarlanır – Tam Kılavuz
 url: /tr/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF dönüşümünde ICC nasıl ayarlanır – Tam Kılavuz
 
 Aspose ile PDF dönüştürürken **ICC nasıl ayarlanır** diye hiç merak ettiniz mi? Belki bir broşür dışa aktardıktan sonra renk kayması felaketiyle karşılaştınız ya da bir müşteri baskı için PDF/X‑1a uyumluluğu talep ediyor. İyi haber, doğru seçenekleri bildiğinizde çözüm oldukça basit.
@@ -201,8 +197,3 @@ Aspose PDF dönüşüm hattında **ICC nasıl ayarlanır** konusunu ele aldık, 
 Bir sonraki adıma hazır mısınız? ICC profilini farklı bir baskı standardı ile değiştirin ya da arşiv PDF'leri için `PdfFormat.PDF_A_2U` ile deney yapın. Aynı desen geçerli—sadece `PdfFormat`'ı ayarlayın ve uygun profili sağlayın.
 
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da renk yönetimi hakkında daha derin bilgi için Aspose.PDF belgelerine göz atın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

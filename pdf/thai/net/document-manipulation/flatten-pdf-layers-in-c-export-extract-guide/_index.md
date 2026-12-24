@@ -51,10 +51,6 @@ title: ทำให้ชั้น PDF แบนใน C# – คู่มือ
 url: /th/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำให้ชั้น PDF แบนใน C# – คู่มือการส่งออกและสกัด
 
 เคยต้องการ **flatten PDF layers** แต่ไม่แน่ใจว่าจะเริ่มต้นจากตรงไหน? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะทำความสะอาดไฟล์ออกแบบหลายชั้นหรือเตรียม PDF เพื่อการเก็บถาวร การเรียนรู้ **how to flatten layers** จะช่วยลดปัญหาให้คุณในภายหลัง
@@ -244,8 +240,3 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 - [เพิ่มชั้นลงในไฟล์ PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [เพิ่มชั้นเส้นสีใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [วิธีสร้างชั้น PDF ด้วย Aspose.PDF สำหรับ Java – คู่มือขั้นตอน](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

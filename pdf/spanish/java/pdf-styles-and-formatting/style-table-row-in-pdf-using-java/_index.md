@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar estilo a una fila de tabla en un PDF usando Java
-
 
 ## Introducción a Aspose.PDF para Java
 
@@ -134,11 +127,3 @@ Si bien Aspose.PDF para Java ofrece amplias opciones de personalización para la
 ### ¿Dónde puedo encontrar más recursos para Aspose.PDF para Java?
 
 Para obtener documentación completa y recursos adicionales, visite [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de texto PDF en Java con Aspose.PDF
 
 ## Introducción
@@ -199,11 +194,3 @@ Siguiendo esta guía, ha aprendido a manipular eficazmente texto PDF con Aspose.
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Comience a implementar estas poderosas técnicas de manipulación de texto PDF hoy mismo y optimice sus flujos de trabajo de procesamiento de documentos con Aspose.PDF para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

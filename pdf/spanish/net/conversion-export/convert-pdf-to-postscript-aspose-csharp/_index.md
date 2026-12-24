@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir PDF a PostScript en C# con Aspose.PDF: una guía completa
 
 ## Introducción
@@ -177,11 +170,3 @@ En este tutorial, explicamos cómo convertir un documento PDF a formato PostScri
 - **Prueba gratuita**: [Obtenga una prueba gratuita](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: [Adquirir Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

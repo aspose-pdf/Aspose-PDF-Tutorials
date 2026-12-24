@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cím: PDF füzet létrehozása Aspose.PDF .NET használatával: Mastering Page Arrangement
 
 ## Bevezetés
@@ -185,11 +178,3 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet belemerü
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Jó kódolást, és reméljük, hogy ez az útmutató segít leegyszerűsíteni a PDF füzetkészítési folyamatot!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -90,23 +90,11 @@ og_description: Exécutez une comparaison PDF côte à côte qui ignore toutes l
 og_image_alt: Guide montrant une comparaison PDF côte à côte qui exclut les régions d'annotation à l'aide d'Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparaison PDF côte à côte excluant les annotations avec Aspose.Pdf
 Ce tutoriel montre comment comparer deux fichiers PDF avec Aspose.Pdf for .NET tout en ignorant tout le contenu des annotations. Il extrait les boîtes englobantes de toutes les annotations de chaque document, les transmet à SideBySideComparisonOptions, puis exécute une comparaison côte à côte. Le résultat est un PDF de différences qui met en évidence uniquement les modifications non liées aux annotations.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -147,12 +135,3 @@ A: Oui, définissez `compareOpts.ExcludeTables = true;` – ce drapeau fonctionn
 
 **Q: Que se passe-t-il si la propriété `Rect` d’une annotation est nulle – le code lèvera‑t‑il une exception ?**  
 A: Le code vérifie `if (a != null && a.Rect != null)` avant d'ajouter à la liste, de sorte que les rectangles nuls sont simplement ignorés et aucune exception n'est levée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

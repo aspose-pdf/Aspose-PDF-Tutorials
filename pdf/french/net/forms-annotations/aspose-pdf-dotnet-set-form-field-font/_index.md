@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez Aspose.PDF .NET : définissez facilement la police des champs de formulaire PDF
 
 ## Introduction
@@ -145,11 +138,3 @@ A5 : Bien qu'Aspose.PDF soit robuste, les limites de traitement dépendent des 
 - **Essai gratuit**: Essayez Aspose.PDF avec un essai gratuit à partir de [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: Commencez avec une licence temporaire sur [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez les discussions de la communauté sur [Forums Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

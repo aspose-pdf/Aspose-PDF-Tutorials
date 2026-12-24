@@ -29,10 +29,6 @@ title: 使用 Aspose.Pdf 建立 PDF 圖像 – 逐步指南
 url: /zh-hant/net/document-conversion/create-pdf-image-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 圖像 – 完整 C# 教學
 
 有沒有想過如何從 JPEG **create PDF image** 而不讓自己抓狂？你並不是唯一有此困擾的人。無論你是在建立報告工具，還是僅需要快速將照片嵌入 PDF，這個過程其實相當簡單——只要掌握正確步驟。本指南亦會提及 **add blank page pdf**，示範完整的 **jpg to pdf conversion**，教你如何 **crop jpg pdf**，最後提供可靠的 **save pdf file** 程序。
@@ -207,8 +203,3 @@ class Program
 - [使用 Aspose.PDF 建立 PDF 文件 – 新增頁面、圖形與儲存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [如何使用 Aspose.PDF for .NET 為 PDF 加入影像印章：完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 為 PDF 加入影像標頭：逐步指南](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

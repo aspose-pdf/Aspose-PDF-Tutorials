@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt hình ảnh làm nền trang trong tệp PDF
 
 ## Giới thiệu
@@ -126,11 +120,3 @@ Chỉ cần xóa BackgroundArtifact khỏi bộ sưu tập Artifact của trang 
 
 ### Tôi có thể thêm văn bản hoặc nội dung khác vào nền không?
 Có, hình nền nằm ở phía sau, cho phép bạn thêm văn bản, bảng hoặc các thành phần khác lên trên, giống như các lớp trong Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

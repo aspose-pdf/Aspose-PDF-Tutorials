@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中設定縮放比例
 
 ## 介紹
@@ -135,11 +129,3 @@ Aspose.PDF 提供免費試用，但要使用全部功能，您需要購買授權
 
 ### 如果我在使用 Aspose.PDF 時遇到問題怎麼辦？
 如果您遇到任何問題，可以向 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

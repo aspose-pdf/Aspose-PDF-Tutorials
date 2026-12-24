@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 为 PDF 添加图像和页码：完整指南
 
 在当今的数字世界中，无论您是起草报告、新闻稿还是其他任何商业文档，创建具有专业外观的 PDF 文档都至关重要。添加图像和页码等个性化元素可以显著提升文档的呈现效果。本指南将指导您使用 Aspose.PDF for .NET 将这些功能无缝集成到您的 PDF 中。
@@ -174,11 +167,3 @@ doc.Save(outputFilePath);
 - [免费试用](https://releases.aspose.com/pdf/net/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu Bảng Phần Tử
 
 ## Giới thiệu
@@ -198,11 +192,3 @@ Có, bạn có thể tùy chỉnh từng hàng hoặc ô riêng lẻ bằng các
 
 ### Lợi ích của việc sử dụng nội dung được gắn thẻ là gì?
 Nội dung được gắn thẻ cải thiện khả năng truy cập tài liệu và giúp đảm bảo tuân thủ các tiêu chuẩn như PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

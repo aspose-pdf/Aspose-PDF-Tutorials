@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить все вложения в PDF-файле
 
 ## Введение
@@ -128,11 +122,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Как мне получить поддержку, если у меня возникнут проблемы?
 Вы можете обратиться за помощью к сообществу Aspose на их сайте [форум поддержки](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie zakładek w dokumentach PDF
-
 
 ## Wstęp
 
@@ -107,11 +100,3 @@ Tak, możesz tworzyć zakładki, które łączą się z określonymi sekcjami na
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów?
 
 Dostęp do obszernej dokumentacji i szerokiej gamy przykładów można uzyskać w witrynie dokumentacji Aspose [Tutaj](https://reference.aspose.com/pdf/java/). Jest to cenne źródło wiedzy do opanowania Aspose.PDF dla Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

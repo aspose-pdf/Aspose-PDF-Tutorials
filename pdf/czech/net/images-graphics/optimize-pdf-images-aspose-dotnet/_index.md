@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak optimalizovat obrázky PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -186,11 +179,3 @@ Použijte techniky měření času, jak je ukázáno v tomto tutoriálu, k posou
 - **Bezplatná zkušební verze**: [Zkušební verze PDF Aspose zdarma](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

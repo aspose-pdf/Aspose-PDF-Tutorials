@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 既存のPDF内の画像にタグを付ける
 
 ## 導入
@@ -165,11 +159,3 @@ Aspose.PDFの `Validate` ドキュメントに変更を加えた後に PDF/UA �
 
 ### Aspose.PDF for .NET はどこからダウンロードできますか?
 Aspose.PDF for .NETの最新バージョンをダウンロードできます。 [ここ](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

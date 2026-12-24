@@ -71,10 +71,6 @@ url: /pl/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić stronę zakładki PDF przy użyciu Aspose.PDF dla Javy: przewodnik krok po kroku
 
 ## Wprowadzenie
@@ -279,11 +275,3 @@ Gotowy, aby wypróbować? Pobierz bibliotekę z poniższych linków i zacznij ak
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF dla Javy](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Pobieranie zakładek PDF w Javie z Aspose.PDF – pełny przewodnik](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Eksport zakładek PDF do XML przy użyciu Aspose.PDF dla Javy: kompleksowy przewodnik](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

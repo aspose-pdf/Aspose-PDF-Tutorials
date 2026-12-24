@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 刪除 PDF 中的特定註釋
 
 ## 介紹
@@ -149,11 +142,3 @@ Aspose.PDF 可以與文件管理系統集成，實現跨平台的無縫註釋處
 - **購買**：購買許可證 [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**：試用 Aspose.PDF 的試用版或申請臨時授權。
 - **支援**：加入社群並獲得協助 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky textové struktury v PDF pomocí Javy
-
 
 ## Úvod do prvků textové struktury v PDF pomocí Javy
 
@@ -138,11 +131,3 @@ Rozhodně! Aspose.PDF pro Javu je výkonný nástroj pro generování faktur, re
 ### Kde najdu další dokumentaci a zdroje pro Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a zdroje pro Aspose.PDF pro Javu naleznete na webových stránkách: [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

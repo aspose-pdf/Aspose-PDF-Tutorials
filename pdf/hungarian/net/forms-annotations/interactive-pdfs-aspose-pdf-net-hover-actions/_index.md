@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interaktív PDF-ek létrehozása az Aspose.PDF .NET segítségével: Mutatós műveletek megvalósítása a fokozott interakció érdekében
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezeket az ötleteket a proj
 
 3. **Milyen gyakori problémák merülnek fel az interaktivitás PDF-ekhez való hozzáadásakor?**
    - Gyakori problémák közé tartozik az elemek helytelen elhelyezése vagy a rosszul konfigurált tulajdonságok miatt nem aktiválódó műveletek. Győződjön meg arról, hogy az összes koordináta és beállítás össze van vetve a dokumentum elrendezésével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

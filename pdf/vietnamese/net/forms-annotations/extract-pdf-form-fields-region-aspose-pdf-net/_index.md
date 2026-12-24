@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất các trường biểu mẫu PDF từ một vùng cụ thể bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -166,12 +159,3 @@ A5: Các lựa chọn thay thế bao gồm iTextSharp và Pdfium. Tuy nhiên, As
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình với Aspose.PDF và đơn giản hóa các tác vụ xử lý PDF của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

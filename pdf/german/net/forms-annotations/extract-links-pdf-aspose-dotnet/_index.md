@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden und durchlaufen Sie ein PDF-Dokument und extrahieren Links mit Aspose.PDF für .NET
 
 Im heutigen digitalen Zeitalter ist die effiziente Verwaltung und Extraktion von Informationen aus PDF-Dateien für Unternehmen und Entwickler gleichermaßen unerlässlich. Dieses umfassende Tutorial führt Sie Schritt für Schritt durch das Laden eines PDF-Dokuments, das Durchlaufen der Seiten und das Extrahieren von Hyperlink-Anmerkungen mit Aspose.PDF für .NET.
@@ -170,12 +163,3 @@ A: Verwenden Sie Try-Catch-Blöcke um Ihren Code und protokollieren Sie Fehlerde
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung haben Sie sich die Fähigkeiten angeeignet, PDF-Dokumente mit Aspose.PDF für .NET effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

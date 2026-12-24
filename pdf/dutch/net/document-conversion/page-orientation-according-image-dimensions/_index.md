@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-oriëntatie volgens afbeeldingsafmetingen
 
 ## Invoering
@@ -149,11 +143,3 @@ U kunt ondersteuning vinden op de [Aspose-forum](https://forum.aspose.com/c/pdf/
 
 ### Welke bestandstypen kan ik met Aspose naar PDF converteren?
 Aspose.PDF ondersteunt een breed scala aan bestandsindelingen, waaronder afbeeldingen, Word-documenten, Excel-spreadsheets en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

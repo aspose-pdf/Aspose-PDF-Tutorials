@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här kopierar du PDF-textfält med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -167,11 +160,3 @@ Ta steget in i att automatisera dina PDF-arbetsflöden genom att tillämpa dessa
 - **Gratis provperiod**Testa Aspose.PDF-funktionerna med en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Ansök om en tillfällig licens för att utforska alla funktioner.
 - **Stöd**Delta i diskussionen på [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för hjälp och tips.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

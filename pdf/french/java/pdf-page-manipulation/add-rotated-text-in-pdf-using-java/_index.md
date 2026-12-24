@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter du texte pivoté dans un PDF à l'aide de Java
-
 
 ## Introduction
 
@@ -122,11 +115,3 @@ Améliorez vos documents PDF en incorporant facilement du texte pivoté, grâce 
 
 ### 5. Existe-t-il d’autres bibliothèques permettant de travailler avec des fichiers PDF en Java ?
    Oui, plusieurs bibliothèques, telles qu'iText et PDFBox, sont disponibles pour la manipulation de PDF en Java. Chaque bibliothèque possède ses propres fonctionnalités ; choisissez donc celle qui correspond le mieux aux besoins de votre projet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

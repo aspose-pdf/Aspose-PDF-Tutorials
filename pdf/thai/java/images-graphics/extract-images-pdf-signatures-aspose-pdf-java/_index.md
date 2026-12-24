@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงภาพจากลายเซ็น PDF โดยใช้ Aspose.PDF Java: คู่มือที่ครอบคลุม
 
 การใช้ Java เพื่อแยกภาพจากช่องลายเซ็นในเอกสาร PDF โดยอัตโนมัติจะช่วยเพิ่มประสิทธิภาพเวิร์กโฟลว์สำหรับการจัดการสัญญา เอกสารทางกฎหมาย หรือแบบฟอร์มใดๆ ที่มีลายเซ็นอิเล็กทรอนิกส์ได้อย่างมาก คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ประโยชน์จากไลบรารี Aspose.PDF ใน Java เพื่อแยกภาพฝังเหล่านี้อย่างมีประสิทธิภาพ
@@ -169,11 +164,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/pdf/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

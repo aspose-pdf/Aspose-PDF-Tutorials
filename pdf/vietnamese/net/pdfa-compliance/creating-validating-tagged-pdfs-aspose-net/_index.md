@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo & Xác thực PDF được gắn thẻ để hỗ trợ truy cập với Aspose.PDF cho .NET
 
 Tạo tài liệu PDF có thể truy cập được là điều cần thiết để tương thích với trình đọc màn hình, đáp ứng các tiêu chuẩn về khả năng truy cập như PDF/UA. Hướng dẫn này sẽ giúp bạn sử dụng Aspose.PDF cho .NET để tạo PDF được gắn thẻ và xác thực tính tuân thủ của chúng, tăng cường khả năng truy cập tài liệu.
@@ -180,11 +173,3 @@ Khám phá các tính năng nâng cao của Aspose.PDF hoặc tích hợp các c
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sử dụng PDF dễ truy cập và làm cho nội dung của bạn dễ hiểu với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen an den Anfang der PDF-Seite setzen
-
 
 ## Einführung zum Festlegen eines Lesezeichens am Anfang einer PDF-Seite
 
@@ -106,11 +99,3 @@ Aspose.PDF für Java ist mit Java 1.6 oder höher kompatibel. Stellen Sie sicher
 ### Wo finde ich weitere Aspose.PDF-Tutorials für Java?
 
 Weitere Tutorials und Dokumentationen zu Aspose.PDF für Java finden Sie auf der Aspose-Website. Darüber hinaus können Sie die Aspose.PDF-Dokumentation durchlesen, um mehr über die Funktionen und die Verwendung zu erfahren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

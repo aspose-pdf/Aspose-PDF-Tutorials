@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PDF 檔案中提取圖像
 
 ## 介紹
@@ -135,11 +129,3 @@ pdfDocument.Save(dataDir);
 
 ### 如何安裝 Aspose.PDF for .NET？
 您可以從 [Aspose.PDF for .NET 頁面](https://releases.aspose.com/pdf/net/) 或使用 Visual Studio 中的 NuGet 安裝它。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

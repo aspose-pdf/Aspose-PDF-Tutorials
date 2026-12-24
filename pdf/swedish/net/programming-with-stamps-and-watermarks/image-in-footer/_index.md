@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild i sidfot
 
 ## Introduktion
@@ -140,11 +134,3 @@ Du kan söka hjälp på [Aspose supportforum](https://forum.aspose.com/c/pdf/10)
 
 ### Kan jag automatisera den här processen för flera PDF-filer?
 Ja! Du kan loopa igenom flera filer och tillämpa samma process på var och en.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

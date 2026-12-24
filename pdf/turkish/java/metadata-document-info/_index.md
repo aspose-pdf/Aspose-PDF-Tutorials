@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java için PDF Meta Veri ve Belge Bilgileri Eğitimleri
 
 Meta veri ve belge bilgisi eğitimlerimiz, Java'da Aspose.PDF kullanarak PDF belge özelliklerini nasıl yöneteceğinizi gösterir. Bu pratik kılavuzlar, standart belge meta verilerine erişme ve bunları değiştirme, özel meta veri alanları oluşturma, XMP meta verilerini uygulama ve belge bilgisi sözlükleriyle çalışma konusunda yol gösterir. Her eğitim, PDF standartlarına uygun olarak meta verileri işlemek için ayrıntılı Java kod örnekleri içerir ve uygun belge atıf ve sınıflandırmasını koruyan uygulamalar oluşturmanıza yardımcı olur.
@@ -53,11 +48,3 @@ Java için Aspose.PDF'yi kullanarak PDF meta verilerini kolayca yönetmeyi öğr
 - [Java için Aspose.PDF'yi indirin](https://releases.aspose.com/pdf/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

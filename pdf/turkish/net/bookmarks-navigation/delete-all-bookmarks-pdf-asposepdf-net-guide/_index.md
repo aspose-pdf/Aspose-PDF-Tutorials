@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF'lerden Tüm Yer İşaretlerinin Etkin Bir Şekilde Silinmesi
 
 ## giriiş
@@ -144,12 +137,3 @@ A: Hatalı dosya yolları veya var olmayan yer imlerini silmeye çalışmaktan k
 - **Destek Forumu:** [Aspose PDF Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET'te ustalaşma yolculuğunuza başlayın ve belge yönetimi süreçlerinizi bugünden itibaren kolaylaştırın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak rysować przezroczyste kształty w plikach PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -226,11 +219,3 @@ Dzięki temu samouczkowi nauczyłeś się rysować przezroczyste kształty na st
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Eksplorując te zasoby, możesz pogłębić swoje zrozumienie i rozszerzyć swoje możliwości dzięki Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

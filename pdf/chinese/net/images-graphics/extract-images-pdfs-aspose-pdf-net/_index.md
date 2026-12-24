@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 从 PDF 流中提取图像
 
 ## 介绍
@@ -180,11 +173,3 @@ A：分块处理或者使用异步的方式，避免阻塞操作，保证更流�
 - **支持论坛：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 欢迎随意浏览这些资源，获取更多详细信息和帮助。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

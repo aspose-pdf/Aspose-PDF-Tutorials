@@ -39,11 +39,6 @@ url: /ar/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # فتح PDF Java وإنشاء إشارات مرجعية باستخدام Aspose.PDF for Java
 
 في هذا الدرس ستكتشف كيفية **فتح ملفات PDF Java**، **حفظ مستندات PDF Java**، و**إنشاء PDF مع إشارات مرجعية** باستخدام Aspose.PDF for Java. سواءً كنت تبني نظام إدارة محتوى، مولد كتب إلكترونية، أو بوابة مستندات قانونية، فإن هذه الخطوات تمنحك التحكم الكامل في تنقل PDF ومخرجاته.
@@ -234,17 +229,8 @@ pdfDocument.save(outputDir + "/output.pdf");
 **تم الاختبار مع:** Aspose.PDF 25.3 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [How to Delete Bookmarks in PDF with Aspose.PDF for Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java Tutorial: How to Control PDF Open Actions – Advanced Guide](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

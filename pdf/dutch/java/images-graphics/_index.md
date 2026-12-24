@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-afbeeldingen en grafische tutorials met Aspose.PDF voor Java
 
 Ontdek hoe u PDF-documenten kunt verbeteren met visuele elementen met behulp van onze uitgebreide Aspose.PDF Java-tutorials. Deze stapsgewijze handleidingen leren u hoe u afbeeldingen invoegt, extraheert en bewerkt, vectorafbeeldingen maakt en wijzigt, transparantie en effecten implementeert en met kleurruimten werkt. Elke tutorial biedt praktische Java-codevoorbeelden voor veelvoorkomende grafische bewerkingen, zodat u visueel aantrekkelijke PDF-documenten kunt maken die tekst en grafische elementen effectief combineren.
@@ -83,11 +78,3 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt laden en verwerken met
 - [Download Aspose.PDF voor Java](https://releases.aspose.com/pdf/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

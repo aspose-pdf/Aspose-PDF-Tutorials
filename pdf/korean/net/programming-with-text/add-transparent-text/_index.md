@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 투명한 텍스트 추가
 
 ## 소개
@@ -163,11 +157,3 @@ RGB 값을 수정하기만 하면 됩니다. `FromArgb` 원하는 색상을 설�
 
 ### 여러 개의 투명한 텍스트 조각을 추가할 수 있나요?  
 물론입니다! 여러 개를 만들고 추가할 수 있습니다. `TextFragment` 투명도 수준과 텍스트 콘텐츠가 다른 인스턴스.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

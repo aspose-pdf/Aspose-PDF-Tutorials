@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول الصور والرسومات بصيغة PDF باستخدام Aspose.PDF لـ Java
 
 اكتشف كيفية تحسين مستندات PDF بعناصر بصرية باستخدام دروسنا التعليمية الشاملة لجافا Aspose.PDF. تُعلّمك هذه الأدلة خطوة بخطوة كيفية إدراج الصور واستخراجها ومعالجتها، وإنشاء وتعديل الرسومات المتجهة، وتطبيق الشفافية والتأثيرات، والعمل مع مساحات الألوان. يوفر كل درس أمثلة عملية على أكواد جافا لعمليات الرسومات الشائعة، مما يساعدك على إنشاء مستندات PDF غنية بصريًا تجمع بفعالية بين العناصر النصية والرسومية.
@@ -83,11 +78,3 @@
 - [تنزيل Aspose.PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

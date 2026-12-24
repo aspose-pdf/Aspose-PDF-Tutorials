@@ -7,14 +7,7 @@ weight: 19
 url: /java/pdf-conversion-transformation/convert-pdfs-to-pptx-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PDFs to PPTX Format
-
 
 ## Introduction to Convert PDFs to PPTX Format
 
@@ -107,11 +100,3 @@ Aspose.PDF for Java supports various Java versions. Check the documentation for 
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can find extensive documentation and code examples on the Aspose website at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

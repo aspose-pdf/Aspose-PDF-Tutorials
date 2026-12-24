@@ -38,10 +38,6 @@ title: Προσθήκη προσαρμοσμένου ExtGState PDF με το Asp
 url: /el/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένου ExtGState PDF με Aspose.PDF – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **προσθήκη προσαρμοσμένου ExtGState PDF** για έλεγχο της αδιαφάνειας και των τρόπων ανάμειξης, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που επιδεικνύει **πώς να ορίσετε διαφάνεια PDF** χρησιμοποιώντας το Aspose.PDF για .NET.
@@ -292,8 +288,3 @@ class Program
 
 - [Πώς να Προσθέσετε Σφραγίδα Σελίδας σε PDF Χρησιμοποιώντας Aspose.PDF για Java (Οδηγός 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας Aspose.PDF για Java: Ένας Περιεκτικός Οδηγός](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

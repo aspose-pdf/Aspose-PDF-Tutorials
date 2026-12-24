@@ -23,10 +23,6 @@ title: 'Aspose로 비밀 워터마크 PDF 만들기: 첫 페이지에 텍스트 
 url: /ko/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기밀 워터마크 PDF – 첫 페이지에 텍스트 스탬프 추가하는 방법
 
 첫 페이지에만 라벨을 붙이는 방법을 몰라서 **confidential watermark PDF**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 “레이아웃을 망치지 않고 기밀 라벨을 어떻게 추가할까?” 라는 문제에 직면합니다.  
@@ -248,8 +244,3 @@ class Program
 * 코드를 ASP.NET Core API에 통합하여 사용자가 PDF를 업로드하고 실시간으로 워터마크가 적용된 버전을 받을 수 있게 합니다.
 
 시도해 보고, 치수를 조정하여 **add text stamp pdf** 기술이 문서 보안 도구함의 필수 요소가 되도록 하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

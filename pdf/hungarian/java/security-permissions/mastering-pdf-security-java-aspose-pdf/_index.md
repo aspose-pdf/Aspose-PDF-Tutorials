@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF biztonság elsajátítása Java nyelven: Dokumentumjogosultságok kezelése Aspose.PDF segítségével
 
 ## Bevezetés
@@ -213,11 +208,3 @@ Próbálja ki a dokumentum jogosultságok megvalósítását a következő proje
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ez az átfogó útmutató felvértezi Önt a PDF dokumentumok Aspose.PDF for Java használatával történő kezelésének és biztonságossá tételének ismereteivel. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

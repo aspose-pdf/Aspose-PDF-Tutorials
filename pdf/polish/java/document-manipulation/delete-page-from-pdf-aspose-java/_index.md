@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Usuwanie strony z pliku PDF za pomocą Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -148,11 +143,3 @@ Poznaj dodatkowe funkcje, takie jak scalanie, dzielenie lub szyfrowanie plików 
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Poznaj bliżej manipulację plikami PDF dzięki Aspose.PDF i udoskonal swoje aplikacje już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java-Handbuch: Meistern Sie gedrehten Text in PDFs für ein verbessertes Dokumentdesign
 
 **Verbessern Sie Ihr Dokumentdesign, indem Sie mit Aspose.PDF für Java gedrehte Textfragmente in PDFs erstellen und formatieren. Diese umfassende Anleitung führt Sie durch den Prozess – von der Einrichtung bis zur Implementierung.**
@@ -160,11 +155,3 @@ A5: Stellen Sie sicher, dass die Dateipfade korrekt sind und Ressourcen wie Stre
 - **Kostenlose Testversion:** [Kostenlose Testversionen von Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz:** [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

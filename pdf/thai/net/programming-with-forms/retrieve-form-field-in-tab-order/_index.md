@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อมูลฟอร์มตามลำดับแท็บ
 
 ## การแนะนำ
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### เป็นไปได้หรือไม่ที่จะเพิ่มช่องฟอร์มใหม่โดยใช้โปรแกรม?  
 ใช่ Aspose.PDF ช่วยให้คุณสามารถสร้างและเพิ่มฟิลด์ฟอร์มใหม่ผ่านโปรแกรมได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

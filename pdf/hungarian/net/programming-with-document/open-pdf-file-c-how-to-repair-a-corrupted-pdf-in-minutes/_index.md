@@ -24,10 +24,6 @@ title: PDF fájl megnyitása C#‑ban – Hogyan javítsunk meg egy sérült PDF
 url: /hu/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájl megnyitása C#-ban – Sérült PDF javítása
 
 Volt már, hogy **PDF fájl megnyitása C#-ban**-t akarsz megnyitni, csak hogy rájöjj, a dokumentum sérült? Ez frusztráló pillanat – az alkalmazásod kivételt dob, a felhasználók egy hibás letöltést látnak, és te azon tűnődsz, hogy a fájl megmenthető‑e. A jó hír? A legtöbb PDF-sérülés javítható a memóriában, és néhány C# sorral egy törött fájlt újra tiszta, megtekinthető PDF‑vé alakíthatsz.
@@ -215,8 +211,3 @@ A: Igen. Hozz létre egy végpontot, amely `IFormFile`‑t fogad, a javító log
 Következő lépések? Próbáld meg beilleszteni ezt a kódrészletet egy háttérszolgáltatásba, amely egy mappát figyel az új feltöltésekért, vagy bővítsd ki, hogy éjszakánként ezrek PDF‑jét kötegben feldolgozza. Továbbá érdemes lehet OCR‑t hozzáadni a sérült képfolyamokból származó szöveg visszaállításához, vagy egy felhő alapú PDF javító API‑t használni a helyi könyvtárak által nem kezelhető széljegyekhez.
 
 Boldog kódolást, és legyenek a PDF-jeid mindig egészségesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

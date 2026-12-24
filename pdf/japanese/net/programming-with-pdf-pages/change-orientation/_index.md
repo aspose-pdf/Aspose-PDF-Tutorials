@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 方向転換
 
 ## 導入
@@ -143,11 +137,3 @@ System.Console.WriteLine("\nPage orientation changed successfully.\nFile saved a
 
 ### 一度保存した変更を元に戻すことはできますか?  
 ドキュメントを保存すると、変更は永続的に保存されます。必ずコピーで作業するか、元のファイルのバックアップを保存してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

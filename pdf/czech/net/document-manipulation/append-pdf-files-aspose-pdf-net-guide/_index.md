@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat PDF soubory pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -146,11 +139,3 @@ Jste připraveni vyzkoušet implementaci tohoto řešení ve svých projektech? 
 - **Bezplatná zkušební verze:** [Začít](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

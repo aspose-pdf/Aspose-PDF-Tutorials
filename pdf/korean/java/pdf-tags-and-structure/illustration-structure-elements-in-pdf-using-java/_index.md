@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 이용한 PDF의 일러스트레이션 구조 요소
-
 
 # Java를 이용한 PDF의 일러스트레이션 구조 요소
 
@@ -124,11 +117,3 @@ pdfDocument.save("Illustration.pdf");
    다양한 예제와 리소스를 보려면 Java API 문서인 Aspose.PDF를 확인하세요.
    
 이제 Java와 Aspose.PDF를 사용하여 매력적이고 유익한 PDF 문서를 만들 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

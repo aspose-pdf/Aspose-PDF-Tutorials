@@ -81,23 +81,11 @@ og_description: Быстро форматируйте ячейки таблиц�
 og_image_alt: Руководство, показывающее, как оформить цвет фона, границу и отступы ячеек таблицы в PDF с помощью Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте фон, границы и отступы ячеек таблицы в PDF с помощью Aspose.Pdf
 В этом учебнике вы увидите, как создать PDF‑документ, добавить таблицу из двух столбцов и точно управлять внешним видом каждой ячейки. Устанавливая цвета фона, определяя границы и регулируя отступы, вы можете выделить данные таблицы и придать им аккуратный вид. В примере используются классы Aspose.Pdf Document и Table для демонстрации каждой опции оформления.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -135,12 +123,3 @@ A: Да, создайте `BorderInfo` с конкретным `BorderSide` (н�
 
 **Q: Как добавить третью строку в таблицу после показанного кода?**  
 A: Создайте новый `Row` с помощью `Row newRow = dataTable.Rows.Add();`, а затем добавьте ячейки в `newRow.Cells` так же, как в предыдущих строках.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

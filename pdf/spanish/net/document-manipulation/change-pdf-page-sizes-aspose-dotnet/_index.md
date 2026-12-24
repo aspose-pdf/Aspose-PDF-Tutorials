@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cambiar el tamaño de página de un PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -178,12 +171,3 @@ Explora más funciones de Aspose.PDF, como la fusión, división y cifrado de ar
 
 **5. ¿Cómo manejo los problemas de licencia al utilizar Aspose.PDF?**
 - Siga los pasos para adquirir una licencia temporal o completa de [Supongamos](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

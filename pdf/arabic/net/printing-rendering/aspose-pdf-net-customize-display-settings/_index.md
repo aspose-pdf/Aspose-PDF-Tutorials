@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص إعدادات عرض PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -180,11 +173,3 @@ document.pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/SetDocumentWindow_out.pdf");
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 لا تتردد في تجربة هذه الإعدادات واستكشاف كيفية تحسين ملفات PDF الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

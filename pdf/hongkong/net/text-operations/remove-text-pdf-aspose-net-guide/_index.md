@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 從 PDF 中刪除所有文字的綜合指南
 
 ## 介紹
@@ -178,11 +171,3 @@ A5：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 尋求援�
 - **購買許可證：** 保護您的許可證 [這裡](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** 可在 [Aspose 免費試用](https://releases.aspose.com/pdf/net/) 和 [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支持：** 需要幫助嗎？透過 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

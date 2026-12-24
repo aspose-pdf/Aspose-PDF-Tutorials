@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een tekstvakveld toevoegen met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -168,12 +161,3 @@ Klaar om het uit te proberen? Duik in de Aspose.PDF-documentatie voor geavanceer
 - **Gratis proefversie en tijdelijke licentie:** Begin met gratis proefversies of vraag een tijdelijke licentie aan via [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/)
 
 Leer vandaag nog PDF-manipulatie met Aspose.PDF voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

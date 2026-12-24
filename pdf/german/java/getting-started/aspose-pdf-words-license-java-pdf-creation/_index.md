@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der Aspose.PDF- und Aspose.Words-Lizenzen für die PDF-Erstellung in Java
 
 ## Einführung
@@ -181,11 +176,3 @@ Nutzen Sie diese Tools, um Ihre Java-Anwendungen noch heute zu verbessern!
 - **Support-Forum:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Dieses Handbuch soll Ihnen die erforderlichen Fähigkeiten vermitteln, um Aspose.PDF und Aspose.Words effektiv in Ihren Java-Projekten zu verwenden und so die Dokumentverarbeitungsfunktionen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

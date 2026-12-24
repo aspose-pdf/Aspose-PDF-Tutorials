@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Улучшение PDF-файлов с помощью аннотаций с помощью Aspose.PDF для .NET: подробное руководство
 ## Введение
 Улучшение ваших PDF-документов с помощью информативных и визуально привлекательных аннотаций может значительно улучшить их ясность и полезность. Независимо от того, выделяете ли вы ключевые моменты или предоставляете дополнительный контекст, аннотации с выносками являются эффективным решением. В этом руководстве мы проведем вас через использование Aspose.PDF для .NET для создания FreeTextAnnotations с выносками и импорта аннотаций XFDF.
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## Раздел часто задаваемых вопросов
 **В: Какова основная цель использования Aspose.PDF для .NET?**
 A: Он позволяет разработчикам программно создавать, изменять и аннотировать PDF-файлы.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

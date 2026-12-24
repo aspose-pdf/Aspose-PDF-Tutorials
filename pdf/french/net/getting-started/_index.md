@@ -5,12 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels de démarrage Aspose.PDF pour les développeurs .NET
 
 Commencez votre apprentissage avec ces tutoriels essentiels sur Aspose.PDF qui vous guident à travers l'installation, la configuration des licences et la création de vos premiers documents PDF dans .NET. Nos guides, adaptés aux débutants, expliquent comment configurer votre environnement de développement, initialiser la bibliothèque Aspose.PDF et effectuer des opérations PDF fondamentales. Suivez ces tutoriels pour maîtriser rapidement les bases et vous préparer à des tâches de manipulation PDF plus avancées dans vos applications .NET.
@@ -46,11 +40,3 @@ Guide détaillé pour installer des packages NuGet en utilisant PowerShell, avec
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

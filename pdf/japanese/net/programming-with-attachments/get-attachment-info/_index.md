@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添付ファイル情報を取得
 
 ## 導入
@@ -127,11 +121,3 @@ Asposeコミュニティフォーラムからサポートを受けることが�
 
 ### PDF に埋め込むことができるファイルの種類は何ですか?
 PDF 形式でサポートされている限り、画像、ドキュメント、スプレッドシートなど、さまざまなファイル タイプを埋め込むことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

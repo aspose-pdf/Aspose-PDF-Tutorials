@@ -22,10 +22,6 @@ title: PDF 검증 방법 – 디지털 서명을 위한 완전한 C# 가이드
 url: /ko/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 검증 방법 – 디지털 서명을 위한 완전한 C# 가이드
 
 파트너나 클라이언트로부터 받은 **PDF 검증 방법**을 궁금해 본 적 있나요? 계약서를 받았는데 내장된 디지털 서명이 여전히 신뢰할 수 있는지 확인해야 할 수도 있습니다. **이는 서명된 PDF를 자동화된 워크플로우에서 다루는 모든 사람에게 흔한 문제점**입니다.
@@ -253,8 +249,3 @@ Signature 'Signature1' validation result: True
 이 walkthrough가 도움이 되었다면 GitHub에 별을 달고, 팀원과 공유하거나 아래에 여러분만의 팁을 댓글로 남겨 주세요. 즐거운 코딩 되시고, PDF가 언제나 신뢰받길 바랍니다!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تغيير حجم محتويات صفحة PDF باستخدام Aspose.PDF لـ .NET
 
 مرحبًا بكم في هذا الدليل الشامل لتغيير حجم محتوى صفحة PDF باستخدام Aspose.PDF لـ .NET. سواء كنت ترغب في تبسيط سير عمل مستنداتك أو ببساطة جعل ملفات PDF تبدو أكثر احترافية، فإن فهم كيفية ضبط هوامش المحتوى أمرٌ أساسي. في هذا البرنامج التعليمي، سنشرح العملية خطوة بخطوة، مما يضمن لك الوضوح والثقة في تطبيق هذه التغييرات.
@@ -182,11 +175,3 @@ doc.Save(outputDir + "/ResizePageContents_out.pdf");
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 شكرًا لك على اتباع هذا الدليل لتغيير حجم ملفات PDF باستخدام Aspose.PDF لـ .NET. إذا كانت لديك أي أسئلة أو كنت بحاجة إلى مزيد من المساعدة، فلا تتردد في التواصل معنا عبر منتدى الدعم. نتمنى لك برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Aspose.Pdf के साथ PDF को रीडैक्ट कैसे
 url: /hi/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf के साथ PDF को रिडैक्ट कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **PDF को रिडैक्ट कैसे करें** बिना किसी परेशानी के सोचा है? चाहे आप अनुबंध से व्यक्तिगत आईडी हटाना चाहते हों या साझा करने से पहले गोपनीय तालिकाओं को मिटाना चाहते हों, संवेदनशील डेटा को PDF से हटाना कई डेवलपर्स की दैनिक वास्तविकता है।  
@@ -238,8 +234,3 @@ namespace PdfRedactionDemo
 - [Aspose.PDF for .NET का उपयोग करके PDF एनोटेशन हटाने का तरीका: एक पूर्ण गाइड](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Aspose.PDF for Java का उपयोग करके PDFs से विशिष्ट मेटाडेटा हटाने का तरीका: एक व्यापक गाइड](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Aspose.PDF .NET का उपयोग करके PDF से सभी अटैचमेंट हटाने का तरीका: एक व्यापक गाइड](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

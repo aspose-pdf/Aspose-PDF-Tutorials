@@ -32,10 +32,6 @@ title: 如何在 C# 中驗證 PDF 簽名並偵測篡改
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中驗證 PDF 簽名並偵測篡改
 
 如果您需要以程式方式 **how to verify pdf** 檔案，本指南將向您展示使用 Aspose.Pdf 函式庫驗證 PDF 簽名並檢查 PDF 是否有變更的可靠方法。完成本教學後，您將能夠偵測文件在簽署後是否被更改。
@@ -219,8 +215,3 @@ Signature 0 compromised: False
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

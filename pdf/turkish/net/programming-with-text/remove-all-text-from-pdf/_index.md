@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den Tüm Metni Kaldır
 
 ## giriiş
@@ -136,11 +130,3 @@ Evet, Aspose.PDF kütüphanesindeki uygun yöntemleri kullanarak, PDF'deki görs
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?
 Aspose'un web sitesinden bu bağlantıyı takip ederek geçici lisans alabilirsiniz: [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

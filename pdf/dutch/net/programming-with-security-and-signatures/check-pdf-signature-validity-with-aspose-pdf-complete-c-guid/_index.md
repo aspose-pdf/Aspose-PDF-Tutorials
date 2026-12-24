@@ -47,10 +47,6 @@ title: Controleer de geldigheid van PDF-handtekeningen met Aspose.PDF – Comple
 url: /nl/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekening geldigheid controleren met Aspose.PDF – Complete C# gids
 
 Heb je je ooit afgevraagd hoe je **PDF-handtekening geldigheid** kunt controleren zonder je haar uit te trekken? Je bent niet de enige. Of je nu **digitale handtekening pdf verifiëren**, **pdf-handtekening valideren**, of simpelweg **ondertekende pdf laden** voor inspectie nodig hebt, het proces kan een beetje mysterieus aanvoelen.  
@@ -249,8 +245,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [pdf-handtekening verifiëren in C# – Complete gids voor het valideren van digitale PDF-handtekening](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Hoe PDF-handtekeninginformatie extraheren met Aspose.PDF .NET: Een stapsgewijze gids](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

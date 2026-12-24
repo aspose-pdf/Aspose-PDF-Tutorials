@@ -59,10 +59,6 @@ title: Come creare un PDF di riepilogo con Aspose.Pdf.AI in C#
 url: /it/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare PDF di riepilogo con Aspose.Pdf.AI in C#
 
 Se hai bisogno di **creare PDF di riepilogo** automaticamente, questo tutorial ti mostra esattamente come fare. Utilizzando Aspose.Pdf.AI puoi **riassumere PDF** documenti, recuperare riepiloghi in plain‑text e generare un nuovo PDF che contiene solo le informazioni più importanti.
@@ -282,8 +278,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 
 - [Come creare PDF con tag usando Aspose.PDF per .NET: Guida avanzata](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Come creare un Portfolio PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

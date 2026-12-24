@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kök Yapısı
 
 ## giriiş
@@ -165,11 +159,3 @@ Ve işte bu kadar! Aspose.PDF for .NET kullanarak etiketli bir PDF'i başarıyla
 
 5. Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?  
    Evet, Aspose.PDF for .NET, .NET Core ve .NET Framework ile uyumludur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átlátszó alakzatok létrehozása PDF fájlokban Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -217,11 +212,3 @@ Készen állsz kipróbálni? Töltsd le a könyvtárat innen: [Aspose weboldala]
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.PDF-et](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

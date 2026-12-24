@@ -47,10 +47,6 @@ title: Aspose.PDF를 사용하여 C#에서 빈 PDF 사전 만들기 및 PDF 리�
 url: /ko/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF를 사용하여 C#에서 빈 PDF 사전 만들기 및 PDF 리소스 편집 방법
 
 C# 애플리케이션에서 **빈 PDF 사전**을 **생성**하고 **PDF 리소스를 편집**해야 할 경우, 이 가이드는 정확한 단계별 절차를 보여줍니다. 기존 PDF의 첫 페이지에 사용자 정의 그래픽 상태를 추가하는 완전한 실행 예제를 확인할 수 있습니다.
@@ -271,15 +267,9 @@ PDF updated successfully.
 
 *더 탐구하고 싶나요? 콘텐츠 스트림에 사용자 정의 **ExtGState**를 추가하거나 **Font** 사전을 조작해 새 폰트를 삽입해 보세요. 두 경우 모두 빈 사전을 만들고 PDF 리소스를 편집하는 동일한 패턴을 따릅니다.*
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [Create custom graphics state in PDF using Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

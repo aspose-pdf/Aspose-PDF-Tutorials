@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lijnannotaties onder de knie krijgen met Aspose.PDF .NET: een uitgebreide C#-gids
 
 Heb je moeite met het extraheren en beheren van eigenschappen van regelannotaties uit PDF's met C#? Duik in deze uitgebreide handleiding over het optimaal benutten van de kracht van Aspose.PDF voor .NET. Deze tutorial begeleidt je bij het efficiënt lezen van regelannotaties en het benutten van hun eigenschappen zoals schaalverhouding, eenheidslabel, conversiefactor en breukscheidingsteken. Ontdek hoe je je omgeving instelt, functies implementeert, praktische toepassingen verkent en de prestaties optimaliseert.
@@ -160,11 +153,3 @@ Aspose.PDF ondersteunt een breed scala aan functies, waaronder documentconversie
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Word lid van het Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

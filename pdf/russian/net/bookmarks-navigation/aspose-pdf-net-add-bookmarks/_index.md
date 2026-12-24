@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и управление закладками в PDF-файлах с помощью Aspose.PDF .NET
 
 ## Введение
@@ -187,11 +180,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY\\AddBookmark_out.pdf");
 - **Поддерживать**: [Форум сообщества](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы открыли мощный способ улучшения ваших PDF-документов с помощью закладок с помощью Aspose.PDF для .NET. Исследуйте дальше и интегрируйте больше функций по мере необходимости!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

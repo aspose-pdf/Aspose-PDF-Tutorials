@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met koppen
 
 De Aspose.PDF voor .NET-tutorials leren je stap voor stap programmeren met koppen in je PDF-documenten. Leer hoe je koppen kunt toevoegen, opmaken en bewerken om de structuur van je PDF-bestanden te verbeteren.
@@ -20,16 +14,6 @@ Ontdek de functies van Aspose.PDF voor .NET met speciale tutorials. Leer hoe u m
 
 ## Zelfstudies
 
-{{< tutorial-card link="./add-heading/" title="Kop, taal en titel toevoegen aan een PDF met Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Titel | Beschrijving |
 | --- | --- | 
 | [Nummerstijl toepassen in PDF-bestand](./apply-number-style/) | Leer hoe u verschillende nummerstijlen (Romeinse cijfers, alfabetisch) kunt toepassen op koppen in een PDF met Aspose.PDF voor .NET met behulp van deze stapsgewijze handleiding. |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

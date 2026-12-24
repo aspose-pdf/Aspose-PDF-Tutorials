@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la personalizzazione dell'intestazione PDF con Aspose.PDF per Java
 
 ## Introduzione
@@ -191,11 +186,3 @@ Ora hai imparato ad aggiungere intestazioni ai tuoi documenti PDF utilizzando As
 - **Prova gratuita**: Prova Aspose.PDF con la versione di prova gratuita disponibile sul loro sito web.
 - **Licenza temporanea**: Ottieni una licenza temporanea per sbloccare tutte le funzionalità durante lo sviluppo.
 - **Supporto**: Per qualsiasi domanda, visita il [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/) per il sostegno e l'assistenza della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechercher des segments de texte dans une page PDF
 
 ## Introduction
@@ -42,7 +36,6 @@ using System;
 ```
 
 Une fois les éléments essentiels en place, passons directement au guide étape par étape.
-
 
 ## Étape 1 : Charger le document PDF
 
@@ -161,11 +154,3 @@ Oui, une fois que vous avez localisé un `TextFragment`, vous pouvez modifier se
 
 ### Cette méthode est-elle applicable aux PDF cryptés ?
 Oui, à condition de déverrouiller le PDF en utilisant le mot de passe correct.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

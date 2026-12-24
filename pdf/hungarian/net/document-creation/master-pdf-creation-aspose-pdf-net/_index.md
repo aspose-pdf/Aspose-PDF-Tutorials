@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-készítés és -szerkesztés mesteri szintje az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -223,11 +216,3 @@ Az Aspose.PDF for .NET számtalan lehetőséget kínál a különböző iparága
 1. **Pénzügyi jelentéstétel**Részletes pénzügyi jelentések készítése beágyazott táblázatok és ismétlődő oszlopok használatával PDF fájlokban.
 2. **Automatizált számlagenerálás**Hozzon létre összetett számlákat dinamikus adatbevitelekkel és táblázatos elrendezésekkel.
 3. **Dinamikus jelentéskészítés**Tervezzen és generáljon egyéni jelentéseket, amelyek programozottan kezelt tartalmat igényelnek PDF dokumentumokon belül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

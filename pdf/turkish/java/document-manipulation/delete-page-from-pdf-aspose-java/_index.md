@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF'yi Kullanarak PDF'den Bir Sayfayı Silme
 
 ## giriiş
@@ -148,11 +143,3 @@ Belge işleme yeteneklerinizi daha da geliştirmek için Aspose.PDF for Java ile
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 
 Aspose.PDF ile PDF düzenleme konusunda daha derinlere dalın ve uygulamalarınızı bugün geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

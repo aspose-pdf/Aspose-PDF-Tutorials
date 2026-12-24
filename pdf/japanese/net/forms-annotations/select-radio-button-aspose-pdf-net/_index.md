@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF 内のラジオボタンを選択する方法
 
 ## 導入
@@ -133,11 +126,3 @@ A5: 厳密な制限はありませんが、ドキュメントが非常に大き�
 - **無料トライアル**無料トライアルでお試しください [ここ](https://releases。aspose.com/pdf/net/).
 - **一時ライセンス**開発目的のリクエスト [Aspose の一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**ディスカッションに参加したり、ヘルプを求めたり [Aspose PDF フォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

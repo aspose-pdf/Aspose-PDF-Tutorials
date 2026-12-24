@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วยไฟล์แนบ
 
 บทช่วยสอน Aspose.PDF สำหรับ .NET เกี่ยวกับการเขียนโปรแกรมด้วยไฟล์แนบมีคำแนะนำทีละขั้นตอนสำหรับการทำงานกับไฟล์แนบในเอกสาร PDF เรียนรู้วิธีการเพิ่ม แยก และลบไฟล์แนบ ตลอดจนจัดการคุณสมบัติของไฟล์แนบ
@@ -27,11 +21,3 @@
 | [รับสิ่งที่แนบมาทั้งหมดในไฟล์ PDF](./get-all-the-attachments/) | เรียนรู้วิธีแยกไฟล์แนบทั้งหมดจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนนี้ -  
 | [รับข้อมูลสิ่งที่แนบมา](./get-attachment-info/) | เรียนรู้วิธีรับข้อมูลแนบจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ในบทช่วยสอนที่ครอบคลุมนี้ -  
 | [รับไฟล์แนบเป็นรายบุคคลในไฟล์ PDF](./get-individual-attachment/) | เรียนรู้วิธีแยกไฟล์แนบแต่ละไฟล์จากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนนี้ |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

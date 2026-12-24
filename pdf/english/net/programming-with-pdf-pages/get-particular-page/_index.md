@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-pdf-pages/get-particular-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Particular Page
 
 ## Introduction
@@ -142,11 +136,3 @@ Yes, you can. Aspose.PDF allows you to convert PDF pages into various image form
 
 ### Is there a limit to the number of pages I can extract?  
 No, there is no limit to the number of pages you can extract or work with, as long as your license supports it.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

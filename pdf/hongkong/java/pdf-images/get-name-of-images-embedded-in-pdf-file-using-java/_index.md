@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 取得 PDF 檔案中嵌入圖像的名稱
 
 ## 介紹
@@ -106,11 +100,3 @@ for (com.aspose.pdf.XImage image : images) {
 ### Aspose.PDF for Java 可以免費使用嗎？
 
 Aspose.PDF for Java 是一個商業庫，可以免費試用。您可以在試用期間探索其功能，並考慮購買許可證以繼續使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar e imprimir archivos PDF con Aspose.PDF para Java: una guía completa
 ## Introducción
 Gestionar archivos PDF de forma eficiente es crucial para las empresas que dependen de la documentación. ¿Tiene dificultades para imprimir o configurar documentos PDF? Esta guía le ayudará a dominar estas tareas con Aspose.PDF para Java, una biblioteca que simplifica la creación y gestión de archivos PDF en un entorno Java.
@@ -138,11 +133,3 @@ Verificar [Repositorio de GitHub de Aspose](https://github.com/aspose-pdf/Java) 
 - **Prueba gratuita**:Pruebe las funciones con un [prueba gratuita](https://releases.aspose.com/pdf/java/).
 - **Licencia temporal**: Obtenga una licencia temporal para acceso completo en [este enlace](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únase a las discusiones o haga preguntas en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

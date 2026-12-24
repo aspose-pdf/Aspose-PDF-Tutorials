@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar o progresso para o arquivo PDF
 
 ## Introdução
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Parabéns! Você acabou de aprender a determinar o progresso de uma conversão de PDF usando o Aspose.PDF para .NET. Seguindo estes passos simples, você poderá integrar com eficácia recursos de manipulação de PDF aos seus aplicativos. Lembre-se de que esta biblioteca oferece uma ampla variedade de recursos além do progresso da conversão, portanto, não hesite em explorar sua extensa documentação. [aqui](https://reference.aspose.com/pdf/net/).
 
-
 ## Perguntas frequentes
 
 ### O que é Aspose.PDF para .NET?  
@@ -126,11 +119,3 @@ Com certeza! Você pode encontrar suporte da comunidade no fórum Aspose [aqui](
 
 ### Como obtenho uma licença temporária para o Aspose.PDF?  
 Para solicitar uma licença temporária para avaliação, você pode seguir este link: [Licença Temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

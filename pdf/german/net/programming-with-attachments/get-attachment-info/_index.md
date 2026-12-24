@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anhangsinformationen abrufen
 
 ## Einführung
@@ -127,11 +121,3 @@ Sie können Unterstützung vom Aspose-Community-Forum erhalten [Hier](https://fo
 
 ### Welche Dateitypen kann ich in eine PDF-Datei einbetten?
 Sie können verschiedene Dateitypen einbetten, darunter Bilder, Dokumente und Tabellen, sofern diese vom PDF-Format unterstützt werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Αποθήκευση PDF χωρίς εικόνες – Μετατροπή
 url: /el/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PDF χωρίς εικόνες – Μετατροπή PDF σε HTML με Aspose
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε PDF χωρίς εικόνες** όταν χρειάζεστε μια έκδοση HTML για μια ελαφριά ιστοσελίδα; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν οι ενσωματωμένες εικόνες ενός PDF αυξάνουν το μέγεθος του αποτελέσματος, ειδικά για ιστοσελίδες mobile‑first.  
@@ -246,8 +242,3 @@ class PdfToHtmlWithoutImages
 - [Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF .NET&#58; Αποθήκευση Εικόνων ως Εξωτερικά PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Μετατροπή PDF σε HTML σε .NET με Προσαρμοσμένες Διαδρομές Εικόνων Χρησιμοποιώντας Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Ολοκληρωμένος Οδηγός&#58; Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF .NET με Προσαρμοσμένες Στρατηγικές](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

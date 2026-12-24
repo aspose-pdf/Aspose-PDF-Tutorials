@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování specifických anotací z PDF souborů
-
 
 ## Zavedení
 
@@ -120,11 +113,3 @@ Ano, Aspose.PDF pro Javu je navržen pro efektivní zpracování malých i velk�
 ### Mohu si přizpůsobit výstupní formát při extrakci anotací?
 
 Ano, výstupní formát při extrakci anotací si můžete přizpůsobit podle svých požadavků. Aspose.PDF pro Javu nabízí flexibilitu při zpracování a formátování extrahovaných dat anotací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

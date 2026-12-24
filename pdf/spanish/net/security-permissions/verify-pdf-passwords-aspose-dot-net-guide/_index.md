@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo verificar contraseñas PDF con Aspose.PDF .NET: guía paso a paso
 
 ## Introducción
@@ -164,11 +157,3 @@ Aprendió a verificar contraseñas de PDF con Aspose.PDF para .NET usando C#. Es
 - **Prueba gratuita**: [Pruebas gratuitas de Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foro de soporte de Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

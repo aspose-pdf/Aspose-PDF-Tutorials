@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar imagen a PDF usando Java
-
 
 ## Introducción a cómo agregar imágenes a PDF usando Java
 
@@ -118,11 +111,3 @@ Aspose.PDF para Java admite una amplia gama de formatos de imagen, incluidos PNG
 ### ¿Puedo agregar imágenes a ubicaciones específicas en la página PDF?
 
 Sí, puede especificar la posición exacta de la imagen dentro de la página PDF configurando los márgenes superior e izquierdo, como se muestra en el Paso 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 PDF 북마크 삭제: 포괄적인 가이드
 
 ## 소개
@@ -187,12 +180,3 @@ namespace YourNamespace
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET으로 PDF 관리 여정을 시작하고 그 어느 때보다 문서 워크플로를 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

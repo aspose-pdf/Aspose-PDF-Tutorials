@@ -55,10 +55,6 @@ title: Πώς να ελέγξετε την ψηφιακή υπογραφή PDF �
 url: /el/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ελέγξετε Ψηφιακή Υπογραφή PDF σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ελέγξετε ψηφιακή υπογραφή pdf** σε ένα έργο .NET χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος—οι προγραμματιστές χρειάζονται συνεχώς έναν αξιόπιστο τρόπο για να επικυρώνουν υπογεγραμμένα PDF, ειδικά όταν η συμμόρφωση είναι σε κίνδυνο. Σε αυτό το εκπαιδευτικό υλικό θα περάσουμε από μια απλή, έτοιμη για παραγωγή μέθοδο χρησιμοποιώντας το Aspose.Pdf για C# που σας λέει αμέσως αν μια υπογραφή είναι ακεραία ή παραβιασμένη.
@@ -265,8 +261,3 @@ Thumbprint: A1B2C3D4E5F60718293A...
 - [Πώς να Εξάγετε Πληροφορίες Υπογραφής PDF Χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Πώς να Εξάγετε Εικόνες από Πεδία Υπογραφής PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

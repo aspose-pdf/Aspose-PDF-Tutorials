@@ -19,10 +19,6 @@ title: 使用 Aspose.Pdf 验证 PDF 签名 – 步骤指南
 url: /zh/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证 PDF 签名 – 完整编程教程
 
 是否曾经需要**验证 PDF 签名**，但不确定哪个 API 调用能够告诉你签名是否仍然可信？你并不孤单。在许多企业工作流中，已签名的 PDF 是最后一步，而签名损坏会导致整个流程停滞。  
@@ -254,8 +250,3 @@ Signature1: Valid
 掌握这些知识后，你可以将签名验证嵌入自动化文档工作流、合规管道或任何需要信任 PDF 的 C# 应用中。接下来，你可以探索**如何验证签名时间戳**、与 PKI 服务集成，或在许可成本成为顾虑时考虑使用开源替代方案来替换 Aspose。  
 
 对边缘案例有疑问，或想了解如何在 Web API 中**验证数字 pdf 签名**？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

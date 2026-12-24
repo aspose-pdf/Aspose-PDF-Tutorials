@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF ブックマークを抽出する
 
 C#でAspose.PDFライブラリを使用してPDFドキュメントからブックマークを抽出するための包括的なガイドへようこそ。このチュートリアルは、アプリケーションのドキュメント処理機能を強化したい開発者や、効率的なドキュメント管理に関心のある方に最適です。
@@ -161,12 +154,3 @@ Aspose.PDF for .NET を使用して PDF ファイルからブックマークを�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用して、Aspose.PDF for .NET の理解を深め、実装を強化しましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

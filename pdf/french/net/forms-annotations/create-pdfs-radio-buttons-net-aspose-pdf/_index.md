@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des PDF avec des boutons radio dans .NET avec Aspose.PDF
 
 ## Introduction
@@ -227,11 +220,3 @@ Prêt à mettre ces connaissances en pratique ? Créez vos propres PDF interact
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez prêt à intégrer des boutons radio interactifs dans vos PDF avec Aspose.PDF dans .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

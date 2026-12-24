@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment détecter les sauts de page dans les tableaux PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -228,11 +221,3 @@ En suivant ce tutoriel, vous avez appris à détecter les sauts de page dans les
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 En vous dotant de ces compétences, vous êtes désormais prêt à gérer des tâches complexes de génération de PDF avec Aspose.PDF pour .NET. Créez des documents fluides et professionnels !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

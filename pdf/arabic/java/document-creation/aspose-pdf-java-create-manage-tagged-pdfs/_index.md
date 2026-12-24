@@ -88,10 +88,6 @@ url: /ar/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان إنشاء ملفات PDF والوسم باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -313,10 +309,3 @@ document.save(outputDir + "/TextStructureElementsAdded.pdf");
 - [إنشاء وإدارة ملفات PDF الموسومة باستخدام Aspose.PDF for Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [إنشاء ملفات PDF قابلة للوصول مع الصور باستخدام Aspose.PDF for Java: دليل كامل لإنشاء PDF موسوم](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [إنشاء جدول محتويات (TOC) في ملفات PDF باستخدام Aspose.PDF for Java: دليل المطور](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

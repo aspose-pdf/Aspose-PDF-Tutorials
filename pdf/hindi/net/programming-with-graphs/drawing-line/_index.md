@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेखा खींचना
 
 ## परिचय
@@ -155,11 +149,3 @@ Console.WriteLine("\nLine drawn successfully across the page.\nFile saved at " +
 
 ### यदि मैं नया पीडीएफ बनाने के बजाय मौजूदा पीडीएफ में लाइनें जोड़ना चाहूं तो क्या होगा?
 आप किसी मौजूदा PDF को लोड कर सकते हैं `Document` और फिर मौजूदा पृष्ठों में लाइनें जोड़ने के लिए समान तरीकों का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заполнить обводку текста в PDF-файле
 
 ## Введение
@@ -198,11 +192,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Могу ли я получить поддержку, если у меня возникнут проблемы?
 Конечно! Вы можете получить поддержку на форуме Aspose [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

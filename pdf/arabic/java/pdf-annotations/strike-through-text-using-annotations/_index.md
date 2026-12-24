@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # شطب النص باستخدام التعليقات التوضيحية
-
 
 ## مقدمة لكيفية شطب النصوص باستخدام التعليقات التوضيحية
 
@@ -103,11 +96,3 @@ Aspose.PDF لجافا متوافق مع مختلف إصدارات جافا. تأ
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 للحصول على توثيق شامل وموارد إضافية، قم بزيارة صفحة توثيق Aspose.PDF لـ Java: [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

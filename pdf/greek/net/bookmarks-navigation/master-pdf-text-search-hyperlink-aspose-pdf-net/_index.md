@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την αναζήτηση κειμένου PDF και την υπερσύνδεση με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ editor.Close();
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Κάντε το επόμενο βήμα στο ταξίδι σας στη διαχείριση PDF σήμερα, εφαρμόζοντας αυτές τις ισχυρές λειτουργίες με το Aspose.PDF για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

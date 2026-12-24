@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ quyền
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Bạn có thể tìm thêm ví dụ và hướng dẫn trong [tài liệu](https
 
 ### Tôi phải làm gì nếu gặp vấn đề?
 Nếu bạn gặp bất kỳ vấn đề nào, hãy kiểm tra [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được cộng đồng giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

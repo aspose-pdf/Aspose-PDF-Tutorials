@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF'leri PDF/A'ya Nasıl Dönüştürebilirsiniz: Adım Adım Kılavuz
 
 ## giriiş
@@ -165,11 +160,3 @@ A: Şunu kullanın: `FileSpecification` Belge oluşturma işlemi sırasında XML
 - **İndirmek**: En son kütüphane sürümüne şu adresten erişin: [Aspose Sürümleri](https://releases.aspose.com/pdf/java/).
 - **Satın almak**: Lisansınızı şu şekilde alın: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**:Ücretsiz denemeyle denemeye başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

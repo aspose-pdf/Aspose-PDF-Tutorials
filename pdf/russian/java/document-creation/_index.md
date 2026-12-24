@@ -32,10 +32,6 @@ url: /ru/java/document-creation/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF-документы с Aspose.PDF for Java
 
 Aspose.PDF for Java — это надёжная библиотека, позволяющая разработчикам программно генерировать, редактировать и конвертировать PDF‑файлы. В этом обзоре вы узнаете, как **создавать PDF** файлы с нуля, из шаблонов и из других исходных форматов, настраивая макет и внешний вид.
@@ -90,10 +86,3 @@ Aspose.PDF for Java поддерживает **более 50 форматов в
 - [Создание и настройка таблиц PDF с Aspose.PDF for Java&#58; полное руководство](/pdf/java/tables-lists/create-customize-tables-aspose-pdf-java/)
 - [Как создать вложения PDF с Aspose.PDF for Java - Руководство разработчика](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Как конвертировать изображения в PDF с помощью Aspose.PDF for Java - полное руководство](/pdf/java/conversion-export/convert-images-pdf-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

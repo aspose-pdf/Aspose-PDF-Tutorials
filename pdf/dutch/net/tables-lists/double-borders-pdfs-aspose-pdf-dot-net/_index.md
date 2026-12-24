@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dubbele randen implementeren in PDF-tabellen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -167,11 +160,3 @@ Klaar om je PDF-aanpassingsvaardigheden naar een hoger niveau te tillen? Impleme
 - [Gratis proefversie downloaden](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Ondersteunings- en communityforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

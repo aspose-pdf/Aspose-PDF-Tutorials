@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में थंबनेल छवियां बनाएं
 
 ## परिचय
@@ -153,11 +147,3 @@ Aspose.PDF एक वाणिज्यिक उत्पाद है, ले�
 
 ### मुझे और अधिक संसाधन और सहायता कहां मिल सकती है?  
 आप अधिक संसाधन और सामुदायिक सहायता यहां पा सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

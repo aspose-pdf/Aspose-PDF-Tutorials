@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Ukuran Gambar Dalam File PDF
 
 ## Perkenalan
 
 Bekerja dengan PDF merupakan persyaratan umum untuk banyak aplikasi, dan kemampuan untuk memanipulasi elemen dalam file PDF bisa jadi sangat penting. Baik Anda sedang membuat generator laporan atau menambahkan konten dinamis ke PDF Anda, mengendalikan ukuran gambar dalam dokumen Anda merupakan fitur penting. Dalam tutorial ini, kami akan memandu Anda tentang cara mengatur ukuran gambar dalam file PDF menggunakan Aspose.PDF untuk .NET. Pustaka canggih ini menawarkan kendali yang luas atas konten PDF, dan kami akan menguraikannya langkah demi langkah untuk menunjukkan kepada Anda betapa mudahnya hal itu. Pada akhirnya, Anda akan dengan percaya diri mengubah ukuran gambar dan memahami bagaimana fungsi ini dapat meningkatkan alur kerja PDF Anda.
-
 
 ## Prasyarat
 
@@ -166,11 +159,3 @@ Aspose.PDF bekerja terutama dengan titik, tetapi Anda dapat mengubah satuan lain
 
 ### Bagaimana cara memposisikan gambar pada lokasi tertentu pada halaman?  
 Anda dapat mengatur `Image.LowerLeftX` Dan `Image.LowerLeftY` properti untuk memposisikan gambar pada halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

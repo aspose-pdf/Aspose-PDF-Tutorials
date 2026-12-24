@@ -50,10 +50,6 @@ url: /el/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία επιπέδων PDF java – προχωρημένα χαρακτηριστικά Aspose.PDF
 
 Αν ψάχνετε να **δημιουργήσετε επίπεδα PDF σε Java**, βρίσκεστε στο σωστό μέρος. Αυτό το κέντρο συγκεντρώνει τα πιο ολοκληρωμένα tutorials Aspose.PDF for Java που σας καθοδηγούν μέσα από προχωρημένες τεχνικές PDF—από ομάδες προαιρετικού περιεχομένου (επίπεδα) μέχρι επικύρωση προσβασιμότητας PDF/UA, χαρτοφύλακες και άλλα. Είτε δημιουργείτε διαδραστικά έγγραφα, προσβάσιμα PDF, είτε πακέτα πλούσιου μέσου, αυτά τα οδηγίες σας παρέχουν έτοιμο κώδικα Java και σαφείς βήμα‑βήμα εξηγήσεις. Το Aspose.PDF υποστηρίζει **50+ μορφές εισόδου και εξόδου**, ώστε να μπορείτε να εργαστείτε με σχεδόν οποιοδήποτε τύπο εγγράφου διατηρώντας την εφαρμογή σας ελαφριά.
@@ -139,17 +135,8 @@ A: Απόλυτα. Μπορείτε να ετικετοποιήσετε το π�
 **Δοκιμάστηκε με:** Aspose.PDF for Java 24.11  
 **Συγγραφέας:** Aspose
 
-
-
 ## Σχετικά tutorials
 
 - [Μετατροπή PDF σε HTML και απόδοση επιπέδων με Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Οδηγός Aspose PDF Java: Πώς να ελέγξετε τις ενέργειες ανοίγματος PDF – Προχωρημένος οδηγός](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Πώς να ελέγξετε την προσβασιμότητα PDF με Aspose.PDF Java για συμμόρφωση PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

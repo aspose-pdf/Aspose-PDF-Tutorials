@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için Gelişmiş PDF Özellikleri Eğitimleri
 
 .NET geliştiricileri için kapsamlı Aspose.PDF eğitimlerimizle gelişmiş PDF yeteneklerini keşfedin. Bu ayrıntılı kılavuzlar PDF katmanlarını ve isteğe bağlı içerik gruplarını uygulama, PDF portföyleri ve paketleri oluşturma, etiketler ve yapı aracılığıyla erişilebilirliği geliştirme ve özel PDF özelliklerinden yararlanma konularını kapsar. Her eğitim, gelişmiş PDF işlevselliği için çalışan C# kod örnekleri sunarak PDF spesifikasyonunun gelişmiş yeteneklerinden tam olarak yararlanan belge çözümleri oluşturmanıza yardımcı olur.
@@ -65,8 +59,6 @@ PDF/UA-1 standardına göre erişilebilir PDF belgelerini doğrulamak ve işleme
 ### [Aspose.PDF .NET ile Erişilebilir PDF Oluşturmada Ustalaşma: Biçimlendirilmiş Tablolarla Etiketli PDF'ler Oluşturma](./aspose-pdf-net-tagged-pdfs-styled-tables/)
 Aspose.PDF for .NET kullanarak erişilebilir, biçimlendirilmiş etiketli PDF belgeleri oluşturmayı öğrenin. Yapılandırılmış tablolar ve gelişmiş erişilebilirlikle uyumlu PDF'ler oluşturmada ustalaşın.
 
-
-
 Aspose.Pdf kullanarak PDF belgelerinde OCR uygulamayı ve metin çıkarımını C# ile adım adım öğrenin.
 ### [Aspose.Pdf ile Her PDF Katmanını Kaydet – Adım Adım Kılavuz](./save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/)
 Aspose.Pdf for .NET kullanarak PDF dosyalarındaki her katmanı ayrı ayrı kaydetmeyi öğrenin.
@@ -82,11 +74,3 @@ Aspose.Pdf for .NET kullanarak PDF dosyalarındaki her katmanı ayrı ayrı kayd
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

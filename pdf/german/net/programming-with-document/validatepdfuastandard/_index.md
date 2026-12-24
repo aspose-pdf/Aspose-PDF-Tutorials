@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validieren Sie den PDF UA-Standard
 
 ## Einführung
@@ -103,7 +97,6 @@ Dadurch wird eine Meldung auf der Konsole gedruckt, die Sie darüber informiert,
 
 Die Validierung von PDFs auf Barrierefreiheit ist in der heutigen digitalen Welt von entscheidender Bedeutung. Indem Sie sicherstellen, dass Ihre PDFs dem PDF/UA-Standard entsprechen, machen Sie Ihre Inhalte für alle zugänglich, auch für Menschen mit Behinderungen. Mit Aspose.PDF für .NET ist der Prozess unkompliziert und effizient und ermöglicht Ihnen die schnelle Überprüfung Ihrer Dokumente.
 
-
 ## Häufig gestellte Fragen
 
 ### Was ist PDF/UA und warum ist es wichtig?  
@@ -120,11 +113,3 @@ Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com
 
 ### In welchem Ausgabeformat werden die Validierungsergebnisse ausgegeben?  
 Die Validierungsergebnisse werden in einer XML-Datei gespeichert, die detaillierte Informationen zu etwaigen Konformitätsproblemen mit dem PDF/UA-Standard enthält.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

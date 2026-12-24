@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับปรุง PDF ด้วยคำอธิบายประกอบโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 ## การแนะนำ
 การปรับปรุงเอกสาร PDF ของคุณด้วยคำอธิบายประกอบที่ให้ข้อมูลและน่าสนใจสามารถปรับปรุงความชัดเจนและประโยชน์ใช้สอยของเอกสารได้อย่างมาก ไม่ว่าคุณจะเน้นประเด็นสำคัญหรือให้บริบทเพิ่มเติม คำอธิบายประกอบคำอธิบายประกอบเป็นวิธีแก้ปัญหาที่มีประสิทธิภาพ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อสร้าง FreeTextAnnotations พร้อมคำอธิบายประกอบและนำเข้าคำอธิบายประกอบ XFDF
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## ส่วนคำถามที่พบบ่อย
 **ถาม: จุดประสงค์หลักของการใช้ Aspose.PDF สำหรับ .NET คืออะไร**
 A: ช่วยให้นักพัฒนาสามารถสร้าง จัดการ และใส่คำอธิบายประกอบไฟล์ PDF ได้ด้วยโปรแกรม
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

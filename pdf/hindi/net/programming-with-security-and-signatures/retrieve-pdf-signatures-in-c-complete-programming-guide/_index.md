@@ -53,10 +53,6 @@ title: C# में PDF हस्ताक्षर प्राप्त कर
 url: /hi/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF हस्ताक्षर प्राप्त करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि साइन किए गए दस्तावेज़ से **PDF हस्ताक्षर** कैसे **retrieve** किए जाएँ बिना सिर दर्द हुए? आप अकेले नहीं हैं। चाहे आप एक अनुपालन डैशबोर्ड बना रहे हों या बस PDFs के एक बैच का ऑडिट करना हो, **pdf digital signatures** को **read** करना किसी भी .NET डेवलपर के लिए एक उपयोगी कौशल है।
@@ -298,8 +294,3 @@ class Program
 - [Check PDF Signatures in C# – How to Read Signed PDF Files](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mastering Aspose.PDF .NET&#58; How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

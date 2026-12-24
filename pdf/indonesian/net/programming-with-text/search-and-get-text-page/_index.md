@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari dan Dapatkan Halaman Teks Dalam File PDF
 
 ## Perkenalan
@@ -141,11 +135,3 @@ Ya, Aspose.PDF memungkinkan Anda untuk mengekstrak gambar selain teks. Periksa [
 
 ### Bagaimana jika saya membutuhkan bantuan atau dukungan lebih lanjut?  
 Anda selalu bisa mendapatkan bantuan dari [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

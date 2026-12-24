@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eliminare i campi del modulo PDF utilizzando Aspose.PDF in .NET: guida passo passo
 
 ## Introduzione
@@ -195,11 +188,3 @@ Per ulteriori informazioni, consulta queste risorse:
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sentiti libero di esplorare e sfruttare Aspose.PDF per .NET per migliorare le tue capacità di gestione dei PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP 메타데이터 가져오기
 
 ## 소개
@@ -155,11 +149,3 @@ PDF에 표준 메타데이터 속성과 사용자 정의 메타데이터 속성�
 
 ### Aspose.PDF for .NET을 사용하여 일괄 PDF 메타데이터 추출을 처리할 수 있나요?
 네, Aspose.PDF for .NET은 일괄 처리를 지원하므로 여러 PDF를 루프로 처리하고 각 파일에서 메타데이터를 추출할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

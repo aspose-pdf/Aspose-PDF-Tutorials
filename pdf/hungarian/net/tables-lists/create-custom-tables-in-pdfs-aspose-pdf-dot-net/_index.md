@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni táblázatok létrehozása PDF-ekben az Aspose.PDF .NET használatával
 ## Bevezetés
 A professzionális megjelenésű PDF dokumentumok programozott létrehozása elengedhetetlen a mai digitális világban. Akár jelentéseket, számlákat vagy bármilyen strukturált adatmegjelenítést igénylő dokumentumot generál, a megfelelő eszközök megléte mindent megváltoztat. **Aspose.PDF .NET-hez** leegyszerűsíti a PDF-ek létrehozását és kezelését.
@@ -136,11 +129,3 @@ Nézd meg az Aspose-t [támogatási fórum](https://forum.aspose.com/c/pdf/10) m
 - **Vásárlás:** [Aspose.PDF vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió indítása](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

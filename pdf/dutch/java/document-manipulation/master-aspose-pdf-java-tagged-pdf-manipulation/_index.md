@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van PDF-manipulatie met tags in Java met Aspose.PDF
 
 ## Invoering
@@ -191,11 +186,3 @@ Klaar om aan de slag te gaan? Implementeer deze technieken in uw volgende projec
 - [Download nieuwste versie](https://releases.aspose.com/pdf/java/)
 - [Abonnementen kopen](https://purchase.aspose.com/buy)
 - [Informatie over de gratis proefversie](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

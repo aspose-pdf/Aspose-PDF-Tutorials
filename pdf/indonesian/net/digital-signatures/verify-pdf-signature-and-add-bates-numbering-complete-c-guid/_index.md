@@ -25,10 +25,6 @@ title: Verifikasi Tanda Tangan PDF dan Tambahkan Penomoran Bates – Panduan C# 
 url: /id/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifikasi Tanda Tangan PDF dan Tambahkan Penomoran Bates – Panduan Lengkap C#
 
 Pernah perlu **verify PDF signature** sebelum Anda mengirimkan kontrak, tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat menangani PDF yang memiliki ikatan hukum. Dalam tutorial ini kami akan menjelaskan secara tepat cara **verify PDF signature** dengan Aspose.Pdf dan kemudian menunjukkan **how to add bates numbering** sehingga file Anda siap audit.  
@@ -202,8 +198,3 @@ Anda sekarang tahu **how to verify PDF signature** dengan Aspose.Pdf, memahami a
 Selanjutnya, Anda dapat menjelajahi **how to verify signature** terhadap penyimpanan root yang tepercaya, atau bereksperimen dengan gaya **add bates numbering** khusus seperti stempel diagonal atau awalan per‑section. Kedua topik tersebut membangun di atas fondasi yang baru saja Anda kuasai, dan akan membuat pipeline pemrosesan dokumen Anda lebih kuat.  
 
 Selamat coding, dan ingat—memeriksa tanda tangan dan menomori halaman sangat mudah setelah Anda memiliki kode yang tepat! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

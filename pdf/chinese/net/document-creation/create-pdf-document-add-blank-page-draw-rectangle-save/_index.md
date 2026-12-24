@@ -21,10 +21,6 @@ title: 创建 PDF 文档 – 添加空白页，绘制矩形并保存
 url: /zh/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF 文档 – 添加空白页，绘制矩形并保存
 
 是否曾经需要在 C# 中**创建 PDF 文档**却不知从何入手？你并非唯一——许多开发者在首次实现报告自动化时都会遇到同样的难题。好消息是，使用 Aspose.PDF，你可以快速生成 PDF，添加空白页，绘制矩形 PDF 形状，最后仅用几行代码保存 PDF 文件。
@@ -207,8 +203,3 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 接下来，你可以尝试在同一页上添加文本、图像甚至表格——每一步都遵循“创建 → 添加 → 验证 → 绘制 → 保存”的相同模式。尝试不同的颜色、线宽或页面方向，让 PDF 完全符合你的需求。
 
 如果遇到任何问题，请再次确认 Aspose.PDF NuGet 包与目标框架匹配，并确保在调用 `Save` 之前输出文件夹已存在。祝你 PDF 构建愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

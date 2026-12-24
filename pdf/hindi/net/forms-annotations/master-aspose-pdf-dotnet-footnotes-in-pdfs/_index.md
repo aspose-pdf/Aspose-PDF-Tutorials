@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF में फ़ुटनोट जोड़ने और अनुकूलित करने के लिए Aspose.PDF .NET में महारत हासिल करना
 
 गतिशील और सूचनात्मक पीडीएफ दस्तावेज़ बनाने के लिए अक्सर अतिरिक्त संदर्भ या संदर्भों की आवश्यकता होती है जो फ़ुटनोट प्रदान कर सकते हैं। चाहे स्रोतों का हवाला देना हो, स्पष्टीकरण देना हो या पूरक डेटा जोड़ना हो, विस्तृत दस्तावेज़ीकरण के लिए फ़ुटनोट आवश्यक तत्व हैं। यह ट्यूटोरियल आपको उपयोग करने की प्रक्रिया के बारे में मार्गदर्शन करेगा **.NET के लिए Aspose.PDF** अपने पीडीएफ में आसानी से फुटनोट जोड़ने और अनुकूलित करने के लिए।
@@ -232,11 +225,3 @@ Aspose.PDF कार्यात्मकताओं को एकीकृत 
 ### अतिरिक्त संसाधन
 - [Aspose.PDF दस्तावेज़ीकरण](https://docs.aspose.com/pdf/net/)
 - [Aspose सामुदायिक मंच](https://forum.aspose.com/c/pdf/9) समर्थन और चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

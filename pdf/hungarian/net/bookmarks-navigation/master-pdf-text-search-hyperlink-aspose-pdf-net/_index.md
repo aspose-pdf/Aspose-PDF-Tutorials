@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF szövegkeresés és hiperhivatkozások elsajátítása az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Elsajátítottad a szövegkeresés és a PDF-fájlokban található hiperhivatko
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Tegye meg a következő lépést PDF-kezelési útján még ma az Aspose.PDF for .NET hatékony funkcióinak megvalósításával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

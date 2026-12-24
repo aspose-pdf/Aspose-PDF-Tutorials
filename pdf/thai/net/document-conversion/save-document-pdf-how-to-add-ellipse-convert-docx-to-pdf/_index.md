@@ -22,17 +22,6 @@ title: บันทึกเอกสาร PDF – วิธีเพิ่ม�
 url: /th/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเอกสาร PDF – วิธีเพิ่มรูปวงรีและแปลง DOCX เป็น PDF
 
 เคยต้องการ **save document pdf** หลังจากปรับแต่งไฟล์ Word แต่ไม่แน่ใจว่าจะใส่รูปลงใน PDF สุดท้ายอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ – ใบแจ้งหนี้, สัญญา, หรือแบบจำลองการออกแบบ – คุณต้อง **convert docx to pdf** *และ* วาดกราฟิกบนไฟล์ที่ได้  
@@ -202,8 +191,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 คุณสามารถปรับพิกัด, เปลี่ยนวงรีเป็นรูปอื่น, หรือเชื่อมหลายหน้าต่อกันได้ตามต้องการ. ไม่มีขีดจำกัดเมื่อคุณรวม **convert docx to pdf** กับการวาดแบบโปรแกรม.
 
 มีคำถาม? แสดงความคิดเห็น, หรือดูเอกสารอย่างเป็นทางการของไลบรารีสำหรับการปรับแต่งเพิ่มเติม. โค้ดดิ้งให้สนุก, และเพลิดเพลินกับ PDF ที่สไตล์ใหม่ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

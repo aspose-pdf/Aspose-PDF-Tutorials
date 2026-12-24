@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare PDF con tag utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -194,12 +187,3 @@ Pronti a iniziare a creare PDF più accessibili? Implementate la soluzione oggi 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia subito a creare documenti PDF più accessibili e strutturati con Aspose.PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

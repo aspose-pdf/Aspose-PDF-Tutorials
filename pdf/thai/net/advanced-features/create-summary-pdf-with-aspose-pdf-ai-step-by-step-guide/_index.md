@@ -46,10 +46,6 @@ title: สร้าง PDF สรุปด้วย Aspose.Pdf.AI – คู่�
 url: /th/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ PDF สรุปด้วย Aspose.Pdf.AI – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **สร้างไฟล์ PDF สรุป** จากเอกสารที่มีอยู่แล้ว Aspose.Pdf.AI ทำให้ขั้นตอนนี้ง่ายดาย tutorial นี้จะแสดงวิธี **สรุป PDF ด้วย AI**, ดึงข้อความสรุปแบบ plain‑text, และบันทึกผลลัพธ์เป็นไฟล์ PDF ใหม่
@@ -272,8 +268,3 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF 在 .NET 中实现 PDF 权限以增强安全性
 
 ## 介绍
@@ -174,11 +167,3 @@ document.Save(dataDir + "SetPrivileges_out.pdf");
 - **免费试用**：开始免费试用 [Aspose 的发布页面](https://releases.aspose.com/pdf/net/)
 - **临时执照**：通过请求 [临时许可证页面](https://purchase.aspose.com/temporary-license/)
 - **支持**：参与讨论或提问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

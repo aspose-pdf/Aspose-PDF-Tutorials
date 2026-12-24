@@ -54,10 +54,6 @@ title: Jak použít Aspose k převodu PDF na PDF/X‑1A s ICC
 url: /cs/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Aspose pro převod PDF na PDF/X‑1A s ICC
 
 Pokud potřebujete **jak použít Aspose** pro spolehlivý převod PDF, tento průvodce vám ukáže, jak přesně převést běžný PDF soubor na PDF/X‑1A soubor při **specifikaci ICC profilu**. Přístup funguje s nejnovější verzí Aspose.Pdf pro .NET a vyžaduje jen několik řádků kódu.
@@ -144,8 +140,6 @@ Objekt **pdf conversion options** je místem, kde říkáte Aspose, jaký barevn
 
 Spojením tří kroků získáte samostatný program, který můžete zkopírovat a vložit do Visual Studio, Rider nebo jakéhokoli .NET editoru.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -153,8 +147,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit ICC v převodu Aspose PDF – Kompletní průvodce](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [Jak převést PDF na PDF/A pomocí Aspose.PDF pro Java : krok za krokem](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [Jak sledovat průběh převodu PDF s Aspose.PDF pro .NET : krok za krokem](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

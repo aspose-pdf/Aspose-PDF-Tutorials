@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar automatiskt anpassade PDF-tabeller med Aspose.PDF för .NET
 
 ## Introduktion
@@ -189,11 +182,3 @@ Du har nu bemästrat hur man skapar ett PDF-dokument med en automatiskt anpassad
 - **Ladda ner biblioteket**: [NuGet-utgåvor](https://releases.aspose.com/pdf/net/)
 - **Köplicens**: [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod och licensering**: [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

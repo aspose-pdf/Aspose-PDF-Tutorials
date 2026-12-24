@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة التعليقات التوضيحية من صفحات PDF
-
 
 ## مقدمة إلى Aspose.PDF لـ Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 يستبدل `"example.pdf"` مع المسار إلى ملف PDF الخاص بك.
-
 
 ## تحديد التعليقات التوضيحية والوصول إليها
 
@@ -95,11 +87,3 @@ pdfDocument.save("modified.pdf");
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك استكشاف الوثائق والأمثلة التفصيلية على صفحة وثائق Aspose.PDF لـ Java: [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

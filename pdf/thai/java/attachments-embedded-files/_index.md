@@ -64,11 +64,6 @@ url: /th/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสกัดไฟล์ที่ฝังอยู่ใน PDF ด้วย Aspose.PDF สำหรับ Java
 
 ในบทแนะนำที่ครอบคลุมนี้ คุณจะได้เรียนรู้ **วิธีการสกัด pdf** ที่ฝังอยู่ในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java ไม่ว่าคุณจะต้องการดึงรายงานเสริม, ฟอนต์ที่กำหนดเอง, หรือทรัพยากรอื่น ๆ เราจะอธิบายขั้นตอนต่าง ๆ อย่างชัดเจนและเป็นกันเอง เพื่อให้คุณสามารถทำการสกัดอัตโนมัติ, ฝังไฟล์ใหม่, และเพิ่มไฟล์แนบ PDF แบบ java‑style
@@ -166,12 +161,3 @@ PDF portfolio คือคอนเทนเนอร์ที่สามาร
 - [วิธีสร้างไฟล์แนบที่ฝังใน PDF ด้วย Aspose.PDF for Java - คู่มือสำหรับนักพัฒนา](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [บทแนะนำ Aspose PDF Java: การเข้าถึงและจัดการไฟล์ฝังใน PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [สกัดไฟล์ฝัง pdf จาก PDF Portfolio ด้วย Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

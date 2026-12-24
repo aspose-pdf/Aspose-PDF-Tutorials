@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용한 PDF용 사용자 정의 태그 이름
-
 
 이 단계별 가이드에서는 Aspose.PDF for Java를 사용하여 Java를 사용하여 PDF 문서에 사용자 지정 태그 이름을 설정하는 과정을 안내합니다. 사용자 지정 태그 이름은 PDF 문서의 접근성을 향상시켜 장애가 있는 사용자에게 더욱 사용하기 편리하도록 도와줍니다.
 
@@ -111,11 +104,3 @@ Aspose.PDF for Java를 사용하여 더욱 고급 기능을 탐색하고 PDF를 
 
 ### 5. 사용자 정의 태그 이름을 선택하는 데 있어 모범 사례가 있나요?
 콘텐츠를 정확하게 설명하는 태그 이름을 선택하고 일관성과 명확성을 위해 접근성 지침을 따르세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

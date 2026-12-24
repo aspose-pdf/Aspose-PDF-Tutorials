@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรายการเรียงลำดับ HTML ลงใน PDF ด้วย Aspose.PDF สำหรับ Java
 ## การแนะนำ
 การสร้างเอกสาร PDF ที่มีไดนามิกและน่าดึงดูดสายตาถือเป็นสิ่งสำคัญในภูมิทัศน์ดิจิทัลในปัจจุบัน บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการเพิ่มรายการเรียงลำดับ HTML ลงในเอกสาร PDF ใหม่โดยใช้ Aspose.PDF สำหรับ Java ซึ่งจะช่วยปรับปรุงเวิร์กโฟลว์การจัดทำเอกสารของคุณ
@@ -111,11 +106,3 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 - **ซื้อ**- [ซื้อใบอนุญาต Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中新增不同的頁眉
 
 ## 介紹
@@ -149,11 +143,3 @@ Console.WriteLine("\nDifferent headers added successfully.\nFile saved at " + da
 
 ### 在哪裡可以找到有關 Aspose.PDF 的更多資訊？  
 您可以查看 [文件](https://reference.aspose.com/pdf/net/) 以獲得詳細的指南和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilder aus PDF-Datei löschen
 
 ## Einführung
@@ -117,11 +111,3 @@ Sie können die PDF-Datei visuell überprüfen, indem Sie sie in einem PDF-Viewe
 
 ### Ist es möglich, das Löschen des Bildes rückgängig zu machen?
 Nein, sobald ein Bild gelöscht und die PDF-Datei gespeichert wurde, können Sie die Aktion nicht rückgängig machen. Es wird immer empfohlen, eine Sicherungskopie der ursprünglichen PDF-Datei aufzubewahren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

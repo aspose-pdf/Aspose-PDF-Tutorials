@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET Anmerkungen zu Dateianhängen in PDFs hinzu
 
 ## Einführung
@@ -160,12 +153,3 @@ Um die Erkundung fortzusetzen, sollten Sie diese Lösung in andere Systeme integ
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich mit Aspose.PDF für .NET auf Ihre Reise und schöpfen Sie das Potenzial der dynamischen PDF-Bearbeitung aus!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

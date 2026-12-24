@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでPDFを作成するためのAspose.PDFとAspose.Wordsライセンスの習得
 
 ## 導入
@@ -181,11 +176,3 @@ doc.save(outputFilePath); // PDFファイルを保存する
 - **サポートフォーラム:** [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドの目的は、Java プロジェクトで Aspose.PDF と Aspose.Words を効果的に使用してドキュメント処理機能を強化するために必要なスキルを習得できるようにすることです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

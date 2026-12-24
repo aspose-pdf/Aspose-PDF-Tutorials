@@ -59,11 +59,6 @@ url: /hi/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Java ट्यूटोरियल – पृष्ठों से PDF लिंक निकालें
 
 ## परिचय
@@ -223,12 +218,3 @@ PDF पृष्ठों से हाइपरलिंक निकालन�
 - [Aspose.PDF for Java के साथ PDF में लिंक जोड़ें – त्वरित गाइड](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)  
 - [Aspose.PDF for Java का उपयोग करके PDF बुकमार्क बनाना और नेविगेशन प्रबंधित करना](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)  
 - [Aspose.PDF for Java का उपयोग करके PDF फ़ाइलों से इमेज निकालना: चरण‑दर‑चरण गाइड](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

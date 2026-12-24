@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 텍스트 페이지 검색 및 가져오기
 
 ## 소개
@@ -141,11 +135,3 @@ Aspose.PDF는 상업용 제품이지만 다음과 함께 사용할 수 있습니
 
 ### 더 많은 도움이나 지원이 필요하면 어떻게 해야 하나요?  
 당신은 항상 도움을 받을 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

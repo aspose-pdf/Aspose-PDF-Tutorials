@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Láthatatlan jegyzetek PDF fájlban
 
 ## Bevezetés
@@ -124,11 +118,3 @@ Egyszerűen ismételje meg a megjegyzések létrehozásának folyamatát minden 
 
 ### Mi van, ha a PDF dokumentumom több oldalas?  
 Az oldalszámot a jegyzet létrehozásakor a következő módosításával adhatja meg: `doc.Pages[1]` a kívánt oldalindexhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

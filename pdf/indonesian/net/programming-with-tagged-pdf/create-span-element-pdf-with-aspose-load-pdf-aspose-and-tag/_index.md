@@ -52,10 +52,6 @@ title: Buat Elemen Span PDF dengan Aspose – Muat PDF Aspose dan Tag Konten
 url: /id/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Elemen Span PDF dengan Aspose – Muat PDF aspose dan Tandai Konten
 
 Pernah bertanya-tanya bagaimana cara **create span element pdf** secara programatis saat bekerja dengan Aspose.Pdf? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus menandai bagian-bagian dokumen yang ada untuk aksesibilitas atau pemrosesan khusus, dan lubang kelinci “cari di dokumentasi” biasanya memakan waktu.
@@ -228,8 +224,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη υπογραμμισμένου κειμένου σε PDF με το Aspose.PDF για .NET
 
 Το Aspose.PDF για .NET είναι μια ισχυρή βιβλιοθήκη επεξεργασίας PDF που επιτρέπει στους προγραμματιστές να δημιουργούν, να τροποποιούν και να χειρίζονται έγγραφα PDF χωρίς να απαιτούν το Adobe Acrobat. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε ένα νέο έγγραφο PDF και να προσθέσετε κείμενο με μορφοποίηση υπογράμμισης χρησιμοποιώντας τις κλάσεις TextBuilder και TextFragment. Ο κώδικας δημιουργεί ένα απλό PDF με ένα δοκιμαστικό μήνυμα μορφοποιημένο σε γραμματοσειρά Arial με στυλ υπογράμμισης, τοποθετώντας το σε συγκεκριμένες συντεταγμένες μέσα στη σελίδα.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1: Εγκατάσταση του Aspose.PDF για .NET
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [Aspose.PDF για τεκμηρίωση .NET](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF για αναφορά API .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

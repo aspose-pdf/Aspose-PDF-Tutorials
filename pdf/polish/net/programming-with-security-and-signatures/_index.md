@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z zabezpieczeniami i podpisami
 
 Samouczek Programming with Security and Signatures przeprowadzi Cię przez funkcje zabezpieczeń i podpisów dla dokumentów PDF. Dowiesz się, jak chronić pliki PDF hasłami, dodawać podpisy cyfrowe i weryfikować integralność podpisanych dokumentów.
@@ -19,8 +13,6 @@ Samouczek Programming with Security and Signatures przeprowadzi Cię przez funkc
 Samouczek zapewnia szczegółowy przegląd metod i technik zapewniających poufność i autentyczność plików PDF. Dowiesz się, jak zarządzać certyfikatami cyfrowymi, dodawać uprawnienia bezpieczeństwa, stosować zasady bezpieczeństwa i nie tylko. Korzystając z tych samouczków, będziesz w stanie niezawodnie i profesjonalnie zabezpieczać dokumenty PDF.
 
 ## Samouczki
-
-{{< tutorial-card link="./encrypt-pdf/" title="Szyfrowanie PDF przy użyciu haseł użytkownika i właściciela w Aspose.PDF dla .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | Tytuł | Opis |
 | --- | --- | 
@@ -83,10 +75,3 @@ Samouczek zapewnia szczegółowy przegląd metod i technik zapewniających poufn
 | [Jak zweryfikować PDF – Kompletny przewodnik C# dla podpisów cyfrowych](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Pełny przewodnik krok po kroku, jak w C# zweryfikować podpis cyfrowy w pliku PDF przy użyciu Aspose.PDF. |  
 | [Walidacja podpisu PDF w C# – kompletny przewodnik Aspose.Pdf](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Krok po kroku pokażemy, jak zweryfikować podpis PDF w C# przy użyciu biblioteki Aspose.Pdf. |
 | [Jak zweryfikować PDF – Kompletny przewodnik C# dla podpisów cyfrowych](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Pełny przewodnik krok po kroku, jak w C# zweryfikować podpis cyfrowy w pliku PDF przy użyciu Aspose.PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

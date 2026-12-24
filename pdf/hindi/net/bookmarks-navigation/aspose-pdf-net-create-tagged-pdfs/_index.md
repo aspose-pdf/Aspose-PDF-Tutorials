@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ सुलभ टैग किए गए PDF बनाना: हेडर और टेक्स्ट ब्लॉक में महारत हासिल करना
 ## परिचय
 आज की डिजिटल दुनिया में सुलभ दस्तावेज़ बनाना बहुत ज़रूरी है। चाहे आप शैक्षणिक सामग्री, आधिकारिक रिपोर्ट या कोई भी ऐसा दस्तावेज़ बना रहे हों जो सार्वभौमिक रूप से सुलभ होना चाहिए, टैग किए गए PDF एक महत्वपूर्ण भूमिका निभाते हैं। यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करके इन सुलभ PDF दस्तावेज़ों को आसानी से बनाने, शीर्षक और भाषाएँ सेट करने, विभिन्न स्तरों के हेडर जोड़ने और पैराग्राफ़ तत्व बनाने पर ध्यान केंद्रित करने के बारे में मार्गदर्शन करेगा।
@@ -182,11 +175,3 @@ document.Save(outputPath);
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

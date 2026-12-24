@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать вложенные закладки с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -196,11 +189,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Не стесняйтесь обращаться на форум поддержки за дополнительными вопросами или помощью. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

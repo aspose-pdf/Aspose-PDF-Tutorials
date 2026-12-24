@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.PDF का उपयोग करके PDF पृष्ठों को घुमाएँ: एक डेवलपर गाइड
 
 ## परिचय
@@ -215,11 +208,3 @@ Aspose.PDF सीमित कार्यक्षमता के साथ �
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [क्लाउड API दस्तावेज़ीकरण](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

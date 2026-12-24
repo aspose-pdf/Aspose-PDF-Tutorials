@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort bilder från PDF-fil
 
 ## Introduktion
@@ -117,11 +111,3 @@ Du kan granska PDF-filen visuellt genom att öppna den i ett PDF-läsare. Altern
 
 ### Är det möjligt att ångra borttagningen av bilden?
 Nej, när en bild har raderats och PDF-filen har sparats kan du inte ångra åtgärden. Det rekommenderas alltid att säkerhetskopiera den ursprungliga PDF-filen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

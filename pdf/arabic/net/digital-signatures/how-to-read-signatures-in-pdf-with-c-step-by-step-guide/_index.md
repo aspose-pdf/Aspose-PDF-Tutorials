@@ -24,10 +24,6 @@ title: كيفية قراءة التوقيعات في ملفات PDF باستخد
 url: /ar/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة التوقيعات في PDF باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيف تقرأ التوقيعات** المدمجة بالفعل في ملف PDF؟ ربما تقوم بإنشاء لوحة تحكم للامتثال، أو تحتاج ببساطة إلى تدقيق العقود الموقعة قبل أن تصل إلى قاعدة البيانات الخاصة بك. الخبر السار هو أنه ببضع أسطر من C# ومكتبة Aspose.Pdf يمكنك استخراج أسماء التوقيعات مباشرةً من الملف—دون الحاجة إلى فحص يدوي.
@@ -227,8 +223,3 @@ Signature1, Signature2, Signature3
 هل أنت مستعد للخطوة التالية؟ جرّب دمج ذلك مع `DigitalSignatureUtil` من Aspose لاستخراج شهادات الموقعين، أو أدخل قائمة التوقيعات في لوحة تحكم للامتثال تُظهر العقود غير الموقعة. الاحتمالات لا حصر لها—فقط تذكر **تحميل مستند PDF C#**، **سرد توقيعات PDF**، و **الحصول على توقيعات رقمية PDF** كلما احتجت إلى تدقيق سريع.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا موقعة بأمان!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

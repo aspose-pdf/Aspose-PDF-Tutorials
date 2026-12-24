@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java का उपयोग करके PDF से टेक्स्ट निष्कर्षण में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -218,11 +213,3 @@ MemoryCleaner.clear();
 - **सहयता मंच**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि इस ट्यूटोरियल ने आपको अपने प्रोजेक्ट में Aspose.PDF for Java का लाभ उठाने के लिए आवश्यक उपकरण और ज्ञान प्रदान किया है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

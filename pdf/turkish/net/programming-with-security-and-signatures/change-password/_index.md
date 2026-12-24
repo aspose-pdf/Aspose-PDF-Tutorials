@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Şifreyi Değiştir
 
 ## giriiş
@@ -129,11 +123,3 @@ Bir dizindeyse birden fazla PDF'yi işlemek için bir döngü kullanabilirsiniz.
 
 ### Aspose.PDF hakkında daha fazla bilgiyi nerede bulabilirim?
 Ayrıntılı belgeler için şuraya gidin: [Aspose.Referans](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

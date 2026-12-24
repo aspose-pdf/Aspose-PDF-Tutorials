@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تاريخ انتهاء الصلاحية إلى ملفات PDF باستخدام Aspose.PDF Java
 
 ## مقدمة
@@ -130,11 +125,3 @@ doc.save(outputDir + "/JavaScript-Added.pdf");
 - **نسخة تجريبية مجانية**:اختبر ميزات القيادة مع توفر نسخة تجريبية مجانية [هنا](https://releases.aspose.com/pdf/java/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على تمديد مؤقت للوصول الكامل للميزات في [صفحة ترخيص Aspose](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:للحصول على المساعدة، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

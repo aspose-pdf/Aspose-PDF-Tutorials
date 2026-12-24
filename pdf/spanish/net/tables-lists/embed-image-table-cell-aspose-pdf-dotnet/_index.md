@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo incrustar una imagen en una celda de tabla con Aspose.PDF para .NET: una guía práctica
 
 ## Introducción
@@ -199,11 +192,3 @@ A5: ¡Por supuesto! Personaliza los estilos y el grosor del borde con... `Border
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárcate en tu viaje para dominar la manipulación de PDF con Aspose.PDF y lleva tus aplicaciones al siguiente nivel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /ru/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пометить PDF в Java с помощью Aspose.PDF – полное руководство
 
 В этом всестороннем руководстве вы узнаете **как пометить PDF**‑документы с помощью Aspose.PDF для Java, создавая полностью доступные файлы, соответствующие требованиям WCAG к доступности PDF. Мы пройдёмся по установке заголовка PDF, определению языка документа и построению **помеченного PDF** с правильными заголовками (H1‑H6) и абзацами, чтобы программы чтения с экрана могли без труда навигировать по вашим файлам. К концу вы также узнаете, как **добавить альтернативный текст pdf** для изображений и **добавить абзац pdf java** для создания богатого, доступного контента.
@@ -312,10 +308,3 @@ document.save(outputDir + "/InlineStructureElements.pdf");
 - [Create Accessible Tagged PDFs with Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

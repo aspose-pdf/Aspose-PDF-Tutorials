@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat rozměry stránky PDF
 
 ## Zavedení
@@ -162,11 +156,3 @@ Komplexní dokumentaci naleznete na Aspose.PDF. [zde](https://reference.aspose.c
 
 ### Existuje fórum podpory pro uživatele Aspose.PDF?
 Ano, Aspose má specializované fórum podpory, ke kterému máte přístup. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

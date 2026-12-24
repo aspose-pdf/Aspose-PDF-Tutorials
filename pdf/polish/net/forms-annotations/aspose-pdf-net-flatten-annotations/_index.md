@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Spłaszczanie adnotacji PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 ## Wstęp
 Walka z zagraconymi plikami PDF wypełnionymi adnotacjami to powszechne wyzwanie dla wielu profesjonalistów. Ten kompleksowy samouczek pokaże Ci, jak używać Aspose.PDF dla .NET, aby płynnie spłaszczyć wszystkie adnotacje w dokumencie PDF, zapewniając, że Twoje pliki są czyste, profesjonalne i gotowe do ostatecznej dystrybucji.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

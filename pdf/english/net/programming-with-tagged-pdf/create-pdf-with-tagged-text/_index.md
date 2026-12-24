@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-tagged-pdf/create-pdf-with-tagged-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF with Tagged Text
 
 ## Introduction
@@ -181,11 +175,3 @@ Yes, Aspose.PDF is designed to work across various .NET platforms, including .NE
 
 ### Where can I find support for Aspose.PDF?  
 You can visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for any queries or issues you encounter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

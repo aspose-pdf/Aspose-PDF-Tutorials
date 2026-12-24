@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την ενσωμάτωση JavaScript σε PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## Σύναψη
 Σε αυτό το σεμινάριο, μάθατε πώς να εφαρμόζετε δυναμικές λειτουργίες στα έγγραφα PDF σας χρησιμοποιώντας το Aspose.PDF για Java. Από την προσθήκη ενεργειών JavaScript σε διαφορετικά επίπεδα εγγράφων έως τη βελτίωση των πεδίων φόρμας με μορφοποίηση και επικύρωση, αυτές οι δυνατότητες μπορούν να βελτιώσουν σημαντικά την διαδραστικότητα και τη λειτουργικότητα των PDF σας. Για να εξερευνήσετε περαιτέρω τις δυνατότητες του Aspose.PDF, σκεφτείτε να πειραματιστείτε με πρόσθετες λειτουργίες όπως ψηφιακές υπογραφές ή κρυπτογράφηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

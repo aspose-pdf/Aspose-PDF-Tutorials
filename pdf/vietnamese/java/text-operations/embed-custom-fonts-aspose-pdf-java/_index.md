@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng Phông chữ Tùy chỉnh vào PDF Sử dụng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhúng phông
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/pdf/java/)
 
 Để được hỗ trợ thêm, hãy tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10). Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أنماط وتنسيقات PDF
-
 
 تُعد أنماط وتنسيقات PDF جوانب أساسية لإنشاء مستندات PDF جذابة بصريًا وذات مظهر احترافي. في هذه السلسلة من الدروس التعليمية، سنتعمق في هذه المواضيع، مستفيدين من قوة Aspose.PDF لجافا. سواء كنت مطورًا تسعى إلى تحسين مهاراتك في التعامل مع ملفات PDF أو مصممًا يسعى إلى تحسين جماليات مستنداتك، فإن هذه الدروس التعليمية هي بوابتك لإتقان أنماط وتنسيقات PDF باستخدام جافا.
 
@@ -45,11 +38,3 @@
 تعرّف على كيفية تنسيق صفوف جداول PDF في جافا باستخدام Aspose.PDF لجافا. خصّص الألوان، وأضِف الحدود، والمزيد في هذا الدليل الشامل.
 ### [تصميم بنية النص في PDF باستخدام Java](./style-text-structure-in-pdf-using-java/)
 تعلّم كيفية تنسيق هياكل النصوص في ملفات PDF باستخدام جافا من خلال دليلنا المفصل. خصّص الخطوط والألوان والروابط التشعبية والمزيد لمستندات احترافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

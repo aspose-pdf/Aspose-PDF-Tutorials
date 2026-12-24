@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lengte streepje
 
 ## Invoering
@@ -150,11 +144,3 @@ U kunt ondersteuning krijgen via de [Aspose Forum](https://forum.aspose.com/c/pd
 
 ### Waar kan ik een licentie voor Aspose.PDF voor .NET kopen?
 U kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

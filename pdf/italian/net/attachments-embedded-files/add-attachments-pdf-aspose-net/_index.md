@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere allegati ai file PDF utilizzando Aspose.PDF per .NET in C#
 
 Nel mondo digitale, una gestione efficiente dei documenti è essenziale sia per l'uso personale che professionale. Gli sviluppatori spesso incontrano difficoltà nell'aggiungere allegati ai file PDF senza affidarsi a software di terze parti come Adobe Acrobat. Questo tutorial illustra come aggiungere allegati a un file PDF tramite codice utilizzando la libreria Aspose.PDF per .NET in C#, semplificando il processo di gestione dei documenti.
@@ -160,12 +153,3 @@ I prossimi passi prevedono la sperimentazione di altre manipolazioni di document
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Questa guida dovrebbe servire come punto di partenza completo per chiunque desideri migliorare le proprie capacità di gestione PDF utilizzando Aspose.PDF in .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

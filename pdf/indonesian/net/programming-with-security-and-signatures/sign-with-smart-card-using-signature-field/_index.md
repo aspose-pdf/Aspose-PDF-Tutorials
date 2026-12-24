@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tanda Tangan Dengan Kartu Pintar Menggunakan Kolom Tanda Tangan
 
 ## Perkenalan
@@ -197,11 +191,3 @@ Anda dapat menggunakan `PdfFileSignature` kelas di Aspose.PDF untuk memverifikas
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF?
 Anda dapat memeriksa [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk rincian dan contoh lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

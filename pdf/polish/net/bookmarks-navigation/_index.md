@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące zakładek i nawigacji w formacie PDF dla Aspose.PDF .NET
 
 Nasze samouczki dotyczące zakładek i nawigacji pokazują, jak zwiększyć użyteczność dokumentów PDF za pomocą Aspose.PDF w .NET. Te przewodniki krok po kroku obejmują tworzenie i zarządzanie hierarchiami zakładek, wdrażanie wewnętrznych i zewnętrznych hiperłączy, budowanie struktur spisu treści i programową optymalizację nawigacji w dokumencie. Każdy samouczek zawiera praktyczne przykłady kodu C# dla typowych scenariuszy nawigacji, pomagając w tworzeniu przyjaznych dla użytkownika dokumentów PDF z intuicyjnymi systemami nawigacji, które poprawiają wrażenia z czytania.
@@ -141,11 +135,3 @@ Dowiedz się, jak dynamicznie aktualizować łącza PDF za pomocą Aspose.PDF dl
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

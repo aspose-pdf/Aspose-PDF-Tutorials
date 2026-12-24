@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Retrieve PDF Page Properties Using Aspose.PDF for .NET (Step-by-Step Guide)
 
 ## Introduction
@@ -212,12 +205,3 @@ Ready to implement what you've learned? Dive deeper by exploring the [Aspose Doc
 - **Support Forum**: [Ask Questions on the Forum](https://forum.aspose.com/c/pdf/10)
 
 With these tools and knowledge, you're well-equipped to manage PDF page properties efficiently using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

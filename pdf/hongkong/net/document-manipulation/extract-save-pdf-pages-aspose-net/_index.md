@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 擷取並儲存特定的 PDF 頁面
 
 ## 介紹
@@ -157,11 +150,3 @@ newDocument.Save(dataDir);
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 深入研究這些資源，擴展您使用 Aspose.PDF for .NET 的知識和能力，確保您有能力應對任何 PDF 挑戰。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

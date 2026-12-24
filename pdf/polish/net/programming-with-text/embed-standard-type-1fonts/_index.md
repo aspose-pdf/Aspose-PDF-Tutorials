@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadź standardowe czcionki Type 1 w pliku PDF
 
 ## Wstęp
@@ -133,11 +127,3 @@ Tak! Aspose.PDF obsługuje osadzanie różnych typów czcionek poza Standard Typ
 
 ###5. Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?
 Pomoc dotyczącą produktów Aspose można znaleźć na ich stronie [forum wsparcia](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

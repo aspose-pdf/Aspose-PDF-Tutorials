@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.PDF Java: إضافة الجداول وتعديلها في مستندات PDF
 
 ## مقدمة
@@ -195,11 +190,3 @@ doc.save(dataDir + "/ResultantFile.pdf");
 
 **س: هل هناك طريقة لأتمتة إنشاء الجدول في عمليات الدفعات؟**
 ج: نعم، يمكنك برمجة هذه المهام وأتمتتها باستخدام مكتبات Aspose.PDF Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

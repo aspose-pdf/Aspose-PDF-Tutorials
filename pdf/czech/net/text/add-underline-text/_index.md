@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání podtrženého textu do PDF pomocí Aspose.PDF pro .NET
 
 Aspose.PDF pro .NET je výkonná knihovna pro zpracování PDF, která umožňuje vývojářům vytvářet, upravovat a manipulovat s dokumenty PDF bez nutnosti použití aplikace Adobe Acrobat. Tento příklad ukazuje, jak vytvořit nový dokument PDF a přidat text s podtržením pomocí tříd TextBuilder a TextFragment. Kód vytvoří jednoduchý PDF soubor s testovací zprávou formátovanou písmem Arial s podtržením a umístí ji na určité souřadnice na stránce.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1: Instalace Aspose.PDF pro .NET
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF pro referenční příručku k .NET API](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

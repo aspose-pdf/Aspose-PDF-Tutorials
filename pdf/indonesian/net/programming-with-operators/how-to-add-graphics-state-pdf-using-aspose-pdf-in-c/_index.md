@@ -36,10 +36,6 @@ title: Cara menambahkan state grafik PDF menggunakan Aspose.PDF di C#
 url: /id/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan graphics state pdf menggunakan Aspose.PDF di C#
 
 Jika Anda perlu **add graphics state pdf** untuk mengontrol opacity atau blend mode, panduan ini menunjukkan secara tepat caranya. Dengan Aspose.PDF Anda dapat mengedit kamus sumber daya halaman dan menyuntikkan graphics state khusus hanya dalam beberapa baris kode.
@@ -197,17 +193,10 @@ Silakan bereksperimen dengan nilai opacity berbeda, blend mode, dan ruang lingku
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Menambahkan Stempel ke PDF dengan Aspose.Pdf – Panduan Langkah‑per‑Langkah](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah‑per‑Langkah](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Cara Menghapus Grafik dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

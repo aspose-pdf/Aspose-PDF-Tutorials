@@ -48,10 +48,6 @@ title: Aspose.Pdf ile PDF Arama – Tam C# Rehberi
 url: /tr/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf ile PDF Arama – Tam C# Kılavuzu
 
 Belirli terimler için **PDF dosyalarını nasıl arayacağınızı** bütün belgeyi belleğe yüklemeden merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—örneğin otomatik fatura işleme veya uyumluluk denetimleri—PDF içinde metin bulmak için hızlı ve güvenilir bir yol gerekir.  
@@ -263,14 +259,8 @@ Zor bir PDF senaryonuz mu var? Aşağıya yorum bırakın, birlikte çözümleye
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Aspose.PDF for .NET ile PDF’lerde Belirli Bölgelerden Metin Çıkarma](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile PDF’lerde Vurgulanan Metni Çıkarma](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [Aspose.PDF for .NET (C# Tutorial) ile PDF Metaverisini Çıkarma](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

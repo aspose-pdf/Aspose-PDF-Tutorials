@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng ô bảng trong PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -106,11 +99,3 @@ Có, Aspose.PDF for Java là sản phẩm thương mại. Bạn có thể cần 
 ### Tôi có thể tìm thêm hướng dẫn và tài nguyên về Aspose.PDF cho Java ở đâu?
 
 Để có hướng dẫn và tài liệu toàn diện, hãy truy cập tài liệu Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 從 PDF 中的圖章註釋中提取文本
 
 ## 介紹
@@ -169,11 +164,3 @@ doc.close(); // 處理完成後釋放資源
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 快樂編碼，並使用 Aspose.PDF for Java 探索 PDF 操作的世界！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

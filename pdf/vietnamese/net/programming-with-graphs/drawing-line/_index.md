@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đường vẽ
 
 ## Giới thiệu
@@ -155,11 +149,3 @@ Có, bạn có thể thêm văn bản bằng cách tạo `TextFragment` các đ�
 
 ### Tôi phải làm sao nếu muốn thêm dòng vào tệp PDF hiện có thay vì tạo tệp PDF mới?
 Bạn có thể tải một tệp PDF hiện có bằng cách sử dụng `Document` và sau đó sử dụng các phương pháp tương tự để thêm dòng vào các trang hiện có.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

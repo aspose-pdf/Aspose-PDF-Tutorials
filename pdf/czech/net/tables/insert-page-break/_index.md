@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF s tabulkami a stránkováním
  
 Aspose.PDF pro .NET je výkonná knihovna, která umožňuje vývojářům programově vytvářet, manipulovat a převádět dokumenty PDF. V tomto příkladu si ukážeme, jak vygenerovat soubor PDF, přidat tabulku s červenými okraji, naplnit ji 200 řádky a vložit automatické zalomení stránek po každých 10 řádcích. Tento přístup zajišťuje strukturované formátování obsahu a bezproblémové stránkování pro velké datové sady.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Pokyny k instalaci  
 Chcete-li začít s Aspose.PDF pro .NET, postupujte takto:  
@@ -52,11 +40,3 @@ Chcete-li začít s Aspose.PDF pro .NET, postupujte takto:
 ## Pro podrobné informace
 dokumentace, návštěva [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/).  
 Podívejte se na referenční příručku API na adrese [Aspose.PDF pro referenční příručku k .NET API](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melléklet hozzáadása PDFFA-hoz
 
 ## Bevezetés
@@ -131,11 +125,3 @@ PDF fájlok PDF/A szabványoknak való megfelelését különféle PDF-eszközö
 
 ### Lehetséges egy mellékletet eltávolítani egy PDF dokumentumból?  
 Igen, eltávolíthat egy mellékletet egy PDF dokumentumból az Aspose.PDF segítségével a következő eléréssel: `EmbeddedFiles` a konkrét adatok összegyűjtése és eltávolítása `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

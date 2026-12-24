@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'ten PDF'e Performans İyileştirme
 
 ## giriiş
@@ -205,11 +199,3 @@ Kesinlikle! Aspose.PDF çeşitli resim formatlarını destekler ve bunları benz
 
 ### Oluşturulan PDF'e filigran eklemek mümkün müdür?  
 Evet, Aspose.PDF PDF'nize filigran eklemenize olanak tanır. Bu, tüm görselleri belgeye ekledikten sonra yapılabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

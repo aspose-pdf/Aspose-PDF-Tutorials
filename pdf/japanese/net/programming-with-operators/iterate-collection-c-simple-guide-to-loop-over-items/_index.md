@@ -20,10 +20,6 @@ title: C# コレクションの反復 – アイテムをループするシン�
 url: /ja/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate Collection C# – How to Loop Over Items with a Foreach Loop Example
 
 コレクションを **iterate collection C#** したいけど、どの構文が最もすっきりしたコードになるか迷ったことはありませんか？ 多くのプロジェクトで、数行の文字列を出力するだけなのに冗長な `for` ループを書いてしまい、時間と可読性を犠牲にしています。 良いニュースは、たった一つの `foreach` ループでオブジェクトからすべての名前を取り出し、 **display string list** を瞬時に実現できることです。
@@ -218,8 +214,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - 非同期ストリーム用に `IAsyncEnumerable<T>` を使用  
 
 ぜひ試してみてください。 エッジケースやパフォーマンスに関する質問があれば下のコメントで教えてください。 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

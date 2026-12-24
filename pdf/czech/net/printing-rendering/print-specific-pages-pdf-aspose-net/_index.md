@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tisknout konkrétní stránky z PDF pomocí Aspose.PDF pro .NET v C#
 
 ## Zavedení
@@ -179,12 +172,3 @@ Prozkoumejte další funkce Aspose.PDF, jako je úprava nebo slučování dokume
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a vylepšili své možnosti tisku PDF pomocí nástroje Aspose.PDF pro .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

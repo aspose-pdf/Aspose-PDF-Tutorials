@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและตรวจสอบ PDF ที่มีแท็กเพื่อการเข้าถึงได้ด้วย Aspose.PDF สำหรับ .NET
 
 การสร้างเอกสาร PDF ที่สามารถเข้าถึงได้นั้นถือเป็นสิ่งสำคัญสำหรับความเข้ากันได้ของโปรแกรมอ่านหน้าจอ ซึ่งเป็นไปตามมาตรฐานการเข้าถึง เช่น PDF/UA คู่มือนี้จะช่วยให้คุณใช้ Aspose.PDF สำหรับ .NET เพื่อสร้าง PDF ที่ติดแท็กและตรวจสอบความสอดคล้องของเอกสาร ซึ่งจะทำให้การเข้าถึงเอกสารดีขึ้น
@@ -180,11 +173,3 @@ Ensuring tagged PDFs comply with PDF/UA standards is vital for accessibility.
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 รองรับ PDF ที่สามารถเข้าถึงได้และทำให้เนื้อหาของคุณเข้าใจได้ง่ายด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αντικειμένου SVG σε αρχείο PDF
 
 ## Εισαγωγή
@@ -198,11 +192,3 @@ doc.Save(dataDir);
 
 ### Είναι το Aspose.PDF συμβατό με όλες τις εκδόσεις του .NET;
 Το Aspose.PDF υποστηρίζει διάφορα .NET frameworks. Ελέγξτε την τεκμηρίωση για συγκεκριμένες πληροφορίες συμβατότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

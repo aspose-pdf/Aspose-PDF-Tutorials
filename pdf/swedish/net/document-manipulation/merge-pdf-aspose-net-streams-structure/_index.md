@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar PDF-filer med Aspose.PDF för .NET: Strömsammanfogning och bevarande av logisk struktur
 
 ## Introduktion
@@ -190,11 +183,3 @@ I den här handledningen har du lärt dig hur du sammanfogar PDF-filer med hjäl
 
 3. **Vad ska jag göra om jag stöter på fel under sammankoppling?**
    - Se till att dina indatafiler inte är skadade och att alla filsökvägar är korrekt angivna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

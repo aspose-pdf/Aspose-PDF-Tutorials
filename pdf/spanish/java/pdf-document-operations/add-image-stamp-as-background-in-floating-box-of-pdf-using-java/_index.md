@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un sello de imagen como fondo en un cuadro flotante de PDF usando Java
-
 
 ## Introducción a los sellos de imagen
 
@@ -114,11 +107,3 @@ Sí, Aspose.PDF para Java es apto tanto para uso comercial como personal. Ofrece
 ### ¿Dónde puedo encontrar más ejemplos y documentación de Aspose.PDF para Java?
 
 Puede encontrar documentación completa y ejemplos en la página de documentación de Aspose.PDF para Java: [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

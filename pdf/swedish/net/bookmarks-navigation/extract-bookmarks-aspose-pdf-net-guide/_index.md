@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar bokmärken från en PDF med Aspose.PDF .NET: En utvecklarguide
 
 ## Introduktion
@@ -174,11 +167,3 @@ Redo att dyka djupare? Implementera den här lösningen i dina projekt idag!
 - **Supportforum**: [Ställ frågor eller rapportera problem](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra PDF-bokmärkesutvinning idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

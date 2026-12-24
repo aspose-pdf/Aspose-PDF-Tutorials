@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skutecznie łączyć wiele plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -172,11 +165,3 @@ Gotowy przejąć kontrolę nad zadaniami scalania plików PDF? Spróbuj wdroży�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mając do dyspozycji te zasoby, jesteś dobrze wyposażony, aby stawić czoła wszelkim wyzwaniom scalania plików PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

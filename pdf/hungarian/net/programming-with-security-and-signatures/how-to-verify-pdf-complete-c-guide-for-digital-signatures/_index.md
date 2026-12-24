@@ -24,10 +24,6 @@ title: Hogyan ellenőrizze a PDF-et – Teljes C# útmutató a digitális aláí
 url: /hu/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhet PDF – Teljes C# útmutató digitális aláírásokhoz
 
 Gondolkodtál már azon, **hogyan ellenőrizhet PDF** fájlokat, amelyek egy partnertől vagy ügyféltől érkeznek? Lehet, hogy egy szerződést kaptál, és biztosnak kell lenned abban, hogy a beágyazott digitális aláírás még megbízható. **Ez egy gyakori fájdalom pont** mindenki számára, aki aláírt PDF-ekkel dolgozik egy automatizált munkafolyamatban.
@@ -237,8 +233,3 @@ Ha az aláírás visszavont vagy az OCSP hívás sikertelen, `False` értéket �
 Ha hasznosnak találtad ezt a bemutatót, adj egy csillagot a GitHub‑on, oszd meg a csapattagokkal, vagy hagyj alább egy megjegyzést a saját tippjeiddel. Boldog kódolást, és legyenek a PDF‑jeid megbízhatóak!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

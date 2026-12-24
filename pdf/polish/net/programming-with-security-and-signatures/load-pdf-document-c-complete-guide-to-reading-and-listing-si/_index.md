@@ -25,16 +25,6 @@ title: Ładowanie dokumentu PDF w C# – Kompletny przewodnik po odczytywaniu i 
 url: /pl/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie dokumentu PDF C# – Jak odczytać i wyświetlić wszystkie podpisy cyfrowe
 
 Kiedykolwiek potrzebowałeś **załadować dokument PDF C#**, aby zobaczyć, kto go podpisał? Być może audytujesz umowy lub budujesz przepływ pracy, który blokuje niepodpisane pliki. Niezależnie od sytuacji, problem jest ten sam: masz PDF, chcesz **odczytać podpisy PDF**, a nie chcesz pisać półfabrykatowego parsera.
@@ -266,8 +256,3 @@ Wypróbuj je, zmodyfikuj format wyjścia lub włącz kod do większego potoku pr
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Tekst alternatywny obrazu: wyjście konsoli pokazujące nazwy podpisów – przykład ładowania dokumentu PDF C#*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

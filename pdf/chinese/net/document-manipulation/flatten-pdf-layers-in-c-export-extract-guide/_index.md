@@ -49,10 +49,6 @@ title: 在 C# 中扁平化 PDF 图层 – 导出与提取指南
 url: /zh/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中扁平化 PDF 图层 – 导出与提取指南
 
 是否曾需要 **扁平化 PDF 图层** 却不知从何入手？你并不孤单。无论是清理多图层的设计文件，还是为归档准备 PDF，学习 **如何扁平化图层** 都能让你后顾无忧。
@@ -244,8 +240,3 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 - [添加图层到 PDF 文件](/pdf/english/net/programming-with-document/addlayers/)
 - [使用 Aspose.PDF for .NET 为 PDF 添加彩色线条图层：全面指南](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [使用 Aspose.PDF for Java 创建 PDF 图层 – 步骤指南](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

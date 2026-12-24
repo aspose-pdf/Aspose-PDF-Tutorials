@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มวันที่และเวลาลงในไฟล์ PDF
 
 ## การแนะนำ
@@ -192,11 +186,3 @@ Aspose.PDF เสนอให้ทดลองใช้งานฟรี แ�
 
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมในการใช้ Aspose.PDF ได้จากที่ไหน
 คุณสามารถสำรวจตัวอย่างและบทช่วยสอนเพิ่มเติมได้ใน [เอกสาร Aspose.PDF](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

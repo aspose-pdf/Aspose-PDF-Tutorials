@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Gambar Dari File PDF
 
 ## Perkenalan
@@ -117,11 +111,3 @@ Anda dapat memeriksa PDF secara visual dengan membukanya di penampil PDF. Atau, 
 
 ### Bisakah saya membatalkan penghapusan gambar?
 Tidak, setelah gambar dihapus dan PDF disimpan, Anda tidak dapat membatalkan tindakan tersebut. Sebaiknya Anda selalu menyimpan cadangan file PDF asli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

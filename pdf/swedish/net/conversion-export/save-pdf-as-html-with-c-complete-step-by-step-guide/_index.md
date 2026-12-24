@@ -25,10 +25,6 @@ title: Spara PDF som HTML med C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PDF som HTML med C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **spara PDF som HTML** men varit osäker på hur du behåller layouten intakt samtidigt som du justerar källdokumentet? Du är inte ensam—utvecklare jonglerar ofta med pagineringskorrigeringar, tomma sidor och digitala signaturer innan konvertering. I den här handledningen går vi igenom ett enhetligt arbetsflöde som gör exakt det, och vi lägger till hur man **infogar sida i PDF**, **lägger till tom PDF‑sida** och **skapar PKCS7 detached signature** på vägen.
@@ -249,8 +245,3 @@ Prova dem, så får du en robust PDF‑till‑HTML‑pipeline som både är SEO�
 ![Diagram som visar PDF laddad, sidor infogade, signatur applicerad och sedan HTML‑utdata](/images/save-pdf-as-html-workflow.png "spara pdf som html arbetsflöde")
 
 *Bildtext:* **diagram för spara pdf som html arbetsflöde**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

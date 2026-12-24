@@ -22,10 +22,6 @@ title: PDF 전체 페이지 공지 만들기 – 빠른 C# 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 전체 페이지 공지 만들기 – 빠른 C# 가이드
 
 빠르게 **PDF 전체 페이지 공지**를 만들어야 하나요? 이 튜토리얼에서는 C#을 사용하여 모든 PDF 페이지에 큰 텍스트 오버레이를 추가하는 방법을 단계별로 안내합니다.  
@@ -190,8 +186,3 @@ class Program
 다음 도전에 준비되셨나요? 이 기술을 동적 데이터와 결합해 보세요—데이터베이스에서 공지 텍스트를 가져오고, 부서별로 다른 색상을 적용하거나, 병렬로 스탬프된 PDF 배치를 생성합니다. 가능성은 무한하며, 방금 배운 패턴이 여러분에게 큰 도움이 될 것입니다.
 
 이 가이드가 도움이 되었다면 좋아요를 눌러주시고, 팀원과 공유하거나 여러분만의 변형을 댓글로 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

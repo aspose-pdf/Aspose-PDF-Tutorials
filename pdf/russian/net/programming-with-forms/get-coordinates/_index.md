@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить координаты поля формы PDF
 
 ## Введение
@@ -153,11 +147,3 @@ Aspose.PDF совместим с приложениями .NET Framework и .NET
 
 ### Где я могу получить поддержку по Aspose.PDF?
 Вы можете найти поддержку и задать вопросы в Aspose [форум поддержки](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

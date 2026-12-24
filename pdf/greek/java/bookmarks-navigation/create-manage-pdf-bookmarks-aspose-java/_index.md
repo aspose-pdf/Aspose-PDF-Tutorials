@@ -56,11 +56,6 @@ url: /el/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία σελιδοδεικτών PDF Java – Πλοήγηση με Aspose.PDF
 
 ## Εισαγωγή
@@ -236,12 +231,3 @@ bookmarkEditor.save(outputDir + "/Output.pdf");
 - [Πώς να ενημερώσετε σελιδοδείκτες PDF χρησιμοποιώντας το Aspose.PDF for Java: Οδηγός βήμα‑βήμα](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Ανάκτηση σελιδοδεικτών PDF Java με Aspose.PDF – Πλήρης Οδηγός](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Δημιουργία Πίνακα Περιεχομένων (TOC) σε PDF χρησιμοποιώντας το Aspose.PDF for Java: Οδηγός Προγραμματιστή](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

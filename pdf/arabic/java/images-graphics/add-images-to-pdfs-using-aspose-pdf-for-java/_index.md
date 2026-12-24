@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان دمج الصور في ملفات PDF: دليل خطوة بخطوة باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -212,11 +207,3 @@ page.getResources().getImages().add(originalImage);
 
 4. **كيف أتعامل مع الاستثناءات عند العمل مع Aspose.PDF؟**
    - استخدم كتل try-catch لإدارة استثناءات IOExceptions أو الاستثناءات الأخرى التي قد تنشأ أثناء عمليات الملف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

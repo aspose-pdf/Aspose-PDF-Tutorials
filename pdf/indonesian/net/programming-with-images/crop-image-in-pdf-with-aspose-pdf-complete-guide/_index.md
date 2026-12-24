@@ -43,10 +43,6 @@ title: Memotong Gambar dalam PDF dengan Aspose.PDF – Panduan Lengkap
 url: /id/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memotong Gambar dalam PDF dengan Aspose.PDF – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **crop image in PDF** tanpa harus membuka editor grafis? Anda tidak sendirian. Dalam banyak laporan, faktur, atau e‑book Anda hanya membutuhkan sebagian kecil gambar—mungkin sudut logo atau potongan grafik—dan Anda ingin menambahkannya langsung ke dalam PDF.  
@@ -255,8 +251,3 @@ Ada skenario lain yang ingin Anda ketahui? Tinggalkan komentar, dan selamat codi
 - [Cara Mengatur Ukuran Gambar dalam PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Cara Mengekstrak Informasi Gambar dari PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

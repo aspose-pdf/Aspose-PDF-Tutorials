@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nối các biểu mẫu PDF với ID trường duy nhất bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -170,11 +163,3 @@ Bước tiếp theo, hãy khám phá các tính năng nâng cao hơn của Aspos
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tận dụng Aspose.PDF cho .NET, bạn có thể hợp lý hóa quy trình quản lý biểu mẫu PDF và đảm bảo độ chính xác của dữ liệu trên nhiều ứng dụng. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

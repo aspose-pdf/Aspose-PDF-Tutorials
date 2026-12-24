@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převést do BMP
 
 ## Zavedení
@@ -47,7 +41,6 @@ Toto jsou základní jmenné prostory pro interakci s dokumenty PDF a správu so
 
 První věc, kterou uděláme, je definování cesty k našemu PDF dokumentu. Díky tomu bude zbytek procesu hladký jako máslo. Použijeme jednoduchou proměnnou k uložení adresáře, kde se váš soubor nachází.
 
-
 ```csharp
 // Cesta k adresáři s dokumenty.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ Definováním `dataDir`, říkáme programu, kde má najít váš PDF soubor. M�
 
 Nyní, když jsme definovali cestu k souboru, načtěme PDF dokument do paměti pomocí Aspose.PDF. `Document` objekt. Tento objekt nám umožní manipulovat s PDF a převádět ho do obrazového formátu.
 
-
 ```csharp
 // Otevřít dokument
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Zde načítáme soubor s názvem `AddImage.pdf` do instance `Document` třída. 
 ## Krok 3: Procházení stránek PDF
 
 PDF soubory můžou mít více stránek, že? Takže musíme procházet každou stránku a jednotlivě je převádět do obrázků BMP. Tímto způsobem získáme pro každou stránku samostatný obrázek.
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ Používáme jednoduchý `for` smyčka, která prochází všemi stránkami v PD
 
 Dále musíme pro každou stránku vytvořit `FileStream` který bude zpracovávat výstupní soubor BMP. Každý obrázek bude pojmenován dynamicky na základě čísla stránky.
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ Tento `using` příkaz vytvoří soubor s názvem `imageX_out.bmp` (kde `X` je �
 
 Před převodem PDF do BMP musíme definovat rozlišení výstupního obrázku. Nastavíme ho na 300 DPI (bodů na palec), což poskytuje dobrou rovnováhu mezi kvalitou obrazu a velikostí souboru.
 
-
 ```csharp
 // Vytvořit objekt Rozlišení
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ A `Resolution` Objekt definuje DPI obrázku. Vyšší DPI znamená lepší kvali
 ## Krok 6: Vytvoření zařízení BMP
 
 A teď přichází ta magická část! Vytvoříme `BmpDevice` objekt, který bere naše rozlišení jako parametr. Toto zařízení je zodpovědné za převod stránky PDF do obrázku BMP.
-
 
 ```csharp
 // Vytvořit zařízení BMP se zadanými atributy
@@ -123,7 +111,6 @@ Ten/Ta/To `BmpDevice` je nástroj Aspose.PDF, který zpracovává stránky PDF a
 
 Jakmile je vše nastaveno, je čas převést stránku PDF do obrázku BMP a uložit ji do `FileStream`V tomto kroku se odehrává veškerá akce!
 
-
 ```csharp
 // Převést konkrétní stránku a uložit obrázek do streamu
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ Ten/Ta/To `Process` metoda převádí aktuální stránku (`pdfDocument.Pages[pa
 ## Krok 8: Zavřete stream
 
 Po uložení obrázku BMP je nezbytné zavřít `FileStream` aby se zajistilo, že všechna data jsou zapsána do souboru a zdroje jsou správně uvolněny.
-
 
 ```csharp
 // Zavřít stream
@@ -163,11 +149,3 @@ Aspose.PDF můžete používat s určitými omezeními v bezplatné verzi. Pro p
 
 ### Jak mohu pracovat se šifrovanými PDF soubory?
 Aspose.PDF dokáže otevřít šifrované PDF soubory, pokud při načítání dokumentu zadáte správné heslo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

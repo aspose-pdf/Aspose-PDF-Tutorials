@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Je chráněn heslem
 
 ## Zavedení
@@ -124,11 +118,3 @@ Licenci pro Aspose.PDF pro .NET si můžete zakoupit od [zde](https://purchase.a
 
 ### Co když potřebuji dočasný řidičský průkaz?
 Aspose nabízí dočasnou licenci, o kterou si můžete požádat [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

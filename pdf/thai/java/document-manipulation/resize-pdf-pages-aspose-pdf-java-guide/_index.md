@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับขนาดหน้า PDF โดยใช้ Aspose.PDF Java: คู่มือสำหรับนักพัฒนาในการจัดการเค้าโครงอัตโนมัติ
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ A2: คุณสามารถเลือกปรับขนาดหน้�
 
 **คำถามที่ 3: ฉันจะจัดการข้อยกเว้นในระหว่างการประมวลผล PDF ได้อย่างไร**
 A3: ใช้บล็อค try-catch รอบๆ โค้ดของคุณเพื่อจัดการข้อผิดพลาดที่อาจเกิดขึ้นอย่างสวยงาม และมอบข้อความข้อมูลเพื่อการแก้ไขปัญหา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

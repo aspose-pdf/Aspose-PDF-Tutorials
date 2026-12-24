@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルを暗号化する
 
 ## 導入
@@ -120,11 +114,3 @@ Aspose.PDF は、RC4、AES などのさまざまなアルゴリズムをサポ�
 
 ### さらに詳しいヘルプやサポートはどこで受けられますか?
 ご質問やサポートについては、お気軽に [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

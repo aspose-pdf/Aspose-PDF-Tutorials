@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में तालिका जोड़ें
 
 ## परिचय
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### क्या मैं पीडीएफ में किसी विशिष्ट पृष्ठ पर तालिका जोड़ सकता हूं?
 बिलकुल! इसके बजाय `Pages[1]`, आप कोई भी पृष्ठ संख्या निर्दिष्ट कर सकते हैं जहाँ आप तालिका सम्मिलित करना चाहते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

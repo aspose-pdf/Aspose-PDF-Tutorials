@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มตราประทับหน้าลงในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## เพิ่มตราประทับหน้าลงในเอกสาร PDF ของคุณได้อย่างง่ายดาย
@@ -177,11 +172,3 @@ pdfDocument.save(outputDir + "/output_rotated_stamp.pdf");
 - ทดลองใช้งานฟรี: [เริ่มต้นที่นี่](https://releases.aspose.com/pdf/java/)
 - ใบอนุญาตชั่วคราว: [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - ฟอรั่มการสนับสนุน: [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

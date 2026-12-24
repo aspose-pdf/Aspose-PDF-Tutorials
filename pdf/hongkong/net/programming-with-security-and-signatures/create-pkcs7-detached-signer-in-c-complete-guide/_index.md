@@ -45,10 +45,6 @@ title: 在 C# 中建立 PKCS7 分離式簽署者 – 完整指南
 url: /zh-hant/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 PKCS7 分離簽署器 – 完整指南
 
 曾經需要在 C# 中 **create PKCS7 detached signer**，卻不知從何著手嗎？你並非唯一有此困惑的人。無論你是在構建安全的文件工作流程，或是需要符合規範的法律 PDF 數位簽章，精通 PKCS7 分離簽署器都是每位 .NET 開發人員必備的關鍵技能。
@@ -203,15 +199,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 以下是完整、可直接複製貼上的程式。它可在 .NET 6+ 以及最新的 Aspose.Pdf for .NET 套件下編譯。
 
-
-
 ## 相關教學
 
 - [使用 Aspose.PDF Java 建立互動式 PDF 表單：完整指南](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [建立自訂 PDF 印章 Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [在 PDF 中建立自訂表格 Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

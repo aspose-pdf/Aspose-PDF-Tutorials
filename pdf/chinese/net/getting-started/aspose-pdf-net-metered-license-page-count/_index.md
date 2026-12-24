@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：应用计量许可证并检索 PDF 页数
 
 ## 介绍
@@ -179,11 +172,3 @@ Aspose.PDF 的功能不仅限于应用许可证和计算页数：
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 本教程旨在为希望在其 .NET 应用程序中利用 Aspose.PDF 功能的开发人员提供全面的指南。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

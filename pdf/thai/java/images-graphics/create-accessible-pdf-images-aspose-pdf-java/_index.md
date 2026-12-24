@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง PDF ที่สามารถเข้าถึงได้ด้วยรูปภาพโดยใช้ Aspose.PDF สำหรับ Java
 
 **คู่มือฉบับสมบูรณ์ในการสร้าง PDF ที่มีแท็กพร้อมฟีเจอร์การเข้าถึง**
@@ -122,11 +117,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [ฟอรัมสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณก็สามารถสร้างเอกสาร PDF ที่เข้าถึงได้และเป็นมืออาชีพด้วย Aspose.PDF สำหรับ Java ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

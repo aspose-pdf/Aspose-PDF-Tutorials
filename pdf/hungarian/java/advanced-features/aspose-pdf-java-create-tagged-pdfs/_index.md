@@ -72,10 +72,6 @@ url: /hu/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan címkézzünk PDF-et egy ideiglenes Aspose.PDF licenc használatával Java-ban
 
 ## Bevezetés
@@ -298,10 +294,3 @@ Természetesen – látogassa meg az [Aspose's Support Forum](https://forum.aspo
 - [Címkézett PDF-ek létrehozása és kezelése Aspose.PDF for Java segítségével: A hozzáférhetőség javítása dokumentumaiban](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Képekkel ellátott hozzáférhető PDF-ek létrehozása Aspose.PDF for Java segítségével: Teljes útmutató a címkézett PDF létrehozásához](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Hozzáférhető címkézett táblázatok létrehozása PDF-ekben Aspose.PDF for Java segítségével](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

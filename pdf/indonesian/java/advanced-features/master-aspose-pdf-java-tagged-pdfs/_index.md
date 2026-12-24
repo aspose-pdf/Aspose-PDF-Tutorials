@@ -46,10 +46,6 @@ url: /id/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat PDF Ber-tag dengan Aspose.PDF untuk Java
 
 Dalam tutorial ini Anda akan belajar **cara membuat file PDF ber-tag** menggunakan Aspose.PDF untuk Java. Penandaan menambahkan struktur logis yang dapat diinterpretasikan pembaca layar, memungkinkan Anda memenuhi kepatuhan PDF/UA, mengatur bahasa PDF, dan menyematkan header serta paragraf untuk dokumen yang sepenuhnya dapat diakses. Mari kita jalani prosesnya langkah demi langkah.
@@ -215,10 +211,3 @@ A: Kunjungi [dokumentasi resmi Aspose](https://reference.aspose.com/pdf/java/) u
 - [Buat dan Kelola PDF Ber-tag Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java: Panduan Lengkap Membuat PDF Ber-tag](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Buat Tabel Ber-tag yang Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

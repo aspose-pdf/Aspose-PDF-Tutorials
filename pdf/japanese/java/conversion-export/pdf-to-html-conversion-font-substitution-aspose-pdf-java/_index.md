@@ -67,11 +67,6 @@ url: /ja/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用したフォント置換による PDF から HTML への変換マスター
 
 ## はじめに
@@ -248,11 +243,3 @@ pdf.save(outputDir, options);
 - [PDF から HTML への変換：Aspose.PDF for Java を使用したフォント置換警告の取得](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Aspose.PDF を使用した Java での PDF から HTML への変換：特定フォントの除外](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
 - [pdf to html java – Aspose.PDF for Java を使用した埋め込みリソース付き PDF から HTML への変換](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

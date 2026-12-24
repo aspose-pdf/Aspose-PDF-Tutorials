@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar la división de tabla en un archivo PDF
 
 ## Introducción
@@ -200,11 +194,3 @@ Si excede el espacio disponible, su tabla no cabrá en la página y deberá toma
 
 ### ¿Dónde puedo comprar la biblioteca Aspose.PDF?
 Puedes adquirir la biblioteca en [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

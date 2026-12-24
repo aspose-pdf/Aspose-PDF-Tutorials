@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Anotasi Baris dengan Aspose.PDF .NET: Panduan C# yang Komprehensif
 
 Kesulitan mengekstrak dan mengelola properti anotasi baris dari PDF menggunakan C#? Pelajari panduan lengkap ini tentang cara memanfaatkan kekuatan Aspose.PDF untuk .NET. Tutorial ini akan memandu Anda membaca anotasi baris secara efisien, memanfaatkan propertinya seperti rasio skala, label unit, faktor konversi, dan pemisah pecahan. Jelajahi cara menyiapkan lingkungan Anda, menerapkan fitur, menjelajahi aplikasi praktis, dan mengoptimalkan kinerja.
@@ -160,11 +153,3 @@ Aspose.PDF mendukung berbagai fitur termasuk konversi dokumen, pengeditan, pengg
 - **Uji Coba Gratis**: [Mulailah dengan uji coba gratis](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Dapatkan lisensi sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Bergabunglah dengan Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

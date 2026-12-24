@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลง PDF เป็น TIFF แบบไบนารีโดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -206,12 +199,3 @@ using (FileStream inStream = new FileStream(outputImageFile, FileMode.Open))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 ลองนำโซลูชันนี้ไปใช้ในโครงการของคุณเพื่อปรับปรุงการประมวลผลและวิเคราะห์เอกสาร หากคุณพบปัญหาใดๆ โปรดติดต่อเราผ่านฟอรัมสนับสนุน Aspose
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

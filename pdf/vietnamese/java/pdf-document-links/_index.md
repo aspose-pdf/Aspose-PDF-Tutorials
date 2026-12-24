@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liên kết tài liệu PDF
-
 
 Trong thế giới tài liệu PDF, liên kết là yếu tố thiết yếu để điều hướng và tương tác. Với Aspose.PDF for Java, việc thành thạo liên kết tài liệu PDF chưa bao giờ dễ dàng đến thế. Các hướng dẫn của chúng tôi sẽ hướng dẫn bạn qua quy trình tạo siêu liên kết, dấu trang và các thành phần tương tác trong PDF của bạn, tất cả đều sử dụng Java. Cho dù bạn là nhà phát triển dày dạn kinh nghiệm hay người mới, các hướng dẫn này sẽ giúp bạn nâng cao tài liệu PDF của mình bằng các liên kết có thể nhấp và cung cấp trải nghiệm người dùng hấp dẫn.
 
@@ -37,11 +30,3 @@ Mở khóa tiềm năng của liên kết tài liệu PDF trong Java với hư�
 Tìm hiểu cách thêm siêu liên kết vào tệp PDF bằng Java với hướng dẫn từng bước và mã nguồn. Nâng cao tài liệu PDF của bạn bằng tính tương tác.
 ### [Tạo liên kết đến tài liệu PDF khác bằng Java](./create-a-link-to-another-pdf-document-using-java/)
 Tìm hiểu cách tạo liên kết tài liệu PDF trong Java dễ dàng với Aspose.PDF cho Java. Hướng dẫn từng bước để tương tác với PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

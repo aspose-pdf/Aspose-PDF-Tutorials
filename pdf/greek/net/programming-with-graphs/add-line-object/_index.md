@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αντικειμένου γραμμής σε αρχείο PDF
 
 ## Εισαγωγή
@@ -174,11 +168,3 @@ Console.WriteLine("\nLine object added successfully to pdf.\nFile saved at " + d
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια από το φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

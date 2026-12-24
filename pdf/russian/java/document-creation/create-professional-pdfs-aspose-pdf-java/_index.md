@@ -52,10 +52,6 @@ url: /ru/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить пользовательский размер страницы PDF с помощью Aspose.PDF for Java
 
 ## Введение
@@ -314,12 +310,3 @@ A: Абсолютно; вызовите `document.convertToPdfA()` перед с
 - [Освоение создания и настройки PDF с Aspose.PDF for Java: Создание пользовательских PDF без усилий](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Как добавить номера страниц в PDF с помощью Aspose.PDF for Java: Полное руководство](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Полное руководство: Создание и стилизация PDF с Aspose.PDF for Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

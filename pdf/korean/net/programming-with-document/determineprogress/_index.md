@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일로 진행 상황 확인
 
 ## 소개
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 축하합니다! Aspose.PDF for .NET을 사용하여 PDF 변환 진행률을 확인하는 방법을 방금 배우셨습니다. 이 간단한 단계를 따라 하면 PDF 조작 기능을 애플리케이션에 효과적으로 통합할 수 있습니다. 이 라이브러리는 변환 진행률 외에도 다양한 기능을 제공하므로, 관련 문서를 꼭 살펴보시기 바랍니다. [여기](https://reference.aspose.com/pdf/net/).
 
-
 ## 자주 묻는 질문
 
 ### .NET용 Aspose.PDF란 무엇인가요?  
@@ -126,11 +119,3 @@ Aspose.PDF는 웹사이트에서 직접 구매하실 수 있습니다. [구매 �
 
 ### Aspose.PDF에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?  
 평가를 위한 임시 라이센스를 요청하려면 다음 링크를 따르세요. [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

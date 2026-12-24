@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 在 C# 中从 PDF 中提取图像
  
 从 PDF 文档中提取图像是许多应用程序的常见要求，无论是用于存档、处理还是共享。使用 [Aspose.PDF for .NET](https://docs.aspose.com/pdf/net/)，您可以轻松地从 PDF 中提取图像并将其保存为 JPEG 等各种格式。本教程提供了使用 C# 从 PDF 中提取图像的简单分步指南。您将学习如何打开 PDF、检索图像、保存图像以及更新原始 PDF 文档。按照示例代码操作，将此功能无缝集成到您的 .NET 应用程序中。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明：  
 
 要在 C# 项目中使用 Aspose.PDF for .NET，请按照以下步骤操作：  
@@ -46,11 +35,3 @@
 
 ## 详细的 API 参考
 [Aspose.PDF for .NET API 文档](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

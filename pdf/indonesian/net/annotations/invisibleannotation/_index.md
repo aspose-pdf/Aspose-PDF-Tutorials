@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anotasi Tak Terlihat Dalam File PDF
 
 ## Perkenalan
@@ -124,11 +118,3 @@ Cukup ulangi proses pembuatan anotasi untuk setiap anotasi yang ingin Anda tamba
 
 ### Bagaimana jika dokumen PDF saya memiliki beberapa halaman?  
 Anda dapat menentukan nomor halaman saat membuat anotasi dengan mengubah `doc.Pages[1]` ke indeks halaman yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

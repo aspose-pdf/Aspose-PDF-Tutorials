@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में पीडीएफ से छवि गुण निकालें
-
 
 Aspose.PDF for Java एक शक्तिशाली लाइब्रेरी है जो आपको Java अनुप्रयोगों में PDF दस्तावेज़ों के साथ काम करने की अनुमति देती है। इस चरण-दर-चरण मार्गदर्शिका में, हम यह पता लगाएंगे कि Aspose.PDF for Java का उपयोग करके PDF दस्तावेज़ से छवि गुण कैसे निकाले जाएँ। प्रक्रिया को समझना आसान बनाने के लिए हम आपको स्रोत कोड उदाहरण प्रदान करेंगे।
 
@@ -111,12 +104,3 @@ pdfDocument.save("updated.pdf");
 ### मैं Java के लिए Aspose.PDF के लिए अधिक दस्तावेज़ और उदाहरण कहां पा सकता हूं?
 
 आप Aspose.PDF for Java API प्रलेखन वेबसाइट पर व्यापक प्रलेखन और उदाहरणों तक पहुँच सकते हैं: [https://reference.aspose.com/pdf/जावा/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

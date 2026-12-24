@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αντικαταστήσετε την πρώτη εμφάνιση κειμένου σε ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -172,12 +165,3 @@ document.Save(outputDir);
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις εδώ](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για χειρισμό PDF με το Aspose.PDF για .NET και βελτιστοποιήστε την επεξεργασία εγγράφων στις εφαρμογές σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

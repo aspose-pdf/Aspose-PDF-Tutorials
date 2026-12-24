@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'leri PDF/X-4'e Nasıl Dönüştürebilirsiniz: Adım Adım Kılavuz
 
 ## giriiş
@@ -181,11 +174,3 @@ Sonraki adımlar Aspose.PDF'nin diğer özelliklerini keşfetmeyi veya bu işlev
 - **Destek:** [Aspose Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzun Aspose.PDF for .NET'i projelerinizde etkili bir şekilde kullanmanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

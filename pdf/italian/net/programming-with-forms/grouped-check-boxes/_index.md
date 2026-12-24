@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caselle di controllo raggruppate nel documento PDF
 
 ## Introduzione
@@ -166,11 +160,3 @@ Sì, puoi modificare proprietà come stile, larghezza e colore del bordo dopo av
 
 ### È possibile utilizzare le immagini come pulsanti di scelta?
 Sì, Aspose.PDF consente di utilizzare immagini personalizzate come pulsanti di scelta impostando `Appearance` proprietà di ciascuna opzione del pulsante di scelta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

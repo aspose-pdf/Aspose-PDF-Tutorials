@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь метаданные PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -155,12 +148,3 @@ namespace PdfInfoExtractor
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 С этими ресурсами вы хорошо подготовлены к освоению манипуляций с PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

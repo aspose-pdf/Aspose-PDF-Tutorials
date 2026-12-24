@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So iterieren Sie PDF-Lesezeichen mit Aspose.PDF für .NET
 
 Willkommen zu diesem umfassenden Leitfaden zum Durchlaufen von Lesezeichen in einem PDF-Dokument mit Aspose.PDF für .NET. Dieses Tutorial hilft Ihnen, PDF-Dateien effektiv zu laden und zu analysieren, Lesezeichendaten zu extrahieren und praktische Anwendungen dieser Funktionen zu erkunden.
@@ -180,12 +173,3 @@ A: Durchlaufen Sie untergeordnete Lesezeichen rekursiv mit einer Methode, die de
 - **Support-Forum**: [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit der Implementierung dieser Techniken und schöpfen Sie das volle Potenzial der Verwaltung von PDF-Lesezeichen in Ihren .NET-Anwendungen aus!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

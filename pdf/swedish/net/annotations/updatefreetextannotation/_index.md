@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera fritext PDF-annotering
 
 ## Introduktion
@@ -123,11 +117,3 @@ Du kan köpa Aspose.PDF genom att besöka [köpsida](https://purchase.aspose.com
 
 ### Vad ska jag göra om jag stöter på problem?
 Om du stöter på några problem kan du söka hjälp från Aspose supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

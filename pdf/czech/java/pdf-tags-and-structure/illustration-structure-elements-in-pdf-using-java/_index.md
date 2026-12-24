@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ilustrace strukturních prvků v PDF pomocí Javy
-
 
 # Ilustrace strukturních prvků v PDF pomocí Javy
 
@@ -124,11 +117,3 @@ Pokud máte jakékoli dotazy nebo potřebujete další pomoc, neváhejte se pod�
    Prohlédněte si dokumentaci k Aspose.PDF pro Java API, kde najdete spoustu příkladů a zdrojů.
    
 Nyní jste připraveni vytvářet poutavé a informativní PDF dokumenty s Javou a Aspose.PDF. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

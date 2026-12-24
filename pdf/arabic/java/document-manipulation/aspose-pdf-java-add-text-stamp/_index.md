@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة ختم نصي إلى PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -182,11 +177,3 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TextStamp_All_Pages_output.pdf");
 - **تحميل:** [احصل على Aspose.PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - **شراء:** [شراء ترخيص](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

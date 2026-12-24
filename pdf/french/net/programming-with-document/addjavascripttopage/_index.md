@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un script Java au fichier PDF
 
 ## Introduction
@@ -135,11 +129,3 @@ La plupart des actions JavaScript fonctionnent dans les lecteurs PDF prenant en 
 
 ### Puis-je déclencher des actions JavaScript en fonction de la saisie de l'utilisateur dans le PDF ?
 Oui, vous pouvez lier JavaScript aux champs de formulaire pour déclencher des actions en fonction de la saisie de l'utilisateur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

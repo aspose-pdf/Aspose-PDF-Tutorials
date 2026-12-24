@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Radio Buttons to PDFs Using Aspose.PDF for .NET (C# Guide)
 
 ## Introduction
@@ -189,11 +182,3 @@ Ready to take the next step? Try implementing this in a real project and see how
 - **Support**: [Aspose Forum - PDF Section](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you're well on your way to mastering radio button implementation in PDFs with Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione di PDF taggati in Java con Aspose.PDF
 
 ## Introduzione
@@ -191,11 +186,3 @@ Pronti a iniziare? Implementate queste tecniche nel vostro prossimo progetto e s
 - [Scarica l'ultima versione](https://releases.aspose.com/pdf/java/)
 - [Acquista abbonamenti](https://purchase.aspose.com/buy)
 - [Informazioni sulla prova gratuita](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

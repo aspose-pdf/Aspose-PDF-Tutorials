@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Botão de rádio
 
 ## Introdução
@@ -148,11 +142,3 @@ Com certeza! O Aspose.PDF suporta vários campos de formulário, incluindo campo
 
 ### Onde posso comprar o Aspose.PDF para .NET?
 Você pode comprar uma licença para Aspose.PDF [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

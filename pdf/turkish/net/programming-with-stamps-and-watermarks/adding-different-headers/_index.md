@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Farklı Başlıklar Ekleme
 
 ## giriiş
@@ -149,11 +143,3 @@ Kullanabilirsiniz `VerticalAlignment.Center` Bunun için mükemmel bir şekilde 
 
 ### Aspose.PDF hakkında daha fazla bilgiyi nerede bulabilirim?  
 Şunu kontrol edebilirsiniz: [belgeleme](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

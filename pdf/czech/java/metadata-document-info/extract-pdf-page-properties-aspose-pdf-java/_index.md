@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahování vlastností stránky PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -170,11 +165,3 @@ Optimalizujte efektivní správou paměti, vhodným používáním vestavěných
 - **Fórum podpory:** [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte implementovat toto řešení ve svých projektech v Javě a využijte plný potenciál Aspose.PDF pro vylepšenou správu dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta specifik annotering i PDF-fil
 
 ## Introduktion
@@ -126,11 +120,3 @@ Att lägga till anteckningar är också enkelt med Aspose.PDF. Du kan använda m
 
 ### Kan jag redigera egenskaperna för en annotering efter att jag har hämtat den?  
 Absolut! När du väl har annoteringen kan du ändra dess egenskaper, som till exempel `Title`, `Subject`och `Contents` innan dokumentet sparas igen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

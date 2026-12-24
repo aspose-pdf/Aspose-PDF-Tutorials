@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide
 
 In today's digital world, creating professional-looking PDF documents is essential whether you're drafting reports, newsletters, or any business document. Adding personalized touches like images and page numbers can significantly improve the presentation of your documents. This guide will walk you through seamlessly integrating these features into your PDFs using Aspose.PDF for .NET.
@@ -179,11 +172,3 @@ For more detailed information and additional functionalities:
 - [Free Trial](https://releases.aspose.com/pdf/net/)
 - [Temporary License Acquisition](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

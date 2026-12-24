@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkezet formázása PDF-ben Java használatával
-
 
 ## Bevezetés
 
@@ -211,11 +204,3 @@ PDF dokumentumait vízjelekkel védheti, ha vízjel szövegrészletet ad hozzá 
 ### Hol találok további információkat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java átfogó dokumentációját itt találja: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

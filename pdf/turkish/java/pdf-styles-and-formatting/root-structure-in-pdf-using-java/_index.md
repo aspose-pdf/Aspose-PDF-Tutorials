@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Kök Yapısı
-
 
 ## giriiş
 
@@ -102,11 +95,3 @@ Bir PDF belgesinden metni, metin parçaları arasında gezinerek ve metin içeri
 ### Aspose.PDF for Java ile bir PDF belgesini Word veya Excel gibi diğer formatlara dönüştürebilir miyim?
 
 Evet, Aspose.PDF for Java, PDF belgelerini Word ve Excel dahil olmak üzere çeşitli formatlara dönüştürmeyi destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

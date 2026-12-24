@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять и выравнивать текстовые штампы в PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -189,11 +182,3 @@ The `FormattedText` класс позволяет настраивать шри�
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы будете хорошо подготовлены к добавлению и выравниванию текстовых штампов в ваших PDF-документах с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

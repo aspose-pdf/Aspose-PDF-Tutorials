@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFファイルのヘッダーまたはフッターにテキストを追加する
-
 
 ## Javaを使用してPDFファイルのヘッダーまたはフッターにテキストを追加する方法の紹介
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### Aspose.PDF for Java の詳細情報や例はどこで入手できますか?
 
 Aspose.PDF for Javaのドキュメントは以下からご覧いただけます。 [ここ](https://reference.aspose.com/pdf/java/) 詳しい情報とコードサンプルについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการดึงข้อมูลภาพจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -163,13 +156,3 @@ Aspose.PDF รองรับการแยกข้อมูลเมตาแ
 
 ## ทรัพยากร
 - **เอกสารประกอบ**:คำแนะนำที่ครอบคลุมและเอกสารอ้างอิง API สามารถพบได้ที่ [Aspose.PDF สำหรับเอกสาร .NET](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

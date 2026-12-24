@@ -58,11 +58,6 @@ url: /sv/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur du extraherar inbäddade filer från PDF med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -194,8 +189,6 @@ A: Filtrera `FileSpecification`‑objekt efter deras MIME‑typ (`image/*`) inna
 **Testad med:** Aspose.PDF för Java 25.3  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Hur du skapar inbäddade PDF‑bilagor med Aspose.PDF för Java – En utvecklarguide](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Hur du extraherar inbäddade filer från en PDF‑portfölj med Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Behärska Aspose.PDF Java: Åtkomst och hantering av inbäddade filer i PDF‑filer](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить определенную страницу
 
 ## Введение
@@ -142,11 +136,3 @@ System.Console.WriteLine("\nParticular page accessed successfully.\nFile saved a
 
 ### Есть ли ограничение на количество страниц, которые я могу извлечь?  
 Нет, ограничений на количество страниц, которые вы можете извлечь или с которыми можете работать, нет, если ваша лицензия это поддерживает.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

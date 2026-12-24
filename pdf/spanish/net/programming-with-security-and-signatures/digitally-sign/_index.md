@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firmar digitalmente un archivo PDF
 
 ## Introducción
@@ -177,11 +171,3 @@ Puede utilizar cualquier certificado PKCS#12, normalmente guardado en un `.pfx` 
 
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?
 Para obtener ayuda, puede visitar el sitio [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

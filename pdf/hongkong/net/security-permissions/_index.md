@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 安全性與權限教學課程
 
 我們的安全性和權限教學課程示範如何使用 Aspose.PDF for .NET 保護 PDF 文件。這些逐步指南教您如何實施密碼保護、應用數位簽章、設定文件權限、編輯敏感內容以及以程式方式控制對 PDF 文件的存取。每個教學課程都包含常見安全場景的完整 C# 程式碼範例，可協助您建立維護文件機密性和完整性的應用程式。
 
 ## 可用教程
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="使用 Aspose.Pdf for .NET 加密 PDF 以僅允許填寫表單" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="使用 Aspose.Pdf for .NET 以 AES‑256 加密僅限填寫表單的 PDF" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="使用 Aspose.PDF for .NET 加密 PDF（不允許列印）" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [使用 Aspose.PDF for .NET 變更 PDF 密碼](./change-pdf-password-aspose-pdf-net-guide/)
 Aspose.PDF Net 程式碼教學
 
@@ -59,13 +47,11 @@ Aspose.PDF Net 程式碼教學
 ### [如何使用 Aspose.PDF for .NET 設定 PDF 的到期日（C# 教學）](./set-pdf-expiry-date-aspose-dotnet/)
 了解如何使用 C# 中的 Aspose.PDF for .NET 設定 PDF 的到期日期。本教學涵蓋安裝、設定和實施，並附有詳細的程式碼範例。
 
-
 ### [使用 Aspose.PDF 掌握 .NET 中的 PDF 簽名和驗證：綜合指南](./master-pdf-signing-verification-net-aspose-pdf/)
 了解如何使用 Aspose.PDF 在 .NET 中為 PDF 實現安全數位簽章和驗證。掌握簽署、驗證和最佳化文件工作流程。
 
 ### [使用 Aspose.PDF .NET 掌握 PDF 編輯：安全文件處理的綜合指南](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 了解如何使用 Aspose.PDF .NET 安全地編輯 PDF。本指南涵蓋基於註釋和外觀的方法，確保您的文件保持合規。
-
 
 ### [使用 Aspose.PDF .NET 解鎖和解密 PDF 檔案：完整指南](./unlock-decrypt-pdf-files-aspose-pdf-net/)
 ### [如何使用 Aspose.Pdf 進行 PDF 遮蔽 – 完整逐步指南](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
@@ -76,7 +62,6 @@ Aspose.PDF Net 程式碼教學
 ### [使用 Aspose.PDF .NET 驗證 PDF 密碼：安全性與權限的逐步指南](./verify-pdf-passwords-aspose-dot-net-guide/)
 了解如何使用 C# 中的 Aspose.PDF for .NET 驗證 PDF 密碼。本綜合指南簡化了文件安全和存取控制。
 
-
 ## 其他資源
 
 - [Aspose.PDF 用於網頁文檔](https://docs.aspose.com/pdf/net/)
@@ -84,11 +69,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

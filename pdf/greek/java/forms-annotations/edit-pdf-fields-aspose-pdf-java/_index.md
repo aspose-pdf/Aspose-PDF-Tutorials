@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Επεξεργασία πεδίων PDF με το Aspose.PDF για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ List pdfFields = pdfDocument.getForm().getFields(); // Ανάκτηση όλων
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτές τις γνώσεις και τους παρεχόμενους πόρους, είστε άρτια εξοπλισμένοι για να αντιμετωπίσετε εργασίες χειρισμού PDF στις εφαρμογές Java που χρησιμοποιείτε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

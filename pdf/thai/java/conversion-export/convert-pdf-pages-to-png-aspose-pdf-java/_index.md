@@ -61,11 +61,6 @@ url: /th/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to png java – แปลงหน้า PDF เป็นภาพ PNG ด้วย Aspose.PDF for Java
 
 ## บทนำ
@@ -252,17 +247,8 @@ A: ได้โดยสลับ `PngDevice` เป็น `BmpDevice` หรื
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีตัดหน้า PDF และแปลงเป็นภาพด้วย Aspose.PDF for Java](/pdf/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/)
 - [แปลง PDF เป็น JPEG ด้วย Aspose.PDF for Java – คู่มือขั้นตอน](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
 - [แปลง PDF เป็น HTML ใน Java พร้อมภาพ PNG ฝังใน Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

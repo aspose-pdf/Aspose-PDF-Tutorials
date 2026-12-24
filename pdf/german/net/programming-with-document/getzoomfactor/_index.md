@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomfaktor in PDF-Datei abrufen
 
 ## Einführung
@@ -119,11 +113,3 @@ Sie erhalten Unterstützung durch den Besuch der [Aspose-Supportforum](https://f
 
 ### Kann ich Aspose.PDF in Webanwendungen verwenden?
 Absolut! Aspose.PDF kann sowohl in Desktop- als auch in Webanwendungen verwendet werden und ist daher vielseitig für verschiedene Entwicklungsanforderungen geeignet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

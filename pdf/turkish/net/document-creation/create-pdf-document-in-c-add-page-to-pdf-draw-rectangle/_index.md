@@ -22,10 +22,6 @@ title: C#'ta PDF Belgesi Oluştur – PDF'ye Sayfa Ekle ve Dikdörtgen Çiz
 url: /tr/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF Belgesi Oluşturma – PDF'ye Sayfa Ekleme ve Dikdörtgen Çizme
 
 C#'ta **pdf belge oluşturma** gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—çoğu geliştirici programatik PDF oluşturma ile ilk kez karşılaştıklarında bu engelle karşılaşır. İyi haber, Aspose.Pdf ile sadece birkaç satırda bir PDF oluşturabilir, pdf'ye bir sayfa ekleyebilir, üzerine bir dikdörtgen yerleştirebilir ve ardından pdf'yi dosyaya kaydedebilirsiniz.
@@ -213,8 +209,3 @@ Daha gelişmiş stil seçenekleri—örneğin degrade, dönüşler veya PDF şif
 Aspose.Pdf kullanarak C#'ta **create pdf document** oluşturmak için gereken her şeyi ele aldık: belgeyi başlatma, **add page to pdf**, **how to add rectangle** ile bir dikdörtgen çizme ve nihayet **save pdf to file**. Tam örnek kutudan çıkar çıkmaz çalışır ve yukarıdaki ipuçları en yaygın sorunlardan kaçınmanıza yardımcı olur.
 
 Deneyin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 대용량 CGM 이미지를 PDF로 변환
 
 ## 소개
@@ -122,11 +116,3 @@ CGM(Computer Graphics Metafile)은 벡터 그래픽을 저장하는 파일 형�
 
 ### Aspose.PDF에 대한 임시 라이센스가 있나요?
 네, 얻을 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 전체 기능 세트를 평가합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

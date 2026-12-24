@@ -24,10 +24,6 @@ title: Ajouter la numérotation Bates aux PDF avec C# – Guide complet
 url: /fr/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une numérotation Bates aux PDF avec C# – Guide complet
 
 Vous avez déjà eu besoin d'**ajouter une numérotation bates** à un PDF sans savoir par où commencer ? Vous n'êtes pas seul — les équipes juridiques, les auditeurs et toute personne manipulant de grands ensembles de documents rencontrent régulièrement cet obstacle. Bonne nouvelle ? En quelques lignes de C# vous pouvez tamponner automatiquement chaque page avec un identifiant personnalisé, et vous apprendrez également **comment ajouter des numéros de page personnalisés** en cours de route.
@@ -217,8 +213,3 @@ Nous venons de voir comment **add bates numbering** à un PDF avec C#. En config
 Et après ? Essayez de combiner cela avec un processeur par lots qui parcourt un dossier de PDF, ou expérimentez différents préfixes pour chaque type de dossier. Vous pouvez également explorer la fusion de plusieurs PDF après les avoir numérotés — utile pour créer des dossiers complets.
 
 Des questions sur des cas particuliers, ou envie de voir comment intégrer les numéros dans le pied de page plutôt que dans l'en‑tête ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

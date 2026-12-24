@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с использованием тегированного PDF
-
 
 Учебные пособия Aspose.PDF для .NET "Программирование с тегированными PDF" проведут вас по использованию этой библиотеки для управления и создания тегированных PDF. Узнайте, как создавать структуры контента, управлять тегированными элементами, проверять соответствие PDF/UA и улучшать доступность PDF-документов. Эти учебные пособия дают вам глубокое понимание программирования с тегированными PDF и помогают вам максимально использовать возможности Aspose.PDF для .NET.
 
@@ -53,10 +46,3 @@
 | [Как пометить PDF с помощью Aspose.Pdf – Полное руководство по программированию](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Подробное пошаговое руководство по тегированию PDF с помощью Aspose.Pdf, охватывающее все аспекты программирования. |  
 | [Создать элемент Span в PDF с Aspose – загрузить PDF и пометить содержимое](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Узнайте, как создать элемент Span, загрузить PDF и пометить содержимое с помощью Aspose.PDF для .NET. |  
 | [Как добавить теги доступности в PDF с помощью Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Узнайте, как добавлять теги доступности в PDF-файлы с помощью Aspose.PDF для .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

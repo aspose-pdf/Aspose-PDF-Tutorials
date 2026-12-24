@@ -7,12 +7,6 @@ weight: 280
 url: /net/programming-with-document/setdefaultfont/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Default Font In PDF File
 
 ## Introduction
@@ -135,11 +129,3 @@ You can find comprehensive documentation [here](https://reference.aspose.com/pdf
 
 ### How do I get support for Aspose.PDF?
 You can get support through the Aspose forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

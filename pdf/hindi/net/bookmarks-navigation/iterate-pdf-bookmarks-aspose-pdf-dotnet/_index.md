@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF बुकमार्क्स को कैसे पुनरावृत्त करें
 
 .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ में बुकमार्क के माध्यम से पुनरावृत्ति करने पर इस व्यापक गाइड में आपका स्वागत है। यह ट्यूटोरियल आपको PDF फ़ाइलों को प्रभावी ढंग से लोड और पार्स करने, बुकमार्क डेटा निकालने और इन क्षमताओं के व्यावहारिक अनुप्रयोगों का पता लगाने में मदद करेगा।
@@ -180,12 +173,3 @@ Aspose.PDF की अन्य विशेषताओं जैसे सं�
 - **सहयता मंच**: [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 आज ही इन तकनीकों को लागू करना शुरू करें, और अपने .NET अनुप्रयोगों में PDF बुकमार्क्स के प्रबंधन की पूरी क्षमता को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

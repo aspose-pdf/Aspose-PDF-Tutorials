@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Java einen Bildstempel als Hintergrund in die schwebende Box einer PDF-Datei ein
-
 
 ## Einführung in Bildstempel
 
@@ -114,11 +107,3 @@ Natürlich! Sie können neben Bildstempeln auch Textstempel hinzufügen, um Ihre
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.PDF für Java?
 
 Umfassende Dokumentationen und Beispiele finden Sie auf der Dokumentationsseite von Aspose.PDF für Java: [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

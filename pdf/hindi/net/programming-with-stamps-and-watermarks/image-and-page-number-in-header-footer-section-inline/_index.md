@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर फ़ुटर अनुभाग इनलाइन में छवि और पृष्ठ संख्या
 
 ## परिचय
@@ -166,11 +160,3 @@ The `Save` विधि अंतिम पीडीएफ फाइल को �
 
 ### क्या मुझे .NET के लिए Aspose.PDF का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 हां, Aspose.PDF को उत्पादन उपयोग के लिए लाइसेंस की आवश्यकता होती है, लेकिन आप एक से शुरू कर सकते हैं [निःशुल्क परीक्षण यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild als Seitenhintergrund in PDF-Datei festlegen
 
 ## Einführung
@@ -126,11 +120,3 @@ Wenn Sie keinen Hintergrund mehr möchten, entfernen Sie einfach das BackgroundA
 
 ### Kann ich Text oder andere Inhalte über den Hintergrund legen?
 Ja, das Hintergrundbild bleibt im Hintergrund, sodass Sie Text, Tabellen oder andere Elemente darüber hinzufügen können, genau wie bei Ebenen in Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

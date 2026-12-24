@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Druhý přístup k vytvoření vícevrstvého PDF souboru
 
 ## Zavedení
@@ -153,11 +147,3 @@ Ano, neprůhlednost můžete upravit úpravou `Alpha` součást `Color` objekt.
 
 ### Jak mohu přesouvat prvky na různá místa v PDF?  
 Můžete upravit `Left` a `Top` vlastnosti `FloatingBox` změnit umístění libovolného prvku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

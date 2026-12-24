@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บุ๊กมาร์ก PDF และบทช่วยสอนการนำทางสำหรับ Aspose.PDF .NET
 
 บทช่วยสอนเกี่ยวกับบุ๊กมาร์กและการนำทางของเราจะแสดงให้คุณเห็นถึงวิธีการปรับปรุงการใช้งานเอกสาร PDF โดยใช้ Aspose.PDF ใน .NET คำแนะนำทีละขั้นตอนเหล่านี้ครอบคลุมถึงการสร้างและจัดการลำดับชั้นของบุ๊กมาร์ก การนำไฮเปอร์ลิงก์ภายในและภายนอกมาใช้ การสร้างโครงสร้างสารบัญ และการเพิ่มประสิทธิภาพการนำทางเอกสารด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ในทางปฏิบัติสำหรับสถานการณ์การนำทางทั่วไป ช่วยให้คุณสร้างเอกสาร PDF ที่เป็นมิตรกับผู้ใช้พร้อมระบบนำทางที่ใช้งานง่ายซึ่งช่วยปรับปรุงประสบการณ์การอ่าน
@@ -141,11 +135,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 주석을 사용한 프로그래밍
 
 Aspose.PDF for .NET을 사용하여 PDF 문서에 주석을 추가하는 방법을 보여주는 포괄적인 튜토리얼 모음입니다. 텍스트, 선, 원, 사각형, 다각형, 하이퍼링크 등 다양한 유형의 주석을 생성하고 조작하는 방법을 보여주는 광범위한 코드 조각을 제공합니다. 각 예제에는 완전한 C# 코드와 함께 코드의 기능 및 예상 출력에 대한 자세한 설명이 포함되어 있습니다. Aspose.PDF를 사용하여 PDF 문서에 주석을 추가하는 방법을 배우고자 하는 .NET 개발자에게 유용한 자료입니다.
@@ -35,11 +29,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에 주석을 추가하는 방법�
 | [자유 텍스트 주석 서식 설정](./setfreetextannotationformatting/) | 이 단계별 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 문서에 자유 텍스트 주석 서식을 설정하는 방법을 알아보세요. |  
 | [단어를 삭제하세요](./strikeoutwords/) | Aspose.PDF for .NET을 사용하여 PDF에서 단어를 지우는 방법을 단계별로 자세히 알아보세요. 문서 편집 실력을 향상시켜 보세요. |  
 | [자유 텍스트 PDF 주석 업데이트](./updatefreetextannotation/) 이 단계별 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 문서의 자유 텍스트 주석을 업데이트하는 방법을 알아보세요. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

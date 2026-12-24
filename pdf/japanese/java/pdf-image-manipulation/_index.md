@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF画像操作
-
 
 PDFドキュメントの操作において、画像は非常に重要です。Aspose.PDF for Javaを使えば、PDF画像操作の可能性は無限に広がります。このチュートリアルシリーズでは、Javaを使ってPDFファイル内の画像を操作する複雑な手順を解説します。画像の抽出、編集、置換、最適化など、どのような操作をしたい場合でも、これらのチュートリアルを活用すれば、目標を効率的に達成するための知識と実践的な経験を積むことができます。
 
@@ -49,11 +42,3 @@ Aspose.PDF for Java を使用して、PDF 内のカラー画像または白黒�
 Aspose.PDF for Javaを使用して、PDFファイル内の画像をJavaで置換する方法を学びましょう。シームレスな画像置換のためのコード例を交えたステップバイステップガイドです。
 ### [Javaを使用してPDF内の画像のDPIまたはPPIを設定する](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Javaを使ってPDFのDPI/PPIを設定するためのステップバイステップガイドで、PDF画像の品質を最適化しましょう。印刷やデジタル表示向けにドキュメントの品質を向上させる方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

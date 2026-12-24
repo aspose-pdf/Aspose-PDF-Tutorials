@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Semua Halaman Dalam Format TIFF
 
 ## Perkenalan
@@ -163,11 +157,3 @@ Ya, setelah versi uji coba, Anda perlu membeli lisensi untuk penggunaan komersia
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Anda bisa mendapatkan dukungan dengan mengunjungi forum Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

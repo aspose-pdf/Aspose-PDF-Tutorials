@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Łatwa manipulacja plikami PDF: Aspose.PDF .NET Guide
 
 W erze cyfrowej obsługa plików PDF jest niezbędna w różnych branżach, od publikacji akademickich po dokumentację prawną. Dzięki Aspose.PDF dla .NET możesz bez wysiłku ładować, zapisywać i dostosowywać ustawienia wyświetlania swoich dokumentów. Ten samouczek przeprowadzi Cię przez ładowanie i zapisywanie plików PDF, wyodrębnianie wymiarów stron i konfigurowanie powiększania stron za pomocą Aspose.PDF dla .NET.
@@ -163,12 +156,3 @@ Gotowy na kolejny krok? Zanurz się głębiej w obszernej dokumentacji Aspose.PD
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z Aspose.PDF dla platformy .NET i zmień sposób obsługi plików PDF w swoich aplikacjach!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

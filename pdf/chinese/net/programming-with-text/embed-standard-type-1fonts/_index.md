@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中嵌入标准 Type 1 字体
 
 ## 介绍
@@ -133,11 +127,3 @@ pdfDocument.Save(dataDir + "EmbeddedFonts-updated_out.pdf");
 
 ###5. 如果遇到问题，我可以在哪里找到支持？
 您可以在其网站找到对 Aspose 产品的支持 [支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

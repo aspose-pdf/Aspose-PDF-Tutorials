@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に画像とページ番号を追加する: 完全ガイド
 
 今日のデジタル世界では、レポート、ニュースレター、その他あらゆるビジネス文書の作成において、プロフェッショナルな見栄えのPDFドキュメントを作成することが不可欠です。画像やページ番号などのパーソナライズされた要素を追加することで、ドキュメントの見栄えを大幅に向上させることができます。このガイドでは、Aspose.PDF for .NETを使用して、これらの機能をPDFにシームレスに統合する方法を説明します。
@@ -174,11 +167,3 @@ Aspose.PDF for .NET を使用する場合は、次のパフォーマンスのヒ
 - [無料トライアル](https://releases.aspose.com/pdf/net/)
 - [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

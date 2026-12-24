@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の未使用オブジェクトを削除する
 
 ## 導入
@@ -120,11 +114,3 @@ Word文書を編集した後に「保存」ボタンを押すようなもので�
 
 ### Aspose.PDF for .NET を使用するにはライセンスが必要ですか?
 はい、Aspose.PDF for .NETのすべての機能を使用するにはライセンスが必要です。 [一時ライセンス](https://purchase.aspose.com/temporary-license/) またはフルライセンスを購入する [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

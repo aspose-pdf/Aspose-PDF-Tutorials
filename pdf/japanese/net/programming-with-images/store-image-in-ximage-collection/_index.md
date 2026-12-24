@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XImageコレクションに画像を保存する
 
 ## 導入
@@ -169,11 +163,3 @@ Asposeコミュニティから支援を求めることができます [ここ](h
 
 ### PDF に追加された画像に圧縮を適用する方法はありますか?
 はい、PDF に画像を追加するときに、Flate などの圧縮方法を使用するように画像フィルター タイプを指定できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

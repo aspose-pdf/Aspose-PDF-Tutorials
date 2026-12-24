@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตขนาดหน้า PDF
 
 ## การแนะนำ
@@ -162,11 +156,3 @@ Aspose.PDF รองรับภาษาการเขียนโปรแก
 
 ### มีฟอรัมสนับสนุนสำหรับผู้ใช้ Aspose.PDF หรือไม่
 ใช่ Aspose มีฟอรัมสนับสนุนเฉพาะที่คุณสามารถเข้าถึงได้ [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamické získání šířky textu
 
 ## Zavedení
@@ -135,11 +129,3 @@ Rozhodně! Aspose.PDF si můžete zdarma vyzkoušet podle tohoto návodu. [odkaz
 
 ### Kde mohu hledat pomoc ohledně souboru Aspose.PDF?
 Podporu a pomoc můžete získat od [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

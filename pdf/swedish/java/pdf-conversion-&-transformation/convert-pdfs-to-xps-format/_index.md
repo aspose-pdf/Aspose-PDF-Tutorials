@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PDF-filer till XPS-format
-
 
 ## Introduktion till att konvertera PDF-filer till XPS-format
 
@@ -112,11 +105,3 @@ Ja, du kan anpassa XPS-konverteringsutdata för att kontrollera aspekter som bil
 ### Finns det några begränsningar för konverteringen från PDF till XPS?
 
 Begränsningarna kan variera beroende på din licens och PDF-dokumentets komplexitet. Kontrollera dokumentationen och licensinformationen för specifik information om begränsningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

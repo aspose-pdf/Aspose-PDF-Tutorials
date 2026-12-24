@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Kullanılmayan Nesneleri Kaldır
 
 ## giriiş
@@ -120,11 +114,3 @@ Optimize edilmiş PDF'yi kaydettiğinizde, orijinal dosyanın yedeğini tutmadı
 
 ### Aspose.PDF for .NET'i kullanmak için lisans gerekiyor mu?
 Evet, Aspose.PDF for .NET tüm özelliklerin kilidini açmak için bir lisans gerektirir. Bir lisans edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) veya tam lisans satın alın [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

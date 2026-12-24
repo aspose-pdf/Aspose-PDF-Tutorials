@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về biểu mẫu PDF và chú thích cho Aspose.PDF Java
 
 Làm chủ các tính năng tương tác PDF với hướng dẫn toàn diện về biểu mẫu và chú thích Aspose.PDF dành cho các nhà phát triển Java. Các hướng dẫn thực tế này chỉ cho bạn cách tạo và điền biểu mẫu PDF, triển khai chức năng AcroForms và XFA, thêm và quản lý chú thích, bình luận và các thành phần đánh dấu. Mỗi hướng dẫn cung cấp các ví dụ mã Java chi tiết để tạo tài liệu PDF tương tác hỗ trợ đầu vào của người dùng, cộng tác và trình bày nội dung động.
@@ -83,11 +78,3 @@ Tìm hiểu cách sửa đổi hiệu quả các trường biểu mẫu PDF bằ
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

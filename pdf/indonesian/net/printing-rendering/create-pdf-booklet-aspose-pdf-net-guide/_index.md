@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Buklet PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -174,12 +167,3 @@ A: Walaupun Aspose.PDF kuat, dokumen yang sangat besar mungkin memerlukan pertim
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sekarang, lanjutkan dan terapkan teknik-teknik ini dalam proyek .NET Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

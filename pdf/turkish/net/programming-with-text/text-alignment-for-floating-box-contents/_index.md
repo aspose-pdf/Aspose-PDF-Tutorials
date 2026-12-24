@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Yüzen Kutu İçeriği İçin Metin Hizalaması
 
 ## giriiş
@@ -140,11 +134,3 @@ Kesinlikle! Yüzen kutulara görseller de dahil olmak üzere çeşitli içerik t
 
 ### Aspose.PDF hakkında daha fazla bilgiyi nerede bulabilirim?  
 Ayrıntılı dokümantasyon bulunabilir [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

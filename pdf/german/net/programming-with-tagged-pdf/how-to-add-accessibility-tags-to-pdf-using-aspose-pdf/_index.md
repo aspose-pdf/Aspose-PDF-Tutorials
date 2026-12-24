@@ -63,10 +63,6 @@ title: Wie man Zugänglichkeits‑Tags zu PDF mit Aspose.PDF hinzufügt
 url: /de/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zugänglichkeits‑Tags zu PDF mit Aspose.PDF hinzufügt
 
 Wenn Sie **Zugänglichkeits‑Tags zu PDF**‑Dateien hinzufügen müssen, zeigt Ihnen diese Anleitung eine vollständige Lösung mit Aspose.PDF für .NET. Egal, ob Sie juristische Dokumente, E‑Books oder Berichte vorbereiten, die PDF/UA‑Konformität erfordern – Sie lernen, wie Sie ein getaggtes PDF erstellen, das von Screenreadern interpretiert werden kann.
@@ -261,8 +257,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Erstellen von getaggten PDFs mit Aspose.PDF für .NET: Ein vollständiger Leitfaden zur Verbesserung von Zugänglichkeit und Dokumentenstruktur](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Erstellen und Verwalten von getaggten PDFs mit Aspose.PDF für .NET: Zugänglichkeit und SEO verbessern](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: PDF‑Zugänglichkeit durch Tagging verbessern](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

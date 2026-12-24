@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencjonowanie Aspose.PDF dla .NET
 
 Samouczki „Licensing Aspose.PDF for .NET” szczegółowo wyjaśniają, jak zarządzać licencją, aby używać Aspose.PDF for .NET. Te samouczki przeprowadzą Cię przez różne metody przesyłania i stosowania licencji, w tym korzystanie z zewnętrznego pliku licencji lub osadzonego łańcucha licencji. Dowiesz się również, jak sprawdzić status licencji i zarządzać wyjątkami licencji. Te zasoby pomogą Ci zrozumieć podstawowe aspekty zarządzania licencją Aspose.PDF for .NET w Twoich projektach.
@@ -24,11 +18,3 @@ Samouczki „Licensing Aspose.PDF for .NET” szczegółowo wyjaśniają, jak za
 | [Załaduj licencję z obiektu strumieniowego](./load-license-from-stream-object/) | Dowiedz się, jak załadować licencję z obiektu strumieniowego w Aspose.PDF dla platformy .NET dzięki temu kompleksowemu przewodnikowi krok po kroku. |  
 | [Bezpieczna licencja w pliku PDF](./secure-license/) | Dowiedz się, jak zabezpieczyć licencję Aspose.PDF w pliku PDF dzięki temu przewodnikowi krok po kroku. Odblokuj zaawansowane funkcje i zapewnij zgodność bez wysiłku. |  
 | [Ustaw licencję za pomocą osadzonego zasobu](./set-license-using-embedded-resource/) | Odblokuj moc Aspose.PDF dla .NET dzięki temu kompleksowemu przewodnikowi. Naucz się ustawiać licencje, manipulować plikami PDF i nie tylko. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

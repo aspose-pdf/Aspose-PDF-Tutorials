@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir un sello de texto a archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -175,12 +168,3 @@ Ya aprendió a agregar un sello de texto a un PDF con Aspose.PDF para .NET, pers
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía, ya puedes mejorar tus documentos PDF con sellos de texto usando Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-headings/apply-number-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Number Style In PDF File
 
 ## Introduction
@@ -177,11 +171,3 @@ Absolutely! You can customize heading styles by modifying properties such as fon
 
 ### How do I get a temporary license for Aspose.PDF?  
 You can obtain a temporary license from [here](https://purchase.aspose.com/temporary-license/) to test Aspose.PDF without restrictions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

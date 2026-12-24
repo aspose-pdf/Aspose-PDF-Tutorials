@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ラジオボタン
 
 ## 導入
@@ -148,11 +142,3 @@ Aspose.PDF for .NET は、開発者がプログラムによって PDF ドキュ�
 
 ### Aspose.PDF for .NET はどこで購入できますか?
 Aspose.PDFのライセンスを購入することができます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

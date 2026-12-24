@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de compatibilidad con PDF/A para Aspose.PDF .NET
 
 Aprenda a crear documentos PDF con calidad de archivo con nuestros completos tutoriales de Aspose.PDF para la compatibilidad con PDF/A en .NET. Estas guías detalladas muestran cómo crear documentos compatibles con PDF/A-1b, PDF/A-2b y PDF/A-3b, validar PDF existentes según los estándares de cumplimiento, convertir PDF estándar a formato de archivo y solucionar problemas comunes de cumplimiento. Cada tutorial proporciona ejemplos de código C# prácticos para escenarios de documentos de archivo, lo que le ayuda a crear aplicaciones que generan documentos de conservación a largo plazo que cumplen con los estándares internacionales.
@@ -38,7 +32,6 @@ Aprenda a convertir documentos PDF estándar al robusto formato PDF/X-4 con Aspo
 ### [Aspose.PDF guardar como PDF/X‑4: guía paso a paso](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Guía paso a paso para guardar documentos como PDF/X‑4 usando Aspose.PDF en .NET.
 
-
 ### [Cómo validar PDF/A-1a con Aspose.PDF para .NET: una guía completa](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Aprenda a validar la conformidad con PDF/A-1a con Aspose.PDF para .NET. Esta guía ofrece instrucciones paso a paso, ejemplos de código y consejos de integración.
 
@@ -57,11 +50,3 @@ Aprenda a configurar perfiles ICC en documentos PDF usando Aspose.PDF con C#, ga
 - [Descargar Aspose.PDF para Net](https://releases.aspose.com/pdf/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF को Binarized TIFF में कैसे बदलें
 
 ## परिचय
@@ -206,12 +199,3 @@ using (FileStream inStream = new FileStream(outputImageFile, FileMode.Open))
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 दस्तावेज़ प्रसंस्करण और विश्लेषण को सुव्यवस्थित करने के लिए अपनी परियोजनाओं में इस समाधान को लागू करने का प्रयास करें। यदि आपको कोई समस्या आती है, तो Aspose सहायता फ़ोरम के माध्यम से बेझिझक संपर्क करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

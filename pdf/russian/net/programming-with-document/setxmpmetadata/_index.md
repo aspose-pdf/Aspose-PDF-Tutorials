@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить XMPMetadata в PDF-файле
 
 ## Введение
@@ -109,7 +103,6 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 И вот вам! Всего за несколько простых шагов мы узнали, как задать метаданные XMP в файле PDF с помощью Aspose.PDF для .NET. Это отличный способ добавить дополнительную информацию в ваши файлы PDF, будь то дата создания, пользовательское свойство или любые другие метаданные, которые важны для вашего документа.
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое метаданные XMP в PDF-файле?  
@@ -126,11 +119,3 @@ Console.WriteLine("\nXMP metadata in a pdf file setup successfully.\nFile saved 
 
 ### Могу ли я изменить метаданные зашифрованного PDF-файла?  
 Если PDF-файл зашифрован, вам необходимо сначала расшифровать его, прежде чем изменять метаданные.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

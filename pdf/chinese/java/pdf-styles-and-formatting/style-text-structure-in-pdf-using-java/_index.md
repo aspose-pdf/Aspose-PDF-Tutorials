@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中设置文本结构样式
-
 
 ## 介绍
 
@@ -211,11 +204,3 @@ textFragment.getTextState().setFont(FontRepository.findFont("Arial"));
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多信息和文档？
 
 您可以在以下位置找到 Aspose.PDF for Java 的全面文档 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

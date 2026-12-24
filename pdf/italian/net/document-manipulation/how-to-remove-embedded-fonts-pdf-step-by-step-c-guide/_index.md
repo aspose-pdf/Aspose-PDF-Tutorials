@@ -47,10 +47,6 @@ title: Come rimuovere i font incorporati da PDF – Guida passo passo C#
 url: /it/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rimuovere i font incorporati PDF – Tutorial completo C#
 
 Ti sei mai chiesto **come rimuovere i font incorporati PDF** che fanno crescere le dimensioni? Non sei l'unico. In molti progetti—pensa a generatori di report automatici o pipeline di elaborazione batch—quei flussi di font nascosti possono aggiungere megabyte senza una buona ragione. La buona notizia? Con poche righe di C# e Aspose.Pdf puoi rimuovere quei font in modo pulito, e il risultato è un documento più snello e portabile.
@@ -231,8 +227,3 @@ Hai un caso d'uso diverso? Forse devi mantenere alcuni font mentre ne rimuovi al
 - [Rimuovere i font incorporati nei PDF usando Aspose.PDF per .NET: ridurre le dimensioni del file e migliorare le prestazioni](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Come incorporare e sottogruppare i font nei PDF usando Aspose.PDF per .NET - Guida completa](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Come rimuovere tutti gli allegati da un PDF usando Aspose.PDF .NET: Guida completa](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

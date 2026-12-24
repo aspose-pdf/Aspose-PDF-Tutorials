@@ -68,10 +68,6 @@ title: Cara Mengatur ICC di Aspose PDF – Panduan Lengkap C#
 url: /id/net/pdfa-compliance/how-to-set-icc-in-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengatur icc di Aspose PDF – Panduan Lengkap C#
 
 Pernah bertanya‑tanya **bagaimana cara mengatur icc** saat mengonversi PDF dengan Aspose PDF? Anda tidak sendirian. Banyak pengembang menemui kendala ketika membutuhkan file PDF/X‑1A yang mematuhi standar warna siap cetak, dan profil ICC yang hilang biasanya menjadi penyebabnya.  
@@ -256,8 +252,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [How to Set Up Aspose.PDF License via Embedded Resource in .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
 - [How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
 - [How to Set Up XMP Metadata in a PDF Using Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

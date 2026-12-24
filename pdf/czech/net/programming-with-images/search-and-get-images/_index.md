@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhledávání a získávání obrázků v souboru PDF
 
 ## Zavedení
@@ -127,11 +121,3 @@ Neexistuje žádné pevné omezení; záleží na samotném souboru PDF.
 
 ### Mohu uložit extrahované obrázky na disk?  
 Ano, obrázky můžete uložit na disk pomocí `XImage` objekt ve vašem kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

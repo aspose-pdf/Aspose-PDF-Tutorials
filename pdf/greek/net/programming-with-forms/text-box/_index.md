@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλαίσιο κειμένου
 
 ## Εισαγωγή
@@ -178,11 +172,3 @@ Console.WriteLine("\nTextbox field added successfully.\nFile saved at " + dataDi
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να ζητήσετε προσωρινή άδεια από [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

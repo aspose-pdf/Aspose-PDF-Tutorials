@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatokkal történő programozás
 
 táblázatokkal való programozásról szóló oktatóanyagok végigvezetik az Aspose.PDF fájlban található táblázatokkal való munka alapvető koncepcióin és technikáin. Ezek az oktatóanyagok segítenek megérteni, hogyan hozhat létre és szabhat testre táblázatokat, hogyan adhat hozzá cellákat, hogyan állíthat be stílusokat és hogyan formázhatja az adatokat. Azt is megtanulja, hogyan egyesítheti és oszthatja fel a cellákat, hogyan adhat hozzá oszlop- és sorfejléceket, és hogyan alkalmazhat számításokat a táblázat adataira. A világos kódpéldák és a lépésenkénti magyarázatok segítenek gyorsan elsajátítani a táblázatkezelést az Aspose.PDF for .NET fájlban.
@@ -42,11 +36,3 @@ Akár kezdő, akár tapasztalt fejlesztő vagy, az Aspose.PDF táblázatokkal va
 | [Lekerekített sarkú asztal PDF dokumentumban](./rounded-corner-table/) | Tanulja meg, hogyan hozhat létre gyönyörű, lekerekített sarkú asztalt PDF dokumentumaiban az Aspose.PDF for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. |  
 | [PDF szegélyének beállítása táblázathoz](./set-border/) | Tanulja meg, hogyan állíthat be szegélyeket egy PDF táblázatban az Aspose.PDF for .NET használatával lépésről lépésre bemutató útmutatónkkal. Javítsa dokumentuma megjelenését könnyedén. |  
 | [Szöveg igazítása a táblázat sor tartalmához](./text-alignment-for-table-row-content/) Tanulja meg, hogyan igazíthatja a szöveget a táblázat soraiban az Aspose.PDF for .NET segítségével. Lépésről lépésre útmutató kódpéldákkal professzionális PDF dokumentumok létrehozásához.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

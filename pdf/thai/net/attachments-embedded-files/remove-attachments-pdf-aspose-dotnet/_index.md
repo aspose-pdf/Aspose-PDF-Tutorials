@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีลบสิ่งที่แนบมาทั้งหมดออกจาก PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -147,11 +140,3 @@ contentEditor.Save("YOUR_OUTPUT_DIRECTORY\DeleteAllAttachments_out.pdf");
 - **ทดลองใช้งานฟรี**:ทดสอบฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว**: รับการเข้าถึงชั่วคราวผ่านทาง [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:ขอความช่วยเหลือและแบ่งปันข้อเสนอแนะเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

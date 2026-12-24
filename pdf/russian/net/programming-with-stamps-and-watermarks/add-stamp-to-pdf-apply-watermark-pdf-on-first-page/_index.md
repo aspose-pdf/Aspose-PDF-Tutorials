@@ -24,10 +24,6 @@ title: Добавить штамп в PDF – применить водяной 
 url: /ru/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить штамп в PDF – Применить водяной знак PDF на первой странице
 
 Когда‑нибудь вам нужно было **add stamp to PDF**, но вы не знали, с чего начать? Возможно, вы также хотите **apply watermark PDF** на той же странице, или просто быстро **add note to PDF** для рецензентов. В этом руководстве мы пройдём через полностью готовый к запуску пример на C#, который делает именно это, и объясним «почему» каждой строки, чтобы вы могли адаптировать его под любую задачу.
@@ -230,8 +226,3 @@ class PdfStampDemo
 Счастливого кодинга, и пусть ваши PDF всегда будут штампованы точно так, как вам нужно! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

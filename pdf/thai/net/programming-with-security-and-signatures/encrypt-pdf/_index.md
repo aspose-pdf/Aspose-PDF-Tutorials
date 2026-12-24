@@ -55,23 +55,11 @@ og_description: ปกป้อง PDF ของคุณโดยเพิ่�
 og_image_alt: คู่มือแสดงวิธีเข้ารหัส PDF ด้วยรหัสผ่านผู้ใช้และเจ้าของโดยใช้ AES‑256 ใน Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้ารหัส PDF ด้วยรหัสผ่านผู้ใช้และเจ้าของโดยใช้ Aspose.PDF
 บทเรียนนี้พาคุณผ่านขั้นตอนการโหลด PDF ที่มีอยู่ด้วย Aspose.PDF, กำหนดข้อจำกัดสิทธิ์การใช้งาน, และปกป้องเอกสารโดยการเข้ารหัสด้วยรหัสผ่านผู้ใช้ (client) และรหัสผ่านเจ้าของ (admin) ด้วยอัลกอริทึม AES‑256 ก่อนบันทึกไฟล์ที่ได้รับการปกป้อง.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: รหัสผ่านผู้ใช้ (`clientPwd`) จำเป็น�
 
 **Q: จะเกิดอะไรขึ้นหากฉันตั้งสตริงเดียวกันสำหรับรหัสผ่าน client และ admin?**  
 A: PDF จะยังคงถูกเข้ารหัสอยู่, แต่ความแตกต่างระหว่างสิทธิ์ผู้ใช้และเจ้าของจะหายไป; ผู้ใดที่รู้รหัสผ่านเดียวนี้จะได้รับการเข้าถึงเต็มรูปแบบ, ทำให้การตั้งค่าสิทธิ์ไม่มีความหมาย.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

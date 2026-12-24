@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera bildegenskaper från PDF i Java
-
 
 Aspose.PDF för Java är ett kraftfullt bibliotek som låter dig arbeta med PDF-dokument i Java-applikationer. I den här steg-för-steg-guiden utforskar vi hur man extraherar bildegenskaper från ett PDF-dokument med hjälp av Aspose.PDF för Java. Vi kommer att förse dig med källkodsexempel för att göra processen lättförståelig.
 
@@ -111,12 +104,3 @@ Ja, du kan ändra bildegenskaper som att ändra storlek, komprimera eller konver
 ### Var kan jag hitta mer dokumentation och exempel för Aspose.PDF för Java?
 
 Du kan få tillgång till omfattande dokumentation och exempel på Aspose.PDF för Java API-dokumentationswebbplatsen: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

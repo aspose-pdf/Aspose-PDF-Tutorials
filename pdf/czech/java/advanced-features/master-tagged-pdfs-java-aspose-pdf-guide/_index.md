@@ -76,10 +76,6 @@ url: /cs/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit přístupný PDF v Javě pomocí průvodce značkováním Aspose.PDF
 
 ## Úvod
@@ -305,10 +301,3 @@ Nyní máte kompletní, krok‑za‑krokem návod pro **vytváření přístupn�
 - [Vytvoření a správa označených PDF pomocí Aspose.PDF pro Javu: Zlepšení přístupnosti vašich dokumentů](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Vytvoření přístupných PDF s obrázky pomocí Aspose.PDF pro Javu: Kompletní průvodce tvorbou označených PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Vytvoření přístupných označených tabulek v PDF pomocí Aspose.PDF pro Javu](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

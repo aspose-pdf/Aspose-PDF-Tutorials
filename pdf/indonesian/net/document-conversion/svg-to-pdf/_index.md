@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG ke PDF
 
 ## Perkenalan
@@ -105,11 +99,3 @@ Aspose.PDF menawarkan uji coba gratis, tetapi untuk fitur lengkap, Anda perlu me
 
 ### Di mana saya dapat menemukan dukungan untuk Aspose.PDF?
 Anda bisa mendapatkan dukungan dari komunitas Aspose di [forum dukungan](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

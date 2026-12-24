@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Разделение страниц PDF-файла с определенной страницы с помощью потоков .NET с помощью Aspose.PDF
 
 ## Введение
@@ -155,12 +148,3 @@ PdfFileEditor pdfEditor = new PdfFileEditor();
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы протестировать все функции: [Загрузить бесплатную пробную версию](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Подать заявку на временную лицензию [здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**Нужна помощь? Посетите форум поддержки Aspose по адресу [Форум Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

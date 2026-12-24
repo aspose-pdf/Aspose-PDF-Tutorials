@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Daftar HTML yang Diurutkan ke dalam Dokumen di Java
-
 
 Dalam tutorial ini, kami akan memandu Anda melalui proses penambahan daftar HTML yang diurutkan ke dalam dokumen menggunakan Aspose.PDF untuk Java. Aspose.PDF untuk Java adalah pustaka canggih yang memungkinkan Anda membuat, memanipulasi, dan mengonversi dokumen PDF dalam aplikasi Java. 
 
@@ -92,11 +85,3 @@ Aspose.PDF untuk Java adalah pustaka komersial, dan Anda mungkin perlu membeli l
 ### Apakah ada fitur lain yang disediakan oleh Aspose.PDF untuk Java?
 
 Ya, Aspose.PDF untuk Java menawarkan berbagai fitur untuk bekerja dengan dokumen PDF, termasuk ekstraksi teks, konversi PDF, dan banyak lagi. Anda dapat menjelajahi dokumentasi di [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) untuk informasi lebih rinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

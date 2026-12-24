@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पृष्ठ संख्या प्राप्त करें
 
 ## परिचय
@@ -119,11 +113,3 @@ The `Pages.Count` प्रॉपर्टी दस्तावेज़ मे
 
 ### क्या मुझे .NET के लिए Aspose.PDF का उपयोग करने के लिए लाइसेंस की आवश्यकता है?  
 आप इसे आज़मा सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/), लेकिन पूर्ण कार्यक्षमता के लिए, आपको लाइसेंस की आवश्यकता होगी। आप एक लाइसेंस भी प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) मूल्यांकन प्रयोजनों के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-manipuláció elsajátítása: Képbélyegző hozzáadása Aspose.PDF Java-val
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a projektjeidben, �
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/pdf/java/)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd a megértésedet és kiaknázd az Aspose.PDF teljes potenciálját. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar carimbos de página em PDFs usando Aspose.PDF para .NET
 
 No cenário digital atual, a modificação programática de documentos PDF é essencial para empresas e desenvolvedores. Adicionar marcas d'água, logotipos ou carimbos garante a consistência em todos os documentos. Este tutorial orienta você na adição de carimbos de página usando o Aspose.PDF para .NET, uma biblioteca robusta para manipulação de PDFs.
@@ -154,11 +147,3 @@ Explore recursos adicionais do Aspose.PDF para .NET, como mesclar PDFs ou extrai
 - **Teste grátis**: [Testes gratuitos do Aspose](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

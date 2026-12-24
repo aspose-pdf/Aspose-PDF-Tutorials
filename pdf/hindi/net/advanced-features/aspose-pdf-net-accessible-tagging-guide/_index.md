@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ PDF एक्सेसिबिलिटी को बढ़ाना
 
 डिजिटल परिदृश्य में, सुलभ दस्तावेज़ बनाना आवश्यक है। चाहे आप आधिकारिक रिपोर्ट या शैक्षिक सामग्री पर काम कर रहे हों, यह सुनिश्चित करना कि आपके PDF सुलभ हैं, उपयुक्त उपकरणों के बिना जटिल हो सकता है। यह मार्गदर्शिका बताती है कि पहुँच के लिए PDF दस्तावेज़ों को प्रभावी ढंग से टैग करने के लिए Aspose.PDF .NET का उपयोग कैसे करें। इन चरणों का पालन करके, आप दस्तावेज़ शीर्षक और भाषाएँ सेट करना, तार्किक संरचनाएँ बनाना और बहुत कुछ सीखेंगे।
@@ -177,11 +170,3 @@ document.Save(outputDirectory + "CustomTag.pdf");
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इन तकनीकों को अपने कार्यप्रवाह में एकीकृत करके, आप यह सुनिश्चित करते हैं कि आपकी PDF न केवल सुलभता मानकों के अनुरूप हैं, बल्कि सभी के लिए बेहतर उपयोगकर्ता अनुभव भी प्रदान करती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

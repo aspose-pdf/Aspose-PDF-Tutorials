@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çizgi Çizimi
 
 ## giriiş
@@ -155,11 +149,3 @@ Evet, oluşturarak metin ekleyebilirsiniz `TextFragment` nesneleri ve onları ye
 
 ### Yeni bir PDF oluşturmak yerine mevcut bir PDF'e satır eklemek istersem ne olur?
 Mevcut bir PDF'yi kullanarak yükleyebilirsiniz `Document` ve daha sonra benzer yöntemleri kullanarak mevcut sayfalara satırlar ekleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

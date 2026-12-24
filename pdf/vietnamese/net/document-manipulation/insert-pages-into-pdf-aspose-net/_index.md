@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn trang vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -159,11 +152,3 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 - **Dùng thử miễn phí**: Kiểm tra các tính năng miễn phí bằng cách sử dụng [liên kết dùng thử miễn phí](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Truy cập các bản dùng thử mở rộng với giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận hoặc đặt câu hỏi trong [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

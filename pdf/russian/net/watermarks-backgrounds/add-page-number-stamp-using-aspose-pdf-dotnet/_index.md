@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить штампы номеров страниц в PDF-файлы с помощью Aspose.PDF для .NET
 
 В сегодняшнюю цифровую эпоху эффективное управление документами имеет решающее значение для бизнеса. Добавление номеров страниц в PDF-файлы улучшает как читаемость, так и организацию. Это руководство покажет вам, как легко добавить штамп номера страницы в ваши PDF-документы с помощью Aspose.PDF для .NET.
@@ -161,11 +154,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PageNumberStamp_out.pdf");
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы должны быть хорошо подготовлены к внедрению и настройке штампов номеров страниц в ваших PDF-документах с помощью Aspose.PDF для .NET. Исследуйте дальше, чтобы разблокировать более мощные функции обработки документов с помощью Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

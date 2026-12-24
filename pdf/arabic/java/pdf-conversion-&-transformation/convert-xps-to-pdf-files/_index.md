@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملفات XPS إلى PDF
-
 
 ## مقدمة إلى Aspose.PDF لـ Java
 
@@ -82,11 +75,3 @@ pdfDocument.save("output.pdf");
 ### هل برنامج Aspose.PDF لـJava مناسب لمعالجة المستندات على نطاق واسع؟
 
 نعم، صُمم Aspose.PDF لجافا لمعالجة المستندات واسعة النطاق بكفاءة. وهو خيار ممتاز للتطبيقات التي تتطلب عمليات مكثفة متعلقة بملفات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

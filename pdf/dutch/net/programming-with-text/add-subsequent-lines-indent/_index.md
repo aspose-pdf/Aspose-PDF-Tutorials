@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Volgende regels inspringen in PDF-bestand
 
 ## Invoering
@@ -150,11 +144,3 @@ Er is geen vaste limiet, maar omwille van de leesbaarheid is het raadzaam de ins
 
 ### Kan ik dit combineren met andere tekstopmaakopties?  
 Ja! Je kunt de `SubsequentLinesIndent` eigenschap met andere tekstopmaakopties zoals lettergrootte, kleur en uitlijning om uw tekst nog verder te personaliseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

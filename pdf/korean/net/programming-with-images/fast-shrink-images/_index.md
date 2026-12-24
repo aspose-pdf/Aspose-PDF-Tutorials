@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 빠른 축소 이미지
 
 ## 소개
@@ -188,11 +182,3 @@ Aspose.PDF는 이미지 최적화 외에도 텍스트 추출, 문서 병합, PDF
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 문의사항이나 문제가 있으시면 다음으로 이동하세요. [지원을 위한 Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

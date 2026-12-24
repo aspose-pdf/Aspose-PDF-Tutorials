@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Kolom Formulir ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -200,11 +193,3 @@ Panduan ini menyediakan pendekatan komprehensif untuk menambahkan berbagai bidan
 
 **Q4: Dapatkah saya menambahkan kolom formulir secara terprogram tanpa mengubah konten yang ada?**
 - Ya, Anda dapat menambahkan kolom formulir tanpa mengubah konten yang ada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

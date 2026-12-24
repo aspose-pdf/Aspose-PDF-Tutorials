@@ -23,10 +23,6 @@ title: Bates-számozás hozzáadása DOCX-hez és konvertálás PDF-be – Telje
 url: /hu/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates számozás hozzáadása DOCX-hez és konvertálás PDF-re – Teljes C# útmutató
 
 Valaha szükséged volt **bates numbering** hozzáadására egy jogi beadványhoz, de nem tudtad, hogyan automatizáld? Nem vagy egyedül. Sok irodában a minden oldal bélyegzésének manuális folyamata igazi időrabló, és egy kihagyott szám kockázata költséges lehet.  
@@ -222,8 +218,3 @@ Ezek a témák mind ugyanazokra az alapelvekre épülnek – dokumentum betölt�
 Áttekintettük a teljes, vég‑től‑végig megoldást a **add bates numbering** DOCX fájlra, **convert docx to pdf**-re, és **save document as pdf**-re egyedi, sorozatos oldalszámokkal. A kód rövid, a függőségek minimálisak, és a megközelítés elég rugalmas ahhoz, hogy kis ügyvédi irodai projektekhez és nagyvállalati csővezetékekhez is megfeleljen.
 
 Próbáld ki, módosítsd az előtagot, kísérletezz a számformátumokkal, és egy erős eszközt kapsz a fejlesztői eszköztáradba. Ha bármilyen furcsasággal találkozol vagy ötleted van a további automatizálásra, írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

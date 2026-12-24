@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá fájlmellékletekhez megjegyzéseket PDF-ekhez az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -160,12 +153,3 @@ A további felfedezéshez érdemes lehet integrálni ezt a megoldást más rends
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Indulj el az utazásra az Aspose.PDF for .NET segítségével, és add ki a dinamikus PDF-manipulációban rejlő lehetőségeket!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

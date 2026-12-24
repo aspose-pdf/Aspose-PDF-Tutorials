@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir fontes em arquivo PDF
 
 ## Introdução
@@ -144,11 +138,3 @@ Sim, mas você precisará descriptografar o PDF primeiro usando o `Document.Decr
 
 ### Como posso obter ajuda se tiver problemas?
 Você pode conferir o [fórum de suporte](https://forum.aspose.com/c/pdf/10) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

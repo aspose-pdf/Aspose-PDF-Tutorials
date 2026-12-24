@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다층 PDF 파일 두 번째 방법 만들기
 
 ## 소개
@@ -153,11 +147,3 @@ Aspose.PDF는 PNG, JPEG, GIF, BMP 등 다양한 이미지 형식을 지원합니
 
 ### PDF에서 요소를 다른 위치로 이동하려면 어떻게 해야 하나요?  
 조정할 수 있습니다 `Left` 그리고 `Top` 의 속성 `FloatingBox` 모든 요소의 위치를 변경합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

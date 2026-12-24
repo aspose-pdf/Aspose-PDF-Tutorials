@@ -25,10 +25,6 @@ title: Hogyan ellenőrizhetünk aláírást PDF-ben C#-val – Teljes Aspose út
 url: /hu/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetünk aláírást PDF-ben C#‑ban – Teljes Aspose útmutató
 
 Gondolkodtál már azon, **hogyan ellenőrizhetünk aláírást** egy PDF‑ben anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor **pdf signature verification**‑re van szüksége megfelelőség vagy audit okokból, és a szokásos „csak bízz a könyvtárban” megközelítés visszaüthet.  
@@ -193,8 +189,3 @@ Ezek mind egyszerű kiterjesztései a most bemutatott kódnak, és ugyanazon **a
 **Röviden**, most már pontosan tudod, **hogyan ellenőrizhetünk aláírást** egy PDF‑ben C#‑ban és Aspose‑szal, hogyan észlelheted a kompromittált aláírást, és mit tegyél, ha az ellenőrzés sikertelen. A megközelítés robusztus, több aláírással is működik, és könnyen integrálható nagyobb dokumentum‑feldolgozó csővezetékekbe.
 
 Van valami sajátos helyzeted? Lehet, hogy alá kell írnod PDF‑eket a ellenőrzés helyett, vagy titkosított PDF‑ekkel dolgozol. Írj kommentet, és együtt vizsgáljuk meg ezeket a szempontokat. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

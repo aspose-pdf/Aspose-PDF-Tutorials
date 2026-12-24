@@ -34,10 +34,6 @@ title: C#で空のPDFディクショナリを作成 – 完全なAspose.Pdfガ�
 url: /ja/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で空の PDF 辞書を作成 – 完全な Aspose.Pdf ガイド
 
 PDF のグラフィックスステートを調整するときに **空の PDF 辞書** エントリを作成する方法を考えたことがありますか？ あなた一人ではありません—多くの開発者が不透明度やブレンドモードをプログラムで調整しようとしてこの問題に直面しています。このチュートリアルでは、Aspose.Pdf for C# を使用した具体的な解決策を示し、既存の PDF の *ExtGState* 辞書に新しいグラフィックスステートを注入する方法を詳しく解説します。
@@ -251,8 +247,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,12 +24,6 @@ title: Δημιουργία εγγράφου PDF σε C# – Προσθήκη κ
 url: /el/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου PDF σε C# – Προσθήκη κενής σελίδας, ετικετών και Span
 
 Έχετε ποτέ χρειαστεί να **create pdf document** σε C# αλλά δεν ήσασταν σίγουροι από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν για πρώτη φορά να δημιουργήσουν PDFs προγραμματιστικά. Τα καλά νέα είναι ότι με το Aspose.Pdf μπορείτε να δημιουργήσετε ένα PDF με λίγες γραμμές, **add blank page**, να προσθέσετε μερικές ετικέτες, και ακόμη **how to create span** στοιχεία για λεπτομερή προσβασιμότητα.
@@ -208,8 +202,3 @@ namespace PdfDemo
 Κάθε ένα από αυτά τα θέματα βασίζεται στο θεμέλιο που μόλις θέσαμε, οπότε η μετάβαση θα είναι ομαλή.
 
 *Καλό προγραμματισμό! Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω και θα σας βοηθήσω να τα επιλύσετε.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

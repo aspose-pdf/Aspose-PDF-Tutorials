@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ingesloten bestanden openen en extraheren uit een PDF met Aspose.PDF .NET
 
 ## Invoering
@@ -182,12 +175,3 @@ A5: Ja, het is grotendeels compatibel, maar controleer altijd de specifieke vers
 - **Ondersteuningsforum:** [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met Aspose.PDF voor .NET en stroomlijn uw documentbeheerprocessen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

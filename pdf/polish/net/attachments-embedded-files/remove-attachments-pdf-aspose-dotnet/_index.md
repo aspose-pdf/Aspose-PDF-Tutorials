@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć wszystkie załączniki z pliku PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -147,11 +140,3 @@ Wypróbuj to rozwiązanie już dziś i przekonaj się o jego korzyściach na wł
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje za pomocą bezpłatnej wersji próbnej na [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasowy dostęp za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Poszukaj pomocy i podziel się opinią na temat [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

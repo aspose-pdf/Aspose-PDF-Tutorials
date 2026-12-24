@@ -22,10 +22,6 @@ title: 'تحويل PDF باستخدام Aspose في C#: التحميل، الت�
 url: /ar/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Aspose PDF في C#: التحميل، التحويل إلى PDF/X-4، الحفظ
 
 هل تساءلت يومًا كيف يعمل **aspose pdf conversion** عندما تحتاج إلى تحويل ملف PDF عادي إلى ملف PDF/X‑4 من خلال C#؟ لست وحدك. يواجه العديد من المطورين صعوبة في معرفة التسلسل الدقيق للنداءات، خاصةً عندما يكون التعامل مع الأخطاء أمرًا ضروريًا.  
@@ -204,8 +200,3 @@ class Program
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه—لنتعاون على حل المشكلات معًا.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract PDF Form Fields from a Specific Region Using Aspose.PDF .NET
 
 ## Introduction
@@ -171,12 +164,3 @@ A5: Alternatives include iTextSharp and Pdfium. However, Aspose.PDF offers compr
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey with Aspose.PDF and streamline your PDF processing tasks today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

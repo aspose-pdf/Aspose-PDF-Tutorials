@@ -24,10 +24,6 @@ title: C# के साथ PDFs में बेट्स नंबरिंग 
 url: /hi/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ PDFs में Bates नंबरिंग जोड़ें – पूर्ण गाइड
 
 क्या आपको कभी PDF में **add bates numbering** जोड़ने की जरूरत पड़ी लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—कानूनी टीमें, ऑडिटर, और बड़े दस्तावेज़ सेट संभालने वाले सभी को अक्सर यह समस्या आती है। अच्छी खबर? कुछ ही C# लाइनों से आप प्रत्येक पृष्ठ पर एक कस्टम पहचानकर्ता के साथ स्वचालित रूप से स्टैम्प लगा सकते हैं, और आप रास्ते में **how to add custom page numbers** भी सीखेंगे।
@@ -217,8 +213,3 @@ class Program
 अगले कदम? इसे एक बैच प्रोसेसर के साथ मिलाएँ जो PDFs के फ़ोल्डर को पार करता है, या प्रत्येक केस प्रकार के लिए अलग-अलग प्रीफ़िक्स के साथ प्रयोग करें। आप नंबरिंग के बाद कई PDFs को मर्ज करने का भी पता लगा सकते हैं—सम्पूर्ण केस बंडल बनाने के लिए उपयोगी।
 
 किनारे के मामलों के बारे में प्रश्न हैं, या हेडर के बजाय फुटर में नंबर एम्बेड करना चाहते हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

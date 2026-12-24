@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用表單編程
 
 Aspose.PDF for .NET「使用表單程式設計」教學課程是希望建立和操作互動式 PDF 表單的開發人員的重要資源。這些教學課程詳細介紹了使用 .NET 的 Aspose.PDF 庫建立、編輯和填寫 PDF 表單的功能。您將學習如何建立表單欄位、新增按鈕、執行驗證和計算以及從已完成的表單中提取資料。透過這些教學課程，您將能夠開發用於在 .NET 專案中操作 PDF 表單的強大應用程式。
@@ -54,20 +48,6 @@ Aspose.PDF for .NET「使用表單程式設計」教學課程是希望建立和�
 | [使用 Aspose.Pdf 在 C# 中建立多頁表單 – 步驟指南](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) |在本逐步教學中了解如何使用 Aspose.PDF for .NET 在 C# 中建立多頁 PDF 表單，提升表單功能與使用者體驗。 |
 | [使用 C# 將 FDF 匯入 PDF – 完整步驟指南](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) |本教學示範如何使用 Aspose.PDF for .NET 透過 C# 將 FDF 檔案匯入 PDF，完整步驟說明。 |  
 
-
-
-
-
-
-
 | [如何使用 Aspose 建立 PDF – 新增欄位至集合](./how-to-create-pdf-with-aspose-add-field-to-collection/) |透過本逐步教學了解如何使用 Aspose.PDF for .NET 在 PDF 中將欄位新增至集合，以提升表單功能。 |  
 
-
 | [建立多個文字方塊小部件的 PDF 文件 – 步驟指南](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) |本逐步教學說明如何使用 Aspose.PDF for .NET 在 PDF 中建立包含多個文字方塊的小部件。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

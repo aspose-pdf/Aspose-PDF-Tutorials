@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie das Erstellen farbiger Links in PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -180,11 +173,3 @@ Entdecken Sie weitere Funktionen von Aspose.PDF oder experimentieren Sie mit ver
 - **Support-Forum:** [Aspose PDF Community-Support](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung können Sie Ihre PDFs mit interaktiven und optisch ansprechenden Links erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat přílohy k PDF souborům pomocí Aspose.PDF pro .NET v C#
 
 V digitálním světě je efektivní správa dokumentů nezbytná jak pro osobní, tak pro profesionální použití. Vývojáři se často potýkají s problémy při přidávání příloh do souborů PDF bez nutnosti spoléhat se na software třetích stran, jako je Adobe Acrobat. Tento tutoriál ukazuje, jak programově přidávat přílohy do souboru PDF pomocí knihovny Aspose.PDF pro .NET v jazyce C#, což zefektivňuje proces správy dokumentů.
@@ -160,12 +153,3 @@ Další kroky zahrnují experimentování s dalšími manipulacemi s dokumenty a
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Tato příručka by měla sloužit jako komplexní výchozí bod pro každého, kdo chce vylepšit své možnosti správy PDF pomocí Aspose.PDF v .NET. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

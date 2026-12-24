@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-images/create-filled-rectangle-object-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Filled Rectangle Object in PDF using Java
-
 
 ## Introduction to Create Filled Rectangle Object in PDF using Java
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java is a commercial library, and you may need to purchase a lice
 ### Where can I find more examples using Aspose.PDF for Java?
 
 You can find more examples and detailed documentation on how to use Aspose.PDF for Java on the Aspose website at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

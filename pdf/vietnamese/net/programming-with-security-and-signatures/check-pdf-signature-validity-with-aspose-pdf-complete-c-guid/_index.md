@@ -46,10 +46,6 @@ title: Kiểm tra tính hợp lệ của chữ ký PDF với Aspose.PDF – Hư�
 url: /vi/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra tính hợp lệ của chữ ký PDF với Aspose.PDF – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **kiểm tra tính hợp lệ của chữ ký PDF** mà không phải rối bời? Bạn không phải là người duy nhất. Dù bạn cần **xác minh chữ ký số pdf**, **xác thực chữ ký pdf**, hay chỉ đơn giản **tải pdf đã ký** để kiểm tra, quá trình này vẫn có thể cảm thấy hơi bí ẩn.  
@@ -248,8 +244,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

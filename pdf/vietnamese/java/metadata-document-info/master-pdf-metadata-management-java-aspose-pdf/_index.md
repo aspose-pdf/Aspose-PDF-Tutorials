@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý siêu dữ liệu PDF trong Java với Aspose.PDF: Hướng dẫn toàn diện
 
 **Giới thiệu**
@@ -200,11 +195,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách quản lý 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ quản lý siêu dữ liệu PDF bằng Java ngay hôm nay.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة إجراء فتح المستند من ملف PDF باستخدام Java
-
 
 ## مقدمة لإزالة إجراء فتح المستند من ملف PDF باستخدام Java
 
@@ -115,11 +108,3 @@ pdfDocument.save("output.pdf");
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وأمثلة شاملة لـ Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

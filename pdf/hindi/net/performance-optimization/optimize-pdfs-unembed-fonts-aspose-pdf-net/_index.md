@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में फ़ॉन्ट को अनएम्बेड कैसे करें
 
 ## परिचय
@@ -172,12 +165,3 @@ PDF को अनुकूलित करते समय, इन प्रद�
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
 
 इस ट्यूटोरियल का पालन करके, आप .NET के लिए Aspose.PDF का उपयोग करके अपनी PDF फ़ाइलों को प्रभावी ढंग से अनुकूलित कर सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

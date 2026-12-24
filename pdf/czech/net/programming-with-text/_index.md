@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s textem
 
 Výukové programy „Programování s textem“ pro .NET od Aspose.PDF nabízejí komplexní řadu instrukcí pro práci s textem v dokumentech PDF. Naučíte se, jak přidávat text, formátovat ho pomocí písem a stylů, upravovat stávající obsah a extrahovat textové informace. Výukové programy se také zabývají pokročilými tématy, jako je správa zarovnání, textové tabulky a vyhledávání klíčových slov. Tyto podrobné zdroje vám pomohou zvládnout všechny aspekty manipulace s textem pomocí Aspose.PDF pro .NET.
@@ -78,11 +72,3 @@ Výukové programy „Programování s textem“ pro .NET od Aspose.PDF nabízej
 | [Jak přidat text do PDF pomocí Aspose.PDF v C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | Naučte se přidávat text do PDF souborů pomocí Aspose.PDF v jazyce C# s praktickými ukázkami kódu. |  
 | [Jak vytvořit klienta OpenAI a generovat souhrn PDF v C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Naučte se vytvořit klienta OpenAI a generovat souhrn PDF pomocí Aspose.PDF pro .NET v C#. |
 | [Jak vytvořit klienta OpenAI a shrnout PDF pomocí AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Naučte se vytvořit klienta OpenAI a generovat souhrn PDF pomocí AI s Aspose.PDF pro .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

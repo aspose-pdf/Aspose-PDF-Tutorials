@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tìm kiếm văn bản PDF bằng biểu thức chính quy bằng Aspose.PDF .NET
 
 **Giới thiệu**
@@ -185,11 +178,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn toàn diện này sẽ trang bị cho bạn kiến thức để tích hợp tìm kiếm văn bản dựa trên regex vào các tác vụ xử lý PDF của bạn bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

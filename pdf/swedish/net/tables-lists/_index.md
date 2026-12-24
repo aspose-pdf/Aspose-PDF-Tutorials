@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-tabeller och listor handledningar för Aspose.PDF .NET
 
 Lär dig hur du skapar välstrukturerade PDF-dokument med våra Aspose.PDF .NET-handledningar för tabeller och listor. Dessa detaljerade guider visar hur du skapar och formaterar tabeller, implementerar listor och punktlistat innehåll, extraherar tabelldata och hanterar tabellformat programmatiskt. Varje handledning innehåller exempel på fungerande C#-kod som visar hur du skapar professionella PDF-dokument med konsekvent formatering och strukturerat innehåll som förbättrar dataläsbarhet och presentation.
 
 ## Tillgängliga handledningar
 
-
-{{< tutorial-card link="./style-table-cells/" title="Anpassa tabellcellers bakgrund, kantlinjer och utfyllnad i PDF‑filer med Aspose.Pdf för .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Lägg till HTML-ordnad lista till PDF med Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 En kodhandledning för Aspose.PDF Net
 
@@ -98,11 +90,3 @@ En kodhandledning för Aspose.PDF Net
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

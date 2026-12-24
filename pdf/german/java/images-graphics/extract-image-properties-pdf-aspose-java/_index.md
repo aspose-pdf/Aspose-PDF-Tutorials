@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Bildeigenschaften aus PDFs mit Aspose.PDF für Java: Eine umfassende Anleitung
 
 ## Einführung
@@ -166,11 +161,3 @@ Sie haben gelernt, wie Sie Ihre Umgebung mit Aspose.PDF für Java einrichten und
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

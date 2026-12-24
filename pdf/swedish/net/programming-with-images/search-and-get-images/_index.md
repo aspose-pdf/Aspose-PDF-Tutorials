@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sök och hämta bilder i PDF-fil
 
 ## Introduktion
@@ -127,11 +121,3 @@ Det finns ingen hård gräns; det beror på själva PDF-filen.
 
 ### Kan jag spara de extraherade bilderna på disk?  
 Ja, du kan spara bilderna på disk med hjälp av `XImage` objekt i din kod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

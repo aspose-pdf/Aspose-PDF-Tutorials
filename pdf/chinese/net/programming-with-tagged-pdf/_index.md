@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用带标签的 PDF 进行编程
-
 
 Aspose.PDF for .NET 的“使用标签 PDF 进行编程”教程将指导您如何使用此库来操作和生成带标签的 PDF。学习如何创建内容结构、管理带标签的元素、验证 PDF/UA 合规性以及提升 PDF 文档的可访问性。这些教程将帮助您深入了解使用标签 PDF 进行编程，并帮助您充分利用 Aspose.PDF for .NET 的强大功能。
 
@@ -55,11 +48,3 @@ Aspose.PDF for .NET 的“使用标签 PDF 进行编程”教程将指导您如�
 | [如何使用 Aspose.PDF 为 PDF 添加可访问性标签](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | 通过本教程学习使用 Aspose.PDF 为 PDF 文档添加可访问性标签，提升文档的可访问性和合规性。|
 | [使用 Aspose.Pdf 标记 PDF – 完整编程指南](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | 通过本完整分步指南，学习使用 Aspose.Pdf 在 .NET 中标记 PDF，实现完整的编程实践。|  
 | [使用 Aspose 创建 Span 元素 PDF – 加载 PDF 并标记内容](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | 学习如何使用 Aspose.PDF for .NET 加载 PDF 并创建 Span 元素进行内容标记。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

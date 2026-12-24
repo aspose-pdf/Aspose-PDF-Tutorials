@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memodifikasi Bookmark PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -188,11 +181,3 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dalam proyek Anda 
 - **Forum Dukungan:** [Bergabunglah dengan Komunitas](https://forum.aspose.com/c/pdf/10)
 
 Dengan alat dan pengetahuan ini, Anda akan lebih siap mengelola PDF Anda secara lebih efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

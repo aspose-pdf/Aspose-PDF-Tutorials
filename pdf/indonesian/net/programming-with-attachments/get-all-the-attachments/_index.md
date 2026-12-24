@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Semua Lampiran Dalam File PDF
 
 ## Perkenalan
@@ -160,11 +154,3 @@ Ya, Anda bisa mendapatkan lisensi sementara untuk Aspose.PDF [Di Sini](https://p
 
 ### Di mana saya dapat menemukan dokumentasinya?
 Dokumentasi untuk Aspose.PDF untuk .NET dapat ditemukan [Di Sini](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

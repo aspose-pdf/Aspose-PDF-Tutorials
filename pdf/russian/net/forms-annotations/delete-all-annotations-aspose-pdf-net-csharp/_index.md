@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить все аннотации PDF с помощью Aspose.PDF для .NET в C#
 
 ## Введение
@@ -187,11 +180,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете эффективно управлять и оптимизировать процессы аннотирования PDF-файлов с помощью Aspose.PDF для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

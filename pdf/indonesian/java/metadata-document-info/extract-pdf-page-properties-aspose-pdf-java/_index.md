@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Properti Halaman PDF dengan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Optimalkan dengan mengelola memori secara efisien, menggunakan metode bawaan den
 - **Forum Dukungan:** [Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan solusi ini dalam proyek Java Anda dan manfaatkan potensi penuh Aspose.PDF untuk manajemen dokumen yang lebih baik!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

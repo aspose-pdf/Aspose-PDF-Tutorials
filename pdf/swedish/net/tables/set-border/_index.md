@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF med dubbelkantad tabell med Aspose.PDF
 
 Det här exemplet visar hur man skapar ett PDF-dokument med Aspose.PDF för .NET, med en tabell med dubbla ramar på cellernas övre och nedre sidor. Följ steg-för-steg-instruktionerna för att implementera den här funktionen sömlöst i dina applikationer.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanvisningar
 För att komma igång med Aspose.PDF för .NET, följ dessa installationsanvisningar:
@@ -46,11 +34,3 @@ För att komma igång med Aspose.PDF för .NET, följ dessa installationsanvisni
 ## För mer information:  
 [Aspose.PDF för .NET-dokumentation](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF för .NET API-referens](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

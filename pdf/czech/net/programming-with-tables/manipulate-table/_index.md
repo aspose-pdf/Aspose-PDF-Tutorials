@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s tabulkou v souboru PDF
 
 ## Zavedení
@@ -150,11 +144,3 @@ Aspose.PDF není zdarma, ale můžete si ho vyzkoušet s [dočasná licence](htt
 
 ### Jak nainstaluji Aspose.PDF pro .NET?  
 Soubor Aspose.PDF si můžete snadno nainstalovat pomocí Správce balíčků NuGet ve Visual Studiu nebo si jej stáhnout z [Stránka pro stažení PDF od Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

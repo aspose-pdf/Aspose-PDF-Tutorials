@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers in PDF-bestand bijwerken
 
 ## Invoering
@@ -127,11 +121,3 @@ Om nieuwe bladwijzers toe te voegen, kunt u een nieuw exemplaar van `OutlineItem
 
 ### Heb ik een licentie nodig om Aspose.PDF voor .NET te gebruiken?  
 Ja, je hebt een licentie nodig voor productiegebruik. Je kunt echter een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor ontwikkelingsdoeleinden of gebruik de [gratis proefperiode](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna orientace
 
 ## Zavedení
@@ -143,11 +137,3 @@ Ano, můžete začít s [bezplatná zkušební verze](https://releases.aspose.co
 
 ### Mohu po uložení změny vrátit zpět?  
 Jakmile dokument uložíte, změny jsou trvalé. Nezapomeňte pracovat na kopii nebo si ponechat zálohu původního souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

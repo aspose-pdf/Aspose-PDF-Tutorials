@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst a iterovat PDF dokumentem a extrahovat odkazy pomocí Aspose.PDF pro .NET
 
 V dnešní digitální době je efektivní správa a extrakce informací ze souborů PDF nezbytná pro firmy i vývojáře. Tento komplexní tutoriál vás krok za krokem provede načtením dokumentu PDF, procházením jeho stránek a extrahováním anotací hypertextových odkazů pomocí nástroje Aspose.PDF pro .NET.
@@ -170,12 +163,3 @@ A: Pro řešení problémů používejte bloky try-catch kolem kódu a zaznamen�
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste si osvojili dovednosti pro efektivní správu PDF dokumentů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

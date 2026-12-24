@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में कस्टम टैब स्टॉप
 
 ## परिचय
@@ -169,11 +163,3 @@ Console.WriteLine("\nCustom tab stops setup successfully.\nFile saved at " + dat
 
 ### क्या मैं टैब स्टॉप की स्थिति को अनुकूलित कर सकता हूँ?  
 हां, आप अपने लेआउट के अनुरूप प्रत्येक टैब स्टॉप के लिए सटीक पिक्सेल स्थिति निर्धारित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

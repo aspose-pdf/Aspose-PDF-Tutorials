@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn: Trích xuất tem hình ảnh từ PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách trích xuất tem h
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách thành thạo các kỹ thuật này, bạn có thể nâng cao khả năng xử lý PDF và hợp lý hóa quy trình làm việc của tài liệu bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

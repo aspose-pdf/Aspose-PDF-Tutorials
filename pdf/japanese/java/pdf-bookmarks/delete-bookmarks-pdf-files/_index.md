@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルからブックマークを削除する
-
 
 ## Aspose.PDF for Java を使用して PDF ファイルからブックマークを削除する方法の紹介
 
@@ -154,11 +147,3 @@ Aspose.PDF for Javaは商用ライブラリであり、特定の用途にはラ�
 ### Aspose.PDF for Java の詳細なドキュメントやリソースはどこで入手できますか?
 
 Aspose.PDF for Java の包括的なドキュメントとリソースは、Aspose ドキュメント リンクで参照できます。 [Aspose.PDF for Java ドキュメント](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

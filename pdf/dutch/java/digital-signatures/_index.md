@@ -47,11 +47,6 @@ url: /nl/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe PDF te ondertekenen met Aspose.PDF voor Java digitale handtekeningen
 
 In deze gids ontdek je **hoe je pdf ondertekent** bestanden programmatically met Aspose.PDF voor Java. Of je nu contracten, facturen of een vertrouwelijk document moet beschermen, digitale handtekeningen garanderen authenticiteit en integriteit. De onderstaande tutorials leiden je door het maken van handtekeningen, het aanpassen van hun uiterlijk, het verifiëren van handtekeningen, het toevoegen van tijdstempels en het valideren van ondertekende PDF's — allemaal met duidelijke Java-codevoorbeelden.
@@ -142,12 +137,3 @@ A: Ja, de bibliotheek kan intrekkingsinformatie en tijdstempels insluiten om LTV
 - [PDF's maken en ondertekenen met Aspose.PDF voor Java: Een volledige gids voor digitale handtekeningen in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Hoe aangepaste PDF digitale handtekeningen te implementeren met Aspose.PDF voor Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [Handtekeninglocatie onderdrukken in PDF met Java via Aspose.PDF](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

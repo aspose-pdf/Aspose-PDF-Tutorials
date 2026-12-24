@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Dynamic XFA Form sang Standard AcroForm trong PDF
-
 
 ## Giới thiệu về Chuyển đổi Biểu mẫu XFA động sang AcroForm chuẩn trong PDF
 
@@ -94,11 +87,3 @@ Chắc chắn rồi! Bạn có thể chuyển đổi nhiều biểu mẫu XFA tr
 ### Tôi có thể tải xuống Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tải xuống thư viện Aspose.PDF cho Java từ [liên kết này](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

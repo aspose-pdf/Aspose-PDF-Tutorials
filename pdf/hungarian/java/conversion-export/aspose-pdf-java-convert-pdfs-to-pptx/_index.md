@@ -65,11 +65,6 @@ url: /hu/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF to PPTX konvertálás Java-val – Teljes útmutató
 
 ## Bevezetés
@@ -240,11 +235,3 @@ Használja ki az Aspose.PDF for Java erejét, és kezdje el ma könnyedén a PDF
 - [Hogyan konvertáljunk PDF-eket XML-re az Aspose.PDF for Java használatával: Lépésről‑lépésre útmutató](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Hogyan konvertáljunk PDF-et Excel-re az Aspose.PDF for Java használatával | Lépésről‑lépésre útmutató](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [PDF konvertálása JPEG-re Java-ban az Aspose.PDF használatával: Teljes útmutató](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

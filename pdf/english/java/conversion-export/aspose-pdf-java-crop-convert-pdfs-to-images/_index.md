@@ -51,11 +51,6 @@ schemas:
       the crop box visually.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert PDF Page to Image and Crop with Aspose.PDF Java
 
 If you need to **convert a PDF page to image** while cropping a specific region, you’re in the right place. This guide walks you through cropping a rectangle from a PDF page and then rendering that region as an high‑resolution BMP image using Aspose.PDF for Java. By the end, you’ll have a reusable snippet that fits into any document‑processing pipeline.
@@ -225,17 +220,8 @@ By following this guide, you now have a solid foundation for **pdf page to image
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Extract PDF Page Image to BMP with Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Convert PDF to HTML in Java with Embedded PNG Images using Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Convert PDF to PNG Using Aspose.PDF for Java – A Comprehensive Guide](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určení zalomení řádku v souboru PDF
 
 ## Zavedení
@@ -108,11 +102,3 @@ Ano, podporu můžete najít prostřednictvím [Fórum Aspose PDF](https://forum
 
 ### Mohu si před zakoupením vyzkoušet Aspose.PDF?
 Jistě! Můžete požádat o [bezplatná zkušební verze](https://releases.aspose.com/) otestovat funkce knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

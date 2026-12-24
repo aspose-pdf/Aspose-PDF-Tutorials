@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블을 사용한 프로그래밍
 
 테이블 프로그래밍 튜토리얼은 Aspose.PDF에서 테이블 작업에 필요한 필수 개념과 기법을 안내합니다. 이 튜토리얼은 테이블 생성 및 사용자 지정, 셀 추가, 스타일 설정, 데이터 서식 지정 방법을 이해하는 데 도움이 됩니다. 또한 셀 병합 및 분할, 열 및 행 머리글 추가, 테이블 데이터에 계산 적용 방법도 배웁니다. 명확한 코드 예제와 단계별 설명을 통해 Aspose.PDF for .NET에서 테이블 조작을 빠르게 익힐 수 있습니다.
@@ -42,11 +36,3 @@
 | [PDF 문서의 둥근 모서리 표](./rounded-corner-table/) | 이 단계별 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 문서에 아름다운 둥근 모서리 표를 만드는 방법을 알아보세요. |  
 | [PDF의 테두리를 표로 설정](./set-border/) | Aspose.PDF for .NET을 사용하여 PDF 표에 테두리를 설정하는 방법을 단계별 가이드를 통해 알아보세요. 문서의 모양을 간편하게 개선해 보세요. |  
 | [테이블 행 내용에 대한 텍스트 정렬](./text-alignment-for-table-row-content/) Aspose.PDF for .NET을 사용하여 표 행의 텍스트를 정렬하는 방법을 알아보세요. 전문적인 PDF 문서를 만드는 데 도움이 되는 코드 예제가 포함된 단계별 가이드입니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

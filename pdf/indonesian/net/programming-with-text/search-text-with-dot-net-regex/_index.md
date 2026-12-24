@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari Teks Dengan Dot Net Regex
 
 ## Perkenalan
@@ -160,11 +154,3 @@ Anda dapat mengakses dukungan di [Forum PDF Aspose](https://forum.aspose.com/c/p
 
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.PDF?
 Ya, Anda dapat mengunduh uji coba gratis dari [Halaman Rilis Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

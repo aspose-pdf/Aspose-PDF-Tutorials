@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Post-scriptum au format PDF
 
 ## Introduction
@@ -124,11 +118,3 @@ Vous pouvez obtenir de l'aide en visitant le forum Aspose [ici](https://forum.as
 
 ### Existe-t-il une licence temporaire disponible ?
 Oui, vous pouvez demander une licence temporaire pour Aspose.PDF [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

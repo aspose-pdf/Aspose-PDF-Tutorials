@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les tableaux et listes PDF pour Aspose.PDF Java
 
 Apprenez à créer des documents PDF bien structurés grâce à nos tutoriels Java Aspose.PDF pour les tableaux et les listes. Ces guides détaillés expliquent comment créer et mettre en forme des tableaux, implémenter des listes et du contenu à puces, extraire des données tabulaires et gérer les styles de tableau par programmation. Chaque tutoriel inclut des exemples de code Java fonctionnels qui montrent comment créer des documents PDF professionnels avec une mise en forme cohérente et un contenu structuré, améliorant ainsi la lisibilité et la présentation des données.
@@ -53,11 +48,3 @@ Apprenez à ajouter et ajuster facilement des tableaux dans vos documents PDF av
 - [Télécharger Aspose.PDF pour Java](https://releases.aspose.com/pdf/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

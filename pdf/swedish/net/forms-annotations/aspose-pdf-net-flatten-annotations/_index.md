@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Platta ut PDF-anteckningar med Aspose.PDF för .NET: En omfattande guide
 ## Introduktion
 Att kämpa med röriga PDF-filer fyllda med anteckningar är en vanlig utmaning för många yrkesverksamma. Den här omfattande handledningen visar dig hur du använder Aspose.PDF för .NET för att sömlöst platta ut alla anteckningar i ett PDF-dokument, vilket säkerställer att dina filer är rena, professionella och redo för slutlig distribution.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

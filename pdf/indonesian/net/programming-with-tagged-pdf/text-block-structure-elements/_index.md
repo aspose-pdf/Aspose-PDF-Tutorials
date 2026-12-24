@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Blok Teks
 
 ## Perkenalan
@@ -162,11 +156,3 @@ Anda dapat mencobanya secara gratis menggunakan [lisensi sementara](https://purc
 
 ### Bagaimana cara meningkatkan aksesibilitas PDF saya lebih lanjut?
 Anda dapat meningkatkan aksesibilitas dengan menambahkan penandaan yang lebih terperinci, teks alt untuk gambar, dan menggunakan elemen struktur semantik untuk memberikan pengalaman yang lebih kaya bagi teknologi bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

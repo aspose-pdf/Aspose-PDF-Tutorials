@@ -22,10 +22,6 @@ title: كيفية قراءة مستند Word واستخراج صفحة محدد�
 url: /ar/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة مستند Word واستخراج صفحة محددة من Word – دليل C# كامل  
 
 هل تساءلت يومًا **كيف تقرأ مستند word** برمجيًا وتستخرج الجزء الذي تحتاجه فقط؟ ربما تقوم ببناء نظام إدارة قضايا يحتاج إلى استخراج رقم Bates من الصفحة 2 من مستند قانوني. في هذا السيناريو ستحتاج إلى **استخراج صفحة محددة من word** دون تحميل الملف بالكامل في الذاكرة في كل مرة.  
@@ -208,8 +204,3 @@ namespace WordPageExtractor
 
 * **نصيحة احترافية:** إذا كنت تعالج العديد من المستندات دفعة واحدة، أعد استخدام نسخة ترخيص `Annotation` واحدة لتجنب فحص الترخيص المتكرر.  
 * **احذر من:** ملفات Word التي تحتوي على أقسام مخفية (مثل الحواشي
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

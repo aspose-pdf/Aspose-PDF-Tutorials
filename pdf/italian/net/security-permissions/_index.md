@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sulla sicurezza e le autorizzazioni PDF per Aspose.PDF .NET
 
 nostri tutorial su sicurezza e autorizzazioni illustrano come proteggere i documenti PDF utilizzando Aspose.PDF per .NET. Queste guide dettagliate illustrano come implementare la protezione tramite password, applicare firme digitali, configurare le autorizzazioni dei documenti, oscurare contenuti sensibili e controllare l'accesso ai file PDF a livello di codice. Ogni tutorial include esempi completi di codice C# per scenari di sicurezza comuni, aiutandovi a creare applicazioni che mantengano la riservatezza e l'integrità dei documenti.
 
 ## Tutorial disponibili
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Crittografa PDF per consentire solo la compilazione dei moduli usando Aspose.Pdf per .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Crittografa PDF solo per la compilazione di moduli con AES‑256 usando Aspose.Pdf per .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Cifra PDF senza permesso di stampa usando Aspose.PDF per .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Cambia le password PDF con Aspose.PDF per .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Un tutorial sul codice per Aspose.PDF Net
 
@@ -59,13 +47,11 @@ Scopri come impostare e gestire le autorizzazioni PDF con Aspose.PDF per .NET, g
 ### [Come impostare una data di scadenza sui PDF utilizzando Aspose.PDF per .NET (tutorial C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Scopri come impostare una data di scadenza su un PDF utilizzando Aspose.PDF per .NET in C#. Questo tutorial illustra installazione, configurazione e implementazione con esempi di codice dettagliati.
 
-
 ### [Padroneggia la firma e la verifica dei PDF in .NET utilizzando Aspose.PDF: una guida completa](./master-pdf-signing-verification-net-aspose-pdf/)
 Scopri come implementare firme digitali sicure e verifiche per i PDF in .NET con Aspose.PDF. Padroneggia la firma, la verifica e l'ottimizzazione dei flussi di lavoro documentali.
 
 ### [Padroneggiare la redazione dei PDF con Aspose.PDF .NET: una guida completa per la gestione sicura dei documenti](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Scopri come redigere in modo sicuro i PDF utilizzando Aspose.PDF .NET. Questa guida illustra gli approcci basati su annotazioni e facciate, garantendo la conformità dei tuoi documenti.
-
 
 ### [Sblocca e decrittografa i file PDF con Aspose.PDF per .NET: una guida completa](./unlock-decrypt-pdf-files-aspose-pdf-net/)
 Scopri come sbloccare e decrittografare file PDF protetti utilizzando Aspose.PDF per .NET in C#. Questa guida illustra la configurazione, i passaggi di decrittografia e le best practice.
@@ -83,11 +69,3 @@ Scopri come redigere PDF in modo sicuro con Aspose.PDF .NET, passo dopo passo, c
 - [Scarica Aspose.PDF per Net](https://releases.aspose.com/pdf/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

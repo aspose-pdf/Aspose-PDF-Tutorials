@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat Panduan SEO-Rich: Menambahkan Daftar HTML Berurut ke Dokumen PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -219,11 +212,3 @@ Siap untuk mencobanya? Terapkan solusinya dan lihat bagaimana solusi tersebut me
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda dapat dengan yakin menambahkan daftar HTML yang diurutkan ke dokumen PDF Anda dan menjelajahi berbagai kemampuan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Aspose.PDF로 PDF에 투명도 추가 – 완전 C# 가이드
 url: /ko/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF를 사용하여 PDF에 투명도 추가 – 완전한 C# 가이드
 
 무거운 그래픽 편집기 없이 **PDF에 투명도 추가** 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 워터마크, 오버레이 그래픽, 혹은 은은한 음영과 같이 PDF를 즉석에서 조정해야 합니다. 가장 쉬운 방법은 PDF 내부 리소스를 직접 편집하는 것입니다.
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가 방법: 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프 추가 방법: 완전 가이드](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET을 사용하여 PDF에 라인 객체 추가 방법: 단계별 가이드](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

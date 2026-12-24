@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm danh sách có thứ tự HTML vào PDF bằng Aspose.PDF cho Java
 ## Giới thiệu
 Tạo các tài liệu PDF động và hấp dẫn về mặt hình ảnh là điều cần thiết trong bối cảnh kỹ thuật số ngày nay. Hướng dẫn này sẽ hướng dẫn bạn quy trình thêm danh sách có thứ tự HTML vào tài liệu PDF mới bằng Aspose.PDF cho Java, nâng cao quy trình làm việc lập tài liệu của bạn.
@@ -111,11 +106,3 @@ Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn
 - **Mua**: [Mua giấy phép Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Dùng thử Aspose miễn phí](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời**: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

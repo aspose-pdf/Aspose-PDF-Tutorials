@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otrzymuj ostrzeżenia dotyczące zamiany czcionek
 
 ## Wstęp
@@ -122,11 +116,3 @@ Szczegółową dokumentację dla .NET można znaleźć w pliku Aspose.PDF [Tutaj
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.PDF?
 Możesz uzyskać pomoc odwiedzając stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

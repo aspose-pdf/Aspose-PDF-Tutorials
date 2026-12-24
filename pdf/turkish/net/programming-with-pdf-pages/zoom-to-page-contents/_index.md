@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Sayfa İçeriğine Yakınlaştır
 
 ## giriiş
@@ -166,11 +160,3 @@ Geçici lisans, Aspose.PDF'yi sınırlı bir süre için tam özelliklerle denem
 
 ### Aspose ürünlerine ilişkin desteği nereden alabilirim?
 Destek Aspose forumundan bulunabilir [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,23 +68,11 @@ og_description: Bảo vệ PDF của bạn bằng AES‑256 và cho phép ngư�
 og_image_alt: Ảnh chụp màn hình hiển thị mã Aspose.Pdf cho .NET mã hóa PDF và giới hạn nó chỉ cho phép điền biểu mẫu
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa PDF để chỉ cho phép điền biểu mẫu bằng Aspose.Pdf cho .NET
 Trong bài hướng dẫn này, bạn sẽ học cách mở một tệp PDF hiện có bằng Aspose.Pdf cho .NET, áp dụng mã hóa AES‑256, đặt mật khẩu người xem và mật khẩu chủ sở hữu, và hạn chế quyền của tài liệu sao cho người nhận chỉ có thể điền các trường biểu mẫu. Cách tiếp cận này hữu ích khi bạn cần bảo vệ nội dung nhưng vẫn cho phép người dùng hoàn thành các biểu mẫu tương tác. Mã nguồn sẽ hướng dẫn từng bước và lưu PDF đã được bảo mật, sẵn sàng để phân phối.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -122,12 +110,3 @@ A: Có. Tham số đầu tiên là mật khẩu người dùng (người xem) cu
 
 **Q: Điều gì sẽ xảy ra nếu PDF nguồn đã được bảo vệ bằng mật khẩu?**  
 A: Aspose.Pdf sẽ ném một ngoại lệ khi cố gắng mở một tệp đã được mã hóa; bạn phải mở nó trước bằng mật khẩu hiện có, gỡ bỏ hoặc chỉnh sửa bảo vệ, và sau đó áp dụng các cài đặt mã hóa mới.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Dokumen PDF Bertag dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -175,12 +168,3 @@ Siap menerapkan teknik ini? Mulailah bereksperimen dengan proyek Anda hari ini!
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk membuat PDF yang mudah diakses dan terstruktur menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

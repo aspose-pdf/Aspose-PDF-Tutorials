@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Belgesinin Her Sayfasına Altbilgi Nasıl Eklenir
 
 ## giriiş
@@ -187,11 +180,3 @@ C: Kesinlikle. Aspose.PDF, gelişmiş belge yönetimi iş akışları için çe�
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Anlayışınızı derinleştirmek ve Aspose.PDF for .NET kullanımınızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

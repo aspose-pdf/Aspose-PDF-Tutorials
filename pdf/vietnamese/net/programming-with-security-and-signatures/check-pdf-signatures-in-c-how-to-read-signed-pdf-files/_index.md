@@ -19,10 +19,6 @@ title: Kiểm tra chữ ký PDF trong C# – Cách đọc các tệp PDF đã k�
 url: /vi/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra Chữ ký PDF trong C# – Cách Đọc Tệp PDF Đã Ký
 
 Bạn đã bao giờ tự hỏi làm thế nào để **kiểm tra chữ ký PDF** mà không làm rối mình không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần xác minh liệu một PDF có chứa chữ ký số hay không và, nếu có, những chữ ký đó có tên gì. Tin tốt? Chỉ với vài dòng C# và thư viện **Aspose.Pdf**, bạn có thể **đọc PDF đã ký** ngay lập tức.
@@ -221,8 +217,3 @@ Bước tiếp theo bạn có thể khám phá:
 Bạn có thể thoải mái thử nghiệm—có thể thêm logging, hoặc gói logic vào một lớp dịch vụ có thể tái sử dụng. Các khả năng là vô hạn như các PDF bạn sẽ gặp.
 
 Nếu bạn có câu hỏi, gặp khó khăn, hoặc chỉ muốn chia sẻ cách bạn mở rộng đoạn mã này, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng sự yên tâm khi biết chính xác những chữ ký nào tồn tại trong PDF của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

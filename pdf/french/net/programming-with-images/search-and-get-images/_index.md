@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechercher et obtenir des images dans un fichier PDF
 
 ## Introduction
@@ -127,11 +121,3 @@ Il n'y a pas de limite stricte ; cela dépend du fichier PDF lui-même.
 
 ### Puis-je enregistrer les images extraites sur le disque ?  
 Oui, vous pouvez enregistrer les images sur le disque en utilisant le `XImage` objet dans votre code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

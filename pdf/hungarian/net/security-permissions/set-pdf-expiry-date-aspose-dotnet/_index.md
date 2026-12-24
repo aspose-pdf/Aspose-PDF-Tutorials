@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lejárati dátum beállítása PDF fájlokban az Aspose.PDF for .NET használatával (C# oktatóanyag)
 
 ## Bevezetés
@@ -196,12 +189,3 @@ Készen áll a kipróbálásra? Kezdje el a megoldás bevezetését még ma!
 - **Támogatási fórum:** [Aspose PDF Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

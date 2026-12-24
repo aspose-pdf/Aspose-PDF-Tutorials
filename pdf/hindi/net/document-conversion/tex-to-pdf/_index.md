@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टीईएक्स से पीडीएफ
 
 ## परिचय
@@ -121,11 +115,3 @@ catch (Exception ex)
 
 ### क्या मैं रूपांतरण प्रक्रिया को स्वचालित कर सकता हूँ?
 हां, .NET के लिए Aspose.PDF स्वचालन की अनुमति देता है, जो इसे बैच प्रोसेसिंग और बड़े अनुप्रयोगों में एकीकृत करने के लिए आदर्श बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: C#'ta Bates numaralandırma seçeneklerini nasıl ayarlarsınız – tam 
 url: /tr/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta bates numaralandırma seçeneklerini nasıl ayarlarsınız – tam kılavuz
 
 C#'ta **how to set bates numbering options**'a ihtiyacınız varsa, bu kılavuz size adım adım nasıl yapılacağını gösterir. Başlangıç numarasını nasıl yapılandıracağınızı, bir önek ekleyeceğinizi ve Word belgesini PDF'ye dönüştürürken numaralandırmayı nasıl uygulayacağınızı GroupDocs API kullanarak öğreneceksiniz.
@@ -248,8 +244,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C#'ta Bates Numaralandırma PDF Ekle – Tam Kılavuz](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numaralarını Ekleme ve Özelleştirme – Belge Manipülasyonu Kılavuzu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET Kullanarak PDF'lere Metin Damga Altbilgisi Ekleme: Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

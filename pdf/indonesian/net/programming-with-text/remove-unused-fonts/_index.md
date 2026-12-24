@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Font yang Tidak Digunakan Dalam File PDF
 
 ## Perkenalan
@@ -151,11 +145,3 @@ Hal itu bisa saja dilakukan, tergantung pada font mana yang dihapus dan bagaiman
 
 ### Apakah ada metode alternatif untuk menghapus font yang tidak digunakan?
 Aspose.PDF untuk .NET sangat efisien untuk tujuan ini, meskipun pustaka atau alat lain mungkin menawarkan fungsionalitas serupa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

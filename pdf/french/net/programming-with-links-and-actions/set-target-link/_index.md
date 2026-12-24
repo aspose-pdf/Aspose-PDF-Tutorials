@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le lien cible dans le fichier PDF
 
 ## Introduction
@@ -164,11 +158,3 @@ Vous pouvez créer, modifier et manipuler des documents PDF, notamment en ajouta
 
 ### Où puis-je trouver plus d'exemples ou d'assistance pour Aspose.PDF ?
 Vous trouverez une documentation complète et un support communautaire sur le [Page de documentation PDF d'Aspose](https://reference.aspose.com/pdf/net/) et le [Forum d'assistance](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

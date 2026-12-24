@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 和增強字體提示功能將 PDF 轉換為 PNG 圖像
 
 ## 介紹
@@ -157,11 +150,3 @@ A5：參觀 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 有關高級�
 - **免費試用**：透過下載試用版測試功能 [Aspose PDF 免費試用](https://releases。aspose.com/pdf/net/).
 - **臨時執照**：透過以下方式取得臨時許可證 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**尋求幫助 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

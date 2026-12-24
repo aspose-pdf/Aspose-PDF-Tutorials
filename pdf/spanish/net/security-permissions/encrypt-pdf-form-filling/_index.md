@@ -73,23 +73,11 @@ og_description: Proteja su PDF con AES‑256 y permita a los usuarios rellenar f
 og_image_alt: Captura de pantalla que muestra código de Aspose.Pdf for .NET que cifra un PDF y lo restringe solo al relleno de formularios
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrar PDF para permitir solo el relleno de formularios usando Aspose.Pdf
 En este tutorial aprenderá cómo abrir un PDF existente con Aspose.Pdf for .NET, aplicar cifrado AES‑256, establecer contraseñas de visualizador y propietario, y restringir los permisos del documento para que los destinatarios solo puedan rellenar los campos del formulario. Este enfoque es útil cuando necesita proteger el contenido pero al mismo tiempo permitir a los usuarios completar formularios interactivos. El código muestra cada paso y guarda el PDF protegido listo para su distribución.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Sí. El primer argumento es la contraseña de usuario (visualizador) que otor
 
 **Q: ¿Qué ocurre si el PDF de origen ya está protegido con contraseña?**  
 A: Aspose.Pdf lanzará una excepción al intentar abrir un archivo ya cifrado; primero debe abrirlo con su contraseña existente, eliminar o modificar la protección y luego aplicar la nueva configuración de cifrado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

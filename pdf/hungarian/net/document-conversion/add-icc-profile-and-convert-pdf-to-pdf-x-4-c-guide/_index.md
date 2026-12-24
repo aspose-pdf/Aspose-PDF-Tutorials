@@ -21,14 +21,6 @@ title: ICC profil hozzáadása és PDF konvertálása PDF/X‑4-re – C# útmut
 url: /hu/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ICC profil hozzáadása és PDF konvertálása PDF/X‑4‑re – C# útmutató
 
 Gondolkodtál már azon, hogyan **adjunk ICC profilt** egy PDF-hez, miközben PDF/X‑4 fájlra konvertáljuk? Nem vagy egyedül — sok fejlesztő ütközik ebbe a problémába, amikor a nyomtatásra kész PDF-jeiknek a megfelelő színtérre van szükségük. A jó hír, hogy néhány C# sorral egyszerre **ICC profilt adhatsz hozzá** és **PDF-et PDF/X‑4‑re konvertálhatsz** egy sima műveletben.
@@ -193,8 +185,3 @@ Most már megbízhatóan **hogyan konvertáljunk pdfx4** nyomtatásra kész munk
 Van még kérdésed a színkezelés, PDF/X‑4 validálás vagy kötegelt konverzió kapcsán? Írj egy megjegyzést alább, és jó kódolást kívánunk! 
 
 ![add icc profile to PDF/X‑4 conversion](image.png "add icc profile example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

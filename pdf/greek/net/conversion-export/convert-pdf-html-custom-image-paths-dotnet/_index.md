@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή PDF σε HTML με προσαρμοσμένες διαδρομές εικόνας στο .NET
 
 ## Μετατρέψτε τα PDF σας σε διαδραστικό HTML χρησιμοποιώντας το Aspose.PDF για .NET
@@ -184,11 +177,3 @@ namespace PdfToHtmlConversion
 
 ## Σύναψη
 Σε αυτό το σεμινάριο, μάθατε πώς να μετατρέπετε PDF σε HTML σε .NET χρησιμοποιώντας το Aspose.PDF, ενώ παράλληλα προσαρμόζετε τις διαδρομές εικόνας. Αυτή η δυνατότητα βελτιώνει την ενσωμάτωση περιεχομένου PDF σε εφαρμογές ιστού, διασφαλίζοντας αποτελεσματική διαχείριση πόρων και ποιότητα παρουσίασης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

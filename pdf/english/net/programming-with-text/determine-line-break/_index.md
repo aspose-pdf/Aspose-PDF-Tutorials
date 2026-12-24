@@ -7,12 +7,6 @@ weight: 130
 url: /net/programming-with-text/determine-line-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determine Line Break In PDF File
 
 ## Introduction
@@ -108,11 +102,3 @@ Yes, you can find support through the [Aspose PDF Forum](https://forum.aspose.co
 
 ### Can I try Aspose.PDF before purchasing?
 Certainly! You can request a [free trial](https://releases.aspose.com/) to test the library's features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

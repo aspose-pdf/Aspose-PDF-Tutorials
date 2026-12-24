@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中移动 PDF 表单字段：分步指南
 
 ## 介绍
@@ -189,12 +182,3 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 掌握这些技能后，您就能轻松处理 PDF 操作任务了。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

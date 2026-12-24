@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -179,12 +172,3 @@ A5: Pastikan jalur berkas Anda benar, gambar dalam format yang didukung, dan per
 - **Dokumentasi**: [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Unduh**: [Rilis Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Forum**Bergabunglah dengan forum komunitas Aspose untuk dukungan dan diskusi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,11 +43,6 @@ url: /tr/java/advanced-features/validate-pdf-accessibility-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF/UA-1 Uyumluluğu için Aspose.PDF Java ile PDF Nasıl Doğrulanır
 
 ## Giriş
@@ -188,12 +183,3 @@ Topluluk uzmanları ve Aspose personelinden yardım almak için [Aspose Support 
 - [Java’da Etiketli PDF Oluşturma – Gelişmiş Aspose.PDF Özellikleri](/pdf/java/advanced-features/create-tagged-pdf-aspose-java/)
 - [Java’da PDF Etiketleme – Aspose.PDF ile Erişilebilirliği ve Yapıyı Geliştirme](/pdf/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/)
 - [Aspose.PDF for Java Kullanarak PDF/A-1b Uyumluluğu İçin PDF'leri Doğrulama](/pdf/java/pdfa-compliance/validate-pdfs-aspose-pdf-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

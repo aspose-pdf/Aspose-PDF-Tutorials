@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creación de archivos PDF etiquetados accesibles con Aspose.PDF para .NET: Dominio de encabezados y bloques de texto
 ## Introducción
 Crear documentos accesibles es crucial en el mundo digital actual. Ya sea que desarrolle materiales educativos, informes oficiales o cualquier documento que deba ser accesible universalmente, los PDF etiquetados son fundamentales. Este tutorial le guiará en el uso de Aspose.PDF para .NET para crear fácilmente estos documentos PDF accesibles, centrándose en la configuración de títulos e idiomas, la adición de encabezados de varios niveles y la creación de elementos de párrafo.
@@ -182,11 +175,3 @@ A estas alturas, ya deberías tener un buen dominio de la creación de PDF etiqu
 - [Acceso de prueba gratuito](https://releases.aspose.com/pdf/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

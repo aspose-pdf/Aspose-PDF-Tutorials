@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके वेब के लिए PDF दस्तावेज़ों को अनुकूलित कैसे करें: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -125,12 +118,3 @@ pdfDocument.Save(outputPath);
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF का उपयोग करके अपनी समझ को गहरा करने और अपने PDF अनुकूलन कौशल को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। अनुकूलन की शुभकामनाएँ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

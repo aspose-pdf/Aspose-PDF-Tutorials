@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 텍스트 검색 및 사각형 그리기
 
 ## 소개
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 이를 통해 Aspose.PDF 라이브러리 내의 클래스와 메서드에 더 쉽게 액세스하여 작업을 수행할 수 있습니다.
-
 
 이제 모든 것이 설정되었으니 PDF에서 텍스트를 검색하고 그 주위에 사각형을 그리는 과정을 관리 가능한 단계로 나누어 보겠습니다.
 
@@ -200,11 +193,3 @@ Console.WriteLine("\nRectangle drawn successfully on searched text.\nFile saved 
 
 ### .NET용 Aspose.PDF는 어디에서 다운로드할 수 있나요?
 Aspose 웹사이트에서 라이브러리를 다운로드할 수 있습니다. [여기](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

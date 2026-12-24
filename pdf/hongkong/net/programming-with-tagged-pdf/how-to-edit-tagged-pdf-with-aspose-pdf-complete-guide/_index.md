@@ -27,10 +27,6 @@ title: 如何使用 Aspose.Pdf 編輯已標記的 PDF – 完整指南
 url: /zh-hant/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 編輯已標記的 PDF – 完整指南
 
 有沒有想過 **如何編輯已標記的 PDF** 檔案而不破壞其結構？也許你需要插入隱藏備註、調整可存取性標記，或僅僅是為了符合規範而重新定位文字。無論是哪種情況，你都來對地方了。在本教學中，我們將以 **Aspose.Pdf** 為例，示範 *已標記 PDF 編輯* 的要點，同時保持文件的邏輯流程完整。
@@ -214,8 +210,3 @@ class TaggedPdfEditor
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

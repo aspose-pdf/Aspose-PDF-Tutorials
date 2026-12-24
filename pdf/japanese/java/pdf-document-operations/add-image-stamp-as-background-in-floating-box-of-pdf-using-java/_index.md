@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFのフローティングボックスに背景として画像スタンプを追加する
-
 
 ## 画像スタンプの紹介
 
@@ -114,11 +107,3 @@ Aspose.PDF for Java は、画像スタンプや PDF ドキュメントのカス�
 ### Aspose.PDF for Java のその他の例やドキュメントはどこで入手できますか?
 
 包括的なドキュメントと例は、Aspose.PDF for Java のドキュメント ページに記載されています。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

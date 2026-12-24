@@ -22,10 +22,6 @@ title: إضافة ترقيم بايتس في C# – دليل خطوة بخطوة
 url: /ar/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس في C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا كيف **تضيف ترقيم بايتس** إلى مستند Word دون أن تصيب نفسك بالصداع؟ لست وحدك. في العديد من المشاريع القانونية أو الامتثال، يحتاج كل صفحة إلى معرف فريد، والقيام بذلك يدويًا كالكابوس.  
@@ -183,8 +179,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذا مع معالج دفعي يمر عبر مجلد من الملفات، أو استكشف **إضافة أرقام صفحات مخصصة** في الرأس/التذييل لمظهر أكثر احترافية. في كلتا الحالتين، لديك أساس قوي لأي مهمة تقنية قانونية أو أتمتة امتثال.
 
 هل لديك أسئلة أو حالة استخدام مميزة؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

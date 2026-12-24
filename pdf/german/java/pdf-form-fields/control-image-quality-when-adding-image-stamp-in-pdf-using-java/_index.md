@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollieren Sie die Bildqualität beim Hinzufügen eines Bildstempels in PDF mit Java
-
 
 ## Einführung in die Steuerung der Bildqualität beim Hinzufügen eines Bildstempels in PDF mit Java
 
@@ -102,11 +95,3 @@ Sie können diesen Bildstempelprozess in Ihre Java-Anwendung integrieren, indem 
 ### Wo finde ich weitere Dokumentation zu Aspose.PDF für Java?
 
 Sie können sich auf die Aspose.PDF-Datei für die Java-Dokumentation beziehen. [Hier](https://reference.aspose.com/pdf/java/) für detaillierte Informationen zu seinen Funktionen und seiner Verwendung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

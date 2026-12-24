@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε προσβάσιμα PDF με ετικέτες χρησιμοποιώντας το Aspose.PDF για .NET: Βελτιώστε τους τίτλους, το εναλλακτικό κείμενο και τη διάταξη
 
 ## Εισαγωγή
@@ -202,11 +195,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/TH_out_movedspan.pdf");
 - [Απόδειξη με έγγραφα](https://reference.aspose.com/pdf/net/)
 - [Λήψη](https://releases.aspose.com/pdf/net/)
 - [Αγορά Άδειας Χρήσης](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

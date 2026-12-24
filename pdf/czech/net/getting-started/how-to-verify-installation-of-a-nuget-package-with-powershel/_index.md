@@ -23,10 +23,6 @@ title: Jak ověřit instalaci balíčku NuGet pomocí PowerShellu
 url: /cs/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ověřit instalaci NuGet balíčku pomocí PowerShell
 
 Ověřit instalaci NuGet balíčku v PowerShellu je běžný úkol pro správce Windows. Pokud jste se někdy ptali, zda se balíček skutečně nainstaloval ve vašem systému, tento průvodce vám přesně ukáže, jak instalaci ověřit – bez hádání.  
@@ -184,8 +180,3 @@ Nyní víte, **jak ověřit instalaci** libovolného NuGet balíčku pomocí Pow
 Co dál? Zkuste nahradit `Aspose.PDF` jinou knihovnou, experimentujte s `-Scope CurrentUser`, nebo vytvořte skript pro hromadnou instalaci několika balíčků na novém pracovním stanovišti. A pokud narazíte na podivnosti, pamatujte na výše uvedené tipy pro odstraňování problémů – zejména kontroly poskytovatele a ExecutionPolicy.
 
 Šťastné skriptování a ať jsou vaše instalace vždy ověřitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

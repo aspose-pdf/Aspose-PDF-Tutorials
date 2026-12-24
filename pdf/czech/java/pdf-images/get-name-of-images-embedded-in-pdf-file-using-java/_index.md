@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte název obrázků vložených do souboru PDF pomocí Javy
 
 ## Zavedení
@@ -106,11 +100,3 @@ Pokud narazíte na jakékoli problémy nebo máte dotazy ohledně používání 
 ### Je Aspose.PDF pro Javu zdarma k použití?
 
 Aspose.PDF pro Javu je komerční knihovna s bezplatnou zkušební verzí. Během zkušební doby si můžete prohlédnout její funkce a zvážit zakoupení licence pro další používání.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

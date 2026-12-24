@@ -22,10 +22,6 @@ title: Tạo thông báo toàn trang PDF – Hướng dẫn nhanh C#
 url: /vi/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo thông báo toàn trang PDF – Hướng dẫn nhanh C#
 
 Cần **tạo thông báo toàn trang PDF** nhanh chóng? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thêm một lớp phủ văn bản lớn lên bất kỳ trang PDF nào bằng C#.  
@@ -190,8 +186,3 @@ Bạn đã biết **cách tạo thông báo toàn trang PDF** bằng C# và Aspo
 Sẵn sàng cho thử thách tiếp theo? Hãy kết hợp kỹ thuật này với dữ liệu động—lấy văn bản thông báo từ cơ sở dữ liệu, áp dụng màu sắc khác nhau cho từng phòng ban, hoặc tạo hàng loạt PDF đã dán dấu song song. Khả năng là vô hạn, và mẫu mà bạn vừa học sẽ luôn hữu ích.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy nhấn thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận với các biến thể của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

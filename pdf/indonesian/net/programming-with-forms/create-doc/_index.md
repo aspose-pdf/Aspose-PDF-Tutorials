@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen
 
 ## Perkenalan
@@ -188,11 +182,3 @@ Kunjungi [forum dukungan](https://fatauum.aspose.com/c/pdf/10) or [Unduh](https:
 
 ### Bagaimana cara membeli Aspose.PDF?
 Anda dapat membeli perpustakaan langsung dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

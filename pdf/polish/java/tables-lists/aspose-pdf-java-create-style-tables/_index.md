@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i stylizowanie tabel w dokumencie PDF przy użyciu Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -212,11 +207,3 @@ A: Możesz dostosować obramowanie, odstępy między komórkami, wyrównanie tek
 
 **P5: Jak obsługiwać duże zbiory danych podczas tworzenia tabel w plikach PDF za pomocą Aspose.PDF dla Java?**
 A: Zoptymalizuj wydajność poprzez stronicowanie danych, jeśli to konieczne, i wykorzystaj efektywne techniki zarządzania pamięcią.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

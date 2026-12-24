@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tất cả văn bản khỏi PDF
 
 ## Giới thiệu
@@ -136,11 +130,3 @@ Có, bạn có thể thao tác hình ảnh trong PDF tương tự như văn bả
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?
 Bạn có thể lấy giấy phép tạm thời từ trang web của Aspose bằng cách nhấp vào liên kết này: [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

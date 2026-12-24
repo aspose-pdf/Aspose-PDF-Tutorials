@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Spasi Baris Dalam File PDF
 
 ## Perkenalan
@@ -154,11 +148,3 @@ Ya, untuk fungsionalitas penuh, Anda memerlukan lisensi, yang dapat Anda peroleh
 
 ### Bagaimana cara mengatur spasi baris untuk beberapa paragraf?  
 Anda dapat melamar `TextFormattingOptions` untuk masing-masing `TextFragment` atau `TextParagraph` untuk mengontrol spasi untuk beberapa baris atau paragraf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

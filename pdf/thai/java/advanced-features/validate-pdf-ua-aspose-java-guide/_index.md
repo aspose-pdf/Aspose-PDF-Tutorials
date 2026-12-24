@@ -70,12 +70,6 @@ url: /th/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบ PDF ด้วยใบอนุญาต Aspose PDF Java – คู่มือขั้นตอนต่อขั้นตอน
 
 ## บทนำ
@@ -231,17 +225,8 @@ Embark on your journey to PDF accessibility by leveraging Aspose.PDF for Java to
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง PDF ที่มีแท็กเพื่อการเข้าถึงด้วย Aspose.PDF for Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [วิธีส่งออก PDF เป็น XML ด้วย Aspose.PDF for Java: คู่มือฉบับสมบูรณ์](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [วิธีแปลง PDF เป็น XML ด้วย Aspose.PDF for Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

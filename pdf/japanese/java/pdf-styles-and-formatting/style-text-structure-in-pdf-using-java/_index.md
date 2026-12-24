@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して PDF のテキスト構造にスタイルを設定する
-
 
 ## 導入
 
@@ -211,11 +204,3 @@ PDF文書に透かしテキストを追加することで、透かしで保護�
 ### Aspose.PDF for Java の詳細情報やドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントは以下から参照できます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

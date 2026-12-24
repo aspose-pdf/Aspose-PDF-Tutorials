@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF se zarovnáním textu pro obsah řádků tabulky
 
 Aspose.PDF pro .NET poskytuje výkonné API pro programovou tvorbu, úpravu a manipulaci s PDF dokumenty. Tento příklad ukazuje, jak vygenerovat PDF soubor obsahující strukturovanou tabulku s 10 řádky a 3 sloupci. Každý řádek je dynamicky naplněn obsahem a tabulka je formátována se světle šedými okraji. Podrobný návod vás provede inicializací dokumentu, definováním tabulky, nastavením vlastností a konečným uložením výstupního PDF. Aspose.PDF pro .NET zjednodušuje generování PDF v aplikacích C#, takže je ideální pro automatizované generování sestav, vytváření faktur a prezentaci strukturovaných dat.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:  
 Chcete-li ve svém projektu použít Aspose.PDF pro .NET, postupujte takto:  
 
@@ -45,11 +34,3 @@ Chcete-li ve svém projektu použít Aspose.PDF pro .NET, postupujte takto:
 ## Pro více informací
 - Dokumentace: [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)  
 - Referenční informace k API: [Aspose.PDF pro referenční příručku k .NET API](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

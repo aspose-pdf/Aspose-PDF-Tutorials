@@ -57,10 +57,6 @@ title: C# में Aspose.Pdf.AI के साथ सारांश PDF कै
 url: /hi/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI के साथ C# में सारांश PDF कैसे बनाएं
 
 यदि आपको **सारांश PDF** फ़ाइलें स्वचालित रूप से बनानी हैं, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। Aspose.Pdf.AI का उपयोग करके आप **PDF का सारांश** बना सकते हैं, प्लेन‑टेक्स्ट सारांश प्राप्त कर सकते हैं, और एक नया PDF जनरेट कर सकते हैं जिसमें केवल सबसे महत्वपूर्ण जानकारी हो।
@@ -274,15 +270,9 @@ class Program
 
 हैप्पी कोडिंग, और भारी PDFs को संक्षिप्त, शेयर करने योग्य सारांशों में बदलने का आनंद लें!
 
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

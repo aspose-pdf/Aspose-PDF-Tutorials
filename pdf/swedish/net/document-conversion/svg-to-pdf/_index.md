@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG till PDF
 
 ## Introduktion
@@ -105,11 +99,3 @@ Aspose.PDF erbjuder en gratis provperiod, men för att få tillgång till alla f
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan få stöd från Aspose-communityn på deras [supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين نماذج PDF باستخدام JavaScript باستخدام Aspose.PDF لـ .NET
 ## مقدمة
 هل ترغب في إضافة تفاعلية إلى نماذج PDF باستخدام ميزات مثل التحقق من صحة الإدخال أو التنسيق المخصص؟ يواجه العديد من المطورين تحديات في تطبيق السلوكيات الديناميكية في حقول نماذج PDF. سيساعدك هذا الدليل على ضبط إجراءات JavaScript على حقول نماذج PDF باستخدام مكتبة Aspose.PDF for .NET القوية، مما يجعل مستنداتك أكثر تفاعلية وسهولة في الاستخدام.
@@ -153,11 +146,3 @@ doc.Save(outputPath + "/Restricted_out.pdf");
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: Ställ in PDF-marginaler och anpassa sidhuvuden/sidfot
 
 ## Introduktion
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Slutsats
 Den här guiden beskriver i detalj hur du ställer in sidmarginaler, lägger till sidhuvuden/sidfot och anpassar tabeller i PDF-filer med Aspose.PDF för .NET. Genom att följa dessa steg kan du förbättra dokumentlayouter och presentationen av ditt PDF-innehåll.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

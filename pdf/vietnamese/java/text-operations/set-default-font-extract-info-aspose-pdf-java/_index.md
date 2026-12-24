@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đặt Phông chữ Mặc định & Trích xuất Thông tin PDF Sử dụng Aspose.PDF Java
 
 ## Giới thiệu
@@ -89,11 +84,3 @@ Cuối cùng, hãy lưu tài liệu của bạn với các thiết lập đã c�
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/output_out.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

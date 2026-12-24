@@ -24,10 +24,6 @@ title: Jak renderować PDF w C# – Kompletny przewodnik po PNG, HTML i znakowan
 url: /pl/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderować PDF w C# – Kompletny przewodnik po PNG, HTML i Stemplowaniu
 
 Zastanawiałeś się kiedyś **jak renderować PDF** w aplikacji .NET bez utraty żadnego glifu? Może próbowałeś szybkiego `PdfRenderer` i zauważyłeś brakujące znaki, albo potrzebujesz wyraźnego PNG jako miniaturki, a wynik wygląda ząbkowanie. Z mojego doświadczenia wynika, że odpowiednia kombinacja opcji renderowania i obsługi czcionek decyduje o różnicy między zepsutym podglądem a obrazem piksel‑perfekcyjnym.  
@@ -271,8 +267,3 @@ A: Nieco, ponieważ Aspose skanuje każdy strumień czcionki. Kompromis zazwycza
 A: Oczywiście. Wystarczy iterować po `sourcePdf.Pages` i wywołać `pngDevice.Process(page, $"page{page.Number}.png")`. Pamiętaj o zwalnianiu każdej instancji `Document`, jeśli otwierasz je osobno.
 
 **Q: Co jeśli
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

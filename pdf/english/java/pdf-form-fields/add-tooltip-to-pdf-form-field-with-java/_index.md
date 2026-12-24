@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-form-fields/add-tooltip-to-pdf-form-field-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Tooltip to PDF Form Field with Java
-
 
 ## Introduction to Add Tooltip to PDF Form Field with Java
 
@@ -101,11 +94,3 @@ Tooltips are a standard PDF feature and are supported by most modern PDF viewers
 ### Can I add tooltips to non-form elements in a PDF?
 
 No, tooltips are typically associated with form fields in PDF documents. If you need to add tooltips to non-form elements, you may need to explore other PDF editing techniques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

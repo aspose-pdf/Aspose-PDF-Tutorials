@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrázku do PDF pomocí Javy
-
 
 ## Úvod do přidávání obrázků do PDF pomocí Javy
 
@@ -118,11 +111,3 @@ Aspose.PDF pro Javu podporuje širokou škálu obrazových formátů, včetně P
 ### Mohu přidat obrázky na konkrétní místa na stránce PDF?
 
 Ano, můžete určit přesnou polohu obrázku na stránce PDF nastavením horního a levého okraje, jak je znázorněno v kroku 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

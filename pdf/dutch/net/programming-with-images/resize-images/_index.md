@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen in PDF-bestand formaat wijzigen
 
 ## Invoering
@@ -167,11 +161,3 @@ Nee, Aspose.PDF is beschikbaar voor verschillende platforms, waaronder Java en A
 
 ### Waar kan ik ondersteuning krijgen voor problemen met Aspose.PDF?
 Ondersteuning vind je op het Aspose forum [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

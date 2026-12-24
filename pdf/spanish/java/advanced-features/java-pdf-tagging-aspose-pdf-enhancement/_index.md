@@ -147,13 +147,6 @@ url: /es/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Implementando etiquetado de PDF en Java con Aspose.PDF: mejorar la accesibilidad
 
 ## Introducción
@@ -369,10 +362,3 @@ Siguiendo esta guía, ahora sabe **cómo etiquetar PDF en Java** y puede ofrecer
 - [Crear y gestionar PDFs etiquetados usando Aspose.PDF para Java: mejorar la accesibilidad en sus documentos](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Crear PDF accesible con contenido etiquetado en Java usando Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Cómo comprobar la accesibilidad de PDF con Aspose.PDF Java para cumplimiento PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

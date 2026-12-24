@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering PDF Annotation Handling with Aspose.PDF Java: A Comprehensive Guide
 
 ## Introduction
@@ -186,11 +181,3 @@ By now, you should have a solid understanding of how to open and loop through PD
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering PDF manipulation with Aspose.PDF in Java and unlock the full potential of your document management solutions!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

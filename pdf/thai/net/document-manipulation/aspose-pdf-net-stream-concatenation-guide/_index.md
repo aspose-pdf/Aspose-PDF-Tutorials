@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเชื่อมโยงสตรีม PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -157,12 +150,3 @@ A5: สำรวจไลบรารีที่ครอบคลุมขอ�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 เมื่อปฏิบัติตามคู่มือนี้แล้ว คุณควรมีโซลูชันที่แข็งแกร่งสำหรับการต่อไฟล์ PDF โดยใช้สตรีมด้วย `Aspose.PDF for .NET`. สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

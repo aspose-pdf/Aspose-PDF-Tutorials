@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mise en forme du texte dans les PDF balisés avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -163,11 +156,3 @@ Nous vous encourageons à tester la solution présentée aujourd'hui dans vos pr
 - **Achat**: Achetez une licence via [Portail d'achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Commencez par un essai gratuit via [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**:Obtenez un permis temporaire à [Licences temporaires Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

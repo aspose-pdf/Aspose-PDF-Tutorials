@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновить закладки в PDF-файле
 
 ## Введение
@@ -127,11 +121,3 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 
 ### Нужна ли мне лицензия для использования Aspose.PDF для .NET?  
 Да, вам понадобится лицензия для использования в производстве. Однако вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) для целей разработки или использования [бесплатная пробная версия](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

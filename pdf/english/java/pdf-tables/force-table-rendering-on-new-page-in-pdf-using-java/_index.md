@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-tables/force-table-rendering-on-new-page-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Force Table Rendering on New Page in PDF using Java
-
 
 ## Introduction to Force Table Rendering on New Page in PDF using Java
 
@@ -132,11 +125,3 @@ Yes, Aspose.PDF for Java is suitable for large-scale PDF generation and offers f
 ### Can I force page breaks at specific points in the PDF document?
 
 Yes, you can force page breaks at specific points in the PDF document by manipulating the `IsInNewPage` property as demonstrated in this article.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

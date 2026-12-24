@@ -54,10 +54,6 @@ url: /zh/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf accessibility – 使用 Aspose.PDF for Java 创建带标签的 PDF
 
 ## 介绍
@@ -261,10 +257,3 @@ A: 可以。该库可与 Spring、Apache POI、PDFBox 等框架良好配合，�
 - [使用 Aspose.PDF for Java 创建和管理带标签的 PDF：提升文档可访问性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 创建带图像的可访问 PDF：完整的带标签 PDF 创建指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 创建可访问的带标签表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

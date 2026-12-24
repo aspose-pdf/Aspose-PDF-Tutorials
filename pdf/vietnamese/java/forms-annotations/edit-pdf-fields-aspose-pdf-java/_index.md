@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chỉnh sửa các trường PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ Bây giờ bạn đã có nền tảng vững chắc khi sử dụng Aspose.PDF 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với kiến thức này và các tài nguyên được cung cấp, bạn sẽ được trang bị đầy đủ để xử lý các tác vụ thao tác PDF trong ứng dụng Java của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

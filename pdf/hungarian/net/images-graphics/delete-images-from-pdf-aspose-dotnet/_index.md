@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek törlése PDF-ből az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Igen, az Aspose.PDF felhőalapú API-kat kínál, amelyek lehetővé teszik az i
 - **Támogatás**: [Látogassa meg az Aspose fórumot](https://forum.aspose.com/c/pdf/10)
 
 Ezt az útmutatót követve jó úton haladsz a PDF-ekből való képtörlés elsajátításában az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

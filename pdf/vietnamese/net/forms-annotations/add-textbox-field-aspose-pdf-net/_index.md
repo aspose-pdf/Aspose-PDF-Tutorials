@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm trường TextBox bằng Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -168,12 +161,3 @@ Bạn đã sẵn sàng dùng thử chưa? Hãy tìm hiểu tài liệu Aspose.PD
 - **Dùng thử miễn phí và Giấy phép tạm thời:** Bắt đầu với bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời thông qua [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/)
 
 Hãy bắt đầu làm chủ việc thao tác PDF với Aspose.PDF cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

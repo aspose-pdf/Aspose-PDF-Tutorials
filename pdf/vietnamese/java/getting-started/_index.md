@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Hướng dẫn bắt đầu cho các nhà phát triển Java
 
 Bắt đầu hành trình của bạn với các hướng dẫn Aspose.PDF thiết yếu này hướng dẫn bạn cài đặt, cấu hình cấp phép và tạo tài liệu PDF đầu tiên của bạn trong Java. Các hướng dẫn thân thiện với người mới bắt đầu của chúng tôi trình bày cách thiết lập môi trường phát triển của bạn, khởi tạo thư viện Aspose.PDF và thực hiện các thao tác PDF cơ bản. Làm theo các hướng dẫn này để nhanh chóng nắm vững những điều cơ bản và chuẩn bị cho các tác vụ thao tác PDF nâng cao hơn trong các ứng dụng Java của bạn.
@@ -32,11 +27,3 @@ Tìm hiểu cách triển khai giấy phép Aspose.PDF và Aspose.Words trong Ja
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

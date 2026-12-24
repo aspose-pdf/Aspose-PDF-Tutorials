@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerdeki Filigranları Sayma: Adım Adım Kılavuz
 
 ## giriiş
@@ -178,12 +171,3 @@ A5: Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Ayrı
 - **Destek Forumları:** https://forum.aspose.com/c/pdf/10
 
 Bu çözümü bugün projelerinize uygulayın ve belge yönetim sürecinizi daha önce hiç olmadığı kadar kolaylaştırın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

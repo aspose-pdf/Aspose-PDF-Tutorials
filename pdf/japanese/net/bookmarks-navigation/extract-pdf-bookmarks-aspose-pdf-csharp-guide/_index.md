@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# で Aspose.PDF を使用して PDF ブックマークを抽出する: ステップバイステップ ガイド
 
 ## 導入
@@ -161,12 +154,3 @@ Aspose.PDF は、.NET Standard および Java、C++ などのさまざまな言�
 - **無料トライアル**： [Aspose.PDFを無料でお試しください](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horisontellt och vertikalt radioknappar
 
 ## Introduktion
@@ -141,11 +135,3 @@ Absolut! Aspose.PDF stöder olika formulärelement, inklusive textfält, kryssru
 
 ### Var kan jag köpa Aspose.PDF för .NET?
 Du kan köpa Aspose.PDF för .NET från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

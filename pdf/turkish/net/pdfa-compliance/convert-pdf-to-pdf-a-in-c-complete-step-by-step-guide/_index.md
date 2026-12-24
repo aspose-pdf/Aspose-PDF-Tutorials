@@ -24,10 +24,6 @@ title: C#'ta PDF'yi PDF/A'ya Dönüştür – Tam Adım Adım Kılavuz
 url: /tr/net/pdfa-compliance/convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi C#'ta PDF/A'ya Dönüştür – Tam Adım‑Adım Kılavuz
 
 Sonsuz belgeler arasında dolaşmadan **PDF'yi PDF/A'ya dönüştürmek** nasıl mümkün olur diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, sıradan PDF'leri arşiv‑hazır PDF/A dosyalarına dönüştürmek için güvenilir bir yol arıyor ve iyi haber şu ki Aspose.Pdf bunu şaşırtıcı derecede zahmetsiz hale getiriyor. Bu öğreticide ayrıca hâlâ akılda kalan “**PDF/A nasıl dönüştürülür**” sorusuna yanıt verecek ve C# projenizde **PDF/A dönüşümünü nasıl etkinleştirirsiniz** göstereceğiz.
@@ -212,8 +208,3 @@ Artık bu mantığı web API'lerine, arka plan hizmetlerine veya hatta Azure Fun
 Özel bir kullanım durumunuz mu var—belki **XMP metadata**'yı korumanız ya da **PDF/A‑3 eklerini** gömmeniz gerekiyor? Bir yorum bırakın, bu senaryoları birlikte inceleyeceğiz.
 
 *Kodlamanız keyifli olsun, ve arşivleriniz sonsuza kadar okunabilir kalsın!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

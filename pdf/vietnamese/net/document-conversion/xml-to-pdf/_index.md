@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML sang PDF
 
 ## Giới thiệu
@@ -141,11 +135,3 @@ Có, Aspose.PDF hỗ trợ chuyển đổi nhiều định dạng như HTML, hì
 
 ### Tôi phải xử lý các tệp XML lớn như thế nào?
 Đối với các tệp XML lớn, bạn có thể sử dụng các tính năng quản lý bộ nhớ hiệu quả của Aspose.PDF và xử lý XML theo từng phân đoạn để tránh các vấn đề về hiệu suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

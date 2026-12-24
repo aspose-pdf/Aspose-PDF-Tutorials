@@ -20,10 +20,6 @@ title: C#でベーツ番号付けを追加 – ステップバイステップガ
 url: /ja/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でベーツ番号を追加する – ステップバイステップガイド
 
 Word 文書に **ベーツ番号** を追加したいけど、手間がかかって困っていませんか？ 法務やコンプライアンスのプロジェクトでは、ページごとにユニークな識別子が必要になることが多く、手作業で行うのは大変です。  
@@ -181,8 +177,3 @@ A: もちろんです。番号付与後に `document.Save("output.pdf")` とす�
 次のステップに挑戦してみませんか？ フォルダー内の複数ファイルを一括処理するバッチプロセッサと組み合わせたり、ヘッダー/フッターに **カスタムページ番号を追加** してより洗練されたレイアウトを実現したりしてください。どちらにしても、法務テックやコンプライアンス自動化タスクの強固な基盤が手に入ります。
 
 質問や面白いユースケースがあればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

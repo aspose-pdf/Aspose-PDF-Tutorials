@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ों में बुकमार्क बनाएं
-
 
 ## परिचय
 
@@ -107,11 +100,3 @@ pdfDocument.save("output.pdf");
 ### मैं अधिक दस्तावेज और उदाहरण कहां पा सकता हूं?
 
 आप Aspose प्रलेखन साइट पर व्यापक प्रलेखन और उदाहरणों की एक विस्तृत श्रृंखला तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/)यह Java के लिए Aspose.PDF में महारत हासिल करने के लिए एक मूल्यवान संसाधन है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

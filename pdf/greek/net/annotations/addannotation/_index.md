@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίου PDF
 
 ## Εισαγωγή
@@ -134,11 +128,3 @@ Console.WriteLine("\nAnnotation added successfully.\nFile saved at " + dataDir);
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.PDF για .NET;
 Ναι, για να ξεκλειδώσετε όλες τις λειτουργίες και να αποφύγετε τυχόν περιορισμούς, θα χρειαστείτε ένα [άδεια](https://purchase.aspose.com/buy)Μπορείτε επίσης να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για αξιολόγηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

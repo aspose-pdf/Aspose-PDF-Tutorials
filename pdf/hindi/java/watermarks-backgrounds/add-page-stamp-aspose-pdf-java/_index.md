@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF में पेज स्टैम्प कैसे जोड़ें
 
 ## अपने PDF दस्तावेज़ों में आसानी से पेज स्टैम्प जोड़ें
@@ -177,11 +172,3 @@ Aspose.PDF का उपयोग करके PDF के साथ काम �
 - मुफ्त परीक्षण: [यहाँ से शुरू](https://releases.aspose.com/pdf/java/)
 - अस्थायी लाइसेंस: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - सहयता मंच: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

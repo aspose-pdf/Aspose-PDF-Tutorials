@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il bordo nel PDF nella tabella
 
 ## Introduzione
@@ -184,11 +178,3 @@ Sì! Puoi creare e aggiungere tutte le tabelle che desideri nella stessa pagina 
 
 ### Esiste un modo per applicare stili alle celle della tabella?  
 Certamente! Puoi impostare varie proprietà come il colore di sfondo, lo stile del testo e l'allineamento su `Cell` oggetto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

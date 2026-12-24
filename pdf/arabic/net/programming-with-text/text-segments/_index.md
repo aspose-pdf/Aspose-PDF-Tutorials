@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أجزاء النص في ملف PDF
 
 ## مقدمة
@@ -147,11 +141,3 @@ Aspose.PDF هي مكتبة قوية لإنشاء ملفات PDF ومعالجته
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.PDF؟
 يمكنك شراء ترخيص [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

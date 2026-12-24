@@ -23,10 +23,6 @@ title: Add page numbers pdf with C# – Full Step‑by‑Step Guide
 url: /net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add page numbers pdf with C# – Complete Programming Tutorial
 
 Ever needed to **add page numbers pdf** files but weren’t sure where to start? You’re not the only one—developers constantly ask how to stamp numbers, footers, or even a Bates‑style identifier on every page of a PDF.  
@@ -142,7 +138,6 @@ foreach (Page page in pdfDocument.Pages)
 }
 ```
 
-
 ## Save the PDF and verify results
 
 After stamping, the final step is to write the changes back to disk. The `Save` call we placed earlier does the heavy lifting, but let’s add a quick verification snippet that opens the new file and prints how many pages were processed.
@@ -232,8 +227,3 @@ We’ve covered everything you need to **add page numbers pdf** files using Aspo
 Next, you might want to explore more advanced scenarios—like pulling the footer text from a database, applying different fonts per section, or generating a separate index PDF that lists all Bates numbers. All of those extensions build on the same core ideas we’ve shown here, so you’re well‑positioned to expand the solution as your requirements grow.  
 
 Give it a try, tweak the styling, and let me know in the comments how it worked for you. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-eigenschappen ophalen
 
 ## Invoering
@@ -149,11 +143,3 @@ kunt het Aspose-forum bezoeken voor ondersteuning, waar u vragen kunt stellen ov
 
 ### Is er een tijdelijke licentie beschikbaar?  
 Ja, u kunt een tijdelijke vergunning ter evaluatie aanvragen door naar [deze link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

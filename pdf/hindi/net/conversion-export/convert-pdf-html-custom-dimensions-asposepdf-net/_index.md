@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF पृष्ठ आयाम कैसे सेट करें और HTML में कनवर्ट करें
 
 ## परिचय
@@ -205,11 +198,3 @@ exportDoc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedWithBorders_out.html", htmlOption
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें या अस्थायी लाइसेंस का अनुरोध करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 इस ट्यूटोरियल का उद्देश्य आपको अपनी परियोजनाओं में .NET के लिए Aspose.PDF का प्रभावी ढंग से लाभ उठाने के लिए आवश्यक ज्ञान और उपकरण प्रदान करना है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

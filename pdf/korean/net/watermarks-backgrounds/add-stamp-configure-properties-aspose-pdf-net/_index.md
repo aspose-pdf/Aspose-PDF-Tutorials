@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 스탬프를 추가하고 문서 속성을 구성하는 방법
 
 ## 소개
@@ -182,11 +175,3 @@ pdfDocument.Save(outputPath);
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/).
 - **임시 면허**: 평가를 위한 임시 라이센스를 얻으십시오. [임시 라이센스를 Aspose합니다](https://purchase.aspose.com/temporary-license/).
 - **지원하다**도움이 필요하신가요? Aspose 지원 포럼을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

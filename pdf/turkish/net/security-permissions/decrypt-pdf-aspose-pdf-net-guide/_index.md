@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'leri Nasıl Şifrelersiniz: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -156,12 +149,3 @@ Becerilerinizi daha da geliştirmek için Aspose.PDF'nin şifreleme, açıklama 
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu öğreticiyi yararlı bulduğunuzu umuyoruz. Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa, destek forumundan bize ulaşmaktan çekinmeyin! İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

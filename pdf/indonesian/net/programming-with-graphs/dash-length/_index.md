@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panjang Garis
 
 ## Perkenalan
@@ -150,11 +144,3 @@ Anda dapat mengakses dukungan melalui [Forum Aspose](https://forum.aspose.com/c/
 
 ### Di mana saya dapat membeli lisensi Aspose.PDF untuk .NET?
 Anda dapat membeli lisensi [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

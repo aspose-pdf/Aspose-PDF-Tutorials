@@ -7,12 +7,6 @@ weight: 70
 url: /net/programming-with-bookmarks/get-bookmarks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Bookmarks In PDF File
 
 ## Introduction
@@ -114,11 +108,3 @@ You can request a temporary license [here](https://purchase.aspose.com/temporary
 
 ### Is it possible to buy Aspose.PDF?
 Yes, you can purchase Aspose.PDF from their website [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

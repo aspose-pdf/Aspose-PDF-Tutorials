@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea PDF strutturati con interruzioni di pagina automatiche in .NET utilizzando Aspose.PDF
 
 ## Introduzione
@@ -195,11 +188,3 @@ Pronti a implementare questa soluzione? Approfondite la questione consultandoci.
 - [Accesso di prova gratuito](https://releases.aspose.com/pdf/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,23 +65,11 @@ og_description: Säkra din PDF genom att lägga till både användar‑ och äga
 og_image_alt: Guide som visar hur man krypterar en PDF med användar‑ och ägarlösenord med AES‑256 i Aspose.PDF för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera PDF med användar‑ och ägarlösenord med Aspose.PDF för .NET
 Den här handledningen guidar dig genom att ladda en befintlig PDF med Aspose.PDF, tillämpa behörighetsrestriktioner och säkra dokumentet genom att kryptera det med både ett användar‑ (klient) och ett ägar‑ (admin) lösenord med AES‑256‑algoritmen, innan den skyddade filen sparas.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -119,12 +107,3 @@ A: Användarlösenordet (`clientPwd`) krävs för att öppna PDF‑filen och ver
 
 **Q: Vad händer om jag använder samma sträng för både klient‑ och admin‑lösenorden?**  
 A: PDF‑filen kommer fortfarande att vara krypterad, men skillnaden mellan användar‑ och ägarrättigheter försvinner; den som känner till det enda lösenordet får full åtkomst, vilket i praktiken gör behörighetsinställningarna meningslösa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar diferentes encabezados a un archivo PDF
 
 ## Introducción
@@ -149,11 +143,3 @@ Puedes utilizar `VerticalAlignment.Center` Para ello, asegúrese de que esté pe
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.PDF?  
 Puedes consultar el [documentación](https://reference.aspose.com/pdf/net/) para guías detalladas y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

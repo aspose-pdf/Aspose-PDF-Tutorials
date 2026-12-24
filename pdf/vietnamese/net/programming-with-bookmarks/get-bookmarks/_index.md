@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Dấu trang trong Tệp PDF
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.as
 
 ### Tôi có thể mua Aspose.PDF không?
 Có, bạn có thể mua Aspose.PDF từ trang web của họ [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

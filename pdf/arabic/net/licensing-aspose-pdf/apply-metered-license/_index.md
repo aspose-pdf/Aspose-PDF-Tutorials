@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين مفاتيح الترخيص المقاسة في ملف PDF
 
 ## مقدمة
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### هل يمكنني التبديل بين أنواع التراخيص المختلفة في Aspose.PDF؟  
 نعم، يسمح لك Aspose.PDF بالتبديل بين أنواع التراخيص المختلفة (مثل العادية والمقاسة) من خلال تكوين مفاتيح الترخيص المناسبة في تطبيقك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

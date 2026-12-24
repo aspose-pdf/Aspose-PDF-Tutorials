@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat PDF soubory pomocí Aspose.PDF v .NET
 
 ## Zavedení
@@ -158,11 +151,3 @@ Zkontrolujte podrobnosti chybové zprávy, kde najdete vodítka k tomu, co se po
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto komplexního průvodce byste nyní měli mít znalosti a dovednosti potřebné k efektivnímu přidávání PDF souborů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

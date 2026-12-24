@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή κειμένου χρησιμοποιώντας παράγραφο σε αρχείο PDF
 
 ## Εισαγωγή
@@ -180,11 +174,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated2_out.pdf");
 
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να αγοράσετε μια προσωρινή άδεια από [Ιστότοπος του Aspose](https://purchase.aspose.com/temporary-license/) για να δοκιμάσετε όλες τις δυνατότητες της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

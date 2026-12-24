@@ -79,23 +79,11 @@ og_description: Λάβετε μια σαφή αναφορά JSON και ένα �
 og_image_alt: Οδηγός που δείχνει πώς να συγκρίνετε φόρμες PDF και να παράγετε μια αναφορά JSON diff και ένα οπτικό diff πλευρά-προς-πλευρά χρησιμοποιώντας το Aspose.Pdf για .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγκρίνετε φόρμες PDF και δημιουργήστε JSON & οπτικό Diff χρησιμοποιώντας το Aspose.Pdf για .NET
 Αυτό το σεμινάριο δείχνει πώς να συγκρίνετε δύο έγγραφα PDF που περιέχουν πεδία φόρμας με το Aspose.Pdf για .NET. Αξιολογεί αυτόματα τις τιμές κάθε πεδίου, παράγει μια λεπτομερή αναφορά JSON για τυχόν διαφορές και δημιουργεί ένα οπτικό PDF diff πλευρά-προς-πλευρά ώστε να βλέπετε τις αλλαγές με μια ματιά.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -133,12 +121,3 @@ A: Βεβαιωθείτε ότι τα αρχεία έχουν φορτωθεί �
 
 **Q: Θα διατηρήσει το PDF diff πλευρά-προς-πλευρά τα αρχικά πεδία φόρμας;**  
 A: Το οπτικό diff που δημιουργείται από τη `SideBySidePdfComparer.Compare` είναι ένα νέο έγγραφο που εμφανίζει τις διαφορές πλευρά-προς-πλευρά και δεν διατηρεί τα διαδραστικά πεδία φόρμας από τα πηγαία PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

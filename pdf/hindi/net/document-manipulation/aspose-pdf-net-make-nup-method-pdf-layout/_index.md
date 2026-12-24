@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # कुशल PDF लेआउट के लिए Aspose.PDF .NET की MakeNUp विधि में महारत हासिल करना
 
 ## परिचय
@@ -151,11 +144,3 @@ pdfEditor.Dispose();
 - **खरीदना:** पूर्ण सुविधा तक पहुंच के लिए लाइसेंस प्राप्त करें [Aspose की खरीद साइट](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** सुविधाओं का मूल्यांकन करने के लिए नि:शुल्क परीक्षण के साथ शुरुआत करें [डाउनलोड पृष्ठ](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस:** इसके माध्यम से अस्थायी लाइसेंस प्राप्त करें [जोड़ना](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

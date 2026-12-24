@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la larghezza della tabella nel file PDF
 
 ## Introduzione
@@ -140,11 +134,3 @@ Per qualsiasi domanda o problema, puoi contattare [Forum di supporto di Aspose](
 
 ### Quali sono i requisiti di sistema per Aspose.PDF?  
 È necessario un ambiente di sviluppo compatibile con .NET. I requisiti specifici sono disponibili su [Pagina di documentazione di Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

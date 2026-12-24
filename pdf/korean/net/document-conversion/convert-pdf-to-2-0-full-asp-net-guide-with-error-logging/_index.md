@@ -55,10 +55,6 @@ title: PDF를 2.0으로 변환 – 오류 로깅이 포함된 전체 ASP.NET 가
 url: /ko/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF를 2.0으로 변환 – 완전한 ASP.NET 튜토리얼
 
 PDF 파일을 최신 PDF 2.0 표준으로 품질 손실 없이 변환하는 방법이 궁금하셨나요? ASP.NET 애플리케이션에서 문서를 다루고 있다면 답은 바로 여기 있습니다. 이 가이드에서는 PDF를 2.0으로 변환하고, 이어서 PDF/A‑4 준수로 업그레이드하며, 변환 중 발생한 문제를 XML 로그에 기록하고, 마지막으로 **PDF 문서 저장**을 디스크에 수행하는 과정을 Aspose.Pdf를 사용해 단계별로 안내합니다.
@@ -257,8 +253,3 @@ A: `PdfProcessor` 를 서비스로 주입하고, 액션 메서드 안에서 `Con
 - [Aspose.PDF for .NET를 사용하여 PDF를 XML로 변환하는 방법: 단계별 가이드](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Aspose.PDF for .NET를 사용하여 PDF 페이지를 이미지로 변환하는 방법 (단계별 가이드)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [Aspose.PDF for .NET를 사용하여 PDF를 TIFF로 변환하는 방법: 단계별 가이드](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

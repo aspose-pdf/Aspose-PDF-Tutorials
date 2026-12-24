@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar string HTML usando DOM em Java
-
 
 # Introdução
 Neste tutorial, exploraremos como adicionar strings HTML a documentos PDF usando a biblioteca Aspose.PDF para Java. O Aspose.PDF é uma ferramenta poderosa para trabalhar com arquivos PDF em aplicativos Java. Adicionar conteúdo HTML a um PDF pode ser útil em cenários em que você deseja incluir texto dinâmico ou formatado no seu documento PDF. Vamos orientá-lo no processo com exemplos de código, então vamos começar.
@@ -89,11 +82,3 @@ Se você tiver alguma dúvida ou precisar de mais assistência, sinta-se à vont
 
 ### Posso adicionar imagens junto com conteúdo HTML no PDF?
    Sim, você pode incluir imagens no conteúdo HTML, e o Aspose.PDF as renderizará no documento PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

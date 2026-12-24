@@ -77,10 +77,6 @@ title: Validate PDF Signatures with Aspose.PDF for .NET in C#
 url: /net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validate PDF Signatures with Aspose.PDF for .NET in C#
 
 If you need to **validate PDF** files that contain digital signatures, this guide gives you a complete, ready‑to‑run solution. You’ll learn how to **verify PDF digital signature**, retrieve the specific signature object, and extract useful information after validation—all with the Aspose.PDF for .NET library.
@@ -238,9 +234,3 @@ You now know **how to validate pdf** files with Aspose.PDF for .NET, how to **re
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

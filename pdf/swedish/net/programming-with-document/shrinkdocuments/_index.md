@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krymp PDF-dokument
 
 ## Introduktion
@@ -29,7 +23,6 @@ Innan vi går in på det grundläggande, låt oss se till att du har allt du beh
 4. Exempel-PDF: Du behöver också en exempel-PDF-fil att arbeta med. I den här handledningen använder vi "ShrinkDocument.pdf".
 
 När du har allt detta är du redo att börja koda!
-
 
 ## Importera paket
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 De `"YOUR DOCUMENT DIRECTORY"` är bara en platsmarkör. Ersätt den med den faktiska sökvägen där ditt PDF-dokument är lagrat.
 
 Genom att ange sökvägen till filen säkerställer du att programmet vet var det dokument du vill krympa finns. Utan detta vet programmet inte vilken fil som ska optimeras.
-
 
 ## Steg 2: Öppna PDF-dokumentet
 
@@ -124,11 +116,3 @@ Absolut! Du kan loopa igenom en katalog med PDF-filer och tillämpa optimeringsm
 
 ### Finns det ett sätt att krympa PDF-filer ytterligare om den här metoden inte minskar storleken tillräckligt?
 Ja, du kan minska filstorleken ytterligare genom att komprimera bilder, minska upplösningen eller ta bort onödiga metadata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

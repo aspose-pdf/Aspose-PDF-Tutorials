@@ -36,10 +36,6 @@ title: C#'ta Aspose.Pdf.AI ile PDF'yi özet olarak nasıl dönüştürürsünüz
 url: /tr/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI ile C#'ta PDF'yi özetle dönüştürme
 
 Eğer **PDF'yi özet olarak dönüştürmeniz** gerekiyorsa, bu kılavuz size eksiksiz, çalıştırılabilir bir çözüm gösterir. **Büyük PDF** belgelerini **özetlemeyi**, **özeti PDF olarak kaydetmeyi** ve Aspose.Pdf.AI SDK for .NET kullanarak **özet yardımcı programı oluşturmayı** göreceksiniz.
@@ -194,8 +190,3 @@ Aşağıdaki kılavuzlar, bu rehberde gösterilen tekniklere dayanan ve yakında
 - [Aspose.PDF for .NET ile MHT Dosyalarını PDF'ye Dönüştürme - Adım Adım Kılavuz](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET ile CGM Dosyalarını PDF'ye Dönüştürme](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Aspose.PDF for .NET ile CGM Dosyalarını PDF'ye Dönüştürme: Geliştirici Kılavuzu](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

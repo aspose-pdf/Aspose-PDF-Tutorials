@@ -64,10 +64,6 @@ title: Tambahkan Kotak Teks ke Formulir PDF – Panduan Lengkap C#
 url: /id/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Kotak Teks ke Form PDF – Panduan Lengkap C#
 
 Pernahkah Anda perlu **menambahkan kotak teks ke form PDF** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda bukan satu-satunya. Baik Anda sedang membangun pengumpul umpan balik, portal penandatanganan kontrak, atau bidang komentar sederhana, kotak teks yang dapat diisi adalah solusi utama. Dalam panduan ini kami akan menjelaskan langkah‑langkah tepat untuk **membuat kotak teks PDF yang dapat diisi** dan juga menjawab pertanyaan umum **cara menambahkan bidang komentar PDF** menggunakan Aspose.PDF untuk .NET.
@@ -267,8 +263,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Menambahkan Bidang TextBox dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Cara Menambahkan dan Mengekstrak Bidang Form PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Cara Menambahkan Tooltip ke Teks PDF Menggunakan Aspose.PDF untuk .NET (Form & Anotasi)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

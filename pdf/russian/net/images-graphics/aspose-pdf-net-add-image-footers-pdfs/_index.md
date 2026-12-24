@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить нижние колонтитулы изображений в PDF-файлы с помощью Aspose.PDF .NET в C#
 
 ## Введение
@@ -171,12 +164,3 @@ fileStamp.Close();
 - **Форум поддержки**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Надеемся, этот урок оказался для вас полезным. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

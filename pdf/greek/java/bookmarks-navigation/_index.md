@@ -51,11 +51,6 @@ url: /el/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε σελιδοδείκτες PDF σε Java με το Aspose.PDF
 
 Η προσθήκη σελιδοδεικτών PDF προγραμματιστικά σας επιτρέπει να μετατρέψετε ένα στατικό έγγραφο σε έναν διαδραστικό, εύκολο στην πλοήγηση πόρο. Σε αυτόν τον οδηγό θα μάθετε **πώς να προσθέσετε σελιδοδείκτες PDF** χρησιμοποιώντας το Aspose.PDF for Java, να δημιουργήσετε Πίνακα Περιεχομένων (TOC), να επεξεργαστείτε τις προτιμήσεις προβολής και να αποθηκεύσετε το ενημερωμένο αρχείο — όλα χωρίς χειροκίνητη επεξεργασία ή εργαλεία τρίτων.
@@ -154,11 +149,3 @@ A: Μία άδεια καλύπτει όλες τις εφαρμογές στο�
 - [Πώς να ενημερώσετε σελιδοδείκτες PDF χρησιμοποιώντας το Aspose.PDF for Java API: Οδηγός βήμα‑βήμα](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Δημιουργία Πίνακα Περιεχομένων (TOC) σε PDF χρησιμοποιώντας το Aspose.PDF for Java: Οδηγός προγραμματιστή](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Ανάκτηση σελιδοδεικτών PDF Java με Aspose.PDF – Πλήρης οδηγός](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

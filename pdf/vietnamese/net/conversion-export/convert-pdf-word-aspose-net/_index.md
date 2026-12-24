@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang Word bằng Aspose.PDF .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -188,12 +181,3 @@ Hướng dẫn này cung cấp hướng dẫn từng bước để chuyển đ�
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/pdf/net/)
 
 Hãy tự tin bắt đầu hành trình chỉnh sửa PDF của bạn bằng cách tận dụng các tính năng mạnh mẽ của Aspose.PDF dành cho .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

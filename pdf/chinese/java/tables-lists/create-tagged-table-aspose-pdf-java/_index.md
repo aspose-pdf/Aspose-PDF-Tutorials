@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 在 PDF 中创建可访问的标签表
 
 创建可访问的文档对于确保所有用户（无论能力如何）都能有效地与您的内容进行交互至关重要。本教程将指导您使用强大的 Aspose.PDF for Java 库在带标签的 PDF 中创建和配置表格。通过以下步骤，您将学习如何在利用 Aspose.PDF 强大功能的同时增强文档的可访问性。
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## 结论
 
 通过本教程，您学习了如何使用 Aspose.PDF for Java 在 PDF 中创建可访问的标签表。此过程不仅可以增强文档的可用性，还可以确保符合可访问性标准。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

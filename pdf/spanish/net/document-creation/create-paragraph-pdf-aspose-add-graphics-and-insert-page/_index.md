@@ -35,10 +35,6 @@ title: 'Crear párrafo PDF Aspose: agregar gráficos e insertar página'
 url: /es/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear párrafo PDF aspose: agregar gráficos e insertar página
 
 Si necesitas **crear párrafo PDF aspose** mientras trabajas con PDFs existentes, esta guía te muestra exactamente cómo. Verás cómo agregar gráficos pdf, agregar un párrafo a una página pdf y acceder a una página pdf específica en solo unas pocas líneas de C#.
@@ -178,8 +174,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

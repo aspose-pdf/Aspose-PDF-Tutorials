@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur PDF
-
 
 ## Jelajahi Dasar-dasar Struktur PDF
 
@@ -44,11 +37,3 @@ Pelajari cara membuat PDF bertag di Java dengan Aspose.PDF untuk Java. Panduan l
 Kuasai Elemen Struktur Blok Teks PDF di Java - Panduan Langkah demi Langkah menggunakan Aspose.PDF untuk Java.
 ### [Elemen Struktur Teks dalam PDF menggunakan Java](./text-structure-elements-in-pdf-using-java/)
 Pelajari cara memanipulasi struktur teks PDF di Java menggunakan Aspose.PDF untuk Java. Jelajahi panduan langkah demi langkah dengan kode sumber untuk penanganan teks PDF yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

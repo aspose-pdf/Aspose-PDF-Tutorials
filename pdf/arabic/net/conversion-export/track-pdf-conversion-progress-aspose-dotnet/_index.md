@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تتبع تقدم تحويل ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -173,11 +166,3 @@ class Program
 - **يدعم**:للاستفسارات والمساعدة، قم بزيارة [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 الآن بعد أن أصبحت لديك كل المعلومات المطلوبة، قم بدمج تتبع التقدم الخاص بـ Aspose.PDF في مشاريعك لتحسين قدرات معالجة المستندات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 縮小PDF檔案中的影像
 
 ## 介紹
@@ -161,11 +155,3 @@ Aspose.PDF 提供免費試用版，但持續使用需要購買授權。
 
 ### 我可以在哪裡找到進一步的支援或文件？  
 您可以在 [Aspose PDF 文件頁面](https://reference.aspose.com/pdf/net/) 並提出問題 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

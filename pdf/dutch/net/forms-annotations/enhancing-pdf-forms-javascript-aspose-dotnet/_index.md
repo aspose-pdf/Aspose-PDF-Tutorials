@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbeter PDF-formulieren met JavaScript met Aspose.PDF voor .NET
 ## Invoering
 Wilt u uw PDF-formulieren interactiever maken met functies zoals invoervalidatie of aangepaste opmaak? Veel ontwikkelaars ondervinden uitdagingen bij het implementeren van dynamisch gedrag in PDF-formuliervelden. Deze handleiding helpt u bij het instellen van JavaScript-acties op PDF-formuliervelden met behulp van de krachtige Aspose.PDF voor .NET-bibliotheek, waardoor uw documenten interactiever en gebruiksvriendelijker worden.
@@ -153,11 +146,3 @@ Probeer deze technieken in uw projecten te implementeren en zie hoe ze uw PDF-wo
 - **Gratis proefperiode**: [Aspose.PDF Gratis proefversie](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

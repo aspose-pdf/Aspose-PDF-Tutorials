@@ -81,10 +81,6 @@ title: Tutoriel de superposition d'images PDF – ajouter un masque et activer l
 url: /fr/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutoriel image overlay pdf – ajouter un masque et activer la sélection automatique du plateau
 
 Vous êtes-vous déjà demandé comment créer un **image overlay pdf** sans passer des heures à bricoler des flux PDF de bas niveau ? Vous n'êtes pas le seul. Que vous prépariez des fichiers prêts à imprimer pour une presse commerciale ou que vous ayez simplement besoin de masquer un filigrane derrière un logo, une méthode propre pour superposer une image est une compétence indispensable.  
@@ -279,8 +275,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment ajouter un tampon d’image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Comment ajouter un en‑tête d’image aux PDFs avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Comment ajouter des pieds‑de‑page d’image aux PDFs avec Aspose.PDF .NET en C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

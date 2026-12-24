@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 確定 PDF 檔案的進度
 
 ## 介紹
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 恭喜！您剛剛學習如何使用 Aspose.PDF for .NET 確定 PDF 轉換的進度。透過遵循這些簡單的步驟，您可以有效地將 PDF 操作功能整合到您的應用程式中。請記住，這個庫除了提供轉換進度之外還提供各種各樣的功能，因此請不要猶豫，探索其豐富的文檔 [這裡](https://reference。aspose.com/pdf/net/).
 
-
 ## 常見問題解答
 
 ### 什麼是 Aspose.PDF for .NET？  
@@ -126,11 +119,3 @@ Aspose.PDF for .NET 是一個綜合資料庫，可讓開發人員在 .NET 應用
 
 ### 如何取得 Aspose.PDF 的臨時授權？  
 要申請臨時許可證以進行評估，您可以點擊以下連結： [臨時執照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

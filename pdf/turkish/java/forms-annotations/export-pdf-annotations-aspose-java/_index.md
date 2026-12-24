@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF'yi Kullanarak PDF Açıklamalarını XFDF'ye Aktarma: Adım Adım Kılavuz
 
 ## giriiş
@@ -169,11 +164,3 @@ Bu eğitimde PDF açıklamalarının nasıl dışa aktarılacağı anlatılmakta
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/pdf/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

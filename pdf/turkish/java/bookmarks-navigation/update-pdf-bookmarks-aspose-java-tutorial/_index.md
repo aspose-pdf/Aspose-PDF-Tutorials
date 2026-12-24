@@ -71,10 +71,6 @@ url: /tr/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF yer imi sayfasını Aspose.PDF for Java kullanarak ayarlama: adım adım kılavuz
 
 ## Giriş
@@ -279,11 +275,3 @@ Denemeye hazır mısınız? Aşağıdaki bağlantılardan kütüphaneyi indirin 
 - [Aspose.PDF for Java kullanarak PDF Yer İmleri Oluşturma ve Gezintiyi Yönetme](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF ile Java'da PDF Yer İmlerini Al – Tam Kılavuz](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Aspose.PDF for Java kullanarak PDF Yer İmlerini XML'e Aktarma: Kapsamlı Kılavuz](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

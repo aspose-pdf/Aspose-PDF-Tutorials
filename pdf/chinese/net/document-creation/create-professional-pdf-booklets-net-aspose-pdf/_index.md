@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中创建专业的 PDF 小册子
 
 欢迎阅读我们关于如何使用 Aspose.PDF for .NET 高效创建专业 PDF 小册子的全面指南。无论您是希望自动化 PDF 小册子创建的开发人员，还是仅仅想掌握 PDF 操作技巧的开发者，本教程都将是您的理想之选。
@@ -176,12 +169,3 @@ class Example {
 - **支持**：如有疑问，请访问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
 
 自信地投入您的 PDF 项目并利用 Aspose.PDF 的强大功能来简化您的工作流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

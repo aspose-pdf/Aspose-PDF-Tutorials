@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi trang PDF sang hình ảnh EMF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách chuyển đ
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai giải pháp này ngay hôm nay và hợp lý hóa quy trình xử lý tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

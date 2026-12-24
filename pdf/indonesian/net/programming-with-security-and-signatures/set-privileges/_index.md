@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Hak Istimewa Dalam File PDF
 
 ## Perkenalan
@@ -137,11 +131,3 @@ Aspose.PDF mendukung berbagai algoritma, termasuk AES-128, AES-256, dan RC4 (ked
 
 ### Apakah ada versi uji coba Aspose.PDF?  
 Ya, Anda bisa mendapatkan versi uji coba gratis dari [Uji Coba Gratis Aspose PDF](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

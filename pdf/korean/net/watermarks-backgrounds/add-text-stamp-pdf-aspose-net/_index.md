@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 텍스트 스탬프를 추가하는 방법
 
 ## 소개
@@ -208,11 +201,3 @@ Aspose.PDF로 작업하는 동안 최적의 성능을 보장하려면:
 - **지원 포럼**: [Aspose PDF 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 기술을 익히면 문서 워크플로를 개선하고 특정 요구 사항에 맞춰 전문적으로 표시된 PDF를 제공할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

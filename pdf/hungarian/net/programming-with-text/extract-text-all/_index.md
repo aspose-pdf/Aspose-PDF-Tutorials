@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése PDF fájlból
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Támogatást és közösségi beszélgetéseket találhatsz a következő oldalo
 
 ### Milyen formátumban menthetem el a kivágott szöveget?
 A szöveget különböző formátumokban mentheti, például `.txt`, `.docx`, vagy akár közvetlenül egy adatbázisba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

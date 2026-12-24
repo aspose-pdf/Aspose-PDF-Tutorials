@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz adnotacje ze stron PDF
-
 
 ## Wstęp
 
@@ -90,11 +83,3 @@ Tak, Aspose.PDF for Java nadaje się zarówno do użytku osobistego, jak i korpo
 ### Czy mogę zautomatyzować proces pobierania adnotacji przy użyciu Aspose.PDF dla Java?
 
 Tak, możesz zautomatyzować proces pobierania adnotacji za pomocą Aspose.PDF dla Java. Możesz tworzyć skrypty lub aplikacje, które programowo pobierają adnotacje z dokumentów PDF, co czyni je cennym narzędziem dla przepływów pracy przetwarzania dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

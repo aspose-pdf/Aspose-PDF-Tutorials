@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Anotasi pada PDF di Java dengan Anotasi Strike-Out Menggunakan Aspose.PDF
 
 Manfaatkan sepenuhnya potensi manipulasi PDF menggunakan Aspose.PDF untuk Java dengan mempelajari cara memberi anotasi dan menyimpan file PDF dengan anotasi coretan. Panduan komprehensif ini akan memandu Anda dalam menginisialisasi dokumen, mencari fragmen teks, membuat anotasi, dan menyimpan dokumen yang diberi anotasi.
@@ -193,11 +188,3 @@ Anda dapat menambahkannya melalui dependensi Maven atau Gradle seperti yang ditu
 
 **2. Dapatkah saya memberi anotasi pada PDF selain dengan coretan menggunakan Aspose.PDF untuk Java?**
 Ya, Anda dapat membuat berbagai anotasi seperti sorotan, garis bawah, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

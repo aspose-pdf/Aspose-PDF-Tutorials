@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طوابع أرقام الصفحات في ملف PDF
 
 ## مقدمة
@@ -162,11 +156,3 @@ Console.WriteLine("\nPage number stamp added successfully.\nFile saved at " + da
 
 ### هل يمكنني استخدام Aspose.PDF في لغات برمجة أخرى؟  
 في حين يركز هذا الدليل على .NET، فإن Aspose لديه مكتبات لـ Java وPython والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

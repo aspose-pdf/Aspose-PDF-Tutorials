@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός για την αφαίρεση όλου του κειμένου από PDF με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -178,11 +171,3 @@ A5: Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](h
 - **Αγοράστε μια άδεια χρήσης:** Εξασφαλίστε την άδειά σας [εδώ](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινές άδειες χρήσης:** Διαθέσιμο στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/pdf/net/) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** Χρειάζεστε βοήθεια; Επικοινωνήστε μέσω του [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

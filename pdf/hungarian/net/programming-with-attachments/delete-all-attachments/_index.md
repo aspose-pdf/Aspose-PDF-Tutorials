@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes melléklet törlése a PDF fájlban
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Az Aspose.PDF ingyenes próbaverziót kínál, de a teljes funkcionalitás elér
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 Segítséget kérhetsz az Aspose közösségtől a következő címen: [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

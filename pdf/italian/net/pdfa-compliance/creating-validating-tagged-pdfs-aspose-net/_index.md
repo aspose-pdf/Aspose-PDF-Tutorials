@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea e convalida PDF taggati per l'accessibilità con Aspose.PDF per .NET
 
 Creare documenti PDF accessibili è essenziale per la compatibilità con gli screen reader, in conformità con gli standard di accessibilità come PDF/UA. Questa guida ti aiuterà a utilizzare Aspose.PDF per .NET per creare PDF con tag e convalidarne la conformità, migliorando l'accessibilità dei documenti.
@@ -180,11 +173,3 @@ Esplora le funzionalità avanzate di Aspose.PDF o integra queste funzionalità i
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Adotta PDF accessibili e rendi i tuoi contenuti universalmente comprensibili con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

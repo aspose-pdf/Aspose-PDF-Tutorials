@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج الصور من ملفات PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -180,11 +173,3 @@ A5: في حين يركز Aspose.PDF على الصور النقطية، فإنه 
 - **تنزيل أحدث إصدار**: [إصدارات Aspose لـ PDF .NET](https://releases.aspose.com/pdf/net/)
 - **شراء الترخيص**: [شراء منتجات Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [احصل على نسخة تجريبية مجانية من Aspose.PDF](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

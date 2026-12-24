@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पृष्ठ सामग्री को PDF फ़ाइल में फ़िट करें
 
 ## परिचय
@@ -135,11 +129,3 @@ doc.Save(dataDir + "output_fitted.pdf");
 
 ### मैं Aspose.PDF के लिए समर्थन का अनुरोध कैसे करूं?
 आप सहायता फ़ोरम तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10) किसी भी प्रश्न में सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

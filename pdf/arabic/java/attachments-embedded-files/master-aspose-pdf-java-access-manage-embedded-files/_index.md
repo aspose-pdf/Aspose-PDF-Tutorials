@@ -71,11 +71,6 @@ url: /ar/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج المرفقات باستخدام Aspose PDF للـ Java
 
 ## مقدمة
@@ -269,12 +264,3 @@ long sizeInBytes = fileSpec.getSize();
 - [كيفية إنشاء مرفقات PDF مدمجة باستخدام Aspose.PDF للـ Java - دليل المطور](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)  
 - [كيفية إزالة مرفقات PDF بفعالية باستخدام Aspose.PDF للـ Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)  
 - [استخراج ملفات PDF المدمجة من مجموعة PDF باستخدام Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

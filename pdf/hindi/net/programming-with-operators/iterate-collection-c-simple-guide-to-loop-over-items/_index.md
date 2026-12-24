@@ -23,10 +23,6 @@ title: C# में कलेक्शन को इटरेट करें �
 url: /hi/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इटेरेट कलेक्शन C# – फ़ोरइच लूप उदाहरण के साथ आइटम्स पर कैसे लूप करें
 
 क्या आपको कभी **iterate collection C#** करने की ज़रूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सा निर्माण सबसे साफ़ कोड देता है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में हम केवल कुछ स्ट्रिंग्स प्रिंट करने के लिए लंबी `for` लूप लिखते हैं—समय और पठनीयता बर्बाद होती है। अच्छी खबर? एक ही `foreach` लूप एक ऑब्जेक्ट से हर नाम निकाल सकता है और **display string list** को सेकंडों में दिखा सकता है।
@@ -219,8 +215,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - असिंक्रोनस स्ट्रीम्स के लिए `IAsyncEnumerable<T>` का उपयोग
 
 इनको आज़माएँ, और आप देखेंगे कि `foreach` कंस्ट्रक्ट कितना बहुमुखी है। एज केस या प्रदर्शन के बारे में सवाल हैं? नीचे टिप्पणी छोड़ें, और खुशहाल कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

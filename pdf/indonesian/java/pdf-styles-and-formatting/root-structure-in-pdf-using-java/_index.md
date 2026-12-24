@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktur Root dalam PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -102,11 +95,3 @@ Anda dapat mengekstrak teks dari dokumen PDF dengan mengulangi fragmen teksnya d
 ### Dapatkah saya mengonversi dokumen PDF ke format lain seperti Word atau Excel dengan Aspose.PDF untuk Java?
 
 Ya, Aspose.PDF untuk Java mendukung konversi dokumen PDF ke berbagai format, termasuk Word dan Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

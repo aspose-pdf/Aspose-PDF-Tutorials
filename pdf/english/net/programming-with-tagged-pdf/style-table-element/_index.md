@@ -7,12 +7,6 @@ weight: 170
 url: /net/programming-with-tagged-pdf/style-table-element/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style Table Element
 
 ## Introduction
@@ -198,11 +192,3 @@ Yes, you can customize individual rows or cells by adjusting their `TextState` o
 
 ### What’s the benefit of using tagged content?
 Tagged content improves document accessibility and helps ensure compliance with standards like PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

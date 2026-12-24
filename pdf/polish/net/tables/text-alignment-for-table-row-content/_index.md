@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PDF z wyrównaniem tekstu dla zawartości wiersza tabeli
 
 Aspose.PDF dla .NET zapewnia potężne API do tworzenia, edytowania i manipulowania dokumentami PDF programowo. Ten przykład pokazuje, jak wygenerować plik PDF zawierający ustrukturyzowaną tabelę z 10 wierszami i 3 kolumnami. Każdy wiersz jest dynamicznie wypełniany treścią, a tabela jest formatowana jasnoszarymi obramowaniami. Przewodnik krok po kroku przeprowadzi Cię przez inicjalizację dokumentu, zdefiniowanie tabeli, ustawienie właściwości i na koniec zapisanie wyjściowego pliku PDF. Aspose.PDF dla .NET upraszcza generowanie plików PDF w aplikacjach C#, dzięki czemu idealnie nadaje się do automatycznego generowania raportów, tworzenia faktur i prezentacji ustrukturyzowanych danych.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 Aby użyć Aspose.PDF dla .NET w swoim projekcie, wykonaj następujące kroki:  
 
@@ -45,11 +34,3 @@ Aby użyć Aspose.PDF dla .NET w swoim projekcie, wykonaj następujące kroki:
 ## Więcej szczegółów
 - Dokumentacja: [Aspose.PDF dla dokumentacji .NET](https://docs.aspose.com/pdf/net/)  
 - Dokumentacja API: [Aspose.PDF dla .NET API Reference](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่า Java Script
 
 ## การแนะนำ
@@ -147,11 +141,3 @@ Aspose.PDF คือไลบรารีที่ออกแบบมาเพ
 
 ### มีวิธีทดสอบ Aspose.PDF โดยไม่ต้องซื้อหรือไม่  
 ใช่แล้ว! Aspose จัดให้มี [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อทดสอบคุณลักษณะของห้องสมุดก่อนตัดสินใจซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

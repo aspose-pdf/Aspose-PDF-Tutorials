@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF for .NET 合并 PDF 的艺术
 
 ## 介绍
@@ -175,12 +168,3 @@ using (FileStream inputStream1 = new FileStream(dataDir + "input.pdf", FileMode.
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 希望本教程能帮助您掌握使用 Aspose.PDF for .NET 合并 PDF 的技巧。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

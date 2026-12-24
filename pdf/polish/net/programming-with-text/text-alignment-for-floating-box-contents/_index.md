@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównanie tekstu dla zawartości pływającego pola w pliku PDF
 
 ## Wstęp
@@ -140,11 +134,3 @@ Oczywiście! Możesz dodać różne rodzaje treści, w tym obrazy, do pływając
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.PDF?  
 Szczegółową dokumentację można znaleźć [Tutaj](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,11 +65,6 @@ url: /vi/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Dàn Bài PDF và Quản Lý Dấu Trang với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -278,12 +273,3 @@ Hãy [thử triển khai giải pháp này](https://releases.aspose.com/pdf/java
 - [Hướng dẫn Dấu trang và Điều hướng PDF cho Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Hướng dẫn Aspose PDF Java: Cách Kiểm soát Hành động Mở PDF – Hướng dẫn Nâng cao](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Tạo PDF tương tác - Thêm Liên kết JavaScript bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een tabelcel in PDF's bijwerken met Aspose.PDF voor Java
 
 ## Invoering
@@ -172,11 +167,3 @@ A5: Aspose.PDF biedt robuuste functies, gebruiksgemak en uitstekende documentati
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/pdf/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste tagnaam voor PDF met behulp van Java
-
 
 In deze stapsgewijze handleiding leiden we je door het proces van het instellen van aangepaste tagnamen voor PDF-documenten met behulp van Java en Aspose.PDF voor Java. Aangepaste tagnamen verbeteren de toegankelijkheid van je PDF-documenten en maken ze gebruiksvriendelijker voor mensen met een beperking.
 
@@ -111,11 +104,3 @@ U kunt toegankelijkheidstesttools en schermlezers gebruiken om de effectiviteit 
 
 ### 5. Zijn er aanbevolen procedures voor het kiezen van aangepaste tagnamen?
 Kies tagnamen die de inhoud nauwkeurig beschrijven en volg de richtlijnen voor toegankelijkheid voor consistentie en duidelijkheid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

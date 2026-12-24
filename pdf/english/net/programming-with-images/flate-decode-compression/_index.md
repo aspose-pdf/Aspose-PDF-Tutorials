@@ -7,12 +7,6 @@ weight: 140
 url: /net/programming-with-images/flate-decode-compression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flate Decode Compression
 
 ## Introduction
@@ -116,11 +110,3 @@ Yes, for commercial use, you can purchase a license [here](https://purchase.aspo
 
 ### What types of documents can I work with in Aspose?  
 Aspose.PDF can handle various types of PDF documents, including text, images, and more complex layouts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

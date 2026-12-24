@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 為 PDF 文件的每一頁新增頁尾
 
 ## 介紹
@@ -187,11 +180,3 @@ fileStamp.Close();
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 探索這些資源以加深您的理解並增強您對 Aspose.PDF for .NET 的使用。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

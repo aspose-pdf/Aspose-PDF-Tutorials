@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer alle pagina's naar PNG
 
 ## Invoering
@@ -153,11 +147,3 @@ U kunt elke resolutie opgeven, maar houd er rekening mee dat hogere resoluties r
 
 ### Waar kan ik meer documenten en bronnen vinden voor het gebruik van Aspose.PDF?
 U heeft toegang tot uitgebreide documentatie en community-ondersteuning [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

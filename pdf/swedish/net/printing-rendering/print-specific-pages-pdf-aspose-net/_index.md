@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skriver ut specifika sidor från en PDF med Aspose.PDF för .NET i C#
 
 ## Introduktion
@@ -179,12 +172,3 @@ Utforska andra funktioner i Aspose.PDF, som att redigera eller sammanfoga dokume
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra dina PDF-utskriftsmöjligheter med Aspose.PDF för .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

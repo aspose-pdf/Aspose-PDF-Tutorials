@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพไฟล์ PDF อย่างรวดเร็วด้วย Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -151,11 +146,3 @@ pdfDocument.save(outputDir + "/Optimized_output.pdf");
 - **ซื้อใบอนุญาต:** สำหรับคุณสมบัติครบถ้วน กรุณาเยี่ยมชม [หน้าการซื้อ](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** ทดลองใช้ Aspose.PDF ฟรีหรือขอใบอนุญาตชั่วคราวได้ที่ [ที่นี่](https://releases.aspose.com/pdf/java/) และ [ที่นี่](https://purchase.aspose.com/temporary-license/)ตามลำดับ
 - **สนับสนุน:** มีส่วนร่วมกับชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) สำหรับคำถามหรือความช่วยเหลือใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

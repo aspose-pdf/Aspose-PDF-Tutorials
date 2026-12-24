@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licença Segura em Arquivo PDF
 
 ## Introdução
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip: esta linha inicializa um fluxo para ler o arquivo de licença incorporado no assembly.
 - ZipFile zf: Aqui, criamos uma nova instância de `ZipFile` para ler o conteúdo do arquivo zip.
 - MemoryStream ms: Este fluxo de memória conterá o arquivo de licença extraído.
@@ -121,11 +114,3 @@ A documentação pode ser encontrada em [Documentação em PDF do Aspose](https:
 
 ### O que devo fazer se tiver problemas com minha licença?
 Se você enfrentar algum problema, pode procurar ajuda no [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

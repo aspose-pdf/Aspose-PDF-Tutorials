@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 创建和操作 PDF：综合指南
 
 ## 介绍
@@ -189,11 +182,3 @@ page.Paragraphs.Add(text);
 ## 资源
 - [Aspose.PDF文档](https://reference.aspose.com/pdf/net/)
 - [下载 Aspose.PDF for .NET](https://www.nuget.org/packages/Aspose.Pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

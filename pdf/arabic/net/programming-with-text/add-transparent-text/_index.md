@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة نص شفاف في ملف PDF
 
 ## مقدمة
@@ -163,11 +157,3 @@ doc.Save(dataDir);
 
 ### هل يمكنني إضافة أجزاء نصية شفافة متعددة؟  
 بالتأكيد! يمكنك إنشاء وإضافة العديد من `TextFragment` حالات ذات مستويات شفافية مختلفة ومحتوى نصي مختلف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

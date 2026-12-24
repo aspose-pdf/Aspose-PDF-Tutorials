@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-annotaties afvlakken met Aspose.PDF voor .NET: een uitgebreide handleiding
 ## Invoering
 Worstelen met rommelige PDF's vol annotaties is een veelvoorkomende uitdaging voor veel professionals. Deze uitgebreide tutorial laat je zien hoe je Aspose.PDF voor .NET gebruikt om alle annotaties in een PDF-document naadloos te egaliseren, zodat je bestanden er netjes, professioneel en klaar voor de uiteindelijke distributie uitzien.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozás hozzáadása PDF fájlhoz Java használatával
-
 
 ## Bevezetés a hiperhivatkozás PDF fájlokba való hozzáadásába Java használatával
 
@@ -107,11 +100,3 @@ Igen, vannak más könyvtárak is, mint például az iText és a PDFBox, amelyek
 ### Hogyan szabhatom testre a hiperhivatkozások megjelenését egy PDF-ben?
 
 A hiperhivatkozások megjelenésének testreszabásához különféle tulajdonságokat állíthat be, például a színt, a szegély stílusát és a kiemelést.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

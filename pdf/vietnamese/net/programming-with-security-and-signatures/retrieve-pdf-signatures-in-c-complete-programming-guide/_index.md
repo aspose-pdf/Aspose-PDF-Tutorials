@@ -52,10 +52,6 @@ title: Truy xuất chữ ký PDF trong C# – Hướng dẫn lập trình đầy
 url: /vi/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy xuất Chữ ký PDF trong C# – Hướng dẫn Lập trình Toàn diện
 
 Bạn đã bao giờ tự hỏi làm sao **truy xuất chữ ký PDF** từ một tài liệu đã ký mà không phải rối bời? Bạn không phải là người duy nhất. Dù bạn đang xây dựng bảng điều khiển tuân thủ hay chỉ cần kiểm tra một loạt PDF, khả năng **đọc chữ ký số pdf** là một kỹ năng hữu ích cho bất kỳ nhà phát triển .NET nào.
@@ -297,8 +293,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Check PDF Signatures in C# – How to Read Signed PDF Files](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mastering Aspose.PDF .NET&#58; How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

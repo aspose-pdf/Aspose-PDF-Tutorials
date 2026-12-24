@@ -23,10 +23,6 @@ title: Iterowanie kolekcji C# – Prosty przewodnik po pętli po elementach
 url: /pl/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate Collection C# – Jak przechodzić po elementach przy pomocy przykładu pętli foreach
 
 Kiedykolwiek potrzebowałeś **iterate collection C#**, ale nie byłeś pewien, który konstruktor zapewni najczystszy kod? Nie jesteś sam. W wielu projektach kończymy pisząc rozbudowane pętle `for`, tylko po to, by wypisać kilka łańcuchów – tracąc czas i czytelność. Dobra wiadomość? Jedna pętla `foreach` może wyciągnąć każde imię z obiektu i **display string list** w kilka sekund.
@@ -221,8 +217,3 @@ From here you might explore:
 - Using `IAsyncEnumerable<T>` for asynchronous streams
 
 Give those a try, and you’ll see how versatile the `foreach` construct really is. Got questions about edge cases or performance? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

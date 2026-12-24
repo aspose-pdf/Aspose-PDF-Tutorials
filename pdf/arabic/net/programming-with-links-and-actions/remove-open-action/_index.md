@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الإجراء المفتوح
 
 ## مقدمة
@@ -132,11 +126,3 @@ Console.WriteLine("\nOpen action removed successfully.\nFile saved at " + dataDi
 
 ### أين يمكنني العثور على الدعم إذا واجهت مشكلة؟
 قم بزيارة منتدى Aspose للحصول على الدعم بشأن المشكلات المتعلقة بملفات PDF [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

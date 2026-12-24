@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แบ่งหน้า PDF ออกเป็นไฟล์แยกต่างหากด้วย Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -144,11 +137,3 @@ foreach (Page pdfPage in pdfDocument.Pages)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะมีความพร้อมที่จะสำรวจและนำฟีเจอร์อันแข็งแกร่งของ Aspose.PDF ไปใช้ในโครงการของคุณต่อไป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

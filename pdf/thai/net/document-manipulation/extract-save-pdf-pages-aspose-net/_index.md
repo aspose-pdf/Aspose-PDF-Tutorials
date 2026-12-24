@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกและบันทึกหน้า PDF เฉพาะโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +150,3 @@ newDocument.Save(dataDir);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เจาะลึกแหล่งข้อมูลเหล่านี้เพื่อขยายความรู้และความสามารถของคุณด้วย Aspose.PDF สำหรับ .NET รับรองว่าคุณพร้อมที่จะรับมือกับความท้าทายใดๆ ที่เกี่ยวข้องกับ PDF สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

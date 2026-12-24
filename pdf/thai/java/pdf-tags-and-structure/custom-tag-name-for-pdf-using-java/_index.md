@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ชื่อแท็กที่กำหนดเองสำหรับ PDF โดยใช้ Java
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการตั้งชื่อแท็กแบบกำหนดเองสำหรับเอกสาร PDF โดยใช้ Java ด้วย Aspose.PDF สำหรับ Java ชื่อแท็กแบบกำหนดเองจะช่วยปรับปรุงการเข้าถึงเอกสาร PDF ของคุณ ทำให้เอกสารเหล่านี้เป็นมิตรต่อผู้ใช้มากขึ้นสำหรับบุคคลที่มีความทุพพลภาพ
 
@@ -111,11 +104,3 @@ pdfDocument.save("CustomTagNames.pdf");
 
 ### 5. มีแนวทางปฏิบัติที่ดีที่สุดในการเลือกชื่อแท็กที่กำหนดเองหรือไม่
 เลือกชื่อแท็กที่อธิบายเนื้อหาได้อย่างถูกต้องและปฏิบัติตามหลักเกณฑ์การเข้าถึงเพื่อความสม่ำเสมอและชัดเจน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

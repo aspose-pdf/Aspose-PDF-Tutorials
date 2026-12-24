@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление текста в верхний или нижний колонтитул PDF-файла с помощью Java
-
 
 ## Введение в добавление текста в верхний или нижний колонтитул PDF-файла с помощью Java
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### Где я могу найти дополнительную информацию и примеры по Aspose.PDF для Java?
 
 Вы можете изучить документацию Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/) для получения подробной информации и примеров кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

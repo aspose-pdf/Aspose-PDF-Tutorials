@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java meistern: Tabellen in PDF-Dokumenten hinzufügen und anpassen
 
 ## Einführung
@@ -195,11 +190,3 @@ A: Verwenden Sie APIs, um Daten aus Datenbanken oder Tabellen direkt in PDFs zu 
 
 **F: Gibt es eine Möglichkeit, die Tabellengenerierung in Stapelprozessen zu automatisieren?**
 A: Ja, Sie können diese Aufgaben mithilfe der Aspose.PDF Java-Bibliotheken skripten und automatisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

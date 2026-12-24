@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการตารางใน PDF ที่มีอยู่โดยใช้ Java
-
 
 ## บทนำการจัดการตารางใน PDF ที่มีอยู่โดยใช้ Java
 
@@ -140,11 +133,3 @@ pdfDocument.save("modified_document.pdf");
 ### Aspose.PDF สำหรับ Java รองรับการส่งออกตาราง PDF ไปยังรูปแบบอื่นหรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java รองรับการส่งออกตาราง PDF เป็นรูปแบบอื่น เช่น Excel และ CSV คุณสามารถแปลงข้อมูลตารางเป็นรูปแบบเหล่านี้เพื่อการวิเคราะห์หรือประมวลผลเพิ่มเติมได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

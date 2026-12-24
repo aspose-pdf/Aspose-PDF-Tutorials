@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中添加图像印章时控制图像质量
-
 
 ## 使用 Java 在 PDF 中添加图像印章时控制图像质量的介绍
 
@@ -102,11 +95,3 @@ Aspose.PDF for Java 是一个功能强大的库，但还有其他 Java 库可用
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多文档？
 
 您可以参考 Aspose.PDF for Java 文档 [这里](https://reference.aspose.com/pdf/java/) 了解有关其功能和用途的详细信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen aan een bestaand PDF-bestand in Java
-
 
 ## Inleiding tot het toevoegen van een afbeelding aan een bestaand PDF-bestand in Java
 
@@ -130,11 +123,3 @@ U kunt de dekking van een afbeelding instellen met behulp van de `setOpacity` me
 ### Kan ik de toegevoegde afbeelding roteren?
 
 Ja, u kunt de `setRotate` Methode om de afbeelding indien nodig te roteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

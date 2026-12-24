@@ -79,23 +79,11 @@ og_description: Découvrez comment ignorer des zones sélectionnées dans une co
 og_image_alt: Guide montrant la comparaison PDF côte à côte avec des régions rectangulaires exclues en utilisant Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparer des PDF tout en ignorant des zones spécifiques avec Aspose.Pdf
 Ce tutoriel montre comment comparer deux documents PDF côte à côte avec Aspose.Pdf for .NET tout en excluant des régions rectangulaires désignées de l’analyse. En définissant des zones d’exclusion dans chaque fichier, le PDF de différences généré met en évidence uniquement les changements qui comptent, facilitant ainsi la concentration sur les différences pertinentes.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: Aspose.Pdf ignore silencieusement les rectangles qui se trouvent entièrement
 
 **Q: Comment puis‑je exclure la même région sur chaque page d’un PDF ?**  
 A: Les tableaux `ExcludeAreas` s’appliquent par page, il faut donc ajouter le même `Rectangle` à la collection de chaque page (par ex., parcourir `pdf.Pages` et assigner le tableau) avant d’appeler `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

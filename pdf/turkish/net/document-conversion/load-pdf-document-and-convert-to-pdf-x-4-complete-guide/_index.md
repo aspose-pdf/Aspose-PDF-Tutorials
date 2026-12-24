@@ -58,10 +58,6 @@ title: PDF Belgesini Yükle ve PDF/X‑4'e Dönüştür – Tam Rehber
 url: /tr/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesi Yükleme ve PDF/X‑4’e Dönüştürme – Tam Kılavuz
 
 Hiç **PDF belgesi yükleme** ihtiyacı duydunuz mu ve bunu PDF/X‑4 uyumluluğuna nasıl getireceğinizi bilemediniz mi? Yalnız değilsiniz—birçok geliştirici baskı standartlarını karşılamaya çalışırken bu engelle karşılaşıyor. Bu öğreticide **pdfx4 nasıl dönüştürülür** konusunu adım adım inceleyecek, sürecin sonunda **dönüştürülmüş pdf kaydetme** kodunu göstereceğiz.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

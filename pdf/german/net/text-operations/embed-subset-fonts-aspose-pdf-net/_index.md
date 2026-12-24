@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Einbetten und Unterteilen von Schriftarten in PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -178,12 +171,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Schriftarten in Ihren PDFs mit As
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Sind Sie bereit, Ihre PDF-Verwaltungsfähigkeiten zu verbessern? Beginnen Sie noch heute mit der Implementierung dieser Techniken!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

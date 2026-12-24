@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie PDFs otimizados para SEO com Aspose.PDF para .NET: um guia completo
 
 Criar documentos acessíveis e bem estruturados é crucial no cenário digital atual, especialmente quando se trata de arquivos PDF. Este guia completo guiará você pelo processo de criação de PDFs marcados usando o Aspose.PDF para .NET, com foco na acessibilidade para aprimorar o potencial de SEO e a usabilidade do seu documento em todas as plataformas.
@@ -199,11 +192,3 @@ Pronto para experimentar? Coloque em prática o que aprendeu e veja como seus do
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Com esses recursos, você pode aprofundar seu conhecimento e aprimorar ainda mais suas habilidades na criação de documentos PDF acessíveis usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

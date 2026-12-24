@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สคริปต์ Latex ในไฟล์ PDF
 
 ## การแนะนำ
@@ -175,11 +169,3 @@ Aspose.PDF สำหรับ .NET สามารถจัดการกับ
 
 ### ฉันสามารถแก้ไขสคริปต์ LaTeX ได้หรือไม่ หลังจากเพิ่มลงใน PDF แล้ว?
 เมื่อเพิ่มและบันทึกสคริปต์ LaTeX ลงใน PDF แล้ว คุณจะต้องปรับเปลี่ยนโค้ดต้นฉบับและสร้างเอกสารใหม่เพื่อทำการเปลี่ยนแปลง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

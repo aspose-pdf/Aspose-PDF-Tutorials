@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek eltávolítása PDF oldalakról
-
 
 ## Bevezetés az Aspose.PDF Java-hoz
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Csere `"example.pdf"` a PDF-fájl elérési útjával.
-
 
 ## Jegyzetek azonosítása és elérése
 
@@ -95,11 +87,3 @@ Igen, az Aspose.PDF for Java támogatja a titkosított PDF-fájlok kezelését, 
 ### Hol találok további példákat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Részletes dokumentációt és példákat az Aspose.PDF for Java dokumentációs oldalán talál: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

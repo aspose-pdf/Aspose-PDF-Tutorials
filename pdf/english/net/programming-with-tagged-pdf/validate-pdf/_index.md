@@ -7,12 +7,6 @@ weight: 240
 url: /net/programming-with-tagged-pdf/validate-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validate PDF File
 
 ## Introduction
@@ -142,11 +136,3 @@ Review the output log file (`ua-20.xml`) for specific issues, then update your P
 
 ### Can I get a trial version of Aspose.PDF?  
 Yes! You can download a free trial version from the [Aspose releases page](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

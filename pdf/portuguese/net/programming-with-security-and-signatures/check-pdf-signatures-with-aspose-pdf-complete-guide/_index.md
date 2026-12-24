@@ -28,10 +28,6 @@ title: Verifique assinaturas de PDF com Aspose.Pdf – Guia Completo
 url: /pt/net/programming-with-security-and-signatures/check-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar assinaturas PDF com Aspose.Pdf – Guia Completo
 
 Já precisou **verificar assinaturas PDF** mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram dificuldades na primeira vez que tentam validar um arquivo PDF com assinatura digital. A boa notícia? Com Aspose.Pdf para .NET você pode **verificar a integridade da assinatura PDF** em apenas algumas linhas. Neste tutorial vamos percorrer um exemplo completo e executável que não só **verifica assinaturas PDF**, mas também mostra como **validar documentos PDF com assinatura digital** e lidar com casos comprometidos.
@@ -249,8 +245,3 @@ Bom código, e que seus PDFs permaneçam livres de adulterações!
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

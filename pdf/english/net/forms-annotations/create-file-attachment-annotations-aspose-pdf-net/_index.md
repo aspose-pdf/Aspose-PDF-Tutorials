@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add File Attachment Annotations in PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -165,12 +158,3 @@ To continue exploring, consider integrating this solution with other systems or 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey with Aspose.PDF for .NET and unlock the potential of dynamic PDF manipulation!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

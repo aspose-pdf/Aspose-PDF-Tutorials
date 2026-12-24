@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF sang XPS
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Bạn có thể tìm kiếm sự trợ giúp từ cộng đồng Aspose trên [d
 
 ### Tôi có thể nhận được giấy phép tạm thời cho Aspose.PDF không?
 Có, bạn có thể yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá từ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

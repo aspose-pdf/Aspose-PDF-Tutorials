@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie zoptymalizowanych pod kątem SEO oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET: kompleksowy przewodnik
 
 Tworzenie dostępnych i dobrze ustrukturyzowanych dokumentów jest kluczowe w dzisiejszym cyfrowym krajobrazie, szczególnie w przypadku plików PDF. Ten kompleksowy przewodnik przeprowadzi Cię przez proces tworzenia oznaczonych plików PDF przy użyciu Aspose.PDF dla .NET, skupiając się na dostępności, aby zwiększyć potencjał SEO i użyteczność dokumentu na różnych platformach.
@@ -199,11 +192,3 @@ Gotowy, aby to wypróbować? Wdróż to, czego się nauczyłeś i zobacz, jak to
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki tym zasobom możesz pogłębić swoją wiedzę i jeszcze bardziej rozwinąć umiejętności tworzenia dostępnych dokumentów PDF przy użyciu Aspose.PDF dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

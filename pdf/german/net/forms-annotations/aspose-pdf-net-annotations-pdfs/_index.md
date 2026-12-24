@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbessern Sie PDFs mit Anmerkungen mithilfe von Aspose.PDF für .NET: Ein umfassender Leitfaden
 ## Einführung
 Das Anreichern Ihrer PDF-Dokumente mit informativen und visuell ansprechenden Anmerkungen kann deren Übersichtlichkeit und Nutzen deutlich verbessern. Ob Sie wichtige Punkte hervorheben oder zusätzlichen Kontext bereitstellen möchten – Callout-Anmerkungen sind eine effektive Lösung. In diesem Tutorial führen wir Sie durch die Verwendung von Aspose.PDF für .NET zum Erstellen von FreeTextAnnotations mit Callouts und zum Importieren von XFDF-Anmerkungen.
@@ -161,12 +154,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.PDF für .NET Callout-A
 ## FAQ-Bereich
 **F: Was ist der Hauptzweck der Verwendung von Aspose.PDF für .NET?**
 A: Es ermöglicht Entwicklern, PDF-Dateien programmgesteuert zu erstellen, zu bearbeiten und mit Anmerkungen zu versehen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

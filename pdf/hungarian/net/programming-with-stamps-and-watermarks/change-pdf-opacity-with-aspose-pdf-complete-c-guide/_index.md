@@ -23,10 +23,6 @@ title: PDF átlátszóságának módosítása az Aspose.PDF segítségével – 
 url: /hu/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF átlátszóság módosítása – Gyakorlati C# útmutató
 
 Valaha szükséged volt **PDF átlátszóság módosítására**, de nem tudtad, melyik API hívást kellene használnod? Nem vagy egyedül; a PDF specifikáció a grafikus állapot finomhangolásait néhány szótár mögé rejti, amelyeket a legtöbb fejlesztő soha nem érint.
@@ -196,8 +192,3 @@ Csak állítsd be a `CA` értékét a `ca` helyett (vagy mellette). Például a 
 Ezután érdemes lehet további fejlett grafikus‑állapot finomhangolásokat felfedezni, mint a **körvonal átlátszóság beállítása**, **vonalvastagság módosítása**, vagy akár **soft‑mask képek alkalmazása**. Ezek csak néhány szótári bejegyzés távolságra vannak, köszönhetően a PDF specifikáció rugalmasságának és az Aspose .NET API-nak.
 
 Másik felhasználási eseted van – például **PDF erőforrások szerkesztésére** vízjel vagy színváltoztatás miatt? A minta ugyanaz: keresd meg vagy hozd létre a megfelelő szótárt, add hozzá a kulcs/érték párokat, és mentsd el. Boldog kódolást, és élvezd az újonnan megszerzett irányítást a PDF megjelenése felett!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

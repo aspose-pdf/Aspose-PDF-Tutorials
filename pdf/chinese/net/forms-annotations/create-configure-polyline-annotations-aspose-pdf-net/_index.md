@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 在 PDF 中创建和配置折线注释
 
 以编程方式创建和配置折线注释可以显著增强 PDF 文档的功能。本教程将指导您使用 Aspose.PDF for .NET，这是一个功能强大的库，可帮助开发人员无缝操作 PDF 文件。
@@ -172,12 +165,3 @@ A5：Aspose.PDF 支持各种集成，包括云服务和文档管理系统。请�
 - **支持：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 利用 Aspose.PDF for .NET，您可以简化文档处理任务，并创建更具动态性、信息量更大的 PDF。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt XMPMetadata trong tệp PDF
 
 ## Giới thiệu
@@ -109,7 +103,6 @@ Dòng này sẽ in ra một thông báo trong bảng điều khiển cho bạn b
 
 Và bạn đã có nó! Chỉ với vài bước đơn giản, chúng ta đã học cách thiết lập siêu dữ liệu XMP trong tệp PDF bằng Aspose.PDF cho .NET. Đây là một cách tuyệt vời để thêm thông tin bổ sung vào tệp PDF của bạn, cho dù đó là ngày tạo, thuộc tính tùy chỉnh hay bất kỳ siêu dữ liệu nào khác quan trọng đối với tài liệu của bạn.
 
-
 ## Câu hỏi thường gặp
 
 ### Siêu dữ liệu XMP trong tệp PDF là gì?  
@@ -126,11 +119,3 @@ Nếu đường dẫn tệp không đúng, chương trình sẽ báo lỗi, thô
 
 ### Tôi có thể sửa đổi siêu dữ liệu của tệp PDF được mã hóa không?  
 Nếu tệp PDF được mã hóa, trước tiên bạn cần giải mã trước khi sửa đổi siêu dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

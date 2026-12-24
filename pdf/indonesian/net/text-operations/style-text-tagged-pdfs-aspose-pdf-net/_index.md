@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menata Teks dalam PDF yang Ditandai dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -163,11 +156,3 @@ Kami menganjurkan Anda untuk mencoba solusi yang dibahas hari ini dalam proyek A
 - **Pembelian**: Beli lisensi melalui [Portal Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis melalui [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: Dapatkan lisensi sementara di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

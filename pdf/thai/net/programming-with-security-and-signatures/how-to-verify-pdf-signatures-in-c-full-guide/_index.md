@@ -23,10 +23,6 @@ title: วิธีตรวจสอบลายเซ็น PDF ใน C# – 
 url: /th/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบลายเซ็น PDF ใน C# – คู่มือเต็ม
 
 เคยสงสัย **how to verify pdf** ลายเซ็นโดยไม่ต้องบีบหัวของคุณไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องยืนยันว่าตราประทับดิจิทัลของ PDF ยังเชื่อถือได้หรือไม่ ข่าวดีคือด้วยไม่กี่บรรทัดของ C# และไลบรารีที่เหมาะสม คุณสามารถ **validate pdf signature** ข้อมูล, **verify digital signature pdf** ไฟล์, และแม้กระทั่ง **read pdf signatures** เพื่อการตรวจสอบ  
@@ -220,8 +216,3 @@ Console.WriteLine($"Certificate Valid: {info.IsCertificateValid}");
 ลองใช้งาน, ปรับการบันทึกให้สอดคล้องกับความต้องการตรวจสอบของคุณ, แล้วต่อด้วยงานที่เกี่ยวข้องเช่น **validate pdf signature** timestamps หรือเปิดให้บริการตรวจสอบผ่าน endpoint REST อย่างต่อเนื่อง อย่าลืมอัปเดตไลบรารีให้เป็นเวอร์ชันล่าสุด และขอให้เขียนโค้ดอย่างสนุกสนาน!
 
 ![แผนภาพแสดงกระบวนการตรวจสอบ](/images/verify-pdf.png){alt="how to verify pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

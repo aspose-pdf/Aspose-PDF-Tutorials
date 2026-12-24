@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Editar campos PDF com Aspose.PDF para Java: um guia passo a passo
 
 ## Introdução
@@ -153,11 +148,3 @@ Para obter informações mais detalhadas e assistência adicional:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Com esse conhecimento e os recursos fornecidos, você está bem equipado para lidar com tarefas de manipulação de PDF em seus aplicativos Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

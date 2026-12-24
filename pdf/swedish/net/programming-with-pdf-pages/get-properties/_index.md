@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta PDF-egenskaper
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du kan besöka Aspose-forumet för support där du kan ställa frågor om dina p
 
 ### Finns det en tillfällig licens tillgänglig?  
 Ja, du kan begära en tillfällig licens för utvärdering genom att besöka [den här länken](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

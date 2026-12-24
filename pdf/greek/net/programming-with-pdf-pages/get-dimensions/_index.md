@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη διαστάσεων σελίδας PDF
 
 ## Εισαγωγή
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Τώρα, οι διαστάσεις της σελίδας θα ενημερωθούν με βάση τον νέο προσανατολισμό. Είναι σαν να περιστρέφετε μια φωτογραφία στο τηλέφωνό σας - ξαφνικά, το πλάτος γίνεται ύψος και αντίστροφα.
 
-
 ## Σύναψη
 
 Συγχαρητήρια! Μάθατε με επιτυχία πώς να ανακτάτε και να τροποποιείτε τις διαστάσεις μιας σελίδας PDF χρησιμοποιώντας το Aspose.PDF για .NET. Μέχρι τώρα, θα πρέπει να μπορείτε να φορτώνετε ένα PDF, να ελέγχετε τις διαστάσεις της σελίδας του, ακόμη και να περιστρέφετε τη σελίδα, εάν χρειάζεται.
@@ -127,11 +120,3 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.PDF για .NET;
 Μπορείτε να επισκεφθείτε το [τεκμηρίωση εδώ](https://reference.aspose.com/pdf/net/) για πιο λεπτομερείς πληροφορίες και προηγμένες περιπτώσεις χρήσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

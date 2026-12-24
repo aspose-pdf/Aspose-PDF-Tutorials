@@ -7,12 +7,7 @@ weight: 190
 url: /de/net/document-conversion/pdf-to-te-x/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF zu Te X
-
 
 In diesem Tutorial führen wir Sie durch den Prozess der Konvertierung einer PDF-Datei in das TeX-Format mit Aspose.PDF für .NET. TeX ist eine Satzsprache, die zum Erstellen wissenschaftlicher und mathematischer Dokumente verwendet wird. Wenn Sie die folgenden Schritte ausführen, können Sie eine PDF-Datei in das TeX-Format konvertieren.
 
@@ -91,9 +86,3 @@ doc.Save(dataDir + "PDFToTeX_out.tex", saveOptions);
 
 ## Abschluss
 In diesem Tutorial haben wir den Schritt-für-Schritt-Prozess zum Konvertieren einer PDF-Datei in das TeX-Format mit Aspose.PDF für .NET behandelt. Wenn Sie die oben beschriebenen Anweisungen befolgen, sollten Sie nun in der Lage sein, eine PDF-Datei in das TeX-Format zu konvertieren. Diese Funktion ist nützlich, wenn Sie mit wissenschaftlichen und mathematischen Dokumenten im TeX-Format arbeiten möchten.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

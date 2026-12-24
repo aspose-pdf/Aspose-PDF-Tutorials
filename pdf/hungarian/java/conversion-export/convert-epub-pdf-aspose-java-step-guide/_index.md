@@ -57,11 +57,6 @@ url: /hu/java/conversion-export/convert-epub-pdf-aspose-java-step-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # epub to pdf java: Aspose PDF Java útmutató – EPUB konvertálása PDF-be
 
 Az EPUB e-könyv PDF-dokumentummá konvertálása ijesztőnek tűnhet, de ez a **epub to pdf java** útmutató minden lépésen végigvezet. A útmutató végére egy teljesen működő Java megoldással fog rendelkezni, amely beolvassa az EPUB fájlt és magas minőségű PDF-be menti – tökéletes archiváláshoz, nyomtatáshoz vagy megosztáshoz.
@@ -203,12 +198,3 @@ A: Teljes mértékben—az Aspose.PDF exportálhat DOCX, XPS, HTML, SVG és töb
 - [Hatékony PDF‑ról EPUB‑ra konvertálás Aspose.PDF for Java‑val: Fejlesztői útmutató](/pdf/java/conversion-export/convert-pdf-to-epub-aspose-java-guide/)
 - [Mérő licenc bevezetése Aspose.PDF for Java‑ban: Lépésről‑lépésre útmutató](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
 - [PDF‑ról Excel‑re konvertálás Aspose.PDF for Java‑val | Lépésről‑lépésre útmutató](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

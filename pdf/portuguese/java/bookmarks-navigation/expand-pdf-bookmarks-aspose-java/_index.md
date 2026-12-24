@@ -45,11 +45,6 @@ url: /pt/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Expandir Marcadores em PDF usando Aspose.PDF para Java
 
 Se você já abriu um PDF enorme e precisou clicar manualmente no painel de contorno, sabe o quão frustrante isso pode ser. Neste **tutorial Aspose PDF Java** mostraremos **como expandir marcadores** automaticamente para que os leitores vejam o índice completo no momento em que o arquivo é aberto. Você aprenderá a carregar um PDF, configurar o modo de página do visualizador, expandir cada entrada de contorno e salvar o resultado — tudo com apenas algumas linhas de código Java.
@@ -197,12 +192,3 @@ A5: Absolutamente. Adquira uma licença na [Página de Compra da Aspose](https:/
 - [Como Criar Marcadores PDF e Gerenciar Navegação Usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Como Atualizar Marcadores PDF Usando Aspose.PDF para Java: Um Guia Passo a Passo](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Recuperar Marcadores PDF em Java com Aspose.PDF – Guia Completo](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

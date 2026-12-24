@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment préfixer les noms de classes CSS dans les fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -173,11 +166,3 @@ Prêt à l'essayer ? Plongez dans vos projets et découvrez comment cette solut
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Explorez ces ressources pour approfondir votre compréhension et étendre les capacités d'Aspose.PDF pour .NET dans vos projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

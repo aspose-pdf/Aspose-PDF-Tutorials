@@ -50,10 +50,6 @@ title: C#에서 시각적 PDF Diff – 두 PDF 비교 완전 가이드
 url: /ko/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Visual PDF Diff – 두 PDF 비교 완전 가이드
 
 각 파일을 수동으로 열지 않고 **visual pdf diff**를 생성하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—개발자들은 PDF 버전 간 레이아웃 변경, 텍스트 수정, 그래픽 업데이트 등을 신뢰할 수 있게 찾을 필요가 있습니다.  
@@ -250,8 +246,3 @@ class VisualPdfDiffDemo
 
 - [Aspose.PDF .NET으로 PDF 텍스트 강조하기: 종합 가이드](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Aspose.PDF for .NET으로 PDF 암호화 및 복호화: 문서를 쉽게 보호하기](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

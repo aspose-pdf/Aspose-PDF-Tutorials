@@ -45,10 +45,6 @@ title: Két PDF dokumentum összehasonlítása – Teljes C# útmutató
 url: /hu/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Két PDF dokumentum összehasonlítása – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **hasonlítsd össze két PDF dokumentumot** anélkül, hogy manuálisan lapoznál? Nem vagy egyedül. Akár szerződéseket auditálsz, tervezési módosításokat ellenőrzöl, vagy egyszerűen csak biztosra akarsz menni, hogy két jelentés megegyezik, egy megbízható side‑by‑side PDF összehasonlítás órákat takaríthat meg.
@@ -261,8 +257,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan hozzunk létre több rétegű PDF-eket az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [Hogyan fűzzünk hozzá több PDF fájlt az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [Hogyan változtassuk meg a PDF jelszavakat az Aspose.PDF for .NET használatával: Könnyű dokumentumvédelem](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

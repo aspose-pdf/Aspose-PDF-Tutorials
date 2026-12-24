@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy giá trị từ trường trong tài liệu PDF
 
 ## Giới thiệu
@@ -111,11 +105,3 @@ Có, Aspose.PDF cho .NET yêu cầu giấy phép sử dụng cho mục đích s�
 
 ### Aspose.PDF có tương thích với .NET Core không?  
 Chắc chắn rồi! Aspose.PDF cho .NET hoàn toàn tương thích với cả .NET Framework và .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

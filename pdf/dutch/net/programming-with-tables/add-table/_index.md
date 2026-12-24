@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel toevoegen in PDF-bestand
 
 ## Invoering
@@ -144,11 +138,3 @@ Ja, Aspose.PDF maakt het mogelijk om cellen horizontaal of verticaal samen te vo
 
 ### Kan ik een tabel aan een specifieke pagina in de PDF toevoegen?
 Absoluut! In plaats van `Pages[1]`kunt u het paginanummer opgeven waar u de tabel wilt invoegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

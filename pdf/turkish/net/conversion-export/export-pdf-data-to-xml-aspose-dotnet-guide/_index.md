@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Form Verilerini XML'e Aktarma
 ## giriiş
 PDF form verilerini XML formatına dönüştürmek mi istiyorsunuz? Hedefiniz iş akışlarını otomatikleştirmek, verileri veritabanlarına entegre etmek veya veri erişilebilirliğini artırmak olsun, PDF verilerini XML'e aktarmak önemli bir görev olabilir. Bu kapsamlı kılavuz, kusursuz PDF düzenleme için tasarlanmış sağlam bir kütüphane olan Aspose.PDF for .NET'i kullanarak bunu nasıl başaracağınızı gösterecektir.
@@ -162,11 +155,3 @@ Bu çözümü uygulamaya hazır mısınız? Bir sonraki projenizde deneyin ve ve
 - **Ücretsiz Deneme**: [Aspose'u deneyin](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

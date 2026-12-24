@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egy adott oldal beszerzése
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Igen, megteheti. Az Aspose.PDF lehetővé teszi PDF oldalak konvertálását kü
 
 ### Van-e korlátozás a kimásolható oldalak számára?  
 Nem, nincs korlátozás a kinyerhető vagy feldolgozható oldalak számára, amennyiben a licence ezt támogatja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

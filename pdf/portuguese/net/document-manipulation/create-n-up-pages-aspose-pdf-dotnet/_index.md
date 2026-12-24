@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie páginas N-Up no .NET usando Aspose.PDF
 
 ## Introdução
@@ -183,11 +176,3 @@ Pronto para colocar esse conhecimento em prática? Mergulhe fundo explorando o [
 - Teste gratuito: [Começar](https://releases.aspose.com/pdf/net/)
 - Licença temporária: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - Apoiar: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

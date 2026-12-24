@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So aktualisieren Sie eine Tabellenzelle in PDFs mit Aspose.PDF für Java
 
 ## Einführung
@@ -172,11 +167,3 @@ A5: Aspose.PDF bietet robuste Funktionen, Benutzerfreundlichkeit und hervorragen
 - **Kostenlose Testversion**: [Erste Schritte](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Community-Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

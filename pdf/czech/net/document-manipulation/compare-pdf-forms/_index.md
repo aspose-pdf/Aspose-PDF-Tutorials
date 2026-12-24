@@ -77,23 +77,11 @@ og_description: Získejte přehlednou JSON zprávu a vizuální diff zobrazený 
 og_image_alt: Průvodce ukazující, jak porovnat PDF formuláře a vytvořit JSON zprávu o rozdílech a vizuální diff zobrazený vedle sebe pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnejte PDF formuláře a vygenerujte JSON a vizuální diff pomocí Aspose.Pdf pro .NET
 Tento tutoriál ukazuje, jak porovnat dva dokumenty PDF obsahující formulářová pole pomocí Aspose.Pdf pro .NET. Automaticky vyhodnocuje hodnoty každého pole, vytváří podrobnou JSON zprávu o jakýchkoli rozdílech a generuje vizuální diff PDF zobrazený vedle sebe, takže změny můžete vidět na první pohled.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: Ujistěte se, že soubory jsou úspěšně načteny (kontrola `File.Exists`) 
 
 **Q: Zachová vizuální diff PDF zobrazený vedle sebe původní formulářová pole?**  
 A: Vizuální diff generovaný metodou `SideBySidePdfComparer.Compare` je nový dokument, který zobrazuje rozdíly vedle sebe a neuchovává interaktivní formulářová pole ze zdrojových PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

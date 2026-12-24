@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rejtett szöveg hozzáadása és keresése PDF fájlban
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Hozzáférhet a dokumentációhoz [itt](https://reference.aspose.com/pdf/net/).
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?  
 Támogatásért látogassa meg az Aspose fórumokat [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

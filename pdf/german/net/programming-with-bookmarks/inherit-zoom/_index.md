@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoom in PDF-Datei übernehmen
 
 ## Einführung
@@ -139,11 +133,3 @@ Sie können eine Lizenz für Aspose.PDF für .NET kaufen [Hier](https://purchase
 
 ### Was ist, wenn ich Unterstützung brauche?
 Wenn Sie Hilfe benötigen, können Sie das Aspose-Supportforum besuchen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

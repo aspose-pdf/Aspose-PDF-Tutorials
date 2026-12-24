@@ -66,11 +66,6 @@ url: /vi/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Trích Xuất Các Tệp Được Nhúng trong PDF bằng Aspose.PDF cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách trích xuất pdf** các tệp được nhúng trong tài liệu PDF bằng Aspose.PDF cho Java. Dù bạn cần lấy các báo cáo bổ sung, phông chữ tùy chỉnh, hay bất kỳ tài nguyên nào khác, chúng tôi sẽ hướng dẫn từng bước với các giải thích rõ ràng, thân thiện để bạn có thể tự động hoá việc trích xuất, nhúng tệp mới và thêm tệp đính kèm PDF kiểu Java.
@@ -171,12 +166,3 @@ Danh mục PDF là các container có thể chứa nhiều PDF và các loại t
 - [Cách Tạo Tệp Đính Kèm PDF Nhúng bằng Aspose.PDF cho Java - Hướng Dẫn Dành cho Nhà Phát Triển](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Hướng Dẫn Aspose PDF Java: Truy Cập và Quản Lý Các Tệp Nhúng trong PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Trích xuất các tệp nhúng pdf từ Danh Mục PDF bằng Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

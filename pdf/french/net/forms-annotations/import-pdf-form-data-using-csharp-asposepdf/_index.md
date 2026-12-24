@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment importer des données de formulaire PDF avec C# et Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -156,11 +149,3 @@ Pour explorer davantage les possibilités, envisagez d'expérimenter différents
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage avec Aspose.PDF pour .NET et transformez dès aujourd'hui la façon dont vous gérez les formulaires PDF dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

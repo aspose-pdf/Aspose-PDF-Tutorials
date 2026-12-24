@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 접근성을 위해 태그가 지정된 PDF 만들기 및 검증
 
 접근성 있는 PDF 문서를 만드는 것은 화면 판독기 호환성을 위해 필수적이며, PDF/UA와 같은 접근성 표준을 충족해야 합니다. 이 가이드는 Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 생성하고 해당 표준 준수 여부를 검증하여 문서 접근성을 향상시키는 방법을 안내합니다.
@@ -180,11 +173,3 @@ Aspose.PDF의 고급 기능을 살펴보거나 이러한 기능을 대규모 애
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 접근 가능한 PDF를 수용하고 모든 사람이 콘텐츠를 이해할 수 있도록 하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

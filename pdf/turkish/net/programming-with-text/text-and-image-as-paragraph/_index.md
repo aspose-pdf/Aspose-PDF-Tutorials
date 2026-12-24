@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Metin Ve Resim Paragraf Olarak
 
 ## giriiş
@@ -172,11 +166,3 @@ Evet, Aspose.PDF metin parçalarına köprüler eklemenize olanak tanır. [belge
 
 ### Metnin yazı tipini ve stilini özelleştirebilir miyim?  
 Kesinlikle! Metin parçalarının yazı tiplerini, renklerini ve diğer stil özelliklerini kolayca özelleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

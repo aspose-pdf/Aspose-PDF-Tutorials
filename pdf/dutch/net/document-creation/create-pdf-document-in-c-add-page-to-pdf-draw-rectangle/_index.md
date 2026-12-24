@@ -23,10 +23,6 @@ title: PDF-document maken in C# – Pagina toevoegen aan PDF & Rechthoek tekenen
 url: /nl/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document maken in C# – Pagina toevoegen aan PDF & Rechthoek tekenen
 
 Altijd al een **pdf-document** willen **maken** in C# maar niet weten waar te beginnen? Je bent niet de enige—de meeste ontwikkelaars lopen tegen die muur aan bij de eerste poging tot programmatische PDF-generatie. Het goede nieuws is dat je met Aspose.Pdf in een handvol regels een PDF kunt opzetten, een pagina kunt toevoegen, een rechthoek kunt plaatsen en het PDF‑bestand vervolgens kunt **opslaan**.
@@ -214,8 +210,3 @@ Ben je benieuwd naar geavanceerdere styling—zoals verlopen, rotaties of PDF‑
 We hebben alles behandeld wat je nodig hebt om een **pdf-document** te **maken** in C# met Aspose.Pdf: het document initialiseren, **een pagina toevoegen aan pdf**, een rechthoek tekenen met **hoe je een rechthoek** toevoegt, en tenslotte **pdf opslaan naar bestand**. Het volledige voorbeeld werkt direct, en de bovenstaande tips helpen je de meest voorkomende problemen te vermijden.
 
 Probeer het zelf
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 設定 PDF 的雙面列印屬性
 
 ## 介紹
@@ -174,11 +167,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - **支持：** [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始使用 Aspose.PDF for .NET 掌握 PDF 操作的旅程，並增強您的文件處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

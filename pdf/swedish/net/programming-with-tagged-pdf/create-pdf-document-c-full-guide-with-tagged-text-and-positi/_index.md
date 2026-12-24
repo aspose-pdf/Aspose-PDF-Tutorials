@@ -29,10 +29,6 @@ title: Skapa PDF-dokument i C# – Fullständig guide med taggad text och positi
 url: /sv/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF-dokument C# – Fullständig guide med taggad text och positionering
 
 Har du någonsin funderat på hur man **skapar PDF-dokument C#** som inte bara ser bra ut utan också innehåller korrekt struktur för tillgänglighet? Du är inte ensam. Många utvecklare stöter på problem när de behöver lägga till en tom sida pdf, bädda in taggat innehåll och exakt placera text – allt i ett svep.
@@ -181,8 +177,3 @@ Lycka till med kodningen!
 
 - [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Skapa taggade PDF:er med Aspose.PDF för .NET&#58; En komplett guide för att förbättra tillgänglighet och dokumentstruktur](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Aspose ile PDF'ye Bates Numaralandırması Nasıl Eklenir – Adım Adım
 url: /tr/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile PDF'ye Bates Numaralandırması Ekleme – Adım Adım Kılavuz
 
 Bir hukuk belgesine **bates numaralandırması nasıl eklenir** sorusunu, bir GUI'de saatler harcamadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok hukuk bürosunda, devlet kurumunda ve hatta büyük işletmelerde, her sayfayı benzersiz bir tanımlayıcıyla damgalamak günlük bir görevdir—ama tek bir C# satırı bunu çok kolay hâle getirebilir.
@@ -269,8 +265,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Damgaları Ekleme: Tam Kılavuz](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numarası Damgaları Ekleme | Filigranlar ve Arka Planlar](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numaralarını Ekleme ve Özelleştirme | Belge Manipülasyonu Kılavuzu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

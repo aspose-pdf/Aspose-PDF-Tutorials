@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить имя шрифта по умолчанию
 
 ## Введение
@@ -141,11 +135,3 @@ pdfDocument.Dispose();
 
 ### Могу ли я преобразовать PDF-файл в другие форматы изображений, помимо PNG?
 Да, Aspose.PDF поддерживает рендеринг в различные форматы изображений, такие как JPEG, BMP и TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โครงสร้างราก
 
 ## การแนะนำ
@@ -165,11 +159,3 @@ document.Save(dataDir + "TaggedPdfDocument.pdf");
 
 5. Aspose.PDF สามารถใช้งานร่วมกับ .NET ทุกเวอร์ชันได้หรือไม่  
    ใช่ Aspose.PDF สำหรับ .NET เข้ากันได้กับ .NET Core และ .NET Framework
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

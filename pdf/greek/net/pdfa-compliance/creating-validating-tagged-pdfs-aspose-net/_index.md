@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε και επικυρώστε PDF με ετικέτες για προσβασιμότητα με το Aspose.PDF για .NET
 
 Η δημιουργία προσβάσιμων εγγράφων PDF είναι απαραίτητη για τη συμβατότητα με προγράμματα ανάγνωσης οθόνης, καθώς πληροί τα πρότυπα προσβασιμότητας όπως το PDF/UA. Αυτός ο οδηγός θα σας βοηθήσει να χρησιμοποιήσετε το Aspose.PDF για .NET για να δημιουργήσετε PDF με ετικέτες και να επικυρώσετε τη συμμόρφωσή τους, βελτιώνοντας την προσβασιμότητα των εγγράφων.
@@ -180,11 +173,3 @@ Ensuring tagged PDFs comply with PDF/UA standards is vital for accessibility.
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Αποκτήστε προσβάσιμα PDF και κάντε το περιεχόμενό σας παγκοσμίως κατανοητό με το Aspose.PDF για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

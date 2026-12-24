@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 페이지 정보를 추출하고 이미지를 렌더링하는 방법
 
 ## 소개
@@ -243,12 +236,3 @@ Aspose.PDF를 사용할 때 최적의 성능을 얻으려면:
 
 **질문: Aspose.PDF for .NET에서는 어떤 이미지 형식을 지원하나요?**
 A: PNG, JPEG, BMP, TIFF 등 일반적인 파일 형식이 지원됩니다. 전체 목록은 공식 문서를 확인하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

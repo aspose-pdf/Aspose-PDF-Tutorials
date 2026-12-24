@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย่อขนาดเอกสาร PDF
 
 ## การแนะนำ
@@ -29,7 +23,6 @@
 4. ตัวอย่าง PDF: คุณจะต้องมีไฟล์ PDF ตัวอย่างเพื่อใช้ในการทำงานด้วย ในบทช่วยสอนนี้ เราจะใช้ "ShrinkDocument.pdf"
 
 เมื่อคุณมีสิ่งเหล่านี้ทั้งหมดแล้ว คุณก็พร้อมที่จะเริ่มเขียนโค้ดได้!
-
 
 ## แพ็คเกจนำเข้า
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 การ `"YOUR DOCUMENT DIRECTORY"` เป็นเพียงตัวแทนชั่วคราว ให้แทนที่ด้วยเส้นทางจริงที่จัดเก็บเอกสาร PDF ของคุณ
 
 การระบุเส้นทางของไฟล์จะช่วยให้โปรแกรมทราบว่าจะค้นหาเอกสารที่คุณต้องการย่อขนาดได้จากที่ใด หากไม่ระบุเส้นทางนี้ โปรแกรมจะไม่ทราบว่าต้องปรับให้ไฟล์ใดเหมาะสม
-
 
 ## ขั้นตอนที่ 2: เปิดเอกสาร PDF
 
@@ -124,11 +116,3 @@ pdfDocument.Save(dataDir);
 
 ### มีวิธีย่อขนาดไฟล์ PDF ให้เล็กลงอีกหรือไม่ หากวิธีนี้ไม่สามารถลดขนาดได้เพียงพอ?
 ใช่ คุณสามารถลดขนาดไฟล์เพิ่มเติมได้โดยการบีบอัดรูปภาพ ลดความละเอียด หรือลบข้อมูลเมตาที่ไม่จำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare lo stile delle tabelle nei PDF taggati con Aspose.PDF per .NET: una guida completa
 ## Introduzione
 Creare documenti PDF visivamente accattivanti e accessibili è essenziale, soprattutto quando si gestiscono dati complessi come le tabelle. Creare tabelle con stili che siano allo stesso tempo esteticamente gradevoli e conformi agli standard di accessibilità può essere impegnativo. Questo tutorial vi guiderà nella creazione di celle di tabella con stili in PDF con tag utilizzando Aspose.PDF per .NET, un potente strumento progettato per rendere questa attività semplice ed efficiente.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Conclusione
 Questa guida ha fornito un approccio completo alla definizione dello stile delle tabelle nei PDF con tag utilizzando Aspose.PDF per .NET. Seguendo questi passaggi, è possibile migliorare l'estetica e l'accessibilità dei documenti PDF, garantendo la conformità con standard di settore come PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

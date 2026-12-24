@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Is wachtwoordbeveiligd
 
 ## Invoering
@@ -124,11 +118,3 @@ U kunt een licentie voor Aspose.PDF voor .NET aanschaffen bij [hier](https://pur
 
 ### Wat als ik een tijdelijk rijbewijs nodig heb?
 Aspose biedt een tijdelijke licentie aan die u kunt aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

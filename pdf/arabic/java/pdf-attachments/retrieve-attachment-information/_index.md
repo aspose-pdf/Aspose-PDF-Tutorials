@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد معلومات المرفق
-
 
 ## مقدمة
 
@@ -89,11 +82,3 @@ if (attachments.size() > 0) {
 ### كيف يمكنني إضافة مرفقات جديدة إلى ملف PDF؟
 
 يمكنك إضافة مرفقات إلى مستند PDF باستخدام `AttachmentCollection.add()` الطريقة. ما عليك سوى إدخال اسم المرفق ووصفه ومحتواه، وسيتم إضافته إلى المستند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

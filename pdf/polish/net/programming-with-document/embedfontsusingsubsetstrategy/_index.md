@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadź czcionki w pliku PDF ze strategią podzbiorów
 
 ## Wstęp
@@ -123,11 +117,3 @@ Możesz uzyskać dostęp do pełnej dokumentacji Aspose.PDF dla .NET [Tutaj](htt
 
 ### Co zrobić, jeśli wystąpią problemy?
 Jeśli napotkasz jakiekolwiek problemy, możesz szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

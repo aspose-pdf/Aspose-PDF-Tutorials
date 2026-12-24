@@ -62,11 +62,6 @@ url: /hi/java/conversion-export/convert-pdf-to-emf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java का उपयोग करके PDF को EMF में कैसे बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -222,11 +217,3 @@ device.process(doc.getPages().get_Item(1), outputDir + "/output.emf");
 - [Aspose.PDF for Java का उपयोग करके PDF को PNG में बदलें – एक व्यापक गाइड](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)  
 - [Aspose.PDF for Java का उपयोग करके PDF को JPEG में बदलें: चरण‑दर‑चरण गाइड](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)  
 - [Aspose.PDF for Java में मीटर लाइसेंसिंग लागू करें: चरण‑दर‑चरण गाइड](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

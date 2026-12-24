@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Zaman Damgasıyla Dijital İmza
 
 ## giriiş
@@ -149,11 +143,3 @@ Kesinlikle! Değiştirebilirsiniz `signature.Sign()` birden fazla sayfayı hedef
 
 ### İmzayı görünmez yapabilir miyim?  
 Evet, geçebilirsin `false` için `Sign` İmzayı görünmez yapmak için metodun görünürlük parametresi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

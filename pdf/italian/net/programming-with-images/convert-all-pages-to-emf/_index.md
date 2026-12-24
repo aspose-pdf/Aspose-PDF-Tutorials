@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti tutte le pagine in EMF
 
 ## Introduzione
@@ -158,11 +152,3 @@ Assolutamente sì! Aspose.PDF per .NET supporta vari formati come PNG, JPEG, TIF
 
 ### Posso convertire un PDF protetto da password in EMF?
 Sì, ma prima dovrai sbloccare il PDF fornendo la password quando carichi il documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

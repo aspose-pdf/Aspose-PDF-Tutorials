@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile Otomatik Uyan PDF Tabloları Nasıl Oluşturulur
 
 ## giriiş
@@ -189,11 +182,3 @@ Artık Aspose.PDF for .NET kullanarak otomatik olarak sığdırılan tabloya sah
 - **Kütüphaneyi İndir**: [NuGet Sürümleri](https://releases.aspose.com/pdf/net/)
 - **Lisans Satın Al**: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Lisanslama**: [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

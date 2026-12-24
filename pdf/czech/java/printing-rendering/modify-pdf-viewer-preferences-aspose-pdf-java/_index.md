@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit předvolby prohlížeče PDF pomocí Aspose.PDF pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -176,11 +171,3 @@ V této příručce jsme prozkoumali, jak upravit předvolby prohlížeče PDF p
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu budete dobře vybaveni k úpravě předvoleb prohlížeče PDF pomocí Aspose.PDF pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

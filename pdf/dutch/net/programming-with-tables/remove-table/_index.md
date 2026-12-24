@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel verwijderen uit PDF-document
 
 ## Invoering
@@ -140,11 +134,3 @@ Ja, u kunt de inhoud van de tabellen bekijken voordat u ze verwijdert door toega
 
 ### Heb ik een betaalde licentie nodig om Aspose.PDF voor .NET te gebruiken?  
 Aspose.PDF biedt een gratis proefversie, maar voor volledige functionaliteit moet u een [licentie](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как редактировать PDF в C# с помощью Aspose PDF 
 url: /ru/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как редактировать PDF в C# с помощью Aspose PDF – Полное руководство
 
 Когда‑нибудь задавались вопросом **как редактировать PDF**‑файлы без лишних усилий? Возможно, вам передали контракт, скрывающий конфиденциальный логотип, или отчёт, в котором всё ещё отображается заполнитель‑изображение, которое нужно удалить. В такие моменты нужен надёжный программный способ избавиться от нежелательного контента — без ручных манипуляций в Acrobat.
@@ -243,8 +239,3 @@ foreach (Page page in pdfDocument.Pages)
 - **Добавление водяного знака** после редактирования, чтобы пометить документ как «очищенный».
 
 Попробуйте, настройте логику определения имени изображения под свои файлы,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

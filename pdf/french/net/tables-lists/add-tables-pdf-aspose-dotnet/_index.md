@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des tableaux à vos PDF avec Aspose.PDF pour .NET
 ## Introduction
 Vous avez du mal à insérer des tableaux dans vos documents PDF avec .NET ? Ce guide complet vous guidera pas à pas dans l'ajout de tableaux à vos fichiers PDF avec Aspose.PDF pour .NET. Que vous soyez développeur et que vous automatisiez la génération de rapports ou que vous souhaitiez améliorer la présentation de vos documents, ce tutoriel vous fournira tous les outils et informations nécessaires.
@@ -192,12 +185,3 @@ Pour explorer davantage les capacités d'Aspose.PDF, pensez à vous plonger dans
    - Oui, vous pouvez ajuster les styles, les largeurs et les couleurs des bordures à l'aide du `BorderInfo` classe pour plus de personnalisation.
 3. **Est-il possible d'ajouter des tableaux à plusieurs pages ?**
    - Absolument ! Vous pouvez parcourir plusieurs pages et ajouter des tableaux si nécessaire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

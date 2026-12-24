@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF for .NET 進行 PDF 操作：綜合指南
 
 ## 介紹
@@ -204,11 +197,3 @@ class DocumentTextExtractor
 - **免費試用：** 免費試用，測試功能 [下載部分](https://releases。aspose.com/pdf/net/).
 - **臨時執照：** 申請臨時駕照 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支持：** 如需支持，請前往 [社群論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

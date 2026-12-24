@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить поля формы PDF с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -168,11 +161,3 @@ Aspose.PDF для .NET можно использовать в различных
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить свои возможности с Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

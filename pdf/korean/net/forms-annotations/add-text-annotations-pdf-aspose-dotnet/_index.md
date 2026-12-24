@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 문서에 텍스트 주석을 추가하는 방법
 
 ## 소개
@@ -175,11 +168,3 @@ A5: 네, Aspose.PDF는 개인 및 상업 프로젝트 모두에 적합합니다.
 - **무료 체험:** 무료 체험판을 통해 기능을 테스트해보세요. [출시 페이지](https://releases.aspose.com/pdf/net/).
 - **임시 면허:** 전체 기능 액세스를 위한 임시 라이센스를 얻으세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 토론에 참여하거나 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

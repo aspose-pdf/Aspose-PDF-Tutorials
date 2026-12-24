@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم رقم الصفحة في PDF باستخدام Java
-
 
 ## مقدمة لإضافة ختم رقم الصفحة في PDF باستخدام Java
 
@@ -111,11 +104,3 @@ public class AddPageNumberStamp {
 ### هل Aspose.PDF for Java متوافق مع إصدارات PDF المختلفة؟
 
 بالتأكيد! يدعم Aspose.PDF لـ Java إصدارات PDF مختلفة، مما يضمن التوافق مع مجموعة واسعة من المستندات، بغض النظر عن إصدار PDF الخاص بها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

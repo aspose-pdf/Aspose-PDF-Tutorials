@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adattamento automatico alla finestra
 
 ## Introduzione
@@ -166,11 +160,3 @@ Sì, Aspose.PDF consente di aggiungere immagini, testo e persino altre tabelle a
 
 ### È possibile esportare questa tabella in formati diversi dal PDF?  
 Assolutamente sì! Aspose.PDF supporta l'esportazione in vari formati come HTML, DOCX e altri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

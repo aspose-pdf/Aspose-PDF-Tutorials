@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo incrustar una imagen SVG en una celda de una tabla PDF usando Aspose.PDF para .NET
 
 ## Introducción
@@ -171,12 +164,3 @@ Cargue el PDF utilizando Aspose.PDF, modifíquelo según sea necesario agregando
 - **Apoyo:** [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esta guía completa te proporciona los conocimientos y las herramientas necesarias para optimizar tus archivos PDF con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

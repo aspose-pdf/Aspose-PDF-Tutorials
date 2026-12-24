@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kreslit průhledné tvary v PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -226,11 +219,3 @@ Díky tomuto tutoriálu jste se naučili, jak kreslit průhledné tvary na strá
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumáním těchto zdrojů si můžete prohloubit znalosti a rozšířit své schopnosti s Aspose.PDF pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

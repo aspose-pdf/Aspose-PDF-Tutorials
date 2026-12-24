@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ändrar PDF-sidstorlekar med Aspose.PDF för .NET
 
 ## Introduktion
@@ -178,12 +171,3 @@ Redo att börja implementera den här lösningen i dina projekt? Dyk ner i [Aspo
 
 **5. Hur hanterar jag licensproblem när jag använder Aspose.PDF?**
 - Följ stegen för att få en tillfällig eller fullständig licens från [Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

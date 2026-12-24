@@ -24,13 +24,6 @@ title: Cách trích xuất chữ ký từ PDF bằng C# – Hướng dẫn từn
 url: /vi/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Chữ Ký từ PDF trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách trích xuất chữ ký** từ một PDF mà không làm rối bời đầu? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần kiểm tra các hợp đồng đã ký, xác minh tính xác thực, hoặc chỉ đơn giản là liệt kê các người ký trong báo cáo. Tin tốt là gì? Chỉ với vài dòng C# và thư viện Aspose.PDF, bạn có thể đọc chữ ký PDF, tải tài liệu PDF theo kiểu C#, và lấy ra mọi chữ ký số được nhúng trong tệp.
@@ -253,8 +246,3 @@ Bạn có thể tự do thử nghiệm — thay đổi đầu ra console thành 
 Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn được ký đúng cách!
 
 ![how to extract signatures from a PDF using C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

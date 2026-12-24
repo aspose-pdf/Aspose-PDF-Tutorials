@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서의 둥근 모서리 표
 
 ## 소개
@@ -172,11 +166,3 @@ PDF 문서에서 표의 시각적 매력을 높여 독자의 관심을 더 끌�
 
 ### 지원이 필요하면 어떻게 해야 하나요?
 도움이 필요하면 Aspose 지원 포럼을 방문하세요. [Aspose 지원](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

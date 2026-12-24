@@ -51,10 +51,6 @@ title: تسوية طبقات PDF في C# – دليل التصدير والاس�
 url: /ar/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسوية طبقات PDF في C# – دليل التصدير والاستخراج
 
 هل احتجت يومًا إلى **تسوية طبقات PDF** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواءً كنت تقوم بتنظيف ملف تصميم متعدد الطبقات أو تحضير PDF للأرشفة، فإن تعلم **كيفية تسوية الطبقات** سيوفر عليك الكثير من المتاعب لاحقًا.
@@ -244,8 +240,3 @@ If you hit any
 - [إضافة طبقات إلى ملف PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [إضافة طبقات خطوط ملونة إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [كيفية إنشاء طبقات PDF باستخدام Aspose.PDF لـ Java – دليل خطوة بخطوة](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

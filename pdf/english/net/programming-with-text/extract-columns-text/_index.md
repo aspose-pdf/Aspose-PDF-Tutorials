@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-text/extract-columns-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Columns Text In PDF File
 
 ## Introduction
@@ -139,11 +133,3 @@ Yes, but you’ll need to use OCR (Optical Character Recognition) technology. As
 
 ### How do I handle large PDF files with thousands of pages?  
 For large PDFs, process the document in chunks by extracting text from a few pages at a time to avoid high memory usage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

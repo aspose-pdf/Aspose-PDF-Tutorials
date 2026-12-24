@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 优化 PDF 文档
 
 ## 介绍
@@ -117,11 +111,3 @@ pdfDocument.Save(dataDir);
 
 ### 我可以恢复优化吗？
 不可以。PDF 优化并保存后，更改将永久生效。您应该始终保留原始文件的备份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

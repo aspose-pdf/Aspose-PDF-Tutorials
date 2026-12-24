@@ -66,23 +66,11 @@ og_description: Tanulja meg, hogyan lehet egy PDF összes oldalát fejjel lefel�
 og_image_alt: Útmutató, amely bemutatja, hogyan lehet egy PDF minden oldalát 180 fokkal elforgatni az Aspose.Pdf for .NET használatával
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minden PDF oldal 180°-os elforgatása az Aspose.Pdf for .NET segítségével
 Ez a bemutató azt mutatja be, hogyan lehet egy meglévő PDF dokumentum minden oldalát 180 fokkal elforgatni az Aspose.Pdf Document osztály segítségével. Teljes oldalra alkalmazott forgatással gyorsan korrigálhatja a fejjel lefelé lévő beolvasásokat vagy újraorientálhatja a dokumentumokat anélkül, hogy újra létre kellene hozni őket. A példa C#-ban íródott, és a .NET platformon működik.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -120,12 +108,3 @@ A: Az Aspose.Pdf `Pages` gyűjteménye 1‑es indexelésű, de a `foreach` iter�
 
 **Q: Felülíródik-e az eredeti PDF, ha ugyanazt a fájlnevet használom a `destinationFile`-hez?**  
 A: A `pdfDoc.Save(destinationFile)` hívás felülírja a már létező fájlt ugyanazzal a névvel, ezért használjon másik fájlnevet vagy készítsen biztonsági másolatot az eredetiről, ha meg kell őrizni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

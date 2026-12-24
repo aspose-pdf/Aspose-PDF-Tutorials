@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 自定义 PDF：设置页边距和绘制线条
 
 ## 介绍
@@ -175,11 +168,3 @@ pdfDocument.Save(outputFile);
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 踏上使用 Aspose.PDF for .NET 掌握 PDF 创建和定制的旅程，并立即利用其强大的功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać podpowiedzi do tekstu PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -186,11 +179,3 @@ Spróbuj zastosować te techniki w swoich projektach i zobacz, jak zmienią zaan
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Zacznij integrować te funkcje ze swoimi aplikacjami PDF i udoskonalaj doświadczenia użytkowników dzięki Aspose.PDF dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

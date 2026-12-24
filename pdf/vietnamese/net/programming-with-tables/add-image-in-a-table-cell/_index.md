@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào ô bảng
 
 ## Giới thiệu
@@ -212,11 +206,3 @@ Aspose.PDF cung cấp bản dùng thử miễn phí cho phép bạn khám phá c
 
 ### Tôi có thể tìm hỗ trợ về Aspose.PDF ở đâu?  
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) để được cộng đồng trợ giúp và khắc phục sự cố.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

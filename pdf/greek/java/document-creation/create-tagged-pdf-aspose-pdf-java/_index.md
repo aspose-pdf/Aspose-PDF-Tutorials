@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε PDF με προσβάσιμες ετικέτες με το Aspose.PDF για Java: Οδηγός βήμα προς βήμα
 
 Η δημιουργία προσβάσιμων εγγράφων PDF είναι απαραίτητη για να διασφαλιστεί ότι όλοι, συμπεριλαμβανομένων των χρηστών με αναπηρίες, μπορούν να έχουν αποτελεσματική πρόσβαση στο περιεχόμενό σας. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία δημιουργίας ενός εγγράφου PDF με ετικέτες χρησιμοποιώντας το Aspose.PDF για Java. Ακολουθώντας αυτά τα βήματα, θα μάθετε πώς να βελτιώσετε την προσβασιμότητα και τη δομή των αρχείων PDF σας.
@@ -179,11 +174,3 @@ document.save(outputDir + "AccessibleTaggedPDF.pdf");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να δημιουργείτε προσβάσιμα PDF σήμερα και βελτιώστε την εμβέλεια των εγγράφων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

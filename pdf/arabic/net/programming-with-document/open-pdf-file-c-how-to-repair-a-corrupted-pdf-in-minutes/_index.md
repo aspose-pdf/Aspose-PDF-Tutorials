@@ -22,10 +22,6 @@ title: فتح ملف PDF باستخدام C# – كيفية إصلاح ملف PD
 url: /ar/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ملف PDF C# – إصلاح ملف PDF تالف
 
 هل احتجت يومًا إلى **open PDF file C#** فقط لتكتشف أن المستند تالف؟ إنها لحظة محبطة—تطبيقك يرمي استثناءً، والمستخدمون يواجهون تحميلًا معطوبًا، وتبقى تتساءل ما إذا كان يمكن إنقاذ الملف. الخبر السار؟ معظم تلف ملفات PDF يمكن إصلاحه في الذاكرة، ومع بضع أسطر من C# يمكنك تحويل ملف تالف إلى PDF نظيف وقابل للعرض مرة أخرى.
@@ -213,8 +209,3 @@ Console.WriteLine($"Repaired PDF contains {pages} page(s).");
 الخطوات التالية؟ جرّب دمج هذا المقتطف في خدمة خلفية تراقب مجلدًا للملفات الجديدة، أو وسّعه لمعالجة آلاف ملفات PDF دفعةً واحدةً خلال الليل. يمكنك أيضًا استكشاف إضافة OCR لاستعادة النص من تدفقات الصور التالفة، أو استخدام واجهة سحابية لإصلاح PDF للملفات التي تتحدى المكتبات المحلية.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا بصحة جيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

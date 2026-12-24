@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalbélyegzők hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan adhatunk hozzá oldalbélyegz
 - **Ingyenes próbaverzió**: Kezdj el kísérletezni a következővel: [Aspose ingyenes próbaverziók](https://releases.aspose.com/pdf/net/) 
 
 Reméljük, hogy ez az útmutató segít zökkenőmentesen integrálni az oldalbélyegzést az alkalmazásaiba. Ha hasznosnak találta, ossza meg másokkal, akiknek hasznára válhat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

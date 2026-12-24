@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een keuzerondje selecteren in een PDF met Aspose.PDF .NET
 
 ## Invoering
@@ -133,11 +126,3 @@ A5: Hoewel er geen strikte limiet bestaat, kunnen de prestaties afnemen bij zeer
 - **Gratis proefperiode**: Probeer het uit met de gratis proefversie die beschikbaar is [hier](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**: Verzoek voor ontwikkelingsdoeleinden op [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum**: Neem deel aan discussies of zoek hulp in de [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

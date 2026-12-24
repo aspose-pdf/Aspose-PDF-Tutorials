@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 바닥글의 텍스트
 
 ## 소개
 
 Aspose.PDF for .NET을 사용하여 PDF 파일의 바닥글에 사용자 지정 텍스트를 추가하고 싶으신가요? 잘 찾아오셨습니다! 페이지 번호, 날짜 또는 기타 사용자 지정 텍스트를 추가하려는 경우, 이 튜토리얼을 통해 전체 과정을 안내해 드립니다. 강력한 PDF 조작 라이브러리인 Aspose.PDF를 사용하면 바닥글을 매우 쉽게 추가할 수 있습니다. 이 글에서는 PDF 파일의 모든 페이지 바닥글에 텍스트를 추가하는 단계별 과정을 살펴보겠습니다. 빠르고 간단하며 .NET 애플리케이션에서 PDF 사용자 지정을 자동화하려는 사용자에게 적합합니다.
-
 
 ## 필수 조건
 
@@ -143,11 +136,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에 바닥글을 추가하는 것�
 
 ### PDF에서 기존 바닥글을 제거하려면 어떻게 해야 하나요?  
 기존 스탬프를 지울 수 있습니다. `Page.DeleteStampById` 방법 또는 사용 `RemoveStamp` 모든 우표를 제거하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

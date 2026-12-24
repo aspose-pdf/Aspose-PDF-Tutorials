@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF のリンク先を設定する方法
 
 ## 導入
@@ -179,11 +172,3 @@ Aspose.PDF for .NET を使用する場合:
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用して、Aspose.PDF for .NET の理解と活用方法をさらに深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

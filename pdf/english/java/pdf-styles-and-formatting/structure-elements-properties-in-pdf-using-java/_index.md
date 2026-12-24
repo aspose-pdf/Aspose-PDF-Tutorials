@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-styles-and-formatting/structure-elements-properties-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structure Elements Properties in PDF using Java
-
 
 ## Introduction to PDF Structure Elements
 
@@ -119,11 +112,3 @@ Yes, you can optimize your PDF processing code by using efficient data structure
 ### Is Aspose.PDF suitable for commercial projects?
 
 Yes, Aspose.PDF is a powerful library suitable for both personal and commercial projects, offering extensive features for PDF manipulation in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

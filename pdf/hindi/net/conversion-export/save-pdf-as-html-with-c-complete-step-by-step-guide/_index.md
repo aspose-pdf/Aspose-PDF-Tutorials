@@ -25,10 +25,6 @@ title: C# के साथ PDF को HTML में सहेजें – प�
 url: /hi/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ PDF को HTML के रूप में सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको **PDF को HTML के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन लेआउट को बरकरार रखते हुए स्रोत दस्तावेज़ को कैसे बदलें, इस बारे में अनिश्चित रहे हैं? आप अकेले नहीं हैं—डेवलपर्स अक्सर पेजिनेशन समस्याओं, खाली पृष्ठों और डिजिटल सिग्नेचर को कन्वर्ज़न से पहले संभालते हैं। इस ट्यूटोरियल में हम एक ही, सुसंगत वर्कफ़्लो के माध्यम से यह सब करेंगे, और साथ ही **PDF में पेज सम्मिलित करना**, **खाली PDF पेज जोड़ना**, और **PKCS7 डिटैच्ड सिग्नेचर बनाना** भी दिखाएंगे।
@@ -251,8 +247,3 @@ namespace PdfToHtmlDemo
 ![PDF लोड किया गया, पृष्ठ सम्मिलित किए गए, हस्ताक्षर लागू किया गया, फिर HTML आउटपुट दिखाने वाला आरेख](/images/save-pdf-as-html-workflow.png "pdf को html में सहेजने की कार्यप्रवाह")
 
 *छवि वैकल्पिक पाठ:* **pdf को html में सहेजने की कार्यप्रवाह आरेख**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

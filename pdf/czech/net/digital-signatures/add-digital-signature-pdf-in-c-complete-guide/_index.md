@@ -23,10 +23,6 @@ title: Přidat digitální podpis PDF v C# – Kompletní průvodce
 url: /cs/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání digitálního podpisu PDF v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **add digital signature PDF** v .NET projektu, ale nebyli jste si jisti, kde začít? Nejste jediní – mnoho vývojářů narazí na stejnou překážku, když poprvé zkusí podepsat PDF certifikátem. Dobrá zpráva? Je to celkem jednoduché, jakmile máte správné součásti, a budete schopni **sign PDF with certificate** během několika řádků kódu.
@@ -203,8 +199,3 @@ Právě jste se naučili, jak **add digital signature PDF** v C# pomocí PFX cer
 Jste připraveni na další krok? Zkuste podepisovat PDF ve webovém API, aby uživatelé mohli nahrát dokument a okamžitě získat podepsanou kopii, nebo prozkoumejte služby časových razítek, které vloží důvěryhodný časový zdroj do vašich podpisů. Obě témata přirozeně rozšiřují koncepty **sign PDF with certificate** a **create PKCS7 detached signature**, které jsou zde popsány.
 
 Máte otázky nebo narazili na problém? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

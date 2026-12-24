@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till sidbrytningar i PDF-dokument med hjälp av Aspose.PDF för .NET
 
 ## Introduktion
@@ -200,12 +193,3 @@ För ytterligare utforskning, överväg att dyka djupare in i hela utbudet av fu
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här omfattande guiden är du redo att förbättra dina PDF-hanteringsmöjligheter med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa chú thích cụ thể trong PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -149,11 +142,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy áp dụng những kỹ thuật n�
 - **Mua**: Mua giấy phép tại [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Hãy dùng thử Aspose.PDF với phiên bản dùng thử hoặc yêu cầu giấy phép tạm thời.
 - **Ủng hộ**:Tham gia cộng đồng và nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

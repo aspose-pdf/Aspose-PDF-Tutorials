@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء ملفات PDF باستخدام Aspose.PDF Java: إضافة الصفحات والرسوم البيانية بسهولة
 
 يُعد إنشاء مستندات PDF ديناميكية أمرًا أساسيًا في تطبيقات البرمجيات، بدءًا من إنشاء التقارير ووصولًا إلى تصميم النماذج التفاعلية. مع Aspose.PDF لجافا، يُمكن للمطورين إنشاء ملفات PDF وتخصيصها بكفاءة برمجيًا. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء الصفحات وكائنات الرسوم البيانية داخل مستند PDF باستخدام الإمكانات القوية لـ Aspose.PDF لجافا.
@@ -179,11 +174,3 @@ doc.save(outputDir + "/Filled_Rect.pdf");
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/pdf/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتديات الدعم](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

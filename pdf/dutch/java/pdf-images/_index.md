@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-afbeeldingen
-
 
 In de wereld van PDF-documenten zijn afbeeldingen vaak essentieel om informatie effectief over te brengen. In onze reeks tutorials onthullen we de kunst van PDF-beeldmanipulatie met Aspose.PDF voor Java. Of je nu een ontwikkelaar bent die zijn vaardigheden in beeldverwerking wil verbeteren of gewoon visueel aantrekkelijke PDF's wilt maken, deze tutorials zijn je gids om de kunst van het werken met afbeeldingen in Java-gebaseerde PDF's onder de knie te krijgen.
 
@@ -47,11 +40,3 @@ Leer hoe je afbeeldingseigenschappen uit PDF's kunt extraheren in Java met Aspos
 Leer hoe je afbeeldingen uit een PDF-bestand kunt extraheren met Java met Aspose.PDF voor Java. Stapsgewijze handleiding met broncode. Ontgrendel nu PDF-afbeeldingen extraheren.
 ### [Naam van in PDF-bestand ingebedde afbeeldingen ophalen met Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Leer hoe u ingesloten afbeeldingsnamen uit PDF-bestanden kunt extraheren met Java en Aspose.PDF voor Java. Stapsgewijze handleiding met broncode voor efficiënte PDF-gegevensextractie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

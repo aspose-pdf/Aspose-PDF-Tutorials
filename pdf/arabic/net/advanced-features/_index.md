@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول ميزات PDF المتقدمة لـ Aspose.PDF .NET
 
 استكشف إمكانيات PDF المتقدمة مع دروسنا التعليمية الشاملة حول Aspose.PDF لمطوري .NET. تغطي هذه الأدلة التفصيلية كيفية تطبيق طبقات PDF ومجموعات المحتوى الاختيارية، وإنشاء حافظات وحزم PDF، وتحسين إمكانية الوصول من خلال العلامات والهياكل، والاستفادة من ميزات PDF المتخصصة. يوفر كل درس أمثلة عملية على أكواد C# لوظائف PDF المتطورة، مما يساعدك على بناء حلول مستندات تستفيد استفادة كاملة من الإمكانيات المتقدمة لمواصفات PDF.
@@ -76,7 +70,6 @@
 ### [مقارنة مستندين PDF – دليل كامل بلغة C#](./compare-two-pdf-documents-complete-c-guide/)
 تعرف على كيفية مقارنة مستندين PDF باستخدام C# وإنشاء فرق شامل باستخدام Aspose.PDF.
 
-
 ### [إنشاء ملخص PDF باستخدام Aspose.Pdf.AI – دليل خطوة بخطوة](./create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
 
 ## موارد إضافية
@@ -86,11 +79,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

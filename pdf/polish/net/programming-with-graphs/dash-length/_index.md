@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Długość kreski
 
 ## Wstęp
@@ -150,11 +144,3 @@ Dostęp do pomocy technicznej można uzyskać za pośrednictwem [Forum Aspose](h
 
 ### Gdzie mogę nabyć licencję na Aspose.PDF dla platformy .NET?
 Możesz kupić licencję [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

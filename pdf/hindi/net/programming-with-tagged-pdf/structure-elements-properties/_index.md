@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में संरचना तत्व गुण
 
 ## परिचय
@@ -172,11 +166,3 @@ document.Save(dataDir + "StructureElementsProperties.pdf");
 
 ### मैं Aspose.PDF के साथ काम करने के बारे में अधिक कैसे जान सकता हूँ?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/pdf/net/) गहन मार्गदर्शन और अतिरिक्त सुविधाओं के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Xác minh chữ ký PDF với Aspose.Pdf – Hướng dẫn từng bướ
 url: /vi/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác Thực Chữ Ký PDF – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ cần **xác thực chữ ký PDF** nhưng không chắc cuộc gọi API nào thực sự cho biết chữ ký còn đáng tin cậy hay không? Bạn không phải là người duy nhất. Trong nhiều quy trình doanh nghiệp, một PDF đã ký là bước cuối cùng, và một chữ ký bị hỏng có thể làm toàn bộ quy trình dừng lại.  
@@ -256,8 +252,3 @@ Chúng ta vừa **xác thực tính toàn vẹn của chữ ký PDF** bằng Asp
 Với kiến thức này, bạn có thể nhúng việc xác thực chữ ký vào các quy trình tài liệu tự động, pipeline tuân thủ, hoặc bất kỳ ứng dụng C# nào cần tin tưởng vào PDF. Tiếp theo, bạn có thể khám phá **cách xác thực dấu thời gian của chữ ký**, tích hợp với dịch vụ PKI, hoặc thay thế Aspose bằng giải pháp mã nguồn mở nếu vấn đề giấy phép là mối quan tâm.
 
 Có câu hỏi về các trường hợp đặc biệt, hoặc muốn xem cách **xác thực chữ ký pdf số** trong một Web API? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

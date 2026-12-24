@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-wachtwoorden verifiëren met Aspose.PDF .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -164,11 +157,3 @@ Klaar om dit in de praktijk te brengen? Probeer de oplossing vandaag nog in uw p
 - **Gratis proefperiode**: [Aspose gratis proefversies](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose PDF-ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

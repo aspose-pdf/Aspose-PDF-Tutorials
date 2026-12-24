@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αόρατη σχολιασμός σε αρχείο PDF
 
 ## Εισαγωγή
@@ -124,11 +118,3 @@ Console.WriteLine("\nAnnotation invisible successfully.\nFile saved at " + dataD
 
 ### Τι γίνεται αν το έγγραφό μου PDF έχει πολλές σελίδες;  
 Μπορείτε να καθορίσετε τον αριθμό σελίδας κατά τη δημιουργία της σχολίασης αλλάζοντας τον `doc.Pages[1]` στον επιθυμητό δείκτη σελίδων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

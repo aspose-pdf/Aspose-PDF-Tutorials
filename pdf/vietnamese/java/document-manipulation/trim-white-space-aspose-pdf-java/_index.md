@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cắt khoảng trắng xung quanh các trang PDF bằng Aspose.PDF cho Java
 ## Giới thiệu
 Khoảng trắng dư thừa trong tài liệu PDF có thể dẫn đến việc sử dụng không gian không hiệu quả, đặc biệt là khi in hoặc hiển thị chúng dưới dạng kỹ thuật số. Với **Aspose.PDF cho Java**, bạn có thể dễ dàng cắt bớt những lề không cần thiết này để nâng cao tính chuyên nghiệp và sự gọn nhẹ của tài liệu.
@@ -114,11 +109,3 @@ Việc cắt khoảng trắng xung quanh các trang trong tài liệu PDF bằng
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để khám phá các tính năng tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Nhận sự hỗ trợ từ cộng đồng Aspose trên [Diễn đàn](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

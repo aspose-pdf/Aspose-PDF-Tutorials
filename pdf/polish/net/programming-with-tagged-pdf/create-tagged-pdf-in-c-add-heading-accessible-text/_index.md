@@ -23,10 +23,6 @@ title: Utwórz oznaczony PDF w C# – Dodaj nagłówek i tekst dostępny
 url: /pl/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz oznaczony PDF w C# – Dodaj nagłówek i tekst dostępny
 
 Kiedykolwiek potrzebowałeś **create tagged PDF** i nie wiedziałeś, od czego zacząć? W tym samouczku przeprowadzimy Cię przez dokładne kroki, aby dodać nagłówek do PDF, ustawić tekst dostępny i nawet dodać nową stronę do PDF — wszystko przy użyciu Aspose.Pdf dla .NET.  
@@ -191,8 +187,3 @@ Wszystko to opiera się na fundamencie, który teraz masz do **create tagged pdf
 ### TL;DR
 
 Teraz wiesz, jak **create tagged pdf** przy użyciu Aspose.Pdf, **add heading to pdf**, **set accessible text** oraz **add page to pdf**, gdy jest to potrzebne. Pełny, gotowy do uruchomienia przykład powyżej możesz wkleić do dowolnego projektu .NET. Eksperymentuj z różnymi poziomami nagłówków, czcionkami i dodatkowymi znacznikami — Twój kolejny dostępny PDF jest już o kilka linii kodu dalej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

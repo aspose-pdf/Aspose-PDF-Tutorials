@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج النص من تعليقات الطوابع في ملفات PDF باستخدام Aspose.PDF Java
 
 ## مقدمة
@@ -169,11 +164,3 @@ doc.close(); // إصدار الموارد بعد اكتمال المعالجة
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 استمتع بالبرمجة، واستكشف عالم معالجة PDF باستخدام Aspose.PDF لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Valideer PDF UA-standaard
 
 ## Invoering
@@ -103,7 +97,6 @@ Er wordt dan een bericht op de console afgedrukt waarin staat of het PDF-bestand
 
 Het valideren van pdf's op toegankelijkheid is cruciaal in de huidige, digitale omgeving. Door ervoor te zorgen dat uw pdf's voldoen aan de PDF/UA-standaard, maakt u uw content toegankelijk voor iedereen, inclusief mensen met een beperking. Met Aspose.PDF voor .NET is dit proces eenvoudig en efficiënt, zodat u uw documenten snel kunt verifiëren.
 
-
 ## Veelgestelde vragen
 
 ### Wat is PDF/UA en waarom is het belangrijk?  
@@ -120,11 +113,3 @@ U kunt verwijzen naar de [documentatie](https://reference.aspose.com/pdf/net/) v
 
 ### Wat is het uitvoerformaat van de validatieresultaten?  
 De validatieresultaten worden opgeslagen in een XML-bestand, dat gedetailleerde informatie bevat over eventuele nalevingsproblemen met de PDF/UA-standaard.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

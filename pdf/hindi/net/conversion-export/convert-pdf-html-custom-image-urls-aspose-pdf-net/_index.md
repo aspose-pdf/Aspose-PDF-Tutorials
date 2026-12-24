@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके कस्टम इमेज URL के साथ PDF को HTML में कैसे बदलें
 
 ## परिचय
@@ -192,11 +185,3 @@ document.Save("output.html", options);
    - हाँ, का उपयोग कर `CustomResourceSavingStrategy`आप अपनी परिवर्तित HTML फ़ाइलों में छवियों को सहेजने और संदर्भित करने के लिए कस्टम तर्क परिभाषित कर सकते हैं।
 3. **क्या अन्य भाषाओं या प्लेटफार्मों के साथ .NET के लिए Aspose.PDF का उपयोग करना संभव है?**
    - जबकि यह ट्यूटोरियल C# और .NET पर केंद्रित है, Aspose.PDF कई प्रोग्रामिंग भाषाओं और प्लेटफार्मों जैसे जावा, पायथन, PHP, आदि के लिए उपलब्ध है, जो समान क्षमताएं प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

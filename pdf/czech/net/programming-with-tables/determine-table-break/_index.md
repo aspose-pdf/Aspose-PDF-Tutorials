@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určit zalomení tabulky v souboru PDF
 
 ## Zavedení
@@ -200,11 +194,3 @@ Pokud překročíte dostupný prostor, tabulka se na stránku nevejde a měli by
 
 ### Kde si mohu koupit knihovnu Aspose.PDF?
 Knihovnu si můžete zakoupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

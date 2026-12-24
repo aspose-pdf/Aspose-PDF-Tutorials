@@ -60,10 +60,6 @@ url: /pt/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resourc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter PDF para HTML com todos os recursos incorporados usando Aspose.PDF para Java
 
 ## Introdução
@@ -254,10 +250,3 @@ A: Otimize imagens e comprima CSS/JS antes de incorporar, ou mude para um modo d
 - [Como incorporar imagens PNG em HTML a partir de PDF Aspose.PDF Java](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Converter PDF para HTML multipágina usando Aspose.PDF para Java: Um Guia Completo](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Conversão de PDF para HTML com substituição de fontes usando Aspose.PDF para Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

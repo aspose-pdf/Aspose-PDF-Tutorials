@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình và in PDF bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ
 ## Giới thiệu
 Quản lý PDF hiệu quả là điều tối quan trọng đối với các doanh nghiệp phụ thuộc vào tài liệu. Bạn đang gặp khó khăn khi in hoặc cấu hình tài liệu PDF? Hướng dẫn này sẽ giúp bạn thành thạo các tác vụ này bằng cách sử dụng Aspose.PDF for Java, một thư viện hợp lý hóa việc tạo và quản lý tệp PDF trong môi trường Java.
@@ -138,11 +133,3 @@ Kiểm tra [Kho lưu trữ GitHub của Aspose](https://github.com/aspose-pdf/Ja
 - **Dùng thử miễn phí**: Hãy thử các tính năng với một [dùng thử miễn phí](https://releases.aspose.com/pdf/java/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để truy cập đầy đủ tại [liên kết này](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận hoặc đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

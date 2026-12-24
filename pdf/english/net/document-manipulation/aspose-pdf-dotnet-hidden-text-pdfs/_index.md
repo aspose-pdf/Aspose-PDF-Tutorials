@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Hidden and Searchable Text in PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -193,11 +186,3 @@ For further information and support:
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey with Aspose.PDF for .NET and unlock the full potential of PDF manipulation in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

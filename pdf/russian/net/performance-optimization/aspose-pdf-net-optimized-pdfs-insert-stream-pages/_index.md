@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное управление PDF-файлами в .NET с помощью Aspose.PDF
 ## Оптимизация производительности
 **Текущий URL-адрес SEO:** aspose-pdf-net-оптимизированные-pdfs-вставки-потока-страниц
@@ -179,11 +172,3 @@ A4: Aspose.PDF позволяет вставлять определенные с
 - **Бесплатная пробная версия:** [Попробуйте Aspose.PDF бесплатно](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

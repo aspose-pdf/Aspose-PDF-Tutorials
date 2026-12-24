@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mit Java ein gefülltes Rechteckobjekt in PDF
-
 
 ## Einführung zum Erstellen gefüllter Rechteckobjekte in PDF mit Java
 
@@ -113,11 +106,3 @@ Aspose.PDF für Java ist eine kommerzielle Bibliothek. Für die Nutzung in Ihren
 ### Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF für Java?
 
 Weitere Beispiele und eine ausführliche Dokumentation zur Verwendung von Aspose.PDF für Java finden Sie auf der Aspose-Website unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

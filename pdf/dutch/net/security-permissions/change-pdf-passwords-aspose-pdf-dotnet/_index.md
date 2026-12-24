@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-wachtwoorden wijzigen met Aspose.PDF voor .NET: uw documenten eenvoudig beveiligen
 
 ## Invoering
@@ -154,11 +147,3 @@ Klaar om het uit te proberen? Implementeer deze stappen vandaag nog in uw eigen 
 - **Gratis proefperiode:** [Gratis proefperiode starten](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

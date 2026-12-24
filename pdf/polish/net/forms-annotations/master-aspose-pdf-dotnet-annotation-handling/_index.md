@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne zarządzanie adnotacjami PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -169,12 +162,3 @@ A5: Upewnij się, że ścieżka do pliku jest prawidłowa i sprawdź, czy nie wy
 - **Wsparcie**: [Wsparcie forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ten kompleksowy przewodnik powinien pomóc Ci rozpocząć pracę z Aspose.PDF dla .NET i odblokować moc obsługi adnotacji PDF. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une page vide à la fin
 
 ## Introduction
@@ -133,11 +127,3 @@ Absolument ! La bibliothèque peut manipuler des fichiers PDF, y compris des fo
 
 ### Où puis-je obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez poser vos questions sur le forum d'assistance Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

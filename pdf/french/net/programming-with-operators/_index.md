@@ -6,14 +6,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec des opérateurs
-
 
 Les tutoriels « Programmation avec opérateurs » d'Aspose.PDF pour .NET vous guident à travers les concepts et techniques essentiels pour utiliser les opérateurs en programmation PDF. Vous apprendrez à manipuler le contenu, la mise en page et les propriétés des documents PDF à l'aide d'opérateurs. Ces tutoriels vous aideront à maîtriser les opérations courantes et à créer des documents PDF personnalisés avec Aspose.PDF pour .NET. Suivez ces tutoriels pour approfondir vos compétences en programmation PDF et créer des documents de qualité professionnelle.
 
@@ -32,11 +25,3 @@ Les tutoriels « Programmation avec opérateurs » d'Aspose.PDF pour .NET vous
 | [Créer un dictionnaire PDF vide en C# avec Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Apprenez à créer un dictionnaire PDF vide en C# avec Aspose.Pdf. |  
 | [Comment ajouter un état graphique PDF avec Aspose.PDF en C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Apprenez à ajouter un état graphique à un PDF avec Aspose.PDF pour .NET en C# grâce à ce guide étape par étape. |
 | [Comment créer un état graphique personnalisé dans un PDF avec Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Apprenez à créer un état graphique personnalisé dans un PDF avec Aspose.Pdf pour .NET en suivant ce guide étape par étape. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

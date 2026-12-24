@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การแยกข้อความจากคำอธิบายแสตมป์ใน PDF โดยใช้ Aspose.PDF Java
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ doc.close(); // ปล่อยทรัพยากรหลังจากก�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 สนุกกับการเขียนโค้ด และสำรวจโลกแห่งการจัดการ PDF ด้วย Aspose.PDF สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

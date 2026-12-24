@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz drzewo elementów struktury
 
 ## Wstęp
@@ -208,11 +202,3 @@ Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/p
 
 ### Jak mogę ubiegać się o tymczasową licencję?
 Możesz złożyć wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

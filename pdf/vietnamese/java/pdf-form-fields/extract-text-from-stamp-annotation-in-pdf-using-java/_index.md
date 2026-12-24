@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ chú thích tem trong PDF bằng Java
-
 
 ## Giới thiệu về Trích xuất văn bản từ chú thích tem trong PDF bằng Java
 
@@ -115,11 +108,3 @@ Aspose.PDF for Java được thiết kế để xử lý các tài liệu PDF c�
 ### Làm thế nào tôi có thể truy cập các tài nguyên và tài liệu bổ sung cho Aspose.PDF cho Java?
 
 Để có tài liệu toàn diện và các tài nguyên bổ sung, hãy truy cập tài liệu Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

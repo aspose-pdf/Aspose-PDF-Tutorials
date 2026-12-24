@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवि बदलें
 
 ## परिचय
@@ -146,11 +140,3 @@ Aspose एक निःशुल्क परीक्षण प्रदान 
 
 ### क्या मैं Aspose.PDF को अन्य भाषाओं के साथ उपयोग कर सकता हूँ?
 Aspose.PDF मुख्य रूप से .NET के लिए है, लेकिन अन्य प्रोग्रामिंग भाषाओं, जैसे कि Java या Python के लिए भी इसके संस्करण उपलब्ध हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

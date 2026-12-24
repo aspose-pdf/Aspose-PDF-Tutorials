@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเว้นระยะบรรทัดใน PDF ด้วยฟอนต์ TrueType โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -169,12 +162,3 @@ Aspose.PDF เป็นไลบรารีการจัดการ PDF อ�
 - **ทดลองใช้งานฟรี:** [ดาวน์โหลดที่นี่](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

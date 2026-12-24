@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить PDF-формы с уникальными идентификаторами полей с помощью Aspose.PDF .NET
 
 ## Введение
@@ -170,11 +163,3 @@ Install-Package Aspose.PDF
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Используя Aspose.PDF для .NET, вы можете оптимизировать процессы управления формами PDF и обеспечить точность данных во всех приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzaj zakładkami PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -151,11 +144,3 @@ Gotowy na głębsze zanurzenie się w zarządzaniu PDF? Spróbuj wdrożyć te ro
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie zintegrować zarządzanie zakładkami PDF z aplikacjami .NET przy użyciu Aspose.PDF. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

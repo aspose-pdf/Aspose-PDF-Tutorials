@@ -24,10 +24,6 @@ title: วิธีแปลง PDF เป็น PDF/X‑4 ด้วย C# แ�
 url: /th/net/document-conversion/how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง PDF เป็น PDF/X‑4 ด้วย C# และ Aspose PDF
 
 เคยสงสัย **วิธีแปลง PDF** ให้เป็นมาตรฐาน PDF/X‑4 ที่เข้มงวดมากขึ้นโดยไม่ต้องบิดหัวของคุณไหม? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องการวิธีที่เชื่อถือได้และเป็นโปรแกรมเพื่อบังคับให้ PDF/X‑4 ปฏิบัติตาม—โดยเฉพาะเมื่อ PDF ต้นทางมาจากระบบต้นทางหลายประเภท
@@ -204,8 +200,3 @@ A: Annotations ถือว่า “allowed” ใน PDF/X‑4, ดังน�
 ![แผนภาพแสดงขั้นตอนการแปลง pdf ด้วย Aspose PDF ใน C#](https://example.com/convert-pdf-workflow.png "แผนภาพขั้นตอนการแปลง pdf")
 
 *ข้อความอธิบายภาพ: "แผนภาพขั้นตอนการแปลง pdf แสดงการโหลด, แปลง, และบันทึกขั้นตอน"*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

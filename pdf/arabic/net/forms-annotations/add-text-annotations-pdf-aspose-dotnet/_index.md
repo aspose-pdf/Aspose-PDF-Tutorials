@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة تعليقات نصية إلى مستند PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -175,11 +168,3 @@ A4: قم بتنفيذ كتل try-catch حول الكود الخاص بك للت�
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني لاختبار الميزات في [صفحة الإصدارات](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة:** احصل على ترخيص مؤقت للوصول إلى الميزات الكاملة على [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** انضم إلى المناقشات أو اطرح الأسئلة في [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

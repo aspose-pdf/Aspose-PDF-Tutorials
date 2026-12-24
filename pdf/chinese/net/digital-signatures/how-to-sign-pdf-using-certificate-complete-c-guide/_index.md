@@ -37,10 +37,6 @@ title: 如何使用证书签署 PDF – 完整的 C# 指南
 url: /zh/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用证书签署 PDF – 完整 C# 指南
 
 是否曾经想过 **how to sign pdf using certificate** 而不必与晦涩的命令行工具搏斗？你并非唯一有此困惑的人。许多开发者需要在 PDF 中嵌入可信的数字签名——比如合同、发票或合规报告——并希望有一种简洁的编程方式来实现。
@@ -269,8 +265,3 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 - [如何使用 Aspose.PDF for .NET 对 PDF 进行数字签名：完整指南](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [如何使用 Aspose.PDF .NET 为 PDF 添加时间戳进行数字签名 | 安全与权限指南](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [使用 Aspose.PDF for .NET 为 PDF 添加自定义外观进行数字签名：分步指南](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

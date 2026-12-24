@@ -39,10 +39,6 @@ title: Hogyan hozhatunk létre egyedi grafikai állapotot PDF-ben az Aspose.Pdf 
 url: /hu/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre egyedi grafikus állapotot egy PDF-ben az Aspose.Pdf segítségével
 
 Ha **egyedi grafikus állapotot** kell létrehoznia egy PDF-ben, ez az útmutató bemutatja a teljes folyamatot az Aspose.Pdf for .NET segítségével. Megmutatja, hogyan szerkeszthető a lap erőforrás‑szótára, hogyan definiálhatók az átlátszóság és a keverési mód paraméterei, és hogyan írható vissza a frissített fájl a lemezre.
@@ -208,8 +204,3 @@ Nyugodtan módosítsa a kódot többoldalas dokumentumokhoz, különböző átl�
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Hogyan hozhatunk létre üres grafikus állapotot egy PDF-ben C#‑ban](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C# में PDF डिजिटल हस्ताक्षर सत्
 url: /hi/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF डिजिटल सिग्नेचर को सत्यापित करें – PDF सिग्नेचर को वैध करें
 
 यदि आपको .NET एप्लिकेशन में **PDF डिजिटल सिग्नेचर को सत्यापित** करने की आवश्यकता है, तो यह गाइड आपको Aspose.PDF के साथ प्रोग्रामेटिकली **PDF सिग्नेचर को वैध** करने का तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो एक साइन किया हुआ PDF लोड करता है, प्रत्येक सिग्नेचर की जांच करता है, और रिपोर्ट करता है कि क्या कोई सिग्नेचर बदला गया है।
@@ -231,8 +227,3 @@ Signature ID: 1, Compromised: False
 
 - [C# में PDF सिग्नेचर को सत्यापित करें – डिजिटल सिग्नेचर PDF को वैध करने के लिए पूर्ण गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose PDF .NET डिजिटल सिग्नेचर को सत्यापित करें](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

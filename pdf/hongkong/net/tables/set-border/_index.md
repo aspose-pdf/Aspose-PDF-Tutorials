@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 建立帶有雙邊框表格的 PDF
 
 此範例示範如何使用 Aspose.PDF for .NET 建立 PDF 文檔，其中包含儲存格頂部和底部帶有雙邊框的表格。按照逐步說明在您的應用程式中無縫實現此功能。
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明
 若要開始使用 Aspose.PDF for .NET，請遵循以下安裝說明：
@@ -46,11 +34,3 @@
 ## 更多詳細資訊：  
 [Aspose.PDF for .NET 文檔](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF for .NET API參考](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

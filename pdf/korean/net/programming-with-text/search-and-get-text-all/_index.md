@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 텍스트 검색 및 가져오기
 
 ## 소개
@@ -145,11 +139,3 @@ Aspose.PDF는 OCR을 지원하지 않습니다. 스캔한 PDF의 경우, 텍스�
 
 ### 암호화된 PDF를 어떻게 처리하나요?  
 PDF가 암호로 보호된 경우 Aspose.PDF에서 문서를 로드할 때 암호를 입력하여 잠금을 해제할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

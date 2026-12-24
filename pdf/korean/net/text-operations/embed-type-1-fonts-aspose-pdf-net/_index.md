@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에 Type 1 글꼴 포함
 
 ## 소개
@@ -175,12 +168,3 @@ PDF 처리 기술을 한 단계 업그레이드할 준비가 되셨나요? 지�
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 Aspose.PDF for .NET을 마스터하는 여정에 착수하여 문서 처리 요구 사항을 완벽하게 제어하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

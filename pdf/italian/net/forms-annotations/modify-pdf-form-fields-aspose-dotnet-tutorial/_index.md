@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare i campi del modulo PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -174,11 +167,3 @@ Per ulteriori approfondimenti e download, considera questi link:
 - **Prova gratuita**: [Per iniziare](https://releases.aspose.com/pdf/net/)
 - **Richiesta di licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto alla comunità**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

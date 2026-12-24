@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar XML
 
 ## Invoering
@@ -88,11 +82,3 @@ Uitgebreide documentatie vindt u op Aspose.PDF voor .NET [hier](https://referenc
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.PDF?
 kunt ondersteuning krijgen door het Aspose-forum te bezoeken [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

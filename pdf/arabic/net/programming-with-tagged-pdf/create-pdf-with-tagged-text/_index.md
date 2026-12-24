@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF مع نص مُعَلَّم
 
 ## مقدمة
@@ -181,11 +175,3 @@ document.Save(dataDir + "PDFwithTaggedText.pdf");
 
 ### أين يمكنني العثور على الدعم لـ Aspose.PDF؟  
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10) لأي استفسارات أو مشاكل تواجهها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

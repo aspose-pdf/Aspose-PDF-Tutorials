@@ -53,10 +53,6 @@ title: PDF-handtekeningen ophalen in C# – Complete programmeergids
 url: /nl/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-handtekeningen ophalen in C# – Complete programmeergids
 
 Heb je je ooit afgevraagd hoe je **PDF-handtekeningen** uit een ondertekend document kunt **ophalen** zonder je haar uit je hoofd te trekken? Je bent niet de enige. Of je nu een compliance‑dashboard bouwt of gewoon een batch PDF's moet auditen, het kunnen **lezen van pdf digitale handtekeningen** is een handige vaardigheid voor elke .NET‑ontwikkelaar.
@@ -308,8 +304,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Check PDF Signatures in C# – How to Read Signed PDF Files](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mastering Aspose.PDF .NET&#58; How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

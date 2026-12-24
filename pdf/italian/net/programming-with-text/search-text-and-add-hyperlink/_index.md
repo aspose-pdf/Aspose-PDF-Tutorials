@@ -7,12 +7,6 @@
 "weight": 450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cerca testo e aggiungi collegamento ipertestuale
 
 ## Introduzione
@@ -172,11 +166,3 @@ Sì, puoi trovare supporto e discussioni della comunità [Qui](https://forum.asp
 
 ### Come posso ottenere una licenza temporanea per Aspose.PDF?  
 Puoi richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

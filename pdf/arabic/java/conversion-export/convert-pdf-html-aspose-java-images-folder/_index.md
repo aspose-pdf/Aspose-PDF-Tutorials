@@ -62,12 +62,6 @@ url: /ar/java/conversion-export/convert-pdf-html-aspose-java-images-folder/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رخصة Aspose PDF Java – تحويل PDF إلى HTML مع الصور
 
 ## مقدمة
@@ -250,12 +244,3 @@ pdfDocument.save(outputDir + "resultant.html", saveOptions);
 - [تحويل PDF إلى HTML في Java مع صور PNG مدمجة باستخدام Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [تحويل PDF إلى HTML مع موارد مدمجة باستخدام Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [تحويل PDF إلى HTML متعدد الصفحات باستخدام Aspose.PDF for Java: دليل كامل](/pdf/java/conversion-export/convert-pdf-to-multippage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des éléments de liste aux formulaires PDF avec Aspose.PDF .NET : Guide complet
 ## Introduction
 À l'ère du numérique, l'ajout d'options de liste dynamique aux formulaires PDF est essentiel pour automatiser les flux de travail documentaires, mettre à jour les formulaires d'enquête ou accroître l'interactivité. Ce guide vous explique comment ajouter des éléments de liste à un formulaire PDF existant avec Aspose.PDF pour .NET.
@@ -138,11 +131,3 @@ Prêt à essayer ? Implémentez ces solutions dans votre prochain projet et dé
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 Explorez ces ressources pour approfondir votre compréhension et développer vos compétences avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

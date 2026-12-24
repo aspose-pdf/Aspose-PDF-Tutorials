@@ -40,10 +40,6 @@ title: Jak podepsat PDF pomocí certifikátu – Kompletní průvodce C#
 url: /cs/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podepsat PDF pomocí certifikátu – Kompletní průvodce v C#  
 
 Už jste se někdy zamýšleli **jak podepsat pdf pomocí certifikátu** bez boje s nejasnými nástroji příkazové řádky? Nejste jediní. Mnoho vývojářů potřebuje vložit důvěryhodný digitální podpis do PDF — například smlouvy, faktury nebo zprávy o souladu — a chtějí čistý, programovatelný způsob, jak to udělat.  
@@ -254,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

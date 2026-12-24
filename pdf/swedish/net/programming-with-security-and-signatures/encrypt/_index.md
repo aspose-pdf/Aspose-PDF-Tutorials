@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera PDF-filen
 
 ## Introduktion
@@ -120,11 +114,3 @@ Vid kryptering kan du ange behörighetsnivåer som tillåter eller begränsar ak
 
 ### Var kan jag hitta ytterligare hjälp eller stöd?
 För eventuella frågor eller support, besök gärna [Aspose supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

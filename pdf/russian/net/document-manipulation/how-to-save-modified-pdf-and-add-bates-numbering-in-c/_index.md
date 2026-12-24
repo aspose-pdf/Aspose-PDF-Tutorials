@@ -36,10 +36,6 @@ title: Как сохранить изменённый PDF и добавить н
 url: /ru/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить измененный PDF и добавить нумерацию Бейтса в C#
 
 Если вам нужно **сохранить измененный PDF** после применения юридической нумерации Бейтса, решение находится здесь. В этом руководстве мы пошагово покажем, как загрузить PDF‑документ в C#, добавить нумерацию Бейтса, вставить пользовательскую форму и, наконец, **сохранить измененный PDF** с помощью Aspose.PDF. Независимо от того, готовите ли вы материалы дел или автоматизируете документооборот, вы получите полностью готовый пример.
@@ -247,8 +243,3 @@ namespace PdfProcessingDemo
 
 - [Как добавить форму в PDF с Aspose.PDF в C# – пошаговое руководство](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Создание PDF‑документа с Aspose.PDF – добавление страницы, формы и сохранение](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

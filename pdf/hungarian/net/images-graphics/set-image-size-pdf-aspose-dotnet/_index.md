@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsuk be a képméretet egy PDF dokumentumban az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -159,11 +152,3 @@ V: Igen, olyan könyvtárakkal együtt tud működni, mint az OpenXML vagy az iT
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.PDF-et ingyen](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج النص المميز من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -203,11 +196,3 @@ doc.Save(outputDir + "/ModifiedSample.pdf");
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ بتنفيذ هذه الميزات اليوم واستفد من القوة الكاملة لمعالجة ملفات PDF باستخدام Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

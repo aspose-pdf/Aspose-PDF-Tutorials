@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione dei PDF: imposta un fattore di zoom personalizzato con Aspose.PDF per .NET
 
 ## Introduzione
@@ -139,11 +132,3 @@ R: Sì, esegui l'iterazione sui file in una directory e applica la stessa logica
 - **Prova gratuita**: [Inizia la tua prova gratuita](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Fai domande e ricevi aiuto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

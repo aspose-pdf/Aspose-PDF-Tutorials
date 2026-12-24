@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF 内の注釈にリンクされた画像を削除する方法
 
 ## 導入
@@ -183,11 +178,3 @@ Aspose.PDF の機能をさらに探求するには、注釈作成や高度なド
 - [ドキュメント](https://reference.aspose.com/pdf/java/)
 - [ライブラリをダウンロード](https://releases.aspose.com/pdf/java/)
 - [ライセンスを購入](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

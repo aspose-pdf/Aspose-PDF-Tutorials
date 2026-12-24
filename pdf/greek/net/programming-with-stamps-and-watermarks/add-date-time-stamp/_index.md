@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ημερομηνίας και ώρας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -192,11 +186,3 @@ Console.WriteLine("\nDate time stamp added successfully.\nFile saved at " + data
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.PDF;
 Μπορείτε να εξερευνήσετε περισσότερα παραδείγματα και εκπαιδευτικά βοηθήματα στο [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

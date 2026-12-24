@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgelerinden Yer İşaretlerini Al
-
 
 ## giriiş
 
@@ -121,11 +114,3 @@ Evet, Aspose.PDF for Java belirli kullanım durumları için geçerli bir lisans
 ### Daha fazla dokümana ve desteğe nereden ulaşabilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı belgeleri ve desteği şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

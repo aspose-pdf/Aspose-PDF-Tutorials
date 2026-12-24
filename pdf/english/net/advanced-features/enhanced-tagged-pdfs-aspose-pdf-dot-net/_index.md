@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Accessible Tagged PDFs Using Aspose.PDF for .NET: Enhance Titles, Alt Text, and Layout
 
 ## Introduction
@@ -207,11 +200,3 @@ Try implementing these enhancements on various document types and explore additi
 - [Documentation](https://reference.aspose.com/pdf/net/)
 - [Download](https://releases.aspose.com/pdf/net/)
 - [Purchase License](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

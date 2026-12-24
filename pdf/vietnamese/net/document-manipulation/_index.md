@@ -5,24 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn xử lý tài liệu PDF cho Aspose.PDF .NET
 
 Làm chủ thao tác tài liệu PDF với hướng dẫn chi tiết về Aspose.PDF .NET của chúng tôi. Các hướng dẫn từng bước này trình bày cách làm việc với cấu trúc tài liệu, sửa đổi PDF hiện có, tách và hợp nhất tài liệu, thêm và xóa trang và sắp xếp nội dung PDF của bạn theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã C# đang hoạt động, ghi chú triển khai và các biện pháp thực hành tốt nhất để giúp bạn xây dựng các ứng dụng thao tác hiệu quả các tài liệu PDF với mã sạch, dễ bảo trì.
 
 ## Hướng dẫn có sẵn
-
-
-{{< tutorial-card link="./compare-pdfs/" title="So sánh PDF và Tạo Tài liệu Diff Nổi Bật Sử dụng Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="So sánh các biểu mẫu PDF và tạo JSON & Diff trực quan bằng Aspose.Pdf for .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="So sánh PDF trong khi bỏ qua các khu vực cụ thể bằng Aspose.Pdf cho .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Thêm Dấu Ngày & Giờ vào PDF Sử dụng Aspose.PDF cho .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Tìm hiểu cách thêm ngày tháng và thời gian hoặc chú thích hiệu quả vào tài liệu PDF của bạn bằng Aspose.PDF cho .NET. Nâng cao khả năng quản lý tài liệu bằng các bước dễ thực hiện sau.
@@ -44,7 +31,6 @@ Tìm hiểu cách thêm ngắt trang trong tài liệu PDF bằng Aspose.PDF cho
 
 ### [Thêm hình chữ nhật và định cấu hình trang PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện](./aspose-pdf-net-add-rectangles-configure-pages/)
 Làm chủ việc thêm hình chữ nhật và cấu hình các trang trong PDF bằng Aspose.PDF cho .NET. Thực hiện theo hướng dẫn này để tìm hiểu các kỹ thuật thao tác tài liệu hiệu quả.
-
 
 ### [Aspose.PDF .NET: Thiết lập lề PDF & Tùy chỉnh tiêu đề/chân trang](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Làm chủ nghệ thuật thiết lập lề trang và tùy chỉnh tiêu đề/chân trang trong tệp PDF của bạn với Aspose.PDF cho .NET. Thực hiện theo hướng dẫn chi tiết này để tăng cường tính nhất quán của bố cục tài liệu.
@@ -253,7 +239,6 @@ Tìm hiểu cách làm chủ việc tải, điều hướng và sửa đổi tà
 ### [Làm chủ thao tác PDF với Aspose.PDF .NET: Tải, tìm kiếm, chú thích](./aspose-pdf-dotnet-mastering-pdfs-manipulation-guide/)
 Học cách thành thạo thao tác PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm tải tài liệu, tìm kiếm văn bản và áp dụng chú thích như gạch bỏ.
 
-
 ### [Cách so sánh PDF với Aspose – Hướng dẫn từng bước](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Tìm hiểu cách so sánh các tệp PDF bằng Aspose trong .NET qua các bước chi tiết.
 
@@ -275,7 +260,6 @@ Tìm hiểu cách tạo tiêu đề PDF động với bảng và hình ảnh b�
 
 ### [Làm chủ việc ghép nối PDF với Aspose.PDF cho .NET: Hướng dẫn toàn diện](./mastering-pdf-concatenation-aspose-net-guide/)
 Tìm hiểu cách nối liền mạch nhiều tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn này bao gồm thiết lập, nối và xử lý các tệp bị hỏng.
-
 
 ### [Làm chủ thao tác PDF: Hướng dẫn toàn diện về cách sử dụng Aspose.PDF cho .NET](./aspose-pdf-net-manipulation-guide/)
 Tìm hiểu cách thao tác hiệu quả các tệp PDF với Aspose.PDF cho .NET. Từ thiết lập đến các tính năng nâng cao, hướng dẫn này bao gồm mọi thứ bạn cần để tự động hóa tài liệu.
@@ -339,16 +323,5 @@ Tìm hiểu cách xóa phông chữ nhúng khỏi PDF bằng Aspose.PDF cho .NET
 ### [Cách Sửa Các Tệp PDF Với Aspose.Pdf – Hướng Dẫn Toàn Diện](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Tìm hiểu cách khắc phục lỗi và sửa chữa tệp PDF bị hỏng bằng Aspose.Pdf trong .NET với hướng dẫn chi tiết.
 
-
-
-
 ### [Cách lưu PDF đã chỉnh sửa và thêm số Bates trong C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Tìm hiểu cách lưu PDF đã chỉnh sửa và thêm số Bates trong C# bằng Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

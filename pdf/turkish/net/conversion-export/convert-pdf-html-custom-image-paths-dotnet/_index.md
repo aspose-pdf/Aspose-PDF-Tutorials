@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Özel Görüntü Yollarıyla PDF'leri HTML'ye Dönüştürme
 
 ## Aspose.PDF for .NET Kullanarak PDF'lerinizi Etkileşimli HTML'ye Dönüştürün
@@ -184,11 +177,3 @@ Aspose.PDF ile çalışırken:
 
 ## Çözüm
 Bu eğitimde, Aspose.PDF'yi kullanarak .NET'te PDF'leri HTML'ye dönüştürmeyi ve görüntü yollarını özelleştirmeyi öğrendiniz. Bu yetenek, verimli kaynak yönetimi ve sunum kalitesini sağlayarak PDF içeriğinin web uygulamalarına entegrasyonunu geliştirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

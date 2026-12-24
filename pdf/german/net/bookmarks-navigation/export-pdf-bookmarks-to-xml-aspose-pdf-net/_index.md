@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie PDF-Lesezeichen mit Aspose.PDF .NET in XML: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -175,11 +168,3 @@ Im nächsten Schritt experimentieren Sie mit verschiedenen Methoden von Aspose.P
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sollten Sie nun in der Lage sein, PDF-Lesezeichen mit Aspose.PDF für .NET effektiv in XML zu exportieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

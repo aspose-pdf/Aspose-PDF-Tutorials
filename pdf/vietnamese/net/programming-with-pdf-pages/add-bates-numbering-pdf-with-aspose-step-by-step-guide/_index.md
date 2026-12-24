@@ -49,10 +49,6 @@ title: Thêm đánh số Bates vào PDF với Aspose – hướng dẫn từng b
 url: /vi/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đánh số Bates vào PDF với Aspose – hướng dẫn từng bước
 
 Thêm đánh số Bates vào PDF với Aspose.Pdf rất đơn giản một khi bạn nắm rõ các bước cốt lõi. Nếu bạn cũng cần thêm trang trắng vào PDF hoặc tạo PDF một cách lập trình, hướng dẫn này sẽ bao gồm mọi thứ bạn cần.
@@ -266,8 +262,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

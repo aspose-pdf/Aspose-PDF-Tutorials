@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มไฮเปอร์ลิงก์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -159,11 +153,3 @@ document.Save(dataDir);
 
 ### ฉันสามารถหาบทช่วยสอน Aspose.PDF เพิ่มเติมได้ที่ไหน  
 คุณสามารถค้นหาบทช่วยสอนเพิ่มเติมได้ใน [เอกสารประกอบ](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

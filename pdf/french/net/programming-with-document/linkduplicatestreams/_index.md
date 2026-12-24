@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lier les flux en double
 
 ## Introduction
@@ -129,11 +123,3 @@ Les flux dupliqués sont des flux de données identiques au sein d'un fichier PD
 
 ### Où puis-je trouver plus de documentation ?
 Vous pouvez trouver une documentation complète sur Aspose.PDF pour .NET [ici](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Sayfa Numarası Damgaları
 
 ## giriiş
@@ -162,11 +156,3 @@ Rehberin kodu otomatik olarak toplam sayfa sayısını hesaplar, böylece birden
 
 ### Aspose.PDF'yi diğer programlama dillerinde kullanabilir miyim?  
 Bu kılavuz .NET'e odaklansa da Aspose'un Java, Python ve daha fazlası için kütüphaneleri vardır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

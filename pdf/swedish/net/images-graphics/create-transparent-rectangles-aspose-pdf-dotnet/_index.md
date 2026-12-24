@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar transparenta rektanglar i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -187,12 +180,3 @@ Det finns en gratis provperiod tillgänglig. För fullständig åtkomst, överv�
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Genom att bemästra dessa tekniker är du på god väg att skapa dynamiska och visuellt rika PDF-dokument. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

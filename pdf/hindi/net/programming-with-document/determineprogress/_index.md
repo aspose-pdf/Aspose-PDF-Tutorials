@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में प्रगति निर्धारित करें
 
 ## परिचय
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 बधाई हो! आपने अभी सीखा है कि .NET के लिए Aspose.PDF का उपयोग करके PDF रूपांतरण की प्रगति कैसे निर्धारित करें। इन सरल चरणों का पालन करके, आप अपने अनुप्रयोगों में PDF हेरफेर सुविधाओं को प्रभावी ढंग से एकीकृत कर सकते हैं। याद रखें, यह लाइब्रेरी केवल रूपांतरण प्रगति से परे कई प्रकार की क्षमताएँ प्रदान करती है, इसलिए इसके विस्तृत दस्तावेज़ीकरण का पता लगाने में संकोच न करें [यहाँ](https://reference.aspose.com/pdf/net/).
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### .NET के लिए Aspose.PDF क्या है?  
@@ -126,11 +119,3 @@ Console.ReadLine();
 
 ### मैं Aspose.PDF के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?  
 मूल्यांकन हेतु अस्थायी लाइसेंस का अनुरोध करने के लिए आप इस लिंक का अनुसरण कर सकते हैं: [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

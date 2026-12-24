@@ -21,10 +21,6 @@ title: 如何修復 PDF 檔案 – 使用 Aspose.Pdf 的逐步指南
 url: /zh-hant/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何修復 PDF 檔案 – 完整 Aspose.Pdf 教程
 
 修復無法開啟的 PDF 檔案是許多開發者常見的頭痛問題。如果你曾經嘗試開啟文件卻只看到「檔案已損毀」的警告，你一定深有體會。在本教學中，我們將一步步示範如何使用 **Aspose.Pdf** 函式庫，以務實且直接的方式修復損壞的 PDF 檔案，並簡要說明如何將損毀的 PDF 轉換為可用格式。
@@ -220,8 +216,3 @@ class PdfRepairDemo
 把這些知識運用到更大規模的批次，並將流程整合進現有的文件處理管線。接下來，你可以探索 **repair corrupted pdf** 針對掃描影像的應用，或結合 OCR 取得可搜尋的文字。可能性無限——祝開發順利！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

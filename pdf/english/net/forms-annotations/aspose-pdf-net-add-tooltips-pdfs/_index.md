@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Tooltips to PDF Text Using Aspose.PDF for .NET
 
 ## Introduction
@@ -191,11 +184,3 @@ Try implementing these techniques in your projects and see how they transform us
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start integrating these features into your PDF applications and enhance the user experience with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Könyvjelző törlése PDF-ben az Aspose.PDF .NET használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -188,11 +181,3 @@ V: Fontolja meg PDF-fájljai titkosítását, vagy az Aspose.PDF biztonsági fun
 - **Támogatás:** [Aspose PDF közösségi fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az átfogó útmutatóval hatékonyan kezelheted a PDF-dokumentumokban található könyvjelzőket az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Yakınlaştırma Faktörünü Ayarla
 
 ## giriiş
@@ -135,11 +129,3 @@ Kapsamlı belgeleri şurada bulabilirsiniz: [Aspose web sitesi](https://referenc
 
 ### Aspose.PDF kullanırken sorunlarla karşılaşırsam ne olur?
 Herhangi bir sorunla karşılaşırsanız, yardım isteyebilirsiniz. [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

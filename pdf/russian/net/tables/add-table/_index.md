@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить таблицу в существующий PDF-файл с помощью Aspose.PDF
 
 Добавление таблицы в существующий PDF-документ является обычным требованием для создания отчетов, счетов-фактур или структурированных презентаций данных. С Aspose.PDF для .NET вы можете легко создать и вставить таблицу в PDF-документ, настраивая ее внешний вид и структуру.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Установка  
 
 Чтобы использовать Aspose.PDF для .NET, выполните следующие действия:  
@@ -41,11 +30,3 @@
 3. См. документацию  
    - [Документация Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/)  
    - [Справочник API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

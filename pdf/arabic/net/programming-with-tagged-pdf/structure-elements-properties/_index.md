@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص عناصر البنية في ملف PDF
 
 ## مقدمة
@@ -172,11 +166,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مس�
 
 ### كيف يمكنني معرفة المزيد حول العمل مع Aspose.PDF؟
 تحقق من [التوثيق](https://reference.aspose.com/pdf/net/) للحصول على إرشادات متعمقة وميزات إضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول أمان PDF والأذونات لـ Aspose.PDF .NET
 
 توضح دروسنا التعليمية حول الأمان والأذونات كيفية حماية مستندات PDF باستخدام Aspose.PDF لـ .NET. تُعلّمك هذه الأدلة خطوة بخطوة كيفية تطبيق الحماية بكلمة مرور، وتطبيق التوقيعات الرقمية، وتكوين أذونات المستندات، وتحرير المحتوى الحساس، والتحكم برمجيًا في الوصول إلى ملفات PDF. يتضمن كل درس أمثلةً كاملةً على أكواد C# لحالات الأمان الشائعة، مما يساعدك على بناء تطبيقات تحافظ على سرية المستندات وسلامتها.
 
 ## البرامج التعليمية المتاحة
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="تشفير PDF للسماح بملء النماذج فقط باستخدام Aspose.Pdf for .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="تشفير PDF لتعبئة النماذج فقط باستخدام AES‑256 مع Aspose.Pdf for .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="تشفير PDF بدون إذن طباعة باستخدام Aspose.PDF for .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [تغيير كلمات مرور PDF باستخدام Aspose.PDF لـ .NET](./change-pdf-password-aspose-pdf-net-guide/)
 برنامج تعليمي لبرمجة Aspose.PDF Net
 
@@ -59,7 +47,6 @@
 ### [كيفية تعيين تاريخ انتهاء الصلاحية لملفات PDF باستخدام Aspose.PDF لـ .NET (دورة تدريبية C#)](./set-pdf-expiry-date-aspose-dotnet/)
 تعرّف على كيفية تحديد تاريخ انتهاء الصلاحية لملف PDF باستخدام Aspose.PDF لـ .NET بلغة C#. يغطي هذا البرنامج التعليمي التثبيت والتكوين والتنفيذ مع أمثلة برمجية مفصلة.
 
-
 ### [إتقان التوقيع والتحقق من ملفات PDF في .NET باستخدام Aspose.PDF: دليل شامل](./master-pdf-signing-verification-net-aspose-pdf/)
 تعرّف على كيفية تطبيق التوقيعات الرقمية الآمنة والتحقق من صحة ملفات PDF في .NET باستخدام Aspose.PDF. أتقن التوقيع والتحقق من صحة المستندات، وحسّن سير عمل مستنداتك.
 
@@ -75,7 +62,6 @@
 ### [التحقق من كلمات مرور ملفات PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة للأمان والأذونات](./verify-pdf-passwords-aspose-dot-net-guide/)
 تعرّف على كيفية التحقق من كلمات مرور ملفات PDF باستخدام Aspose.PDF لـ .NET بلغة C#. يُبسّط هذا الدليل الشامل أمان المستندات والتحكم في الوصول إليها.
 
-
 ## موارد إضافية
 
 - [توثيق Aspose.PDF للشبكة](https://docs.aspose.com/pdf/net/)
@@ -83,11 +69,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

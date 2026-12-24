@@ -40,12 +40,6 @@ url: /el/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF Java – Προσθήκη Σχολίων με Aspose.PDF
 
 Αν ψάχνετε να **προσθέσετε σχολιασμούς σε PDF** αρχεία προγραμματιστικά, βρίσκεστε στο σωστό μέρος. Σε αυτόν τον οδηγό θα εξηγήσουμε γιατί το Aspose.PDF για Java είναι κορυφαία επιλογή για επεξεργασία PDF, θα σας δείξουμε πώς να ξεκινήσετε γρήγορα και θα σας κατευθύνουμε στα αναλυτικά μαθήματα που καλύπτουν τα πάντα, από τη δημιουργία PDF μέχρι την εφαρμογή ψηφιακών υπογραφών.
@@ -222,17 +216,8 @@ weight: 10
 ### [Βελτιστοποίηση Απόδοσης](./performance-optimization/)
 Βήμα‑βήμα μαθήματα για βελτιστοποίηση χρήσης μνήμης, βελτίωση ταχύτητας επεξεργασίας και διαχείριση μεγάλων αρχείων PDF με Aspose.PDF για Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [PDF Document Manipulation Tutorials for Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

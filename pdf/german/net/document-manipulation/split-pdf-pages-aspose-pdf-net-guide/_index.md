@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So teilen Sie PDF-Seiten mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 Willkommen zu unserem ausführlichen Tutorial zum Teilen von PDF-Seiten mit Aspose.PDF für .NET. Egal, ob Sie Entwickler sind oder effizientes Dokumentenmanagement benötigen, die Beherrschung der PDF-Bearbeitung ist unerlässlich. Dieser Leitfaden bietet klare Anweisungen und Best Practices für die Nutzung der leistungsstarken Funktionen von Aspose.PDF.
@@ -121,11 +114,3 @@ Dieser Leitfaden bietet Ihnen die Werkzeuge zum effizienten Teilen von PDF-Seite
 - **Support-Forum**: [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Nachdem Sie nun wissen, wie Sie PDF-Seiten mit Aspose.PDF teilen, können Sie diese Lösung in Ihrem nächsten Projekt implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить ширину текста динамически
 
 ## Введение
@@ -135,11 +129,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Куда я могу обратиться за помощью по Aspose.PDF?
 Вы можете получить поддержку и помощь от [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

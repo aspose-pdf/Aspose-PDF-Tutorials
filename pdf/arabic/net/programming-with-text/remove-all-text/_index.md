@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة كل النص في ملف PDF
 
 ## مقدمة
@@ -148,11 +142,3 @@ Aspose.PDF مخصص في المقام الأول لـ .NET، ولكن هناك �
 
 ### أين يمكنني شراء Aspose.PDF؟
 يمكنك شراءه [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

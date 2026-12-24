@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Accessible Structured Tagged PDFs Using Aspose.PDF for .NET
 
 In today's digital landscape, ensuring that documents are accessible is crucial. This tutorial guides you through creating structured tagged PDF documents using Aspose.PDF for .NET, which enhances the accessibility and readability of your PDFs.
@@ -235,11 +228,3 @@ You can install it via the .NET CLI, Package Manager, or NuGet Package Manager U
 
 **Q3: Can I use Aspose.PDF for free?**
 Yes, you can start with a temporary license to evaluate its features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egy adott jegyzet törlése a PDF fájlban
 
 ## Bevezetés
@@ -101,12 +95,3 @@ Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF-hez?
 Ideiglenes engedélyt igényelhet a következő címen: [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

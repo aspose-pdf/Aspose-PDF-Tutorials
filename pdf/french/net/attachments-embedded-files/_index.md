@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels sur les pièces jointes et les fichiers intégrés PDF pour Aspose.PDF .NET
 
 Maîtrisez les fonctionnalités des pièces jointes PDF grâce à nos tutoriels Aspose.PDF détaillés pour développeurs .NET. Ces guides pas à pas expliquent comment ajouter, extraire et gérer des pièces jointes, intégrer des ressources telles que des polices et des images, utiliser du contenu lié et créer des documents composés par programmation. Chaque tutoriel propose des exemples pratiques de code C# qui montrent comment implémenter des documents PDF enrichis avec du contenu intégré provenant de diverses sources, et enrichir vos documents avec des ressources complémentaires.
@@ -57,11 +51,3 @@ Apprenez à extraire et gérer facilement les informations intégrées aux fichi
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

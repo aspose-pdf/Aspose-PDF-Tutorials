@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с PDF-файлами с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -204,11 +197,3 @@ class DocumentTextExtractor
 - **Бесплатная пробная версия:** Протестируйте функции с помощью бесплатной пробной версии от [Раздел загрузок](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия:** Запросите временную лицензию по адресу [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Для получения поддержки перейдите по ссылке [Форум сообщества](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

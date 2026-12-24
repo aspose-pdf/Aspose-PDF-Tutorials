@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تقسيم صفحات PDF من صفحة محددة باستخدام .NET Streams مع Aspose.PDF
 
 ## مقدمة
@@ -155,12 +148,3 @@ PdfFileEditor pdfEditor = new PdfFileEditor();
 - **نسخة تجريبية مجانية**:ابدأ بإصدار تجريبي مجاني لاختبار كافة الميزات: [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:هل تحتاج مساعدة؟ تفضل بزيارة منتدى دعم Aspose على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

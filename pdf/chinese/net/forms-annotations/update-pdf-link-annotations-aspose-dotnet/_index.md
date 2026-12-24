@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 更新 PDF 链接注释：分步指南
 
 ## 介绍
@@ -156,12 +149,3 @@ document.Save(outputPath);
 - **支持论坛**： [提出问题](https://forum.aspose.com/c/pdf/10)
 
 通过遵循这份全面的指南，您应该能够使用 Aspose.PDF for .NET 处理 PDF 中的链接注释。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

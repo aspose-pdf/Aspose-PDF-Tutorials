@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-pdf-pages/fit-page-contents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fit Page Contents In PDF File
 
 ## Introduction
@@ -135,11 +129,3 @@ You can create, edit, convert, and secure PDF documents, among many other functi
 
 ### How do I request support for Aspose.PDF?
 You can access the support forum [here](https://forum.aspose.com/c/pdf/10) for help with any queries.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

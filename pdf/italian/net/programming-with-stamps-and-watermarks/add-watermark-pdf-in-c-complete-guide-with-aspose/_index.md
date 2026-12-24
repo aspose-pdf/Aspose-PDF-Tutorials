@@ -23,10 +23,6 @@ title: Aggiungi filigrana PDF in C# – Guida completa con Aspose
 url: /it/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere filigrana PDF in C# – Guida completa con Aspose
 
 Hai mai avuto bisogno di **aggiungere una filigrana PDF** a un report, contratto o fattura ma non sapevi da dove cominciare? Non sei il solo. In molti progetti il requisito appare subito dopo la generazione di un PDF, e il modo più veloce per soddisfarlo in C# è con `TextStamp` di Aspose.Pdf.  
@@ -276,8 +272,3 @@ Ti abbiamo appena mostrato come **add watermark PDF** usando C# e Aspose.Pdf, da
 Pronto per la prossima sfida? Prova a combinare questa tecnica con **add text stamp pdf** su fatture generate dinamicamente, o esplora **load pdf document c#** per unire più PDF prima di timbrare. Le possibilità sono infinite, e con le basi trattate qui ti sentirai sicuro nell'affrontare qualsiasi compito legato ai PDF in .NET.
 
 Hai domande o hai scoperto una scorciatoia intelligente? Lascia un commento qui sotto – adoro sapere come gli sviluppatori spingono questi snippet oltre. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir fonte padrão em arquivo PDF
 
 ## Introdução
@@ -135,11 +129,3 @@ Você pode encontrar documentação abrangente [aqui](https://reference.aspose.c
 
 ### Como obtenho suporte para o Aspose.PDF?
 Você pode obter suporte através do fórum Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

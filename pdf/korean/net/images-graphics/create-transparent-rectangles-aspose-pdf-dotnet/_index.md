@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 투명 사각형을 만드는 방법
 
 ## 소개
@@ -187,12 +180,3 @@ Aspose.PDF for .NET을 사용하여 알파 투명도가 적용된 PDF 사각형�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 기술을 익히면 역동적이고 시각적으로 풍부한 PDF 문서를 만드는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tối ưu hóa tài liệu PDF bằng cách liên kết các luồng trùng lặp bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -138,11 +131,3 @@ Bây giờ bạn đã biết cách tối ưu hóa PDF bằng cách liên kết c
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

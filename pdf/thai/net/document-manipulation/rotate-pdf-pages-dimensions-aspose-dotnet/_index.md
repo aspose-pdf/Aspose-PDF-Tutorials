@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # หมุนหน้า PDF และดึงข้อมูลขนาดโดยใช้ Aspose.PDF สำหรับ .NET
 
 ### การแนะนำ
@@ -159,12 +152,3 @@ var doc = new Document();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 โปรดอย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้เพื่อดูข้อมูลโดยละเอียดเพิ่มเติมและการสนับสนุนในขณะที่คุณทำงานกับ Aspose.PDF ในโครงการของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

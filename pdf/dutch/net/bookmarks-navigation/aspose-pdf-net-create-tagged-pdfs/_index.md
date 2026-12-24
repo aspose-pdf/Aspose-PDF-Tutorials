@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegankelijke, gelabelde PDF's maken met Aspose.PDF voor .NET: headers en tekstblokken onder de knie krijgen
 ## Invoering
 Het creëren van toegankelijke documenten is cruciaal in de digitale wereld van vandaag. Of u nu educatief materiaal, officiële rapporten of een ander document ontwikkelt dat universeel toegankelijk moet zijn, getagde PDF's spelen een cruciale rol. Deze tutorial begeleidt u bij het gebruik van Aspose.PDF voor .NET om deze toegankelijke PDF-documenten eenvoudig te maken, met de nadruk op het instellen van titels en talen, het toevoegen van kopteksten op verschillende niveaus en het maken van alinea-elementen.
@@ -182,11 +175,3 @@ Klaar om je eigen getagde PDF's te maken? Probeer de oplossing vandaag nog!
 - [Gratis proeftoegang](https://releases.aspose.com/pdf/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

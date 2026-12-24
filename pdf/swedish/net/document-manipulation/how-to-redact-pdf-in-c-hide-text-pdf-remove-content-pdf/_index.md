@@ -24,10 +24,6 @@ title: Hur man maskerar PDF i C# – Dölj text i PDF & Ta bort innehåll i PDF
 url: /sv/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man maskerar PDF i C# – Dölj text PDF & Ta bort innehåll PDF
 
 Har du någonsin undrat **how to redact pdf** utan att spendera timmar på att pilla med tredjepartsverktyg? Du är inte ensam. I många efterlevnadsintensiva projekt måste du hide text pdf, ta bort konfidentiella data, och ändå behålla resten av dokumentet intakt.  
@@ -209,8 +205,3 @@ Du har nu ett robust, produktionsklart svar på **how to redact pdf** i C#. Geno
 Prova det på dina egna filer, experimentera med flera rektanglar, och kanske till och med automatisera processen för batch‑maskeringspipelines. Om du stöter på problem, lämna en kommentar nedan – lycka till med kodandet!
 
 ![exempel på hur man maskerar pdf](redaction-example.png){: .align-center alt="exempel på hur man maskerar pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

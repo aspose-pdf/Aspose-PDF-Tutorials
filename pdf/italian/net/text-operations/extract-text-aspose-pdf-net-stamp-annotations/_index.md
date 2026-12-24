@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrarre il testo dalle annotazioni dei timbri utilizzando Aspose.PDF .NET: una guida completa per gli sviluppatori C#
 
 ## Introduzione
@@ -153,11 +146,3 @@ Esplora altre funzionalità di Aspose.PDF, come la filigrana o la compilazione d
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

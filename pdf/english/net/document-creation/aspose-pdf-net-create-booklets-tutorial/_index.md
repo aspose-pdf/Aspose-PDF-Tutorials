@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating PDF Booklets with Aspose.PDF for .NET: A Comprehensive Tutorial
 
 ## Introduction
@@ -159,11 +152,3 @@ This tutorial equips you with the skills to create and configure a PdfFileEditor
 - **Temporary License**: [Apply for Temporary License](https://purchase.aspose.com/temporary-license/) 
 
 With this comprehensive guide, you're ready to harness the power of Aspose.PDF for .NET in your applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

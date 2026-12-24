@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt teckensnitt i PDF-fil
 
 ## Introduktion
@@ -144,11 +138,3 @@ Ja, men du måste först dekryptera PDF-filen med hjälp av `Document.Decrypt` m
 
 ### Hur kan jag få hjälp om jag stöter på problem?
 Du kan kolla in [supportforum](https://forum.aspose.com/c/pdf/10) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

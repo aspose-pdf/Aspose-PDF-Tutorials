@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में जावा स्क्रिप्ट जोड़ें
 
 ## परिचय
@@ -135,11 +129,3 @@ Console.WriteLine("\nJavaScript added successfully to the PDF.\nFile saved at " 
 
 ### क्या मैं पीडीएफ में उपयोगकर्ता इनपुट के आधार पर जावास्क्रिप्ट क्रियाएं ट्रिगर कर सकता हूं?
 हां, आप उपयोगकर्ता इनपुट के आधार पर क्रियाएं ट्रिगर करने के लिए जावास्क्रिप्ट को फॉर्म फ़ील्ड से बांध सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

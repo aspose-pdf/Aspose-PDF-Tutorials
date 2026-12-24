@@ -65,23 +65,11 @@ og_description: احمِ ملف PDF الخاص بك بحيث يمكن للمست
 og_image_alt: لقطة شاشة تُظهر خطوات تشفير ملف PDF وتقييده لتعبئة النماذج باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير PDF لتعبئة النماذج فقط باستخدام AES‑256 مع Aspose.Pdf
 يوضح هذا البرنامج التعليمي كيفية حماية ملف PDF موجود بحيث يمكن للمستخدمين فقط تعبئة نماذجه. يتناول خطوات فتح المستند باستخدام Aspose.Pdf for .NET، وتقييد الأذونات لتعبئة النماذج، وتطبيق تشفير AES‑256، وتعيين كلمات مرور العرض والمالك، وأخيرًا حفظ الملف المؤمّن.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -119,12 +107,3 @@ A: كلمة مرور العرض (`readPass`) مطلوبة لفتح ملف PDF و
 
 **Q: إذا حذفت معامل `permissionSet` أو مررت `Permissions.None`، ما هي الأذونات التي سيحصل عليها ملف PDF بعد التشفير؟**  
 A: تمرير `Permissions.None` (أو حذف المعامل) ينتج ملف PDF بدون قيود خاصة، مما يعني أن كلمة مرور العرض لا تزال تحمي الملف لكن المستخدمين يمكنهم تنفيذ جميع الإجراءات القياسية مثل الطباعة والنسخ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

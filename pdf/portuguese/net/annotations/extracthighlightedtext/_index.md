@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair texto destacado em arquivo PDF
 
 ## Introdução
@@ -120,11 +114,3 @@ Sim, você pode modificar facilmente o código para salvar o texto extraído em 
 
 ### O Aspose.PDF suporta outras plataformas além do .NET?  
 Sim, o Aspose.PDF também suporta Java e outras plataformas, oferecendo funcionalidade semelhante em diferentes ambientes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 'บทเรียนการใส่หมายเลข Bates: เ�
 url: /th/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการจัดหมายเลข Bates – การเพิ่ม Bates Numbers ลงในไฟล์ PDF ด้วย C#
 
 เคยสงสัยไหมว่าจะแทรกเลขหน้าลงใน PDF พร้อมกับฝังหมายเลข Bates แบบกฎหมายได้อย่างไร? คุณไม่ได้เป็นคนเดียว ใน **bates numbering tutorial** นี้ เราจะอธิบายทุกอย่างที่คุณต้องรู้เพื่อประทับหมายเลขบนทุกหน้า PDF ด้วยคำนำหน้าที่กำหนดเอง, เติมศูนย์นำหน้า, และตำแหน่งที่แม่นยำ—โดยใช้ Aspose.Pdf for .NET
@@ -198,8 +194,3 @@ namespace BatesNumberingDemo
 ---
 
 *Happy coding! หากคุณเจออุปสรรคหรือมีไอเดียสำหรับการปรับแต่งเพิ่มเติม อย่าลังเลที่จะแสดงความคิดเห็นด้านล่าง โลกของการจัดการ PDF กว้างใหญ่ แต่ด้วย **bates numbering tutorial** ที่มั่นคงในมือ คุณก็อยู่ข้างหน้ามากแล้ว*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

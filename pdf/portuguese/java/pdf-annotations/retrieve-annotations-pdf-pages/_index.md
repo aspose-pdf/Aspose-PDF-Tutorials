@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar anotações de páginas PDF
-
 
 ## Introdução
 
@@ -90,11 +83,3 @@ Sim, o Aspose.PDF para Java é adequado tanto para uso pessoal quanto empresaria
 ### Posso automatizar o processo de recuperação de anotações usando o Aspose.PDF para Java?
 
 Sim, você pode automatizar o processo de recuperação de anotações usando o Aspose.PDF para Java. Você pode criar scripts ou aplicativos que recuperam programaticamente anotações de documentos PDF, tornando-o uma ferramenta valiosa para fluxos de trabalho de processamento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

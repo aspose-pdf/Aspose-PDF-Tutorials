@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 후속 줄 들여쓰기 추가
 
 ## 소개
@@ -150,11 +144,3 @@ document.Save(dataDir + "SubsequentIndent_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### 이것을 다른 텍스트 서식 옵션과 결합할 수 있나요?  
 네! 결합할 수 있습니다 `SubsequentLinesIndent` 글꼴 크기, 색상, 정렬 등의 다른 텍스트 서식 옵션을 사용하여 텍스트를 더욱 세부적으로 사용자 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

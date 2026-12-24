@@ -23,10 +23,6 @@ title: Como reparar arquivos PDF – Guia completo em C# com Aspose.Pdf
 url: /pt/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Reparar Arquivos PDF – Guia Completo em C# com Aspose.Pdf
 
 Já se perguntou **how to repair pdf** arquivos que se recusam a abrir ou lançam erros de anotação? Você não está sozinho — desenvolvedores constantemente encontram PDFs quebrados ao automatizar pipelines de documentos. Neste tutorial, percorreremos uma solução prática que não só repara o PDF, mas também extrai assinaturas digitais, converte o documento para PDF/X‑4, lista todas as assinaturas e, finalmente, **save processed pdf** arquivos prontos para produção.
@@ -221,8 +217,3 @@ Próximos passos? Tente integrar esta rotina em um serviço em segundo plano que
 Tem mais perguntas sobre manipulação de PDFs, licenciamento ou tratamento de casos extremos? Deixe um comentário abaixo ou abra uma nova issue nos fóruns da Aspose. Boa codificação, e que seus PDFs estejam sempre saudáveis!
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد عدد صفحات PDF باستخدام Aspose.PDF Java: دليل شامل خطوة بخطوة
 
 ## مقدمة
@@ -157,11 +152,3 @@ System.out.printf("Simulated Page Count :- " + simulatedPageCount);
 - **يدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 انغمس في عالم معالجة PDF باستخدام Aspose.PDF لـ Java وقم بتغيير طريقة تعاملك مع المهام المتعلقة بالمستندات في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठों को कैसे विभाजित करें
 
 ## परिचय
@@ -166,12 +159,3 @@ foreach (MemoryStream pageStream in outBuffer)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि आपको यह गाइड जानकारीपूर्ण और उपयोगी लगी होगी। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

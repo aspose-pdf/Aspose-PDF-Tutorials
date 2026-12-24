@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить количество страниц PDF с помощью Aspose.PDF Java: подробное пошаговое руководство
 
 ## Введение
@@ -157,11 +152,3 @@ System.out.printf("Simulated Page Count :- " + simulatedPageCount);
 - **Поддерживать:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Погрузитесь в мир обработки PDF-файлов с Aspose.PDF для Java и измените способ обработки задач, связанных с документами, в своих проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

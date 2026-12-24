@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF टेक्स्ट में टूलटिप्स कैसे जोड़ें
 
 ## परिचय
@@ -186,11 +179,3 @@ document.Save(outputFile);
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इन सुविधाओं को अपने PDF अनुप्रयोगों में एकीकृत करना शुरू करें और .NET के लिए Aspose.PDF के साथ उपयोगकर्ता अनुभव को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

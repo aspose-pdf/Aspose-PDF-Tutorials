@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak mevcut PDF belgesine tablo ekleme
-
 
 ## Java kullanarak Mevcut PDF Belgesine Tablo Eklemeye Giriş
 
@@ -144,11 +137,3 @@ Hücre kenarlıklarını ayarlayarak özelleştirebilirsiniz. `BorderInfo` özel
 ### PDF belgesinde var olan tablolardan veri çıkarabilir miyim?
 
 Evet, Java için Aspose.PDF'yi kullanarak PDF belgesindeki mevcut tablolardan veri çıkarabilirsiniz. Çıkarma yöntemleri ve örnekler için belgelere bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

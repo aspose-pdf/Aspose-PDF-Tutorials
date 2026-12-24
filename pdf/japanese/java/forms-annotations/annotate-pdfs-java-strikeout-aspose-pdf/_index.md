@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF を使用して Java で PDF に取り消し線注釈を付ける方法
 
 Aspose.PDF for Java を使った PDF 操作の可能性を最大限に引き出しましょう。取り消し線付きの注釈を使って PDF ファイルに注釈を付け、保存する方法を学びましょう。この包括的なガイドでは、ドキュメントの初期化、テキストフラグメントの検索、注釈の作成、そして注釈付きドキュメントの保存までを順を追って説明します。
@@ -193,11 +188,3 @@ Aspose.PDF for Java を使用してPDFに取り消し線で注釈を付ける方
 
 **2. Aspose.PDF for Java を使用して、取り消し線以外の注釈を PDF に付けることができますか?**
 はい、ハイライトや下線などのさまざまな注釈を作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

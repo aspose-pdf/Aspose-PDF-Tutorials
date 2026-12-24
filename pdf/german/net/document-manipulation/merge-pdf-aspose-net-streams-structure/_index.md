@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So führen Sie PDF-Dateien mit Aspose.PDF für .NET zusammen: Stream-Verkettung und Beibehaltung der logischen Struktur
 
 ## Einführung
@@ -190,11 +183,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie PDF-Dateien mithilfe von Eingabest
 
 3. **Was soll ich tun, wenn bei der Verkettung Fehler auftreten?**
    - Stellen Sie sicher, dass Ihre Eingabedateien nicht beschädigt sind und dass alle Dateipfade korrekt angegeben sind.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

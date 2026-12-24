@@ -37,10 +37,6 @@ title: Wie man PDF mit Aspose.Pdf.AI in C# in eine Zusammenfassung konvertiert
 url: /de/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF in Zusammenfassung mit Aspose.Pdf.AI in C# konvertiert
 
 Wenn Sie schnell **PDF in Zusammenfassung konvertieren** müssen, zeigt Ihnen diese Anleitung eine vollständige, ausführbare Lösung. Sie sehen, wie Sie **große PDF**‑Dokumente **zusammenfassen**, **die Zusammenfassung als PDF speichern** und **einen Summary‑Copilot erstellen** mithilfe des Aspose.Pdf.AI SDK für .NET.
@@ -195,8 +191,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man MHT‑Dateien mit Aspose.PDF für .NET in PDF konvertiert – Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Wie man CGM‑Dateien mit Aspose.PDF für .NET in PDF konvertiert](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Wie man CGM‑Dateien mit Aspose.PDF für .NET in PDF konvertiert: Ein Entwickler‑Leitfaden](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

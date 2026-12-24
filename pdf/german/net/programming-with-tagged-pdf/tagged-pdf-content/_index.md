@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mit Tags versehener PDF-Inhalt
 
 ## Einführung
@@ -136,11 +130,3 @@ Ja! Sie können mit einer kostenlosen Testversion beginnen, indem Sie die [Link 
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Bei Supportanfragen oder Problemen wenden Sie sich an die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

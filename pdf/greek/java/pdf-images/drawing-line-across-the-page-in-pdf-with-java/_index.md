@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχεδίαση γραμμής κατά μήκος της σελίδας σε PDF με Java
-
 
 ## Εισαγωγή στη σχεδίαση γραμμής σε όλη τη σελίδα σε PDF με Java
 
@@ -137,11 +130,3 @@ line.getGraphInfo().getDashArray().add(2f);
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και περισσότερα παραδείγματα στη σελίδα τεκμηρίωσης Aspose.PDF για Java: [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

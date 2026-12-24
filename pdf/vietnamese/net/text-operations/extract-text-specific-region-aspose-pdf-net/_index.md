@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất văn bản từ một vùng cụ thể trong PDF bằng Aspose.PDF cho .NET
 
 Trích xuất văn bản từ các vùng được chỉ định trong tệp PDF có thể phức tạp nhưng rất quan trọng đối với các tác vụ như trích xuất dữ liệu và phân tích nội dung. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.PDF cho .NET để trích xuất văn bản từ các vùng cụ thể trên một trang.
@@ -149,12 +142,3 @@ A: Triển khai các khối try-catch xung quanh mã của bạn để quản l�
 - [Dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

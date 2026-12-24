@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取签名信息
 
 ## 介绍
@@ -148,11 +142,3 @@ if (cerStream != null)
 
 ### 如何查看提取的证书的详细信息？
 一旦证书被保存为 `.cer` 文件，您可以使用任何证书查看器打开它或将其导入系统证书存储区以进行进一步检查。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

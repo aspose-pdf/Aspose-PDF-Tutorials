@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-security-and-signatures/sign-with-smart-card-using-signature-field/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sign With Smart Card Using Signature Field
 
 ## Introduction
@@ -197,11 +191,3 @@ You can use the `PdfFileSignature` class in Aspose.PDF to verify the signatures 
 
 ### Where can I find more documentation on Aspose.PDF?
 You can check the [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/) for more details and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पृष्ठ क्षेत्र से पाठ निकालें
 
 ## परिचय
@@ -131,11 +125,3 @@ PDF दस्तावेज़ के भीतर किसी विशिष
 
 ### मैं एन्क्रिप्टेड पीडीएफ से टेक्स्ट कैसे निकालूं?
 आपको पहले सही पासवर्ड देकर पीडीएफ को डिक्रिप्ट करना होगा, फिर टेक्स्ट निष्कर्षण के साथ आगे बढ़ना होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

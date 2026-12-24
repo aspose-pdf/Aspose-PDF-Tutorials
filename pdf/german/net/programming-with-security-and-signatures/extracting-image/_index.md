@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild extrahieren
 
 ## Einführung
@@ -142,11 +136,3 @@ Sie können extrahierte Bilder je nach Ihren Vorgaben in verschiedenen Formaten 
 
 ### Wo finde ich weitere Ressourcen für Aspose.PDF?  
 Sie können die [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/) für weitere Ressourcen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çok Katmanlı PDF Dosyası Oluşturma İlk Yaklaşımı
 
 ## giriiş
@@ -160,11 +154,3 @@ PNG, JPEG, BMP ve GIF gibi popüler resim formatlarını kullanabilirsiniz.
 
 ### Kaydetmeden önce PDF'yi önizlemenin bir yolu var mı?  
 Aspose.PDF'in kendisi bir önizleme özelliği sunmuyor, ancak kaydedilen dosyayı herhangi bir PDF görüntüleyicisinde açarak çıktıyı kontrol edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

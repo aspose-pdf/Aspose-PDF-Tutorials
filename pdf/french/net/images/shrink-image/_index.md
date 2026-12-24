@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimiser un PDF en compressant les images dans Aspose.PDF
  
 L'optimisation des fichiers PDF est essentielle pour réduire leur taille tout en préservant leur qualité. Avec Aspose.PDF pour .NET, vous pouvez compresser efficacement les images d'un PDF grâce aux options d'optimisation intégrées. Ce guide présente un exemple simple en C# : un fichier PDF est chargé, la compression d'image activée, les paramètres de qualité ajustés et le document optimisé enregistré. En suivant ces étapes, vous pouvez garantir la légèreté et la facilité de partage de vos PDF, sans compromettre leur clarté.  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instructions d'installation :  
 Pour utiliser Aspose.PDF pour .NET, suivez ces étapes :  
@@ -54,11 +42,3 @@ Documentation: [Guide Aspose.PDF pour .NET](https://docs.aspose.com/pdf/net/)
 Référence API : [Aspose.PDF pour l'API .NET](https://reference.aspose.com/pdf/net/)  
 Essai gratuit : [Essai gratuit d'Aspose](https://releases.aspose.com/)  
 Forum d'assistance : [Assistance Aspose](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać stemple stron w plikach PDF za pomocą Aspose.PDF dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -153,11 +146,3 @@ tym przewodniku przyjrzeliśmy się sposobowi dodawania stempli stron za pomocą
 - **Bezpłatna wersja próbna**:Zacznij eksperymentować z [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/pdf/net/) 
 
 Mamy nadzieję, że ten przewodnik pomoże Ci bezproblemowo zintegrować stemplowanie stron z Twoimi aplikacjami. Jeśli uznałeś go za pomocny, rozważ udostępnienie go innym, którzy mogą skorzystać!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 C# 中验证 PDF 签名 – 完整指南
 url: /zh/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中验证 PDF 签名 – 完整指南
 
 有没有想过 **如何验证 pdf** 签名而不抓狂？你并不孤单——许多开发者在需要确认 PDF 的数字印章是否仍然可信时都会卡住。好消息是，只需几行 C# 代码并使用合适的库，你就可以 **validate pdf signature** 数据、**verify digital signature pdf** 文件，甚至 **read pdf signatures** 进行审计。
@@ -219,8 +215,3 @@ Console.WriteLine($"Certificate Valid: {info.IsCertificateValid}");
 动手试一试，依据审计需求调整日志，然后继续进行诸如 **validate pdf signature** 时间戳或通过 REST 接口暴露检查等相关任务。记得保持库的最新版本，祝编码愉快！
 
 ![Diagram showing the verification flow](/images/verify-pdf.png){alt="如何验证 pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

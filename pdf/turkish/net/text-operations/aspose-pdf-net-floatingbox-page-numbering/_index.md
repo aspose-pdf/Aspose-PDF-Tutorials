@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile FloatingBox Kullanarak PDF'lerde Sayfa Numaralandırması Nasıl Uygulanır
 
 ## giriiş
@@ -173,12 +166,3 @@ Daha fazla bilgi ve gelişmiş özellikler için:
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitim, Aspose.PDF'nin güçlü özelliklerini kullanarak PDF belgelerinizi geliştirmeniz için gereken bilgiyle sizi donattı. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

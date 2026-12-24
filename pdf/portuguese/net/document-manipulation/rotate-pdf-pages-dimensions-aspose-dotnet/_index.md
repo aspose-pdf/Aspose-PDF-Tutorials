@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Girar páginas PDF e recuperar dimensões usando Aspose.PDF para .NET
 
 ### Introdução
@@ -159,12 +152,3 @@ Neste tutorial, você aprendeu a utilizar o Aspose.PDF para .NET para girar pág
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Sinta-se à vontade para explorar esses recursos para obter informações mais detalhadas e suporte enquanto trabalha com o Aspose.PDF em seus projetos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

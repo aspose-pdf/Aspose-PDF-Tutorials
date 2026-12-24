@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Twórz dostępne pliki PDF z obrazami za pomocą Aspose.PDF dla Java
 
 **Kompletny przewodnik po tworzeniu oznaczonych plików PDF z funkcjami ułatwień dostępu**
@@ -122,11 +117,3 @@ Odkryj więcej funkcji Aspose.PDF, zagłębiając się w ich [kompleksowa dokume
 - [Forum wsparcia społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do tworzenia dostępnych i profesjonalnych dokumentów PDF z Aspose.PDF dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

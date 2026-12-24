@@ -23,10 +23,6 @@ title: Crear documento PDF en C# – Añadir página en blanco, etiquetas y span
 url: /es/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento PDF en C# – Añadir página en blanco, etiquetas y span
 
 ¿Alguna vez necesitaste **crear documento pdf** en C# pero no sabías por dónde empezar? No eres el único: muchos desarrolladores se topan con el mismo obstáculo cuando intentan generar PDFs programáticamente por primera vez. La buena noticia es que con Aspose.Pdf puedes generar un PDF en unas pocas líneas, **añadir página en blanco**, agregar algunas etiquetas y, además, **cómo crear elementos span** para una accesibilidad granular.
@@ -207,8 +203,3 @@ Cada uno de esos temas se basa en la base que acabamos de sentar, así que la tr
 ---
 
 *¡Feliz codificación! Si te encuentras con algún inconveniente, deja un comentario abajo y te ayudaré a resolverlo.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

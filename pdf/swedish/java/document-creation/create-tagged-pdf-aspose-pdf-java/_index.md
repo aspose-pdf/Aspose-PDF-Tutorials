@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa tillgängliga taggade PDF-filer med Aspose.PDF för Java: Steg-för-steg-guide
 
 Att skapa tillgängliga PDF-dokument är viktigt för att säkerställa att alla, inklusive användare med funktionsnedsättningar, kan komma åt ditt innehåll effektivt. Den här handledningen guidar dig genom processen att skapa ett taggat PDF-dokument med Aspose.PDF för Java. Genom att följa dessa steg lär du dig hur du förbättrar tillgängligheten och strukturen i dina PDF-filer.
@@ -179,11 +174,3 @@ Utforska vidare genom att integrera mer komplexa element som listor eller tabell
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Börja skapa tillgängliga PDF-filer idag och öka räckvidden för dina dokument!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق نمط الترقيم في عنوان PDF باستخدام Java
-
 
 ## مقدمة إلى Aspose.PDF لـ Java
 
@@ -123,11 +116,3 @@ java.awt.Desktop.getDesktop().open(new java.io.File("NumberedDocument.pdf"));
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق شاملة وأمثلة أكواد ومرجع API لـ Aspose.PDF لـ Java على موقع الويب الخاص بالوثائق على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

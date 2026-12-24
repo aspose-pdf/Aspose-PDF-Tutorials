@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF Manipulation Made Easy: Aspose.PDF .NET Guide
 
 In the digital age, handling PDF files is essential across various industries, from academic publishing to legal documentation. With Aspose.PDF for .NET, you can effortlessly load, save, and adjust display settings of your documents. This tutorial will guide you through loading and saving PDFs, extracting page dimensions, and configuring page zoom using Aspose.PDF for .NET.
@@ -168,12 +161,3 @@ Ready to take the next step? Dive deeper into Aspose.PDF's extensive documentati
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey with Aspose.PDF for .NET and transform how you handle PDFs in your applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

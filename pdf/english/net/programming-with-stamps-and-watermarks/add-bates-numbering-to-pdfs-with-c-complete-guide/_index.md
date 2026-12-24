@@ -22,10 +22,6 @@ title: Add Bates Numbering to PDFs with C# – Complete Guide
 url: /net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbering to PDFs with C# – Complete Guide
 
 Ever needed to **add bates numbering** to a PDF but weren’t sure where to start? You’re not alone—legal teams, auditors, and anyone handling large document sets hit this roadblock regularly. The good news? With a few lines of C# you can automatically stamp each page with a custom identifier, and you’ll also learn **how to add custom page numbers** along the way.
@@ -54,7 +50,6 @@ Or use the NuGet Package Manager UI. Once installed, include the namespace at th
 ```csharp
 using Aspose.Pdf;
 ```
-
 
 ## Step 2: Open the Source PDF Document
 
@@ -219,8 +214,3 @@ We’ve just covered how to **add bates numbering** to a PDF using C#. By config
 Next steps? Try combining this with a batch processor that walks through a folder of PDFs, or experiment with different prefixes for each case type. You might also explore merging multiple PDFs after numbering them—useful for building comprehensive case bundles.
 
 Got questions about edge cases? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

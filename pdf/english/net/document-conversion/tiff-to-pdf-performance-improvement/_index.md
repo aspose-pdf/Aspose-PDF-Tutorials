@@ -7,12 +7,6 @@ weight: 310
 url: /net/document-conversion/tiff-to-pdf-performance-improvement/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF To PDF Performance Improvement
 
 ## Introduction
@@ -205,11 +199,3 @@ Absolutely! Aspose.PDF supports various image formats, and you can add them in a
 
 ### Is it possible to add watermarks to the generated PDF?  
 Yes, Aspose.PDF allows you to add watermarks to your PDF. This can be done after adding all the images to the document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

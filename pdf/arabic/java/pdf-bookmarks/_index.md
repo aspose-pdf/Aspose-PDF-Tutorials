@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إشارات مرجعية PDF
-
 
 في مجال معالجة مستندات PDF، تُعد الإشارات المرجعية ميزةً قيّمةً لتحسين تجربة المستخدم والتنقل. مع Aspose.PDF لجافا، سترشدك دروسنا التعليمية إلى فن إنشاء إشارات مرجعية تفاعلية لملفات PDF، مما يجعل مستنداتك غنية بالمعلومات وسهلة الوصول. ستكتسب في هذه الدروس التعليمية خبرةً عمليةً في إنشاء الإشارات المرجعية، وتحديد تسلسلها الهرمي، وربطها بمحتوى محدد داخل ملفات PDF.
 
@@ -40,11 +33,3 @@
 تعرف على كيفية استرداد إشارات مرجعية PDF بكفاءة باستخدام Aspose.PDF لـ Java في هذا الدليل الشامل.
 ### [تحديث الإشارات المرجعية في ملفات PDF](./update-bookmarks-pdfs/)
 تعرّف على كيفية تحديث إشارات PDF المرجعية بكفاءة باستخدام Aspose.PDF لجافا. يُبسّط دليلنا خطوة بخطوة العملية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

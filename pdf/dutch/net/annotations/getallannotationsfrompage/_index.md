@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle annotaties van de pagina ophalen
 
 ## Invoering
@@ -98,11 +92,3 @@ Ja, u kunt Aspose.PDF gratis uitproberen door een proefversie te downloaden van 
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 U kunt ondersteuning vinden en vragen stellen op de [Aspose-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

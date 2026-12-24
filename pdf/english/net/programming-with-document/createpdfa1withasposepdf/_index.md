@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-document/createpdfa1withasposepdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF A1 With Aspose Pdf
 
 ## Introduction
@@ -134,11 +128,3 @@ Absolutely! Aspose offers a [free trial](https://releases.aspose.com/) and a [te
 
 ### What are the benefits of using PDF/A-1?  
 PDF/A-1 ensures document integrity, is widely accepted for archiving, and makes sure your documents remain accessible in the future.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

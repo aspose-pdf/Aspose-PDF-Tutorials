@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Persegi Panjang Dengan Warna Alfa
 
 ## Perkenalan
@@ -139,11 +133,3 @@ Aspose.PDF untuk .NET menawarkan uji coba gratis. Untuk akses penuh, Anda perlu 
 ### Bagaimana saya bisa mendapatkan dukungan jika saya menghadapi masalah?
 
 Untuk dukungan, Anda dapat mengunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) tempat Anda dapat mengajukan pertanyaan dan menemukan jawaban atas masalah umum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

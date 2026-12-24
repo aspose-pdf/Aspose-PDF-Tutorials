@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace vyplňování PDF formulářů pomocí XML dat pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -159,11 +152,3 @@ Jste připraveni vylepšit své aplikace? Implementujte toto řešení a uvidít
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Implementace importu XML dat do PDF formulářů pomocí Aspose.PDF pro .NET je jednoduchá a může výrazně zvýšit produktivitu. Začněte experimentovat ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

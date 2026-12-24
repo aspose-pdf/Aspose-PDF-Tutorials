@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa các trường biểu mẫu PDF bằng Aspose.PDF trong .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -195,11 +188,3 @@ A5: Đảm bảo tệp giấy phép của bạn được tham chiếu chính xá
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy thoải mái khám phá và tận dụng Aspose.PDF cho .NET để nâng cao khả năng quản lý PDF của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

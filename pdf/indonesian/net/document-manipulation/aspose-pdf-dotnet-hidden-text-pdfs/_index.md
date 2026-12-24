@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Teks Tersembunyi dan Dapat Dicari dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -188,11 +181,3 @@ Untuk informasi dan dukungan lebih lanjut:
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda dengan Aspose.PDF untuk .NET dan buka potensi penuh manipulasi PDF di aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

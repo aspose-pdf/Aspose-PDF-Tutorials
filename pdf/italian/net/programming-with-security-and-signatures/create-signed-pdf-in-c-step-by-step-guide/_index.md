@@ -22,21 +22,6 @@ title: Crea PDF firmato in C# – Guida passo‑a‑passo
 url: /it/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF firmato in C# – Guida passo‑paso
 
 Hai mai dovuto **creare PDF firmati** da un'applicazione .NET? Non sei l'unico: le aziende richiedono costantemente PDF a prova di manomissione per contratti, fatture o report normativi. La buona notizia è che con Aspose.Pdf puoi farlo in poche righe, ottenendo una firma legalmente vincolante verificabile in qualsiasi visualizzatore PDF.
@@ -235,8 +220,3 @@ Successivamente, considera di approfondire **how to sign PDF with timestamp auth
 Provalo—firma un contratto di prova, verificalo in Adobe Acrobat, poi integra il codice nel tuo workflow. Se incontri problemi, lascia un commento qui sotto o consulta la documentazione ufficiale di Aspose per esempi aggiuntivi.
 
 Happy coding, and may your PDFs stay tamper‑proof!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

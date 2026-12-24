@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF's opslaan als XLSX-spreadsheets
-
 
 Aspose.PDF voor Java is een krachtige API waarmee ontwikkelaars met PDF-documenten in Java-applicaties kunnen werken. In deze stapsgewijze handleiding laten we zien hoe je Aspose.PDF voor Java kunt gebruiken om PDF's te converteren naar XLSX-spreadsheets. Deze conversie kan enorm nuttig zijn wanneer je tabelgegevens uit PDF-bestanden wilt extraheren voor verdere analyse of bewerking in Excel. We doorlopen het hele proces, van het opzetten van je Java-omgeving tot het schrijven van de code en het opslaan van de PDF-gegevens in een XLSX-bestand.
 
@@ -91,11 +84,3 @@ Ja, u kunt het uiterlijk en de opmaak van het XLSX-bestand aanpassen door de Exc
 ### Zijn er beperkingen bij het converteren van PDF naar XLSX?
 
 De nauwkeurigheid van de conversie kan variëren, afhankelijk van de complexiteit en structuur van het PDF-document. Het is essentieel om het geconverteerde bestand te controleren en indien nodig aan te passen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

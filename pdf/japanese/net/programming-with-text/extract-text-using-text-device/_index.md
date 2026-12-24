@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストデバイスを使用してテキストを抽出する
 
 ## 導入
@@ -149,11 +143,3 @@ Aspose.PDF には、Raw と Pure の 2 つのモードがあります。Raw モ�
 
 ### Aspose.PDF for .NET は .NET Core と互換性がありますか?
 はい、Aspose.PDF for .NET は .NET Core および .NET Framework と完全に互換性があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

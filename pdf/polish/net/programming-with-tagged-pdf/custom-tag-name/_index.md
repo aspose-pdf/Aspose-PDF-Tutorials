@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowa nazwa tagu
 
 ## Wstęp
@@ -223,11 +217,3 @@ Tak, możesz skontaktować się z pomocą techniczną za pośrednictwem [forum A
 
 ### Gdzie mogę znaleźć szczegółową dokumentację Aspose.PDF?  
 Pełną dokumentację można znaleźć [Tutaj](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

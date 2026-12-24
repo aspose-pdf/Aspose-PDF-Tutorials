@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用浮动框在页眉页脚中显示页码
 
 ## 介绍
@@ -153,11 +147,3 @@ Aspose.PDF 虽然提供免费试用，但对于生产用途，它需要付费。
 
 ### 如果我需要附加功能的支持怎么办？  
 如有任何其他问题或需要支持，您可以访问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

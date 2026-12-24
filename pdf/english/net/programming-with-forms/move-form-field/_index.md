@@ -7,12 +7,6 @@ weight: 200
 url: /net/programming-with-forms/move-form-field/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Move Form Field
 
 ## Introduction
@@ -122,11 +116,3 @@ Yes, Aspose.PDF requires a license for production use, but you can get a [tempor
 
 ### Can I move multiple form fields at once?
 Yes, by accessing each form field and modifying its `Rect` property, you can move multiple fields simultaneously.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

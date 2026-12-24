@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-bookmarks/delete-bookmarks-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Bookmarks from PDF Files
-
 
 ## Introduction to Delete Bookmarks from PDF Files using Aspose.PDF for Java
 
@@ -154,11 +147,3 @@ Aspose.PDF for Java is a commercial library, and it may require a license for ce
 ### Where can I find more Aspose.PDF for Java documentation and resources?
 
 You can find comprehensive documentation and resources for Aspose.PDF for Java at the Aspose documentation link: [Aspose.PDF for Java Documentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

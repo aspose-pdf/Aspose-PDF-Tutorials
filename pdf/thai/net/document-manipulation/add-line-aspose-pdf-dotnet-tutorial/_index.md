@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มวัตถุเส้นใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 การสร้างเอกสาร PDF ให้ดูน่าสนใจมักเกี่ยวข้องกับการเพิ่มองค์ประกอบกราฟิก เช่น เส้นหรือรูปร่าง คำแนะนำทีละขั้นตอนนี้จะช่วยให้คุณสร้างและเพิ่มวัตถุเส้นลงในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ช่วยให้คุณปรับปรุงเอกสารด้วยกราฟิกที่กำหนดเองได้อย่างมีประสิทธิภาพ
 
@@ -143,11 +136,3 @@ A: คุณสามารถทำงานกับเอกสาร PDF ห
 - **ทดลองใช้งานฟรี**: https://releases.aspose.com/pdf/net/
 - **ใบอนุญาตชั่วคราว**: https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
 - **สนับสนุน**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les pièces jointes des PDF
-
 
 ## Introduction à la suppression des pièces jointes des PDF
 
@@ -94,11 +87,3 @@ Oui, Aspose.PDF est disponible pour plusieurs langages de programmation, ce qui 
 ### Comment puis-je obtenir plus d’aide avec Aspose.PDF pour Java ?
 
 Vous pouvez consulter la documentation Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/) pour des informations détaillées et des exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

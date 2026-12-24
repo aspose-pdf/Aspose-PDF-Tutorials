@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 PDF에 로컬 링크 추가: 개발자 가이드
 
 ## 소개
@@ -185,12 +178,3 @@ Aspose.PDF는 Windows 환경에서 .NET Framework 4.5 이상과 호환됩니다.
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET에 대한 이해를 높이고 기술을 향상시켜 줄 다음 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

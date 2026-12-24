@@ -24,10 +24,6 @@ title: Tambahkan Stempel ke PDF – Terapkan Watermark PDF pada Halaman Pertama
 url: /id/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Cap ke PDF – Terapkan Watermark PDF pada Halaman Pertama
 
 Pernah membutuhkan **add stamp to PDF** tetapi tidak yakin harus mulai dari mana? Mungkin Anda juga ingin **apply watermark PDF** pada halaman yang sama, atau cukup menambahkan **add note to PDF** cepat untuk peninjau. Dalam tutorial ini kami akan membahas contoh C# lengkap yang siap dijalankan yang melakukan hal tersebut, dan kami akan menjelaskan “mengapa” di balik setiap baris sehingga Anda dapat menyesuaikannya dengan skenario apa pun.
@@ -211,8 +207,3 @@ Dari sini Anda dapat menjelajahi penambahan cap ke setiap halaman, mengganti den
 Memiliki kasus penggunaan lain, seperti menambahkan label rahasia pada puluhan PDF dalam pekerjaan batch? Coba bungkus logika di atas dalam `foreach` yang mengiterasi folder berisi file. Atau, jika Anda perlu **add note to pdf** secara kondisional berdasarkan konten halaman, lihat `TextFragmentAbsorber` dari Aspose untuk mencari teks sebelum menambahkan cap.
 
 Selamat coding, dan semoga PDF Anda selalu tercap tepat seperti yang Anda butuhkan! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

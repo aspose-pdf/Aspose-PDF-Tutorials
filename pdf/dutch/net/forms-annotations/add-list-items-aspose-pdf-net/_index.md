@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lijstitems toevoegen aan PDF-formulieren met Aspose.PDF .NET: een complete handleiding
 ## Invoering
 In het digitale tijdperk is het verbeteren van PDF-formulieren door dynamische lijstopties toe te voegen essentieel voor het automatiseren van documentworkflows, het bijwerken van enquêteformulieren of het vergroten van de interactiviteit. Deze handleiding leert u hoe u lijstitems toevoegt aan een bestaand PDF-formulier met Aspose.PDF voor .NET.
@@ -138,11 +131,3 @@ Klaar om het uit te proberen? Implementeer deze oplossingen in uw volgende proje
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 Ontdek deze bronnen om uw kennis te verdiepen en uw mogelijkheden met Aspose.PDF voor .NET uit te breiden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in standardtypsnitt av typ 1 i PDF-filen
 
 ## Introduktion
@@ -133,11 +127,3 @@ Ja! Aspose.PDF stöder inbäddning av olika teckensnitt förutom Standard Type 1
 
 ###5. Var kan jag hitta support om jag stöter på problem?
 Du kan hitta support för Aspose-produkter på deras [supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

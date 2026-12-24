@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'den Gömülü Dosyalar Nasıl Açılır ve Çıkarılır
 
 ## giriiş
@@ -182,12 +175,3 @@ C5: Evet, genel olarak uyumludur, ancak resmi dokümanlarda belirli sürüm uyum
 - **Destek Forumu:** [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile yolculuğunuza bugün başlayın ve belge yönetim süreçlerinizi kolaylaştırın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

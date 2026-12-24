@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الامتيازات في ملف PDF
 
 ## مقدمة
@@ -137,11 +131,3 @@ document.Save(dataDir + "SetPrivileges_out.pdf");
 
 ### هل هناك نسخة تجريبية من Aspose.PDF؟  
 نعم، يمكنك الحصول على نسخة تجريبية مجانية من [نسخة تجريبية مجانية من Aspose PDF](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

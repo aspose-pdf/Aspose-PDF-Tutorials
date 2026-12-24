@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Länkstrukturelement
 
 ## Introduktion
@@ -208,11 +202,3 @@ Ja, du kan tillämpa textstilar med hjälp av span-elementen.
 
 ### Är det möjligt att skapa interna dokumentlänkar?  
 Absolut! Du kan länka till specifika avsnitt inom samma dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

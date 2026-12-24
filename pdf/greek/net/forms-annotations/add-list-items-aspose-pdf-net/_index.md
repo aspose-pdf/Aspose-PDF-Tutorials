@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη στοιχείων λίστας σε φόρμες PDF χρησιμοποιώντας το Aspose.PDF .NET: Ένας πλήρης οδηγός
 ## Εισαγωγή
 Στην ψηφιακή εποχή, η βελτίωση των φορμών PDF με την προσθήκη δυναμικών επιλογών λίστας είναι απαραίτητη για την αυτοματοποίηση των ροών εργασίας εγγράφων, την ενημέρωση φορμών έρευνας ή την αύξηση της διαδραστικότητας. Αυτός ο οδηγός σάς διδάσκει πώς να προσθέσετε στοιχεία λίστας σε μια υπάρχουσα φόρμα PDF χρησιμοποιώντας το Aspose.PDF για .NET.
@@ -138,11 +131,3 @@ form.Save("YOUR_OUTPUT_DIRECTORY\\AddListItem_out.pdf");
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να επεκτείνετε τις δυνατότητές σας με το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

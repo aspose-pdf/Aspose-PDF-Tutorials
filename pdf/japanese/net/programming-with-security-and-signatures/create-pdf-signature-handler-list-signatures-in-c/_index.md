@@ -19,10 +19,6 @@ title: PDF署名ハンドラの作成 – C#で署名を一覧表示
 url: /ja/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF署名ハンドラの作成 – C#で署名を一覧表示
 
 署名済みドキュメントのために **create pdf signature handler** が必要だったが、どこから始めればよいか分からなかったことはありませんか？ あなたは一人ではありません。多くのエンタープライズワークフロー—たとえば請求書承認や法的契約書—では、PDF からすべてのデジタル署名を抽出できることが日常的な要件です。良いニュースは、Aspose.Pdf を使えばハンドラをすぐに作成し、すべての署名名を列挙し、署名者を検証することまで、数行のコードで実現できることです。
@@ -217,8 +213,3 @@ class Program
 ぜひ試してみてください。質問や奇妙な PDF のエッジケースに遭遇したら、下のコメント欄で教えてください—ハッピーコーディング！
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cải thiện PDF bằng JavaScript bằng cách sử dụng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Hướng dẫn này đã hướng dẫn bạn qua các khả năng mạnh mẽ c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình tùy chỉnh PDF của bạn với Aspose.PDF cho .NET ngay hôm nay và mở khóa những khả năng mới trong quản lý tài liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Bir Akış Kullanarak Aspose.PDF Lisansı Nasıl Kurulur
 
 ## giriiş
@@ -185,11 +180,3 @@ Bu eğitimde, bir akış kullanarak Aspose.PDF lisansını nasıl ayarlayacağı
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitim, projelerinizin verimli ve sürdürülebilir olmasını sağlayarak, Java için Aspose.PDF ile çalışmanız için sağlam bir temel sağlamayı amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

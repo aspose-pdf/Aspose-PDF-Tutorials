@@ -23,10 +23,6 @@ title: Aspose के साथ PDF से फ़ॉन्ट हटाएँ –
 url: /hi/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF से फ़ॉन्ट हटाएँ – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **remove font from PDF** फ़ाइलों को हटाने की ज़रूरत पड़ी है क्योंकि वे आपके दस्तावेज़ का आकार बढ़ा देती हैं या आपके पास सही लाइसेंस नहीं है? आप अकेले नहीं हैं। कई एंटरप्राइज़ पाइपलाइनों में फ़ॉन्ट एम्बेडेड रहने पर PDF पेलोड अनावश्यक रूप से बढ़ जाता है, और उन्हें हटाने से अंतिम फ़ाइल का आकार मेगाबाइट्स तक घट सकता है।  
@@ -251,8 +247,3 @@ foreach (Page page in pdfDocument.Pages)
 हमने अभी-अभी Aspose.Pdf for .NET का उपयोग करके **remove font from PDF** करने का एक संक्षिप्त, प्रोडक्शन‑रेडी तरीका दिखाया है। दस्तावेज़ को लोड करके, पृष्ठ रिसोर्सेज़ तक पहुँचकर, `DictionaryEditor` का उपयोग करके, और अंत में परिणाम सहेजकर, आप कुछ सेकंड में अनावश्यक फ़ॉन्ट डेटा हटा सकते हैं। यही पैटर्न आपको **edit PDF resources**, **delete PDF fonts**, और यहाँ तक कि पूरे दस्तावेज़ संग्रह में **remove embedded fonts** करने की अनुमति देता है।
 
 एक नमूना फ़ाइल पर इसे आज़माएँ, सभी पृष्ठों को कवर करने के लिए लूप को समायोजित करें, और आप तुरंत आकार में कमी देखेंगे बिना पठनीय टेक्स्ट को नुकसान पहुँचाए। किनारे के मामलों के बारे में प्रश्न हैं या फ़ॉन्ट प्रतिस्थापन में मदद चाहिए? नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

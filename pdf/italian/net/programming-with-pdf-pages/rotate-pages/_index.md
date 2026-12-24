@@ -66,23 +66,11 @@ og_description: Scopri come capovolgere tutte le pagine di un PDF in pochi sempl
 og_image_alt: Guida che mostra come ruotare ogni pagina di un PDF di 180 gradi usando Aspose.Pdf per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruota ogni pagina PDF di 180° usando Aspose.Pdf per .NET
 Questo tutorial mostra come ruotare ogni pagina di un documento PDF esistente di 180 gradi con la classe Document di Aspose.Pdf. Applicando una rotazione dell'intera pagina è possibile correggere rapidamente scansioni capovolte o riorientare i documenti senza ricrearli. L'esempio è scritto in C# e funziona sulla piattaforma .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -120,12 +108,3 @@ A: La collezione `Pages` di Aspose.Pdf è indicizzata a partire da 1, ma l'itera
 
 **Q: Il PDF originale verrà sovrascritto se utilizzo lo stesso nome file per `destinationFile`?**  
 A: Chiamare `pdfDoc.Save(destinationFile)` sovrascriverà qualsiasi file esistente con quel nome, quindi usa un nome file diverso o fai un backup dell'originale se devi conservarlo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce stránek pomocí Aspose.PDF v .NET
 
 ## Zavedení
@@ -154,12 +147,3 @@ Pro další zkoumání a podporu:
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu ke zjednodušení pracovních postupů s dokumenty s Aspose.PDF pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

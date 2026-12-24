@@ -71,10 +71,6 @@ url: /ru/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить страницу закладки PDF с помощью Aspose.PDF for Java: пошаговое руководство
 
 ## Введение
@@ -279,11 +275,3 @@ A: Предоставляется [бесплатная пробная верс�
 - [Как создать закладки PDF и управлять навигацией с помощью Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Получить закладки PDF на Java с Aspose.PDF – Полное руководство](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Экспортировать закладки PDF в XML с помощью Aspose.PDF for Java: Полное руководство](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

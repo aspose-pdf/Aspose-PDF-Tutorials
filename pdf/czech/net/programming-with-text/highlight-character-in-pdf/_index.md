@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvýraznit znak v souboru PDF
 
 ## Zavedení
@@ -167,11 +161,3 @@ Ano, pro komerční použití je vyžadována platná licence, ale pro testován
 
 ### Kde najdu další dokumentaci?
 Můžete se odvolat na [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/) pro podrobnější informace o implementaci a funkcích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

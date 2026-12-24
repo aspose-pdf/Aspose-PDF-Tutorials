@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή εικόνων από αρχείο PDF
 
 ## Εισαγωγή
@@ -117,11 +111,3 @@ Console.WriteLine("\nImages deleted successfully.\nFile saved at " + dataDir);
 
 ### Είναι δυνατή η αναίρεση της διαγραφής εικόνας;
 Όχι, μόλις διαγραφεί μια εικόνα και αποθηκευτεί το PDF, δεν μπορείτε να αναιρέσετε την ενέργεια. Συνιστάται πάντα να διατηρείτε ένα αντίγραφο ασφαλείας του αρχικού αρχείου PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

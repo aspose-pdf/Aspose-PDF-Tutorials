@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel de opmaak van tekstannotaties in
 
 ## Invoering
@@ -155,11 +149,3 @@ Absoluut! Je kunt het lettertype, de grootte, de kleur en andere eigenschappen v
 
 ### Waar kan ik Aspose.PDF voor .NET kopen?
 U kunt een licentie voor Aspose.PDF aanschaffen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

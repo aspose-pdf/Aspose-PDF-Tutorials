@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET 的可访问 PDF：验证和处理 PDF/UA-1 文档
 
 ## 介绍
@@ -185,11 +178,3 @@ A5：Aspose.PDF 提供广泛的 API，方便与各种文档管理和企业系统
 - **支持论坛：** [Aspose PDF 社区支持](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 踏上可访问且高效的 PDF 管理之旅，确保您创造包容性的数字体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

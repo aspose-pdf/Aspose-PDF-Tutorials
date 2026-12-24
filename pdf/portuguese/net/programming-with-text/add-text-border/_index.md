@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar borda de texto em arquivo PDF
 
 ## Introdução
@@ -161,11 +155,3 @@ Com certeza! Você pode obter suporte visitando o [Fórum de suporte Aspose](htt
 
 ### se eu precisar de uma licença temporária?
 Aspose fornece um [licença temporária](https://purchase.aspose.com/temporary-license/) opção para desenvolvedores que precisam avaliar a biblioteca por um tempo limitado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lặp lại các dấu trang PDF bằng Aspose.PDF cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách lặp lại các dấu trang trong tài liệu PDF bằng Aspose.PDF cho .NET. Hướng dẫn này sẽ giúp bạn tải và phân tích cú pháp các tệp PDF, trích xuất dữ liệu dấu trang và khám phá các ứng dụng thực tế của các khả năng này.
@@ -180,12 +173,3 @@ A: Lặp lại đệ quy qua các dấu trang con bằng phương pháp tương 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai các kỹ thuật này ngay hôm nay và khai thác toàn bộ tiềm năng quản lý dấu trang PDF trong các ứng dụng .NET của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

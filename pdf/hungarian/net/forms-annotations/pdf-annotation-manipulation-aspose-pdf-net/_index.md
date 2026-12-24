@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékony PDF jegyzetkezelés .NET-ben az Aspose.PDF könyvtárral
 
 ## Bevezetés
@@ -194,12 +187,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet PDF-ben megjegyzések
 - [Aspose.PDF letöltése](https://releases.aspose.com/pdf/net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

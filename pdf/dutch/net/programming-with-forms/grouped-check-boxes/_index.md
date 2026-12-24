@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegroepeerde selectievakjes in PDF-document
 
 ## Invoering
@@ -166,11 +160,3 @@ Ja, u kunt eigenschappen zoals randstijl, breedte en kleur wijzigen nadat u de s
 
 ### Is het mogelijk om afbeeldingen als keuzerondjes te gebruiken?
 Ja, met Aspose.PDF kunt u aangepaste afbeeldingen gebruiken als keuzerondjes door de volgende instellingen te kiezen: `Appearance` eigenschap van elke keuzerondjeoptie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter une date d'expiration aux fichiers PDF avec Aspose.PDF Java
 
 ## Introduction
@@ -130,11 +125,3 @@ Pour améliorer vos compétences, explorez les fonctionnalités supplémentaires
 - **Essai gratuit**: Testez les fonctionnalités avec un essai gratuit disponible [ici](https://releases.aspose.com/pdf/java/).
 - **Licence temporaire**:Demandez une prolongation temporaire de l'accès complet aux fonctionnalités à l'adresse [Page de licence d'Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

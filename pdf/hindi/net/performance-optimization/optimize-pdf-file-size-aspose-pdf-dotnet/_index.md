@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # व्यापक गाइड: तेजी से साझाकरण और भंडारण दक्षता के लिए Aspose.PDF .NET का उपयोग करके PDF फ़ाइल आकार को अनुकूलित करें
 
 ## परिचय
@@ -174,11 +167,3 @@ PDF को अनुकूलित करते समय सर्वोत्
 - **मुफ्त परीक्षण**: [Aspose.PDF निःशुल्क परीक्षण के साथ आरंभ करें](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

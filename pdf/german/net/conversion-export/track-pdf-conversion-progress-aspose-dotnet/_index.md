@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verfolgen Sie den PDF-Konvertierungsfortschritt mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -173,11 +166,3 @@ A: Stellen Sie sicher, dass Ihre `CustomProgressHandler` ist richtig eingerichte
 - **Unterstützung**Bei Fragen und für Hilfe besuchen Sie die [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Da Sie nun über alle erforderlichen Informationen verfügen, integrieren Sie die Fortschrittsverfolgung von Aspose.PDF in Ihre Projekte, um Ihre Dokumentverarbeitungsfunktionen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

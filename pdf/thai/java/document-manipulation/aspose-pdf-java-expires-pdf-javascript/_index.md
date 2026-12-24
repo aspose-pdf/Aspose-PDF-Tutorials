@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มวันที่หมดอายุลงใน PDF โดยใช้ Aspose.PDF Java
 
 ## การแนะนำ
@@ -130,11 +125,3 @@ doc.save(outputDir + "/JavaScript-Added.pdf");
 - **ทดลองใช้งานฟรี**:ทดลองคุณสมบัติต่างๆ พร้อมทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/pdf/java/).
 - **ใบอนุญาตชั่วคราว**:สมัครขอขยายเวลาใช้งานฟีเจอร์เต็มรูปแบบชั่วคราวได้ที่ [หน้าการอนุญาตสิทธิ์ของ Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML tartalom hozzáadása PDF fájlokhoz az Aspose.PDF .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -205,11 +198,3 @@ További információkért és támogatásért vegye figyelembe ezeket a forrás
 - **Támogatás**: Lépj kapcsolatba a közösséggel a következőn: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Lépj be az utadra a dinamikus PDF-ek létrehozásának útjára, és tárj fel új lehetőségeket a dokumentumkezelés és a prezentáció terén. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

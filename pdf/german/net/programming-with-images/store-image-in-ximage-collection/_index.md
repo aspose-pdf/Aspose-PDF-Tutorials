@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in XImage-Sammlung speichern
 
 ## Einführung
@@ -169,11 +163,3 @@ Sie können Hilfe von der Aspose-Community suchen [Hier](https://forum.aspose.co
 
 ### Gibt es eine Möglichkeit, die dem PDF hinzugefügten Bilder zu komprimieren?
 Ja, wenn Sie Bilder zum PDF hinzufügen, können Sie den Bildfiltertyp angeben, um Komprimierungsmethoden wie Flate zu verwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

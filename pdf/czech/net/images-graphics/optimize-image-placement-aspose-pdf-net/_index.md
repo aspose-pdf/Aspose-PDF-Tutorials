@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí optimalizace umístění obrázků s Aspose.PDF pro .NET
 
 ## Zavedení
@@ -185,12 +178,3 @@ Prozkoumejte dále integrací funkcí Aspose.PDF do větších projektů nebo ex
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu optimalizace umístění obrázků v PDF s jistotou pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

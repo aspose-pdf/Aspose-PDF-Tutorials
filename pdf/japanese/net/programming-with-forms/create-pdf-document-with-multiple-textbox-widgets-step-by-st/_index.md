@@ -22,10 +22,6 @@ title: 複数のテキストボックスウィジェットでPDF文書を作成�
 url: /ja/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複数の TextBox ウィジェットを使用した PDF ドキュメントの作成 – 完全チュートリアル
 
 フォームに複数のテキストボックスウィジェットが含まれる **create pdf document** が必要になったことはありませんか？ あなたは一人ではありません—開発者はしばしば、*「二か所に表示される textbox pdf フィールドをどうやって追加するのか？」* と質問します。 良いニュースは、Aspose.Pdf がそれを簡単にしてくれることです。このガイドでは、PDF の作成、blank page pdf の追加、フォームフィールドの構築、そして最終的にプログラムで **how to add textbox pdf** ウィジェットを追加する方法を順に説明します。
@@ -207,8 +203,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *ハッピーコーディング！問題が発生したら下にコメントを残すか、Aspose.Pdf のドキュメントで詳しく調べてください。PDF 生成をマスターする最良の方法は実験することです—座標を調整し、ウィジェットを追加して、フォームが生き生きと動く様子を見てみましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

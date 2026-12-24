@@ -52,11 +52,6 @@ url: /cs/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod stránky PDF na obrázek a oříznutí pomocí Aspose.PDF Java
 
 Pokud potřebujete **převést stránku PDF na obrázek** a zároveň oříznout konkrétní oblast, jste na správném místě. Tento průvodce vás provede ořezáním obdélníku ze stránky PDF a následným vykreslením této oblasti jako vysoce‑rozlišeného BMP obrázku pomocí Aspose.PDF pro Java. Na konci budete mít znovupoužitelný úryvek, který se hodí do jakéhokoli zpracování dokumentů.
@@ -226,17 +221,8 @@ Postupováním podle tohoto průvodce máte nyní pevný základ pro **pdf strá
 **Testováno s:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Extrahovat obrázek stránky PDF do BMP pomocí Aspose.PDF pro Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Převést PDF na HTML v Javě s vloženými PNG obrázky pomocí Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Převést PDF na PNG pomocí Aspose.PDF pro Java – Kompletní průvodce](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

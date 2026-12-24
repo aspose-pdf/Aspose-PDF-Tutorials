@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να υπογράψετε ψηφιακά ένα έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ using (PdfFileSignature signature = new PdfFileSignature(document))
    - Ναι, μπορείτε να κάνετε επανάληψη σε πολλά αρχεία PDF, εφαρμόζοντας τη διαδικασία υπογραφής επαναληπτικά χρησιμοποιώντας τεχνικές μαζικής επεξεργασίας.
 3. **Πώς μπορώ να χειριστώ διαφορετικούς τύπους δικαιωμάτων πρόσβασης κατά την επαλήθευση υπογραφής;**
    - Χρήση `DocMDPAccessPermissions` για να καθορίσετε και να ελέγξετε για διάφορα επίπεδα δικαιωμάτων κατά την επαλήθευση υπογεγραμμένων εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

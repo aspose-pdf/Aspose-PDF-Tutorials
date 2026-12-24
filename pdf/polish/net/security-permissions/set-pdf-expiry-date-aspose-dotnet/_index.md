@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić datę wygaśnięcia plików PDF za pomocą Aspose.PDF dla .NET (samouczek C#)
 
 ## Wstęp
@@ -196,12 +189,3 @@ Gotowy, aby to wypróbować? Zacznij wdrażać to rozwiązanie już dziś!
 - **Forum wsparcia:** [Forum wsparcia Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten samouczek był pomocny. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

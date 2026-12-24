@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'immagine come sfondo della pagina nel file PDF
 
 ## Introduzione
@@ -126,11 +120,3 @@ Se non desideri più uno sfondo, rimuovi semplicemente BackgroundArtifact dalla 
 
 ### Posso aggiungere testo o altri contenuti sullo sfondo?
 Sì, l'immagine di sfondo rimane sullo sfondo, consentendoti di aggiungere testo, tabelle o altri elementi su di essa, proprio come i livelli in Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

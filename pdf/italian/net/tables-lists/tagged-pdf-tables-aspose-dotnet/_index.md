@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione di tabelle PDF con tag con Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Conclusione
 Seguendo questa guida, hai imparato a creare tabelle PDF con tag utilizzando Aspose.PDF per .NET. Queste tecniche garantiscono che i tuoi documenti siano accessibili e strutturati in modo efficace. Continua a esplorare le funzionalità di Aspose.PDF per migliorare le tue capacità di elaborazione dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

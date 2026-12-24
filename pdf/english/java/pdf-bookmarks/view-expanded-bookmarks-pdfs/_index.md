@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-bookmarks/view-expanded-bookmarks-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # View Expanded Bookmarks in PDFs
-
 
 ## Introduction
 
@@ -90,11 +83,3 @@ Yes, Aspose.PDF for Java provides options to customize the appearance and behavi
 ### Is there a trial version of Aspose.PDF for Java?
 
 Yes, you can try a free evaluation version of Aspose.PDF for Java before making a purchase decision.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

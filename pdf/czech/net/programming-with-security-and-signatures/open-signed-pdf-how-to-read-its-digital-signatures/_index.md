@@ -22,10 +22,6 @@ title: Otevřít podepsaný PDF – Jak číst jeho digitální podpisy
 url: /cs/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevření podepsaného PDF – Kompletní průvodce čtením digitálních podpisů
 
 Už jste někdy potřebovali **open signed PDF** soubory a přemýšleli, zda podpis skutečně existuje? Nejste v tom sami. V mnoha podnikových pracovních postupech—např. smlouvy, faktury nebo zprávy o souladu—je vědět, *jestli* PDF obsahuje digitální podpis, stejně důležité jako data v něm. Naštěstí s několika řádky C# a knihovnou Aspose.Pdf můžete **check PDF for signatures**, **read PDF signatures** a dokonce **get PDF signatures** aniž byste opustili svůj kód.
@@ -207,8 +203,3 @@ Nyní můžete tuto logiku vložit do libovolného C# backendu—ať už jde o s
 Neváhejte experimentovat, přizpůsobit kód svému workflow a sdílet případné problémy, na které narazíte. Šťastné kódování a ať jsou vaše PDF vždy bezpečně podepsaná!  
 
 ![open signed pdf example](open-signed-pdf.png "open signed pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interaktywne pliki PDF z adnotacjami ekranowymi w .NET przy użyciu Aspose.PDF
 ## Wstęp
 Przekształć swoje statyczne dokumenty PDF w dynamiczne doświadczenia, osadzając treści multimedialne, takie jak filmy lub dźwięk, za pomocą adnotacji ekranowych. Ten kompleksowy samouczek poprowadzi Cię przez proces implementacji adnotacji ekranowych w .NET przy użyciu potężnej biblioteki Aspose.PDF.
@@ -143,11 +136,3 @@ Upewnij się, że ścieżki plików są poprawne i dostępne. Wydajność może 
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Periksa Tanda Tangan PDF di C# – Cara Membaca File PDF yang Ditandatang
 url: /id/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa Tanda Tangan PDF di C# – Cara Membaca File PDF yang Ditandatangani
 
 Pernah bertanya-tanya bagaimana cara **memeriksa tanda tangan PDF** tanpa membuat rambut Anda rontok? Anda bukan satu-satunya. Banyak pengembang menemui kebuntuan ketika mereka perlu memverifikasi apakah sebuah PDF berisi tanda tangan digital dan, jika ya, apa nama tanda tangan tersebut. Kabar baiknya? Dengan beberapa baris C# dan perpustakaan **Aspose.Pdf**, Anda dapat **membaca PDF yang ditandatangani** dalam sekejap.
@@ -222,8 +218,3 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 Silakan bereksperimen—mungkin menambahkan logging, atau membungkus logika dalam kelas layanan yang dapat digunakan kembali. Kemungkinan seluas PDF yang akan Anda temui.
 
 Jika Anda memiliki pertanyaan, mengalami kendala, atau hanya ingin berbagi bagaimana Anda memperluas potongan kode ini, tinggalkan komentar di bawah. Selamat coding, dan nikmati ketenangan pikiran karena Anda tahu persis tanda tangan apa yang ada di dalam PDF Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

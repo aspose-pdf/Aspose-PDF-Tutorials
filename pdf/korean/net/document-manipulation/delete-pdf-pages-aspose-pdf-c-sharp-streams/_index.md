@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF 및 C# Streams를 사용하여 PDF 페이지 삭제: 완전한 가이드
 Aspose.PDF for .NET을 마스터하면 PDF 파일을 효율적으로 관리하고 조작할 수 있습니다. 이 가이드에서는 C#에서 스트림을 사용하여 특정 페이지를 삭제하는 방법을 보여줍니다. 파일 크기를 줄이거나 문서를 간소화하려는 경우, 이 튜토리얼을 통해 도움을 받을 수 있습니다.
 
@@ -156,11 +149,3 @@ Aspose.PDF 기능을 계속 탐색하거나 추가 지원을 받으려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET의 강력한 기능을 활용하여 PDF 편집 여정을 자신 있게 시작해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

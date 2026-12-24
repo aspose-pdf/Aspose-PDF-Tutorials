@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Valider la norme PDF AB
 
 ## Introduction
@@ -20,7 +14,6 @@
 Dans le monde numérique actuel, en constante évolution, les normes de conformité PDF jouent un rôle crucial pour garantir la pérennité, l'accessibilité et la fiabilité des documents numériques. Si vous travaillez régulièrement avec des PDF, vous avez probablement déjà entendu parler de la norme PDF/A, conçue pour archiver les documents électroniques de manière à préserver leur contenu et leur apparence à long terme. Mais comment vérifier qu'un PDF est conforme à cette norme ?
 
 Avec Aspose.PDF pour .NET, valider la conformité PDF/A d'un PDF est plus simple qu'il n'y paraît. Voyons comment valider un PDF selon la norme PDF/A en quelques lignes de code. 
-
 
 ## Prérequis
 
@@ -106,11 +99,3 @@ Oui, vous aurez besoin d'une licence pour exploiter pleinement le potentiel d'As
 
 ### Que faire si mon PDF ne passe pas la validation PDF/A ?
 Si votre PDF échoue à la validation, le fichier XML de résultats fournira des détails sur les problèmes spécifiques. Vous pouvez ensuite modifier le document en conséquence grâce aux puissantes fonctionnalités d'édition d'Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

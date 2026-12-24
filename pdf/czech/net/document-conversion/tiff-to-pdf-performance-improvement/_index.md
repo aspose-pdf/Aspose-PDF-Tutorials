@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vylepšení výkonu převodu z TIFF do PDF
 
 ## Zavedení
@@ -205,11 +199,3 @@ Rozhodně! Aspose.PDF podporuje různé obrazové formáty a můžete je přidat
 
 ### Je možné do vygenerovaného PDF přidat vodoznaky?  
 Ano, Aspose.PDF umožňuje přidávat do PDF vodoznaky. To lze provést po přidání všech obrázků do dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

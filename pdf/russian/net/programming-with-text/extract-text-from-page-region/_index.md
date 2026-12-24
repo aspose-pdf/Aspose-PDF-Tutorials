@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь текст из области страницы в файле PDF
 
 ## Введение
@@ -131,11 +125,3 @@ tw.Close();
 
 ### Как извлечь текст из зашифрованного PDF-файла?
 Сначала вам нужно будет расшифровать PDF-файл, указав правильный пароль, а затем приступить к извлечению текста.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

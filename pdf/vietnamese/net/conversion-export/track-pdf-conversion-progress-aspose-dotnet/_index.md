@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách theo dõi tiến trình chuyển đổi PDF với Aspose.PDF cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ A: Đảm bảo rằng `CustomProgressHandler` được thiết lập chính xá
 - **Ủng hộ**Để được giải đáp thắc mắc và hỗ trợ, hãy truy cập [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bây giờ bạn đã có mọi thông tin cần thiết, hãy tích hợp tính năng theo dõi tiến độ của Aspose.PDF vào các dự án của bạn để nâng cao khả năng xử lý tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

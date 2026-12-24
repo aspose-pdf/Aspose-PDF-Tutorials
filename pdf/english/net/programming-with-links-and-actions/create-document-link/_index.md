@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-links-and-actions/create-document-link/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Document Link
 
 ## Introduction
@@ -160,11 +154,3 @@ You can reach out on the [Aspose Support Forum](https://forum.aspose.com/c/pdf/1
 
 ### How do I obtain a temporary license?
 You can acquire a temporary license through the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

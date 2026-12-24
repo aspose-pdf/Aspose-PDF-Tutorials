@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de formulários XFA com Aspose.PDF .NET: um guia completo
 
 No cenário digital atual, gerenciar formulários PDF com eficiência é essencial para empresas e desenvolvedores. A complexidade do XFA (XML Forms Architecture) em PDFs exige ferramentas eficazes para extrair nomes de campos, definir valores e salvar atualizações. Este guia mostrará como usar o Aspose.PDF para .NET para simplificar essas tarefas e aumentar sua produtividade.
@@ -186,11 +179,3 @@ R5: Ambas as plataformas são suportadas, mas o desempenho pode variar de acordo
 - **Teste grátis**: [Comece um teste gratuito](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -40,12 +40,6 @@ url: /pl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie PDF w Javie – Dodawanie adnotacji przy użyciu Aspose.PDF
 
 Jeśli chcesz **dodawać adnotacje do PDF** programowo, trafiłeś we właściwe miejsce. W tym przewodniku wyjaśnimy, dlaczego Aspose.PDF dla Javy jest najlepszym wyborem do manipulacji PDF, pokażemy, jak szybko rozpocząć pracę, oraz wskażemy szczegółowe samouczki obejmujące wszystko, od tworzenia PDF po stosowanie podpisów cyfrowych.
@@ -222,16 +216,8 @@ Naucz się implementować warstwy, portfolia, funkcje dostępności i zaawansowa
 ### [Optymalizacja wydajności](./performance-optimization/)
 Krok po kroku samouczki dotyczące optymalizacji zużycia pamięci, zwiększania szybkości przetwarzania i obsługi dużych plików PDF przy użyciu Aspose.PDF dla Javy.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak dodać adnotacje wolnego tekstu do PDF przy użyciu Aspose.PDF dla Javy: Kompletny przewodnik](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Jak dodać link i adnotacje wolnego tekstu w PDF przy użyciu Aspose.PDF dla Javy](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Samouczki dotyczące manipulacji dokumentami PDF dla Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

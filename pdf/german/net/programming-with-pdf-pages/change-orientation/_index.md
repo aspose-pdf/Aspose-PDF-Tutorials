@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orientierung ändern
 
 ## Einführung
@@ -143,11 +137,3 @@ Ja, Sie können beginnen mit einem [kostenlose Testversion](https://releases.asp
 
 ### Kann ich die Änderungen nach dem Speichern rückgängig machen?  
 Sobald Sie das Dokument speichern, sind die Änderungen dauerhaft. Arbeiten Sie unbedingt mit einer Kopie oder bewahren Sie eine Sicherungskopie der Originaldatei auf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

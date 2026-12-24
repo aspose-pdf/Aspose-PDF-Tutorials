@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रिंट संवाद के लिए गुण सेट करें
 
 ## परिचय
@@ -128,11 +122,3 @@ doc.Save(dataDir + "35297_out.pdf", SaveFormat.Pdf);
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 आप सहायता तक पहुंच सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

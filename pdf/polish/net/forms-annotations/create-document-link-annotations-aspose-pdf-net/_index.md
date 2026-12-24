@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie adnotacji łączy do dokumentów w plikach PDF przy użyciu Aspose.PDF dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -213,12 +206,3 @@ tym samouczku omówiliśmy, jak tworzyć i konfigurować adnotacje linków dokum
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnej wersji próbnej Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/pdf/10) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

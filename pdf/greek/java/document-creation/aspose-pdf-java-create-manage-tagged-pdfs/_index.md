@@ -89,10 +89,6 @@ url: /el/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτώντας τη δημιουργία PDF και την ετικετοποίηση με Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -309,11 +305,3 @@ document.save(outputDir + "/TextStructureElementsAdded.pdf");
 - [Δημιουργία και Διαχείριση Ετικετοποιημένων PDF χρησιμοποιώντας Aspose.PDF for Java: Βελτίωση της Προσβασιμότητας στα Έγγραφά σας](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων PDF με Εικόνες χρησιμοποιώντας Aspose.PDF for Java: Ολοκληρωμένος Οδηγός για τη Δημιουργία Ετικετοποιημένων PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Δημιουργία Πίνακα Περιεχομένων (TOC) σε PDF χρησιμοποιώντας Aspose.PDF for Java: Οδηγός για Προγραμματιστές](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

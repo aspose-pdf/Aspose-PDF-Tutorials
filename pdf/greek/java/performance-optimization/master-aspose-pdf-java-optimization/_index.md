@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποιήστε γρήγορα αρχεία PDF με το Aspose.PDF για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ pdfDocument.save(outputDir + "/Optimized_output.pdf");
 - **Άδεια Αγοράς:** Για πλήρη χαρακτηριστικά, επισκεφθείτε την [σελίδα αγοράς](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Δοκιμάστε το Aspose.PDF δωρεάν ή ζητήστε μια προσωρινή άδεια χρήσης στη διεύθυνση [εδώ](https://releases.aspose.com/pdf/java/) και [εδώ](https://purchase.aspose.com/temporary-license/), αντίστοιχα.
 - **Υποστήριξη:** Αλληλεπιδράστε με την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10) για οποιαδήποτε απορία ή βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

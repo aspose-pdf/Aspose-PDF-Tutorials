@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gemarkeerde tekst uit PDF-bestand extraheren
 
 ## Invoering
@@ -120,11 +114,3 @@ Ja, u kunt de code eenvoudig aanpassen om de geëxtraheerde tekst op te slaan in
 
 ### Ondersteunt Aspose.PDF andere platforms dan .NET?  
 Ja, Aspose.PDF ondersteunt ook Java en andere platforms en biedt vergelijkbare functionaliteit in verschillende omgevingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

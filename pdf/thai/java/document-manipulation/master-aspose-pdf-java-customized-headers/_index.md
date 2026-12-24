@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การปรับแต่งส่วนหัว PDF ด้วย Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - **ทดลองใช้งานฟรี**:ทดลองใช้ Aspose.PDF แบบทดลองใช้งานฟรีได้ที่เว็บไซต์ของพวกเขา
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อปลดล็อคคุณสมบัติทั้งหมดในระหว่างการพัฒนา
 - **สนับสนุน**: หากมีคำถามใด ๆ โปรดไปที่ [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/) สำหรับการสนับสนุนและช่วยเหลือชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

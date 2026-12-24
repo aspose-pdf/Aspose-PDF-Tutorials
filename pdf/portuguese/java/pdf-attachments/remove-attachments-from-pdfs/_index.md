@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover anexos de PDFs
-
 
 ## Introdução à remoção de anexos de PDFs
 
@@ -94,11 +87,3 @@ Sim, o Aspose.PDF está disponível para diversas linguagens de programação, o
 ### Como posso obter mais ajuda com o Aspose.PDF para Java?
 
 Você pode visitar a documentação do Aspose.PDF para Java em [aqui](https://reference.aspose.com/pdf/java/) para obter informações detalhadas e exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

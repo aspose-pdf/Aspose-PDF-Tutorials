@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج الصور وإدراجها من ملفات PDF باستخدام Aspose.PDF لـ Java: دليل شامل
 
 ## مقدمة
@@ -167,11 +162,3 @@ public class ImageRetriever {
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF اليوم، وتحكم في مهام معالجة PDF الخاصة بك في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการฟอร์ม XFA ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การจัดการแบบฟอร์ม PDF อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา ความซับซ้อนของ XFA (XML Forms Architecture) ใน PDF ต้องใช้เครื่องมือที่มีประสิทธิภาพในการแยกชื่อฟิลด์ ตั้งค่า และบันทึกการอัปเดต คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อลดความซับซ้อนของงานเหล่านี้ และเพิ่มผลงานของคุณ
@@ -186,11 +179,3 @@ A5: รองรับทั้งสองแพลตฟอร์ม แต่
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

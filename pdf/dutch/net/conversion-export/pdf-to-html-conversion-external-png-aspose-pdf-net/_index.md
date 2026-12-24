@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-documenten converteren naar HTML met Aspose.PDF .NET: afbeeldingen opslaan als externe PNG's
 
 ## Invoering
@@ -170,12 +163,3 @@ De volgende stappen zijn het experimenteren met verschillende configuraties of h
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u in staat om PDF's effectief te converteren naar HTML met externe afbeeldingen met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

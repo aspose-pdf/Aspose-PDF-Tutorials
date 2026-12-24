@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프를 추가하는 방법
 
 오늘날의 디지털 환경에서 PDF 문서를 프로그래밍 방식으로 수정하는 것은 기업과 개발자에게 필수적입니다. 워터마크, 로고 또는 스탬프를 추가하면 문서 전체의 일관성을 유지할 수 있습니다. 이 튜토리얼에서는 PDF 조작을 위한 강력한 라이브러리인 Aspose.PDF for .NET을 사용하여 페이지 스탬프를 추가하는 방법을 안내합니다.
@@ -154,11 +147,3 @@ PDF 병합이나 텍스트 추출 등 .NET용 Aspose.PDF의 추가 기능을 살
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

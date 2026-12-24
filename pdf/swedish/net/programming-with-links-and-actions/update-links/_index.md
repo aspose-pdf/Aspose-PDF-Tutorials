@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera länkar i PDF-filen
 
 ## Introduktion
@@ -167,11 +161,3 @@ Du kan söka stöd hos dem [forum](https://forum.aspose.com/c/pdf/10).
 
 ### Hur kan jag få en tillfällig licens för testning?
 Du kan ansöka om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

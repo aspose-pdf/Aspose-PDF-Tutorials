@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekstrak Teks dari PDF dengan Aspose.PDF untuk .NET
 
 Di era digital, mengekstraksi teks dari dokumen PDF merupakan persyaratan umum di berbagai industri seperti keuangan, penerbitan, dan layanan hukum. Baik Anda bekerja dengan faktur, laporan, atau manuskrip, tutorial ini akan memandu Anda menggunakan Aspose.PDF untuk .NET guna mengekstraksi teks secara efisien.
@@ -145,11 +138,3 @@ Untuk bacaan dan alat lebih lanjut:
 - **Uji Coba Gratis**: [Memulai dengan Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

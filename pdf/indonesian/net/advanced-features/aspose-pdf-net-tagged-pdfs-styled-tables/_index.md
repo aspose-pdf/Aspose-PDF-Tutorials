@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan PDF yang Mudah Diakses dengan Aspose.PDF .NET: Membuat PDF yang Ditandai dengan Tabel Bergaya
 
 ## Perkenalan
@@ -156,11 +149,3 @@ Anda kini telah menguasai pembuatan dokumen PDF bertag yang mudah diakses dengan
 
 ## Rekomendasi Kata Kunci:
 ["PDF Bertag yang Dapat Diakses", "Aspose.PDF .NET", "Tabel Bergaya dalam PDF", "Kepatuhan PDF/UA", "Pembuatan PDF Terstruktur"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

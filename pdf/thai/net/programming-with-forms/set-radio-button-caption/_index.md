@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าคำอธิบายปุ่มตัวเลือก
 
 ## การแนะนำ
@@ -156,11 +150,3 @@ Aspose.PDF รองรับ .NET หลายเวอร์ชัน ตร�
 
 ### ฉันสามารถจัดการฟิลด์แบบฟอร์มอื่น ๆ ในลักษณะเดียวกันได้หรือไม่
 ใช่ เทคนิคที่คล้ายกันสามารถนำไปใช้กับฟิลด์ฟอร์มประเภทอื่นในเอกสาร PDF ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

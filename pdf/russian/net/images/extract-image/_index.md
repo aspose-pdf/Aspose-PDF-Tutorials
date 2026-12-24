@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение изображений из PDF в C# с помощью Aspose.PDF
  
 Извлечение изображений из PDF-документа является обычным требованием для многих приложений, будь то архивирование, обработка или обмен. [Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/), вы можете легко извлекать изображения из PDF и сохранять их в различных форматах, таких как JPEG. Это руководство предоставляет простое пошаговое руководство по извлечению изображений из PDF с помощью C#. Вы узнаете, как открыть PDF, извлечь изображения, сохранить их и обновить исходный документ PDF. Следуйте примеру кода, чтобы легко интегрировать эту функциональность в ваши приложения .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:  
 
 Чтобы использовать Aspose.PDF для .NET в вашем проекте C#, выполните следующие действия:  
@@ -46,11 +35,3 @@
 
 ## Подробные справочные материалы по API
 [Документация по API Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

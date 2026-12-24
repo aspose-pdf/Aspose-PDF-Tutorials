@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar tabela em arquivo PDF
 
 ## Introdução
@@ -144,11 +138,3 @@ Sim, o Aspose.PDF permite mesclar células horizontalmente ou verticalmente usan
 
 ### Posso adicionar uma tabela a uma página específica do PDF?
 Com certeza! Em vez de `Pages[1]`, você pode especificar qualquer número de página onde deseja que a tabela seja inserida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

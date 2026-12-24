@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기본 글꼴 이름 설정
 
 ## 소개
@@ -141,11 +135,3 @@ pdfDocument.Dispose();
 
 ### PNG 외에 다른 이미지 형식으로 PDF를 렌더링할 수 있나요?
 네, Aspose.PDF는 JPEG, BMP, TIFF 등 다양한 이미지 형식으로의 렌더링을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

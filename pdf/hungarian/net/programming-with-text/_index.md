@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveges programozás
 
 Az Aspose.PDF „Szöveggel programozás” című .NET-es oktatóanyagai átfogó utasításokat kínálnak a PDF-dokumentumokban található szöveggel való munkához. Megtanulod, hogyan adhatsz hozzá szöveget, hogyan formázhatod betűtípusokkal és stílusokkal, hogyan szerkesztheted a meglévő tartalmat, és hogyan nyerhetsz ki szöveges információkat. Az oktatóanyagok olyan haladó témákat is érintenek, mint az igazítások kezelése, a szövegtáblázatok és a kulcsszókutatás. Ezek a lépésről lépésre haladó útmutatók segítenek elsajátítani a szöveg Aspose.PDF for .NET segítségével történő manipulálásának minden aspektusát.
@@ -104,10 +98,3 @@ Az Aspose.PDF „Szöveggel programozás” című .NET-es oktatóanyagai átfog
 | [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
 | [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
 | [OpenAI kliens létrehozása és PDF összegzése AI-val](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Tanulja meg, hogyan hozhat létre OpenAI klienst és generálhat PDF összegzést AI segítségével C#-ban. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

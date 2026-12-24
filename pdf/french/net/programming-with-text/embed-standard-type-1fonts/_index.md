@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer les polices standard Type 1 dans un fichier PDF
 
 ## Introduction
@@ -133,11 +127,3 @@ Oui ! Aspose.PDF prend en charge l'intégration de différents types de polices
 
 ###5. Où puis-je trouver de l’aide si je rencontre des problèmes ?
 Vous pouvez trouver de l'aide pour les produits Aspose sur leur [forum d'assistance](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и поворот текста в PDF-файлах с помощью Aspose.PDF .NET: полное руководство для разработчиков
 
 ## Введение
@@ -221,11 +214,3 @@ using Aspose.Pdf;
 - **Документация**: Изучите подробную документацию по API на сайте [Документация Aspose.PDF .NET](https://reference.aspose.com/pdf/net/).
 - **Скачать**: Получите последнюю версию библиотеки с сайта [Загрузки Aspose](https://downloads.aspose.com/pdf/net).
 - **Форум поддержки**: Присоединяйтесь к обсуждениям и задавайте вопросы на [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

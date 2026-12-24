@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Infoga sidor i PDF med Aspose.PDF för .NET: En omfattande guide till sömlös dokumentmanipulation
 
 ## Introduktion
@@ -161,12 +154,3 @@ Nästa steg inkluderar att utforska ytterligare funktioner som Aspose.PDF erbjud
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Börja implementera den här kraftfulla PDF-hanteringsfunktionen idag och ta din dokumenthantering till nästa nivå!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 링크 업데이트
 
 ## 소개
@@ -167,11 +161,3 @@ Aspose.PDF는 다양한 .NET Framework 버전을 지원합니다. 웹사이트�
 
 ### 시험을 위한 임시 면허를 어떻게 얻을 수 있나요?
 임시면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

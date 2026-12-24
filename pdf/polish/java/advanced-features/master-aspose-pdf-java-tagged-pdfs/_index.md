@@ -45,10 +45,6 @@ url: /pl/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć oznaczony PDF przy użyciu Aspose.PDF dla Javy
 
 W tym samouczku nauczysz się **tworzyć oznaczone pliki PDF** przy użyciu Aspose.PDF dla Javy. Oznaczanie dodaje logiczną strukturę, którą mogą interpretować czytniki ekranu, umożliwiając spełnienie wymagań PDF/UA, ustawienie języka PDF oraz osadzenie nagłówków i akapitów w pełni dostępnego dokumentu. Przejdźmy krok po kroku przez proces.
@@ -213,10 +209,3 @@ A: Odwiedź [oficjalną dokumentację Aspose](https://reference.aspose.com/pdf/j
 - [Tworzenie i zarządzanie oznaczonymi PDF‑ami przy użyciu Aspose.PDF dla Javy: zwiększ dostępność w swoich dokumentach](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tworzenie dostępnych PDF‑ów z obrazami przy użyciu Aspose.PDF dla Javy: kompletny przewodnik po tworzeniu oznaczonych PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tworzenie dostępnych oznaczonych tabel w PDF przy użyciu Aspose.PDF dla Javy](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rychlé zmenšení obrázků
 
 ## Zavedení
@@ -188,11 +182,3 @@ Ano! Přidání přes NuGet usnadňuje integraci a dokumentace poskytuje jasné 
 
 ### Jak mohu získat podporu, pokud narazím na problémy?
 V případě jakýchkoli dotazů nebo problémů se obraťte na [Fórum podpory Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

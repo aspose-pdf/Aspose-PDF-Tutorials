@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar contraseña en archivo PDF
 
 ## Introducción
@@ -129,11 +123,3 @@ Puede utilizar un bucle para procesar varios archivos PDF si están en un direct
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.PDF?
 Para obtener documentación detallada, diríjase a [Aspose.Referencia](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

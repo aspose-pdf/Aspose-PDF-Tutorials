@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين ملفات PDF بسرعة باستخدام Aspose.PDF لـ Java: دليل شامل
 
 ## مقدمة
@@ -151,11 +146,3 @@ pdfDocument.save(outputDir + "/Optimized_output.pdf");
 - **رخصة الشراء:** للحصول على الميزات الكاملة، قم بزيارة [صفحة الشراء](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** جرب Aspose.PDF مجانًا أو اطلب ترخيصًا مؤقتًا على [هنا](https://releases.aspose.com/pdf/java/) و [هنا](https://purchase.aspose.com/temporary-license/)، على التوالى.
 - **يدعم:** التفاعل مع المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) لأي استفسارات أو مساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove Graphics Objects from PDFs Using Aspose.PDF .NET
 
 ## Introduction
@@ -159,11 +152,3 @@ In this guide, we've explored how to remove graphics from PDFs using Aspose.PDF 
 - **Free Trial:** [Start Your Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License:** [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Join the Community Support](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

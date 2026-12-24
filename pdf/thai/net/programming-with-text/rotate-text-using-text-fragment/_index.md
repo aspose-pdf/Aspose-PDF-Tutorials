@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนข้อความโดยใช้ส่วนข้อความในไฟล์ PDF
 
 ## การแนะนำ
@@ -175,11 +169,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated1_out.pdf");
 
 ### ฉันสามารถแก้ไขข้อความบางส่วนหลังจากผนวกเข้าไปแล้วได้หรือไม่
 ใช่ เมื่อเพิ่มชิ้นส่วนข้อความแล้ว คุณยังสามารถอัปเดตคุณสมบัติหรือลบออกจากหน้าได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

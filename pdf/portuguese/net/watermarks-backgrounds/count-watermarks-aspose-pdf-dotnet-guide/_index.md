@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Contar marcas d'água em PDFs usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -178,12 +171,3 @@ A5: Visite o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para
 - **Fóruns de suporte:** https://forum.aspose.com/c/pdf/10
 
 Implemente esta solução em seus projetos hoje mesmo e simplifique seu processo de gerenciamento de documentos como nunca antes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

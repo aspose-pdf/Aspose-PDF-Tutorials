@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取 PDF 文件中突出顯示的文本
 
 ## 介紹
@@ -120,11 +114,3 @@ foreach (TextFragment tf in collection)
 
 ### Aspose.PDF 除了 .NET 之外還支援其他平台嗎？  
 是的，Aspose.PDF 也支援 Java 和其他平台，在不同的環境中提供類似的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

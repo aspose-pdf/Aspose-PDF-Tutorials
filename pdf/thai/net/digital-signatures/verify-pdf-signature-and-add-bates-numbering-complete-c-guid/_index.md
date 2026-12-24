@@ -23,10 +23,6 @@ title: ตรวจสอบลายเซ็น PDF และเพิ่ม�
 url: /th/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบลายเซ็น PDF และเพิ่มหมายเลข Bates – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **verify PDF signature** ก่อนส่งสัญญา แต่ไม่แน่ใจว่าจะใช้ API call ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อจัดการกับ PDF ที่มีผลผูกพันทางกฎหมาย ในบทเรียนนี้เราจะอธิบายขั้นตอนการ **verify PDF signature** ด้วย Aspose.Pdf แล้วแสดงให้คุณเห็น **how to add bates numbering** เพื่อให้ไฟล์ของคุณพร้อมสำหรับการตรวจสอบ  
@@ -216,8 +212,3 @@ Bates numbering added. File saved to: YOUR_DIRECTORY\BatesNumbered.pdf
 ต่อไปคุณอาจสำรวจ **how to verify signature** กับ trusted root store, หรือทดลองสไตล์ **add bates numbering** แบบกำหนดเอง เช่น สแตมป์แนวทแยงหรือคำนำหน้าตามส่วนต่างๆ ทั้งสองหัวข้อสร้างบนพื้นฐานที่คุณเพิ่งเรียนรู้และจะทำให้กระบวนการประมวลผลเอกสารของคุณแข็งแรงยิ่งขึ้น  
 
 ขอให้สนุกกับการเขียนโค้ด และจำไว้ว่า การตรวจสอบลายเซ็นและการใส่หมายเลขหน้าเป็นเรื่องง่ายเมื่อมีโค้ดที่ถูกต้อง! 🚀  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

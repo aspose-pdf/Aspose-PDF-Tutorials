@@ -23,10 +23,6 @@ title: Cách nén PDF bằng Aspose.Pdf – Hướng dẫn nhanh
 url: /vi/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách nén pdf với Aspose.Pdf – hướng dẫn nhanh
 
 Bạn đã bao giờ tự hỏi **cách nén pdf** mà không biến chúng thành một mớ hỗn độn mờ nhạt? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi họ cần **giảm kích thước file pdf** cho các tệp đính kèm email, tải lên web, hoặc giới hạn lưu trữ, nhưng họ sợ mất chất lượng hình ảnh.  
@@ -197,8 +193,3 @@ Chúng tôi đã trình bày **cách nén pdf** bằng bộ tối ưu tích hợ
 Sẵn sàng cho thử thách tiếp theo? Hãy thử nối bộ tối ưu này với một script batch để xử lý toàn bộ thư mục, hoặc thử nghiệm với `OptimizationOptions` tùy chọn để ép thêm vài kilobyte cuối cùng. Các nguyên tắc tương tự áp dụng dù bạn đang làm việc trên công cụ desktop, API web, hay công việc batch phía server.  
 
 Có thêm câu hỏi về xử lý PDF, những điểm đặc biệt của Aspose.Pdf, hoặc I/O file .NET? Để lại bình luận bên dưới, và chúng ta sẽ tiếp tục cuộc trò chuyện. Chúc bạn nén thành công!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

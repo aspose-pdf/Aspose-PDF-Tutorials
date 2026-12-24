@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar números de página en la tabla de contenidos
 
 ## Introducción
@@ -43,7 +37,6 @@ Ahora que su entorno está listo y los paquetes se han importado, desglosemos ca
 ## Paso 1: Inicialice su documento PDF
 
 Lo primero que debemos hacer es crear un nuevo documento PDF y agregar una página para la Tabla de Contenidos (TOC).
-
 
 ```csharp
 // La ruta al directorio de documentos.
@@ -157,11 +150,3 @@ Sí, puedes vincular cada entrada de la tabla de contenidos a una sección espec
 
 ### ¿Necesito una licencia para Aspose.PDF?
 Sí, se requiere una licencia válida para el uso en producción. Puede obtener una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/) para probar las funciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

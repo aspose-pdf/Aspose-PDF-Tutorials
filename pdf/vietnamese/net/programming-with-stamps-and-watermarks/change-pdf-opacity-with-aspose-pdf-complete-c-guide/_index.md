@@ -22,11 +22,6 @@ title: Thay đổi độ trong suốt PDF với Aspose.PDF – Hướng dẫn C#
 url: /vi/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay Đổi Độ Trong Suốt PDF – Hướng Dẫn Thực Hành C#
 
 Bạn đã bao giờ cần **thay đổi độ trong suốt PDF** nhưng không chắc nên gọi API nào? Bạn không đơn độc; đặc tả PDF giấu các tinh chỉnh trạng thái đồ họa trong một vài từ điển mà hầu hết các nhà phát triển không bao giờ chạm tới.  
@@ -217,8 +212,3 @@ Chúng ta đã bao quát mọi thứ bạn cần để **thay đổi độ trong
 Tiếp theo, bạn có thể khám phá các tinh chỉnh trạng thái đồ họa nâng cao hơn như **đặt độ trong suốt stroke**, **điều chỉnh độ dày đường**, hoặc thậm chí **áp dụng hình ảnh soft‑mask**. Tất cả những thứ này chỉ cách một vài mục từ điển, nhờ vào tính linh hoạt của đặc tả PDF và API .NET của Aspose.
 
 Có trường hợp sử dụng khác—có thể bạn cần **chỉnh sửa tài nguyên PDF** để tạo watermark hoặc thay đổi màu? Mô hình vẫn giống nhau: tìm hoặc tạo từ điển liên quan, thêm các cặp khóa/giá trị của bạn, và lưu lại. Chúc bạn lập trình vui vẻ, và tận hưởng khả năng kiểm soát mới đối với giao diện PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulacja plikami PDF w Javie: ładowanie i wyodrębnianie pól za pomocą Aspose.PDF dla Javy
 ## Wstęp
 Bez wysiłku zarządzaj dokumentami PDF w swoich aplikacjach Java, wyodrębniając określone dane, automatyzując przetwarzanie formularzy lub uzyskując dostęp do treści w sposób ustrukturyzowany. Ten przewodnik pokaże Ci, jak wykorzystać moc Aspose.PDF dla Java, dzięki czemu te zadania będą płynne.
@@ -131,11 +126,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 - [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 Wykorzystując Aspose.PDF, możesz znacznie usprawnić zadania manipulacji PDF w swoich aplikacjach Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

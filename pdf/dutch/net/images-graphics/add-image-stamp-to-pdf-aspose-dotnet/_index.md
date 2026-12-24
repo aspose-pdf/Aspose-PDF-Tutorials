@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingsstempels toevoegen aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -145,11 +138,3 @@ A: Ja, pas de `Rotation` eigendom van de `Stamp` U kunt het object in elke gewen
 - **Gratis proefperiode:** [Probeer Aspose gratis](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

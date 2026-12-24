@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 掌握 PDF 建立：輕鬆新增頁面和圖表
 
 在從產生報告到設計互動式表單的軟體應用程式中，建立動態 PDF 文件至關重要。使用 Aspose.PDF for Java，開發人員可以透過程式設計有效地建立和客製化 PDF 檔案。本教學將指導您使用 Aspose.PDF Java 的強大功能在 PDF 文件中建立頁面和圖形物件。
@@ -179,11 +174,3 @@ Aspose.PDF for Java 可用於各種實際場景：
 - [免費試用](https://releases.aspose.com/pdf/java/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst met verloopschaduw toevoegen in Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -156,11 +149,3 @@ A: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voo
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan [hier](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het beheersen van PDF-manipulatie in .NET en ontgrendel eindeloze mogelijkheden met Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Könyvjelzők létrehozása PDF-ekben az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -180,11 +173,3 @@ További olvasmányokért és forrásokért:
 - **Vásárlási lehetőségek:** [Aspose licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Próbáld ki az Aspose PDF for .NET-et](https://releases.aspose.com/pdf/net/), [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

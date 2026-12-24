@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des PDF avec du texte en retrait dans .NET avec Aspose.PDF
 
 ## Introduction
@@ -179,11 +172,3 @@ Vous savez maintenant comment créer des PDF avec des lignes de texte en retrait
 - **Soutien:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vous êtes désormais équipé pour créer facilement des PDF avec texte en retrait. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

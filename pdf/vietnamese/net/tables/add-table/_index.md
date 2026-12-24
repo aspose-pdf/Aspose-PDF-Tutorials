@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bảng vào PDF hiện có bằng Aspose.PDF
 
 Thêm bảng vào tài liệu PDF hiện có là yêu cầu chung để tạo báo cáo, hóa đơn hoặc trình bày dữ liệu có cấu trúc. Với Aspose.PDF for .NET, bạn có thể dễ dàng tạo và chèn bảng vào tài liệu PDF trong khi tùy chỉnh giao diện và cấu trúc của nó.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Cài đặt  
 
 Để sử dụng Aspose.PDF cho .NET, hãy làm theo các bước sau:  
@@ -41,11 +30,3 @@ Thêm bảng vào tài liệu PDF hiện có là yêu cầu chung để tạo b�
 3. Tham khảo Tài liệu  
    - [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)  
    - [Tài liệu tham khảo API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract PDF Metadata with Aspose.PDF for .NET
 
 ## Introduction
@@ -160,12 +153,3 @@ Ready to put this knowledge into action? Try implementing these techniques in yo
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With these resources, you're well-equipped to master PDF manipulation using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

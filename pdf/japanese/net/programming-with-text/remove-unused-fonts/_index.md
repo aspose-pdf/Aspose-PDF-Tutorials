@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の未使用フォントを削除する
 
 ## 導入
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### 未使用のフォントを削除する別の方法はありますか?
 Aspose.PDF for .NET はこの目的に非常に効果的ですが、他のライブラリやツールでも同様の機能が提供されている場合があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

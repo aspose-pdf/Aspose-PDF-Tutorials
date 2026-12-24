@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tệp đính kèm vào tệp PDF bằng Aspose.PDF cho .NET trong C#
 
 Trong thế giới số, quản lý tài liệu hiệu quả là điều cần thiết cho cả mục đích sử dụng cá nhân và chuyên nghiệp. Các nhà phát triển thường gặp phải thách thức khi thêm tệp đính kèm vào tệp PDF mà không cần dựa vào phần mềm của bên thứ ba như Adobe Acrobat. Hướng dẫn này trình bày cách lập trình thêm tệp đính kèm vào tệp PDF bằng thư viện Aspose.PDF cho .NET trong C#, hợp lý hóa quy trình quản lý tài liệu của bạn.
@@ -160,12 +153,3 @@ Các bước tiếp theo bao gồm thử nghiệm các thao tác xử lý tài l
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này sẽ là điểm khởi đầu toàn diện cho bất kỳ ai muốn nâng cao khả năng quản lý PDF của mình bằng Aspose.PDF trong .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione delle annotazioni PDF con Aspose.PDF Java: una guida completa
 
 ## Introduzione
@@ -181,11 +176,3 @@ A questo punto, dovresti avere una solida conoscenza di come aprire e scorrere l
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per padroneggiare la manipolazione dei PDF con Aspose.PDF in Java e sfrutta appieno il potenziale delle tue soluzioni di gestione dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strichtext in PDF-Datei füllen
 
 ## Einführung
@@ -198,11 +192,3 @@ Sie können auf die vollständige Dokumentation zugreifen [Hier](https://referen
 
 ### Gibt es Support, wenn ich auf Probleme stoße?
 Absolut! Support erhalten Sie im Aspose-Forum [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

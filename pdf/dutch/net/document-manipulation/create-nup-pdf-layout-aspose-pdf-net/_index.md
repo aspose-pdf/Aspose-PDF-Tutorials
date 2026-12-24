@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een N-up PDF-indeling maken met Aspose.PDF .NET
 
 ## Invoering
@@ -162,11 +155,3 @@ Om uw inzicht in de mogelijkheden van Aspose.PDF te vergroten, kunt u aanvullend
 - **Steun**: Krijg hulp van de community op het Aspose-forum [hier](https://forum.aspose.com/c/pdf/10). 
 
 Begin vandaag nog met het implementeren van uw N-up PDF-layouts en stroomlijn uw documentbeheerprocessen met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جدول أنماط الصفوف في PDF باستخدام Java
-
 
 ## مقدمة إلى Aspose.PDF لـ Java
 
@@ -134,11 +127,3 @@ Aspose.PDF for Java هي مكتبة Java تتيح للمطورين إنشاء م
 ### أين يمكنني العثور على المزيد من الموارد لـ Aspose.PDF لـ Java؟
 
 للحصول على توثيق شامل وموارد إضافية، قم بزيارة [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

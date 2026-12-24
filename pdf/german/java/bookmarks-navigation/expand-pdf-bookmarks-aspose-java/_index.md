@@ -45,11 +45,6 @@ url: /de/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man Lesezeichen in PDF mit Aspose.PDF für Java erweitert
 
 Wenn Sie jemals ein riesiges PDF geöffnet und manuell durch das Gliederungsfenster klicken mussten, wissen Sie, wie frustrierend das sein kann. In diesem **Aspose PDF Java Tutorial** zeigen wir Ihnen, **wie man Lesezeichen** automatisch erweitert, sodass Leser beim Öffnen der Datei sofort das vollständige Inhaltsverzeichnis sehen. Sie lernen, ein PDF zu laden, den Seitenmodus des Viewers zu konfigurieren, jeden Gliederungseintrag zu erweitern und das Ergebnis zu speichern – alles mit nur wenigen Zeilen Java‑Code.
@@ -197,12 +192,3 @@ A5: Absolut. Erwerben Sie eine Lizenz über die [Aspose Purchase page](https://p
 - [Wie man PDF‑Lesezeichen erstellt und die Navigation mit Aspose.PDF für Java verwaltet](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Wie man PDF‑Lesezeichen mit Aspose.PDF für Java aktualisiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [PDF‑Lesezeichen in Java mit Aspose.PDF abrufen – Vollständiger Leitfaden](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

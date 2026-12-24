@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ký số có dấu thời gian trong tệp PDF
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn sẽ nhận được thông báo ngoại lệ nếu mật khẩu sai, vì 
 
 ### Tôi có thể làm chữ ký ẩn đi được không?  
 Vâng, bạn có thể vượt qua `false` đến `Sign` tham số hiển thị của phương thức để làm cho chữ ký trở nên vô hình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

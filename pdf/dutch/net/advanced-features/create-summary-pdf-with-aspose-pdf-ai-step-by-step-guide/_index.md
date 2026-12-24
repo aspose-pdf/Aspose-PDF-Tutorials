@@ -47,10 +47,6 @@ title: Maak een samenvattende PDF met Aspose.Pdf.AI – stap‑voor‑stap gids
 url: /nl/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak samenvatting PDF met Aspose.Pdf.AI – stapsgewijze handleiding
 
 Als je een **samenvatting PDF** moet maken van een bestaand document, maakt Aspose.Pdf.AI het eenvoudig. Deze tutorial laat zien hoe je **PDF samenvat met AI**, de platte‑tekst samenvatting ophaalt, en het resultaat opslaat als een nieuw PDF‑bestand.
@@ -273,8 +269,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

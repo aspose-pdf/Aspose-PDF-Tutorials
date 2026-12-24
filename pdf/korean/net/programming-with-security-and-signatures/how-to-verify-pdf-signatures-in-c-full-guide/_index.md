@@ -23,10 +23,6 @@ title: C#에서 PDF 서명을 검증하는 방법 – 전체 가이드
 url: /ko/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증 방법 – 전체 가이드
 
 머리카락을 뽑을 정도로 **how to verify pdf** 서명을 검증해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 PDF의 디지털 씰이 여전히 신뢰할 수 있는지 확인해야 할 때 난관에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드와 올바른 라이브러리만 있으면 **validate pdf signature** 데이터를 검증하고, **verify digital signature pdf** 파일을 확인하며, 심지어 **read pdf signatures** 를 감사 목적으로 읽을 수 있다는 것입니다.  
@@ -220,8 +216,3 @@ Console.WriteLine($"Certificate Valid: {info.IsCertificateValid}");
 코드를 실행해 보고, 감사 요구에 맞게 로깅을 조정한 뒤, **validate pdf signature** 타임스탬프 확인이나 REST 엔드포인트 노출 같은 연관 작업으로 확장해 보세요. 항상 라이브러리를 최신 상태로 유지하고, 즐거운 코딩 되시길 바랍니다!
 
 ![검증 흐름을 보여주는 다이어그램](/images/verify-pdf.png){alt="pdf 검증 방법"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

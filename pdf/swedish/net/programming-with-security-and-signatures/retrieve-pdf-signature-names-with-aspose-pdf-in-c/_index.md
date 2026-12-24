@@ -51,10 +51,6 @@ title: Hämta PDF‑signaturnamn med Aspose.PDF i C#
 url: /sv/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta PDF‑signaturnamn med Aspose.PDF i C#
 
 Har du någonsin behövt **hämta PDF‑signaturnamn** men varit osäker på vilket API‑anrop du ska använda? Du är inte ensam—många utvecklare stöter på detta hinder när de arbetar med signerade PDF‑filer. Den goda nyheten? Med Aspose.PDF för .NET kan du ladda ett PDF‑dokument i C# och hämta varje signaturfält namn med bara några få rader.
@@ -251,8 +247,3 @@ Känn dig fri att experimentera, justera konsolutskriften eller integrera logike
 - [Extrahera digital signaturinformation från PDF‑filer med Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extrahera digital signaturinformation från PDF‑filer Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extrahera digital signaturinformation från PDF‑filer Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

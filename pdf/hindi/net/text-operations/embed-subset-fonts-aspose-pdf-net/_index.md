@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में फ़ॉन्ट एम्बेड और सबसेट कैसे करें
 
 ## परिचय
@@ -178,12 +171,3 @@ Aspose.PDF के साथ काम करते समय इष्टतम 
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 क्या आप अपने PDF प्रबंधन कौशल को बदलने के लिए तैयार हैं? आज ही इन तकनीकों को लागू करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi elemento struttura all'elemento
 
 ## Introduzione
@@ -199,11 +193,3 @@ Puoi trovare una documentazione completa per Aspose.PDF [Qui](https://reference.
 
 ### Come posso acquistare una licenza per Aspose.PDF?
 Puoi acquistare una licenza direttamente dal sito web di Aspose [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

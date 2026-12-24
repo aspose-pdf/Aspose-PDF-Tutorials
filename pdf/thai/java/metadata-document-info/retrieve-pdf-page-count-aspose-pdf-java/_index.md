@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเรียกค้นจำนวนหน้า PDF โดยใช้ Aspose.PDF Java: คู่มือทีละขั้นตอนโดยละเอียด
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ System.out.printf("Simulated Page Count :- " + simulatedPageCount);
 - **สนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 ก้าวสู่โลกแห่งการประมวลผล PDF ด้วย Aspose.PDF สำหรับ Java และเปลี่ยนแปลงวิธีการจัดการงานที่เกี่ยวข้องกับเอกสารในโครงการของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többrétegű PDF fájl létrehozása első megközelítésben
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Használhatsz népszerű képformátumokat, például PNG-t, JPEG-et, BMP-t és 
 
 ### Van mód a PDF megtekintésére mentés előtt?  
 Maga az Aspose.PDF nem kínál előnézeti funkciót, de a mentett fájlt bármelyik PDF-megjelenítőben megnyithatja a kimenet ellenőrzéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

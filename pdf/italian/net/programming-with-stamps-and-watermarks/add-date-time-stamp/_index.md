@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi data e ora nel file PDF
 
 ## Introduzione
@@ -192,11 +186,3 @@ Assolutamente! Puoi crearne più di uno `TextStamp` istanze e aggiungerle a pagi
 
 ### Dove posso trovare altri esempi di utilizzo di Aspose.PDF?
 Puoi esplorare altri esempi e tutorial in [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s PDF: Jak přidat obsah pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -169,12 +162,3 @@ Jste připraveni to vyzkoušet? Další informace naleznete v níže uvedených 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte implementovat tato řešení ještě dnes a posuňte svou správu dokumentů na další úroveň!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по расширенным функциям PDF для Aspose.PDF .NET
 
 Исследуйте расширенные возможности PDF с нашими всеобъемлющими руководствами Aspose.PDF для разработчиков .NET. Эти подробные руководства охватывают реализацию слоев PDF и дополнительных групп контента, создание портфолио и пакетов PDF, улучшение доступности с помощью тегов и структуры, а также использование специализированных функций PDF. Каждое руководство предоставляет рабочие примеры кода C# для сложной функциональности PDF, помогая вам создавать решения для документов, которые в полной мере используют расширенные возможности спецификации PDF.
@@ -89,11 +83,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

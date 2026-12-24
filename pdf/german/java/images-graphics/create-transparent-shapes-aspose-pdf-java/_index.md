@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen transparenter Formen in PDFs mit Aspose.PDF für Java
 
 ## Einführung
@@ -217,11 +212,3 @@ Bereit zum Ausprobieren? Laden Sie die Bibliothek herunter von [Asposes Website]
 - **Kostenlose Testversion**: [Versuchen Sie Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

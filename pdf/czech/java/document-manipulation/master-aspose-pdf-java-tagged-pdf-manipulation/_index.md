@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s tagovanými PDF v Javě s Aspose.PDF
 
 ## Zavedení
@@ -191,11 +186,3 @@ Jste připraveni začít? Implementujte tyto techniky ve svém dalším projektu
 - [Stáhnout nejnovější verzi](https://releases.aspose.com/pdf/java/)
 - [Nákup předplatného](https://purchase.aspose.com/buy)
 - [Informace o bezplatné zkušební verzi] (https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

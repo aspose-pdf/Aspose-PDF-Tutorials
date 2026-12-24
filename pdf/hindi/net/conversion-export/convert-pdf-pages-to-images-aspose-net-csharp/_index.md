@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठों को छवियों में कैसे परिवर्तित करें
 
 ## परिचय
@@ -192,11 +185,3 @@ using (FileStream imageStream = new FileStream("image1.jpg", FileMode.Create))
 - **सहयता मंच**: [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 इस ट्यूटोरियल का अनुसरण करके, आप .NET के लिए Aspose.PDF का उपयोग करके अपने अनुप्रयोगों में PDF-से-छवि रूपांतरण को एकीकृत करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

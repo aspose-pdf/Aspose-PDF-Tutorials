@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή και καταγραφή εικόνων από PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ A5: Το Aspose.PDF έχει σχεδιαστεί για να λειτουργε
 - **Υποστήριξη**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.PDF σήμερα και αναλάβετε τον έλεγχο των εργασιών επεξεργασίας PDF σε Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

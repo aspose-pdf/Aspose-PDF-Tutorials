@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange formatering för fri textannotering
 
 ## Introduktion
@@ -155,11 +149,3 @@ Absolut! Du kan anpassa teckensnitt, storlek, färg och andra egenskaper för an
 
 ### Var kan jag köpa Aspose.PDF för .NET?
 Du kan köpa en licens för Aspose.PDF [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

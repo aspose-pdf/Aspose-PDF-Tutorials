@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เน้นตัวอักษรในไฟล์ PDF
 
 ## การแนะนำ
@@ -167,11 +161,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถอ้างอิงได้จาก [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/net/) เพื่อดูข้อมูลโดยละเอียดเพิ่มเติมเกี่ยวกับการใช้งานและคุณสมบัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

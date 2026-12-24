@@ -22,10 +22,6 @@ title: วิธีซ่อมไฟล์ PDF – คู่มือ C# ฉบ
 url: /th/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีซ่อมไฟล์ PDF – คู่มือ C# ฉบับสมบูรณ์กับ Aspose.Pdf
 
 เคยสงสัย **how to repair pdf** ไฟล์ที่ไม่เปิดหรือแสดงข้อผิดพลาด annotation ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอ PDF ที่เสียหายเมื่อทำอัตโนมัติใน pipeline ของเอกสาร ในบทเรียนนี้เราจะเดินผ่านวิธีแก้ปัญหาที่เป็นประโยชน์ ไม่เพียงซ่อม PDF แต่ยังดึงลายเซ็นดิจิทัล, แปลงเอกสารเป็น PDF/X‑4, แสดงรายการลายเซ็นทั้งหมด, และสุดท้าย **save processed pdf** ไฟล์ที่พร้อมใช้งานใน production
@@ -242,8 +238,3 @@ A: Load the source into a `MemoryStream`, perform all operations on the stream, 
 มีคำถามเพิ่มเติมเกี่ยวกับการจัดการ PDF, การ licensing, หรือการจัดการ edge‑case? แสดงความคิดเห็นด้านล่างหรือเปิด issue ใหม่ในฟอรั่มของ Aspose. Happy coding, and may your PDFs always stay healthy! 
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

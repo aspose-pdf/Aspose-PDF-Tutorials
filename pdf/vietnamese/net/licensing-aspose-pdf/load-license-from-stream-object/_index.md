@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Giấy phép Từ Đối tượng Luồng
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Giấy phép hợp lệ thường không phụ thuộc vào phiên bản, nhưng
 
 ### Làm sao tôi có thể kiểm tra xem giấy phép đã được cấp thành công hay chưa?  
 Bạn thường có thể biết giấy phép đã được áp dụng thành công hay chưa bằng cách tìm kiếm sự vắng mặt của hình mờ trong tài liệu đầu ra của bạn. Ngoài ra, `SetLicense` phương pháp này không đưa ra ngoại lệ nếu thành công.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

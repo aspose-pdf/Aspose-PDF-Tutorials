@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Specifieke pagina's uit een PDF extraheren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -186,11 +179,3 @@ Ontdek deze bronnen voor meer informatie en ondersteuning:
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat je deze gids nuttig vond. Veel plezier met coderen en ontdek de krachtige functies van Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

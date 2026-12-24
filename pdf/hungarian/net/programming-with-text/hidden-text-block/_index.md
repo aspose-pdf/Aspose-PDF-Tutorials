@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rejtett szövegblokk PDF fájlban
 
 ## Bevezetés
@@ -197,11 +191,3 @@ Természetesen! Ingyenes próbaverziót kaphatsz a következőtől: [Aspose kiad
 
 ### Mi van, ha segítségre van szükségem az Aspose.PDF fájllal kapcsolatban?  
 Bátran kérjen támogatást a [Aspose fórum](https://forum.aspose.com/c/pdf/10) bármilyen felmerülő kérdés vagy probléma esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

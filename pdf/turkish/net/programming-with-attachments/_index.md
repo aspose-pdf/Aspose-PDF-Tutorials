@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eklerle Programlama
 
 .NET için Aspose.PDF öğreticileri, PDF belgelerinde eklerle çalışmak için adım adım talimatlar sağlar. Ekleri nasıl ekleyeceğinizi, çıkaracağınızı ve sileceğinizi ve ayrıca özelliklerini nasıl yöneteceğinizi öğrenin.
@@ -27,11 +21,3 @@ Bu eğitimler, PDF belgelerinizdeki ekleri düzenlemenin farklı adımlarında s
 | [Tüm Ekleri PDF Dosyasında Alın](./get-all-the-attachments/) | Bu adım adım eğitimde Aspose.PDF for .NET kullanarak bir PDF dosyasından tüm ekleri nasıl çıkaracağınızı öğrenin. |  
 | [Ek Bilgilerini Al](./get-attachment-info/) | Bu kapsamlı eğitimde Aspose.PDF for .NET kullanarak PDF dosyalarından ek bilgilerinin nasıl alınacağını öğrenin.  
 | [Bireysel Eki PDF Dosyasında Alın](./get-individual-attachment/) | Bu adım adım eğitimde Aspose.PDF for .NET kullanarak PDF dosyalarından tek tek ekleri nasıl çıkaracağınızı öğrenin.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

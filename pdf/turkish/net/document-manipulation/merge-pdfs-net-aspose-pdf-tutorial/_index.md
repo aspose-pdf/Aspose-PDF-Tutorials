@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF'yi Dosya Dizileriyle Kullanarak .NET'te PDF'leri Birleştirme
 
 ## giriiş
@@ -161,11 +154,3 @@ C5: Dosya yollarını, izinleri kontrol edin ve tüm giriş dosyalarının eriş
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla, .NET için Aspose.PDF'yi kullanarak PDF'leri birleştirme konusunda iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

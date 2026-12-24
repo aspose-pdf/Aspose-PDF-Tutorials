@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie łączy lokalnych w plikach PDF za pomocą Aspose.PDF dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -185,12 +178,3 @@ Sprawdź uprawnienia plików, upewnij się, że ścieżki są poprawne i upewnij
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/pdf/10)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i zwiększyć swoje umiejętności w zakresie Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

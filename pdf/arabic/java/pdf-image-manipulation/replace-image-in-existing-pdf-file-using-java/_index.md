@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الصورة في ملف PDF الحالي باستخدام Java
-
 
 ## مقدمة لاستبدال الصورة في ملف PDF الحالي باستخدام Java
 
@@ -114,11 +107,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تحتاج إلى ش
 ### كيف يمكنني الحصول على الدعم أو المساعدة الإضافية؟
 
 للحصول على دعم وموارد إضافية، يمكنك زيارة وثائق Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

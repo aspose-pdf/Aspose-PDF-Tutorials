@@ -22,10 +22,6 @@ title: PDF 문서 만들기 C# – 베이츠 번호 추가
 url: /ko/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 생성 C# – 베이츠 번호 추가
 
 법률 사무소, 법원, 대기업 등에서 **PDF 문서 C#**를 만든 뒤 각 페이지에 고유 식별자를 붙여야 할 때가 있나요? 여러분만 그런 것이 아닙니다. “PDF에 베이츠 번호를 자동으로 어떻게 추가하나요?” 라는 질문을 자주 듣습니다. 좋은 소식은 몇 줄의 코드만으로 PDF를 생성하고, 모든 페이지에 베이츠 번호를 삽입한 뒤 편집기를 열지 않고도 저장할 수 있다는 것입니다.
@@ -185,8 +181,3 @@ class Program
 행복한 코딩 되세요, 그리고 여러분의 PDF가 언제나 정확히 번호 매겨지길 바랍니다! 
 
 ![PDF 뷰어에서 베이츠 번호가 적용된 create pdf document c# 화면 스크린샷](image-placeholder.png "create pdf document c# with Bates numbers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

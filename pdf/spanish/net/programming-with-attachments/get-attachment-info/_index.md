@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener información del archivo adjunto
 
 ## Introducción
@@ -127,11 +121,3 @@ Puede obtener ayuda en el foro de la comunidad de Aspose [aquí](https://forum.a
 
 ### ¿Qué tipos de archivos puedo incrustar en un PDF?
 Puede incrustar varios tipos de archivos, incluidas imágenes, documentos y hojas de cálculo, siempre que sean compatibles con el formato PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: PDF aláírás ellenőrzése C#-ban – Teljes útmutató
 url: /hu/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláírás ellenőrzése C#‑ban – Teljes útmutató
 
 Valaha is szükséged volt **PDF aláírás ellenőrzésére**, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok vállalati alkalmazásban bizonyítani kell, hogy egy PDF valóban megbízható forrásból származik, és a legegyszerűbb módja ennek, ha C#‑ból hívunk egy Tanúsítvány Hatóságot (CA).
@@ -256,8 +252,3 @@ Most **PDF aláírást ellenőriztünk** C#‑ban a kezdetektől a végéig, lef
 Nyugodtan kísérletezz – cseréld le a helyőrző CA URL‑t a saját végpontodra, próbálj ki több aláírást tartalmazó PDF‑eket, vagy kombináld ezt a logikát egy web API‑val, amely valós időben ellenőrzi a feltöltéseket. A lehetőségek végtelenek, és most már egy stabil, idézésre méltó alapot kaptál a további fejlesztéshez.
 
 Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

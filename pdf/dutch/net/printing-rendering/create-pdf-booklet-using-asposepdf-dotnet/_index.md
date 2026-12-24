@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF-boekje maken met Aspose.PDF .NET
 
 ## Invoering
@@ -152,12 +145,3 @@ Probeer gerust wat u hebt geleerd in een project toe te passen of deel uw ervari
 - **Steun**: Doe mee aan discussies en krijg hulp op [Aspose Forum](https://forum.aspose.com/c/pdf/10). 
 
 We hopen dat deze handleiding u helpt uw PDF-documenten te verbeteren met professionele boekopmaak met Aspose.PDF .NET. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

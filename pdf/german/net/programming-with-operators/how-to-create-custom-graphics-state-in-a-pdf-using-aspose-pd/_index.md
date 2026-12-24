@@ -40,10 +40,6 @@ title: Wie man einen benutzerdefinierten Grafikzustand in einem PDF mit Aspose.P
 url: /de/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man benutzerdefinierten Grafikzustand in einem PDF mit Aspose.Pdf erstellt
 
 Wenn Sie **benutzerdefinierten Grafikzustand** in einem PDF erstellen müssen, zeigt dieses Tutorial den vollständigen Prozess mit Aspose.Pdf für .NET. Sie sehen, wie man das Ressourcen‑Dictionary einer Seite bearbeitet, Transparenz‑ und Mischmodus‑Parameter definiert und die aktualisierte Datei wieder auf die Festplatte schreibt.
@@ -209,8 +205,3 @@ Passen Sie den Code gern für mehrseitige Dokumente, andere Deckkraft‑Werte od
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man leeren Grafikzustand in einem PDF mit C# erstellt](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

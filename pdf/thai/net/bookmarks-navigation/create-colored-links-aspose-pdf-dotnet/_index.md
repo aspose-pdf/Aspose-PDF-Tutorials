@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้งาน Aspose.PDF สำหรับการสร้างลิงก์สีในไฟล์ PDF
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ contentEditor.Save(outputFilePath);
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถปรับปรุงไฟล์ PDF ของคุณให้สวยงามด้วยลิงก์แบบโต้ตอบและดึงดูดสายตา ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: DOCX में बेट्स नंबरिंग जोड़ें �
 url: /hi/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX में Bates Numbering जोड़ें और PDF में कनवर्ट करें – पूर्ण C# गाइड
 
 क्या आपको कभी **add bates numbering** को एक कानूनी ब्रीफ़ में जोड़ने की ज़रूरत पड़ी, लेकिन इसे ऑटोमेट करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई फर्मों में प्रत्येक पेज को मैन्युअल रूप से स्टैम्प करने की प्रक्रिया बहुत समय लेती है, और एक नंबर छूट जाने का जोखिम महंगा पड़ सकता है।
@@ -226,8 +222,3 @@ namespace BatesNumberingDemo
 हमने **add bates numbering** को DOCX फ़ाइल में जोड़ने, **convert docx to pdf** करने, और **save document as pdf** करने के लिए एक पूर्ण, एंड‑टू‑एंड समाधान को कवर किया। कोड छोटा है, डिपेंडेंसीज़ न्यूनतम हैं, और यह छोटे लॉ‑फर्म प्रोजेक्ट्स से लेकर बड़े‑स्केल एंटरप्राइज़ पाइपलाइन तक सभी के लिए लचीला है।
 
 इसे आज़माएँ, प्रिफिक्स बदलें, नंबर फ़ॉर्मेट के साथ प्रयोग करें, और आपके डेवलपर टूलबॉक्स में एक मजबूत टूल जोड़ें। अगर आपको कोई अजीब बात मिलती है या ऑटोमेशन के लिए नए आइडिया हैं, तो नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

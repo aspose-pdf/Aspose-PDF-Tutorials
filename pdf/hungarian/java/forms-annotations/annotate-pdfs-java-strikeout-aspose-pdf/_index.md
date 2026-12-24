@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-ek megjegyzésekkel való ellátása Java-ban áthúzott megjegyzésekkel az Aspose.PDF használatával
 
 Az Aspose.PDF for Java segítségével a PDF-fájlok manipulálásának teljes potenciálját kihasználhatja azáltal, hogy megtanulja, hogyan láthat el és menthet PDF-fájlokat áthúzott megjegyzésekkel. Ez az átfogó útmutató végigvezeti Önt a dokumentumok inicializálásán, szövegrészek keresésén, megjegyzések létrehozásán és a megjegyzésekkel ellátott dokumentum mentésén.
@@ -193,11 +188,3 @@ Maven vagy Gradle függőségeken keresztül hozzáadhatod, ahogy az ebben az ok
 
 **2. Áthúzáson kívül más megjegyzésekkel is elláthatok PDF-eket az Aspose.PDF for Java használatával?**
 Igen, létrehozhat különféle megjegyzéseket, például kiemeléseket, aláhúzásokat és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

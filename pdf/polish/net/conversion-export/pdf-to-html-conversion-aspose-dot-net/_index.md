@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie konwersji PDF do HTML z osadzaniem zasobów przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -184,11 +177,3 @@ A5: Stwórz profil swojej aplikacji, efektywnie zarządzaj pamięcią i rozważ 
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania konwersji PDF do HTML z osadzonymi zasobami przy użyciu Aspose.PDF dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

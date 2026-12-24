@@ -62,23 +62,11 @@ og_description: Aspose.Pdf for .NET ile PDF oluşturma, sayfa ekleme, PDF/X‑3'
 og_image_alt: Aspose.Pdf for .NET kullanarak PDF oluşturma, üç sayfa ekleme, PDF/X‑3'e dönüştürme ve kaydetme konularını gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET kullanarak Üç Sayfalı PDF/X‑3 Belgesi Oluşturun
 Bu öğreticide, Aspose.Pdf for .NET ile yeni bir PDF belgesi oluşturmayı, üç boş sayfa eklemeyi, dosyayı PDF/X‑3 uyumluluğuna dönüştürürken oluşan dönüşüm hatalarını yakalamayı ve sonunda sonucu diske yazmayı öğreneceksiniz. Bu yöntem, sıfırdan endüstri standardı PDF/X‑3 dosyaları üretmeniz gerektiğinde kullanışlıdır.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -116,12 +104,3 @@ A: Evet, `pdfDoc.Convert` yöntemi `conversionLog` ile belirtilen dosyayı oluş
 
 **Q: Problemli nesneler silindikten sonra bile belge PDF/X‑3 uyumlu hâle getirilemezse ne olur?**  
 A: Dönüşüm hâlâ başarısız olursa, Aspose.Pdf bir istisna fırlatır; `using` bloğu `Document` nesnesini yine de temizler ve `pdfDoc.Save` yalnızca başarılı bir dönüşümden sonra çağrıldığı için kısmi çıktı kaydedilmez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

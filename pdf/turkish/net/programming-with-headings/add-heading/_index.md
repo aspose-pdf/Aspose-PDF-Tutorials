@@ -68,23 +68,11 @@ og_description: Birkaç .NET kod satırıyla PDF oluşturmayı, dil ve başlık 
 og_image_alt: Aspose.PDF for .NET kullanarak bir PDF'ye başlık eklemeyi, dili ve başlığı ayarlamayı gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET kullanarak bir PDF'ye Başlık, Dil ve Başlık ekleyin
 Bu öğretici, Aspose.PDF for .NET ile yeni bir PDF belgesi oluşturmayı, varsayılan bir dil ve belge başlığı atamayı ve seviye‑1 başlık eklemeyi adım adım gösterir. Document, ITaggedContent, StructureElement ve HeaderElement sınıflarıyla nasıl çalışılacağını görecek ve erişilebilirlik araçları için uygun şekilde etiketlenmiş bir PDF üretebileceksiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: `SetTitle`, verilen dizeyi PDF'nin belge meta verisi başlık alanına yazar;
 
 **Q: `rootElement.AppendChild(header)` ifadesini atlamam durumunda ne olur?**  
 A: Başlık öğesi mantıksal yapı ağacına eklenmez, bu yüzden PDF çıktısında görünmez ve erişilebilirlik araçları tarafından başlık olarak tanınmaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

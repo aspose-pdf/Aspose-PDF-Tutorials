@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل ملفات النصوص إلى PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -182,11 +175,3 @@ doc.Save(outputDir + "/TexttoPDF_out.pdf");
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت لتقييم الميزات الكاملة في [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:للحصول على المساعدة، راجع [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

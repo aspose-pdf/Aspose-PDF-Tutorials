@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm và lấy hình ảnh trong tệp PDF
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Không có giới hạn cứng nào cả; nó phụ thuộc vào chính tệp PD
 
 ### Tôi có thể lưu hình ảnh đã trích xuất vào đĩa không?  
 Có, bạn có thể lưu hình ảnh vào đĩa bằng cách sử dụng `XImage` đối tượng trong mã của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

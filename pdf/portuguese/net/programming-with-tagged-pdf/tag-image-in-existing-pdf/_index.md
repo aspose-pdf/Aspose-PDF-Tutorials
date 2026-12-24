@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcar imagem em PDF existente
 
 ## Introdução
@@ -165,11 +159,3 @@ Sim, o Aspose.PDF permite que você manipule tabelas, intervalos e outros elemen
 
 ### Onde posso baixar o Aspose.PDF para .NET?
 Você pode baixar a versão mais recente do Aspose.PDF para .NET [aqui](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać odnośniki i adnotacje tekstowe do pliku PDF za pomocą Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -200,11 +195,3 @@ Jeśli chcesz spróbować wdrożyć te rozwiązania samodzielnie, zapoznaj się 
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF dla Java Reference](https://reference.aspose.com/pdf/java/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの改行を決定する
 
 ## 導入
@@ -108,11 +102,3 @@ Aspose.PDF は、.NET を使用して PDF ドキュメントを作成、操作�
 
 ### 購入前に Aspose.PDF を試すことはできますか?
 もちろんです！ [無料トライアル](https://releases.aspose.com/) ライブラリの機能をテストします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Hoe PDF te redigeren met Aspose.Pdf – Complete stap‑voor‑stap gids
 url: /nl/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te redigeren met Aspose.Pdf – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd **how to redact PDF** bestanden zonder al te veel moeite? Of je nu persoonlijke ID's uit een contract verwijdert of vertrouwelijke tabellen wegveegt voordat je ze deelt, de noodzaak om gevoelige PDF‑gegevens te verwijderen is een dagelijkse realiteit voor veel ontwikkelaars.  
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF‑annotaties te verwijderen met Aspose.PDF voor .NET: Een complete gids](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Hoe specifieke metadata uit PDF's te verwijderen met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Hoe alle bijlagen uit een PDF te verwijderen met Aspose.PDF .NET: Een uitgebreide gids](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

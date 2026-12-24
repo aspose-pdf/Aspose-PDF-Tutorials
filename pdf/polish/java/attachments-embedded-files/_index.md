@@ -66,11 +66,6 @@ url: /pl/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić osadzone pliki PDF przy użyciu Aspose.PDF dla Javy
 
 W tym obszernym tutorialu nauczysz się **jak wyodrębnić pdf** pliki osadzone wewnątrz dokumentu PDF przy użyciu Aspose.PDF dla Javy. Niezależnie od tego, czy potrzebujesz pobrać dodatkowe raporty, własne czcionki, czy inne zasoby, przeprowadzimy Cię przez każdy krok z jasnymi, konwersacyjnymi wyjaśnieniami, abyś mógł zautomatyzować wyodrębnianie, osadzać nowe pliki i dodawać załączniki PDF w stylu Java.
@@ -171,12 +166,3 @@ Portfolio PDF to kontenery, które mogą zawierać wiele plików PDF i innych ty
 - [Jak tworzyć osadzone załączniki PDF przy użyciu Aspose.PDF for Java – Przewodnik dla programisty](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Tutorial Aspose PDF Java: Dostęp i zarządzanie osadzonymi plikami w PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Wyodrębnić osadzone pliki pdf z portfolio PDF przy użyciu Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

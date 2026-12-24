@@ -88,23 +88,11 @@ og_description: Jalankan diff PDF berdampingan yang melewatkan semua tanda anota
 og_image_alt: Panduan yang menunjukkan perbandingan PDF berdampingan yang mengecualikan wilayah anotasi menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbandingan PDF Berdampingan dengan Mengecualikan Anotasi menggunakan Aspose.Pdf untuk .NET
 Tutorial ini menunjukkan cara membandingkan dua file PDF menggunakan Aspose.Pdf untuk .NET sambil mengabaikan konten anotasi apa pun. Ia mengekstrak kotak pembatas semua anotasi dari setiap dokumen, memasukkan wilayah tersebut ke SideBySideComparisonOptions, dan kemudian menjalankan perbandingan berdampingan. Hasilnya adalah PDF diff yang menyoroti hanya perubahan non-anotasi.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -145,12 +133,3 @@ A: Ya, setel `compareOpts.ExcludeTables = true;` – flag ini bekerja bersama `E
 
 **Q: Bagaimana jika properti `Rect` dari anotasi bernilai null – apakah kode akan melempar pengecualian?**  
 A: Kode memeriksa `if (a != null && a.Rect != null)` sebelum menambahkan ke daftar, sehingga persegi panjang null hanya dilewati dan tidak ada pengecualian yang dilempar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF पृष्ठों को लैंडस्केप में घुमाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -158,11 +153,3 @@ double newWidth = r.getWidth() * (r.getHeight() / r.getWidth());
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि यह गाइड आपको Aspose.PDF for Java के साथ शुरुआत करने में मददगार साबित होगी। अगर आपके कोई सवाल हैं, तो ऊपर सूचीबद्ध सहायता चैनलों के ज़रिए बेझिझक संपर्क करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

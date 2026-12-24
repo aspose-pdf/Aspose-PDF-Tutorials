@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Panduan: Mengatur Metadata XMP dengan Aspose.PDF .NET
 
 ## Perkenalan
@@ -159,11 +152,3 @@ Jelajahi dokumentasi yang luas atau bereksperimen dengan fitur lain seperti ekst
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/pdf/net/)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memanfaatkan potensi penuh Aspose.PDF dalam proyek Anda. Untuk dukungan tambahan, kunjungi [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-document/convertfromrgbtograyscale/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert From RGB To Grayscale
 
 ## Introduction
@@ -127,11 +121,3 @@ Aspose.PDF for .NET requires a license. You can obtain a [temporary license](htt
 ### What are the advantages of converting PDFs to grayscale?
 
 Converting PDFs to grayscale reduces ink usage in printing, lowers file size, and creates a professional, minimalist look.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπλήρωση XFAFields
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("\nXFA fields filled successfully.\nFile saved at " + dataDir)
 
 ### Μπορώ να προσαρμόσω δυναμικά τις τιμές των πεδίων;
 Ναι, μπορείτε να ορίσετε τιμές πεδίων μέσω προγραμματισμού με βάση την εισαγωγή δεδομένων από τον χρήστη, τις εγγραφές βάσης δεδομένων ή άλλες δυναμικές πηγές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

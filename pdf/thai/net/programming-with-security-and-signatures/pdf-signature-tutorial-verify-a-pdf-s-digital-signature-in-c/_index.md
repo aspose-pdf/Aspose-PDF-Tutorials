@@ -24,10 +24,6 @@ title: 'บทเรียนการลงลายเซ็น PDF: ตรว
 url: /th/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำการลงลายเซ็น PDF – ตรวจสอบลายเซ็นดิจิทัลของ PDF ใน C#
 
 เคยต้องการ **pdf signature tutorial** เพราะคุณไม่แน่ใจว่า PDF ที่ลงลายเซ็นแล้วยังเชื่อถือได้หรือไม่หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่ต้องปฏิบัติตามข้อกำหนดอย่างเข้มงวด เราต้อง **check pdf signature** สถานะก่อนที่เราจะให้เอกสารดำเนินต่อไป
@@ -226,8 +222,3 @@ dotnet run
 อย่าลังเลที่จะปรับตัวอย่าง – อาจเปลี่ยนเป็น `ValidationMode.Integrity` เพื่อการตรวจสอบที่เบากว่า, หรือรวมโค้ดเข้าไปใน endpoint ของ ASP.NET ที่ตรวจสอบการอัปโหลดแบบเรียลไทม์. แนวคิดหลักยังคงเหมือนเดิม และตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับความท้าทายใด ๆ เกี่ยวกับ **validate pdf digital signature** ที่คุณอาจเผชิญ.  
 
 มีคำถามหรือเจอ PDF ที่ยากต่อการจัดการ? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

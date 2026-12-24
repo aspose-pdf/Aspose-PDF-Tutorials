@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل النص إلى PDF
 
 ## مقدمة
@@ -140,11 +134,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مل�
 
 ### ماذا يجب أن أفعل إذا واجهت مشاكل؟
 إذا واجهت أي مشاكل، يمكنك طلب الدعم من مجتمع Aspose [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Középre igazított szövegbélyegző létrehozása PDF-ekben az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -189,11 +184,3 @@ Készen állsz PDF-jeid fejlesztésére? Kezdd el alkalmazni ezeket a technikák
 - Ingyenes próbaverzió: [Próbáld ki az Aspose PDF-et Java-hoz](https://releases.aspose.com/pdf/java/)
 - Ideiglenes engedély: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET kullanarak PDF'deki Bir Yer İmi Nasıl Silinir: Adım Adım Kılavuz
 
 ## giriiş
@@ -188,11 +181,3 @@ A: Hassas bilgileri korumak için PDF'lerinizi şifrelemeyi veya Aspose.PDF'in g
 - **Destek:** [Aspose PDF Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı kılavuzla, Aspose.PDF for .NET'i kullanarak PDF belgelerinizdeki yer imlerini etkili bir şekilde yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Margin atau Padding
 
 ## Perkenalan
@@ -207,11 +201,3 @@ Komunitas Aspose menawarkan dukungan terperinci melalui [forum dukungan](https:/
 
 ### Apakah ada cara untuk mendapatkan lisensi sementara?
 Tentu saja! Untuk tujuan pengujian, Anda dapat mengajukan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

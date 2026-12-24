@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменяемые символы в верхнем и нижнем колонтитулах
 
 ## Введение
@@ -213,11 +207,3 @@ Console.WriteLine("Symbols replaced successfully in header and footer. File save
 
 ### Как настроить положение верхнего и нижнего колонтитула?  
 Вы можете настроить поля и свойства выравнивания, чтобы контролировать положение верхних и нижних колонтитулов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

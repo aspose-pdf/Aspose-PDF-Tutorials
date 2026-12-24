@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi rientro alle righe successive nel file PDF
 
 ## Introduzione
@@ -150,11 +144,3 @@ Non esiste un limite massimo, ma per migliorare la leggibilità si consiglia di 
 
 ### Posso combinarlo con altre opzioni di formattazione del testo?  
 Sì! Puoi combinare il `SubsequentLinesIndent` proprietà con altre opzioni di formattazione del testo, come dimensione del carattere, colore e allineamento, per personalizzare ulteriormente il testo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

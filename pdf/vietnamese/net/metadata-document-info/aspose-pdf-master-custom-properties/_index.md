@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các thuộc tính tùy chỉnh trong PDF với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -158,12 +151,3 @@ Khám phá thêm bằng cách tích hợp các kỹ thuật này vào các dự 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có đủ khả năng quản lý các thuộc tính tùy chỉnh PDF một cách dễ dàng bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

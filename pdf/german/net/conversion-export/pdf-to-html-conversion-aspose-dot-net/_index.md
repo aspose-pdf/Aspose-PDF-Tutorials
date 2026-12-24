@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der PDF-zu-HTML-Konvertierung mit Ressourceneinbettung mit Aspose.PDF für .NET
 
 ## Einführung
@@ -184,11 +177,3 @@ A5: Erstellen Sie ein Profil Ihrer Anwendung, verwalten Sie den Speicher effizie
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, PDF-zu-HTML-Konvertierungen mit eingebetteten Ressourcen mithilfe von Aspose.PDF für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

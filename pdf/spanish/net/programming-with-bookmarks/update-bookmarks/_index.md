@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar marcadores en un archivo PDF
 
 ## Introducción
@@ -127,11 +121,3 @@ Para agregar nuevos marcadores, puede crear una nueva instancia de `OutlineItemC
 
 ### ¿Necesito una licencia para usar Aspose.PDF para .NET?  
 Sí, necesitará una licencia para el uso en producción. Sin embargo, puede obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/) para fines de desarrollo o uso del [prueba gratuita](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

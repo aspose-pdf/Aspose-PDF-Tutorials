@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji plikami PDF w .NET z Aspose.PDF
 
 ## Wstęp
@@ -226,12 +219,3 @@ Aspose.PDF oferuje szeroki zakres możliwości wykraczających poza podstawową 
 - Wdrażanie środków bezpieczeństwa, takich jak szyfrowanie i podpisy cyfrowe
 
 Dzięki opanowaniu obsługi Aspose.PDF dla platformy .NET możesz znacznie usprawnić obieg dokumentów.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

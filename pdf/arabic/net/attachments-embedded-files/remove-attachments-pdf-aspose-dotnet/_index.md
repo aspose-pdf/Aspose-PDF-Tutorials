@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إزالة جميع المرفقات من ملف PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -147,11 +140,3 @@ contentEditor.Save("YOUR_OUTPUT_DIRECTORY\DeleteAllAttachments_out.pdf");
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال نسخة تجريبية مجانية على [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:احصل على وصول مؤقت عبر [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:اطلب المساعدة وشارك بتعليقاتك على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

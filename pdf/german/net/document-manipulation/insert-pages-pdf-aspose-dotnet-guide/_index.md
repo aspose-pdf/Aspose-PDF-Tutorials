@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seiten in PDF einfügen mit Aspose.PDF für .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -157,11 +150,3 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung noch heute in Ihren Proj
 - [Kostenlose Testlizenz](https://releases.aspose.com/pdf/net/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

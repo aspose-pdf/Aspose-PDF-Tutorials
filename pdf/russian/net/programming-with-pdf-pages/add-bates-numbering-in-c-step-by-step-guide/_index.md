@@ -24,10 +24,6 @@ title: Добавление нумерации Бейтса в C# – поша�
 url: /ru/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление Bates нумерации в C# – Пошаговое руководство
 
 Вы когда‑нибудь задумывались, как **add bates numbering** в документ Word, не теряя волосы? Вы не одиноки. Во многих юридических или комплаенс‑проектах каждая страница требует уникального идентификатора, а делать это вручную — настоящий кошмар.  
@@ -185,8 +181,3 @@ A: Абсолютно. После добавления нумерации выз
 Готовы к следующему вызову? Попробуйте объединить это с пакетным процессором, который проходит по папке файлов, или изучите **add custom page numbers** в заголовке/колонтитуле для более изысканного вида. В любом случае у вас есть прочная база для любой задачи в области legal‑tech или автоматизации комплаенса.
 
 Есть вопросы или интересный пример использования? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

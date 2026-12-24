@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ドキュメント内のラジオボタンを選択
 
 ## 導入
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### Aspose.PDF for .NET を使用するにはライセンスが必要ですか?  
 はい、Aspose.PDFの全機能を使用するにはライセンスが必要です。 [一時ライセンス](https://purchase.aspose.com/temporary-license/) または [無料トライアル](https://releases.aspose.com/) 始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

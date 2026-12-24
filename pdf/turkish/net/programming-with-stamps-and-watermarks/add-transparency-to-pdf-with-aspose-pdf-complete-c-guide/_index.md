@@ -72,10 +72,6 @@ title: Aspose.PDF ile PDF'ye Şeffaflık Ekle – Tam C# Rehberi
 url: /tr/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Şeffaflık Ekleme – Aspose.PDF ile Tam C# Rehberi
 
 Bir **PDF'ye şeffaflık ekleme** işlemini ağır bir grafik düzenleyicisi olmadan nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici PDF'leri anlık olarak değiştirmek zorunda kalıyor—örneğin filigranlar, üst üste grafikler veya hafif gölgelendirme—ve en kolay yol, temel PDF kaynaklarını doğrudan düzenlemektir.
@@ -258,8 +254,3 @@ Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsaya
 - [Aspose.PDF .NET Kullanarak PDF'ye Metin Damgası Ekleme&#58; Kapsamlı Rehber](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Damgaları Ekleme&#58; Tam Kılavuz](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET Kullanarak PDF'ye Çizgi Nesnesi Ekleme&#58; Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

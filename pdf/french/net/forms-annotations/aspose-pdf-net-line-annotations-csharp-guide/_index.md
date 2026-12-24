@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les annotations de lignes avec Aspose.PDF .NET : un guide complet sur C#
 
 Vous avez du mal à extraire et à gérer les propriétés des annotations de ligne de vos PDF avec C# ? Découvrez ce guide complet pour exploiter pleinement la puissance d'Aspose.PDF pour .NET. Ce tutoriel vous guidera dans la lecture efficace des annotations de ligne et l'exploitation de leurs propriétés telles que le rapport d'échelle, l'étiquette d'unité, le facteur de conversion et le séparateur de fractions. Découvrez comment configurer votre environnement, implémenter des fonctionnalités, explorer des applications pratiques et optimiser les performances.
@@ -160,11 +153,3 @@ Aspose.PDF prend en charge une large gamme de fonctionnalités, notamment la con
 - **Essai gratuit**: [Commencez par un essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Rejoignez le forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

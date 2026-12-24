@@ -23,10 +23,6 @@ title: Crear PDF etiquetado en C# – Guía completa de Aspose PDF
 url: /es/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF etiquetado en C# – Guía completa de Aspose PDF
 
 ¿Alguna vez necesitaste **crear PDF etiquetado** pero no sabías por dónde empezar? En muchos escenarios de cumplimiento —piense en PDF/UA o Section 508— tendrás que **cómo etiquetar PDF** para que los lectores de pantalla puedan navegar el contenido.  
@@ -185,8 +181,3 @@ Ahora sabes cómo **crear PDF etiquetado** con Aspose.PDF, **cómo etiquetar PDF
 ¿Próximos pasos? Prueba reemplazar el span con una etiqueta `/P` (párrafo), experimenta con texto multilingüe, o genera una tabla de contenido que también respete la jerarquía de etiquetas. Cuanto más juegues con la API **create tagged pdf**, más accesibles serán tus documentos—sin costo adicional, solo unas pocas líneas de código extra.
 
 ¡Feliz codificación, y siéntete libre de dejar un comentario si encuentras algún problema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

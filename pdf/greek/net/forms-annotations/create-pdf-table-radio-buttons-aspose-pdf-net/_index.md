@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε PDF με πίνακες και κουμπιά επιλογής χρησιμοποιώντας το Aspose.PDF .NET
 ## Οδηγός βήμα προς βήμα
 ### Εισαγωγή
@@ -150,11 +143,3 @@ license.SetLicense("path/to/your/license/file");
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 Ξεκινήστε να εφαρμόζετε αυτές τις λειτουργίες στα έργα σας σήμερα και ξεκλειδώστε όλες τις δυνατότητες χειρισμού PDF με το Aspose.PDF για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

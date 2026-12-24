@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ubah Lembar Kerja Excel ke Tabel PDF dengan Aspose.PDF untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengonversi lembar kerja Excel ke dalam format yang lebih mudah diakses dan portabel seperti PDF sangat penting untuk berbagi informasi yang lancar di berbagai platform dan perangkat. Panduan lengkap ini akan memandu Anda mengekspor data lembar kerja Excel ke tabel PDF menggunakan Aspose.PDF for .NET—pustaka canggih yang menyederhanakan pembuatan dan manipulasi dokumen di lingkungan .NET.
@@ -190,12 +183,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekspor data lembar
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan memanfaatkan sumber daya ini dan pengetahuan dari tutorial ini, Anda akan siap untuk mengintegrasikan konversi Excel ke PDF ke dalam aplikasi .NET Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto e imagen como párrafo en un archivo PDF
 
 ## Introducción
@@ -172,11 +166,3 @@ Sí, Aspose.PDF permite agregar hipervínculos dentro de fragmentos de texto. Co
 
 ### ¿Puedo personalizar la fuente y el estilo del texto?  
 ¡Por supuesto! Puedes personalizar fácilmente las fuentes, los colores y otras propiedades de estilo de los fragmentos de texto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

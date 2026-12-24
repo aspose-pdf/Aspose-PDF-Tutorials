@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Gambar dengan Warna Transparan dalam PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -111,11 +104,3 @@ Anda dapat menentukan jalur dan nama file yang diinginkan saat memanggil `save` 
 ### Di mana saya dapat menemukan informasi dan dokumentasi lebih lanjut untuk Aspose.PDF untuk Java?
 
 Anda dapat merujuk ke dokumentasi Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/) untuk informasi lengkap tentang penggunaan API, termasuk contoh kode terperinci dan panduan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gelişmiş Güvenlik için Aspose.PDF Kullanarak .NET'te PDF Ayrıcalıkları Nasıl Uygulanır
 
 ## giriiş
@@ -174,11 +167,3 @@ Aspose.PDF'in sunduğu diğer özellikleri keşfetmekten çekinmeyin [resmi belg
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose'un Yayın Sayfası](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: İstek yoluyla [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Tartışmalara katılın veya soru sorun [Aspose Forumları](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

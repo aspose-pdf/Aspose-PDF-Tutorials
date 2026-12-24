@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przytnij białą przestrzeń wokół stron PDF za pomocą Aspose.PDF dla Java
 ## Wstęp
 Nadmiar białej przestrzeni w dokumentach PDF może prowadzić do nieefektywnego wykorzystania przestrzeni, zwłaszcza podczas drukowania lub wyświetlania ich cyfrowo. **Aspose.PDF dla Java**, możesz z łatwością przyciąć te niepotrzebne marginesy, aby zwiększyć profesjonalizm i zwartość swoich dokumentów.
@@ -114,11 +109,3 @@ Przycinanie białej przestrzeni wokół stron w dokumentach PDF przy użyciu Asp
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny, aby zapoznać się z funkcjami [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję za pośrednictwem [Licencje tymczasowe Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Uzyskaj pomoc od społeczności Aspose na ich stronie [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

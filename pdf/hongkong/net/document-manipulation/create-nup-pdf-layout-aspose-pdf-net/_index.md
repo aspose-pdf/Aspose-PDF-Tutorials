@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 建立 N-up PDF 佈局
 
 ## 介紹
@@ -162,11 +155,3 @@ pdfEditor.MakeNUp(
 - **支援**：從 Aspose 論壇社群獲取幫助 [這裡](https://forum。aspose.com/c/pdf/10). 
 
 立即開始實作您的 N-up PDF 佈局並使用 Aspose.PDF for .NET 簡化您的文件管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

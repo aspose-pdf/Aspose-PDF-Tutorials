@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อความจากพื้นที่หน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ tw.Close();
 
 ### ฉันจะแยกข้อความจาก PDF ที่เข้ารหัสได้อย่างไร
 คุณต้องถอดรหัส PDF ก่อนโดยระบุรหัสผ่านที่ถูกต้อง จากนั้นดำเนินการแยกข้อความต่อไป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javascript zum PDF-Dokument hinzufügen und entfernen
 
 ## Einführung
@@ -148,11 +142,3 @@ Ja, Sie können eine vorhandene PDF-Datei laden, auf ihr JavaScript zugreifen, d
 
 ### Hat das Entfernen von JavaScript Auswirkungen auf den restlichen PDF-Inhalt?
 Nein, das Entfernen von JavaScript wirkt sich nur auf das Skript aus. Der Inhalt des PDFs bleibt unverändert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la création de PDF balisés avec Aspose.PDF .NET : Améliorez l'accessibilité et la navigation
 
 Dans le paysage numérique actuel, garantir l'accessibilité des documents est crucial. Que vous soyez développeur ou gestionnaire de contenu, la création de PDF balisés est essentielle pour rendre les documents navigables et lisibles par les lecteurs d'écran, favorisant ainsi l'inclusion. Ce tutoriel vous guidera dans l'utilisation d'Aspose.PDF .NET pour créer et configurer efficacement du contenu PDF balisé.
@@ -173,11 +166,3 @@ R : Aspose.PDF vous permet d'améliorer les PDF existants avec des éléments de
 - **Assistance et forums :** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bon codage et n’oubliez pas de garder l’accessibilité au premier plan de vos projets numériques !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

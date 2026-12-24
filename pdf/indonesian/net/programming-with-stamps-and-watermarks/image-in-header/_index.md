@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar Di Header
 
 ## Perkenalan
@@ -153,11 +147,3 @@ Tentu saja! `ImageStamp` kelas mendukung berbagai format seperti JPG, PNG, dan B
 
 ### Bagaimana cara menyisipkan teks beserta gambar di header?
 Anda dapat menggunakan `TextStamp` kelas dalam hubungannya dengan `ImageStamp` untuk menyisipkan teks dan gambar di header.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

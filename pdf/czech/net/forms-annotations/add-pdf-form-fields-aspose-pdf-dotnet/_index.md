@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání polí formuláře do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -200,11 +193,3 @@ Tato příručka poskytla komplexní přístup k přidávání různých polí f
 
 **Q4: Mohu programově přidat pole formuláře bez úpravy stávajícího obsahu?**
 - Ano, můžete přidat pole formuláře beze změny stávajícího obsahu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

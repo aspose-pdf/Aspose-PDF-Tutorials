@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMLからPDFへの画像パスの設定
 
 ## 導入
@@ -140,11 +134,3 @@ Aspose.PDF では、PDF 以外にも、XML を XPS、EPUB などの形式に変�
 
 ### Aspose.PDF を他のプログラミング言語で使用できますか?
 Aspose.PDF は Java を含む複数のプラットフォームで使用できますが、.NET バージョンは C# および VB.NET 用に特別に設計されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

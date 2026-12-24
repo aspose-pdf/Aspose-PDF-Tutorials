@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 对 PDF 文档进行数字签名
 
 ## 介绍
@@ -188,11 +181,3 @@ using (PdfFileSignature signature = new PdfFileSignature(document))
    - 是的，您可以循环遍历多个 PDF 文件，使用批处理技术迭代地应用签名过程。
 3. **签名验证时如何处理不同类型的访问权限？**
    - 使用 `DocMDPAccessPermissions` 在验证签名文件时指定并检查各种权限级别。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

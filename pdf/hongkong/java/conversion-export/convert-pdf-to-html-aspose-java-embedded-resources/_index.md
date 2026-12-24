@@ -60,10 +60,6 @@ url: /zh-hant/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-re
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 轉換為 HTML 並嵌入所有資源，使用 Aspose.PDF for Java
 
 ## 簡介
@@ -254,11 +250,3 @@ A: 在嵌入前優化圖像並壓縮 CSS/JS，或切換到更積極的點陣圖�
 - [如何在 HTML 中嵌入 PDF Aspose.PDF Java 的 PNG 圖像](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [使用 Aspose.PDF for Java 將 PDF 轉換為多頁 HTML：完整指南](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [使用 Aspose.PDF for Java 進行字型替換的 PDF 到 HTML 轉換](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

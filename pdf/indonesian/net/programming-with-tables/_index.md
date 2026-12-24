@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Tabel
 
 Tutorial Pemrograman dengan Tabel memandu Anda melalui konsep dan teknik penting untuk bekerja dengan tabel di Aspose.PDF. Tutorial ini akan membantu Anda memahami cara membuat dan menyesuaikan tabel, menambahkan sel, mengatur gaya, dan memformat data. Anda juga akan mempelajari cara menggabungkan dan memisahkan sel, menambahkan tajuk kolom dan baris, dan menerapkan kalkulasi ke data tabel. Contoh kode yang jelas dan penjelasan langkah demi langkah akan membantu Anda menguasai manipulasi tabel dengan cepat di Aspose.PDF untuk .NET.
@@ -42,11 +36,3 @@ Bahasa Indonesia: [Ekspor Data Lembar Kerja Excel Ke Tabel](./export-excel-works
 | [Meja Sudut Bulat Dalam Dokumen PDF](./rounded-corner-table/) | Pelajari cara membuat tabel sudut melengkung yang indah di dokumen PDF Anda menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. Bahasa Indonesia:  
 | [Mengatur Batas Dalam PDF Ke Tabel](./set-border/) | Pelajari cara mengatur batas dalam tabel PDF menggunakan Aspose.PDF for .NET dengan panduan langkah demi langkah kami. Sempurnakan tampilan dokumen Anda dengan mudah. Bahasa Indonesia:  
 | [Penyelarasan Teks Untuk Konten Baris Tabel](./text-alignment-for-table-row-content/) Pelajari cara menyelaraskan teks dalam baris tabel menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah dengan contoh kode untuk membuat dokumen PDF profesional. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

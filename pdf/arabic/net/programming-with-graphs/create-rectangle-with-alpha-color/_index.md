@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستطيل باستخدام لون ألفا
 
 ## مقدمة
@@ -139,11 +133,3 @@ Console.WriteLine("\nRectangle object created successfully with alpha color.\nFi
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 
 للحصول على الدعم، يمكنك زيارة [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) حيث يمكنك طرح الأسئلة والعثور على إجابات للقضايا الشائعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

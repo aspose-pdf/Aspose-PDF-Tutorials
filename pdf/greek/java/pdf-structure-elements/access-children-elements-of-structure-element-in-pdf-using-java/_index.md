@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτήστε πρόσβαση στα Children Elements του Structure Element σε PDF χρησιμοποιώντας Java.
-
 
 ## Εισαγωγή στα Access Children Elements του Structure Element σε PDF χρησιμοποιώντας Java
 
@@ -125,11 +118,3 @@ for (Element child : children) {
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και πόρους για την εργασία με το Aspose.PDF για Java;
 
 Για επιπλέον παραδείγματα, τεκμηρίωση και πόρους σχετικά με τη χρήση του Aspose.PDF για Java, επισκεφθείτε τη διεύθυνση [Aspose.PDF για τεκμηρίωση Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat veškerý text z PDF
 
 ## Zavedení
@@ -136,11 +130,3 @@ Ano, s obrázky v PDF můžete manipulovat podobně jako s textem, a to pomocí 
 
 ### Jak získám dočasnou licenci pro Aspose.PDF?
 Dočasnou licenci můžete získat na webových stránkách Aspose pomocí tohoto odkazu: [Dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

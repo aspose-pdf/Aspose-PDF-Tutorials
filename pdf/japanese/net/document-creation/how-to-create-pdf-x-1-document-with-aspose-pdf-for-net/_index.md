@@ -47,10 +47,6 @@ title: Aspose.PDF for .NET を使用して PDF/X‑1 ドキュメントを作成
 url: /ja/net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET を使用して PDF/X‑1 ドキュメントを作成する方法
 
 プログラムで **PDF/X‑1 ドキュメントを作成** する必要がある場合、このガイドではその手順を正確に示します。以下の手順に従うことで、ICC プロファイルを制御しながら **PDF を PDF/X‑1 に変換** でき、C# の数行のコードだけで実現できます。
@@ -198,8 +194,3 @@ foreach (string file in Directory.GetFiles(dataDir, "*.pdf"))
 - [Aspose.PDF for .NET を使用して PDF を PDF/X-4 に変換する方法：ステップバイステップガイド](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Aspose.PDF for .NET を使用して PDF を XML に変換する方法：ステップバイステップガイド](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Aspose.PDF for .NET を使用して PDF ページを画像に変換する方法（ステップバイステップガイド）](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

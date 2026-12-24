@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用正規表示式和 Aspose.PDF for .NET 自動執行 PDF 文字替換
 
 ## 介紹
@@ -173,11 +166,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/ReplaceTextonRegularExpression_out.pdf")
 - [免費試用](https://releases.aspose.com/pdf/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

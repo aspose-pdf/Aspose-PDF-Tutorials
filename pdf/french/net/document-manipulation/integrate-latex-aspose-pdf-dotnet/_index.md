@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.PDF .NET : Intégration transparente de LaTeX dans les tableaux et cellules PDF
 ## Introduction
 Créer des documents PDF professionnels et dynamiques est essentiel, surtout lorsqu'ils contiennent du contenu complexe comme des expressions mathématiques et des formules scientifiques. Ce tutoriel vous explique comment intégrer facilement LaTeX à vos PDF grâce à la puissante bibliothèque Aspose.PDF pour .NET. En suivant ce guide, vous améliorerez vos documents PDF en intégrant du texte LaTeX dans les tableaux et les cellules, les rendant ainsi plus informatifs et plus attrayants.
@@ -148,11 +141,3 @@ Ce tutoriel propose un guide complet sur l'utilisation d'Aspose.PDF pour .NET af
    - Optimisez le contenu avant de l’intégrer et gérez soigneusement les ressources.
 4. **Quels types de contenu LaTeX peuvent être intégrés ?**
    - Tout texte formaté LaTeX, y compris les expressions mathématiques et les notations scientifiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

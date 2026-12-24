@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handleiding: XMP-metagegevens instellen met Aspose.PDF .NET
 
 ## Invoering
@@ -159,11 +152,3 @@ Verken de uitgebreide documentatie of experimenteer met andere functies, zoals t
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/pdf/net/)
 
 Verken deze bronnen om uw begrip te verdiepen en het volledige potentieel van Aspose.PDF in uw projecten te benutten. Voor aanvullende ondersteuning kunt u terecht op de [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

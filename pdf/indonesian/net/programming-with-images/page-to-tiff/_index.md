@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Halaman PDF ke TIFF
 
 ## Perkenalan
@@ -142,11 +136,3 @@ Ya, dengan menyesuaikan rentang halaman dan pengaturan TIFF, Anda dapat menghasi
 
 ### Bagaimana saya bisa melewati halaman kosong selama konversi?
 Mengatur `SkipBlankPages` properti di `TiffSettings` ke `true` untuk secara otomatis menghilangkan halaman kosong.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

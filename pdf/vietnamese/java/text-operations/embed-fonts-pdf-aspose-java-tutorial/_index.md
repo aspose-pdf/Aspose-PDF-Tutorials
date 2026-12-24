@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng phông chữ vào tệp PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách nhúng phô
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để giải quyết mọi thách thức và khám phá khả năng to lớn của Aspose.PDF dành cho Java. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

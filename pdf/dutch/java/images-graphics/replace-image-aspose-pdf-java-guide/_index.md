@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een afbeelding in een PDF vervangen met Aspose.PDF voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -160,11 +155,3 @@ Je hebt geleerd hoe je efficiënt een afbeelding in een PDF kunt vervangen met A
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u in staat om naadloos afbeeldingen in PDF's te vervangen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Primer enfoque para crear un archivo PDF multicapa
 
 ## Introducción
@@ -160,11 +154,3 @@ Puede utilizar formatos de imagen populares como PNG, JPEG, BMP y GIF.
 
 ### ¿Hay alguna forma de obtener una vista previa del PDF antes de guardarlo?  
 Aspose.PDF en sí no proporciona una función de vista previa, pero puedes abrir el archivo guardado en cualquier visor de PDF para comprobar el resultado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

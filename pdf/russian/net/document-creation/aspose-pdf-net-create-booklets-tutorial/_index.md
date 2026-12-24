@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание PDF-буклетов с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -154,11 +147,3 @@ public class Feature2_MakeBookletFromPDF
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/) 
 
 С этим всеобъемлющим руководством вы готовы использовать мощь Aspose.PDF для .NET в своих приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

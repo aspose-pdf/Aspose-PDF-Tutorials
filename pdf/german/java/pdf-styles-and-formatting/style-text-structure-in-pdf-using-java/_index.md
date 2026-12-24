@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textstruktur in PDF mit Java formatieren
-
 
 ## Einführung
 
@@ -211,11 +204,3 @@ Sie können Ihre PDF-Dokumente mit Wasserzeichen schützen, indem Sie dem PDF ei
 ### Wo finde ich weitere Informationen und Dokumentation zu Aspose.PDF für Java?
 
 Eine umfassende Dokumentation zu Aspose.PDF für Java finden Sie unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

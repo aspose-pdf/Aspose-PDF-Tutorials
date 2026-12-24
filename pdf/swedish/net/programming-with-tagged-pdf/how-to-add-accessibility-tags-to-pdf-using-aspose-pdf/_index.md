@@ -62,10 +62,6 @@ title: Hur man lägger till tillgänglighetstaggar i PDF med Aspose.PDF
 url: /sv/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lägger du till tillgänglighetstaggar i PDF med Aspose.PDF
 
 Om du behöver **lägga till tillgänglighetstaggar i PDF**‑filer, visar den här guiden en komplett lösning med Aspose.PDF för .NET. Oavsett om du förbereder juridiska dokument, e‑böcker eller rapporter som måste uppfylla PDF/UA‑krav, kommer du att lära dig hur du skapar en taggad PDF som skärmläsare kan tolka.
@@ -260,8 +256,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa taggade PDF‑filer med Aspose.PDF för .NET: En komplett guide för att förbättra tillgänglighet och dokumentstruktur](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Skapa och hantera taggade PDF‑filer med Aspose.PDF för .NET: Förbättra tillgänglighet och SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Förbättra PDF‑tillgänglighet genom taggning](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

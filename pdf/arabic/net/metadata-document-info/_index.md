@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول بيانات التعريف ومعلومات المستندات في ملف PDF لبرنامج Aspose.PDF .NET
 
 توضح لك دروسنا التعليمية حول البيانات الوصفية ومعلومات المستندات كيفية إدارة خصائص مستندات PDF باستخدام Aspose.PDF في .NET. تشرح هذه الأدلة العملية كيفية الوصول إلى البيانات الوصفية القياسية للمستندات وتعديلها، وإنشاء حقول بيانات وصفية مخصصة، وتطبيق بيانات وصفية XMP، والعمل مع قواميس معلومات المستندات. يتضمن كل درس أمثلة مفصلة بلغة C# لمعالجة البيانات الوصفية بما يتوافق مع معايير PDF، مما يساعدك على بناء تطبيقات تحافظ على نسب المستندات وتصنيفها بشكل صحيح.
@@ -66,11 +60,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

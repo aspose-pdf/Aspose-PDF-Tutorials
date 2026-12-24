@@ -68,23 +68,11 @@ og_description: Pelajari cara membuat PDF, mengatur bahasa dan judulnya, lalu me
 og_image_alt: Panduan yang menunjukkan cara menambahkan heading, mengatur language, dan title dalam PDF menggunakan Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Heading, Language, dan Title ke PDF Menggunakan Aspose.PDF
 Tutorial ini memandu Anda membuat dokumen PDF baru dengan Aspose.PDF for .NET, menetapkan bahasa default dan judul dokumen, serta menyisipkan heading level‑1. Anda akan melihat cara bekerja dengan kelas Document, ITaggedContent, StructureElement, dan HeaderElement untuk menghasilkan PDF yang ditandai dengan benar dan cocok untuk alat aksesibilitas.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: `SetTitle` menuliskan string yang diberikan ke bidang metadata judul dokumen 
 
 **Q: Apa yang terjadi jika saya menghilangkan `rootElement.AppendChild(header)`?**  
 A: Elemen heading tidak akan ditambahkan ke pohon struktur logis, sehingga tidak akan muncul dalam output PDF atau dikenali sebagai heading oleh alat aksesibilitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

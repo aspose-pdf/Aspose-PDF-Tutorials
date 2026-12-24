@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer un livret PDF avec Aspose.PDF .NET à l'aide de flux : un guide étape par étape
 
 ## Introduction
@@ -170,11 +163,3 @@ Prêt à créer vos propres brochures PDF ? Explorez les ressources ci-dessous 
 - **Soutien**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage vers la maîtrise d'Aspose.PDF pour .NET et améliorez vos solutions de gestion de documents dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में किसी विशिष्ट क्षेत्र से टेक्स्ट कैसे निकालें
 
 पीडीएफ फाइलों के भीतर निर्दिष्ट क्षेत्रों से टेक्स्ट निकालना जटिल हो सकता है लेकिन डेटा निष्कर्षण और सामग्री विश्लेषण जैसे कार्यों के लिए यह महत्वपूर्ण है। यह ट्यूटोरियल आपको पृष्ठ पर विशिष्ट क्षेत्रों से टेक्स्ट निकालने के लिए .NET के लिए Aspose.PDF का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -149,12 +142,3 @@ Aspose.PDF के उपयोग को अनुकूलित करने �
 - [मुफ्त परीक्षण](https://releases.aspose.com/pdf/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

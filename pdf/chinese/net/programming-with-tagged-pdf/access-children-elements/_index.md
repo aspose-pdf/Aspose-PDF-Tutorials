@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 访问子元素
 
 ## 介绍
@@ -178,11 +172,3 @@ document.Save(dataDir + "AccessChildrenElements.pdf");
 
 ### 在哪里可以找到有关 Aspose.PDF 的更多文档？
 您可以在 [Aspose 文档页面](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

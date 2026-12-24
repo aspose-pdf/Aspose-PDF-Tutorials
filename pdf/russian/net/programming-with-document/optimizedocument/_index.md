@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оптимизировать PDF-документ
 
 ## Введение
@@ -117,11 +111,3 @@ pdfDocument.Save(dataDir);
 
 ### Могу ли я отменить оптимизацию?
 Нет, после оптимизации и сохранения PDF-файла изменения становятся постоянными. Всегда следует сохранять резервную копию исходного файла.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

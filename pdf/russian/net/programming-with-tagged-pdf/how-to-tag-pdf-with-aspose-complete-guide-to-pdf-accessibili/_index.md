@@ -26,10 +26,6 @@ title: Как добавить теги в PDF с помощью Aspose – 
 url: /ru/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить теги в PDF с помощью Aspose – Полное руководство по тегам доступности PDF
 
 Когда‑то задумывались **как добавить теги в PDF**, чтобы программы чтения с экрана воспринимали его как книгу? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда нужно сделать PDF доступным, но не знают, какие вызовы API действительно создают логическую структуру. В этом руководстве мы пройдем практический, сквозной пример, показывающий, как именно добавить теги в PDF‑файлы с помощью Aspose, задать порядок элементов и добавить заголовок PDF‑элемента. К концу вы получите полностью размеченный документ, готовый к проверкам соответствия.
@@ -248,8 +244,3 @@ namespace AsposeTagPdfDemo
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Скриншот, показывающий контур тегированного PDF – как добавить теги в PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

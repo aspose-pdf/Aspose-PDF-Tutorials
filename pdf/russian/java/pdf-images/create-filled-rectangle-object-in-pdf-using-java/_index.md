@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание объекта «Заполненный прямоугольник» в PDF с помощью Java
-
 
 ## Введение в создание заполненного прямоугольного объекта в PDF с использованием Java
 
@@ -113,11 +106,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Где можно найти больше примеров использования Aspose.PDF для Java?
 
 Дополнительные примеры и подробную документацию по использованию Aspose.PDF для Java можно найти на веб-сайте Aspose по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

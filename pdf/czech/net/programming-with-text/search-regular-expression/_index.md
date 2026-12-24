@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhledávání regulárních výrazů v souboru PDF
 
 ## Zavedení
@@ -154,11 +148,3 @@ Ano, Aspose.PDF umožňuje zvýraznit nebo dokonce nahradit text, jakmile je nal
 
 ### Jak mám řešit chyby, pokud se vzor nenajde?
 Pokud nejsou nalezeny žádné shody, `TextFragmentCollection` bude prázdné. Tento scénář můžete vyřešit jednoduchou kontrolou před smyčkou ve výsledcích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

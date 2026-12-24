@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตราประทับหมายเลขหน้าใน PDF โดยใช้ Java
-
 
 ## การแนะนำการเพิ่มตราประทับหมายเลขหน้าใน PDF โดยใช้ Java
 
@@ -111,11 +104,3 @@ public class AddPageNumberStamp {
 ### Aspose.PDF สำหรับ Java สามารถใช้งานร่วมกับ PDF เวอร์ชันต่างๆ ได้หรือไม่
 
 แน่นอน! Aspose.PDF สำหรับ Java รองรับ PDF เวอร์ชันต่างๆ มากมาย ช่วยให้มั่นใจได้ว่าสามารถใช้งานร่วมกับเอกสารต่างๆ ได้หลากหลาย ไม่ว่าจะเป็นเวอร์ชัน PDF ใดก็ตาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

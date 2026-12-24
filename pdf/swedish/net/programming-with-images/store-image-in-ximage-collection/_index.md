@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lagra bilden i XImage-samlingen
 
 ## Introduktion
@@ -169,11 +163,3 @@ Du kan söka hjälp från Aspose-communityn [här](https://forum.aspose.com/c/pd
 
 ### Finns det något sätt att komprimera bilderna som läggs till i PDF-filen?
 Ja, när du lägger till bilder i PDF-filen kan du ange bildfiltertyp för att använda komprimeringsmetoder som Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

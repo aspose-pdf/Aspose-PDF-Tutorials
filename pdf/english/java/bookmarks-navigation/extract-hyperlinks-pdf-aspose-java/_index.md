@@ -57,11 +57,6 @@ schemas:
       to ping each URL and log any non‑200 responses for remediation.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Java Tutorial – Extract PDF Links from Pages
 
 ## Introduction
@@ -234,12 +229,3 @@ A: After extraction, use `HttpURLConnection` or a third‑party HTTP client to p
 - [Add link to PDF with Aspose.PDF for Java – Quick Guide](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Extract Images from PDF Files Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

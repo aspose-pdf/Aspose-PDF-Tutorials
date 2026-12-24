@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-pdf-pages/change-orientation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Orientation
 
 ## Introduction
@@ -143,11 +137,3 @@ Yes, you can get started with a [free trial](https://releases.aspose.com/) or re
 
 ### Can I undo the changes once saved?  
 Once you save the document, the changes are permanent. Be sure to work on a copy or keep a backup of the original file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

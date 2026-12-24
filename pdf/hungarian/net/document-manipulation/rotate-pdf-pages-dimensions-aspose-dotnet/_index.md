@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak elforgatása és méretek lekérése az Aspose.PDF for .NET használatával
 
 ### Bevezetés
@@ -159,12 +152,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.PDF for .NE
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Böngészd át ezeket az erőforrásokat részletesebb információkért és támogatásért, miközben az Aspose.PDF fájllal dolgozol a projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

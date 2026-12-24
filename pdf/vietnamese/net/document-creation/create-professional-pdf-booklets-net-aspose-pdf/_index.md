@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo tập sách PDF chuyên nghiệp trong .NET bằng Aspose.PDF
 
 Chào mừng bạn đến với hướng dẫn toàn diện của chúng tôi về cách sử dụng Aspose.PDF cho .NET để tạo các tập sách PDF chuyên nghiệp một cách hiệu quả. Cho dù bạn là nhà phát triển muốn tự động hóa việc tạo tập sách PDF hay chỉ đơn giản là muốn thành thạo các thao tác PDF, hướng dẫn này hoàn hảo dành cho bạn.
@@ -176,12 +169,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản để tạo tập s
 - **Ủng hộ**: Đối với các câu hỏi, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
 
 Tự tin thực hiện các dự án PDF của bạn và tận dụng các khả năng mạnh mẽ của Aspose.PDF để hợp lý hóa quy trình làm việc của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

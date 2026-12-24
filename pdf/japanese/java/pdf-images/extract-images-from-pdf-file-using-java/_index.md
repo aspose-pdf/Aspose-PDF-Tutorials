@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFファイルから画像を抽出する
-
 
 このステップバイステップガイドでは、JavaとAspose.PDF for Javaライブラリを使用してPDFファイルから画像を抽出する方法を説明します。PDFからの画像抽出は、コンテンツ分析から画像操作まで、様々なアプリケーションで重要なタスクとなります。このチュートリアルを終える頃には、Javaを使用してPDFから効率的に画像を抽出できるようになります。
 
@@ -88,11 +81,3 @@ Aspose.PDF for Javaは様々なPDF形式をサポートし、幅広いバージ�
 ### さらに詳しいリソースやドキュメントはどこで見つかりますか?
 
 Aspose.PDF for Java に関する詳細なドキュメント、チュートリアル、および例は、次の Web サイトで参照できます。 [Aspose.PDF for Java ドキュメント](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

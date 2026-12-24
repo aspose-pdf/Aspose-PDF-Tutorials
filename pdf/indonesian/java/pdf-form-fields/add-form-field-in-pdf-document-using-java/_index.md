@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bidang Formulir dalam Dokumen PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -217,11 +210,3 @@ Untuk mengekstrak data yang dikirimkan melalui formulir PDF, Anda perlu menangan
 ### Bisakah saya membuat formulir PDF secara dinamis berdasarkan masukan pengguna?
 
 Ya, Anda dapat membuat formulir PDF secara dinamis berdasarkan masukan pengguna menggunakan Aspose.PDF untuk Java. Bergantung pada masukan pengguna atau logika aplikasi, Anda dapat membuat dokumen PDF dengan berbagai bidang dan tata letak formulir. Fleksibilitas ini memungkinkan pembuatan formulir khusus yang disesuaikan dengan kebutuhan atau skenario pengguna tertentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

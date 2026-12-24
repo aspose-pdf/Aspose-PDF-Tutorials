@@ -35,10 +35,6 @@ title: Cách Sử Dụng Validator trong C# – Hướng Dẫn Toàn Diện Ki�
 url: /vi/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Validator trong C# – Hướng Dẫn Toàn Diện Kiểm Tra Tính Hợp Lệ của Chữ Ký
 
 Bạn đã bao giờ tự hỏi **cách sử dụng validator** để đảm bảo chữ ký số của tài liệu Word vẫn đáng tin cậy chưa? Bạn không phải là người duy nhất. Trong nhiều dự án có yêu cầu tuân thủ nghiêm ngặt, một chữ ký bị hỏng hoặc giả mạo có thể làm toàn bộ quy trình dừng lại. Tin tốt là gì? Chỉ với vài dòng C#, bạn có thể tải một DOCX, chỉ định một `SignatureValidator` tới máy chủ CA, và ngay lập tức biết chữ ký có hợp lệ hay không.  
@@ -258,8 +254,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 
 - [Xác thực chữ ký PDF trong C# – Hướng Dẫn Toàn Diện Xác Thực Chữ Ký Số PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Cách Trích Xuất Thông Tin Chữ Ký PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Từng Bước](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 140
 url: /net/programming-with-text/embed-standard-type-1fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Standard Type 1Fonts In PDF File
 
 ## Introduction
@@ -133,11 +127,3 @@ Yes! Aspose.PDF supports embedding various font types aside from Standard Type 1
 
 ###5. Where can I find support if I encounter issues?
 You can find support for Aspose products at their [support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

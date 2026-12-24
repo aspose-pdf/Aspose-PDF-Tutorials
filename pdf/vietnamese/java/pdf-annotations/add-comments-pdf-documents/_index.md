@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bình luận vào tài liệu PDF
-
 
 ## Giới thiệu về Thêm Bình luận vào Tài liệu PDF
 
@@ -91,11 +84,3 @@ Số lượng bình luận bạn có thể thêm vào tài liệu PDF phụ thu�
 ### Làm thế nào tôi có thể trích xuất bình luận từ PDF theo chương trình?
 
 Bạn có thể trích xuất các chú thích từ tài liệu PDF bằng Aspose.PDF for Java bằng cách lặp qua các chú thích của tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

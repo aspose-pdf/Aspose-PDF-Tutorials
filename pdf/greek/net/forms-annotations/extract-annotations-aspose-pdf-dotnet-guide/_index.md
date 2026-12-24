@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε την εξαγωγή σχολίων με το Aspose.PDF για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -163,11 +156,3 @@ namespace PdfAnnotationExtractor
 - **Δωρεάν δοκιμή**Δοκιμάστε τη βιβλιοθήκη με μια δωρεάν δοκιμαστική περίοδο στο [Aspose Κυκλοφορίες](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια από [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Για επιπλέον βοήθεια, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

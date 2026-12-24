@@ -63,23 +63,11 @@ og_description: Hướng dẫn từng bước để xây dựng PDF, thêm trang
 og_image_alt: Hướng dẫn cách tạo PDF, thêm ba trang, chuyển đổi sang PDF/X‑3 và lưu bằng Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF/X‑3 với ba trang bằng Aspose.Pdf
 Trong hướng dẫn này, bạn sẽ học cách tạo một tài liệu PDF mới bằng Aspose.Pdf for .NET, chèn ba trang trống, chuyển đổi tệp sang tuân thủ PDF/X‑3 đồng thời ghi lại mọi lỗi chuyển đổi, và cuối cùng ghi kết quả ra đĩa. Cách này hữu ích khi bạn cần tạo các tệp PDF/X‑3 tiêu chuẩn công nghiệp từ đầu.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -117,12 +105,3 @@ A: Có, phương thức `pdfDoc.Convert` sẽ tạo hoặc ghi đè tệp đư�
 
 **Q: Điều gì sẽ xảy ra nếu tài liệu không thể đạt được tuân thủ PDF/X‑3 ngay cả sau khi đã xóa các đối tượng gây vấn đề?**  
 A: Nếu chuyển đổi vẫn thất bại, Aspose.Pdf sẽ ném ngoại lệ; khối `using` vẫn sẽ giải phóng `Document`, và bất kỳ đầu ra nào chỉ một phần sẽ không được lưu vì `pdfDoc.Save` chỉ được gọi sau khi chuyển đổi thành công.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

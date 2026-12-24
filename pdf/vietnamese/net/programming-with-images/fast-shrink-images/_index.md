@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh thu nhỏ nhanh
 
 ## Giới thiệu
@@ -188,11 +182,3 @@ Có! Việc thêm nó thông qua NuGet giúp tích hợp dễ dàng và tài li�
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 Đối với bất kỳ thắc mắc hoặc vấn đề nào, hãy truy cập [Diễn đàn hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

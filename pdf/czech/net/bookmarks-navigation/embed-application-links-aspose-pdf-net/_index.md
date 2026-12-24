@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat odkazy na aplikace do PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -157,11 +150,3 @@ Pro podrobnější pokyny nebo pomoc navštivte [Fórum podpory Aspose](https://
 - **Dokumentace**Prozkoumejte průvodce a reference API na [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Stáhnout**Získejte Aspose.PDF z [Aspose Releases](https://releases.aspose.com/pdf/net/).
 - **Nákup a bezplatná zkušební verze**Získejte přístup ke všem funkcím prostřednictvím bezplatné zkušební verze nebo nákupu na [Nákup Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

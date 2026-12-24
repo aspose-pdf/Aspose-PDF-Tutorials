@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek interaktív HTML-lé konvertálása egyéni CSS-sel az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -207,11 +200,3 @@ Nagy PDF-fájlok kezelésekor a következőket kell figyelembe venni:
 Ez az oktatóanyag végigvezetett azon, hogyan konvertálhatsz PDF fájlokat interaktív HTML formátumba az Aspose.PDF .NET használatával. Megtanultad, hogyan tisztíthatod meg a célkönyvtárakat, hogyan inicializálhatod és konfigurálhatod a dokumentumkonvertálási beállításokat, és hogyan alkalmazhatsz egyéni CSS-stratégiákat egy letisztult webes prezentációhoz.
 
 Készen áll a továbblépésre? Fedezze fel az Aspose.PDF további funkcióit, és fontolja meg ezen megoldások integrálását szélesebb rendszerekbe, például CMS platformokba vagy e-kereskedelmi webhelyekbe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

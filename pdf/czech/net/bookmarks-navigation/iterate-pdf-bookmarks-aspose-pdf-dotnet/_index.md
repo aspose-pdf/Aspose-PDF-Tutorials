@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak iterovat záložky PDF pomocí Aspose.PDF pro .NET
 
 Vítejte v tomto komplexním průvodci procházením záložek v dokumentu PDF pomocí Aspose.PDF pro .NET. Tento tutoriál vám pomůže efektivně načítat a analyzovat soubory PDF, extrahovat data záložek a prozkoumat praktické aplikace těchto možností.
@@ -180,12 +173,3 @@ A: Rekurzivně iterujte podřízenými záložkami pomocí metody podobné té, 
 - **Fórum podpory**: [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte tyto techniky implementovat ještě dnes a odemkněte plný potenciál správy záložek PDF ve vašich .NET aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

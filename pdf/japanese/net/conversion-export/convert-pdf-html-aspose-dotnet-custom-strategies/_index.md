@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 包括的なガイド: Aspose.PDF .NET を使用してカスタム戦略で PDF を HTML に変換する
 
 ## 導入
@@ -229,11 +222,3 @@ Aspose.PDF for .NET とカスタム戦略を使用して PDF を HTML に変換�
    - トラブルシューティングのヒントについては Aspose.PDF のドキュメントを、サポートについてはコミュニティ フォーラムを確認してください。
 5. **変換した HTML を保存する前にプレビューする方法はありますか?**
    - 直接プレビューは利用できませんが、中間結果を保存し、Web ブラウザーで表示して検証することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

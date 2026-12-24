@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak toegankelijke getagde tabellen in PDF's met Aspose.PDF voor Java
 
 Het creëren van toegankelijke documenten is cruciaal om ervoor te zorgen dat alle gebruikers, ongeacht hun niveau, effectief met uw content kunnen werken. Deze tutorial begeleidt u bij het maken en configureren van tabellen in getagde PDF's met behulp van de krachtige Aspose.PDF voor Java-bibliotheek. Door deze stappen te volgen, leert u hoe u de toegankelijkheid van documenten kunt verbeteren en tegelijkertijd de robuuste functies van Aspose.PDF kunt benutten.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Conclusie
 
 Door deze tutorial te volgen, hebt u geleerd hoe u toegankelijke, getagde tabellen in pdf's kunt maken met Aspose.PDF voor Java. Dit proces verbetert niet alleen de bruikbaarheid van uw documenten, maar zorgt er ook voor dat ze voldoen aan de toegankelijkheidsnormen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

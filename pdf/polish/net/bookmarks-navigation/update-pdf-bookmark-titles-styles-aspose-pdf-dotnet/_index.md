@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizować tytuły i style zakładek w plikach PDF za pomocą Aspose.PDF dla .NET
 ## Wstęp
 Popraw atrakcyjność wizualną swoich dokumentów PDF, dostosowując zakładki. Dzięki Aspose.PDF dla .NET aktualizowanie tytułów zakładek i stosowanie stylów, takich jak kursywa i pogrubienie, jest bezproblemowe. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.PDF w celu wydajnej aktualizacji zakładek PDF.
@@ -141,11 +134,3 @@ A5: Zaimplementuj bloki try-catch wokół logiki zapisywania, aby sprawnie zarz�
 - **Bezpłatna wersja próbna:** [Aspose.PDF Bezpłatne wersje próbne](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa:** [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Dołącz do forum Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

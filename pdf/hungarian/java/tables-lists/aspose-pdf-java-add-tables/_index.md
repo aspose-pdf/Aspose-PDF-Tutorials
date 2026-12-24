@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java elsajátítása: Táblázatok hozzáadása és módosítása PDF dokumentumokban
 
 ## Bevezetés
@@ -195,11 +190,3 @@ A: API-k segítségével közvetlenül PDF-fájlokba exportálhat adatokat adatb
 
 **K: Van mód a táblagenerálás automatizálására kötegelt folyamatokban?**
 V: Igen, ezeket a feladatokat szkriptelheti és automatizálhatja az Aspose.PDF Java könyvtárak használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

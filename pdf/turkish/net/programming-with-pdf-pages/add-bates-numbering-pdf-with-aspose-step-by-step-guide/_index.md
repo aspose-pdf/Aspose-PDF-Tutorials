@@ -49,10 +49,6 @@ title: Aspose ile PDF'e Bates Numaralandırması Ekleme – Adım Adım Kılavuz
 url: /tr/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile bates numaralandırmalı PDF ekleme – adım adım kılavuz
 
 Aspose.Pdf ile bates numaralandırmalı PDF eklemek, temel adımları anladığınızda oldukça basittir. Boş sayfa PDF ekleme veya PDF'i programlı olarak oluşturma ihtiyacınız da varsa, bu kılavuz ihtiyacınız olan her şeyi kapsar.
@@ -259,17 +255,10 @@ Artık **add bates numbering pdf** işlemini Aspose.Pdf kullanarak nasıl yapaca
 
 * Use **create pdf as
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

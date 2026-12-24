@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Genişletilmiş Hücre Kenarlığını Gizle
-
 
 ## Java kullanarak PDF'de Genişletilmiş Hücre Kenarlığını Gizlemeye Giriş
 
@@ -118,11 +111,3 @@ Evet, Java'da PDF düzenleme için Apache PDFBox ve iText gibi başka kütüphan
 ### Belirli hücreler için sınırları seçici olarak gizleyebilir miyim?
 
 Elbette! Tablo yapınıza ve tasarımınıza bağlı olarak sınır gizleme mantığını seçici olarak uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

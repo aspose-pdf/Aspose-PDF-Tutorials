@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Ayrıcalıkları Ayarla
 
 ## giriiş
@@ -137,11 +131,3 @@ Aspose.PDF, AES-128, AES-256 ve RC4 (hem 40 bit hem de 128 bit) dahil olmak üze
 
 ### Aspose.PDF'in deneme sürümü var mı?  
 Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Aspose PDF Ücretsiz Deneme](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

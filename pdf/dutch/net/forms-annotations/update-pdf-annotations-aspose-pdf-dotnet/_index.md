@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-annotaties bijwerken met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -187,11 +180,3 @@ Je hebt nu geleerd hoe je Aspose.PDF voor .NET gebruikt om PDF-annotaties effici
 - **Gratis proefperiode**: [Aspose.PDF Gratis proefversie](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

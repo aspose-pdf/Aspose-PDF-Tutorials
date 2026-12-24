@@ -85,23 +85,11 @@ og_description: PDF'lerin sayfa boyutlarını hizalamak ve farkları vurgulamak 
 og_image_alt: Aspose.PDF for .NET ile sayfa boyutlarını senkronize etmeyi ve iki PDF'yi karşılaştırmayı gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET kullanarak farklı sayfa boyutlarına sahip PDF'leri karşılaştırın
 Bu öğreticide, sayfa boyutları uyumsuz iki PDF belgesini nasıl karşılaştıracağınızı öğreneceksiniz. Önce ilk sayfaların boyutunu senkronize edeceğiz, ardından değişiklikleri tespit etmek için bir GraphicalPdfComparer kuracağız ve son olarak farkları görsel olarak vurgulayan bir PDF oluşturacağız. Bu yaklaşım, kaynak dosyalar aynı boyutta olmasa bile içerik farklılıklarını doğru bir şekilde tespit etmenizi sağlar.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -139,12 +127,3 @@ A: `PageInfo` kopyalamak MediaBox, CropBox ve dönüşü aktarır, böylece sayf
 
 **Q: Algılama doğruluğunu varsayılan 200 dpi çözünürlüğün ötesine artırabilir miyim?**  
 A: Evet, `GraphicalPdfComparer` üzerinde daha yüksek bir `Resolution` (ör. `new Resolution(300)`) ayarlayabilirsiniz; bu, daha yavaş işleme ve daha fazla bellek kullanımı karşılığında daha ince piksel karşılaştırması sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése bélyegzőjegyzetekből PDF-ben Java használatával
-
 
 ## Bevezetés a szöveg kinyerésébe PDF-ben lévő bélyegzőjegyzetekből Java használatával
 
@@ -115,11 +108,3 @@ Az Aspose.PDF for Java különböző méretű PDF dokumentumok kezelésére szol
 ### Hogyan férhetek hozzá további forrásokhoz és dokumentációhoz az Aspose.PDF for Java-hoz?
 
 Átfogó dokumentációért és további forrásokért látogassa meg az Aspose.PDF Java dokumentációt a következő címen: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

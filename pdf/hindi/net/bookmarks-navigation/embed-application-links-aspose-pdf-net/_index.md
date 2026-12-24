@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF में एप्लिकेशन लिंक कैसे एम्बेड करें
 
 ## परिचय
@@ -157,11 +150,3 @@ contentEditor.Save(dataDir + "/CreateApplicationLink_out.pdf");
 - **प्रलेखन**: यहां गाइड और एपीआई संदर्भ देखें [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/).
 - **डाउनलोड करना**: Aspose.PDF यहां से प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/pdf/net/).
 - **खरीदें और निःशुल्क परीक्षण करें**: निःशुल्क परीक्षण या खरीद के माध्यम से पूर्ण सुविधाओं तक पहुंचें [Aspose खरीद](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

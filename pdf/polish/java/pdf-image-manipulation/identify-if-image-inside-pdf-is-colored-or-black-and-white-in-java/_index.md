@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ, czy obraz wewnątrz pliku PDF jest kolorowy czy czarno-biały w Javie
-
 
 ## Wstęp
 
@@ -129,11 +122,3 @@ Tak, Aspose.PDF for Java oferuje funkcje do manipulacji obrazami, w tym konwersj
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla pliku Aspose.PDF dla języka Java?
 
 Pełną dokumentację i zasoby dotyczące Aspose.PDF dla języka Java można uzyskać pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

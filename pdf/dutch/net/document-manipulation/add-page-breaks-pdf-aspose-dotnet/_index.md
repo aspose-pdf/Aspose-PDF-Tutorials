@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-einden toevoegen aan PDF-documenten met Aspose.PDF voor .NET
 
 ## Invoering
@@ -200,12 +193,3 @@ Voor meer informatie kunt u zich verdiepen in het volledige scala aan functies d
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze uitgebreide handleiding bent u klaar om uw PDF-verwerkingsmogelijkheden te verbeteren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

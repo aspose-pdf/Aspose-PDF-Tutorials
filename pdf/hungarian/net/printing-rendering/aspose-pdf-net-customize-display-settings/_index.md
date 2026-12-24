@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF megjelenítési beállítások testreszabása az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -180,11 +173,3 @@ V: Igen, az erőforrásokat mindig gondosan kell kezelni a memóriavesztés mege
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/pdf/10)
 
 Kísérletezz nyugodtan ezekkel a beállításokkal, és fedezd fel, hogyan tehetik jobbá a PDF-fájljaidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

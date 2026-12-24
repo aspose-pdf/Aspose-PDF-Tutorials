@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesindeki Birden Fazla Tabloyu Kaldır
 
 ## giriiş
@@ -136,11 +130,3 @@ Evet, Aspose.PDF'yi sınırlı işlevsellikle kullanabilir veya bir [geçici lis
 
 ### Aspose.PDF for .NET'i nasıl yüklerim?
 Aspose.PDF'yi Visual Studio'da NuGet aracılığıyla yükleyebilir veya şu adresten indirebilirsiniz: [Aspose sürüm sayfası](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

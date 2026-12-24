@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mevcut PDF'deki Etiket Resmi
 
 ## giriiş
@@ -165,11 +159,3 @@ Evet, Aspose.PDF bir PDF belgesindeki tabloları, aralıkları ve diğer yapıla
 
 ### Aspose.PDF for .NET'i nereden indirebilirim?
 Aspose.PDF'in .NET için en son sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

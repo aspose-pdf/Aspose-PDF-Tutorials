@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgelere HTML Sıralı Liste Ekleme
 
 ## giriiş
@@ -139,11 +133,3 @@ Hayır, kütüphane kurulduktan sonra çevrimdışı olarak çalışır.
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Diğer kullanıcılarla destek arayabilir ve etkileşim kurabilirsiniz. [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

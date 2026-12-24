@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineamento del testo per il contenuto della casella mobile nel file PDF
 
 ## Introduzione
@@ -140,11 +134,3 @@ Assolutamente! Puoi aggiungere vari tipi di contenuto, comprese le immagini, ai 
 
 ### Dove posso trovare maggiori informazioni su Aspose.PDF?  
 La documentazione dettagliata può essere trovata [Qui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

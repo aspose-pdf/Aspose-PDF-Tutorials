@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come ottimizzare i documenti PDF per il Web utilizzando Aspose.PDF .NET: un tutorial completo
 
 ## Introduzione
@@ -125,12 +118,3 @@ Ottimizzare i PDF utilizzando Aspose.PDF per .NET è un processo semplice che mi
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Esplora queste risorse per approfondire la tua conoscenza e migliorare le tue competenze di ottimizzazione PDF utilizzando Aspose.PDF per .NET. Buona ottimizzazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

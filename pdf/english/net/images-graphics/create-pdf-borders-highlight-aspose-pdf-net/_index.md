@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Visually Appealing PDF Documents with Border Highlights Using Aspose.PDF .NET
 ## Introduction
 In today's digital world, creating structured and visually appealing documents is essential for effective communication. Whether you're preparing reports, invoices, or presentations, ensuring that your content stands out is key. With the Aspose.PDF .NET library, you can seamlessly extract paragraphs from PDFs and highlight them with custom borders, making your documents more engaging and professional. This tutorial will guide you through implementing this feature using C#.
@@ -160,11 +153,3 @@ A5: Absolutely. You can export the modified PDF or integrate it into web applica
 - Draw borders around text
 - Customize PDF appearance
 - Efficient PDF manipulation
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

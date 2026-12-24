@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF HTML-be konvertálás elsajátítása erőforrás-beágyazással az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -184,11 +177,3 @@ A4: Győződjön meg arról, hogy a `LettersPositioningMethod` em mértékegysé
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével jó úton haladsz a PDF-ből HTML-be konvertálás elsajátításához beágyazott erőforrások segítségével az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

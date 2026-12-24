@@ -5,21 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tạo tài liệu PDF với Aspose.PDF cho .NET
 
 Hướng dẫn tạo tài liệu của chúng tôi cung cấp hướng dẫn toàn diện để tạo tệp PDF theo chương trình trong .NET. Thực hiện theo các hướng dẫn từng bước này để tìm hiểu cách tạo tài liệu PDF từ đầu, sử dụng mẫu, chuyển đổi từ các định dạng khác và triển khai các thuộc tính cấp tài liệu. Các hướng dẫn thực tế này bao gồm các ví dụ mã hoàn chỉnh cho nhiều tình huống tạo tài liệu khác nhau, giúp bạn xây dựng khả năng tạo PDF mạnh mẽ trong các ứng dụng .NET của mình.
 
 ## Hướng dẫn có sẵn
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Tạo tài liệu PDF/X‑3 với ba trang bằng Aspose.Pdf for .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 ### [Cách tạo tài liệu PDF/X‑1 với Aspose.PDF cho .NET](./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/)
 Hướng dẫn chi tiết cách tạo tài liệu PDF/X‑1 bằng Aspose.PDF cho .NET.
 ### [Tạo tập sách PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](./aspose-pdf-net-create-booklets-tutorial/)
@@ -110,9 +101,6 @@ Hướng dẫn tạo client OpenAI và tạo bản tóm tắt PDF bằng C# sử
 Hướng dẫn khởi tạo client OpenAI và sử dụng AI để tóm tắt nội dung PDF trong .NET.
 ### [Cách tạo PDF tóm tắt với Aspose.Pdf.AI và OpenAI](./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/)
 
-{{< tutorial-card link="./create-pdf-document-c-add-bates-numbering-guide/" title="Tạo tài liệu PDF C# – Hướng dẫn thêm số Bates" imgSrc="./create-pdf-document-c-add-bates-numbering-guide/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="Cách tạo client OpenAI và tạo bản tóm tắt PDF bằng C#" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
-
 ## Tài nguyên bổ sung
 
 - [Aspose.PDF cho Tài liệu Net](https://docs.aspose.com/pdf/net/)
@@ -126,11 +114,3 @@ Hướng dẫn chi tiết cách thêm một trang trống và vẽ hình chữ n
 Hướng dẫn chi tiết cách tạo tài liệu PDF trong bộ nhớ bằng C# và Aspose.PDF.
 ### [Tạo tài liệu PDF với Aspose.PDF – Hướng dẫn đầy đủ C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Hướng dẫn chi tiết cách tạo tài liệu PDF bằng Aspose.PDF trong C#, bao gồm thêm trang, hình dạng và lưu tệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFハイパーリンクの宛先を取得する
-
 
 ## 導入
 
@@ -93,11 +86,3 @@ PDF ドキュメント内のリンク注釈とそれに関連付けられたア�
 ### Aspose.PDF for Java に関する詳細なドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaの詳細なドキュメントは以下から参照できます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: PDF aláírás kinyerési útmutató – Hogyan listázzuk a PDF aláír�
 url: /hu/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf aláírás kinyerési útmutató – PDF aláírások listázása az Aspose.PDF segítségével
 
 Valaha szükséged volt egy **pdf signature extraction tutorial**-ra, mert egy ügyfél elküldött egy aláírt szerződést, és nem voltál biztos benne, mely mezőket használták? Nem vagy egyedül. Sok projektben a fejlesztők első kérdése: „Hogyan listázhatom ki a PDF aláírásokat és ellenőrizhetem őket a fájl megnyitása nélkül?”  
@@ -222,8 +218,3 @@ Miután már felsorolhatod az aláírásokat, tovább léphetsz az egyes aláír
 Nyugodtan kísérletezz – cseréld le a konzolkimenetet JSON payloadra, ha webszolgáltatást építesz, vagy integráld a kódot egy Azure Function-be az igény szerinti feldolgozáshoz. A lehetőségek olyan nyitottak, mint maguk a PDF specifikációk.
 
 További kérdéseid vannak a digitális aláírásokkal, PDF manipulációval vagy az Aspose egyéb funkcióival kapcsolatban? Hagyj megjegyzést alább, vagy nézd meg a következő útmutatónkat a **PDF aláírások .NET-ben történő ellenőrzéséről**. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

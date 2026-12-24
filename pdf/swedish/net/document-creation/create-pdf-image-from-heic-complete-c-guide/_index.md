@@ -50,10 +50,6 @@ title: Skapa PDF-bild från HEIC – Komplett C#-guide
 url: /sv/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF‑bild från HEIC – Komplett C#‑guide
 
 Har du någonsin undrat hur man **skapar PDF‑bild** från en HEIC‑fil utan att rycka ur håret? Du är inte ensam. I många mobil‑först‑appar levererar kameran HEIC, men äldre system fortfarande behöver en gammal PDF. Den här handledningen visar exakt hur man **konverterar HEIC till PDF**, lägger till bilden på en ny PDF‑sida och slutligen **genererar PDF från bild** med Aspose.Pdf.
@@ -281,8 +277,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

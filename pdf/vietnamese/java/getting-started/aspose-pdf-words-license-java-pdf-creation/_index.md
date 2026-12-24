@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ giấy phép Aspose.PDF và Aspose.Words để tạo PDF trong Java
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ Hãy tận dụng những công cụ này để nâng cao ứng dụng Java củ
 - **Diễn đàn hỗ trợ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này nhằm mục đích cung cấp cho bạn các kỹ năng cần thiết để sử dụng hiệu quả Aspose.PDF và Aspose.Words trong các dự án Java của bạn, nâng cao khả năng xử lý tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tiêu đề hình ảnh vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước toàn diện
 ## Giới thiệu
 Việc định dạng và xây dựng thương hiệu cho tài liệu PDF có thể là một thách thức, đặc biệt là khi bạn cần thêm tiêu đề hình ảnh như logo công ty hoặc tiêu đề trên mỗi trang. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.PDF cho .NET để thêm tiêu đề hình ảnh vào PDF của bạn một cách hiệu quả.
@@ -122,11 +115,3 @@ A5: Có bản dùng thử miễn phí. Hãy cân nhắc mua giấy phép để s
 - **Dùng thử miễn phí:** [Dùng thử Aspose.PDF miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

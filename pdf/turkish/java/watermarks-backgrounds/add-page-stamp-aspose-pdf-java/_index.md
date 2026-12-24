@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF'lere Sayfa Damgası Nasıl Eklenir
 
 ## PDF Belgelerinize Kolayca Sayfa Damgaları Ekleyin
@@ -177,11 +172,3 @@ Daha fazla bilgi ve araçlar için şuraya bakın:
 - Ücretsiz Deneme: [Buradan Başlayın](https://releases.aspose.com/pdf/java/)
 - Geçici Lisans: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - Destek Forumu: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

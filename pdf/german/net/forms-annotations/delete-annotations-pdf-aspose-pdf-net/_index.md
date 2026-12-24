@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie bestimmte Anmerkungen in einer PDF-Datei mit Aspose.PDF für .NET
 
 ## Einführung
@@ -149,11 +142,3 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Techniken noch heute in Ih
 - **Kaufen**: Kaufen Sie eine Lizenz bei [Aspose-Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: Probieren Sie Aspose.PDF mit Testversionen aus oder fordern Sie temporäre Lizenzen an.
 - **Unterstützung**: Treten Sie der Community bei und erhalten Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memindahkan Kolom Formulir PDF di .NET Menggunakan Aspose.PDF: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -189,12 +182,3 @@ Untuk informasi lebih lanjut dan bantuan lebih lanjut:
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan menguasai keterampilan ini, Anda akan siap menangani tugas manipulasi PDF dengan mudah. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

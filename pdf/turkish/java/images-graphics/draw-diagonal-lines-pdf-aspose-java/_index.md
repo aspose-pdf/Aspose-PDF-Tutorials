@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile PDF Sayfası Boyunca Çapraz Çizgiler Nasıl Çizilir
 
 ## giriiş
@@ -176,11 +171,3 @@ Tüm sayfayı kaplayan çapraz çizgilerle PDF belgeleri oluşturmak için Aspos
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Yayın Merkezi](https://releases.aspose.com/pdf/java/).
 - **Satın Alma ve Deneme**: Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) lisanslar ve denemeler için.
 - **Destek**Tartışmalara katılın veya yardım isteyin [Aspose Forumları](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eliminare pagine da un PDF utilizzando Aspose.PDF .NET: una guida completa
 
 ## Introduzione
@@ -145,11 +138,3 @@ Pronti a fare il passo successivo? Approfondite la nostra conoscenza esplorando 
 - **Prova gratuita**: Inizia con una versione di prova per scopi di test da [questo collegamento](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Richiedi l'accesso esteso senza costi [Qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Partecipa alla discussione sul nostro [Forum Aspose](https://forum.aspose.com/c/pdf/10) per ottenere aiuto e condividere conoscenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

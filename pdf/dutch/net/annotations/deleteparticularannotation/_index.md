@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een bepaalde annotatie in een PDF-bestand verwijderen
 
 ## Invoering
@@ -101,12 +95,3 @@ U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor h
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.PDF verkrijgen?
 U kunt een tijdelijke vergunning aanvragen via de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

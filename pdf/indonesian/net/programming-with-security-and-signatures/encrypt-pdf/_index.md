@@ -70,23 +70,11 @@ og_description: Amankan PDF Anda dengan menambahkan password pengguna dan pemili
 og_image_alt: Panduan yang menunjukkan cara mengenkripsi PDF dengan password pengguna dan pemilik menggunakan AES‑256 di Aspose.PDF untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi PDF dengan Password Pengguna dan Pemilik Menggunakan Aspose.PDF untuk .NET
 Tutorial ini memandu Anda memuat PDF yang sudah ada dengan Aspose.PDF, menerapkan pembatasan izin, dan mengamankan dokumen dengan mengenkripsinya menggunakan password pengguna (klien) dan password pemilik (admin) dengan algoritma AES‑256, sebelum menyimpan file yang dilindungi.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -124,12 +112,3 @@ A: Password pengguna (`clientPwd`) diperlukan untuk membuka PDF dan menegakkan i
 
 **Q: Apa yang terjadi jika saya menetapkan string yang sama untuk password klien dan admin?**  
 A: PDF tetap akan dienkripsi, tetapi perbedaan antara hak istimewa pengguna dan pemilik menghilang; siapa pun yang mengetahui password tunggal tersebut mendapatkan akses penuh, sehingga pengaturan izin menjadi tidak relevan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

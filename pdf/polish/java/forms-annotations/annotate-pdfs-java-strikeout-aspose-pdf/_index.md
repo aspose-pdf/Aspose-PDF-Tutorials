@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak adnotować pliki PDF w Javie za pomocą przekreślonych adnotacji przy użyciu Aspose.PDF
 
 Odkryj pełny potencjał manipulacji PDF za pomocą Aspose.PDF dla Java, ucząc się, jak adnotować i zapisywać pliki PDF za pomocą przekreślonych adnotacji. Ten kompleksowy przewodnik przeprowadzi Cię przez inicjowanie dokumentu, wyszukiwanie fragmentów tekstu, tworzenie adnotacji i zapisywanie adnotowanego dokumentu.
@@ -193,11 +188,3 @@ Możesz dodać go za pomocą zależności Maven lub Gradle, jak pokazano w tym s
 
 **2. Czy mogę dodawać adnotacje do plików PDF inne niż za pomocą przekreśleń, korzystając z Aspose.PDF dla Java?**
 Tak, możesz tworzyć różne adnotacje, takie jak wyróżnienia, podkreślenia i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

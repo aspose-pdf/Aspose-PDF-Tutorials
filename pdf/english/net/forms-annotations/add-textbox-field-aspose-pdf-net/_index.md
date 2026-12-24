@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a TextBox Field Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -173,12 +166,3 @@ Ready to try it out? Dive into the Aspose.PDF documentation for advanced feature
 - **Free Trial and Temporary License:** Start with free trials or request a temporary license through [Aspose Free Trial](https://releases.aspose.com/pdf/net/)
 
 Embark on mastering PDF manipulation with Aspose.PDF for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

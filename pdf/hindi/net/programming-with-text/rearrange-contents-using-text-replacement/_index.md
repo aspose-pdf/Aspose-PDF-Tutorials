@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट प्रतिस्थापन का उपयोग करके सामग्री को पुनर्व्यवस्थित करें
 
 ## परिचय
@@ -138,11 +132,3 @@ Aspose.PDF छवियों में हेरफेर करने के �
 
 ### मैं Aspose.PDF के लिए समर्थन कैसे प्राप्त करूं?
 आप उनकी वेबसाइट पर सहायता पा सकते हैं [सहयता मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

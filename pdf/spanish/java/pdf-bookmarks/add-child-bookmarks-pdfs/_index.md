@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar marcadores infantiles a archivos PDF
-
 
 ## Introducción a la función de añadir marcadores secundarios a archivos PDF
 
@@ -199,11 +192,3 @@ Además de las acciones "Ir a", puede agregar acciones como acciones "URI" para 
 ### ¿Es Aspose.PDF para Java adecuado para proyectos comerciales?
 
 Sí, Aspose.PDF para Java es adecuado tanto para proyectos personales como comerciales y ofrece una amplia gama de funciones para la manipulación y generación de PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

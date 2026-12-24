@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bảng vào Tài liệu PDF hiện có bằng Java
-
 
 ## Giới thiệu về Thêm Bảng vào Tài liệu PDF Hiện có bằng Java
 
@@ -144,11 +137,3 @@ Bạn có thể tùy chỉnh đường viền ô bằng cách điều chỉnh `B
 ### Tôi có thể trích xuất dữ liệu từ các bảng hiện có trong tài liệu PDF không?
 
 Có, bạn có thể trích xuất dữ liệu từ các bảng hiện có trong tài liệu PDF bằng Aspose.PDF cho Java. Tham khảo tài liệu để biết phương pháp trích xuất và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

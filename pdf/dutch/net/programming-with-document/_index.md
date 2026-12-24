@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met Document
 
 De bron bevat tutorials over de programmeerfunctie met documentfunctionaliteit van de Aspose.PDF voor .NET-bibliotheek. Het is een gedetailleerde handleiding die uitlegt hoe u programmatisch PDF-documenten kunt maken en bewerken met behulp van de Aspose.PDF voor .NET-bibliotheek. De tutorials behandelen een breed scala aan onderwerpen, waaronder het toevoegen van tekst, afbeeldingen, tabellen en grafieken aan PDF-documenten, het werken met bladwijzers, koppelingen en annotaties, het toevoegen van beveiliging en digitale handtekeningen aan documenten en het optimaliseren van de grootte en kwaliteit van PDF-documenten. De tutorials zijn een onmisbare bron voor ontwikkelaars die programmatisch met PDF-documenten willen werken met behulp van de Aspose.PDF voor .NET-bibliotheek.
@@ -63,10 +57,3 @@ De bron bevat tutorials over de programmeerfunctie met documentfunctionaliteit v
 | [Hoe een Word-document te lezen en een specifieke pagina uit Word te extraheren – C#-handleiding](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Leer hoe u met Aspose.Words voor .NET een Word-document leest en een specifieke pagina extraheert met C#. |
 | [Leeg PDF-woordenboek maken met Aspose.PDF in C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Leer hoe u een leeg PDF-woordenboek maakt met Aspose.PDF in C#. |
 | [Leeg PDF-woordenboek maken en PDF-resources bewerken met Aspose.PDF in C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Leer hoe u een leeg PDF-woordenboek maakt en PDF-resources bewerkt met Aspose.PDF voor .NET in C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

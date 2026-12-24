@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PDF 頁面進行編程
 
 Aspose.PDF for .NET 的「使用 PDF 頁面進行編程」文件提供了逐步教程，幫助您掌握 PDF 文件中頁面的操作和管理。您將學習如何新增、刪除、擷取和重新排列頁面，以及如何配置頁面屬性，例如大小、方向和邊距。這些教學將引導您完成實際範例，並為您提供在 .NET 應用程式中有效處理 PDF 頁面的知識。
@@ -19,18 +13,6 @@ Aspose.PDF for .NET 的「使用 PDF 頁面進行編程」文件提供了逐步�
 教程包括逐步說明、詳細的程式碼範例和清晰的解釋，以使其易於理解。無論您是初學者還是經驗豐富的開發人員，這些資源都將幫助您掌握 Aspose.PDF for .NET 提供的 PDF 頁面操作功能，為您的應用程式開發專案開闢新的可能性。
 
 ## 教學
-
-{{< tutorial-card link="./rotate-pdf-page/" title="使用 Aspose.PDF for .NET 將單一 PDF 頁面旋轉 180 度。" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="使用 Aspose.Pdf for .NET 在第十頁之後分割 PDF" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="使用 Aspose.Pdf for .NET 旋轉每頁 PDF 180°" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="使用 Aspose.Pdf for .NET 逐頁比較 PDF 頁面" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="使用 Aspose.PDF for .NET 比較頁面尺寸不同的 PDF" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="使用 Aspose.PDF 在 C# 中編輯 PDF 頁面資源" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 |標題 |描述 |
 | --- | --- | 
@@ -58,12 +40,3 @@ Aspose.PDF for .NET 的「使用 PDF 頁面進行編程」文件提供了逐步�
 | [在 C# 中添加 Bates 編號 – 完整逐步指南](./add-bates-numbering-in-c-step-by-step-guide/) |使用 Aspose.PDF for .NET 在 C# 中添加 Bates 編號的完整逐步指南，簡單易於實作。 |  
 | [使用 Aspose.Pdf 複製 PDF 頁面 – 完整指南](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) |使用 Aspose.PDF for .NET 複製 PDF 頁面的完整逐步指南，簡單易於實作。 |  
 | [使用 Aspose 為 PDF 添加 Bates 編號 – 完整逐步指南](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) |使用 Aspose.PDF for .NET 為 PDF 添加 Bates 編號的完整逐步指南，簡單易於實作。 |  
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

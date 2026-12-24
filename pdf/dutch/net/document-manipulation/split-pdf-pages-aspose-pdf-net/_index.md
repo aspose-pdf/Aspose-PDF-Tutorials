@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-pagina's splitsen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -195,11 +188,3 @@ A5: Hoewel het programma krachtig is, moet u rekening houden met het licentiemod
 - **Ondersteuningsforum:** [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Nu u over de kennis en tools beschikt, kunt u deze oplossing in uw projecten implementeren. Ontdek meer over Aspose.PDF voor .NET en benut het volledige potentieel ervan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何在 PDF 中讀取簽署 – 完整 C# 指南
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中讀取簽名 – 完整 C# 指南
 
 是否曾需要從 PDF 檔案 **讀取簽名**，卻不知從何開始？你並非唯一遇到這種情況的人——開發者在嘗試提取數位簽章資訊以進行驗證或稽核時，常常卡住。好消息是，只要幾行 C# 程式碼，就能取得已簽署文件中嵌入的每個簽名名稱，並即時看到它的運作方式。
@@ -223,8 +219,3 @@ A: 不是。其他選擇包括 iText 7、PDFSharp 與 Syncfusion。API 雖不�
 準備好進一步了嗎？試著抽取實際的憑證位元組、在 UI 中嵌入簽署者名稱，或將驗證結果輸入自動化工作流程。相同的模式可擴展——只需將主控台輸出換成你的應用程式所需的任何目的地。
 
 祝開發順利，願你的 PDF 永遠安全簽署！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Drehen Sie PDF-Seiten ins Querformat mit Aspose.PDF für Java: Eine umfassende Anleitung
 
 ## Einführung
@@ -158,11 +153,3 @@ A: Ja. Es ist eine kostenlose Testversion verfügbar. Für den vollständigen Zu
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieser Leitfaden hat Ihnen den Einstieg in Aspose.PDF für Java erleichtert. Bei Fragen können Sie sich gerne über die oben aufgeführten Support-Kanäle an uns wenden. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

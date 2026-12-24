@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder de document-openactie uit een PDF-bestand met behulp van Java
-
 
 ## Inleiding tot het verwijderen van de document-openactie uit een PDF-bestand met behulp van Java
 
@@ -115,11 +108,3 @@ Nee, er zijn andere bibliotheken en tools beschikbaar voor het werken met PDF's 
 ### Waar kan ik meer informatie vinden over Aspose.PDF voor Java?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.PDF voor Java vindt u op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

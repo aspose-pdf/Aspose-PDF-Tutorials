@@ -51,11 +51,6 @@ url: /th/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มสารบัญใน PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือสำหรับนักพัฒนา
 
 ## บทนำ
@@ -223,17 +218,8 @@ import com.aspose.pdf.Heading;
 import com.aspose.pdf.TextSegment;
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างบุ๊กมาร์ก PDF และจัดการการนำทางด้วย Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [สร้างบุ๊กมาร์ก PDF ด้วย Aspose.PDF สำหรับ Java - เปิด, บันทึก & เพิ่มบุ๊กมาร์ก](/pdf/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/)
 - [วิธีอัปเดตบุ๊กมาร์ก PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

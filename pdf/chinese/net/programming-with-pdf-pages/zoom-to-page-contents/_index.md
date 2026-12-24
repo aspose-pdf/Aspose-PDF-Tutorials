@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 缩放至 PDF 文件中的页面内容
 
 ## 介绍
@@ -166,11 +160,3 @@ System.Console.WriteLine("\nZoom to page contents applied successfully.\nFile sa
 
 ### 我可以在哪里获得 Aspose 产品的支持？
 可以通过 Aspose 论坛获得支持 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

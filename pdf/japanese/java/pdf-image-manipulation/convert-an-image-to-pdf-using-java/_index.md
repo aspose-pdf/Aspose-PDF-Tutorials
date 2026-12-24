@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用して画像をPDFに変換する
-
 
 ## 導入
 
@@ -99,11 +92,3 @@ Aspose.PDF for Java では、PDF に変換できる画像のサイズに厳密�
 ### 生成された PDF ドキュメントをパスワードで保護できますか?
 
 はい、Aspose.PDF for Java を使用して生成された PDF ドキュメントにパスワード保護を追加できます。PDF ドキュメントにセキュリティ機能を追加する方法については、ライブラリのドキュメントを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

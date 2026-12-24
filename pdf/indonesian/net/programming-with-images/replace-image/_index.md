@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Gambar Dalam File PDF
 
 ## Perkenalan
@@ -146,11 +140,3 @@ Anda perlu memastikan bahwa PDF tidak dilindungi kata sandi atau dienkripsi. Jik
 
 ### Bisakah saya menggunakan Aspose.PDF dengan bahasa lain?
 Aspose.PDF terutama untuk .NET, tetapi ada versi yang tersedia untuk bahasa pemrograman lain juga, seperti Java atau Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

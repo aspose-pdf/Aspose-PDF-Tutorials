@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linienobjekt mit Java zu PDF hinzufügen
-
 
 ## Einführung in das Hinzufügen von Linienobjekten zu PDF mit Java
 
@@ -128,11 +121,3 @@ Ja, Sie können einem PDF-Dokument gekrümmte Linien hinzufügen. Aspose.PDF fü
 ### Wo finde ich weitere Informationen zu Aspose.PDF für Java?
 
 Eine umfassende Dokumentation und Beispiele zu Aspose.PDF für Java finden Sie auf der Dokumentationsseite [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

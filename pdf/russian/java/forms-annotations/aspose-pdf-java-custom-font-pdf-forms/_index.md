@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить пользовательские шрифты в полях формы PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -163,11 +158,3 @@ pdfDocument.save(outputDir);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы будете хорошо подготовлены к настройке ваших PDF-файлов с помощью пользовательских шрифтов и улучшению пользовательского опыта в ваших приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

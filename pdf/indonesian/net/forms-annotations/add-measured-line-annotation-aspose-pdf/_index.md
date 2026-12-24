@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Anotasi Garis Terukur ke PDF dengan Aspose.PDF .NET
 
 ## Perkenalan
@@ -195,11 +188,3 @@ Jelajahi fitur lain yang ditawarkan oleh Aspose.PDF .NET, seperti anotasi teks a
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Kami harap tutorial ini membantu Anda dalam upaya menambahkan anotasi garis terukur ke PDF. Bereksperimenlah dengan berbagai fitur Aspose.PDF .NET untuk membuka lebih banyak potensi bagi dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF منظمة ومُعلَّمة باستخدام Aspose.PDF لـ .NET
 
 في عالمنا الرقمي اليوم، يُعدّ ضمان سهولة الوصول إلى المستندات أمرًا بالغ الأهمية. يرشدك هذا البرنامج التعليمي إلى كيفية إنشاء مستندات PDF مُعَلَّمة ومُنَظَّمة باستخدام Aspose.PDF لـ .NET، مما يُحسّن إمكانية الوصول إلى ملفات PDF وقراءتها.
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **س3: هل يمكنني استخدام Aspose.PDF مجانًا؟**
 نعم، يمكنك البدء باستخدام ترخيص مؤقت لتقييم ميزاته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

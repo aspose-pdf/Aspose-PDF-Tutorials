@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obrócony tekst w pliku PDF za pomocą Java
-
 
 ## Wstęp
 
@@ -122,11 +115,3 @@ Ulepsz swoje dokumenty PDF, z łatwością dodając obrócony tekst dzięki moż
 
 ### 5. Czy istnieją inne biblioteki do pracy z plikami PDF w Javie?
    Tak, kilka bibliotek, takich jak iText i PDFBox, jest dostępnych do manipulacji PDF w Javie. Każda biblioteka ma swoje unikalne cechy i możliwości, więc wybierz tę, która najlepiej odpowiada potrzebom Twojego projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

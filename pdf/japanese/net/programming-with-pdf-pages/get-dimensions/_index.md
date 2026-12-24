@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFのページサイズを取得する
 
 ## 導入
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 これで、ページのサイズが新しい向きに基づいて更新されます。スマートフォンで写真を回転させるのと同じように、幅が高さに、そしてその逆も突然起こります。
 
-
 ## 結論
 
 おめでとうございます！Aspose.PDF for .NET を使用して PDF ページのサイズを取得および変更する方法を学習しました。これで、PDF を読み込み、ページのサイズを確認し、必要に応じてページを回転させることができるはずです。
@@ -127,11 +120,3 @@ PDFにページがない場合は、 `Pages.Add()` このチュートリアル�
 
 ### Aspose.PDF for .NET の詳細情報はどこで入手できますか?
 訪問することができます [ドキュメントはこちら](https://reference.aspose.com/pdf/net/) より詳細な情報と高度な使用例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

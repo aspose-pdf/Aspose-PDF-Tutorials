@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.PDF .NET para PDFs acessíveis: Validar e processar documentos PDF/UA-1
 
 ## Introdução
@@ -185,11 +178,3 @@ Para mais exploração e suporte, considere estes recursos:
 - **Fórum de suporte:** [Suporte da Comunidade Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada para um gerenciamento de PDF acessível e eficiente com o Aspose.PDF para .NET, garantindo a criação de experiências digitais inclusivas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

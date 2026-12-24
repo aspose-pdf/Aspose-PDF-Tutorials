@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер обработки PDF-файлов с помощью Aspose.PDF .NET: полное руководство по автоматизации документооборота
 
 ## Введение
@@ -213,11 +206,3 @@ Aspose.PDF для .NET можно интегрировать во множест
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Не стесняйтесь изучать эти ресурсы и использовать весь потенциал Aspose.PDF для .NET в своих проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

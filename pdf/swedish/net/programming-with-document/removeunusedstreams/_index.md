@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort oanvända strömmar i PDF-fil
 
 ## Introduktion
@@ -27,7 +21,6 @@ Innan vi går in i steg-för-steg-guiden, låt oss gå igenom de viktigaste för
 2. .NET Framework: Se till att du har .NET Framework installerat. Aspose.PDF för .NET fungerar smidigt med olika versioner av .NET.
 3. Grundläggande förståelse för C#: Du bör ha en grundläggande förståelse för C# och objektorienterad programmering för att kunna följa kodavsnitten och förklaringarna.
 4. Tillfällig licens (valfritt): För avancerade funktioner utan begränsningar kan du begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
 
 ## Importera paket
 
@@ -116,11 +109,3 @@ Aspose.PDF för .NET erbjuder en gratis provperiod med begränsad funktionalitet
 
 ### Hur får jag en tillfällig licens?
 Du kan enkelt begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för att testa Aspose.PDFs fulla kapacitet för .NET innan du gör ett köp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

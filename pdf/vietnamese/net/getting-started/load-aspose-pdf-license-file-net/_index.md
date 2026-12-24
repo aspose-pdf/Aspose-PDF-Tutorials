@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải Giấy phép Aspose.PDF từ Tệp trong .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -154,11 +147,3 @@ Bước tiếp theo? Hãy thử nghiệm với các cấu hình khác nhau và t
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này nhằm mục đích trang bị cho bạn kiến thức và kỹ năng cần thiết để quản lý hiệu quả các giấy phép trong ứng dụng .NET của bạn bằng Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

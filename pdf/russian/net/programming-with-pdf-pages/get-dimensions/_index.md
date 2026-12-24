@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить размеры страницы PDF
 
 ## Введение
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Теперь размеры страницы будут обновлены в соответствии с новой ориентацией. Это как поворот фотографии на телефоне — внезапно ширина становится высотой и наоборот.
 
-
 ## Заключение
 
 Поздравляем! Вы успешно научились извлекать и изменять размеры страницы PDF с помощью Aspose.PDF для .NET. К настоящему моменту вы должны уметь загружать PDF, проверять размеры страницы и даже поворачивать страницу, если это необходимо.
@@ -127,11 +120,3 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 ### Где я могу найти более подробную информацию об Aspose.PDF для .NET?
 Вы можете посетить [документация здесь](https://reference.aspose.com/pdf/net/) для получения более подробной информации и расширенных вариантов использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

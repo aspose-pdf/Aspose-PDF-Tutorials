@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по формам и аннотациям PDF для Aspose.PDF Java
 
 Освойте интерактивные функции PDF с нашими всеобъемлющими руководствами по формам и аннотациям Aspose.PDF для разработчиков Java. Эти практические руководства покажут вам, как создавать и заполнять формы PDF, внедрять функциональность AcroForms и XFA, добавлять и управлять аннотациями, комментариями и элементами разметки. Каждое руководство содержит подробные примеры кода Java для создания интерактивных документов PDF, которые поддерживают пользовательский ввод, совместную работу и динамическую презентацию контента.
@@ -83,11 +78,3 @@
 - [Загрузить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

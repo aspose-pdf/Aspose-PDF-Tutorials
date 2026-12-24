@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматически подогнать под размер окна
 
 ## Введение
@@ -166,11 +160,3 @@ The `doc.Save()` Метод сохраняет PDF в указанном кат�
 
 ### Можно ли экспортировать эту таблицу в форматы, отличные от PDF?  
 Конечно! Aspose.PDF поддерживает экспорт в различные форматы, такие как HTML, DOCX и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить вращающийся водяной знак изображения в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -175,12 +168,3 @@ stamper.Close();
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы будете хорошо подготовлены к внедрению вращающихся водяных знаков в ваши PDF-файлы с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

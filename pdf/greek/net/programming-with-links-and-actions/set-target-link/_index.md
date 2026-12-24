@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός συνδέσμου προορισμού σε αρχείο PDF
 
 ## Εισαγωγή
@@ -164,11 +158,3 @@ catch (Exception ex)
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα ή υποστήριξη για το Aspose.PDF;
 Μπορείτε να βρείτε εκτενή τεκμηρίωση και υποστήριξη από την κοινότητα στο [Σελίδα τεκμηρίωσης PDF του Aspose](https://reference.aspose.com/pdf/net/) και το [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

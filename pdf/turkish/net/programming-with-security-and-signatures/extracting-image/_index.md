@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Çıkarma
 
 ## giriiş
@@ -142,11 +136,3 @@ Evet, kodu birden fazla alanda döngü oluşturacak ve tüm resimleri çıkaraca
 
 ### Aspose.PDF için daha fazla kaynağı nerede bulabilirim?  
 Kontrol edebilirsiniz [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) Daha fazla kaynak ve örnek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cambiar el idioma de la firma de un PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -186,11 +179,3 @@ A5: Aspose.PDF es compatible con varias versiones de .NET. Verificar [Documentac
 - **Documentación**: [Documentación oficial](https://reference.aspose.com/pdf/net/)
 - **Descargar**: [Últimos lanzamientos](https://releases.aspose.com/pdf/net/)
 - **Compra**: [Comprar una licencia](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

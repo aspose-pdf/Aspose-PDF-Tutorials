@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texto no cabeçalho do arquivo PDF
 
 ## Introdução
@@ -150,11 +144,3 @@ Você pode segmentar páginas específicas usando condições em seu loop sobre 
 
 ### Onde posso encontrar mais exemplos e tutoriais?
 O [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) tem muitos exemplos e tutoriais para ajudar você a se aprofundar mais!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

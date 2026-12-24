@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवि जोड़ें
 
 ## परिचय
@@ -181,11 +175,3 @@ The `Save` विधि का उपयोग पीडीएफ दस्त�
 
 ### क्या Aspose.PDF एकाधिक पृष्ठों पर बड़ी मात्रा में छवियां जोड़ने की अनुमति देता है?  
 हां, आप एक ही दृष्टिकोण का उपयोग करके दस्तावेज़ के पृष्ठों को लूप कर सकते हैं और एकाधिक पृष्ठों में छवियां जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

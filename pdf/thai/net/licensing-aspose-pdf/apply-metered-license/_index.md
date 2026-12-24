@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดค่าคีย์ใบอนุญาตแบบมิเตอร์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### ฉันสามารถสลับระหว่างประเภทใบอนุญาตที่แตกต่างกันใน Aspose.PDF ได้หรือไม่  
 ใช่ Aspose.PDF ช่วยให้คุณสลับระหว่างประเภทใบอนุญาตที่แตกต่างกัน (เช่น ปกติและแบบคิดค่าบริการ) โดยการกำหนดค่าคีย์ใบอนุญาตที่เหมาะสมในแอปพลิเคชันของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ta bort en sida från PDF med Aspose.PDF för Java
 
 ## Introduktion
@@ -148,11 +143,3 @@ Utforska ytterligare funktioner som att sammanfoga, dela eller kryptera PDF-file
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Fördjupa dig i PDF-manipulation med Aspose.PDF och förbättra dina applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

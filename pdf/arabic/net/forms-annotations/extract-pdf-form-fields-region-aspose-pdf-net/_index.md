@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج حقول نموذج PDF من منطقة محددة باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -166,12 +159,3 @@ foreach (Field field in fields)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF وقم بتبسيط مهام معالجة ملفات PDF الخاصة بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

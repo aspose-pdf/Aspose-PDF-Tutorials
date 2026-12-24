@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bookmark di Dokumen PDF
-
 
 ## Perkenalan
 
@@ -107,11 +100,3 @@ Ya, Anda dapat membuat bookmark yang menautkan ke bagian tertentu dalam suatu ha
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh?
 
 Anda dapat mengakses dokumentasi yang komprehensif dan berbagai contoh di situs dokumentasi Aspose [Di Sini](https://reference.aspose.com/pdf/java/)Ini adalah sumber daya yang berharga untuk menguasai Aspose.PDF untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

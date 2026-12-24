@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collega flussi duplicati
 
 ## Introduzione
@@ -129,11 +123,3 @@ flussi duplicati sono flussi di dati identici all'interno di un file PDF. Colleg
 
 ### Dove posso trovare ulteriore documentazione?
 È possibile trovare una documentazione completa su Aspose.PDF per .NET [Qui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

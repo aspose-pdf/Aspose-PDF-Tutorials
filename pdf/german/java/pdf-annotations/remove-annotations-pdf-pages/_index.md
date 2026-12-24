@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen von Anmerkungen aus PDF-Seiten
-
 
 ## Einführung in Aspose.PDF für Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Ersetzen `"example.pdf"` mit dem Pfad zu Ihrer PDF-Datei.
-
 
 ## Identifizieren und Zugreifen auf Anmerkungen
 
@@ -95,11 +87,3 @@ Ja, Aspose.PDF für Java unterstützt die Arbeit mit verschlüsselten PDFs und b
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.PDF für Java?
 
 Sie können ausführliche Dokumentationen und Beispiele auf der Dokumentationsseite von Aspose.PDF für Java erkunden: [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

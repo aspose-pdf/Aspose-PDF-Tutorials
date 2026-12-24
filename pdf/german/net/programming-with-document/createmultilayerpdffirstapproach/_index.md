@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie zuerst eine mehrschichtige PDF-Datei.
 
 ## Einführung
@@ -160,11 +154,3 @@ Sie können gängige Bildformate wie PNG, JPEG, BMP und GIF verwenden.
 
 ### Gibt es eine Möglichkeit, vor dem Speichern eine Vorschau der PDF-Datei anzuzeigen?  
 Aspose.PDF selbst bietet keine Vorschaufunktion, aber Sie können die gespeicherte Datei in jedem PDF-Viewer öffnen, um die Ausgabe zu überprüfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

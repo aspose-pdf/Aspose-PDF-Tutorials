@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận kích thước SVG
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose](https
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?
 Bạn có thể yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) từ trang web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

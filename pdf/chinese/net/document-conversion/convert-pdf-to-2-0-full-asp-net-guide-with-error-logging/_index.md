@@ -53,10 +53,6 @@ title: 将 PDF 转换为 2.0 – 完整 ASP.NET 指南与错误日志记录
 url: /zh/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PDF 转换为 2.0 – 完整的 ASP.NET 教程
 
 是否曾经想过 **如何将 PDF** 文件转换为最新的 PDF 2.0 标准而不失真？如果你在 ASP.NET 应用中处理文档，这里有答案。在本指南中，我们将演示如何将 PDF 转换为 2.0，然后提升至 PDF/A‑4 合规性，将任何转换过程中的问题记录到 XML 日志中，最后 **保存 PDF 文档** 到磁盘——全部使用 Aspose.Pdf。
@@ -255,8 +251,3 @@ A: 将 `PdfProcessor` 注入为服务，在动作方法中调用 `ConvertAndSave
 - [如何使用 Aspose.PDF for .NET 将 PDF 转换为 XML：分步指南](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET 将 PDF 页面转换为图像（分步指南）](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET 将 PDF 转换为 TIFF：分步指南](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용한 .NET PDF 조작 마스터하기: 테이블 로드 및 제거
 
 오늘날의 디지털 시대에 PDF 문서를 효율적으로 관리하는 것은 기업과 개인 모두에게 매우 중요합니다. 송장, 보고서, 계약서 등 어떤 문서를 다루든 PDF는 데이터 관리의 필수 요소입니다. 하지만 적절한 도구 없이는 PDF에서 표와 같은 특정 요소를 추출하거나 제거하는 것이 어려울 수 있습니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 기존 PDF 문서를 로드하고, 표를 식별 및 제거하고, 수정된 파일을 원활하게 저장하는 방법을 안내합니다.
@@ -223,11 +216,3 @@ A5: 무료 체험판은 기능이나 문서 크기에 제한이 있을 수 있�
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 지침을 따르면 Aspose.PDF for .NET을 사용하여 복잡한 PDF 조작 작업을 자신감 있고 효율적으로 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

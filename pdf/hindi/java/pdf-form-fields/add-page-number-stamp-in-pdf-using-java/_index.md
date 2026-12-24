@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में पेज नंबर स्टाम्प जोड़ें
-
 
 ## जावा का उपयोग करके पीडीएफ में पेज नंबर स्टैम्प जोड़ने का परिचय
 
@@ -111,11 +104,3 @@ public class AddPageNumberStamp {
 ### क्या Aspose.PDF for Java विभिन्न PDF संस्करणों के साथ संगत है?
 
 बिल्कुल! Java के लिए Aspose.PDF विभिन्न PDF संस्करणों का समर्थन करता है, जो उनके PDF संस्करण की परवाह किए बिना, दस्तावेजों की एक विस्तृत श्रृंखला के साथ संगतता सुनिश्चित करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

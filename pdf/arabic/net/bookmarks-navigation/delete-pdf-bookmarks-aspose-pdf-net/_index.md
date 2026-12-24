@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حذف إشارات مرجعية في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -187,12 +180,3 @@ namespace YourNamespace
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلة إدارة ملفات PDF الخاصة بك باستخدام Aspose.PDF لـ .NET وقم بتبسيط سير عمل المستندات لديك بشكل لم يسبق له مثيل!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

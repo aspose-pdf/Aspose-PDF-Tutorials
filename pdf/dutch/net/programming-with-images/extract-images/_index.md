@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen uit een PDF-bestand extraheren
 
 ## Invoering
@@ -135,11 +129,3 @@ Ja, zolang u het juiste wachtwoord invoert, kan Aspose.PDF voor .NET versleuteld
 
 ### Hoe kan ik Aspose.PDF voor .NET installeren?
 Je kunt het downloaden van de [Aspose.PDF voor .NET-pagina](https://releases.aspose.com/pdf/net/) of installeer het via NuGet in Visual Studio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

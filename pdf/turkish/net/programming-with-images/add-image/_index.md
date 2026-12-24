@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Resim Ekle
 
 ## giriiş
@@ -181,11 +175,3 @@ Evet, dosya yolunu sağlayarak veya akışları kullanarak görüntüleri dinami
 
 ### Aspose.PDF birden fazla sayfaya toplu olarak resim eklenmesine izin veriyor mu?  
 Evet, aynı yaklaşımı kullanarak bir belgedeki sayfalar arasında dolaşabilir ve birden fazla sayfaya resim ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

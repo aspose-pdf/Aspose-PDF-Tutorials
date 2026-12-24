@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la propiedad de llamada en un archivo PDF
 
 ## Introducción
@@ -160,11 +154,3 @@ Sí, Aspose.PDF admite varios tipos de anotaciones, incluidos resaltados, sellos
 ### ¿El contenido de texto enriquecido está limitado a HTML?
 
 El `RichText` La propiedad admite un subconjunto de HTML, lo que le permite incluir texto con estilo y formato básico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

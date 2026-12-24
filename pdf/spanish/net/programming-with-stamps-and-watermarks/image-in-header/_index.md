@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagen en el encabezado
 
 ## Introducción
@@ -153,11 +147,3 @@ No, es una biblioteca de pago. Sin embargo, puedes obtener una [prueba gratuita]
 
 ### ¿Cómo inserto texto junto con la imagen en el encabezado?
 Puedes utilizar el `TextStamp` clase en conjunto con `ImageStamp` para insertar texto e imágenes en el encabezado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

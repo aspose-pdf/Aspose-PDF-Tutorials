@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 PDF 檔案中的特定註釋
 
 ## 介紹
@@ -126,11 +120,3 @@ Aspose.PDF for .NET 提供免費試用版，您可以下載 [這裡](https://rel
 
 ### 檢索註釋後我可以編輯其屬性嗎？  
 絕對地！獲得註釋後，您可以修改其屬性，例如 `Title`， `Subject`， 和 `Contents` 再次儲存文件之前。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

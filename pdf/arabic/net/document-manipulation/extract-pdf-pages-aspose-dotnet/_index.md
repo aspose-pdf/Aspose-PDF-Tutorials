@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج صفحات محددة من ملف PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -186,11 +179,3 @@ pdfEditor.Extract(inputFile, 1, 3, outputFile);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا الدليل مفيدًا لك. استمتع بالبرمجة، واستكشاف الميزات القوية لبرنامج Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

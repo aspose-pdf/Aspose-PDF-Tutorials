@@ -25,11 +25,6 @@ title: Verifica della firma digitale PDF in C# – Guida completa
 url: /it/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifica della firma digitale PDF in C# – Guida completa
 
 Hai mai avuto bisogno di **verificare la firma digitale PDF** ma non sapevi da dove cominciare? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono confermare se un PDF firmato è ancora affidabile, soprattutto quando il documento viaggia attraverso più sistemi.  
@@ -273,8 +268,3 @@ Buon coding, e che tutti i tuoi PDF rimangano affidabili!
 ---
 
 ![Diagramma di verifica della firma digitale PDF](verify-pdf-signature.png "Verifica della firma digitale PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

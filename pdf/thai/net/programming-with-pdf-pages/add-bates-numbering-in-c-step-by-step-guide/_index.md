@@ -22,10 +22,6 @@ title: เพิ่มการใส่หมายเลข Bates ใน C# �
 url: /th/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Bates Numbering ใน C# – คู่มือแบบขั้นตอน
 
 เคยสงสัยไหมว่าจะแทรก **add bates numbering** ลงในเอกสาร Word อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียวที่คิดแบบนี้ ในหลายโครงการด้านกฎหมายหรือการปฏิบัติตามข้อกำหนด ทุกหน้าต้องมีตัวระบุที่ไม่ซ้ำกันและการทำด้วยมือเป็นเรื่องอันตราย  
@@ -183,8 +179,3 @@ A: แน่นอน. หลังจากเพิ่มหมายเลข
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองผสานสิ่งนี้กับตัวประมวลผลแบบแบชที่วนลูปผ่านโฟลเดอร์ของไฟล์, หรือสำรวจ **add custom page numbers** ในส่วนหัว/ส่วนท้ายเพื่อให้ดูเป็นมืออาชีพยิ่งขึ้น. อย่างไรก็ตาม คุณมีพื้นฐานที่มั่นคงสำหรับงานเทคโนโลยีกฎหมายหรือการอัตโนมัติด้านการปฏิบัติตามใด ๆ.
 
 มีคำถามหรือกรณีการใช้งานที่น่าสนใจ? ฝากคอมเมนต์ด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือฉบับสมบูรณ์: ปรับขนาดไฟล์ PDF ให้เหมาะสมโดยใช้ Aspose.PDF .NET เพื่อการแชร์และจัดเก็บข้อมูลที่เร็วขึ้น
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ optimizationOptions.ImageCompressionOptions.ImageQuality = 10;      // คุณ
 - **ทดลองใช้งานฟรี**- [เริ่มต้นใช้งาน Aspose.PDF รุ่นทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

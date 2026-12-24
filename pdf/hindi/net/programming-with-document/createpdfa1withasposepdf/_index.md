@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Pdf के साथ PDF A1 बनाएं
 
 ## परिचय
@@ -134,11 +128,3 @@ pdf1.Save(dataDir + "CreatePdfA1_out.pdf");
 
 ### PDF/A-1 का उपयोग करने के क्या लाभ हैं?  
 पीडीएफ/ए-1 दस्तावेज़ की अखंडता सुनिश्चित करता है, संग्रह के लिए व्यापक रूप से स्वीकार्य है, और यह सुनिश्चित करता है कि आपके दस्तावेज़ भविष्य में भी सुलभ रहें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

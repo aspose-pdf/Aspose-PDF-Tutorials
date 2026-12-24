@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tampon de numéro de page dans un PDF à l'aide de Java
-
 
 ## Introduction à l'ajout d'un tampon de numéro de page dans un PDF à l'aide de Java
 
@@ -111,11 +104,3 @@ Oui, Aspose.PDF pour Java permet une personnalisation complète du numéro de pa
 ### Aspose.PDF pour Java est-il compatible avec différentes versions PDF ?
 
 Absolument ! Aspose.PDF pour Java prend en charge plusieurs versions PDF, garantissant ainsi la compatibilité avec une large gamme de documents, quelle que soit leur version.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: PDF の余白の設定とヘッダー/フッターのカスタマイズ
 
 ## 導入
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### 結論
 このガイドでは、Aspose.PDF for .NET を使用して、PDF のページ余白の設定、ヘッダー/フッターの追加、表のカスタマイズを行う方法について詳しく説明します。これらの手順に従うことで、ドキュメントのレイアウトを強化し、PDF コンテンツの見栄えを向上させることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

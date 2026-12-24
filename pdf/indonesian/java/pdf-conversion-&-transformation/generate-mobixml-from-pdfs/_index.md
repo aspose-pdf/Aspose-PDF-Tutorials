@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan MobiXML dari PDF
-
 
 ## Perkenalan
 
@@ -80,11 +73,3 @@ MobiXML memiliki keterbatasan tertentu dibandingkan dengan format eBook lainnya.
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan sumber daya untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan sumber daya yang komprehensif untuk Aspose.PDF untuk Java di [Referensi API Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

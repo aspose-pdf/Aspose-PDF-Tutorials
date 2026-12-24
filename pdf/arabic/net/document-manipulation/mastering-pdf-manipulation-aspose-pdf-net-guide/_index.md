@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -204,11 +197,3 @@ class DocumentTextExtractor
 - **نسخة تجريبية مجانية:** اختبار الميزات مع نسخة تجريبية مجانية من [قسم التنزيلات](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة:** اطلب ترخيصًا مؤقتًا في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** للحصول على الدعم، توجه إلى [منتدى المجتمع](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

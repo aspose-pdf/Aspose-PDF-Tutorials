@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 边距或填充
 
 ## 介绍
@@ -207,11 +201,3 @@ Aspose 社区通过其 [支持论坛](https://forum。aspose.com/c/pdf/10).
 
 ### 有没有办法获得临时执照？
 当然！为了测试，你可以申请临时驾照 [这里](https://purchase。aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

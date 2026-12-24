@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Girar texto usando párrafo en un archivo PDF
 
 ## Introducción
@@ -180,11 +174,3 @@ Sí, Aspose.PDF ofrece una prueba gratuita. Puedes empezar con... [prueba gratui
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.PDF?
 Puede adquirir una licencia temporal en [El sitio web de Aspose](https://purchase.aspose.com/temporary-license/) para probar todas las funciones de la biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

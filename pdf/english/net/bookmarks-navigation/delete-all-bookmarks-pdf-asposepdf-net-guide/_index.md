@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Deletion of All Bookmarks from PDFs with Aspose.PDF for .NET
 
 ## Introduction
@@ -149,12 +142,3 @@ A: Issues may arise from incorrect file paths or attempting to delete non-existe
 - **Support Forum:** [Aspose PDF Community Support](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering Aspose.PDF for .NET and streamline your document management processes today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

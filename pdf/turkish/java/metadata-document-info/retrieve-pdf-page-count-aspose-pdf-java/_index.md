@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java Kullanarak PDF Sayfa Sayısını Nasıl Alırsınız: Kapsamlı Adım Adım Kılavuz
 
 ## giriiş
@@ -157,11 +152,3 @@ Bu kılavuzda, Java için Aspose.PDF kullanarak PDF belgelerinden sayfa sayılar
 - **Destek:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for Java ile PDF işleme dünyasına dalın ve projelerinizde belgeyle ilgili görevleri ele alma biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

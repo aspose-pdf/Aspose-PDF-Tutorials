@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενημερώσετε τους τίτλους και τα στυλ σελιδοδεικτών σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 ## Εισαγωγή
 Βελτιώστε την οπτική εμφάνιση των εγγράφων PDF σας προσαρμόζοντας τους σελιδοδείκτες. Με το Aspose.PDF για .NET, η ενημέρωση των τίτλων των σελιδοδεικτών και η εφαρμογή στυλ όπως πλάγια και έντονη γραφή είναι απρόσκοπτη. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.PDF για την αποτελεσματική ενημέρωση των σελιδοδεικτών PDF.
@@ -141,11 +134,3 @@ A5: Υλοποιήστε μπλοκ try-catch γύρω από τη λογική 
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμές Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια:** [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Γίνετε μέλος του φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

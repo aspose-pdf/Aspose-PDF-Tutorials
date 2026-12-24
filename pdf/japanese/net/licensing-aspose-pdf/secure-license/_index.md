@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルで安全なライセンス
 
 ## 導入
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip: この行は、アセンブリに埋め込まれたライセンス ファイルを読み取るためのストリームを初期化します。
 - ZipFile zf: ここで、新しいインスタンスを作成します `ZipFile` zip ファイルの内容を読み取ります。
 - MemoryStream ms: このメモリ ストリームには、抽出されたライセンス ファイルが保持されます。
@@ -121,11 +114,3 @@ Aspose では、ライセンスを購入する前にライブラリを評価で�
 
 ### ライセンスに問題が発生した場合はどうすればよいですか?
 何か問題が発生した場合には、 [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

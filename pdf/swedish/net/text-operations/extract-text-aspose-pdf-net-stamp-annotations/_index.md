@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera text från stämpelannoteringar med Aspose.PDF .NET: En omfattande guide för C#-utvecklare
 
 ## Introduktion
@@ -153,11 +146,3 @@ Utforska fler funktioner i Aspose.PDF, som vattenmärkning eller formulärfyllni
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

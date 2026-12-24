@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση Δικαιωμάτων
 
 ## Εισαγωγή
@@ -148,11 +142,3 @@ fs.Close();
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα, ελέγξτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10) για βοήθεια από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

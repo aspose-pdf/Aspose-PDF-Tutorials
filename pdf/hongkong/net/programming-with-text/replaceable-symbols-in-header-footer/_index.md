@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 頁首頁腳中的可替換符號
 
 ## 介紹
@@ -213,11 +207,3 @@ Console.WriteLine("Symbols replaced successfully in header and footer. File save
 
 ### 如何調整頁首和頁尾的位置？  
 您可以調整邊距和對齊屬性來控制頁首和頁尾的位置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

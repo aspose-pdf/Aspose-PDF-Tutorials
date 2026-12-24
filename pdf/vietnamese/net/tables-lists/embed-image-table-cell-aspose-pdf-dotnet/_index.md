@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhúng hình ảnh vào ô bảng bằng Aspose.PDF cho .NET: Hướng dẫn thực tế
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ A5: Hoàn toàn đúng! Tùy chỉnh kiểu viền và độ dày bằng cách s
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ khả năng thao tác PDF với Aspose.PDF và đưa ứng dụng của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

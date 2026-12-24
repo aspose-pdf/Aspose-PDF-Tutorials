@@ -24,10 +24,6 @@ title: Επανάληψη Συλλογής C# – Απλός Οδηγός για
 url: /el/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη Συλλογής C# – Πώς να Επαναλάβετε Στοιχεία με Παράδειγμα Βρόχου foreach
 
 Έχετε ποτέ χρειαστεί να **iterate collection C#** αλλά δεν ήσασταν σίγουροι ποια κατασκευή σας δίνει τον πιο καθαρό κώδικα; Δεν είστε μόνοι. Σε πολλά έργα καταλήγουμε να γράφουμε εκτενείς βρόχους `for` μόνο για να εκτυπώσουμε μερικές συμβολοσειρές—σπαταλώντας χρόνο και αναγνωσιμότητα. Τα καλά νέα; Ένας μόνο βρόχος `foreach` μπορεί να εξάγει κάθε όνομα από ένα αντικείμενο και να **display string list** σε δευτερόλεπτα.
@@ -220,8 +216,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - Χρήση του `IAsyncEnumerable<T>` για ασύγχρονα ρεύματα
 
 Δοκιμάστε τα και θα δείτε πόσο ευέλικτη είναι πραγματικά η κατασκευή `foreach`. Έχετε ερωτήσεις για ακραίες περιπτώσεις ή απόδοση; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

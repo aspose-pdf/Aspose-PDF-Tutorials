@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj plik SWF jako adnotację PDF
 
 ## Wstęp
@@ -126,11 +120,3 @@ Rozmiar pliku SWF może mieć wpływ na ogólny rozmiar dokumentu PDF, ale Aspos
 
 ### Czy mogę usunąć lub zastąpić istniejącą adnotację SWF w pliku PDF?
 Tak, możesz usunąć lub zastąpić adnotacje, uzyskując dostęp do `Annotations` zebranie strony i zastosowanie odpowiednich metod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

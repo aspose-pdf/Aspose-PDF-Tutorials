@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Bağlantıları Çıkar
 
 ## giriiş
@@ -151,11 +145,3 @@ Topluluk desteğini onların aracılığıyla alabilirsiniz [destek forumu](http
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?
 Geçici bir lisansa ihtiyacınız varsa, bunu buradan talep edebilirsiniz [bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

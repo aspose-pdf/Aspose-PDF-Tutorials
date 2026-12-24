@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать ссылку на другой PDF-документ с помощью Java
-
 
 ## Введение в создание ссылки на другой PDF-документ с помощью Java
 
@@ -106,11 +99,3 @@ link.getBorder().setWidth(1);
 ### Могу ли я дополнительно настроить внешний вид ссылки?
 
 Конечно! Aspose.PDF для Java предоставляет обширные возможности для настройки внешнего вида ссылок, включая цвет, стиль и многое другое. Ознакомьтесь с документацией для получения информации о дополнительных методах настройки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

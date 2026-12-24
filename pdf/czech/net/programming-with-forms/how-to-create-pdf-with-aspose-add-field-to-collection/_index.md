@@ -22,10 +22,6 @@ title: Jak vytvořit PDF pomocí Aspose – Přidat pole do kolekce
 url: /cs/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PDF s Aspose – Přidání pole do kolekce
 
 Už jste se někdy zamýšleli, **jak programově vytvořit PDF** soubory a potřebujete formulářové pole, které se objeví na více stránkách? Nejste jediní. V mnoha podnikových aplikacích musíme generovat faktury, smlouvy nebo zprávy, kde uživatel vyplní stejnou informaci na několika stránkách. Dobrá zpráva? Aspose.PDF to dělá hračkou.
@@ -228,8 +224,3 @@ Každé z těchto témat staví na základech, které jsme probrali, takže klid
 ## Závěrečné myšlenky
 
 Nyní máte solidní, end‑to‑end příklad **how to create PDF** souborů s Aspose, jak **add field to collection**, jak **add widget**, a jak **save PDF**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

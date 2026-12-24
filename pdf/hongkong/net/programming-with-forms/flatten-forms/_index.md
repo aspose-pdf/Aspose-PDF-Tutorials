@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 扁平化 PDF 文件中的表格
 
 ## 介紹
@@ -122,11 +116,3 @@ Aspose.PDF 提供免費試用，但要使用全部功能，您需要購買授權
 
 ### 如果我遇到問題怎麼辦？
 如果您遇到任何問題，請隨時透過以下方式尋求支持 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

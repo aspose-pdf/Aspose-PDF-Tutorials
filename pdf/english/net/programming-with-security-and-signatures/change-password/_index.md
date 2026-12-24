@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-security-and-signatures/change-password/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Password In PDF File
 
 ## Introduction
@@ -129,11 +123,3 @@ You can use a loop to process multiple PDFs if they’re in a directory.
 
 ### Where can I find more information about Aspose.PDF?
 For detailed documentation, head over to [Aspose.Reference](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

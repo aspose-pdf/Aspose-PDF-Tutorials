@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eredita file PDF con ingrandimento
 
 ## Introduzione
@@ -139,11 +133,3 @@ Puoi trovare la documentazione per Aspose.PDF per .NET [Qui](https://reference.a
 
 ### Cosa succede se ho bisogno di supporto?
 Se hai bisogno di aiuto, puoi visitare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

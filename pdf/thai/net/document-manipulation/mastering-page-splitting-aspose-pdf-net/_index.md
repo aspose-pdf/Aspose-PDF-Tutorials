@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแยกหน้าใน PDF ด้วย Aspose.PDF .NET
 
 ## การแนะนำ
@@ -184,11 +177,3 @@ A: แน่นอน! Aspose.PDF เข้ากันได้กับสภ�
 - **สนับสนุน**: เข้าร่วมชุมชนและถามคำถาม - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 การใช้ประโยชน์จาก Aspose.PDF สำหรับ .NET ช่วยให้คุณมีชุดเครื่องมืออันแข็งแกร่งสำหรับจัดการ PDF ได้อย่างมีประสิทธิภาพ เริ่มเปลี่ยนแปลงเวิร์กโฟลว์เอกสารของคุณได้แล้ววันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

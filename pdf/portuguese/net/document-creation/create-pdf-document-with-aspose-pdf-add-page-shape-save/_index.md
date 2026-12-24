@@ -23,10 +23,6 @@ title: Criar documento PDF com Aspose.PDF – Adicionar página, forma e salvar
 url: /pt/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF com Aspose.PDF – Adicionar Página, Forma & Salvar
 
 Já precisou **criar documento pdf** em C# mas não sabia por onde começar? Você não está sozinho—desenvolvedores perguntam constantemente, *“como adiciono página ao pdf e desenho formas sem inflar o arquivo?”* A boa notícia é que o Aspose.PDF faz todo o processo parecer um passeio no parque.
@@ -208,8 +204,3 @@ Agora você sabe como **criar documento pdf** com Aspose.PDF, **adicionar págin
 Pronto para o próximo passo? Experimente substituir o retângulo vermelho por uma imagem de logotipo, teste diferentes orientações de página ou gere um índice automaticamente. A API Aspose.PDF é rica o suficiente para lidar com faturas, relatórios e até formulários interativos—então vá em frente e faça esses PDFs trabalharem para você.
 
 Se encontrou algum problema, deixe um comentário abaixo. Boa codificação, e que seus PDFs permaneçam sempre dentro das margens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

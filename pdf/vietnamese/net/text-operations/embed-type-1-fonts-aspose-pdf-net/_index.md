@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhúng Phông chữ Type 1 vào PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -175,12 +168,3 @@ Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao m
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ Aspose.PDF cho .NET ngay hôm nay và kiểm soát hoàn toàn nhu cầu xử lý tài liệu của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

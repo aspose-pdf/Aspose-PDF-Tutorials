@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 처음 나타나는 텍스트를 바꾸는 방법
 
 ## 소개
@@ -172,12 +165,3 @@ A: .NET Framework 4.0 이상 또는 .NET Core/5 이상/6 이상을 지원합니�
 - **지원 포럼**: [여기서 질문하세요](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET으로 PDF 조작 여정을 시작하고 애플리케이션에서 문서 처리를 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

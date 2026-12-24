@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkbladgegevens exporteren naar tabel
 
 ## Invoering
@@ -201,11 +195,3 @@ Ja, Aspose.Cells is ontworpen om grote Excel-bestanden efficiënt te verwerken.
 
 ### Hoe kan ik meer pagina's aan de PDF toevoegen?
 Je kunt gebruiken `pdfDocument.Pages.Add()` om zoveel pagina's toe te voegen als u nodig hebt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

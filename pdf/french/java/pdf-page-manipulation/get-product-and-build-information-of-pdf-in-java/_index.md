@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des informations sur les produits et les versions de PDF en Java
-
 
 ## Introduction à l'obtention d'informations sur les produits et les builds PDF en Java
 
@@ -116,11 +109,3 @@ Aspose.PDF pour Java est une bibliothèque puissante, mais comme tout logiciel, 
 ### Aspose.PDF pour Java convient-il aux fichiers PDF petits et grands ?
 
 Oui, Aspose.PDF pour Java est adapté au traitement de fichiers PDF de petite et grande taille. Il offre des méthodes efficaces pour travailler avec des documents PDF de différentes tailles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

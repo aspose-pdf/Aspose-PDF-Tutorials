@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fenêtre Obtenir un document
 
 # Introduction
 
 Vous travaillez avec des PDF et souhaitez mieux contrôler leur affichage à l'ouverture ? Qu'il s'agisse de masquer la barre de menus ou de redimensionner la fenêtre pour l'adapter à la première page, Aspose.PDF pour .NET vous offre tous les outils nécessaires pour personnaliser le comportement d'un PDF à l'ouverture dans une visionneuse. Dans ce tutoriel, nous allons vous expliquer comment récupérer et manipuler les paramètres de la fenêtre d'un document dans Aspose.PDF pour .NET.
-
 
 # Prérequis
 
@@ -184,11 +177,3 @@ Absolument, vous pouvez masquer les barres de défilement en définissant le `Hi
 
 ### Puis-je centrer la fenêtre du document lorsqu'elle est ouverte ?
 Oui, vous pouvez contrôler cela en définissant le `CenterWindow` propriété.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

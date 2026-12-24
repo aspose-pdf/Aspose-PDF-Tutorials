@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية قياس عرض السلسلة في Aspose.PDF لـ .NET: دليل حول استخدام الخط وحالة النص
 
 ## مقدمة
@@ -199,11 +192,3 @@ A4: استخدم كتل try-catch لإدارة الاستثناءات بسلاس
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF لـ .NET اليوم وأحدث ثورة في طريقة تعاملك مع النص في ملفات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Objek Persegi Panjang Terisi dalam PDF menggunakan Java
-
 
 ## Pengantar Membuat Objek Persegi Panjang Terisi dalam PDF menggunakan Java
 
@@ -113,11 +106,3 @@ Aspose.PDF untuk Java adalah pustaka komersial, dan Anda mungkin perlu membeli l
 ### Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF untuk Java?
 
 Anda dapat menemukan lebih banyak contoh dan dokumentasi terperinci tentang cara menggunakan Aspose.PDF untuk Java di situs web Aspose di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

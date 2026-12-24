@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल में टेक्स्ट स्टैम्प जोड़ना
-
 
 ## जावा का उपयोग करके पीडीएफ फाइल में टेक्स्ट स्टैम्प जोड़ने का परिचय
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### मैं Java के लिए Aspose.PDF के लिए अधिक दस्तावेज़ और उदाहरण कहां पा सकता हूं?
 
 आप दस्तावेज़ीकरण वेबसाइट पर Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ीकरण और उदाहरण पा सकते हैं: [जावा दस्तावेज़ीकरण के लिए Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

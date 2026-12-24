@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्टैम्प और वॉटरमार्क के साथ प्रोग्रामिंग
-
 
 Aspose.PDF के "स्टैम्प और वॉटरमार्क के साथ प्रोग्रामिंग" ट्यूटोरियल .NET के लिए आपको अपने PDF दस्तावेज़ों में स्टैम्प और वॉटरमार्क जोड़ने के चरणों के माध्यम से मार्गदर्शन करते हैं। आप सीखेंगे कि स्टैम्प को कैसे कस्टमाइज़ करें, टेक्स्ट और ग्राफ़िक वॉटरमार्क कैसे लगाएँ, और उनकी स्थिति और उपस्थिति को कैसे प्रबंधित करें। ये ट्यूटोरियल आपको आसान और प्रभावी तरीके से अपनी PDF फ़ाइलों में सुरक्षा और पहचान की एक परत जोड़ने में मदद करेंगे।
 
@@ -56,11 +49,3 @@ Aspose.PDF के "स्टैम्प और वॉटरमार्क क�
 | [Aspose.PDF के साथ PDF में पारदर्शिता जोड़ें – पूर्ण C# गाइड](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Aspose.PDF का उपयोग करके .NET में PDF में पारदर्शिता लागू करने के चरणों को सीखें। |  
 | [Aspose के साथ PDF में बेट्स नंबरिंग कैसे जोड़ें – चरण-दर-चरण गाइड](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | .NET के लिए Aspose.PDF का उपयोग करके PDF में बेट्स नंबरिंग जोड़ने की चरण-दर-चरण प्रक्रिया सीखें। |
 | [C# में बेट्स नंबरिंग विकल्प सेट करने का तरीका – पूर्ण गाइड](./how-to-set-bates-numbering-options-in-c-complete-guide/) |  |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

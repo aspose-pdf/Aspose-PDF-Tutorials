@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med formulär
 
 Handledningarna i Aspose.PDF för .NET "Programmering med formulär" är viktiga resurser för utvecklare som vill skapa och manipulera interaktiva PDF-formulär. Dessa handledningar ger en detaljerad introduktion till funktionerna för att skapa, redigera och fylla i PDF-formulär med hjälp av Aspose.PDF-biblioteket för .NET. Du lär dig hur du skapar formulärfält, lägger till knappar, utför valideringar och beräkningar samt extraherar data från ifyllda formulär. Med dessa handledningar kommer du att kunna utveckla kraftfulla applikationer för att manipulera PDF-formulär i ditt .NET-projekt.
@@ -55,10 +49,3 @@ Dessa handledningar ger också detaljerade kodexempel, tydliga förklaringar och
 | [Importera FDF till PDF med C# – Komplett steg‑för‑steg‑guide](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Lär dig hur du importerar FDF-filer till PDF med C# med Aspose.PDF för .NET i en komplett steg‑för‑steg‑guide. |
 | [Skapa PDF med Aspose – Lägg till fält i samling](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Lär dig hur du lägger till ett fält i en samling när du skapar PDF med Aspose.PDF för .NET i denna steg‑för‑steg‑guide. |  
 | [Skapa PDF-dokument med flera TextBox‑widgets – steg‑för‑steg‑guide](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Lär dig hur du skapar ett PDF‑dokument med flera TextBox‑widgets med Aspose.PDF för .NET i den här steg‑för‑steg‑guiden. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

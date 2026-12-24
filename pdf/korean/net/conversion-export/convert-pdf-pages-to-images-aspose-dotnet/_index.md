@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 PDF 페이지를 이미지로 변환
 
 **제목:** Aspose.PDF .NET을 사용하여 PDF를 이미지로 변환하는 방법: 기본 글꼴을 손쉽게 설정
@@ -177,11 +170,3 @@ pngDevice.Process(pdfDocument.Pages[1], imageStream);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 오늘부터 이러한 단계를 구현하여 Aspose.PDF for .NET으로 문서 처리 기술을 한 단계 업그레이드해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

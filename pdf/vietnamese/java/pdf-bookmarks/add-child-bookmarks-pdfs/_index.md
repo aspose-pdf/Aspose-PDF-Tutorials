@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm dấu trang con vào PDF
-
 
 ## Giới thiệu về Thêm Dấu trang Con vào PDF
 
@@ -199,11 +192,3 @@ Bên cạnh hành động "GoTo", bạn có thể thêm các hành động như 
 ### Aspose.PDF cho Java có phù hợp cho các dự án thương mại không?
 
 Có, Aspose.PDF for Java phù hợp cho cả dự án cá nhân và thương mại, và cung cấp nhiều tính năng để tạo và chỉnh sửa PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

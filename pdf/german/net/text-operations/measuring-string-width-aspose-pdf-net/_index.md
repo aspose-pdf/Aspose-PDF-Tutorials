@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So messen Sie die Zeichenfolgenbreite in Aspose.PDF für .NET: Ein Leitfaden zur Verwendung von Schriftarten und TextState
 
 ## Einführung
@@ -199,11 +192,3 @@ A5: Aspose.PDF unterstützt eine Vielzahl von .NET-Versionen, darunter sowohl ä
 - **Unterstützung**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.PDF für .NET und revolutionieren Sie die Art und Weise, wie Sie mit Text in PDFs umgehen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

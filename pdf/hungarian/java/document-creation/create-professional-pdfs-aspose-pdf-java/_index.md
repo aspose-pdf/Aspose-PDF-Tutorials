@@ -50,10 +50,6 @@ url: /hu/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk be egy egyedi PDF oldalméretet az Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -309,11 +305,3 @@ További kérdések vagy részletes útmutatás esetén tekintse meg az Aspose [
 - [Az Aspose.PDF for Java segítségével PDF létrehozás és testreszabás mestersége: Egyedi PDF-ek egyszerű létrehozása](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Hogyan adjon hozzá oldalszámokat a PDF-ekhez az Aspose.PDF for Java használatával: Teljes útmutató](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Átfogó útmutató: PDF-ek létrehozása és stílusozása az Aspose.PDF for Java-val](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

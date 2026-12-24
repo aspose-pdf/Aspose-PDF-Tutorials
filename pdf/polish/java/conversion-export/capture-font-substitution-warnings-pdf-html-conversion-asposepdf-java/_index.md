@@ -76,10 +76,6 @@ url: /pl/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja PDF do HTML: przechwytywanie ostrzeżeń o podstawianiu czcionek przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -228,11 +224,3 @@ A: Narzut związany z logowaniem podstawień jest minimalny, zazwyczaj dodaje ty
 - [Konwersja PDF do HTML z podstawianiem czcionek przy użyciu Aspose.PDF dla Javy](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – Konwersja PDF do HTML z osadzonymi zasobami przy użyciu Aspose.PDF dla Javy](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Konwersja PDF do wielostronicowego HTML przy użyciu Aspose.PDF dla Javy: Kompletny przewodnik](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

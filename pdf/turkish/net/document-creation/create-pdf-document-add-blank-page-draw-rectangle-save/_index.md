@@ -23,10 +23,6 @@ title: PDF Belgesi Oluştur – Boş Sayfa Ekle, Dikdörtgen Çiz ve Kaydet
 url: /tr/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesi Oluştur – Boş Sayfa Ekle, Dikdörtgen Çiz ve Kaydet
 
 C#'ta **PDF belgesi oluşturma** ihtiyacı hiç duydunuz mu ve nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici rapor oluşturmayı otomatikleştirmeye ilk başladıklarında aynı duvara çarpıyor. İyi haber şu ki Aspose.PDF ile sadece birkaç satır kodla bir PDF oluşturabilir, boş bir sayfa ekleyebilir, bir dikdörtgen PDF şekli çizebilir ve sonunda PDF dosyasını kaydedebilirsiniz.
@@ -209,8 +205,3 @@ Aspose.PDF for .NET kullanarak **create PDF document**, **add blank page**, **dr
 Buradan itibaren aynı sayfaya metin, resim veya hatta tablo eklemeyi keşfedebilirsiniz—her biri “create → add → verify → draw → save” desenini izler. PDF'nizi gerçekten size ait kılmak için farklı renkler, çizgi kalınlıkları veya sayfa yönelimleriyle deneyler yapın.
 
 Herhangi bir sorunla karşılaşırsanız, Aspose.PDF NuGet paketinin hedef çerçevenizle eşleştiğini iki kez kontrol edin ve `Save` metodunu çağırmadan önce çıktı klasörünün var olduğundan emin olun. Mutlu PDF‑oluşturma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

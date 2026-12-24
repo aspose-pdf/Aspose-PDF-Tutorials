@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε εικόνες που συνδέονται με σχολιασμούς σε PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ document.save(outputDir + "ImageRemoved_output_3.pdf");
 - [Απόδειξη με έγγραφα](https://reference.aspose.com/pdf/java/)
 - [Λήψη βιβλιοθήκης](https://releases.aspose.com/pdf/java/)
 - [Αγορά Άδειας Χρήσης](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

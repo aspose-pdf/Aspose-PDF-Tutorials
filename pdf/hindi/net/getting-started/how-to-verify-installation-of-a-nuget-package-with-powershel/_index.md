@@ -24,10 +24,6 @@ title: PowerShell के साथ NuGet पैकेज की इंस्ट�
 url: /hi/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerShell के साथ NuGet पैकेज की इंस्टॉलेशन कैसे सत्यापित करें
 
 PowerShell में NuGet पैकेज की इंस्टॉलेशन को सत्यापित करना Windows प्रशासकों के लिए एक सामान्य कार्य है। यदि आप कभी यह जानना चाहते थे कि पैकेज वास्तव में आपके सिस्टम पर स्थापित हुआ है या नहीं, तो यह गाइड आपको बिल्कुल सही तरीके से इंस्टॉलेशन को सत्यापित करने का तरीका दिखाता है—बिना किसी अनुमान के।  
@@ -185,8 +181,3 @@ catch {
 अब आगे क्या? `Aspose.PDF` को किसी अन्य लाइब्रेरी से बदलें, `-Scope CurrentUser` के साथ प्रयोग करें, या नई वर्कस्टेशन के लिए कई पैकेजों की बुल्क‑इंस्टॉल स्क्रिप्ट बनाएं। और यदि आपको कोई अजीब समस्या मिलती है, तो ऊपर दिए गए ट्रबलशूटिंग टिप्स याद रखें—विशेष रूप से प्रोवाइडर और execution‑policy जांच।  
 
 सुखद स्क्रिप्टिंग, और आपकी इंस्टॉलेशन हमेशा सत्यापनीय रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

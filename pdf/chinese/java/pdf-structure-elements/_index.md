@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 结构元素
-
 
 ## 探索 PDF 结构的基础知识
 
@@ -44,11 +37,3 @@
 掌握 Java 中的 PDF 文本块结构元素 - 使用 Aspose.PDF for Java 的分步指南。
 ### [使用 Java 在 PDF 中实现文本结构元素](./text-structure-elements-in-pdf-using-java/)
 学习如何使用 Aspose.PDF for Java 在 Java 中操作 PDF 文本结构。探索包含源代码的分步指南，了解如何高效地处理 PDF 文本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 정렬 정의
 
 ## 소개
@@ -183,11 +177,3 @@ Aspose.PDF for .NET의 강력한 기능을 활용하면 PDF 텍스트 정렬을 
 
 ### Aspose.PDF에 대한 지원은 어디에서 찾을 수 있나요?  
 도움과 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

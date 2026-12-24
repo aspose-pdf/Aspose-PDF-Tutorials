@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعديل إشارات مرجعية PDF باستخدام Aspose.PDF لـ .NET: دليل المطور
 
 ## مقدمة
@@ -188,11 +181,3 @@ bookmarkEditor.Save(outputDir + "UpdateBookmark_out.pdf");
 - **منتدى الدعم:** [انضم إلى المجتمع](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذه الأدوات والمعرفة، ستكون جاهزًا لإدارة ملفات PDF الخاصة بك بفعالية أكبر. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

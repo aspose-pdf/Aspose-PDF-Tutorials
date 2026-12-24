@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa İçeriğinin Tekrar Kullanılmasına İzin Ver
 
 ## giriiş
@@ -117,11 +111,3 @@ PDF dosyalarının optimize edilmesi, boyutlarını küçültür, kaliteyi korur
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Destek bulabilir ve soru sorabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

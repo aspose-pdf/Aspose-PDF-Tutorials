@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 掌握 .NET 中的 PDF 文件组合管理
 
 ## 介绍
@@ -178,11 +171,3 @@ Aspose.PDF for .NET 功能多样，提供众多实际应用：
 - **免费试用：** 通过以下免费试用版测试功能： [Aspose 的免费发布页面](https://releases。aspose.com/pdf/net/).
 - **临时执照：** 获取评估许可证 [Aspose 临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持：** 如需咨询或支持，请访问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

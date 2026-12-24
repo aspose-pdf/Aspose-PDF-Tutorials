@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में छवियाँ कैसे जोड़ें: एक व्यापक गाइड
 
 ## परिचय
@@ -179,12 +172,3 @@ A5: सुनिश्चित करें कि आपके फ़ाइल
 - **प्रलेखन**: [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/)
 - **डाउनलोड करना**: [Aspose.PDF रिलीज़](https://releases.aspose.com/pdf/net/)
 - **मंच**: समर्थन और चर्चा के लिए Aspose समुदाय मंच में शामिल हों।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

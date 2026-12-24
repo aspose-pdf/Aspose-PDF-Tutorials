@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή PDF σε διαδραστική HTML με προσαρμοσμένο CSS χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -207,11 +200,3 @@ private static string Strategy_5_CSS_MAKING_CUSTOM_URL_FOR_MULTIPAGING(HtmlSaveO
 Αυτό το σεμινάριο σας οδήγησε στα βήματα για τη μετατροπή PDF σε διαδραστικό HTML χρησιμοποιώντας το Aspose.PDF .NET. Μάθατε πώς να καθαρίζετε τους καταλόγους προορισμού, να αρχικοποιείτε και να διαμορφώνετε τις ρυθμίσεις μετατροπής εγγράφων και να εφαρμόζετε προσαρμοσμένες στρατηγικές CSS για μια κομψή διαδικτυακή παρουσίαση.
 
 Είστε έτοιμοι να προχωρήσετε περαιτέρω; Εξερευνήστε πρόσθετες δυνατότητες του Aspose.PDF και σκεφτείτε να ενσωματώσετε αυτές τις λύσεις σε ευρύτερα συστήματα, όπως πλατφόρμες CMS ή ιστότοπους ηλεκτρονικού εμπορίου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

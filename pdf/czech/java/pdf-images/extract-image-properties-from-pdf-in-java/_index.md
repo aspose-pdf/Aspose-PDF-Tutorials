@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování vlastností obrázku z PDF v Javě
-
 
 Aspose.PDF pro Javu je výkonná knihovna, která vám umožňuje pracovat s PDF dokumenty v Java aplikacích. V tomto podrobném návodu se podíváme na to, jak extrahovat vlastnosti obrázku z PDF dokumentu pomocí Aspose.PDF pro Javu. Poskytneme vám příklady zdrojového kódu, aby byl proces snadno pochopen.
 
@@ -111,12 +104,3 @@ Ano, pomocí Aspose.PDF pro Javu můžete upravovat vlastnosti obrázků, jako j
 ### Kde najdu další dokumentaci a příklady pro Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a příklady naleznete na webových stránkách s dokumentací k Aspose.PDF pro Java API: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

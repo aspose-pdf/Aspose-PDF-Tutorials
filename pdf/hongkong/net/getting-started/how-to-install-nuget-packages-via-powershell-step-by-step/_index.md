@@ -20,14 +20,6 @@ title: 如何透過 PowerShell 安裝 NuGet 套件 – 步驟說明
 url: /zh-hant/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何透過 PowerShell 安裝 NuGet 套件 – 步驟說明
 
 有沒有想過 **如何在不開啟 Visual Studio 的情況下安裝 NuGet** 套件？你並不孤單。在許多 CI 流程或全新機器上，最快的方式就是直接進入 PowerShell——最好 **以系統管理員身分執行 PowerShell**——讓套件管理員自行處理。
@@ -156,8 +148,3 @@ Install-Package MyCompany.Logging -Source https://nuget.mycompany.local/api/v2
 接下來的建議？試著將多個套件寫入同一腳本，探索 `-Scope` 參數以在專案本地安裝，或結合 `Invoke-Expression` 來打造輕量級的團隊安裝程式。若遇到問題，別忘了 **如何驗證套件** 步驟——在 `Get-Package` 中看到正確的版本號往往是最快找出問題的方法。
 
 祝你 PowerShell 使用愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

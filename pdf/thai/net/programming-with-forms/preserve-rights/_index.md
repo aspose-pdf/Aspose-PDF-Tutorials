@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สงวนสิทธิ์
 
 ## การแนะนำ
@@ -148,11 +142,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันควรทำอย่างไรหากพบปัญหา?
 หากคุณประสบปัญหาใด ๆ ให้ตรวจสอบ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

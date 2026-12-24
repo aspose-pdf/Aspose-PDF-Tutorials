@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rajz hozzáadása színátmenetes kitöltéssel
 
 ## Bevezetés
@@ -139,11 +133,3 @@ Az Aspose.PDF könyvtárat a következő címen vásárolhatod meg: [vásárlás
 
 ### Mi van, ha segítségre van szükségem az Aspose.PDF használatához?
 Ha bármilyen problémába ütközik, segítséget kérhet a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

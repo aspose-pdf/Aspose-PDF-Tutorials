@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize a ordem das guias de formulários PDF com Aspose.PDF .NET
 
 ## Introdução
@@ -196,11 +189,3 @@ Pronto para levar suas habilidades de gerenciamento de PDF para o próximo níve
 
 4. **O Aspose.PDF é gratuito para usar?**
    Embora uma versão de teste gratuita esteja disponível, a funcionalidade completa requer a compra de uma licença ou a obtenção de uma temporária. [Site da Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire et enregistrer des pièces jointes PDF avec Aspose.PDF .NET : guide complet
 
 ## Introduction
@@ -156,12 +149,3 @@ R : Oui, modifiez le `outputFilePath` variable dans le code pour s'adapter à vo
 - **Essai gratuit :** [Obtenez un essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum communautaire Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

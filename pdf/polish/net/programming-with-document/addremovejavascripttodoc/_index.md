@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj Usuń Javascript Do Dokumentu PDF
 
 ## Wstęp
@@ -148,11 +142,3 @@ Tak, możesz załadować istniejący plik PDF, uzyskać dostęp do jego kodu Jav
 
 ### Czy usunięcie JavaScriptu ma wpływ na pozostałą zawartość pliku PDF?
 Nie, usunięcie JavaScript wpływa tylko na skrypt. Zawartość pliku PDF pozostaje niezmieniona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

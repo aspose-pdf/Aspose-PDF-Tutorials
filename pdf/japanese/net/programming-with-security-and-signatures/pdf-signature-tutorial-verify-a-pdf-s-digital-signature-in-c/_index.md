@@ -21,10 +21,6 @@ title: PDF署名チュートリアル：C#でPDFのデジタル署名を検証�
 url: /ja/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF署名チュートリアル – C#でPDFのデジタル署名を検証する
 
 Ever needed a **pdf signature tutorial** because you weren’t sure whether a signed PDF was still trustworthy? You’re not alone. In many compliance‑heavy projects we have to **check pdf signature** status before we let a document proceed downstream.  
@@ -221,8 +217,3 @@ dotnet run
 例を自由に調整してください – より軽いチェックのために `ValidationMode.Integrity` に切り替えたり、コードを ASP.NET エンドポイントに組み込んでアップロード時にリアルタイムで検証したりできます。コア概念は変わらず、今後直面するあらゆる **validate pdf digital signature** の課題に対する確固たる基盤が手に入ります。  
 
 質問がある、または難しい PDF に遭遇した場合は、下にコメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

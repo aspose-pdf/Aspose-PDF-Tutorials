@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 주석
-
 
 PDF 주석은 정적인 문서에 생명력을 불어넣어 역동적이고 인터랙티브한 콘텐츠를 만들어냅니다. Aspose.PDF for Java 기반의 포괄적인 튜토리얼 시리즈를 통해 PDF 파일에 주석을 추가하는 기술을 익힐 수 있습니다. 핵심 요점 강조, 주석 추가, 멀티미디어 요소 삽입 등 다양한 기능을 제공하는 이 튜토리얼을 통해 풍부한 PDF를 통해 독자의 참여를 유도하는 기술을 익힐 수 있습니다.
 
@@ -41,11 +34,3 @@ Aspose.PDF for Java를 사용하여 PDF에서 특정 주석을 추출하는 방�
 Aspose.PDF for Java를 사용하여 PDF의 민감한 내용을 편집하는 강력한 기능을 확인해 보세요.
 ### [주석을 사용하여 텍스트 취소선](./strike-through-text-using-annotations/)
 Aspose.PDF for Java를 사용하여 PDF 문서에 취소선 텍스트 주석을 추가하는 방법을 알아보세요. 정밀한 문서 조작을 위한 단계별 가이드를 따라해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

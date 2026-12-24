@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagem e número de página na seção Cabeçalho/Rodapé em linha
 
 ## Introdução
@@ -166,11 +160,3 @@ Sim, você pode usar o `TextState` objeto para alterar a fonte, o tamanho e o es
 
 ### Preciso de uma licença para usar o Aspose.PDF para .NET?
 Sim, o Aspose.PDF requer uma licença para uso em produção, mas você pode começar com uma [teste gratuito aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

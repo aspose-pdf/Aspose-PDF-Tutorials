@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 將 PDF RGB 轉換為灰階：逐步指南
 
 ## 介紹
@@ -154,11 +149,3 @@ document.save(outputDir + "/output.pdf");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以使用 Aspose.PDF for Java 有效地將 PDF 從 RGB 轉換為灰階。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

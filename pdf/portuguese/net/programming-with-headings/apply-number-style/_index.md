@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar estilo numérico em arquivo PDF
 
 ## Introdução
@@ -177,11 +171,3 @@ Com certeza! Você pode personalizar os estilos de título modificando proprieda
 
 ### Como obtenho uma licença temporária para o Aspose.PDF?  
 Você pode obter uma licença temporária em [aqui](https://purchase.aspose.com/temporary-license/) para testar o Aspose.PDF sem restrições.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

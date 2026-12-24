@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 在 Java 中创建可访问的带标签 PDF
 
 ## 介绍
@@ -188,11 +183,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/StructureElementsPdfDocument.pdf");
 ## 资源
 - **文档**：查看详细指南 [Aspose PDF文档](https://reference.aspose.com/pdf/java/)
 - **下载**：通过以下方式访问最新版本 [Aspose 版本](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

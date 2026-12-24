@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man bäddar in applikationslänkar i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -157,11 +150,3 @@ För mer detaljerad vägledning eller hjälp, besök [Asposes supportforum](http
 - **Dokumentation**Utforska guider och API-referenser på [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/).
 - **Ladda ner**Hämta Aspose.PDF från [Aspose-utgåvor](https://releases.aspose.com/pdf/net/).
 - **Köp och gratis provperiod**Få tillgång till alla funktioner via en gratis provperiod eller köp på [Aspose-köp](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

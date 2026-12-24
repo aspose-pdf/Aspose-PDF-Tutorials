@@ -73,23 +73,11 @@ og_description: Proteja seu PDF com AES‑256 e permita que os usuários preench
 og_image_alt: Captura de tela mostrando código Aspose.Pdf for .NET que criptografa um PDF e o restringe apenas ao preenchimento de formulários
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografar PDF para permitir apenas o preenchimento de formulários usando Aspose.Pdf
 Neste tutorial você aprenderá como abrir um PDF existente com Aspose.Pdf for .NET, aplicar criptografia AES‑256, definir as senhas de visualizador e proprietário e restringir as permissões do documento para que os destinatários possam apenas preencher os campos de formulário. Essa abordagem é útil quando você precisa proteger o conteúdo, mas ainda permitir que os usuários preencham formulários interativos. O código percorre cada etapa e salva o PDF protegido pronto para distribuição.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Sim. O primeiro argumento é a senha de usuário (visualizador) que concede o
 
 **Q: O que acontece se o PDF de origem já estiver protegido por senha?**  
 A: Aspose.Pdf lançará uma exceção ao tentar abrir um arquivo já criptografado; você deve primeiro abri‑lo com a senha existente, remover ou modificar a proteção e, em seguida, aplicar as novas configurações de criptografia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

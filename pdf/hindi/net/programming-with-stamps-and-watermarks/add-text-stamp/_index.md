@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट स्टैम्प जोड़ें
 
 ## परिचय
@@ -165,11 +159,3 @@ Aspose.PDF मुख्य रूप से .NET पर केंद्रित
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?
 Aspose.PDF के लिए समर्थन उनके यहां उपलब्ध है [सहयता मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

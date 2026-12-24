@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการคำอธิบายประกอบ PDF ด้วย Aspose.PDF .NET
 
 ## การแนะนำ
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 หากต้องการสำรวจฟีเจอร์ Aspose.PDF เพิ่มเติม โปรดดูที่เว็บไซต์อย่างเป็นทางการ [เอกสาร Aspose.PDF](https://docs-aspose.com/pdf/net/).
 
 **คำสำคัญ:** เรียนรู้คำอธิบายประกอบ PDF ด้วย Aspose.PDF .NET จัดการคำอธิบายประกอบ PDF โหลดและเข้าถึง PDF ใน .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

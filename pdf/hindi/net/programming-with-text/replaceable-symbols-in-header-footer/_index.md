@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर फ़ुटर में प्रतिस्थापन योग्य प्रतीक
 
 ## परिचय
@@ -213,11 +207,3 @@ Console.WriteLine("Symbols replaced successfully in header and footer. File save
 
 ### मैं शीर्षलेख और पादलेख की स्थिति कैसे समायोजित करूं?  
 आप अपने शीर्षलेखों और पादलेखों की स्थिति को नियंत्रित करने के लिए मार्जिन और संरेखण गुणों को समायोजित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

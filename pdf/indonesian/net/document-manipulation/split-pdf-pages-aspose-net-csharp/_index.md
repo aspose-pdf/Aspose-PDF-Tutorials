@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membagi Halaman PDF menjadi File Individual dengan Aspose.PDF .NET
 
 ## Perkenalan
@@ -199,12 +192,3 @@ Cobalah menerapkan solusi ini pada proyek Anda dan lihat perbedaannya!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Panduan ini bertujuan untuk membekali Anda dengan pengetahuan untuk menangani PDF secara efisien. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

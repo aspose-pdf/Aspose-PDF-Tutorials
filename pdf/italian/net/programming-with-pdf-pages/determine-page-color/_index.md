@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determina il colore della pagina
 
 ## Introduzione
@@ -132,11 +126,3 @@ Sono sufficienti conoscenze di base di C# e familiarit√† con .NET. La libreria √
 
 ### Dove posso trovare aiuto se rimango bloccato?
 Puoi utilizzare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/pdf/10) per ricevere assistenza per qualsiasi sfida tu possa incontrare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

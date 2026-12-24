@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：使用自訂 CSS 將 PDF 轉換為 HTML
 
 ## 介紹
@@ -209,11 +202,3 @@ Aspose.PDF 的功能不僅限於簡單的轉換。以下是一些實際用例：
 - **購買**： [購買 Aspose.PDF](https://purchase.aspose.com/buy)
 - **免費試用**： [開始免費試用](https://downloads.aspose.com/Pdf)
 - **臨時執照**： [取得臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF의 자식 요소에 액세스하고 수정하기
 
 ## 소개
@@ -178,12 +171,3 @@ A: 객체 폐기, 일괄 처리와 같은 메모리 관리 기술을 활용하�
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 효과적으로 관리하고 개선하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

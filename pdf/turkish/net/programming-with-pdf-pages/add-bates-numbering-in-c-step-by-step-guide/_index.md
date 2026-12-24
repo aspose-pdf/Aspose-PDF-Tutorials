@@ -24,10 +24,6 @@ title: C#'de Bates Numaralandırması Ekle – Adım Adım Rehber
 url: /tr/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Bates Numaralandırma Ekle – Adım Adım Kılavuz
 
 Saçlarınızı çekmeden bir Word belgesine **add bates numbering** eklemenin nasıl olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok hukuk veya uyumluluk projesinde, her sayfanın benzersiz bir tanımlayıcıya ihtiyacı vardır ve bunu elle yapmak bir kabustur.  
@@ -185,8 +181,3 @@ Artık C# kullanarak bir Word dosyasına **how to add bates numbering** eklemeyi
 Bir sonraki meydan okumaya hazır mısınız? Bu işlemi, bir klasördeki dosyalar üzerinden dönen bir toplu işleyiciyle birleştirmeyi deneyin veya daha şık bir görünüm için başlık/altbilgide **add custom page numbers** keşfedin. Her iki durumda da, herhangi bir legal‑tech veya uyumluluk otomasyon görevi için sağlam bir temele sahipsiniz.
 
 Sorularınız veya ilginç bir kullanım senaryonuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

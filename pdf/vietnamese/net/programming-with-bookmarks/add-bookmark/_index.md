@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm dấu trang vào tệp PDF
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Bạn có thể tìm thấy tài liệu toàn diện về Aspose.PDF cho .NET [�
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF?
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

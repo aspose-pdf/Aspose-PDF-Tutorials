@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF से पैराग्राफ कैसे निकालें: एक व्यापक गाइड
 
 ## परिचय
@@ -173,11 +166,3 @@ A5: दिया गया उदाहरण टेक्स्ट पर क�
 - **प्रलेखन**: [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/)
 - **डाउनलोड करना**: [नवीनतम रिलीज़](https://releases.aspose.com/pdf/net/)
 - **खरीदना**: [लाइसेंस खरीदें](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

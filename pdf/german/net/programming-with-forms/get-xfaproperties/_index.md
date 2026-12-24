@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich XFAProperties
 
 ## Einführung
@@ -133,12 +127,3 @@ Sie können Unterstützung erhalten, indem Sie das Aspose-Forum besuchen [Hier](
 
 ### Ist eine temporäre Lizenz verfügbar?
 Ja, Sie können eine temporäre Lizenz für Aspose.PDF anfordern [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

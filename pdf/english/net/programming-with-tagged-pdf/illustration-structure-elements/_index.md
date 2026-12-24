@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-tagged-pdf/illustration-structure-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Illustration Structure Elements
 
 ## Introduction
@@ -141,11 +135,3 @@ Yes, Aspose.PDF is a paid library, but you can get a [temporary license](https:/
 
 ### Is it possible to modify the figure element after creating the PDF?
 Once the PDF is saved, you can't modify it directly, but you can reopen the document, make changes, and save it again using Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

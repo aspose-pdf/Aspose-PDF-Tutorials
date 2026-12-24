@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create an SEO-Rich Guide: Adding an HTML Ordered List to a PDF Document Using Aspose.PDF .NET
 
 ## Introduction
@@ -226,11 +219,3 @@ Ready to try it out? Implement the solution and see how it enhances your project
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you can confidently add HTML ordered lists to your PDF documents and explore the vast capabilities of Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการพิมพ์หน้าเฉพาะจาก PDF โดยใช้ Aspose.PDF สำหรับ .NET ใน C#
 
 ## การแนะนำ
@@ -179,12 +172,3 @@ namespace PdfPrintingExample
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจของคุณให้ลึกซึ้งยิ่งขึ้นและเพิ่มความสามารถในการพิมพ์ PDF ของคุณด้วย Aspose.PDF สำหรับ .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Converting PDFs to HTML with Custom CSS
 
 ## Introduction
@@ -214,11 +207,3 @@ Ready to enhance your document management solutions? Give it a try and see the d
 - **Purchase**: [Buy Aspose.PDF](https://purchase.aspose.com/buy)
 - **Free Trial**: [Start Free Trial](https://downloads.aspose.com/Pdf)
 - **Temporary License**: [Get Temporary License](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

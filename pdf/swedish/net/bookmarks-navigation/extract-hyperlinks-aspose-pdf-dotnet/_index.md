@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar hyperlänkar från PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -149,11 +142,3 @@ A: Kontrollera att ditt dokument är korrekt laddat och att sökvägarna i dina 
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att den här handledningen har varit till hjälp. Lycka till med kodningen och utforska mer av vad Aspose.PDF kan göra för dig!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

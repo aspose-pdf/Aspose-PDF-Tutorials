@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF naar TeX converteren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -156,11 +149,3 @@ Klaar om meer uitdagingen aan te gaan? Implementeer deze oplossing en zie hoe he
 - **Licentie kopen**: [Koop een abonnement](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Probeer Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke toegang verkrijgen](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

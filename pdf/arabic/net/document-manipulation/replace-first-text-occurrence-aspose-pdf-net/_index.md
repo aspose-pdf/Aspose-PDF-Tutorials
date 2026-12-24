@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استبدال الظهور الأول للنص في ملف PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -172,12 +165,3 @@ document.Save(outputDir);
 - **منتدى الدعم**: [اطرح الأسئلة هنا](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك في معالجة ملفات PDF باستخدام Aspose.PDF لـ .NET وقم بتبسيط عملية معالجة المستندات في تطبيقاتك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

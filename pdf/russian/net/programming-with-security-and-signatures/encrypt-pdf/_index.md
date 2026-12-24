@@ -71,23 +71,11 @@ og_description: Защитите ваш PDF, добавив оба пароля 
 og_image_alt: Руководство, показывающее, как зашифровать PDF паролями пользователя и владельца с использованием AES‑256 в Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шифрование PDF с паролями пользователя и владельца с помощью Aspose.PDF
 Этот учебный материал пошагово показывает, как загрузить существующий PDF с помощью Aspose.PDF, применить ограничения разрешений и защитить документ, зашифровав его как паролем пользователя (клиент), так и паролем владельца (администратор) с использованием алгоритма AES‑256, а затем сохранить защищённый файл.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: Пароль пользователя (`clientPwd`) необходим для
 
 **Q: Что произойдёт, если я установлю одинаковую строку и для пароля клиента, и для пароля администратора?**  
 A: PDF всё равно будет зашифрован, но различие между привилегиями пользователя и владельца исчезнет; любой, кто знает единственный пароль, получит полный доступ, фактически делая настройки разрешений бессмысленными.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立標籤的 PDF 表單：綜合指南
 
 ## 介紹
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## 結論
 透過遵循本指南，您已經學習如何使用 Aspose.PDF for .NET 建立帶有標籤的 PDF 表。這些技術可確保您的文件可存取且結構有效。繼續探索 Aspose.PDF 功能以增強您的文件處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

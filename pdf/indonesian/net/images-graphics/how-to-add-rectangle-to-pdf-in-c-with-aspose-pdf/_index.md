@@ -33,10 +33,6 @@ title: Cara menambahkan persegi panjang ke PDF dalam C# dengan Aspose.Pdf
 url: /id/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan persegi panjang ke PDF dalam C# dengan Aspose.Pdf
 
 Jika Anda perlu **add rectangle to PDF** dalam aplikasi C#, panduan ini menunjukkan langkah-langkah tepat. Anda akan memuat dokumen PDF, mengakses halaman pertama, membuat bentuk persegi panjang, dan menulis perubahan kembali ke disk. Solusi ini bekerja dengan Aspose.Pdf .NET 2024‑R2 dan tidak memerlukan alat eksternal.
@@ -211,9 +207,3 @@ Anda sekarang tahu cara **add rectangle to PDF** dalam C# dengan memuat sebuah
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

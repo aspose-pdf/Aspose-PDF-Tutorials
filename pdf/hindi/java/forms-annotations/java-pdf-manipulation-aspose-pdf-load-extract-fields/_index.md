@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा पीडीएफ हेरफेर: जावा के लिए Aspose.PDF का उपयोग करके फ़ील्ड लोड और निकालें
 ## परिचय
 अपने जावा अनुप्रयोगों में विशिष्ट डेटा निकालकर, फ़ॉर्म प्रोसेसिंग को स्वचालित करके या संरचित तरीके से सामग्री तक पहुँच बनाकर PDF दस्तावेज़ों को आसानी से प्रबंधित करें। यह मार्गदर्शिका आपको बताएगी कि जावा के लिए Aspose.PDF की शक्ति का उपयोग कैसे करें, जिससे ये कार्य सहज हो जाएँ।
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 Aspose.PDF का लाभ उठाकर, आप अपने जावा अनुप्रयोगों में पीडीएफ हेरफेर कार्यों को काफी हद तक सरल बना सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

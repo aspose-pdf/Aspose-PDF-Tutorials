@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Signatures numériques dans les fichiers PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -169,11 +162,3 @@ En suivant ce guide, vous avez appris à signer numériquement des PDF avec Aspo
 - **Soutien**: [Forum d'assistance PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer vos applications avec des signatures numériques à l'aide d'Aspose.PDF pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

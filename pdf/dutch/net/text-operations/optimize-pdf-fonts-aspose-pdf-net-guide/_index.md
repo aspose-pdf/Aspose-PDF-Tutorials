@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide tutorial: PDF-lettertypen optimaliseren met Aspose.PDF .NET
 ## Invoering
 Het beheren van lettertypen in PDF's is cruciaal om de bestandsgrootte te verkleinen en de efficiëntie te verbeteren. Deze handleiding richt zich op het gebruik van Aspose.PDF .NET om onnodige lettertypen te verwijderen en te vervangen door een professioneel lettertype zoals Arial Bold.
@@ -139,11 +132,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF's kunt optimaliseren m
 - [Gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

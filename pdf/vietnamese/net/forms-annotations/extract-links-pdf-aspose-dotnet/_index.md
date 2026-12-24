@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải và lặp lại tài liệu PDF và trích xuất liên kết bằng Aspose.PDF cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý và trích xuất thông tin hiệu quả từ các tệp PDF là điều cần thiết cho cả doanh nghiệp và nhà phát triển. Hướng dẫn toàn diện này sẽ hướng dẫn bạn từng bước về cách tải tài liệu PDF, lặp lại qua các trang của tài liệu và trích xuất chú thích siêu liên kết bằng Aspose.PDF cho .NET.
@@ -170,12 +163,3 @@ A: Sử dụng các khối try-catch xung quanh mã của bạn và ghi lại ch
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình các kỹ năng để quản lý tài liệu PDF hiệu quả bằng Aspose.PDF cho .NET. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

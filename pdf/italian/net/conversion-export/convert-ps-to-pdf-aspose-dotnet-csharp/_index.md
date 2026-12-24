@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire PS in PDF in C# utilizzando Aspose.PDF .NET: una guida passo passo
 
 ## Introduzione
@@ -157,11 +150,3 @@ Ti invitiamo a provare a implementare questa soluzione nel tuo prossimo progetto
 - **Prova gratuita**: Inizia con una prova gratuita su [Pagina di prova gratuita di Aspose](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Richiedi una licenza temporanea a [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Per ulteriore assistenza, visitare il [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

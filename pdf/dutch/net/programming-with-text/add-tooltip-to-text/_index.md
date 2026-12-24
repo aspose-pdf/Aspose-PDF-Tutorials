@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tooltip toevoegen aan tekst in PDF-bestand
 
 ## Invoering
@@ -185,11 +179,3 @@ Absoluut! Met Aspose.PDF kunt u verschillende interactieve elementen toevoegen, 
 
 ### Waar kan ik meer documentatie over Aspose.PDF vinden?
 U kunt de documentatie bekijken [hier](https://reference.aspose.com/pdf/net/) voor meer diepgaande begeleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

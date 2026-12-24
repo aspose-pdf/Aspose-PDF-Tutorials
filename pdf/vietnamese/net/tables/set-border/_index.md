@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF với Bảng có Đường viền kép bằng Aspose.PDF
 
 Ví dụ này trình bày cách tạo tài liệu PDF bằng Aspose.PDF cho .NET, có bảng có đường viền kép ở mặt trên và mặt dưới của ô. Làm theo hướng dẫn từng bước để triển khai tính năng này trong ứng dụng của bạn một cách liền mạch.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt
 Để bắt đầu sử dụng Aspose.PDF cho .NET, vui lòng làm theo hướng dẫn cài đặt sau:
@@ -46,11 +34,3 @@ Ví dụ này trình bày cách tạo tài liệu PDF bằng Aspose.PDF cho .NET
 ## Để biết thêm chi tiết:  
 [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)  
 [Tài liệu tham khảo Aspose.PDF cho API .NET](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

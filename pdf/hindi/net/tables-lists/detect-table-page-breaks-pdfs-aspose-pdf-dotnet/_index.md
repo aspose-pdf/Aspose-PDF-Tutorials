@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में टेबल पेज ब्रेक का पता कैसे लगाएं
 
 ## परिचय
@@ -228,11 +221,3 @@ Aspose.PDF के साथ काम करते समय प्रदर्�
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इन कौशलों से खुद को लैस करके, अब आप .NET के लिए Aspose.PDF का उपयोग करके जटिल PDF जनरेशन कार्यों को पूरा करने के लिए तैयार हैं। सहज और पेशेवर दस्तावेज़ तैयार करने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

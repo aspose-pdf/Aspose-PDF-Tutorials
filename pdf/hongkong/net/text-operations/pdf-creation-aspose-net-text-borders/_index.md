@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立帶有文字邊框的 PDF：綜合指南
 
 在軟體開發中，建立專業且客製化的 PDF 文件至關重要。本教程將指導您使用 **Aspose.PDF for .NET**，重點介紹如何在 PDF 頁面中新增帶有邊框的文字。
@@ -178,11 +171,3 @@ document.Save(outputDir + "PDFWithTextBorder_out.pdf");
 - **免費試用：** [試試 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 社區](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

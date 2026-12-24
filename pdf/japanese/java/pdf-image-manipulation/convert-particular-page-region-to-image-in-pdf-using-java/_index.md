@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFの特定のページ領域を画像に変換する
-
 
 ## Javaを使用してPDFの特定のページ領域を画像に変換する方法の紹介
 
@@ -97,11 +90,3 @@ Aspose.PDF for Javaは、PDFの作成、操作、テキスト抽出など、幅�
 ### Aspose.PDF for Java を使用するにはライセンス要件がありますか?
 
 はい、Aspose.PDF for Javaは商用ライブラリであり、本番アプリケーションで使用するには有効なライセンスが必要です。ライセンスはAsposeのWebサイトから取得できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

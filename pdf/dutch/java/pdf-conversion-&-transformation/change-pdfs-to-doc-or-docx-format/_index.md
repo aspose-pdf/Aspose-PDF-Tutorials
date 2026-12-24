@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF's converteren naar DOC- of DOCX-formaat
-
 
 ## 1. Inleiding
 
@@ -87,11 +80,3 @@ Ja, Aspose.PDF voor Java ondersteunt verschillende uitvoerformaten, waaronder DO
 ### Waar kan ik de documentatie voor Aspose.PDF voor Java vinden?
 
 De documentatie voor Aspose.PDF voor Java vindt u op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

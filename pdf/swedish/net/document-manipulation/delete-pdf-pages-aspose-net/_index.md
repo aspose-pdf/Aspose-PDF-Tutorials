@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort sidor från en PDF med Aspose.PDF .NET: En omfattande guide
 
 ## Introduktion
@@ -145,11 +138,3 @@ Redo att ta nästa steg? Utforska vårt [Aspose.PDF-dokumentation](https://refer
 - **Gratis provperiod**Börja med en testversion för teständamål från [den här länken](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**Ansök om förlängd åtkomst utan kostnad [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussionen på vår [Aspose-forumet](https://forum.aspose.com/c/pdf/10) att få hjälp och dela kunskap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

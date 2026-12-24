@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지를 활용한 프로그래밍
-
 
 Aspose.PDF for .NET의 "이미지 프로그래밍" 튜토리얼은 PDF 문서에서 이미지를 조작하고 관리하는 방법을 단계별로 안내합니다. 이미지를 삽입, 추출, 크기 조정 및 편집하여 시각적으로 풍부한 PDF 문서를 만드는 방법을 알아보세요. 이 단계별 튜토리얼은 Aspose.PDF for .NET의 이미지 관련 기능을 완벽하게 익히는 데 도움이 되는 명확한 코드 예제와 심층적인 설명을 제공합니다. 이 실용적인 튜토리얼을 통해 PDF 프로그래밍 기술을 향상시키고 매력적이고 유익한 이미지로 문서를 더욱 풍성하게 만들어 보세요.
 
@@ -51,11 +44,3 @@ Aspose.PDF for .NET의 "이미지 프로그래밍" 튜토리얼은 PDF 문서에
 | [XImage 컬렉션에 이미지 저장](./store-image-in-ximage-collection/) | 이 단계별 가이드를 통해 Aspose.PDF for .NET을 사용하여 XImage 컬렉션에 이미지를 저장하는 방법을 알아보세요. |  
 | [빈 PDF 페이지 만들기 – 이미지 추가, 자르기 및 크기 조정 전체 가이드](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Aspose.PDF for .NET을 사용하여 빈 PDF 페이지를 만들고 이미지 추가, 자르기, 크기 조정하는 방법을 단계별로 안내합니다. |  
 | [Aspose.PDF를 사용한 PDF 이미지 자르기 – 완전 가이드](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Aspose.PDF for .NET을 활용해 PDF 내 이미지 자르기를 단계별로 구현하는 방법을 자세히 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stiltabellrad
 
 ## Introduktion
@@ -196,11 +190,3 @@ Absolut! Du kan hämta data från en databas eller någon annan källa och dynam
 
 ### Är Aspose.PDF för .NET gratis att använda?  
 Aspose.PDF för .NET är en licensierad produkt, men du kan prova den med en [gratis provperiod](https://releases.aspose.com/) eller få en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

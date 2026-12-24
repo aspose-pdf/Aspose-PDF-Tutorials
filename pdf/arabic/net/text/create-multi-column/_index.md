@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF متعدد الأعمدة باستخدام Aspose.PDF لـ .NET  
 
 Aspose.PDF for .NET هي مكتبة فعّالة لإنشاء مستندات PDF وتحريرها ومعالجتها برمجيًا. في هذا البرنامج التعليمي، سنشرح كيفية إنشاء مستند PDF متعدد الأعمدة باستخدام Aspose.PDF for .NET. سنتناول إعداد الهوامش، وإضافة نص منسق باستخدام HTML، ورسم خطوط أفقية، وتنظيم المحتوى في أعمدة متعددة. يضمن هذا المثال تنظيم محتواك بشكل احترافي، مما يجعله مثاليًا للمجلات والمقالات والتقارير.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## للحصول على توثيق مفصل 
 [توثيق Aspose.PDF لـ .NET](https://docs.aspose.com/pdf/net/)  
 [مرجع واجهة برمجة التطبيقات](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

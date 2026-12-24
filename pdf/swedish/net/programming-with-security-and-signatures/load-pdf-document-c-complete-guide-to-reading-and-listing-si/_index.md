@@ -24,11 +24,6 @@ title: Ladda PDF-dokument C# – Komplett guide för att läsa och lista signatu
 url: /sv/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs in PDF-dokument C# – Hur man läser och listar alla digitala signaturer
 
 Har du någonsin behövt **load PDF document C#** bara för att se vem som har signerat den? Kanske du granskar kontrakt eller bygger ett arbetsflöde som blockerar osignerade filer. Oavsett så är problemet detsamma: du har en PDF, du vill **read PDF signatures**, och du vill inte skriva en halvvärdig parser.
@@ -240,8 +235,3 @@ Ge den ett försök, justera utskriftsformatet, eller koppla in koden i en stör
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Image alt text: Skärmbild av konsolutdata som visar signaturnamn – load pdf document c# exempel*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

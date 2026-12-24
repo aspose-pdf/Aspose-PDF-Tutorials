@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizando o preenchimento de formulários PDF com dados XML usando Aspose.PDF para .NET
 
 ## Introdução
@@ -159,11 +152,3 @@ Pronto para aprimorar seus aplicativos? Implemente esta solução e veja a difer
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Implementar a importação de dados XML em formulários PDF com o Aspose.PDF para .NET é simples e pode aumentar significativamente a produtividade. Comece a experimentar hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

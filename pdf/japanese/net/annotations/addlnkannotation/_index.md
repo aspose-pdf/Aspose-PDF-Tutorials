@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リンク注釈を追加
 
 ## 導入
@@ -160,11 +154,3 @@ Aspose.PDF は、.NET アプリケーションで PDF ドキュメントを作�
 
 ### サポートが必要な場合はどうすればいいですか?
 何か問題が発生した場合は、 [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выбрать радиокнопку в документе PDF
 
 ## Введение
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### Нужна ли мне лицензия для использования Aspose.PDF для .NET?  
 Да, Aspose.PDF требует лицензию для полной функциональности. Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) или используйте [бесплатная пробная версия](https://releases.aspose.com/) для начала.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

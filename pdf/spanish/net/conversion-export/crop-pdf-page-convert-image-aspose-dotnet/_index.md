@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recortar una página PDF y convertirla en una imagen con Aspose.PDF para .NET
 
 ## Introducción
@@ -175,11 +168,3 @@ Para mayor exploración y soporte:
 - **Foro de soporte:** [Foros de la comunidad de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, podrá aprovechar eficazmente Aspose.PDF para mejorar sus tareas de procesamiento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

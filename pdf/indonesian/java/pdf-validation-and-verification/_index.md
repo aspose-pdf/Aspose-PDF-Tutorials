@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi dan Verifikasi PDF
-
 
 Dalam ranah dokumen PDF, memastikan validitas dan integritasnya adalah yang terpenting. Rangkaian tutorial yang kami tawarkan tentang Validasi dan Verifikasi PDF menggunakan Aspose.PDF untuk Java akan membekali Anda dengan keahlian untuk memverifikasi keaslian file PDF, mendeteksi perubahan, dan memastikan kepatuhan terhadap standar industri. Tutorial ini ditujukan bagi pengembang, profesional jaminan kualitas, dan siapa pun yang peduli dengan keandalan dokumen PDF mereka.
 
@@ -33,11 +26,3 @@ Bagian terakhir dari tutorial kami membahas integritas dan kepatuhan dokumen. Ka
 ## Tutorial Validasi dan Verifikasi PDF
 ### [Validasi PDF di Java](./validate-pdf-in-java/)
 Pelajari cara memvalidasi dokumen PDF di Java menggunakan Aspose.PDF, memastikan integritas dan kepatuhan file PDF Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

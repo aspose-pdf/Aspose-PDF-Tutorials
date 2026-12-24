@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como incorporar fontes em PDFs com Aspose.PDF para .NET: um tutorial abrangente
 
 ## Introdução
@@ -177,11 +170,3 @@ Pronto para experimentar? Implemente estes passos nos seus projetos hoje mesmo!
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Implementar a incorporação de fontes em seus PDFs com o Aspose.PDF para .NET pode melhorar significativamente a confiabilidade do documento e a qualidade da apresentação. Explore os recursos acima para saber mais sobre esta poderosa biblioteca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

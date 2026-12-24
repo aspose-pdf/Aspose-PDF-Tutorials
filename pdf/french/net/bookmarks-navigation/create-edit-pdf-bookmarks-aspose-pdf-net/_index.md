@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer et modifier des signets PDF avec Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -184,11 +177,3 @@ A : Optimisez les chemins de fichiers et gérez efficacement la mémoire avec `u
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise de la gestion des signets PDF avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

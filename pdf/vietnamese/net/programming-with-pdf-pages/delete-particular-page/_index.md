@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa trang cụ thể trong tệp PDF
 
 ## Giới thiệu
@@ -60,7 +54,6 @@ Tiếp theo, chúng ta sẽ mở tệp PDF để có thể thao tác. Đây chí
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Chúng tôi đang sử dụng `Document` lớp từ Aspose.PDF để mở tệp PDF. Đảm bảo thay thế `"DeleteParticularPage.pdf"` với tên tệp PDF thực tế của bạn. Mã này sẽ đọc tệp PDF và chuẩn bị để chỉnh sửa.
 
 ## Bước 3: Xóa một trang cụ thể
@@ -71,7 +64,6 @@ Bây giờ, phần bạn đang chờ đợi – xóa trang! Bạn sẽ chỉ đ�
 // Xóa một trang cụ thể
 pdfDocument.Pages.Delete(2);
 ```
-
 
 Trong dòng này, `Delete` phương pháp được gọi là `Pages` bộ sưu tập của `pdfDocument`. Chúng tôi đang xóa trang thứ hai bằng cách chuyển `2` như là đối số. Bạn có thể thay đổi điều này thành số trang bạn chọn. Và như vậy, trang đã biến mất!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Ở đây, chúng tôi sẽ lưu tệp PDF đã chỉnh sửa dưới một tên mới: `"DeleteParticularPage_out.pdf"`. Bằng cách này, bạn sẽ không ghi đè lên PDF gốc. Tất nhiên, bạn có thể thoải mái chọn tên hoặc đường dẫn khác nếu muốn.
 
 ## Bước 5: Xác nhận thành công
@@ -95,7 +86,6 @@ Cuối cùng, chúng tôi sẽ thêm một thông báo nhỏ để cho chúng t�
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Dòng này in ra thông báo xác nhận đến bảng điều khiển. Nó cho bạn biết rằng trang đã được xóa thành công và cung cấp vị trí của tệp PDF đã lưu. Hãy coi đó là một lời khen ngợi nhỏ nhẹ!
 
@@ -121,11 +111,3 @@ Bạn có thể sử dụng bản dùng thử miễn phí hoặc đăng ký [gi�
 
 ### Tôi có thể khôi phục trang đã xóa không?
 Khi một trang đã bị xóa và tệp đã được lưu, bạn không thể khôi phục lại trang đó. Đảm bảo bạn có bản sao lưu tài liệu gốc nếu cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

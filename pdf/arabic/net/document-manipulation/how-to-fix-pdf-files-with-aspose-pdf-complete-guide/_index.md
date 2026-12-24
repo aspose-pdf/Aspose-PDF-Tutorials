@@ -29,10 +29,6 @@ title: كيفية إصلاح ملفات PDF باستخدام Aspose.Pdf – دل
 url: /ar/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إصلاح ملفات PDF باستخدام Aspose.Pdf – دليل كامل
 
 إن إصلاح ملفات PDF التي ترفض الفتح يمكن أن يكون صداعًا حقيقيًا، خاصةً عندما يكون المستند حيويًا. لحسن الحظ، باستخدام Aspose.Pdf لـ .NET يمكنك فتح ملفات PDF التالفة، إصلاح ملفات PDF التالفة، والحصول على نسخة نظيفة دون عناء. في هذا الدرس سنستعرض **كيفية إصلاح PDF** خطوة بخطوة، بدءًا من تحميل الملف المكسور إلى حفظ نسخة مُصلاحَة يقبلها أي قارئ PDF.
@@ -202,8 +198,6 @@ IsPdfValid(outputPath);
 
 فيما يلي البرنامج الكامل الذي يدمج جميع أفضل الممارسات التي ناقشناها. انسخه والصقه في مشروع وحدة تحكم جديد وشغّله – سترى مخرجات وحدة التحكم التي تشير إلى النجاح أو الفشل.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -211,8 +205,3 @@ IsPdfValid(outputPath);
 - [كيفية إصلاح ملفات PDF – دليل C# كامل مع Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [كيفية دمج ملفات PDF باستخدام Aspose.PDF for .NET&#58; دمج التدفقات والحفاظ على البنية المنطقية](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [كيفية إلحاق ملفات PDF باستخدام Aspose.PDF for .NET&#58; دليل شامل](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

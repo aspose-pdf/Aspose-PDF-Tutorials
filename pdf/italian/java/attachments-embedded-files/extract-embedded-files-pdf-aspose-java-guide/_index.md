@@ -58,11 +58,6 @@ url: /it/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre file incorporati da PDF usando Aspose.PDF per Java: Guida completa
 
 ## Introduzione
@@ -194,8 +189,6 @@ Filtra gli oggetti `FileSpecification` per il loro tipo MIME (`image/*`) prima d
 **Testato con:** Aspose.PDF per Java 25.3  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Come creare allegati PDF incorporati con Aspose.PDF per Java - Guida per sviluppatori](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Come estrarre file incorporati da un PDF Portfolio usando Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Master Aspose.PDF Java: Accedere e gestire file incorporati nei PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

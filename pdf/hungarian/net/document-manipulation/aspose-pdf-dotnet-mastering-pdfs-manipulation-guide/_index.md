@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-manipuláció mestere az Aspose.PDF .NET segítségével: Betöltési, keresési és jegyzetelési útmutató
 ## Bevezetés
 Nehezen tudja hatékonyan kezelni a PDF-eket? Akár fájlokat kell betöltenie, adott szöveget keresnie, vagy megjegyzéseket, például áthúzást kell alkalmaznia, az Aspose.PDF for .NET hatékony megoldásokat kínál. Ez az útmutató három alapvető funkciót ismertet: PDF-dokumentum betöltése, szöveg keresése benne, és áthúzott megjegyzések alkalmazása. Ezek a funkciók lehetővé teszik a hatékony dokumentumfeldolgozást.
@@ -160,11 +153,3 @@ Az Aspose.PDF .NET betöltési, keresési és jegyzetelési funkcióinak elsajá
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el kihasználni az Aspose.PDF .NET teljes potenciálját alkalmazásaiban még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

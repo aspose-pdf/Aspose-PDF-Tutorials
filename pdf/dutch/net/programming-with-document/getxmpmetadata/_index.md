@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP-metagegevens ophalen
 
 ## Invoering
@@ -155,11 +149,3 @@ U kunt zowel standaard- als aangepaste metagegevenseigenschappen ophalen, zolang
 
 ### Kan ik Aspose.PDF voor .NET gebruiken om batchgewijs PDF-metadata te extraheren?
 Ja, Aspose.PDF voor .NET ondersteunt batchverwerking, zodat u meerdere PDF's in een lus kunt verwerken en metagegevens uit elk bestand kunt extraheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

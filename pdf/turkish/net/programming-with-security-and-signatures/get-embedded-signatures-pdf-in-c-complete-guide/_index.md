@@ -55,10 +55,6 @@ title: C# ile Gömülü İmzalı PDF Alın – Tam Kılavuz
 url: /tr/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Gömülü İmzalar PDF'si Alın – Tam Kılavuz
 
 Hiç **get embedded signatures PDF** nasıl alınır diye belirsiz dokümantasyonun içinde kaybolmadan merak ettiniz mi? Tek başınıza değilsiniz. Uyumluluk denetleyicisi geliştiriyor olun ya da imzalı sözleşmeleri denetlemeniz gerekiyor olsun, gizli imza alanlarını çıkarmak yaygın bir sıkıntıdır.
@@ -317,8 +313,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Aspose.PDF for .NET Kullanarak PDF İmzalarını Doğrulama: Kapsamlı Kılavuz](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Aspose.PDF .NET Kullanarak PDF Dijital İmzalarını Kaldırma | Tam Kılavuz](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

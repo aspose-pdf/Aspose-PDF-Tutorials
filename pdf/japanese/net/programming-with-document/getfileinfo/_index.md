@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのファイル情報を取得する
 
 ## 導入
@@ -120,11 +114,3 @@ Aspose.PDFはVisual StudioのNuGetパッケージマネージャーからイン�
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 サポートを見つけたり質問したりできます [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

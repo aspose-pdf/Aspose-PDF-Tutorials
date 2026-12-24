@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 단어를 삭제하세요
 
 ## 소개
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### 문서를 저장한 후에 취소선을 취소할 방법이 있나요?
 
 문서를 저장하면 취소선은 영구적으로 적용됩니다. 취소선 없이 원본 텍스트를 보존해야 하는 경우, 수정 사항을 적용하기 전에 원본 문서를 백업해 두는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

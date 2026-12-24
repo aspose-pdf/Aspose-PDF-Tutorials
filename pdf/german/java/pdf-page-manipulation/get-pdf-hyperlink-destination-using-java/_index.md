@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Hyperlink-Ziel mit Java abrufen
-
 
 ## Einführung
 
@@ -93,11 +86,3 @@ Sie können Hyperlinks ändern oder entfernen, indem Sie auf die Linkanmerkungen
 ### Wo finde ich weitere Dokumentation zu Aspose.PDF für Java?
 
 Eine ausführliche Dokumentation zu Aspose.PDF für Java finden Sie unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

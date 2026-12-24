@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Versteckter Textblock in der PDF-Datei
 
 ## Einführung
@@ -197,11 +191,3 @@ Absolut! Sie erhalten eine kostenlose Testversion von [Aspose-Veröffentlichungs
 
 ### Was ist, wenn ich Hilfe mit Aspose.PDF benötige?  
 Bitte wenden Sie sich an die [Aspose-Forum](https://forum.aspose.com/c/pdf/10) für alle Fragen oder Probleme, die auftreten können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer les polices dans un fichier PDF
 
 ## Introduction
@@ -144,11 +138,3 @@ Oui, mais vous devrez d'abord décrypter le PDF à l'aide du `Document.Decrypt` 
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez consulter le [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

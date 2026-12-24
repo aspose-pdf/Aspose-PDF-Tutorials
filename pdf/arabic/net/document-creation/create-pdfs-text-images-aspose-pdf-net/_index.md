@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF احترافية تحتوي على نصوص وصور باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -201,11 +194,3 @@ Install-Package Aspose.PDF
 - "إنشاء ملفات PDF .NET"
 - صور نصية بتنسيق Aspose.PDF
 - "إنشاء المستندات باستخدام Aspose"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

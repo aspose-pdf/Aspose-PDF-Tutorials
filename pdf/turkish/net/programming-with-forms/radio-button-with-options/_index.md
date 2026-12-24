@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seçenekli Radyo Düğmesi
 
 ## giriiş
@@ -208,11 +202,3 @@ Evet, Aspose.PDF'nin işlevlerini bir tane indirerek keşfedebilirsiniz. [ücret
 
 ### Aspose.PDF için desteği nereden alabilirim?
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) Uzmanlardan ve toplum üyelerinden yardım isteyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer toutes les pièces jointes d'un PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -147,11 +140,3 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui et découvrez les 
 - **Essai gratuit**: Testez les fonctionnalités avec un essai gratuit sur [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire**: Obtenez un accès temporaire via [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Demandez de l'aide et partagez vos commentaires sur le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

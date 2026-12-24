@@ -20,12 +20,6 @@ title: 如何通过 PowerShell 安装 NuGet 包 – 步骤指南
 url: /zh/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何通过 PowerShell 安装 NuGet 包 – 步骤详解
 
 是否曾想过 **如何安装 NuGet** 包而不打开 Visual Studio？你并不孤单。在许多 CI 流水线或全新机器上，最快的方式就是进入 PowerShell——最好 **以管理员身份运行 PowerShell**——让包管理器自行工作。
@@ -154,8 +148,3 @@ Install-Package MyCompany.Logging -Source https://nuget.mycompany.local/api/v2
 下一步？尝试将多个包写入同一个脚本，探索 `-Scope` 参数以在项目本地安装，或结合 `Invoke-Expression` 为团队构建轻量级安装器。如果遇到问题，记得使用 **如何验证包** 步骤——在 `Get-Package` 中查看版本往往是最快定位问题的方法。
 
 祝你 PowerShell 使用愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

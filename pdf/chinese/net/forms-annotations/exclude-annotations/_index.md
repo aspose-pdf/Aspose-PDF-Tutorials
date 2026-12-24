@@ -55,23 +55,11 @@ og_description: 运行并排 PDF 差异比较，跳过所有批注标记。
 og_image_alt: 展示使用 Aspose.Pdf for .NET 排除批注区域的并排 PDF 比较的指南
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 的并排 PDF 比较（排除批注）
 本教程展示了如何使用 Aspose.Pdf for .NET 对两个 PDF 文件进行比较，同时忽略所有批注内容。它从每个文档中提取所有批注的边界框，将这些区域传入 SideBySideComparisonOptions，然后运行并排比较。结果是一个仅突出显示非批注更改的差异 PDF。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -112,12 +100,3 @@ A: 是的，设置 `compareOpts.ExcludeTables = true;`——此标志与 `Exclud
 
 **Q: 如果批注的 `Rect` 属性为 null 会怎样——代码会抛出异常吗？**  
 A: 代码在添加之前会检查 `if (a != null && a.Rect != null)`，因此会直接跳过空矩形，不会抛出异常。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

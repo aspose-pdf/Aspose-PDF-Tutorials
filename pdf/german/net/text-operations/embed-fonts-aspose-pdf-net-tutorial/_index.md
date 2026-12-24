@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So betten Sie benutzerdefinierte Schriftarten in PDFs mit Aspose.PDF für .NET ein
 
 ## Einführung
@@ -173,11 +166,3 @@ Testen Sie Ihre PDFs immer mit mehreren Viewern, um eine konsistente Anzeige auf
 - **Support-Forum:** [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit dem Einbetten von Schriftarten in Ihre PDFs und übernehmen Sie die Kontrolle über die Präsentation Ihres Dokuments!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

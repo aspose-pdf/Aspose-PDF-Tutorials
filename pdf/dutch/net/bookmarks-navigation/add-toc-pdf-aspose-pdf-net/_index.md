@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-manipulatie onder de knie krijgen: een inhoudsopgave toevoegen met Aspose.PDF .NET
 
 ## Invoering
@@ -169,12 +162,3 @@ Klaar om het uit te proberen? Bekijk de onderstaande bronnen voor meer informati
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met de implementatie van deze oplossingen en til uw documentbeheer naar een hoger niveau!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

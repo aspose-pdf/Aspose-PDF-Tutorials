@@ -57,10 +57,6 @@ title: Obtenha PDFs com Assinaturas Incorporadas em C# – Guia Completo
 url: /pt/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter Assinaturas Incorporadas em PDF no C# – Guia Completo
 
 Já se perguntou como **obter assinaturas incorporadas PDF** sem ter que vasculhar documentação obscura? Você não está sozinho. Seja construindo um verificador de conformidade ou apenas precisando auditar contratos assinados, extrair esses campos de assinatura ocultos é um ponto de dor comum.
@@ -323,16 +319,9 @@ Sinta‑se à vontade para experimentar as variações mencionadas na seção *E
 
 Tem perguntas ou encontrou algum obstáculo? Deixe um comentário abaixo e feliz codificação!
 
-
 ## What Should You Learn Next?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesa de esquina redondeada (documento PDF)
 
 ## Introducción
@@ -172,11 +166,3 @@ Puedes comprarlo directamente en el [Página de compra de Aspose](https://purcha
 
 ### ¿Qué pasa si necesito ayuda?
 Para obtener ayuda, puede visitar los foros de soporte de Aspose en [Soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

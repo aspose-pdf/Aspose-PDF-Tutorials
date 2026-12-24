@@ -30,10 +30,6 @@ title: التحقق من توقيع PDF في C# – دليل خطوة بخطوة
 url: /ar/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة توقيع PDF في C# – دليل كامل خطوة‑بخطوة
 
 هل احتجت يومًا إلى **التحقق من صحة توقيع PDF** في تطبيق .NET لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند بناء تدفقات عمل المستندات التي تتطلب الثقة. الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك **التحقق من توقيع PDF الرقمي**، فحص سلامته، وحتى جلب بيانات الإبطال من خادم OCSP.
@@ -229,8 +225,3 @@ Sig1: Valid ✅
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

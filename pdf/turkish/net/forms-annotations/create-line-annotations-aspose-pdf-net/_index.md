@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile Satır Açıklamaları Oluşturun: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -204,11 +197,3 @@ Artık Aspose.PDF for .NET kullanarak satır ek açıklamaları oluşturmayı ö
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı kılavuzu takip ederek, projelerinizde Aspose.PDF for .NET kullanarak satır ek açıklamalarını uygulamak için iyi bir donanıma sahip olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

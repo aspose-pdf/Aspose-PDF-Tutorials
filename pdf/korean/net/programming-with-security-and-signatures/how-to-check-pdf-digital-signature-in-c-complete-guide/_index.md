@@ -53,10 +53,6 @@ title: C#에서 PDF 디지털 서명 확인 방법 – 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 디지털 서명 확인 방법 – 완전 가이드
 
 .NET 프로젝트에서 **pdf 디지털 서명을 확인하는 방법**을 고민해 본 적 있나요? 여러분만 그런 것이 아닙니다—개발자들은 특히 규정 준수가 중요한 상황에서 서명된 PDF를 신뢰성 있게 검증할 방법이 필요합니다. 이번 튜토리얼에서는 Aspose.Pdf for C#를 사용해 서명이 온전한지 손상됐는지를 즉시 판단할 수 있는 간단하면서도 프로덕션 수준의 방법을 단계별로 살펴보겠습니다.
@@ -267,8 +263,3 @@ PDF가 서명 이후 변조된 경우 첫 번째 줄에 `Signature compromised? 
 - [Aspose.PDF .NET을 사용한 PDF 서명 정보 추출 방법: 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용한 PDF 서명 필드에서 이미지 추출 방법: 단계별 가이드](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net 튜토리얼](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

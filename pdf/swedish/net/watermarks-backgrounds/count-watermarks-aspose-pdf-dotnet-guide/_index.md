@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Räkna vattenstämplar i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -178,12 +171,3 @@ A5: Besök [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för de
 - **Supportforum:** https://forum.aspose.com/c/pdf/10
 
 Implementera den här lösningen i dina projekt idag och effektivisera din dokumenthanteringsprocess som aldrig förr!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

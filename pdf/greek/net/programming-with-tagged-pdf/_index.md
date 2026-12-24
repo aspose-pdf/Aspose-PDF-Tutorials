@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματισμός με PDF με ετικέτες
-
 
 Τα σεμινάρια "Προγραμματισμός με PDF με ετικέτες" του Aspose.PDF για .NET σας καθοδηγούν στη χρήση αυτής της βιβλιοθήκης για τον χειρισμό και τη δημιουργία PDF με ετικέτες. Μάθετε πώς να δημιουργείτε δομές περιεχομένου, να διαχειρίζεστε στοιχεία με ετικέτες, να επικυρώνετε τη συμμόρφωση με PDF/UA και να βελτιώνετε την προσβασιμότητα των εγγράφων PDF. Αυτά τα σεμινάρια σας παρέχουν μια εις βάθος κατανόηση του προγραμματισμού με PDF με ετικέτες και σας βοηθούν να αξιοποιήσετε στο έπακρο τη δύναμη του Aspose.PDF για .NET.
 
@@ -53,10 +46,3 @@
 | [Δημιουργία στοιχείου Span σε PDF με Aspose – Φόρτωση PDF και Ετικετοποίηση Περιεχομένου](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Μάθετε πώς να δημιουργήσετε στοιχείο Span σε PDF, να φορτώσετε PDF με Aspose και να προσθέσετε ετικέτες περιεχομένου για προσβασιμότητα. |
 | [Δημιουργία εγγράφου PDF C# – Πλήρης οδηγός με ετικετοποιημένο κείμενο και τοποθέτηση](./create-pdf-document-c-full-guide-with-tagged-text-and-positi/) | Μάθετε πώς να δημιουργήσετε PDF με ετικετοποιημένο κείμενο και ακριβή τοποθέτηση στοιχείων χρησιμοποιώντας C# και Aspose.PDF για .NET. |
 | [Πώς να προσθέσετε ετικέτες προσβασιμότητας σε PDF χρησιμοποιώντας Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Μάθετε πώς να προσθέσετε ετικέτες προσβασιμότητας σε PDF με το Aspose.PDF για .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

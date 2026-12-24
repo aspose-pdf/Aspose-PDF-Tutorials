@@ -46,10 +46,6 @@ title: إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI – دلي�
 url: /ar/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء ملف PDF ملخص** من مستند موجود، فإن Aspose.Pdf.AI يجعل العملية بسيطة. يوضح هذا الدليل كيفية **تلخيص PDF باستخدام الذكاء الاصطناعي**، استرجاع ملخص النص العادي، وحفظ النتيجة كملف PDF جديد.
@@ -272,8 +268,3 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

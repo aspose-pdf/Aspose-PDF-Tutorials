@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάπτυξη σελιδοδεικτών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("\nBookmarks expanded successfully.\nFile saved at " + dataDir
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να αγοράσετε μια άδεια χρήσης για το Aspose.PDF [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

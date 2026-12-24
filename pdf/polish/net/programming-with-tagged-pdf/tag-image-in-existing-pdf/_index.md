@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oznacz obraz w istniejącym pliku PDF
 
 ## Wstęp
@@ -165,11 +159,3 @@ Tak, Aspose.PDF pozwala na manipulowanie tabelami, rozpiętościami i innymi ele
 
 ### Gdzie mogę pobrać Aspose.PDF dla .NET?
 Możesz pobrać najnowszą wersję Aspose.PDF dla .NET [Tutaj](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

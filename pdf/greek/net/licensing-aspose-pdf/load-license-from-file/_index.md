@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση άδειας χρήσης από αρχείο
 
 ## Εισαγωγή
@@ -111,11 +105,3 @@ Console.WriteLine("License set successfully.");
 
 ### Είναι δυνατή η εφαρμογή άδειας με μετρητή;  
 Ναι, το Aspose.PDF υποστηρίζει άδειες χρήσης με ογκοχρέωση, οι οποίες σας επιτρέπουν να πληρώνετε μόνο για τους πόρους που καταναλώνετε. Αυτό μπορεί να ρυθμιστεί με παρόμοιο τρόπο αρχικοποιώντας το `Metered` κλάση και ρύθμιση των κλειδιών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat opakující se sloupec do dokumentu PDF
 
 ## Zavedení
@@ -185,11 +179,3 @@ Ano, Aspose.PDF pro .NET podporuje přidávání různých typů obsahu, včetn�
 
 ### Mohu si rozvržení tabulky dále přizpůsobit?
 Rozhodně! Aspose.PDF nabízí rozsáhlé funkce pro úpravu stylů tabulek, včetně ohraničení, odsazení, zarovnání a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

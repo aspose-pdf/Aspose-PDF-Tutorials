@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Überschriften
 
 Die Aspose.PDF für .NET-Tutorials führen Sie Schritt für Schritt zur Programmierung mit Überschriften in Ihren PDF-Dokumenten. Erfahren Sie, wie Sie Überschriften hinzufügen, formatieren und bearbeiten, um die Struktur Ihrer PDF-Dateien zu verbessern.
@@ -20,16 +14,6 @@ Entdecken Sie die Funktionen von Aspose.PDF für .NET mit speziellen Tutorials. 
 
 ## Anleitungen
 
-{{< tutorial-card link="./add-heading/" title="Überschrift, Sprache und Titel zu einem PDF hinzufügen mit Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Titel | Beschreibung |
 | --- | --- | 
 | [Zahlenstil in PDF-Datei anwenden](./apply-number-style/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET verschiedene Zahlenstile (römische Ziffern, alphabetisch) auf Überschriften in einer PDF-Datei anwenden. |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

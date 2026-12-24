@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить пустую страницу в PDF-файл
 
 ## Введение
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 И это все! Вы успешно добавили пустую страницу в свой PDF-документ с помощью Aspose.PDF для .NET. Независимо от того, автоматизируете ли вы документы, добавляете разделители или просто изменяете PDF-файлы на лету, Aspose.PDF предоставляет простой и эффективный способ сделать это.
 
-
 ## Часто задаваемые вопросы
 
 ### Могу ли я вставить несколько страниц одновременно?
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### Как протестировать код без ограничений?
 Вы можете запросить [временная лицензия](https://purchase.aspose.com/temporary-license/) для получения полнофункциональной версии Aspose.PDF для целей тестирования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

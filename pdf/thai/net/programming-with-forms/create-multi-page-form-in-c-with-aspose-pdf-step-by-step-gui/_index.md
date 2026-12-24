@@ -44,10 +44,6 @@ title: สร้างแบบฟอร์มหลายหน้าใน C# 
 url: /th/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแบบฟอร์มหลายหน้าใน C# ด้วย Aspose.Pdf – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า จะ **สร้างแบบฟอร์มหลายหน้า** ใน C# อย่างไรโดยไม่ต้องต่อสู้กับสเปค PDF ระดับต่ำ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างพอร์ทัลสมัครงานหรือวิซาร์ดการยื่นภาษี แบบฟอร์ม PDF หลายหน้าสามารถทำให้การเก็บข้อมูลดูเรียบหรูและเป็นมืออาชีพ
@@ -225,8 +221,3 @@ class Program
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโปรเจกต์ของคุณเอง
 
 - [วิธีเพิ่มและดึงฟิลด์ฟอร์ม PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

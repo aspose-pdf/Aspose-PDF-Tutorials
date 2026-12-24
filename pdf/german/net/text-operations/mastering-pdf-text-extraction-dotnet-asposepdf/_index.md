@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die PDF-Textextraktion in .NET mit Aspose.PDF
 
 **Entfesseln Sie die Leistungsfähigkeit von Aspose.PDF für .NET: Extrahieren und durchsuchen Sie effizient Text aus PDF-Dokumenten**
@@ -163,12 +156,3 @@ A: Ja, die Bibliothek enthält Funktionen zum Extrahieren von Bildern zusammen m
 - **Kostenlose Testversion**: [Kostenlose Aspose-Testversionen](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

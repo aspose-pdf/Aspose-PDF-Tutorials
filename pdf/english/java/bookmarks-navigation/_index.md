@@ -53,11 +53,6 @@ url: /java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to add PDF bookmarks in Java with Aspose.PDF
 
 Adding PDF bookmarks programmatically lets you turn a static document into an interactive, easy‑to‑navigate resource. In this guide you’ll learn **how to add PDF bookmarks** using Aspose.PDF for Java, create a Table of Contents (TOC), edit viewer preferences, and save the updated file—all without manual editing or third‑party tools.
@@ -183,12 +178,3 @@ A: A single license covers all applications on the same machine, but review the 
 - [How to Update PDF Bookmarks Using Aspose.PDF for Java API: A Step‑By‑Step Guide](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Create a Table of Contents (TOC) in PDFs Using Aspose.PDF for Java: A Developer's Guide](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Retrieve PDF Bookmarks Java with Aspose.PDF – Full Guide](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

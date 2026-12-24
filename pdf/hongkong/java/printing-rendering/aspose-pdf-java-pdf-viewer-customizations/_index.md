@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.PDF Java 實作增強型 PDF 檢視器自訂功能
 ## 介紹
 在當今的數位環境中，有效地管理文件簡報對於企業和個人來說都至關重要。無論您是在準備簡報還是在線上共享文檔，確保您的 PDF 具有視覺吸引力且用戶友好性都會產生很大的影響。本指南深入介紹如何利用 Aspose.PDF Java 的強大功能輕鬆自訂 PDF 檢視器設定。從將文件視窗置於螢幕中央到設定閱讀方向，本教學將為您提供增強 PDF 的實用技能。
@@ -224,11 +219,3 @@ Aspose.PDF Java 提供了一系列可應用於各種場景的自訂功能，例�
 3. **電子商務文件**：在標題列上顯示文件標題，以便於識別。
 
 透過遵循本指南，您可以利用 Aspose.PDF Java 建立滿足您特定需求的客製化 PDF 查看體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

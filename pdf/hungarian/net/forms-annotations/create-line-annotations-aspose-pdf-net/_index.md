@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vonaljegyzetek létrehozása az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -204,11 +197,3 @@ Most már megtanultad, hogyan hozhatsz létre soros megjegyzéseket az Aspose.PD
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/pdf/10)
 
 Ezt az átfogó útmutatót követve felkészült leszel arra, hogy vonalas annotációkat valósíts meg a projektjeidben az Aspose.PDF for .NET használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

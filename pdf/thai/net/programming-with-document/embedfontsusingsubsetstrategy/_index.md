@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ในไฟล์ PDF ด้วยกลยุทธ์ย่อย
 
 ## การแนะนำ
@@ -123,11 +117,3 @@ doc.Save(dataDir + "Output_out.pdf");
 
 ### หากฉันประสบปัญหาจะทำอย่างไร?
 หากคุณประสบปัญหาใดๆ คุณสามารถขอความช่วยเหลือได้จากฟอรัมสนับสนุน Aspose [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

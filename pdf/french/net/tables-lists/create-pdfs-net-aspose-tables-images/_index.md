@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez des PDF dans .NET avec Aspose : ajoutez facilement des tableaux et des images
 
 À l'ère du numérique, gérer efficacement les flux de travail documentaires est crucial dans tous les secteurs. Qu'il s'agisse de générer des rapports, des factures ou des présentations, la création de PDF professionnels intégrant du contenu comme des tableaux et des images est souvent essentielle. Ce tutoriel vous guide dans l'utilisation d'Aspose.PDF pour .NET pour créer facilement des PDF dynamiques.
@@ -206,11 +199,3 @@ Lorsque vous utilisez Aspose.PDF, tenez compte de ces conseils pour optimiser le
 
 ## Conclusion
 Créer des PDF avec des tableaux et des images avec Aspose.PDF pour .NET est simple une fois les bases maîtrisées. En suivant ce guide, vous pourrez générer efficacement des documents professionnels adaptés à vos besoins. Explorez les autres fonctionnalités d'Aspose.PDF pour améliorer vos capacités de traitement de documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 教學：使用 Aspose.PDF .NET 從 PDF 中提取圖像印章
 
 ## 介紹
@@ -180,11 +173,3 @@ image.Save(dataDir + "image_out.jpg");
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過掌握這些技術，您可以使用 Aspose.PDF for .NET 來增強您的 PDF 處理能力並簡化文件工作流程。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

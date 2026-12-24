@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET Seitenumbrüche zu PDF-Dokumenten hinzu
 
 ## Einführung
@@ -200,12 +193,3 @@ Um die Erkundung weiter voranzutreiben, sollten Sie tiefer in die gesamte Palett
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem umfassenden Leitfaden können Sie Ihre PDF-Verarbeitungsfunktionen mit Aspose.PDF für .NET verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

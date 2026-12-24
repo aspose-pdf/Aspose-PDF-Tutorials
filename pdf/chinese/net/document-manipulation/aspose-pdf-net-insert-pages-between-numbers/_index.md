@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 在 PDF 中插入页面：无缝文档操作综合指南
 
 ## 介绍
@@ -161,12 +154,3 @@ pdfEditor.Insert(sourcePdf, 1, insertPdf, 2, 5, outputPdf);
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始实施这一强大的 PDF 处理功能，将您的文档管理提升到一个新的水平！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

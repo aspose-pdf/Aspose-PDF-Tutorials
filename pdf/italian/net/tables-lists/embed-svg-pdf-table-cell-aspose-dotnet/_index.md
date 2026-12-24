@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come incorporare un'immagine SVG in una cella di una tabella PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -171,12 +164,3 @@ Carica il PDF utilizzando Aspose.PDF, modificalo secondo le tue esigenze aggiung
 - **Supporto:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Questa guida completa mira a fornirti le conoscenze e gli strumenti necessari per migliorare i tuoi PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

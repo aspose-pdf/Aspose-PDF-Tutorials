@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Professzionális PDF-ek létrehozása szöveggel és képekkel az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Próbáld ki ezeket a technikákat a mai projektjeidben, és nézd meg a külön
 - "PDF-ek létrehozása .NET-ben"
 - "Aspose.PDF szöveges képek"
 - "Dokumentumgenerálás Aspose-szal"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

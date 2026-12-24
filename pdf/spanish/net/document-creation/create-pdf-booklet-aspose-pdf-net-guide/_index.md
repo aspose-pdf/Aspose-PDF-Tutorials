@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree un folleto PDF con Aspose.PDF .NET mediante Streams: una guía paso a paso
 
 ## Introducción
@@ -170,11 +163,3 @@ Has aprendido a automatizar la creación de un folleto PDF con Aspose.PDF para .
 - **Apoyo**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese en su viaje hacia el dominio de Aspose.PDF para .NET y mejore sus soluciones de gestión de documentos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

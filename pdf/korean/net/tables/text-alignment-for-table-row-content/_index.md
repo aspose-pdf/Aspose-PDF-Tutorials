@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 표 행 내용에 대한 텍스트 정렬을 사용하여 PDF 만들기
 
 Aspose.PDF for .NET은 PDF 문서를 프로그래밍 방식으로 생성, 편집 및 조작할 수 있는 강력한 API를 제공합니다. 이 예제는 10행 3열의 구조화된 표가 포함된 PDF 파일을 생성하는 방법을 보여줍니다. 각 행에는 콘텐츠가 동적으로 채워지고 표는 밝은 회색 테두리로 서식이 지정됩니다. 이 단계별 가이드는 문서 초기화, 표 정의, 속성 설정, 그리고 마지막으로 출력 PDF 저장 과정을 안내합니다. Aspose.PDF for .NET은 C# 애플리케이션에서 PDF 생성을 간소화하여 자동 보고서 생성, 송장 생성 및 구조화된 데이터 표현에 이상적입니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침:  
 프로젝트에서 Aspose.PDF for .NET을 사용하려면 다음 단계를 따르세요.  
 
@@ -45,11 +34,3 @@ Aspose.PDF for .NET은 PDF 문서를 프로그래밍 방식으로 생성, 편집
 ## 자세한 내용은
 - 선적 서류 비치: [.NET 설명서용 Aspose.PDF](https://docs.aspose.com/pdf/net/)  
 - API 참조: [.NET API 참조용 Aspose.PDF](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

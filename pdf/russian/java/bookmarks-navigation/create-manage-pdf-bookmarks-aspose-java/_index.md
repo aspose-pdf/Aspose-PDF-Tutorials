@@ -56,11 +56,6 @@ url: /ru/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание закладок PDF Java – Навигация с Aspose.PDF
 
 ## Введение
@@ -237,12 +232,3 @@ A5: Оптимизируйте окружение, используя поток
 - [Как обновить закладки PDF с помощью Aspose.PDF for Java: пошаговое руководство](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Получить закладки PDF Java с Aspose.PDF – полное руководство](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Создание оглавления (TOC) в PDF с помощью Aspose.PDF for Java: руководство разработчика](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penanganan Anotasi PDF dengan Aspose.PDF Java: Panduan Lengkap
 
 ## Perkenalan
@@ -181,11 +176,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membuk
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi PDF dengan Aspose.PDF di Java dan buka potensi penuh solusi manajemen dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie gestrichelte Linien in PDFs mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,11 +163,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET gestriche
 - **Support-Forum:** [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Erkunden Sie diese Ressourcen für detailliertere Informationen und Unterstützung, während Sie weiterhin mit Aspose.PDF für .NET arbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

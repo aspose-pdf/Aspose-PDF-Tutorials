@@ -22,10 +22,6 @@ title: Как создать PDF с помощью Aspose – добавить
 url: /ru/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF с Aspose – Добавить поле в коллекцию
 
 Когда‑нибудь задумывались **как создать PDF** файлы программно и нужен поле формы, которое появляется на нескольких страницах? Вы не одиноки. Во многих бизнес‑приложениях нам приходится генерировать счета, контракты или отчёты, позволяющие пользователю вводить одну и ту же информацию на нескольких страницах. Хорошая новость? Aspose.PDF делает это проще простого.
@@ -224,8 +220,3 @@ Aspose.PDF поддерживает множество форматов выво
 ## Заключительные мысли
 
 Теперь у вас есть надёжный, сквозной пример **как создать PDF** файлов с помощью Aspose, как **добавить поле в коллекцию**, как **добавить виджет** и как **сохранить PDF**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

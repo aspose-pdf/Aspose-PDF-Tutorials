@@ -25,10 +25,6 @@ title: Criar página PDF em branco – Guia completo para adicionar, recortar e 
 url: /pt/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Página PDF em Branco – Tutorial Completo em C#
 
 Já precisou **criar uma página PDF em branco** e depois colocar uma imagem nela, mas não sabia por onde começar? Você não está sozinho. Em muitas aplicações reais — pense em faturas, catálogos de produtos ou geradores rápidos de relatórios — você vai precisar de uma tela PDF limpa, inserir uma imagem, talvez recortá‑la e, por fim, ajustar seu tamanho.
@@ -263,8 +259,3 @@ A seguir, você pode explorar a adição de anotações de texto, geração de t
 Tem alguma variação que você gostaria de experimentar? Deixe um comentário e vamos continuar a conversa. Boa codificação!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

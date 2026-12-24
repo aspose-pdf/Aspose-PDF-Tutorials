@@ -7,12 +7,6 @@ weight: 300
 url: /net/programming-with-text/remove-unused-fonts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Unused Fonts In PDF File
 
 ## Introduction
@@ -151,11 +145,3 @@ It could, depending on which fonts are removed and how text fragments are replac
 
 ### Is there an alternative method to remove unused fonts?
 Aspose.PDF for .NET is highly efficient for this purpose, though other libraries or tools may offer similar functionalities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

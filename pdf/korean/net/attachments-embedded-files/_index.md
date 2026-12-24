@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET용 PDF 첨부 파일 및 내장 파일 튜토리얼
 
 .NET 개발자를 위한 Aspose.PDF의 상세한 튜토리얼을 통해 PDF 첨부 기능을 완벽하게 익혀 보세요. 이 단계별 가이드는 첨부 파일 추가, 추출, 관리, 글꼴 및 이미지와 같은 리소스 임베드, 링크된 콘텐츠 작업, 그리고 프로그래밍 방식으로 복합 문서 생성 방법을 보여줍니다. 각 튜토리얼은 다양한 소스의 임베드된 콘텐츠를 포함하는 풍부한 PDF 문서를 구현하는 방법을 보여주는 실용적인 C# 코드 예제를 제공하며, 이를 통해 추가 자료와 리소스를 활용하여 문서를 더욱 풍성하게 만들 수 있습니다.
@@ -57,11 +51,3 @@ Aspose.PDF for .NET을 사용하여 PDF에 포함된 파일 정보를 손쉽게 
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

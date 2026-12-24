@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signets PDF
-
 
 Dans le domaine de la manipulation de documents PDF, les signets sont une fonctionnalité précieuse pour améliorer la navigation et l'expérience utilisateur. Avec Aspose.PDF pour Java, nos tutoriels vous guideront dans la création de signets PDF interactifs qui rendront vos documents non seulement informatifs, mais aussi très accessibles. Dans ces tutoriels, vous acquerrez une expérience pratique de la création de signets, de la définition de leur hiérarchie et de leur association à du contenu spécifique dans vos PDF.
 
@@ -40,11 +33,3 @@ Découvrez comment afficher les signets développés dans les PDF avec Aspose.PD
 Découvrez comment récupérer efficacement les signets PDF à l'aide d'Aspose.PDF pour Java dans ce guide complet.
 ### [Mettre à jour les signets dans les PDF](./update-bookmarks-pdfs/)
 Apprenez à mettre à jour efficacement les signets de vos PDF avec Aspose.PDF pour Java. Notre guide étape par étape simplifie le processus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

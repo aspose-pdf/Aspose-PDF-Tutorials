@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transformer XSL-FO au format PDF
-
 
 À l'ère du numérique, une transformation efficace des données est essentielle pour les entreprises et les organisations. Une exigence courante est la conversion de documents XSL-FO (Extensible Stylesheet Language Formatting Objects) au format PDF (Portable Document Format). Ce guide étape par étape vous explique comment y parvenir grâce à l'API Aspose.PDF pour Java. 
 
@@ -85,11 +78,3 @@ Pour une documentation complète et des références API, visitez le [Documentat
 ## Conclusion
 
 Convertir facilement des documents XSL-FO au format PDF est essentiel pour les entreprises qui doivent présenter des données et générer des rapports. Avec Aspose.PDF pour Java, cette tâche devient un jeu d'enfant. En suivant ce guide et en utilisant le code fourni, vous pourrez intégrer facilement cette fonctionnalité à vos applications Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

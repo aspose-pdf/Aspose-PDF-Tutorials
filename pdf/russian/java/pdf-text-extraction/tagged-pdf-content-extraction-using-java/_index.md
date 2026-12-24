@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение тегированного содержимого PDF с помощью Java
-
 
 Тегированные PDF-файлы структурированы таким образом, что они доступны для людей с ограниченными возможностями, а также помогают в автоматическом извлечении контента. В этом пошаговом руководстве мы рассмотрим, как извлекать контент из тегированных PDF-файлов с помощью Java и библиотеки Aspose.PDF для Java. Мы предоставим примеры исходного кода, чтобы сделать процесс понятным и доступным.
 
@@ -93,7 +86,6 @@ public class TaggedPDFExtractor {
 
 Извлечение контента из помеченных PDF-файлов с помощью Java и Aspose.PDF для Java имеет важное значение для различных приложений, включая соответствие требованиям доступности и анализ данных. Следуя этому пошаговому руководству и используя предоставленный исходный код, вы можете легко включить извлечение помеченного контента PDF в свои приложения Java.
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое PDF-файл с тегами?
@@ -110,11 +102,3 @@ public class TaggedPDFExtractor {
 
 ### Где я могу найти более подробную информацию об Aspose.PDF для Java?
    Обратитесь к документации API по адресу [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) для получения подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

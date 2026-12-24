@@ -21,10 +21,6 @@ title: 建立含多個文字方塊小工具的 PDF 文件 – 步驟指南
 url: /zh-hant/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立含多個 TextBox 小工具的 PDF 文件 – 完整教學
 
 是否曾需要 **建立 pdf 文件**，其中的表單包含不止一個 textbox 小工具？你並不孤單——開發者常會問，「**如何在兩個位置加入 textbox pdf 欄位**？」好消息是 Aspose.Pdf 讓這件事變得非常簡單。在本指南中，我們將一步步說明如何建立 PDF、加入空白頁、建立表單欄位，最後示範 **如何以程式方式加入 textbox pdf** 小工具。
@@ -206,8 +202,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *祝開發順利！若遇到任何問題，歡迎在下方留言或參考 Aspose.Pdf 文件深入探索。記得，精通 PDF 產生的最佳方式是多加實驗——調整座標、加入更多小工具，讓你的表單活起來。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

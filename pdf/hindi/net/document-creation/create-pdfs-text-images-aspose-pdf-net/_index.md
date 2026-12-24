@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके टेक्स्ट और छवियों के साथ व्यावसायिक PDF बनाएं
 
 ## परिचय
@@ -201,11 +194,3 @@ Install-Package Aspose.PDF
 - ".NET PDF बनाएं"
 - "Aspose.PDF पाठ छवियाँ"
 - "Aspose के साथ दस्तावेज़ निर्माण"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF で .NET のストリームを使用して PDF からページを抽出する方法
 
 ## 導入
@@ -157,12 +150,3 @@ PDFの結合や透かしの追加など、Aspose.PDFの他の機能もぜひお�
 - **サポートフォーラム**： [Aspose PDF サポート](https://forum.aspose.com/c/pdf/10)
 
 このチュートリアルがお役に立てば幸いです。ご質問やご不明な点がございましたら、お気軽にサポートフォーラムまでお問い合わせください。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF Dosyaları Nasıl Optimize Edilir: Adım Adım Kılavuz
 
 ## giriiş
@@ -185,11 +180,3 @@ Bu eğitimde, gereksiz nesneleri kaldırarak ve görüntüleri sıkıştırarak 
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Projelerinizde Aspose.PDF'nin potansiyelini en üst düzeye çıkarmak ve anlayışınızı derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Подсчет водяных знаков в PDF-файлах с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -178,12 +171,3 @@ A5: Посетите [Документация Aspose](https://reference.aspose.
 - **Форумы поддержки:** https://forum.aspose.com/c/pdf/10
 
 Внедрите это решение в свои проекты уже сегодня и оптимизируйте процесс управления документами, как никогда раньше!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

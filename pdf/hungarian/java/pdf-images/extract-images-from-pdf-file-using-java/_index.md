@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek kinyerése PDF fájlból Java használatával
-
 
 Ebben a lépésről lépésre bemutatott útmutatóban megvizsgáljuk, hogyan lehet képeket kinyerni egy PDF-fájlból Java és az Aspose.PDF for Java könyvtár használatával. A képek kinyerése PDF-fájlokból értékes feladat lehet számos alkalmazásban, a tartalomelemzéstől a képmanipulációig. A bemutató végére hatékonyan tud majd képeket kinyerni PDF-fájlokból Java használatával.
 
@@ -88,11 +81,3 @@ Az Aspose.PDF for Java számos PDF formátumot támogat, és számos PDF verzió
 ### Hol találok további forrásokat és dokumentációt?
 
 Az Aspose.PDF for Java fájlhoz részletes dokumentációt, oktatóanyagokat és példákat talál a következő weboldalon: [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

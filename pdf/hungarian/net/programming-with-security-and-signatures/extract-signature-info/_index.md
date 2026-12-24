@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírási információk kinyerése
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Igen, az Aspose.PDF lehetővé teszi a PDF-ben található különféle űrlapme
 
 ### Hogyan tekinthetem meg a kivont tanúsítvány részleteit?
 Miután a tanúsítványt mentette `.cer` fájlt, megnyithatja bármilyen tanúsítványmegjelenítővel, vagy importálhatja egy rendszer tanúsítványtárolójába további ellenőrzés céljából.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

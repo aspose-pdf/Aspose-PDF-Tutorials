@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αρχείου Swf ως σχολιασμού PDF
 
 ## Εισαγωγή
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### Μπορώ να καταργήσω ή να αντικαταστήσω μια υπάρχουσα σχολίαση SWF σε ένα PDF;
 Ναι, μπορείτε να καταργήσετε ή να αντικαταστήσετε σχολιασμούς αποκτώντας πρόσβαση στο `Annotations` συλλογή μιας σελίδας και χρήση των κατάλληλων μεθόδων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

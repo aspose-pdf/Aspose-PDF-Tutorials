@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj zakładki w plikach PDF
-
 
 ## Wstęp
 
@@ -116,11 +109,3 @@ Chociaż Aspose.PDF for Java jest wszechstronną biblioteką, konieczne jest prz
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla pliku Aspose.PDF dla języka Java?
 
 Pełną dokumentację, samouczki i dodatkowe zasoby dotyczące pliku Aspose.PDF dla języka Java można znaleźć na stronie internetowej Aspose: [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

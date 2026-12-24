@@ -61,12 +61,6 @@ url: /zh/java/conversion-export/convert-pdf-html-aspose-java-images-folder/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF Java 许可证 – 将 PDF 转换为带图像的 HTML
 
 ## 介绍
@@ -249,12 +243,3 @@ A: `setSpecialFolderForAllImages` 选项自 25.3 版本起受支持；早期版�
 - [使用 Aspose.PDF 将 PDF 转换为带嵌入 PNG 图像的 HTML（Java）](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为带嵌入资源的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为多页 HTML：完整指南](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

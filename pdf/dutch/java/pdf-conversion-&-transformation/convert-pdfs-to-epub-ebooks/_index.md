@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF's converteren naar EPUB eBooks
-
 
 ## Inleiding tot het converteren van PDF's naar EPUB-e-boeken
 
@@ -111,11 +104,3 @@ Ja, u kunt meerdere PDF's in batch converteren naar EPUB door ze allemaal tegeli
 ### Is er technische ondersteuning beschikbaar voor Aspose.PDF voor Java?
 
 Ja, Aspose biedt uitstekende technische ondersteuning. U kunt contact opnemen met hun supportteam als u problemen ondervindt of vragen hebt over de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst uit stempelannotaties extraheren met Aspose.PDF .NET: een uitgebreide handleiding voor C#-ontwikkelaars
 
 ## Invoering
@@ -153,11 +146,3 @@ Ontdek meer functies van Aspose.PDF, zoals watermerken of formulieren invullen, 
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

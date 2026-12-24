@@ -57,11 +57,6 @@ url: /cs/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak označit PDF: Vytvořit přístupné PDF v Javě pomocí Aspose.PDF
 
 Vytváření **přístupných PDF** dokumentů je nezbytné pro zajištění, že všichni uživatelé, včetně těch, kteří používají asistenční technologie, mohou číst a pracovat s vaším obsahem. V tomto tutoriálu se naučíte **jak označit PDF** soubory logickou strukturou, generovat stylované tabulky, nastavit jazyk dokumentu a přidat alternativní text, aby čtečky obrazovky PDF interpretovaly správně.
@@ -288,17 +283,8 @@ Nyní máte kompletní, krok‑za‑krokem průvodce **jak označit PDF** dokume
 **Testováno s:** Aspose.PDF pro Java 25.3  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Create Accessible Tagged Tables in PDFs Using Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tüm Ekleri PDF Dosyasında Alın
 
 ## giriiş
@@ -160,11 +154,3 @@ Evet, Aspose.PDF için geçici bir lisans alabilirsiniz [Burada](https://purchas
 
 ### Dokümantasyonu nerede bulabilirim?
 .NET için Aspose.PDF'nin belgeleri şurada bulunabilir: [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

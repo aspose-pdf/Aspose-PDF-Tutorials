@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte správu záložek PDF pomocí Aspose.PDF .NET: Import a export záložek XML
 
 Ve světě digitální správy dokumentů je efektivní organizace a přístup k obsahu klíčem k produktivitě. Ať už jste vývojář automatizujících systémů nebo profesionál, který potřebuje rychlý přístup k sekcím v dokumentech, správa záložek v souborech PDF může výrazně zvýšit efektivitu. Tato komplexní příručka vás provede importem a exportem záložek pomocí Aspose.PDF pro .NET, což umožňuje bezproblémovou správu záložek pomocí XML.
@@ -183,11 +176,3 @@ Jste připraveni vylepšit své digitální dokumenty? Vyzkoušejte tato řešen
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 S tímto průvodcem jste nyní vybaveni k práci se záložkami v PDF jako profesionál. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

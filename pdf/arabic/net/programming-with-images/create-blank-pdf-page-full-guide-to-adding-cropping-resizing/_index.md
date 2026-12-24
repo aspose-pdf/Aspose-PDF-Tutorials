@@ -22,10 +22,6 @@ title: إنشاء صفحة PDF فارغة – دليل كامل لإضافة ا�
 url: /ar/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صفحة PDF فارغة – دليل C# كامل
 
 هل احتجت يومًا إلى **إنشاء صفحة PDF فارغة** ثم إضافة صورة إليها، لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل الفواتير، كتالوجات المنتجات، أو مولدات التقارير السريعة—ستحتاج إلى لوحة PDF جديدة، وضع صورة فيها، ربما تقصها، وأخيرًا تعديل حجمها.
@@ -238,8 +234,3 @@ class CreatePdfWithCroppedImage
 هل لديك فكرة مختلفة تريد تجربتها؟ اترك تعليقًا، ولنستمر في النقاش. Happy coding!  
 
 ![إنشاء صفحة PDF فارغة مع صورة مقصوصة باستخدام C#](https://example.com/placeholder-image.png "إنشاء صفحة PDF فارغة مع صورة مقصوصة باستخدام C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

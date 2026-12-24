@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar marcadores infantiles en un archivo PDF
 
 ## Introducción
@@ -133,11 +127,3 @@ Sí, Aspose proporciona una licencia temporal que puedes obtener [aquí](https:/
 
 ### ¿Dónde puedo comprar Aspose.PDF para .NET?
 Puede comprar Aspose.PDF para .NET desde su sitio web [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

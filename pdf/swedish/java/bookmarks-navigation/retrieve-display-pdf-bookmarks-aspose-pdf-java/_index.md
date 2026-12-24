@@ -52,11 +52,6 @@ url: /sv/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar PDF‑bokmärken Java med Aspose.PDF för Java
 
 ## Introduktion
@@ -229,9 +224,3 @@ A: Använd `outlineItem.setTitle("New Title")` och anropa sedan `document.save("
 - [Master PDF Metadata Extraction and Saving with Aspose.PDF for Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)  
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)  
 - [How to Import Bookmarks into PDFs Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de marcas d'água e fundos em PDF para Aspose.PDF .NET
 
 Domine a identidade visual e a proteção de documentos com nossos tutoriais de marcas d'água e fundos do Aspose.PDF para desenvolvedores .NET. Estes guias práticos demonstram como adicionar marcas d'água de texto e imagem, implementar fundos personalizados, aplicar elementos de decoração de página e controlar a transparência e o posicionamento. Cada tutorial inclui exemplos práticos de código C# que mostram como aprimorar seus documentos PDF com marcas d'água e fundos de aparência profissional para indicar o status, a propriedade ou a confidencialidade do documento, mantendo a legibilidade.
@@ -54,11 +48,3 @@ Aprenda a extrair marcas d'água de arquivos PDF facilmente usando o Aspose.PDF 
 - [Baixe Aspose.PDF para a rede](https://releases.aspose.com/pdf/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

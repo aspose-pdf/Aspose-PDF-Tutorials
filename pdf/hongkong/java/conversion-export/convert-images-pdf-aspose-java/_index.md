@@ -75,11 +75,6 @@ url: /zh-hant/java/conversion-export/convert-images-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 從圖像建立 PDF
 
 ## 快速解答
@@ -279,20 +274,11 @@ A: 此函式庫能開啟加密的 PDF，但圖像插入僅在未加密的頁面�
 **測試環境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PDF for Java 在 PDF 中新增與變更圖像：完整指南](/pdf/java/images-graphics/add-change-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 將 PDF 轉為 PNG – 完整指南](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [使用 Aspose.PDF 在 Java 中將 PDF 轉為 TIFF：完整指南](/pdf/java/conversion-export/convert-pdf-to-tiff-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 page.getPageInfo().getMargin().setBottom(0);

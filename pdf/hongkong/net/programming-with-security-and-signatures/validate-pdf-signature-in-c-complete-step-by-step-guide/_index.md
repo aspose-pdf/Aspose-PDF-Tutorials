@@ -29,10 +29,6 @@ title: 在 C# 中驗證 PDF 簽名 – 完整逐步指南
 url: /zh-hant/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中驗證 PDF 簽章 – 完整步驟指南
 
 是否曾在 .NET 應用程式中需要 **驗證 PDF 簽章**，卻不知從何下手？你並不孤單——許多開發者在建構需要信任的文件工作流程時，都會碰到這個問題。好消息是，只要幾行程式碼，就能 **驗證 PDF 數位簽章**、檢查其完整性，甚至從 OCSP 伺服器取得撤銷資料。
@@ -228,8 +224,3 @@ Sig1: Valid ✅
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF कैसे बनाएं और उसमें हेरफेर करें: एक व्यापक गाइड
 
 ## परिचय
@@ -189,11 +182,3 @@ page.Paragraphs.Add(text);
 ## संसाधन
 - [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/)
 - [.NET के लिए Aspose.PDF डाउनलोड करें](https://www.nuget.org/packages/Aspose.Pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti obrázků v souboru PDF
 
 ## Zavedení
@@ -167,11 +161,3 @@ Ne, Aspose.PDF je k dispozici pro různé platformy, včetně Javy a Androidu a 
 
 ### Kde mohu získat podporu pro problémy s Aspose.PDF?
 Podporu najdete na fóru Aspose [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

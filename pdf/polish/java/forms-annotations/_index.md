@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące formularzy PDF i adnotacji dla Aspose.PDF Java
 
 Opanuj interaktywne funkcje PDF dzięki naszym kompleksowym samouczkom dotyczącym formularzy i adnotacji Aspose.PDF dla programistów Java. Te praktyczne przewodniki pokazują, jak tworzyć i wypełniać formularze PDF, wdrażać funkcje AcroForms i XFA, dodawać i zarządzać adnotacjami, komentarzami i elementami znaczników. Każdy samouczek zawiera szczegółowe przykłady kodu Java do tworzenia interaktywnych dokumentów PDF, które obsługują wprowadzanie danych przez użytkownika, współpracę i dynamiczną prezentację treści.
@@ -83,11 +78,3 @@ Dowiedz się, jak skutecznie modyfikować pola formularza PDF za pomocą Aspose.
 - [Pobierz Aspose.PDF dla Java](https://releases.aspose.com/pdf/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta dokument-fönstret
 
 # Introduktion
 
 Arbetar du med PDF-filer och vill ha mer kontroll över hur de visas när de öppnas? Oavsett om det handlar om att dölja menyraden eller ändra storlek på fönstret så att det passar den första sidan, ger Aspose.PDF för .NET dig alla verktyg du behöver för att anpassa hur en PDF beter sig när den öppnas i ett visningsprogram. I den här handledningen kommer vi att gå igenom hur man hämtar och manipulerar dokumentfönsterinställningar i Aspose.PDF för .NET.
-
 
 # Förkunskapskrav
 
@@ -184,11 +177,3 @@ Absolut, du kan dölja rullningslister genom att ställa in `HideWindowUI` egend
 
 ### Kan jag centrera dokumentfönstret när det öppnas?
 Ja, du kan styra detta genom att ställa in `CenterWindow` egendom.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF में टेक्स्ट जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -184,11 +179,3 @@ mender.close();
 - **डाउनलोड करना:** [Aspose PDF रिलीज़](https://releases.aspose.com/pdf/java/)
 - **खरीदना:** [Aspose लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [निःशुल्क लाइसेंस आज़माएं](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

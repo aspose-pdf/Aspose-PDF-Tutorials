@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rysowanie linii
 
 ## Wstęp
@@ -155,11 +149,3 @@ Tak, możesz dodać tekst, tworząc `TextFragment` obiektów i umieszczanie ich 
 
 ### Co zrobić, jeśli zamiast tworzyć nowy plik PDF, chcę dodać linie do istniejącego pliku PDF?
 Możesz załadować istniejący plik PDF za pomocą `Document` a następnie za pomocą podobnych metod dodaj wiersze do istniejących stron.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

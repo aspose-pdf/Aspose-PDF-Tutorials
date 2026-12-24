@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pesquisar texto e desenhar retângulo
 
 ## Introdução
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Isso facilita o acesso a classes e métodos dentro da biblioteca Aspose.PDF para suas tarefas.
-
 
 Agora que você configurou tudo, vamos dividir o processo de busca de texto em um PDF e desenhar um retângulo ao redor dele em etapas mais fáceis de gerenciar.
 
@@ -200,11 +193,3 @@ Você pode visitar o fórum de suporte do Aspose para obter ajuda com qualquer p
 
 ### Onde posso baixar o Aspose.PDF para .NET?
 Você pode baixar a biblioteca do site da Aspose, [aqui](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

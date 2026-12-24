@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea's uit een PDF-bestand extraheren
 
 ## Invoering
@@ -149,11 +143,3 @@ U kunt hulp zoeken op het Aspose Support Forum [hier](https://forum.aspose.com/c
 
 ### Is er een gratis proefversie beschikbaar voor Aspose.PDF?
 Ja, u kunt een gratis proefversie downloaden van de Aspose-website [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

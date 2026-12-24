@@ -75,10 +75,6 @@ url: /ar/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية وضع علامات PDF في Java باستخدام Aspose.PDF – دليل كامل
 
 في هذا الدرس الشامل ستتعلم **كيفية وضع علامات PDF** باستخدام Aspose.PDF للـ Java، لإنشاء ملفات قابلة للوصول بالكامل وتلبي متطلبات إمكانية الوصول إلى PDF وفقًا لمعايير WCAG. سنستعرض كيفية تعيين عنوان PDF، وتحديد لغة المستند، وبناء **PDF مع علامات** بهيكلية صحيحة للعناوين (H1‑H6) والفقرات بحيث يمكن لقارئات الشاشة التنقل في ملفاتك بسهولة. في النهاية ستعرف أيضًا كيفية **إضافة نص بديل pdf** للصور و**إضافة فقرة pdf java** لإنتاج محتوى غني وقابل للوصول.
@@ -309,10 +305,3 @@ document.save(outputDir + "/InlineStructureElements.pdf");
 - [إنشاء PDFs مع علامات قابلة للوصول باستخدام Aspose.PDF للـ Java: دليل خطوة بخطوة](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [إنشاء PDFs قابلة للوصول مع الصور باستخدام Aspose.PDF للـ Java: دليل كامل لإنشاء PDF مع علامات](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [إنشاء وإدارة PDFs مع علامات باستخدام Aspose.PDF للـ Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

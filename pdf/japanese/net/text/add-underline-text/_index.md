@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET で PDF に下線付きテキストを追加する
 
 Aspose.PDF for .NETは、Adobe Acrobatを必要とせずにPDFドキュメントを作成、変更、操作できる強力なPDF処理ライブラリです。この例では、TextBuilderクラスとTextFragmentクラスを使用して、新しいPDFドキュメントを作成し、下線付きのテキストを追加する方法を示します。このコードは、Arialフォントで下線付きのテキストを書式設定し、ページ内の特定の座標に配置するシンプルなPDFを作成します。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1: Aspose.PDF for .NET をインストールする
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [Aspose.PDF for .NET ドキュメント](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API リファレンス](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

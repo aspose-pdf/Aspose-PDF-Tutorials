@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Phông Chữ Không Sử Dụng Trong Tệp PDF
 
 ## Giới thiệu
@@ -151,11 +145,3 @@ Có thể, tùy thuộc vào phông chữ nào bị loại bỏ và cách các �
 
 ### Có phương pháp nào khác để xóa các phông chữ không sử dụng không?
 Aspose.PDF cho .NET rất hiệu quả cho mục đích này, mặc dù các thư viện hoặc công cụ khác có thể cung cấp các chức năng tương tự.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

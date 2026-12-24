@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dátum- és időbélyegek hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Az optimális teljesítmény érdekében az Aspose.PDF for .NET használatakor:
 Az Aspose.PDF for .NET integrálása lehetővé teszi dátumbélyegző és jegyzetelési funkciók hozzáadását a PDF dokumentumokhoz, ezáltal javítva a funkcionalitást. Ezek az eszközök javítják az adatok integritását és egyszerűsítik a dokumentumkezelést.
 
 Kísérletezzen különböző konfigurációkkal, és fedezze fel az Aspose.PDF által kínált további funkciókat, hogy megfeleljenek az Ön egyedi igényeinek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

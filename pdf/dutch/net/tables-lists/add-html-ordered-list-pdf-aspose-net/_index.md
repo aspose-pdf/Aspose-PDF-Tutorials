@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak een SEO-rijke gids: een geordende HTML-lijst toevoegen aan een PDF-document met Aspose.PDF .NET
 
 ## Invoering
@@ -219,11 +212,3 @@ Klaar om het uit te proberen? Implementeer de oplossing en zie hoe het uw projec
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, kunt u vol vertrouwen geordende HTML-lijsten aan uw PDF-documenten toevoegen en de uitgebreide mogelijkheden van Aspose.PDF voor .NET verkennen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

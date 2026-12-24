@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetstruktúra elem létrehozása PDF-ben Java használatával
-
 
 ## Bevezetés a PDF jegyzetszerkezeti elemének Java használatával történő létrehozásához
 
@@ -111,11 +104,3 @@ A jegyzet létrehozásakor megadhatja a koordinátáit és méreteit, így ponto
 ### Csatolhatok fájlokat a jegyzethez?
 
 Igen, csatolhat fájlokat a jegyzethez, további forrásokat vagy hivatkozásokat megadva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

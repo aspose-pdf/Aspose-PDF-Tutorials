@@ -77,23 +77,11 @@ og_description: Sehen Sie, wie Sie ausgewählte Bereiche in einem Nebeneinander�
 og_image_alt: Leitfaden zum Nebeneinander‑PDF‑Vergleich mit ausgeschlossenen rechteckigen Regionen unter Verwendung von Aspose.Pdf für .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFs vergleichen, während bestimmte Bereiche ignoriert werden, mit Aspose.Pdf für .NET
 Dieses Tutorial demonstriert, wie man zwei PDF‑Dokumente nebeneinander mit Aspose.Pdf für .NET vergleicht, wobei festgelegte rechteckige Regionen von der Analyse ausgeschlossen werden. Durch das Definieren von Ausschlussbereichen in jeder Datei hebt das erzeugte Diff‑PDF nur die wesentlichen Änderungen hervor, was das Fokussieren auf relevante Unterschiede erleichtert.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Aspose.Pdf ignoriert Rechtecke, die vollständig außerhalb der Seite liegen,
 
 **Q: Wie kann ich denselben Bereich auf jeder Seite eines PDFs ausschließen?**  
 A: Die `ExcludeAreas`‑Arrays gelten pro Seite, daher müssen Sie das gleiche `Rectangle` zu jeder Seitensammlung hinzufügen (z. B. über eine Schleife durch `pdf.Pages` und das Zuweisen des Arrays), bevor Sie `SideBySidePdfComparer.Compare` aufrufen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

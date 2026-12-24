@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat PDF Interaktif dengan Aspose.PDF .NET: Menerapkan Tindakan Hover untuk Keterlibatan yang Ditingkatkan
 
 ## Perkenalan
@@ -199,11 +192,3 @@ Siap untuk menyelami lebih dalam? Terapkan ide-ide ini dalam proyek Anda dan lih
 
 3. **Apa saja masalah umum saat menambahkan interaktivitas ke PDF?**
    - Masalah umum meliputi penempatan elemen yang salah atau tindakan yang tidak terpicu karena properti yang dikonfigurasikan salah. Pastikan semua koordinat dan pengaturan diverifikasi terhadap tata letak dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

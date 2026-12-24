@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man väljer en radioknapp i PDF med hjälp av Aspose.PDF .NET
 
 ## Introduktion
@@ -133,11 +126,3 @@ A5: Även om det inte finns någon strikt gräns kan prestandan minska med mycke
 - **Gratis provperiod**Testa med den kostnadsfria provperioden som finns tillgänglig [här](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Begäran för utvecklingsändamål på [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Supportforum**Delta i diskussioner eller sök hjälp i [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

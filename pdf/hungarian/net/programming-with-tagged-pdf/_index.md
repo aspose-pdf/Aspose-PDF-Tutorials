@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozás címkézett PDF-fel
 
 Az Aspose.PDF for .NET „Címkézett PDF-ekkel való programozás” című oktatóanyagai végigvezetik a könyvtár használatán, amellyel címkézett PDF-eket manipulálhat és hozhat létre. Ismerje meg, hogyan hozhat létre tartalomstruktúrákat, kezelheti a címkézett elemeket, érvényesítheti a PDF/UA-megfelelőséget, és hogyan javíthatja a PDF-dokumentumok akadálymentesítését. Ezek az oktatóanyagok mélyreható ismereteket nyújtanak a címkézett PDF-ekkel való programozásról, és segítenek a legtöbbet kihozni az Aspose.PDF for .NET erejéből.
@@ -52,11 +46,3 @@ Az Aspose.PDF for .NET „Címkézett PDF-ekkel való programozás” című okt
 
 | [Hogyan címkézzük a PDF-et az Aspose-szal – Teljes útmutató a PDF hozzáférhetőségi címkékhez](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Lépésről lépésre útmutató a PDF-ek hozzáférhetőségi címkéinek létrehozásához az Aspose.PDF for .NET segítségével. |
 | [Címkézett PDF létrehozása C#-ban – Fejléc és akadálymentes szöveg hozzáadása](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Tanulja meg, hogyan hozhat létre címkézett PDF-et C#-ban, fejléccel és akadálymentes szöveggel az Aspose.PDF for .NET segítségével. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

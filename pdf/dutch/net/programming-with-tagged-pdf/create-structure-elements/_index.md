@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structuurelementen maken
 
 ## Invoering
@@ -202,11 +196,3 @@ U kunt toegang krijgen tot gedetailleerde documentatie [hier](https://reference.
 
 ### Is er een gratis proefperiode beschikbaar?
 Absoluut! Probeer de gratis proefperiode [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

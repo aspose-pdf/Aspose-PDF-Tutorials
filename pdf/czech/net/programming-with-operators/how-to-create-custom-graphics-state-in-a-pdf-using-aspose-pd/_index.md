@@ -37,10 +37,6 @@ title: Jak vytvořit vlastní grafický stav v PDF pomocí Aspose.Pdf
 url: /cs/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit vlastní grafický stav v PDF pomocí Aspose.Pdf
 
 Pokud potřebujete **vytvořit vlastní grafický stav** v PDF, tento tutoriál ukazuje kompletní postup s Aspose.Pdf pro .NET. Uvidíte, jak upravit slovník zdrojů stránky, definovat parametry průhlednosti a režimu prolnutí a zapsat aktualizovaný soubor zpět na disk.
@@ -206,8 +202,3 @@ Neváhejte upravit kód pro více‑stránkové dokumenty, různé hodnoty nepr�
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

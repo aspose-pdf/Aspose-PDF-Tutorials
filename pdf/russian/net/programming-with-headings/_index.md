@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с заголовками
 
 Учебники Aspose.PDF для .NET шаг за шагом проведут вас к освоению программирования с заголовками в ваших PDF-документах. Узнайте, как добавлять, стилизовать и управлять заголовками, чтобы улучшить структуру ваших PDF-файлов.
@@ -20,16 +14,6 @@
 
 ## Учебники
 
-{{< tutorial-card link="./add-heading/" title="Добавление заголовка, языка и названия в PDF с помощью Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Название | Описание |
 | --- | --- | 
 | [Применить стиль номера в PDF-файле](./apply-number-style/) | Узнайте, как применять различные стили чисел (римские цифры, алфавитные) к заголовкам в PDF-файле с помощью Aspose.PDF для .NET с помощью этого пошагового руководства. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

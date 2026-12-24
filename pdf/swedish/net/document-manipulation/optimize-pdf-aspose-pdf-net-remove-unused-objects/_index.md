@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv PDF-optimering: Ta bort oanvända objekt med Aspose.PDF för .NET
 
 **Introduktion**
@@ -140,11 +133,3 @@ Redo att ta nästa steg? Experimentera vidare med andra funktioner i Aspose.PDF 
 - **Gratis provperiod:** [Starta din gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

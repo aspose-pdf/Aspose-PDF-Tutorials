@@ -23,10 +23,6 @@ title: PDF'ye Bates Numaraları Ekle – bates numaralandırma pdf
 url: /tr/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Bates Numaraları Ekle – Tam Kılavuz
 
 PDF'ye **bates numbers** eklemeniz gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—hukuk ekipleri, denetçiler ve büyük belge setleriyle uğraşan herkes bu sorunu günlük olarak yaşıyor. İyi haber? Aspose.Pdf for .NET ile bu numaraları sadece birkaç satır kodla her sayfaya serpiştirebilirsiniz.
@@ -179,8 +175,3 @@ class Program
 Artık Aspose.Pdf kullanarak herhangi bir PDF'ye **add bates numbers** eklemek için sağlam, uçtan uca bir tarifiniz var; **add footer to pdf**, **add page numbers pdf** ve **add custom page numbering** seçenekleriyle birlikte. Kod tamamen bağımsızdır, .NET 6 ve üzeriyle çalışır ve mevcut herhangi bir otomasyon hattına kolayca entegre edilebilir.
 
 Sırada ne var? `BottomCenter` konumunu bir başlık stiline değiştirin, dinamik ön eklerle (ör. veritabanından gelen dava kimlikleri) deney yapın veya bunu Aspose'un metin‑çıkarma özellikleriyle birleştirerek yeni numaralandırılmış belgeleriniz için aranabilir bir indeks oluşturun. Gökyüzü sınırdır ve belge kontrolü için güçlü bir araca sahip oldunuzKodlamaktan keyif alın ve PDF'leriniz her zaman mükemmel numaralandırılmış olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

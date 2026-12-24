@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF optimalizálása képek tömörítésével az Aspose.PDF-ben
  
 A PDF-fájlok optimalizálása elengedhetetlen a fájlméret csökkentéséhez a dokumentum minőségének megőrzése mellett. Az Aspose.PDF for .NET segítségével hatékonyan tömörítheti a PDF-ben található képeket a beépített optimalizálási beállítások segítségével. Ez az útmutató egy egyszerű C# példát mutat be, ahol betölt egy PDF-fájlt, engedélyezi a képtömörítést, módosítja a minőségi beállításokat, és menti az optimalizált dokumentumot. A következő lépések követésével biztosíthatja, hogy PDF-fájljai könnyűek és könnyen megoszthatók maradjanak az áttekinthetőség feláldozása nélkül.  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Telepítési utasítások:  
 Az Aspose.PDF .NET-hez való használatához kövesse az alábbi lépéseket:  
@@ -54,11 +42,3 @@ Dokumentáció: [Aspose.PDF .NET útmutatóhoz](https://docs.aspose.com/pdf/net/
 API-hivatkozás: [Aspose.PDF .NET API-hoz](https://reference.aspose.com/pdf/net/)  
 Ingyenes próbaverzió: [Aspose ingyenes próbaverzió](https://releases.aspose.com/)  
 Támogatási fórum: [Aspose támogatás](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

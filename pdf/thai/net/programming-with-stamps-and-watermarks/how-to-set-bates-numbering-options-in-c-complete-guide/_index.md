@@ -51,10 +51,6 @@ title: วิธีตั้งค่าตัวเลือกการทำ�
 url: /th/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าตัวเลือกการใส่หมายเลข Bates ใน C# – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีตั้งค่าตัวเลือกการใส่หมายเลข Bates** ใน C# คู่มือนี้จะพาคุณผ่านขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธีกำหนดหมายเลขเริ่มต้น เพิ่มคำนำหน้า และนำหมายเลขไปใช้ขณะแปลงเอกสาร Word เป็น PDF ด้วย GroupDocs API  
@@ -245,8 +241,3 @@ viewer.View(viewOptions); // OCR step
 - [เพิ่มหมายเลข Bates PDF ใน C# – คู่มือฉบับสมบูรณ์](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)  
 - [วิธีเพิ่มและปรับแต่งเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)  
 - [วิธีเพิ่มข้อความสแตมป์ที่ส่วนท้ายใน PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือแบบขั้นตอนต่อขั้นตอน](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

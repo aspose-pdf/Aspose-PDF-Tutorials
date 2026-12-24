@@ -21,21 +21,6 @@ title: Aspose PDFでPDFをPNGとして保存し、PDF/X‑1aに変換
 url: /ja/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF を使用して PDF を PNG として保存し、PDF/X‑1a に変換する
 
 PDF を **PNG として保存** する方法で、髪の毛が抜けそうになる経験はありませんか？ あなただけではありません—開発者は常に、元の PDF をそのまま残しつつページをラスタライズする手軽な方法を求めています。このガイドではその手順を詳しく解説し、さらに **PDF を HTML にエクスポート**、**ウォーターマークスタンプ PDF** の追加、そして堅牢な **ASP.NET PDF 変換** パイプラインのために **PDFX‑1a に変換** する方法も紹介します。
@@ -250,8 +235,3 @@ class Program
 
 1. **結果をストリームで返す**—ディスクに書き込む代わりに `MemoryStream` を使用し、`FileResult` を返します。  
 2. **`Document` とデバイスオブジェクトは `using` で確実に破棄**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

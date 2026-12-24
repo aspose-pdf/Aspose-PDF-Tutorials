@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst kolumn w pliku PDF
 
 ## Wstęp
@@ -139,11 +133,3 @@ Tak, ale będziesz musiał użyć technologii OCR (Optical Character Recognition
 
 ### Jak radzić sobie z dużymi plikami PDF zawierającymi tysiące stron?  
 W przypadku dużych plików PDF przetwarzaj dokument fragmentami, wyodrębniając tekst z kilku stron naraz, aby uniknąć dużego zużycia pamięci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

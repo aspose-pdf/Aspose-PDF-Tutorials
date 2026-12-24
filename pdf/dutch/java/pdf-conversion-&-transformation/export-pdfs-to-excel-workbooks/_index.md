@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF's exporteren naar Excel-werkmappen
-
 
 ## PDF's exporteren naar Excel-werkmappen met Aspose.PDF voor Java
 
@@ -113,11 +106,3 @@ Aspose.PDF voor Java is voornamelijk bedoeld voor PDF-bestanden, maar biedt ook 
 ### Waar kan ik meer documentatie en bronnen vinden?
 
 U kunt uitgebreide documentatie en aanvullende bronnen voor Aspose.PDF voor Java vinden op hun website: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

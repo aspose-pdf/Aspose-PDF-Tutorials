@@ -23,11 +23,6 @@ title: Сохранить документ PDF – Как добавить эл�
 url: /ru/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ PDF – Как добавить эллипс и конвертировать DOCX в PDF
 
 Когда‑нибудь вам нужно было **save document pdf** после правки файла Word, но вы не знали, как добавить форму в конечный PDF? Вы не одиноки. Во многих проектах — счета‑фактуры, контракты или макеты дизайна — вам нужно **convert docx to pdf** *и* нарисовать графику в полученном файле.  
@@ -197,8 +192,3 @@ Console.WriteLine("DOCX successfully exported to PDF.");
 Не стесняйтесь менять координаты, заменять эллипс другой фигурой или соединять несколько страниц вместе. Возможности безграничны, когда вы комбинируете **convert docx to pdf** с программным рисованием.
 
 Есть вопросы? Оставьте комментарий или ознакомьтесь с официальной документацией библиотеки для более глубокой кастомизации. Приятного кодинга и наслаждайтесь вашими новыми стилизованными PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

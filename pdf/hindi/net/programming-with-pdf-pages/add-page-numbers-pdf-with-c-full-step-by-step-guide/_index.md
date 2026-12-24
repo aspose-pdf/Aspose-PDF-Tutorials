@@ -24,10 +24,6 @@ title: C# के साथ PDF में पेज नंबर जोड़े�
 url: /hi/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ पेज नंबर pdf जोड़ें – पूरा प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी **add page numbers pdf** फ़ाइलों में पेज नंबर जोड़ने की ज़रूरत पड़ी, लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं कि PDF के हर पेज पर नंबर, फुटर, या यहाँ तक कि Bates‑style पहचानकर्ता कैसे स्टैम्प किया जाए।  
@@ -220,8 +216,3 @@ using (var pdfDocument = new Document(sourcePdfPath))
 अगला कदम आप अधिक उन्नत परिदृश्यों को एक्सप्लोर कर सकते हैं—जैसे फुटर टेक्स्ट को डेटाबेस से खींचना, सेक्शन‑वाइज़ अलग फ़ॉन्ट लागू करना, या एक अलग इंडेक्स PDF बनाना जो सभी Bates नंबरों की सूची देता है। ये सभी एक्सटेंशन वही कोर आइडिया पर आधारित हैं जो हमने यहाँ दिखाए हैं, इसलिए आप अपनी आवश्यकताओं के बढ़ने पर समाधान को आसानी से विस्तारित कर सकते हैं।  
 
 इसे आज़माएँ, स्टाइलिंग को ट्यून करें, और कमेंट्स में बताएं कि यह आपके लिए कैसे काम किया। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

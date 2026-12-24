@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความยาวเส้นประ
 
 ## การแนะนำ
@@ -150,11 +144,3 @@ Console.WriteLine("\nLength dashed successfully in black and white.\nFile saved 
 
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.PDF สำหรับ .NET ได้จากที่ใด
 คุณสามารถซื้อใบอนุญาตได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

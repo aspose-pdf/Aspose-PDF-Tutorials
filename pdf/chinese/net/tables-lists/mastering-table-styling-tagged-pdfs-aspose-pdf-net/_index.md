@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握标签 PDF 中的表格样式：综合指南
 ## 介绍
 创建视觉吸引力强且易于访问的 PDF 文档至关重要，尤其是在处理表格等复杂数据时。制作既美观又符合无障碍标准的样式化表格可能颇具挑战性。本教程将指导您使用 Aspose.PDF for .NET 在带标签的 PDF 中创建样式化的表格单元格——Aspose.PDF for .NET 是一款功能强大的工具，旨在让这项任务变得简单高效。
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## 结论
 本指南提供了使用 Aspose.PDF for .NET 在带标签的 PDF 中设置表格样式的全面方法。通过遵循这些步骤，您可以增强 PDF 文档的美观性和可访问性，并确保符合 PDF/UA 等行业标准。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

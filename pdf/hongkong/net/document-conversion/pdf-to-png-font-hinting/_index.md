@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 轉 PNG 字體提示
 
 ## 介紹
@@ -134,11 +128,3 @@ Aspose.PDF 可以處理各種格式，包括 PDF、PNG、JPEG 等。
 
 ### 我可以在哪裡獲得 Aspose.PDF 的支援？
 您可以找到支持和社區討論 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

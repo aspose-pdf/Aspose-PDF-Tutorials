@@ -66,10 +66,6 @@ title: Cách thiết lập ICC trong Aspose PDF – Hướng dẫn C# đầy �
 url: /vi/net/pdfa-compliance/how-to-set-icc-in-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thiết lập icc trong Aspose PDF – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách thiết lập icc** khi chuyển đổi PDF bằng Aspose PDF chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một tệp PDF/X‑1A tuân thủ các tiêu chuẩn màu chuẩn cho in, và hồ sơ ICC bị thiếu thường là nguyên nhân.  
@@ -254,8 +250,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách thiết lập giấy phép Aspose.PDF qua Embedded Resource trong .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
 - [Cách theo dõi tiến độ chuyển đổi PDF với Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
 - [Cách thiết lập siêu dữ liệu XMP trong PDF bằng Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw język i tytuł
 
 ## Wstęp
@@ -164,7 +158,6 @@ I tak po prostu, Twoje dzieło jest sfinalizowane i schowane! Rozważ to jako za
 
 Tworzenie oznaczonych plików PDF za pomocą Aspose.PDF dla .NET nie polega tylko na kodowaniu; chodzi o uczynienie dokumentów dostępnymi i przyjaznymi dla wszystkich czytelników. Nauczyłeś się, jak ustawiać tytuły, języki, a nawet dodawać kilka wielojęzycznych akapitów do pliku PDF. Dzięki tym umiejętnościom jesteś na dobrej drodze do tworzenia inkluzywnych treści cyfrowych. 
 
-
 ## Najczęściej zadawane pytania
 
 ### Czym jest plik PDF z tagami?
@@ -181,11 +174,3 @@ Chociaż możesz wypróbować go za darmo, licencja jest wymagana do użytku pro
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.PDF?
 Można znaleźć kompleksową dokumentację i pomoc dla Aspose.PDF [Tutaj](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

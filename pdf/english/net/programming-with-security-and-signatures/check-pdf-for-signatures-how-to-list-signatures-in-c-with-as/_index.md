@@ -18,10 +18,6 @@ title: Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF
 url: /net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check PDF for Signatures – Complete C# Guide
 
 Ever needed to **check PDF for signatures** but weren’t sure which API call would actually reveal them? You’re not alone. Many developers hit a wall when a contract or report arrives with an unknown digital signature and they need to verify its presence programmatically.  
@@ -93,7 +89,6 @@ var pdfSignature = new PdfFileSignature(pdfDocument);
 ```
 
 **Why this matters:** This keeps your code clean and focused on business logic.
-
 
 ```csharp
 // Open the encrypted PDF with its password
@@ -275,8 +270,3 @@ Next steps might include:
 - Combining this logic with PDF rendering to highlight signed fields in a UI.
 
 Give it a try, tweak the code for your own scenario, and let the signatures speak for themselves. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

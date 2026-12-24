@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-anteckningar
-
 
 PDF-anteckningar ger liv åt statiska dokument och gör dem dynamiska och interaktiva. I vår omfattande serie handledningar, som drivs av Aspose.PDF för Java, kommer du att upptäcka konsten att lägga till anteckningar i dina PDF-filer. Oavsett om det handlar om att markera viktiga punkter, lägga till kommentarer eller bädda in multimediaelement, kommer dessa handledningar att utrusta dig med färdigheterna för att engagera din publik genom berikade PDF-filer.
 
@@ -41,11 +34,3 @@ Lär dig hur du extraherar specifika anteckningar från PDF-filer med Aspose.PDF
 Upptäck kraften i att redigera bort känsligt innehåll i PDF-filer med Aspose.PDF för Java.
 ### [Stryk över text med hjälp av anteckningar](./strike-through-text-using-annotations/)
 Lär dig hur du lägger till genomstruken text i PDF-dokument med Aspose.PDF för Java. Följ vår steg-för-steg-guide för exakt dokumenthantering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

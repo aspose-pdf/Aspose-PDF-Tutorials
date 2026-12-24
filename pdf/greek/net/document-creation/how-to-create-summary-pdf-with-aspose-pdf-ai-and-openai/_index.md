@@ -36,10 +36,6 @@ title: Πώς να δημιουργήσετε PDF περίληψης με το A
 url: /el/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF περίληψης με το Aspose.Pdf.AI και το OpenAI
 
 Αν χρειάζεστε να **δημιουργήσετε αυτόματα αρχεία PDF περίληψης**, το Aspose.Pdf.AI το κάνει απλό. Αυτό το tutorial σας καθοδηγεί στη ρύθμιση του κλειδιού API του OpenAI, στη διαμόρφωση της περίληψης και στη δημιουργία μιας PDF περίληψης σε C#. Στο τέλος θα ξέρετε **πώς να συνοψίζετε έγγραφα PDF**, **πώς να δημιουργείτε αρχεία περίληψης** και **πώς να ορίζετε με ασφάλεια το κλειδί API του OpenAI**.
@@ -250,16 +246,9 @@ class Program
 
 **Αναμενόμενο αποτέλεσμα**
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε PDF περίληψης σε C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Δημιουργία PDF περίληψης με το Aspose.Pdf.AI API σε C# – οδηγός βήμα‑βήμα](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

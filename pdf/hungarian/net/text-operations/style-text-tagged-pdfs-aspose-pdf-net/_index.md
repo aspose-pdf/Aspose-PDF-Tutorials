@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szöveg formázása címkézett PDF-ekben az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -163,11 +156,3 @@ Javasoljuk, hogy próbáld ki a ma tárgyalt megoldást a projektjeidben, és n�
 - **Vásárlás**: Vásároljon licencet itt: [Aspose Vásárlási Portál](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Kezdje ingyenes próbaverzióval a következőn keresztül: [Aspose ingyenes próbaverziók](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**Ideiglenes jogosítvány beszerzése itt: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # CSS osztálynevek előtaggal való ellátása PDF-ekben az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Készen állsz kipróbálni? Merülj el a projektjeidben, és nézd meg, hogyan 
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Fedezze fel ezeket az erőforrásokat, hogy elmélyítse ismereteit és kibővítse az Aspose.PDF for .NET képességeit projektjeiben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

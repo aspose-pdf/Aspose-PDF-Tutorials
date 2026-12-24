@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить штамп страницы в PDF-файлы с помощью Aspose.PDF для Java
 
 ## Легко добавляйте штампы страниц в ваши PDF-документы
@@ -177,11 +172,3 @@ pdfDocument.save(outputDir + "/output_rotated_stamp.pdf");
 - Бесплатная пробная версия: [Начните здесь](https://releases.aspose.com/pdf/java/)
 - Временная лицензия: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - Форум поддержки: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

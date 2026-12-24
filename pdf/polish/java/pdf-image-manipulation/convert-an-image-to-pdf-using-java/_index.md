@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj obraz do pliku PDF za pomocą Java
-
 
 ## Wstęp
 
@@ -99,11 +92,3 @@ Aspose.PDF for Java nie nakłada ścisłych ograniczeń na rozmiar obrazu, któr
 ### Czy mogę zabezpieczyć hasłem wygenerowany dokument PDF?
 
 Tak, możesz dodać ochronę hasłem do wygenerowanego dokumentu PDF za pomocą Aspose.PDF dla Java. Zapoznaj się z dokumentacją biblioteki, aby uzyskać wskazówki dotyczące dodawania funkcji bezpieczeństwa do dokumentów PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

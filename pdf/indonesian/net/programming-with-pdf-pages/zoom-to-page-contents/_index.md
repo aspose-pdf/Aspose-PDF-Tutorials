@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbesar Isi Halaman Dalam File PDF
 
 ## Perkenalan
@@ -166,11 +160,3 @@ Lisensi sementara memungkinkan Anda mencoba Aspose.PDF dengan fitur lengkap untu
 
 ### Di mana saya bisa mendapatkan dukungan untuk produk Aspose?
 Dukungan dapat ditemukan melalui forum Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

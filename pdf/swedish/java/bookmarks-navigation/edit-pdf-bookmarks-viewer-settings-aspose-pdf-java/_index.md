@@ -55,11 +55,6 @@ url: /sv/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ensidig PDF-visning i Java – Ändra layout och redigera bokmärken
 
 ## Introduktion
@@ -250,10 +245,3 @@ A: Beräkna om destinationerna med de aktuella sidindexen efter eventuella struk
 - [Hur man ändrar PDF‑visarinställningar med Aspose.PDF för Java: En omfattande guide](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Hur man skapar PDF‑bokmärken och hanterar navigation med Aspose.PDF för Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF‑bokmärken och navigationshandledningar för Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

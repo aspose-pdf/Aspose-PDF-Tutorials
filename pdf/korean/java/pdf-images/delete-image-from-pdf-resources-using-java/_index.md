@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 리소스에서 이미지 삭제
-
 
 이 단계별 가이드에서는 Aspose.PDF for Java 라이브러리를 사용하여 PDF 문서에서 이미지를 삭제하는 과정을 안내합니다. Aspose.PDF는 PDF 파일을 프로그래밍 방식으로 조작할 수 있는 강력한 Java API입니다. PDF에 콘텐츠를 추가, 수정 또는 제거해야 할 때 Aspose.PDF는 필요한 도구를 제공합니다.
 
@@ -128,11 +121,3 @@ Java용 Aspose.PDF를 설치하려면 웹사이트에서 라이브러리를 다�
 ### Aspose.PDF for Java는 다른 PDF 조작 작업에도 적합합니까?
 
 네, Aspose.PDF for Java는 텍스트, 이미지, 주석 추가 등 다양한 PDF 조작 작업을 처리할 수 있는 다재다능한 라이브러리입니다. Java 애플리케이션에서 PDF 파일을 작업하기 위한 포괄적인 솔루션입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

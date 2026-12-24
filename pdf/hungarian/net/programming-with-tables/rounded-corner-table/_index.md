@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lekerekített sarkú asztal PDF dokumentumban
 
 ## Bevezetés
@@ -172,11 +166,3 @@ Közvetlenül a következőtől vásárolhatja meg: [Aspose vásárlási oldal](
 
 ### Mi van, ha támogatásra van szükségem?
 Segítségért látogassa meg az Aspose támogatási fórumait a következő címen: [Aspose támogatás](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

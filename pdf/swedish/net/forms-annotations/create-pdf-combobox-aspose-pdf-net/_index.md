@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar ett PDF-kombinationsfält med Aspose.PDF för .NET: En omfattande utvecklarguide
 
 ## Introduktion
@@ -167,11 +160,3 @@ Redo att ta dina färdigheter till nästa nivå? Fördjupa dig i Aspose.PDF-doku
 - **Gratis provperiod**Börja med en gratis provperiod för att testa Aspose.PDF:s funktioner
 - **Tillfällig licens**Få utökad åtkomst utan begränsningar
 - **Stöd**Få hjälp och diskutera problem i communityforumet
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

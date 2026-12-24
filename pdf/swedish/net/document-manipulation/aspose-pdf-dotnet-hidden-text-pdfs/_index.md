@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar dold och sökbar text i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -188,11 +181,3 @@ För ytterligare information och support:
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa med Aspose.PDF för .NET och lås upp den fulla potentialen av PDF-manipulation i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

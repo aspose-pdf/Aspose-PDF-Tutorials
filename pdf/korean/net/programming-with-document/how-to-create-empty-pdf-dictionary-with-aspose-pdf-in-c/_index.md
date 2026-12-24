@@ -34,10 +34,6 @@ title: C#에서 Aspose.PDF를 사용하여 빈 PDF 사전을 만드는 방법
 url: /ko/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET에서 C#으로 빈 PDF 사전 만들기
 
 PDF 파일을 처리하면서 **빈 PDF 사전**을 **생성**해야 할 경우, 이 가이드는 Aspose.PDF for .NET을 사용하여 정확히 어떻게 수행하는지 보여줍니다. 투명도, 블렌드 모드 또는 기타 사용자 정의 그래픽 상태를 조정하든, 아래 단계들을 따라 `ExtGState` 사전을 안전하고 효율적으로 편집할 수 있습니다.
@@ -217,7 +213,6 @@ class Program
 
 다음으로 **PDF manipulation C#**, 고급 투명도 효과를 위한 맞춤형 **ExtGState 사전** 추가, 혹은 **CosPdfDictionary**를 사용해 폰트·XObject와 같은 다른 리소스 유형을 수정하는 주제들을 탐색해 보세요. 여러 그래픽 상태를 실험해 PDF에 복잡한 시각 효과를 구현해 보시기 바랍니다.
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -225,8 +220,3 @@ class Program
 - [Aspose.PDF for .NET을 사용한 PDF에서 사각형 만들기 및 채우기: 단계별 가이드](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용한 PDF에서 점선 만들기: 단계별 가이드](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용해 PDF 끝에 빈 페이지 추가하기 | 단계별 가이드](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

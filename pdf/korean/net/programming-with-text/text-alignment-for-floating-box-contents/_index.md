@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 플로팅 박스 콘텐츠에 대한 텍스트 정렬
 
 ## 소개
@@ -140,11 +134,3 @@ Aspose.PDF는 무료 체험판을 제공하지만, 모든 기능을 사용하려
 
 ### Aspose.PDF에 대한 자세한 정보는 어디에서 찾을 수 있나요?  
 자세한 문서는 여기에서 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

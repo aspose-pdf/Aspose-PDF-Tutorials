@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd numreringsstil i rubriken i PDF med Java
-
 
 ## Introduktion till Aspose.PDF för Java
 
@@ -123,11 +116,3 @@ Ja, Aspose.PDF för Java erbjuder möjligheten att exportera PDF-dokument med nu
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation, kodexempel och API-referenser för Aspose.PDF för Java på dokumentationswebbplatsen på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

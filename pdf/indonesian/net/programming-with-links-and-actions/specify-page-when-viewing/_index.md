@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Halaman Saat Melihat
 
 ## Perkenalan
@@ -174,11 +168,3 @@ Anda dapat memeriksa [dokumentasi](https://reference.aspose.com/pdf/net/) untuk 
 
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.PDF untuk .NET?
 Ya! Anda dapat mengunduh uji coba Aspose.PDF secara gratis [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

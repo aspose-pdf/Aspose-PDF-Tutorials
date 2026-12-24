@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zone de texte
 
 ## Introduction
@@ -178,11 +172,3 @@ Vous pouvez ajouter des zones de texte, des cases à cocher, des boutons radio, 
 
 ### Comment puis-je obtenir une licence temporaire pour Aspose.PDF ?
 Vous pouvez demander une licence temporaire auprès de [ce lien](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

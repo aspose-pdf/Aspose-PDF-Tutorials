@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató: Optimalizálja a PDF fájlméretet az Aspose.PDF .NET használatával a gyorsabb megosztás és a tárolás hatékonysága érdekében
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Az útmutató követésével megtanulta, hogyan optimalizálhatja hatékonyan a 
 - **Ingyenes próbaverzió**: [Ismerkedjen meg az Aspose.PDF ingyenes próbaverziójával](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

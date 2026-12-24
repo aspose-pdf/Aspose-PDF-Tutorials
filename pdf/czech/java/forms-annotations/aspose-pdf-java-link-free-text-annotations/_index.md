@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat odkaz a anotace s volným textem do PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -200,11 +195,3 @@ Pokud jste připraveni vyzkoušet si implementaci těchto řešení sami, nezapo
 ## Zdroje
 - **Dokumentace:** [Aspose.PDF pro referenční příručku Javy](https://reference.aspose.com/pdf/java/)
 - **Stáhnout:** [Nejnovější vydání](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

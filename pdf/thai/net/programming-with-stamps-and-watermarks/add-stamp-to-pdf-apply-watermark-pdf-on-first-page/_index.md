@@ -23,10 +23,6 @@ title: เพิ่มตราประทับใน PDF – ใส่ลา�
 url: /th/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตรา (Stamp) ลงใน PDF – ใส่ลายน้ำ PDF บนหน้าแรก
 
 เคยต้องการ **เพิ่มตรา (stamp) ลงใน PDF** แต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือเปล่า? หรืออาจต้องการ **ใส่ลายน้ำ PDF** บนหน้าเดียวกัน หรือแค่ต้องการ **เพิ่มโน้ตลงใน PDF** ให้ผู้ตรวจสอบดูอย่างรวดเร็ว ในบทแนะนำนี้เราจะพาไปผ่านตัวอย่าง C# ที่พร้อมรันเต็มรูปแบบซึ่งทำสิ่งเหล่านั้นได้อย่างแม่นยำ พร้อมอธิบาย “ทำไม” ของแต่ละบรรทัดเพื่อให้คุณปรับใช้ได้กับทุกสถานการณ์
@@ -229,8 +225,3 @@ class PdfStampDemo
 ขอให้สนุกกับการเขียนโค้ด และขอให้ PDF ของคุณถูกตราอย่างแม่นยำตามที่ต้องการ!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

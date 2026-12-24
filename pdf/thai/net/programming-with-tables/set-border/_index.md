@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าเส้นขอบใน PDF เป็นตาราง
 
 ## การแนะนำ
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### มีวิธีใช้สไตล์กับเซลล์ตารางหรือไม่  
 แน่นอน! คุณสามารถตั้งค่าคุณสมบัติต่างๆ เช่น สีพื้นหลัง สไตล์ข้อความ และการจัดตำแหน่งบน `Cell` วัตถุ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipuler des tableaux dans un PDF existant à l'aide de Java
-
 
 ## Introduction à la manipulation de tableaux dans un PDF existant à l'aide de Java
 
@@ -140,11 +133,3 @@ Oui, Aspose.PDF pour Java vous permet de créer des tableaux complexes avec des 
 ### Aspose.PDF pour Java prend-il en charge l'exportation de tableaux PDF vers d'autres formats ?
 
 Oui, Aspose.PDF pour Java prend en charge l'exportation de tableaux PDF vers d'autres formats, tels qu'Excel et CSV. Vous pouvez convertir les données des tableaux vers ces formats pour une analyse ou un traitement plus approfondi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

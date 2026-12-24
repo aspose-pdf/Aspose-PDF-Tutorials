@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Paragraf Dalam File PDF
 
 ## Perkenalan
@@ -149,11 +143,3 @@ Anda dapat mencari bantuan di Forum Dukungan Aspose [Di Sini](https://forum.aspo
 
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.PDF?
 Ya, Anda dapat mengunduh versi uji coba gratis dari situs web Aspose [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo PDF nhiều lớp bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -170,11 +163,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy bắt đầu thử nghiệm ngay h
 - **Dùng thử miễn phí**: Kiểm tra các tính năng bằng cách dùng thử tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được hỗ trợ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

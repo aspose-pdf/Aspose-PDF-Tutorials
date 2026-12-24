@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verborgen en doorzoekbare tekst in PDF's implementeren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -188,11 +181,3 @@ Voor meer informatie en ondersteuning:
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ga op reis met Aspose.PDF voor .NET en ontgrendel het volledige potentieel van PDF-manipulatie in uw toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

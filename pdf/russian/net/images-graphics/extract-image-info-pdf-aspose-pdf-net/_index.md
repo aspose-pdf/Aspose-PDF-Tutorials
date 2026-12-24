@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь информацию об изображениях из PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -163,13 +156,3 @@ Aspose.PDF поддерживает извлечение метаданных и
 
 ## Ресурсы
 - **Документация**: Подробные руководства и справочные материалы по API можно найти по адресу [Документация Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

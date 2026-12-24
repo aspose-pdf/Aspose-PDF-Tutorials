@@ -30,10 +30,6 @@ title: Aspose.Pdf ile Etiketli PDF'yi Düzenleme – Tam Kılavuz
 url: /tr/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf ile Etiketli PDF'yi Düzenleme – Tam Kılavuz
 
 Hiç **etiketli PDF** dosyalarını yapıyı bozmadan nasıl düzenleyeceğinizi merak ettiniz mi? Belki gizli bir not eklemeniz, erişilebilirlik etiketlerini ayarlamanız ya da uyumluluk için bir metin parçasını yeniden konumlandırmanız gerekiyor. Durum ne olursa olsun, doğru yerdesiniz. Bu öğreticide **Aspose.Pdf** kullanarak pratik bir örnek üzerinden *etiketli PDF düzenleme* temellerini, belgenin mantıksal akışını bozmadan nasıl yapacağınızı göstereceğiz.
@@ -210,17 +206,10 @@ Dikdörtgen koordinatlarını istediğiniz gibi ayarlayın, gizli metni görün�
 
 Kodlamanın tadını çıkarın, PDF'leriniz her zaman hem güzel hem de erişilebilir olsun!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

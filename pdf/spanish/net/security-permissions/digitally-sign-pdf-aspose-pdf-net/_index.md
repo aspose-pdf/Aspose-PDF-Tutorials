@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo firmar digitalmente un documento PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -188,11 +181,3 @@ Siguiendo esta guía, ha aprendido a firmar digitalmente archivos PDF con Aspose
    - Sí, puede recorrer varios archivos PDF y aplicar el proceso de firma de forma iterativa mediante técnicas de procesamiento por lotes.
 3. **¿Cómo manejo los diferentes tipos de permisos de acceso durante la verificación de firma?**
    - Usar `DocMDPAccessPermissions` Especificar y verificar varios niveles de permiso al verificar documentos firmados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

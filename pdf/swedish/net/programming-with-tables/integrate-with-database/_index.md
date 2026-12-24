@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrera med databas i PDF-fil
 
 ## Introduktion
@@ -164,7 +158,6 @@ För att avsluta processen är det alltid trevligt att få ett bekräftelsemedde
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Slutsats
 
 Och där har du det! Du har lärt dig hur du integrerar data från en databas sömlöst till en PDF-fil med hjälp av Aspose.PDF för .NET. Genom att följa dessa steg kan du skapa dynamiska dokument som inte bara är funktionella utan också visuellt tilltalande. Så nästa gång du behöver generera rapporter eller något dokument som kräver strukturerad data, kom ihåg den här handledningen.
@@ -185,11 +178,3 @@ En tillfällig licens låter dig använda programvaran med alla funktioner uppl�
 
 ### Kan dataformatet anpassningsbart i PDF-filen?
 Ja! Aspose.PDF erbjuder olika anpassningsalternativ för tabeller, inklusive cellformatering, teckensnitt, färger och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

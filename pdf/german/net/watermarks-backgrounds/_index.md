@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorials zu PDF-Wasserzeichen und Hintergründen für Aspose.PDF .NET
 
 Meistern Sie Dokumentenbranding und -schutz mit unseren Aspose.PDF-Tutorials zu Wasserzeichen und Hintergründen für .NET-Entwickler. Diese praktischen Anleitungen zeigen, wie Sie Text- und Bildwasserzeichen hinzufügen, benutzerdefinierte Hintergründe implementieren, Seitendekorationselemente anwenden und Transparenz und Positionierung steuern. Jedes Tutorial enthält funktionierende C#-Codebeispiele, die zeigen, wie Sie Ihre PDF-Dokumente mit professionell aussehenden Wasserzeichen und Hintergründen verbessern, um Dokumentstatus, Eigentümerschaft oder Vertraulichkeit anzuzeigen und gleichzeitig die Lesbarkeit zu gewährleisten.
@@ -54,11 +48,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET mühelos Wasserzeichen aus PDF-Da
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

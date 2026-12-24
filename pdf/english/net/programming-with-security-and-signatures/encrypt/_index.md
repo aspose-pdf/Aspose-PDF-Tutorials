@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-security-and-signatures/encrypt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encrypt PDF File
 
 ## Introduction
@@ -120,11 +114,3 @@ While encrypting, you can specify permission levels allowing or restricting acti
 
 ### Where can I find further help or support?
 For any questions or support, feel free to visit the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

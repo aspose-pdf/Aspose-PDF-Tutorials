@@ -25,10 +25,6 @@ title: Δημιουργία εγγράφου PDF με το Aspose.PDF – Προ
 url: /el/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου PDF με Aspose.PDF – Προσθήκη Σελίδας, Σχήματος & Αποθήκευση
 
 Ποτέ χρειάστηκε να **δημιουργήσετε έγγραφο pdf** σε C# αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος· οι προγραμματιστές συχνά ρωτούν: *«πώς προσθέτω σελίδα σε pdf και σχεδιάζω σχήματα χωρίς να «σφάξω» το αρχείο;»* Τα καλά νέα είναι ότι το Aspose.PDF κάνει όλη τη διαδικασία να μοιάζει με μια βόλτα στο πάρκο.
@@ -210,8 +206,3 @@ Shape exceeds page boundaries – adjust before saving.
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το κόκκινο ορθογώνιο με μια εικόνα λογότυπου, πειραματιστείτε με διαφορετικούς προσανατολισμούς σελίδας ή δημιουργήστε αυτόματα πίνακα περιεχομένων. Το API του Aspose.PDF είναι αρκετά πλούσιο για τιμολόγια, αναφορές και ακόμη διαδραστικές φόρμες—οπότε προχωρήστε και κάντε τα PDF σας να δουλεύουν για εσάς.
 
 Αν αντιμετωπίσατε δυσκολίες, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική δουλειά και ας παραμένουν πάντα τα PDF σας εντός των περιθωρίων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: C# में हस्ताक्षर विकल्प बनाए�
 url: /hi/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सिग्नेचर विकल्प बनाएं – डिजिटल साइनिंग के लिए पूर्ण गाइड
 
 C# में सिग्नेचर विकल्प बनाकर डिजिटल‑सिग्नेचर वर्कफ़्लो को कॉन्फ़िगर करें। यह ट्यूटोरियल दिखाता है कि डिजिटल सिग्नेचर कैसे लागू करें, कस्टम हैश फ़ंक्शन कैसे इम्प्लीमेंट करें, और `SignatureOptions` क्लास का उपयोग करके दस्तावेज़ पर साइन कैसे करें। यदि आपको कभी .NET एप्लिकेशन से PDF, XML, या किसी भी बाइनरी पेलोड को साइन करने की आवश्यकता पड़ी है, तो नीचे दिए गए चरण एक तैयार‑चलाने‑योग्य समाधान प्रदान करते हैं।
@@ -305,8 +301,3 @@ Signature verified successfully.
 - [Aspose.PDF for .NET के साथ PDF सिग्नेचर भाषा कैसे बदलें](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

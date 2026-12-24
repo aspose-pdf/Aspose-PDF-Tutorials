@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 화면 주석이 포함된 대화형 PDF 만들기
 ## 소개
 화면 주석을 통해 비디오나 오디오와 같은 멀티미디어 콘텐츠를 임베드하여 정적 PDF 문서를 동적인 경험으로 바꿔보세요. 이 포괄적인 튜토리얼에서는 강력한 Aspose.PDF 라이브러리를 사용하여 .NET에서 화면 주석을 구현하는 방법을 안내합니다.
@@ -143,11 +136,3 @@ PDF 문서에 SWF 파일(비디오), 오디오 클립 및 기타 지원되는 �
 - [무료 체험](https://releases.aspose.com/pdf/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'extraction de texte PDF avec Aspose.PDF pour .NET : Guide du développeur
 
 ## Introduction
@@ -148,11 +141,3 @@ Nous vous encourageons à appliquer ces concepts dans vos projets et à explorer
 - [Accès d'essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Assistance et forums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

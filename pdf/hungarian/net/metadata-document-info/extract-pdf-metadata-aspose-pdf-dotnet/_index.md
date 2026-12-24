@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF metaadatok kinyerése az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -155,12 +148,3 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld k
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezekkel az anyagokkal elsajátíthatod a PDF-manipuláció mesteri szintjét az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

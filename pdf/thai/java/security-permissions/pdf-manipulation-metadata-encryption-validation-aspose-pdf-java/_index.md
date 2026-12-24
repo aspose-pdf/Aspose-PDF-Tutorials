@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการจัดการ PDF: ดึงข้อมูลเมตาและตรวจสอบการเข้ารหัสโดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ if (isEncrypted) {
 - **ทดลองใช้งานฟรี:** ทดลองใช้ฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [หน้าทดลองใช้งานฟรี](https://releases.aspose.com/pdf/java/)
 
 รู้สึกมีกำลังใจที่จะสำรวจและนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προεπιλεγμένου ονόματος γραμματοσειράς
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ pdfDocument.Dispose();
 
 ### Μπορώ να αποδώσω το PDF σε άλλες μορφές εικόνας εκτός από PNG;
 Ναι, το Aspose.PDF υποστηρίζει την απόδοση σε διάφορες μορφές εικόνας όπως JPEG, BMP και TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF metaadatok és dokumentuminformációk oktatóanyagai Aspose.PDF Java-hoz
 
 Metaadat- és dokumentuminformációs oktatóanyagaink bemutatják, hogyan kezelheti a PDF-dokumentumok tulajdonságait az Aspose.PDF segítségével Java nyelven. Ezek a gyakorlati útmutatók végigvezetik a szabványos dokumentum-metaadatok elérésén és módosításán, az egyéni metaadatmezők létrehozásán, az XMP-metaadatok megvalósításán és a dokumentuminformációs szótárak használatán. Minden oktatóanyag részletes Java-kódpéldákat tartalmaz a metaadatok PDF-szabványoknak megfelelő kezeléséhez, segítve olyan alkalmazások létrehozását, amelyek fenntartják a megfelelő dokumentum-attribúciót és -osztályozást.
@@ -53,11 +48,3 @@ Tanulja meg, hogyan kezelheti egyszerűen a PDF metaadatokat az Aspose.PDF for J
 - [Aspose.PDF letöltése Java-hoz](https://releases.aspose.com/pdf/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

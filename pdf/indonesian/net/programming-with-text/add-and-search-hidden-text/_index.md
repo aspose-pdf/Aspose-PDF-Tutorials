@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan dan Cari Teks Tersembunyi Dalam File PDF
 
 ## Perkenalan
@@ -167,11 +161,3 @@ Anda dapat mengakses dokumentasi [Di Sini](https://reference.aspose.com/pdf/net/
 
 ### Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?  
 Untuk dukungan, Anda dapat mengunjungi forum Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Weryfikacja cyfrowego podpisu PDF w C# – Kompletny przewodnik
 url: /pl/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weryfikacja cyfrowego podpisu PDF w C# – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **zweryfikować cyfrowy podpis PDF**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą potwierdzić, czy podpisany PDF jest nadal godny zaufania, szczególnie gdy dokument przemieszcza się przez wiele systemów.  
@@ -272,8 +268,3 @@ Miłego kodowania i niech wszystkie Twoje PDF‑y pozostaną godne zaufania!
 ---
 
 ![Verify PDF digital signature diagram](verify-pdf-signature.png "Verify PDF digital signature")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

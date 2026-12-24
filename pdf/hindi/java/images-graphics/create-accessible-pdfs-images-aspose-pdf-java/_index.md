@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके छवियों के साथ सुलभ PDF कैसे बनाएं
 
 ## परिचय
@@ -176,11 +171,3 @@ A5: फोरम में शामिल हों, फीडबैक दे�
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही Java के लिए Aspose.PDF के साथ अपनी यात्रा शुरू करें, और सुलभ सामग्री बनाने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

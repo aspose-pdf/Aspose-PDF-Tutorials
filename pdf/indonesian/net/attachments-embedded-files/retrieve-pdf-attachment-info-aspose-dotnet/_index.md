@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengambil Informasi Lampiran PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -161,11 +154,3 @@ Cobalah menerapkan solusi ini di proyek Anda berikutnya untuk melihat langsung b
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda kini siap menangani lampiran PDF secara efektif menggunakan Aspose.PDF for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de número de página em PDF usando Java
-
 
 ## Introdução à adição de carimbo de número de página em PDF usando Java
 
@@ -111,11 +104,3 @@ Sim, o Aspose.PDF para Java permite ampla personalização do carimbo de numera�
 ### O Aspose.PDF para Java é compatível com diferentes versões de PDF?
 
 Com certeza! O Aspose.PDF para Java suporta diversas versões de PDF, garantindo compatibilidade com uma ampla gama de documentos, independentemente da versão em PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

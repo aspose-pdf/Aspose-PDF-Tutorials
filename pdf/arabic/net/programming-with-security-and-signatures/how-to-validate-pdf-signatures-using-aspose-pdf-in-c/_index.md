@@ -59,10 +59,6 @@ title: كيفية التحقق من صحة توقيعات PDF باستخدام A
 url: /ar/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من توقيعات PDF باستخدام Aspose.PDF في C#
 
 إذا كنت بحاجة إلى **كيفية التحقق من PDF** التي تحتوي على توقيعات رقمية، فإن هذا الدليل يزودك بحل كامل وجاهز للتنفيذ. ستتعلم كيفية **التحقق من توقيع PDF الرقمي**، استرجاع كائن التوقيع المحدد، واستخراج معلومات مفيدة بعد التحقق — كل ذلك باستخدام مكتبة Aspose.PDF لـ .NET.
@@ -236,8 +232,3 @@ Hash algorithm used: Sha3_256
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
 - [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

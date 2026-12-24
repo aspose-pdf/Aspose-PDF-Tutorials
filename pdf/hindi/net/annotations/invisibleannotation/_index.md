@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में अदृश्य एनोटेशन
 
 ## परिचय
@@ -124,11 +118,3 @@ Aspose.PDF विभिन्न एनोटेशन का समर्थन
 
 ### यदि मेरे PDF दस्तावेज़ में एकाधिक पृष्ठ हों तो क्या होगा?  
 आप एनोटेशन बनाते समय पृष्ठ संख्या निर्दिष्ट कर सकते हैं. `doc.Pages[1]` इच्छित पृष्ठ अनुक्रमणिका पर.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

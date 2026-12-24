@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 텍스트 상자 필드를 추가하는 방법: 단계별 가이드
 
 ## 소개
@@ -168,12 +161,3 @@ Aspose.PDF for .NET을 사용하여 PDF에 텍스트 상자 필드를 추가하�
 - **무료 체험판 및 임시 라이센스:** 무료 체험판으로 시작하거나 임시 라이센스를 요청하세요. [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/)
 
 지금 당장 Aspose.PDF for .NET을 사용하여 PDF 조작을 완벽하게 익혀보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

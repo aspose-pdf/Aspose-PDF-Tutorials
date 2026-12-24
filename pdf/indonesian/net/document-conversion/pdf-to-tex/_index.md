@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ke TeX
 
 ## Perkenalan
@@ -122,12 +116,3 @@ Anda dapat menemukan dukungan dan mengajukan pertanyaan di [Forum Aspose](https:
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?
 Anda dapat meminta lisensi sementara dari [halaman pembelian](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

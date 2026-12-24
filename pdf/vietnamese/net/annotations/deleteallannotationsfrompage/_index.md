@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tất cả chú thích khỏi trang
 
 ## Giới thiệu
@@ -113,11 +107,3 @@ Mặc dù bạn có thể sử dụng thư viện mà không cần giấy phép,
 
 ### Tôi có thể xóa một số loại chú thích nhất định một cách có chọn lọc không?
 Có, Aspose.PDF cho phép bạn lọc và xóa các loại chú thích cụ thể nếu cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

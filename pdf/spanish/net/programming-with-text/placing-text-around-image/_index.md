@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo colocar texto alrededor de una imagen en un archivo PDF
 
 ## Introducción
@@ -193,11 +187,3 @@ Sí, usando el `MarginInfo` El objeto le permite controlar el relleno y los már
 
 ### ¿Es posible agregar enlaces al texto?
 ¡Por supuesto! Puedes insertar hipervínculos en el texto con formato HTML usando... `<a>` etiqueta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

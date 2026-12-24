@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra textutvinning från PDF-filer: En komplett guide med Aspose.PDF för .NET i C#
 
 ## Introduktion
@@ -155,12 +148,3 @@ Vi uppmuntrar dig att implementera den här lösningen i dina projekt. Om du har
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/pdf/net/) 
 
 Ge dig ut på din resa för att effektivt hantera PDF-dokument med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover objetos gráficos de PDFs usando Aspose.PDF .NET
 
 ## Introdução
@@ -154,11 +147,3 @@ Neste guia, exploramos como remover gráficos de PDFs usando o Aspose.PDF para .
 - **Teste gratuito:** [Comece seu teste gratuito](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Junte-se ao Suporte da Comunidade](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

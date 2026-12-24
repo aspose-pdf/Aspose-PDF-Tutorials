@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och hantera osynliga anteckningar i PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -178,11 +171,3 @@ Försök att implementera dessa koncept i dina projekt för att se hur de kan f�
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du rustad att integrera osynliga anteckningar i dina PDF-bearbetningsuppgifter med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

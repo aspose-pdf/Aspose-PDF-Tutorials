@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF 内のテキストを作成および回転する: 開発者向け総合ガイド
 
 ## 導入
@@ -221,11 +214,3 @@ using Aspose.Pdf;
 - **ドキュメント**包括的なAPIドキュメントをご覧ください [Aspose.PDF .NET ドキュメント](https://reference。aspose.com/pdf/net/).
 - **ダウンロード**最新のライブラリバージョンを入手する [Aspose ダウンロード](https://downloads。aspose.com/pdf/net).
 - **サポートフォーラム**ディスカッションに参加したり、質問したりしましょう [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

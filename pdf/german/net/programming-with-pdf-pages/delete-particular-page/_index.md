@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestimmte Seite in der PDF-Datei löschen
 
 ## Einführung
@@ -60,7 +54,6 @@ Als Nächstes öffnen wir die PDF-Datei, um sie zu bearbeiten. Hier geschieht di
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Wir verwenden die `Document` Klasse aus Aspose.PDF, um die PDF-Datei zu öffnen. Stellen Sie sicher, dass Sie ersetzen `"DeleteParticularPage.pdf"` durch den Namen Ihrer eigentlichen PDF-Datei. Dieser Code liest die PDF-Datei und bereitet sie für die Bearbeitung vor.
 
 ## Schritt 3: Löschen einer bestimmten Seite
@@ -71,7 +64,6 @@ Nun kommt der Teil, auf den Sie gewartet haben – das Löschen der Seite! Sie g
 // Löschen einer bestimmten Seite
 pdfDocument.Pages.Delete(2);
 ```
-
 
 In dieser Zeile `Delete` -Methode wird aufgerufen auf `Pages` Sammlung der `pdfDocument`Wir löschen die zweite Seite, indem wir `2` als Argument. Sie können dies in die Seitenzahl Ihrer Wahl ändern. Und schon ist die Seite verschwunden!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Hier speichern wir das geänderte PDF unter einem neuen Namen: `"DeleteParticularPage_out.pdf"`Auf diese Weise überschreiben Sie das Original-PDF nicht. Sie können natürlich auch einen anderen Namen oder Pfad wählen.
 
 ## Schritt 5: Erfolg bestätigen
@@ -95,7 +86,6 @@ Abschließend fügen wir eine kurze Nachricht hinzu, die uns darüber informiert
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Diese Zeile gibt eine Bestätigungsmeldung an die Konsole aus. Sie bestätigt, dass die Seite erfolgreich gelöscht wurde und gibt den Speicherort der gespeicherten PDF-Datei an. Das ist ein netter kleiner Klaps auf die Schulter!
 
@@ -121,11 +111,3 @@ Sie können eine kostenlose Testversion nutzen oder sich für eine [vorläufige 
 
 ### Kann ich eine gelöschte Seite wiederherstellen?
 Sobald eine Seite gelöscht und die Datei gespeichert wurde, kann sie nicht wiederhergestellt werden. Stellen Sie sicher, dass Sie bei Bedarf eine Sicherungskopie Ihres Originaldokuments erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

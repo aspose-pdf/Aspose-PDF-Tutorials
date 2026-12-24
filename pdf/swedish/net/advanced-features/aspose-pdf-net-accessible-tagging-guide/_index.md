@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Förbättra PDF-tillgängligheten med Aspose.PDF .NET
 
 I det digitala landskapet är det viktigt att skapa tillgängliga dokument. Oavsett om du arbetar med officiella rapporter eller utbildningsmaterial kan det vara komplicerat att säkerställa att dina PDF-filer är tillgängliga utan lämpliga verktyg. Den här guiden förklarar hur du använder Aspose.PDF .NET för att tagga PDF-dokument effektivt för tillgänglighet. Genom att följa dessa steg lär du dig att ange dokumenttitlar och språk, skapa logiska strukturer och mer.
@@ -177,11 +170,3 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.PDF .N
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att integrera dessa tekniker i ditt arbetsflöde säkerställer du att dina PDF-filer inte bara följer tillgänglighetsstandarder utan också erbjuder en bättre användarupplevelse för alla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

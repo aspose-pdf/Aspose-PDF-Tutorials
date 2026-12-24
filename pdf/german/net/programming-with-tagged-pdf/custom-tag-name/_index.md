@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierter Tag-Name
 
 ## Einführung
@@ -223,11 +217,3 @@ Ja, Sie können Support erreichen über [das Aspose-Forum](https://forum.aspose.
 
 ### Wo finde ich eine ausführliche Aspose.PDF-Dokumentation?  
 Die vollständige Dokumentation finden Sie [Hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

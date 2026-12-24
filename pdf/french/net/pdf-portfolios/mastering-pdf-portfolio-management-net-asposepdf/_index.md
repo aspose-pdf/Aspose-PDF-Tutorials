@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion de portefeuille PDF en .NET avec Aspose.PDF
 
 ## Introduction
@@ -178,11 +171,3 @@ Prêt à mettre ces connaissances en pratique ? Essayez-le dès aujourd'hui !
 - **Essai gratuit :** Testez les fonctionnalités via un essai gratuit disponible sur [Page de publication gratuite d'Aspose](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire :** Obtenir une licence d'évaluation auprès de [Licences temporaires Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Pour toute question ou assistance, visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

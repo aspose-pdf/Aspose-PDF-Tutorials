@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ में टेक्स्ट एनोटेशन कैसे जोड़ें
 
 ## परिचय
@@ -175,11 +168,3 @@ A5: हाँ, Aspose.PDF व्यक्तिगत और व्यावस�
 - **मुफ्त परीक्षण:** सुविधाओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस:** पूर्ण सुविधा तक पहुंच के लिए अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** चर्चा में शामिल हों या प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,23 +65,11 @@ og_description: Δείτε ακριβώς τι άλλαξε μεταξύ δύο 
 og_image_alt: Οδηγός που δείχνει πώς να συγκρίνετε σελίδες PDF πλάι-πλάι και να παράγετε αναφορά διαφορών χρησιμοποιώντας το Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγκριση σελίδων PDF σελίδα προς σελίδα με το Aspose.Pdf
 Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το TextPdfComparer του Aspose.Pdf για να εκτελέσετε σύγκριση σελίδα προς σελίδα δύο εγγράφων PDF. Θα μάθετε πώς να εντοπίζετε τις διαφορές σε κάθε σελίδα και να δημιουργείτε ένα PDF αναφοράς διαφορών που επισημαίνει αυτές τις αλλαγές. Το παράδειγμα περιγράφει τη φόρτωση των PDF προέλευσης, την εκτέλεση της σύγκρισης και την αποθήκευση της παραγόμενης αναφοράς.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -119,12 +107,3 @@ A: Το παράδειγμα ελέγχει την ύπαρξη των αρχε�
 
 **Q: Μπορώ να συγκρίνω PDF προστατευμένα με κωδικό πρόσβασης χρησιμοποιώντας αυτόν τον κώδικα;**  
 A: Ναι, αλλά πρέπει να φορτώσετε κάθε Document με ένα αντικείμενο LoadOptions που περιλαμβάνει τον κωδικό πρόσβασης (π.χ., `new Document(path, new LoadOptions { Password = "pwd" })`) πριν καλέσετε το συγκριτικό εργαλείο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

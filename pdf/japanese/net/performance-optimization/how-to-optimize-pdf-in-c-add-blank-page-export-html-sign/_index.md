@@ -20,10 +20,6 @@ title: C#でPDFを最適化する方法：空白ページの追加、HTMLへの�
 url: /ja/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF を最適化する方法 – 空白ページの追加、HTML へのエクスポート、署名
 
 品質を犠牲にせずに .NET プロジェクトで **PDF を最適化する方法** を考えたことはありませんか？ あなただけではありません。多くの開発者は、重い PDF を縮小したり、余分なページを挿入したり、デジタル署名を付けたりしながら、ブラウザ向けに HTML バージョンを提供できるようにする際に壁にぶつかります。  
@@ -199,8 +195,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

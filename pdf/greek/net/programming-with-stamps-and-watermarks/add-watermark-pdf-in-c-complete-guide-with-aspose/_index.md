@@ -23,10 +23,6 @@ title: Προσθήκη Υδατογραφήματος σε PDF με C# – Πλ
 url: /el/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Υδατογραφήματος PDF σε C# – Πλήρης Οδηγός με Aspose
 
 Έχετε ποτέ χρειαστεί να **προσθέσετε υδατογράφημα PDF** σε μια αναφορά, σύμβαση ή τιμολόγιο αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Σε πολλά έργα η απαίτηση εμφανίζεται αμέσως μετά τη δημιουργία ενός PDF, και ο πιο γρήγορος τρόπος να το υλοποιήσετε σε C# είναι με το `TextStamp` του Aspose.Pdf.  
@@ -276,8 +272,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να συνδυάσετε αυτήν την τεχνική με **add text stamp pdf** σε δυναμικά παραγόμενα τιμολόγια, ή εξερευνήστε το **load pdf document c#** για συγχώνευση πολλαπλών PDF πριν το σφράγισμα. Οι δυνατότητες είναι απεριόριστες, και με τα θεμέλια που καλύψαμε εδώ θα νιώσετε σίγουροι να αντιμετωπίζετε οποιαδήποτε εργασία σχετική με PDF στο .NET.
 
 Έχετε ερωτήσεις ή ανακαλύψατε μια έξυπνη συντόμευση; Αφήστε ένα σχόλιο παρακάτω – μου αρέσει να ακούω πώς οι προγραμματιστές βελτιώνουν αυτά τα snippets. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

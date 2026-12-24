@@ -24,10 +24,6 @@ title: C# में PDF को रीडैक्ट कैसे करें �
 url: /hi/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Redact PDF in C# – Hide Text PDF & Remove Content PDF
 
 क्या आपने कभी **how to redact pdf** को बिना घंटों थर्ड‑पार्टी टूल्स के साथ झंझट किए करने के बारे में सोचा है? आप अकेले नहीं हैं। कई अनुपालन‑भारी प्रोजेक्ट्स में आपको **hide text pdf** करना होता है, गोपनीय डेटा को हटाना होता है, और फिर भी दस्तावेज़ के बाकी हिस्से को वैसा ही रखना होता है।  
@@ -221,8 +217,3 @@ class Program
 --- 
 
 ![how to redact pdf example](redaction-example.png){: .align-center alt="how to redact pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

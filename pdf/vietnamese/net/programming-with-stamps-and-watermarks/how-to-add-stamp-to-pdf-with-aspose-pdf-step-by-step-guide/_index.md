@@ -23,10 +23,6 @@ title: Cách Thêm Dấu Ấn vào PDF với Aspose.Pdf – Hướng Dẫn Từn
 url: /vi/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Con Dấu vào PDF với Aspose.Pdf – Hướng Dẫn Từng Bước
 
 **Cách thêm con dấu** vào một tệp PDF là nhu cầu phổ biến khi bạn muốn gắn thương hiệu, chứng thực, hoặc chỉ đơn giản là chú thích một tài liệu. Bạn đã bao giờ tự hỏi cách dễ nhất để đặt một con dấu PDF mà không phải vật lộn với đồ họa cấp thấp chưa? Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉnh, có thể chạy ngay, không chỉ cho **cách thêm con dấu** mà còn giải thích *tại sao* mỗi dòng mã lại quan trọng.
@@ -211,8 +207,3 @@ Bạn đã biết **cách thêm con dấu** vào PDF bằng Aspose.Pdf, **cách 
 Sẵn sàng cho bước tiếp theo? Hãy thử dán dấu lên mọi trang trong một vòng lặp, thử nghiệm các phông chữ khác nhau, hoặc kết hợp con dấu hình ảnh và văn bản để tạo một dấu niêm phong chuyên nghiệp. Không có giới hạn, và với Aspose.Pdf bạn đã có một động cơ đáng tin cậy phía sau.
 
 Nếu gặp khó khăn, hãy để lại bình luận hoặc tham khảo tài liệu Aspose.Pdf để tùy chỉnh sâu hơn. Chúc bạn dán dấu thành công!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

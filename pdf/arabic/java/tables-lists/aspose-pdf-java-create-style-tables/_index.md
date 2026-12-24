@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء الجداول وتصميمها في مستند PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -212,11 +207,3 @@ for (int colIndex = 0; colIndex < colCount; colIndex++) {
 
 **س5: كيف أتعامل مع مجموعات البيانات الكبيرة عند إنشاء الجداول في ملفات PDF باستخدام Aspose.PDF لـ Java؟**
 أ: قم بتحسين الأداء من خلال تقسيم البيانات إلى صفحات إذا لزم الأمر والاستفادة من تقنيات إدارة الذاكرة الفعالة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

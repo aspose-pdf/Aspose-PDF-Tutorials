@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε σχόλια σε PDF σε Java με σχολιασμούς strike-out χρησιμοποιώντας το Aspose.PDF
 
 Ξεκλειδώστε όλες τις δυνατότητες χειρισμού PDF χρησιμοποιώντας το Aspose.PDF για Java, μαθαίνοντας πώς να προσθέτετε σχόλια και να αποθηκεύετε αρχεία PDF με σχολιασμούς με διαγραφή. Αυτός ο περιεκτικός οδηγός θα σας καθοδηγήσει στην αρχικοποίηση ενός εγγράφου, την αναζήτηση τμημάτων κειμένου, τη δημιουργία σχολιασμών και την αποθήκευση του σχολιασμένου εγγράφου σας.
@@ -193,11 +188,3 @@ document.save(outputDir + "/StrikeOut.pdf");
 
 **2. Μπορώ να προσθέσω σχόλια σε PDF με άλλους τρόπους εκτός από διακριτές γραμμές χρησιμοποιώντας το Aspose.PDF για Java;**
 Ναι, μπορείτε να δημιουργήσετε διάφορες σχολιασμούς όπως επισημάνσεις, υπογραμμίσεις και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

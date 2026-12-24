@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF gyökérszerkezete Java használatával
-
 
 ## Bevezetés
 
@@ -102,11 +95,3 @@ A PDF dokumentumból szövegrészek végigböngészésével és a szöveges tart
 ### Konvertálhatok egy PDF dokumentumot más formátumokba, például Wordbe vagy Excelbe az Aspose.PDF for Java programmal?
 
 Igen, az Aspose.PDF for Java támogatja a PDF dokumentumok különféle formátumokba, beleértve a Wordöt és az Excelt is, konvertálását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

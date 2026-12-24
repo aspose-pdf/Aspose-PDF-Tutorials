@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj kolor tekstu łącza w pliku PDF
 
 ## Wstęp
@@ -139,11 +133,3 @@ Tak, oprócz koloru możesz modyfikować różne właściwości, takie jak rozmi
 
 ### Jak mogę cofnąć zmiany, jeśli coś pójdzie nie tak?  
 Zawsze dobrym zwyczajem jest zapisanie zmodyfikowanego dokumentu jako nowego pliku, pozostawiając oryginał bez zmian. W ten sposób zawsze możesz powrócić do oryginału, jeśli będzie to konieczne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

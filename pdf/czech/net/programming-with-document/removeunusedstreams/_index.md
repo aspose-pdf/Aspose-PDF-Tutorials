@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění nepoužívaných streamů v souboru PDF
 
 ## Zavedení
@@ -27,7 +21,6 @@ Než se ponoříme do podrobného návodu, pojďme si projít základní předpo
 2. .NET Framework: Ujistěte se, že máte nainstalovaný .NET Framework. Aspose.PDF pro .NET funguje bez problémů s různými verzemi .NET.
 3. Základní znalost jazyka C#: Měli byste mít základní znalosti jazyka C# a objektově orientovaného programování, abyste mohli sledovat úryvky kódu a vysvětlení.
 4. Dočasná licence (volitelné): Pro pokročilé funkce bez omezení si můžete vyžádat [dočasná licence](https://purchase.aspose.com/temporary-license/).
-
 
 ## Importovat balíčky
 
@@ -116,11 +109,3 @@ Aspose.PDF pro .NET nabízí bezplatnou zkušební verzi s omezenou funkcionalit
 
 ### Jak získám dočasnou licenci?
 Můžete snadno požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) pro otestování všech funkcí Aspose.PDF pro .NET před provedením nákupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

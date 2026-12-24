@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer HTML naar PDF-bestanden
-
 
 ## Inleiding tot het converteren van HTML naar PDF-bestanden
 
@@ -108,11 +101,3 @@ U kunt paginamarges in de PDF instellen met Aspose.PDF voor Java door de pagina-
 ### Zijn er beperkingen bij het converteren van HTML naar PDF?
 
 Hoewel Aspose.PDF voor Java veelzijdig is, vereisen complexe webpagina's met dynamische inhoud mogelijk extra configuratie voor optimale conversie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

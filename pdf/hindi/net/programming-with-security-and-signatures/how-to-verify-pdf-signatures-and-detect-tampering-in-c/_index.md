@@ -34,10 +34,6 @@ title: C# में PDF हस्ताक्षर कैसे सत्या
 url: /hi/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF हस्ताक्षरों को सत्यापित करने और छेड़छाड़ का पता लगाने का तरीका
 
 यदि आपको प्रोग्रामेटिक रूप से **how to verify pdf** फ़ाइलों की आवश्यकता है, तो यह गाइड आपको Aspose.Pdf लाइब्रेरी का उपयोग करके PDF हस्ताक्षर को वैध करने और PDF में परिवर्तन की जाँच करने का एक भरोसेमंद तरीका दिखाता है। ट्यूटोरियल के अंत तक आप यह पता लगा पाएँगे कि दस्तावेज़ पर हस्ताक्षर होने के बाद उसमें कोई बदलाव हुआ है या नहीं।
@@ -221,8 +217,3 @@ Signature 0 compromised: False
 
 - [Aspose.PDF .NET का उपयोग करके PDF हस्ताक्षर जानकारी निकालने का तरीका: एक चरण-दर-चरण गाइड](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF में हस्ताक्षरों की जाँच – Aspose.PDF के साथ C# में हस्ताक्षर सूचीबद्ध करने का तरीका](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldaltörések hozzáadása PDF dokumentumokhoz az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -200,12 +193,3 @@ További felfedezéshez érdemes lehet mélyebben is megismerkedni az Aspose.PDF
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az átfogó útmutatóval készen állsz arra, hogy fejlesszd PDF-kezelési képességeidet az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

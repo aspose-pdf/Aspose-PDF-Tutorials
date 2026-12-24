@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पहली घटना को बदलें
 
 ## परिचय
@@ -154,11 +148,3 @@ The `TextFragmentAbsorber` विशेष वर्णों को संभ�
 
 ### मैं Aspose.PDF के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?
 जाँचें [Aspose ट्यूटोरियल पृष्ठ](https://releases.aspose.com/pdf/net/) विस्तृत उदाहरण और कोड स्निपेट के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till PDF-sidstämpel i PDF-fil
 
 ## Introduktion
@@ -158,11 +152,3 @@ Ja, du kan skapa hur många som helst `PdfPageStamp` objekten efter behov och ti
 
 ### Var kan jag hitta fler exempel eller dokumentation?  
 Du kan kolla in [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för mer information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

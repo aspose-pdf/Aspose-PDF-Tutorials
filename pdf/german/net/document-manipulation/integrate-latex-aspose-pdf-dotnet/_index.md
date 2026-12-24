@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET meistern: Nahtlose Integration von LaTeX in PDF-Tabellen und -Zellen
 ## Einführung
 Die Erstellung professioneller und dynamischer PDF-Dokumente ist unerlässlich, insbesondere bei komplexen Inhalten wie mathematischen Ausdrücken und wissenschaftlichen Formeln. Dieses Tutorial zeigt Ihnen, wie Sie LaTeX mithilfe der leistungsstarken Bibliothek Aspose.PDF für .NET nahtlos in Ihre PDFs integrieren. Mit dieser Anleitung verbessern Sie Ihre PDF-Dokumente durch die Integration von LaTeX-Text in Tabellen und Zellen und gestalten sie so informativer und optisch ansprechender.
@@ -148,11 +141,3 @@ Dieses Tutorial bietet eine umfassende Anleitung zur Verwendung von Aspose.PDF f
    - Optimieren Sie Inhalte vor dem Einbetten und verwalten Sie Ressourcen sorgfältig.
 4. **Welche Arten von LaTeX-Inhalten können integriert werden?**
    - Jeder beliebige LaTeX-formatierte Text, einschließlich mathematischer Ausdrücke und wissenschaftlicher Notationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

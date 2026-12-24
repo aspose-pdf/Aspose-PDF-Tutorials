@@ -60,10 +60,6 @@ title: Cara Menandai PDF dengan Aspose.Pdf – Panduan Pemrograman Lengkap
 url: /id/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menandai PDF dengan Aspose.Pdf – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **how to tag PDF** sehingga pembaca layar dapat membacanya seperti dokumen asli? Anda bukan satu-satunya. Aksesibilitas tidak lagi sekadar nice‑to‑have; kini menjadi must‑have untuk aplikasi modern, dan cara tercepat untuk mencapainya adalah dengan **add tags to PDF** secara programatis. Dalam tutorial ini kami akan menjelaskan langkah‑langkah tepat untuk **generate accessible PDF** dan **save accessible PDF** menggunakan library Aspose.Pdf yang kuat untuk .NET.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun pada teknik yang dit
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

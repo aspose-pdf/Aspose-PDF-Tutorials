@@ -46,10 +46,6 @@ title: ตรวจสอบความถูกต้องของลาย�
 url: /th/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบความถูกต้องของลายเซ็น PDF ด้วย Aspose.PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแนวทาง **check PDF signature validity** อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการ **verify digital signature pdf**, **validate pdf signature**, หรือเพียงแค่ **load signed pdf** เพื่อทำการตรวจสอบ กระบวนการอาจดูเหมือนลึกลับอยู่บ้าง  
@@ -247,8 +243,3 @@ class Program
 
 - [ตรวจสอบลายเซ็น PDF ใน C# – คู่มือเต็มสำหรับการตรวจสอบลายเซ็นดิจิทัล PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [วิธีดึงข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

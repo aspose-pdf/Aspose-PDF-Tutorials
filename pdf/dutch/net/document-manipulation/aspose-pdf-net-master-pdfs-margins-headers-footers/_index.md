@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: PDF-marges instellen en kopteksten/voetteksten aanpassen
 
 ## Invoering
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Conclusie
 Deze handleiding beschrijft gedetailleerd het instellen van paginamarges, het toevoegen van kop- en voetteksten en het aanpassen van tabellen in PDF's met Aspose.PDF voor .NET. Door deze stappen te volgen, kunt u de documentlay-out en de presentatie van uw PDF-inhoud verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

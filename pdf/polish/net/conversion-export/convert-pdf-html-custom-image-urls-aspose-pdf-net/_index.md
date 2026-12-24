@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak przekonwertować PDF do HTML z niestandardowymi adresami URL obrazów przy użyciu Aspose.PDF .NET
 
 ## Wstęp
@@ -192,11 +185,3 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach i zapoznania s
    - Tak, używając `CustomResourceSavingStrategy`możesz zdefiniować niestandardową logikę zapisywania i odwoływania się do obrazów w przekonwertowanych plikach HTML.
 3. **Czy można używać Aspose.PDF dla .NET w innych językach lub na innych platformach?**
    - Chociaż ten samouczek skupia się na językach C# i .NET, Aspose.PDF jest dostępny dla wielu języków programowania i platform, takich jak Java, Python, PHP itp., które oferują podobne możliwości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel sang bảng PDF bằng Aspose.PDF cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc chuyển đổi các bảng tính Excel sang định dạng dễ truy cập và di động hơn như PDF là rất quan trọng để chia sẻ thông tin liền mạch trên nhiều nền tảng và thiết bị. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách xuất dữ liệu bảng tính Excel sang bảng PDF bằng Aspose.PDF cho .NET—một thư viện mạnh mẽ giúp đơn giản hóa việc tạo và thao tác tài liệu trong môi trường .NET.
@@ -190,12 +183,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xuất dữ l
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tận dụng các tài nguyên này và kiến thức từ hướng dẫn này, bạn sẽ được trang bị đầy đủ để tích hợp chuyển đổi Excel sang PDF vào các ứng dụng .NET của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

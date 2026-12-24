@@ -41,10 +41,6 @@ title: Oříznutí obrázku v PDF pomocí Aspose.PDF – Kompletní průvodce
 url: /cs/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oříznutí obrázku v PDF pomocí Aspose.PDF – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **crop image in PDF** bez nutnosti otevírat grafický editor? Nejste v tom sami. V mnoha zprávách, fakturách nebo e‑knihách potřebujete jen kousek obrázku – třeba roh loga nebo fragment grafu – a chcete jej přímo v PDF.  
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit velikost obrázku v PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET&#58; Kompletní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Jak extrahovat informace o obrázcích z PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

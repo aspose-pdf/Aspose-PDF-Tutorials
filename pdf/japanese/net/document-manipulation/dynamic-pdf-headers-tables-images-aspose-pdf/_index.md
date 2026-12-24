@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用した表と画像を含む動的な PDF ヘッダーの習得
 
 ## 導入
@@ -160,11 +153,3 @@ Aspose.PDF for .NET を使用して、PDF ドキュメントに動的なヘッ�
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 Aspose.PDF for .NET を使用して、ダイナミックで視覚的に魅力的な PDF を作成する旅に今すぐ出発しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /vi/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập trang đánh dấu PDF bằng Aspose.PDF cho Java: hướng dẫn từng bước
 
 ## Giới thiệu
@@ -277,11 +273,3 @@ Sẵn sàng thử ngay? Tải thư viện từ các liên kết dưới đây v�
 - [Cách tạo đánh dấu PDF và quản lý điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Lấy đánh dấu PDF Java với Aspose.PDF – Hướng dẫn đầy đủ](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Xuất đánh dấu PDF sang XML bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

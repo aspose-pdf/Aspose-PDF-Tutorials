@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschillende kopteksten toevoegen aan één PDF-bestand met behulp van Java
-
 
 ## Inleiding tot het toevoegen van verschillende kopteksten in één PDF-bestand met behulp van Java
 
@@ -118,11 +111,3 @@ Ja, Aspose.PDF voor Java vereist een geldige licentie voor gebruik in een produc
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.PDF voor Java vinden?
 
 U kunt de uitgebreide documentatie en voorbeelden bekijken op [Aspose.PDF voor Java API-referenties](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

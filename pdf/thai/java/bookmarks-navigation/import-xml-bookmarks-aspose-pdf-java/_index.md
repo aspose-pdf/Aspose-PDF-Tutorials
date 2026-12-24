@@ -63,11 +63,6 @@ url: /th/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มบุ๊กมาร์กลงในไฟล์ PDF ด้วย Aspose.PDF สำหรับ Java
 
 ## บทนำ
@@ -246,17 +241,8 @@ A: หลังบันทึก, เปิด PDF ในโปรแกรม�
 **ทดสอบด้วย:** Aspose.PDF for Java v25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างบุ๊กมาร์ก PDF และจัดการการนำทางด้วย Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [ส่งออกบุ๊กมาร์ก PDF เป็น XML ด้วย Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [สร้างสารบัญ PDF ด้วย Java – บุ๊กมาร์กและการนำทางของ Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

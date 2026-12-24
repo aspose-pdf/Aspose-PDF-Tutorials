@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выравнивание текста для содержимого плавающего поля в PDF-файле
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Где я могу найти более подробную информацию об Aspose.PDF?  
 Подробную документацию можно найти [здесь](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

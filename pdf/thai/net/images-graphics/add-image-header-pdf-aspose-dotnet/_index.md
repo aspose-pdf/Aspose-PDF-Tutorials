@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มส่วนหัวของรูปภาพลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือทีละขั้นตอนที่ครอบคลุม
 ## การแนะนำ
 การสร้างแบรนด์และการจัดรูปแบบเอกสาร PDF อาจเป็นเรื่องท้าทาย โดยเฉพาะเมื่อคุณต้องเพิ่มส่วนหัวที่เป็นรูปภาพ เช่น โลโก้บริษัทหรือชื่อเรื่องในแต่ละหน้า คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อเพิ่มส่วนหัวที่เป็นรูปภาพลงใน PDF ของคุณอย่างมีประสิทธิภาพ
@@ -122,11 +115,3 @@ A5: มีรุ่นทดลองใช้งานฟรี โปรดพ
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.PDF ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

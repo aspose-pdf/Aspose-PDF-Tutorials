@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Стилизация текста в тегированных PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -163,11 +156,3 @@ document.Save(dataDir + "StyledTaggedPdf.pdf");
 - **Покупка**: Купить лицензию через [Портал покупок Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии через [Бесплатные пробные версии Aspose](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Получите временную лицензию в [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

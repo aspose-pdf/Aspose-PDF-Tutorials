@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pliki CGM do PDF
 
 ## Wstęp
@@ -109,11 +103,3 @@ Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) po
 
 ### Jak kupić licencję na Aspose.PDF?
 Możesz kupić licencję od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # पीडीएफ हेरफेर में महारत हासिल करना: Aspose.PDF .NET का उपयोग करके सामग्री की तालिका कैसे जोड़ें
 
 ## परिचय
@@ -169,12 +162,3 @@ TOC जोड़ना विभिन्न परिदृश्यों म�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही इन समाधानों को लागू करना शुरू करें और अपने दस्तावेज़ प्रबंधन को अगले स्तर पर ले जाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

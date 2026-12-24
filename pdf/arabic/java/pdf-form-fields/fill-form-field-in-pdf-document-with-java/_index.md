@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملء حقل النموذج في مستند PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -125,11 +118,3 @@ pdfDocument.save("filled_form.pdf");
 ### أين يمكنني العثور على المزيد من أمثلة التعليمات البرمجية والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق شاملة وأمثلة أكواد لـ Aspose.PDF لـ Java على [صفحة التوثيق](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

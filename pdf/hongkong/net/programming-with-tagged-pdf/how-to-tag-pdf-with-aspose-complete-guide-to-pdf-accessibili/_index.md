@@ -23,10 +23,6 @@ title: 使用 Aspose 為 PDF 加標籤 – PDF 可及性標籤完整指南
 url: /zh-hant/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 為 PDF 加上標籤 – 完整 PDF 可存取性標籤指南
 
 有沒有想過 **如何為 PDF 加上標籤**，讓螢幕閱讀器能像閱讀書本一樣朗讀？你並不孤單——許多開發者在需要讓 PDF 可存取時卡住，卻不知道哪些 API 呼叫實際會建立邏輯結構。在本教學中，我們將一步步示範一個實務、端到端的範例，說明如何使用 Aspose 為 PDF 檔案加上標籤、設定元素順序，並加入標題 PDF 元素。完成後，你將擁有一份完整標記的文件，能直接進行合規性檢查。
@@ -245,8 +241,3 @@ namespace AsposeTagPdfDemo
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

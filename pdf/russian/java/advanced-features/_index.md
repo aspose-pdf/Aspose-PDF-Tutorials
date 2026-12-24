@@ -48,10 +48,6 @@ url: /ru/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF-слоёв Java – расширенные возможности Aspose.PDF
 
 Если вы хотите **создавать PDF-слои в Java**, вы попали в нужное место. Этот центр собирает самые полные руководства Aspose.PDF для Java, которые проводят вас через сложные техники работы с PDF — от групп необязательного контента (слоёв) до проверки доступности PDF/UA, портфолио и многого другого. Независимо от того, создаёте ли вы интерактивные документы, доступные PDF или пакеты rich‑media, эти руководства предоставляют готовый к запуску Java‑код и чёткие пошаговые объяснения. Aspose.PDF поддерживает **50+ input and output formats**, так что вы можете работать практически с любым типом документов, сохраняя лёгкость вашего приложения.
@@ -131,10 +127,3 @@ A: Абсолютно. Вы можете тегировать содержимо
 - [Конвертировать PDF в HTML и рендерить слои с Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Учебник Aspose PDF Java: Как управлять открывающими действиями PDF – Расширенное руководство](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Как проверить доступность PDF с Aspose.PDF Java для соответствия PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

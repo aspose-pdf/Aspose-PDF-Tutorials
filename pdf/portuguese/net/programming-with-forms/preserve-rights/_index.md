@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservar Direitos
 
 ## Introdução
@@ -148,11 +142,3 @@ Você pode encontrar mais exemplos e tutoriais em [documentação](https://refer
 
 ### O que devo fazer se tiver problemas?
 Se você tiver algum problema, verifique o [fórum de suporte](https://forum.aspose.com/c/pdf/10) para obter ajuda da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

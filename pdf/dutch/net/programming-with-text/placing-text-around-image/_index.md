@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst rond een afbeelding in een PDF-bestand plaatsen
 
 ## Invoering
@@ -193,11 +187,3 @@ Ja, met behulp van de `MarginInfo` Met object kunt u de opvulling en marges tuss
 
 ### Is het mogelijk om links aan de tekst toe te voegen?
 Zeker! U kunt hyperlinks in de HTML-tekst insluiten met behulp van de `<a>` label.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

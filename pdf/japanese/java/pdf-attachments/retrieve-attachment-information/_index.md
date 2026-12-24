@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添付ファイル情報を取得する
-
 
 ## 導入
 
@@ -89,11 +82,3 @@ Aspose.PDF for Java は、PDF、画像、ドキュメントなど、幅広い添
 ### PDF に新しい添付ファイルを追加するにはどうすればよいですか?
 
 PDF文書に添付ファイルを追加するには、 `AttachmentCollection.add()` 方法。添付ファイルの名前、説明、コンテンツを入力するだけで、ドキュメントに追加されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

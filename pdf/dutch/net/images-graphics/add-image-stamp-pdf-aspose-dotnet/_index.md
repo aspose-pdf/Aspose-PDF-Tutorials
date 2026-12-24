@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afbeeldingstempel toevoegen aan een PDF-document met Aspose.PDF voor .NET
 
 ## Invoering
@@ -177,11 +170,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.PDF voor .NET kunt 
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Door gebruik te maken van deze bronnen kunt u uw kennis en vaardigheden met Aspose.PDF voor .NET verder vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

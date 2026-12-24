@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การค้นหาข้อความ PDF ด้วยนิพจน์ทั่วไปโดยใช้ Aspose.PDF .NET
 
 **การแนะนำ**
@@ -185,11 +178,3 @@ using Aspose.Pdf;
 - **สนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณมีความรู้ในการรวมการค้นหาข้อความตาม regex ในงานประมวลผล PDF ของคุณโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

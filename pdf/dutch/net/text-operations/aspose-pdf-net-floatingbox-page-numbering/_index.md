@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Paginanummering implementeren in PDF's met behulp van FloatingBox met Aspose.PDF voor .NET
 
 ## Invoering
@@ -173,12 +166,3 @@ Voor meer informatie en geavanceerde functies:
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Deze tutorial heeft je de kennis gegeven om je PDF-documenten te verbeteren met de krachtige functies van Aspose.PDF. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

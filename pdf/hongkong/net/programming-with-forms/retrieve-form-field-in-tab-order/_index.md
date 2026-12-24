@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按 Tab 鍵順序擷取表單字段
 
 ## 介紹
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### 是否可以透過程式設計來新增新的表單欄位？  
 是的，Aspose.PDF 允許您以程式設計方式建立和新增新的表單欄位。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

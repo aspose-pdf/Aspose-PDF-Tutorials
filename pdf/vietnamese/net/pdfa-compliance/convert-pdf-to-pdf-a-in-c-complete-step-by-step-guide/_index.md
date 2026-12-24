@@ -23,10 +23,6 @@ title: Chuyển đổi PDF sang PDF/A trong C# – Hướng dẫn chi tiết t�
 url: /vi/net/pdfa-compliance/convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang PDF/A trong C# – Hướng dẫn đầy đủ từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi PDF sang PDF/A** mà không phải lục lọi vô số tài liệu? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách đáng tin cậy để biến các PDF thông thường thành các tệp PDF/A sẵn sàng lưu trữ, và tin tốt là Aspose.Pdf làm cho việc này trở nên bất ngờ dễ dàng. Trong hướng dẫn này, chúng tôi cũng sẽ trả lời câu hỏi còn tồn tại “**cách chuyển đổi PDF/A**” và cho bạn thấy chính xác cách **kích hoạt chuyển đổi PDF/A** trong dự án C# của bạn.
@@ -211,8 +207,3 @@ Bạn giờ đã tự tin tích hợp logic này vào API web, dịch vụ nền
 Có trường hợp đặc biệt—ví dụ bạn cần bảo toàn **metadata XMP** hoặc nhúng **tệp đính kèm PDF/A‑3**? Hãy để lại bình luận, chúng tôi sẽ cùng khám phá các kịch bản đó.
 
 *Chúc lập trình vui vẻ, và mong các kho lưu trữ của bạn luôn có thể đọc được!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

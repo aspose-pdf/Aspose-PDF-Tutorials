@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Hyperlink dari PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -198,11 +191,3 @@ A5: Tidak ada batasan yang melekat. Namun, pertimbangkan dampak kinerja dengan d
 - **Forum Dukungan**: [Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.PDF untuk .NET dan manfaatkan sepenuhnya kemampuannya dalam mengelola dan mengekstrak konten dari PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

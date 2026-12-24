@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till SWF-fil som PDF-annotering
 
 ## Introduktion
@@ -126,11 +120,3 @@ Storleken på SWF-filen kan påverka PDF-dokumentets totala storlek, men det fin
 
 ### Kan jag ta bort eller ersätta en befintlig SWF-anteckning i en PDF?
 Ja, du kan ta bort eller ersätta anteckningar genom att gå till `Annotations` samling av en sida och med hjälp av lämpliga metoder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

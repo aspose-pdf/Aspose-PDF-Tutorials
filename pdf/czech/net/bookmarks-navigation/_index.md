@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Návody na záložky a navigaci v PDF pro Aspose.PDF .NET
 
 Naše návody na záložky a navigaci vám ukážou, jak vylepšit použitelnost PDF dokumentů pomocí Aspose.PDF v .NET. Tyto podrobné návody pokrývají vytváření a správu hierarchií záložek, implementaci interních a externích hypertextových odkazů, vytváření struktur obsahu a optimalizaci navigace v dokumentech programově. Každý návod obsahuje praktické příklady kódu C# pro běžné scénáře navigace, které vám pomohou vytvářet uživatelsky přívětivé PDF dokumenty s intuitivními navigačními systémy, které zlepšují zážitek ze čtení.
@@ -141,11 +135,3 @@ Naučte se, jak dynamicky aktualizovat odkazy PDF pomocí Aspose.PDF pro .NET. T
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

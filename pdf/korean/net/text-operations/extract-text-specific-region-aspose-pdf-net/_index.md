@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF의 특정 영역에서 텍스트를 추출하는 방법
 
 PDF 파일 내 지정된 영역에서 텍스트를 추출하는 것은 복잡할 수 있지만 데이터 추출 및 콘텐츠 분석과 같은 작업에 필수적입니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 페이지의 특정 영역에서 텍스트를 추출하는 방법을 안내합니다.
@@ -149,12 +142,3 @@ A: 네, 페이지를 반복해서 적용할 수 있습니다. `TextAbsorber` 필
 - [무료 체험](https://releases.aspose.com/pdf/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

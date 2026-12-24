@@ -65,10 +65,6 @@ title: كيفية تلخيص PDF باستخدام Aspose.Pdf.AI – دليل ك�
 url: /ar/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تلخيص PDF باستخدام Aspose.Pdf.AI – دليل كامل
 
 إذا كنت بحاجة إلى **كيفية تلخيص PDF** في تطبيق .NET، فإن هذا الدليل يوضح لك حلاً جاهزًا للتنفيذ. ستتعرف على كيفية تحويل PDF إلى ملخص، إنشاء ملفات ملخص PDF، واستخراج الملخص من PDF باستخدام Aspose.Pdf.AI وخدمة OpenAI.
@@ -262,7 +258,6 @@ var options = OpenAISummaryCopilotOptions.Create()
 
 *أنت الآن تمتلك حلاً كاملاً وجاهزًا للإنتاج لتلخيص ملفات PDF باستخدام Aspose.Pdf.AI وOpenAI. نفّذه، عدّله، ودع الذكاء الاصطناعي يتولى العبء الثقيل لاستخراج المحتوى.*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
@@ -270,8 +265,3 @@ var options = OpenAISummaryCopilotOptions.Create()
 - [كيفية استخراج خصائص صفحات PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [كيفية استخراج الصور من ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [كيفية استخراج الروابط التشعبية من ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

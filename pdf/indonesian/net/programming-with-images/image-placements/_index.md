@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penempatan Gambar
 
 ## Perkenalan
@@ -128,11 +122,3 @@ Ya, Anda bisa, tetapi Anda harus membuka kunci PDF menggunakan kredensial yang s
 
 ### Apakah Aspose.PDF untuk .NET berfungsi pada semua kerangka kerja .NET?  
 Ya, ini mendukung .NET Framework, .NET Core, dan .NET 5 dan di atasnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

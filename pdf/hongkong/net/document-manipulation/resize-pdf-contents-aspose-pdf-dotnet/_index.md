@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 調整 PDF 頁面內容的大小
 
 歡迎閱讀本指南，了解如何使用 Aspose.PDF for .NET 調整 PDF 頁面內容的大小。無論您是想簡化文件工作流程還是只是想讓您的 PDF 看起來更專業，了解如何調整內容邊距都是關鍵。在本教程中，我們將逐步介紹整個過程，確保您在實施這些變更時獲得清晰的認識和信心。
@@ -182,11 +175,3 @@ doc.Save(outputDir + "/ResizePageContents_out.pdf");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 感謝您遵循本指南使用 Aspose.PDF for .NET 調整 PDF 內容大小。如果您有任何疑問或需要進一步的協助，請隨時透過支援論壇與我們聯繫。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

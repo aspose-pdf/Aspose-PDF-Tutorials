@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFページから注釈を削除する
-
 
 ## Aspose.PDF for Java の紹介
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 交換する `"example.pdf"` PDF ファイルへのパスを入力します。
-
 
 ## 注釈の識別とアクセス
 
@@ -95,11 +87,3 @@ Aspose.PDF for Javaは以下からダウンロードできます。 [ここ](htt
 ### Aspose.PDF for Java のその他の例やドキュメントはどこで入手できますか?
 
 詳細なドキュメントと例については、Aspose.PDF for Java のドキュメント ページをご覧ください。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

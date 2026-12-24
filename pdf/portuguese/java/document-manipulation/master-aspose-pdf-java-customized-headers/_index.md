@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a personalização de cabeçalhos de PDF com Aspose.PDF para Java
 
 ## Introdução
@@ -191,11 +186,3 @@ Agora você domina a arte de adicionar cabeçalhos aos seus documentos PDF usand
 - **Teste grátis**: Experimente o Aspose.PDF com uma avaliação gratuita disponível no site deles.
 - **Licença Temporária**: Obtenha uma licença temporária para desbloquear todos os recursos durante o desenvolvimento.
 - **Apoiar**:Para qualquer dúvida, visite o [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/) para apoio e assistência da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

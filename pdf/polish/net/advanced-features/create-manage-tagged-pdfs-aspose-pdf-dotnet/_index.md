@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i zarządzanie plikami PDF z tagami przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -189,11 +182,3 @@ Poznaj bardziej zaawansowane funkcje programu Aspose.PDF, takie jak dodawanie ob
 - **Licencja tymczasowa:** [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 
 Wypróbuj te rozwiązania już dziś i zwiększ możliwości zarządzania dokumentami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

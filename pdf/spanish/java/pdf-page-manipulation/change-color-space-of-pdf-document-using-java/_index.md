@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el espacio de color de un documento PDF usando Java
-
 
 ## Introducción al cambio de espacio de color de un documento PDF con Java
 
@@ -122,11 +115,3 @@ Se requieren conocimientos básicos de programación en Java para usar Aspose.PD
 ### ¿Puedo convertir varios documentos PDF en un lote?
 
 Sí, puede automatizar el procesamiento por lotes de múltiples documentos PDF utilizando Aspose.PDF para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

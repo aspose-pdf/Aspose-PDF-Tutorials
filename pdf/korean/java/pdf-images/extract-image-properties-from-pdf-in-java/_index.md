@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 PDF에서 이미지 속성 추출
-
 
 Aspose.PDF for Java는 Java 애플리케이션에서 PDF 문서를 다룰 수 있는 강력한 라이브러리입니다. 이 단계별 가이드에서는 Aspose.PDF for Java를 사용하여 PDF 문서에서 이미지 속성을 추출하는 방법을 살펴보겠습니다. 과정을 쉽게 이해할 수 있도록 소스 코드 예제를 제공합니다.
 
@@ -111,12 +104,3 @@ Java용 Aspose.PDF는 웹사이트에서 다운로드할 수 있습니다. [여�
 ### Java용 Aspose.PDF에 대한 추가 문서와 예제는 어디에서 찾을 수 있나요?
 
 Java API 문서 웹사이트인 Aspose.PDF에서 포괄적인 문서와 예제를 확인할 수 있습니다. [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

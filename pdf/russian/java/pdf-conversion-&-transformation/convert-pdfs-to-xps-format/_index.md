@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать PDF-файлы в формат XPS
-
 
 ## Введение в преобразование PDF-файлов в формат XPS
 
@@ -112,11 +105,3 @@ pdfDocument.save("customized-output.xps", saveOptions);
 ### Существуют ли какие-либо ограничения при конвертации PDF в XPS?
 
 Ограничения могут различаться в зависимости от вашей лицензии и сложности документа PDF. Проверьте документацию и сведения о лицензировании для получения конкретной информации об ограничениях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 채워진 사각형 만들기
 
 ## 소개
@@ -179,11 +173,3 @@ Console.WriteLine("\nFilled rectangle object created successfully.\nFile saved a
 
 ### Aspose.PDF로 어떤 유형의 모양을 만들 수 있나요?
 Aspose.PDF 라이브러리를 사용하면 사각형, 원, 선 등 다양한 모양을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

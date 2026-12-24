@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 PDF 주석을 병합하기: 포괄적인 가이드
 ## 소개
 주석으로 가득 찬 복잡한 PDF 파일 때문에 어려움을 겪는 것은 많은 전문가들이 흔히 겪는 문제입니다. 이 포괄적인 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 문서의 모든 주석을 매끄럽게 병합하여 파일을 깔끔하고 전문적이며 최종 배포에 적합한 상태로 만드는 방법을 보여줍니다.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

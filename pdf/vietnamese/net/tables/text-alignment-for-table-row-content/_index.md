@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF với Căn chỉnh văn bản cho Nội dung hàng bảng
 
 Aspose.PDF cho .NET cung cấp một API mạnh mẽ để tạo, chỉnh sửa và thao tác các tài liệu PDF theo chương trình. Ví dụ này minh họa cách tạo tệp PDF chứa bảng có cấu trúc với 10 hàng và 3 cột. Mỗi hàng được điền nội dung động và bảng được định dạng bằng đường viền màu xám nhạt. Hướng dẫn từng bước hướng dẫn bạn khởi tạo tài liệu, xác định bảng, thiết lập thuộc tính và cuối cùng là lưu PDF đầu ra. Aspose.PDF cho .NET đơn giản hóa việc tạo PDF trong các ứng dụng C#, khiến nó trở nên lý tưởng cho việc tạo báo cáo tự động, tạo hóa đơn và trình bày dữ liệu có cấu trúc.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt:  
 Để sử dụng Aspose.PDF cho .NET trong dự án của bạn, hãy làm theo các bước sau:  
 
@@ -45,11 +34,3 @@ Aspose.PDF cho .NET cung cấp một API mạnh mẽ để tạo, chỉnh sửa 
 ## Để biết thêm chi tiết
 - Tài liệu: [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)  
 - Tài liệu tham khảo API: [Tài liệu tham khảo Aspose.PDF cho API .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

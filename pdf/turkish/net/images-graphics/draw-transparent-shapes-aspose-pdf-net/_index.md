@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lerde Şeffaf Şekiller Nasıl Çizilir
 
 ## giriiş
@@ -226,11 +219,3 @@ Bu öğreticiyi takip ederek, .NET için Aspose.PDF kullanarak PDF sayfalarına 
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kaynakları keşfederek, Aspose.PDF for .NET ile ilgili anlayışınızı derinleştirebilir ve yeteneklerinizi genişletebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

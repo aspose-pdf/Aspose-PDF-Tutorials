@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar hyperlänkar från en PDF med hjälp av Aspose.PDF för .NET
 
 ## Introduktion
@@ -198,11 +191,3 @@ A5: Det finns ingen inneboende gräns. Tänk dock på prestandapåverkan med ext
 - **Supportforum**: [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra Aspose.PDF för .NET och dra full nytta av dess funktioner för att hantera och extrahera innehåll från PDF-filer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

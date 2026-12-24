@@ -22,10 +22,6 @@ title: C#でタグ付きPDFを作成する – ステップバイステップガ
 url: /ja/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でタグ付き PDF を作成 – ステップバイステップガイド
 
 **create tagged PDF** をすばやく作成したい場合、このガイドで正確な手順を示します。PDF に段落を追加しつつ文書のアクセシビリティを保つのに苦労していますか？コードの各行を順に解説し、各部分がなぜ重要かを説明し、最終的にプロジェクトにそのまま組み込める実行可能なサンプルで締めくくります。
@@ -240,8 +236,3 @@ paragraph.Segments.Add(tf);
 次のステップに進む準備はできましたか？この手法をテーブルや画像、カスタム見出しタグと組み合わせて、完全に構造化されたレポートを作成してみてください。または Aspose の *PdfConverter* を調査し、既存の PDF を自動的にタグ付きバージョンに変換してみましょう。
 
 コーディングを楽しんで、あなたの PDF が美しく **and** アクセシブルでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

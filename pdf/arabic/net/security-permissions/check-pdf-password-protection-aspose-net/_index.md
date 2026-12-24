@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التحقق من حماية ملف PDF بكلمة مرور باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -169,11 +162,3 @@ Console.WriteLine($"Is the PDF password protected? {encrypted}");
 - **نسخة تجريبية مجانية**:ابدأ تجربتك في [تنزيلات Aspose المجانية](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول عليه من خلال [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى مناقشات المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

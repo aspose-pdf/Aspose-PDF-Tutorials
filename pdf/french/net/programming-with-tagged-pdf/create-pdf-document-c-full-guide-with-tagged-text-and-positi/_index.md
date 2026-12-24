@@ -29,10 +29,6 @@ title: Créer un document PDF C# – Guide complet avec texte balisé et positio
 url: /fr/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un document PDF C# – Guide complet avec texte balisé et positionnement
 
 Vous êtes-vous déjà demandé comment **créer un document PDF C#** qui non seulement a une belle apparence mais possède également une structure adéquate pour l’accessibilité ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils doivent ajouter une page blanche pdf, intégrer du contenu balisé et positionner précisément du texte — le tout en une seule opération.
@@ -183,8 +179,3 @@ Bon codage !
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

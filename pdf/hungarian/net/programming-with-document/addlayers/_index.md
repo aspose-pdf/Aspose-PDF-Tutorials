@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rétegek hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Igen, hozzáférhetsz egy ingyenes próbaverzióhoz [itt](https://releases.aspos
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Segítséget kérhetsz az Aspose támogatási fórumán [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

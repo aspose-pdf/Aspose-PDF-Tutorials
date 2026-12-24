@@ -55,11 +55,6 @@ url: /ja/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF にインタラクティブな JavaScript リンクを追加する方法
 
 ## はじめに
@@ -233,11 +228,3 @@ JavaScript リンクは静的な PDF をインタラクティブなドキュメ�
 - [Aspose.PDF for Java を使用した PDF の JavaScript 統合マスター: 包括的ガイド](/pdf/java/forms-annotations/master-javascript-integration-aspose-pdf-java/)  
 - [Aspose.PDF Java でインタラクティブ PDF フォームを作成する: 包括的ガイド](/pdf/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)  
 - [Aspose.PDF for Java を使用した PDF ブックマークの作成とナビゲーション管理方法](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

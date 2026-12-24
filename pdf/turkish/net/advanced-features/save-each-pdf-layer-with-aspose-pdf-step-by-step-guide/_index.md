@@ -21,10 +21,6 @@ title: Aspose.Pdf ile Her PDF Katmanını Kaydedin – Adım Adım Rehber
 url: /tr/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Her PDF Katmanını Kaydet – Tam C# Öğreticisi
 
 Çok katmanlı bir belgeden **her PDF katmanını kaydetmek** gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Bir PDF tasarım katmanları içerdiğinde (CAD çizimleri veya mimari planlar gibi) birçok geliştirici bir çıkmaza giriyor ve her birini ayrı bir dosya olarak dışa aktarmaları gerekiyor. Bu rehberde, sadece birkaç satır C# kodu ile **her PDF katmanını kaydetmenizi** sağlayan pratik bir çözümü adım adım gösterecek, ayrıca **PDF'yi katmanlara göre bölme** ve yaygın soru **PDF katmanlarını nasıl çıkarılır** konularını ele alacağız.
@@ -279,8 +275,3 @@ Son hedef sadece dosya ayırma olmadığında **PDF katmanlarını nasıl çıka
 Aspose.Pdf ile **her PDF katmanını kaydetmek** için ihtiyacınız olan her şeyi ele aldık, **PDF'yi katmanlara göre bölmenin** temiz bir yolunu gösterdik ve gerçek dünya C# ortamında sık sorulan **PDF katmanlarını nasıl çıkarılır** sorusuna yanıt verdik. Tam kod örneği kopyala‑yapıştır için hazır ve açıklamalar her satırın “nedenini” sunarak çözümü çok sayfalı belgeler, özel adlandırma kuralları veya daha büyük bir belge‑işleme hattına entegre etmenize olanak tanır.
 
 Bir sonraki adıma hazır mısınız? Bu katman çıkarımını Aspose.Pdf'in metin‑çıkarma özellikleriyle birleştirerek katmana özgü raporları otomatik olarak oluşturmayı deneyin veya yeni oluşturulan PDF'leri tek bir arşive birleştirmek için **Aspose.Pdf** API'sını keşfedin. Olanaklar sınırsızdır ve şimdi siz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

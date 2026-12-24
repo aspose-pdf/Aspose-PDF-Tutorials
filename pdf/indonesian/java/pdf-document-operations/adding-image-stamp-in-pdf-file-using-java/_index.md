@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Cap Gambar di File PDF menggunakan Java
-
 
 ## Pengantar Menambahkan Cap Gambar di File PDF menggunakan Java
 
@@ -97,11 +90,3 @@ Aspose.PDF untuk Java mendukung berbagai format gambar seperti PNG, JPEG, GIF, d
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di situs web Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 文字搜尋和超鏈接
 
 ## 介紹
@@ -180,11 +173,3 @@ editor.Close();
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 立即透過使用 Aspose.PDF for .NET 實現這些強大的功能，邁出 PDF 管理之旅的下一步！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

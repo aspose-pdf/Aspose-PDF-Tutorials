@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 中删除所有文本
 
 ## 介绍
@@ -136,11 +130,3 @@ Aspose.PDF for .NET 是一个功能强大的库，允许开发人员在 .NET 应
 
 ### 如何获得 Aspose.PDF 的临时许可证？
 您可以通过以下链接从 Aspose 网站获取临时许可证： [临时执照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

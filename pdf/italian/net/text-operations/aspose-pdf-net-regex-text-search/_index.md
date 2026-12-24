@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le ricerche di testo PDF con espressioni regolari utilizzando Aspose.PDF .NET
 
 **Introduzione**
@@ -185,11 +178,3 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 - **Supporto:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Questa guida completa ti fornirà le conoscenze necessarie per integrare ricerche di testo basate su espressioni regolari nelle tue attività di elaborazione PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

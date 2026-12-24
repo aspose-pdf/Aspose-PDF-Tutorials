@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή κειμένου από σχολιασμούς σφραγίδας χρησιμοποιώντας το Aspose.PDF .NET: Ένας ολοκληρωμένος οδηγός για προγραμματιστές C#
 
 ## Εισαγωγή
@@ -153,11 +146,3 @@ public static string GetDataDir_AsposePdf_StampsWatermarks()
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

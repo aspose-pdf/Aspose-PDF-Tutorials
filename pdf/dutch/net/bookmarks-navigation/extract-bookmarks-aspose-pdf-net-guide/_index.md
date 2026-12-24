@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bladwijzers uit een PDF extraheren met Aspose.PDF .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -174,11 +167,3 @@ Klaar om dieper te duiken? Implementeer deze oplossing vandaag nog in uw project
 - **Ondersteuningsforum**: [Stel vragen of meld problemen](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het onder de knie krijgen van het extraheren van PDF-bladwijzers!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

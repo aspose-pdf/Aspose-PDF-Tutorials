@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-Manipulation meistern: Einen Bildstempel hinzufügen mit Aspose.PDF Java
 
 ## Einführung
@@ -195,11 +190,3 @@ Bereit zum Ausprobieren? Wenden Sie diese Techniken auf Ihre Projekte an und ver
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/pdf/java/)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das volle Potenzial von Aspose.PDF auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

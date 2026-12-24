@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoek en ontvang tekstpagina in PDF-bestand
 
 ## Invoering
@@ -141,11 +135,3 @@ Ja, met Aspose.PDF kunt u naast tekst ook afbeeldingen extraheren. Controleer de
 
 ### Wat als ik meer hulp of ondersteuning nodig heb?  
 Je kunt altijd hulp krijgen van de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

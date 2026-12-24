@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บูรณาการกับฐานข้อมูลในไฟล์ PDF
 
 ## การแนะนำ
@@ -164,7 +158,6 @@ doc.Save(dataDir);
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## บทสรุป
 
 และแล้วคุณก็ทำได้! คุณได้เรียนรู้วิธีการผสานข้อมูลจากฐานข้อมูลลงในไฟล์ PDF ได้อย่างราบรื่นโดยใช้ Aspose.PDF สำหรับ .NET โดยทำตามขั้นตอนเหล่านี้ คุณสามารถสร้างเอกสารแบบไดนามิกที่ไม่เพียงแต่ใช้งานได้จริงแต่ยังดูน่าสนใจอีกด้วย ดังนั้น ครั้งต่อไปที่คุณต้องการสร้างรายงานหรือเอกสารใดๆ ที่ต้องใช้ข้อมูลที่มีโครงสร้าง โปรดจำบทช่วยสอนนี้ไว้
@@ -185,11 +178,3 @@ Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDi
 
 ### รูปแบบข้อมูลใน PDF สามารถปรับแต่งได้หรือไม่
 ใช่! Aspose.PDF มีตัวเลือกการปรับแต่งต่างๆ สำหรับตาราง รวมถึงการจัดรูปแบบเซลล์ แบบอักษร สี และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

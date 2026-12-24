@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Paragraf Kullanarak Metni Döndürme
 
 ## giriiş
@@ -180,11 +174,3 @@ Kesinlikle! Ulaşabilirsiniz [Aspose desteği](https://forum.aspose.com/c/pdf/10
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?
 Geçici bir lisansı şu adresten satın alabilirsiniz: [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/) Kütüphanenin tüm özelliklerini denemek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

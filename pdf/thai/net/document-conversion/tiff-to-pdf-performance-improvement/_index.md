@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับปรุงประสิทธิภาพการแปลง TIFF เป็น PDF
 
 ## การแนะนำ
@@ -205,11 +199,3 @@ Aspose.PDF สามารถจัดการรูปภาพ TIFF หลา
 
 ### สามารถเพิ่มลายน้ำลงใน PDF ที่สร้างขึ้นได้หรือไม่  
 ใช่ Aspose.PDF ช่วยให้คุณเพิ่มลายน้ำลงใน PDF ได้ โดยสามารถทำได้หลังจากเพิ่มรูปภาพทั้งหมดลงในเอกสารแล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác siêu dữ liệu XMP với Aspose.PDF cho .NET: Hướng dẫn toàn diện của bạn
 
 ## Giới thiệu
@@ -178,12 +171,3 @@ Khi xử lý số lượng lớn tệp PDF hoặc siêu dữ liệu mở rộng,
 - **Ủng hộ**: Truy cập diễn đàn hỗ trợ và cộng đồng tại [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể quản lý hiệu quả siêu dữ liệu XMP trong các tệp PDF bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

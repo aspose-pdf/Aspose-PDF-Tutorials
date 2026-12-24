@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -192,11 +185,3 @@ Anda kini telah mempelajari cara mengonversi halaman PDF menjadi gambar mengguna
 - **Forum Dukungan**: [Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti tutorial ini, Anda akan siap untuk mengintegrasikan konversi PDF ke gambar ke dalam aplikasi Anda menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

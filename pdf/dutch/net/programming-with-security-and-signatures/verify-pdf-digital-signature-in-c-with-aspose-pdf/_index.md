@@ -23,10 +23,6 @@ title: PDF Digitale Handtekening verifiëren in C# met Aspose.Pdf
 url: /nl/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-digitale handtekening verifiëren in C# – Complete gids
 
 Heb je ooit een **PDF-digitale handtekening moeten verifiëren** maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen die muur aan bij het werken met ondertekende PDF's in geautomatiseerde workflows. Het goede nieuws? Met Aspose.Pdf voor .NET kun je elke handtekening in een document opsommen en de geldigheid ervan controleren met slechts een handvol code.
@@ -246,8 +242,3 @@ Je beschikt nu over een complete, productie‑klare recept voor **PDF-digitale h
 Vervolgens kun je **handtekening verifiëren** tegen een bedrijfs‑PKI verkennen, of duiken in **handtekeningen opsommen** in een batch‑verwerkingsservice die ’s nachts honderden PDF's scant. Hoe je ook verder gaat, de kernconcepten die je nu kent vormen een solide basis.
 
 Heb je meer vragen of wil je een cool use‑case delen? Laat een reactie achter of stuur me een bericht op Git
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

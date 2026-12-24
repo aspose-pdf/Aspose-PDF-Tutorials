@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta värde från fält i PDF-dokument
 
 ## Introduktion
@@ -111,11 +105,3 @@ Ja, Aspose.PDF för .NET kräver en licens för produktionsanvändning. Du kan f
 
 ### Är Aspose.PDF kompatibel med .NET Core?  
 Absolut! Aspose.PDF för .NET är helt kompatibelt med både .NET Framework och .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

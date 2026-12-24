@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfayı Sansürle
 
 ## giriiş
@@ -155,11 +149,3 @@ Evet, Aspose.PDF ticari amaçlar için kullanılabilir, ancak bir lisans satın 
 
 ### Aspose.PDF sorunlarıyla ilgili desteği nerede bulabilirim?
 Aspose destek forumunda destek bulabilir ve soru sorabilirsiniz. [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

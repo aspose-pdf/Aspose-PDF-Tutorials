@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre paragrafi in file PDF
 
 ## Introduzione
@@ -149,11 +143,3 @@ Puoi cercare aiuto sul forum di supporto di Aspose [Qui](https://forum.aspose.co
 
 ### È disponibile una versione di prova gratuita per Aspose.PDF?
 Sì, puoi scaricare una versione di prova gratuita dal sito web di Aspose [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

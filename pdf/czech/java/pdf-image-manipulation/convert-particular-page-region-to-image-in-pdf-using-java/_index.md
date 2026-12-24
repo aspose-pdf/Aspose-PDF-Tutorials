@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod určité oblasti stránky na obrázek v PDF pomocí Javy
-
 
 ## Úvod do převodu určité oblasti stránky na obrázek v PDF pomocí Javy
 
@@ -97,11 +90,3 @@ Aspose.PDF pro Javu nabízí širokou škálu funkcí, včetně vytváření PDF
 ### Existují nějaké licenční požadavky pro používání Aspose.PDF pro Javu?
 
 Ano, Aspose.PDF pro Javu je komerční knihovna a k jejímu použití v produkčních aplikacích budete potřebovat platnou licenci. Licenci můžete získat na webových stránkách Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image de balise dans un PDF existant
 
 ## Introduction
@@ -165,11 +159,3 @@ Oui, Aspose.PDF vous permet de manipuler des tableaux, des étendues et d’autr
 
 ### Où puis-je télécharger Aspose.PDF pour .NET ?
 Vous pouvez télécharger la dernière version d'Aspose.PDF pour .NET [ici](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Как искать PDF с помощью Aspose.Pdf – Полное р�
 url: /ru/net/text-operations/how-to-search-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как искать PDF с помощью Aspose.Pdf – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом **как искать PDF** файлы по конкретным терминам, не загружая весь документ в память? Вы не одиноки. Во многих реальных проектах — например, автоматизированной обработке счетов или проверках соответствия — вам нужен быстрый и надёжный способ находить текст внутри PDF.  
@@ -261,17 +257,10 @@ Aspose.Pdf читает логический порядок текста, по �
 
 Есть сложный сценарий с PDF, который вас беспокоит? Оставьте комментарий ниже, и давайте разбираться вместе. Счастливого кодинга!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
 - [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
 - [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

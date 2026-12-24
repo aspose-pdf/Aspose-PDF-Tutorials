@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中設定權限
 
 ## 介紹
@@ -137,11 +131,3 @@ Aspose.PDF 支援各種演算法，包括 AES-128、AES-256 和 RC4（40 位元�
 
 ### Aspose.PDF 有試用版嗎？  
 是的，您可以從 [Aspose PDF 免費試用](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

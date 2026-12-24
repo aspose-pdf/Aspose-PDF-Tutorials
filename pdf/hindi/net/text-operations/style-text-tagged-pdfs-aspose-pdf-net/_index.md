@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ टैग किए गए PDF में टेक्स्ट को स्टाइल करना
 
 ## परिचय
@@ -163,11 +156,3 @@ Aspose.PDF क्या प्रदान करता है, यह और �
 - **खरीदना**: के माध्यम से लाइसेंस खरीदें [Aspose खरीद पोर्टल](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: के माध्यम से एक नि: शुल्क परीक्षण के साथ शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

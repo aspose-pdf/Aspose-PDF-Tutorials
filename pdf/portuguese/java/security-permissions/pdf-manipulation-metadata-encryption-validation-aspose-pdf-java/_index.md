@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a manipulação de PDF: extraia metadados e valide a criptografia usando Aspose.PDF para Java
 
 ## Introdução
@@ -185,11 +180,3 @@ Agora você domina a extração de metadados e a validação de criptografia usa
 - **Teste gratuito:** Experimente os recursos com um teste gratuito disponível no [Página de testes gratuitos](https://releases.aspose.com/pdf/java/)
 
 Sinta-se à vontade para explorar e implementar essas soluções em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

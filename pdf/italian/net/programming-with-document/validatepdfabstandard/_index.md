@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida PDF AB Standard
 
 ## Introduzione
@@ -20,7 +14,6 @@
 Nel frenetico mondo digitale odierno, gli standard di conformità PDF svolgono un ruolo cruciale nel garantire la longevità, l'accessibilità e l'affidabilità dei documenti digitali. Se lavorate regolarmente con i PDF, probabilmente vi sarete imbattuti nello standard PDF/A, progettato per archiviare i documenti elettronici in modo da preservarne il contenuto e l'aspetto a lungo termine. Ma come si verifica se un PDF soddisfa questo standard?
 
 Utilizzando Aspose.PDF per .NET, convalidare un PDF per la conformità allo standard PDF/A è più facile di quanto si possa pensare. Scopriamo insieme come convalidare un PDF secondo lo standard PDF/A in poche righe di codice. 
-
 
 ## Prerequisiti
 
@@ -106,11 +99,3 @@ Sì, avrai bisogno di una licenza per sfruttare appieno il potenziale di Aspose.
 
 ### Cosa succede se il mio PDF non supera la convalida PDF/A?
 Se il PDF non supera la convalida, il file XML dei risultati fornirà dettagli sui problemi specifici. È quindi possibile modificare il documento di conseguenza utilizzando le potenti funzionalità di editing di Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,23 +72,11 @@ og_description: Beveilig je PDF door binnen enkele minuten zowel gebruikers‑ a
 og_image_alt: Gids die laat zien hoe je een PDF versleutelt met gebruikers‑ en eigenaar‑wachtwoorden met AES‑256 in Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF versleutelen met gebruikers‑ en eigenaar‑wachtwoorden met Aspose.PDF
 Deze tutorial leidt je stap voor stap door het laden van een bestaande PDF met Aspose.PDF, het toepassen van permissiebeperkingen, en het beveiligen van het document door het te versleutelen met zowel een gebruikers‑ (client) als eigenaar‑ (admin) wachtwoord met het AES‑256‑algoritme, voordat het beveiligde bestand wordt opgeslagen.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -126,12 +114,3 @@ A: Het gebruikerswachtwoord (`clientPwd`) is vereist om de PDF te openen en hand
 
 **Q: Wat gebeurt er als ik dezelfde tekenreeks gebruik voor zowel het client‑ als admin‑wachtwoord?**  
 A: De PDF blijft wel versleuteld, maar het onderscheid tussen gebruikers‑ en eigenaar‑privileges verdwijnt; iedereen die het enkele wachtwoord kent krijgt volledige toegang, waardoor de permissie‑instelling praktisch zinloos wordt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

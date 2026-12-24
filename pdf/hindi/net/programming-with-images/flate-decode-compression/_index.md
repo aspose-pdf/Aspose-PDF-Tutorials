@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ्लैट डिकोड संपीड़न
 
 ## परिचय
@@ -116,11 +110,3 @@ doc.Save(dataDir + "FlateDecodeCompression.pdf");
 
 ### मैं Aspose में किस प्रकार के दस्तावेज़ों के साथ काम कर सकता हूँ?  
 Aspose.PDF विभिन्न प्रकार के PDF दस्तावेज़ों को संभाल सकता है, जिसमें पाठ, चित्र और अधिक जटिल लेआउट शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

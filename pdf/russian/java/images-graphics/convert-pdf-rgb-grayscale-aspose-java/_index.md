@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование PDF RGB в оттенки серого с помощью Aspose.PDF для Java: пошаговое руководство
 
 ## Введение
@@ -154,11 +149,3 @@ A: Да, вы можете включить код в свою внутренн�
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете эффективно преобразовывать свои PDF-файлы из RGB в оттенки серого с помощью Aspose.PDF для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

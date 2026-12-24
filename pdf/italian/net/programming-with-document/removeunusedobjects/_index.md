@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi oggetti inutilizzati nel file PDF
 
 ## Introduzione
@@ -120,11 +114,3 @@ Una volta salvato il PDF ottimizzato, non è possibile annullare le modifiche a 
 
 ### È richiesta una licenza per utilizzare Aspose.PDF per .NET?
 Sì, Aspose.PDF per .NET richiede una licenza per sbloccare tutte le funzionalità. È possibile ottenere una [licenza temporanea](https://purchase.aspose.com/temporary-license/) o acquista una licenza completa [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

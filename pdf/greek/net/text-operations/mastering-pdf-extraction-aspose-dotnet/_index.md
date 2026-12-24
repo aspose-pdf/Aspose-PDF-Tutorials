@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την εξαγωγή PDF με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -238,11 +231,3 @@ namespace PdfImageExtraction
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για την αποτελεσματική διαχείριση PDF με το Aspose.PDF για .NET και ανεβάστε τις δυνατότητες επεξεργασίας δεδομένων σας στο επόμενο επίπεδο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

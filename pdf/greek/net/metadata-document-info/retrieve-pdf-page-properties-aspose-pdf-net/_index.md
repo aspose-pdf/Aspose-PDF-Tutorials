@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανακτήσετε τις ιδιότητες σελίδας PDF χρησιμοποιώντας το Aspose.PDF για .NET (Οδηγός βήμα προς βήμα)
 
 ## Εισαγωγή
@@ -207,12 +200,3 @@ pageEditor.BindPdf(dataDir + "/input.pdf");
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις στο φόρουμ](https://forum.aspose.com/c/pdf/10)
 
 Με αυτά τα εργαλεία και τις γνώσεις, είστε άρτια εξοπλισμένοι για να διαχειρίζεστε αποτελεσματικά τις ιδιότητες σελίδας PDF χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

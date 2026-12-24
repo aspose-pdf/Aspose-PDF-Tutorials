@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 在 PDF 文件中建立和設定表格樣式
 
 ## 介紹
@@ -212,11 +207,3 @@ for (int colIndex = 0; colIndex < colCount; colIndex++) {
 
 **問題 5：使用 Aspose.PDF for Java 在 PDF 中建立表格時如何處理大型資料集？**
 答：如有必要，透過分頁資料並利用高效的記憶體管理技術來優化效能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

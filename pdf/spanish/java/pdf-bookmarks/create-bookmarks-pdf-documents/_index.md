@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear marcadores en documentos PDF
-
 
 ## Introducción
 
@@ -107,11 +100,3 @@ Sí, puedes crear marcadores que enlacen a secciones específicas de una página
 ### ¿Dónde puedo encontrar más documentación y ejemplos?
 
 Puede acceder a documentación completa y a una amplia gama de ejemplos en el sitio de documentación de Aspose [aquí](https://reference.aspose.com/pdf/java/)Es un recurso valioso para dominar Aspose.PDF para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

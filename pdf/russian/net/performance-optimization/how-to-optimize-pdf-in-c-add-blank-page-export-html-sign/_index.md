@@ -26,10 +26,6 @@ title: 'Как оптимизировать PDF в C#: добавить пуст
 url: /ru/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как оптимизировать PDF в C# – добавить пустую страницу, экспортировать в HTML, подписать
 
 Когда‑то задумывались **как оптимизировать PDF**‑файлы в проекте .NET без потери качества? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно уменьшить размер тяжёлых PDF, добавить дополнительную страницу или наложить цифровую подпись — и при этом иметь возможность предоставить HTML‑версию для браузеров.  
@@ -205,8 +201,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

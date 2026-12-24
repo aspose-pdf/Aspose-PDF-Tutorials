@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bestanden samenvoegen met Aspose.PDF voor .NET: stroomsamenvoeging en behoud van logische structuur
 
 ## Invoering
@@ -190,11 +183,3 @@ In deze tutorial heb je geleerd hoe je PDF-bestanden kunt samenvoegen met behulp
 
 3. **Wat moet ik doen als ik fouten tegenkom tijdens het samenvoegen?**
    - Controleer of uw invoerbestanden niet beschadigd zijn en of alle bestandspaden correct zijn opgegeven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

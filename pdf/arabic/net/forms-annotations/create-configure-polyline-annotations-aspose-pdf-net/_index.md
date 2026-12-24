@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء وتكوين التعليقات التوضيحية متعددة الخطوط في ملفات PDF باستخدام Aspose.PDF .NET
 
 يُمكن أن يُحسّن إنشاء وتكوين التعليقات التوضيحية متعددة الخطوط برمجيًا من وظائف مستندات PDF بشكل كبير. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.PDF لـ .NET، وهي مكتبة فعّالة تُمكّن المطورين من التعامل مع ملفات PDF بسلاسة.
@@ -172,12 +165,3 @@ A3: نعم، يمكنك تكوين وحدة القياس باستخدام `Measu
 - **يدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 باستخدام Aspose.PDF لـ .NET، يمكنك تبسيط مهام معالجة مستنداتك وإنشاء ملفات PDF أكثر ديناميكية وغنية بالمعلومات. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

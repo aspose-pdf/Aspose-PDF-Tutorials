@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός σελιδοδείκτη στην αρχή της σελίδας PDF
-
 
 ## Εισαγωγή στον ορισμό σελιδοδείκτη στην αρχή μιας σελίδας PDF
 
@@ -106,11 +99,3 @@ pdfDocument.save("sample.pdf");
 ### Πού μπορώ να βρω περισσότερα Aspose.PDF για εκπαιδευτικά σεμινάρια Java;
 
 Μπορείτε να βρείτε περισσότερα εκπαιδευτικά σεμινάρια και τεκμηρίωση για το Aspose.PDF της Java στον ιστότοπο της Aspose. Επιπλέον, μπορείτε να εξερευνήσετε την τεκμηρίωση του Aspose.PDF για να μάθετε λεπτομερώς για τις δυνατότητες και τη χρήση του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

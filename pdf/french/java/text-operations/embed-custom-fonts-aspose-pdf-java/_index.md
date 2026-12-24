@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intégrer des polices personnalisées dans des fichiers PDF à l'aide d'Aspose.PDF pour Java
 
 ## Introduction
@@ -162,11 +157,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.PDF, explorez d'autres fon
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/pdf/java/)
 
 Pour obtenir de l'aide, rejoignez la communauté sur le [Forum Aspose](https://forum.aspose.com/c/pdf/10)Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

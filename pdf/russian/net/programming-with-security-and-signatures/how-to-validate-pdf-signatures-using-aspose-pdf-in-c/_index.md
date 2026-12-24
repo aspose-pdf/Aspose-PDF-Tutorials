@@ -59,10 +59,6 @@ title: Как проверять подписи PDF с помощью Aspose.PDF
 url: /ru/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверять подписи PDF с помощью Aspose.PDF в C#
 
 Если вам нужно **how to validate pdf** файлы, содержащие цифровые подписи, это руководство предоставляет полное, готовое к запуску решение. Вы узнаете, как **verify pdf digital signature**, получить конкретный объект подписи и извлечь полезную информацию после проверки — всё с помощью библиотеки Aspose.PDF для .NET.
@@ -236,8 +232,3 @@ Hash algorithm used: Sha3_256
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

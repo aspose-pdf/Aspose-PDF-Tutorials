@@ -57,11 +57,6 @@ url: /ru/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как пометить PDF: Создание доступных PDF в Java с помощью Aspose.PDF
 
 Создание **доступных PDF** документов имеет решающее значение для обеспечения возможности чтения и взаимодействия с вашим контентом всеми пользователями, включая тех, кто использует вспомогательные технологии. В этом руководстве вы узнаете **как пометить PDF** файлы логической структурой, создавать стилизованные таблицы, задавать язык документа и добавлять альтернативный текст, чтобы программы чтения с экрана правильно интерпретировали PDF.
@@ -288,17 +283,8 @@ A: При правильной установке тегов, языка и ал
 **Тестировано с:** Aspose.PDF for Java 25.3  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание доступных PDF с изображениями с помощью Aspose.PDF for Java: Полное руководство по созданию помеченных PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Создание доступных помеченных таблиц в PDF с использованием Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Создание и управление помеченными PDF с помощью Aspose.PDF for Java: Повышение доступности ваших документов](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

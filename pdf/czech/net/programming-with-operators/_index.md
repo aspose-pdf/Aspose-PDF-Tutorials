@@ -6,14 +6,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s operátory
-
 
 Výukové programy „Programování s operátory“ v Aspose.PDF pro .NET vás provedou základními koncepty a technikami pro práci s operátory v programování PDF. Naučíte se, jak manipulovat s obsahem, rozvržením a vlastnostmi dokumentů PDF pomocí operátorů. Tyto výukové programy vám pomohou zvládnout běžné operace a vytvářet vlastní dokumenty PDF pomocí Aspose.PDF pro .NET. Postupujte podle těchto výukových programů a obohaťte si své dovednosti v programování PDF a vytvářejte profesionálně vypadající dokumenty.
 
@@ -32,11 +25,3 @@ Výukové programy „Programování s operátory“ v Aspose.PDF pro .NET vás 
 | [Jak vytvořit prázdný grafický stav v PDF pomocí C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Naučte se, jak pomocí Aspose.PDF pro .NET vytvořit prázdný grafický stav v PDF pomocí C#. |  
 | [Jak přidat stav grafiky PDF pomocí Aspose.PDF v C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Naučte se, jak přidat stav grafiky do PDF pomocí Aspose.PDF v C#. |  
 | [Jak vytvořit vlastní grafický stav v PDF pomocí Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | Naučte se, jak pomocí Aspose.PDF vytvořit vlastní grafický stav v PDF dokumentu. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

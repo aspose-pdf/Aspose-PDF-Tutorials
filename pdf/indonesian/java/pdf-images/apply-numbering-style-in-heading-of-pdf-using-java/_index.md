@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Gaya Penomoran di Judul PDF menggunakan Java
-
 
 ## Pengantar Aspose.PDF untuk Java
 
@@ -123,11 +116,3 @@ Ya, Aspose.PDF untuk Java menyediakan kemampuan untuk mengekspor dokumen PDF den
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap, contoh kode, dan referensi API untuk Aspose.PDF untuk Java di situs web dokumentasi di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

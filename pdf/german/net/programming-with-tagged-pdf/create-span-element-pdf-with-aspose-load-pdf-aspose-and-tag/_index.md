@@ -53,10 +53,6 @@ title: Span‑Element‑PDF mit Aspose erstellen – PDF mit Aspose laden und In
 url: /de/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Span‑Element‑PDF mit Aspose erstellen – PDF laden, Aspose und Tag‑Inhalt
 
 Haben Sie sich schon einmal gefragt, wie man **ein Span‑Element‑PDF** programmgesteuert mit Aspose.Pdf erstellt? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie Teile eines bestehenden Dokuments für Barrierefreiheit oder benutzerdefinierte Verarbeitung taggen müssen, und das übliche „Dokumentation durchsuchen“ kann mühsam sein.
@@ -242,14 +238,8 @@ Haben Sie eine eigene Idee, die Sie ausprobieren? Teilen Sie sie in den Kommenta
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt : Barrierefreiheit verbessern](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Erstellen und Verwalten getaggter PDFs mit Aspose.PDF für .NET : Barrierefreiheit und SEO verbessern](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Getaggte PDFs für Barrierefreiheit erstellen & validieren mit Aspose.PDF für .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Geneste bladwijzers maken met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -196,11 +189,3 @@ Om de mogelijkheden van Aspose.PDF verder te verkennen, kunt u overwegen om in h
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Neem gerust contact op met het supportforum voor meer vragen of hulp. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

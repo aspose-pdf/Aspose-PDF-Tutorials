@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stylizowanie tekstu w oznaczonych plikach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -163,11 +156,3 @@ Zachęcamy do wypróbowania rozwiązania omawianego dzisiaj w Twoich projektach 
 - **Zakup**:Kup licencję przez [Portal zakupów Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny za pośrednictwem [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję w [Licencje tymczasowe Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi segnalibro per bambini nel file PDF
 
 ## Introduzione
@@ -158,12 +152,3 @@ Aspose.PDF offre una prova gratuita, ma per la piena funzionalità è necessario
 
 ### Cosa succede se riscontro dei problemi?
 Se riscontri problemi, puoi chiedere aiuto su [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على أسماء الصور المضمنة في ملف PDF باستخدام Java
 
 ## مقدمة
@@ -106,11 +100,3 @@ for (com.aspose.pdf.XImage image : images) {
 ### هل استخدام Aspose.PDF لـ Java مجاني؟
 
 Aspose.PDF لجافا هي مكتبة تجارية متاحة بنسخة تجريبية مجانية. يمكنك استكشاف ميزاتها خلال الفترة التجريبية وشراء ترخيص للاستخدام المستمر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

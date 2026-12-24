@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera ifyllning av PDF-formulär med XML-data med Aspose.PDF för .NET
 
 ## Introduktion
@@ -159,11 +152,3 @@ Redo att förbättra dina applikationer? Implementera den här lösningen och se
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Att implementera XML-dataimport i PDF-formulär med Aspose.PDF för .NET är enkelt och kan öka produktiviteten avsevärt. Börja experimentera idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

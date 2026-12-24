@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-attachments/delete-all-attachments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete All Attachments In PDF File
 
 ## Introduction
@@ -128,11 +122,3 @@ You can find comprehensive documentation on Aspose.PDF for .NET [here](https://r
 
 ### How do I get support if I encounter issues?
 You can seek help from the Aspose community on their [support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

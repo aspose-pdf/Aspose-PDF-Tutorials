@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XFA űrlapautomatizálás elsajátítása Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -176,11 +169,3 @@ V: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net
 - **Támogatás:** Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítségért.
 
 Az útmutató követésével szilárd alapot szerezhetsz az Aspose.PDF használatához az XFA mezők hatékony kitöltéséhez. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

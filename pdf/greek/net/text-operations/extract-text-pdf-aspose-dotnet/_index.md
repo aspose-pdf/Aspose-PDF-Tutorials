@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή κειμένου από PDF με το Aspose.PDF για .NET
 
 Στην ψηφιακή εποχή, η εξαγωγή κειμένου από έγγραφα PDF είναι μια κοινή απαίτηση σε διάφορους κλάδους όπως τα χρηματοοικονομικά, οι εκδόσεις και οι νομικές υπηρεσίες. Είτε εργάζεστε με τιμολόγια, αναφορές είτε χειρόγραφα, αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.PDF για .NET για την αποτελεσματική εξαγωγή κειμένου.
@@ -145,11 +138,3 @@ using (TextWriter tw = new StreamWriter(dataDir))
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με τις δωρεάν δοκιμές](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: [Υποβολή αίτησης για προσωρινές άδειες](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

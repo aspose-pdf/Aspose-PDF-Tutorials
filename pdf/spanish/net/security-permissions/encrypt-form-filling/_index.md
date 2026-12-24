@@ -82,23 +82,11 @@ og_description: Asegure su PDF para que los usuarios solo puedan rellenar formul
 og_image_alt: Captura de pantalla que muestra los pasos para encriptar un PDF y limitarlo al llenado de formularios usando Aspose.Pdf para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encriptar PDF solo para llenado de formularios con AES‑256 usando Aspose.Pdf para .NET
 Este tutorial muestra cómo proteger un PDF existente para que los usuarios solo puedan rellenar sus formularios. Recorre la apertura del documento con Aspose.Pdf para .NET, la restricción de permisos al llenado de formularios, la aplicación de encriptación AES‑256, la configuración de contraseñas de visualización y propietario, y finalmente el guardado del archivo seguro.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: La contraseña de visualización (`readPass`) es necesaria para abrir el PDF 
 
 **Q: Si omito el argumento `permissionSet` o paso `Permissions.None`, ¿qué permisos tendrá el PDF después de la encriptación?**  
 A: Pasar `Permissions.None` (o omitir el argumento) produce un PDF sin restricciones especiales, lo que significa que la contraseña de visualización sigue protegiendo el archivo, pero los usuarios pueden realizar todas las acciones estándar como imprimir y copiar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

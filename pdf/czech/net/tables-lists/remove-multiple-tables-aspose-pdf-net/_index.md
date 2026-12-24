@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní odstranění více tabulek z PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -177,11 +170,3 @@ Jste připraveni udělat další krok? Prozkoumejte další funkce Aspose.PDF, j
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí dostupnou na [Aspose Releases](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence**Získejte to z [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí nebo vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

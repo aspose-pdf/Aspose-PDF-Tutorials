@@ -31,10 +31,6 @@ title: Aggiungi la numerazione Bates al PDF in C# – Guida completa passo‑pas
 url: /it/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere la Numerazione Bates a PDF in C# – Guida Completa Passo‑Passo
 
 Ti è mai capitato di dover **add bates numbering** a un PDF ma non sapevi da dove cominciare in C#? Non sei solo. In molti flussi di lavoro legali, medici o di archiviazione, apporre su ogni pagina un identificatore unico è indispensabile, e farlo programmaticamente salva un’infinita quantità di lavoro manuale.
@@ -206,8 +202,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Aggiungere numeri di pagina PDF con C# – Guida Completa Passo‑Passo](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [Come Aggiungere e Personalizzare i Numeri di Pagina nei PDF Usando Aspose.PDF per .NET | Guida alla Manipolazione dei Documenti](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aggiungere Immagini e Numeri di Pagina ai PDF Usando Aspose.PDF per .NET: Guida Completa](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

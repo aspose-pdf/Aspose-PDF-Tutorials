@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de seguridad y permisos de PDF para Aspose.PDF Java
 
 Nuestros tutoriales de seguridad y permisos muestran cómo proteger documentos PDF con Aspose.PDF para Java. Estas guías paso a paso le enseñan a implementar la protección con contraseña, aplicar firmas digitales, configurar permisos de documentos, redactar contenido confidencial y controlar el acceso a sus archivos PDF mediante programación. Cada tutorial incluye ejemplos completos de código Java para escenarios de seguridad comunes, lo que le ayuda a crear aplicaciones que mantengan la confidencialidad e integridad de los documentos.
@@ -44,11 +39,3 @@ Un tutorial de código para Aspose.PDF Java
 - [Descargar Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

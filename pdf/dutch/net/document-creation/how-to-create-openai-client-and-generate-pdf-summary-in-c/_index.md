@@ -39,10 +39,6 @@ title: Hoe maak je een OpenAI-client en genereer je een PDF-samenvatting in C#
 url: /nl/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een OpenAI-client en genereer je een PDF-samenvatting in C#
 
 Als je een **create OpenAI client** nodig hebt voor documentverwerkingstaken, laat deze gids je een volledige, end‑to‑end oplossing zien. Je zult zien hoe je een PDF‑bestand converteert naar een beknopte samenvatting, de samenvatting zowel als platte tekst als een nieuwe PDF ophaalt, en uiteindelijk die PDF‑samenvatting opslaat op schijf.
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe OpenAI API-client initialiseren in C# met Aspose.Pdf.AI en PDF samenvatten met AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Hoe PDF converteren naar samenvatting met Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

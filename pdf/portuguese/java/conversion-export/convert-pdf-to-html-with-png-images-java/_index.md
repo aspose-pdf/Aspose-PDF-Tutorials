@@ -67,10 +67,6 @@ url: /pt/java/conversion-export/convert-pdf-to-html-with-png-images-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar imagens PNG em HTML a partir de PDF com Aspose.PDF Java
 
 ### Introdução
@@ -239,11 +235,3 @@ A: Sim – a Aspose oferece ferramentas de conversão online para testes rápido
 - [Converter PDF para PNG usando Aspose.PDF para Java – Um Guia Abrangente](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [Converter PDF para HTML multipágina usando Aspose.PDF para Java: Um Guia Completo](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Extrair e listar imagens de PDFs usando Aspose.PDF para Java: Um Guia Abrangente](/pdf/java/images-graphics/aspose-pdf-java-extract-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

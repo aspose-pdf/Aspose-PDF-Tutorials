@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como incorporar e subdividir fontes em PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -178,12 +171,3 @@ Seguindo este guia, você aprendeu a gerenciar fontes de forma eficaz em seus PD
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Pronto para transformar suas habilidades de gerenciamento de PDF? Comece a implementar essas técnicas hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

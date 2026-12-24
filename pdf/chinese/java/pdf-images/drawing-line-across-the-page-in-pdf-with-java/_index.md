@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 页面上绘制线条
-
 
 ## 使用 Java 在 PDF 中绘制页面线条的简介
 
@@ -137,11 +130,3 @@ line.getGraphInfo().getDashArray().add(2f);
 ### 在哪里可以找到更多 Aspose.PDF for Java 的示例和文档？
 
 您可以在 Aspose.PDF for Java 文档页面上找到全面的文档和更多示例： [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

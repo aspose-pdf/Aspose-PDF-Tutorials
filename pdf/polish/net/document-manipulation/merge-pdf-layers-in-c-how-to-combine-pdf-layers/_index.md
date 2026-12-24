@@ -45,10 +45,6 @@ title: Scalanie warstw PDF w C# – Jak połączyć warstwy PDF
 url: /pl/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scalanie warstw PDF w C# – Jak połączyć warstwy PDF
 
 Kiedykolwiek potrzebowałeś **merge pdf layers**, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny — wielu programistów napotyka ten problem, gdy próbują uporządkować wielowarstwowy PDF do druku lub archiwizacji. Dobra wiadomość? Kilka linijek C# i Aspose.PDF pozwala scalić warstwy w nową połączoną warstwę w kilka sekund, a nawet **access first pdf page**, aby zweryfikować wynik.
@@ -231,8 +227,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képkivonás elsajátítása PDF-ekből Aspose.PDF Java segítségével
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat a következő proje
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével most már magabiztosan kezelheti a PDF képkivonási feladatokat az Aspose.PDF for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Как создать пустой словарь PDF с помощью A
 url: /ru/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустой PDF‑словарь с помощью Aspose.PDF в C#
 
 Если вам нужно **создать пустой PDF‑словарь** при обработке PDF‑файла, это руководство покажет, как сделать это с помощью Aspose.PDF для .NET. Независимо от того, регулируете ли вы прозрачность, режимы наложения или любое пользовательское графическое состояние, нижеописанные шаги позволят безопасно и эффективно изменить словарь `ExtGState`.
@@ -224,8 +220,3 @@ class Program
 - [Создание и заполнение прямоугольников в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [Как создать пунктирные линии в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Как добавить пустую страницу в конец PDF с помощью Aspose.PDF для .NET | пошаговое руководство](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

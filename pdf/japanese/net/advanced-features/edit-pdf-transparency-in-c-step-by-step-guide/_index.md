@@ -17,10 +17,6 @@ title: C#でPDFの透過性を編集する – ステップバイステップガ
 url: /ja/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 透明度の編集 – 完全 C# チュートリアル
 
 PDF の **透明度を編集** したいけど、どこから手を付ければいいか分からないことはありませんか？ あなた一人だけではありません。多くの開発者が、PDF の一部を半透明にしたいが、ファイル全体を書き直す必要があると壁にぶつかります。朗報です！ Aspose.Pdf を使えば、リソース辞書内で不透明度やブレンドモードを直接調整し、数行のコードで **変更した PDF を保存** できます。
@@ -176,8 +172,3 @@ These topics naturally extend the core technique and keep your PDF workflow effi
 ---
 
 *Happy coding! If you hit any snags, feel free to drop a comment below or check the Aspose.Pdf API reference for deeper dives.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

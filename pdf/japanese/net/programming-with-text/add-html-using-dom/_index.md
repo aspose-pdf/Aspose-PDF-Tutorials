@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOMを使用してHTMLを追加する
 
 ## 導入
@@ -145,11 +139,3 @@ Console.WriteLine("\nHTML using DOM added successfully.\nFile saved at " + dataD
 
 ### どのような種類の HTML タグがサポートされていますか?
 標準的なHTMLタグのほとんどは `<p>`、 `<b>`、 `<i>`、 `<table>`などがサポートされているため、さまざまなコンテンツ タイプに柔軟に対応できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

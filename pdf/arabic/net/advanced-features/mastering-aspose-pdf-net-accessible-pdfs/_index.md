@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.PDF .NET لملفات PDF سهلة الوصول: التحقق من صحة مستندات PDF/UA-1 ومعالجتها
 
 ## مقدمة
@@ -185,11 +178,3 @@ A5: يوفر Aspose.PDF واجهات برمجة تطبيقات واسعة الن
 - **منتدى الدعم:** [دعم مجتمع Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك نحو إدارة PDF سهلة الوصول وفعالة مع Aspose.PDF لـ .NET، مما يضمن لك إنشاء تجارب رقمية شاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

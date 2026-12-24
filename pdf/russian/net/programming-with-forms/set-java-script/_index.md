@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить Java-скрипт
 
 ## Введение
@@ -147,11 +141,3 @@ Aspose.PDF — это библиотека, предназначенная дл�
 
 ### Есть ли способ протестировать Aspose.PDF без покупки?  
 Да! Aspose предоставляет [бесплатная пробная версия](https://releases.aspose.com/) чтобы протестировать возможности библиотеки перед совершением покупки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

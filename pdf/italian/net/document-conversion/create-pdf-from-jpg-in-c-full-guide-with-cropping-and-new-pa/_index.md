@@ -22,10 +22,6 @@ title: Crea PDF da JPG in C# – Guida completa con ritaglio e nuove pagine
 url: /it/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF da JPG in C# – Guida completa con ritaglio e nuove pagine
 
 Hai mai avuto bisogno di **create PDF from JPG** ma non sapevi come mantenere solo la parte che ti serve? Non sei solo. In molte app—pensa a fatture, ricevute o fotolibri—gli sviluppatori devono trasformare un'immagine in un PDF scartando i bordi indesiderati.  
@@ -252,8 +248,3 @@ Provalo: modifica la logica di ritaglio, sperimenta con pagine A4, o concatenare
 - **Unisci più PDF** usando `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Ognuno di questi argomenti si basa sui fondamenti appena appresi, quindi sei ben posizionato per esplorarli
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

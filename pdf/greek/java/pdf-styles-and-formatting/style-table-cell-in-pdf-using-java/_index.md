@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στυλ κελιού πίνακα σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -106,11 +99,3 @@ pdfDocument.save("StyledTable.pdf");
 ### Πού μπορώ να βρω περισσότερα Aspose.PDF για εκπαιδευτικά σεμινάρια και πόρους Java;
 
 Για ολοκληρωμένα εκπαιδευτικά βίντεο και τεκμηρίωση, επισκεφθείτε το Aspose.PDF για την τεκμηρίωση Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

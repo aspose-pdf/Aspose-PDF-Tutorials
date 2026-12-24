@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατακτώντας τη μέθοδο MakeNUp του Aspose.PDF .NET για αποτελεσματικές διατάξεις PDF
 
 ## Εισαγωγή
@@ -151,11 +144,3 @@ pdfEditor.Dispose();
 - **Αγορά:** Αποκτήστε μια άδεια χρήσης για πλήρη πρόσβαση σε λειτουργίες στη διεύθυνση [Ιστότοπος αγοράς της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή για να αξιολογήσετε τις λειτουργίες, μεταβαίνοντας στο [σελίδα λήψης](https://releases.aspose.com/pdf/net/).
 - **Προσωρινή Άδεια:** Αποκτήστε μια προσωρινή άδεια μέσω αυτού [σύνδεσμος](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

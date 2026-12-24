@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pole tekstowe
 
 ## Wstęp
@@ -178,11 +172,3 @@ Możesz dodawać pola tekstowe, pola wyboru, przyciski radiowe, listy rozwijane 
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.PDF?
 Możesz poprosić o tymczasową licencję [ten link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

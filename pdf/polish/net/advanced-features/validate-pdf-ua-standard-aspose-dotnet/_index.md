@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak weryfikować pliki PDF pod kątem standardu PDF/UA przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -179,12 +172,3 @@ Oczywiście, bibliotekę można bezproblemowo zintegrować z aplikacjami i usłu
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 
 Ten samouczek zawiera wszystko, czego potrzebujesz, aby rozpocząć walidację plików PDF pod kątem standardów dostępności przy użyciu Aspose.PDF w .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

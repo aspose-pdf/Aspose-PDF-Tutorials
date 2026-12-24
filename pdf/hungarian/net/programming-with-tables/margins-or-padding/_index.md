@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Margók vagy kitöltés
 
 ## Bevezetés
@@ -207,11 +201,3 @@ Az Aspose közösség részletes támogatást nyújt a következőn keresztül: 
 
 ### Van mód ideiglenes jogosítvány megszerzésére?
 Természetesen! Tesztelési célból ideiglenes jogosítványt igényelhet. [itt](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

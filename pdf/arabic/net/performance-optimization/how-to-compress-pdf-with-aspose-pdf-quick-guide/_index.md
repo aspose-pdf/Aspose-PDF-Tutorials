@@ -22,10 +22,6 @@ title: كيفية ضغط ملف PDF باستخدام Aspose.Pdf – دليل س�
 url: /ar/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to compress pdf with Aspose.Pdf – quick guide
 
 هل تساءلت يومًا **كيف تضغط ملفات pdf** دون أن تتحول إلى صورة مشوشة؟ لست وحدك. يواجه معظم المطورين صعوبة عندما يحتاجون إلى **تقليل حجم ملف pdf** لمرفقات البريد الإلكتروني، أو رفعه على الويب، أو حدود التخزين، وهم يخافون من فقدان جودة الصورة.  
@@ -196,8 +192,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب ربط هذا المُحسّن مع سكريبت دفعي لمعالجة مجلد كامل، أو جرب `OptimizationOptions` الاختيارية لاستخراج آخر كيلوبايتات قليلة. نفس المبادئ تنطبق سواء كنت تعمل على أداة سطح مكتب، أو API ويب، أو مهمة دفعية على الخادم.
 
 هل لديك أسئلة إضافية حول معالجة PDF، أو تفاصيل Aspose.Pdf، أو I/O ملفات .NET؟ اترك تعليقًا أدناه، ولنستمر في النقاش. ضغطًا سعيدًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

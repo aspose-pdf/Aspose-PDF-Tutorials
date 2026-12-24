@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 향상된 PDF 뷰어 사용자 정의를 위한 Aspose.PDF Java 마스터링
 ## 소개
 오늘날의 디지털 환경에서 효율적인 문서 프레젠테이션 관리는 기업과 개인 모두에게 매우 중요합니다. 프레젠테이션을 준비하든 온라인으로 문서를 공유하든, PDF 파일을 시각적으로 매력적이고 사용자 친화적으로 만드는 것이 가장 중요합니다. 이 가이드에서는 Aspose.PDF Java의 강력한 기능을 활용하여 PDF 뷰어 설정을 손쉽게 사용자 지정하는 방법을 자세히 설명합니다. 문서 창을 화면 중앙에 배치하는 것부터 읽기 방향 설정까지, 이 튜토리얼을 통해 PDF를 개선하는 데 필요한 실질적인 기술을 익힐 수 있습니다.
@@ -224,11 +219,3 @@ Aspose.PDF Java는 다음과 같은 다양한 시나리오에 적용할 수 있�
 3. **전자상거래 문서**더 나은 인식을 위해 제목 표시줄에 문서 제목을 표시합니다.
 
 이 가이드를 따르면 Aspose.PDF Java를 활용하여 사용자의 특정 요구 사항을 충족하는 맞춤형 PDF 보기 환경을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

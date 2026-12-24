@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 调整 PDF 页面大小：开发人员自动布局管理指南
 
 ## 介绍
@@ -196,11 +191,3 @@ A2：您可以通过在调用时指定页码来选择调整所有页面或特定
 
 **Q3：PDF处理过程中出现异常如何处理？**
 A3：在代码周围使用 try-catch 块来优雅地处理任何潜在错误并提供用于故障排除的信息消息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

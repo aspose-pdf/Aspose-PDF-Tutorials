@@ -7,12 +7,6 @@ weight: 340
 url: /net/programming-with-document/setzoomfactor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Zoom Factor In PDF File
 
 ## Introduction
@@ -135,11 +129,3 @@ You can find comprehensive documentation on the [Aspose website](https://referen
 
 ### What if I encounter issues while using Aspose.PDF?
 If you run into any problems, you can seek help on the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

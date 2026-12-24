@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com Texto
 
 Os tutoriais "Programação com Texto" do Aspose.PDF para .NET oferecem uma gama abrangente de instruções para trabalhar com texto em seus documentos PDF. Você aprenderá a adicionar texto, formatá-lo com fontes e estilos, editar conteúdo existente e extrair informações textuais. Os tutoriais também abordam tópicos avançados, como gerenciamento de alinhamentos, tabelas de texto e pesquisa de palavras‑chave. Esses recursos passo a passo ajudarão você a dominar todas as facetas da manipulação de texto com o Aspose.PDF para .NET.
@@ -79,11 +73,3 @@ Os tutoriais "Programação com Texto" do Aspose.PDF para .NET oferecem uma gama
 | [Como gerar resumo a partir de um PDF com Aspose.Pdf.AI](./how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/) | Aprenda a gerar um resumo de um PDF usando Aspose.Pdf.AI neste tutorial passo a passo. |
 | [Adicionar números Bates ao PDF – numeração Bates](./add-bates-numbering-to-pdf-bates-numbering-pdf/) | Aprenda a adicionar numeração Bates a documentos PDF usando o Aspose.PDF para .NET. Guia passo a passo com exemplos de código. |
 | [Adicionar numeração Bates ao PDF usando Aspose.PDF em C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Aprenda a adicionar numeração Bates a documentos PDF usando Aspose.PDF para .NET em C# com este guia passo a passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

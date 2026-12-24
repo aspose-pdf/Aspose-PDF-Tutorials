@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera PDF-fältvärden med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -178,11 +171,3 @@ Redo att börja? Gå till [Aspose-dokumentation](https://reference.aspose.com/pd
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra PDF-manipulation med Aspose.PDF för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

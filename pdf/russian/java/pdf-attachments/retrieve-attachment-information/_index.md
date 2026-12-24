@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить информацию о вложении
-
 
 ## Введение
 
@@ -89,11 +82,3 @@ Aspose.PDF для Java поддерживает широкий спектр фо
 ### Как добавить новые вложения в PDF-файл?
 
 Вы можете добавлять вложения в PDF-документ с помощью `AttachmentCollection.add()` Метод. Просто укажите имя вложения, его описание и содержимое, и оно будет добавлено в документ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

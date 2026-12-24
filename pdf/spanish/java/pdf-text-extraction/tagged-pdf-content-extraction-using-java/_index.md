@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracción de contenido PDF etiquetado mediante Java
-
 
 Los PDF etiquetados están estructurados de forma que sean accesibles para personas con discapacidad y también facilitan la extracción automatizada de contenido. En esta guía paso a paso, exploraremos cómo extraer contenido de PDF etiquetados mediante Java y la biblioteca Aspose.PDF para Java. Proporcionaremos ejemplos de código fuente para que el proceso sea claro y accesible.
 
@@ -93,7 +86,6 @@ Compila tu proyecto Java y ejecútalo. El contenido etiquetado extraído del PDF
 
 Extraer contenido de PDF etiquetados con Java y Aspose.PDF para Java es esencial para diversas aplicaciones, como el cumplimiento de la accesibilidad y el análisis de datos. Siguiendo esta guía paso a paso y utilizando el código fuente proporcionado, podrá incorporar fácilmente la extracción de contenido de PDF etiquetados en sus aplicaciones Java.
 
-
 ## Preguntas frecuentes
 
 ### ¿Qué es un PDF etiquetado?
@@ -110,11 +102,3 @@ Extraer contenido de PDF etiquetados con Java y Aspose.PDF para Java es esencial
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.PDF para Java?
    Consulte la documentación de la API en [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) para obtener información detallada y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

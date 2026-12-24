@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำให้คำอธิบายประกอบแบนราบในไฟล์ PDF
 
 ## การแนะนำ
@@ -125,11 +119,3 @@ Console.WriteLine("\nFlattened annotations successfully.\nFile saved at " + data
 
 ### ฉันสามารถย้อนคำอธิบายแบบแบนกลับไปเป็นแบบโต้ตอบได้หรือไม่
 ไม่ เมื่อปรับคำอธิบายให้เรียบแล้ว คำอธิบายเหล่านั้นจะกลายเป็นส่วนหนึ่งของเนื้อหาคงที่ และไม่สามารถย้อนกลับไปเป็นรูปแบบโต้ตอบได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

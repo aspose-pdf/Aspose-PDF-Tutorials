@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 中使用 DOM 添加 JavaScript
-
 
 ## 介绍
 
@@ -126,11 +119,3 @@ PDF 中的 JavaScript 支持可能会受到一些限制，具体取决于 PDF �
 ### 在哪里可以找到更多适用于 PDF 的高级 JavaScript 示例？
 
 您可以浏览 Aspose.PDF for Java 文档，了解 PDF 中与 JavaScript 相关的高级示例和用例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

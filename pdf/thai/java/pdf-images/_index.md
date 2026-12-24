@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปภาพ PDF
-
 
 ในโลกของเอกสาร PDF รูปภาพมักเป็นส่วนสำคัญในการถ่ายทอดข้อมูลอย่างมีประสิทธิภาพ ในชุดบทช่วยสอนของเรา เราจะเปิดเผยศิลปะของการจัดการรูปภาพ PDF โดยใช้ Aspose.PDF สำหรับ Java ไม่ว่าคุณจะเป็นนักพัฒนาที่ต้องการพัฒนาทักษะการจัดการรูปภาพหรือเพียงแค่ต้องการสร้าง PDF ที่มีรูปลักษณ์สวยงาม บทช่วยสอนเหล่านี้จะเป็นแนวทางในการเชี่ยวชาญศิลปะของการทำงานด้วยรูปภาพใน PDF ที่ใช้ Java
 
@@ -47,11 +40,3 @@
 เรียนรู้วิธีการแยกภาพจากไฟล์ PDF โดยใช้ Java ด้วย Aspose.PDF สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ ปลดล็อกการแยกภาพ PDF ได้แล้วตอนนี้
 ### [รับชื่อภาพที่ฝังอยู่ในไฟล์ PDF โดยใช้ Java](./get-name-of-images-embedded-in-pdf-file-using-java/)
 เรียนรู้วิธีแยกชื่อภาพที่ฝังไว้จากไฟล์ PDF โดยใช้ Java และ Aspose.PDF สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการแยกข้อมูล PDF อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

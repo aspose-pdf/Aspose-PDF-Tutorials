@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn chuyển đổi PDF sang SVG bằng Aspose.PDF cho Java
 
 Trong thời đại kỹ thuật số ngày nay, việc chuyển đổi hiệu quả các tài liệu sang nhiều định dạng khác nhau là rất quan trọng đối với các nhà phát triển và doanh nghiệp. Hướng dẫn này hướng dẫn bạn cách chuyển đổi các tệp PDF thành đồ họa vector có thể mở rộng (SVG) bằng cách sử dụng **Aspose.PDF cho Java**, nâng cao cả hiệu suất và khả năng mở rộng trong các ứng dụng của bạn.
@@ -133,11 +128,3 @@ Khám phá thêm nhiều tính năng khác do Aspose.PDF cung cấp, chẳng h�
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời:** [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

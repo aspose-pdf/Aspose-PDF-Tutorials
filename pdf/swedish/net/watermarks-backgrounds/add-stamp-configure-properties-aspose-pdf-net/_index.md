@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en stämpel och konfigurerar dokumentegenskaper i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -182,11 +175,3 @@ Nästa steg kan innefatta att utforska andra funktioner för dokumenthantering, 
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens för utvärdering från [Aspose tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Behöver du hjälp? Besök Asposes supportforum på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

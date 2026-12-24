@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entfernen Sie effizient mehrere Tabellen aus PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -177,11 +170,3 @@ Bereit für den nächsten Schritt? Entdecken Sie weitere Funktionen von Aspose.P
 - **Kostenlose Testversion**: Beginnen Sie mit der kostenlosen Testversion unter [Aspose-Veröffentlichungen](https://releases.aspose.com/pdf/net/).
 - **Temporäre Lizenz**: Erhalten Sie es von [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil oder suchen Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

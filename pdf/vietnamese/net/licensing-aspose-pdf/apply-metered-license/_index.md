@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình Khóa cấp phép theo mét trong tệp PDF
 
 ## Giới thiệu
@@ -117,12 +111,3 @@ Nếu giấy phép giới hạn không được thiết lập đúng cách, ứn
 
 ### Tôi có thể chuyển đổi giữa các loại giấy phép khác nhau trong Aspose.PDF không?  
 Có, Aspose.PDF cho phép bạn chuyển đổi giữa các loại giấy phép khác nhau (như thông thường và theo hạn mức) bằng cách cấu hình khóa giấy phép phù hợp trong ứng dụng của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

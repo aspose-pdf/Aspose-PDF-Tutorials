@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta collegamento di destinazione nel file PDF
 
 ## Introduzione
@@ -164,11 +158,3 @@ Puoi iniziare con una prova gratuita; tuttavia, per l'utilizzo in produzione è 
 
 ### Dove posso trovare altri esempi o supporto per Aspose.PDF?
 Puoi trovare ampia documentazione e supporto della comunità su [Pagina di documentazione PDF di Aspose](https://reference.aspose.com/pdf/net/) e il [Forum di supporto](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

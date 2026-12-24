@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 檢測 PDF 中的文字和圖像：綜合指南
 
 ## 介紹
@@ -183,11 +176,3 @@ Aspose.PDF 支援轉換為各種格式，如 DOCX、HTML 等。檢查 [轉換選
 - **免費試用**：立即開始 30 天試用 [Aspose 免費試用](https://releases。aspose.com/pdf/net/).
 - **臨時執照**：申請臨時許可證以延長您的測試期限。
 - **支援**：加入社區 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助和討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

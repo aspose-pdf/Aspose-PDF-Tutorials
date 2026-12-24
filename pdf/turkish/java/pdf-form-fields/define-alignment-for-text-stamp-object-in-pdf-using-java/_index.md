@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'deki Metin Damgası Nesnesi için Hizalamayı Tanımlayın
-
 
 ## giriiş
 
@@ -117,11 +110,3 @@ Bir metin damgasının yazı tipini ve rengini, metin durumu özelliklerini yap�
 ### Gelişmiş hizalama seçenekleri mevcut mu?
 
 Evet, Java için Aspose.PDF, metin damgalarını hem yatay hem de dikey olarak ortalama, belirli kenarlara hizalama ve daha fazlası dahil olmak üzere gelişmiş hizalama seçenekleri sunar. Ayrıntılı örnekler için belgeleri inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

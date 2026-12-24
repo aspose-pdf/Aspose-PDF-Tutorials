@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájl visszafejtése
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Igen, támogatja a különféle formátumokat, például a DOC-ot, az XML-t és 
 
 ### Hol kaphatok segítséget, ha szükségem van rá?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

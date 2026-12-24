@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 DOM 和 PDF 覆盖添加 HTML
 
 ## 介绍
@@ -157,11 +151,3 @@ Aspose.PDF for .NET 是一个功能强大的库，用于在 .NET 应用程序中
 
 ### 在哪里可以找到对 Aspose.PDF 的支持？
 您可以访问 Aspose 支持论坛 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

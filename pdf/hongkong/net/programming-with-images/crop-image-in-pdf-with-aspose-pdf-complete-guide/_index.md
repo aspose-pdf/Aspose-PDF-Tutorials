@@ -41,10 +41,6 @@ title: 使用 Aspose.PDF 在 PDF 中裁剪圖像 – 完整指南
 url: /zh-hant/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 在 PDF 中裁剪圖像 – 完整指南
 
 有沒有想過在不打開圖形編輯器的情況下 **在 PDF 中裁剪圖像**？你並不是唯一有此需求的人。在許多報告、發票或電子書中，你只需要圖片的一小塊——可能是標誌的角落或圖表的一段——而且希望直接在 PDF 內完成。  
@@ -255,8 +251,3 @@ namespace CropImageInPdfDemo
 - [如何在 PDF 中使用 Aspose.PDF for .NET 設定圖像大小](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 在 PDF 中加入圖像印章：完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 從 PDF 中提取圖像資訊](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

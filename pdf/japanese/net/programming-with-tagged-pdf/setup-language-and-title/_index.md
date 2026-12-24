@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 言語とタイトルの設定
 
 ## 導入
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 Aspose.PDF for .NET でタグ付き PDF を作成するには、コーディングだけではありません。ドキュメントをすべての読者にとってアクセシブルで使いやすいものにすることが重要です。タイトルや言語の設定方法、さらには PDF に複数の多言語段落を追加する方法も学びました。これらのスキルを習得すれば、インクルーシブなデジタルコンテンツの作成に向けて着実に前進できます。 
 
-
 ## よくある質問
 
 ### タグ付き PDF とは何ですか?
@@ -181,11 +174,3 @@ Aspose.PDF for .NET には、アクセシビリティのためのタグ付きコ
 
 ### Aspose.PDF の詳細情報はどこで入手できますか?
 Aspose.PDFの包括的なドキュメントとサポートが見つかります [ここ](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

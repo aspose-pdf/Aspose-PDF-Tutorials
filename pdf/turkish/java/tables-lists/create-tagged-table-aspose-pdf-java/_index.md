@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF'lerde Erişilebilir Etiketli Tablolar Oluşturun
 
 Erişilebilir belgeler oluşturmak, tüm kullanıcıların, yetenekleri ne olursa olsun, içeriğinizle etkili bir şekilde etkileşime girebilmelerini sağlamak için çok önemlidir. Bu eğitim, güçlü Aspose.PDF for Java kitaplığını kullanarak etiketli PDF'lerde tablolar oluşturma ve yapılandırma konusunda size rehberlik edecektir. Bu adımları izleyerek, Aspose.PDF'nin sağlam özelliklerinden yararlanırken belge erişilebilirliğini nasıl artıracağınızı öğreneceksiniz.
@@ -233,11 +228,3 @@ document.save("AccessibleTaggedTable.pdf");
 ## Çözüm
 
 Bu öğreticiyi takip ederek, Java için Aspose.PDF kullanarak PDF'lerde erişilebilir etiketli tabloların nasıl oluşturulacağını öğrendiniz. Bu süreç yalnızca belgelerinizin kullanılabilirliğini artırmakla kalmaz, aynı zamanda erişilebilirlik standartlarına uyumu da sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

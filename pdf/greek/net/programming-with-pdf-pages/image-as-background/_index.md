@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εικόνας ως φόντο σελίδας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### Μπορώ να προσθέσω κείμενο ή άλλο περιεχόμενο στο φόντο;
 Ναι, η εικόνα φόντου παραμένει στο πίσω μέρος, επιτρέποντάς σας να προσθέσετε κείμενο, πίνακες ή άλλα στοιχεία από πάνω, όπως ακριβώς και με τα επίπεδα στο Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

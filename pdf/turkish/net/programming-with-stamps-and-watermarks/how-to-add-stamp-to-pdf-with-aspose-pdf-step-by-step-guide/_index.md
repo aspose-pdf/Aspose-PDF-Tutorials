@@ -25,10 +25,6 @@ title: Aspose.Pdf ile PDF'e Damga Ekleme – Adım Adım Rehber
 url: /tr/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf ile PDF'ye Damga Ekleme – Adım Adım Kılavuz
 
 **How to add stamp** to a PDF, bir belgeyi markalamak, onaylamak ya da sadece açıklama eklemek istediğinizde yaygın bir ihtiyaçtır. Düşük seviyeli grafiklerle uğraşmadan bir damgayı PDF'ye yerleştirmenin en kolay yolunu hiç merak ettiniz mi? Bu öğreticide, sadece **how to add stamp** göstermekle kalmayıp, her satırın *neden* önemli olduğunu da açıklayan, tamamen çalıştırılabilir bir çözümü adım adım inceleyeceğiz.
@@ -211,8 +207,3 @@ Artık Aspose.Pdf kullanarak bir PDF'ye **how to add stamp** eklemeyi, belirli b
 Bir sonraki adıma hazır mısınız? Her sayfada döngü içinde damga eklemeyi deneyin, farklı yazı tipleriyle oynayın veya profesyonel bir mühür oluşturmak için görüntü ve metin damgalarını birleştirin. Gökyüzü sınırdır ve Aspose.Pdf ile motorunuz güvenilir bir şekilde çalışır.
 
 Herhangi bir sorunla karşılaşırsanız, bir yorum bırakın veya daha derin özelleştirme seçenekleri için Aspose.Pdf belgelerine göz atın. Damgalama keyifli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

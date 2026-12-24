@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style de ligne de tableau dans un PDF à l'aide de Java
-
 
 ## Introduction à Aspose.PDF pour Java
 
@@ -134,11 +127,3 @@ Bien qu'Aspose.PDF pour Java offre de nombreuses options de personnalisation pou
 ### Où puis-je trouver plus de ressources pour Aspose.PDF pour Java ?
 
 Pour une documentation complète et des ressources supplémentaires, visitez [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

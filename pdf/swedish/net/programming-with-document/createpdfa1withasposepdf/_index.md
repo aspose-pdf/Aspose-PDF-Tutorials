@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF A1 med Aspose
 
 ## Introduktion
@@ -134,11 +128,3 @@ Absolut! Aspose erbjuder en [gratis provperiod](https://releases.aspose.com/) oc
 
 ### Vilka är fördelarna med att använda PDF/A-1?  
 PDF/A-1 säkerställer dokumentintegritet, är allmänt accepterat för arkivering och säkerställer att dina dokument förblir tillgängliga i framtiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

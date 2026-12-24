@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prostokąt kontrolny Z kolejność w pliku PDF
 
 ## Wstęp
@@ -147,11 +141,3 @@ Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) po
 
 ### Czy mogę otrzymać tymczasową licencję na Aspose.PDF?
 Oczywiście! Możesz ubiegać się o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

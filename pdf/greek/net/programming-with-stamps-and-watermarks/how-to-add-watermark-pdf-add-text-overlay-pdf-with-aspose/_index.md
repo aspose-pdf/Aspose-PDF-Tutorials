@@ -46,10 +46,6 @@ title: Πώς να προσθέσετε υδατογράφημα PDF – Προ�
 url: /el/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Υδατογράφημα PDF – Προσθήκη Επικάλυψης Κειμένου PDF με Aspose
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε υδατογράφημα PDF** αρχεία χωρίς να ψάχνετε για έναν βαρέως τύπου επεξεργαστή; Δεν είστε ο μόνος. Σε πολλά έργα—σκεφτείτε την αυτόματη δημιουργία αναφορών ή την επεξεργασία τιμολογίων σε δέσμες—ένα διακριτικό υδατογράφημα ή μια προσαρμοσμένη επικάλυψη κειμένου μπορεί να κάνει τη διαφορά μεταξύ ενός επαγγελματικού παραδοτέου και ενός ακατάστατου σωρού σελίδων.
@@ -287,8 +283,3 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 - [Πώς να Προσθέσετε και να Ευθυγραμμίσετε Σφραγίδες Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Πώς να Προσθέσετε Περιστρεφόμενο Υδατογράφημα Εικόνας σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF .NET: Αναλυτικός Οδηγός](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

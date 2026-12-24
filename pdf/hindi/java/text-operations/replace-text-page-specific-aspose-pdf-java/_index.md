@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके विशिष्ट PDF पृष्ठों पर टेक्स्ट बदलें: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -201,11 +196,3 @@ Java के साथ Aspose.PDF का उपयोग करते समय �
 - **क्रय लाइसेंस:** अपना लाइसेंस सुरक्षित करें [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** निःशुल्क परीक्षण के साथ सुविधाओं का अन्वेषण करें या अस्थायी लाइसेंस प्राप्त करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/java/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** समुदाय में शामिल हों या सहायता लें [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

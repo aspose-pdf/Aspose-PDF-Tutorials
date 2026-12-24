@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'yi Kullanarak PDF Formlarını JavaScript ile Geliştirin
 ## giriiş
 Giriş doğrulama veya özel biçimlendirme gibi özelliklerle PDF formlarınıza etkileşim eklemek mi istiyorsunuz? Birçok geliştirici, PDF form alanlarında dinamik davranışları uygulamada zorluklarla karşılaşıyor. Bu kılavuz, güçlü Aspose.PDF for .NET kitaplığını kullanarak PDF form alanlarında JavaScript eylemleri ayarlamanıza yardımcı olacak ve belgelerinizi daha etkileşimli ve kullanıcı dostu hale getirecektir.
@@ -153,11 +146,3 @@ Bu teknikleri projelerinize uygulayarak PDF iş akışlarınızı nasıl iyileş
 - **Ücretsiz Deneme**: [Aspose.PDF Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum Desteği](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

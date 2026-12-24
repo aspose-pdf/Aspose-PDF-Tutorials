@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML karakterlánc hozzáadása DOM használatával Java-ban
-
 
 # Bevezetés
 Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan adhatunk HTML-karakterláncokat PDF-dokumentumokhoz az Aspose.PDF for Java könyvtár segítségével. Az Aspose.PDF egy hatékony eszköz PDF-fájlok Java-alkalmazásokban történő kezeléséhez. A HTML-tartalom PDF-hez való hozzáadása hasznos lehet olyan esetekben, amikor dinamikus vagy formázott szöveget szeretnénk a PDF-dokumentumban. Kódpéldákkal végigvezetjük a folyamaton, tehát kezdjük is.
@@ -89,11 +82,3 @@ Ha bármilyen kérdése van, vagy további segítségre van szüksége, forduljo
 
 ### Hozzáadhatok képeket a HTML tartalom mellett a PDF-ben?
    Igen, képeket is beilleszthetsz a HTML tartalomba, és az Aspose.PDF megjeleníti azokat a PDF dokumentumban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除单词
 
 ## 介绍
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### 保存文档后，有没有办法撤消删除线？
 
 文档保存后，删除线将永久保留。如果您需要保留不带删除线的原始文本，请考虑在应用任何修改之前保存原始文档的备份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

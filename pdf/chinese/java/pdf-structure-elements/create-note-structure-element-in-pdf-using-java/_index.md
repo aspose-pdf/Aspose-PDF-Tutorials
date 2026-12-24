@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中创建注释结构元素
-
 
 ## 使用 Java 在 PDF 中创建注释结构元素的简介
 
@@ -111,11 +104,3 @@ Aspose.PDF for Java 是一个商业库，提供免费试用。如需长期使用
 ### 我可以将文件附加到笔记吗？
 
 是的，您可以将文件附加到笔记中，提供额外的资源或参考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

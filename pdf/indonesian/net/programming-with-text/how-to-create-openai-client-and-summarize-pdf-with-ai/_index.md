@@ -36,10 +36,6 @@ title: Cara membuat klien OpenAI dan merangkum PDF dengan AI
 url: /id/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat klien OpenAI dan meringkas PDF dengan AI
 
 Jika Anda perlu **membuat klien OpenAI** dalam proyek .NET, panduan ini menunjukkan secara tepat cara melakukannya dan kemudian menggunakan klien untuk **meringkas PDF dengan AI**. Anda akan mendapatkan dokumen ringkasan yang singkat dan versi teks biasa yang dapat Anda sematkan di mana saja.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara menginisialisasi klien API OpenAI di C# dengan Aspose.Pdf.AI dan meringkas PDF dengan AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Cara mengonversi PDF menjadi ringkasan dengan Aspose.Pdf.AI di C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

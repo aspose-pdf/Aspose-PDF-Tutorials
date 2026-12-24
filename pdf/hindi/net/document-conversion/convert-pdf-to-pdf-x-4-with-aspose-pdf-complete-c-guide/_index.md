@@ -62,10 +62,6 @@ title: Aspose.PDF के साथ PDF को PDF/X-4 में बदलें 
 url: /hi/net/document-conversion/convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को PDF/X-4 में Aspose.PDF के साथ बदलें – पूर्ण C# गाइड
 
 क्या आपको कभी **PDF को PDF/X-4 में बदलने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल काम करेगा? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या तब आती है जब वे प्रिंट‑रेडी PDF मानकों के साथ काम करना शुरू करते हैं।  
@@ -256,8 +252,3 @@ class ConvertToPdfX4
 - [Aspose.PDF for .NET का उपयोग करके PDFs को PDF/X-4 में कैसे बदलें: चरण‑दर‑चरण गाइड](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Aspose.PDF .NET का उपयोग करके PDF को मल्टी‑पेज TIFF में कैसे बदलें - चरण‑दर‑चरण गाइड](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDF पेजेज को इमेजेज़ में कैसे बदलें (चरण‑दर‑चरण गाइड)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

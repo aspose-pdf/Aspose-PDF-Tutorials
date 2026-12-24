@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 在 PDF 中新增文字和隱形註釋
 
 ## 介紹
@@ -170,11 +165,3 @@ A：建議使用Java 8或更高版本，以確保相容性和效能效率。
 - **支援論壇：** [Aspose PDF 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過本指南，您現在可以使用 Aspose.PDF 透過進階 PDF 註解功能增強您的 Java 應用程式。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

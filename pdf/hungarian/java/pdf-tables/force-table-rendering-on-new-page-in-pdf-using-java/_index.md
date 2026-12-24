@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatmegjelenítés kényszerítése új oldalon PDF-ben Java használatával
-
 
 ## Bevezetés a PDF új oldalán megjelenő táblázatmegjelenítés kényszerítésébe Java használatával
 
@@ -132,11 +125,3 @@ Igen, az Aspose.PDF for Java alkalmas nagyméretű PDF-ek generálására, és o
 ### Kényszeríthetek oldaltöréseket a PDF dokumentum bizonyos pontjain?
 
 Igen, a PDF dokumentum bizonyos pontjain oldaltöréseket kényszeríthet ki a `IsInNewPage` ingatlan, ahogyan azt ebben a cikkben is bemutatjuk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

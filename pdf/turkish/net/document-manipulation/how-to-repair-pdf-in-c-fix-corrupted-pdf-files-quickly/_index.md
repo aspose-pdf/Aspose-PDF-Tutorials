@@ -24,11 +24,6 @@ title: C#'ta PDF Nasıl Onarılır – Bozuk PDF Dosyalarını Hızlıca Düzelt
 url: /tr/net/document-manipulation/how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF Nasıl Onarılır – Bozuk PDF Dosyalarını Hızlıca Düzeltin
 
 Hiç **PDF onarma** konusunda zorlanıp dosyaların açılmadığını merak ettiniz mi? Tek başınıza değilsiniz—bozuk PDF'ler, özellikle dosyalar ağ üzerinden taşındığında veya birden fazla araçla düzenlendiğinde düşündüğünüzden çok daha sık karşınıza çıkar. İyi haber? Birkaç satır C# kodu ile **bozuk PDF** belgelerini IDE'nizden çıkmadan **düzeltmek** mümkün.
@@ -204,8 +199,3 @@ C: Su işareti (watermark) içeren tam işlevli bir deneme sürümü sunar. Üre
 C#'ta **pdf nasıl onarılır** sorusunu, *load pdf c#* aşamasından temiz, görüntülenebilir bir belge elde edene kadar ele aldık. Aspose.Pdf `Repair()` metodunu kullanarak **bozuk pdf'yi** **düzeltmek**, sayfa sayısını geri getirmek ve güvenilir **bozuk pdf'yi dönüştürmek** işlemlerine zemin hazırlamak mümkün. Yukarıdaki tam örnek, herhangi bir .NET projesine eklenmeye hazır ve şifreli dosyalar, büyük dosyalar ve yedekleme stratejileriyle ilgili ipuçları, çözümü gerçek dünya senaryoları için sağlamlaştırıyor.
 
 Bir sonraki meydan okumaya hazır mısınız? Onarılmış PDF'ten metin çıkarın ya da bir klasörü tarayıp tüm PDF'leri otomatik olarak onaran bir toplu işlem oluşturun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

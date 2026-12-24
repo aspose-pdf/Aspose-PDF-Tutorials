@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF 在 .NET 中建立帶有單選按鈕的 PDF
 
 ## 介紹
@@ -227,11 +220,3 @@ Console.WriteLine("\nNew doc with 3 items radio button created successfully.\nFi
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您將能夠使用 .NET 中的 Aspose.PDF 將互動式單選按鈕整合到您的 PDF 中。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

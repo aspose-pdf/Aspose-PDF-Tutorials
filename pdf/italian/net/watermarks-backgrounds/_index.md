@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial su filigrane e sfondi PDF per Aspose.PDF .NET
 
 Padroneggia il branding e la protezione dei documenti con i nostri tutorial su filigrane e sfondi Aspose.PDF per sviluppatori .NET. Queste guide pratiche illustrano come aggiungere filigrane di testo e immagini, implementare sfondi personalizzati, applicare elementi di decorazione alla pagina e controllare la trasparenza e il posizionamento. Ogni tutorial include esempi di codice C# funzionante che mostrano come migliorare i documenti PDF con filigrane e sfondi dall'aspetto professionale per indicare lo stato, la proprietà o la riservatezza del documento, mantenendone al contempo la leggibilità.
@@ -54,11 +48,3 @@ Scopri come estrarre facilmente le filigrane dai file PDF utilizzando Aspose.PDF
 - [Scarica Aspose.PDF per Net](https://releases.aspose.com/pdf/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

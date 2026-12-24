@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv hantering av PDF-annoteringar med Aspose.PDF .NET
 
 ## Introduktion
@@ -169,12 +162,3 @@ A5: Kontrollera att filsökvägen är korrekt och kontrollera om det finns undan
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/pdf/10)
 
 Den här omfattande guiden bör hjälpa dig att komma igång med Aspose.PDF för .NET och utnyttja kraften i PDF-annoteringshantering. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

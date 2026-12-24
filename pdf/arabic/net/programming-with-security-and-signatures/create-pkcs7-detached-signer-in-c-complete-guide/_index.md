@@ -47,10 +47,6 @@ title: إنشاء مُوقّع PKCS7 منفصل في C# – دليل كامل
 url: /ar/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مُوقّع PKCS7 منفصل في C# – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء مُوقّع PKCS7 منفصل** في C# لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواء كنت تبني سير عمل مستندات آمن أو تحتاج إلى توقيع رقمي متوافق للملفات القانونية بصيغة PDF، فإن إتقان مُوقّع PKCS7 منفصل يُعد مهارة أساسية لأي مطور .NET.
@@ -205,15 +201,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 فيما يلي البرنامج الكامل الجاهز للنسخ واللصق. يتم تجميعه مع .NET 6+ وأحدث حزمة Aspose.Pdf for .NET.
 
-
-
 ## دروس ذات صلة
 
 - [إنشاء نماذج PDF تفاعلية باستخدام Aspose.PDF Java: دليل شامل](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [إنشاء طوابع PDF مخصصة Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [إنشاء جداول مخصصة في ملفات PDF باستخدام Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

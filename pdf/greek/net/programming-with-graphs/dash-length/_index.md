@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μήκος παύλας
 
 ## Εισαγωγή
@@ -150,11 +144,3 @@ Console.WriteLine("\nLength dashed successfully in black and white.\nFile saved 
 
 ### Πού μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.PDF για .NET;
 Μπορείτε να αγοράσετε μια άδεια χρήσης [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

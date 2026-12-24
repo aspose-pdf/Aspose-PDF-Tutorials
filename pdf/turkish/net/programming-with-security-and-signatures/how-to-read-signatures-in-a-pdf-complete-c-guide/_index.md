@@ -24,10 +24,6 @@ title: PDF'de İmzaları Okuma – Tam C# Kılavuzu
 url: /tr/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'de İmzaları Okuma – Tam C# Rehberi
 
 PDF dosyasından **imzaları okumanız** gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Tek başınıza değilsiniz—geliştiriciler genellikle doğrulama veya denetim amaçlarıyla dijital imza bilgilerini çıkarmaya çalışırken bir duvara çarparlar. İyi haber şu ki, birkaç satır C# kodu ile imzalı bir belgede gömülü olan her imza adını alabilirsiniz ve bunun gerçek zamanlı olarak nasıl çalıştığını göreceksiniz.
@@ -232,8 +228,3 @@ PDF’den C# kullanarak **imzaları nasıl okuyacağınızı** ele aldık. Aspos
 Bir sonraki adıma hazır mısınız? Gerçek sertifika baytlarını çıkarmayı deneyin, imzalayanın adını bir UI’da gösterin veya doğrulama sonucunu otomatik bir iş akışına besleyin. Aynı desen ölçeklenebilir—konsol çıktısını uygulamanızın ihtiyaç duyduğu hedefle değiştirmeniz yeterli.
 
 İyi kodlamalar, ve PDF’leriniz her zaman güvenli bir şekilde imzalı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

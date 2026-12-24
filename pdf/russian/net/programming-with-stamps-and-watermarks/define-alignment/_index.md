@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить выравнивание в файле PDF
 
 ## Введение
@@ -183,11 +177,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Где я могу найти поддержку по Aspose.PDF?  
 Помощь и поддержку вы можете найти на сайте [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

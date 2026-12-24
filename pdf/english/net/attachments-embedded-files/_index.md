@@ -5,12 +5,6 @@ weight: 11
 url: "/net/attachments-embedded-files/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Attachments and Embedded Files Tutorials for Aspose.PDF .NET
 
 Master PDF attachment functionality with our detailed Aspose.PDF tutorials for .NET developers. These step-by-step guides demonstrate how to add, extract, and manage file attachments, embed resources like fonts and images, work with linked content, and create compound documents programmatically. Each tutorial provides practical C# code examples that show how to implement rich PDF documents containing embedded content from various sources, enhancing your documents with supplementary materials and resources.
@@ -57,11 +51,3 @@ Learn how to effortlessly extract and manage embedded file information in PDFs u
 - [Download Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

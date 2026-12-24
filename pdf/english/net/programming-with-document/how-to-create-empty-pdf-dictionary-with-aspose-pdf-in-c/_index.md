@@ -34,10 +34,6 @@ title: How to create an empty PDF dictionary using Aspose.PDF for .NET in C#
 url: /net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create empty PDF dictionary with Aspose.PDF in C#
 
 If you need to **create empty PDF dictionary** while processing a PDF file, this guide shows you exactly how to do it using Aspose.PDF for .NET. Whether you are adjusting transparency, blend modes, or any custom graphics state, the steps below let you edit the `ExtGState` dictionary safely and efficiently.
@@ -224,8 +220,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

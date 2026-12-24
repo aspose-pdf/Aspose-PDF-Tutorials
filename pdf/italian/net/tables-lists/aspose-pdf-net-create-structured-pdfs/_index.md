@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare i PDF strutturati con Aspose.PDF per .NET: guida per sviluppatori all'accessibilità e alla SEO
 
 ## Introduzione
@@ -188,11 +181,3 @@ Pronti a mettere in pratica le vostre conoscenze? Implementate la soluzione nei 
 - [Prova gratuita](https://releases.aspose.com/pdf/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera sidregion till DOM
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du hittar omfattande handledningar och exempel i [dokumentation](https://referen
 
 ### Hur kan jag få support om jag stöter på problem?  
 Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/c/pdf/10), där du kan ställa frågor och dela insikter med andra användare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

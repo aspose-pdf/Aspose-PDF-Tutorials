@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet tagované PDF soubory pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -194,12 +187,3 @@ Jste připraveni začít vytvářet přístupnější PDF soubory? Implementujte
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte vytvářet přístupnější a strukturovanější PDF dokumenty s Aspose.PDF ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

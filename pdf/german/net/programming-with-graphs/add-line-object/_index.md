@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linienobjekt in PDF-Datei hinzufügen
 
 ## Einführung
@@ -174,11 +168,3 @@ Sie können eine Lizenz für Aspose.PDF erwerben [Hier](https://purchase.aspose.
 
 ### Was soll ich tun, wenn ich auf Probleme stoße?
 Wenn Sie auf Probleme stoßen, können Sie im Aspose-Supportforum Hilfe suchen. [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

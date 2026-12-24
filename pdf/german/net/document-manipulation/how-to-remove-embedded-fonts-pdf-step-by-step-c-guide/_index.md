@@ -48,10 +48,6 @@ title: Wie man eingebettete Schriften aus PDFs entfernt – Schritt‑für‑Sch
 url: /de/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eingebettete Schriftarten aus PDF entfernt – Vollständiges C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man eingebettete Schriftarten aus PDF**‑Dateien entfernt, die immer weiter an Größe zunehmen? Sie sind nicht allein. In vielen Projekten – denken Sie an automatisierte Berichtsgeneratoren oder Batch‑Verarbeitungspipelines – können diese versteckten Schriftart‑Streams Megabytes hinzufügen, ohne guten Grund. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose.Pdf können Sie diese Schriftarten sauber entfernen, und das Ergebnis ist ein schlankeres, portableres Dokument.
@@ -234,8 +230,3 @@ Haben Sie einen anderen Anwendungsfall? Vielleicht müssen Sie bestimmte Schrift
 - [Schriftarten in PDFs mit Aspose.PDF für .NET entfernen : Dateigröße reduzieren und Leistung steigern](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Wie man Schriftarten in PDFs mit Aspose.PDF für .NET einbettet und subsetzt – ein umfassender Leitfaden](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Wie man alle Anhänge aus einem PDF mit Aspose.PDF .NET entfernt – ein umfassender Leitfaden](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

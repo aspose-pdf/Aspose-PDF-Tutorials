@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη εικόνων και αριθμών σελίδων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 Στον σημερινό ψηφιακό κόσμο, η δημιουργία εγγράφων PDF με επαγγελματική εμφάνιση είναι απαραίτητη, είτε συντάσσετε αναφορές, ενημερωτικά δελτία είτε οποιοδήποτε επιχειρηματικό έγγραφο. Η προσθήκη εξατομικευμένων πινελιών, όπως εικόνες και αριθμοί σελίδων, μπορεί να βελτιώσει σημαντικά την παρουσίαση των εγγράφων σας. Αυτός ο οδηγός θα σας καθοδηγήσει στην απρόσκοπτη ενσωμάτωση αυτών των λειτουργιών στα PDF σας χρησιμοποιώντας το Aspose.PDF για .NET.
@@ -174,11 +167,3 @@ doc.Save(outputFilePath);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/)
 - [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y aplicar estilo a tablas PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -188,11 +183,3 @@ Los próximos pasos podrían incluir experimentar con elementos adicionales del 
    - Considere optimizar sus estructuras de datos y minimizar las operaciones dentro de los bucles.
 3. **¿Existe soporte para archivos PDF en varios idiomas?**
    - Sí, Aspose.PDF admite varios idiomas; asegúrese de que la codificación del texto esté configurada correctamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

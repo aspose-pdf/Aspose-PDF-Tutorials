@@ -7,12 +7,6 @@ weight: 450
 url: /net/programming-with-text/search-text-and-add-hyperlink/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Search Text And Add Hyperlink
 
 ## Introduction
@@ -172,11 +166,3 @@ Yes, you can find support and community discussions [here](https://forum.aspose.
 
 ### How can I obtain a temporary license for Aspose.PDF?  
 You can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

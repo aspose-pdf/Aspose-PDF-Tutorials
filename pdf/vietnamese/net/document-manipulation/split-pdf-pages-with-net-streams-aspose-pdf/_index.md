@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tách các trang PDF từ một trang cụ thể bằng cách sử dụng .NET Streams với Aspose.PDF
 
 ## Giới thiệu
@@ -155,12 +148,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tách các t�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để kiểm tra tất cả các tính năng: [Tải xuống bản dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Xin cấp giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**Cần trợ giúp? Truy cập diễn đàn hỗ trợ Aspose tại [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

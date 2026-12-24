@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -205,11 +198,3 @@ You've now learned how to add red, green, and blue line layers to a PDF using As
 - "Enhance PDF Documents"
 - "Add Lines to PDF"
 - "PDF Visualization Techniques"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

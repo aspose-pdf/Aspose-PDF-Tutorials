@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Tabel Kustom dalam PDF Menggunakan Aspose.PDF .NET
 ## Perkenalan
 Membuat dokumen PDF yang tampak profesional secara terprogram sangat penting di dunia digital saat ini. Baik itu membuat laporan, faktur, atau dokumen apa pun yang memerlukan presentasi data terstruktur, memiliki alat yang tepat akan membuat semuanya berbeda. **Aspose.PDF untuk .NET** menyederhanakan pembuatan dan manipulasi PDF dengan mudah.
@@ -136,11 +129,3 @@ Periksa Aspose [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk mendapa
 - **Pembelian:** [Beli Aspose.PDF](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

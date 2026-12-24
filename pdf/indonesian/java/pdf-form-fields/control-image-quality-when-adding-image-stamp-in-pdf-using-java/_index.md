@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Kualitas Gambar saat Menambahkan Cap Gambar di PDF menggunakan Java
-
 
 ## Pengantar Kontrol Kualitas Gambar saat Menambahkan Cap Gambar di PDF menggunakan Java
 
@@ -102,11 +95,3 @@ Anda dapat mengintegrasikan proses pemberian cap gambar ini ke dalam aplikasi Ja
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF untuk Java?
 
 Anda dapat merujuk ke dokumentasi Aspose.PDF untuk Java [Di Sini](https://reference.aspose.com/pdf/java/) untuk informasi terperinci tentang fitur dan penggunaannya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

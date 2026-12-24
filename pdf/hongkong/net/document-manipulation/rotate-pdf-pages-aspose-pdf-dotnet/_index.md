@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在.NET中使用Aspose.PDF旋轉PDF頁面：開發人員指南
 
 ## 介紹
@@ -215,11 +208,3 @@ Aspose.PDF 提供功能有限的試用版。要獲得完全存取權限，請考
 - [免費試用版](https://releases.aspose.com/pdf/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [雲端 API 文件](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

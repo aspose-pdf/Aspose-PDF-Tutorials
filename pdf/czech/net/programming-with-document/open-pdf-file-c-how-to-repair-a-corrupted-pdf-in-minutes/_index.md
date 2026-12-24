@@ -22,10 +22,6 @@ title: Otevření PDF souboru v C# – Jak opravit poškozený PDF během někol
 url: /cs/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevření PDF souboru C# – Oprava poškozeného PDF
 
 Už jste někdy potřebovali **otevřít PDF soubor C#**, jen abyste zjistili, že je dokument poškozený? Je to frustrující okamžik – vaše aplikace vyhodí výjimku, uživatelé vidí nefunkční stažení a vy se ptáte, zda lze soubor zachránit. Dobrá zpráva? Většinu poškození PDF lze opravit v paměti a s několika řádky C# můžete rozbité soubory převést zpět na čisté, čitelné PDF.
@@ -210,8 +206,3 @@ Probrali jsme **open pdf file C#**, ukázali, jak **opravit poškozené PDF** so
 Další kroky? Zkuste integrovat tento úryvek do background služby, která monitoruje složku pro nové nahrávky, nebo jej rozšířit na dávkové zpracování tisíců PDF během noci. Můžete také prozkoumat přidání OCR pro obnovu textu z poškozených obrazových streamů, nebo využít cloudové PDF opravy API pro okrajové soubory, které lokální knihovny nedokážou opravit.
 
 Šťastné programování a ať jsou vaše PDF vždy zdravá!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

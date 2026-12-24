@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.PDF v Javě: Přidávání a úpravy tabulek v PDF dokumentech
 
 ## Zavedení
@@ -195,11 +190,3 @@ A: Použijte API k exportu dat přímo do PDF z databází nebo tabulek.
 
 **Otázka: Existuje způsob, jak automatizovat generování tabulek v dávkových procesech?**
 A: Ano, tyto úlohy můžete skriptovat a automatizovat pomocí knihoven Aspose.PDF v jazyce Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

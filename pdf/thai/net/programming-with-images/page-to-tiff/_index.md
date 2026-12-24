@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงหน้า PDF เป็น TIFF
 
 ## การแนะนำ
@@ -142,11 +136,3 @@ System.Console.WriteLine("PDF one page converted to TIFF successfully!");
 
 ### ฉันจะข้ามหน้าว่างระหว่างการแปลงได้อย่างไร
 ตั้งค่า `SkipBlankPages` ทรัพย์สินใน `TiffSettings` ถึง `true` เพื่อละเว้นหน้าว่างโดยอัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

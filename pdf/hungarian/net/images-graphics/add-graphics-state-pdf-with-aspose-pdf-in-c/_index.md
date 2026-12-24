@@ -34,10 +34,6 @@ title: Grafikus állapot hozzáadása PDF-hez az Aspose.Pdf használatával C#-b
 url: /hu/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafikus állapot hozzáadása PDF-hez az Aspose.Pdf segítségével C#-ban
 
 Ha egy dokumentumhoz **add graphics state pdf** funkciót szeretnél hozzáadni, ez a tutorial pontosan megmutatja, hogyan teheted ezt meg az Aspose.Pdf for .NET segítségével. A útmutató végére azt is tudni fogod, hogyan **modify PDF transparency**, lehetővé téve egyéni átlátszósági értékek beállítását bármely rajzolási művelethez.
@@ -187,16 +183,9 @@ Nyisd meg az `output.pdf`-et Adobe Acrobatban vagy bármely PDF-olvasóban. Ha e
 
 Az alábbiakban a teljes program található, amelyet beilleszthetsz egy konzolalkalmazásba. Tartalmazza a licenc betöltését, a hibakezelést, és megjegyzéseket, amelyek elmagyarázzák az egyes nem egyértelmű lépéseket.
 
-
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

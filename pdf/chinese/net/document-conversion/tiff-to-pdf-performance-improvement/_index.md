@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF 转 PDF 性能改进
 
 ## 介绍
@@ -205,11 +199,3 @@ Aspose.PDF 可以处理多页 TIFF 图像。TIFF 的每一页都将作为单独�
 
 ### 是否可以在生成的 PDF 中添加水印？  
 是的，Aspose.PDF 允许您在 PDF 中添加水印。您可以在将所有图像添加到文档后添加水印。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

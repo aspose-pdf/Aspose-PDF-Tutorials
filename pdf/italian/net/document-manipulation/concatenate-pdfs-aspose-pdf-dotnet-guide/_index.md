@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come concatenare file PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -169,11 +162,3 @@ Pronti a provarlo? Implementate questa soluzione oggi stesso e scoprite la facil
 - [Versione di prova gratuita](https://releases.aspose.com/pdf/net/)
 - [Acquisizione di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

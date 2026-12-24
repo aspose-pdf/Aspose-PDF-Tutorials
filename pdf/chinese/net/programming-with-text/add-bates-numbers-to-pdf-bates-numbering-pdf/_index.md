@@ -20,10 +20,6 @@ title: 为PDF添加贝茨编号 – 贝茨编号 PDF
 url: /zh/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 PDF 添加 Bates 编号 – 完整指南
 
 是否曾经需要**向 PDF 添加 Bates 编号**但不知从何入手？您并不孤单——法律团队、审计员以及处理海量文档的任何人每天都会遇到这个难题。好消息是？使用 Aspose.Pdf for .NET，您只需几行代码即可在每页上添加这些编号。
@@ -178,8 +174,3 @@ class Program
 接下来可以尝试将 `BottomCenter` 替换为页眉样式，实验动态前缀（例如来自数据库的案件 ID），或结合 Aspose 的文本提取功能，为新编号的文档生成可搜索的索引。天地无限，而您已经拥有了强大的文档控制利器。
 
 祝编码愉快，愿您的 PDF 永远保持完美编号！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

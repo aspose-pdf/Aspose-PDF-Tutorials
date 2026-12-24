@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat okraj v souboru PDF
 
 ## Zavedení
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Nyní, když máme základy probrány, pojďme k podrobnému návodu, kde si rozebereme každou část kódu a podrobně ji vysvětlíme.
-
 
 ## Krok 1: Načtení dokumentu PDF
 
@@ -77,7 +70,6 @@ Zde je rozpis:
 - Matice definuje, jak bude grafika transformována; potřebujeme inverzní matici, protože PDF a .NET mají odlišné souřadnicové systémy.
 
 ## Krok 3: Zpracování obsahu PDF
-
 
 Soubor PDF je řadou kreslicích příkazů a my musíme zpracovat každý z těchto příkazů, abychom identifikovali a extrahovali informace o ohraničení.
 
@@ -172,11 +164,3 @@ Pokud váš PDF neobsahuje žádné viditelné okraje, proces extrakce grafiky n
 
 ### Mohu uložit výstup v jiném formátu než PNG?  
 Ano, stačí změnit `ImageFormat.Png` do jiného podporovaného formátu, jako například `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

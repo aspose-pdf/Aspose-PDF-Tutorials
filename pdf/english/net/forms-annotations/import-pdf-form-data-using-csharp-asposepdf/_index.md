@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Import PDF Form Data Using C# and Aspose.PDF for .NET: A Complete Guide
 
 ## Introduction
@@ -161,11 +154,3 @@ To further explore the possibilities, consider experimenting with different type
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey with Aspose.PDF for .NET, and transform how you handle PDF forms in your applications today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Δημιουργία Διαχειριστή Υπογραφής PDF – Λ
 url: /el/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Χειριστή Υπογραφής PDF – Λίστα Υπογραφών σε C#
 
 Έχετε ποτέ χρειαστεί να **create pdf signature handler** για ένα υπογεγραμμένο έγγραφο αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλές επιχειρησιακές ροές εργασίας—σκεφτείτε έγκριση τιμολογίων ή νομικές συμβάσεις—η δυνατότητα εξαγωγής κάθε ψηφιακής υπογραφής από ένα PDF είναι καθημερινή απαίτηση. Τα καλά νέα; Με το Aspose.Pdf μπορείτε να δημιουργήσετε έναν χειριστή, να απαριθμήσετε κάθε όνομα υπογραφής και ακόμη να επαληθεύσετε τον υπογράφοντα, όλα σε λίγες γραμμές.
@@ -221,8 +217,3 @@ class Program
 Δοκιμάστε τα, και σύντομα θα έχετε ένα πλήρες σύνολο εργαλείων υπογραφής PDF στα χέρια σας. Έχετε ερωτήσεις ή αντιμετωπίζετε κάποιο παράξενο edge case PDF; Αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
 
 ![Διάγραμμα ροής Δημιουργίας Χειριστή Υπογραφής PDF](https://example.com/placeholder.png "Διάγραμμα ροής Δημιουργίας Χειριστή Υπογραφής PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

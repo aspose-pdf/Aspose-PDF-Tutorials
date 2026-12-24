@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ετικέτες HTML μέσα σε πίνακα σε αρχείο PDF
 
 ## Εισαγωγή
@@ -159,11 +153,3 @@ doc.Save(dataDir + "HTMLInsideTableCell_out.pdf");
 
 ### Μπορώ να προσθέσω περισσότερους από έναν πίνακες σε ένα έγγραφο PDF;  
 Ναι, μπορείτε να προσθέσετε πολλούς πίνακες σε ένα έγγραφο PDF απλώς επαναλαμβάνοντας τα βήματα για την προσθήκη πινάκων, ο καθένας σε μια νέα σελίδα ή ενότητα του PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

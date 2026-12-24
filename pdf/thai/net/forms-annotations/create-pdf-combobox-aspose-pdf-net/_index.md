@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างฟิลด์ ComboBox ของ PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือสำหรับนักพัฒนาที่ครอบคลุม
 
 ## การแนะนำ
@@ -167,11 +160,3 @@ doc.Save(dataDir);
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบความสามารถของ Aspose.PDF
 - **ใบอนุญาตชั่วคราว**:รับสิทธิ์การเข้าถึงแบบขยายโดยไม่มีข้อจำกัด
 - **สนับสนุน**:รับความช่วยเหลือและหารือปัญหาในฟอรั่มชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

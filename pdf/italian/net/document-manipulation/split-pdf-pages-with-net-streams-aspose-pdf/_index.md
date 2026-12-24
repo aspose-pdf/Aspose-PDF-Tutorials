@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dividere le pagine PDF da una pagina specifica utilizzando flussi .NET con Aspose.PDF
 
 ## Introduzione
@@ -155,12 +148,3 @@ Seguendo questa guida, hai imparato a dividere i file PDF da una pagina specific
 - **Prova gratuita**: Inizia con una prova gratuita per testare tutte le funzionalità: [Scarica la versione di prova gratuita](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Richiedi una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**Hai bisogno di aiuto? Visita il forum di supporto di Aspose all'indirizzo [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

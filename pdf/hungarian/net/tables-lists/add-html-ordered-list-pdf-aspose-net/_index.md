@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO-gazdag útmutató létrehozása: HTML rendezett lista hozzáadása PDF dokumentumhoz az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -219,11 +212,3 @@ Készen állsz kipróbálni? Vezesd be a megoldást, és nézd meg, hogyan segí
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezt az útmutatót követve magabiztosan adhatsz hozzá HTML-ben rendezett listákat PDF-dokumentumaidhoz, és felfedezheted az Aspose.PDF for .NET hatalmas lehetőségeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

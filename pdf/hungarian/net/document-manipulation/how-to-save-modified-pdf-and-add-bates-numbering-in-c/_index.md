@@ -36,10 +36,6 @@ title: Hogyan menthetünk módosított PDF-et, és adhatunk hozzá Bates-számoz
 url: /hu/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a módosított PDF-et és adjon hozzá Bates‑számozást C#‑ban
 
 Ha **módosított PDF** fájlokat kell menteni a jogi stílusú Bates‑számozás alkalmazása után, a megoldás itt található. Ez az oktatóanyag végigvezet a PDF dokumentum C#‑ban történő betöltésén, a Bates‑számok hozzáadásán, egy egyedi alakzat beillesztésén, és végül a **módosított PDF** mentésén az Aspose.PDF‑vel. Akár ügyiratokat készít, akár dokumentumfolyamatokat automatizál, egy komplett, futtatható példát kap.
@@ -247,8 +243,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

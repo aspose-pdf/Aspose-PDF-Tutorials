@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memvalidasi PDF terhadap Standar PDF/UA Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -179,12 +172,3 @@ Tentu saja, pustaka tersebut dapat diintegrasikan dengan aplikasi dan layanan .N
 - **Lisensi Sementara:** Ajukan permohonan lisensi sementara melalui [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Tutorial ini menyediakan semua yang Anda butuhkan untuk mulai memvalidasi PDF terhadap standar aksesibilitas menggunakan Aspose.PDF di .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

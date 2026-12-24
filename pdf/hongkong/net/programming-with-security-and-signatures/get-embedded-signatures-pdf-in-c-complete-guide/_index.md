@@ -53,10 +53,6 @@ title: 在 C# 中取得嵌入式簽名 PDF – 完整指南
 url: /zh-hant/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中取得嵌入式簽名 PDF – 完整指南
 
 有沒有想過如何在不翻閱晦澀文件的情況下 **取得嵌入式簽名 PDF**？你並不是唯一有此疑問的人。無論你是在構建合規檢查工具，或只是需要審核已簽署的合約，抽取那些隱藏的簽名欄位都是常見的痛點。
@@ -314,8 +310,3 @@ class SignatureExtractor
 
 - [如何使用 Aspose.PDF for .NET 驗證 PDF 簽名：完整指南](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [如何使用 Aspose.PDF .NET 移除 PDF 數位簽名｜完整指南](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

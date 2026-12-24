@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átlátszó alakzatok rajzolása PDF fájlokban az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -226,11 +219,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan rajzolhatsz átlátszó alakzatokat
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezen források felfedezésével elmélyítheted az Aspose.PDF for .NET ismereteit és bővítheted képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

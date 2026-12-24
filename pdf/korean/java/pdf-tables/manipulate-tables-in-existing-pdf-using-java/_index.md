@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 기존 PDF의 테이블 조작
-
 
 ## Java를 사용하여 기존 PDF의 테이블 조작 소개
 
@@ -140,11 +133,3 @@ Java용 Aspose.PDF를 설치하려면 웹사이트에서 라이브러리를 다�
 ### Java용 Aspose.PDF는 PDF 표를 다른 형식으로 내보내는 것을 지원합니까?
 
 네, Aspose.PDF for Java는 PDF 표를 Excel 및 CSV와 같은 다른 형식으로 내보낼 수 있습니다. 추가 분석이나 처리를 위해 표 데이터를 이러한 형식으로 변환할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

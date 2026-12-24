@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar bokmärken i PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -180,11 +173,3 @@ För vidare läsning och resurser:
 - **Köpalternativ:** [Köp Aspose-licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Prova Aspose PDF för .NET](https://releases.aspose.com/pdf/net/), [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

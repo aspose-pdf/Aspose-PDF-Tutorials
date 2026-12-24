@@ -24,10 +24,6 @@ title: Добавление нумерации Бейтса в PDF с помощ
 url: /ru/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление нумерации Бейтса в PDF с Aspose – Полное руководство
 
 Когда‑то вам нужно было **добавить нумерацию Бейтса в PDF**‑файлы, но вы не знали, с чего начать? Вы не одиноки — юридические отделы, аудиторы и все, кто работает с большими пакетами документов, сталкиваются с этой задачей регулярно. Хорошая новость: с Aspose.Pdf для .NET это можно сделать в паре строк кода, и вы даже узнаете, как **добавить новую страницу PDF**, **применить номер Бейтса** и **обновить нумерацию Бейтса** позже.
@@ -213,8 +209,3 @@ class Program
 - Исследуйте функции соответствия PDF/A в Aspose, если нужны архивируемые документы.
 
 Попробуйте, поиграйте с выравниванием, экспериментируйте с разными текстами штампа, и позвольте библиотеке выполнить тяжёлую работу. Если возникнут проблемы, форумы сообщества Aspose — отличное место для вопросов. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

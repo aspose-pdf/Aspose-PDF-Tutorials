@@ -22,10 +22,6 @@ title: 為 PDF 添加 Bates 編號 – 完整 C# 指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 中加入 Bates 編號 – 完整 C# 教學
 
 是否曾需要將 **add bates numbering pdf** 加入一批法律文件，但不確定從何開始？你不是第一個——許多開發者在構建案件管理工具時都碰到這個障礙。好消息是？使用 Aspose.Pdf，你可以 **add bates**、**add sequential page numbers**，甚至 **add custom footer pdf** 元素，只需幾行程式碼。
@@ -224,8 +220,3 @@ class Program
 盡情嘗試吧——或許你會發現更聰明的方式來批次處理數千個檔案。若遇到問題，歡迎留言或查閱 Aspose 官方文件（相當清晰）。祝開發愉快！  
 
 ![add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "Screenshot showing add bates numbering pdf in a PDF viewer")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

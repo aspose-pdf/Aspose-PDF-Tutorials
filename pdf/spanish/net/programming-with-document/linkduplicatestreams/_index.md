@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vincular secuencias duplicadas
 
 ## Introducción
@@ -129,11 +123,3 @@ Los flujos duplicados son flujos de datos idénticos dentro de un archivo PDF. V
 
 ### ¿Dónde puedo encontrar más documentación?
 Puede encontrar documentación completa en Aspose.PDF para .NET [aquí](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

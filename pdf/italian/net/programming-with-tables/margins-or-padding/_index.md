@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Margini o riempimento
 
 ## Introduzione
@@ -207,11 +201,3 @@ La comunità Aspose offre un supporto dettagliato attraverso il loro [forum di s
 
 ### Esiste un modo per ottenere una licenza temporanea?
 Assolutamente! A scopo di prova, puoi richiedere una licenza temporanea. [Qui](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

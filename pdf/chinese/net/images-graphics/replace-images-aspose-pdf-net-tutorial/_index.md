@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 替换 PDF 文档中的图像：完整指南
 
 ## 介绍
@@ -148,12 +141,3 @@ A5：常见问题包括文件路径或索引值不正确以及修改文档的权
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 有了本指南，您现在就能像专业人士一样处理 PDF 中的图像替换了。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

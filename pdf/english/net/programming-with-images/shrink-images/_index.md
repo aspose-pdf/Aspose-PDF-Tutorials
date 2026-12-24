@@ -7,12 +7,6 @@ weight: 280
 url: /net/programming-with-images/shrink-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shrink Images In PDF File
 
 ## Introduction
@@ -161,11 +155,3 @@ Aspose.PDF offers a free trial version, but continuous use requires purchasing a
 
 ### Where can I find further support or documentation?  
 You can find extensive resources on the [Aspose PDF documentation page](https://reference.aspose.com/pdf/net/) and ask questions on the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

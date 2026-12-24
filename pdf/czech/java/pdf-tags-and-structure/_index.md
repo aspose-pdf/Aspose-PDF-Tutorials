@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagy a struktura PDF
 
 Tagy a struktura PDF hrají klíčovou roli při vytváření přístupných a dobře organizovaných dokumentů PDF. V této sérii tutoriálů se budeme zabývat tím, jak využít sílu Aspose.PDF pro Javu k efektivní práci s tagy a strukturními prvky PDF. Tyto tutoriály jsou navrženy tak, aby pomohly začínajícím i zkušeným vývojářům pochopit důležitost přístupnosti PDF a jak jí bezproblémově dosáhnout pomocí Javy.
@@ -42,11 +36,3 @@ Zjistěte, jak vytvářet a upravovat tabulky v PDF dokumentech pomocí Javy a A
 Naučte se, jak nastavit vlastní názvy tagů pro PDF dokumenty pomocí Javy s Aspose.PDF pro Javu.
 ### [Ilustrace strukturních prvků v PDF pomocí Javy](./illustration-structure-elements-in-pdf-using-java/)
 Naučte se, jak vytvářet ilustrace a strukturní prvky v PDF souborech pomocí Javy s Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

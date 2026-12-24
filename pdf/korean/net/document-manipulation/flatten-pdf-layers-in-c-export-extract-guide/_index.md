@@ -51,10 +51,6 @@ title: C#에서 PDF 레이어 평탄화 – 내보내기 및 추출 가이드
 url: /ko/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 레이어 평탄화 – 내보내기 및 추출 가이드
 
 PDF 레이어를 **flatten PDF layers** 해야 할 때, 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 다중 레이어 디자인 파일을 정리하거나 PDF를 보관용으로 준비할 때, **how to flatten layers** 를 배우면 나중에 많은 골칫거리를 줄일 수 있습니다.
@@ -242,8 +238,3 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 - [PDF 파일에 레이어 추가](/pdf/english/net/programming-with-document/addlayers/)
 - [Aspose.PDF for .NET을 사용한 PDF에 색상 라인 레이어 추가: 종합 가이드](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Aspose.PDF for Java로 PDF 레이어 만들기 – 단계별 가이드](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

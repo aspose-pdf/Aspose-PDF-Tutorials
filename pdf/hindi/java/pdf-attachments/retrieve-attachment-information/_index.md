@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुलग्नक जानकारी प्राप्त करें
-
 
 ## परिचय
 
@@ -89,11 +82,3 @@ Aspose.PDF for Java कई तरह के अटैचमेंट फ़ॉ�
 ### मैं पीडीएफ में नये अनुलग्नक कैसे जोड़ सकता हूं?
 
 आप PDF दस्तावेज़ में अनुलग्नक जोड़ सकते हैं `AttachmentCollection.add()` विधि। बस अनुलग्नक का नाम, विवरण और सामग्री प्रदान करें, और इसे दस्तावेज़ में जोड़ दिया जाएगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

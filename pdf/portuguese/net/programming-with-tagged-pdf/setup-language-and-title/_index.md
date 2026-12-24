@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar idioma e título
 
 ## Introdução
@@ -164,7 +158,6 @@ E assim, sua criação estará finalizada e armazenada! Considere isso como sela
 
 Criar PDFs marcados com o Aspose.PDF para .NET não se trata apenas de codificação; trata-se de tornar seus documentos acessíveis e fáceis de ler para todos os leitores. Você aprendeu a definir títulos, idiomas e até mesmo adicionar vários parágrafos multilíngues ao seu PDF. Com essas habilidades, você está no caminho certo para produzir conteúdo digital inclusivo. 
 
-
 ## Perguntas frequentes
 
 ### O que é um PDF marcado?
@@ -181,11 +174,3 @@ Embora você possa experimentá-lo gratuitamente, é necessária uma licença pa
 
 ### Onde posso encontrar mais informações sobre o Aspose.PDF?
 Você pode encontrar documentação e suporte abrangentes para Aspose.PDF [aqui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

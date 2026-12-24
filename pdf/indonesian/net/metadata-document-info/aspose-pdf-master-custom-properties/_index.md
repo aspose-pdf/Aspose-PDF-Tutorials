@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Properti Kustom dalam PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -158,12 +151,3 @@ Jelajahi lebih jauh dengan mengintegrasikan teknik ini ke dalam proyek Anda yang
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda sekarang akan dapat mengelola properti kustom PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

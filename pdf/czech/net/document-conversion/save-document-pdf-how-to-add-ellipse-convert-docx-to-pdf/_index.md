@@ -22,10 +22,6 @@ title: Uložit dokument PDF – Jak přidat elipsu a převést DOCX do PDF
 url: /cs/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PDF dokumentu – Jak přidat elipsu a převést DOCX na PDF
 
 Už jste někdy potřebovali **save document pdf** po úpravě souboru Word, ale nebyli jste si jisti, jak vložit tvar do finálního PDF? Nejste v tom sami. V mnoha projektech – fakturách, smlouvách nebo návrzích – musíte **convert docx to pdf** *a* nakreslit grafiku do výsledného souboru.  
@@ -195,8 +191,3 @@ Začali jsme s problémem: **save document pdf** po přidání vlastního grafic
 Neváhejte upravit souřadnice, vyměnit elipsu za jiný tvar nebo spojit více stránek dohromady. Možnosti jsou neomezené, když kombinujete **convert docx to pdf** s programovým kreslením.
 
 Máte otázky? Zanechte komentář nebo se podívejte na oficiální dokumentaci knihovny pro podrobnější přizpůsobení. Šťastné programování a užívejte si své nově stylované PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

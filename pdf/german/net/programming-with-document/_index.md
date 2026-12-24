@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Dokument
 
 Die Ressource enthält Tutorials zur Programmierung mit Dokumentfunktion der Aspose.PDF für .NET-Bibliothek. Es handelt sich um eine detaillierte Anleitung, die das programmgesteuerte Erstellen und Bearbeiten von PDF-Dokumenten mit der Aspose.PDF für .NET-Bibliothek erklärt. Die Tutorials decken ein breites Themenspektrum ab, darunter das Hinzufügen von Text, Bildern, Tabellen und Grafiken zu PDF-Dokumenten, das Arbeiten mit Lesezeichen, Links und Anmerkungen, das Hinzufügen von Sicherheitsfunktionen und digitalen Signaturen zu Dokumenten sowie die Optimierung von Größe und Qualität von PDF-Dokumenten. Die Tutorials sind eine wertvolle Ressource für Entwickler, die mit der Aspose.PDF für .NET-Bibliothek programmgesteuert mit PDF-Dokumenten arbeiten möchten.
@@ -64,10 +58,3 @@ Die Ressource enthält Tutorials zur Programmierung mit Dokumentfunktion der Asp
 
 | [PDF-Datei öffnen C# – So reparieren Sie ein beschädigtes PDF in Minuten](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein beschädigtes PDF in wenigen Minuten reparieren. |
 | [Wie man ein leeres PDF‑Wörterbuch erstellt und PDF‑Ressourcen mit Aspose.PDF in C# bearbeitet](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein leeres PDF‑Wörterbuch erstellen und die PDF‑Ressourcen bearbeiten. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

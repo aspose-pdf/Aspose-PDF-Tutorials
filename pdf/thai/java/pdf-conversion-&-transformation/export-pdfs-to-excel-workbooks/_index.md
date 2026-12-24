@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก PDF ไปยังสมุดงาน Excel
-
 
 ## ส่งออก PDF ไปยังสมุดงาน Excel โดยใช้ Aspose.PDF สำหรับ Java
 
@@ -113,11 +106,3 @@ Aspose.PDF สำหรับ Java มุ่งเน้นไปที่ไฟ
 ### ฉันสามารถหาเอกสารและทรัพยากรเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและแหล่งข้อมูลเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่เว็บไซต์ของพวกเขาที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

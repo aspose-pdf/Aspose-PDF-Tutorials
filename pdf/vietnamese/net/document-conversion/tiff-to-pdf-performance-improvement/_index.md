@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện hiệu suất TIFF sang PDF
 
 ## Giới thiệu
@@ -205,11 +199,3 @@ Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều định dạng hình ảnh kh
 
 ### Có thể thêm hình mờ vào tệp PDF đã tạo không?  
 Có, Aspose.PDF cho phép bạn thêm hình mờ vào PDF. Bạn có thể thực hiện việc này sau khi thêm tất cả hình ảnh vào tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

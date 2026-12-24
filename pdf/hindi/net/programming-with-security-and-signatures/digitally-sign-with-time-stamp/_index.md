@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टाइम स्टैम्प के साथ डिजिटल हस्ताक्षर करें
 
 ## परिचय
@@ -149,11 +143,3 @@ signature.Save(dataDir + "DigitallySignWithTimeStamp_out.pdf");
 
 ### क्या मैं हस्ताक्षर को अदृश्य बना सकता हूँ?  
 हाँ, आप पास हो सकते हैं `false` तक `Sign` हस्ताक्षर को अदृश्य बनाने के लिए विधि के दृश्यता पैरामीटर का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บังคับให้แสดงตารางในหน้าใหม่ใน PDF โดยใช้ Java
-
 
 ## บทนำสู่การบังคับแสดงตารางบนหน้าใหม่ใน PDF โดยใช้ Java
 
@@ -132,11 +125,3 @@ pdfDocument.save("output.pdf");
 ### ฉันสามารถบังคับแบ่งหน้าในจุดที่ระบุในเอกสาร PDF ได้หรือไม่
 
 ใช่ คุณสามารถบังคับให้แบ่งหน้าในจุดเฉพาะในเอกสาร PDF ได้โดยการจัดการ `IsInNewPage` ทรัพย์สินตามที่แสดงในบทความนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

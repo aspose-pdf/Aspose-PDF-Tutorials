@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบสตรีมที่ไม่ได้ใช้ออกจากไฟล์ PDF
 
 ## การแนะนำ
@@ -27,7 +21,6 @@
 2. .NET Framework: ตรวจสอบให้แน่ใจว่าคุณได้ติดตั้ง .NET framework แล้ว Aspose.PDF สำหรับ .NET สามารถทำงานร่วมกับ .NET เวอร์ชันต่างๆ ได้อย่างราบรื่น
 3. ความเข้าใจพื้นฐานเกี่ยวกับ C#: คุณควรมีความเข้าใจพื้นฐานเกี่ยวกับ C# และการเขียนโปรแกรมเชิงวัตถุเพื่อติดตามโค้ดสั้นๆ และคำอธิบายต่างๆ
 4. ใบอนุญาตชั่วคราว (ทางเลือก): สำหรับฟังก์ชันขั้นสูงที่ไม่มีข้อจำกัด คุณสามารถร้องขอได้ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
 
 ## แพ็คเกจนำเข้า
 
@@ -116,11 +109,3 @@ Aspose.PDF สำหรับ .NET นำเสนอรุ่นทดลอง
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวได้อย่างไร?
 คุณสามารถขอได้อย่างง่ายดาย [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อทดสอบความสามารถทั้งหมดของ Aspose.PDF สำหรับ .NET ก่อนตัดสินใจซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 태그된 PDF 만들기 – 단계별 가이드
 url: /ko/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 태그가 있는 PDF 만들기 – 전체 튜토리얼
 
 C#에서 **create tagged PDF**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다; 접근성은 요즘 필수이며, 태그가 있는 PDF는 규격을 만족하는 문서의 핵심입니다. 이 튜토리얼에서는 **adds image to PDF**를 포함한 실제 예제를 단계별로 살펴보고, 그림의 위치를 설정하며 Aspose.Pdf를 사용해 **how to tag PDF**하는 방법을 보여드립니다. 끝까지 진행하면 누구에게든 전달할 수 있는 완전한 태그가 있는 PDF를 얻게 됩니다.
@@ -274,8 +270,3 @@ pdfDocument.Convert(ConvertFormat.PdfA1b);
 문제가 발생하거나 여기서 다루지 않은 사용 사례가 있다면 아래에 댓글을 남겨 주세요. 즐거운 태깅 되시고, 모두가 읽을 수 있는 PDF 만들기를 즐기세요! 
 
 ![Figure 태그와 이미지가 포함된 PDF를 보여주는 다이어그램 – create tagged pdf 만드는 방법을 설명](placeholder-image.png "create tagged pdf 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

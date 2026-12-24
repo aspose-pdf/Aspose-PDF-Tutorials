@@ -35,10 +35,6 @@ title: Cách tạo PDF tóm tắt với Aspose.Pdf.AI và OpenAI
 url: /vi/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF tóm tắt với Aspose.Pdf.AI và OpenAI
 
 Nếu bạn cần **tạo PDF tóm tắt** một cách tự động, Aspose.Pdf.AI giúp thực hiện điều này một cách dễ dàng. Hướng dẫn này sẽ chỉ cho bạn cách thiết lập khóa API OpenAI, cấu hình tóm tắt, và tạo PDF tóm tắt bằng C#. Khi hoàn thành, bạn sẽ biết **cách tóm tắt tài liệu PDF**, **cách tạo file tóm tắt**, và **cách đặt khóa API OpenAI** một cách an toàn.
@@ -249,8 +245,6 @@ class Program
 
 **Kết quả mong đợi**
 
-
-
 PDF tóm tắt đã được lưu tới: C:\Path\To\Data\Summary_out.pdf  
 PDF tóm tắt có số trang đã được lưu tới: C:\Path\To\Data\
 
@@ -260,8 +254,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Cách tạo client OpenAI và tạo PDF tóm tắt trong C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Tạo PDF tóm tắt với Aspose.Pdf.AI API trong C# – hướng dẫn từng bước](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

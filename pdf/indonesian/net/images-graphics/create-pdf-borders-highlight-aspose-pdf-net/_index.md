@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat Dokumen PDF yang Menarik Secara Visual dengan Sorotan Batas Menggunakan Aspose.PDF .NET
 ## Perkenalan
 Di dunia digital saat ini, membuat dokumen yang terstruktur dan menarik secara visual sangat penting untuk komunikasi yang efektif. Baik Anda sedang mempersiapkan laporan, faktur, atau presentasi, memastikan konten Anda menonjol adalah kuncinya. Dengan pustaka Aspose.PDF .NET, Anda dapat mengekstrak paragraf dari PDF dengan mudah dan menyorotnya dengan bingkai khusus, sehingga dokumen Anda lebih menarik dan profesional. Tutorial ini akan memandu Anda dalam mengimplementasikan fitur ini menggunakan C#.
@@ -153,11 +146,3 @@ A5: Tentu saja. Anda dapat mengekspor PDF yang dimodifikasi atau mengintegrasika
 - Menggambar batas di sekitar teks
 - Sesuaikan tampilan PDF
 - Manipulasi PDF yang efisien
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

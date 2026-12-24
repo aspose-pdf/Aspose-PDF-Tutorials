@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir capas de líneas de colores a archivos PDF con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -197,11 +190,3 @@ Ya aprendió a agregar capas de líneas rojas, verdes y azules a un PDF con Aspo
 - Mejorar documentos PDF
 - "Añadir líneas a PDF"
 - Técnicas de visualización de PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

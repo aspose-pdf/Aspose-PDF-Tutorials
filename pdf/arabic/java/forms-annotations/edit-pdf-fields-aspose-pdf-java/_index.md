@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحرير حقول PDF باستخدام Aspose.PDF لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -153,11 +148,3 @@ List pdfFields = pdfDocument.getForm().getFields(); // جلب جميع الحق�
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذه المعرفة والموارد المقدمة، ستكون مجهزًا بشكل جيد للتعامل مع مهام معالجة ملفات PDF في تطبيقات Java الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

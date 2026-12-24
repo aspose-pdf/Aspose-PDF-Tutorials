@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm bảng vào tệp PDF của bạn bằng Aspose.PDF cho .NET
 ## Giới thiệu
 Bạn có đang gặp khó khăn khi chèn bảng vào tài liệu PDF của mình bằng .NET không? Hướng dẫn toàn diện này sẽ hướng dẫn bạn quy trình thêm bảng vào tệp PDF một cách dễ dàng bằng Aspose.PDF cho .NET. Cho dù bạn là nhà phát triển tự động tạo báo cáo hay cần cải thiện trình bày tài liệu, hướng dẫn này cung cấp tất cả các công cụ và thông tin chi tiết cần thiết.
@@ -192,12 +185,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách sử dụng
    - Có, bạn có thể điều chỉnh kiểu đường viền, độ rộng và màu sắc bằng cách sử dụng `BorderInfo` lớp để tùy chỉnh nhiều hơn.
 3. **Có thể thêm bảng vào nhiều trang không?**
    - Chắc chắn rồi! Bạn có thể lặp lại nhiều trang và thêm bảng khi cần.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

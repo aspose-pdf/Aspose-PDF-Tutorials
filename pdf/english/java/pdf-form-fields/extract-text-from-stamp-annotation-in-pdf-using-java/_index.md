@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-form-fields/extract-text-from-stamp-annotation-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Stamp Annotation in PDF using Java
-
 
 ## Introduction to Extract Text from Stamp Annotation in PDF using Java
 
@@ -115,11 +108,3 @@ Aspose.PDF for Java is designed to handle PDF documents of various sizes. Howeve
 ### How can I access additional resources and documentation for Aspose.PDF for Java?
 
 For comprehensive documentation and additional resources, visit the Aspose.PDF for Java documentation at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

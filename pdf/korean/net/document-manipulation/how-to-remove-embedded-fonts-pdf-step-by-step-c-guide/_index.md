@@ -46,10 +46,6 @@ title: PDF에 포함된 폰트 제거 방법 – 단계별 C# 가이드
 url: /ko/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 임베디드 폰트 제거 방법 – 완전 C# 튜토리얼
 
 PDF 파일의 **how to remove embedded fonts PDF**가 계속 커지는 것을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 자동 보고서 생성기나 배치‑처리 파이프라인과 같은 많은 프로젝트에서, 숨겨진 폰트 스트림이 이유 없이 메가바이트 단위로 늘어날 수 있습니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Pdf만 있으면 이러한 폰트를 깔끔하게 제거할 수 있으며, 그 결과 파일이 더 가볍고 휴대성이 높아집니다.
@@ -232,8 +228,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

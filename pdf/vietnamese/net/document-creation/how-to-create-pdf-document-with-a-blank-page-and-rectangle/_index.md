@@ -51,10 +51,6 @@ title: Cách tạo tài liệu PDF với trang trắng và hình chữ nhật
 url: /vi/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tài liệu PDF với trang trắng và hình chữ nhật
 
 Nếu bạn cần **tạo tài liệu PDF** một cách lập trình, hướng dẫn này cung cấp giải pháp hoàn chỉnh bằng C#. Bạn sẽ học cách thêm một trang trắng, vẽ một hình chữ nhật trên trang đó, và cuối cùng lưu tệp PDF. Ví dụ sử dụng thư viện Aspose.PDF, hỗ trợ .NET 6+ và .NET Framework 4.5+.
@@ -241,9 +237,3 @@ Tiếp theo, khám phá các chủ đề liên quan như **thêm văn bản**, *
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagem e número de página na seção Cabeçalho/Rodapé
 
 ## Introdução
@@ -165,11 +159,3 @@ Sim, você pode personalizar facilmente o texto e o formato do rodapé conforme 
 
 ### Há suporte técnico disponível?
 Sim, a Aspose oferece suporte dedicado por meio de seu fórum. Você pode entrar em contato para obter ajuda [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

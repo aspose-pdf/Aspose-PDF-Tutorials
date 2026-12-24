@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni il fattore di zoom nel file PDF
 
 ## Introduzione
@@ -119,11 +113,3 @@ Puoi ottenere supporto visitando il [Forum di supporto di Aspose](https://forum.
 
 ### Posso utilizzare Aspose.PDF nelle applicazioni web?
 Assolutamente sì! Aspose.PDF può essere utilizzato sia in applicazioni desktop che web, il che lo rende versatile per diverse esigenze di sviluppo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

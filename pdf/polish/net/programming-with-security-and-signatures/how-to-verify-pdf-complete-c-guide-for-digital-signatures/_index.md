@@ -24,10 +24,6 @@ title: Jak zweryfikować PDF – Kompletny przewodnik C# po podpisach cyfrowych
 url: /pl/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zweryfikować PDF – Kompletny przewodnik C# dla podpisów cyfrowych
 
 Zastanawiałeś się kiedyś **jak zweryfikować PDF** otrzymany od partnera lub klienta? Być może otrzymałeś umowę i musisz upewnić się, że wbudowany podpis cyfrowy jest nadal godny zaufania. **To powszechny problem** dla każdego, kto pracuje z podpisanymi PDF‑ami w zautomatyzowanym przepływie pracy.
@@ -255,8 +251,3 @@ Omówiliśmy **jak zweryfikować PDF** pod kątem podpisów od początku do koń
 Jeśli ten przewodnik okazał się przydatny, wystaw gwiazdkę na GitHubie, podziel się nim z zespołem lub zostaw komentarz poniżej z własnymi wskazówkami. Szczęśliwego kodowania i niech Twoje PDF‑y pozostaną godne zaufania!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

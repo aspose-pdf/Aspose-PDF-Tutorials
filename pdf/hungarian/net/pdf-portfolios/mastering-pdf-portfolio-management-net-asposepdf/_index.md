@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF portfóliókezelés elsajátítása .NET-ben az Aspose.PDF segítségével
 
 ## Bevezetés
@@ -178,11 +171,3 @@ Készen állsz, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld ki mé
 - **Ingyenes próbaverzió:** Próbálja ki a funkciókat egy ingyenes próbaverzió segítségével, amely elérhető a címen [Az Aspose ingyenes kiadási oldala](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély:** Szerezzen be egy értékelési engedélyt a következőtől: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérdésekért és támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

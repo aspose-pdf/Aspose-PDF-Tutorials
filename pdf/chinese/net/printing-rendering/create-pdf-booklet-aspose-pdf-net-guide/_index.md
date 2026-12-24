@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 创建 PDF 小册子：分步指南
 
 ## 介绍
@@ -174,12 +167,3 @@ pdfEditor.MakeBooklet(
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 现在，继续在你的 .NET 项目中实现这些技术吧。祝你编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

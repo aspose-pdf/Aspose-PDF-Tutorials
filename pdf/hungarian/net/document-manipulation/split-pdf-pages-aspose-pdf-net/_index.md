@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak felosztása az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -195,11 +188,3 @@ A4: Figyeljen a fájlelérési utakra, a memóriahasználatra, és győződjön 
 - **Támogatási fórum:** [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Most, hogy felvértezve van a tudással és az eszközökkel, miért ne próbálná meg megvalósítani ezt a megoldást a projektjeiben? Tudjon meg többet az Aspose.PDF for .NET-ről, hogy kiaknázhassa a benne rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

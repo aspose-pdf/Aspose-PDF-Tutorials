@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác PDF trong .NET bằng Aspose.PDF
 ## Giới thiệu
 Trong thời đại kỹ thuật số ngày nay, việc quản lý hiệu quả các tệp PDF là điều cần thiết đối với cả doanh nghiệp và cá nhân. Cho dù bạn cần hợp nhất tài liệu, trích xuất các trang cụ thể hay tạo tập sách, những tác vụ này có thể trở nên khó khăn nếu không có đúng công cụ. Hướng dẫn này tận dụng Aspose.PDF cho .NET để đơn giản hóa các tác vụ này, giúp quy trình làm việc của bạn liền mạch và hiệu quả.
@@ -174,11 +167,3 @@ By now, you should have a solid understanding of how to manipulate PDF files usi
 - Experiment with different file manipulation techniques using the Aspose.PDF library.
 - Explore additional resources and documentation provided by Aspose for more complex use cases.
 - Share your experiences or questions in developer forums to learn from others.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

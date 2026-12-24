@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में लाइन ऑब्जेक्ट जोड़ें
-
 
 ## जावा का उपयोग करके पीडीएफ में लाइन ऑब्जेक्ट जोड़ने का परिचय
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // एक धराशायी रे�
 ### मैं Java के लिए Aspose.PDF के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 आप दस्तावेज़ीकरण पृष्ठ पर Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ीकरण और उदाहरण पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

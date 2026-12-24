@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textstrukturelement i PDF-fil
 
 ## Introduktion
@@ -165,11 +159,3 @@ Att använda taggat innehåll förbättrar effektivt PDF-tillgängligheten genom
 
 ### Kan jag skapa PDF-filer i andra programmeringsspråk med Aspose?  
 Ja, Aspose erbjuder bibliotek för olika programmeringsspråk, inklusive Java, Python och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

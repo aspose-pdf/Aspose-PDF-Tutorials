@@ -35,10 +35,6 @@ title: Üres PDF szótár létrehozása Aspose.PDF segítségével C#-ban
 url: /hu/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre üres PDF szótárat az Aspose.PDF segítségével C#-ban
 
 Ha **üres PDF szótárat** kell létrehoznod egy PDF fájl feldolgozása közben, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.PDF for .NET használatával. Akár átlátszóságot, keverési módokat vagy egyedi grafikus állapotot szeretnél módosítani, az alábbi lépések biztonságosan és hatékonyan engedik szerkeszteni az `ExtGState` szótárat.
@@ -218,17 +214,10 @@ Most már tudod, hogyan kell **üres PDF szótárat** létrehozni az Aspose.PDF 
 
 Ezután fedezd fel a kapcsolódó témákat, mint a **PDF manipulation C#**, egyedi **ExtGState dictionary** bejegyzések hozzáadása fejlett átlátszósági hatásokhoz, vagy a **CosPdfDictionary** használata más erőforrás típusok (betűtípusok, XObjectek) módosításához. Kísérletezz több grafikus állapottal, hogy kifinomult vizuális effektusokat építs PDF-jeidbe.
 
-
 ## Mit érdemes legközelebb tanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

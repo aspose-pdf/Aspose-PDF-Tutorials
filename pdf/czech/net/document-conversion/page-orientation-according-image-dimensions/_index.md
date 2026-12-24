@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orientace stránky podle rozměrů obrázku
 
 ## Zavedení
@@ -149,11 +143,3 @@ Podporu můžete najít na [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ### Jaké typy souborů mohu převést do PDF pomocí Aspose?
 Aspose.PDF podporuje širokou škálu formátů souborů, včetně obrázků, dokumentů Word, tabulek Excel a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-tagged-pdf/add-structure-element-into-element/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Structure Element Into Element
 
 ## Introduction
@@ -199,11 +193,3 @@ You can find comprehensive documentation for Aspose.PDF [here](https://reference
 
 ### How do I purchase a license for Aspose.PDF?
 You can buy a license directly from the Aspose website [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

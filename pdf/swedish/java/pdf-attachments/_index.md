@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bilagor
-
 
 PDF-bilagor är en värdefull funktion för att förbättra innehållet och interaktiviteten i dina PDF-dokument. I vår serie handledningar, som drivs av Aspose.PDF för Java, guidar vi dig genom processen att enkelt hantera PDF-bilagor. Oavsett om du vill lägga till filer, bilder eller annan data i dina PDF-filer eller extrahera bilagor från befintliga dokument, kommer dessa handledningar att utrusta dig med de färdigheter som krävs för att göra det effektivt.
 
@@ -35,11 +28,3 @@ Lär dig hur du tar bort bilagor från PDF-filer i Java med Aspose.PDF. Steg-fö
 Lär dig hur du hämtar PDF-bilagor i Java med Aspose.PDF. Steg-för-steg-guide med kodexempel för att hantera PDF-dokumentbilagor.
 ### [Lista alla bilagor i PDF-dokument](./list-all-attachments-pdf-documents/)
 Upptäck hur du listar bilagor i PDF-filer med Aspose.PDF för Java. Steg-för-steg-guide för att enkelt extrahera PDF-bilagor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

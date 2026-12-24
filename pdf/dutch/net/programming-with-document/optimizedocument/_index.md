@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document optimaliseren
 
 ## Invoering
@@ -117,11 +111,3 @@ U kunt de bestandsgroottes vóór en na optimalisatie vergelijken. Daarnaast kun
 
 ### Kan ik de optimalisatie terugdraaien?
 Nee, zodra een PDF is geoptimaliseerd en opgeslagen, zijn de wijzigingen permanent. Bewaar altijd een back-up van het originele bestand.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

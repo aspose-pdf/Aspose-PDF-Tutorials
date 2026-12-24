@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение закладок из PDF-документов
-
 
 ## Введение
 
@@ -121,11 +114,3 @@ Aspose.PDF для Java предлагает обширные возможнос�
 ### Где я могу получить доступ к дополнительной документации и поддержке?
 
 Полную документацию и поддержку Aspose.PDF для Java можно найти на сайте [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

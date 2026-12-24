@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل PDF/A إلى PDF قياسي باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -171,12 +164,3 @@ By following this guide, you've learned how to convert PDF/A documents into stan
 - [Free Trial and Temporary License](https://releases.aspose.com/pdf/net/)
 
 Explore these resources to deepen your understanding of Aspose.PDF's capabilities and ensure successful implementation in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

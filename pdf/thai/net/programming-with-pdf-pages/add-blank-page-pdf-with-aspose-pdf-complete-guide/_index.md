@@ -45,10 +45,6 @@ title: วิธีเพิ่มหน้าว่างใน PDF ด้ว�
 url: /th/net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหน้า PDF ว่างด้วย Aspose.PDF – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **add blank page PDF** ไฟล์แบบทันทีแต่ไม่แน่ใจว่าเรียก API ตัวไหนจะทำได้? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องจัดการการแทรกหน้า, คัดลอกส่วน, และจัดเรียงเนื้อหาใหม่เมื่อทำอัตโนมัติรายงานหรือใบแจ้งหนี้ ข่าวดีคือ? ด้วย Aspose.PDF for .NET คุณสามารถทำทั้งหมดนี้ได้ในไม่กี่บรรทัด
@@ -183,8 +179,3 @@ pdf.Pages.Add(blank);
 - [วิธีเพิ่มหน้าเปล่าที่ส่วนท้ายของ PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [เพิ่มการแบ่งหน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [วิธีเพิ่มและปรับแต่งหมายเลขหน้าใน PDF ด้วย Aspose.PDF for .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

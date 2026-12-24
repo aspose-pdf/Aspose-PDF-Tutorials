@@ -23,10 +23,6 @@ title: Ta bort teckensnitt från PDF med Aspose – Steg‑för‑steg‑guide
 url: /sv/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort teckensnitt från PDF – Komplett C#‑handledning
 
 Har du någonsin behövt **ta bort teckensnitt från PDF**‑filer eftersom de ökar dokumentstorleken eller för att du helt enkelt inte har rätt licens? Du är inte ensam. I många företags‑pipelines växer PDF‑payloaden onödigt när teckensnitt förblir inbäddade, och att ta bort dem kan skära av megabyte från den slutliga filen.  
@@ -281,8 +277,3 @@ Alla dessa bygger på kärnidén att **remove embedded fonts** och ger dig en so
 Vi har just gått igenom ett koncist, produktionsklart sätt att **ta bort teckensnitt från PDF** med Aspose.Pdf för .NET. Genom att läsa in dokumentet, komma åt sidresurserna, använda en `DictionaryEditor` och slutligen spara resultatet kan du radera oönskad teckensnittsdata på sekunder. Samma mönster låter dig **edit PDF resources**, **delete PDF fonts** och till och med **remove embedded fonts** över en hel dokumentsamling.
 
 Prova på en provfil, justera loopen för att täcka alla sidor, så ser du omedelbara storleksreduktioner utan att offra läsbar text. Har du frågor om kantfall eller behöver hjälp med teckensnittsbyte? Lämna en kommentar nedan – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

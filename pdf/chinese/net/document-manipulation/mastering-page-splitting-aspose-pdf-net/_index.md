@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 中的页面分割
 
 ## 介绍
@@ -184,11 +177,3 @@ pdfEditor.SplitFromFirst(inputFile, 3, outputFile);
 - **支持**：加入社区并提出问题 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 利用 Aspose.PDF for .NET，您将拥有一套强大的工具集来高效处理 PDF。立即开始转变您的文档工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF का उपयोग करके .NET में छवियों के साथ टैग की गई PDF कैसे बनाएं
 
 ## परिचय
@@ -154,12 +147,3 @@ Aspose.PDF की अतिरिक्त विशेषताओं का �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप आत्मविश्वास से सुलभ पीडीएफ दस्तावेज़ बना सकते हैं जो सभी उपयोगकर्ताओं की ज़रूरतों को पूरा करते हैं, जिससे समावेशिता और सुलभता मानकों का अनुपालन सुनिश्चित होता है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

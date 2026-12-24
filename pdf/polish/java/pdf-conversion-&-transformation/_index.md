@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja i transformacja PDF
-
 
 ## Wprowadzenie do Aspose.PDF dla Java
 
@@ -75,11 +68,3 @@ Dowiedz się, jak zwiększyć interaktywność PDF za pomocą JavaScript, używa
 Dowiedz się, jak dodawać warstwy do pliku PDF za pomocą Java z Aspose.PDF dla Java. Ten przewodnik krok po kroku zawiera kod źródłowy i z łatwością omawia manipulację PDF.
 ### [Dodawanie spisu treści do istniejącego pliku PDF w Javie](./add-table-of-contents-to-existing-pdf-in-java/)
 Dowiedz się, jak dodać spis treści do pliku PDF w Javie, używając Aspose.PDF dla Javy. Ulepsz nawigację po dokumencie dzięki temu przewodnikowi krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

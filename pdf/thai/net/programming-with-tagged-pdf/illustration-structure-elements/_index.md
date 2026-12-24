@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบโครงสร้างภาพประกอบ
 
 ## การแนะนำ
@@ -141,11 +135,3 @@ PDF ที่มีแท็ก คือ PDF ที่รวมแท็กห�
 
 ### หลังจากสร้าง PDF แล้ว สามารถปรับเปลี่ยนองค์ประกอบรูปภาพได้หรือไม่
 เมื่อบันทึก PDF แล้ว คุณจะไม่สามารถแก้ไขได้โดยตรง แต่คุณสามารถเปิดเอกสารอีกครั้ง ทำการเปลี่ยนแปลง และบันทึกอีกครั้งโดยใช้ Aspose.PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Cap Nomor Halaman dalam PDF menggunakan Java
-
 
 ## Pengantar Menambahkan Cap Nomor Halaman dalam PDF menggunakan Java
 
@@ -111,11 +104,3 @@ Ya, Aspose.PDF untuk Java memungkinkan kustomisasi stempel nomor halaman secara 
 ### Apakah Aspose.PDF untuk Java kompatibel dengan versi PDF yang berbeda?
 
 Tentu saja! Aspose.PDF untuk Java mendukung berbagai versi PDF, memastikan kompatibilitas dengan berbagai dokumen, apa pun versi PDF-nya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 页眉页脚部分中的表格
 
 ## 介绍
@@ -257,11 +251,3 @@ Aspose.PDF for .NET 是一个强大的库，允许开发人员以编程方式创
 
 ### 我可以在 PDF 的其他部分创建表格吗？
 当然！您也可以在页脚和正文部分创建表格；只需按照类似的步骤即可。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

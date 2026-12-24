@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام الطوابع والعلامات المائية
-
 
 تشرح لك دروس Aspose.PDF التعليمية "البرمجة باستخدام الأختام والعلامات المائية" لـ .NET خطوات إضافة الأختام والعلامات المائية إلى مستندات PDF. ستتعلم كيفية تخصيص الأختام، وإضافة علامات مائية نصية ورسومية، وإدارة موقعها ومظهرها. ستساعدك هذه الدروس على إضافة طبقة من الأمان والتعريف إلى ملفات PDF بطريقة سهلة وفعالة.
 
@@ -58,11 +51,3 @@
 | [إضافة الشفافية إلى PDF باستخدام Aspose.PDF – دليل C# كامل](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | تعلم كيفية إضافة تأثير الشفافية إلى ملفات PDF باستخدام Aspose.PDF لـ .NET مع مثال كامل بلغة C#. |
 | [كيفية إضافة ترقيم بياتس في ملف PDF باستخدام Aspose – دليل خطوة بخطوة](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | تعلم كيفية إضافة ترقيم بياتس إلى مستندات PDF باستخدام Aspose.PDF لـ .NET من خلال دليل شامل خطوة بخطوة. |
 | [كيفية تعيين خيارات ترقيم بايتس في C# – دليل كامل](./how-to-set-bates-numbering-options-in-c-complete-guide/) | تعلم كيفية ضبط خيارات ترقيم بايتس في ملفات PDF باستخدام Aspose.PDF لـ .NET عبر دليل شامل خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

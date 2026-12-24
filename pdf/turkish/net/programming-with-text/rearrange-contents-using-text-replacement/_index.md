@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Değiştirmeyi Kullanarak İçerikleri Yeniden Düzenleyin
 
 ## giriiş
@@ -138,11 +132,3 @@ Aspose.PDF ayrıca görüntüleri düzenlemek için çeşitli yöntemler de sağ
 
 ### Aspose.PDF için nasıl destek alabilirim?
 Yardımı onlardan alabilirsiniz [destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

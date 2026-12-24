@@ -24,15 +24,6 @@ title: Cách gắn thẻ PDF bằng Aspose – Hướng dẫn toàn diện về 
 url: /vi/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Gắn Thẻ PDF với Aspose – Hướng Dẫn Toàn Diện về Thẻ Truy Cập PDF
 
 Bạn đã bao giờ tự hỏi **cách gắn thẻ PDF** để các trình đọc màn hình có thể đọc nó như một cuốn sách chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần làm cho PDF trở nên truy cập được nhưng không biết API nào thực sự tạo ra cấu trúc logic. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế, từ đầu đến cuối, cho thấy cách gắn thẻ PDF bằng Aspose, thiết lập thứ tự phần tử, và thêm một phần tử tiêu đề PDF. Khi kết thúc, bạn sẽ có một tài liệu đã được gắn thẻ đầy đủ, sẵn sàng cho các kiểm tra tuân thủ.
@@ -251,8 +242,3 @@ Có câu hỏi thêm? Hãy để lại bình luận hoặc tham khảo tài li�
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

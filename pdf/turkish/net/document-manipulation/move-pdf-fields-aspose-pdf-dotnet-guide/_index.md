@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF Kullanarak .NET'te PDF Form Alanlarını Taşıma: Adım Adım Kılavuz
 
 ## giriiş
@@ -189,12 +182,3 @@ Daha fazla bilgi ve yardım için:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu becerilere hakim olarak, PDF düzenleme görevlerini kolaylıkla halletmek için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

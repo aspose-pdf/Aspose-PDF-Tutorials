@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置语言和标题
 
 ## 介绍
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 使用 Aspose.PDF for .NET 创建带标签的 PDF 不仅仅是编写代码，更重要的是让您的文档对所有读者来说都易于访问且友好。您已经学习了如何设置标题、语言，甚至在 PDF 中添加多个多语言段落。掌握这些技能后，您就可以顺利地创作出包容性的数字内容了。 
 
-
 ## 常见问题解答
 
 ### 什么是带标签的 PDF？
@@ -181,11 +174,3 @@ Aspose.PDF for .NET 提供了各种类和方法，允许您轻松创建和操作
 
 ### 在哪里可以找到有关 Aspose.PDF 的更多信息？
 您可以找到有关 Aspose.PDF 的全面文档和支持 [这里](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

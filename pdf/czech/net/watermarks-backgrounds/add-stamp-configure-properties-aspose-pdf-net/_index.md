@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat razítko a nakonfigurovat vlastnosti dokumentu v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -182,11 +175,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších možností manipulace s
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence**Získejte dočasnou licenci k hodnocení od [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Potřebujete pomoc? Navštivte fórum podpory Aspose na adrese [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

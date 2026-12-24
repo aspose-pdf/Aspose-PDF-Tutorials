@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 建立和設定 PDF 表格樣式
 
 ## 介紹
@@ -188,11 +183,3 @@ document.save(outputDir + "/StyleTableElement.pdf");
    - 考慮優化資料結構並最小化循環內的操作。
 3. **是否支援多語言 PDF？**
    - 是的，Aspose.PDF 支援多種語言；確保文字編碼設定正確。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

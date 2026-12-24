@@ -24,10 +24,6 @@ title: Άνοιγμα υπογεγραμμένου PDF – Πώς να διαβ�
 url: /el/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα Υπογεγραμμένου PDF – Πλήρης Οδηγός για την Ανάγνωση Ψηφιακών Υπογραφών
 
 Έχετε χρειαστεί ποτέ να **ανοίξετε υπογεγραμμένα PDF** αρχεία και να αναρωτηθείτε αν υπάρχει πραγματικά μια υπογραφή; Δεν είστε οι μόνοι. Σε πολλές επιχειρησιακές ροές εργασίας—συμβόλαια, τιμολόγια ή εκθέσεις συμμόρφωσης—η γνώση *αν* ένα PDF περιέχει ψηφιακή υπογραφή είναι τόσο κρίσιμη όσο τα δεδομένα που περιέχει. Ευτυχώς, με λίγες γραμμές C# και τη βιβλιοθήκη Aspose.Pdf μπορείτε να **ελέγξετε το PDF για υπογραφές**, **διαβάσετε τις υπογραφές PDF**, και ακόμη **αποκτήσετε τις υπογραφές PDF** χωρίς να αφήσετε τον κώδικά σας.
@@ -213,8 +209,3 @@ foreach (var name in signatureNames)
 Πειραματιστείτε, προσαρμόστε τον κώδικα στη δική σας ροή εργασίας, και μοιραστείτε τυχόν δυσκολίες που αντιμετωπίζετε. Καλή προγραμματιστική δουλειά, και ας παραμείνουν τα PDFs σας πάντα ασφαλώς υπογεγραμμένα!  
 
 ![ανοίγοντας υπογεγραμμένο pdf παράδειγμα](open-signed-pdf.png "ανοίγοντας υπογεγραμμένο pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

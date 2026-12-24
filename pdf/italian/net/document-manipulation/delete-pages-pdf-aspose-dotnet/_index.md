@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eliminare in modo efficiente pagine specifiche da un PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -170,12 +163,3 @@ Sentiti libero di provare a implementare questa soluzione nella tua prossima app
 - **Forum di supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con queste risorse, sarai pronto per iniziare a usare Aspose.PDF per .NET nei tuoi progetti. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

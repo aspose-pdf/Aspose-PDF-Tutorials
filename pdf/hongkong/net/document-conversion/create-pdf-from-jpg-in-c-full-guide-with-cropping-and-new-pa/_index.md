@@ -20,10 +20,6 @@ title: 在 C# 中從 JPG 建立 PDF – 完整指南，包含裁剪與新增頁�
 url: /zh-hant/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 JPG 建立 PDF – 完整指南（含裁切與新增頁面）
 
 是否曾需要 **從 JPG 建立 PDF**，卻不確定要如何只保留想要的部分？你並不孤單。在許多應用程式中——例如發票、收據或相簿——開發者必須將圖片轉成 PDF，同時去除不需要的邊緣。
@@ -254,8 +250,3 @@ Aspose.Pdf 對 PNG 的處理方式與 JPEG 相同。若來源含有 Alpha 通道
 - **合併多個 PDF**，使用 `pdfDocument.Pages.AddRange(otherDoc.Pages);`。  
 
 上述主題皆以本章所學為基礎，讓你能順利展開更進階的應用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

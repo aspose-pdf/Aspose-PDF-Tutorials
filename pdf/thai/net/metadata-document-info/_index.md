@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนเกี่ยวกับข้อมูลเมตาและข้อมูลเอกสาร PDF สำหรับ Aspose.PDF .NET
 
 บทช่วยสอนเกี่ยวกับข้อมูลเมตาและข้อมูลเอกสารของเราจะแสดงให้คุณเห็นถึงวิธีการจัดการคุณสมบัติเอกสาร PDF โดยใช้ Aspose.PDF ใน .NET คำแนะนำที่เป็นประโยชน์เหล่านี้จะแนะนำการเข้าถึงและแก้ไขข้อมูลเมตาเอกสารมาตรฐาน การสร้างฟิลด์ข้อมูลเมตาที่กำหนดเอง การนำข้อมูลเมตา XMP ไปใช้ และการทำงานกับพจนานุกรมข้อมูลเอกสาร บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# โดยละเอียดสำหรับการจัดการข้อมูลเมตาให้เป็นไปตามมาตรฐาน PDF ช่วยให้คุณสร้างแอปพลิเคชันที่รักษาการระบุแหล่งที่มาและการจัดหมวดหมู่เอกสารได้อย่างเหมาะสม
@@ -66,11 +60,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

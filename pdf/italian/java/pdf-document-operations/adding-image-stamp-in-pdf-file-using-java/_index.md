@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un timbro immagine in un file PDF utilizzando Java
-
 
 ## Introduzione all'aggiunta di timbri immagine in file PDF tramite Java
 
@@ -97,11 +90,3 @@ Aspose.PDF per Java supporta vari formati immagine come PNG, JPEG, GIF e BMP per
 ### Dove posso trovare altri esempi e documentazione per Aspose.PDF per Java?
 
 È possibile trovare documentazione completa ed esempi sul sito Web Aspose.PDF per Java all'indirizzo [Qui](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

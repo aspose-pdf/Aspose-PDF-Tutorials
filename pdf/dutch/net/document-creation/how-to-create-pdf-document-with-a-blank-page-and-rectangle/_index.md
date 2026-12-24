@@ -52,10 +52,6 @@ title: Hoe maak je een PDF‑document met een lege pagina en een rechthoek
 url: /nl/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een PDF-document te maken met een lege pagina en rechthoek
 
 Als je **PDF-document maken** programmatically, laat deze gids een volledige oplossing zien in C#. Je leert hoe je een lege pagina toevoegt, een rechthoek op die pagina tekent, en uiteindelijk het PDF‑bestand opslaat. Het voorbeeld maakt gebruik van de Aspose.PDF‑bibliotheek, die werkt met .NET 6+ en .NET Framework 4.5+.
@@ -240,9 +236,3 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **tekst toevoegen**, 
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

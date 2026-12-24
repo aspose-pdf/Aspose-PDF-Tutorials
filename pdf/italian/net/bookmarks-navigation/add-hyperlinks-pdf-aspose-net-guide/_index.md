@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere collegamenti ipertestuali nei PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -179,11 +172,3 @@ R: Pur essendo potente, bisogna tenere in considerazione i costi di licenza per 
 - **Forum di supporto**: [Supporto PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare appieno il potenziale di Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

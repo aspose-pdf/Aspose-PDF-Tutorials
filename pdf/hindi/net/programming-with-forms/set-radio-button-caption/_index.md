@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेडियो बटन कैप्शन सेट करें
 
 ## परिचय
@@ -156,11 +150,3 @@ Aspose.PDF .NET के विभिन्न संस्करणों का 
 
 ### क्या मैं इसी प्रकार अन्य फॉर्म फ़ील्ड में भी परिवर्तन कर सकता हूँ?
 हां, इसी प्रकार की तकनीकों को पीडीएफ दस्तावेजों में अन्य प्रकार के फॉर्म फ़ील्ड पर भी लागू किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

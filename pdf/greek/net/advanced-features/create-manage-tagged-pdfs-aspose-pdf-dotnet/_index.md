@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και διαχείριση PDF με ετικέτες χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -189,11 +182,3 @@ document.Save(outputDirectory + "/TaggedPDFContent.pdf");
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Δοκιμάστε να εφαρμόσετε αυτές τις λύσεις σήμερα για να ενισχύσετε τις δυνατότητες διαχείρισης εγγράφων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijltekststructuur in PDF met behulp van Java
-
 
 ## Invoering
 
@@ -211,11 +204,3 @@ U kunt uw PDF-documenten met watermerken beschermen door een watermerktekstfragm
 ### Waar kan ik meer informatie en documentatie vinden over Aspose.PDF voor Java?
 
 Uitgebreide documentatie voor Aspose.PDF voor Java vindt u op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

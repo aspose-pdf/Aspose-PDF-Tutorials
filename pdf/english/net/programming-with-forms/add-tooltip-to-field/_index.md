@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-forms/add-tooltip-to-field/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Tooltip To Field
 
 ## Introduction
@@ -119,11 +113,3 @@ No, each form field can only have one tooltip. If you need to display more infor
 
 ### Does adding tooltips increase the size of the PDF file?  
 The addition of tooltips has a minimal impact on the file size, so you shouldn’t notice any significant difference.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

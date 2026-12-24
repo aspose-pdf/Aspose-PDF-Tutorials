@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers de beeldkwaliteit in PDF's met Aspose.PDF Java
 
 ## Invoering
@@ -174,11 +169,3 @@ Experimenteer verder met verschillende beeldkwaliteiten of integreer deze techni
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Duik vandaag nog in de wereld van PDF-manipulatie en verbeter uw Java-applicaties met Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

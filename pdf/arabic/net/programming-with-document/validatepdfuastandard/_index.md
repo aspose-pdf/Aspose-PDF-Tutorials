@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة معيار PDF UA
 
 ## مقدمة
@@ -103,7 +97,6 @@ else
 
 يُعدّ التحقق من إمكانية الوصول إلى ملفات PDF أمرًا بالغ الأهمية في بيئة اليوم التي تُركّز على الرقمية. بضمان استيفاء ملفات PDF لمعيار PDF/UA، تُتيح الوصول إلى محتواك للجميع، بمن فيهم الأشخاص ذوو الإعاقة. باستخدام Aspose.PDF لـ .NET، تكون العملية سهلة وفعّالة، مما يُتيح لك التحقق من مستنداتك بسرعة.
 
-
 ## الأسئلة الشائعة
 
 ### ما هو PDF/UA، ولماذا هو مهم؟  
@@ -120,11 +113,3 @@ PDF/UA يرمز إلى إمكانية الوصول الشامل، وهو معي�
 
 ### ما هو تنسيق إخراج نتائج التحقق؟  
 يتم حفظ نتائج التحقق في ملف XML، والذي يوفر معلومات مفصلة حول أي مشكلات تتعلق بالتوافق مع معيار PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

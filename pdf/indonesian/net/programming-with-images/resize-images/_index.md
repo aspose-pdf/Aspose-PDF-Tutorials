@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Ukuran Gambar Dalam File PDF
 
 ## Perkenalan
@@ -167,11 +161,3 @@ Tidak, Aspose.PDF tersedia untuk berbagai platform, termasuk Java dan Android, a
 
 ### Di mana saya bisa mendapatkan dukungan untuk masalah Aspose.PDF?
 Anda dapat menemukan dukungan di forum Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa hành động khỏi PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -178,11 +171,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách xóa hiệu quả c
 - **Dùng thử miễn phí**Bắt đầu thử nghiệm các chức năng với bản dùng thử miễn phí [đây](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Để truy cập đầy đủ mà không bị giới hạn, hãy đăng ký giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Nếu bạn cần hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

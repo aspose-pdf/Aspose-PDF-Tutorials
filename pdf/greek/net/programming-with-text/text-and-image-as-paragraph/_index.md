@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κείμενο και εικόνα ως παράγραφος σε αρχείο PDF
 
 ## Εισαγωγή
@@ -172,11 +166,3 @@ Console.WriteLine("\nText and image added successfully as inline paragraphs.\nFi
 
 ### Μπορώ να προσαρμόσω τη γραμματοσειρά και το στυλ του κειμένου;  
 Απολύτως! Μπορείτε εύκολα να προσαρμόσετε τις γραμματοσειρές, τα χρώματα και άλλες ιδιότητες στυλ των τμημάτων κειμένου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

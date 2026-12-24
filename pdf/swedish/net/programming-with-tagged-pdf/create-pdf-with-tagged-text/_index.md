@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF med taggad text
 
 ## Introduktion
@@ -181,11 +175,3 @@ Ja, Aspose.PDF är utformat för att fungera på olika .NET-plattformar, inklusi
 
 ### Var kan jag hitta stöd för Aspose.PDF?  
 Du kan besöka [Aspose Supportforum](https://forum.aspose.com/c/pdf/10) för eventuella frågor eller problem du stöter på.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

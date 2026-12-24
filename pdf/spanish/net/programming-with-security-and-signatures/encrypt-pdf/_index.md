@@ -72,23 +72,11 @@ og_description: Asegure su PDF añadiendo tanto la contraseña de usuario como l
 og_image_alt: Guía que muestra cómo cifrar un PDF con contraseñas de usuario y propietario usando AES‑256 en Aspose.PDF para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrar PDF con contraseñas de usuario y propietario usando Aspose.PDF para .NET
 Este tutorial le guía paso a paso para cargar un PDF existente con Aspose.PDF, aplicar restricciones de permisos y asegurar el documento cifrándolo con una contraseña de usuario (cliente) y una de propietario (administrador) usando el algoritmo AES‑256, antes de guardar el archivo protegido.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -126,12 +114,3 @@ A: La contraseña de usuario (`clientPwd`) es necesaria para abrir el PDF y apli
 
 **Q: ¿Qué ocurre si establezco la misma cadena para las contraseñas de cliente y administrador?**  
 A: El PDF seguirá cifrado, pero la distinción entre privilegios de usuario y propietario desaparece; cualquiera que conozca la única contraseña obtiene acceso total, haciendo que la configuración de permisos sea inútil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

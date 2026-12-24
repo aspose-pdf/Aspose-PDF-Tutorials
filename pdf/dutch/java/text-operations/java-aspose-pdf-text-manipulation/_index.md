@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-tekstmanipulatie in Java onder de knie krijgen met Aspose.PDF
 
 ## Invoering
@@ -199,11 +194,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-tekst effectief kunt b
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het implementeren van deze krachtige PDF-tekstmanipulatietechnieken en stroomlijn uw documentverwerkingsworkflows met Aspose.PDF voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

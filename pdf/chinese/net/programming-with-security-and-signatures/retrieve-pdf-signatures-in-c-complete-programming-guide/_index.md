@@ -50,10 +50,6 @@ title: 在 C# 中检索 PDF 签名 – 完整编程指南
 url: /zh/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检索 PDF 签名的 C# 完整编程指南
 
 有没有想过如何在不抓狂的情况下**检索 PDF 签名**？你并不是唯一的遇到这种情况的人。无论是构建合规仪表盘，还是仅仅需要审计一批 PDF，能够**读取 PDF 数字签名**都是任何 .NET 开发者的实用技能。
@@ -305,8 +301,3 @@ class Program
 - [检查 C# 中的 PDF 签名 – 如何读取已签名的 PDF 文件](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [精通 Aspose.PDF .NET：如何验证 PDF 文件中的数字签名](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [使用 Aspose.PDF .NET 删除 PDF 数字签名 | 完整指南](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

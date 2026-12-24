@@ -23,10 +23,6 @@ title: 'Aspose ile Gizli Filigran PDF: İlk Sayfaya Metin Damgası Ekle'
 url: /tr/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confidential watermark PDF – İlk Sayfaya Metin Damgası Nasıl Eklenir
 
 Hiç **confidential watermark PDF**'ye ihtiyaç duydunuz ama sadece ilk sayfaya bir etiket eklemenin nasıl yapılacağını bilemediniz mi? Yalnız değilsiniz—birçok geliştirici “Düzeni bozmadan gizli bir etiket nasıl eklerim?” sorusuyla boğuşuyor.  
@@ -248,8 +244,3 @@ Artık Aspose.Pdf kullanarak herhangi bir PDF’in **ilk sayfasına** **metin da
 * Kodu bir ASP.NET Core API’ye entegre edin; böylece kullanıcılar PDF yükleyebilir ve anında filigranlı sürüm alabilir.
 
 Deneyin, boyutları ayarlayın ve **add text stamp pdf** tekniğinin belge‑güvenliği araç kutunuzda temel bir parça haline gelmesine izin verin. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

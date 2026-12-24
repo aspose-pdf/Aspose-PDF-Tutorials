@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání textových polí do PDF formulářů pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -171,11 +164,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí souboru Aspose.
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.PDF zdarma](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF stránek do obrázků BMP pomocí Javy
-
 
 ## Úvod do převodu PDF stránek do obrázků BMP pomocí Javy
 
@@ -110,11 +103,3 @@ Aspose.PDF pro Javu je výkonná knihovna, ale je důležité si být vědom pot
 ### Mohu si přizpůsobit nastavení převodu obrázků BMP?
 
 Ano, při převodu stránek PDF na obrázky BMP pomocí Aspose.PDF pro Javu si můžete přizpůsobit různá nastavení, jako je rozlišení a kvalita obrazu. Další podrobnosti naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

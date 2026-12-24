@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro tabulky a seznamy v PDF pro Aspose.PDF .NET
 
 Naučte se, jak vytvářet dobře strukturované PDF dokumenty s našimi tutoriály Aspose.PDF .NET pro tabulky a seznamy. Tyto podrobné návody ukazují, jak programově vytvářet a formátovat tabulky, implementovat seznamy a odrážky, extrahovat tabulková data a programově spravovat styly tabulek. Každý tutoriál obsahuje funkční příklady kódu C#, které ukazují, jak vytvářet profesionální PDF dokumenty s konzistentním formátováním a strukturovaným obsahem, což zlepšuje čitelnost a prezentaci dat.
 
 ## Dostupné tutoriály
 
-
-{{< tutorial-card link="./style-table-cells/" title="Přizpůsobte pozadí, okraje a odsazení buněk tabulky v PDF pomocí Aspose.Pdf pro .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Přidání seřazeného seznamu HTML do PDF pomocí Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 Výukový program pro kódování Aspose.PDF Net
 
@@ -98,11 +90,3 @@ Výukový program pro kódování Aspose.PDF Net
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

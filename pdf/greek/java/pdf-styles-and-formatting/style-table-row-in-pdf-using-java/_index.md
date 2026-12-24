@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στυλ γραμμής πίνακα σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στο Aspose.PDF για Java
 
@@ -134,11 +127,3 @@ cell.getParagraphs().add(text);
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.PDF για Java;
 
 Για πλήρη τεκμηρίωση και πρόσθετους πόρους, επισκεφθείτε την ιστοσελίδα [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

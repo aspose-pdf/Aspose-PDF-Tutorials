@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'ye Resim Damgası Eklerken Resim Kalitesini Kontrol Etme
-
 
 ## Java kullanarak PDF'ye Resim Damgası Eklerken Resim Kalitesini Kontrol Etmeye Giriş
 
@@ -102,11 +95,3 @@ Bu resim damgalama sürecini bu kılavuzda özetlenen adımları izleyerek Java 
 ### Java için Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 
 Java belgeleri için Aspose.PDF'e başvurabilirsiniz [Burada](https://reference.aspose.com/pdf/java/) Özellikleri ve kullanımı hakkında detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

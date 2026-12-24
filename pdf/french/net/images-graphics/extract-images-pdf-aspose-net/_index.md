@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire des images de fichiers PDF avec Aspose.PDF .NET : guide étape par étape
 
 ## Introduction
@@ -180,11 +173,3 @@ Pour une exploration et un soutien plus approfondis :
 - **Télécharger la dernière version**: [Versions d'Aspose pour PDF .NET](https://releases.aspose.com/pdf/net/)
 - **Licence d'achat**: [Acheter des produits Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Obtenez un essai gratuit d'Aspose.PDF](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF redigálása C#‑ban – Szöveg elrejtése PDF‑ben és tartalom e
 url: /hu/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan pirosítsuk a PDF-et C#-ban – Szöveg elrejtése PDF-ben & Tartalom eltávolítása PDF-ből
 
 Gondoltad már valaha, **hogyan pirosítsuk a pdf-et** anélkül, hogy órákat töltenél harmadik fél eszközeivel kísérletezve? Nem vagy egyedül. Sok, megfelelőségi szempontból kritikus projektben el kell rejteni a szöveget pdf-ben, el kell távolítani a bizalmas adatokat, miközben a dokumentum többi része változatlan marad.
@@ -221,8 +217,3 @@ Próbáld ki a saját fájljaidon, kísérletezz több téglalappal, és akár a
 --- 
 
 ![hogyan kell pirosítani a pdf-et példa](redaction-example.png){: .align-center alt="hogyan kell pirosítani a pdf-et példa"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

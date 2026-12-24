@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiemelt szöveg kinyerése PDF fájlból
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Igen, a kódot könnyen módosíthatja úgy, hogy a kibontott szöveget szövegf
 
 ### Az Aspose.PDF támogat más platformokat is a .NET-en kívül?  
 Igen, az Aspose.PDF támogatja a Java és más platformokat is, hasonló funkciókat kínálva különböző környezetekben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

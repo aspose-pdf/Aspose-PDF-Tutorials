@@ -24,10 +24,6 @@ title: PDF‑Seitenzahlen hinzufügen mit C# – Vollständige Schritt‑für‑
 url: /de/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add page numbers pdf with C# – Complete Programming Tutorial
 
 Haben Sie schon einmal **add page numbers pdf**‑Dateien hinzufügen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – Entwickler fragen ständig, wie man Nummern, Fußzeilen oder sogar einen Bates‑ähnlichen Identifier auf jeder Seite eines PDFs anbringt.  
@@ -220,8 +216,3 @@ Wir haben alles behandelt, was Sie benötigen, um **add page numbers pdf**‑Dat
 Als nächstes könnten Sie fortgeschrittene Szenarien erkunden – etwa das Laden des Fußzeilentextes aus einer Datenbank, das Anwenden verschiedener Schriftarten pro Abschnitt oder das Erzeugen eines separaten Index‑PDFs, das alle Bates‑Nummern auflistet. All diese Erweiterungen bauen auf den hier gezeigten Kernideen auf, sodass Sie gut gerüstet sind, die Lösung an wachsende Anforderungen anzupassen.  
 
 Probieren Sie es aus, passen Sie das Styling an und teilen Sie mir in den Kommentaren mit, wie es bei Ihnen funktioniert hat. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

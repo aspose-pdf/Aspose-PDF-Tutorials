@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment diviser des pages PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 Bienvenue dans notre tutoriel détaillé sur le fractionnement de pages PDF avec Aspose.PDF pour .NET. Que vous soyez développeur ou que vous ayez besoin d'une gestion documentaire efficace, maîtriser la manipulation des PDF est essentiel. Ce guide fournit des instructions claires et les meilleures pratiques pour utiliser les puissantes fonctionnalités d'Aspose.PDF.
@@ -121,11 +114,3 @@ Ce guide vous fournit les outils nécessaires pour fractionner efficacement des 
 - **Forum d'assistance**: [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Maintenant que vous savez comment fractionner des pages PDF avec Aspose.PDF, essayez d'implémenter cette solution dans votre prochain projet. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

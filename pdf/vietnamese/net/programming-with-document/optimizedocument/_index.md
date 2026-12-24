@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu hóa tài liệu PDF
 
 ## Giới thiệu
@@ -117,11 +111,3 @@ Bạn có thể so sánh kích thước tệp trước và sau khi tối ưu hó
 
 ### Tôi có thể hoàn nguyên quá trình tối ưu hóa không?
 Không, sau khi PDF được tối ưu hóa và lưu, các thay đổi sẽ là vĩnh viễn. Bạn nên luôn giữ bản sao lưu của tệp gốc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

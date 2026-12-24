@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Изменение размера страниц PDF с помощью Aspose.PDF Java: руководство разработчика по автоматизированному управлению макетом
 
 ## Введение
@@ -196,11 +191,3 @@ A2: Вы можете изменить размер всех страниц ил
 
 **В3: Как обрабатывать исключения во время обработки PDF-файлов?**
 A3: Используйте блоки try-catch в своем коде, чтобы изящно обрабатывать любые потенциальные ошибки и предоставлять информативные сообщения для устранения неполадок.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

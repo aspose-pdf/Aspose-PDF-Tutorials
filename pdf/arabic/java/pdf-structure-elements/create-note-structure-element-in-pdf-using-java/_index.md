@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عنصر هيكل الملاحظة في PDF باستخدام Java
-
 
 ## مقدمة لإنشاء عنصر هيكل الملاحظة في PDF باستخدام Java
 
@@ -111,11 +104,3 @@ Aspose.PDF لجافا هي مكتبة تجارية بفترة تجريبية م�
 ### هل يمكنني إرفاق الملفات بالملاحظة؟
 
 نعم، يمكنك إرفاق ملفات بالملاحظة، مما يوفر موارد أو مراجع إضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

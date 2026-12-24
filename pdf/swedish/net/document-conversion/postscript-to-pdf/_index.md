@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Postscript till PDF
 
 ## Introduktion
@@ -124,11 +118,3 @@ Du kan få support genom att besöka Aspose-forumet [här](https://forum.aspose.
 
 ### Finns det en tillfällig licens tillgänglig?
 Ja, du kan begära en tillfällig licens för Aspose.PDF [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

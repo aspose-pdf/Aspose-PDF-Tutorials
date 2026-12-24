@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dateien an PDF-Dokumente anhängen
-
 
 ## Einführung in Aspose.PDF für Java
 
@@ -102,11 +95,3 @@ Ja, Aspose.PDF für Java ist mit verschiedenen Java-Versionen kompatibel. Inform
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.PDF für Java?
 
 Eine umfassende Dokumentation und weitere Ressourcen zu Aspose.PDF für Java finden Sie unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

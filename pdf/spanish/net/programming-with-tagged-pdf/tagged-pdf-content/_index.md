@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contenido PDF etiquetado
 
 ## Introducción
@@ -136,11 +130,3 @@ Puede descargar la biblioteca desde [Enlace de descarga](https://releases.aspose
 
 ### ¿Cómo puedo obtener soporte para Aspose.PDF?
 Para cualquier consulta o problema de soporte, diríjase a [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

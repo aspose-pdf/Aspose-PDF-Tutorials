@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Een PDF-boekje maken met Aspose.PDF .NET: Pagina-indeling onder de knie krijgen
 
 ## Invoering
@@ -185,11 +178,3 @@ Als u de mogelijkheden van Aspose.PDF verder wilt verkennen, kunt u overwegen om
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Veel plezier met coderen en we hopen dat deze gids u helpt bij het stroomlijnen van het maken van PDF-boekjes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

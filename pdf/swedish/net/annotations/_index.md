@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med annoteringar
 
 En omfattande samling handledningar som visar hur man arbetar med annoteringar i PDF-dokument med Aspose.PDF för .NET. Den tillhandahåller ett brett utbud av kodavsnitt som demonstrerar hur man skapar och manipulerar olika typer av annoteringar, såsom text, linje, cirkel, rektangel, polygon, hyperlänk och många fler. Varje exempel innehåller den kompletta C#-koden tillsammans med en detaljerad förklaring av kodens funktionalitet och förväntad utdata. Det är en utmärkt resurs för .NET-utvecklare som vill lära sig att arbeta med annoteringar i PDF-dokument med Aspose.PDF.
@@ -35,11 +29,3 @@ En omfattande samling handledningar som visar hur man arbetar med annoteringar i
 | [Ange formatering för fri textannotering](./setfreetextannotationformatting/) | Lär dig hur du ställer in formatering för fritextanteckningar i PDF-dokument med Aspose.PDF för .NET med den här steg-för-steg-guiden. |  
 | [Stryk ut ord](./strikeoutwords/) | Lär dig hur du stryker över ord i en PDF med Aspose.PDF för .NET med den här omfattande steg-för-steg-guiden. Förbättra dina dokumentredigeringsfärdigheter. |  
 | [Uppdatera fritext PDF-annotering](./updatefreetextannotation/) Lär dig hur du uppdaterar fritextanteckningar i PDF-dokument med Aspose.PDF för .NET med den här steg-för-steg-guiden. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

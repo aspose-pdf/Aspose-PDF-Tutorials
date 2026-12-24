@@ -7,12 +7,6 @@ weight: 40
 url: /net/document-conversion/get-svg-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get SVG Dimensions
 
 ## Introduction
@@ -121,11 +115,3 @@ You can get support from the [Aspose forum](https://forum.aspose.com/c/pdf/10).
 
 ### How do I get a temporary license for Aspose.PDF?
 You can request a [temporary license](https://purchase.aspose.com/temporary-license/) from the Aspose website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

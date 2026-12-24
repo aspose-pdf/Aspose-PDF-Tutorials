@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine a manipulação de texto em PDF com Aspose.PDF para .NET: gire e personalize texto em PDFs
 
 ## Introdução
@@ -201,12 +194,3 @@ A: Verifique novamente o seu `Position` coordenadas e garantir que elas estejam 
 
 ## Recursos
 - **Documentação**: [Documentação do Aspose.PDF para .NET](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

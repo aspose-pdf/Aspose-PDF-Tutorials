@@ -32,10 +32,6 @@ title: 如何使用 C# 在 PDF 中建立空的圖形狀態
 url: /zh-hant/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中使用 C# 建立空白圖形狀態
 
 如果您需要在 PDF 中 **建立空的圖形狀態**，本指南會向您展示如何使用 C# 和 Aspose.Pdf 完成此操作。您將看到一個完整、可執行的範例，該範例會在頁面的 ExtGState 字典中新增一個條目，而不會影響現有內容。
@@ -238,8 +234,3 @@ class Program
 - [如何使用 Aspose.PDF for .NET 在 PDF 中建立虛線&#58; 步驟指南](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [如何使用 Aspose.PDF .NET 移除 PDF 中的圖形&#58; 完整指南](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [如何使用 Aspose.PDF for .NET 在 PDF 中建立與填充矩形&#58; 步驟指南](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

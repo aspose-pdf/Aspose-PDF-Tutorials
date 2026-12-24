@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF إلى PPT
 
 ## مقدمة
@@ -115,11 +109,3 @@ doc.Save(dataDir + "PDFToPPT_out.pptx", pptx_save);
 
 ### أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك العثور على وثائق شاملة حول Aspose.PDF لـ .NET [هنا](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

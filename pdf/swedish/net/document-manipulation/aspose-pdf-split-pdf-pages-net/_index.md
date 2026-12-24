@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dela PDF-sidor i separata filer med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -144,11 +137,3 @@ Utforska vidare genom att integrera den här funktionen i större applikationer 
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med dessa resurser är du väl rustad att vidare utforska och implementera Aspose.PDFs robusta funktioner i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

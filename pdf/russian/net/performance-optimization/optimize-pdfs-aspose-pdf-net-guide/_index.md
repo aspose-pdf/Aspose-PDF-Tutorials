@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как оптимизировать PDF-документы для Интернета с помощью Aspose.PDF .NET: подробное руководство
 
 ## Введение
@@ -125,12 +118,3 @@ pdfDocument.Save(outputPath);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить навыки оптимизации PDF с помощью Aspose.PDF для .NET. Удачной оптимизации!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

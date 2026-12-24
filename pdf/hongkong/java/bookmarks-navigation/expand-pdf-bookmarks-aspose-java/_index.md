@@ -43,11 +43,6 @@ url: /zh-hant/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 展開 PDF 書籤
 
 如果你曾經打開過大型 PDF，必須手動點擊大綱窗格，你就會知道這有多令人沮喪。在本 **Aspose PDF Java tutorial** 中，我們將向你展示如何自動**展開書籤**，讓讀者在檔案打開的瞬間即可看到完整的目錄。你將學會載入 PDF、設定檢視器的頁面模式、展開每個大綱項目，並儲存結果——只需幾行 Java 程式碼。
@@ -194,12 +189,3 @@ A5: 當然。請從 [Aspose Purchase page](https://purchase.aspose.com/buy) 取�
 - [如何使用 Aspose.PDF for Java 建立 PDF 書籤並管理導覽](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [如何使用 Aspose.PDF for Java 更新 PDF 書籤：逐步指南](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [使用 Aspose.PDF 取得 PDF 書籤（Java） – 完整指南](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 이미지가 포함된 태그가 지정된 PDF를 만드는 방법
 
 ## 소개
@@ -154,12 +147,3 @@ document.Save(outputDir + "PDFwithTaggedImage.pdf");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따르면 모든 사용자를 위한 접근성 높은 PDF 문서를 자신 있게 제작하여 포용성을 확보하고 접근성 표준을 준수할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

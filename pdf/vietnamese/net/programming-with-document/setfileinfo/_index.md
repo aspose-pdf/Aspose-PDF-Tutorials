@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập thông tin tập tin trong tập tin PDF
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Bạn có thể mua giấy phép cho Aspose.PDF thông qua [trang mua hàng](htt
 
 ### Tôi phải làm sao nếu cần hỗ trợ?
 Nếu bạn có bất kỳ câu hỏi hoặc cần hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

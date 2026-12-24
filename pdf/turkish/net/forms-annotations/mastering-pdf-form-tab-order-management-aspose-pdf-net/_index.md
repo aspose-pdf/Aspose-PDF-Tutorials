@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile PDF Form Sekme Sırasını Optimize Edin
 
 ## giriiş
@@ -196,11 +189,3 @@ PDF yönetim becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu �
 
 4. **Aspose.PDF'i kullanmak ücretsiz mi?**
    Ücretsiz deneme sürümü mevcut olsa da, tam işlevsellik için bir lisans satın alınması veya geçici bir lisans edinilmesi gerekir. [Aspose'un sitesi](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

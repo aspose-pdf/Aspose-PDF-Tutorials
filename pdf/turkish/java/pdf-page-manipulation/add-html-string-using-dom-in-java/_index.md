@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da DOM kullanarak HTML Dizesi Ekleme
-
 
 # giriiş
 Bu eğitimde, Aspose.PDF for Java kütüphanesini kullanarak PDF belgelerine HTML dizelerinin nasıl ekleneceğini inceleyeceğiz. Aspose.PDF, Java uygulamalarında PDF dosyalarıyla çalışmak için güçlü bir araçtır. PDF'e HTML içeriği eklemek, PDF belgenize dinamik veya biçimlendirilmiş metin eklemek istediğiniz senaryolarda faydalı olabilir. Kod örnekleriyle süreci adım adım anlatacağız, o halde başlayalım.
@@ -89,11 +82,3 @@ Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa, lütfen
 
 ### PDF'e HTML içeriğinin yanında görsel de ekleyebilir miyim?
    Evet, HTML içeriğine görseller ekleyebilirsiniz ve Aspose.PDF bunları PDF belgesinde gösterecektir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

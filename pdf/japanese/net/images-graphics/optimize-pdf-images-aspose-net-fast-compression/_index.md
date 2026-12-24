@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET による PDF 画像の高速縮小: 総合ガイド
 ## 導入
 読み込みに時間がかかりすぎたり、ストレージ容量を大量に消費したりする、肥大化したPDFファイルにお困りではありませんか？このガイドでは、画像サイズを効率的に縮小することでPDF管理を効率化するように設計されたライブラリ、Aspose.PDF for .NETのパワーをご紹介します。高速圧縮技術により、高画質の画像を維持しながらファイルサイズを大幅に削減できます。
@@ -120,11 +113,3 @@ PDF を最適化するときは、スムーズなパフォーマンスを確保�
 - **購入**フルアクセスのライセンスを購入する [ここ](https://purchase。aspose.com/buy).
 - **無料トライアル**一時ライセンスから始める [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加して助けを得る [Asposeフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

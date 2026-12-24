@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة النصوص والصور إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 في العصر الرقمي، يُعد إنشاء مستندات PDF ديناميكية وجذابة بصريًا أمرًا بالغ الأهمية في مختلف القطاعات. سواءً كان الأمر يتعلق بالوثائق القانونية أو الكتيبات التسويقية، غالبًا ما يحتاج المطورون إلى إضافة أجزاء نصية وصور مضمنة برمجيًا باستخدام لغة C#. مع Aspose.PDF لـ .NET، يمكنك تحقيق ذلك بدقة وسهولة.
@@ -185,11 +178,3 @@ doc.Save(Path.Combine(outputDir, "InlineTextAfterImage_out.pdf"));
 - **منتدى الدعم**: [احصل على المساعدة](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذه الموارد ومعرفتك الجديدة، ستكون جاهزًا تمامًا لتحسين قدراتك في التعامل مع ملفات PDF في تطبيقات .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنسيق HTML إلى PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 ## مقدمة
 هل ترغب في تحويل نص HTML إلى مستندات PDF بتنسيق احترافي باستخدام C#؟ يواجه العديد من المطورين صعوبة في الحفاظ على تنسيق متناسق أثناء عملية التحويل. يقدم هذا الدليل ميزة Aspose.PDF القوية لـ .NET، والتي تُبسط تنسيق محتوى HTML في ملفات PDF.
@@ -121,11 +114,3 @@ document.Dispose();
 - **نسخة تجريبية مجانية:** [البدء](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** انضم إلى المجتمع في [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) للاستفسارات أو المشكلات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

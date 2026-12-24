@@ -66,10 +66,6 @@ title: Aspose PDF에서 ICC 설정 방법 – 완전 C# 가이드
 url: /ko/net/pdfa-compliance/how-to-set-icc-in-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF에서 icc 설정 방법 – 완전한 C# 가이드
 
 PDF를 Aspose PDF로 변환할 때 **icc를 설정하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 인쇄‑준비 색상 표준을 만족하는 PDF/X‑1A 파일이 필요할 때, 누락된 ICC 프로파일 때문에 난관에 봉착합니다.  
@@ -254,8 +250,3 @@ Happy coding, and may your PDFs always print perfectly!
 - [Aspose.PDF 라이선스를 .NET에서 임베디드 리소스로 설정하는 방법](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
 - [Aspose.PDF for .NET을 사용해 PDF 변환 진행 상황을 추적하는 단계별 가이드](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
 - [Aspose.PDF로 PDF에 XMP 메타데이터 설정하기](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

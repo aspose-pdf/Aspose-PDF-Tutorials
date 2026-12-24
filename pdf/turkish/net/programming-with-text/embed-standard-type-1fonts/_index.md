@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Standart Tip 1 Yazı Tiplerini Göm
 
 ## giriiş
@@ -133,11 +127,3 @@ Evet! Aspose.PDF, Standart Tip 1'in yanı sıra çeşitli yazı tiplerinin göm�
 
 ###5. Sorunlarla karşılaşırsam nereden destek alabilirim?
 Aspose ürünlerine yönelik desteğe şu adresten ulaşabilirsiniz: [destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 將 PDF 頁面旋轉為橫向：綜合指南
 
 ## 介紹
@@ -158,11 +153,3 @@ double newWidth = r.getWidth() * (r.getHeight() / r.getWidth());
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/pdf/10)
 
 我們希望本指南能夠幫助您開始使用 Aspose.PDF for Java。如果您有任何疑問，請隨時透過上面列出的支援管道與我們聯繫。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

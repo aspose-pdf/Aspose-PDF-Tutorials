@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.PDF Kullanarak PDF'lere Nasıl Eklenir
 
 ## giriiş
@@ -158,11 +151,3 @@ Neyin yanlış gittiğine dair ipuçları için hata mesajı ayrıntılarını k
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kapsamlı kılavuzu takip ederek, artık Aspose.PDF for .NET kullanarak PDF dosyalarını etkili bir şekilde eklemek için gereken bilgi ve becerilere sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

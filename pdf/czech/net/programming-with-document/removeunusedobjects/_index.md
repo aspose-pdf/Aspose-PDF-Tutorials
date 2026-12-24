@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění nepoužívaných objektů v souboru PDF
 
 ## Zavedení
@@ -120,11 +114,3 @@ Jakmile uložíte optimalizovaný PDF soubor, nelze změny vrátit zpět, pokud 
 
 ### Je k používání Aspose.PDF pro .NET vyžadována licence?
 Ano, Aspose.PDF pro .NET vyžaduje licenci k odemčení všech funkcí. Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) nebo si zakoupit plnou licenci [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

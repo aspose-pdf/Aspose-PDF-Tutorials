@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 양식 필드 이동
 
 ## 소개
@@ -122,11 +116,3 @@ Aspose.PDF for .NET을 사용하여 PDF 내에서 양식 필드를 이동하는 
 
 ### 여러 개의 양식 필드를 한 번에 이동할 수 있나요?
 예, 각 양식 필드에 액세스하여 수정하면 됩니다. `Rect` 속성을 사용하면 여러 필드를 동시에 이동할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

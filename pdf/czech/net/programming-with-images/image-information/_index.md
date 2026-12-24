@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informace o obrázku v souboru PDF
 
 ## Zavedení
@@ -150,7 +144,6 @@ Zde ověřujeme, zda je operátor zodpovědný za vykreslení obrázku. Pokud an
 
 Gratulujeme! Právě jste vytvořili funkční příklad, jak extrahovat obrazové informace ze souboru PDF pomocí Aspose.PDF pro .NET. Tato funkce může být neuvěřitelně užitečná pro vývojáře, kteří potřebují analyzovat nebo manipulovat s dokumenty PDF pro různé aplikace, jako je vytváření reportů, extrakce dat nebo dokonce vlastní prohlížeče PDF. 
 
-
 ## Často kladené otázky
 
 ### Co je knihovna Aspose.PDF?
@@ -167,11 +160,3 @@ Ano, produkty Aspose můžete používat komerčně. Pro licencování navštivt
 
 ### Jak získám podporu pro Aspose?
 Můžete se připojit k fóru podpory [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

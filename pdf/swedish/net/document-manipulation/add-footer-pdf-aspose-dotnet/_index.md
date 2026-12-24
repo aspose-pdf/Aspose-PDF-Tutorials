@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en sidfot på varje sida i ett PDF-dokument med Aspose.PDF för .NET
 
 ## Introduktion
@@ -187,11 +180,3 @@ A: Absolut. Aspose.PDF kan integreras med olika system för förbättrade arbets
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra din användning av Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

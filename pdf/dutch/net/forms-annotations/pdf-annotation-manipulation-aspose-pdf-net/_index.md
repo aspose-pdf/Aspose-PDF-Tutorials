@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënte PDF-annotatiemanipulatie in .NET met de Aspose.PDF-bibliotheek
 
 ## Invoering
@@ -194,12 +187,3 @@ In deze tutorial hebben we besproken hoe je PDF-annotaties kunt bewerken met Asp
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie downloaden](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

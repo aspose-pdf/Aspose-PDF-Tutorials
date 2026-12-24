@@ -69,12 +69,6 @@ url: /zh-hant/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose PDF Java 授權驗證 PDF – 逐步指南
 
 ## 介紹
@@ -230,17 +224,8 @@ A: 是的，有效的 **Aspose PDF Java license** 會移除評估限制，並提
 **測試環境:** Aspose.PDF for Java 25.3  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PDF for Java 建立無障礙標記 PDF：逐步指南](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 匯出 PDF 為 XML：完整指南](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [使用 Aspose.PDF for Java 將 PDF 轉換為 XML：逐步指南](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

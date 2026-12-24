@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の画像を識別する
 
 ## 導入
@@ -155,11 +149,3 @@ Aspose.PDF for .NETはNuGet経由でインストールするか、以下のサ�
 
 ### Aspose.PDF を使用して画像を抽出し、別の形式に変換できますか?  
 はい、画像を抽出して、PNG、JPEG などのさまざまな形式で保存できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

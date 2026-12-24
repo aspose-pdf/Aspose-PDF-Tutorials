@@ -40,10 +40,6 @@ title: Zapisz PDF bez obrazów – konwertuj PDF na HTML za pomocą Aspose
 url: /pl/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PDF bez obrazów – Konwertuj PDF do HTML przy użyciu Aspose
 
 Zastanawiałeś się kiedyś, jak **zapisz PDF bez obrazów**, gdy potrzebujesz wersji HTML dla lekkiej strony internetowej? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy osadzone w PDF‑ie zdjęcia zwiększają rozmiar wyjścia, szczególnie w witrynach mobilnych.  
@@ -245,8 +241,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

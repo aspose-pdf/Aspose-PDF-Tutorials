@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET FreeText-Anmerkungen zu PDFs hinzu
 
 ## Einführung
@@ -196,12 +189,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Schritte noch heute in Ihrem P
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Community-Unterstützung](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

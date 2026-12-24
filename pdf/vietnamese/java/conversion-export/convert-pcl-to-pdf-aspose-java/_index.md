@@ -56,11 +56,6 @@ url: /vi/java/conversion-export/convert-pcl-to-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Chuyển Đổi PCL sang PDF Sử Dụng Aspose.PDF cho Java: Hướng Dẫn Từng Bước
 
 ## Giới thiệu
@@ -222,11 +217,3 @@ A5: Tài liệu API chi tiết có sẵn trên [Aspose website](https://referenc
 - [Chuyển đổi PDF sang Excel trong Java bằng Aspose.PDF: Hướng Dẫn Toàn Diện cho Nhà Phát Triển](/pdf/java/conversion-export/convert-pdf-to-excel-aspose-pdf-java/)
 - [Chuyển đổi PDF sang JPEG bằng Aspose.PDF cho Java: Hướng Dẫn Từng Bước](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
 - [Các Bài Hướng Dẫn Chuyển Đổi và Xuất PDF với Aspose.PDF Java](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

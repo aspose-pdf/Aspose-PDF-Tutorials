@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Applying a Metered License and Retrieving PDF Page Counts
 
 ## Introduction
@@ -186,11 +179,3 @@ Ready to implement these solutions? Start experimenting and see how you can stre
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 This tutorial aims to provide a comprehensive guide for developers looking to leverage Aspose.PDF's capabilities in their .NET applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

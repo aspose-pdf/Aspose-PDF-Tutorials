@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 파일에 이미지 스탬프 추가
-
 
 ## Java를 사용하여 PDF 파일에 이미지 스탬프 추가하기 소개
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java는 PNG, JPEG, GIF, BMP 등 다양한 이미지 형식을 지
 ### Java용 Aspose.PDF에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF 웹사이트에서 포괄적인 문서와 예제를 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

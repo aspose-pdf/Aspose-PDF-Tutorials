@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snabbkrympande bilder
 
 ## Introduktion
@@ -188,11 +182,3 @@ Ja! Att lägga till det via NuGet gör integrationen enkel, och dokumentationen 
 
 ### Hur kan jag få stöd om jag stöter på problem?
 Vid eventuella frågor eller problem, gå till [Aspose PDF-forum för support](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

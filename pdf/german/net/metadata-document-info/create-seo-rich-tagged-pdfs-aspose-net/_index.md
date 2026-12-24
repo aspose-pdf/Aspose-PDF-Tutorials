@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie SEO-optimierte getaggte PDFs mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 Die Erstellung barrierefreier und gut strukturierter Dokumente ist in der heutigen digitalen Welt entscheidend, insbesondere bei PDF-Dateien. Dieser umfassende Leitfaden führt Sie durch die Erstellung getaggter PDFs mit Aspose.PDF für .NET. Der Schwerpunkt liegt dabei auf der Barrierefreiheit, um das SEO-Potenzial und die plattformübergreifende Benutzerfreundlichkeit Ihres Dokuments zu verbessern.
@@ -199,11 +192,3 @@ Bereit zum Ausprobieren? Setzen Sie das Gelernte um und sehen Sie, wie Ihre PDF-
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesen Ressourcen können Sie Ihr Verständnis vertiefen und Ihre Fähigkeiten beim Erstellen barrierefreier PDF-Dokumente mit Aspose.PDF für .NET weiter verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

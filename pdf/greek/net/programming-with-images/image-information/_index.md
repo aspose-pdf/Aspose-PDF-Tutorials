@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πληροφορίες εικόνας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 Συγχαρητήρια! Μόλις δημιουργήσατε ένα λειτουργικό παράδειγμα για το πώς να εξαγάγετε πληροφορίες εικόνας από ένα αρχείο PDF χρησιμοποιώντας το Aspose.PDF για .NET. Αυτή η δυνατότητα μπορεί να είναι εξαιρετικά χρήσιμη για προγραμματιστές που χρειάζεται να αναλύσουν ή να χειριστούν έγγραφα PDF για διάφορες εφαρμογές, όπως αναφορές, εξαγωγή δεδομένων ή ακόμα και προσαρμοσμένα προγράμματα προβολής PDF. 
 
-
 ## Συχνές ερωτήσεις
 
 ### Τι είναι η βιβλιοθήκη Aspose.PDF;
@@ -167,11 +160,3 @@ else if (opDo != null)
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose;
 Μπορείτε να αποκτήσετε πρόσβαση στο φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

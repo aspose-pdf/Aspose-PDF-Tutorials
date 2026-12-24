@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste tabstops in PDF-bestand
 
 ## Invoering
@@ -169,11 +163,3 @@ Nee, u kunt zoveel tabstops toevoegen als u nodig hebt, afhankelijk van de verei
 
 ### Kan ik de positie van de tabstops aanpassen?  
 Ja, u kunt de exacte pixelpositie voor elke tabstop definiëren, zodat deze bij uw lay-out past.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evidenzia il carattere nel file PDF
 
 ## Introduzione
@@ -167,11 +161,3 @@ Sì, per l'uso commerciale è richiesta una licenza valida, ma è possibile acqu
 
 ### Dove posso trovare ulteriore documentazione?
 Puoi fare riferimento al [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) per informazioni più dettagliate sull'implementazione e sulle funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

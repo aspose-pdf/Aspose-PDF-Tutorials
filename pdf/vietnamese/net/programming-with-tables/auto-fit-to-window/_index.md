@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động phù hợp với cửa sổ
 
 ## Giới thiệu
@@ -166,11 +160,3 @@ Bạn có thể tùy chỉnh thêm kiểu bảng và ô bằng cách sử dụng
 
 ### Có thể xuất bảng này sang các định dạng khác ngoài PDF không?  
 Chắc chắn rồi! Aspose.PDF hỗ trợ xuất sang nhiều định dạng khác nhau như HTML, DOCX, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF'yi EPUB'a Nasıl Dönüştürebilirsiniz: Geliştirici Kılavuzu
 
 ## giriiş
@@ -151,11 +144,3 @@ Denemeye hazır mısınız? Çözümü bugün uygulayın!
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Mutlu dönüşümler! Başka sorularınız varsa, kaynakları keşfetmekten ve topluluk tartışmalarına katılmaktan çekinmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Thêm số Bates vào DOCX và Chuyển đổi sang PDF – Hướng dẫ
 url: /vi/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bates Numbering vào DOCX và Chuyển Đổi sang PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **add bates numbering** vào một bản tóm tắt pháp lý nhưng không chắc cách tự động hoá không? Bạn không phải là người duy nhất. Ở nhiều công ty, quá trình dán tem thủ công lên mỗi trang tốn rất nhiều thời gian, và rủi ro bỏ sót một số có thể gây tốn kém.  
@@ -226,8 +222,3 @@ Mỗi chủ đề này dựa trên cùng các khái niệm cốt lõi — tải 
 Chúng tôi đã hướng dẫn một giải pháp hoàn chỉnh, đầu‑đến‑đầu cho **add bates numbering** vào tệp DOCX, **convert docx to pdf**, và **save document as pdf** với các số trang tùy chỉnh, tuần tự. Mã ngắn gọn, phụ thuộc tối thiểu, và cách tiếp cận đủ linh hoạt cho cả dự án nhỏ của công ty luật và các quy trình doanh nghiệp quy mô lớn.
 
 Hãy thử nghiệm, điều chỉnh tiền tố, thử các định dạng số, và bạn sẽ có một công cụ mạnh mẽ trong bộ công cụ của mình. Nếu gặp vấn đề hoặc có ý tưởng cho tự động hoá thêm, hãy để lại bình luận bên dưới — chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

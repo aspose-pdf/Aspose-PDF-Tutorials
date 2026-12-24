@@ -52,10 +52,6 @@ title: Hämta PDF‑signaturer i C# – Komplett programmeringsguide
 url: /sv/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta PDF‑signaturer i C# – Komplett programmeringsguide
 
 Har du någonsin undrat hur man **hämtar PDF‑signaturer** från ett signerat dokument utan att rycka ur håret? Du är inte ensam. Oavsett om du bygger en efterlevnadsdashboard eller bara behöver granska en mängd PDF‑filer, är förmågan att **läsa pdf digitala signaturer** en praktisk färdighet för alla .NET‑utvecklare.
@@ -307,8 +303,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Kontrollera PDF‑signaturer i C# – Hur man läser signerade PDF‑filer](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mästra Aspose.PDF .NET&#58; Hur man verifierar digitala signaturer i PDF‑filer](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Hur man tar bort PDF‑digitala signaturer med Aspose.PDF .NET | Komplett guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

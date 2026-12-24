@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Jak nastavit a získat úrovně přiblížení PDF pro vylepšenou prezentaci dokumentů
 
 ## Zavedení
@@ -185,11 +180,3 @@ Akce otevření použije zoom při otevření dokumentu. Zoom pro konkrétní st
 - **Stáhnout Aspose.PDF**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/pdf/java/).
 - **Nákup a bezplatná zkušební verze**Začněte se zkušební verzí nebo si zakupte licenci prostřednictvím [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Podpora**Zapojte se do diskusí a získejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

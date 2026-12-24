@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verborgen tekst toevoegen en zoeken in een PDF-bestand
 
 ## Invoering
@@ -167,11 +161,3 @@ U kunt de documentatie raadplegen [hier](https://reference.aspose.com/pdf/net/).
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?  
 Voor ondersteuning kunt u de Aspose-forums bezoeken [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

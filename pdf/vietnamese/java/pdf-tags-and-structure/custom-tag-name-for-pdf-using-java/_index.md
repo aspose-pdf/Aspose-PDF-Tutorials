@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tên thẻ tùy chỉnh cho PDF bằng Java
-
 
 Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình đặt tên thẻ tùy chỉnh cho tài liệu PDF bằng Java với Aspose.PDF for Java. Tên thẻ tùy chỉnh giúp cải thiện khả năng truy cập vào tài liệu PDF của bạn, giúp chúng thân thiện hơn với người khuyết tật.
 
@@ -111,11 +104,3 @@ Bạn có thể sử dụng công cụ kiểm tra khả năng truy cập và tr�
 
 ### 5. Có cách thực hành tốt nhất nào để chọn tên thẻ tùy chỉnh không?
 Chọn tên thẻ mô tả chính xác nội dung và tuân thủ các nguyên tắc về khả năng truy cập để đảm bảo tính nhất quán và rõ ràng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

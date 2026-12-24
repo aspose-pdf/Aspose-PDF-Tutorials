@@ -74,11 +74,6 @@ url: /fr/java/conversion-export/svg-to-pdf-conversion-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Générer un PDF à partir de SVG sans effort avec Aspose.PDF pour Java
 
 ## Introduction
@@ -295,16 +290,7 @@ Feel free to explore these links, experiment with the code, and join the communi
 **Testé avec :** Aspose.PDF for Java 25.3  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment convertir XSL-FO en PDF avec Aspose.PDF pour Java : guide étape par étape](/pdf/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/)
 - [Convertir PDF en JPEG avec Aspose.PDF pour Java : guide étape par étape](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

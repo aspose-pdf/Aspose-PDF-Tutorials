@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 停用 PDF 中的檔案壓縮：逐步指南
 
 ## 介紹
@@ -136,11 +131,3 @@ pdfDocument.save(outputDir + "outputNoCompression.pdf");
 - **免費試用：** [取得免費試用版](https://releases.aspose.com/pdf/java/)
 - **臨時執照：** [在此申請](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

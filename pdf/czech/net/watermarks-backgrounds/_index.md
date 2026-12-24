@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro vodoznaky a pozadí v PDF pro Aspose.PDF .NET
 
 Zvládněte branding a ochranu dokumentů s našimi tutoriály o vodoznakech a pozadích Aspose.PDF pro vývojáře .NET. Tyto praktické průvodce ukazují, jak přidávat textové a obrazové vodoznaky, implementovat vlastní pozadí, aplikovat prvky dekorace stránek a ovládat průhlednost a umístění. Každý tutoriál obsahuje funkční příklady kódu C#, které ukazují, jak vylepšit vaše dokumenty PDF profesionálně vypadajícími vodoznaky a pozadími, které označují stav dokumentu, vlastnictví nebo důvěrnost a zároveň zachovávají čitelnost.
@@ -54,11 +48,3 @@ Naučte se, jak snadno extrahovat vodoznaky ze souborů PDF pomocí Aspose.PDF p
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

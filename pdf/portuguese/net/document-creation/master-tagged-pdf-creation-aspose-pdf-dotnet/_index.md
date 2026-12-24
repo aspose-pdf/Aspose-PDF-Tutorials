@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação de PDF com tags Master com Aspose.PDF para .NET
 
 ## Introdução
@@ -189,11 +182,3 @@ Para otimizar o desempenho ao trabalhar com Aspose.PDF:
 - **Otimizar tamanhos de imagem**: Use imagens de tamanho apropriado para reduzir o tempo de carregamento e o tamanho dos arquivos.
 ## Conclusão
 Criar PDFs marcados usando o Aspose.PDF para .NET é simples com a orientação certa. Definindo as propriedades do documento, adicionando links e incorporando imagens, você pode criar documentos acessíveis e otimizados para SEO. Continue explorando os recursos do Aspose.PDF aprofundando-se em sua documentação abrangente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替換 PDF 檔案中的字體
 
 ## 介紹
@@ -144,11 +138,3 @@ catch (Exception ex)
 
 ### 如果我遇到問題，如何獲得協助？
 您可以查看 [支援論壇](https://forum.aspose.com/c/pdf/10) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

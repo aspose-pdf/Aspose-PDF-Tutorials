@@ -32,10 +32,6 @@ title: C#에서 사용자 정의 디지털 서명으로 서명된 PDF 저장
 url: /ko/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 디지털 서명으로 서명된 PDF 저장하기
 
 프로그램matically **save signed PDF** 파일을 저장해야 한다면, 이 가이드는 완전한 솔루션을 제공합니다. Aspose.PDF를 사용하여 디지털 서명 PDF를 추가하고, 자체 개인키 로직을 주입하며, 최종 문서를 디스크에 기록하는 방법을 배울 수 있습니다.
@@ -209,8 +205,3 @@ PDF를 안전하게 보호할 준비가 되셨나요? 코드를 구현하고 자
 - [C#를 사용한 PDF 서명 검증 방법 – 완전한 Aspose 가이드](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Aspose.PDF .NET을 이용한 PDF 서명 정보 추출 – 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [C#에서 디지털 서명 PDF 검증 – 완전한 Aspose-Pdf 가이드](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

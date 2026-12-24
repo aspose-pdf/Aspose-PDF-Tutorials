@@ -7,12 +7,6 @@ weight: 150
 url: /net/programming-with-tagged-pdf/structure-elements-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Structure Elements Properties In PDF File
 
 ## Introduction
@@ -172,11 +166,3 @@ Yes! You can ask your questions on the [Aspose support forum](https://forum.aspo
 
 ### How can I learn more about working with Aspose.PDF?
 Check out the [documentation](https://reference.aspose.com/pdf/net/) for in-depth guidance and additional features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Vytvořte PDF dokument v C# pomocí Aspose.Pdf
 url: /cs/net/document-creation/create-pdf-document-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu v C# s Aspose.Pdf
 
 Pokud potřebujete **vytvořit PDF dokument** programově, tento návod vám ukáže přesně jak. Pomocí Aspose.Pdf pro .NET můžete přidat prázdnou stránku PDF, vložit odstavec do PDF a umístit text v PDF s pixel‑přesnou přesností — vše během několika řádků C# kódu.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření PDF dokumentu s Aspose.PDF – Přidání stránky, tvaru a uložení](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET&#58; Komplexní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

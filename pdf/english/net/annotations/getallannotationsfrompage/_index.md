@@ -7,12 +7,6 @@ weight: 70
 url: /net/annotations/getallannotationsfrompage/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get All Annotations From Page
 
 ## Introduction
@@ -98,11 +92,3 @@ Yes, you can try Aspose.PDF for free by downloading a trial version from [here](
 
 ### Where can I find support for Aspose.PDF?
 You can find support and ask questions on the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

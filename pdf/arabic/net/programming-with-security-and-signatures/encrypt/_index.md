@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير ملف PDF
 
 ## مقدمة
@@ -120,11 +114,3 @@ Aspose.PDF for .NET عبارة عن مكتبة قوية تسمح للمطوري�
 
 ### أين يمكنني العثور على مزيد من المساعدة أو الدعم؟
 لأي استفسار أو دعم، لا تتردد في زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

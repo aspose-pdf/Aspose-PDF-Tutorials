@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 페이지를 별도의 파일로 분할: 포괄적인 가이드
 
 ## 소개
@@ -144,11 +137,3 @@ foreach (Page pdfPage in pdfDocument.Pages)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 리소스를 활용하면 프로젝트에서 Aspose.PDF의 강력한 기능을 더욱 탐색하고 구현하는 데 큰 도움이 될 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Jendela Dokumen
 
 # Perkenalan
 
 Apakah Anda bekerja dengan PDF dan ingin lebih mengontrol tampilannya saat dibuka? Baik itu menyembunyikan bilah menu atau mengubah ukuran jendela agar sesuai dengan halaman pertama, Aspose.PDF for .NET memberi Anda semua alat yang Anda butuhkan untuk menyesuaikan perilaku PDF saat dibuka di penampil. Dalam tutorial ini, kami akan menguraikan cara mengambil dan memanipulasi pengaturan jendela dokumen di Aspose.PDF for .NET.
-
 
 # Prasyarat
 
@@ -184,11 +177,3 @@ Tentu saja, Anda dapat menyembunyikan bilah gulir dengan mengatur `HideWindowUI`
 
 ### Bisakah saya memusatkan jendela dokumen saat dibuka?
 Ya, Anda dapat mengontrolnya dengan mengatur `CenterWindow` milik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

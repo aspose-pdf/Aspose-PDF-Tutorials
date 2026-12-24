@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إزالة التوقيعات الرقمية من ملفات PDF باستخدام Aspose.PDF .NET | دليل شامل
 
 ## مقدمة
@@ -196,11 +189,3 @@ pdfSignMany.Save(dataDir + "/MultipleUnSigned.pdf");
 ## موارد
 - **التوثيق**: [توثيق Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **تحميل**: [تنزيلات Aspose.PDF](https://products.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,11 +47,6 @@ url: /id/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara menandatangani pdf dengan tanda tangan digital Aspose.PDF untuk Java
 
 Di panduan ini Anda akan menemukan **cara menandatangani pdf** secara programatis menggunakan Aspose.PDF untuk Java. Baik Anda perlu melindungi kontrak, faktur, atau dokumen rahasia apa pun, tanda tangan digital menjamin keaslian dan integritas. Tutorial di bawah ini memandu Anda melalui pembuatan tanda tangan, menyesuaikan tampilannya, memverifikasi tanda tangan, menambahkan timestamp, dan memvalidasi PDF yang ditandatangani—semua dengan contoh kode Java yang jelas.
@@ -142,12 +137,3 @@ A: Ya, perpustakaan dapat menyematkan informasi pencabutan dan timestamp untuk m
 - [Buat dan Tanda Tangani PDF dengan Aspose.PDF untuk Java: Panduan Lengkap Tanda Tangan Digital di Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Cara Menerapkan Tanda Tangan Digital PDF Kustom Menggunakan Aspose.PDF untuk Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [Sembunyikan Lokasi Tanda Tangan dalam PDF dengan Java menggunakan Aspose.PDF](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disegno della linea
 
 ## Introduzione
@@ -155,11 +149,3 @@ Sì, puoi aggiungere testo creando `TextFragment` oggetti e posizionarli nel `Pa
 
 ### Cosa succede se voglio aggiungere righe a un PDF esistente invece di crearne uno nuovo?
 È possibile caricare un PDF esistente utilizzando `Document` e quindi utilizzare metodi simili per aggiungere righe alle pagine esistenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

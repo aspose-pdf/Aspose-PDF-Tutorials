@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -181,11 +175,3 @@ pdfDocument.Save(dataDir);
 
 ### Επιτρέπει το Aspose.PDF την μαζική προσθήκη εικόνων σε πολλές σελίδες;  
 Ναι, μπορείτε να κάνετε επανάληψη στις σελίδες ενός εγγράφου και να προσθέσετε εικόνες σε πολλές σελίδες χρησιμοποιώντας την ίδια προσέγγιση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

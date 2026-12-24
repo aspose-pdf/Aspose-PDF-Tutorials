@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢索附件資訊
-
 
 ## 介紹
 
@@ -89,11 +82,3 @@ Aspose.PDF for Java 支援多種附件格式，包括 PDF、影像、文件等�
 ### 如何為 PDF 新增附件？
 
 您可以使用 `AttachmentCollection.add()` 方法。只需提供附件的名稱、描述和內容，它就會被添加到文件中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

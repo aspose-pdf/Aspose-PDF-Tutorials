@@ -69,11 +69,6 @@ url: /th/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีแปลง PDF เป็น HTML ใน Java ด้วย Aspose.PDF: ยกเว้นฟอนต์เฉพาะ
 
 ## บทนำ
@@ -280,17 +275,8 @@ A: เยี่ยมชมพอร์ทัลเอกสารของ Aspo
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีแปลง PDF เป็น HTML พร้อมทรัพยากรฝังด้วย Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-java/)
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF for Java: คู่มือฉบับสมบูรณ์](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [แปลง PDF เป็น JPEG ด้วย Aspose.PDF for Java: คู่มือขั้นตอนต่อขั้นตอน](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

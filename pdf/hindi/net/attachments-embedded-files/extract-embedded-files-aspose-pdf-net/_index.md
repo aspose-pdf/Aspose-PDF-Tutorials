@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF से एम्बेडेड फ़ाइलें कैसे खोलें और निकालें
 
 ## परिचय
@@ -182,12 +175,3 @@ A5: हां, यह मोटे तौर पर संगत है, ले�
 - **सहयता मंच:** [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 आज ही .NET के लिए Aspose.PDF के साथ अपनी यात्रा शुरू करें और अपने दस्तावेज़ प्रबंधन प्रक्रियाओं को सुव्यवस्थित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

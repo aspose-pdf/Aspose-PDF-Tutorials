@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 書籤
-
 
 在 PDF 文件操作領域，書籤是增強導覽和使用者體驗的寶貴功能。透過 Aspose.PDF for Java，我們的教學課程將指導您製作互動式 PDF 書籤，讓您的文件不僅資訊豐富，而且易於存取。在這些教程中，您將獲得建立書籤、定義其層次結構以及將其連結到 PDF 中的特定內容的實務經驗。
 
@@ -40,11 +33,3 @@
 在本綜合指南中了解如何使用 Aspose.PDF for Java 有效地檢索 PDF 書籤。
 ### [更新 PDF 中的書籤](./update-bookmarks-pdfs/)
 了解如何使用 Aspose.PDF for Java 有效更新 PDF 書籤。我們的逐步指南簡化了這個過程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

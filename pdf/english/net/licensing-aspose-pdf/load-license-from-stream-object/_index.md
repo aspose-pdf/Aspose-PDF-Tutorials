@@ -7,12 +7,6 @@ weight: 30
 url: /net/licensing-aspose-pdf/load-license-from-stream-object/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load License From Stream Object
 
 ## Introduction
@@ -128,11 +122,3 @@ A valid license is typically version-independent, but it’s always a good idea 
 
 ### How can I check if the license was applied successfully?  
 You can usually tell if the license was applied successfully by looking for the absence of watermarks in your output documents. Additionally, the `SetLicense` method does not throw an exception if successful.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

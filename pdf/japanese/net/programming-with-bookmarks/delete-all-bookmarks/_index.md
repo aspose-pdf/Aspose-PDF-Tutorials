@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のすべてのブックマークを削除する
 
 ## 導入
@@ -114,11 +108,3 @@ PDF ファイルが破損していないこと、およびそれを変更する�
 
 ### Aspose.PDF に関する詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントは以下でご覧いただけます。 [Aspose ウェブサイト](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

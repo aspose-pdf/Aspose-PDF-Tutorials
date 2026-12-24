@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interactieve PDF's met schermannotaties in .NET met behulp van Aspose.PDF
 ## Invoering
 Transformeer uw statische PDF-documenten in dynamische ervaringen door multimediacontent zoals video's of audio in te sluiten via schermannotaties. Deze uitgebreide tutorial laat u zien hoe u schermannotaties implementeert in .NET met behulp van de krachtige Aspose.PDF-bibliotheek.
@@ -143,11 +136,3 @@ Zorg ervoor dat de bestandspaden correct en toegankelijk zijn. De prestaties kun
 - [Gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วยระบบความปลอดภัยและลายเซ็น
 
 บทช่วยสอนการเขียนโปรแกรมด้วยความปลอดภัยและลายเซ็นจะแนะนำคุณเกี่ยวกับคุณลักษณะด้านความปลอดภัยและลายเซ็นสำหรับเอกสาร PDF คุณจะได้เรียนรู้วิธีปกป้องไฟล์ PDF ของคุณด้วยรหัสผ่าน เพิ่มลายเซ็นดิจิทัล และตรวจสอบความสมบูรณ์ของเอกสารที่ลงนาม
@@ -21,9 +15,6 @@
 ## บทช่วยสอน
 | ชื่อเรื่อง | คำอธิบาย |
 - 
-
-{{< tutorial-card link="./encrypt-pdf/" title="เข้ารหัส PDF ด้วยรหัสผ่านผู้ใช้และเจ้าของโดยใช้ Aspose.PDF for .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
-{{< tutorial-card link="./validate-pdf-signature-in-c-complete-aspose-pdf-guide/" title="ตรวจสอบลายเซ็น PDF ด้วย C# – คู่มือ Aspose.Pdf ฉบับสมบูรณ์" imgSrc="./validate-pdf-signature-in-c-complete-aspose-pdf-guide/images/thumb.png" >}}
 
 - [เปลี่ยนรหัสผ่านในไฟล์ PDF](./change-password/) | เรียนรู้วิธีเปลี่ยนรหัสผ่าน PDF ได้อย่างง่ายดายโดยใช้ Aspose.PDF สำหรับ .NET คำแนะนำทีละขั้นตอนของเราจะพาคุณผ่านขั้นตอนต่างๆ อย่างปลอดภัย -  
 | [ถอดรหัสไฟล์ PDF](./decrypt/) | เรียนรู้วิธีถอดรหัสไฟล์ PDF อย่างปลอดภัยโดยใช้ Aspose.PDF สำหรับ .NET รับคำแนะนำทีละขั้นตอนเพื่อพัฒนาทักษะการจัดการเอกสารของคุณ -  
@@ -79,11 +70,3 @@
 | [วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF – คู่มือครบถ้วน](./how-to-verify-pdf-signatures-with-aspose-pdf-complete-guide/) | เรียนรู้วิธีตรวจสอบลายเซ็น PDF อย่างละเอียดด้วย Aspose.PDF สำหรับ .NET พร้อมขั้นตอนครบถ้วนเพื่อความมั่นใจในความถูกต้องของเเ� 
 | [ตรวจสอบลายเซ็นดิจิทัล PDF ด้วย C# – คู่มือเต็ม](./verify-pdf-digital-signature-in-c-complete-guide/) | เรียนรู้วิธีตรวจสอบลายเซ็นดิจิทัลของไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET ผ่านขั้นตอนที่ชัดเจนและละเอียด |  
 | [โหลดเอกสาร PDF ด้วย C# – คู่มือฉบับสมบูรณ์สำหรับการอ่านและแสดงลายเซ็น](./load-pdf-document-c-complete-guide-to-reading-and-listing-si/) | เรียนรู้วิธีโหลดไฟล์ PDF ด้วย C# และอ่านรายการลายเซ็นทั้งหมดในเอกสารอย่างละเอียด |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

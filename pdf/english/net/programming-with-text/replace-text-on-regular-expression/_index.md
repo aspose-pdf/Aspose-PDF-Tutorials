@@ -7,12 +7,6 @@ weight: 360
 url: /net/programming-with-text/replace-text-on-regular-expression/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Text on Regular Expression In PDF File
 
 ## Introduction
@@ -147,11 +141,3 @@ You can modify the regular expression to be case-insensitive by using the approp
 
 ### Can I replace images in a PDF file?
 Yes, Aspose.PDF for .NET also supports image replacement and manipulation within PDF documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

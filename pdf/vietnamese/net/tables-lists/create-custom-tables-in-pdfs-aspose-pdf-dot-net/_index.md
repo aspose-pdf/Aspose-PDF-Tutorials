@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo bảng tùy chỉnh trong PDF bằng Aspose.PDF .NET
 ## Giới thiệu
 Việc tạo các tài liệu PDF chuyên nghiệp theo chương trình là điều cần thiết trong thế giới kỹ thuật số ngày nay. Cho dù tạo báo cáo, hóa đơn hay bất kỳ tài liệu nào yêu cầu trình bày dữ liệu có cấu trúc, việc có đúng công cụ sẽ tạo nên sự khác biệt. **Aspose.PDF cho .NET** đơn giản hóa việc tạo và thao tác PDF một cách dễ dàng.
@@ -136,11 +129,3 @@ Kiểm tra Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) �
 - **Mua:** [Mua Aspose.PDF](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

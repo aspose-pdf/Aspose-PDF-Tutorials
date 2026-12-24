@@ -34,10 +34,6 @@ title: Add graphics state to PDF using Aspose.PDF for .NET (C#)
 url: /net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add graphics state pdf using Aspose.PDF in C#
 
 If you need to **add graphics state pdf** to control opacity or blend mode, this guide shows you exactly how. With Aspose.PDF you can edit a page’s resource dictionary and inject a custom graphics state in just a few lines of code.
@@ -198,9 +194,3 @@ Feel free to experiment with different opacity values, blend modes, and resource
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

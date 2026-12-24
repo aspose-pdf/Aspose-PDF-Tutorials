@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-pdf-pages/delete-particular-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Particular Page In PDF File
 
 ## Introduction
@@ -60,7 +54,6 @@ Next, we’ll open the PDF file so we can manipulate it. This is where the magic
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 We’re using the `Document` class from Aspose.PDF to open the PDF file. Make sure to replace `"DeleteParticularPage.pdf"` with the name of your actual PDF file. This code reads the PDF and prepares it for editing.
 
 ## Step 3: Delete a Particular Page
@@ -71,7 +64,6 @@ Now, the part you've been waiting for – deleting the page! You’ll specify wh
 // Delete a particular page
 pdfDocument.Pages.Delete(2);
 ```
-
 
 In this line, the `Delete` method is called on the `Pages` collection of the `pdfDocument`. We’re deleting the second page by passing `2` as the argument. You can change this to the page number of your choice. And just like that, the page is gone!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Here, we’re saving the modified PDF under a new name: `"DeleteParticularPage_out.pdf"`. This way, you won’t overwrite the original PDF. Of course, feel free to choose a different name or path if you like.
 
 ## Step 5: Confirm the Success
@@ -95,7 +86,6 @@ Lastly, we’ll add a little message to let us know that everything worked as ex
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 This line prints a confirmation message to the console. It tells you that the page was successfully deleted and gives the location of the saved PDF file. Consider it a nice little pat on the back!
 
@@ -121,11 +111,3 @@ You can use a free trial or apply for a [temporary license](https://purchase.asp
 
 ### Can I restore a deleted page?
 Once a page is deleted and the file is saved, you cannot restore it. Ensure you have a backup of your original document if needed.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

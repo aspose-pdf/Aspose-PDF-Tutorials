@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Seitenabmessungen abrufen
 
 ## Einführung
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Die Seitenmaße werden nun entsprechend der neuen Ausrichtung aktualisiert. Es ist, als würde man ein Foto auf dem Handy drehen – plötzlich wird die Breite zur Höhe und umgekehrt.
 
-
 ## Abschluss
 
 Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie die Abmessungen einer PDF-Seite mit Aspose.PDF für .NET abrufen und ändern. Jetzt sollten Sie in der Lage sein, eine PDF-Datei zu laden, ihre Seitenabmessungen zu überprüfen und die Seite bei Bedarf sogar zu drehen.
@@ -127,11 +120,3 @@ Seitenabmessungen ändern nur die Größe der Arbeitsfläche, nicht den Inhalt. 
 
 ### Wo finde ich weitere Informationen zu Aspose.PDF für .NET?
 Besuchen Sie die [Dokumentation hier](https://reference.aspose.com/pdf/net/) für ausführlichere Informationen und erweiterte Anwendungsfälle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

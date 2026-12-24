@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So betten Sie Anwendungslinks in PDFs mit Aspose.PDF für .NET ein
 
 ## Einführung
@@ -157,11 +150,3 @@ Ausführlichere Anleitungen und Hilfe finden Sie unter [Asposes Support-Forum](h
 - **Dokumentation**: Entdecken Sie Anleitungen und API-Referenzen unter [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/).
 - **Herunterladen**: Holen Sie sich Aspose.PDF von [Aspose-Veröffentlichungen](https://releases.aspose.com/pdf/net/).
 - **Kauf & kostenlose Testversion**: Greifen Sie über eine kostenlose Testversion auf alle Funktionen zu oder kaufen Sie sie unter [Aspose Kauf](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

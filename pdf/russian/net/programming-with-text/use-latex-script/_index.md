@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использовать скрипт Latex в PDF-файле
 
 ## Введение
@@ -175,11 +169,3 @@ Aspose.PDF для .NET может обрабатывать широкий спе
 
 ### Могу ли я редактировать скрипты LaTeX после их добавления в PDF?
 После добавления скрипта LaTeX и сохранения его в PDF-файле вам потребуется изменить исходный код и заново сгенерировать документ, чтобы внести изменения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

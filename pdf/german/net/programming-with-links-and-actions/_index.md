@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Links und Aktionen
 
 Die Tutorial-Seite „Programmieren mit Links und Aktionen“ von Aspose.PDF für .NET bietet eine wertvolle Ressource für Entwickler, die das Erstellen und Verwalten von Links und Aktionen in PDF-Dokumenten beherrschen möchten. Diese ausführlichen Tutorials bieten Codebeispiele und Schritt-für-Schritt-Erklärungen, die Ihnen helfen, Hyperlinks, Formularaktionen und mehr zu Ihren PDF-Dokumenten hinzuzufügen. Egal, ob Sie Anfänger oder erfahrener Benutzer sind, diese Tutorials führen Sie durch die effektive Nutzung der Link- und Aktionsfunktionen von Aspose.PDF für .NET und ermöglichen Ihnen die Erstellung interaktiver und dynamischer PDF-Dokumente.
@@ -30,11 +24,3 @@ Die Tutorial-Seite „Programmieren mit Links und Aktionen“ von Aspose.PDF fü
 | [Seite beim Anzeigen angeben](./specify-page-when-viewing/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET eine anzuzeigende Seite in einer PDF-Datei angeben. Verbessern Sie die Benutzernavigation mit dieser einfachen Anleitung. |  
 | [Links in PDF-Datei aktualisieren](./update-links/) Erfahren Sie, wie Sie die Linktextfarbe in einer PDF-Datei mit Aspose.PDF für .NET aktualisieren. Diese Schritt-für-Schritt-Anleitung führt Sie mit leicht verständlichen Beispielen durch jedes Detail. |  
 | [Linktextfarbe in PDF-Datei aktualisieren](./update-link-text-color/) | Aktualisieren Sie mühelos Links in Ihren PDF-Dateien mit Aspose.PDF für .NET mit dieser umfassenden Schritt-für-Schritt-Anleitung. Vereinfachen Sie Ihre PDF-Bearbeitung. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

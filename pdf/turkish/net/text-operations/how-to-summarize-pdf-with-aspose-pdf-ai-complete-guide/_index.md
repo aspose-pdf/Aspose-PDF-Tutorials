@@ -66,10 +66,6 @@ title: Aspose.Pdf.AI ile PDF nasıl özetlenir – tam rehber
 url: /tr/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI ile PDF Özetleme – Tam Kılavuz
 
 Bir .NET uygulamasında **PDF nasıl özetlenir** ihtiyacınız varsa, bu öğretici size çalıştırmaya hazır bir çözüm gösterir. PDF'yi özet haline dönüştürmeyi, PDF özet dosyaları oluşturmayı ve Aspose.Pdf.AI ile OpenAI hizmetini kullanarak PDF'den özet çıkarmayı göreceksiniz.
@@ -270,8 +266,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.PDF .NET ile PDF Sayfa Özelliklerini Çıkarma: Adım Adım Kılavuz](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Aspose.PDF for .NET ile PDF'lerden Görüntü Çıkarma: Adım Adım Kılavuz](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Aspose.PDF for .NET ile PDF'lerden Hipermetin Bağlantılarını Çıkarma: Adım Adım Kılavuz](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

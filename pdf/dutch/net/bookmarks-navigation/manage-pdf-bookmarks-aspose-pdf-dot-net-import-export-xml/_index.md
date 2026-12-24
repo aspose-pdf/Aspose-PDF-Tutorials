@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer PDF-bladwijzers met Aspose.PDF .NET: XML-bladwijzers importeren en exporteren
 
 In de wereld van digitaal documentbeheer is het efficiënt organiseren en openen van content essentieel voor productiviteit. Of u nu een ontwikkelaar bent die systemen automatiseert of een professional die snel toegang nodig heeft tot secties in documenten, het beheren van bladwijzers in PDF-bestanden kan de efficiëntie aanzienlijk verhogen. Deze uitgebreide handleiding begeleidt u bij het importeren en exporteren van bladwijzers met Aspose.PDF voor .NET, wat naadloos bladwijzerbeheer met XML mogelijk maakt.
@@ -183,11 +176,3 @@ Klaar om uw digitale documenten te verbeteren? Probeer deze oplossingen vandaag 
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u nu in staat om als een professional PDF-bladwijzers te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

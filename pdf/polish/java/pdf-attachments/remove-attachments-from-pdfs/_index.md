@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń załączniki z plików PDF
-
 
 ## Wprowadzenie do usuwania załączników z plików PDF
 
@@ -94,11 +87,3 @@ Tak, Aspose.PDF jest dostępny dla wielu języków programowania, co czyni go ws
 ### Gdzie mogę uzyskać więcej pomocy dotyczącej pliku Aspose.PDF dla języka Java?
 
 Dokumentację języka Java w formacie Aspose.PDF można znaleźć pod adresem [Tutaj](https://reference.aspose.com/pdf/java/) aby uzyskać szczegółowe informacje i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

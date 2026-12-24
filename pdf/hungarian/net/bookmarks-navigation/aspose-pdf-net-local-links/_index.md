@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Helyi hivatkozások hozzáadása PDF-ekhez az Aspose.PDF for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Ellenőrizd a fájlengedélyeket, győződj meg a fájl elérési utak helyessé
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/pdf/10)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.PDF for .NET megértését és fejleszd a vele kapcsolatos készségeidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

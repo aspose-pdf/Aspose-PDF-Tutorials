@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σελιδοδεικτών σε έγγραφα PDF
-
 
 ## Εισαγωγή
 
@@ -107,11 +100,3 @@ pdfDocument.save("output.pdf");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση και σε ένα ευρύ φάσμα παραδειγμάτων στον ιστότοπο τεκμηρίωσης Aspose. [εδώ](https://reference.aspose.com/pdf/java/)Είναι ένας πολύτιμος πόρος για την εκμάθηση του Aspose.PDF για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

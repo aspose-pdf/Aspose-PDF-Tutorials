@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF 페이지를 개별 파일로 분할
 
 ## 소개
@@ -199,12 +192,3 @@ PDF 페이지를 분할하는 데는 다양한 실용적인 용도가 있습니�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드는 PDF를 효율적으로 처리하는 데 필요한 지식을 제공합니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

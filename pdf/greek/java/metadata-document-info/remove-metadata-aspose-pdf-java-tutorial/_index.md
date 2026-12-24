@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε συγκεκριμένα μεταδεδομένα από ένα PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -132,11 +127,3 @@ doc.save(outputDir + "/output.pdf");
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή που διατίθεται στο [σελίδα έκδοσης](https://releases.aspose.com/pdf/java/).
 - **Προσωρινή Άδεια:** Ζητήστε ένα για εκτεταμένες δοκιμές μέσω του [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ υποστήριξης:** Για οποιαδήποτε απορία, επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

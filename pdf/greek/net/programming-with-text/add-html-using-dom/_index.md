@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη HTML χρησιμοποιώντας DOM
 
 ## Εισαγωγή
@@ -145,11 +139,3 @@ Console.WriteLine("\nHTML using DOM added successfully.\nFile saved at " + dataD
 
 ### Ποιοι τύποι ετικετών HTML υποστηρίζονται;
 Οι περισσότερες τυπικές ετικέτες HTML όπως `<p>`, `<b>`, `<i>`, `<table>`και άλλα υποστηρίζονται, γεγονός που το καθιστά ευέλικτο για διάφορους τύπους περιεχομένου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

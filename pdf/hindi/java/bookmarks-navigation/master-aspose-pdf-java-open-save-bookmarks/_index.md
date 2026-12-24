@@ -39,11 +39,6 @@ url: /hi/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Open PDF Java और Aspose.PDF for Java के साथ बुकमार्क बनाएं
 
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे **open PDF Java** फ़ाइलें, **save PDF Java** दस्तावेज़, और **generate PDF with bookmarks** Aspose.PDF for Java का उपयोग करके बनाएँ। चाहे आप कंटेंट‑मैनेजमेंट सिस्टम, ई‑बुक जेनरेटर, या लीगल‑डॉक्यूमेंट पोर्टल बना रहे हों, ये चरण आपको PDF नेविगेशन और आउटपुट पर पूर्ण नियंत्रण देते हैं।
@@ -222,17 +217,8 @@ A: Visit the [Aspose दस्तावेज़ीकरण](https://reference.
 **परीक्षित संस्करण:** Aspose.PDF 25.3 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PDF for Java का उपयोग करके PDF बुकमार्क कैसे बनाएं और नेविगेशन प्रबंधित करें](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java के साथ PDF में बुकमार्क कैसे हटाएं](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java ट्यूटोरियल: PDF ओपन एक्शन को कैसे नियंत्रित करें – उन्नत गाइड](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Move PDF Form Fields in .NET Using Aspose.PDF: A Step-by-Step Guide
 
 ## Introduction
@@ -194,12 +187,3 @@ For more information and further assistance:
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By mastering these skills, you're well-equipped to handle PDF manipulation tasks with ease. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

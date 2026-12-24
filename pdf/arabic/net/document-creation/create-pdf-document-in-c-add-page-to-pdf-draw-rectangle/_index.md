@@ -22,10 +22,6 @@ title: إنشاء مستند PDF في C# – إضافة صفحة إلى PDF ور
 url: /ar/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF في C# – إضافة صفحة إلى PDF ورسم مستطيل
 
 هل احتجت يومًا إلى **إنشاء مستند pdf** في C# لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يتعاملون لأول مرة مع إنشاء ملفات PDF برمجيًا. الخبر السار هو أنه باستخدام Aspose.Pdf يمكنك إنشاء PDF، إضافة صفحة إلى pdf، وضع مستطيل عليها، ثم حفظ pdf إلى ملف في بضع أسطر فقط.
@@ -213,8 +209,3 @@ class Program
 غطّينا كل ما تحتاجه **لإنشاء مستند pdf** في C# باستخدام Aspose.Pdf: تهيئة المستند، **إضافة صفحة إلى pdf**، رسم مستطيل باستخدام **كيفية إضافة مستطيل**، وأخيرًا **حفظ pdf إلى ملف**. المثال الكامل يعمل فورًا، والنصائح أعلاه ستجنبك معظم المشكلات الشائعة.
 
 Give it
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat kresbu s přechodovou výplní
 
 ## Zavedení
@@ -139,11 +133,3 @@ Knihovnu Aspose.PDF si můžete zakoupit prostřednictvím jejich [odkaz na nák
 
 ### Co když potřebuji pomoc s používáním souboru Aspose.PDF?
 Pokud narazíte na nějaké problémy, můžete vyhledat pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

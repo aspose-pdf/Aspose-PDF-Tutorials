@@ -49,10 +49,6 @@ title: Bates番号付PDFの追加 – Asposeによる完全ガイド
 url: /ja/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates番号付PDFの追加 – 完全プログラミングガイド
 
 Ever needed to **add bates numbering pdf** but weren’t sure where to start? If you’ve ever wondered *how to add bates* to a legal document, you’re in the right place. In this tutorial we’ll walk through a hands‑on, end‑to‑end example that not only adds Bates numbers but also shows you how to **add page numbers pdf**, **add sequential numbers pdf**, and even provides a ready‑to‑run **bates number pdf example**.
@@ -283,8 +279,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.PDF for .NET を使用してPDFにページ番号を追加およびカスタマイズする方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET を使用してPDFにページ番号スタンプを追加する方法 | ウォーターマークと背景](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: FloatingBox を使用してPDFにページ番号を追加する方法](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

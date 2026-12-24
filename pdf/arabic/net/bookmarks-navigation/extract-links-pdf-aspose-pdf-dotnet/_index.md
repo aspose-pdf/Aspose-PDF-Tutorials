@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج الروابط التشعبية من ملف PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -198,11 +191,3 @@ A4: تنفيذ معالجة الأخطاء لإدارة الاستثناءات �
 - **منتدى الدعم**: [دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان Aspose.PDF لـ .NET واستفد إلى أقصى حد من إمكانياته في إدارة واستخراج المحتوى من ملفات PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

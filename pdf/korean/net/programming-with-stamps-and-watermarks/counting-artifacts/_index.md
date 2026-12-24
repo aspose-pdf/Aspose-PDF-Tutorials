@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 아티팩트 계산
 
 ## 소개
@@ -122,11 +116,3 @@ Aspose의를 확인할 수 있습니다 [선적 서류 비치](https://reference
 
 ### Aspose.PDF 라이선스를 어떻게 구매하나요?  
 Aspose.PDF에 대한 라이센스를 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

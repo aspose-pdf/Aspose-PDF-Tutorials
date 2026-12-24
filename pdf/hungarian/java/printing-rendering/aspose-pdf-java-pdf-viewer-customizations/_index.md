@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.PDF Java elsajátítása a PDF-megjelenítők továbbfejlesztett testreszabásához
 ## Bevezetés
 A mai digitális világban a dokumentumok hatékony kezelése kulcsfontosságú mind a vállalkozások, mind a magánszemélyek számára. Akár prezentációt készít, akár online oszt meg dokumentumokat, a PDF-fájlok vizuálisan vonzó és felhasználóbarát jellege döntő fontosságú lehet. Ez az útmutató bemutatja, hogyan használhatja ki az Aspose.PDF Java erejét a PDF-megjelenítő beállításainak egyszerű testreszabásához. A dokumentumablakok képernyőközépre igazításától az olvasási irányok beállításáig ez az oktatóanyag gyakorlati készségekkel vértezi fel Önt PDF-fájljainak fejlesztéséhez.
@@ -224,11 +219,3 @@ Az Aspose.PDF Java számos testreszabási funkciót kínál, amelyek különfél
 3. **E-kereskedelmi dokumentumok**A dokumentumok címeinek megjelenítése a címsorban a jobb felismerés érdekében.
 
 Az útmutató követésével az Aspose.PDF Java segítségével személyre szabott PDF-megtekintési élményt hozhat létre, amely megfelel az Ön egyedi igényeinek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

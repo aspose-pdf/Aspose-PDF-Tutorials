@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo danh mục PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -168,12 +161,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo danh m�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn toàn diện này sẽ trang bị cho bạn những kỹ năng cần thiết để tạo và quản lý danh mục PDF hiệu quả bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

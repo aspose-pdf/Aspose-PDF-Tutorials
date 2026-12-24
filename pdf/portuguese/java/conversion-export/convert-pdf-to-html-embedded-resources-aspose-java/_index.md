@@ -86,10 +86,6 @@ url: /pt/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter PDF para HTML com recursos incorporados usando Aspose.PDF para Java
 
 ## Introdução
@@ -256,11 +252,3 @@ A: A conversão de formulários é limitada; pode ser necessário extrair os dad
 - [Converter PDF para HTML multipágina usando Aspose.PDF para Java](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Conversão de PDF para HTML: Capturar avisos de substituição de fontes usando Aspose.PDF para Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Como converter PDF para HTML em Java usando Aspose.PDF: Excluir fontes específicas](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

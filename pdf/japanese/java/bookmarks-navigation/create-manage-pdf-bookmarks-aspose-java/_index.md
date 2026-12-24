@@ -54,11 +54,6 @@ url: /ja/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDFブックマーク作成 Java – Aspose.PDFによるナビゲーション
 
 ## はじめに
@@ -230,12 +225,3 @@ A5: ストリーミング I/O を使用し、ファイルを小さなバッチ�
 - [Aspose.PDF for Java を使用した PDF ブックマークの更新方法：ステップバイステップガイド](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF を使用した PDF ブックマークの取得（Java） – 完全ガイド](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用して PDF に目次（TOC）を作成する：開発者向けガイド](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

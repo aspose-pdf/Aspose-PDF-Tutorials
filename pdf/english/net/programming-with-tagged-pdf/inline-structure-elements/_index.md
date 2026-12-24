@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-tagged-pdf/inline-structure-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inline Structure Elements
 
 ## Introduction
@@ -187,11 +181,3 @@ Support can be accessed through the [Aspose support forum](https://forum.aspose.
 
 ### How can I purchase the Aspose.PDF for .NET license?
 You can buy a license directly from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

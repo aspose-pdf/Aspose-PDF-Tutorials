@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra dynamiska PDF-rubriker med tabeller och bilder med hjälp av Aspose.PDF .NET
 
 ## Introduktion
@@ -160,11 +153,3 @@ För vidare utforskning kan du experimentera med olika headerelement eller integ
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Ge dig ut på din resa för att skapa dynamiska, visuellt tilltalande PDF-filer idag med Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

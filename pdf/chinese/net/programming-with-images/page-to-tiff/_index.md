@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 页面转 TIFF
 
 ## 介绍
@@ -142,11 +136,3 @@ System.Console.WriteLine("PDF one page converted to TIFF successfully!");
 
 ### 如何在转换过程中跳过空白页？
 设置 `SkipBlankPages` 财产 `TiffSettings` 到 `true` 自动省略空白页。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

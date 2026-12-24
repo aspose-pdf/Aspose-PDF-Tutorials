@@ -24,10 +24,6 @@ title: PDF ellenőrzése aláírásokért – Hogyan listázhatók az aláírás
 url: /hu/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláírások ellenőrzése – Teljes C# útmutató
 
 Valaha szükséged volt **PDF aláírások ellenőrzésére**, de nem tudtad, melyik API hívás mutatja meg őket? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor egy szerződés vagy jelentés ismeretlen digitális aláírással érkezik, és programozottan kell ellenőrizni a jelenlétét.
@@ -271,8 +267,3 @@ A következő lépések lehetnek:
 - Ennek a logikának a kombinálása PDF rendereléssel, hogy a UI‑ban kiemelje az aláírt mezőket.
 
 Próbáld ki, finomítsd a kódot a saját szituációdra, és hagyd, hogy az aláírások maguk beszéljenek. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

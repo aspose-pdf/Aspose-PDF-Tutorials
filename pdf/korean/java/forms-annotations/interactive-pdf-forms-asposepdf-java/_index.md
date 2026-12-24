@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java를 사용하여 간편하게 대화형 PDF 양식 만들기
 
 ## 소개
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - 옵션이 올바르게 표시되지 않으면 표와 셀 좌표를 다시 확인하세요.
 
 이 가이드에서는 Aspose.PDF for Java를 사용하여 대화형 PDF 양식을 만드는 데 필요한 도구를 제공합니다. 다양한 필드 유형과 구성을 실험하여 특정 요구 사항에 맞게 문서를 맞춤 설정하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

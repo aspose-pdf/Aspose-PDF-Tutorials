@@ -73,11 +73,6 @@ url: /ja/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用した PDF フォーム データの FDF へのエクスポート
 
 ## はじめに
@@ -240,12 +235,3 @@ A: はい – Aspose.PDF はチェック済みと未チェックの両方の状�
 - [Aspose.PDF を使用した Java での PDF フォーム フィールドの変更：包括的ガイド](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Aspose.PDF for Java を使用して PDF フォーム フィールドにカスタムフォントを設定する方法](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Aspose PDF Java チュートリアル：PDF 内の埋め込みファイルへのアクセスと管理](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lerden Birden Fazla Tabloyu Verimli Şekilde Kaldırın
 
 ## giriiş
@@ -177,11 +170,3 @@ Bir sonraki adımı atmaya hazır mısınız? Uygulamalarınızı daha da geliş
 - **Ücretsiz Deneme**: Ücretsiz denemeye şu adresten başlayabilirsiniz: [Aspose Sürümleri](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans**: Buradan edinin [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

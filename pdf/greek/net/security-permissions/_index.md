@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγοί ασφάλειας και δικαιωμάτων PDF για το Aspose.PDF .NET
 
 Τα εκπαιδευτικά μας σεμινάρια για την ασφάλεια και τα δικαιώματα δείχνουν πώς να προστατεύετε έγγραφα PDF χρησιμοποιώντας το Aspose.PDF για .NET. Αυτοί οι αναλυτικοί οδηγοί σάς διδάσκουν πώς να εφαρμόσετε προστασία με κωδικό πρόσβασης, να εφαρμόσετε ψηφιακές υπογραφές, να διαμορφώσετε δικαιώματα εγγράφων, να επεξεργαστείτε ευαίσθητο περιεχόμενο και να ελέγξετε μέσω προγραμματισμού την πρόσβαση στα αρχεία PDF σας. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει πλήρη παραδείγματα κώδικα C# για συνηθισμένα σενάρια ασφαλείας, βοηθώντας σας να δημιουργήσετε εφαρμογές που διατηρούν την εμπιστευτικότητα και την ακεραιότητα των εγγράφων.
 
 ## Διαθέσιμα εκπαιδευτικά βίντεο
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Κρυπτογράφηση PDF ώστε να επιτρέπεται μόνο η συμπλήρωση φορμών χρησιμοποιώντας Aspose.Pdf for .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Κρυπτογράφηση PDF μόνο για Συμπλήρωση Φορμών με AES‑256 χρησιμοποιώντας το Aspose.Pdf for .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Κρυπτογράφηση PDF χωρίς δικαίωμα εκτύπωσης χρησιμοποιώντας Aspose.PDF for .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Αλλαγή κωδικών πρόσβασης PDF με το Aspose.PDF για .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Ένα σεμινάριο κώδικα για το Aspose.PDF Net
 
@@ -59,7 +47,6 @@
 ### [Πώς να ορίσετε ημερομηνία λήξης σε PDF χρησιμοποιώντας το Aspose.PDF για .NET (Εκπαιδευτικό βίντεο C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Μάθετε πώς να ορίσετε μια ημερομηνία λήξης σε ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#. Αυτό το σεμινάριο καλύπτει την εγκατάσταση, τη διαμόρφωση και την υλοποίηση με λεπτομερή παραδείγματα κώδικα.
 
-
 ### [Υπογραφή και επαλήθευση PDF Master σε .NET χρησιμοποιώντας Aspose.PDF: Ένας πλήρης οδηγός](./master-pdf-signing-verification-net-aspose-pdf/)
 Μάθετε πώς να εφαρμόζετε ασφαλείς ψηφιακές υπογραφές και επαλήθευση για PDF σε .NET με το Aspose.PDF. Εξασκηθείτε στην υπογραφή, την επαλήθευση και τη βελτιστοποίηση των ροών εργασίας των εγγράφων σας.
 
@@ -75,7 +62,6 @@
 ### [Επαλήθευση κωδικών πρόσβασης PDF με το Aspose.PDF .NET: Ένας οδηγός βήμα προς βήμα για ασφάλεια και δικαιώματα](./verify-pdf-passwords-aspose-dot-net-guide/)
 Μάθετε πώς να επαληθεύετε τους κωδικούς πρόσβασης PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#. Αυτός ο ολοκληρωμένος οδηγός απλοποιεί την ασφάλεια των εγγράφων και τον έλεγχο πρόσβασης.
 
-
 ## Πρόσθετοι Πόροι
 
 - [Aspose.PDF για τεκμηρίωση δικτύου](https://docs.aspose.com/pdf/net/)
@@ -83,11 +69,3 @@
 - [Λήψη Aspose.PDF για το Διαδίκτυο](https://releases.aspose.com/pdf/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

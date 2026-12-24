@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a integração de imagens em PDFs: um guia passo a passo usando Aspose.PDF para Java
 
 ## Introdução
@@ -212,11 +207,3 @@ Este guia explorou como adicionar imagens a documentos PDF existentes ou novos u
 
 4. **Como lidar com exceções ao trabalhar com Aspose.PDF?**
    - Use blocos try-catch para gerenciar IOExceptions ou outras exceções que podem surgir durante operações de arquivo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

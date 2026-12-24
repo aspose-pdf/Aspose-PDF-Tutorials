@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Boyutlarına Göre Sayfa Yönlendirmesi
 
 ## giriiş
@@ -149,11 +143,3 @@ Destek için buraya tıklayabilirsiniz. [Aspose forumu](https://forum.aspose.com
 
 ### Aspose kullanarak hangi dosya türlerini PDF'ye dönüştürebilirim?
 Aspose.PDF, resimler, Word belgeleri, Excel elektronik tabloları ve daha fazlası dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

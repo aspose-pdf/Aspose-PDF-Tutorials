@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menanamkan Font Tipe 1 dalam PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -175,12 +168,3 @@ Siap untuk meningkatkan keterampilan pemrosesan PDF Anda ke tingkat berikutnya? 
 - **Mendukung**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.PDF untuk .NET hari ini dan kendalikan sepenuhnya kebutuhan pemrosesan dokumen Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

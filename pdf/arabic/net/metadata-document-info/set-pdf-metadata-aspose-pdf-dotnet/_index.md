@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعيين بيانات تعريف مستند PDF باستخدام Aspose.PDF لـ .NET: دليل المطور
 
 ## مقدمة
@@ -148,12 +141,3 @@ fileInfo.SaveNewInfo(outputDir + "/SetFileInfo_out.pdf");
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتطبيق إدارة بيانات PDF الوصفية في تطبيقات .NET الخاصة بك باستخدام Aspose.PDF. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

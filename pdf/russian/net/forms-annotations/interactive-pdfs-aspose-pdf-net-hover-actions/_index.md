@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание интерактивных PDF-файлов с помощью Aspose.PDF .NET: реализация действий при наведении для улучшенного взаимодействия
 
 ## Введение
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **Какие типичные проблемы возникают при добавлении интерактивности в PDF-файлы?**
    - Распространенные проблемы включают неправильное позиционирование элементов или действия, которые не запускаются из-за неправильно настроенных свойств. Убедитесь, что все координаты и настройки сверены с макетом вашего документа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: كيفية إضافة ترقيم بيتس في ملفات PDF باستخ�
 url: /ar/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ترقيم Bates في PDF باستخدام Aspose – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تضيف ترقيم bates** إلى مستند قانوني دون قضاء ساعات في واجهة المستخدم الرسومية؟ لست الوحيد. في العديد من مكاتب المحاماة، والوكالات الحكومية، وحتى الشركات الكبيرة، يُعد ختم كل صفحة بمعرف فريد مهمة يومية—ومع ذلك يمكن لسطر واحد من C# أن يجعل الأمر سهلًا للغاية.
@@ -265,8 +261,3 @@ Saved Bates-numbered PDF to 'C:\Temp\BatesNumbered.pdf'.
 - [كيفية إضافة طوابع صفحات في ملفات PDF باستخدام Aspose.PDF for .NET: دليل كامل](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [كيفية إضافة طوابع أرقام صفحات في ملفات PDF باستخدام Aspose.PDF for .NET | العلامات المائية والخلفيات](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF for .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-annotations/retrieve-annotations-pdf-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Annotations from PDF Pages
-
 
 ## Introduction
 
@@ -90,11 +83,3 @@ Yes, Aspose.PDF for Java is suitable for both personal and enterprise use. It pr
 ### Can I automate the annotation retrieval process using Aspose.PDF for Java?
 
 Yes, you can automate the annotation retrieval process using Aspose.PDF for Java. You can create scripts or applications that programmatically retrieve annotations from PDF documents, making it a valuable tool for document processing workflows.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

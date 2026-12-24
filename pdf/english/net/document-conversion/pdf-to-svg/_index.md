@@ -7,12 +7,6 @@ weight: 180
 url: /net/document-conversion/pdf-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF To SVG
 
 ## Introduction
@@ -125,11 +119,3 @@ You can seek help from the [Aspose support forum](https://forum.aspose.com/c/pdf
 
 ### Can I use Aspose.PDF for commercial purposes?
 Yes, you can purchase a license for commercial use from the [Aspose purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

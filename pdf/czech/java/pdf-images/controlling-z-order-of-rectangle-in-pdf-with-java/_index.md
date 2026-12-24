@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání Z-pořadí obdélníku v PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -111,11 +104,3 @@ Ano, Aspose.PDF pro Javu je všestranný a lze jej použít jak pro základní �
 ### Kde najdu další příklady a dokumentaci k Aspose.PDF pro Javu?
 
 Podrobnou dokumentaci a další příklady kódu si můžete prohlédnout na [Aspose.PDF pro dokumentaci k Javě](https://reference.aspose.com/pdf/java/) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

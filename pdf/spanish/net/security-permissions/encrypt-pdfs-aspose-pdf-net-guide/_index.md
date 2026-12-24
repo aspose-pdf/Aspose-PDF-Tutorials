@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cifrar archivos PDF con Aspose.PDF .NET: una guía completa sobre seguridad y permisos
 
 ## Introducción
@@ -185,11 +178,3 @@ En este tutorial, aprendió a cifrar archivos PDF con Aspose.PDF para .NET. Esta
 - **Apoyo**:Únete a la discusión en [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, estarás bien preparado para proteger tus archivos PDF con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

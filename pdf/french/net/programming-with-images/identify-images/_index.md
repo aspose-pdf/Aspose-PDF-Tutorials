@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifier les images dans un fichier PDF
 
 ## Introduction
@@ -155,11 +149,3 @@ Oui, Aspose.PDF prend en charge d’autres espaces colorimétriques tels que CMJ
 
 ### Puis-je utiliser Aspose.PDF pour extraire des images et les convertir dans un autre format ?  
 Oui, vous pouvez extraire des images et les enregistrer dans différents formats tels que PNG, JPEG, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

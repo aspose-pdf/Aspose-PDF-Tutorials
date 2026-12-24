@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginatelling in PDF-bestand ophalen
 
 ## Invoering
@@ -119,11 +113,3 @@ Ja, Aspose.PDF biedt verschillende optimalisatietechnieken, zoals het comprimere
 
 ### Heb ik een licentie nodig om Aspose.PDF voor .NET te gebruiken?  
 Je kunt het uitproberen met een [gratis proefperiode](https://releases.aspose.com/), maar voor volledige functionaliteit heb je een licentie nodig. Je kunt ook een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor evaluatiedoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

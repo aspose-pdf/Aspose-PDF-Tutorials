@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε στοιχεία λίστας από PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -172,12 +165,3 @@ A5: Βεβαιωθείτε ότι η διαδρομή της άδειας χρή
 - **Υποστήριξη**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για την τελειοποίηση του Aspose.PDF για .NET εξερευνώντας αυτούς τους πόρους και βελτιώνοντας τις δυνατότητες χειρισμού εγγράφων σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

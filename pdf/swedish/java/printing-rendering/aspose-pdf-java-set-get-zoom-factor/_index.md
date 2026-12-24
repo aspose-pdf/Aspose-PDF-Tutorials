@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Hur man ställer in och hämtar PDF-zoomnivåer för förbättrad dokumentpresentation
 
 ## Introduktion
@@ -185,11 +180,3 @@ A4: Du kan börja med en gratis provperiod, men en licens krävs för kommersiel
 - **Ladda ner Aspose.PDF**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/pdf/java/).
 - **Köp och gratis provperiod**Börja med en testversion eller köp en licens via [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Stöd**Delta i diskussioner och få hjälp på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

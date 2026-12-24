@@ -69,11 +69,6 @@ url: /it/java/digital-signatures/suppress-signature-location-pdf-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sopprimere la posizione della firma in PDF con Java usando Aspose.PDF
 
 ## Introduzione
@@ -273,12 +268,3 @@ R: No. I campi visivi sono indipendenti dall'hash crittografico sottostante; la 
 - [Create and Sign PDFs with Aspose.PDF for Java: A Complete Guide to Digital Signatures in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Master Digital Signatures in PDFs using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [How to Add Expiration Date to PDFs Using Aspose.PDF Java for Document Security](/pdf/java/document-manipulation/aspose-pdf-java-expires-pdf-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

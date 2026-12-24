@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Manipulation leicht gemacht: Aspose.PDF .NET-Handbuch
 
 Im digitalen Zeitalter ist die Handhabung von PDF-Dateien in verschiedenen Branchen unerlässlich, vom akademischen Verlagswesen bis zur juristischen Dokumentation. Mit Aspose.PDF für .NET können Sie Ihre Dokumente mühelos laden, speichern und die Anzeigeeinstellungen anpassen. Dieses Tutorial führt Sie durch das Laden und Speichern von PDFs, das Extrahieren von Seitenabmessungen und die Konfiguration des Seitenzooms mit Aspose.PDF für .NET.
@@ -163,12 +156,3 @@ Bereit für den nächsten Schritt? Tauchen Sie tiefer in die umfangreiche Dokume
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich mit Aspose.PDF für .NET auf Ihre Reise und verändern Sie die Art und Weise, wie Sie in Ihren Anwendungen mit PDFs umgehen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

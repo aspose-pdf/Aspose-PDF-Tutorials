@@ -23,10 +23,6 @@ title: Открыть подписанный PDF — как прочитать 
 url: /ru/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие подписанного PDF – Полное руководство по чтению цифровых подписей
 
 Когда‑нибудь вам нужно было **open signed PDF** файлы и задаться вопросом, действительно ли подпись присутствует? Вы не одиноки. Во многих корпоративных процессах — подумайте о контрактах, счетах‑фактурах или отчетах о соответствии — знание того, *есть ли* в PDF цифровая подпись, так же важно, как и данные внутри него. К счастью, с несколькими строками C# и библиотекой Aspose.Pdf вы можете **check PDF for signatures**, **read PDF signatures**, и даже **get PDF signatures** без выхода из кода.
@@ -210,8 +206,3 @@ foreach (var name in signatureNames)
 Не стесняйтесь экспериментировать, адаптировать код под свой рабочий процесс и делиться возникшими проблемами. Счастливого кодинга, и пусть ваши PDF всегда остаются надёжно подписанными!  
 
 ![open signed pdf example](open-signed-pdf.png "open signed pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

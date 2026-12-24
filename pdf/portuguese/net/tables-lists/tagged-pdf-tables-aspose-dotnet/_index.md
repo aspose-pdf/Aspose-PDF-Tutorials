@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criando tabelas PDF marcadas com Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Conclusão
 Seguindo este guia, você aprendeu a criar tabelas PDF marcadas usando o Aspose.PDF para .NET. Essas técnicas garantem que seus documentos sejam acessíveis e estruturados de forma eficaz. Continue explorando os recursos do Aspose.PDF para aprimorar suas capacidades de processamento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

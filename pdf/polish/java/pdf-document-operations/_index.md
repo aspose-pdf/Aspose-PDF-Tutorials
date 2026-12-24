@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje na dokumencie PDF
-
 
 dziedzinie operacji na dokumentach PDF Aspose.PDF for Java jest solidnym sojusznikiem dla deweloperów. W tej serii samouczków wyruszamy w podróż, aby odblokować pełny potencjał Aspose.PDF, wyposażając Cię w umiejętności łatwego manipulowania, tworzenia i ulepszania dokumentów PDF. Niezależnie od tego, czy jesteś doświadczonym deweloperem, czy dopiero zaczynasz, te samouczki pozwolą Ci wykonywać szeroki zakres operacji PDF wydajnie przy użyciu Javy.
 
@@ -43,11 +36,3 @@ Dowiedz się, jak dodawać stemple graficzne do plików PDF za pomocą języka J
 Dowiedz się, jak dodawać stemple stron PDF w Javie za pomocą Aspose.PDF. Ten przewodnik krok po kroku pokazuje, jak bez wysiłku dostosowywać stemple do dokumentów PDF.
 ### [Dodawanie tekstu w nagłówku lub stopce pliku PDF za pomocą Java](./adding-text-in-header-or-footer-of-pdf-file-using-java/)
 Dowiedz się, jak ulepszyć dokumenty PDF, dodając tekst do nagłówka lub stopki za pomocą Javy. Poznaj instrukcje krok po kroku z Aspose.PDF dla Javy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

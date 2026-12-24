@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń hiperłącza po konwersji z HTML
 
 ## Wstęp
@@ -171,11 +165,3 @@ Tak, Aspose obsługuje różne formaty plików umożliwiające konwersję do for
 
 ### Gdzie mogę pobrać Aspose.PDF dla .NET?
 Można go pobrać ze strony [link do pobrania](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

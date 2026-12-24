@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree y administre marcadores en archivos PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -187,11 +180,3 @@ Ya aprendió a agregar marcadores a documentos PDF con Aspose.PDF para .NET. Est
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/pdf/10)
 
 Siguiendo esta guía, descubrirás una forma eficaz de mejorar tus documentos PDF con marcadores usando Aspose.PDF para .NET. ¡Explora más e integra más funciones según sea necesario!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

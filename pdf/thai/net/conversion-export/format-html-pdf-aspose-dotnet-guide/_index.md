@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดรูปแบบ HTML เป็น PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 ## การแนะนำ
 คุณกำลังมองหาวิธีแปลงข้อความ HTML เป็นเอกสาร PDF ที่ได้รับการจัดรูปแบบอย่างมืออาชีพโดยใช้ C# หรือไม่ นักพัฒนาหลายคนประสบปัญหาในการรักษารูปแบบที่สม่ำเสมอในระหว่างการแปลงนี้ คู่มือนี้จะแนะนำฟีเจอร์อันทรงพลังของ Aspose.PDF สำหรับ .NET ซึ่งช่วยให้การจัดรูปแบบเนื้อหา HTML ใน PDF ของคุณง่ายขึ้น
@@ -121,11 +114,3 @@ document.Dispose();
 - **ทดลองใช้งานฟรี:** [เริ่มต้นใช้งาน](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** เข้าร่วมชุมชนได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) สำหรับคำถามหรือปัญหา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

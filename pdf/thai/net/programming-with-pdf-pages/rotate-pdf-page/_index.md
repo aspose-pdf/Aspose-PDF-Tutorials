@@ -39,23 +39,11 @@ og_description: พลิกหน้าที่สามของ PDF ขอ�
 og_image_alt: คู่มือที่แสดงโค้ดการหมุนหน้าที่สามของ PDF 180 องศาโดยใช้ Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนหน้า PDF เดียว 180 องศาด้วย Aspose.PDF
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีหมุนหน้าที่สามของเอกสาร PDF ไป 180 องศาโดยใช้ Aspose.PDF for .NET ตัวอย่างจะอธิบายขั้นตอนการโหลด PDF, เลือกหน้า 3, ใช้การหมุน, และบันทึกไฟล์ที่อัปเดต วิธีนี้ช่วยให้คุณพลิกหน้าหนึ่งหน้าโดยไม่ต้องเปลี่ยนทิศทางของหน้าที่เหลือ
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -93,12 +81,3 @@ A: การหมุนจะถูกนำไปใช้เฉพาะก�
 
 **Q: สิ่งที่เกิดขึ้นกับคำอธิบายประกอบหรือฟิลด์ฟอร์มหลังจากหน้าถูกหมุนคืออะไร?**  
 A: SDK จะคำนวณตำแหน่งของคำอธิบายประกอบและฟิลด์ฟอร์มใหม่โดยอัตโนมัติ เพื่อให้พวกมันยังคงจัดตำแหน่งอย่างถูกต้องตามทิศทางใหม่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

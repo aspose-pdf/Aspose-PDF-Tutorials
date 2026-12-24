@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textsegment i PDF-fil
 
 ## Introduktion
@@ -147,11 +141,3 @@ Du kan kontakta Aspose supportcommunity [här](https://forum.aspose.com/c/pdf/10
 
 ### Hur köper jag en licens för Aspose.PDF?
 Du kan köpa en licens [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

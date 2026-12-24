@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị bảng trong tài liệu PDF
 
 ## Giới thiệu
@@ -181,11 +175,3 @@ Có, phiên bản dùng thử có thể có một số hạn chế nhất địn
 
 ### Tôi có thể tìm thêm thông tin về các tính năng của Aspose.PDF ở đâu?  
 Bạn có thể khám phá tài liệu toàn diện có sẵn [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

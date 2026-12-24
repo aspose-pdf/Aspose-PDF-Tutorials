@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダーフッター内の置き換え可能な記号
 
 ## 導入
@@ -213,11 +207,3 @@ Aspose.PDF for .NET を使ったヘッダーとフッターのシンボルの置
 
 ### ヘッダーとフッターの位置を調整するにはどうすればよいですか?  
 余白と配置のプロパティを調整して、ヘッダーとフッターの位置を制御できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

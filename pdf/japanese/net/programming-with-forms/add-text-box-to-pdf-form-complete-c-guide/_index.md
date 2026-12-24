@@ -62,10 +62,6 @@ title: PDFフォームにテキストボックスを追加する – 完全なC#
 url: /ja/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFフォームにテキストボックスを追加 – 完全なC#ガイド
 
 PDFフォームに**テキストボックスを追加**したいと思ったことはありませんか？どのAPI呼び出しを使えばいいか分からないこともあるでしょう。フィードバック収集ツールや契約署名ポータル、シンプルなコメント欄を作る場合でも、入力可能なテキストボックスが定番の解決策です。このガイドでは、**入力可能なPDFテキストボックスを作成**する正確な手順を解説し、さらに Aspose.PDF for .NET を使用した **PDFにコメントフィールドを追加する方法** という一般的な質問にも答えます。
@@ -265,8 +261,3 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 - [Aspose.PDF for .NET を使用したPDFへのテキストボックスフィールドの追加方法：ステップバイステップガイド](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Aspose.PDF for .NET を使用したPDFフォームフィールドの追加と抽出方法：包括的ガイド](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Aspose.PDF for .NET (Forms & Annotations) を使用したPDFテキストへのツールチップ追加方法](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

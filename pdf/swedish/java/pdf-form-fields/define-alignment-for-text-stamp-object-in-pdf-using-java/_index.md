@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera justering för textstämpelobjekt i PDF med hjälp av Java
-
 
 ## Introduktion
 
@@ -117,11 +110,3 @@ Du kan ändra teckensnitt och färg på en textstämpel genom att konfigurera de
 ### Finns det några avancerade justeringsalternativ tillgängliga?
 
 Ja, Aspose.PDF för Java erbjuder avancerade justeringsalternativ, inklusive centrering av textstämplar både horisontellt och vertikalt, justering mot specifika kanter och mer. Utforska dokumentationen för detaljerade exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

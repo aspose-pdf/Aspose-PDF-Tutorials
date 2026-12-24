@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Hedef Bağlantısını Ayarla
 
 ## giriiş
@@ -134,11 +128,3 @@ Daha kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/pdf
 
 ### Aspose.PDF için nasıl destek alabilirim?
 Şuraya erişebilirsiniz: [destek forumu](https://forum.aspose.com/c/pdf/10) yardım ve sorularınız için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

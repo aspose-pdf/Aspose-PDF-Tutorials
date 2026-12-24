@@ -51,10 +51,6 @@ title: Οπτική Διαφορά PDF σε C# – Πλήρης Οδηγός γ�
 url: /el/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οπτική Διαφορά PDF σε C# – Πλήρης Οδηγός για Σύγκριση Δύο PDF
 
 Έχετε αναρωτηθεί ποτέ πώς να δημιουργήσετε μια **visual pdf diff** χωρίς να ανοίγετε χειροκίνητα κάθε αρχείο; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς έναν αξιόπιστο τρόπο για να εντοπίζουν αλλαγές διάταξης, μικροτροποποιήσεις κειμένου ή ενημερώσεις γραφικών μεταξύ εκδόσεων PDF.  
@@ -249,8 +245,3 @@ class VisualPdfDiffDemo
 
 - [Πώς να Επισημάνετε Κείμενο σε PDF Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Κρυπτογράφηση και Αποκρυπτογράφηση PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ασφαλίστε τα Έγγραφά Σας Εύκολα](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

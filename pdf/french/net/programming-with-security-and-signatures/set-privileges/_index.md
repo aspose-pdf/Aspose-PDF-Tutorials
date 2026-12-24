@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les privilèges dans un fichier PDF
 
 ## Introduction
@@ -137,11 +131,3 @@ Aspose.PDF prend en charge divers algorithmes, notamment AES-128, AES-256 et RC4
 
 ### Existe-t-il une version d'essai d'Aspose.PDF ?  
 Oui, vous pouvez obtenir une version d'essai gratuite à partir du [Essai gratuit d'Aspose PDF](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

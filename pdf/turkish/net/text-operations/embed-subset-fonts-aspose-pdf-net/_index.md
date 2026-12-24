@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lere Yazı Tiplerini Nasıl Gömebilir ve Alt Kümeleyebilirsiniz
 
 ## giriiş
@@ -178,12 +171,3 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak PDF'lerinizdeki yazı 
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 PDF yönetim becerilerinizi dönüştürmeye hazır mısınız? Bu teknikleri bugün uygulamaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立可存取的結構化標籤 PDF
 
 在當今的數位環境中，確保文件的可訪問性至關重要。本教學將指導您使用 Aspose.PDF for .NET 建立結構化標記 PDF 文檔，從而增強 PDF 的可存取性和可讀性。
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **問題3：我可以免費使用Aspose.PDF嗎？**
 是的，您可以從臨時許可證開始評估其功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

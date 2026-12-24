@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en PDF-häfte med Aspose.PDF .NET
 
 ## Introduktion
@@ -152,12 +145,3 @@ Försök gärna att tillämpa det du lärt dig i ett projekt eller dela dina erf
 - **Stöd**Delta i diskussioner och få hjälp på [Aspose-forumet](https://forum.aspose.com/c/pdf/10). 
 
 Vi hoppas att den här guiden ger dig möjlighet att förbättra dina PDF-dokument med professionell häftesformatering med hjälp av Aspose.PDF .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en bildstämpel i ett PDF-dokument med Aspose.PDF för .NET
 
 ## Introduktion
@@ -177,11 +170,3 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.PDF f�
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Genom att använda dessa resurser kan du ytterligare förbättra din förståelse och dina förmågor med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

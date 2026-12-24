@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Doğru Şifreyi Belirleyin
 
 ## giriiş
@@ -145,11 +139,3 @@ Bir PDF'in kilidini açmak yalnızca içeriğe erişim hakkınız varsa yasaldı
 
 ### Aspose.PDF için desteği nereden alabilirim?
 Sorularınız ve destek için şu adresi ziyaret edebilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

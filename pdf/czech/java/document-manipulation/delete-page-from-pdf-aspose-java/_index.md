@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Smazání stránky z PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -148,11 +143,3 @@ Prozkoumejte další funkce, jako je slučování, rozdělování nebo šifrová
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Ponořte se hlouběji do manipulace s PDF s Aspose.PDF a vylepšete své aplikace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

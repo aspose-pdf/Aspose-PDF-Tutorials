@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een specifieke afbeelding van een PDF-pagina verwijderen met Aspose.PDF voor Java
 
 ## Invoering
@@ -169,11 +164,3 @@ A5: Gebruik de `decrypt` met uw wachtwoord voordat u wijzigingen doorvoert.
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Nu u over deze kennis beschikt, kunt u deze in uw projecten gaan implementeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

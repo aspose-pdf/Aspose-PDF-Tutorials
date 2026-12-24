@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Простая работа с PDF-файлами: руководство по Aspose.PDF .NET
 
 В цифровую эпоху обработка файлов PDF имеет важное значение в различных отраслях, от академических публикаций до юридической документации. С Aspose.PDF для .NET вы можете без усилий загружать, сохранять и настраивать параметры отображения ваших документов. Это руководство проведет вас через загрузку и сохранение файлов PDF, извлечение размеров страниц и настройку масштабирования страниц с помощью Aspose.PDF для .NET.
@@ -163,12 +156,3 @@ ppe.PageSize = new PageSize((float)rect.Height, (float)rect.Width);
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Отправьтесь в путешествие с Aspose.PDF для .NET и измените способ обработки PDF-файлов в своих приложениях!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

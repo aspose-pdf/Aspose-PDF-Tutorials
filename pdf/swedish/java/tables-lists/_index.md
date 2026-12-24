@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-tabeller och listor handledningar för Aspose.PDF Java
 
 Lär dig hur du skapar välstrukturerade PDF-dokument med våra Aspose.PDF Java-handledningar för tabeller och listor. Dessa detaljerade guider visar hur du skapar och formaterar tabeller, implementerar listor och punktlistat innehåll, extraherar tabelldata och hanterar tabellformat programmatiskt. Varje handledning innehåller exempel på fungerande Java-kod som visar hur du skapar professionella PDF-dokument med konsekvent formatering och strukturerat innehåll som förbättrar dataläsbarhet och presentation.
@@ -53,11 +48,3 @@ Lär dig hur du smidigt lägger till och justerar tabeller i PDF-dokument med As
 - [Ladda ner Aspose.PDF för Java](https://releases.aspose.com/pdf/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat PDF dengan Batas Teks Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 Membuat dokumen PDF yang profesional dan disesuaikan sangat penting dalam pengembangan perangkat lunak. Tutorial ini memandu Anda membuat dokumen PDF dari awal menggunakan **Aspose.PDF untuk .NET**dengan fokus pada penambahan teks dengan batas pada halaman PDF Anda.
@@ -178,11 +171,3 @@ Siap untuk menyelami lebih dalam? Cobalah terapkan solusi Anda dan jelajahi doku
 - **Uji Coba Gratis:** [Coba Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

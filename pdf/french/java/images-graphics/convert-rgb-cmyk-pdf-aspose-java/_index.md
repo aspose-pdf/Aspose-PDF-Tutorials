@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir les couleurs RVB en CMJN dans un document PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -206,11 +201,3 @@ R : Oui, vous pouvez créer un script ou une application qui parcourt plusieurs 
 
 **Q : Y a-t-il des limites à ce processus de conversion ?**
 R : Certaines nuances de couleurs peuvent ne pas être parfaitement préservées en raison des différences entre les modèles colorimétriques. Pour un résultat optimal, effectuez des tests sur vos documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

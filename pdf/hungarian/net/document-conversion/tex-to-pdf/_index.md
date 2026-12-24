@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TeX PDF-be
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Bár elkezdheted egy [ingyenes próba](https://releases.aspose.com/), meg kell v
 
 ### Automatizálhatom az átalakítási folyamatot?
 Igen, az Aspose.PDF for .NET lehetővé teszi az automatizálást, így ideális kötegelt feldolgozáshoz és nagyobb alkalmazásokba integráláshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

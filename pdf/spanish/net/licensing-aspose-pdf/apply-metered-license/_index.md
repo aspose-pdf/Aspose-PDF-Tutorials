@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar claves de licencia medidas en un archivo PDF
 
 ## Introducción
@@ -117,12 +111,3 @@ Si la licencia medida no está configurada correctamente, es posible que su apli
 
 ### ¿Puedo cambiar entre diferentes tipos de licencia en Aspose.PDF?  
 Sí, Aspose.PDF le permite cambiar entre diferentes tipos de licencia (como regular y medida) configurando las claves de licencia adecuadas en su aplicación.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

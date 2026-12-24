@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 提取帶有標籤的 PDF 內容
-
 
 帶有標籤的 PDF 的結構使得殘障人士可以訪問，並且還有助於自動提取內容。在本逐步指南中，我們將探討如何使用 Java 和 Aspose.PDF for Java 程式庫從標籤的 PDF 中擷取內容。我們將提供原始程式碼範例，以使流程清晰易懂。
 
@@ -93,7 +86,6 @@ public class TaggedPDFExtractor {
 
 使用 Java 和 Aspose.PDF for Java 從標記的 PDF 中提取內容對於各種應用至關重要，包括可訪問性合規性和資料分析。透過遵循本逐步指南並利用提供的原始程式碼，您可以輕鬆地將標記的 PDF 內容提取合併到您的 Java 應用程式中。
 
-
 ## 常見問題解答
 
 ### 什麼是標籤的 PDF？
@@ -110,11 +102,3 @@ public class TaggedPDFExtractor {
 
 ### 在哪裡可以找到有關 Aspose.PDF for Java 的更多資訊？
    請參閱以下 API 文檔 [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) 了解詳細資訊和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

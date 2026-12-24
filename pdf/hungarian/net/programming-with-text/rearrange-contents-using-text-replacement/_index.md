@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalom átrendezése szövegcsere használatával
 
 ## Bevezetés
@@ -138,11 +132,3 @@ Az Aspose.PDF különféle módszereket kínál a képek manipulálására is.
 
 ### Hogyan kaphatok támogatást az Aspose.PDF fájlhoz?
 Segítséget találhatsz náluk [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

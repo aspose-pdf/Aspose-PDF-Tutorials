@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-tables/get-table-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Table Width In PDF File
 
 ## Introduction
@@ -140,11 +134,3 @@ You can purchase a license through the [purchase page](https://purchase.aspose.c
 
 ### What are the system requirements for Aspose.PDF?  
 You need a .NET compatible development environment. Specific requirements can be found on the [Aspose documentation page](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

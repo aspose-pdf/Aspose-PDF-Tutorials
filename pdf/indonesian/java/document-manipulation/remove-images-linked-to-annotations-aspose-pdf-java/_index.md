@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Gambar yang Terkait dengan Anotasi dalam PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -183,11 +178,3 @@ Untuk terus mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk mempelajari
 - [Dokumentasi](https://reference.aspose.com/pdf/java/)
 - [Unduh Perpustakaan](https://releases.aspose.com/pdf/java/)
 - [Beli Lisensi](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

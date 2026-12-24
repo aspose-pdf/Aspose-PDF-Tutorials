@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers beheren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -151,11 +144,3 @@ Klaar om dieper in PDF-beheer te duiken? Probeer deze oplossingen eens in uw eig
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, kunt u PDF-bladwijzerbeheer effectief integreren in uw .NET-toepassingen met behulp van Aspose.PDF. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

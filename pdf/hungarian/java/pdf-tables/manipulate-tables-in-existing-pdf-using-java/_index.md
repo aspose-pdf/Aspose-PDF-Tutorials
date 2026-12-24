@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok kezelése meglévő PDF-ben Java használatával
-
 
 ## Bevezetés a meglévő PDF-ekben lévő táblázatok manipulálásába Java használatával
 
@@ -140,11 +133,3 @@ Igen, az Aspose.PDF Java-hoz lehetővé teszi összetett táblázatok létrehoz�
 ### Az Aspose.PDF for Java támogatja a PDF táblázatok más formátumokba exportálását?
 
 Igen, az Aspose.PDF for Java támogatja a PDF-táblázatok más formátumokba, például Excelbe és CSV-be történő exportálását. A táblázat adatait konvertálhatja ezekbe a formátumokba további elemzés vagy feldolgozás céljából.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

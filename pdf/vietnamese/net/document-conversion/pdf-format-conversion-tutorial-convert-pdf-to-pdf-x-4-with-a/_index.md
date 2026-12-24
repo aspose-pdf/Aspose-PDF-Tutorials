@@ -24,10 +24,6 @@ title: Hướng dẫn chuyển đổi định dạng PDF – Chuyển PDF sang P
 url: /vi/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn chuyển đổi định dạng pdf – Chuyển PDF sang PDF/X‑4 với Aspose trong C#
 
 Bạn đã bao giờ cần một **pdf format conversion tutorial** vì khách hàng yêu cầu một tệp PDF/X‑4 để đáp ứng tiêu chuẩn sẵn sàng in chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi một tệp PDF thông thường không đáp ứng được quy trình tiền in. Tin tốt là gì? Với Aspose.Pdf bạn có thể chuyển bất kỳ PDF nào thành tệp PDF/X‑4 chỉ với vài dòng mã C#. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải tài liệu PDF, cấu hình các tùy chọn chuyển đổi, thực hiện chuyển đổi và cuối cùng lưu kết quả—không cần công cụ bên ngoài.
@@ -173,8 +169,3 @@ Trong **pdf format conversion tutorial** này, chúng ta đã đi qua mọi bư�
 Hãy thử nghiệm, điều chỉnh các thiết lập error‑action, và tích hợp logic này vào pipeline xử lý tài liệu của riêng bạn. Nếu gặp các trường hợp đặc biệt hoặc có câu hỏi về các tiêu chuẩn PDF khác, đừng ngần ngại để lại bình luận hoặc tham khảo tài liệu chính thức của Aspose để tìm hiểu sâu hơn.
 
 Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn sẵn sàng để in!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

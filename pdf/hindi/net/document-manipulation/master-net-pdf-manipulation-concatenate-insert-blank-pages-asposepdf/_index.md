@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET और Aspose.PDF का उपयोग करके PDF में रिक्त पृष्ठों को कैसे जोड़ें और डालें
 
 ## परिचय
@@ -177,11 +170,3 @@ The `Concatenate` विधि आपकी निर्दिष्ट फ़�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करके PDF संयोजन और रिक्त पृष्ठ प्रविष्टि को कुशलतापूर्वक लागू करने के ज्ञान से लैस करेगा। अधिक सुविधाओं का पता लगाएं, अपने वर्कफ़्लो को कस्टमाइज़ करें और अपनी दस्तावेज़ प्रसंस्करण क्षमताओं को बढ़ाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

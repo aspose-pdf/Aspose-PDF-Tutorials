@@ -56,11 +56,6 @@ url: /zh/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 提取 PDF 中嵌入文件的完整指南
 
 ## 介绍
@@ -194,8 +189,6 @@ try (java.io.InputStream input = fileSpecification.getContents();
 **测试环境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [如何使用 Aspose.PDF for Java 创建 PDF 嵌入附件 - 开发者指南](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [如何使用 Aspose.PDF Java 从 PDF 组合文档中提取嵌入文件](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [精通 Aspose.PDF Java：访问与管理 PDF 中的嵌入文件](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

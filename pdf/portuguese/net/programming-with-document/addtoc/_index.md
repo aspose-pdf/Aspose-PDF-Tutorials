@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar TOC ao arquivo PDF
 
 ## Introdução
@@ -161,11 +155,3 @@ Sim, você pode usar hiperlinks para vincular entradas do TOC a PDFs ou URLs ext
 
 ### O Aspose.PDF suporta TOCs multinível?  
 Sim, o Aspose.PDF suporta TOCs multinível para documentos complexos com subseções.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

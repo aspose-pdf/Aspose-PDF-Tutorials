@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener destinos de hipervínculos en archivos PDF
 
 ## Introducción
@@ -161,11 +155,3 @@ Las habilidades básicas de programación en C# u otro lenguaje .NET le ayudará
 
 ### ¿Dónde puedo encontrar soporte y documentación adicional?
 Puedes navegar por el [documentación](https://reference.aspose.com/pdf/net/) o el [foro de soporte](https://forum.aspose.com/c/pdf/10) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovere gli allegati dai PDF
-
 
 ## Introduzione alla rimozione degli allegati dai PDF
 
@@ -94,11 +87,3 @@ Sì, Aspose.PDF è disponibile per diversi linguaggi di programmazione, il che l
 ### Come posso ottenere ulteriore assistenza con Aspose.PDF per Java?
 
 È possibile visitare la documentazione Aspose.PDF per Java all'indirizzo [Qui](https://reference.aspose.com/pdf/java/) per informazioni dettagliate ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-tables/determine-table-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determine Table Break In PDF File
 
 ## Introduction
@@ -200,11 +194,3 @@ If you exceed the available space, your table will not fit on the page, and you 
 
 ### Where can I buy the Aspose.PDF library?
 You can purchase the library from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

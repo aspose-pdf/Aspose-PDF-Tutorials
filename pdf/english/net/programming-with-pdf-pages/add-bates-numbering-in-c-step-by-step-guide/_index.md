@@ -22,10 +22,6 @@ title: Add Bates Numbering in C# – Step‑by‑Step Guide
 url: /net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbering in C# – Step‑by‑Step Guide
 
 Ever wondered how to **add bates numbering** to a PDF document without pulling your hair out? You're not the only one. In many legal or compliance projects, every page needs a unique identifier, and doing it by hand is a nightmare.  
@@ -188,8 +184,3 @@ You now know **how to add bates numbering** to a PDF file using C#. The tutorial
 Ready for the next challenge? Try combining this with a batch processor that loops through a folder of files, or explore **add custom page numbers** in the header/footer for a more polished look. Either way, you’ve got a solid foundation for any legal‑tech or compliance automation task.
 
 Got questions or a cool use‑case? Leave a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

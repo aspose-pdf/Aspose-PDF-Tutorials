@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания и настройки PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -192,11 +185,3 @@ Aspose.PDF предоставляет надежные функции для р�
 
 **3. Как Aspose.PDF обрабатывает большие PDF-файлы?**
 Aspose.PDF оптимизирован для повышения производительности и позволяет эффективно управлять большими документами с помощью операций, экономящих память.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

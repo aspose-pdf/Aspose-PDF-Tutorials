@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF .NET Anhänge zu PDFs hinzu: Ein vollständiger Leitfaden für Entwickler
 
 ## Einführung
@@ -160,12 +153,3 @@ A: Streamen Sie Daten, anstatt ganze Dateien in den Speicher zu laden, wenn Sie 
 - **Support- und Community-Forum**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieser Leitfaden war hilfreich. Tauchen Sie ein in Aspose.PDF .NET, verbessern Sie Ihre PDF-Verarbeitungsmöglichkeiten und optimieren Sie Ihre Dokumenten-Workflows noch heute!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

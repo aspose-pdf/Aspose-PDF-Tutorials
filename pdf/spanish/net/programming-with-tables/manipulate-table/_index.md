@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipular tabla en archivo PDF
 
 ## Introducción
@@ -150,11 +144,3 @@ Aspose.PDF no es gratuito, pero puedes probarlo con un [licencia temporal](https
 
 ### ¿Cómo instalo Aspose.PDF para .NET?  
 Puede instalar Aspose.PDF fácilmente a través del Administrador de paquetes NuGet en Visual Studio o descargarlo desde [Página de descarga de PDF de Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

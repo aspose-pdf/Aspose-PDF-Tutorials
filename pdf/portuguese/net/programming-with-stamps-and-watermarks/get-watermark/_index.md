@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter marca d'água de arquivo PDF
 
 ## Introdução
@@ -121,11 +115,3 @@ Com certeza! O loop itera por todos os artefatos na página, então, se houver v
 
 ### O Aspose.PDF é compatível com o .NET Core?
 Sim, o Aspose.PDF é compatível com o .NET Framework e o .NET Core, o que o torna versátil para vários tipos de projetos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

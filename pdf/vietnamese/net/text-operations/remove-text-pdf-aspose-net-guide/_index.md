@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện về cách xóa toàn bộ văn bản khỏi tệp PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -178,11 +171,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/1
 - **Mua Giấy phép:** Bảo vệ giấy phép của bạn [đây](https://purchase.aspose.com/buy)
 - **Bản dùng thử miễn phí và giấy phép tạm thời:** Có sẵn tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/pdf/net/) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** Cần giúp đỡ? Liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

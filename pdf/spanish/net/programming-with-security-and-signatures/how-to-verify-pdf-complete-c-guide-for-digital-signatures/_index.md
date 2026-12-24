@@ -22,10 +22,6 @@ title: Cómo verificar PDF – Guía completa de C# para firmas digitales
 url: /es/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo verificar PDF – Guía completa en C# para firmas digitales
 
 ¿Alguna vez te has preguntado **cómo verificar PDF** que llegan de un socio o cliente? Tal vez te hayan entregado un contrato y necesites asegurarte de que la firma digital incrustada sigue siendo confiable. **Ese es un punto de dolor común** para cualquiera que trabaje con PDFs firmados en un flujo de trabajo automatizado.
@@ -253,8 +249,3 @@ Hemos cubierto **cómo verificar PDF** firmas de extremo a extremo usando C#. La
 Si encontraste útil este tutorial, dale una estrella en GitHub, compártelo con tus compañeros, o deja un comentario abajo con tus propios consejos. ¡Feliz codificación, y que tus PDFs sigan siendo confiables!  
 
 ![ejemplo de cómo verificar pdf](/images/verify-pdf.png "ejemplo de cómo verificar pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer des objets graphiques d'un PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -154,11 +147,3 @@ Dans ce guide, nous avons découvert comment supprimer des graphiques de PDF ave
 - **Essai gratuit :** [Commencez votre essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Rejoignez la communauté de soutien](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET jeder Seite eines PDF-Dokuments eine Fußzeile hinzu
 
 ## Einführung
@@ -187,11 +180,3 @@ A: Absolut. Aspose.PDF kann in verschiedene Systeme integriert werden, um die Do
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Nutzung von Aspose.PDF für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

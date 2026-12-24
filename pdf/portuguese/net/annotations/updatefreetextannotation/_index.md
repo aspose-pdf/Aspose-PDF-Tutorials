@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar anotação de PDF de texto livre
 
 ## Introdução
@@ -123,11 +117,3 @@ Você pode comprar Aspose.PDF visitando o [página de compra](https://purchase.a
 
 ### O que devo fazer se tiver problemas?
 Se você enfrentar algum problema, pode buscar ajuda no fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

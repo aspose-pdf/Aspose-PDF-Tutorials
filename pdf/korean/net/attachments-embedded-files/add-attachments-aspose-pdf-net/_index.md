@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에 첨부 파일을 추가하는 방법: 개발자를 위한 완벽한 가이드
 
 ## 소개
@@ -160,12 +153,3 @@ A: 네, 반복할 수 있습니다. `pdfDocument.EmbeddedFiles` 그리고 사용
 - **지원 및 커뮤니티 포럼**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드가 도움이 되었기를 바랍니다. 지금 바로 Aspose.PDF .NET을 살펴보고 PDF 처리 기능을 향상시키고 문서 워크플로를 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

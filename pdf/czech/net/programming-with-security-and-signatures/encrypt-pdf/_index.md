@@ -64,23 +64,11 @@ og_description: Zabezpečte své PDF přidáním jak uživatelského, tak vlastn
 og_image_alt: Průvodce ukazující, jak zašifrovat PDF pomocí uživatelských a vlastnických hesel s AES‑256 v Aspose.PDF pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zašifrujte PDF pomocí uživatelského a vlastnického hesla pomocí Aspose.PDF pro .NET
 Tento tutoriál vás provede načtením existujícího PDF pomocí Aspose.PDF, nastavením omezení oprávnění a zabezpečením dokumentu zašifrováním pomocí uživatelského (klientského) a vlastnického (admin) hesla s algoritmem AES‑256, před uložením chráněného souboru.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: Uživatelské heslo (`clientPwd`) je potřeba k otevření PDF a vynucuje na
 
 **Q: Co se stane, pokud nastavím stejný řetězec pro hesla klienta i administrátora?**  
 A: PDF bude i nadále zašifrováno, ale rozdíl mezi uživatelskými a vlastnickými oprávněními zmizí; kdokoli zná jediný heslo získá plný přístup, čímž se nastavení oprávnění stane zbytečným.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

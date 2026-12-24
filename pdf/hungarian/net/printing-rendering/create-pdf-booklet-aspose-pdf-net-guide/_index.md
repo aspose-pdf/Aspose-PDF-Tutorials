@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF füzet létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -174,12 +167,3 @@ V: Bár az Aspose.PDF robusztus, a rendkívül nagy dokumentumok esetében tová
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/pdf/10)
 
 Most pedig vágj bele, és implementáld ezeket a technikákat a .NET projektjeidbe. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

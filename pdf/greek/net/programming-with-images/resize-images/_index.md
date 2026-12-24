@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή μεγέθους εικόνων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -167,11 +161,3 @@ Console.WriteLine("\nImage resized successfully.\nFile saved at " + dataDir);
 
 ### Πού μπορώ να λάβω υποστήριξη για προβλήματα με το Aspose.PDF;
 Μπορείτε να βρείτε υποστήριξη στο φόρουμ Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

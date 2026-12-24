@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة أرقام الصفحات إلى ملفات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -152,11 +147,3 @@ pdfDocument.save(outputDir + "/PageNumberStamp_output.pdf");
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/pdf/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar todo el texto del archivo PDF
 
 ## Introducción
@@ -148,11 +142,3 @@ Aspose.PDF es principalmente para .NET, pero hay versiones para Java, Python y m
 
 ### ¿Dónde puedo comprar Aspose.PDF?
 Puedes comprarlo [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

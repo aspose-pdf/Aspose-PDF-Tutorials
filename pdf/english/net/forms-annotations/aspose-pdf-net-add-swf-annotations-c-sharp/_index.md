@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Manipulation: Adding SWF Annotations Using Aspose.PDF .NET
 
 ## Introduction
@@ -241,11 +234,3 @@ Ready to take your PDF skills to the next level? Start implementing these techni
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start integrating dynamic multimedia content into your PDFs today with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

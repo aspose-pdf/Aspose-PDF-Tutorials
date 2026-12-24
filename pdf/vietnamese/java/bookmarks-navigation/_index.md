@@ -51,11 +51,6 @@ url: /vi/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm dấu trang PDF trong Java với Aspose.PDF
 
 Thêm dấu trang PDF một cách lập trình cho phép bạn biến tài liệu tĩnh thành tài nguyên tương tác, dễ dàng điều hướng. Trong hướng dẫn này, bạn sẽ học **cách thêm dấu trang PDF** bằng cách sử dụng Aspose.PDF cho Java, tạo Mục lục (TOC), chỉnh sửa các tùy chọn trình xem, và lưu tệp đã cập nhật — tất cả mà không cần chỉnh sửa thủ công hay công cụ bên thứ ba.
@@ -181,11 +176,3 @@ A: Một giấy phép duy nhất bao phủ tất cả các ứng dụng trên c�
 - [Cách Cập nhật Dấu trang PDF bằng Aspose.PDF cho Java API: Hướng Dẫn Từng Bước](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Tạo Mục lục (TOC) trong PDF bằng Aspose.PDF cho Java: Hướng Dẫn cho Nhà Phát Triển](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Lấy Dấu trang PDF Java với Aspose.PDF – Hướng Dẫn Toàn Diện](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

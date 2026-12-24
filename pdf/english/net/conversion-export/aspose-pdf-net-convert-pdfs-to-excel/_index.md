@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Advanced PDF to Excel Conversion with Aspose.PDF .NET
 ## Introduction
 Are you struggling with manually extracting data from PDFs into Excel? This guide will show you how to streamline this process using Aspose.PDF for .NET, transforming complex PDF documents into editable Excel files effortlessly. By leveraging the powerful features of Aspose.PDF, you can save time and enhance productivity in your data management tasks.
@@ -177,11 +170,3 @@ A5: Check your file paths, ensure all necessary permissions are set, and consult
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and capabilities with Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

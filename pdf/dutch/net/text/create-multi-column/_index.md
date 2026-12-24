@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een PDF met meerdere kolommen met Aspose.PDF voor .NET  
 
 Aspose.PDF voor .NET is een krachtige bibliotheek voor het programmatisch maken, bewerken en manipuleren van PDF-documenten. In deze tutorial laten we zien hoe je een PDF-document met meerdere kolommen maakt met Aspose.PDF voor .NET. We behandelen het instellen van marges, het toevoegen van opgemaakte tekst met HTML, het tekenen van horizontale lijnen en het ordenen van content in meerdere kolommen. Dit voorbeeld zorgt ervoor dat je content professioneel gestructureerd is, waardoor het ideaal is voor tijdschriften, artikelen of rapporten.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## Voor gedetailleerde documentatie 
 [Aspose.PDF voor .NET-documentatie](https://docs.aspose.com/pdf/net/)  
 [API-referentie](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

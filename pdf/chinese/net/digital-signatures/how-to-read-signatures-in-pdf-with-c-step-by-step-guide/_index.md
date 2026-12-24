@@ -20,10 +20,6 @@ title: How to Read Signatures in PDF with C# – Step‑by‑Step Guide
 url: /zh/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 读取 PDF 中的签名 – 完整指南
 
 是否曾经想过 **如何读取已嵌入 PDF 文件的签名**？也许你正在构建合规仪表盘，或只是需要在签署的合同进入数据库之前进行审计。好消息是，只需几行 C# 代码和 Aspose.Pdf 库，你就可以直接从文件中提取签名名称——无需手动检查。
@@ -223,8 +219,3 @@ Signature1, Signature2, Signature3
 准备好下一步了吗？尝试将其与 Aspose 的 `DigitalSignatureUtil` 结合，以提取签署者证书，或将签名列表输入到标记未签署合同的合规仪表盘中。可能性无限——只需记住在需要快速审计时 **load PDF document C#**、**list PDF signatures**、**get digital signatures PDF**。
 
 祝编码愉快，愿你的 PDF 始终保持安全签署！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hoe een leeg PDF‑woordenboek maken en PDF‑resources bewerken met Aspo
 url: /nl/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een lege PDF-woordenboek en bewerk je PDF-resources met Aspose.PDF in C#
 
 Als je een **leeg PDF-woordenboek** moet **maken** en vervolgens **PDF-resources** moet **bewerken** in een C#-applicatie, laat deze gids je de exacte stappen zien. Je ziet een volledig, uitvoerbaar voorbeeld dat een aangepaste graphics state toevoegt aan de eerste pagina van een bestaande PDF.
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Aangepaste graphics state maken in PDF met Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Hoe maak je een lege graphics state in een PDF met C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

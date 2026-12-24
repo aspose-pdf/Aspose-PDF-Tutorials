@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に四角形を作成および塗りつぶす: ステップバイステップ ガイド
 
 ## 導入
@@ -183,11 +176,3 @@ A5: 標準の PDF 機能に従い、Adobe Reader、Foxit、ブラウザベース
 ## リソース
 - **ドキュメント:** [Aspose.PDF .NET ドキュメント](https://reference.aspose.com/pdf/net/)
 - **ライブラリをダウンロード:** [Aspose.PDF for .NET をリリース](https://releases.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

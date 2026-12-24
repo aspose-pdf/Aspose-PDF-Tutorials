@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มส่วนหัวที่แตกต่างกันในไฟล์ PDF
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Console.WriteLine("\nDifferent headers added successfully.\nFile saved at " + da
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.PDF ได้จากที่ใด  
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ](https://reference.aspose.com/pdf/net/) สำหรับคำแนะนำและตัวอย่างโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

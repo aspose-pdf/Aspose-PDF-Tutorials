@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Kolom ComboBox PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang Lengkap
 
 ## Perkenalan
@@ -167,11 +160,3 @@ Siap untuk meningkatkan keterampilan Anda ke tingkat berikutnya? Pelajari lebih 
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk menguji kemampuan Aspose.PDF
 - **Lisensi Sementara**: Dapatkan akses tambahan tanpa batasan
 - **Mendukung**: Dapatkan bantuan dan diskusikan masalah di forum komunitas
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

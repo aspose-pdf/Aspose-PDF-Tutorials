@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ドキュメントを読み込み、反復処理し、リンクを抽出する方法
 
 今日のデジタル時代において、PDFファイルから情報を効率的に管理・抽出することは、企業にとっても開発者にとっても不可欠です。この包括的なチュートリアルでは、Aspose.PDF for .NETを使用してPDFドキュメントを読み込み、ページを反復処理し、ハイパーリンク注釈を抽出する方法をステップバイステップで解説します。
@@ -170,12 +163,3 @@ A: コードの周囲に try-catch ブロックを使用し、トラブルシュ
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET を使用して PDF ドキュメントを効果的に管理するスキルを習得できます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

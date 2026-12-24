@@ -47,10 +47,6 @@ title: วิธีสร้างพจนานุกรม PDF ว่าง�
 url: /th/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างพจนานุกรม PDF ว่างและแก้ไขทรัพยากร PDF ด้วย Aspose.PDF ใน C#
 
 หากคุณต้องการ **create empty PDF dictionary** และจากนั้น **edit PDF resources** ในแอปพลิเคชัน C# คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งเพิ่ม graphics state แบบกำหนดเองไปยังหน้าที่หนึ่งของ PDF ที่มีอยู่
@@ -277,8 +273,3 @@ PDF updated successfully.
 
 - [สร้าง graphics state แบบกำหนดเองใน PDF ด้วย Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [วิธีสร้าง graphics state ว่างใน PDF ด้วย C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

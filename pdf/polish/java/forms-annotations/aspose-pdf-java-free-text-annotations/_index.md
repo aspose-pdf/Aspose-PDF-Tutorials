@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać bezpłatne adnotacje tekstowe do plików PDF za pomocą Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -202,11 +197,3 @@ Spróbuj zastosować te techniki w swoich projektach, aby usprawnić zarządzani
 
 **4 kwartał**:Jak wydajnie obsługiwać duże pliki PDF?
 **A4**:Zoptymalizuj wykorzystanie pamięci, przetwarzając dokumenty w częściach i szybko zwalniając zasoby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

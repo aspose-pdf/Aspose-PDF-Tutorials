@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้าง PDF ที่มีขอบข้อความโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 การสร้างเอกสาร PDF แบบมืออาชีพและปรับแต่งได้นั้นถือเป็นสิ่งสำคัญในการพัฒนาซอฟต์แวร์ บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการสร้างเอกสาร PDF ตั้งแต่เริ่มต้นโดยใช้ **Aspose.PDF สำหรับ .NET**โดยเน้นการเพิ่มข้อความพร้อมขอบให้กับหน้า PDF ของคุณ
@@ -178,11 +171,3 @@ document.Save(outputDir + "PDFWithTextBorder_out.pdf");
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ชุมชนอาโพส](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加后续行缩进
 
 ## 介绍
@@ -150,11 +144,3 @@ document.Save(dataDir + "SubsequentIndent_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### 我可以将其与其他文本格式选项结合使用吗？  
 是的！你可以结合 `SubsequentLinesIndent` 属性与其他文本格式选项（如字体大小、颜色和对齐方式）一起用于进一步自定义文本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

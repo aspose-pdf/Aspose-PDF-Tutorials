@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الصفحة عند العرض
 
 ## مقدمة
@@ -174,11 +168,3 @@ Aspose.PDF for .NET هي مكتبة تتيح للمطورين إنشاء مست�
 
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.PDF لـ .NET؟
 نعم! يمكنك تنزيل نسخة تجريبية مجانية من Aspose.PDF [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

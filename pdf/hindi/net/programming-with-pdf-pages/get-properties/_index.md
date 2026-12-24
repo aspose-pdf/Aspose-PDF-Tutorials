@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ गुण प्राप्त करें
 
 ## परिचय
@@ -149,11 +143,3 @@ System.Console.WriteLine("Rotate : {0}", pdfPage.Rotate);
 
 ### क्या कोई अस्थायी लाइसेंस उपलब्ध है?  
 हां, आप यहां जाकर मूल्यांकन के लिए अस्थायी लाइसेंस का अनुरोध कर सकते हैं [इस लिंक](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

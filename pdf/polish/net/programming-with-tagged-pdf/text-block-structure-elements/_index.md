@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementy struktury bloku tekstowego
 
 ## Wstęp
@@ -162,11 +156,3 @@ Możesz wypróbować go za darmo, używając [licencja tymczasowa](https://purch
 
 ### Jak mogę jeszcze bardziej poprawić dostępność mojego pliku PDF?
 Możesz poprawić dostępność, dodając bardziej szczegółowe tagi, tekst alternatywny dla obrazów i używając elementów struktury semantycznej w celu zapewnienia bogatszego doświadczenia w zakresie technologii wspomagających.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

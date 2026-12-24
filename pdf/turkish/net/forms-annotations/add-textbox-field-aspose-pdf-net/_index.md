@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Bir TextBox Alanı Nasıl Eklenir: Adım Adım Kılavuz
 
 ## giriiş
@@ -168,12 +161,3 @@ Denemeye hazır mısınız? Gelişmiş özellikler için Aspose.PDF belgelerine 
 - **Ücretsiz Deneme ve Geçici Lisans:** Ücretsiz denemelerle başlayın veya geçici bir lisans talep edin [Aspose Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 
 Bugün Aspose.PDF for .NET ile PDF düzenleme konusunda ustalaşmaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert Large CGM Images to PDF Using Aspose.PDF .NET
 
 ### Introduction
@@ -148,11 +141,3 @@ Next, consider exploring additional features of Aspose.PDF or integrating it wit
 - **Support**: Join discussions or ask questions in the Aspose support forum [here](https://forum.aspose.com/c/pdf/10).
 
 By following this comprehensive guide, you are now equipped to convert large CGM images into PDFs using Aspose.PDF .NET, enhancing your document processing capabilities. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить оглавление с номерами страниц в PDF-файлы с помощью Aspose.PDF .NET
 
 ## Введение
@@ -167,12 +160,3 @@ doc.Save(outFile);
 - **Форум поддержки**: [Присоединяйтесь к сообществу Aspose](https://forum.aspose.com/c/pdf/10)
 
 Мы надеемся, что это руководство было полезным для улучшения ваших возможностей управления PDF-документами. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat razítka stránek do PDF pomocí Aspose.PDF pro .NET
 
 dnešní digitální krajině je programově upravovat PDF dokumenty nezbytné pro firmy i vývojáře. Přidání vodoznaků, log nebo razítek zajišťuje konzistenci napříč dokumenty. Tento tutoriál vás provede přidáváním razítek stránek pomocí Aspose.PDF pro .NET, robustní knihovny pro manipulaci s PDF.
@@ -154,11 +147,3 @@ Prozkoumejte další funkce Aspose.PDF pro .NET, jako je slučování PDF soubor
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

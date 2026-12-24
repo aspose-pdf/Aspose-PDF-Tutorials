@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε ένα πεδίο πλαισίου κειμένου χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -168,12 +161,3 @@ Console.WriteLine("\nTextbox field added successfully.\nFile saved at " + dataDi
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** Ξεκινήστε με δωρεάν δοκιμές ή ζητήστε μια προσωρινή άδεια μέσω [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/pdf/net/)
 
 Ξεκινήστε να τελειοποιείτε τον χειρισμό PDF με το Aspose.PDF για .NET σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

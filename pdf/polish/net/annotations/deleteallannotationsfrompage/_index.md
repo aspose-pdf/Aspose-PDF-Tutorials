@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń wszystkie adnotacje ze strony
 
 ## Wstęp
@@ -113,11 +107,3 @@ Chociaż możesz korzystać z biblioteki bez licencji, stosując [licencja tymcz
 
 ### Czy mogę selektywnie usuwać określone typy adnotacji?
 Tak, Aspose.PDF pozwala filtrować i usuwać określone typy adnotacji, jeśli zajdzie taka potrzeba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

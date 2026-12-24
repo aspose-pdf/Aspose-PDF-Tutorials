@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása HTML-be betűtípus-helyettesítéssel
-
 
 Ebben a lépésről lépésre bemutatott útmutatóban megvizsgáljuk, hogyan konvertálhat egy PDF dokumentumot HTML-be betűtípus-helyettesítéssel az Aspose.PDF for Java segítségével. A betűtípus-helyettesítés kulcsfontosságú funkció olyan PDF dokumentumok kezelésekor, amelyek olyan betűtípusokat használnak, amelyek nem állnak rendelkezésre a HTML-ben. A bemutató végére zökkenőmentes konverziókat fog végezni a dokumentum integritásának megőrzése mellett.
 
@@ -120,11 +113,3 @@ Bár a betűtípus-helyettesítés értékes funkció, előfordulhat, hogy nem t
 ### Alkalmas az Aspose.PDF for Java nagyméretű PDF-HTML konverziókhoz?
 
 Igen, az Aspose.PDF for Java jól alkalmazható mind kis, mind nagyméretű PDF-HTML konverziókhoz. Robusztus teljesítményének és testreszabási lehetőségeinek köszönhetően megbízható választás különféle projektekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

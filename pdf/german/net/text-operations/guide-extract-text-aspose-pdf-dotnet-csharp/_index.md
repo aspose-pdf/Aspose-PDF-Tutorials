@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Textextraktion aus PDFs meistern: Eine vollständige Anleitung mit Aspose.PDF für .NET in C#
 
 ## Einführung
@@ -155,12 +148,3 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren. Bei Fra
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/pdf/net/) 
 
 Begeben Sie sich auf die Reise zur effizienten Verwaltung von PDF-Dokumenten mit Aspose.PDF für .NET. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

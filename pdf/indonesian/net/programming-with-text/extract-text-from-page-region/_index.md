@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks Dari Wilayah Halaman Dalam File PDF
 
 ## Perkenalan
@@ -131,11 +125,3 @@ Ya, Anda bisa menggunakannya `TextFragmentAbsorber` untuk ekstraksi teks berbasi
 
 ### Bagaimana cara mengekstrak teks dari PDF yang dienkripsi?
 Anda harus mendekripsi PDF terlebih dahulu dengan memberikan kata sandi yang benar, lalu melanjutkan dengan ekstraksi teks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

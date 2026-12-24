@@ -58,10 +58,6 @@ url: /pl/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf accessibility – tworzenie oznaczonych PDF‑ów przy użyciu Aspose.PDF for Java
 
 ## Wprowadzenie
@@ -275,10 +271,3 @@ A: Tak. Biblioteka dobrze współpracuje z takimi frameworkami jak Spring, Apach
 - [Tworzenie i zarządzanie oznaczonymi PDF‑ami przy użyciu Aspose.PDF dla Java: zwiększ dostępność w swoich dokumentach](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tworzenie dostępnych PDF‑ów z obrazami przy użyciu Aspose.PDF dla Java: kompletny przewodnik po tworzeniu oznaczonych PDF‑ów](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Tworzenie dostępnych oznaczonych tabel w PDF przy użyciu Aspose.PDF dla Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

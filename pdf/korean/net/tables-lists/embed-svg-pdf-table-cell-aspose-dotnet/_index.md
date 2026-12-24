@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 테이블 셀에 SVG 이미지를 포함하는 방법
 
 ## 소개
@@ -171,12 +164,3 @@ Aspose.PDF를 사용하여 PDF를 로드하고, 이미지를 추가하거나 교
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 종합 가이드는 Aspose.PDF for .NET을 사용하여 PDF 파일을 개선하는 데 필요한 지식과 도구를 제공합니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

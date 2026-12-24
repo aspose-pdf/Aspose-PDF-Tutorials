@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zřetězit PDF soubory pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -169,11 +162,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ještě dnes a zaž
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

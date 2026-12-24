@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Keamanan dan Izin PDF untuk Aspose.PDF Java
 
 Tutorial keamanan dan izin kami menunjukkan cara melindungi dokumen PDF menggunakan Aspose.PDF untuk Java. Panduan langkah demi langkah ini mengajarkan Anda cara menerapkan perlindungan kata sandi, menerapkan tanda tangan digital, mengonfigurasi izin dokumen, menyunting konten sensitif, dan mengendalikan akses ke berkas PDF Anda secara terprogram. Setiap tutorial menyertakan contoh kode Java lengkap untuk skenario keamanan umum, membantu Anda membangun aplikasi yang menjaga kerahasiaan dan integritas dokumen.
@@ -44,11 +39,3 @@ Tutorial kode untuk Aspose.PDF Java
 - [Unduh Aspose.PDF untuk Java](https://releases.aspose.com/pdf/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

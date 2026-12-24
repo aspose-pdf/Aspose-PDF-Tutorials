@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Düzenli İfade Arama
 
 ## giriiş
@@ -154,11 +148,3 @@ Evet, Aspose.PDF emiciyi kullanarak bulunan metni vurgulamanıza ve hatta deği�
 
 ### Desen bulunamazsa hataları nasıl hallederim?
 Eşleşme bulunmazsa, `TextFragmentCollection` boş olacaktır. Bu senaryoyu, sonuçları döngüye almadan önce basit bir kontrolle halledebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

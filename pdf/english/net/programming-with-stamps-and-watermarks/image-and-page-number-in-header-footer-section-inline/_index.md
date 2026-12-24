@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-stamps-and-watermarks/image-and-page-number-in-header-footer-section-inline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image and Page Number in Header Footer Section Inline
 
 ## Introduction
@@ -166,11 +160,3 @@ Yes, you can use the `TextState` object to change the font, size, and style of t
 
 ### Do I need a license to use Aspose.PDF for .NET?
 Yes, Aspose.PDF requires a license for production use, but you can start with a [free trial here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

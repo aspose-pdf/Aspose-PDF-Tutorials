@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar HTML usando DOM e sobrescrever conteúdo em Java
-
 
 ## Introdução
 
@@ -105,12 +98,3 @@ Neste tutorial, aprendemos como adicionar conteúdo HTML a um documento PDF usan
 
 ### 5. Existem outras bibliotecas Java para trabalhar com PDFs?
    Embora o Aspose.PDF para Java seja uma escolha robusta, você pode explorar bibliotecas alternativas, como iText e PDFBox, para trabalhar com PDFs em Java. Cada biblioteca possui recursos e funcionalidades exclusivos, então escolha a que melhor se adapta às necessidades do seu projeto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

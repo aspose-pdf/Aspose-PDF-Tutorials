@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن النص باستخدام Dot Net Regex
 
 ## مقدمة
@@ -160,11 +154,3 @@ Aspose.PDF هي مكتبة .NET تسمح للمطورين بإنشاء مستن�
 
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.PDF؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [صفحة إصدارات Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

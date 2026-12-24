@@ -59,23 +59,11 @@ og_description: أنشئ ملف PDF فرق مُبرز لرؤية التغيير�
 og_image_alt: دليل يوضح كيفية مقارنة ملفي PDF وإنتاج ملف PDF فرق يبرز التغييرات باستخدام Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قارن ملفات PDF وأنشئ مستند فرق مُبرز باستخدام Aspose.PDF
 يُظهر هذا البرنامج التعليمي كيفية استخدام Aspose.Pdf.Comparison لمقارنة ملفي PDF وإنتاج ملف PDF فرق يبرز الاختلافات بوضوح. ستتعلم كيفية تحميل المستند الأصلي والمستند المعدل، تشغيل المقارنة، وحفظ ملف الفرق الناتج. يوضح الكود خطوة بخطوة العملية الدقيقة لإنشاء تقرير مقارنة بصري.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -113,12 +101,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: هل أحتاج إلى تحرير كائنات `Document` يدويًا؟**  
 A: تقوم عبارات `using` تلقائيًا باستدعاء `Dispose` لكل من `sourceDoc` و `targetDoc` عند انتهاء الكتلة، لذا لا يلزم أي كود إضافي للتحرير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar vattenstämplar från PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -155,11 +148,3 @@ Utforska ytterligare funktioner i Aspose.PDF genom att experimentera med andra f
 - **Gratis provperiod**: [Testa Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

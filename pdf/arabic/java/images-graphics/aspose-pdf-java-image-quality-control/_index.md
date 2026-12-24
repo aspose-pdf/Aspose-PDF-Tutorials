@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التحكم في جودة الصور في ملفات PDF باستخدام Aspose.PDF Java
 
 ## مقدمة
@@ -174,11 +169,3 @@ classInstance.save(outputDir + "/34959-1.pdf");
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 انغمس في عالم معالجة ملفات PDF وقم بتعزيز تطبيقات Java الخاصة بك باستخدام Aspose.PDF اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

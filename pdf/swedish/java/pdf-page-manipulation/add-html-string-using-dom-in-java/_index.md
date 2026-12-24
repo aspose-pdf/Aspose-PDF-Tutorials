@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till HTML-sträng med DOM i Java
-
 
 # Introduktion
 I den här handledningen ska vi utforska hur man lägger till HTML-strängar i PDF-dokument med hjälp av Aspose.PDF för Java-biblioteket. Aspose.PDF är ett kraftfullt verktyg för att arbeta med PDF-filer i Java-applikationer. Att lägga till HTML-innehåll i en PDF kan vara användbart i scenarier där du vill inkludera dynamisk eller formaterad text i ditt PDF-dokument. Vi guidar dig genom processen med kodexempel, så låt oss komma igång.
@@ -89,11 +82,3 @@ Om du har några frågor eller behöver ytterligare hjälp är du välkommen att
 
 ### Kan jag lägga till bilder tillsammans med HTML-innehåll i PDF-filen?
    Ja, du kan inkludera bilder i HTML-innehållet, och Aspose.PDF kommer att rendera dem i PDF-dokumentet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

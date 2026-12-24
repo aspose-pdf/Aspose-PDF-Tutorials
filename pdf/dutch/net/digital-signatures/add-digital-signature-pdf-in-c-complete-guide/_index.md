@@ -24,10 +24,6 @@ title: Digitale handtekening aan PDF toevoegen in C# – Complete gids
 url: /nl/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale handtekening PDF toevoegen in C# – Complete gids
 
 Heb je ooit moeten **add digital signature PDF** in een .NET‑project, maar wist je niet waar te beginnen? Je bent niet de enige – veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst een PDF met een certificaat willen ondertekenen. Het goede nieuws? Het is best eenvoudig zodra je de juiste onderdelen hebt, en je kunt **sign PDF with certificate** in slechts een paar regels code.
@@ -204,8 +200,3 @@ Je hebt zojuist geleerd hoe je **add digital signature PDF** in C# kunt gebruike
 Klaar voor de volgende stap? Probeer PDF's te ondertekenen in een web‑API zodat gebruikers een document kunnen uploaden en direct een ondertekende kopie ontvangen, of verken timestamp‑services om een vertrouwde tijdsbron in je handtekeningen te embedden. Beide onderwerpen breiden de concepten van **sign PDF with certificate** en **create PKCS7 detached signature** die hier behandeld worden, natuurlijk uit.
 
 Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

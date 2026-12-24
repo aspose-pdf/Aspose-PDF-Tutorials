@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un collegamento ipertestuale nel file PDF utilizzando Java
-
 
 ## Introduzione all'aggiunta di collegamenti ipertestuali in file PDF tramite Java
 
@@ -107,11 +100,3 @@ Sì, ci sono altre librerie come iText e PDFBox che possono essere utilizzate pe
 ### Come posso personalizzare l'aspetto dei collegamenti ipertestuali in un PDF?
 
 È possibile impostare varie proprietà dei collegamenti ipertestuali, come colore, stile del bordo ed evidenziazione, per personalizzarne l'aspetto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

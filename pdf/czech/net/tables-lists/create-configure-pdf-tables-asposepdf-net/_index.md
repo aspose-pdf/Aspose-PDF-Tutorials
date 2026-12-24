@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a konfigurovat tabulky PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -146,11 +139,3 @@ Jste připraveni posunout své dovednosti v práci s PDF soubory na další úro
 - **Stáhnout Aspose.PDF**https://releases.aspose.com/pdf/net/
 - **Zakoupit licence**https://purchase.aspose.com/buy
 - **Bezplatná zkušební verze a dočasná licence**https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

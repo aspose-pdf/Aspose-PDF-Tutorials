@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u PDF-pagina-eigenschappen extraheert met Aspose.PDF .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -164,11 +157,3 @@ Klaar om te experimenteren? Implementeer deze oplossing vandaag nog in uw projec
 - [Gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में मीटर्ड लाइसेंस कुंजी कॉन्फ़िगर करें
 
 ## परिचय
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### क्या मैं Aspose.PDF में विभिन्न लाइसेंस प्रकारों के बीच स्विच कर सकता हूँ?  
 हां, Aspose.PDF आपको अपने एप्लिकेशन में उपयुक्त लाइसेंस कुंजियों को कॉन्फ़िगर करके विभिन्न लाइसेंस प्रकारों (जैसे नियमित और मीटर्ड) के बीच स्विच करने की अनुमति देता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

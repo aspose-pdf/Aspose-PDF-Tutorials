@@ -33,10 +33,6 @@ title: تحقق من توقيع PDF في C# باستخدام Aspose.PDF – دل
 url: /ar/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من توقيع PDF في C# باستخدام Aspose.PDF – دليل كامل
 
 إذا كنت بحاجة إلى **التحقق من توقيع PDF** في تطبيق .NET، يوضح لك هذا الدليل طريقة مختصرة للقيام بذلك باستخدام Aspose.PDF. ستتعلم كيفية **التحقق من صحة التوقيع الرقمي PDF**، **قائمة توقيعات PDF**، واكتشاف التواقيع المخترقة في بضع أسطر من الشيفرة فقط.
@@ -258,8 +254,3 @@ Signature compromised
 
 - [التحقق من توقيع PDF في C# – دليل كامل للتحقق من التوقيع الرقمي PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net التحقق من التوقيع الرقمي](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

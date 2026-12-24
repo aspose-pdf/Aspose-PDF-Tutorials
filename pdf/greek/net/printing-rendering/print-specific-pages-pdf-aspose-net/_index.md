@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εκτυπώσετε συγκεκριμένες σελίδες από ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#
 
 ## Εισαγωγή
@@ -179,12 +172,3 @@ namespace PdfPrintingExample
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε τις δυνατότητες εκτύπωσης PDF με το Aspose.PDF για .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

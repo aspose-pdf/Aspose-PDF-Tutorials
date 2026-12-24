@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خوارزمية برادلي
 
 ## مقدمة
@@ -161,11 +155,3 @@ System.Console.WriteLine("Conversion using Bradley algorithm performed successfu
 
 ### هل خوارزمية برادلي مناسبة للتعرف الضوئي على الحروف؟
 نعم، غالبًا ما يتم استخدام خوارزمية برادلي في معالجة OCR المسبقة لأنها تعمل على تعزيز تباين النص في المستندات الممسوحة ضوئيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

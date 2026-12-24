@@ -71,10 +71,6 @@ title: Přidejte průhlednost do PDF pomocí Aspose.PDF – Kompletní průvodce
 url: /cs/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání průhlednosti do PDF pomocí Aspose.PDF – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli, jak **přidat průhlednost do PDF** souborů bez těžkopádného grafického editoru? Nejste v tom sami. Mnoho vývojářů potřebuje PDF soubory upravovat za běhu – např. vodoznaky, překryvy grafiky nebo jemné stínování – a nejjednodušší cesta je upravit přímo zdroje PDF.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET : Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Jak přidat razítko stránky v PDF pomocí Aspose.PDF pro .NET : Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Jak přidat čáru do PDF pomocí Aspose.PDF pro .NET : Krok‑za‑krokem](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

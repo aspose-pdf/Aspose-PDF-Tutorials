@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok titkosítása az Aspose.PDF .NET használatával: Átfogó útmutató a biztonsághoz és az engedélyekhez
 
 ## Bevezetés
@@ -185,11 +178,3 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a funkciókat a proj
 - **Támogatás**Csatlakozz a beszélgetéshez a következőn: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével minden szükséges eszközzel biztosíthatja PDF-fájljait az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

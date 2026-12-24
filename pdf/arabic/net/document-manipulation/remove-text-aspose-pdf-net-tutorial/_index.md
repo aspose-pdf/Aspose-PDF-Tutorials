@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إزالة كل النص من ملفات PDF باستخدام Aspose.PDF .NET
 
 في عصرنا الرقمي، تُعدّ إدارة مستندات PDF ومعالجتها بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. سواء كنت تهدف إلى حماية معلومات حساسة أو ببساطة إزالة محتوى نصي غير ضروري، فإن تعلم كيفية إزالة النص بالكامل من ملف PDF باستخدام Aspose.PDF .NET يُمكن أن يكون مفيدًا للغاية. سيرشدك هذا الدليل التفصيلي خطوة بخطوة خلال العملية، مما يضمن أن تكون مستنداتك مُصممة بدقة لتلبية احتياجاتك.
@@ -183,11 +176,3 @@ A2: في حين يركز هذا البرنامج التعليمي على إزا�
 - **نسخة تجريبية مجانية**: [جرب Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

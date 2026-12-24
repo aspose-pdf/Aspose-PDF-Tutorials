@@ -24,10 +24,6 @@ title: Cách chuyển đổi PDF sang PNG trong C# – Hướng dẫn từng bư
 url: /vi/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Render PDF thành PNG trong C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách render PDF** thành các tệp PNG sắc nét mà không phải can thiệp vào các lời gọi GDI+ cấp thấp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như trình tạo hoá đơn, dịch vụ thumbnail, hoặc xem trước tài liệu tự động—bạn cần chuyển PDF thành hình ảnh mà trình duyệt và ứng dụng di động có thể hiển thị ngay lập tức.
@@ -241,8 +237,3 @@ Có câu hỏi hoặc PDF khó render? Để lại bình luận bên dưới, ch
 ---
 
 ![how to render pdf example](image.png){alt="cách render pdf ví dụ"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

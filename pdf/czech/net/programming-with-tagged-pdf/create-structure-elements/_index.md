@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit strukturální prvky
 
 ## Zavedení
@@ -202,11 +196,3 @@ Můžete si prohlédnout podrobnou dokumentaci [zde](https://reference.aspose.co
 
 ### Je k dispozici bezplatná zkušební verze?
 Rozhodně! Podívejte se na bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

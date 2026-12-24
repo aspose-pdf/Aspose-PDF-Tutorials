@@ -64,11 +64,6 @@ url: /fr/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des signets aux PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -247,17 +242,8 @@ R : Après l'enregistrement, ouvrez le PDF dans n'importe quel lecteur et vérif
 **Testé avec :** Aspose.PDF for Java v25.3  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer des signets PDF et gérer la navigation avec Aspose.PDF pour Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Exporter les signets PDF vers XML avec Aspose.PDF pour Java : Guide complet](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Créer une table des matières PDF Java – Signets & navigation Aspose.PDF](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

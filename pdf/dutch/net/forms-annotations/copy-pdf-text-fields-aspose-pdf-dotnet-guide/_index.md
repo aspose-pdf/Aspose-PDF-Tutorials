@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-tekstvelden kopiëren met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -167,11 +160,3 @@ Neem de stap naar het automatiseren van uw PDF-workflows door deze technieken in
 - **Gratis proefperiode**: Test de functies van Aspose.PDF met een gratis proefperiode op [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan om alle mogelijkheden te verkennen.
 - **Steun**: Doe mee aan de discussie op [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor hulp en tips.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

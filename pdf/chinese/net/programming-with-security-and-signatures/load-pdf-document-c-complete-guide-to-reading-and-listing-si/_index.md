@@ -21,10 +21,6 @@ title: 加载 PDF 文档（C#）——读取和列出签名的完整指南
 url: /zh/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 PDF 文档 C# – 如何读取并列出所有数字签名
 
 是否曾经只想 **加载 PDF 文档 C#** 来查看是谁签署的？也许你在审计合同，或构建一个阻止未签名文件的工作流。无论何种情况，痛点都是一样的：你有一个 PDF，想要 **读取 PDF 签名**，但不想自己写一个半成品的解析器。
@@ -256,8 +252,3 @@ class Program
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *图片替代文字：load pdf document c# 控制台输出显示签名名称列表*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

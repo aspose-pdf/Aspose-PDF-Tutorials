@@ -31,10 +31,6 @@ title: C#'ta PDF İmzasını Doğrulama – Tam Adım Adım Rehber
 url: /tr/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF İmzasını Doğrulama – Adım Adım Tam Kılavuz
 
 Bir .NET uygulamasında **PDF imzasını doğrulamanız** gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—güven gerektiren belge iş akışları oluştururken birçok geliştirici bu engelle karşılaşıyor. İyi haber şu ki, birkaç satır kodla **PDF dijital imzasını doğrulayabilir**, bütünlüğünü kontrol edebilir ve hatta bir OCSP sunucusundan iptal verilerini çekebilirsiniz.
@@ -226,13 +222,7 @@ Bundan sonra keşfedebilecekleriniz:
 
 OCSP uç noktasını özelleştirmek, kendi sertifika deponuzu eklemek veya loglamayı ortamınıza göre genişletmekten çekinmeyin. İyi kodlamalar, ve işlediğiniz her PDF güvenilir olsun!  
 
-
 ## İlgili Öğreticiler
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

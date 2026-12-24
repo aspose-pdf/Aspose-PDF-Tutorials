@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 获取 PDF 超链接目标
-
 
 ## 介绍
 
@@ -93,11 +86,3 @@ Aspose.PDF for Java 允许您检索 PDF 文档中存在的内部和外部超链�
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多文档？
 
 您可以在以下位置找到 Aspose.PDF for Java 的详细文档 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

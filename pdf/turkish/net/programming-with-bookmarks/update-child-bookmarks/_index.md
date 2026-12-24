@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Çocuk Yer İşaretlerini Güncelle
 
 ## giriiş
@@ -133,11 +127,3 @@ Evet, Aspose edinebileceğiniz geçici bir lisans sağlar [Burada](https://purch
 
 ### Aspose.PDF for .NET'i nereden satın alabilirim?
 Aspose.PDF for .NET'i web sitelerinden satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Создание тегированного PDF в C# – Полное �
 url: /ru/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание помеченного PDF в C# – Полное руководство по Aspose PDF
 
 Когда‑нибудь вам нужно было **создать помеченный PDF** файл, но вы не знали, с чего начать? Во многих сценариях соответствия — подумайте о PDF/UA или Section 508 — вам придётся **как пометить PDF**, чтобы программы чтения с экрана могли навигировать по содержимому.  
@@ -197,8 +193,3 @@ Document
 Следующие шаги? Попробуйте заменить span на тег `/P` (абзац), поэкспериментируйте с многоязычным текстом или сгенерируйте оглавление, которое также учитывает иерархию тегов. Чем больше вы играете с API **create tagged pdf**, тем более доступными становятся ваши документы — без дополнительных затрат, только несколько строк кода.
 
 Счастливого кодинга, и не стесняйтесь оставить комментарий, если столкнётесь с проблемами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

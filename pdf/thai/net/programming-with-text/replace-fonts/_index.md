@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่แบบอักษรในไฟล์ PDF
 
 ## การแนะนำ
@@ -144,11 +138,3 @@ catch (Exception ex)
 
 ### ฉันจะได้รับความช่วยเหลือได้อย่างไรหากประสบปัญหา?
 คุณสามารถตรวจสอบได้ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Cara Menambahkan Bentuk ke PDF dengan Aspose.PDF di C# – Panduan Langka
 url: /id/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Bentuk ke PDF dengan Aspose.PDF di C# – Tutorial Lengkap
 
 Pernah bertanya-tanya **cara menambahkan bentuk ke PDF** tanpa harus berurusan dengan aliran byte tingkat rendah? Dalam banyak aplikasi dunia nyata Anda perlu menyorot sebuah wilayah, menggarisbawahi sebuah klausul, atau sekadar menggambar kotak pembatas untuk bidang tanda tangan. Kabar baiknya, Aspose.PDF membuat hal ini sangat mudah. Dalam panduan ini kita akan memuat dokumen PDF di C#, menggambar sebuah persegi panjang, dan menyimpan hasilnya—tidak lebih, tidak kurang.
@@ -256,17 +252,10 @@ Silakan bereksperimen—mungkin menggambar watermark, menyorot sel tabel, atau m
 
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda inginkan!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

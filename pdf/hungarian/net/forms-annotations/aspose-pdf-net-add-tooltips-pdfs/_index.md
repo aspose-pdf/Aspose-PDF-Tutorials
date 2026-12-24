@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elemleírások hozzáadása PDF szöveghez az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Próbáld ki ezeket a technikákat a projektjeidben, és nézd meg, hogyan alak�
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el integrálni ezeket a funkciókat PDF-alkalmazásaiba, és javítsa a felhasználói élményt az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

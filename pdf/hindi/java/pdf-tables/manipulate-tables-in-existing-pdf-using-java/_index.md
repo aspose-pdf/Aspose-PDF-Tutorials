@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके मौजूदा पीडीएफ में तालिकाओं में बदलाव करें
-
 
 ## जावा का उपयोग करके मौजूदा पीडीएफ में तालिकाओं में हेरफेर करने का परिचय
 
@@ -140,11 +133,3 @@ Java के लिए Aspose.PDF स्थापित करने के ल�
 ### क्या Java के लिए Aspose.PDF अन्य प्रारूपों में PDF तालिकाओं को निर्यात करने का समर्थन करता है?
 
 हां, जावा के लिए Aspose.PDF PDF तालिकाओं को एक्सेल और CSV जैसे अन्य प्रारूपों में निर्यात करने का समर्थन करता है। आप आगे के विश्लेषण या प्रसंस्करण के लिए तालिका डेटा को इन प्रारूपों में परिवर्तित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

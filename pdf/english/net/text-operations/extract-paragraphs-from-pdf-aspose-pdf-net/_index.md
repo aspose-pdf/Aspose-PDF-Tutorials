@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Paragraphs from a PDF Using Aspose.PDF .NET: A Comprehensive Guide
 
 ## Introduction
@@ -178,11 +171,3 @@ A5: The provided example focuses on text. For image extraction, refer to the Asp
 - **Documentation**: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)
 - **Download**: [Latest Releases](https://releases.aspose.com/pdf/net/)
 - **Purchase**: [Buy a License](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

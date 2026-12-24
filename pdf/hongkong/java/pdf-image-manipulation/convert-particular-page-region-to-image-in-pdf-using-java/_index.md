@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將特定頁面區域轉換為 PDF 中的影像
-
 
 ## 使用 Java 將特定頁面區域轉換為 PDF 中的影像的簡介
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java 提供了廣泛的功能，包括 PDF 建立、操作、文�
 ### 使用 Aspose.PDF for Java 有任何許可要求嗎？
 
 是的，Aspose.PDF for Java 是一個商業庫，您需要有效的許可證才能在生產應用程式中使用它。您可以從 Aspose 網站取得許可證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

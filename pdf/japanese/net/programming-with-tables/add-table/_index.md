@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに表を追加する
 
 ## 導入
@@ -144,11 +138,3 @@ doc.Save(dataDir);
 
 ### PDF 内の特定のページに表を追加できますか?
 絶対に！ `Pages[1]`、表を挿入する任意のページ番号を指定できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

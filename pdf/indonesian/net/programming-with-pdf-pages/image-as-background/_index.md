@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Gambar Sebagai Latar Belakang Halaman Dalam File PDF
 
 ## Perkenalan
@@ -126,11 +120,3 @@ Hapus saja BackgroundArtifact dari koleksi Artifact halaman jika Anda tidak lagi
 
 ### Bisakah saya menambahkan teks atau konten lain di atas latar belakang?
 Ya, gambar latar belakang tetap berada di belakang, sehingga Anda dapat menambahkan teks, tabel, atau elemen lain di atasnya, seperti halnya lapisan di Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

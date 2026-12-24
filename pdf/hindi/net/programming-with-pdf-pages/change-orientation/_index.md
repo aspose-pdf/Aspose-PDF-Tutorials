@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दिशा बदलें
 
 ## परिचय
@@ -143,11 +137,3 @@ The `MediaBox` पीडीएफ फाइल में पेज का आक
 
 ### क्या मैं एक बार सहेजे गए परिवर्तनों को पूर्ववत कर सकता हूँ?  
 एक बार जब आप दस्तावेज़ सहेज लेते हैं, तो परिवर्तन स्थायी हो जाते हैं। प्रतिलिपि पर काम करना सुनिश्चित करें या मूल फ़ाइल का बैकअप रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

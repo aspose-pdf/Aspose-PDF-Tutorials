@@ -29,10 +29,6 @@ title: C#에서 PDF 서명 검증하기 – 완전한 단계별 가이드
 url: /ko/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증 – 완전 단계별 가이드
 
 .NET 애플리케이션에서 **PDF 서명 검증**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—신뢰가 필요한 문서 워크플로를 구축할 때 많은 개발자들이 이 문제에 부딪힙니다. 좋은 소식은 몇 줄의 코드만으로 **PDF 디지털 서명 검증**을 수행하고 무결성을 확인하며 OCSP 서버에서 폐기 데이터를 가져올 수 있다는 것입니다.
@@ -228,8 +224,3 @@ OCSP 엔드포인트를 조정하고, 자체 인증서 저장소를 연결하거
 
 - [C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net 디지털 서명 검증](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

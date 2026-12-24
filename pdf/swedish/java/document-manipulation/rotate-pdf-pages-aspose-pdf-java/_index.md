@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rotera PDF-sidor till liggande med Aspose.PDF för Java: En omfattande guide
 
 ## Introduktion
@@ -158,11 +153,3 @@ A: Ja, även om en gratis provperiod är tillgänglig kräver fullständig åtko
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att den här guiden var till hjälp för att komma igång med Aspose.PDF för Java. Om du har några frågor är du välkommen att kontakta oss via supportkanalerna som anges ovan. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać i wyrównywać znaczniki tekstowe w plikach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -189,11 +182,3 @@ Przetwarzaj pliki sekwencyjnie i wykorzystuj `using` instrukcje dotyczące autom
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby zacząć dodawać i wyrównywać stemple tekstowe w dokumentach PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

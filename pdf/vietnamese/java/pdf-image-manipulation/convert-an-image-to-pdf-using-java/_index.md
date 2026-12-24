@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi hình ảnh sang PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -99,11 +92,3 @@ Aspose.PDF for Java không áp đặt giới hạn nghiêm ngặt về kích th�
 ### Tôi có thể bảo vệ tài liệu PDF đã tạo bằng mật khẩu không?
 
 Có, bạn có thể thêm bảo vệ bằng mật khẩu vào tài liệu PDF được tạo bằng Aspose.PDF cho Java. Tham khảo tài liệu của thư viện để biết hướng dẫn về cách thêm các tính năng bảo mật vào tài liệu PDF của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

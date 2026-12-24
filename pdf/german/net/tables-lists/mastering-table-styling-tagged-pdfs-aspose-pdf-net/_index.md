@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tabellenformatierung in getaggten PDFs mit Aspose.PDF für .NET meistern: Ein umfassender Leitfaden
 ## Einführung
 Die Erstellung optisch ansprechender und barrierefreier PDF-Dokumente ist unerlässlich, insbesondere bei komplexen Daten wie Tabellen. Die Erstellung von formatierten Tabellen, die sowohl ästhetisch ansprechend als auch barrierefrei sind, kann eine Herausforderung sein. Dieses Tutorial führt Sie durch die Erstellung formatierter Tabellenzellen in getaggten PDFs mit Aspose.PDF für .NET – einem leistungsstarken Tool, das diese Aufgabe einfach und effizient gestaltet.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Abschluss
 Dieser Leitfaden bietet einen umfassenden Ansatz zum Formatieren von Tabellen in getaggten PDFs mit Aspose.PDF für .NET. Mit diesen Schritten können Sie die Ästhetik und Zugänglichkeit Ihrer PDF-Dokumente verbessern und die Einhaltung von Industriestandards wie PDF/UA sicherstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

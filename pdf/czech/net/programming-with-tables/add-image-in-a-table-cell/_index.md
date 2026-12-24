@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrázku do buňky tabulky
 
 ## Zavedení
@@ -212,11 +206,3 @@ Aspose.PDF nabízí bezplatnou zkušební verzi, která vám umožní prozkoumat
 
 ### Kde mohu najít podporu ohledně Aspose.PDF?  
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10) pro pomoc komunity a řešení problémů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

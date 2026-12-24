@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění konkrétních anotací v souborech PDF
-
 
 ## Úvod k odstranění konkrétních anotací v souborech PDF
 
@@ -97,11 +90,3 @@ Ano, Aspose.PDF pro Javu vyžaduje platnou licenci pro komerční použití. Lic
 ### Kde najdu další dokumentaci a zdroje pro Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a zdroje pro soubor Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

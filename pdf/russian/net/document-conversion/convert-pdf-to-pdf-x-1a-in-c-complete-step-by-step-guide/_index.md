@@ -47,10 +47,6 @@ title: Конвертация PDF в PDF/X‑1A на C# – полное пош
 url: /ru/net/document-conversion/convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать PDF в PDF/X‑1A на C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **convert PDF to PDF/X‑1A**, но вы не знали, какой вызов API выполнит всю работу? Вы не одиноки. Во многих готовых к печати рабочих процессах стандарт PDF/X‑1A является обязательным требованием, а переход от обычного PDF может ощущаться как поиск иголки в стоге сена — особенно если вы всё ещё разбираетесь, как **load PDF document in C#**.
@@ -271,8 +267,3 @@ PDF/X‑1A запрещает прозрачность. Флаг `ConvertErrorAc
 - [Как изменить размер страницы PDF на A4 с помощью Aspose.PDF .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 - [Как конвертировать PDF в XPS с помощью Aspose.PDF for .NET: Руководство разработчика](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
 - [Как конвертировать страницы PDF в изображения с помощью Aspose.PDF for .NET (пошаговое руководство)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el control de calidad de imagen en archivos PDF con Aspose.PDF Java
 
 ## Introducción
@@ -174,11 +169,3 @@ Explore más a fondo experimentando con diferentes calidades de imagen o integra
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Sumérjase en el mundo de la manipulación de PDF y mejore sus aplicaciones Java con Aspose.PDF hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

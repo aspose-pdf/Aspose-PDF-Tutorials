@@ -50,10 +50,6 @@ title: Aláírási lehetőségek létrehozása C#-ban – teljes útmutató a di
 url: /hu/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírási beállítások létrehozása C#‑ban – teljes útmutató a digitális aláíráshoz
 
 Aláírási beállításokat hoz létre C#‑ban a digitális aláírási munkafolyamat konfigurálásához. Ez a bemutató megmutatja, hogyan alkalmazzon digitális aláírást, hogyan valósítson meg egy egyéni hash‑függvényt, és hogyan írjon alá egy dokumentumot a `SignatureOptions` osztály segítségével. Ha valaha PDF‑et, XML‑t vagy bármilyen bináris adatot kellett aláírnia egy .NET alkalmazásból, az alábbi lépések egy azonnal futtatható megoldást nyújtanak.
@@ -306,8 +302,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

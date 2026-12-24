@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat soubor SWF jako anotaci PDF
 
 ## Zavedení
@@ -126,11 +120,3 @@ Velikost souboru SWF může ovlivnit celkovou velikost dokumentu PDF, ale Aspose
 
 ### Mohu odstranit nebo nahradit existující anotaci SWF v PDF?
 Ano, anotace můžete odstranit nebo nahradit přístupem k `Annotations` sběr stránky a použití vhodných metod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

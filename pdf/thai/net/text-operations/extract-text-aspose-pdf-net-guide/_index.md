@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ดึงข้อความจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ A5: Aspose.PDF รองรับ Unicode และสามารถแยก�
 - **สนับสนุน**:มีส่วนร่วมกับชุมชนเพื่อขอความช่วยเหลือผ่าน [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
 
 เราหวังว่าคู่มือนี้จะทำให้คุณจัดการการแยกข้อความ PDF ในโครงการ .NET ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

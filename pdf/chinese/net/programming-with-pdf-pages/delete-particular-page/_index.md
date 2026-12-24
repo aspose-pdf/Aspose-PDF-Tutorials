@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 PDF 文件中的特定页面
 
 ## 介绍
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 我们正在使用 `Document` 来自 Aspose.PDF 的类来打开 PDF 文件。确保替换 `"DeleteParticularPage.pdf"` 替换为实际 PDF 文件的名称。此代码读取 PDF 并准备进行编辑。
 
 ## 步骤 3：删除特定页面
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // 删除特定页面
 pdfDocument.Pages.Delete(2);
 ```
-
 
 在这一行中， `Delete` 方法被调用于 `Pages` 收集 `pdfDocument`。我们通过传递 `2` 作为参数。您可以将其更改为您选择的页码。就这样，页面就消失了！
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 在这里，我们用新名称保存修改后的 PDF： `"DeleteParticularPage_out.pdf"`这样就不会覆盖原始 PDF。当然，如果您愿意，也可以选择其他名称或路径。
 
 ## 步骤5：确认成功
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 这行代码会在控制台打印一条确认消息。它告诉你页面已成功删除，并给出了保存的 PDF 文件的位置。算是给你点赞吧！
 
@@ -121,11 +111,3 @@ System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at
 
 ### 我可以恢复已删除的页面吗？
 一旦删除页面并保存文件，您将无法恢复。请确保您已备份原始文档，以备不时之需。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

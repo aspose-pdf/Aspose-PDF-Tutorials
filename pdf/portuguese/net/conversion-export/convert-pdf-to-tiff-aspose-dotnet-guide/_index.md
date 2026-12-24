@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guia completo: converter PDF para TIFF usando Aspose.PDF .NET
 
 ## Introdução
@@ -171,12 +164,3 @@ R: A versão de teste pode impor marcas d'água nos arquivos de saída e limitar
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sinta-se à vontade para entrar em contato conosco nos fóruns caso tenha alguma dúvida ou compartilhe suas experiências na implementação desta solução. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Hoe een getagde PDF te bewerken met Aspose.Pdf – Complete gids
 url: /nl/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Tagged PDF Bewerken met Aspose.Pdf – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je tagged PDF**‑bestanden kunt bewerken zonder de structuur te breken? Misschien moet je een verborgen notitie invoegen, toegankelijkheidstags aanpassen, of simpelweg een stuk tekst verplaatsen voor naleving. Hoe dan ook, je bent op de juiste plek. In deze tutorial lopen we een praktisch voorbeeld door met **Aspose.Pdf**, waarbij we je de essentie van *tagged PDF editing* laten zien terwijl we de logische stroom van het document intact houden.
@@ -217,8 +213,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

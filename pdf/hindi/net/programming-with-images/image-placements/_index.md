@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि प्लेसमेंट
 
 ## परिचय
@@ -128,11 +122,3 @@ Aspose.PDF विभिन्न प्रारूपों का समर्
 
 ### क्या .NET के लिए Aspose.PDF सभी .NET फ्रेमवर्क पर काम करता है?  
 हां, यह .NET फ्रेमवर्क, .NET कोर और .NET 5 और इसके बाद के संस्करण का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

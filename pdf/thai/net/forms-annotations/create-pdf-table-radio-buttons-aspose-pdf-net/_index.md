@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้าง PDF ด้วยตารางและปุ่มตัวเลือกโดยใช้ Aspose.PDF .NET
 ## คำแนะนำทีละขั้นตอน
 ### การแนะนำ
@@ -150,11 +143,3 @@ A: ใช่ คุณสามารถปรับเปลี่ยนเส�
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 เริ่มนำคุณลักษณะเหล่านี้ไปใช้ในโครงการของคุณวันนี้ และปลดล็อกศักยภาพทั้งหมดของการจัดการ PDF ด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

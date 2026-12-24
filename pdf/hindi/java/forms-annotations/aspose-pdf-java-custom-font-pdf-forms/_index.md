@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF का उपयोग करके PDF फ़ॉर्म फ़ील्ड में कस्टम फ़ॉन्ट कैसे सेट करें
 
 ## परिचय
@@ -163,11 +158,3 @@ pdfDocument.save(outputDir);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड के साथ, आप अपने PDF को कस्टम फ़ॉन्ट के साथ कस्टमाइज़ करने और अपने एप्लिकेशन में उपयोगकर्ता अनुभव को बढ़ाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

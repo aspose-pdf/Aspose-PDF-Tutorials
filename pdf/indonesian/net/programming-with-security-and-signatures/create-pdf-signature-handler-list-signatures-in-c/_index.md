@@ -22,10 +22,6 @@ title: Buat Penangan Tanda Tangan PDF – Daftar Tanda Tangan di C#
 url: /id/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Penangan Tanda Tangan PDF – Daftar Tanda Tangan dalam C#
 
 Pernah membutuhkan **create pdf signature handler** untuk dokumen yang ditandatangani tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak alur kerja perusahaan—misalnya persetujuan faktur atau kontrak hukum—kemampuan untuk mengekstrak setiap tanda tangan digital dari PDF adalah kebutuhan harian. Kabar baik? Dengan Aspose.Pdf Anda dapat membuat penangan, mengenumerasi setiap nama tanda tangan, dan bahkan memverifikasi penandatangan, semuanya dalam beberapa baris kode.
@@ -220,8 +216,3 @@ Selanjutnya Anda mungkin ingin menjelajahi:
 Coba itu, dan Anda akan segera memiliki toolkit penandatangan PDF lengkap di ujung jari Anda. Ada pertanyaan atau menemukan kasus tepi PDF yang aneh? Tinggalkan komentar di bawah—selamat coding!  
 
 ![Diagram alur Membuat Penangan Tanda Tangan PDF](https://example.com/placeholder.png "Membuat Penangan Tanda Tangan PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

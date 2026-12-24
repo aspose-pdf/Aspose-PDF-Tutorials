@@ -56,10 +56,6 @@ title: C#에서 Aspose.PDF를 사용하여 PDF에 텍스트 추가하는 방법
 url: /ko/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.PDF를 사용하여 텍스트 PDF 추가하는 방법
 
 프로그래밍 방식으로 **how to add text PDF**가 필요하다면, 이 가이드는 Aspose.PDF for .NET을 사용하여 정확히 수행하는 방법을 보여줍니다. PDF에서 텍스트 위치 지정, 텍스트 PDF 페이지 삽입, 특정 PDF 페이지에 접근하는 방법을 IDE를 떠나지 않고 배울 수 있습니다.
@@ -199,7 +195,6 @@ namespace PdfTextAdder
 
 ![텍스트 PDF 추가 예시](image.png)
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -207,8 +202,3 @@ namespace PdfTextAdder
 - [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가하기: 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET을 사용하여 PDF에서 텍스트 회전하기: 단계별 가이드](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Aspose.PDF for .NET을 사용하여 텍스트 추가, 편집 및 추출](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

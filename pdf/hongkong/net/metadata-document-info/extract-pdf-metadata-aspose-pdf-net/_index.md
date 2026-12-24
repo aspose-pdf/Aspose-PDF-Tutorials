@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 擷取文件資訊
 
 ## 介紹
@@ -192,11 +185,3 @@ A5：參觀 [Aspose的官方文檔](https://reference.aspose.com/pdf/net/) 以�
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過這份全面的指南，您可以在專案中充分利用 Aspose.PDF for .NET。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

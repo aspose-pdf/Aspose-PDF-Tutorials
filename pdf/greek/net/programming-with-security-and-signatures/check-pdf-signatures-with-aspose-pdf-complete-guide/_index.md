@@ -30,10 +30,6 @@ title: Έλεγχος υπογραφών PDF με το Aspose.Pdf – Πλήρη
 url: /el/net/programming-with-security-and-signatures/check-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος Υπογραφών PDF με Aspose.Pdf – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **ελέγξετε υπογραφές PDF** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν δυσκολίες όταν προσπαθούν για πρώτη φορά να επικυρώσουν ένα ψηφιακό υπογεγραμμένο αρχείο PDF. Το καλό νέο; Με το Aspose.Pdf για .NET μπορείτε να **επαληθεύσετε την ακεραιότητα της υπογραφής PDF** με λίγες μόνο γραμμές κώδικα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες, εκτελέσιμο παράδειγμα που όχι μόνο **ελέγχει υπογραφές PDF** αλλά και δείχνει πώς να **επικυρώνει ψηφιακές υπογραφές PDF** και να διαχειρίζεται περιπτώσεις παραβίασης.
@@ -251,8 +247,3 @@ if (info.Certificate != null)
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

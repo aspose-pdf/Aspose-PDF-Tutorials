@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าคุณสมบัติคำอธิบายภาพในไฟล์ PDF
 
 ## การแนะนำ
@@ -160,11 +154,3 @@ doc.Save(dataDir + "SetCalloutProperty.pdf");
 ### เนื้อหาข้อความที่อุดมไปด้วยเนื้อหาถูกจำกัดเฉพาะ HTML หรือไม่
 
 การ `RichText` คุณสมบัตินี้รองรับชุดย่อยของ HTML ช่วยให้คุณสามารถรวมข้อความที่มีสไตล์และการจัดรูปแบบพื้นฐานได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

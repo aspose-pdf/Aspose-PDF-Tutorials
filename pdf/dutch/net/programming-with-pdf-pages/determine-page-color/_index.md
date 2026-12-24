@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginakleur bepalen
 
 ## Invoering
@@ -132,11 +126,3 @@ Basiskennis van C# en vertrouwdheid met .NET zijn voldoende. De bibliotheek is g
 
 ### Waar kan ik hulp vinden als ik ergens niet uitkom?
 U kunt het Aspose-ondersteuningsforum gebruiken [hier](https://forum.aspose.com/c/pdf/10) voor hulp bij eventuele uitdagingen die u tegenkomt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

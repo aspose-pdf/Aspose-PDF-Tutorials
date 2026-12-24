@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PDF 操作: Aspose.PDF for Java を使用してフィールドを読み込み、抽出する
 ## 導入
 特定のデータの抽出、フォーム処理の自動化、構造化されたコンテンツへのアクセスなど、Javaアプリケーション内でPDFドキュメントを簡単に管理できます。このガイドでは、Aspose.PDF for Javaのパワーを活用して、これらのタスクをシームレスに実行する方法を説明します。
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 Aspose.PDF を活用することで、Java アプリケーションにおける PDF 操作タスクを大幅に効率化できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

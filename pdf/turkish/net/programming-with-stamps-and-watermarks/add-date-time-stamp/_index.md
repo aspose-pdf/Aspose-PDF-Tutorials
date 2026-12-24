@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Tarih Saat Damgası Ekle
 
 ## giriiş
@@ -192,11 +186,3 @@ Herhangi bir C# IDE'sini veya metin düzenleyicisini kullanabilirsiniz, ancak pr
 
 ### Aspose.PDF kullanımına dair daha fazla örneği nerede bulabilirim?
 Daha fazla örnek ve öğreticiyi şu adreste inceleyebilirsiniz: [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

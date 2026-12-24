@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 PDF 페이지 스탬프 추가
 
 ## 소개
@@ -158,11 +152,3 @@ PDF 문서에 텍스트 스탬프, 이미지 스탬프 또는 사용자 정의 �
 
 ### 더 많은 샘플이나 문서는 어디에서 찾을 수 있나요?  
 당신은 확인할 수 있습니다 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/) 자세한 내용과 예를 보려면 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

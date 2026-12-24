@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przenieś pole formularza
 
 ## Wstęp
@@ -122,11 +116,3 @@ Tak, Aspose.PDF wymaga licencji do użytku produkcyjnego, ale możesz uzyskać l
 
 ### Czy mogę przenieść wiele pól formularza jednocześnie?
 Tak, poprzez dostęp do każdego pola formularza i jego modyfikację `Rect` właściwość, możesz przenosić wiele pól jednocześnie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

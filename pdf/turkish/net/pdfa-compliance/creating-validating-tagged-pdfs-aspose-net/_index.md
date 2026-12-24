@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile Erişilebilirlik için Etiketli PDF'ler Oluşturun ve Doğrulayın
 
 Ekran okuyucu uyumluluğu için erişilebilir PDF belgeleri oluşturmak, PDF/UA gibi erişilebilirlik standartlarını karşılamak için önemlidir. Bu kılavuz, etiketli PDF'ler oluşturmak ve uyumluluklarını doğrulamak için Aspose.PDF for .NET'i kullanmanıza yardımcı olacak ve belge erişilebilirliğini artıracaktır.
@@ -180,11 +173,3 @@ Aspose.PDF'in gelişmiş özelliklerini keşfedin veya bu işlevleri daha büyü
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Erişilebilir PDF'leri benimseyin ve içeriğinizi Aspose.PDF for .NET ile evrensel olarak anlaşılabilir hale getirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

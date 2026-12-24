@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar espaçamento entre linhas no arquivo PDF
 
 ## Introdução
@@ -154,11 +148,3 @@ Sim, para funcionalidade completa, você precisará de uma licença, que pode se
 
 ### Como defino o espaçamento entre linhas para vários parágrafos?  
 Você pode aplicar `TextFormattingOptions` para cada um `TextFragment` ou `TextParagraph` para controlar o espaçamento de várias linhas ou parágrafos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

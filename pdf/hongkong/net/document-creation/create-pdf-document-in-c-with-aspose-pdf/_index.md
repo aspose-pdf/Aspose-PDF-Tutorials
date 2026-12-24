@@ -32,10 +32,6 @@ title: 使用 Aspose.Pdf 在 C# 中建立 PDF 文件
 url: /zh-hant/net/document-creation/create-pdf-document-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Pdf 建立 PDF 文件
 
 如果您需要 **以程式方式建立 PDF 文件**，本教學將一步步示範。使用 Aspose.Pdf for .NET，您可以新增空白頁面 PDF、在 PDF 中插入段落，並以像素級的精確度定位文字——全部只需幾行 C# 程式碼。
@@ -224,8 +220,3 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

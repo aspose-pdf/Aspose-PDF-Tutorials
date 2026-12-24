@@ -71,10 +71,6 @@ title: เพิ่มความโปร่งใสให้กับ PDF �
 url: /th/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มความโปร่งใสให้ PDF ด้วย Aspose.PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแนวทาง **add transparency to PDF** อย่างไรโดยไม่ต้องใช้โปรแกรมแก้ไขกราฟิกที่หนัก? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนต้องการปรับแต่ง PDF อย่างรวดเร็ว—เช่นลายน้ำ, กราฟิกโอเวอร์เลย์, หรือเงาแบบละเอียด—และวิธีที่ง่ายที่สุดคือการแก้ไขทรัพยากร PDF ด้านล่างโดยตรง.
@@ -257,8 +253,3 @@ using (var pdfDocument = new Document(inputPath))
 - [วิธีเพิ่มสแตมป์ข้อความใน PDF ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [วิธีเพิ่มวัตถุเส้นใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

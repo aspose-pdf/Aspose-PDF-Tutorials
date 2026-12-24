@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com Formulários
 
 Os tutoriais "Programação com Formulários" do Aspose.PDF para .NET são recursos essenciais para desenvolvedores que buscam criar e manipular formulários PDF interativos. Estes tutoriais fornecem uma introdução detalhada à funcionalidade de criação, edição e preenchimento de formulários PDF usando a biblioteca Aspose.PDF para .NET. Você aprenderá a criar campos de formulário, adicionar botões, realizar validações e cálculos e extrair dados de formulários preenchidos. Com estes tutoriais, você poderá desenvolver aplicativos poderosos para manipular formulários PDF em seu projeto .NET.
@@ -55,10 +49,3 @@ Estes tutoriais também fornecem exemplos de código detalhados, explicações c
 | [Importar FDF em PDF com C# – Guia Completo Passo a Passo](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Aprenda a importar arquivos FDF em documentos PDF usando C# e Aspose.PDF para .NET neste guia passo a passo. |  
 | [Como criar PDF com Aspose – Adicionar campo à coleção](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Aprenda a adicionar um campo a uma coleção em um PDF usando Aspose.PDF para .NET neste tutorial passo a passo. |  
 | [Criar documento PDF com vários widgets de caixa de texto – Guia passo a passo](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Aprenda a criar um PDF com múltiplas caixas de texto usando Aspose.PDF para .NET neste tutorial passo a passo. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

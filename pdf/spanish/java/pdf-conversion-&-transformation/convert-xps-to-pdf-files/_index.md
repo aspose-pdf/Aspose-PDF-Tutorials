@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir archivos XPS a PDF
-
 
 ## Introducción a Aspose.PDF para Java
 
@@ -82,11 +75,3 @@ Sí, Aspose.PDF para Java admite una amplia gama de formatos de documentos, como
 ### ¿Es Aspose.PDF para Java adecuado para el procesamiento de documentos a gran escala?
 
 Sí, Aspose.PDF para Java está diseñado para gestionar eficientemente el procesamiento de documentos a gran escala. Es una opción robusta para aplicaciones que requieren operaciones extensas con PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

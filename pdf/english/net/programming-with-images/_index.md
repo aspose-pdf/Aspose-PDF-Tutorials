@@ -6,14 +6,7 @@ url: /net/programming-with-images/
 description: Aspose.PDF for .NET's Programming with Images tutorials teach you how to manipulate and manage images in PDF documents.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programming with Images
-
 
 Aspose.PDF for .NET's "Programming with Images" tutorials walk you through the steps of manipulating and managing images in your PDF documents. Learn how to insert, extract, resize and edit images to create visually rich PDF documents. These step-by-step tutorials provide clear code examples and in-depth explanations to help you master the image-related features of Aspose.PDF for .NET. Improve your PDF programming skills with these practical tutorials and enrich your documents with attractive and informative images.
 
@@ -51,11 +44,3 @@ Aspose.PDF for .NET's "Programming with Images" tutorials walk you through the s
 | [Shrink Images In PDF File](./shrink-images/) | Easily shrink images in PDF files using Aspose.PDF for .NET with this step-by-step guide, ensuring smaller file sizes while maintaining quality. |  
 | [Store Image In XImage Collection](./store-image-in-ximage-collection/) |  Learn how to store images in XImage collection using Aspose.PDF for .NET in this complete step-by-step guide. |  
 | [Create Blank PDF Page – Full Guide to Adding, Cropping & Resizing Images](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Learn how to create a blank PDF page and add, crop, and resize images using Aspose.PDF for .NET in this comprehensive guide. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

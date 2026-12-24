@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать многоколоночный PDF
 
 ## Введение
@@ -186,11 +180,3 @@ Console.WriteLine("\nMulti-column PDF file created successfully.\nFile saved at 
 
 ### Как добавить больше страниц с таким же расположением колонок?
 Вы можете добавить дополнительные страницы, используя `doc.Pages.Add()` и повторите процесс добавления столбцов и контента для каждой страницы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

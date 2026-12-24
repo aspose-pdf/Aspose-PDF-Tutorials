@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij właściwości strony PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -170,11 +165,3 @@ Zoptymalizuj swoją pamięć, efektywnie nią zarządzając, odpowiednio wykorzy
 - **Forum wsparcia:** [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wdrażać to rozwiązanie w swoich projektach Java i wykorzystaj pełen potencjał Aspose.PDF do usprawnionego zarządzania dokumentami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

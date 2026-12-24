@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Z-volgorde van rechthoeken in PDF regelen met Java
-
 
 ## Invoering
 
@@ -111,11 +104,3 @@ Ja, Aspose.PDF voor Java is veelzijdig en kan worden gebruikt voor zowel eenvoud
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.PDF voor Java vinden?
 
 Gedetailleerde documentatie en meer codevoorbeelden kunt u bekijken op de [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

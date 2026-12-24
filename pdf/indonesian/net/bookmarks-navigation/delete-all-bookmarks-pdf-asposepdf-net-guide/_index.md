@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Penghapusan Semua Bookmark dari PDF Secara Efisien dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -144,12 +137,3 @@ A: Masalah mungkin timbul akibat jalur file yang salah atau upaya menghapus pena
 - **Forum Dukungan:** [Dukungan Komunitas Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.PDF untuk .NET dan sederhanakan proses manajemen dokumen Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

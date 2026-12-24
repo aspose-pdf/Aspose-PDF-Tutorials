@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चित्रण संरचना तत्व
 
 ## परिचय
@@ -141,11 +135,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 
 ### क्या पीडीएफ बनाने के बाद आकृति तत्व को संशोधित करना संभव है?
 एक बार पीडीएफ सहेजे जाने के बाद, आप इसे सीधे संशोधित नहीं कर सकते हैं, लेकिन आप दस्तावेज़ को पुनः खोल सकते हैं, परिवर्तन कर सकते हैं, और Aspose.PDF का उपयोग करके इसे पुनः सहेज सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

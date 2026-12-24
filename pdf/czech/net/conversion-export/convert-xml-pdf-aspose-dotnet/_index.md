@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod XML do PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -211,11 +204,3 @@ Povolte protokolování v rámci aplikace nebo použijte bloky try-catch kolem k
 - **Nákup:** Návštěva [Nákupní stránka Aspose](https://purchase.aspose.com/buy) pro více informací.
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí na [Bezplatné zkušební verze Aspose](https://downloads.aspose.com/pdf/net/).
 - **Dočasná licence:** Požádejte o dočasnou licenci od [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

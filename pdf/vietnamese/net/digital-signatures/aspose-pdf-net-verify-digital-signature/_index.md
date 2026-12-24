@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.PDF .NET: Xác minh chữ ký số trong tệp PDF
 
 Trong thời đại kỹ thuật số ngày nay, việc đảm bảo tính xác thực và toàn vẹn của tài liệu là rất quan trọng. Cho dù bạn là nhà phát triển làm việc trên các hệ thống quản lý tài liệu an toàn hay là cá nhân cần xác minh chữ ký số cho mục đích tuân thủ, việc có các công cụ phù hợp có thể tạo nên sự khác biệt. Hướng dẫn này hướng dẫn bạn sử dụng Aspose.PDF .NET để xác minh chữ ký số trong các tệp PDF, đảm bảo tài liệu của bạn là chính hãng và không thể giả mạo.
@@ -152,12 +145,3 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng khác
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Với các tài nguyên này, bạn đã được trang bị đầy đủ để bắt đầu xác minh chữ ký số trong tài liệu PDF của mình bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,11 +59,6 @@ url: /pl/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Java Tutorial – Wyodrębnianie linków PDF z stron
 
 ## Wprowadzenie
@@ -236,12 +231,3 @@ A: Po wyodrębnieniu użyj `HttpURLConnection` lub zewnętrznego klienta HTTP, a
 - [Dodaj link do PDF przy użyciu Aspose.PDF for Java – Szybki przewodnik](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Wyodrębnianie obrazów z plików PDF przy użyciu Aspose.PDF for Java: przewodnik krok po kroku](/pdf/java/images-graphics/extract-images-pdf-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

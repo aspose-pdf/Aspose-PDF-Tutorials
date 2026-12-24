@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de grootte van een PDF-pagina-inhoud kunt aanpassen met Aspose.PDF voor .NET
 
 Welkom bij deze uitgebreide handleiding voor het aanpassen van de grootte van de inhoud van een PDF-pagina met Aspose.PDF voor .NET. Of u nu uw documentworkflows wilt stroomlijnen of uw PDF's er gewoon professioneler uit wilt laten zien, het is essentieel om te begrijpen hoe u de inhoudsmarges kunt aanpassen. In deze tutorial doorlopen we het proces stap voor stap, zodat u zowel duidelijkheid als vertrouwen krijgt bij het implementeren van deze wijzigingen.
@@ -182,11 +175,3 @@ Volgende stappen kunnen zijn dat u andere functies van Aspose.PDF gaat verkennen
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Bedankt voor het volgen van deze handleiding over het aanpassen van de grootte van PDF-inhoud met Aspose.PDF voor .NET. Als je vragen hebt of verdere hulp nodig hebt, neem dan gerust contact met ons op via het supportforum. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

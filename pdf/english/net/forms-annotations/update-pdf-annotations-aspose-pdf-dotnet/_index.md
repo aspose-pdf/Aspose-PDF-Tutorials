@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Update PDF Annotations with Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -192,11 +185,3 @@ You've now learned how to use Aspose.PDF for .NET to update PDF annotations effi
 - **Free Trial**: [Aspose.PDF Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

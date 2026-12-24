@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # शीर्षक: Aspose.PDF का उपयोग करके PDF बुकलेट कैसे बनाएं .NET: पृष्ठ व्यवस्था में महारत हासिल करना
 
 ## परिचय
@@ -185,11 +178,3 @@ Aspose.PDF की क्षमताओं को और अधिक जान�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 कोडिंग का आनंद लें, और हम आशा करते हैं कि यह मार्गदर्शिका आपकी पीडीएफ पुस्तिका निर्माण प्रक्रिया को सरल बनाने में आपकी सहायता करेगी!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

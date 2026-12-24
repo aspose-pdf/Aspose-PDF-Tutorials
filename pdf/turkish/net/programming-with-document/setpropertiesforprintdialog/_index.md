@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazdırma İletişim Kutusu İçin Özellikleri Ayarla
 
 ## giriiş
@@ -128,11 +122,3 @@ Dubleks baskı, bir sayfanın her iki tarafına baskı yapmak anlamına gelir; b
 
 ### Aspose.PDF için desteği nerede bulabilirim?
 Desteğe şu şekilde erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพเป็น PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -99,11 +92,3 @@ Aspose.PDF สำหรับ Java ไม่ได้กำหนดข้อจ
 ### ฉันสามารถป้องกันเอกสาร PDF ที่สร้างขึ้นด้วยรหัสผ่านได้หรือไม่
 
 ใช่ คุณสามารถเพิ่มการป้องกันด้วยรหัสผ่านให้กับเอกสาร PDF ที่สร้างขึ้นโดยใช้ Aspose.PDF สำหรับ Java โปรดดูเอกสารของไลบรารีเพื่อดูคำแนะนำในการเพิ่มคุณสมบัติความปลอดภัยให้กับเอกสาร PDF ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

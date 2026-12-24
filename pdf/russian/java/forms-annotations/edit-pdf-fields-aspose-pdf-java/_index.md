@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Редактирование полей PDF с помощью Aspose.PDF для Java: пошаговое руководство
 
 ## Введение
@@ -153,11 +148,3 @@ List pdfFields = pdfDocument.getForm().getFields(); // Извлечь все п�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Благодаря этим знаниям и предоставленным ресурсам вы будете полностью готовы к решению задач по обработке PDF-файлов в своих приложениях Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesindeki Alandan Değer Alın
 
 ## giriiş
@@ -111,11 +105,3 @@ Evet, Aspose.PDF for .NET üretim kullanımı için bir lisans gerektirir. Bir l
 
 ### Aspose.PDF .NET Core ile uyumlu mu?  
 Kesinlikle! Aspose.PDF for .NET, hem .NET Framework hem de .NET Core ile tamamen uyumludur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Přidání číslování stránek do PDF pomocí C# – Kompletní krok z
 url: /cs/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání číslování stránek PDF pomocí C# – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **přidat číslování stránek PDF** souborům, ale nevedeli jste, kde začít? Nejste v tom sami – vývojáři se neustále ptají, jak otisknout čísla, zápatí nebo dokonce identifikátor ve stylu Bates na každou stránku PDF.
@@ -220,8 +216,3 @@ Probrali jsme vše, co potřebujete k **přidání číslování stránek PDF** 
 Dále můžete zkoumat pokročilejší scénáře – například načítání textu zápatí z databáze, použití různých fontů podle sekce nebo generování samostatného indexového PDF, který vypíše všechna Bates‑čísla. Všechny tyto rozšíření staví na stejných základních myšlenkách, které jsme zde ukázali, takže jste dobře připraveni rozšířit řešení podle rostoucích požadavků.
 
 Vyzkoušejte to, upravte stylování a dejte mi vědět v komentářích, jak to u vás fungovalo. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

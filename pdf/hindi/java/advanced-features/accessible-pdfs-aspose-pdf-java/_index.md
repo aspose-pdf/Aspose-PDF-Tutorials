@@ -75,10 +75,6 @@ url: /hi/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.PDF के साथ PDF को टैग कैसे करें – पूर्ण गाइड
 
 इस व्यापक ट्यूटोरियल में आप Aspose.PDF for Java का उपयोग करके **PDF को टैग करने** के तरीके सीखेंगे, जिससे WCAG PDF एक्सेसिबिलिटी आवश्यकताओं को पूरा करने वाली पूरी तरह से सुलभ फ़ाइलें बनेंगी। हम PDF शीर्षक सेट करने, दस्तावेज़ भाषा निर्धारित करने, और उचित हेडिंग (H1‑H6) और पैराग्राफ संरचनाओं के साथ **टैग्ड PDF** बनाने की प्रक्रिया को समझेंगे ताकि स्क्रीन रीडर आपके फ़ाइलों को सहजता से नेविगेट कर सकें। अंत तक आप छवियों के लिए **add alt text pdf** और **add paragraph pdf java** जोड़ना भी जानेंगे ताकि समृद्ध, सुलभ सामग्री उत्पन्न हो सके।
@@ -308,10 +304,3 @@ A: बिल्कुल। API JDK 8 के साथ बैकवर्ड �
 - [Aspose.PDF for Java के साथ एक्सेसिबल टैग्ड PDFs बनाएं: चरण-दर-चरण गाइड](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके इमेजेज़ के साथ एक्सेसिबल PDFs बनाएं: टैग्ड PDF निर्माण पर पूर्ण गाइड](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके टैग्ड PDFs बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में एक्सेसिबिलिटी बढ़ाएँ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

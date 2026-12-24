@@ -24,10 +24,6 @@ title: Tải tài liệu PDF C# – Hướng dẫn toàn diện về đọc và 
 url: /vi/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tài liệu PDF C# – Cách Đọc và Liệt Kê Tất Cả Chữ Ký Số
 
 Bạn đã bao giờ cần **load PDF document C#** chỉ để xem ai đã ký không? Có thể bạn đang kiểm toán hợp đồng hoặc xây dựng một quy trình chặn các tệp chưa ký. Dù sao, vấn đề vẫn giống nhau: bạn có một PDF, bạn muốn **read PDF signatures**, và bạn không muốn viết một trình phân tích nửa chín.
@@ -257,8 +253,3 @@ Hãy thử nghiệm, điều chỉnh định dạng đầu ra, hoặc tích hợ
 ![Ảnh chụp màn hình đầu ra console hiển thị tên chữ ký – ví dụ load pdf document c#](image-placeholder.png "đầu ra console load pdf document c#")
 
 *Văn bản thay thế hình ảnh: đầu ra console load pdf document c# hiển thị danh sách tên chữ ký*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

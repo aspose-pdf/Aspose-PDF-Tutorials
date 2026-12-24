@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-pagina-eigenschappen ophalen met Aspose.PDF voor .NET (stap-voor-staphandleiding)
 
 ## Invoering
@@ -207,12 +200,3 @@ Klaar om te implementeren wat je hebt geleerd? Duik dieper in de materie door de
 - **Ondersteuningsforum**: [Stel vragen op het forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze tools en kennis bent u goed toegerust om PDF-pagina-eigenschappen efficiënt te beheren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

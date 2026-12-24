@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF에 HTML 순서 목록을 추가하는 방법
 ## 소개
 오늘날의 디지털 환경에서는 역동적이고 시각적으로 매력적인 PDF 문서를 만드는 것이 필수적입니다. 이 튜토리얼에서는 Aspose.PDF for Java를 사용하여 새 PDF 문서에 HTML 순서 목록을 추가하는 과정을 안내하여 문서 워크플로우를 향상시킵니다.
@@ -111,11 +106,3 @@ doc.save(outputDir + "/AddHTMLOrderedListIntoDocuments_out.pdf");
 - **구입**: [Aspose 라이선스 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose를 무료로 사용해 보세요](https://releases.aspose.com/pdf/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

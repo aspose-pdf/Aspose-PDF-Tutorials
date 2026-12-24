@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatsor formázása PDF-ben Java használatával
-
 
 ## Bevezetés az Aspose.PDF Java-hoz
 
@@ -134,11 +127,3 @@ Bár az Aspose.PDF for Java kiterjedt testreszabási lehetőségeket kínál a t
 ### Hol találok további forrásokat az Aspose.PDF for Java fájlhoz?
 
 Átfogó dokumentációért és további forrásokért látogasson el a következő oldalra: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

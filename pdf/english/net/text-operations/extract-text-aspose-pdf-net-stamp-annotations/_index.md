@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract Text from Stamp Annotations Using Aspose.PDF .NET: A Comprehensive Guide for C# Developers
 
 ## Introduction
@@ -160,11 +153,3 @@ Explore more features of Aspose.PDF, such as watermarking or form filling, to en
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

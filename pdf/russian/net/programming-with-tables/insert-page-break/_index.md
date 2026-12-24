@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить разрыв страницы в файл PDF
 
 ## Введение
@@ -160,11 +154,3 @@ The `Save()` метод сохраняет документ в указанно�
 
 ### Возможно ли динамически управлять макетами PDF-файлов?  
 Да, Aspose.PDF предоставляет различные инструменты для динамического управления макетом, включая обработку разрывов страниц, полей и многого другого.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

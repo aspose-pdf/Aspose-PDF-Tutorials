@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Bidang Dari Wilayah Dalam File PDF
 
 ## Perkenalan
@@ -169,11 +163,3 @@ Aspose.PDF terutama menargetkan aplikasi .NET tetapi dapat digunakan dengan baha
 
 ### Di mana saya dapat menemukan dokumentasi dan dukungan?
 Anda dapat menemukan dokumentasi terperinci [Di Sini](https://reference.aspose.com/pdf/net/) dan bergabung dengan komunitas untuk mendapatkan dukungan [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

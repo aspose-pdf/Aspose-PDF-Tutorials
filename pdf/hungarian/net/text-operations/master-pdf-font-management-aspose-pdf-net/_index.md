@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF betűtípus-kezelés elsajátítása az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -146,11 +139,3 @@ A5: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/
   - Vásárlás: [Vásároljon most](https://purchase.aspose.com/buy)
   - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Kérjen segítséget a közösségtől a következő címen: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

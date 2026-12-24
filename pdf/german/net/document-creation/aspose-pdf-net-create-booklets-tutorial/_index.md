@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen von PDF-Broschüren mit Aspose.PDF für .NET: Ein umfassendes Tutorial
 
 ## Einführung
@@ -154,11 +147,3 @@ Dieses Tutorial vermittelt Ihnen die Fähigkeiten zum Erstellen und Konfiguriere
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/) 
 
 Mit diesem umfassenden Leitfaden sind Sie bereit, die Leistungsfähigkeit von Aspose.PDF für .NET in Ihren Anwendungen zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

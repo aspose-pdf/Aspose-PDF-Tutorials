@@ -23,13 +23,6 @@ title: Belgeyi PDF Olarak Kaydet – Elips Ekleme ve DOCX'i PDF'ye Dönüştürm
 url: /tr/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge PDF'sini Kaydet – Elips Ekleme ve DOCX'i PDF'e Dönüştürme
 
 Bir Word dosyasını düzenledikten sonra **save document pdf** yapmanız gerektiğinde, son PDF'e bir şekil eklemenin nasıl yapılacağını hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede – faturalar, sözleşmeler veya tasarım taslakları – **convert docx to pdf** *ve* ortaya çıkan dosyaya bir grafik çizmeniz gerekir.
@@ -199,8 +192,3 @@ Bu tekniklerin tümü, **convert docx to pdf** iş akışıyla güzel bir şekil
 Koordinatları değiştirmekten, elipsi başka bir şekille değiştirmekten veya birden fazla sayfayı zincirlemekte çekinmeyin. **convert docx to pdf** ile programatik çizimi birleştirdiğinizde sınır yoktur.
 
 Sorularınız mı var? Bir yorum bırakın veya daha derin özelleştirme için kütüphanenin resmi belgelerine bakın. Kodlamanın tadını çıkarın ve yeni stillendirilmiş PDF'lerinizin keyfini çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

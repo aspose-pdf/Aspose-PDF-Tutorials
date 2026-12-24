@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงไฟล์ภาพ TIFF หลายไฟล์เป็นไฟล์ PDF ไฟล์เดียวโดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -164,11 +157,3 @@ A5: ตรวจสอบขนาดหน้ากระดาษของค�
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มชุมชน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เพลิดเพลินไปกับการเขียนโค้ด และทำให้กระบวนการจัดการเอกสารของคุณมีประสิทธิภาพมากขึ้นด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

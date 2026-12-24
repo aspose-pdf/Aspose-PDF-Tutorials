@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń nieużywane czcionki w pliku PDF
 
 ## Wstęp
@@ -151,11 +145,3 @@ To możliwe, w zależności od tego, które czcionki zostaną usunięte i w jaki
 
 ### Czy istnieje alternatywna metoda usuwania nieużywanych czcionek?
 Aspose.PDF dla platformy .NET doskonale nadaje się do tego celu, choć podobne funkcjonalności mogą oferować również inne biblioteki i narzędzia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

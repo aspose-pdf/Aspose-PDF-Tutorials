@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations sur les documents PDF
-
 
 Dans le domaine des opérations sur documents PDF, Aspose.PDF pour Java est un allié de poids pour les développeurs. Dans cette série de tutoriels, nous vous emmènerons à la découverte du plein potentiel d'Aspose.PDF, en vous donnant les compétences nécessaires pour manipuler, créer et améliorer facilement des documents PDF. Que vous soyez un développeur expérimenté ou débutant, ces tutoriels vous permettront d'effectuer efficacement un large éventail d'opérations PDF avec Java.
 
@@ -43,11 +36,3 @@ Apprenez à ajouter des tampons d'image aux fichiers PDF à l'aide de Java avec 
 Apprenez à ajouter des tampons de page PDF en Java avec Aspose.PDF. Ce guide étape par étape vous explique comment personnaliser facilement les tampons de vos documents PDF.
 ### [Ajout de texte dans l'en-tête ou le pied de page d'un fichier PDF à l'aide de Java](./adding-text-in-header-or-footer-of-pdf-file-using-java/)
 Apprenez à améliorer vos documents PDF en ajoutant du texte à l'en-tête ou au pied de page avec Java. Découvrez les instructions étape par étape avec Aspose.PDF pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

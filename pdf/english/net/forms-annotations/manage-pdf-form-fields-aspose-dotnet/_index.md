@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -190,11 +183,3 @@ Check if the PDF is correctly formatted and ensure all necessary permissions are
 - **Support:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering PDF manipulation with Aspose.PDF for .NET and unlock the potential of automated document processing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

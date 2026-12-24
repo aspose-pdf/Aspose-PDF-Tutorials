@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Czy hasło jest chronione?
 
 ## Wstęp
@@ -124,11 +118,3 @@ Licencję na Aspose.PDF dla .NET można nabyć na stronie [Tutaj](https://purcha
 
 ### co jeśli potrzebuję tymczasowej licencji?
 Aspose oferuje tymczasową licencję, o którą możesz poprosić [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

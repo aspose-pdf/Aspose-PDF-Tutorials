@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo dall'annotazione del timbro
 
 ## Introduzione
@@ -128,11 +122,3 @@ Aspose.PDF per .NET offre un'ampia gamma di funzionalità, tra cui la manipolazi
 
 ### Aspose.PDF per .NET è gratuito?  
 Aspose.PDF per .NET offre una prova gratuita, ma per accedere a tutte le funzionalità è necessario acquistare una licenza. È anche possibile richiedere una [licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

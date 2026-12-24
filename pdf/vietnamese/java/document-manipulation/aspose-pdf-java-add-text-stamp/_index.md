@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm tem văn bản vào PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 - **Tải xuống:** [Tải Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - **Mua:** [Mua giấy phép](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

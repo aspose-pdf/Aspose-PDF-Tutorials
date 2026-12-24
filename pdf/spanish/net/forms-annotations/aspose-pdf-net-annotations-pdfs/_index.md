@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mejore sus archivos PDF con anotaciones usando Aspose.PDF para .NET: una guía completa
 ## Introducción
 Mejorar sus documentos PDF con anotaciones informativas y visualmente atractivas puede mejorar considerablemente su claridad y utilidad. Tanto si desea resaltar puntos clave como proporcionar contexto adicional, las anotaciones de texto destacado son una solución eficaz. En este tutorial, le guiaremos en el uso de Aspose.PDF para .NET para crear anotaciones de texto libre con texto destacado e importar anotaciones XFDF.
@@ -161,12 +154,3 @@ En este tutorial, exploramos cómo agregar anotaciones de llamada con Aspose.PDF
 ## Sección de preguntas frecuentes
 **P: ¿Cuál es el propósito principal de utilizar Aspose.PDF para .NET?**
 R: Permite a los desarrolladores crear, manipular y anotar archivos PDF mediante programación.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

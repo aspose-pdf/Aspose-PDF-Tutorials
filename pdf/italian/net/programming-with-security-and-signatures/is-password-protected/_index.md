@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # È protetto da password?
 
 ## Introduzione
@@ -124,11 +118,3 @@ Puoi utilizzare lettori PDF come Adobe Acrobat, che ti chiederanno una password 
 
 ### Cosa succede se ho bisogno di una licenza temporanea?
 Aspose offre una licenza temporanea che puoi richiedere [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

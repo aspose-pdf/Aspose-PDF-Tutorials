@@ -22,10 +22,6 @@ title: C#에서 PDF를 PNG로 렌더링하는 방법 – 단계별 가이드
 url: /ko/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF를 PNG로 렌더링하는 방법 – 단계별 가이드
 
 PDF 페이지를 저수준 GDI+ 호출 없이 선명한 PNG 파일로 렌더링하는 방법을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 인보이스 생성기, 썸네일 서비스, 자동 문서 미리보기와 같은 많은 프로젝트에서 브라우저와 모바일 앱이 즉시 표시할 수 있는 이미지로 PDF를 변환해야 합니다.
@@ -239,8 +235,3 @@ DPI를 바꾸거나 모든 페이지에 대한 루프를 추가하거나 이미�
 ---
 
 ![how to render pdf example](image.png){alt="PDF 렌더링 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

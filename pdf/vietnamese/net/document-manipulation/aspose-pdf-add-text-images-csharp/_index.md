@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm Văn bản & Hình ảnh vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn Toàn diện
 
 Trong thời đại kỹ thuật số, việc tạo ra các tài liệu PDF động và hấp dẫn về mặt hình ảnh là rất quan trọng trong nhiều ngành công nghiệp khác nhau. Cho dù là tài liệu pháp lý hay tài liệu tiếp thị, các nhà phát triển thường cần thêm các đoạn văn bản và hình ảnh nội tuyến theo chương trình bằng C#. Với Aspose.PDF cho .NET, bạn có thể thực hiện điều này một cách chính xác và dễ dàng.
@@ -185,11 +178,3 @@ Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao m
 - **Diễn đàn hỗ trợ**: [Nhận trợ giúp](https://forum.aspose.com/c/pdf/10)
 
 Với những tài nguyên này và kiến thức mới tìm được, bạn đã được trang bị đầy đủ để nâng cao khả năng xử lý PDF trong các ứng dụng .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

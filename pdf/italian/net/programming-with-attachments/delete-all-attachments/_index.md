@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina tutti gli allegati nel file PDF
 
 ## Introduzione
@@ -128,11 +122,3 @@ Aspose.PDF offre una prova gratuita, ma per usufruire di tutte le funzionalità 
 
 ### Come posso ottenere supporto se riscontro problemi?
 Puoi cercare aiuto dalla comunità Aspose su [forum di supporto](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

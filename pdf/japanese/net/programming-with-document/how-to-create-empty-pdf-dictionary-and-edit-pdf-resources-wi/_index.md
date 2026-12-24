@@ -46,10 +46,6 @@ title: C# で Aspose.PDF を使って空の PDF 辞書を作成し、PDF リソ�
 url: /ja/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.PDF を使用して空の PDF 辞書を作成し、PDF リソースを編集する方法
 
 If you need to **create empty PDF dictionary** and then **edit PDF resources** in a C# application, this guide shows you the exact steps. You’ll see a complete, runnable example that adds a custom graphics state to the first page of an existing PDF.
@@ -278,8 +274,3 @@ PDF updated successfully.
 
 - [Aspose.Pdf を使用した PDF のカスタム グラフィックス ステートの作成](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [C# で PDF の空のグラフィックス ステートを作成する方法](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

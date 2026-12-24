@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen in PDFs aktualisieren
-
 
 ## Einführung
 
@@ -116,11 +109,3 @@ Obwohl Aspose.PDF für Java eine vielseitige Bibliothek ist, ist es wichtig, die
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.PDF für Java?
 
 Umfassende Dokumentationen, Tutorials und zusätzliche Ressourcen zu Aspose.PDF für Java finden Sie auf der Aspose-Website: [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

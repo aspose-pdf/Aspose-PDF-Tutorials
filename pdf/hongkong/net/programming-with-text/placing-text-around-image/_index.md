@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中的圖像周圍放置文本
 
 ## 介紹
@@ -193,11 +187,3 @@ doc.Save(dataDir + "PlacingTextAroundImage_out.pdf");
 
 ### 可以添加文字連結嗎？
 確實！您可以使用 `<a>` 標籤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

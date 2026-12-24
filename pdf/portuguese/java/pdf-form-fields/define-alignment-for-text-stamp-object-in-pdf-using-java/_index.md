@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir alinhamento para objeto de carimbo de texto em PDF usando Java
-
 
 ## Introdução
 
@@ -117,11 +110,3 @@ Você pode alterar a fonte e a cor de um carimbo de texto configurando suas prop
 ### Há alguma opção de alinhamento avançada disponível?
 
 Sim, o Aspose.PDF para Java oferece opções avançadas de alinhamento, incluindo centralização de carimbos de texto horizontal e verticalmente, alinhamento a bordas específicas e muito mais. Explore a documentação para obter exemplos detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες Στοιχείων Δομής σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στα στοιχεία δομής PDF
 
@@ -119,11 +112,3 @@ pdfDocument.save("accessible-document.pdf", SaveFormat.Pdf_A_1A);
 ### Είναι το Aspose.PDF κατάλληλο για εμπορικά έργα;
 
 Ναι, το Aspose.PDF είναι μια ισχυρή βιβλιοθήκη κατάλληλη τόσο για προσωπικά όσο και για εμπορικά έργα, προσφέροντας εκτεταμένες δυνατότητες για χειρισμό PDF σε Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

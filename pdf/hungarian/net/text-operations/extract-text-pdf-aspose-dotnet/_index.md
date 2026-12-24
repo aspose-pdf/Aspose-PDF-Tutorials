@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szöveg kinyerése PDF-ből az Aspose.PDF for .NET segítségével
 
 digitális korban a szöveg kinyerése PDF dokumentumokból gyakori követelmény olyan iparágakban, mint a pénzügy, a könyvkiadás és a jogi szolgáltatások. Akár számlákkal, jelentésekkel vagy kéziratokkal dolgozik, ez az oktatóanyag végigvezeti Önt az Aspose.PDF for .NET használatán a szöveg hatékony kinyeréséhez.
@@ -145,11 +138,3 @@ További olvasmányokért és eszközökért:
 - **Ingyenes próbaverzió**: [Ingyenes próbaverziók kipróbálása](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedélyek igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

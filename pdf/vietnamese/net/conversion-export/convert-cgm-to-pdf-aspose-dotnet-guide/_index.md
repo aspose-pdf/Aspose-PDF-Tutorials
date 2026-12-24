@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi tệp CGM sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -132,12 +125,3 @@ Sẵn sàng bắt đầu chuyển đổi? Hãy triển khai các bước này v�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này cung cấp cho bạn kiến thức để chuyển đổi hiệu quả các tệp CGM sang PDF bằng Aspose.PDF cho .NET, nâng cao khả năng quản lý tài liệu của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zlepšení přístupnosti PDF pomocí Aspose.PDF .NET
 
 V digitálním prostředí je vytváření přístupných dokumentů zásadní. Ať už pracujete na oficiálních zprávách nebo vzdělávacích materiálech, zajištění přístupnosti vašich PDF souborů může být bez vhodných nástrojů složité. Tato příručka vysvětluje, jak používat Aspose.PDF .NET k efektivnímu označování PDF dokumentů pro zajištění přístupnosti. Dodržováním těchto kroků se naučíte nastavovat názvy a jazyky dokumentů, vytvářet logické struktury a další.
@@ -177,11 +170,3 @@ Dodržováním tohoto návodu jste se naučili, jak pomocí Aspose.PDF .NET zlep
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Integrací těchto technik do vašeho pracovního postupu zajistíte, že vaše PDF soubory budou nejen v souladu se standardy přístupnosti, ale také budou nabízet lepší uživatelský zážitek pro všechny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

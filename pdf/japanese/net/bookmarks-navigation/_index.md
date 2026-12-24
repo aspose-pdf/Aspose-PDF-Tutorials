@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET の PDF ブックマークとナビゲーションのチュートリアル
 
 ブックマークとナビゲーションに関するチュートリアルでは、.NETでAspose.PDFを使用してPDFドキュメントのユーザビリティを向上させる方法を解説します。これらのステップバイステップガイドでは、ブックマーク階層の作成と管理、内部および外部ハイパーリンクの実装、目次構造の構築、プログラムによるドキュメントナビゲーションの最適化について解説します。各チュートリアルには、一般的なナビゲーションシナリオに対応した実用的なC#コード例が含まれており、直感的なナビゲーションシステムを備えたユーザーフレンドリーなPDFドキュメントを作成し、読みやすさを向上させることができます。
@@ -141,11 +135,3 @@ Aspose.PDF for .NET を使用して PDF リンクを動的に更新する方法�
 - [Aspose.PDF for Net をダウンロード](https://releases.aspose.com/pdf/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

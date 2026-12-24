@@ -20,10 +20,6 @@ title: C#でPDFを機密情報マスクする方法 – テキストを非表示
 url: /ja/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF をレダクトする方法 – テキスト PDF を隠す & コンテンツ PDF を削除する
 
 サードパーティツールで何時間もいじくり回さずに **how to redact pdf** ができるか、考えたことはありませんか？ あなた一人ではありません。コンプライアンスが厳しいプロジェクトでは、テキスト PDF を隠し、機密データを除去し、残りの文書はそのまま保ちたいことが多いです。  
@@ -217,8 +213,3 @@ class Program
 --- 
 
 ![how to redact pdf example](redaction-example.png){: .align-center alt="PDF をレダクトする例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

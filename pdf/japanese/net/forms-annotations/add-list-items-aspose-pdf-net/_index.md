@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF フォームにリスト項目を追加する: 完全ガイド
 ## 導入
 デジタル時代において、動的なリストオプションを追加してPDFフォームを強化することは、ドキュメントワークフローの自動化、アンケートフォームの更新、インタラクティブ性の向上に不可欠です。このガイドでは、Aspose.PDF for .NETを使用して既存のPDFフォームにリスト項目を追加する方法を説明します。
@@ -138,11 +131,3 @@ Aspose.PDF for .NET を使用してリスト項目を追加することで PDF �
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 これらのリソースを活用して、Aspose.PDF for .NET の理解を深め、活用の幅を広げましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

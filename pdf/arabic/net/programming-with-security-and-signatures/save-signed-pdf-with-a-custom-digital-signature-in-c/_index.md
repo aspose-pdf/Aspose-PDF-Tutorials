@@ -32,10 +32,6 @@ title: حفظ ملف PDF موقع بتوقيع رقمي مخصص في C#
 url: /ar/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف PDF موقع بتوقيع رقمي مخصص في C#
 
 إذا كنت بحاجة إلى **حفظ ملفات PDF موقعة** برمجياً، يوضح لك هذا الدليل حلاً كاملاً. ستتعلم كيفية إضافة توقيع رقمي إلى PDF باستخدام Aspose.PDF، وإدخال منطق المفتاح الخاص الخاص بك، وكتابة المستند النهائي إلى القرص.
@@ -209,8 +205,3 @@ class Program
 - [كيفية التحقق من التوقيع في PDF باستخدام C# – دليل Aspose الكامل](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [التحقق من صحة التوقيع الرقمي PDF في C# – دليل Aspose-Pdf الكامل](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

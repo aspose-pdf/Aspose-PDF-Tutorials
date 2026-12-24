@@ -58,10 +58,6 @@ title: Jak vytvořit souhrnný PDF pomocí Aspose.Pdf.AI v C#
 url: /cs/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit souhrnný PDF pomocí Aspose.Pdf.AI v C#
 
 Pokud potřebujete **automaticky vytvářet souhrnné PDF** soubory, tento tutoriál vám ukáže přesně jak. Pomocí Aspose.Pdf.AI můžete **shrnovat PDF** dokumenty, získat čisté textové souhrny a vygenerovat nový PDF, který obsahuje jen nejdůležitější informace.
@@ -281,8 +277,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak vytvořit označené PDF pomocí Aspose.PDF pro .NET: Pokročilý průvodce](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Jak vytvořit PDF portfolio pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

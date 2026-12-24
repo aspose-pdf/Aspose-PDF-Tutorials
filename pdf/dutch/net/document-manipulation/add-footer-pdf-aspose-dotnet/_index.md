@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een voettekst toevoegen aan elke pagina van een PDF-document met Aspose.PDF voor .NET
 
 ## Invoering
@@ -187,11 +180,3 @@ A: Absoluut. Aspose.PDF kan worden geïntegreerd met verschillende systemen voor
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om je begrip te vergroten en je gebruik van Aspose.PDF voor .NET te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi PDF ke PDF/A-3B Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -164,11 +157,3 @@ Dalam tutorial ini, kami membahas cara mengonversi file PDF ke format PDF/A-3B m
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda akan siap untuk mulai mengonversi file PDF Anda ke PDF/A-3B menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

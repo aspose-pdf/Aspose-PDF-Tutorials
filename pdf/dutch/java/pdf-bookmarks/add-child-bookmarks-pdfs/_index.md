@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kinderbladwijzers toevoegen aan PDF's
-
 
 ## Inleiding tot het toevoegen van kinderbladwijzers aan PDF's
 
@@ -199,11 +192,3 @@ Naast 'GoTo'-acties kunt u acties toevoegen, zoals 'URI'-acties om webkoppelinge
 ### Is Aspose.PDF voor Java geschikt voor commerciële projecten?
 
 Ja, Aspose.PDF voor Java is geschikt voor zowel persoonlijke als commerciële projecten en biedt een breed scala aan functies voor het bewerken en genereren van PDF-bestanden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับคำอธิบายประกอบเฉพาะในไฟล์ PDF
 
 ## การแนะนำ
@@ -126,11 +120,3 @@ Aspose.PDF สำหรับ .NET นำเสนอรุ่นทดลอง
 
 ### ฉันสามารถแก้ไขคุณสมบัติของคำอธิบายประกอบหลังจากเรียกค้นแล้วได้หรือไม่  
 แน่นอน! เมื่อคุณมีคำอธิบายประกอบแล้ว คุณสามารถปรับเปลี่ยนคุณสมบัติได้ เช่น `Title`- `Subject`, และ `Contents` ก่อนที่จะบันทึกเอกสารอีกครั้ง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

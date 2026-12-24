@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Anotasi PDF
 
 ## Perkenalan
@@ -134,11 +128,3 @@ Ya, anotasi dapat dihapus menggunakan `Annotations.Delete` metode yang disediaka
 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.PDF untuk .NET?
 Ya, untuk membuka semua fitur dan menghindari batasan apa pun, Anda memerlukan [lisensi](https://purchase.aspose.com/buy)Anda juga bisa mendapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

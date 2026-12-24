@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de página PDF em arquivo PDF
 
 ## Introdução
@@ -158,11 +152,3 @@ Sim, você pode criar quantos `PdfPageStamp` objetos conforme necessário e apli
 
 ### Onde posso encontrar mais amostras ou documentação?  
 Você pode conferir o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para mais detalhes e exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

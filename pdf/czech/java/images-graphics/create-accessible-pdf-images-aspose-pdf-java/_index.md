@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte přístupné PDF soubory s obrázky pomocí Aspose.PDF pro Javu
 
 **Kompletní průvodce vytvářením tagovaných PDF s funkcemi usnadnění přístupu**
@@ -122,11 +117,3 @@ Prozkoumejte další funkce Aspose.PDF ponořením se do jejich [komplexní doku
 - [Fórum podpory komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste na dobré cestě k vytváření přístupných a profesionálních PDF dokumentů s Aspose.PDF pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

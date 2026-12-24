@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Bidang yang Diperlukan dalam Formulir PDF
 
 ## Perkenalan
@@ -111,11 +105,3 @@ Kode akan berjalan begitu saja tanpa mencetak apa pun, karena tidak ada kolom wa
 
 ### Dapatkah saya menentukan apakah suatu bidang diperlukan tanpa memuat keseluruhan PDF?
 Tidak, Anda harus memuat PDF ke dalam memori untuk mengakses dan menganalisis bidangnya menggunakan Aspose.PDF untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

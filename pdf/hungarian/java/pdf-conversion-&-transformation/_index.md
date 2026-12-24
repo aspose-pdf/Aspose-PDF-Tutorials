@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálás és átalakítás
-
 
 ## Bevezetés az Aspose.PDF Java-hoz
 
@@ -75,11 +68,3 @@ Ismerje meg, hogyan javíthatja a PDF-ek interaktivitását JavaScript segítsé
 Tanuld meg, hogyan adhatsz rétegeket egy PDF fájlhoz Java használatával az Aspose.PDF for Java segítségével. Ez a lépésről lépésre szóló útmutató tartalmazza a forráskódot és a PDF-ek egyszerű kezelését ismerteti.
 ### [Tartalomjegyzék hozzáadása egy meglévő PDF-hez Java-ban](./add-table-of-contents-to-existing-pdf-in-java/)
 Tanuld meg, hogyan adhatsz hozzá tartalomjegyzéket egy PDF-hez Java nyelven az Aspose.PDF for Java segítségével. Fejleszd a dokumentumok navigációját ezzel a lépésről lépésre szóló útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

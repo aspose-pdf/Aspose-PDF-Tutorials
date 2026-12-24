@@ -22,10 +22,6 @@ title: ตรวจสอบลายเซ็น PDF ใน C# – คู่ม
 url: /th/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verify PDF Signature in C# – Complete Programming Guide
 
 เคยต้อง **verify PDF signature** อย่างรวดเร็วหรือไม่? ในหลายกระบวนการขององค์กร การที่ตราประทับดิจิทัลเสียหายหรือหมดอายุอาจทำให้การประมวลผลหยุดชะงัก ดังนั้นการรู้วิธีตรวจสอบความถูกต้องของ PDF อย่างโปรแกรมมิ่งจึงเป็นสิ่งสำคัญ บทเรียนนี้จะพาคุณผ่านขั้นตอนการตรวจสอบลายเซ็น PDF ด้วย Aspose.Pdf ใน C# และในระหว่างทางเราจะสาธิตวิธี **validate PDF digital signature** และ **check PDF signature** โดยไม่ต้องออกจาก IDE ของคุณ
@@ -216,8 +212,3 @@ Press any key to exit...
 พร้อมก้าวต่อไปหรือยัง? ลองผสานตรรกะการตรวจสอบนี้เข้าไปใน Web API ที่ปฏิเสธ PDF ที่อัปโหลดมาพร้อมลายเซ็นที่ถูกทำลาย หรือสำรวจวิธีดึงข้อมูลผู้ลงลายเซ็นเพื่อบันทึกการตรวจสอบ ทั้งสองสถานการณ์อิงจากแนวคิดหลักที่คุณเพิ่งทำความเข้าใจ
 
 Happy coding, and may your PDFs stay securely signed!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

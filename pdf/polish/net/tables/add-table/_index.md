@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie tabeli do istniejącego pliku PDF za pomocą Aspose.PDF
 
 Dodanie tabeli do istniejącego dokumentu PDF jest powszechnym wymogiem generowania raportów, faktur lub prezentacji danych strukturalnych. Dzięki Aspose.PDF dla .NET możesz łatwo utworzyć i wstawić tabelę do dokumentu PDF, jednocześnie dostosowując jego wygląd i strukturę.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instalacja  
 
 Aby użyć Aspose.PDF dla platformy .NET, wykonaj następujące kroki:  
@@ -41,11 +30,3 @@ Aby użyć Aspose.PDF dla platformy .NET, wykonaj następujące kroki:
 3. Zobacz dokumentację  
    - [Aspose.PDF dla dokumentacji .NET](https://docs.aspose.com/pdf/net/)  
    - [Aspose.PDF Odniesienie API](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

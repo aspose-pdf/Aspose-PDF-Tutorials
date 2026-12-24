@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 為 PDF 新增子書籤
-
 
 ## 向 PDF 添加子書籤的簡介
 
@@ -199,11 +192,3 @@ pdfDocument.save("output.pdf");
 ### Aspose.PDF for Java 適合商業專案嗎？
 
 是的，Aspose.PDF for Java 適用於個人和商業項目，它提供了廣泛的 PDF 操作和生成功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

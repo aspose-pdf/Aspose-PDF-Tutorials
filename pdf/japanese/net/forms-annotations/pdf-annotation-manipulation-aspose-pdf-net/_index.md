@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF ライブラリを使用した .NET での効率的な PDF 注釈操作
 
 ## 導入
@@ -194,12 +187,3 @@ PDF 注釈を操作するときは、パフォーマンスを最適化するこ�
 - [Aspose.PDF をダウンロード](https://releases.aspose.com/pdf/net/)
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルダウンロード](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

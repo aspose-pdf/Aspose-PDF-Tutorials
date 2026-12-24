@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přizpůsobit PDF soubory pomocí Aspose.PDF pro .NET: Nastavení okrajů stránky a kreslení čar
 
 ## Zavedení
@@ -175,11 +168,3 @@ Vytváření PDF souborů s vlastními okraji stránky a kreslením čar jsou v�
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí tvorby a úpravy PDF s Aspose.PDF pro .NET a využijte jeho robustní funkce ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

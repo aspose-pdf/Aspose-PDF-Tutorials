@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกภาพจากไฟล์ PDF โดยใช้ Aspose.PDF .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ A5: แม้ว่า Aspose.PDF จะมุ่งเน้นไปที่�
 - **ดาวน์โหลดเวอร์ชั่นล่าสุด**- [Aspose เปิดตัวสำหรับ PDF .NET](https://releases.aspose.com/pdf/net/)
 - **ซื้อใบอนุญาต**- [ซื้อผลิตภัณฑ์ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [รับรุ่นทดลองใช้งาน Aspose.PDF ฟรี](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

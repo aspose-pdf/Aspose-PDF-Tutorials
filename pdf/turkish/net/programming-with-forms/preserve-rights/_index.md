@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hakları Koru
 
 ## giriiş
@@ -148,11 +142,3 @@ Daha fazla örnek ve öğreticiyi şu adreste bulabilirsiniz: [belgeleme](https:
 
 ### Sorunla karşılaşırsam ne yapmalıyım?
 Herhangi bir sorunla karşılaşırsanız, kontrol edin [destek forumu](https://forum.aspose.com/c/pdf/10) Topluluktan yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

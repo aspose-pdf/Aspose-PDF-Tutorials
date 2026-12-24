@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelelement maken
 
 ## Invoering
@@ -192,11 +186,3 @@ PDF/UA-compliance garandeert dat het document toegankelijk is voor gebruikers me
 
 ### Hoe test ik de PDF/UA-compatibiliteit in Aspose.PDF?
 Je kunt de `Validate` Methode om te controleren of het document voldoet aan de PDF/UA-standaarden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

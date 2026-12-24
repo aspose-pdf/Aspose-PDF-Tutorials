@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számstílus alkalmazása PDF fájlban
 
 ## Bevezetés
@@ -177,11 +171,3 @@ Természetesen! A címsorstílusokat testreszabhatja olyan tulajdonságok módos
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?  
 Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/temporary-license/) az Aspose.PDF korlátozás nélküli tesztelésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

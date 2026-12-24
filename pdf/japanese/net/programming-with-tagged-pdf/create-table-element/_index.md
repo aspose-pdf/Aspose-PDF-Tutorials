@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表要素を作成する
 
 ## 導入
@@ -192,11 +186,3 @@ PDF/UA 準拠により、国際的なアクセシビリティ標準に準拠し�
 
 ### Aspose.PDF で PDF/UA 準拠をテストするにはどうすればよいですか?
 使用することができます `Validate` ドキュメントが PDF/UA 標準に準拠しているかどうかを確認する方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

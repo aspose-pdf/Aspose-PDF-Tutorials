@@ -52,23 +52,11 @@ og_description: 몇 분 안에 사용자와 소유자 비밀번호를 모두 추
 og_image_alt: Aspose.PDF for .NET에서 AES‑256을 사용해 사용자와 소유자 비밀번호로 PDF를 암호화하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET을 사용하여 사용자 및 소유자 비밀번호로 PDF 암호화
 이 튜토리얼은 Aspose.PDF를 사용해 기존 PDF를 로드하고, 권한 제한을 적용한 뒤, 사용자(클라이언트)와 소유자(관리자) 비밀번호를 모두 사용해 AES‑256 알고리즘으로 암호화하여 문서를 보호하고, 보호된 파일을 저장하는 과정을 안내합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -106,12 +94,3 @@ A: 사용자 비밀번호(`clientPwd`)는 PDF를 열 때 필요하며 지정된 
 
 **Q: 클라이언트와 관리자 비밀번호를 동일한 문자열로 설정하면 어떻게 되나요?**  
 A: PDF는 여전히 암호화되지만 사용자와 소유자 권한의 구분이 사라집니다; 단일 비밀번호를 아는 사람은 전체 접근 권한을 얻어 권한 설정이 실질적으로 무의미해집니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملفات PDF المُعلَّمة وإدارتها باستخدام Aspose.PDF لـ Java: تحسين إمكانية الوصول إلى مستنداتك
 
 ## مقدمة
@@ -195,11 +190,3 @@ note2.setId("note_002");
 
 ## موارد
 - [توثيق Aspose.PDF](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF .NET dla dostępnych plików PDF: weryfikacja i przetwarzanie dokumentów PDF/UA-1
 
 ## Wstęp
@@ -185,11 +178,3 @@ Jeśli chcesz dowiedzieć się więcej i uzyskać wsparcie, zapoznaj się z poni
 - **Forum wsparcia:** [Wsparcie społeczności Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij podróż w kierunku dostępnego i wydajnego zarządzania plikami PDF z Aspose.PDF dla platformy .NET i stwórz włączające doświadczenia cyfrowe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

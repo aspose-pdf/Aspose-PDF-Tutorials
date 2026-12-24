@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل جميع الصفحات إلى EMF
 
 ## مقدمة
@@ -158,11 +152,3 @@ EMF (ملف التعريف المعزز) هو تنسيق صورة متجهي ي�
 
 ### هل يمكنني تحويل ملف PDF محمي بكلمة مرور إلى EMF؟
 نعم، ولكنك ستحتاج إلى إلغاء قفل ملف PDF أولاً عن طريق تقديم كلمة المرور عند تحميل المستند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

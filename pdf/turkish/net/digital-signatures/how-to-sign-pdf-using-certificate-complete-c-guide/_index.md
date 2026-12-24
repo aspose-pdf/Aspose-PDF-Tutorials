@@ -39,10 +39,6 @@ title: Sertifika Kullanarak PDF Nasıl İmzalanır – Tam C# Rehberi
 url: /tr/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sertifika ile PDF Nasıl İmzalanır – Tam C# Rehberi
 
 Hiç **sertifika ile pdf imzalama** yöntemini, karmaşık komut‑satırı araçlarıyla uğraşmadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, sözleşmeler, faturalar veya uyumluluk raporları gibi güvenilir bir dijital imzayı PDF’e eklemek istiyor ve bunu temiz, programatik bir şekilde yapmayı arzuluyor.  
@@ -261,17 +257,10 @@ Sorularınız veya zorlayıcı bir senaryonuz varsa aşağıya yorum bırakın, 
 
 ![sertifika ile pdf nasıl imzalanır](/images/how-to-sign-pdf-using-certificate.png "sertifika ile pdf nasıl imzalanır")
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.PDF for .NET ile PDF’leri Dijital Olarak İmzalama: Kapsamlı Rehber](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Aspose.PDF .NET ile Zaman Damgası Ekleyerek PDF’leri Dijital Olarak İmzalama | Güvenlik & İzinler Rehberi](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile Özel Görünüm Kullanarak PDF’yi Dijital İmzalama: Adım Adım Kılavuz](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

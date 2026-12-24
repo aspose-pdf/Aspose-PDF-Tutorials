@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-images/apply-numbering-style-in-heading-of-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Numbering Style in Heading of PDF using Java
-
 
 ## Introduction to Aspose.PDF for Java
 
@@ -123,11 +116,3 @@ Yes, Aspose.PDF for Java provides the capability to export PDF documents with nu
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation, code examples, and API reference for Aspose.PDF for Java on the documentation website at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

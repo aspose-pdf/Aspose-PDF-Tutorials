@@ -24,10 +24,6 @@ title: Word दस्तावेज़ को पढ़ना और Word स�
 url: /hi/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ को पढ़ना और Word से विशिष्ट पृष्ठ निकालना – पूर्ण C# ट्यूटोरियल  
 
 क्या आपने कभी सोचा है कि **how to read word document** को प्रोग्रामेटिकली कैसे पढ़ें और केवल वह हिस्सा निकालें जिसकी आपको ज़रूरत है? शायद आप एक केस‑मैनेजमेंट सिस्टम बना रहे हैं जिसे कानूनी ब्रीफ़ के पृष्ठ 2 से Bates नंबर निकालना पड़ता है। ऐसे परिदृश्य में आपको **extract specific page from word** की आवश्यकता होगी, बिना हर बार पूरी फ़ाइल को मेमोरी में लोड किए।  
@@ -210,8 +206,3 @@ namespace WordPageExtractor
 
 * **Pro tip:** यदि आप बैच में कई दस्तावेज़ प्रोसेस कर रहे हैं, तो दोहराए गए लाइसेंस चेक से बचने के लिए एक ही `Annotation` लाइसेंस इंस्टेंस को पुन: उपयोग करें।  
 * **सावधान रहें:** Word फ़ाइलें जिनमें छिपे सेक्शन होते हैं (जैसे, फुटनोट्स  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF bằng C# – Thêm trang trắng, thẻ và span
 url: /vi/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF trong C# – Thêm trang trắng, thẻ và span
 
 Bạn đã bao giờ cần **create pdf document** trong C# nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một rào cản khi họ lần đầu cố gắng tạo PDF một cách lập trình. Tin tốt là với Aspose.Pdf bạn có thể tạo một PDF trong vài dòng, **add blank page**, thêm một số thẻ, và thậm chí **how to create span** các phần tử để hỗ trợ truy cập chi tiết.
@@ -206,8 +202,3 @@ Mỗi chủ đề này dựa trên nền tảng chúng ta vừa xây dựng, vì
 ---
 
 *Chúc lập trình vui! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới và tôi sẽ giúp bạn khắc phục.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

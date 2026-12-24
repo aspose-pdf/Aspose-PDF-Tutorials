@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-jegyzetek frissítése az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Most már megtanultad, hogyan használhatod az Aspose.PDF for .NET fájlt a PDF-
 - **Ingyenes próbaverzió**: [Aspose.PDF Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

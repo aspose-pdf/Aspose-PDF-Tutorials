@@ -52,10 +52,6 @@ title: Jak nastavit možnosti Batesova číslování v C# – kompletní průvod
 url: /cs/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit možnosti Bates číslování v C# – kompletní průvodce
 
 Pokud potřebujete **jak nastavit možnosti Bates číslování** v C#, tento průvodce vás provede přesnými kroky. Naučíte se, jak nastavit počáteční číslo, přidat předponu a aplikovat číslování při převodu dokumentu Word do PDF pomocí GroupDocs API.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání Bates číslování PDF v C# – Kompletní průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Jak přidat textový razítkový zápatí v PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

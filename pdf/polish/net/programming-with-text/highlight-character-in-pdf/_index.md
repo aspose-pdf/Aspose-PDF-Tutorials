@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podświetl znak w pliku PDF
 
 ## Wstęp
@@ -167,11 +161,3 @@ Tak, do użytku komercyjnego wymagana jest ważna licencja, ale można nabyć 30
 
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Możesz zapoznać się z [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/) aby uzyskać bardziej szczegółowe informacje na temat implementacji i funkcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

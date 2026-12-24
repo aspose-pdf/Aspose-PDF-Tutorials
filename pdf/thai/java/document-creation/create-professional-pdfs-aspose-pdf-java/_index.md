@@ -48,10 +48,6 @@ url: /th/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งขนาดหน้ากระดาษ PDF แบบกำหนดเองด้วย Aspose.PDF สำหรับ Java
 
 ## บทนำ
@@ -309,12 +305,3 @@ A: Absolutely; call `document.convertToPdfA()` before saving to produce PDF/A‑
 - [Mastering PDF Creation and Customization with Aspose.PDF for Java: Create Custom PDFs Effortlessly](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [How to Add Page Numbers to PDFs Using Aspose.PDF for Java: A Complete Guide](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Comprehensive Guide: Create and Style PDFs with Aspose.PDF for Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

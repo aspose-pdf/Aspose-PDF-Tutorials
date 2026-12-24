@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση PDF: Άνοιγμα και διαχείριση ιδιοτήτων εγγράφου με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -166,11 +159,3 @@ license.SetLicense("Aspose.PDF.lic");
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.PDF με ένα [δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας από [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και ζητήστε βοήθεια στο [Aspose Forum]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

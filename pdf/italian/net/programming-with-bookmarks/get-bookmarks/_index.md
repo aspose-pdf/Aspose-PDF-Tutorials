@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni segnalibri in file PDF
 
 ## Introduzione
@@ -114,11 +108,3 @@ Puoi richiedere una licenza temporanea [Qui](https://purchase.aspose.com/tempora
 
 ### È possibile acquistare Aspose.PDF?
 Sì, puoi acquistare Aspose.PDF dal loro sito web [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

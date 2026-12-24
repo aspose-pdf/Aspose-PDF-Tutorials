@@ -67,11 +67,6 @@ url: /el/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Έλεγχος της Συμπεριφοράς Άνοιγμα PDF με Aspose PDF Java – Προχωρημένος Οδηγός
 
 Ο έλεγχος του τρόπου που συμπεριφέρεται ένα PDF όταν ανοίγει — γνωστό ως **PDF open behavior** — μπορεί να βελτιώσει δραματικά την εμπειρία του τελικού χρήστη. Σε αυτό το **aspose pdf java tutorial** θα μάθετε πώς να φορτώσετε ένα PDF, να αφαιρέσετε την προεπιλεγμένη ενέργεια ανοίγματος και να αποθηκεύσετε το αποτέλεσμα χρησιμοποιώντας **Aspose.PDF for Java**. Είτε δημιουργείτε έναν προσαρμοσμένο προβολέα, μια αυτοματοποιημένη αλυσίδα αναφορών ή μια πλατφόρμα e‑learning, η κατανόηση της συμπεριφοράς ανοίγματος PDF σας δίνει ακριβή έλεγχο πάνω στην παρουσίαση του εγγράφου.
@@ -237,17 +232,8 @@ A: Τα Apache PDFBox και iText μπορούν να διαχειριστού�
 **Δοκιμάστηκε Με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Aspose.PDF Java Tutorial: Άνοιγμα, Φόρτωση PDF & Πρόσβαση σε XMP Metadata Αποτελεσματικά](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Δημιουργία Πίνακα Περιεχομένων (TOC) σε PDF χρησιμοποιώντας Aspose.PDF for Java: Οδηγός Προγραμματιστή](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Πώς να Κρυπτογραφήσετε PDF με AES-256 χρησιμοποιώντας Aspose.PDF for Java: Οδηγός Βήμα-Βήμα](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

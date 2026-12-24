@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल से सभी टेक्स्ट हटाएं
 
 ## परिचय
@@ -148,11 +142,3 @@ Aspose.PDF मुख्य रूप से .NET के लिए है, ले
 
 ### मैं Aspose.PDF कहां से खरीद सकता हूं?
 आप इसे खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

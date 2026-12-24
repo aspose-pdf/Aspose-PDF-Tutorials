@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szöveg kinyerése minden oldalról az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -171,11 +164,3 @@ Készen állsz a továbblépésre? Alkalmazd ezeket a technikákat a következő
 - **Ideiglenes engedély**Több értékelési időt nyerhetsz a következők révén: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/)
 
 Használja ki az Aspose.PDF for .NET erejét a következő projektjében, és oldja fel a hatékony PDF szövegkinyerés előnyeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

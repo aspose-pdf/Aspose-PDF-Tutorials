@@ -28,10 +28,6 @@ title: How to extract digital signatures from a Word document using the Aspose.W
 url: /net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to extract digital signatures from a Word document using Aspose.Words in C#
 
 If you need to **extract digital signatures** from a Microsoft Word file, this tutorial shows you the exact code and explains why each step matters. You’ll also learn how to **read digital signatures** that were applied with Microsoft Office or a third‑party signing tool.
@@ -234,9 +230,4 @@ Feel free to experiment with the sample, adapt it to your own workflow, and shar
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide]({{< relref "/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](../how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

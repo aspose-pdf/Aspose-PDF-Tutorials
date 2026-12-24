@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF पोर्टफोलियो से फ़ाइलें निकालें
 ## परिचय
 क्या आप PDF पोर्टफ़ोलियो में एम्बेड की गई फ़ाइलों को निकालने में परेशानी महसूस कर रहे हैं? चाहे वह इनवॉइस हो, इमेज हो या आपके PDF में छिपा हुआ दस्तावेज़, सही टूल के बिना इनका प्रबंधन करना बोझिल हो सकता है। यह व्यापक गाइड आपको बताएगी कि .NET के लिए Aspose.PDF का उपयोग करके उन फ़ाइलों को कुशलतापूर्वक कैसे निकाला जाए, यह एक शक्तिशाली लाइब्रेरी है जो C# में PDF के साथ काम करना आसान बनाती है। Aspose.PDF की क्षमताओं का उपयोग करके, आप अपने वर्कफ़्लो को सुव्यवस्थित करेंगे और बहुमूल्य समय बचाएंगे।
@@ -149,12 +142,3 @@ Aspose.PDF की शक्ति का और अधिक पता लगा
 - **सहयता मंच:** [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.PDF का उपयोग करने और अपने दस्तावेज़ प्रसंस्करण कार्यों को सुव्यवस्थित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

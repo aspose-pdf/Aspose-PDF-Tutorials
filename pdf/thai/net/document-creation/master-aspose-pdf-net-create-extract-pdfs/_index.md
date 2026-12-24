@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.PDF สำหรับ .NET: การสร้างและการแยกเอกสาร PDF
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ File.WriteAllText("path/to/output/notifications_out.txt", notifications);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 ก้าวสู่โลกแห่งการจัดการ PDF ด้วย Aspose.PDF สำหรับ .NET และปรับปรุงความสามารถในการจัดการเอกสารของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

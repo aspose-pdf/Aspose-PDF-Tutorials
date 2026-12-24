@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 从 PDF 中提取文本片段：分步指南
 
 ## 介绍
@@ -201,11 +196,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 
 5. **如何提高我的 PDF 处理应用程序的性能？**  
    优化内存使用，批量处理，并在适用的情况下考虑异步操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

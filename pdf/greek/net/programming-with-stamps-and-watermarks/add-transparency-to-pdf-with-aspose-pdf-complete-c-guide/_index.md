@@ -73,10 +73,6 @@ title: Προσθήκη διαφάνειας σε PDF με το Aspose.PDF – �
 url: /el/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη διαφάνειας σε PDF με Aspose.PDF – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **προσθέσετε διαφάνεια σε PDF** αρχεία χωρίς έναν βαριά επεξεργαστή γραφικών; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζεται να τροποποιούν PDFs εν κινήσει—σκεφτείτε υδατογραφήματα, επικάλυψη γραφικών ή ήπια σκίαση—και η πιο εύκολη λύση είναι να επεξεργαστείτε άμεσα τους υποκείμενους πόρους PDF.
@@ -259,8 +255,3 @@ using (var pdfDocument = new Document(inputPath))
 - [Πώς να Προσθέσετε Στίγμα Κειμένου σε PDF Χρησιμοποιώντας Aspose.PDF .NET&#58; Ολοκληρωμένος Οδηγός](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Πώς να Προσθέσετε Στίγματα Σελίδας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Πλήρης Οδηγός](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Πώς να Προσθέσετε Αντικείμενο Γραμμής σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

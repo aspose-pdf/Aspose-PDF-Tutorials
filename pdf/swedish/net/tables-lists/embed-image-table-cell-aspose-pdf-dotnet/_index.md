@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man bäddar in en bild i en tabellcell med Aspose.PDF för .NET: En praktisk guide
 
 ## Introduktion
@@ -199,11 +192,3 @@ A5: Absolut! Anpassa kantstilar och tjocklek med hjälp av `BorderInfo` klass.
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa för att bemästra PDF-manipulation med Aspose.PDF och ta dina applikationer till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

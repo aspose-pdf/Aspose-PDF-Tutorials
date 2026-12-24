@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET-hez való elsajátítása: PDF-ek megnyitása és keresése
 
 ## Bevezetés
@@ -184,11 +177,3 @@ Javasoljuk, hogy próbáld ki ezeket a technikákat a projektjeidben, és fedezd
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ritaglia una pagina PDF e convertila in un'immagine con Aspose.PDF per .NET
 
 ## Introduzione
@@ -175,11 +168,3 @@ Per ulteriori approfondimenti e supporto:
 - **Forum di supporto:** [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, potrai sfruttare in modo efficace Aspose.PDF per migliorare le tue attività di elaborazione dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

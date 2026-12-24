@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan JavaScript menggunakan DOM dalam PDF
-
 
 ## Perkenalan
 
@@ -126,11 +119,3 @@ Dukungan JavaScript dalam PDF mungkin memiliki beberapa keterbatasan, tergantung
 ### Di mana saya dapat menemukan contoh JavaScript yang lebih canggih untuk PDF?
 
 Anda dapat menjelajahi dokumentasi Aspose.PDF untuk Java untuk contoh lanjutan dan kasus penggunaan terkait JavaScript dalam PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

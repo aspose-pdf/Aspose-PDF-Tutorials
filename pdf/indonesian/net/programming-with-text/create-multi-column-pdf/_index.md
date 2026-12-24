@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Multi Kolom
 
 ## Perkenalan
@@ -186,11 +180,3 @@ Ya, Anda dapat menggunakan tag HTML di dalam `HtmlFragment` objek untuk memberi 
 
 ### Bagaimana cara menambahkan lebih banyak halaman dengan tata letak kolom yang sama?
 Anda dapat menambahkan halaman tambahan menggunakan `doc.Pages.Add()` dan ulangi proses penambahan kolom dan konten untuk setiap halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

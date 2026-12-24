@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.PDF .NET ในการเพิ่มและปรับแต่งเชิงอรรถใน PDF
 
 การสร้างเอกสาร PDF แบบไดนามิกและให้ข้อมูลมักต้องมีบริบทเพิ่มเติมหรือการอ้างอิงที่เชิงอรรถสามารถให้ได้ ไม่ว่าจะเป็นการอ้างอิงแหล่งที่มา การให้คำอธิบาย หรือการเพิ่มข้อมูลเสริม เชิงอรรถถือเป็นองค์ประกอบสำคัญสำหรับการจัดทำเอกสารโดยละเอียด บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการใช้ **Aspose.PDF สำหรับ .NET** เพื่อเพิ่มและปรับแต่งเชิงอรรถใน PDF ของคุณได้อย่างง่ายดาย
@@ -232,11 +225,3 @@ public void CreateEndNotes()
 ### แหล่งข้อมูลเพิ่มเติม
 - [เอกสาร Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/9) เพื่อการสนับสนุนและการหารือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

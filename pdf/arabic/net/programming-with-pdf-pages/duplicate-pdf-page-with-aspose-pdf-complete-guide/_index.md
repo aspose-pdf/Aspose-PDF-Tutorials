@@ -44,10 +44,6 @@ title: نسخ صفحة PDF باستخدام Aspose.Pdf – دليل كامل
 url: /ar/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكرار صفحة PDF باستخدام Aspose.Pdf – دليل شامل
 
 هل احتجت يومًا إلى **duplicate pdf page** في مستند لكنك لم تكن متأكدًا أي استدعاء API سيؤدي المهمة؟ لست وحدك—المطورون يسألون باستمرار كيف ينسخون أو ينقلون أو يضيفون صفحات دون كسر ترقيم الصفحات الحالي. في هذا الدرس سنستعرض مثالًا عمليًا يوضح لك كيفية تكرار صفحة، إدراج صفحة في pdf، إضافة صفحة pdf فارغة، إعادة ترتيب صفحات pdf، وأخيرًا **save modified pdf** مرة أخرى إلى القرص.
@@ -245,8 +241,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [Insert an Empty Page in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

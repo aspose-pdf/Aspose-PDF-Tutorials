@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Font Kustom di Kolom Formulir PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Siap untuk melangkah lebih jauh? Pelajari sumber daya di bawah ini atau bergabun
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk menyesuaikan PDF Anda dengan font khusus dan meningkatkan pengalaman pengguna dalam aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

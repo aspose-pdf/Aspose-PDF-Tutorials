@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปลี่ยนภาษาลายเซ็น PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -186,11 +179,3 @@ A5: Aspose.PDF รองรับเวอร์ชัน .NET มากมา�
 - **เอกสารประกอบ**- [เอกสารอย่างเป็นทางการ](https://reference.aspose.com/pdf/net/)
 - **ดาวน์โหลด**- [ข่าวล่าสุด](https://releases.aspose.com/pdf/net/)
 - **ซื้อ**- [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

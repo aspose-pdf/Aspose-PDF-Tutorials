@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir página específica em arquivo PDF
 
 ## Introdução
@@ -60,7 +54,6 @@ Em seguida, abriremos o arquivo PDF para podermos manipulá-lo. É aqui que a m�
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Estamos usando o `Document` classe de Aspose.PDF para abrir o arquivo PDF. Certifique-se de substituir `"DeleteParticularPage.pdf"` com o nome do seu arquivo PDF. Este código lê o PDF e o prepara para edição.
 
 ## Etapa 3: Excluir uma página específica
@@ -71,7 +64,6 @@ Agora, a parte que você estava esperando: excluir a página! Você especificar�
 // Excluir uma página específica
 pdfDocument.Pages.Delete(2);
 ```
-
 
 Nessa linha, o `Delete` método é chamado no `Pages` coleção do `pdfDocument`. Estamos apagando a segunda página passando `2` como argumento. Você pode alterar isso para o número de página de sua escolha. E assim, a página desaparece!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Aqui, estamos salvando o PDF modificado com um novo nome: `"DeleteParticularPage_out.pdf"`Dessa forma, você não sobrescreverá o PDF original. Claro, fique à vontade para escolher um nome ou caminho diferente, se desejar.
 
 ## Etapa 5: Confirme o sucesso
@@ -95,7 +86,6 @@ Por fim, adicionaremos uma pequena mensagem para nos informar que tudo funcionou
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Esta linha imprime uma mensagem de confirmação no console. Ela informa que a página foi excluída com sucesso e fornece a localização do arquivo PDF salvo. Considere isso um tapinha nas costas!
 
@@ -121,11 +111,3 @@ Você pode usar um teste gratuito ou solicitar um [licença temporária](https:/
 
 ### Posso restaurar uma página excluída?
 Depois que uma página for excluída e o arquivo salvo, não será possível restaurá-lo. Certifique-se de ter um backup do documento original, se necessário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

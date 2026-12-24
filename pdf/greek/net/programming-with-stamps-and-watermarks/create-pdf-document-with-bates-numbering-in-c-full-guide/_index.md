@@ -24,10 +24,6 @@ title: Δημιουργία εγγράφου PDF με αριθμήσεις Bates
 url: /el/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου PDF με αρίθμηση Bates σε C#
 
 Έχετε ποτέ χρειαστεί να **create PDF document** σε C# και αναρωτηθήκατε πώς να προσθέσετε έναν αριθμό Bates χωρίς να τρελαθείτε; Δεν είστε οι μόνοι—γραφεία δικηγόρων, δικαστήρια και ακόμη ορισμένες ομάδες εταιρικής συμμόρφωσης αντιμετωπίζουν ακριβώς αυτό το πρόβλημα καθημερινά. Τα καλά νέα; Με μερικές γραμμές κώδικα Aspose.Pdf μπορείτε να δημιουργήσετε ένα ολοκαίνουργιο PDF, να προσθέσετε μια κενή σελίδα και να σφραγίσετε έναν σωστό αριθμό Bates σε μία ομαλή ροή.
@@ -177,8 +173,3 @@ class Program
 - Προσθήκη ασφαλείας (προστασία με κωδικό) με `pdfDocument.Encrypt(...)`.
 
 Μη διστάσετε να πειραματιστείτε, να σπάσετε πράγματα, και να θέσετε ερωτήσεις στα σχόλια. Καλή προγραμματιστική, και εύχομαι τα PDF σας να είναι πάντα τέλεια σφραγισμένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

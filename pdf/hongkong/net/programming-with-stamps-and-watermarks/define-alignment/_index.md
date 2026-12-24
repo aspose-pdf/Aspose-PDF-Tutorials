@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中定義對齊方式
 
 ## 介紹
@@ -183,11 +177,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員使用 C# �
 
 ### 在哪裡可以找到對 Aspose.PDF 的支援？  
 您可以在以下位置找到幫助和支持 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

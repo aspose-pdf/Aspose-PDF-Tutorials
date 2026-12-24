@@ -21,10 +21,6 @@ title: PDF全ページ通知の作成 – クイックC#ガイド
 url: /ja/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF フルページ通知の作成 – クイック C# ガイド
 
 PDF フルページ通知を**すぐに作成**したいですか？このチュートリアルでは、C# を使用して任意の PDF ページに大きなテキストオーバーレイを追加する方法をご案内します。  
@@ -189,8 +185,3 @@ class Program
 次のチャレンジはどうですか？この手法に動的データを組み合わせてみましょう—データベースから通知文を取得したり、部署ごとに色を変えたり、並列で多数のスタンプ付き PDF を生成したり。可能性は無限大で、今回学んだパターンが今後も役立ちます。
 
 このガイドが役に立ったら、いいねを付けたり、チームと共有したり、独自のバリエーションをコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

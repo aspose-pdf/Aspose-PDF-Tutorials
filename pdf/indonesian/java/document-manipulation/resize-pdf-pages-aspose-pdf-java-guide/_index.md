@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Ukuran Halaman PDF Menggunakan Aspose.PDF Java: Panduan Pengembang untuk Manajemen Tata Letak Otomatis
 
 ## Perkenalan
@@ -196,11 +191,3 @@ A2: Anda dapat memilih untuk mengubah ukuran semua halaman atau halaman tertentu
 
 **Q3: Bagaimana cara menangani pengecualian selama pemrosesan PDF?**
 A3: Gunakan blok try-catch di sekitar kode Anda untuk menangani potensi kesalahan dengan baik dan memberikan pesan informatif untuk pemecahan masalah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

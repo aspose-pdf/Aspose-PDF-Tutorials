@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Links in PDF-bestand bijwerken
 
 ## Invoering
@@ -167,11 +161,3 @@ U kunt bij hen terecht voor ondersteuning [forum](https://forum.aspose.com/c/pdf
 
 ### Hoe kan ik een tijdelijke testlicentie krijgen?
 U kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

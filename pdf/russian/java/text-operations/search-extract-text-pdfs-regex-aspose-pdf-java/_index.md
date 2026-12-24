@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как искать и извлекать текст с помощью регулярных выражений с помощью Aspose.PDF для Java
 
 ## Введение
@@ -174,11 +169,3 @@ Aspose.PDF поддерживает открытие зашифрованных 
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Поэкспериментируйте с Aspose.PDF для Java сегодня и оптимизируйте свои задачи по обработке PDF-файлов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: تعيين هوامش PDF وتخصيص الرؤوس والتذييلات
 
 ## مقدمة
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### خاتمة
 يوضح هذا الدليل بالتفصيل كيفية ضبط هوامش الصفحات، وإضافة رؤوس/تذييلات الصفحات، وتخصيص الجداول في ملفات PDF باستخدام Aspose.PDF لـ .NET. باتباع هذه الخطوات، يمكنك تحسين تخطيطات المستندات وتحسين عرض محتوى PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen en paginanummers toevoegen aan PDF's met Aspose.PDF voor .NET: een complete handleiding
 
 In de digitale wereld van vandaag is het maken van professioneel ogende PDF-documenten essentieel, of u nu rapporten, nieuwsbrieven of andere zakelijke documenten opstelt. Het toevoegen van persoonlijke details zoals afbeeldingen en paginanummers kan de presentatie van uw documenten aanzienlijk verbeteren. Deze handleiding begeleidt u bij het naadloos integreren van deze functies in uw PDF's met Aspose.PDF voor .NET.
@@ -174,11 +167,3 @@ Voor meer gedetailleerde informatie en extra functionaliteiten:
 - [Gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

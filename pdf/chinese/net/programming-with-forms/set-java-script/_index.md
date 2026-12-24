@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Java 脚本
 
 ## 介绍
@@ -147,11 +141,3 @@ Aspose.PDF 是一个用于在 .NET 应用程序中创建、编辑和操作 PDF �
 
 ### 有没有办法在不购买的情况下测试 Aspose.PDF？  
 是的！Aspose 提供 [免费试用](https://releases.aspose.com/) 在购买之前测试图书馆的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

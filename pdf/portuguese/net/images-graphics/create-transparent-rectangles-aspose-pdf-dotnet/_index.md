@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar retângulos transparentes em PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -187,12 +180,3 @@ Há um teste gratuito disponível. Para acesso total, considere adquirir uma lic
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ao dominar essas técnicas, você estará no caminho certo para criar documentos PDF dinâmicos e visualmente ricos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้าง PDF ที่มีแท็กพร้อมรูปภาพใน .NET โดยใช้ Aspose.PDF
 
 ## การแนะนำ
@@ -154,12 +147,3 @@ document.Save(outputDir + "PDFwithTaggedImage.pdf");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากปฏิบัติตามคู่มือนี้ คุณก็สามารถสร้างเอกสาร PDF ที่เข้าถึงได้ซึ่งตอบโจทย์ผู้ใช้ทุกคนได้อย่างมั่นใจ จึงรับประกันความครอบคลุมและเป็นไปตามมาตรฐานการเข้าถึง ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

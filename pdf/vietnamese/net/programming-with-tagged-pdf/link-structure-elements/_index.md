@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các thành phần cấu trúc liên kết
 
 ## Giới thiệu
@@ -208,11 +202,3 @@ Có, bạn có thể áp dụng kiểu văn bản bằng cách sử dụng các 
 
 ### Có thể tạo liên kết tài liệu nội bộ không?  
 Hoàn toàn được! Bạn có thể liên kết đến các phần cụ thể trong cùng một tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बड़ी CGM छवि को PDF में बदलें
 
 ## परिचय
@@ -122,11 +116,3 @@ The [सहयता मंच](https://forum.aspose.com/c/pdf/10) सहाय�
 
 ### क्या Aspose.PDF के लिए कोई अस्थायी लाइसेंस है?
 हां, आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) संपूर्ण सुविधा सेट का मूल्यांकन करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

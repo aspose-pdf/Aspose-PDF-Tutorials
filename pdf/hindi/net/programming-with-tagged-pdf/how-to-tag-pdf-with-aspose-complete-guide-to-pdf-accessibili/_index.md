@@ -23,29 +23,6 @@ title: Aspose के साथ PDF को टैग कैसे करें �
 url: /hi/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ PDF को टैग कैसे करें – PDF एक्सेसिबिलिटी टैग्स की पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to tag PDF** ताकि स्क्रीन रीडर इसे एक किताब की तरह पढ़ सके? आप अकेले नहीं हैं—कई डेवलपर्स को PDFs को एक्सेसिबल बनाते समय दिक्कत आती है क्योंकि उन्हें नहीं पता कि कौन से API कॉल्स वास्तव में लॉजिकल स्ट्रक्चर बनाते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक, एंड‑टू‑एंड उदाहरण के माध्यम से दिखाएंगे कि Aspose के साथ PDF फ़ाइलों को कैसे टैग किया जाए, एलिमेंट ऑर्डर सेट किया जाए, और एक हेडिंग PDF एलिमेंट जोड़ा जाए। अंत तक आपके पास एक पूरी तरह से टैग्ड डॉक्यूमेंट होगा, जो कंप्लायंस चेक्स के लिए तैयार होगा।
@@ -264,8 +241,3 @@ namespace AsposeTagPdfDemo
 ![PDF टैगिंग का उदाहरण](/images/how-to-tag-pdf.png "टैग्ड PDF आउटलाइन दिखाता स्क्रीनशॉट – PDF टैगिंग का उदाहरण")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına SVG Nesnesi Ekle
 
 ## giriiş
@@ -198,11 +192,3 @@ SVG dosyanızın düzgün biçimlendirildiğinden emin olun; Aspose belgelerini 
 
 ### Aspose.PDF .NET'in tüm sürümleriyle uyumlu mudur?
 Aspose.PDF çeşitli .NET framework'lerini destekler; uyumluluk bilgileri için dokümanları kontrol edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

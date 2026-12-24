@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός συντελεστή ζουμ σε αρχείο PDF
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ doc.Save(dataDir);
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.PDF;
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

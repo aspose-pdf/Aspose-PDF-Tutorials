@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markeer tekens in PDF-bestand
 
 ## Invoering
@@ -167,11 +161,3 @@ Ja, voor commercieel gebruik is een geldige licentie vereist. U kunt echter een 
 
 ### Waar kan ik meer documentatie vinden?
 U kunt verwijzen naar de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor meer gedetailleerde informatie over implementatie en functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

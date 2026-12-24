@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak scalać pliki PDF w .NET przy użyciu Aspose.PDF z tablicami plików
 
 ## Wstęp
@@ -161,11 +154,3 @@ A5: Sprawdź ścieżki dostępu do plików i uprawnienia oraz upewnij się, że 
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony do scalania plików PDF przy użyciu Aspose.PDF dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

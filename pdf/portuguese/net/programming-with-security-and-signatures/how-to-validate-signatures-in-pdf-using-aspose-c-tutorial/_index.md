@@ -24,10 +24,6 @@ title: Como validar assinaturas em PDF usando Aspose – Tutorial C#
 url: /pt/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Validar Assinaturas em PDF usando Aspose – Tutorial C#  
 
 Já se perguntou **como validar assinaturas** dentro de um PDF que você acabou de receber? Talvez o arquivo afirme estar assinado, mas você precise ter certeza de que a assinatura não foi adulterada. Neste guia, percorreremos um exemplo completo, pronto‑para‑executar que **verifica o status da assinatura digital de PDF**, **valida assinaturas de PDF**, e ainda mostra como **verificar código C# de assinatura de PDF** com Aspose.PDF.
@@ -235,8 +231,3 @@ Agora que você sabe **como validar assinaturas** com Aspose, pode querer explor
 
 - **Assinar PDFs você mesmo** – veja nosso tutorial “Adicionar uma assinatura digital a PDF usando Aspose”.  
 - **Verificar assinatura digital de PDF** com outras bibliotecas (ex.:  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

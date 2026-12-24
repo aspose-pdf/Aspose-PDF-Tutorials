@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでタグ付き画像を含むPDFを作成する
-
 
 ## Aspose.PDF for Java を使用して Java でタグ付き画像付きの PDF を作成する方法の紹介
 
@@ -103,11 +96,3 @@ Aspose.PDF for Javaは商用ライブラリであり、試用版が付属して�
 ### Aspose.PDF for Java の詳細なドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントは、 [Aspose ドキュメント ウェブサイト](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

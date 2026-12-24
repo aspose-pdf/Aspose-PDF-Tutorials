@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Cap Teks ke PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -182,11 +177,3 @@ Untuk menjelajahi lebih jauh kemampuan Aspose.PDF, kunjungi tautan berikut:
 - **Unduh:** [Dapatkan Aspose.PDF untuk Java](https://releases.aspose.com/pdf/java/)
 - **Pembelian:** [Beli Lisensi](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz okno dokumentu
 
 # Wstęp
 
 Czy pracujesz z plikami PDF i chcesz mieć większą kontrolę nad tym, jak wyglądają po otwarciu? Niezależnie od tego, czy chodzi o ukrycie paska menu, czy zmianę rozmiaru okna, aby dopasować je do pierwszej strony, Aspose.PDF dla .NET zapewnia wszystkie narzędzia potrzebne do dostosowania zachowania pliku PDF po otwarciu w przeglądarce. W tym samouczku pokażemy, jak pobierać i manipulować ustawieniami okna dokumentu w Aspose.PDF dla .NET.
-
 
 # Wymagania wstępne
 
@@ -184,11 +177,3 @@ Oczywiście, możesz ukryć paski przewijania, ustawiając `HideWindowUI` nieruc
 
 ### Czy mogę wyśrodkować okno otwartego dokumentu?
 Tak, możesz to kontrolować, ustawiając `CenterWindow` nieruchomość.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF for .NET 進行文件配置和表格渲染
 
 ## 介紹
@@ -225,11 +218,3 @@ Aspose.PDF 無縫整合到 CRM 和 ERP 等各種系統中，增強組織內的�
    - 它與 .NET Framework 2.0 及更高版本以及 .NET Core 和 .NET Standard 專案相容。
 5. **Aspose.PDF 在企業環境中有哪些常見使用案例？**
    - 自動產生文件、在業務應用程式中整合 PDF 處理以及增強報告功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

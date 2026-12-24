@@ -21,10 +21,6 @@ title: Aspose のインストール方法 – 特定バージョン向け PowerS
 url: /ja/net/getting-started/how-to-install-aspose-powershell-guide-for-specific-versions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose のインストール方法 – PowerShell ステップバイステップガイド
 
 新しい Windows マシンで **how to install aspose** を考えたことがありますか？ あなただけではありません。多くの .NET プロジェクトでは Aspose.PDF NuGet パッケージが PDF 操作の定番ライブラリですが、インストール手順は少し曖昧に感じることがあります—特に特定のバージョンが必要だったり、ロックダウンされたサーバー上で作業している場合はなおさらです。
@@ -205,8 +201,3 @@ PowerShell を使用した **how to install aspose** の手順を最初から最
 コーディングを楽しんで、NuGet のインストールが永遠にエラーなしであることを願っています！
 
 ![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

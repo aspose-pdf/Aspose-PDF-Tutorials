@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildutvinning från PDF-filer med Aspose.PDF Java
 
 ## Introduktion
@@ -159,11 +154,3 @@ Redo att testa det? Implementera dessa tekniker i ditt nästa projekt och se ski
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du nu rustad att hantera PDF-bildextraheringsuppgifter med tillförsikt med Aspose.PDF för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

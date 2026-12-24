@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flerkolumnsstycken i PDF-fil
 
 ## Introduktion
@@ -174,11 +168,3 @@ Du kan hitta dokumentationen [här](https://reference.aspose.com/pdf/net/).
 
 ### Finns det en testversion av Aspose?  
 Ja, du kan ladda ner en gratis testversion [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

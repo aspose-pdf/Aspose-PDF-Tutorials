@@ -35,10 +35,6 @@ title: OpenAI क्लाइंट को कैसे इनिशियला
 url: /hi/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI क्लाइंट को इनिशियलाइज़ कैसे करें और AI के साथ PDF का सारांश बनाएं
 
 यदि आपको .NET प्रोजेक्ट में **OpenAI क्लाइंट को इनिशियलाइज़** करने की आवश्यकता है और **AI के साथ PDF का सारांश बनाना** है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान देता है। आप सीखेंगे कि क्लाइंट को कैसे सेटअप करें, एक summary copilot बनाएं, PDF से एक संक्षिप्त सारांश निकालें, और अंत में **सारांश को PDF में बदलें**—सभी स्पष्ट कोड और व्याख्याओं के साथ।
@@ -209,8 +205,3 @@ temperature मान, कस्टम प्रॉम्प्ट, या ब�
 - [Aspose.PDF के साथ PDF क्षेत्रों को निकालें और इमेज में बदलें](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Aspose Net के साथ PDF क्षेत्रों को निकालें और बदलें](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Aspose Net के साथ PDF क्षेत्रों को निकालें और बदलें](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 创建和配置 PDF 表格
 
 ## 介绍
@@ -146,11 +139,3 @@ double tableWidth = table.GetWidth();
 - **下载 Aspose.PDF**：https://releases.aspose.com/pdf/net/
 - **购买许可证**：https://purchase.aspose.com/buy
 - **免费试用和临时许可证**：https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

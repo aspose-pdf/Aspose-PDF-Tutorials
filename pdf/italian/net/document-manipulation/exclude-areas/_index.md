@@ -72,23 +72,11 @@ og_description: Scopri come saltare le aree selezionate in un confronto PDF fian
 og_image_alt: Guida che mostra il confronto PDF fianco a fianco con regioni rettangolari escluse usando Aspose.Pdf per .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confronta PDF ignorando aree specifiche usando Aspose.Pdf per .NET
 Questo tutorial dimostra come confrontare due documenti PDF fianco a fianco con Aspose.Pdf per .NET escludendo le regioni rettangolari designate dall'analisi. Definendo le aree da escludere in ciascun file, il PDF di differenza generato evidenzia solo le modifiche importanti, facilitando la concentrazione sulle differenze rilevanti.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Aspose.Pdf ignora silenziosamente i rettangoli che si trovano completamente a
 
 **Q: Come posso escludere la stessa regione su ogni pagina di un PDF?**  
 A: Gli array `ExcludeAreas` si applicano per pagina, quindi è necessario aggiungere lo stesso `Rectangle` alla collezione di ogni pagina (ad esempio, iterare su `pdf.Pages` e assegnare l'array) prima di chiamare `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

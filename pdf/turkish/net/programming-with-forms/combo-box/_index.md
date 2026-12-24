@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombo Kutusu
 
 ## giriiş
@@ -131,11 +125,3 @@ Evet, yeni bir belge oluşturmak yerine mevcut bir PDF'yi yükleyip Combo Box'ı
 
 ### Aspose.PDF for .NET'i kullanmak için lisansa ihtiyacım var mı?
 Aspose.PDF for .NET ücretsiz deneme sunsa da, tam işlevsellik için geçerli bir lisansa ihtiyacınız olacak. [geçici lisans](https://purchase.aspose.com/temporary-license/) tüm özelliklerini test etmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

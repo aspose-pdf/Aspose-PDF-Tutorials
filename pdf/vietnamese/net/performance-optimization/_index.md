@@ -5,12 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tối ưu hóa hiệu suất PDF cho Aspose.PDF .NET
 
 Tìm hiểu cách xây dựng các ứng dụng xử lý PDF hiệu suất cao với hướng dẫn tối ưu hóa Aspose.PDF của chúng tôi dành cho .NET. Các hướng dẫn thực tế này trình bày các kỹ thuật quản lý bộ nhớ hiệu quả, cải thiện thời gian thực thi và các chiến lược xử lý hiệu quả các tài liệu PDF lớn. Mỗi hướng dẫn bao gồm các ví dụ mã C# chi tiết và các biện pháp thực hành tốt nhất để tối ưu hóa các khía cạnh hiệu suất quan trọng, đảm bảo các ứng dụng của bạn vẫn phản hồi và đáng tin cậy ngay cả khi làm việc với các tài liệu PDF lớn.
@@ -31,7 +25,6 @@ Tìm hiểu cách sắp xếp hợp lý các tệp PDF của bạn và giảm k�
 ### [Cách giảm kích thước PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](./shrink-pdf-size-aspose-pdf-net/)
 Tìm hiểu cách giảm kích thước tệp PDF hiệu quả bằng Aspose.PDF cho .NET với hướng dẫn toàn diện này. Tối ưu hóa tài liệu của bạn một cách dễ dàng và nâng cao hiệu quả lưu trữ.
 
-
 ### [Tối ưu hóa PDF hiệu quả: Liên kết các luồng trùng lặp bằng Aspose.PDF cho .NET](./optimize-pdfs-aspose-pdf-link-duplicate-streams/)
 Tìm hiểu cách giảm kích thước tệp PDF và tăng hiệu suất bằng cách liên kết các luồng trùng lặp với Aspose.PDF cho .NET. Làm theo hướng dẫn dễ dàng của chúng tôi để tối ưu hóa tài liệu của bạn.
 
@@ -50,7 +43,6 @@ Làm chủ nghệ thuật chuyển đổi tệp SVG sang PDF một cách chính 
 ### [Gỡ bỏ phông chữ trong PDF bằng Aspose.PDF cho .NET: Giảm kích thước tệp và cải thiện hiệu suất](./optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 Tìm hiểu cách bỏ nhúng phông chữ khỏi tệp PDF của bạn bằng Aspose.PDF cho .NET. Tối ưu hóa hiệu suất PDF, giảm kích thước tệp và cải thiện thời gian tải với hướng dẫn từng bước này.
 
-
 ### [Cách tối ưu hóa PDF trong C# Thêm trang trắng, Xuất HTML, Ký](./how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/)
 Hướng dẫn thêm trang trắng, xuất PDF sang HTML và ký tài liệu PDF bằng Aspose.PDF cho .NET trong C#.
 
@@ -63,8 +55,6 @@ Hướng dẫn nhanh cách nén tệp PDF bằng Aspose.PDF cho .NET, giảm kí
 ### [Cách tối ưu hóa PDF trong C# – Giảm kích thước tệp nhanh chóng](./how-to-optimize-pdf-in-c-reduce-file-size-quickly/)
 Hướng dẫn nhanh cách giảm kích thước tệp PDF trong C# bằng Aspose.PDF, nâng cao hiệu suất và tiết kiệm không gian lưu trữ.
 
-
-
 ## Tài nguyên bổ sung
 
 - [Aspose.PDF cho Tài liệu Net](https://docs.aspose.com/pdf/net/)
@@ -72,11 +62,3 @@ Hướng dẫn nhanh cách giảm kích thước tệp PDF trong C# bằng Aspos
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

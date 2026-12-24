@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.PDF .NET: การแปลง XML เป็นเอกสาร PDF
 
 ## การแนะนำ
@@ -190,11 +183,3 @@ doc.Save(dataDir + outFile);
    - ใช่ คุณสามารถโหลด PDF ที่มีอยู่และใช้การเปลี่ยนแปลงโดยใช้วิธีการที่คล้ายกันซึ่งสาธิตไว้ที่นี่
 3. **ตัวเลือกการออกใบอนุญาตสำหรับ Aspose.PDF มีอะไรบ้าง**
    - คุณสามารถรับรุ่นทดลองใช้งานฟรีเพื่อทดสอบคุณสมบัติต่างๆ หรือซื้อใบอนุญาตสำหรับการใช้งานจริงได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

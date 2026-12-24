@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Persegi Panjang Urutan Z Dalam File PDF
 
 ## Perkenalan
@@ -147,11 +141,3 @@ Anda dapat mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10
 
 ### Bisakah saya mendapatkan lisensi sementara untuk Aspose.PDF?
 Tentu saja! Anda dapat mengajukan permohonan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

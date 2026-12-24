@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir todas las páginas a EMF
 
 ## Introducción
@@ -158,11 +152,3 @@ Puedes aumentar los DPI en el objeto Resolución. Valores más altos de DPI resu
 
 ### ¿Puedo convertir un PDF protegido con contraseña a EMF?
 Sí, pero primero deberás desbloquear el PDF proporcionando la contraseña al cargar el documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

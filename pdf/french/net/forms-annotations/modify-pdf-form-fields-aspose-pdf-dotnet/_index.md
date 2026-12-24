@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les champs d'un formulaire PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -188,11 +181,3 @@ A5 : Le [documentation officielle](https://reference.aspose.com/pdf/net/) fourni
 - **Soutien**: https://forum.aspose.com/c/pdf/10
 
 Maintenant que vous disposez des connaissances nécessaires pour modifier les champs de formulaire PDF à l'aide d'Aspose.PDF pour .NET, commencez à expérimenter et voyez comment cela peut rationaliser vos tâches de traitement de documents !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

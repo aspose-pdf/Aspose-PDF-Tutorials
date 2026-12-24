@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेडियो की बटन
 
 ## परिचय
@@ -148,11 +142,3 @@ catch (Exception ex)
 
 ### मैं .NET के लिए Aspose.PDF कहां से खरीद सकता हूं?
 आप Aspose.PDF के लिए लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملء النص في ملف PDF
 
 ## مقدمة
@@ -198,11 +192,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مل�
 
 ### هل هناك دعم متاح إذا واجهت مشاكل؟
 بالتأكيد! يمكنك الحصول على الدعم من منتدى Aspose. [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

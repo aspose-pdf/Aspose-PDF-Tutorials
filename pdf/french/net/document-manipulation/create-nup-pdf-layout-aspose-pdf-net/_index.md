@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer une mise en page PDF N-up avec Aspose.PDF .NET
 
 ## Introduction
@@ -162,11 +155,3 @@ Pour approfondir votre compréhension des capacités d'Aspose.PDF, envisagez d'e
 - **Soutien**: Obtenez de l'aide de la communauté sur le forum Aspose [ici](https://forum.aspose.com/c/pdf/10). 
 
 Commencez à implémenter vos mises en page PDF N-up dès aujourd'hui et rationalisez vos processus de gestion de documents avec Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

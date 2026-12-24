@@ -65,11 +65,6 @@ url: /fr/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer une structure PDF et gérer les signets avec Aspose.PDF pour Java
 
 ## Introduction
@@ -278,12 +273,3 @@ N’hésitez pas à [essayer d’implémenter cette solution](https://releases.a
 - [Tutoriels sur les signets PDF et la navigation pour Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Tutoriel Aspose PDF Java : comment contrôler les actions d’ouverture PDF – Guide avancé](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Créer un PDF interactif – Ajouter des liens JavaScript avec Aspose.PDF pour Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

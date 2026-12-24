@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 하이퍼링크를 추가하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -179,11 +172,3 @@ A: 특정 페이지의 주석 컬렉션에 액세스하여 사용하세요. `Del
 - **지원 포럼**: [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 다음 리소스를 탐색하여 Aspose.PDF for .NET의 잠재력을 더욱 깊이 이해하고 최대한 활용해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

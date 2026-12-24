@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแทนที่ข้อความที่ปรากฏครั้งแรกใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -172,12 +165,3 @@ A: รองรับ .NET Framework 4.0+ หรือ .NET Core/5+/6+ ตรว
 - **ฟอรั่มสนับสนุน**- [ถามคำถามที่นี่](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางในการจัดการ PDF ของคุณด้วย Aspose.PDF สำหรับ .NET และปรับปรุงการประมวลผลเอกสารในแอปพลิเคชันของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

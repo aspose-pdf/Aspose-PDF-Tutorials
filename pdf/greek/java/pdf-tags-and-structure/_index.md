@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ετικέτες PDF και Δομή
 
 Οι ετικέτες και η δομή PDF παίζουν καθοριστικό ρόλο στη δημιουργία προσβάσιμων και καλά οργανωμένων εγγράφων PDF. Σε αυτήν τη σειρά εκπαιδευτικών σεμιναρίων, θα εξερευνήσουμε πώς να αξιοποιήσουμε τη δύναμη του Aspose.PDF για Java για να λειτουργήσουμε αποτελεσματικά με ετικέτες PDF και στοιχεία δομής. Αυτά τα εκπαιδευτικά σεμινάρια είναι προσαρμοσμένα για να βοηθήσουν τόσο τους αρχάριους όσο και τους έμπειρους προγραμματιστές να κατανοήσουν τη σημασία της προσβασιμότητας σε PDF και πώς να την επιτύχουν απρόσκοπτα χρησιμοποιώντας Java.
@@ -42,11 +36,3 @@
 Μάθετε πώς να ορίζετε προσαρμοσμένα ονόματα ετικετών για έγγραφα PDF χρησιμοποιώντας Java με το Aspose.PDF για Java.
 ### [Στοιχεία Δομής Εικονογράφησης σε PDF χρησιμοποιώντας Java](./illustration-structure-elements-in-pdf-using-java/)
 Μάθετε πώς να δημιουργείτε εικόνες και να δομείτε στοιχεία σε αρχεία PDF χρησιμοποιώντας Java με το Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,11 +65,6 @@ url: /zh/java/digital-signatures/suppress-signature-location-pdf-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 PDF 中使用 Java 和 Aspose.PDF 抑制签名位置
 
 ## 介绍
@@ -269,12 +264,3 @@ A: 不会。可视字段与底层加密哈希独立，签名仍然可以完全�
 - [使用 Aspose.PDF for Java 创建和签署 PDF：Java 中数字签名完整指南](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 精通 PDF 中的数字签名：综合指南](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [如何使用 Aspose.PDF Java 为 PDF 添加过期日期以实现文档安全](/pdf/java/document-manipulation/aspose-pdf-java-expires-pdf-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

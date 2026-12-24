@@ -51,10 +51,6 @@ title: Làm phẳng các lớp PDF trong C# – Hướng dẫn xuất và trích
 url: /vi/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flatten PDF Layers in C# – Export & Extract Guide
 
 Bạn đã bao giờ cần **flatten PDF layers** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang dọn dẹp một tệp thiết kế đa lớp hoặc chuẩn bị một PDF để lưu trữ, việc học **how to flatten layers** sẽ giúp bạn tránh rất nhiều rắc rối sau này.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thêm Lớp vào Tệp PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [Thêm Các Lớp Đường Nét Màu vào PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Cách tạo lớp pdf với Aspose.PDF cho Java – Hướng Dẫn Từng Bước](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

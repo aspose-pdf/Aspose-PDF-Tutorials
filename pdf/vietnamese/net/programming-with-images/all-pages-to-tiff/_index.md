@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tất cả các trang sang TIFF
 
 ## Giới thiệu
@@ -163,11 +157,3 @@ Có, sau phiên bản dùng thử, bạn sẽ cần mua giấy phép để sử 
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể nhận được hỗ trợ bằng cách truy cập diễn đàn Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

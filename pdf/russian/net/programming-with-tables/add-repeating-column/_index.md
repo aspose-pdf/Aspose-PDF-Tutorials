@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить повторяющийся столбец в PDF-документ
 
 ## Введение
@@ -185,11 +179,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Могу ли я дополнительно настроить макет таблицы?
 Конечно! Aspose.PDF предоставляет обширные возможности для настройки стилей таблиц, включая границы, отступы, выравнивание и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

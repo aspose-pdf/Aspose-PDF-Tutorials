@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikasi apakah Gambar di Dalam PDF Berwarna atau Hitam Putih di Java
-
 
 ## Perkenalan
 
@@ -129,11 +122,3 @@ Ya, Aspose.PDF untuk Java menyediakan fitur untuk manipulasi gambar, termasuk me
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat mengakses dokumentasi dan sumber daya yang komprehensif untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

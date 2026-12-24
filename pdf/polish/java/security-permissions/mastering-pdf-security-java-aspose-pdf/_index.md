@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zabezpieczeń PDF w Javie: Manipulowanie uprawnieniami dokumentu za pomocą Aspose.PDF
 
 ## Wstęp
@@ -213,11 +208,3 @@ Spróbuj wdrożyć uprawnienia dokumentu w swoim kolejnym projekcie za pomocą A
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ten kompleksowy przewodnik wyposaża Cię w wiedzę, jak zarządzać dokumentami PDF i zabezpieczać je, używając Aspose.PDF dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF's converteren naar SVG-afbeeldingen
-
 
 ## Inleiding tot het converteren van PDF's naar SVG-afbeeldingen met Aspose.PDF voor Java
 
@@ -129,11 +122,3 @@ U kunt de SVG-uitvoer aanpassen door de `SvgSaveOptions`Raadpleeg de documentati
 ### Is Aspose.PDF voor Java geschikt voor batchverwerking van PDF-bestanden?
 
 Ja, Aspose.PDF voor Java is uitermate geschikt voor batchverwerking van PDF-bestanden en is daardoor efficiënt bij het verwerken van meerdere documenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

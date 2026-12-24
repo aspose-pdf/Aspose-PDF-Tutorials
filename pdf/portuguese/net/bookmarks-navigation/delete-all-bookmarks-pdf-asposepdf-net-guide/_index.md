@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exclusão eficiente de todos os favoritos de PDFs com Aspose.PDF para .NET
 
 ## Introdução
@@ -144,12 +137,3 @@ R: Problemas podem surgir devido a caminhos de arquivo incorretos ou tentativas 
 - **Fórum de suporte:** [Suporte da Comunidade Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada para dominar o Aspose.PDF para .NET e simplifique seus processos de gerenciamento de documentos hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

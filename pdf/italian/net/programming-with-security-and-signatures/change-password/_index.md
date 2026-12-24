@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambia password nel file PDF
 
 ## Introduzione
@@ -129,11 +123,3 @@ Purtroppo, se dimentichi la password del proprietario, potresti non essere in gr
 
 ### Dove posso trovare maggiori informazioni su Aspose.PDF?
 Per la documentazione dettagliata, vai a [Aspose.Riferimento](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

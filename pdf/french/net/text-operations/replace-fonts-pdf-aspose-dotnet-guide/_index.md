@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Remplacer les polices dans un PDF avec Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -216,11 +209,3 @@ Pour plus d'informations et de ressources, visitez les sites suivants :
 - **Soutien**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer votre implémentation d'Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

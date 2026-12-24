@@ -21,10 +21,6 @@ title: 如何在 PDF 中读取签名 – 完整的 C# 指南
 url: /zh/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中读取签名 – 完整 C# 指南
 
 是否曾经需要 **读取签名** 从 PDF 文件，却不知从何入手？你并不孤单——开发者在尝试提取数字签名信息用于验证或审计时常常会碰壁。好消息是，只需几行 C# 代码，就能获取已签名文档中嵌入的每个签名名称，下面我们将实时演示其工作原理。
@@ -229,8 +225,3 @@ var pdfDocument = new Document(pdfPath, "yourPassword");
 准备好迈出下一步了吗？尝试提取实际的证书字节、在 UI 中嵌入签署人姓名，或将验证结果输入自动化工作流。相同的模式可以轻松扩展——只需将控制台输出替换为你的目标目的地。
 
 祝编码愉快，愿你的 PDF 始终保持安全签署！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

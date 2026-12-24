@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać stempel obrazkowy do stopki pliku PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -170,12 +163,3 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach i poznania sze
 - **Forum wsparcia:** [Wsparcie społeczności Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z udoskonalaniem dokumentów PDF dzięki Aspose.PDF dla platformy .NET i wykorzystaj jego potężne funkcje już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar imágenes de un archivo PDF usando Java
-
 
 En esta guía paso a paso, exploraremos cómo eliminar imágenes de un archivo PDF usando el lenguaje de programación Java con la ayuda de Aspose.PDF para Java. Aspose.PDF es una potente biblioteca que permite a los desarrolladores trabajar con archivos PDF mediante programación, lo que la convierte en la opción ideal para esta tarea.
 
@@ -162,11 +155,3 @@ Sí, es posible eliminar imágenes específicas de un archivo PDF con Aspose.PDF
 ### ¿Existen limitaciones para la eliminación de imágenes con Aspose.PDF para Java?
 
 Aunque Aspose.PDF para Java es una herramienta potente para trabajar con archivos PDF, es fundamental conocer sus posibles limitaciones. Algunos archivos PDF complejos con imágenes cifradas o comprimidas pueden dificultar su eliminación. Asegúrese de consultar la documentación y el soporte de Aspose para casos específicos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

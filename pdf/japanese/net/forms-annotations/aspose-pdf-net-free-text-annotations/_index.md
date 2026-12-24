@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET で PDF 注釈をマスター: ドキュメントにフリーテキストを追加する
 
 ## 導入
@@ -184,11 +177,3 @@ Aspose.PDF が提供するその他の機能（さまざまな種類の注釈の
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従えば、Aspose.PDF for .NET を使用して PDF ドキュメントにフリーテキスト注釈を追加し、充実した機能を実現できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

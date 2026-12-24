@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに線オブジェクトを追加する
 
 ## 導入
@@ -174,11 +168,3 @@ Aspose.PDFのライセンスを購入することができます [ここ](https:
 
 ### 問題が発生した場合はどうすればよいですか?
 何か問題が発生した場合は、Aspose サポートフォーラムでサポートを受けることができます。 [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

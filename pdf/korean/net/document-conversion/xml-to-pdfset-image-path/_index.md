@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML에서 PDFSet 이미지 경로로
 
 ## 소개
@@ -140,11 +134,3 @@ PDF 외에도 Aspose.PDF는 XML을 XPS, EPUB 등의 형식으로 변환할 수�
 
 ### Aspose.PDF를 다른 프로그래밍 언어와 함께 사용할 수 있나요?
 Aspose.PDF는 Java를 포함한 여러 플랫폼에서 사용할 수 있지만 .NET 버전은 C# 및 VB.NET용으로 특별히 설계되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

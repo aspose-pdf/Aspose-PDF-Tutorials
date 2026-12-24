@@ -21,10 +21,6 @@ title: Přidejte průhlednost do PDF pomocí Aspose PDF v C# – průvodce krok 
 url: /cs/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání průhlednosti do PDF pomocí Aspose PDF v C# – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak přidat průhlednost do PDF** souborů, aniž byste se museli zabývat nízkoúrovňovou PDF syntaxí? Nejste v tom sami. Mnoho vývojářů potřebuje rychlý způsob, jak učinit tvary nebo text poloprůhlednými – například vodoznaky, překryvné grafiky nebo jemné UI nápovědy uvnitř dokumentu.  
@@ -241,8 +237,3 @@ Otevření `ExtGStateAdded.pdf` zobrazí modrý obdélník na souřadnicích (10
 
 ### Funguje to i ve starších PDF prohlížečích?
 Většina moderních prohlížečů (Adobe Reader, Foxit, Chrome) podporuje základní klíče `ca`/`CA` pro průhlednost. Velmi staré čtečky je mohou ignorovat a vykreslit tvar zcela neprůhledně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

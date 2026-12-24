@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على بيانات تعريف XMP
 
 ## مقدمة
@@ -155,11 +149,3 @@ else
 
 ### هل يمكنني استخدام Aspose.PDF لـ .NET للتعامل مع استخراج بيانات PDF دفعة واحدة؟
 نعم، يدعم Aspose.PDF لـ .NET المعالجة الدفعية، مما يسمح لك بالتعامل مع ملفات PDF متعددة في حلقة واستخراج البيانات الوصفية من كل ملف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

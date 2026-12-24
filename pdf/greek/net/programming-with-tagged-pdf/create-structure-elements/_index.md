@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στοιχείων δομής
 
 ## Εισαγωγή
@@ -202,11 +196,3 @@ document.Save(dataDir + "StructureElements.pdf");
 
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική περίοδος;
 Απολύτως! Δείτε τη δωρεάν δοκιμή [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

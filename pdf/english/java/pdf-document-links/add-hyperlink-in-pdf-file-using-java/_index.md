@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-document-links/add-hyperlink-in-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Hyperlink in PDF File using Java
-
 
 ## Introduction to Add Hyperlink in PDF File using Java
 
@@ -107,11 +100,3 @@ Yes, there are other libraries like iText and PDFBox that can also be used for P
 ### How can I customize the appearance of hyperlinks in a PDF?
 
 You can set various properties of hyperlinks, such as color, border style, and highlighting, to customize their appearance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-képek
-
 
 A PDF dokumentumok világában a képek gyakran elengedhetetlenek az információk hatékony közvetítéséhez. Oktatóanyag-sorozatunkban bemutatjuk a PDF képszerkesztés művészetét az Aspose.PDF for Java segítségével. Akár fejlesztő vagy, aki a képkezelési készségek fejlesztésére törekszik, akár egyszerűen vizuálisan vonzó PDF-eket szeretne létrehozni, ezek az oktatóanyagok segítenek elsajátítani a képekkel való munka művészetét Java alapú PDF-ekben.
 
@@ -47,11 +40,3 @@ Tanuld meg, hogyan kinyerheted a képtulajdonságokat PDF-ekből Java nyelven az
 Tanulja meg, hogyan kinyerhet képeket PDF-fájlból Java használatával az Aspose.PDF for Java segítségével. Lépésről lépésre útmutató forráskóddal. Oldja fel a PDF-képek kinyerésének feloldását most.
 ### [PDF fájlba ágyazott képek nevének lekérése Java használatával](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Tanulja meg, hogyan lehet beágyazott képneveket kinyerni PDF fájlokból Java és Aspose.PDF for Java használatával. Lépésről lépésre útmutató forráskóddal a hatékony PDF adatkinyeréshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

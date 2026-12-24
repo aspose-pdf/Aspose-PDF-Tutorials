@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle in vorhandenes PDF-Dokument mit Java hinzufügen
-
 
 ## Einführung in das Hinzufügen einer Tabelle in ein vorhandenes PDF-Dokument mit Java
 
@@ -144,11 +137,3 @@ Sie können die Zellränder anpassen, indem Sie die `BorderInfo` Eigenschaften. 
 ### Kann ich Daten aus vorhandenen Tabellen in einem PDF-Dokument extrahieren?
 
 Ja, Sie können mit Aspose.PDF für Java Daten aus vorhandenen Tabellen in einem PDF-Dokument extrahieren. Informationen zu Extraktionsmethoden und Beispielen finden Sie in der Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

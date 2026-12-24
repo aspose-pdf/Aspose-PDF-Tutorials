@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेटअप भाषा और शीर्षक
 
 ## परिचय
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 .NET के लिए Aspose.PDF के साथ टैग की गई PDF बनाना सिर्फ़ कोडिंग के बारे में नहीं है; यह आपके दस्तावेज़ों को सभी पाठकों के लिए सुलभ और अनुकूल बनाने के बारे में है। आपने सीखा है कि शीर्षक, भाषाएँ कैसे सेट करें और यहाँ तक कि अपने PDF में कई बहुभाषी पैराग्राफ़ कैसे जोड़ें। इन कौशलों के साथ, आप समावेशी डिजिटल सामग्री बनाने की दिशा में आगे बढ़ रहे हैं। 
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### टैग की गई पीडीएफ क्या है?
@@ -181,11 +174,3 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 ### मैं Aspose.PDF पर अधिक जानकारी कहां पा सकता हूं?
 आप Aspose.PDF के लिए व्यापक दस्तावेज़ीकरण और समर्थन पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonal rajzolása
 
 ## Bevezetés
@@ -155,11 +149,3 @@ Igen, létrehozhatsz szöveget `TextFragment` tárgyak és azok elhelyezése `Pa
 
 ### Mi van, ha egy meglévő PDF-hez szeretnék sorokat hozzáadni egy új létrehozása helyett?
 Meglévő PDF-et betölthet a következővel: `Document` és hasonló módszerekkel adjon hozzá sorokat a meglévő oldalakhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

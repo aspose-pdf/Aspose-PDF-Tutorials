@@ -72,23 +72,11 @@ og_description: Beveilig uw PDF met AES‑256‑versleuteling en zorg ervoor dat
 og_image_alt: Schermafbeelding die Aspose.PDF for .NET code toont die een PDF versleutelt en afdrukken uitschakelt.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF versleutelen zonder afdrukrechten met Aspose.PDF
 Deze tutorial laat zien hoe u een bestaande PDF opent met Aspose.PDF for .NET, AES‑256‑versleuteling toepast zonder rechten toe te kennen — waardoor afdrukken effectief wordt uitgeschakeld — het beveiligde document opslaat, en de bescherming bevestigt door het te openen met het weergave‑wachtwoord. Volg de stap‑voor‑stap code om er zeker van te zijn dat uw PDF na versleuteling niet kan worden afgedrukt.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Open het beveiligde bestand met het weergave‑wachtwoord (`new Document(secu
 
 **Q: Welke fout wordt gegooid als `original.pdf` niet bestaat, en hoe moet ik die afhandelen?**  
 A: De code controleert `File.Exists(sourceFile)` en schrijft een fout naar `Console.Error` voordat hij terugkeert, waardoor een `FileNotFoundException` die door de `Document`‑constructor zou worden gegooid, wordt voorkomen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

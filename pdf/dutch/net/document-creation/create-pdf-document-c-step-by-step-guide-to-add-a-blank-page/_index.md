@@ -26,10 +26,6 @@ title: PDF-document maken in C# – Stapsgewijze handleiding om een lege pagina 
 url: /nl/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document maken C# – Volledige walkthrough
 
 Heb je ooit een **PDF-document C#** moeten maken voor een rapportage‑functie, maar wist je niet waar je moest beginnen? Je bent niet de enige. In veel projecten is de eerste hindernis het krijgen van een lege PDF‑pagina en vervolgens eenvoudige grafische elementen zoals een rechthoek tekenen.  
@@ -174,8 +170,3 @@ Al deze onderwerpen bouwen logisch voort op de **rechthoek‑toevoegen‑aan‑P
 ---
 
 *Happy coding!* Als je tegen problemen aanloopt, laat dan gerust een reactie achter. En onthoud — zodra je de basis onder de knie hebt, wordt het genereren van complexe PDF’s een eitje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

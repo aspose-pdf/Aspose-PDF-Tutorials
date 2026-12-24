@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceder a elementos secundarios
 
 ## Introducción
@@ -178,11 +172,3 @@ Sí, Aspose.PDF es compatible con .NET Core y otras versiones de .NET Framework.
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.PDF?
 Puede encontrar documentación adicional en el [Página de documentación de Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

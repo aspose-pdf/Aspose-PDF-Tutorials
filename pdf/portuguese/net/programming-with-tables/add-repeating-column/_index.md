@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar coluna repetida em documento PDF
 
 ## Introdução
@@ -185,11 +179,3 @@ Sim, o Aspose.PDF para .NET suporta adicionar vários tipos de conteúdo, inclui
 
 ### Posso personalizar ainda mais o layout da tabela?
 Com certeza! O Aspose.PDF oferece recursos abrangentes para personalizar estilos de tabela, incluindo bordas, preenchimento, alinhamento e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

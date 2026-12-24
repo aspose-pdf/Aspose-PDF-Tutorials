@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF を使用した Java でのタグ付き PDF 操作の習得
 
 ## 導入
@@ -191,11 +186,3 @@ Aspose.PDF for Java を使ってタグ付き PDF 要素にアクセスし、変�
 - [最新バージョンをダウンロード](https://releases.aspose.com/pdf/java/)
 - [サブスクリプションを購入する](https://purchase.aspose.com/buy)
 - [無料トライアル情報](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 140
 url: /net/programming-with-stamps-and-watermarks/image-in-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image In Header
 
 ## Introduction
@@ -153,11 +147,3 @@ Absolutely! The `ImageStamp` class supports various formats like JPG, PNG, and B
 
 ### How do I insert text along with the image in the header?
 You can use the `TextStamp` class in conjunction with `ImageStamp` to insert both text and images in the header.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

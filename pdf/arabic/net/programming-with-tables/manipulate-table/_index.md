@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الجدول في ملف PDF
 
 ## مقدمة
@@ -150,11 +144,3 @@ Aspose.PDF ليس مجانيًا، ولكن يمكنك تجربته باستخد
 
 ### كيف أقوم بتثبيت Aspose.PDF لـ .NET؟  
 يمكنك بسهولة تثبيت Aspose.PDF عبر NuGet Package Manager في Visual Studio أو تنزيله من [صفحة تحميل ملف PDF من Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

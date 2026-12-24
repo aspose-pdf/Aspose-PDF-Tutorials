@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 绘制线
 
 ## 介绍
@@ -155,11 +149,3 @@ Console.WriteLine("\nLine drawn successfully across the page.\nFile saved at " +
 
 ### 如果我想向现有 PDF 添加线条而不是创建新的 PDF，该怎么办？
 您可以使用以下方式加载现有 PDF `Document` 然后使用类似的方法将行添加到现有页面。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

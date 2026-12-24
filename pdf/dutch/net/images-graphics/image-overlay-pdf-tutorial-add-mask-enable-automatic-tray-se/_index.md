@@ -80,10 +80,6 @@ title: Afbeeldingsoverlay PDF‑tutorial – masker toevoegen en automatische la
 url: /nl/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # afbeelding overlay pdf tutorial – masker toevoegen & automatische ladekeuze inschakelen
 
 Heb je je ooit afgevraagd hoe je een **image overlay pdf** kunt maken zonder uren te verspillen aan low‑level PDF‑streams? Je bent niet de enige. Of je nu print‑klare bestanden voorbereidt voor een commerciële drukkerij of gewoon een watermerk achter een logo wilt verbergen, een nette manier om een afbeelding te overlappen is een onmisbare vaardigheid.  
@@ -276,8 +272,3 @@ Heb je meer vragen over Aspose.Pdf of PDF‑afdrukken
 - [Hoe een afbeeldingstempel toe te voegen aan een PDF met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Hoe een afbeeldingheader toe te voegen aan PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [Hoe afbeeldingvoetteksten toe te voegen aan PDF's met Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

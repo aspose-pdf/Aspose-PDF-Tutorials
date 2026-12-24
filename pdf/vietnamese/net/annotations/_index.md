@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với chú thích
 
 Một bộ sưu tập toàn diện các hướng dẫn giới thiệu cách làm việc với chú thích trong tài liệu PDF bằng Aspose.PDF cho .NET. Nó cung cấp nhiều đoạn mã minh họa cách tạo và thao tác nhiều loại chú thích khác nhau như văn bản, đường thẳng, hình tròn, hình chữ nhật, hình đa giác, siêu liên kết và nhiều loại khác nữa. Mỗi ví dụ bao gồm mã C# hoàn chỉnh cùng với giải thích chi tiết về chức năng của mã và đầu ra mong đợi. Đây là một nguồn tài nguyên tuyệt vời cho các nhà phát triển .NET muốn tìm hiểu cách làm việc với chú thích trong tài liệu PDF bằng Aspose.PDF.
@@ -35,11 +29,3 @@ Một bộ sưu tập toàn diện các hướng dẫn giới thiệu cách làm
 | [Thiết lập định dạng chú thích văn bản miễn phí](./setfreetextannotationformatting/) | Tìm hiểu cách thiết lập định dạng chú thích văn bản tự do trong tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. |  
 | [Gạch bỏ các từ](./strikeoutwords/) | Tìm hiểu cách gạch bỏ các từ trong PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước toàn diện này. Nâng cao kỹ năng chỉnh sửa tài liệu của bạn. |  
 | [Cập nhật chú thích PDF văn bản miễn phí](./updatefreetextannotation/) Tìm hiểu cách cập nhật chú thích văn bản tự do trong tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

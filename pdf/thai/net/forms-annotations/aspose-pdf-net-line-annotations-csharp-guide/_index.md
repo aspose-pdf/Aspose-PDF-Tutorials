@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การเขียนคำอธิบายบรรทัดด้วย Aspose.PDF .NET: คู่มือ C# ฉบับสมบูรณ์
 
 กำลังดิ้นรนที่จะแยกและจัดการคุณสมบัติคำอธิบายบรรทัดจาก PDF โดยใช้ C# หรือไม่ ลองอ่านคู่มือที่ครอบคลุมนี้เกี่ยวกับการใช้ประโยชน์จากพลังของ Aspose.PDF สำหรับ .NET บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการอ่านคำอธิบายบรรทัดอย่างมีประสิทธิภาพ ใช้ประโยชน์จากคุณสมบัติต่างๆ เช่น อัตราส่วนมาตราส่วน ป้ายหน่วย ปัจจัยการแปลง และตัวคั่นเศษส่วน สำรวจวิธีการตั้งค่าสภาพแวดล้อมของคุณ นำคุณลักษณะต่างๆ ไปใช้ สำรวจแอปพลิเคชันในทางปฏิบัติ และเพิ่มประสิทธิภาพการทำงาน
@@ -160,11 +153,3 @@ Aspose.PDF รองรับฟีเจอร์ต่างๆ มากม�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [เข้าร่วมฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

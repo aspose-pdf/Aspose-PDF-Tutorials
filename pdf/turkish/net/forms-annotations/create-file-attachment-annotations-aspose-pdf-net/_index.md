@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Dosya Eki Açıklamaları Nasıl Eklenir
 
 ## giriiş
@@ -160,12 +153,3 @@ Keşfetmeye devam etmek için bu çözümü diğer sistemlerle entegre etmeyi ve
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile yolculuğunuza başlayın ve dinamik PDF düzenlemenin potansiyelini ortaya çıkarın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

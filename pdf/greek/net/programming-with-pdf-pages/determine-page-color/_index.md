@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορισμός χρώματος σελίδας
 
 ## Εισαγωγή
@@ -132,11 +126,3 @@ switch (pageColorType)
 
 ### Πού μπορώ να βρω βοήθεια αν κολλήσω;
 Μπορείτε να χρησιμοποιήσετε το φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/pdf/10) για βοήθεια σε τυχόν δυσκολίες που μπορεί να αντιμετωπίσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

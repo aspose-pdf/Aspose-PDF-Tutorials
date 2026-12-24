@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج النصوص من ملفات PDF باستخدام Aspose.PDF Java: دليل شامل
 
 ## مقدمة
@@ -218,11 +213,3 @@ MemoryCleaner.clear();
 - **منتدى الدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا البرنامج التعليمي قد زودك بالأدوات والمعرفة اللازمة للبدء في استخدام Aspose.PDF لجافا في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

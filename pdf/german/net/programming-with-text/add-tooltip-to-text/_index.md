@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tooltip zum Text in der PDF-Datei hinzufügen
 
 ## Einführung
@@ -185,11 +179,3 @@ Absolut! Aspose.PDF ermöglicht das Hinzufügen verschiedener interaktiver Eleme
 
 ### Wo finde ich weitere Dokumentation zu Aspose.PDF?
 Sie können die Dokumentation einsehen [Hier](https://reference.aspose.com/pdf/net/) für ausführlichere Anleitungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

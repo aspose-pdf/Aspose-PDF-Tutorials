@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML hozzáadása DOM használatával és tartalom felülírása Java-ban
-
 
 ## Bevezetés
 
@@ -105,12 +98,3 @@ Ebben az oktatóanyagban megtanultuk, hogyan adhatunk HTML-tartalmat egy PDF-dok
 
 ### 5. Vannak más Java könyvtárak a PDF-ekkel való munkához?
    Bár az Aspose.PDF Java-ban egy megbízható választás, alternatív könyvtárakat is felfedezhet, például az iText-et és a PDFBox-ot a PDF-fájlok Java-ban történő kezeléséhez. Minden könyvtárnak egyedi funkciói és képességei vannak, ezért válassza azt, amelyik a legjobban megfelel a projekt igényeinek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

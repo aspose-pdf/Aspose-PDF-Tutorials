@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение в PDF-файл
 
 ## Введение
@@ -181,11 +175,3 @@ The `Save` Метод используется для сохранения PDF-�
 
 ### Позволяет ли Aspose.PDF добавлять изображения одновременно на несколько страниц?  
 Да, вы можете перебирать страницы документа и добавлять изображения на несколько страниц, используя тот же подход.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

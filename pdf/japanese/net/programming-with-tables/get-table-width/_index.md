@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の表の幅を取得する
 
 ## 導入
@@ -140,11 +134,3 @@ Aspose.PDF for .NET は、.NET フレームワークを使用してプログラ�
 
 ### Aspose.PDF のシステム要件は何ですか?  
 .NET互換の開発環境が必要です。具体的な要件については、 [Aspose ドキュメントページ](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

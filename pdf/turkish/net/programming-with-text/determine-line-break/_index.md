@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Satır Sonunu Belirle
 
 ## giriiş
@@ -108,11 +102,3 @@ Evet, şuradan destek alabilirsiniz: [Aspose PDF Forum](https://forum.aspose.com
 
 ### Satın almadan önce Aspose.PDF'yi deneyebilir miyim?
 Elbette! Bir tane talep edebilirsiniz [ücretsiz deneme](https://releases.aspose.com/) Kütüphanenin özelliklerini test etmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

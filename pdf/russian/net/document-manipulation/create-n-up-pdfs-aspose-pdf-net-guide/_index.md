@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать несколько PDF-файлов на одной странице с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -192,12 +185,3 @@ A5: Убедитесь, что ваша лицензия действитель�
 - **Форум поддержки:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить свои возможности с Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

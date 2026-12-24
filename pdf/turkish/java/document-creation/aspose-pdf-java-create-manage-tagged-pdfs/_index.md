@@ -88,10 +88,6 @@ url: /tr/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for Java ile PDF oluşturma ve etiketleme konusunda uzmanlaşma
 
 ## Giriş
@@ -307,10 +303,3 @@ C: Kullanılmayan nesneleri kaldırmak ve akışları sıkıştırmak için `doc
 - [Aspose.PDF for Java Kullanarak Etiketli PDF'ler Oluşturma ve Yönetme&#58; Belgelerinizde Erişilebilirliği Artırın](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak Görsellerle Erişilebilir PDF'ler Oluşturma&#58; Etiketli PDF Oluşturma İçin Tam Kılavuz](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java ile PDF'lerde İçindekiler Tablosu (TOC) Oluşturma&#58; Geliştirici Kılavuzu](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

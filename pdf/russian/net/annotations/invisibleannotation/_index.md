@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Невидимая аннотация в PDF-файле
 
 ## Введение
@@ -124,11 +118,3 @@ Aspose.PDF поддерживает различные аннотации, вк�
 
 ### Что делать, если в моем PDF-документе несколько страниц?  
 Вы можете указать номер страницы при создании аннотации, изменив `doc.Pages[1]` на нужную страницу индекса.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

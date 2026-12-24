@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie der PDF-Datei einen Einzug für nachfolgende Zeilen hinzu
 
 ## Einführung
@@ -150,11 +144,3 @@ Es gibt keine feste Grenze, aber aus Gründen der Lesbarkeit wird empfohlen, die
 
 ### Kann ich dies mit anderen Textformatierungsoptionen kombinieren?  
 Ja! Sie können die `SubsequentLinesIndent` Eigenschaft mit anderen Textformatierungsoptionen wie Schriftgröße, Farbe und Ausrichtung, um Ihren Text noch weiter anzupassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Bloğu Yapı Elemanları
 
 ## giriiş
@@ -162,11 +156,3 @@ Bunu ücretsiz olarak deneyebilirsiniz [geçici lisans](https://purchase.aspose.
 
 ### PDF dosyamın erişilebilirliğini nasıl daha da artırabilirim?
 Daha ayrıntılı etiketleme, görseller için alternatif metinler ekleyerek ve yardımcı teknolojiler için daha zengin bir deneyim sağlamak amacıyla anlamsal yapı öğelerini kullanarak erişilebilirliği artırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahieren Sie Bilder aus PDF-Streams mit Aspose.PDF für .NET
 
 ## Einführung
@@ -180,11 +173,3 @@ A: Ja, Sie können Bilder vor dem Speichern mit .NET-Bibliotheken wie System.Dra
 - **Support-Forum:** [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Erkunden Sie diese Ressourcen für detailliertere Informationen und Unterstützung. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

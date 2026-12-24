@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplatir l'annotation dans un fichier PDF
 
 ## Introduction
@@ -125,11 +119,3 @@ Vous pouvez obtenir un essai gratuit en visitant [ici](https://releases.aspose.c
 
 ### Puis-je rétablir les annotations aplaties pour qu'elles deviennent interactives ?
 Non, une fois les annotations aplaties, elles font partie du contenu statique et ne peuvent pas être rétablies dans leur forme interactive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

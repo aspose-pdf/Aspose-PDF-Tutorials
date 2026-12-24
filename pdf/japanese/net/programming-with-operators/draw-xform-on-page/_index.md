@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページにXFormを描く
 
 ## 導入
@@ -199,11 +193,3 @@ Aspose.PDFは無料トライアルを提供していますが、トライアル�
 
 ### より詳細なドキュメントはどこで見つかりますか?
 完全なAspose.PDFドキュメントは以下からご覧いただけます。 [ここ](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

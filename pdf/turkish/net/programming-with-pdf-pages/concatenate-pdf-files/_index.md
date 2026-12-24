@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyalarını Birleştir
 
 ## giriiş
@@ -117,7 +111,6 @@ Herhangi bir uygulamada geri bildirim önemlidir. Bu mesaj birleştirme işlemin
 
 Tebrikler! Aspose.PDF for .NET kullanarak PDF dosyalarını birleştirmeyi öğrendiniz! Bu güçlü kütüphane, belgeleri birleştirme gibi görevleri basit ve verimli hale getirir. İster iş akışınızı kolaylaştırın ister belgeleri paylaşıma hazırlayın, PDF'leri programatik olarak nasıl düzenleyeceğinizi bilmek şüphesiz işinize yarayacaktır.
 
-
 ## SSS
 
 ### Aspose.PDF for .NET nedir?  
@@ -134,11 +127,3 @@ Kesinlikle! Destek alabilirsiniz [Aspose forumu](https://forum.aspose.com/c/pdf/
 
 ### Aspose.PDF için geçici lisans alabilir miyim?  
 Evet, Aspose talep edebileceğiniz geçici bir lisans sunuyor [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

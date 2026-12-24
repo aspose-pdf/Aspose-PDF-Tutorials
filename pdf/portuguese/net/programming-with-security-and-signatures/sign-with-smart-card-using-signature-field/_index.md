@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assinar com cartão inteligente usando o campo de assinatura
 
 ## Introdução
@@ -197,11 +191,3 @@ Você pode usar o `PdfFileSignature` classe em Aspose.PDF para verificar as assi
 
 ### Onde posso encontrar mais documentação sobre o Aspose.PDF?
 Você pode verificar o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para mais detalhes e exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

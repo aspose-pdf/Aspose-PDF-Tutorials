@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การรักษาความปลอดภัย PDF ใน Java: การจัดการสิทธิ์เอกสารด้วย Aspose.PDF
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ fileSecurity.save(outputDir + "/output.pdf");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 คู่มือฉบับสมบูรณ์นี้จะช่วยให้คุณมีความรู้ในการจัดการและรักษาความปลอดภัยเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

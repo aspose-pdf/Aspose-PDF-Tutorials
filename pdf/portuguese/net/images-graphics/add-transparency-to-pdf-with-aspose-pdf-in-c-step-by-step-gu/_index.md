@@ -21,10 +21,6 @@ title: Adicionar Transparência a PDF com Aspose PDF em C# – Guia Passo a Pass
 url: /pt/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Transparência a PDF com Aspose PDF em C# – Tutorial Completo
 
 Já se perguntou **como adicionar transparência a arquivos PDF** sem ter que lidar com a sintaxe de baixo nível do PDF? Você não está sozinho. Muitos desenvolvedores precisam de uma maneira rápida de tornar formas ou texto semitransparentes — pense em marcas d'água, gráficos sobrepostos ou dicas sutis de UI dentro de um documento.  
@@ -241,8 +237,3 @@ Abrir `ExtGStateAdded.pdf` mostra um retângulo azul em (100, 500) com 50 % 
 
 ### Isso funciona em visualizadores de PDF mais antigos?
 A maioria dos visualizadores modernos (Adobe Reader, Foxit, Chrome) suporta as chaves básicas de opacidade `ca`/`CA`. Leitores muito antigos podem ignorá‑las e renderizar a forma totalmente opaca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

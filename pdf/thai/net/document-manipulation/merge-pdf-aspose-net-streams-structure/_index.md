@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรวมไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET: การเชื่อมต่อสตรีมและการรักษาโครงสร้างเชิงตรรกะ
 
 ## การแนะนำ
@@ -190,11 +183,3 @@ fileInputStream2.Close();
 
 3. **ฉันควรทำอย่างไรหากพบข้อผิดพลาดระหว่างการเรียงต่อกัน?**
    - ตรวจสอบให้แน่ใจว่าไฟล์อินพุตของคุณไม่เสียหายและเส้นทางไฟล์ทั้งหมดได้รับการระบุอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

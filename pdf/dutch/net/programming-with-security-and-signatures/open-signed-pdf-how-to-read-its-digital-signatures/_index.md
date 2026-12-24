@@ -24,10 +24,6 @@ title: Open ondertekende PDF – Hoe lees je de digitale handtekeningen
 url: /nl/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open ondertekende PDF – Volledige handleiding voor het lezen van digitale handtekeningen
 
 Heb je ooit **ondertekende PDF**-bestanden moeten openen en je afgevraagd of er daadwerkelijk een handtekening aanwezig is? Je bent niet de enige. In veel bedrijfsprocessen—denk aan contracten, facturen of compliance‑rapporten—is weten *of* een PDF een digitale handtekening bevat net zo cruciaal als de gegevens erin. Gelukkig kun je met een paar regels C# en de Aspose.Pdf‑bibliotheek **PDF op handtekeningen controleren**, **PDF‑handtekeningen lezen**, en zelfs **PDF‑handtekeningen ophalen** zonder je code te verlaten.
@@ -209,8 +205,3 @@ Nu kun je deze logica in elke C#‑backend integreren—of het nu een document�
 Voel je vrij om te experimenteren, de code aan te passen aan je eigen workflow, en eventuele valkuilen die je tegenkomt te delen. Veel plezier met coderen, en moge je PDF‑bestanden altijd veilig ondertekend blijven!  
 
 ![voorbeeld van ondertekende pdf](open-signed-pdf.png "ondertekende pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

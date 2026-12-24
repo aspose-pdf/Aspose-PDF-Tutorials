@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรายการเรียงลำดับ HTML ลงในเอกสารใน Java
-
 
 ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการเพิ่มรายการเรียงลำดับ HTML ลงในเอกสารโดยใช้ Aspose.PDF สำหรับ Java Aspose.PDF สำหรับ Java เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสร้าง จัดการ และแปลงเอกสาร PDF ในแอปพลิเคชัน Java ได้ 
 
@@ -92,11 +85,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### Aspose.PDF สำหรับ Java มีฟีเจอร์อื่น ๆ อีกหรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java นำเสนอฟีเจอร์มากมายสำหรับการทำงานกับเอกสาร PDF รวมถึงการแยกข้อความ การแปลง PDF และอื่นๆ คุณสามารถสำรวจเอกสารได้ที่ [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) เพื่อดูข้อมูลโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

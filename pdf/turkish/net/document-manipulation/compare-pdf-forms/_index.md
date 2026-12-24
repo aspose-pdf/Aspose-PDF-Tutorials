@@ -77,23 +77,11 @@ og_description: İki PDF form dosyasının net bir JSON raporunu ve yan yana gö
 og_image_alt: Aspose.Pdf for .NET kullanarak PDF formlarını karşılaştırmayı, JSON diff raporu üretmeyi ve yan yana görsel diff oluşturmayı gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET kullanarak PDF Formlarını karşılaştırın ve JSON ile Görsel Diff oluşturun
 Bu öğreticide, form alanları içeren iki PDF belgesini Aspose.Pdf for .NET ile nasıl karşılaştıracağınız gösterilmektedir. Her alanın değerini otomatik olarak değerlendirir, olası farkların ayrıntılı bir JSON raporunu üretir ve değişiklikleri bir bakışta görebilmeniz için yan yana bir görsel diff PDF oluşturur.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: Dosyaların başarıyla yüklendiğinden (`File.Exists` kontrolü) ve aynı `
 
 **Q: Yan yana diff PDF, orijinal form alanlarını koruyacak mı?**  
 A: `SideBySidePdfComparer.Compare` tarafından oluşturulan görsel diff, farkları yan yana gösteren yeni bir belgedir ve kaynak PDF'lerdeki etkileşimli form alanlarını tutmaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des PDF balisés avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -177,11 +170,3 @@ Prêt à l'essayer ? Mettez en pratique ce que vous avez appris aujourd'hui et 
 - **Achat**: Achetez une licence pour un accès complet sur [Site d'achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Commencez par un essai gratuit sur [ce lien](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**:Obtenir un permis temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

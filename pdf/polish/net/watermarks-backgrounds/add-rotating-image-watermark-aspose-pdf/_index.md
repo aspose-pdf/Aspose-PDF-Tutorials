@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać obrotowy znak wodny do plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ Aby pogłębić swoją wiedzę, zapoznaj się z poniższymi materiałami:
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony do implementacji obracających się znaków wodnych w plikach PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

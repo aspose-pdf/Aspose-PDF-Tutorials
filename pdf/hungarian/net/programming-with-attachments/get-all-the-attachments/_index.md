@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes melléklet PDF fájlban
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Igen, szerezhet ideiglenes licencet az Aspose.PDF fájlhoz. [itt](https://purcha
 
 ### Hol találom a dokumentációt?
 Az Aspose.PDF for .NET dokumentációja itt található: [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

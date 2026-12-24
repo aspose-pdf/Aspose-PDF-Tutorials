@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tăng cường tính tương tác của PDF: Thêm liên kết JavaScript với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -168,12 +161,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm liên kết h
 - [Thông tin dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

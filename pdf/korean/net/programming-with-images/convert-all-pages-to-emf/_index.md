@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 페이지를 EMF로 변환
 
 ## 소개
@@ -158,11 +152,3 @@ EMF(Enhanced Metafile)는 품질 저하 없이 크기를 조정할 수 있는 �
 
 ### 비밀번호로 보호된 PDF를 EMF로 변환할 수 있나요?
 네, 하지만 문서를 로드할 때 비밀번호를 입력하여 PDF 잠금을 먼저 해제해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

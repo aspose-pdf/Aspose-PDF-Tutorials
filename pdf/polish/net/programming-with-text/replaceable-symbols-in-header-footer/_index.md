@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wymienne symbole w nagłówku i stopce
 
 ## Wstęp
@@ -213,11 +207,3 @@ Tak, Aspose.PDF pozwala na określenie różnych nagłówków i stopek dla stron
 
 ### Jak zmienić położenie nagłówka i stopki?  
 Możesz dostosować marginesy i właściwości wyrównania, aby kontrolować położenie nagłówków i stopek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Нарисовать XForm на странице
 
 ## Введение
@@ -199,11 +193,3 @@ XForm — это многоразовая форма, которая может 
 
 ### Где я могу найти более подробную документацию?
 Полную документацию Aspose.PDF вы можете найти [здесь](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

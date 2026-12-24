@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw właściwość odwołania w pliku PDF
 
 ## Wstęp
@@ -160,11 +154,3 @@ Tak, Aspose.PDF obsługuje różne typy adnotacji, w tym wyróżnienia, stemple 
 ### Czy treść sformatowana jest ograniczona do formatu HTML?
 
 Ten `RichText` Właściwość obsługuje podzbiór HTML, co pozwala na dołączenie stylizowanego tekstu i podstawowego formatowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

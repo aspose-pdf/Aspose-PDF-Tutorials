@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إزالة التعليقات التوضيحية في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -153,12 +146,3 @@ A5: على الرغم من أن المعاينة المباشرة ليست جز�
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، يمكنك تحسين عملية إدارة مستنداتك والاستفادة القصوى من إمكانيات Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

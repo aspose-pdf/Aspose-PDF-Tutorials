@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين ملفات PDF عن طريق ضغط الصور في Aspose.PDF
  
 يُعد تحسين ملفات PDF أمرًا أساسيًا لتقليل حجمها مع الحفاظ على جودتها. باستخدام Aspose.PDF لـ .NET، يمكنك ضغط الصور في ملف PDF بكفاءة باستخدام خيارات التحسين المدمجة. يوضح هذا الدليل مثالًا بسيطًا بلغة C#، حيث يتم تحميل ملف PDF، وتفعيل ضغط الصور، وضبط إعدادات الجودة، وحفظ المستند المُحسَّن. باتباع هذه الخطوات، يمكنك ضمان بقاء ملفات PDF خفيفة الوزن وسهلة المشاركة دون المساس بالوضوح.  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت:  
 لاستخدام Aspose.PDF لـ .NET، اتبع الخطوات التالية:  
@@ -54,11 +42,3 @@
 مرجع واجهة برمجة التطبيقات: [Aspose.PDF لـ API .NET](https://reference.aspose.com/pdf/net/)  
 نسخة تجريبية مجانية: [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/)  
 منتدى الدعم: [دعم Aspose](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer des polices dans un fichier PDF avec la stratégie de sous-ensemble
 
 ## Introduction
@@ -123,11 +117,3 @@ Vous pouvez accéder à la documentation complète d'Aspose.PDF pour .NET [ici](
 
 ### Que faire si je rencontre des problèmes ?
 Si vous rencontrez des problèmes, vous pouvez demander de l'aide sur le forum d'assistance Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

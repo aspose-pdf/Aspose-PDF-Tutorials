@@ -24,10 +24,6 @@ title: Добавление номеров страниц в PDF с помощь
 url: /ru/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление номеров страниц в PDF с помощью C# – Полный учебный курс
 
 Когда‑то вам нужно было **добавить номера страниц в PDF**‑файлы, но вы не знали, с чего начать? Вы не одиноки — разработчики постоянно спрашивают, как проставить номера, нижние колонтитулы или даже идентификатор в стиле Bates на каждой странице PDF.  
@@ -220,8 +216,3 @@ using (var pdfDocument = new Document(sourcePdfPath))
 Далее вы можете исследовать более продвинутые сценарии — например, вытягивать текст нижнего колонтитула из базы данных, применять разные шрифты для разных разделов или генерировать отдельный индексный PDF со списком всех номеров Bates. Все эти расширения опираются на те же базовые идеи, которые мы показали, так что вы готовы расширять решение по мере роста требований.  
 
 Попробуйте, подправьте стили и дайте знать в комментариях, как у вас всё получилось. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

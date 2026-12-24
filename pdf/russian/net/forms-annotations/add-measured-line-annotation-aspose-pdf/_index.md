@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить аннотацию измеренной линии в PDF-файл с помощью Aspose.PDF .NET
 
 ## Введение
@@ -195,11 +188,3 @@ using Aspose.Pdf;
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Мы надеемся, что этот урок был полезен в ваших поисках по добавлению аннотаций измеряемых линий в PDF-файлы. Экспериментируйте с различными функциями Aspose.PDF .NET, чтобы раскрыть еще больший потенциал для ваших документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

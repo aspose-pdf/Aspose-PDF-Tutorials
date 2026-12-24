@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างแบบฟอร์มอัตโนมัติ XFA ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -176,11 +169,3 @@ A: ใช่ รองรับหลายเวอร์ชัน ตรวจ
 - **สนับสนุน:** เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือ
 
 หากทำตามคำแนะนำนี้ คุณจะมีพื้นฐานที่มั่นคงในการใช้ Aspose.PDF เพื่อกรอกฟิลด์ XFA ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

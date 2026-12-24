@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Anotasi dari Halaman PDF
-
 
 ## Perkenalan
 
@@ -90,11 +83,3 @@ Ya, Aspose.PDF untuk Java cocok untuk penggunaan pribadi dan perusahaan. Aplikas
 ### Dapatkah saya mengotomatiskan proses pengambilan anotasi menggunakan Aspose.PDF untuk Java?
 
 Ya, Anda dapat mengotomatiskan proses pengambilan anotasi menggunakan Aspose.PDF untuk Java. Anda dapat membuat skrip atau aplikasi yang secara terprogram mengambil anotasi dari dokumen PDF, menjadikannya alat yang berharga untuk alur kerja pemrosesan dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

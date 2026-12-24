@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till hyperlänk i PDF-fil med Java
-
 
 ## Introduktion till att lägga till hyperlänk i PDF-fil med Java
 
@@ -107,11 +100,3 @@ Ja, det finns andra bibliotek som iText och PDFBox som också kan användas för
 ### Hur kan jag anpassa utseendet på hyperlänkar i en PDF?
 
 Du kan ange olika egenskaper för hyperlänkar, till exempel färg, kantlinjeformat och markering, för att anpassa deras utseende.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

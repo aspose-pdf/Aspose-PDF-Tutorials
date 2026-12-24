@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل حقل النموذج
 
 ## مقدمة
@@ -122,11 +116,3 @@ Console.WriteLine("\nForm field moved successfully to a new location.\nFile save
 
 ### هل يمكنني نقل حقول نماذج متعددة مرة واحدة؟
 نعم، عن طريق الوصول إلى كل حقل نموذج وتعديله `Rect` الخاصية، يمكنك نقل حقول متعددة في وقت واحد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

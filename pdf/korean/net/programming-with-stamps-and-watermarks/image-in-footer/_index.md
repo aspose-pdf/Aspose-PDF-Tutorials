@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바닥글의 이미지
 
 ## 소개
@@ -140,11 +134,3 @@ JPEG, PNG, GIF와 같은 인기 있는 형식을 이미지 스탬프에 사용�
 
 ### 여러 PDF에 대해 이 프로세스를 자동화할 수 있나요?
 네! 여러 파일을 반복해서 살펴보고 각 파일에 동일한 프로세스를 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

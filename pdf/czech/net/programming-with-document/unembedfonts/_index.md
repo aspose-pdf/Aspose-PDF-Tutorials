@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění vložených písem a optimalizace souborů PDF
 
 ## Zavedení
@@ -136,11 +130,3 @@ Můžete odebrat vložená písma, komprimovat obrázky, odstranit nepoužívan�
 
 ### Kde si mohu koupit Aspose.PDF pro .NET?
 Licenci si můžete zakoupit od [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Mevcut PDF'den Tabloları Kaldırın
-
 
 ## giriiş
 
@@ -97,11 +90,3 @@ Evet, Java için Aspose.PDF, çok sayıda tablo içerenler de dahil olmak üzere
 ### Aspose.PDF for Java için daha fazla kaynağa ve belgeye nereden erişebilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı belgeleri ve kaynakları şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

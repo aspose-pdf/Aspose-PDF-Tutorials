@@ -45,11 +45,6 @@ url: /hu/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan bővítsük ki a könyvjelzőket PDF-ben az Aspose.PDF for Java használatával
 
 Ha valaha is megnyitottál egy hatalmas PDF-et, és manuálisan kellett átkattintani a vázlat ablaktáblán, tudod, milyen frusztráló lehet. Ebben a **Aspose PDF Java tutorial**‑ban megmutatjuk, hogyan **bővítsük ki automatikusan a könyvjelzőket**, hogy az olvasók már a fájl megnyitásakor lássák a teljes tartalomjegyzéket. Megtanulod, hogyan tölts be egy PDF-et, állítsd be a néző oldal módját, bővítsd ki minden vázlatbejegyzést, és mentsd el az eredményt – mindezt csak néhány Java sorral.
@@ -198,12 +193,3 @@ A5: Teljesen. Szerezz licencet a [Aspose Purchase page](https://purchase.aspose.
 - [Hogyan hozzunk létre PDF könyvjelzőket és kezeljük a navigációt az Aspose.PDF for Java használatával](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hogyan frissítsük a PDF könyvjelzőket az Aspose.PDF for Java használatával: Lépésről‑lépésre útmutató](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [PDF könyvjelzők lekérése Java‑val az Aspose.PDF segítségével – Teljes útmutató](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

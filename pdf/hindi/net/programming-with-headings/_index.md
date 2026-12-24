@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शीर्षकों के साथ प्रोग्रामिंग
 
 .NET के लिए Aspose.PDF ट्यूटोरियल आपको अपने PDF दस्तावेज़ों में शीर्षकों के साथ प्रोग्रामिंग में महारत हासिल करने के लिए चरण-दर-चरण मार्गदर्शन करते हैं। अपनी PDF फ़ाइलों की संरचना को बेहतर बनाने के लिए शीर्षकों को जोड़ना, स्टाइल करना और उनमें हेरफेर करना सीखें।
@@ -20,16 +14,6 @@
 
 ## ट्यूटोरियल
 
-{{< tutorial-card link="./add-heading/" title="Aspose.PDF for .NET का उपयोग करके PDF में हेडिंग, भाषा और शीर्षक जोड़ें" imgSrc="./add-heading/images/thumb.png" >}}
-
 | शीर्षक | विवरण |
 | --- | --- | 
 | [पीडीएफ फाइल में नंबर स्टाइल लागू करें](./apply-number-style/) | इस चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.PDF का उपयोग करके PDF में शीर्षकों पर विभिन्न संख्या शैलियों (रोमन अंक, वर्णमाला) को लागू करना सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET Streams 创建 PDF 小册子：分步指南
 
 ## 介绍
@@ -170,11 +163,3 @@ pdfEditor.MakeBooklet(inputStream, outputStream);
 - **支持**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 立即踏上掌握 Aspose.PDF for .NET 的旅程，并增强您的文档管理解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

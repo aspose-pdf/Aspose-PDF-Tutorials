@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-image-manipulation/identify-if-image-inside-pdf-is-colored-or-black-and-white-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identify if Image Inside PDF is Colored or Black and White in Java
-
 
 ## Introduction
 
@@ -129,11 +122,3 @@ Yes, Aspose.PDF for Java provides features for image manipulation, including con
 ### Where can I find more resources and documentation for Aspose.PDF for Java?
 
 You can access comprehensive documentation and resources for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Image Stamp vào File PDF bằng Java
-
 
 ## Giới thiệu về cách thêm dấu ảnh vào tệp PDF bằng Java
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java hỗ trợ nhiều định dạng hình ảnh như PNG, JPEG
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên trang web Aspose.PDF dành cho Java tại [đây](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Caricamento della licenza Aspose.PDF da un file in .NET: una guida completa
 
 ## Introduzione
@@ -154,11 +147,3 @@ Prossimi passi? Sperimenta diverse configurazioni e integra questa funzionalità
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Questa guida mira a fornirti le conoscenze e le competenze necessarie per gestire efficacemente le licenze nelle tue applicazioni .NET utilizzando Aspose.PDF. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

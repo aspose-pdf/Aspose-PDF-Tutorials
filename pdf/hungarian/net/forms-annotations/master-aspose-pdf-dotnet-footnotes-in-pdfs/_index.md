@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.PDF .NET elsajátítása lábjegyzetek hozzáadásához és testreszabásához PDF fájlokban
 
 A dinamikus és informatív PDF dokumentumok létrehozása gyakran további kontextust vagy hivatkozásokat igényel, amelyeket a lábjegyzetek biztosíthatnak. Akár forrásmegjelölésről, magyarázatokról vagy kiegészítő adatok hozzáadásáról van szó, a lábjegyzetek a részletes dokumentáció elengedhetetlen elemei. Ez az oktatóanyag végigvezeti Önt a használat folyamatán. **Aspose.PDF .NET-hez** könnyedén hozzáadhat és testreszabhat lábjegyzeteket a PDF-fájljaiban.
@@ -232,11 +225,3 @@ Fontolja meg további funkciók, például hiperhivatkozások hozzáadását vag
 ### További források
 - [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/)
 - [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/9) támogatásért és megbeszélésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

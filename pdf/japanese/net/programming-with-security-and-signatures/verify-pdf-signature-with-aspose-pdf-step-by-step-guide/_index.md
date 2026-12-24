@@ -19,10 +19,6 @@ title: Aspose.PdfでPDF署名を検証する – ステップバイステップ�
 url: /ja/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF署名の検証 – 完全プログラミングチュートリアル
 
 PDF署名を **検証** したことがありますか、しかしどの API 呼び出しが署名がまだ信頼できるかを教えてくれるのか分からなかったことはありませんか？ あなたは一人ではありません。多くのエンタープライズワークフローでは、署名済み PDF が最終ステップであり、署名が破損するとプロセス全体が停止してしまいます。
@@ -259,8 +255,3 @@ Aspose.Pdf for .NET を使用して **PDF 署名の整合性を検証** し、**
 この知識があれば、署名検証を自動文書ワークフロー、コンプライアンスパイプライン、または PDF の信頼性が必要な任意の C# アプリケーションに組み込めます。次のステップとして、**署名タイムスタンプの検証方法** を調べたり、PKI サービスと統合したり、ライセンスが問題になる場合はオープンソース代替品への置き換えを検討してみてください。
 
 エッジケースに関する質問や、Web API で **デジタル PDF 署名を検証** する方法を見たい方は、下のコメント欄に書き込んでください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

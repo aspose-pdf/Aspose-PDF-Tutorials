@@ -57,11 +57,6 @@ url: /th/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีทำเครื่องหมาย PDF: สร้าง PDF ที่เข้าถึงได้ใน Java ด้วย Aspose.PDF
 
 การสร้างเอกสาร **accessible PDF** เป็นสิ่งสำคัญเพื่อให้แน่ใจว่าผู้ใช้ทุกคน รวมถึงผู้ที่พึ่งพาเทคโนโลยีช่วยเหลือ สามารถอ่านและโต้ตอบกับเนื้อหาของคุณได้ ในบทเรียนนี้คุณจะได้เรียนรู้ **how to tag PDF** ไฟล์ด้วยโครงสร้างเชิงตรรกะ สร้างตารางที่มีสไตล์ ตั้งค่าภาษาเอกสาร และเพิ่มข้อความแทนเพื่อให้โปรแกรมอ่านหน้าจอแปลความหมาย PDF ได้อย่างถูกต้อง.
@@ -281,17 +276,8 @@ A: เมื่อแท็ก ภาษา และข้อความแท
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้าง PDF ที่เข้าถึงได้ด้วยรูปภาพโดยใช้ Aspose.PDF for Java: คู่มือครบถ้วนสำหรับการสร้าง PDF ที่ทำเครื่องหมาย](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [สร้างตารางที่ทำเครื่องหมายที่เข้าถึงได้ใน PDF โดยใช้ Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [สร้างและจัดการ PDF ที่ทำเครื่องหมายโดยใช้ Aspose.PDF for Java: ปรับปรุงการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

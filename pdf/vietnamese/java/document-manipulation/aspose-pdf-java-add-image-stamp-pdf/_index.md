@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác PDF: Thêm tem hình ảnh bằng Aspose.PDF Java
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ Sẵn sàng thử chưa? Áp dụng các kỹ thuật này vào dự án của b
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/pdf/java/)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và khai thác toàn bộ tiềm năng của Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

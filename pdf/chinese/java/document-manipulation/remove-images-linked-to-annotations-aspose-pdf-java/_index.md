@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 删除 PDF 中链接到注释的图像
 
 ## 介绍
@@ -183,11 +178,3 @@ document.save(outputDir + "ImageRemoved_output_3.pdf");
 - [文档](https://reference.aspose.com/pdf/java/)
 - [下载库](https://releases.aspose.com/pdf/java/)
 - [购买许可证](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

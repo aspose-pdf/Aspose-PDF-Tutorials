@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verschlüsseln Sie ein PDF-Dokument mit AES-256-Verschlüsselung mit Aspose.PDF für Java
 
 ## Einführung
@@ -33,7 +28,6 @@ Bevor Sie fortfahren, stellen Sie sicher, dass Sie über die folgende Konfigurat
 
 - **Aspose.PDF für Java**: Verwenden Sie Version 25.3 oder höher.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 
 - Installieren Sie das Java Development Kit (JDK) auf Ihrem System
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

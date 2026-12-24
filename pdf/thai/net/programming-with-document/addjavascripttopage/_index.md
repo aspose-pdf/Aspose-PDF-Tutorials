@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Java Script ลงในไฟล์ PDF
 
 ## การแนะนำ
@@ -135,11 +129,3 @@ Console.WriteLine("\nJavaScript added successfully to the PDF.\nFile saved at " 
 
 ### ฉันสามารถเรียกใช้การดำเนินการ JavaScript ตามอินพุตของผู้ใช้ใน PDF ได้หรือไม่
 ใช่ คุณสามารถผูก JavaScript เข้ากับฟอร์มฟิลด์เพื่อทริกเกอร์การดำเนินการตามอินพุตของผู้ใช้ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /vi/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang HTML: ghi lại cảnh báo thay thế phông chữ với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -227,11 +223,3 @@ A: Chi phí ghi nhật ký các thay thế là tối thiểu, thường chỉ th
 - [Chuyển đổi PDF sang HTML với Thay thế Phông chữ bằng Aspose.PDF cho Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – Chuyển PDF sang HTML với Tài nguyên Nhúng bằng Aspose.PDF cho Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Chuyển PDF sang HTML Đa Trang bằng Aspose.PDF cho Java: Hướng dẫn đầy đủ](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

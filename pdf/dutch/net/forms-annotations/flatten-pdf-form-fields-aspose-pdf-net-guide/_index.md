@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formuliervelden afvlakken met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -152,11 +145,3 @@ Absoluut. Het kan samenwerken met databases en bedrijfsapplicaties om documentbe
 - **Steun:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om uw begrip te verdiepen en uw implementatie van Aspose.PDF voor .NET te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

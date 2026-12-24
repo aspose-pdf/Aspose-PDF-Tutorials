@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 文件中的分組複選框
 
 ## 介紹
@@ -166,11 +160,3 @@ Console.WriteLine("Grouped checkboxes added successfully. File saved at " + data
 
 ### 可以使用圖像作為單選按鈕嗎？
 是的，Aspose.PDF 允許您使用自訂圖像作為單選按鈕，只需設定 `Appearance` 每個單選按鈕選項的屬性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

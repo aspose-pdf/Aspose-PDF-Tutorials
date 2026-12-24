@@ -24,10 +24,6 @@ title: Hoe de installatie van een NuGet‑pakket te verifiëren met PowerShell
 url: /nl/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de installatie van een NuGet‑pakket te verifiëren met PowerShell
 
 Hoe de installatie van een NuGet‑pakket in PowerShell te verifiëren is een veelvoorkomende taak voor Windows‑beheerders. Als je je ooit hebt afgevraagd of het pakket echt op je systeem is terechtgekomen, laat deze gids je precies zien hoe je de installatie kunt verifiëren – geen giswerk meer.  
@@ -185,8 +181,3 @@ Je weet nu **hoe de installatie te verifiëren** van elk NuGet‑pakket met Powe
 Wat nu? Probeer `Aspose.PDF` te vervangen door een andere bibliotheek, experimenteer met `-Scope CurrentUser`, of script een bulk‑installatie van meerdere pakketten voor een nieuwe werkstation. En als je tegen eigenaardigheden aanloopt, onthoud dan de bovenstaande probleemoplossingstips – vooral de provider‑ en execution‑policy‑controles.
 
 Happy scripting, and may your installations always be verifiable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

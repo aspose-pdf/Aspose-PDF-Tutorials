@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปรับแต่ง PDF ด้วย Aspose.PDF สำหรับ .NET: ตั้งค่าระยะขอบหน้าและวาดเส้น
 
 ## การแนะนำ
@@ -175,11 +168,3 @@ pdfDocument.Save(outputFile);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อฝึกฝนการสร้างและปรับแต่ง PDF ด้วย Aspose.PDF สำหรับ .NET และใช้ประโยชน์จากฟีเจอร์อันแข็งแกร่งของมันวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

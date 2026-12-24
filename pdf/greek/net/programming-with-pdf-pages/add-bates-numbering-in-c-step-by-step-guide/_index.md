@@ -24,10 +24,6 @@ title: Προσθήκη Αρίθμησης Bates σε C# – Οδηγός Βήμ
 url: /el/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Bates Numbering σε C# – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **add bates numbering** σε ένα έγγραφο Word χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Σε πολλά νομικά ή έργα συμμόρφωσης, κάθε σελίδα χρειάζεται ένα μοναδικό αναγνωριστικό, και η χειροκίνητη προσθήκη είναι εφιάλτης.  
@@ -185,8 +181,3 @@ A: Απολύτως. Μετά την προσθήκη της αρίθμησης,
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να το συνδυάσετε με έναν επεξεργαστή batch που διατρέχει έναν φάκελο αρχείων, ή εξερευνήστε **add custom page numbers** στην κεφαλίδα/υποσέλιδο για πιο επεξεργασμένη εμφάνιση. Σε κάθε περίπτωση, έχετε μια ισχυρή βάση για οποιοδήποτε έργο legal‑tech ή αυτοματοποίησης συμμόρφωσης.
 
 Έχετε ερωτήσεις ή ένα ενδιαφέρον σενάριο χρήσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

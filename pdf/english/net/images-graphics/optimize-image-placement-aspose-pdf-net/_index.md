@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Image Placement Optimization with Aspose.PDF for .NET
 
 ## Introduction
@@ -170,7 +163,6 @@ Explore further by integrating Aspose.PDF functionalities into larger projects o
 2. **How do I install Aspose.PDF for .NET using Visual Studio?**
    - Use NuGet Package Manager to search and install "Aspose.PDF."
 
-
 4. **What are the licensing options for Aspose.PDF?**
    - Options include a free trial, temporary license, or purchasing a full license.
 
@@ -186,12 +178,3 @@ Explore further by integrating Aspose.PDF functionalities into larger projects o
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to optimize image placements in PDFs with confidence using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

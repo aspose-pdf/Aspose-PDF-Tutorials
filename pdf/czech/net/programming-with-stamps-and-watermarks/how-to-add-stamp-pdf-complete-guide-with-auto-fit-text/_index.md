@@ -49,10 +49,6 @@ title: Jak přidat razítko do PDF – Kompletní průvodce s automatickým při
 url: /cs/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat razítko PDF – Kompletní průvodce s Auto‑Fit Text
 
 Jak přidat razítko PDF je častá otázka, kdykoli potřebujete anotovat dokument bez otevření GUI editoru. Už jste někdy zkusili umístit dlouhý popisek na stránku PDF a sledovali, jak přesahuje okraje? V tomto tutoriálu tento problém vyřešíme pomocí **Aspose.PDF for .NET** a ukážeme vám, jak **automaticky upravit velikost písma tak, aby se vešla**.
@@ -200,8 +196,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat textové razítko do PDF pomocí Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Jak přidat a zarovnat textová razítka v PDF pomocí Aspose.PDF for .NET | Vodoznaky a pozadí](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Jak přidat obrázkové razítko do PDF pomocí Aspose.PDF for .NET: Kompletní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

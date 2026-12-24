@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление и поиск скрытого текста в PDF-файле
 
 ## Введение
@@ -167,11 +161,3 @@ Aspose.PDF поддерживает несколько языков, включ�
 
 ### Как я могу получить поддержку, если у меня возникнут проблемы?  
 Для получения поддержки вы можете посетить форумы Aspose. [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

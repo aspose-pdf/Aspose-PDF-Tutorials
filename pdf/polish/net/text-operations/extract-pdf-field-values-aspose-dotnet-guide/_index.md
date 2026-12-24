@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnij wartości pól PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -178,11 +171,3 @@ Gotowy do rozpoczęcia? Przejdź do [Dokumentacja Aspose](https://reference.aspo
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze sztuką edycji plików PDF dzięki Aspose.PDF dla platformy .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

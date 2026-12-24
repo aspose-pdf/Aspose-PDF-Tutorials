@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sugerencias de fuente de PDF a PNG
 
 ## Introducción
@@ -134,11 +128,3 @@ Aspose.PDF puede manejar varios formatos, incluidos PDF, PNG, JPEG y más.
 
 ### ¿Dónde puedo obtener soporte para Aspose.PDF?
 Puede encontrar soporte y debates comunitarios. [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

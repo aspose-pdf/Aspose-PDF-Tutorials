@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に線オブジェクトを追加する方法: ステップバイステップガイド
 視覚的に魅力的なPDFドキュメントを作成するには、線や図形などのグラフィック要素を追加することがよくあります。このステップバイステップガイドでは、Aspose.PDF for .NETを使用してPDFファイルに線オブジェクトを作成し、追加する方法を説明します。これにより、カスタムグラフィックを使用してドキュメントを効率的に強化できます。
 
@@ -143,11 +136,3 @@ A: をご覧ください [公式文書](https://reference.aspose.com/pdf/net/) �
 - **無料トライアル**https://releases.aspose.com/pdf/net/
 - **一時ライセンス**https://purchase.aspose.com/temporary-license/
 - **サポート**https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

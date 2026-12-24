@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập kích thước trang PDF và chuyển đổi sang HTML bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -205,11 +198,3 @@ Bước tiếp theo, hãy khám phá các tính năng bổ sung do Aspose.PDF cu
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Kiểm tra các tính năng bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời tại [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn này nhằm mục đích cung cấp cho bạn kiến thức và công cụ cần thiết để tận dụng Aspose.PDF cho .NET một cách hiệu quả trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

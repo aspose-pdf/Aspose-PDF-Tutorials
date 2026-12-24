@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 숨겨진 텍스트 추가 및 검색
 
 ## 소개
@@ -167,11 +161,3 @@ Aspose.PDF는 C#, Java, Python을 포함한 여러 언어를 지원합니다.
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?  
 지원을 받으려면 Aspose 포럼을 방문하세요. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

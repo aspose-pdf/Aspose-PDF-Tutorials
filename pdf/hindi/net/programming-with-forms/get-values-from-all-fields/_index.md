@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में सभी फ़ील्ड से मान प्राप्त करें
 
 ## परिचय
@@ -108,11 +102,3 @@ foreach (Field formField in pdfDocument.Form)
 
 ### यदि मुझे सहायता की आवश्यकता हो तो क्या होगा?
 यदि आपके कोई प्रश्न हों या आपको सहायता की आवश्यकता हो, तो आप Aspose सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

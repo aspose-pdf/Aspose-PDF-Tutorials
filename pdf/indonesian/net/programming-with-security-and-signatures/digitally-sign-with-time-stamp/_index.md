@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tanda Tangan Digital Dengan Cap Waktu Dalam File PDF
 
 ## Perkenalan
@@ -149,11 +143,3 @@ Anda akan menerima pengecualian jika kata sandi salah, jadi pastikan kata sandi 
 
 ### Bisakah saya membuat tanda tangan tidak terlihat?  
 Ya, kamu bisa lulus `false` ke `Sign` parameter visibilitas metode untuk membuat tanda tangan tidak terlihat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

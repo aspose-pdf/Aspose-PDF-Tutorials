@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour les signets dans le fichier PDF
 
 ## Introduction
@@ -127,11 +121,3 @@ Pour ajouter de nouveaux signets, vous pouvez créer une nouvelle instance de `O
 
 ### Ai-je besoin d’une licence pour utiliser Aspose.PDF pour .NET ?  
 Oui, vous aurez besoin d'une licence pour une utilisation en production. Cependant, vous pouvez obtenir une [permis temporaire](https://purchase.aspose.com/temporary-license/) à des fins de développement ou utiliser le [essai gratuit](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

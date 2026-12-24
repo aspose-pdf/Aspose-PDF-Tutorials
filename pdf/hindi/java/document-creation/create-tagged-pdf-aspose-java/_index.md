@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF का उपयोग करके जावा में सुलभ टैग किए गए PDF बनाना
 
 ## परिचय
@@ -188,11 +183,3 @@ Aspose.PDF for Java का उपयोग करके टैग किए ग�
 ## संसाधन
 - **प्रलेखन**: विस्तृत गाइड यहां देखें [Aspose PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/java/)
 - **डाउनलोड करना**: नवीनतम संस्करण तक पहुंचें [एस्पोज रिलीज](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

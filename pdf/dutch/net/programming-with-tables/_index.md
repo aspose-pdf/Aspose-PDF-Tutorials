@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met tabellen
 
 De tutorials over programmeren met tabellen begeleiden je door de essentiële concepten en technieken voor het werken met tabellen in Aspose.PDF. Deze tutorials helpen je te begrijpen hoe je tabellen kunt maken en aanpassen, cellen kunt toevoegen, stijlen kunt instellen en gegevens kunt opmaken. Je leert ook hoe je cellen kunt samenvoegen en splitsen, kolom- en rijkoppen kunt toevoegen en berekeningen kunt toepassen op tabelgegevens. Duidelijke codevoorbeelden en stapsgewijze uitleg helpen je om snel de tabelbewerking in Aspose.PDF voor .NET onder de knie te krijgen.
@@ -42,11 +36,3 @@ Of u nu een beginner of een ervaren ontwikkelaar bent, de tutorials 'Programmere
 | [Afgeronde hoektafel in PDF-document](./rounded-corner-table/) | Leer hoe u een mooie ronde hoektafel in uw PDF-documenten kunt maken met Aspose.PDF voor .NET met deze stapsgewijze handleiding. |  
 | [Rand in PDF instellen op tabel](./set-border/) | Leer hoe u randen in een PDF-tabel instelt met Aspose.PDF voor .NET met onze stapsgewijze handleiding. Verbeter het uiterlijk van uw document eenvoudig. |  
 | [Tekstuitlijning voor tabelrijinhoud](./text-alignment-for-table-row-content/) Leer hoe u tekst in tabelrijen uitlijnt met Aspose.PDF voor .NET. Stapsgewijze handleiding met codevoorbeelden om professionele PDF-documenten te maken. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

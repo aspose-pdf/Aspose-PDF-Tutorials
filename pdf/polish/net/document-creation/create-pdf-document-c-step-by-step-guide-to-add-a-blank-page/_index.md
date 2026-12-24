@@ -26,10 +26,6 @@ title: Tworzenie dokumentu PDF w C# – Przewodnik krok po kroku, jak dodać pus
 url: /pl/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument PDF C# – Pełny przewodnik
 
 Kiedykolwiek potrzebowałeś **utworzyć dokument PDF C#** dla funkcji raportowania, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. W wielu projektach pierwszą przeszkodą jest uzyskanie czystego, pustego pliku PDF, a następnie narysowanie prostych elementów graficznych, takich jak prostokąt.  
@@ -174,8 +170,3 @@ Wszystkie te tematy naturalnie rozwijają **dodawanie prostokąta do pdf**, któ
 ---
 
 *Miłego kodowania!* Jeśli napotkasz problemy, zostaw komentarz poniżej. I pamiętaj — po opanowaniu podstaw generowanie złożonych PDF‑ów staje się bułką z masłem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

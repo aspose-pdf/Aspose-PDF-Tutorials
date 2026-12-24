@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Metin Parçasını Kullanarak Metni Döndürme
 
 ## giriiş
@@ -175,11 +169,3 @@ Hayır, ihtiyacınız olduğu kadar çok metin parçası ekleyebilirsiniz. Sadec
 
 ### Metin parçalarını ekledikten sonra değiştirebilir miyim?
 Evet, bir metin parçası eklendikten sonra özelliklerini güncelleyebilir veya sayfadan kaldırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

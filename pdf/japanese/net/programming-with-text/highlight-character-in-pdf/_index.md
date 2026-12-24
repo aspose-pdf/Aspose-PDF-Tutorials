@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の文字を強調表示する
 
 ## 導入
@@ -167,11 +161,3 @@ Aspose.PDF for .NET は、.NET アプリケーションでプログラムによ�
 
 ### さらに詳しいドキュメントはどこで見つかりますか?
 参照するには [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) 実装と機能の詳細については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

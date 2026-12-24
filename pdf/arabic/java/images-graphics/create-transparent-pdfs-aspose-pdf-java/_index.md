@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملفات PDF شفافة باستخدام Aspose.PDF لـ Java: دليل كامل
 
 ## مقدمة
@@ -205,11 +200,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Transparent_Text.pdf");
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [صفحة التجربة المجانية](https://releases.aspose.com/pdf/java/).
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت لاختبار الميزات الكاملة على هذا [صفحة](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:انضم إلى المناقشات واطلب المساعدة بشأن [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simboli sostituibili nell'intestazione e nel piè di pagina
 
 ## Introduzione
@@ -213,11 +207,3 @@ Sì, Aspose.PDF consente di specificare intestazioni e piè di pagina diversi pe
 
 ### Come posso modificare le posizioni di intestazione e piè di pagina?  
 È possibile regolare i margini e le proprietà di allineamento per controllare la posizione delle intestazioni e dei piè di pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

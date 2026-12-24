@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Teks
 
 Tutorial "Pemrograman dengan Teks" Aspose.PDF untuk .NET menawarkan serangkaian instruksi lengkap untuk bekerja dengan teks dalam dokumen PDF Anda. Anda akan mempelajari cara menambahkan teks, memformatnya dengan font dan gaya, mengedit konten yang ada, dan mengekstrak informasi tekstual. Tutorial ini juga mencakup topik-topik lanjutan seperti mengelola perataan, tabel teks, dan penelitian kata kunci. Sumber daya langkah demi langkah ini akan membantu Anda menguasai semua aspek manipulasi teks dengan Aspose.PDF untuk .NET.
@@ -79,10 +73,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Menambahkan Teks PDF dengan Aspose.PDF di C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | Pelajari cara menambahkan teks ke file PDF menggunakan Aspose.PDF dengan bahasa C#. |
 | [Cara Membuat Klien OpenAI dan Menghasilkan Ringkasan PDF dalam C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Pelajari cara membuat klien OpenAI dan menghasilkan ringkasan PDF menggunakan Aspose.PDF untuk .NET dengan C#. |
 | [Cara Membuat Klien OpenAI dan Meringkas PDF dengan AI](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Pelajari cara membuat klien OpenAI dan menghasilkan ringkasan PDF secara otomatis menggunakan Aspose.PDF dengan AI. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

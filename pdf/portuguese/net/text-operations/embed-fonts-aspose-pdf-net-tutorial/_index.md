@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como incorporar fontes personalizadas em PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -173,11 +166,3 @@ Sempre teste seus PDFs em vários visualizadores para garantir uma exibição co
 - **Fórum de suporte:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Comece a incorporar fontes em seus PDFs hoje mesmo e assuma o controle da apresentação do seu documento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

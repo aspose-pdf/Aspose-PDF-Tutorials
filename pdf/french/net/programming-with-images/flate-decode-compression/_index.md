@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compression de décodage Flate
 
 ## Introduction
@@ -116,11 +110,3 @@ Oui, pour une utilisation commerciale, vous pouvez acheter une licence [ici](htt
 
 ### Avec quels types de documents puis-je travailler dans Aspose ?  
 Aspose.PDF peut gérer différents types de documents PDF, notamment du texte, des images et des mises en page plus complexes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky struktury PDF
-
 
 ## Prozkoumejte základy struktury PDF
 
@@ -44,11 +37,3 @@ Naučte se, jak vytvářet tagované PDF soubory v Javě pomocí Aspose.PDF pro 
 Prvky struktury bloků textu v hlavním PDF v Javě - Podrobný návod k použití Aspose.PDF pro Javu.
 ### [Prvky textové struktury v PDF pomocí Javy](./text-structure-elements-in-pdf-using-java/)
 Naučte se, jak manipulovat se strukturami textu PDF v Javě pomocí Aspose.PDF pro Javu. Prozkoumejte podrobné návody se zdrojovým kódem pro efektivní práci s textem PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

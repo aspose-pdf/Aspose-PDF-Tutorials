@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentumműveletek
-
 
 PDF dokumentumokkal végzett műveletek terén az Aspose.PDF for Java robusztus szövetséges a fejlesztők számára. Ebben az oktatóanyag-sorozatban elindulunk egy úton, amely feltárja az Aspose.PDF teljes potenciálját, felvértezve Önt a PDF dokumentumok egyszerű kezeléséhez, létrehozásához és javításához szükséges készségekkel. Akár tapasztalt fejlesztő, akár most kezd, ezek az oktatóanyagok felkészítik Önt arra, hogy hatékonyan végezzen számos PDF-műveletet Java használatával.
 
@@ -43,11 +36,3 @@ Tanuld meg, hogyan adhatsz hozzá képbélyegzőket PDF fájlokhoz Java használ
 Tanuld meg, hogyan adhatsz hozzá PDF oldalbélyegzőket Java nyelven az Aspose.PDF segítségével. Ez a lépésről lépésre szóló útmutató bemutatja, hogyan szabhatod testre könnyedén a PDF dokumentumok bélyegzőit.
 ### [Szöveg hozzáadása PDF fájl fejlécéhez vagy láblécéhez Java használatával](./adding-text-in-header-or-footer-of-pdf-file-using-java/)
 Ismerje meg, hogyan javíthatja a PDF dokumentumok minőségét szöveg hozzáadásával a fejléchez vagy a lábléchez Java használatával. Fedezze fel a lépésről lépésre szóló utasításokat az Aspose.PDF for Java segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

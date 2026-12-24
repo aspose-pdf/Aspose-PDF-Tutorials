@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj konkretną adnotację w pliku PDF
 
 ## Wstęp
@@ -126,11 +120,3 @@ Dodawanie adnotacji jest również proste dzięki Aspose.PDF. Możesz użyć met
 
 ### Czy mogę edytować właściwości adnotacji po jej pobraniu?  
 Oczywiście! Gdy już masz adnotację, możesz modyfikować jej właściwości, takie jak `Title`, `Subject`, I `Contents` przed ponownym zapisaniem dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk註解線寬
 
 ## 介紹
@@ -156,11 +150,3 @@ Console.WriteLine("\nInk annotation line width setup successfully.\nFile saved a
 
 ### 如何從 PDF 中刪除墨跡註釋？  
 您可以使用 `doc.Pages[1].Annotations.Delete(a1)` 方法，其中 `a1` 是您的註釋對象。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

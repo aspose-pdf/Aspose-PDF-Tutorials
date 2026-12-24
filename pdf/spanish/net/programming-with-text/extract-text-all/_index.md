@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer todo el texto en un archivo PDF
 
 ## Introducción
@@ -147,11 +141,3 @@ Puede encontrar soporte y debates comunitarios en [Foro de Aspose](https://forum
 
 ### ¿En qué formatos puedo guardar el texto extraído?
 Puede guardar el texto en varios formatos como `.txt`, `.docx`, o incluso directamente en una base de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

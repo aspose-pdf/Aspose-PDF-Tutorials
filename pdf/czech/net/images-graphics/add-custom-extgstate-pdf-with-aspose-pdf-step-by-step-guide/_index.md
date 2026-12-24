@@ -38,10 +38,6 @@ title: Přidání vlastního ExtGState do PDF pomocí Aspose.PDF – krok za kro
 url: /cs/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastního ExtGState PDF s Aspose.PDF – krok za krokem průvodce
 
 Pokud potřebujete **přidat vlastní ExtGState PDF** pro řízení opacity a blend režimů, tento tutoriál vám přesně ukáže jak. Uvidíte kompletní, spustitelný příklad, který demonstruje **jak nastavit průhlednost PDF** pomocí Aspose.PDF pro .NET.
@@ -292,8 +288,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak přidat vodoznak stránky do PDF pomocí Aspose.PDF pro Java (průvodce 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [Jak přidat textový vodoznak do PDF pomocí Aspose.PDF pro Java: Kompletní průvodce](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

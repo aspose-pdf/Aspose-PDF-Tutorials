@@ -23,10 +23,6 @@ title: Tối ưu hóa hình ảnh PDF – Giảm kích thước tệp PDF bằng
 url: /vi/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu hóa hình ảnh PDF – Giảm kích thước tệp PDF bằng C#  
 
 Bạn đã bao giờ cần **tối ưu hóa hình ảnh PDF** nhưng tài liệu của mình vẫn nặng tới mức không chịu nổi? Tối ưu hóa hình ảnh PDF có thể giảm hàng megabyte khỏi một tệp mà vẫn giữ được chất lượng hình ảnh mà bạn mong đợi. Trong hướng dẫn này, bạn sẽ khám phá một cách đơn giản để **giảm kích thước tệp PDF**, **lưu PDF đã tối ưu**, và thậm chí trả lời câu hỏi “**cách nén hình ảnh PDF**” mà nhiều nhà phát triển đặt ra.
@@ -210,8 +206,3 @@ Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử kết hợp cách nà
 Hãy thử nghiệm, điều chỉnh các tùy chọn, và xem các PDF của bạn thu nhỏ mà không mất chất lượng. Chúc lập trình vui vẻ!  
 
 ![Ảnh chụp màn hình hiển thị kích thước tệp trước và sau khi tối ưu hóa hình ảnh PDF](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

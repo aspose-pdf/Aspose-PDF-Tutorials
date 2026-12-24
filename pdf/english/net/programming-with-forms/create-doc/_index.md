@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-forms/create-doc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Document
 
 ## Introduction
@@ -188,11 +182,3 @@ Visit the [support forum](https://forum.aspose.com/c/pdf/10) or [download](https
 
 ### How do I purchase Aspose.PDF?
 You can buy the library directly from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

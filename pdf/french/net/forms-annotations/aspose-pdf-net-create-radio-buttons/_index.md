@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des boutons radio PDF interactifs avec Aspose.PDF pour .NET
 ## Formulaires et annotations
 ### Comment créer et configurer des boutons radio dans des fichiers PDF avec Aspose.PDF pour .NET
@@ -200,11 +193,3 @@ Dans ce tutoriel, vous avez appris à charger, configurer et enregistrer des doc
    - Oui, Aspose.PDF permet des options de personnalisation détaillées pour les bordures, les tailles et les mises en page.
 4. **Existe-t-il une limite au nombre de champs de boutons radio que je peux ajouter ?**
    - Bien qu'il existe des limitations pratiques basées sur la taille et la complexité du document, Aspose.PDF prend en charge des configurations de formulaire étendues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

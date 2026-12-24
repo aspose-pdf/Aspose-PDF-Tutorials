@@ -80,11 +80,6 @@ url: /tr/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Yer İşaretlerini XML'e Aktarma - Aspose.PDF for Java
 
 ## Giriş
@@ -267,17 +262,8 @@ Aspose.PDF for Java kullanarak **export pdf bookmarks xml** işlemini, dosya‑t
 **Tested With:** Aspose.PDF 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose PDF Java Öğreticisi - Aspose.PDF Kullanarak PDF Yer İşaretlerini Genişlet](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF ile Java'da PDF Yer İşaretlerini Al – Tam Kılavuz](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF Yer İşaretlerini Güncelleme: Adım‑Adım Kılavuz](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

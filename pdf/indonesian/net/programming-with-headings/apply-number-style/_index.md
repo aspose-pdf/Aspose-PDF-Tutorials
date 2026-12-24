@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Gaya Angka Dalam File PDF
 
 ## Perkenalan
@@ -177,11 +171,3 @@ Tentu saja! Anda dapat menyesuaikan gaya judul dengan memodifikasi properti sepe
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?  
 Anda dapat memperoleh lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/) untuk menguji Aspose.PDF tanpa batasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

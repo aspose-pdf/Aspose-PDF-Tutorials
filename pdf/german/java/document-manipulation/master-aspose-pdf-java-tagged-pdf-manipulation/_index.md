@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der getaggten PDF-Manipulation in Java mit Aspose.PDF
 
 ## Einführung
@@ -191,11 +186,3 @@ Bereit zum Einstieg? Setzen Sie diese Techniken in Ihrem nächsten Projekt ein u
 - [Lade die neueste Version herunter](https://releases.aspose.com/pdf/java/)
 - [Abonnements kaufen](https://purchase.aspose.com/buy)
 - [Informationen zur kostenlosen Testversion](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /it/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea livelli PDF java – funzionalità avanzate di Aspose.PDF
 
 Se stai cercando di **creare livelli PDF in Java**, sei nel posto giusto. Questo hub raccoglie i tutorial più completi di Aspose.PDF per Java che ti guidano attraverso tecniche PDF sofisticate—dagli optional content groups (livelli) alla convalida di accessibilità PDF/UA, ai portfolio e altro ancora. Che tu stia creando documenti interattivi, PDF accessibili o pacchetti multimediali ricchi, queste guide ti forniscono codice Java pronto all'uso e spiegazioni chiare passo‑passo. Aspose.PDF supporta **oltre 50 formati di input e output**, così puoi lavorare con praticamente qualsiasi tipo di documento mantenendo la tua applicazione leggera.
@@ -127,17 +123,8 @@ R: Assolutamente. Puoi taggare il contenuto di ciascun livello, consentendo ai l
 **Testato con:** Aspose.PDF for Java 24.11  
 **Autore:** Aspose
 
-
-
 ## Tutorial correlati
 
 - [Converti PDF in HTML e renderizza i livelli con Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Tutorial Aspose PDF Java: Come controllare le azioni di apertura PDF – Guida avanzata](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Come verificare l'accessibilità PDF con Aspose.PDF Java per la conformità PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

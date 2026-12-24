@@ -7,12 +7,6 @@ weight: 230
 url: /net/programming-with-text/hidden-text-block/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hidden Text Block In PDF File
 
 ## Introduction
@@ -197,11 +191,3 @@ Absolutely! You can get a free trial from the [Aspose releases page](https://rel
 
 ### What if I need help with Aspose.PDF?  
 Feel free to seek support on the [Aspose forum](https://forum.aspose.com/c/pdf/10) for any questions or issues you might encounter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF в PPT
 
 ## Введение
@@ -115,11 +109,3 @@ Aspose.PDF хорошо обрабатывает изображения, и он
 
 ### Где я могу найти дополнительную документацию?
 Подробную документацию можно найти на Aspose.PDF для .NET [здесь](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

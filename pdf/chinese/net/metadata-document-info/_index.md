@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 元数据和文档信息教程
 
 我们的元数据和文档信息教程向您展示如何在 .NET 中使用 Aspose.PDF 管理 PDF 文档属性。这些实用指南将逐步讲解如何访问和修改标准文档元数据、创建自定义元数据字段、实现 XMP 元数据以及如何使用文档信息字典。每个教程都包含详细的 C# 代码示例，用于按照 PDF 标准操作元数据，帮助您构建能够维护正确文档属性和分类的应用程序。
@@ -66,11 +60,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

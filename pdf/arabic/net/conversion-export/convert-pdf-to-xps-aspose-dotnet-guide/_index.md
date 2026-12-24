@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل PDF إلى XPS باستخدام Aspose.PDF لـ .NET: دليل المطور
 
 ## مقدمة
@@ -143,11 +136,3 @@ A1: تنسيق XPS (مواصفات ورق XML) هو معيار لعرض المس
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية من [صفحة إصدار Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:اطلب هنا: [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المناقشات واحصل على المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

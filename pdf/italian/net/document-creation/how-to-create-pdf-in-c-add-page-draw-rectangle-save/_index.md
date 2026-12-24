@@ -23,10 +23,6 @@ title: Come creare PDF in C# – Aggiungi pagina, disegna rettangolo e salva
 url: /it/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare PDF in C# – Guida completa di programmazione
 
 Ti sei mai chiesto **come creare PDF** direttamente dal tuo codice C# senza dover gestire strumenti esterni? Non sei l'unico. In molti progetti—pensa a fatture, report o semplici certificati—avrai bisogno di generare un PDF al volo, aggiungere una nuova pagina, disegnare forme e infine **salvare il PDF su file**.  
@@ -243,8 +239,3 @@ Abbiamo coperto l'intero ciclo di vita della generazione di un PDF con Aspose.Pd
 Provalo, modifica le dimensioni del rettangolo, inserisci del testo, e guarda il tuo PDF prendere vita. Se incontri stranezze, i forum e la documentazione di Aspose sono ottimi compagni, ma la maggior parte degli scenari quotidiani è gestita dai pattern mostrati qui.
 
 Buona programmazione, e che i tuoi PDF vengano sempre renderizzati esattamente come li hai immaginati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

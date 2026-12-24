@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите межстрочный интервал в PDF-файле
 
 ## Введение
@@ -154,11 +148,3 @@ doc.Save(dataDir);
 
 ### Как установить межстрочный интервал для нескольких абзацев?  
 Вы можете подать заявку `TextFormattingOptions` каждому `TextFragment` или `TextParagraph` для управления интервалом между несколькими строками или абзацами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

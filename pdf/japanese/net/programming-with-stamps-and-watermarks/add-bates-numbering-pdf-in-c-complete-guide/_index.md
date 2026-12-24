@@ -21,10 +21,6 @@ title: C#でPDFにベーツ番号を追加する – 完全ガイド
 url: /ja/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates番号付PDFの追加 – 完全ガイド
 
 大量の法的バンドルに **add bates numbering pdf** を追加したいが、どこから始めればいいか分からないことはありませんか？Bates番号の追加はドキュメントレビューのワークフローで日常的に行われる作業ですが、意外と手間がかかります。良いニュースは、Aspose.Pdf for .NET を使えば、数行のコードで全てを自動化できることです。
@@ -249,8 +245,3 @@ PDF をフラット化した場合、番号はページのグラフィックの�
 - このロジックを ASP.NET Core API に統合し、Web サービスからオンデマンドで PDF にタグ付けできるようにする。
 
 ぜひ試してみて、プレフィックスやフォントを調整し、ドキュメントレビューの手間を自動化しましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

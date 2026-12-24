@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment mettre à jour la couleur du texte des liens PDF avec Aspose.PDF .NET : guide complet
 
 ## Introduction
@@ -159,11 +152,3 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 - **Essai gratuit**: [Essayez Aspose.PDF gratuitement](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nonaktifkan Kompresi File dalam PDF Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -136,11 +131,3 @@ Jelajahi lebih banyak fitur Aspose.PDF dengan bereksperimen dengan konfigurasi y
 - **Uji Coba Gratis:** [Dapatkan Uji Coba Gratis Anda](https://releases.aspose.com/pdf/java/)
 - **Lisensi Sementara:** [Daftar di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

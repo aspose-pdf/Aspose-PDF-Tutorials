@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-pdf-pages/get-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get PDF Properties
 
 ## Introduction
@@ -149,11 +143,3 @@ You can visit the Aspose forum for support where you can ask questions about you
 
 ### Is there a temporary license available?  
 Yes, you can request a temporary license for evaluation by visiting [this link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Comment enregistrer un PDF modifié et ajouter une numérotation Bates en
 url: /fr/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un PDF modifié et ajouter une numérotation Bates en C#
 
 Si vous devez **enregistrer des PDF modifiés** après avoir appliqué une numérotation Bates de style juridique, la solution se trouve ici. Ce tutoriel vous guide à travers le chargement d'un document PDF en C#, l'ajout de numéros Bates, l'insertion d'une forme personnalisée, et enfin **l'enregistrement du PDF modifié** avec Aspose.PDF. Que vous prépariez des dossiers de cas ou automatisiez des flux de travail de documents, vous obtiendrez un exemple complet et exécutable.
@@ -248,8 +244,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment ajouter une forme à un PDF avec Aspose.PDF en C# – Guide étape par étape](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme et enregistrer](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

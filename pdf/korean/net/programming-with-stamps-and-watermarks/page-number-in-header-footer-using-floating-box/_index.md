@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 플로팅 박스를 사용하여 머리글 바닥글에 페이지 번호 표시
 
 ## 소개
@@ -153,11 +147,3 @@ Aspose.PDF는 무료 평가판을 제공하지만, 실제 업무용으로는 유
 
 ### 추가 기능에 대한 지원이 필요하면 어떻게 해야 하나요?  
 추가 질문이나 지원이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

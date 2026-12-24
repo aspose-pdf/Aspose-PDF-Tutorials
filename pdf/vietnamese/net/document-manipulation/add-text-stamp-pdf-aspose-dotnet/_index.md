@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tem văn bản vào PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -175,12 +168,3 @@ Bây giờ bạn đã biết cách thêm tem văn bản vào PDF bằng Aspose.P
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, giờ đây bạn đã có thể cải thiện tài liệu PDF của mình bằng cách thêm dấu văn bản bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

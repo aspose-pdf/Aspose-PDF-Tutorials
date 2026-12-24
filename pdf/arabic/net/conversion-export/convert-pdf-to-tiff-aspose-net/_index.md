@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل PDF إلى TIFF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -181,12 +174,3 @@ A3: نعم، يمكنك استخدام الأحمال الزائدة من `SaveA
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يزودك هذا الدليل بالمعرفة اللازمة لتحويل ملفات PDF بسلاسة إلى صور TIFF باستخدام Aspose.PDF لـ .NET، مما يُحسّن قدراتك على معالجة المستندات. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

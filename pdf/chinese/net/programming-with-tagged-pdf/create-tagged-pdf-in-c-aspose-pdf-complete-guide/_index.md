@@ -21,10 +21,6 @@ title: 在 C# 中创建带标签的 PDF – Aspose PDF 完整指南
 url: /zh/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建带标签的 PDF – Aspose PDF 完整指南
 
 是否曾经需要**create tagged PDF**文件，却不确定从何入手？在许多合规场景——比如 PDF/UA 或 Section 508——中，你必须**how to tag PDF**，以便屏幕阅读器能够导航内容。  
@@ -195,8 +191,3 @@ Document
 下一步？尝试将 span 替换为 `/P`（段落）标签，尝试多语言文本，或生成一个同样遵循标签层次结构的目录。你对 **create tagged pdf** API 的使用越深入，文档的可访问性就越高——无需额外费用，只需几行代码。
 
 祝编码愉快，如遇问题欢迎留言！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

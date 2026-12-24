@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تضمين الخطوط في ملفات PDF باستخدام Aspose.PDF لـ .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -177,11 +170,3 @@ doc.Save(outputDir);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يُمكن أن يُحسّن تضمين الخطوط في ملفات PDF باستخدام Aspose.PDF لـ .NET موثوقية المستندات وجودة عرضها بشكل ملحوظ. تعرّف على المزيد حول هذه المكتبة الفعّالة من خلال الاطلاع على الموارد المذكورة أعلاه!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

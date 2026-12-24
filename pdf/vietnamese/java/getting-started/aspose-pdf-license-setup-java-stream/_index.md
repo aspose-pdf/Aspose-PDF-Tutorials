@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập giấy phép Aspose.PDF bằng cách sử dụng Stream trong Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Trong hướng dẫn này, bạn đã học cách thiết lập giấy phép Asp
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này nhằm mục đích cung cấp cho bạn nền tảng vững chắc để làm việc với Aspose.PDF cho Java, đảm bảo các dự án của bạn hiệu quả và có thể bảo trì. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

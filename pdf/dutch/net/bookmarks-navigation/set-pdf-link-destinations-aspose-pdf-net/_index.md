@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-linkbestemmingen instellen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -179,11 +172,3 @@ Klaar om meer uitdagingen aan te gaan? Implementeer deze oplossing vandaag nog!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om uw kennis en vaardigheden met Aspose.PDF voor .NET te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

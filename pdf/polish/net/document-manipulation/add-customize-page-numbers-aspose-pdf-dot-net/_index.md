@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać i dostosowywać numery stron w dokumentach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -194,11 +187,3 @@ Gotowy, aby zacząć? Wdróż to rozwiązanie już dziś!
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Włączając te techniki do swojego przepływu pracy, możesz zapewnić, że Twoje dokumenty PDF będą zarówno profesjonalne, jak i łatwe w nawigacji. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat záložku do PDF souboru
 
 ## Zavedení
@@ -140,11 +134,3 @@ Komplexní dokumentaci pro .NET naleznete na Aspose.PDF. [zde](https://reference
 
 ### Jak získám podporu pro Aspose.PDF?
 Pro podporu můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

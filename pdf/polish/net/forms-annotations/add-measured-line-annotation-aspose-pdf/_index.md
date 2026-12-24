@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać adnotację linii pomiarowej do pliku PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -195,11 +188,3 @@ Poznaj inne funkcje oferowane przez Aspose.PDF .NET, takie jak adnotacje tekstow
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten samouczek był pomocny w Twojej misji dodawania mierzonych adnotacji liniowych do plików PDF. Eksperymentuj z różnymi funkcjami Aspose.PDF .NET, aby odblokować jeszcze większy potencjał dla swoich dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

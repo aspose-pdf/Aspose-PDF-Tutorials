@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument erstellen
 
 ## Einführung
@@ -188,11 +182,3 @@ Besuchen Sie die [Support-Forum](https://foderum.aspose.com/c/pdf/10) or [herunt
 
 ### Wie kaufe ich Aspose.PDF?
 Sie können die Bibliothek direkt kaufen bei der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

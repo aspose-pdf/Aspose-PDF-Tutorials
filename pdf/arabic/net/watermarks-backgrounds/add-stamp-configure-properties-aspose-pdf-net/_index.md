@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة طابع وتكوين خصائص المستند في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -182,11 +175,3 @@ pdfDocument.Save(outputPath);
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للتقييم من [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:هل تحتاج مساعدة؟ تفضل بزيارة منتدى دعم Aspose على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

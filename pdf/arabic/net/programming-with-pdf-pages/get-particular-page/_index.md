@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على صفحة معينة
 
 ## مقدمة
@@ -142,11 +136,3 @@ System.Console.WriteLine("\nParticular page accessed successfully.\nFile saved a
 
 ### هل هناك حد لعدد الصفحات التي يمكنني استخراجها؟  
 لا، لا يوجد حد لعدد الصفحات التي يمكنك استخراجها أو العمل بها، طالما أن ترخيصك يدعم ذلك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

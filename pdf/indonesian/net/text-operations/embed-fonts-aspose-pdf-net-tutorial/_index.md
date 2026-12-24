@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyematkan Font Kustom dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -173,11 +166,3 @@ Selalu uji PDF Anda di beberapa penampil untuk memastikan tampilan yang konsiste
 - **Forum Dukungan:** [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menanamkan font pada PDF Anda hari ini dan kendalikan presentasi dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

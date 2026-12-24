@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi il bordo delle celle estese in un PDF utilizzando Java
-
 
 ## Introduzione a Nascondi bordo celle con estensione in PDF utilizzando Java
 
@@ -118,11 +111,3 @@ Sì, ci sono altre librerie come Apache PDFBox e iText che puoi esplorare per la
 ### Posso nascondere selettivamente i bordi di celle specifiche?
 
 Certamente! Puoi applicare la logica di occultamento dei bordi in modo selettivo in base alla struttura e al design della tabella.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

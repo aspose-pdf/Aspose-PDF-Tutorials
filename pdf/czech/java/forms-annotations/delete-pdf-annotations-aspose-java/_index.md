@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit anotace PDF pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -130,11 +125,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně odstranit všechn
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Neváhejte si prohlédnout tyto zdroje pro další vzdělávání a pomoc. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

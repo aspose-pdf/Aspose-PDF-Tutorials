@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildinformation i PDF-fil
 
 ## Introduktion
@@ -150,7 +144,6 @@ Här kontrollerar vi om operatören är ansvarig för att rita en bild. Om så �
 
 Grattis! Du har just skapat ett fungerande exempel på hur man extraherar bildinformation från en PDF-fil med hjälp av Aspose.PDF för .NET. Den här funktionen kan vara otroligt användbar för utvecklare som behöver analysera eller manipulera PDF-dokument för olika applikationer, till exempel rapportering, dataextraktion eller till och med anpassade PDF-visare. 
 
-
 ## Vanliga frågor
 
 ### Vad är Aspose.PDF-biblioteket?
@@ -167,11 +160,3 @@ Ja, du kan använda Asposes produkter kommersiellt. För licenser, besök [köps
 
 ### Hur får jag support för Aspose?
 Du kan komma åt supportforumet [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

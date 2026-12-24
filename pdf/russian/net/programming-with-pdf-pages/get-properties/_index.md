@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить свойства PDF
 
 ## Введение
@@ -149,11 +143,3 @@ System.Console.WriteLine("Rotate : {0}", pdfPage.Rotate);
 
 ### Есть ли временная лицензия?  
 Да, вы можете запросить временную лицензию для оценки, посетив сайт [эта ссылка](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

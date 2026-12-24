@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst toevoegen aan PDF met Aspose.PDF voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -184,11 +179,3 @@ A: Ja, geef bij het bellen het gewenste paginanummer op `addText`.
 - **Downloaden:** [Aspose PDF-releases](https://releases.aspose.com/pdf/java/)
 - **Aankoop:** [Koop Aspose-licentie](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Probeer gratis licentie uit](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

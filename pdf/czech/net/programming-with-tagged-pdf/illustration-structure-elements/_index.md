@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky struktury ilustrace
 
 ## Zavedení
@@ -141,11 +135,3 @@ Ano, Aspose.PDF je placená knihovna, ale můžete si pořídit [dočasná licen
 
 ### Je možné upravit prvek obrázku po vytvoření PDF?
 Jakmile je PDF soubor uložen, nemůžete jej přímo upravovat, ale můžete dokument znovu otevřít, provést změny a znovu jej uložit pomocí Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

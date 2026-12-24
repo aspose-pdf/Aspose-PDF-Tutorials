@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's met ingesprongen tekst maken in .NET met Aspose.PDF
 
 ## Invoering
@@ -179,11 +172,3 @@ Je hebt nu geleerd hoe je PDF's met ingesprongen tekstregels kunt maken met Aspo
 - **Steun:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Nu bent u klaar om eenvoudig PDF's met ingesprongen tekst te maken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

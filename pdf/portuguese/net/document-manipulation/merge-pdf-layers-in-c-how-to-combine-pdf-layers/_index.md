@@ -44,10 +44,6 @@ title: Mesclar Camadas PDF em C# – Como Combinar Camadas PDF
 url: /pt/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar Camadas PDF em C# – Como Combinar Camadas PDF
 
 Já precisou **mesclar camadas pdf** mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores enfrentam esse obstáculo ao tentar organizar um PDF com várias camadas para impressão ou arquivamento. A boa notícia? Com algumas linhas de C# e Aspose.PDF você pode mesclar camadas em uma nova camada combinada em segundos, e ainda **acessar a primeira página pdf** para verificar o resultado.
@@ -232,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

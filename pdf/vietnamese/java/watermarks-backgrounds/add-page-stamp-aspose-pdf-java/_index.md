@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm dấu trang vào PDF bằng Aspose.PDF cho Java
 
 ## Thêm Dấu Trang vào Tài Liệu PDF của Bạn Một Cách Dễ Dàng
@@ -177,11 +172,3 @@ Bây giờ bạn đã thành thạo nghệ thuật thêm tem trang vào tài li�
 - Dùng thử miễn phí: [Bắt đầu tại đây](https://releases.aspose.com/pdf/java/)
 - Giấy phép tạm thời: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - Diễn đàn hỗ trợ: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

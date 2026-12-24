@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen eines Bildes zu einer vorhandenen PDF-Datei in Java
-
 
 ## Einführung in das Hinzufügen eines Bildes zu einer vorhandenen PDF-Datei in Java
 
@@ -130,11 +123,3 @@ Sie können die Deckkraft eines Bildes einstellen mit dem `setOpacity` Methode z
 ### Kann ich das hinzugefügte Bild drehen?
 
 Ja, Sie können die `setRotate` Methode, um das Bild nach Bedarf zu drehen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

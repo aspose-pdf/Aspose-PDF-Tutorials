@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-linkannotaties bijwerken met Aspose.PDF voor .NET: stapsgewijze handleiding
 
 ## Invoering
@@ -156,12 +149,3 @@ A: Veelvoorkomende problemen zijn onder meer het onjuist indexeren van pagina's/
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/pdf/10)
 
 Door deze uitgebreide handleiding te volgen, bent u goed toegerust om linkannotaties in PDF's te verwerken met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

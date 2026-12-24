@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment valider la conformité PDF/A-1b des documents PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -156,11 +151,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.PDF, envisagez ensuite d'e
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage vers la maîtrise de la validation PDF avec Aspose.PDF pour Java et améliorez la fiabilité de vos documents numériques dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

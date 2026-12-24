@@ -72,10 +72,6 @@ title: Transparenz zu PDF hinzufügen mit Aspose.PDF – Vollständiger C#‑Lei
 url: /de/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transparenz zu PDF mit Aspose.PDF hinzufügen – Vollständiger C# Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **Transparenz zu PDF**‑Dateien hinzufügen kann, ohne einen schweren Grafikeditor zu verwenden? Sie sind nicht allein. Viele Entwickler müssen PDFs unterwegs anpassen – denken Sie an Wasserzeichen, überlagernde Grafiken oder dezente Schattierungen – und der einfachste Weg ist, die zugrunde liegenden PDF‑Ressourcen direkt zu bearbeiten.
@@ -258,8 +254,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Textstempel zu PDF mit Aspose.PDF .NET hinzufügt: Umfassender Leitfaden](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Ein vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Wie man ein Linienobjekt in PDF mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

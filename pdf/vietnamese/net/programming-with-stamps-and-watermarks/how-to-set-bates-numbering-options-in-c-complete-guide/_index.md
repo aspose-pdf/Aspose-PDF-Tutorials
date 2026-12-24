@@ -53,10 +53,6 @@ title: Cách thiết lập tùy chọn đánh số Bates trong C# – hướng d
 url: /vi/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập tùy chọn đánh số Bates trong C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **cách thiết lập tùy chọn đánh số Bates** trong C#, hướng dẫn này sẽ đưa bạn qua các bước chính xác. Bạn sẽ học cách cấu hình số bắt đầu, thêm tiền tố và áp dụng việc đánh số khi chuyển đổi tài liệu Word sang PDF bằng GroupDocs API.
@@ -248,8 +244,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Thêm đánh số Bates PDF trong C# – Hướng dẫn đầy đủ](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Cách thêm và tùy chỉnh số trang trong PDF bằng Aspose.PDF cho .NET | Hướng dẫn thao tác tài liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Cách thêm chú thích văn bản vào chân trang trong PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn từng bước](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

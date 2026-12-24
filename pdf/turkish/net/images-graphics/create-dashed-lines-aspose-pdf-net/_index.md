@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerde Kesikli Çizgiler Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,11 +163,3 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF'lerde kesik çizgilerin nası
 - **Destek Forumu:** [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile çalışmaya devam ederken daha detaylı bilgi ve destek için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

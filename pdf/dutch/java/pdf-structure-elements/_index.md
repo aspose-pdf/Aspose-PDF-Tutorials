@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-structuurelementen
-
 
 ## Ontdek de basisprincipes van PDF-structuur
 
@@ -44,11 +37,3 @@ Leer hoe je getagde PDF's maakt in Java met Aspose.PDF voor Java. Onze stapsgewi
 Leer PDF-tekstblokstructuurelementen in Java beheersen - een stapsgewijze handleiding met Aspose.PDF voor Java.
 ### [Tekststructuurelementen in PDF met behulp van Java](./text-structure-elements-in-pdf-using-java/)
 Leer hoe u PDF-tekststructuren in Java kunt bewerken met Aspose.PDF voor Java. Ontdek stapsgewijze handleidingen met broncode voor efficiënte PDF-tekstverwerking.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

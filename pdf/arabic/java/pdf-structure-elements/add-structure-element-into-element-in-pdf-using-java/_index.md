@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر هيكلي إلى عنصر في PDF باستخدام Java
-
 
 ## مقدمة لإضافة عنصر هيكلي إلى عنصر في PDF باستخدام Java
 
@@ -125,11 +118,3 @@ Aspose.PDF لجافا هي مكتبة تجارية بنسخة تجريبية م�
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.PDF لـJava؟
 
 يمكنك الوصول إلى وثائق Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

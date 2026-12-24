@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 링크
-
 
 PDF 문서에서 링크는 탐색과 상호작용에 필수적입니다. Aspose.PDF for Java를 사용하면 PDF 문서 링크를 더욱 쉽게 마스터할 수 있습니다. 이 튜토리얼은 Java를 사용하여 PDF에 하이퍼링크, 책갈피, 그리고 상호작용 요소를 만드는 과정을 안내합니다. 숙련된 개발자든 초보자든, 이 튜토리얼을 통해 클릭 가능한 링크로 PDF 문서를 개선하고 매력적인 사용자 경험을 제공할 수 있습니다.
 
@@ -37,11 +30,3 @@ Aspose.PDF for Java 튜토리얼을 통해 Java에서 PDF 문서 링크의 잠�
 Java를 사용하여 PDF 파일에 하이퍼링크를 추가하는 방법을 단계별 설명과 소스 코드와 함께 알아보세요. 인터랙티브 기능을 활용하여 PDF 문서를 더욱 풍성하게 만들어 보세요.
 ### [Java를 사용하여 다른 PDF 문서에 대한 링크 만들기](./create-a-link-to-another-pdf-document-using-java/)
 Aspose.PDF for Java를 사용하여 Java로 PDF 문서 링크를 손쉽게 만드는 방법을 알아보세요. PDF 상호작용을 위한 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

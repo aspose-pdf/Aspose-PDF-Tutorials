@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in DPI eller PPI för bilder i PDF med Java
-
 
 ## Introduktion till att ställa in DPI eller PPI för bilder i PDF med Java
 
@@ -91,11 +84,3 @@ Absolut! Vi har tillhandahållit Java-kodexempel i vår guide för att visa hur 
 ### Vilka är några rekommenderade DPI/PPI-värden för PDF-bilder?
 
 De rekommenderade DPI/PPI-värdena beror på PDF-filens avsedda användning. För webbvisning är 72 DPI ofta tillräckligt. För högkvalitativa utskrifter rekommenderas 300 DPI eller högre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

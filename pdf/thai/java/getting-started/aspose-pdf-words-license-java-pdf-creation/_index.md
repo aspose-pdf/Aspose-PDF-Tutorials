@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ใบอนุญาต Aspose.PDF และ Aspose.Words สำหรับการสร้าง PDF ใน Java
 
 ## การแนะนำ
@@ -181,11 +176,3 @@ doc.save(outputFilePath); // บันทึกไฟล์ PDF
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 คู่มือนี้มีวัตถุประสงค์เพื่อเสริมสร้างทักษะที่จำเป็นในการใช้ Aspose.PDF และ Aspose.Words ได้อย่างมีประสิทธิภาพในโครงการ Java ของคุณ และยังช่วยเพิ่มความสามารถในการประมวลผลเอกสารอีกด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

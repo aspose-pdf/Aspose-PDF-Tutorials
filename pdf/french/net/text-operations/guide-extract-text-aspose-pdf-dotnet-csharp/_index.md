@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'extraction de texte à partir de fichiers PDF : Guide complet avec Aspose.PDF pour .NET en C#
 
 ## Introduction
@@ -155,12 +148,3 @@ Nous vous encourageons à implémenter cette solution dans vos projets. Pour tou
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/pdf/net/) 
 
 Lancez-vous dans la gestion efficace de vos documents PDF avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

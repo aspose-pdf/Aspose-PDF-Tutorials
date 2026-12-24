@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका पंक्ति सामग्री के लिए पाठ संरेखण के साथ एक पीडीएफ बनाएं
 
 .NET के लिए Aspose.PDF प्रोग्रामेटिक रूप से PDF दस्तावेज़ बनाने, संपादित करने और हेरफेर करने के लिए एक शक्तिशाली API प्रदान करता है। यह उदाहरण दर्शाता है कि 10 पंक्तियों और 3 स्तंभों वाली संरचित तालिका वाली PDF फ़ाइल कैसे बनाई जाए। प्रत्येक पंक्ति गतिशील रूप से सामग्री से भरी हुई है, और तालिका को हल्के भूरे रंग की सीमाओं के साथ स्वरूपित किया गया है। चरण-दर-चरण मार्गदर्शिका आपको दस्तावेज़ को आरंभ करने, तालिका को परिभाषित करने, गुण सेट करने और अंत में आउटपुट PDF को सहेजने के बारे में बताती है। .NET के लिए Aspose.PDF C# अनुप्रयोगों में PDF निर्माण को सरल बनाता है, जो इसे स्वचालित रिपोर्ट निर्माण, चालान निर्माण और संरचित डेटा प्रस्तुति के लिए आदर्श बनाता है।  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश:  
 अपने प्रोजेक्ट में .NET के लिए Aspose.PDF का उपयोग करने के लिए, इन चरणों का पालन करें:  
 
@@ -45,11 +34,3 @@
 ## अधिक जानकारी के लिए
 - दस्तावेज़ीकरण: [.NET दस्तावेज़ीकरण के लिए Aspose.PDF](https://docs.aspose.com/pdf/net/)  
 - एपीआई संदर्भ: [.NET API संदर्भ के लिए Aspose.PDF](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

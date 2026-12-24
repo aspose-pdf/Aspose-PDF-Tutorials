@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-tekst zoeken en hyperlinken onder de knie krijgen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -180,11 +173,3 @@ Je beheerst de basisprincipes van het zoeken naar tekst en het toevoegen van hyp
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Zet vandaag nog de volgende stap in uw PDF-beheer door deze krachtige functies te implementeren met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,11 +75,6 @@ url: /pl/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportowanie danych formularza PDF do FDF przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -240,12 +235,3 @@ O: Tak – Aspose.PDF zapisuje zarówno zaznaczone, jak i niezaznaczone stany, z
 - [Modyfikacja pól formularza PDF w Javie przy użyciu Aspose.PDF&#58; Kompletny przewodnik](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Jak ustawić własne czcionki w polach formularza PDF przy użyciu Aspose.PDF dla Javy](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Samouczek Aspose PDF Java: Dostęp i zarządzanie osadzonymi plikami w PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

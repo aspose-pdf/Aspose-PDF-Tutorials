@@ -46,10 +46,6 @@ title: PDF-Seite duplizieren mit Aspose.Pdf – Vollständiger Leitfaden
 url: /de/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑Seite duplizieren mit Aspose.Pdf – Komplett‑Anleitung
 
 Haben Sie schon einmal **eine PDF‑Seite** in einem Dokument duplizieren müssen, waren sich aber nicht sicher, welcher API‑Aufruf das erledigt? Sie sind nicht allein – Entwickler fragen ständig, wie man Seiten kopiert, verschiebt oder hinzufügt, ohne die vorhandene Seitennummerierung zu zerstören. In diesem Tutorial gehen wir Schritt für Schritt durch ein praktisches Beispiel, das zeigt, wie man eine Seite dupliziert, eine Seite in ein PDF einfügt, eine leere Seite zu einem PDF hinzufügt, PDF‑Seiten neu anordnet und schließlich **das modifizierte PDF** wieder auf die Festplatte **speichert**.
@@ -242,14 +238,8 @@ Passen Sie den Code gern an, stellen Sie Fragen in den Kommentaren oder teilen S
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Insert an Empty Page in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

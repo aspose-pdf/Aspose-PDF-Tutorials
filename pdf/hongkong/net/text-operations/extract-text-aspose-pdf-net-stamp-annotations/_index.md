@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 從 Stamp 註解中擷取文字：面向 C# 開發人員的綜合指南
 
 ## 介紹
@@ -153,11 +146,3 @@ public static string GetDataDir_AsposePdf_StampsWatermarks()
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

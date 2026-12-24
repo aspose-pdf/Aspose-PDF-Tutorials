@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการทำซ้ำบุ๊กมาร์ก PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการวนซ้ำผ่านบุ๊กมาร์กในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET บทช่วยสอนนี้จะช่วยให้คุณโหลดและแยกไฟล์ PDF ได้อย่างมีประสิทธิภาพ แยกข้อมูลบุ๊กมาร์ก และสำรวจการใช้งานจริงของความสามารถเหล่านี้
@@ -180,12 +173,3 @@ A: ทำซ้ำผ่านบุ๊กมาร์กย่อยโดย�
 - **ฟอรั่มสนับสนุน**- [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มนำเทคนิคเหล่านี้ไปใช้ตั้งแต่วันนี้ และปลดล็อกศักยภาพในการจัดการบุ๊กมาร์ก PDF ในแอปพลิเคชัน .NET ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

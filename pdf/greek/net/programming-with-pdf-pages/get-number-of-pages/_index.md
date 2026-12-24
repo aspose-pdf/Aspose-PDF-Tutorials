@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη αριθμού σελίδων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ System.Console.WriteLine("Page Count : {0}", pageCount);
 
 ### Μπορώ να υποβάλω αίτηση για προσωρινή άδεια οδήγησης;
 Απολύτως! Μπορείτε να ζητήσετε μια προσωρινή άδεια χρήσης για να δοκιμάσετε όλες τις δυνατότητες του Aspose.PDF, μεταβαίνοντας στο [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

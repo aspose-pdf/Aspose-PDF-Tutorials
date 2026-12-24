@@ -27,10 +27,6 @@ title: 如何使用 Aspose.Pdf 对 PDF 进行脱敏 – 完整逐步指南
 url: /zh/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 对 PDF 进行编辑——完整分步指南
 
 有没有想过 **如何编辑 PDF** 文件而不费力？无论是从合同中清除个人身份证号，还是在共享前擦除机密表格，删除 PDF 中敏感数据的需求对许多开发者来说是日常现实。  
@@ -229,8 +225,3 @@ namespace PdfRedactionDemo
 - [如何使用 Aspose.PDF for .NET 删除 PDF 注释：完整指南](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [如何使用 Aspose.PDF for Java 删除 PDF 中的特定元数据：全面指南](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [如何使用 Aspose.PDF .NET 删除 PDF 中的所有附件：全面指南](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

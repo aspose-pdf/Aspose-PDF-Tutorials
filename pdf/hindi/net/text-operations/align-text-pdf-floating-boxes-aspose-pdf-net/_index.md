@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF फ़्लोटिंग बॉक्स में टेक्स्ट संरेखण में महारत हासिल करें
 
 ## परिचय
@@ -199,12 +192,3 @@ Aspose.PDF क्या प्रदान करता है, इसका औ
 - **सहायता:** सहायता के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.PDF का उपयोग करके फ़्लोटिंग बॉक्स के भीतर टेक्स्ट संरेखण को लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

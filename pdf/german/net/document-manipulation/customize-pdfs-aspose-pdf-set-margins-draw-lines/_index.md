@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So passen Sie PDFs mit Aspose.PDF für .NET an: Seitenränder festlegen und Linien zeichnen
 
 ## Einführung
@@ -175,11 +168,3 @@ Das Erstellen von PDFs mit benutzerdefinierten Seitenrändern und Zeichenlinien 
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise, um die PDF-Erstellung und -Anpassung mit Aspose.PDF für .NET zu meistern, und nutzen Sie die robusten Funktionen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Portföyünden Dosyaları Çıkarma
 ## giriiş
 PDF portföylerine gömülü dosyaları çıkarmakta zorluk mu çekiyorsunuz? Faturalar, resimler veya PDF'lerinizin içine gizlenmiş belgeler olsun, bunları yönetmek doğru araçlar olmadan zahmetli olabilir. Bu kapsamlı kılavuz, C# dilinde PDF'lerle çalışmayı basitleştiren güçlü bir kütüphane olan Aspose.PDF for .NET'i kullanarak bu dosyaları nasıl verimli bir şekilde çıkaracağınızı gösterecektir. Aspose.PDF'nin yeteneklerinden yararlanarak iş akışınızı kolaylaştıracak ve değerli zamandan tasarruf edeceksiniz.
@@ -149,12 +142,3 @@ A: Ortam kurulumunuzu kontrol edin, tüm bağımlılıkların doğru şekilde y�
 - **Destek Forumu:** [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla, Aspose.PDF for .NET'i kullanmak ve belge işleme görevlerinizi kolaylaştırmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

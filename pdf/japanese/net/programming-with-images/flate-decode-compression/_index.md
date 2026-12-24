@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flateデコード圧縮
 
 ## 導入
@@ -116,11 +110,3 @@ Asposeサポートフォーラムでサポートを受けることができま�
 
 ### Aspose ではどのような種類のドキュメントを扱うことができますか?  
 Aspose.PDF は、テキスト、画像、複雑なレイアウトなど、さまざまな種類の PDF ドキュメントを処理できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

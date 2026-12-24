@@ -22,10 +22,6 @@ title: C# में बेट्स नंबरिंग के साथ PDF �
 url: /hi/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Bates नंबरिंग के साथ PDF दस्तावेज़ बनाएं
 
 क्या आपको कभी **PDF दस्तावेज़ बनाना** C# में ज़रूरी पड़ा है और आप सोच रहे थे कि बिना सिरदर्द के Bates नंबर कैसे जोड़ें? आप अकेले नहीं हैं—कानूनी फर्में, अदालतें, और यहाँ तक कि कुछ कॉर्पोरेट कंप्लायंस टीमें भी रोज़ इस समस्या का सामना करती हैं। अच्छी खबर? कुछ ही पंक्तियों के Aspose.Pdf कोड से आप एक नया PDF बना सकते हैं, एक खाली पृष्ठ जोड़ सकते हैं, और एक सुगम प्रवाह में सही Bates नंबर स्टैम्प कर सकते हैं।
@@ -175,8 +171,3 @@ class Program
 - `pdfDocument.Encrypt(...)` के साथ सुरक्षा (पासवर्ड प्रोटेक्शन) जोड़ना।
 
 बिना झिझक प्रयोग करें, चीज़ें तोड़ें, और कमेंट्स में प्रश्न पूछें। हैप्पी कोडिंग, और आपके PDFs हमेशा सही ढंग से स्टैम्पेड रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

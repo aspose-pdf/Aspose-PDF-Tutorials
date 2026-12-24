@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man exporterar PDF-bokmärken till XML med Aspose.PDF .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -175,11 +168,3 @@ Nästa steg inkluderar att experimentera med olika metoder som finns tillgängli
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden borde du nu vara rustad att effektivt exportera PDF-bokmärken till XML med hjälp av Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

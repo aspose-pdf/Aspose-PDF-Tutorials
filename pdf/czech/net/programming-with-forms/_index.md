@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s formuláři
 
 Výukové programy „Programování s formuláři“ pro Aspose.PDF pro .NET jsou nezbytnými zdroji pro vývojáře, kteří chtějí vytvářet a manipulovat s interaktivními formuláři PDF. Tyto výukové programy poskytují podrobný úvod do funkcí vytváření, úprav a vyplňování formulářů PDF pomocí knihovny Aspose.PDF pro .NET. Naučíte se, jak vytvářet pole formulářů, přidávat tlačítka, provádět validace a výpočty a extrahovat data z vyplněných formulářů. S těmito výukovými programy budete schopni vyvíjet výkonné aplikace pro manipulaci s formuláři PDF ve vašem projektu .NET.
@@ -52,10 +46,3 @@ Tyto tutoriály také obsahují podrobné příklady kódu, jasná vysvětlení 
 | [Textové pole](./text-box/) | Zjistěte, jak snadno přidat textová pole do PDF souborů pomocí Aspose.PDF pro .NET s tímto podrobným návodem. Vylepšete interakci s uživatelem. |
 | [Přidat textové pole do PDF formuláře – Kompletní průvodce C#](./add-text-box-to-pdf-form-complete-c-guide/) | Naučte se, jak pomocí Aspose.PDF pro .NET přidat textové pole do PDF formuláře v kompletním C# průvodci. |
 | [Import FDF do PDF pomocí C# – Kompletní průvodce krok za krokem](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Naučte se, jak importovat soubory FDF do PDF pomocí C# s podrobným krok za krokem návodem. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

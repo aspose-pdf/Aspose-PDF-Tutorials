@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Otomatis ke Jendela
 
 ## Perkenalan
@@ -166,11 +160,3 @@ Anda dapat menyesuaikan gaya tabel dan sel lebih lanjut dengan menggunakan prope
 
 ### Apakah mungkin untuk mengekspor tabel ini ke format selain PDF?  
 Tentu saja! Aspose.PDF mendukung ekspor ke berbagai format seperti HTML, DOCX, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

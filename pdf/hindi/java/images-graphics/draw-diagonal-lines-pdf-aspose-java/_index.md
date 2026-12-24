@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.PDF के साथ एक पीडीएफ पृष्ठ पर विकर्ण रेखाएँ कैसे खींचें
 
 ## परिचय
@@ -176,11 +171,3 @@ doc.save(outputDir + "Line_Across_Page.pdf");
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज सेंटर](https://releases.aspose.com/pdf/java/).
 - **खरीद और परीक्षण**: मिलने जाना [Aspose खरीद](https://purchase.aspose.com/buy) लाइसेंस और परीक्षण के लिए।
 - **सहायता**चर्चा में शामिल हों या सहायता लें [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

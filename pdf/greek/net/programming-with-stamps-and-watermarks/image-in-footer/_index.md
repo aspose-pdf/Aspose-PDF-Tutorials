@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα στο υποσέλιδο
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ Console.WriteLine("\nImage in footer added successfully.\nFile saved at " + data
 
 ### Μπορώ να αυτοματοποιήσω αυτήν τη διαδικασία για πολλά PDF;
 Ναι! Μπορείτε να κάνετε επανάληψη σε πολλά αρχεία και να εφαρμόσετε την ίδια διαδικασία σε καθένα από αυτά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

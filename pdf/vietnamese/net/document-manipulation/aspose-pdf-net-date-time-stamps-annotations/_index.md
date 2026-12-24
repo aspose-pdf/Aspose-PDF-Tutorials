@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm Dấu Ngày & Giờ vào PDF Sử dụng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ Việc thêm dấu ngày tháng và chú thích vào tệp PDF rất hữu ích 
 Tích hợp Aspose.PDF cho .NET cho phép bạn thêm tính năng đóng dấu ngày tháng và chú thích vào tài liệu PDF, tăng cường chức năng. Các công cụ này cải thiện tính toàn vẹn của dữ liệu và hợp lý hóa việc quản lý tài liệu.
 
 Thử nghiệm với nhiều cấu hình khác nhau và khám phá các tính năng bổ sung do Aspose.PDF cung cấp để đáp ứng nhu cầu cụ thể của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

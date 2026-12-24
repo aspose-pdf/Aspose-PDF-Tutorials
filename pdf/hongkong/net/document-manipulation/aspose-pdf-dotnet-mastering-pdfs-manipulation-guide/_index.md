@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 操作：載入、搜尋、註解指南
 ## 介紹
 難以有效管理 PDF？無論您需要載入檔案、搜尋特定文字或應用程式刪除線等註釋，Aspose.PDF for .NET 都能提供強大的解決方案。本指南涵蓋三個基本功能：載入 PDF 文件、在其中搜尋文字以及應用刪除線註釋。這些功能可實現高效率的文件處理。
@@ -160,11 +153,3 @@ document.Save(outputDir);
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始在您的應用程式中發揮 Aspose.PDF .NET 的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στοιχείου δομής σημείωσης
 
 ## Εισαγωγή
@@ -162,11 +156,3 @@ Console.WriteLine(String.Format("PDF/UA compliance: {0}", isPdfUaCompliance));
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10) όπου μπορείτε να κάνετε ερωτήσεις και να μοιραστείτε τις εμπειρίες σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 將 PDF 轉換為 HTML：保留 TTF 和 WOFF 格式的字體
 
 ## 介紹
@@ -189,11 +182,3 @@ For further exploration, consider diving into Aspose's extensive documentation o
    - Yes, through various `HtmlSaveOptions`.
 5. **What are some common issues when converting PDFs and how can I address them?**
    - Common issues include missing fonts or layout discrepancies. Adjusting save options and ensuring proper licensing can help mitigate these problems.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

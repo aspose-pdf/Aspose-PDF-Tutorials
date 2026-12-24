@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 페이지 크기 가져오기
 
 ## 소개
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 이제 페이지 크기가 새로운 방향에 따라 업데이트됩니다. 마치 휴대폰에서 사진을 회전하는 것과 같습니다. 갑자기 너비가 높이로 바뀌고, 반대로 너비가 높이로 바뀌는 것이죠.
 
-
 ## 결론
 
 축하합니다! Aspose.PDF for .NET을 사용하여 PDF 페이지의 크기를 가져오고 수정하는 방법을 성공적으로 익혔습니다. 이제 PDF를 로드하고, 페이지 크기를 확인하고, 필요한 경우 페이지를 회전할 수 있을 것입니다.
@@ -127,11 +120,3 @@ PDF에 페이지가 없는 경우 다음을 사용하여 빈 페이지를 추가
 
 ### .NET용 Aspose.PDF에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 방문할 수 있습니다 [여기 문서](https://reference.aspose.com/pdf/net/) 더 자세한 정보와 고급 사용 사례는 여기에서 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

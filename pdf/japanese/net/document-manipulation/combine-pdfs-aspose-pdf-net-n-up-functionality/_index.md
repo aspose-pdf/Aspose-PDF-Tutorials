@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF を組み合わせる技術をマスターする
 
 ## 導入
@@ -175,12 +168,3 @@ Aspose.PDF for .NETのN-Up機能を使って、複数のPDFドキュメントを
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このチュートリアルが、Aspose.PDF for .NET を使った PDF 結合のテクニックを習得する一助になれば幸いです。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

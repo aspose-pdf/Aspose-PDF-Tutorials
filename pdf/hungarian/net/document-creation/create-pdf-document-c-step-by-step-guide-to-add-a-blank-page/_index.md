@@ -26,10 +26,6 @@ title: PDF dokumentum létrehozása C#‑ban – Lépésről lépésre útmutat�
 url: /hu/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása C# – Teljes útmutató
 
 Valaha szükséged volt **create PDF document C#**-ra jelentéskészítési funkcióhoz, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok projektben az első akadály egy tiszta, üres oldalas PDF előállítása, majd egyszerű grafikák, például egy téglalap rajzolása.
@@ -174,8 +170,3 @@ Mindezek a témák természetes módon épülnek a **add rectangle to pdf** alap
 ---
 
 *Boldog kódolást!* Ha bármilyen akadályba ütközöl, nyugodtan írj egy megjegyzést alább. És ne feledd – miután elsajátítottad az alapokat, a komplex PDF-ek generálása gyerekjáték lesz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

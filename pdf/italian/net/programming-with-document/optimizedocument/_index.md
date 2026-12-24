@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottimizza il documento PDF
 
 ## Introduzione
@@ -117,11 +111,3 @@ Non in modo significativo! Aspose.PDF utilizza tecniche di compressione intellig
 
 ### Posso ripristinare l'ottimizzazione?
 No, una volta ottimizzato e salvato un PDF, le modifiche sono permanenti. È consigliabile conservare sempre un backup del file originale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

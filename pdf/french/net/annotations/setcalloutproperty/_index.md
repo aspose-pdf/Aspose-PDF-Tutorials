@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la propriété de légende dans le fichier PDF
 
 ## Introduction
@@ -160,11 +154,3 @@ Oui, Aspose.PDF prend en charge différents types d’annotations, notamment les
 ### Le contenu de texte enrichi est-il limité au HTML ?
 
 Le `RichText` La propriété prend en charge un sous-ensemble de HTML, vous permettant d'inclure du texte stylisé et une mise en forme de base.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF Belgelerinin PDF/A-1b Uyumluluğu Nasıl Doğrulanır
 
 ## giriiş
@@ -156,11 +151,3 @@ Aspose.PDF'in özelliklerini daha fazla keşfetmek için bir sonraki adımda bel
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for Java ile PDF doğrulamada ustalaşma yolculuğunuza başlayın ve dijital belgelerinizin güvenilirliğini bugün artırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

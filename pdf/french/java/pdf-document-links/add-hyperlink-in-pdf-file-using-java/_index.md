@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un lien hypertexte dans un fichier PDF à l'aide de Java
-
 
 ## Introduction à l'ajout d'hyperliens dans un fichier PDF à l'aide de Java
 
@@ -107,11 +100,3 @@ Oui, il existe d'autres bibliothèques comme iText et PDFBox qui peuvent égalem
 ### Comment puis-je personnaliser l’apparence des hyperliens dans un PDF ?
 
 Vous pouvez définir diverses propriétés des hyperliens, telles que la couleur, le style de bordure et la mise en surbrillance, pour personnaliser leur apparence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

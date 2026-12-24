@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบสิ่งที่แนบมาจากไฟล์ PDF
-
 
 ## บทนำสู่การลบสิ่งที่แนบมาจากไฟล์ PDF
 
@@ -94,11 +87,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันจะได้รับความช่วยเหลือเพิ่มเติมเกี่ยวกับ Aspose.PDF สำหรับ Java ได้อย่างไร
 
 คุณสามารถเยี่ยมชมเอกสาร Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference.aspose.com/pdf/java/) สำหรับข้อมูลโดยละเอียดและตัวอย่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,10 +82,6 @@ url: /ja/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for Java を使用した埋め込みリソース付き PDF から HTML への変換方法
 
 ## はじめに
@@ -253,11 +249,3 @@ A: フォーム変換は限定的です。フォームデータを別途抽出�
 - [Aspose.PDF for Java を使用したマルチページ HTML への PDF 変換](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [フォント置換警告を取得する PDF → HTML 変換（Aspose.PDF for Java）](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Aspose.PDF を使用した Java の PDF → HTML 変換：特定フォントを除外](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

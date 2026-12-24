@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort dokumentöppningsåtgärden från PDF-fil med Java
-
 
 ## Introduktion till att ta bort dokumentöppningsåtgärden från PDF-fil med Java
 
@@ -115,11 +108,3 @@ Nej, det finns andra bibliotek och verktyg tillgängliga för att arbeta med PDF
 ### Var kan jag hitta mer information om Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation och exempel för Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

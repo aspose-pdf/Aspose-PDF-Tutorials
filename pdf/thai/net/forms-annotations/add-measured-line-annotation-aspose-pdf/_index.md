@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มคำอธิบายบรรทัดที่วัดได้ลงใน PDF ด้วย Aspose.PDF .NET
 
 ## การแนะนำ
@@ -195,11 +188,3 @@ using Aspose.Pdf;
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ต่อการค้นหาวิธีเพิ่มคำอธิบายเส้นวัดลงใน PDF ของคุณ ทดลองใช้ฟีเจอร์ต่างๆ ของ Aspose.PDF .NET เพื่อปลดล็อกศักยภาพเพิ่มเติมสำหรับเอกสารของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

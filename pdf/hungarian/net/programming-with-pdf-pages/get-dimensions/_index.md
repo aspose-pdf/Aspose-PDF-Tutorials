@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméretek lekérése
 
 ## Bevezetés
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Mostantól az oldal méretei az új tájolás alapján frissülnek. Olyan ez, mintha egy fényképet forgatnál a telefonodon – hirtelen a szélességből lesz a magasság, és fordítva.
 
-
 ## Következtetés
 
 Gratulálunk! Sikeresen megtanultad, hogyan kérheted le és módosíthatod egy PDF oldal méretét az Aspose.PDF for .NET segítségével. Mostanra már képesnek kell lenned betölteni egy PDF-et, ellenőrizni az oldal méreteit, és szükség esetén el is forgatni az oldalt.
@@ -127,11 +120,3 @@ Az oldal méretei csak a vászon méretét változtatják meg, a tartalmat nem. 
 
 ### Hol találok további információt az Aspose.PDF for .NET fájlról?
 Meglátogathatod a [dokumentáció itt](https://reference.aspose.com/pdf/net/) részletesebb információkért és speciális használati esetekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ウィンドウに自動フィット
 
 ## 導入
@@ -166,11 +160,3 @@ doc.Save(dataDir);
 
 ### この表を PDF 以外の形式でエクスポートすることは可能ですか?  
 もちろんです！Aspose.PDF は、HTML、DOCX など、さまざまな形式へのエクスポートをサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form Alanını Sekme Sırasında Al
 
 ## giriiş
@@ -148,11 +142,3 @@ Sekme sırasını açıkça ayarlamazsanız, alanlar PDF'ye nasıl eklendiklerin
 
 ### Yeni form alanlarını programlı olarak eklemek mümkün müdür?  
 Evet, Aspose.PDF yeni form alanlarını programlı olarak oluşturmanıza ve eklemenize olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

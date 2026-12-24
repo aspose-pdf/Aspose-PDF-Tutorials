@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Podziel strony PDF z określonej strony za pomocą strumieni .NET z Aspose.PDF
 
 ## Wstęp
@@ -155,12 +148,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak dzielić pliki PDF od określon
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego, aby przetestować wszystkie funkcje: [Pobierz bezpłatną wersję próbną](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**Potrzebujesz pomocy? Odwiedź forum pomocy Aspose na [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

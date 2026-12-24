@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby přístupných PDF souborů s Aspose.PDF .NET: Vytváření tagovaných PDF souborů se stylizovanými tabulkami
 
 ## Zavedení
@@ -156,11 +149,3 @@ Nyní jste zvládli vytváření přístupných tagovaných PDF dokumentů pomoc
 
 ## Doporučení klíčových slov:
 [„PDF s tagy pro přístupnost“, „Aspose.PDF .NET“, „Stylizované tabulky v PDF“, „Soulad s PDF/UA“, „Vytváření strukturovaných PDF“]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

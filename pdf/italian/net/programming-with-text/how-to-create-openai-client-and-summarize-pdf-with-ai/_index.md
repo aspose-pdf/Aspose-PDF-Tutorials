@@ -34,10 +34,6 @@ title: Come creare un client OpenAI e riassumere PDF con l'IA
 url: /it/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un client OpenAI e riassumere un PDF con IA
 
 Se hai bisogno di **creare un client OpenAI** in un progetto .NET, questa guida ti mostra esattamente come farlo e poi utilizzare il client per **riassumere un PDF con IA**. Otterrai un documento di sintesi conciso e una versione in testo semplice che potrai incorporare ovunque.
@@ -234,8 +230,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 
 - [Come inizializzare il client API OpenAI in C# con Aspose.Pdf.AI e riassumere PDF con IA](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Come convertire PDF in riassunto con Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

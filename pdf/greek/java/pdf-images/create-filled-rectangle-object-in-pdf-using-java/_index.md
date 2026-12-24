@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αντικειμένου γεμισμένου ορθογωνίου σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στη δημιουργία αντικειμένου γεμισμένου ορθογωνίου σε PDF χρησιμοποιώντας Java
 
@@ -113,11 +106,3 @@ pdfDocument.save("FilledRectangle.pdf");
 ### Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.PDF για Java;
 
 Μπορείτε να βρείτε περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση σχετικά με τον τρόπο χρήσης του Aspose.PDF για Java στον ιστότοπο της Aspose στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

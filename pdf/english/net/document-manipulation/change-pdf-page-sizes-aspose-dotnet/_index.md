@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Change PDF Page Sizes Using Aspose.PDF for .NET
 
 ## Introduction
@@ -183,12 +176,3 @@ Ready to start implementing this solution in your projects? Dive into the [Aspos
 
 **5. How do I handle licensing issues when using Aspose.PDF?**
 - Follow the steps to acquire a temporary or full license from [Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,11 +67,6 @@ url: /es/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos incrustados pdf de una cartera PDF usando Aspose.PDF Java
 
 ## Introducción
@@ -298,17 +293,8 @@ A5: ¡Absolutamente! Asegúrate de cumplir con los términos de licencia al usar
 **Probado con:** Aspose.PDF 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo crear archivos adjuntos PDF incrustados con Aspose.PDF para Java - Guía del desarrollador](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Cómo eliminar archivos adjuntos PDF de manera eficiente usando Aspose.PDF para Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Tutorial de Aspose PDF Java: Acceder y gestionar archivos incrustados en PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κύριος Χειρισμός PDF με το Aspose.PDF .NET: Οδηγός Φόρτωσης, Αναζήτησης, Σχολιασμού
 ## Εισαγωγή
 Δυσκολεύεστε να διαχειριστείτε αποτελεσματικά τα PDF; Είτε χρειάζεται να φορτώσετε αρχεία, να αναζητήσετε συγκεκριμένο κείμενο είτε να εφαρμόσετε σχολιασμούς όπως διακριτές γραμμές, το Aspose.PDF για .NET παρέχει ισχυρές λύσεις. Αυτός ο οδηγός καλύπτει τρεις βασικές λειτουργίες: τη φόρτωση ενός εγγράφου PDF, την αναζήτηση κειμένου μέσα σε αυτό και την εφαρμογή σχολιασμούς διακριτών γραμμών. Αυτές οι δυνατότητες επιτρέπουν την αποτελεσματική επεξεργασία εγγράφων.
@@ -160,11 +153,3 @@ document.Save(outputDir);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να αξιοποιείτε πλήρως τις δυνατότητες του Aspose.PDF .NET στις εφαρμογές σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

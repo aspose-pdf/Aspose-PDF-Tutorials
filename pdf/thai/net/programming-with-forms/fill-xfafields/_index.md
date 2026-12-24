@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กรอก XFAField
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ Console.WriteLine("\nXFA fields filled successfully.\nFile saved at " + dataDir)
 
 ### ฉันสามารถปรับแต่งค่าฟิลด์แบบไดนามิกได้หรือไม่
 ใช่ คุณสามารถตั้งค่าค่าฟิลด์ตามโปรแกรมโดยอิงจากอินพุตของผู้ใช้ บันทึกฐานข้อมูล หรือแหล่งไดนามิกอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

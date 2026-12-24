@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst en afbeeldingen toevoegen aan PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 In het digitale tijdperk is het creëren van dynamische en visueel aantrekkelijke PDF-documenten cruciaal in diverse sectoren. Of het nu gaat om juridische documentatie of marketingbrochures, ontwikkelaars moeten vaak tekstfragmenten en inline afbeeldingen programmatisch toevoegen met C#. Met Aspose.PDF voor .NET kunt u dit nauwkeurig en eenvoudig bereiken.
@@ -185,11 +178,3 @@ Klaar om je vaardigheden in PDF-manipulatie naar een hoger niveau te tillen? Pro
 - **Ondersteuningsforum**: [Hulp krijgen](https://forum.aspose.com/c/pdf/10)
 
 Met deze hulpmiddelen en uw nieuwe kennis bent u goed toegerust om uw PDF-verwerkingsmogelijkheden in .NET-applicaties te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

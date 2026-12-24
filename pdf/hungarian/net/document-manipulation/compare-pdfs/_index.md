@@ -72,23 +72,11 @@ og_description: Hozzon létre egy kiemelt diff PDF-et, hogy lássa a két dokume
 og_image_alt: Útmutató, amely bemutatja, hogyan lehet két PDF-et összehasonlítani és egy diff PDF-et előállítani, amely kiemeli a változásokat az Aspose.PDF for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek összehasonlítása és kiemelt diff dokumentum generálása az Aspose.PDF for .NET használatával
 Ez a bemutató azt mutatja be, hogyan kell használni az Aspose.Pdf.Comparison-t két PDF-fájl összehasonlításához, és egy diff PDF-et előállítani, amely egyértelműen kiemeli a különbségeket. Megtanulja, hogyan kell betölteni az eredeti és a módosított dokumentumokat, futtatni az összehasonlítást, és menteni a keletkezett diff fájlt. A lépésről‑lépésre kód pontosan bemutatja a vizuális összehasonlítási jelentés generálásának folyamatát.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -126,12 +114,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: Kézzel kell-e eldobni a `Document` objektumokat?**  
 A: A `using` utasítások automatikusan meghívják a `Dispose`-t a `sourceDoc` és a `targetDoc` objektumokon a blokk végén, így nincs szükség további eldobási kódra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

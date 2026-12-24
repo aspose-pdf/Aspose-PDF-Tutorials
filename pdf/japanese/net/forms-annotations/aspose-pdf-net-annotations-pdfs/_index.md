@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に注釈を追加する: 総合ガイド
 ## 導入
 PDFドキュメントに情報量が豊富で視覚的に魅力的な注釈を加えることで、その明瞭性と実用性が大幅に向上します。重要なポイントを強調する場合でも、追加のコンテキストを提供する場合でも、吹き出し注釈は効果的なソリューションです。このチュートリアルでは、Aspose.PDF for .NETを使用して、吹き出し付きのFreeTextAnnotationsを作成し、XFDF注釈をインポートする方法を説明します。
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## FAQセクション
 **Q: Aspose.PDF for .NET を使用する主な目的は何ですか?**
 A: 開発者はプログラムで PDF ファイルを作成、操作、注釈付けできるようになります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

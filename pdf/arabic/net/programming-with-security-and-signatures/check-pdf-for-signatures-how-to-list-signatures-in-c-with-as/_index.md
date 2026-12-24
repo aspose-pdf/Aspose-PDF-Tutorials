@@ -23,10 +23,6 @@ title: تحقق من وجود توقيعات في PDF – كيفية سرد ال
 url: /ar/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فحص PDF للتوقيعات – دليل C# الكامل
 
 هل احتجت يومًا إلى **فحص PDF للتوقيعات** لكن لم تكن متأكدًا من أي استدعاء API سيظهرها فعليًا؟ لست وحدك. يواجه العديد من المطورين عقبة عندما يصل عقد أو تقرير يحتوي على توقيع رقمي غير معروف ويحتاجون إلى التحقق من وجوده برمجيًا.  
@@ -272,8 +268,3 @@ class Program
 - دمج هذه المنطق مع عرض PDF لتسليط الضوء على الحقول الموقعة في واجهة المستخدم.
 
 جرّبه، عدّل الكود وفقًا لسيناريوك الخاص، ودع التوقيعات تتحدث عن نفسها. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el ancho de la tabla en un archivo PDF
 
 ## Introducción
@@ -140,11 +134,3 @@ Puede adquirir una licencia a través de [página de compra](https://purchase.as
 
 ### ¿Cuáles son los requisitos del sistema para Aspose.PDF?  
 Necesita un entorno de desarrollo compatible con .NET. Puede encontrar los requisitos específicos en [Página de documentación de Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide Java Aspose.PDF : Maîtriser le texte pivoté dans les PDF pour une conception de documents améliorée
 
 **Améliorez la conception de vos documents en créant et en stylisant des fragments de texte pivotés dans vos PDF avec Aspose.PDF pour Java. Ce guide complet vous guidera tout au long du processus, de la configuration à la mise en œuvre.**
@@ -160,11 +155,3 @@ A5 : Assurez-vous que les chemins d’accès aux fichiers sont corrects et que 
 - **Essai gratuit :** [Essais gratuits d'Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Licence temporaire :** [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση άδειας χρήσης από αντικείμενο ροής
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### Πώς μπορώ να ελέγξω εάν η άδεια χρήσης εφαρμόστηκε με επιτυχία;  
 Συνήθως μπορείτε να διαπιστώσετε εάν η άδεια χρήσης εφαρμόστηκε με επιτυχία αναζητώντας την απουσία υδατογραφημάτων στα έγγραφα εξόδου σας. Επιπλέον, το `SetLicense` Η μέθοδος δεν δημιουργεί εξαίρεση εάν είναι επιτυχής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

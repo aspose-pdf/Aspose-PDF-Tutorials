@@ -87,23 +87,11 @@ og_description: Gyorsan formázza a PDF táblázat celláit egyedi színekkel, s
 og_image_alt: Útmutató, amely bemutatja, hogyan lehet stílusozni a táblázat cellák háttérszínét, szegélyét és kitöltését (padding) PDF-ben az Aspose.Pdf for .NET segítségével
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testreszabja a táblázat celláinak háttérszínét, szegélyeit és kitöltését (padding) PDF-ekben az Aspose.Pdf for .NET segítségével
 Ezen a bemutatón láthatja, hogyan lehet PDF dokumentumot generálni, egy kétoszlopos táblázatot hozzáadni, és pontosan szabályozni minden cella megjelenését. Háttérszínek beállításával, szegélyek meghatározásával és a kitöltés (padding) módosításával a táblázat adatai kiemelkedhetnek és kifinomultak lehetnek. A példa az Aspose.Pdf Document és Table osztályokat használja minden stílusbeállítás bemutatására.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -141,12 +129,3 @@ A: Igen, hozzon létre egy `BorderInfo`-t egy adott `BorderSide`-del (pl. `new B
 
 **Q: Hogyan adhatok hozzá egy harmadik sort a táblázathoz a bemutatott kód után?**  
 A: Hozzon létre egy új `Row`-t a `Row newRow = dataTable.Rows.Add();` kóddal, majd adjon cellákat a `newRow.Cells`-hez, akárcsak a korábbi soroknál.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

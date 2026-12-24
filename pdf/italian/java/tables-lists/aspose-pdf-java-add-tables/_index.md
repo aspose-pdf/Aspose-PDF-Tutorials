@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.PDF Java: aggiungere e modificare tabelle nei documenti PDF
 
 ## Introduzione
@@ -195,11 +190,3 @@ A: Utilizza le API per esportare i dati direttamente in PDF da database o fogli 
 
 **D: Esiste un modo per automatizzare la generazione di tabelle nei processi batch?**
 R: Sì, è possibile creare script e automatizzare queste attività utilizzando le librerie Java Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

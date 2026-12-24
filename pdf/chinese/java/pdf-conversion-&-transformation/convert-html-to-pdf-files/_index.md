@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 HTML 转换为 PDF 文件
-
 
 ## HTML 转换为 PDF 文件的简介
 
@@ -108,11 +101,3 @@ Aspose.PDF for Java 允许您处理 HTML 内容中的图像和超链接，确保
 ### HTML 到 PDF 的转换有什么限制吗？
 
 虽然 Aspose.PDF for Java 功能多样，但包含动态内容的复杂网页可能需要额外的配置才能实现最佳转换。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

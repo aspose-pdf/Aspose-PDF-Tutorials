@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как импортировать аннотации XFDF в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -178,11 +171,3 @@ public class ImportAnnotationsFromXFDF
 - **Бесплатная пробная версия**: Протестируйте функции с помощью бесплатной пробной версии, доступной по адресу [Страница загрузки](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**Получите временную лицензию на расширенное тестирование в [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Если у вас есть вопросы или проблемы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

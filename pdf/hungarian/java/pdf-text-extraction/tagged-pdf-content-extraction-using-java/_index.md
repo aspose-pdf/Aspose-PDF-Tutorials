@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címkézett PDF tartalom kinyerése Java használatával
-
 
 A címkézett PDF-ek úgy vannak strukturálva, hogy hozzáférhetővé váljanak a fogyatékkal élők számára, és segítik az automatikus tartalomkinyerést is. Ebben a lépésről lépésre bemutatjuk, hogyan lehet tartalmat kinyerni a címkézett PDF-ekből Java és az Aspose.PDF for Java könyvtár használatával. Forráskód-példákat is megadunk, hogy a folyamat világos és könnyen érthető legyen.
 
@@ -93,7 +86,6 @@ Fordítsd le a Java projektedet, és futtasd. A PDF-ből kinyert címkézett tar
 
 A címkézett PDF-ekből a Java és az Aspose.PDF for Java használatával történő tartalom kinyerése elengedhetetlen számos alkalmazáshoz, beleértve az akadálymentesítési megfelelőséget és az adatelemzést. A lépésről lépésre szóló útmutató követésével és a mellékelt forráskód felhasználásával könnyedén beépítheti a címkézett PDF-tartalom kinyerését Java-alkalmazásaiba.
 
-
 ## GYIK
 
 ### Mi az a címkézett PDF?
@@ -110,11 +102,3 @@ A címkézett PDF-ekből a Java és az Aspose.PDF for Java használatával tört
 
 ### Hol találok további információt az Aspose.PDF for Java-ról?
    Lásd az API dokumentációját a következő címen: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) részletes információkért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

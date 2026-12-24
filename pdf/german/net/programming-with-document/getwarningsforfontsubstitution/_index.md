@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warnungen zur Schriftartenersetzung erhalten
 
 ## Einführung
@@ -122,11 +116,3 @@ Eine ausführliche Dokumentation finden Sie auf Aspose.PDF für .NET [Hier](http
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Sie erhalten Unterstützung durch den Besuch der [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

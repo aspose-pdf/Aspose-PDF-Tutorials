@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort formulärfält i PDF-dokument
 
 ## Introduktion
@@ -103,11 +97,3 @@ Du kan lista alla formulärfält i dokumentet med hjälp av `pdfDocument.Form` e
 
 ### Var kan jag få support för Aspose.PDF?
 Du kan få stöd från Aspose communityforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

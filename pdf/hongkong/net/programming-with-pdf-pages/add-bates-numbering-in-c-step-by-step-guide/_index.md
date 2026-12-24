@@ -20,10 +20,6 @@ title: 在 C# 中添加 Bates 編號 – 逐步指南
 url: /zh-hant/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中加入 Bates 編號 – 步驟指南
 
 有沒有想過要 **add bates numbering** 到 Word 文件卻不想抓狂？你並不是唯一有此困擾的人。在許多法律或合規專案中，每一頁都需要一個唯一的識別碼，手動操作簡直是噩夢。
@@ -181,8 +177,3 @@ A: 完全可以。加入編號後，呼叫 `document.Save("output.pdf")`，編�
 想挑戰更高階的應用嗎？試著結合批次處理，遍歷資料夾內的多個檔案，或在頁首/頁腳加入 **add custom page numbers**，打造更專業的版面。無論哪種情況，你都已具備法律科技或合規自動化的堅實基礎。
 
 有任何問題或想分享的使用案例嗎？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Δημιουργία στοιχείου Span στο Word με C# – Πλ
 url: /el/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στοιχείου Span σε Word με C# – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **δημιουργήσετε στοιχείο span** μέσα σε ένα έγγραφο Word αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν εξερευνούν για πρώτη φορά τον προγραμματισμό Word. Σε αυτόν τον οδηγό θα δούμε **πώς να προσθέσουμε span**, πώς να το τοποθετήσουμε ακριβώς, και ακόμη πώς να προσθέσουμε μια προσαρμοσμένη ετικέτα, όλα με καθαρό κώδικα C#.
@@ -213,8 +209,3 @@ class Program
 - [Add Structure Element into Element in PDF using Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [How to Add Text Stamps to PDFs Using Aspose.PDF for Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

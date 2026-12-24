@@ -61,23 +61,11 @@ og_description: Aspose.Pdf for .NET を使用して、カスタムカラー、�
 og_image_alt: Aspose.Pdf for .NET を使用して、PDF のテーブルセルの背景色、枠線、パディングをスタイル設定する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET で PDF のテーブルセルの背景、枠線、パディングをカスタマイズする
 このチュートリアルでは、PDF ドキュメントの生成、2 列テーブルの追加、各セルの外観を正確に制御する方法を示します。背景色を設定し、枠線を定義し、パディングを調整することで、テーブルデータを際立たせ、洗練された見た目にできます。例では Aspose.Pdf の Document と Table クラスを使用して、各スタイリングオプションをデモしています。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -115,12 +103,3 @@ A: はい、特定の `BorderSide`（例: `new BorderInfo(BorderSide.Left, 3, As
 
 **Q: 示されたコードの後でテーブルに 3 行目を追加するにはどうすればよいですか？**  
 A: `Row newRow = dataTable.Rows.Add();` で新しい `Row` をインスタンス化し、`newRow.Cells` にセルを追加して、以前の行と同様に設定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

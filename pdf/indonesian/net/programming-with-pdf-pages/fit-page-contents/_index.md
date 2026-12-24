@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Isi Halaman Dalam File PDF
 
 ## Perkenalan
@@ -135,11 +129,3 @@ Anda dapat membuat, mengedit, mengonversi, dan mengamankan dokumen PDF, di antar
 
 ### Bagaimana cara meminta dukungan untuk Aspose.PDF?
 Anda dapat mengakses forum dukungan [Di Sini](https://forum.aspose.com/c/pdf/10) untuk bantuan atas pertanyaan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

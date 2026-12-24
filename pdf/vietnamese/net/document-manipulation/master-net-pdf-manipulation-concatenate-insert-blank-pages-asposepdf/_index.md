@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nối và chèn các trang trống vào PDF bằng .NET và Aspose.PDF
 
 ## Giới thiệu
@@ -177,11 +170,3 @@ Chúng tôi khuyến khích bạn triển khai giải pháp này vào các dự 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này sẽ trang bị cho bạn kiến thức để triển khai hiệu quả việc nối PDF và chèn trang trống bằng Aspose.PDF cho .NET. Khám phá thêm nhiều tính năng, tùy chỉnh quy trình làm việc của bạn và nâng cao khả năng xử lý tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

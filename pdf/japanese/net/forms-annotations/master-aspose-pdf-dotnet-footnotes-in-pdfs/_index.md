@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF に脚注を追加およびカスタマイズするための Aspose.PDF .NET の習得
 
 ダイナミックで情報量の多いPDF文書を作成するには、脚注で提供できる追加のコンテキストや参照情報が必要になることがよくあります。出典の引用、説明の提供、補足データの追加など、脚注は詳細な文書作成に不可欠な要素です。このチュートリアルでは、脚注の使い方を解説します。 **Aspose.PDF .NET 版** PDF に脚注を簡単に追加、カスタマイズできます。
@@ -232,11 +225,3 @@ Aspose.PDF 機能を統合すると、ドキュメント処理タスクが強化
 ### 追加リソース
 - [Aspose.PDF ドキュメント](https://docs.aspose.com/pdf/net/)
 - [Aspose コミュニティフォーラム](https://forum.aspose.com/c/pdf/9) サポートとディスカッションのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

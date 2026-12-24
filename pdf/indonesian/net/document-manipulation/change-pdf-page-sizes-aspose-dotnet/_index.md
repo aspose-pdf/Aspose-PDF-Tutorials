@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengubah Ukuran Halaman PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -178,12 +171,3 @@ Siap untuk mulai menerapkan solusi ini di proyek Anda? Pelajari lebih lanjut [Do
 
 **5. Bagaimana cara menangani masalah lisensi saat menggunakan Aspose.PDF?**
 - Ikuti langkah-langkah untuk mendapatkan lisensi sementara atau penuh dari [Asumsikan](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

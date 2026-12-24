@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебное пособие по Java Aspose.PDF: эффективное открытие, загрузка PDF-файлов и доступ к метаданным XMP
 ## Введение
 У вас возникли проблемы с эффективным управлением файлами PDF? Будь то извлечение информации или изменение метаданных, обработка файлов PDF может быть обременительной задачей без правильных инструментов. Знакомьтесь с Aspose.PDF для Java — надежной библиотекой, которая упрощает задачи по обработке PDF с помощью своих мощных функций. В этом руководстве мы рассмотрим, как открывать и загружать документы PDF, а также получать доступ к метаданным XMP с помощью Aspose.PDF в Java.
@@ -136,11 +131,3 @@ String customProperty = pdfDocument.getMetadata().get_Item("xmp:CustomProperty")
 - [Бесплатная пробная загрузка](https://releases.aspose.com/pdf/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

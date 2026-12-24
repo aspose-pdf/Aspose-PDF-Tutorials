@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort PDF-anteckningar med Aspose.PDF för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -130,11 +125,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt tar bort alla
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Utforska gärna dessa resurser för vidare lärande och hjälp. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

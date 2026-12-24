@@ -24,10 +24,6 @@ title: Muat Dokumen PDF C# – Panduan Lengkap Membaca dan Mendaftar Tanda Tanga
 url: /id/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load PDF Document C# – Cara Membaca dan Daftar Semua Tanda Tangan Digital
 
 Pernah perlu **load PDF document C#** hanya untuk melihat siapa yang menandatanganinya? Mungkin Anda sedang mengaudit kontrak atau membangun alur kerja yang memblokir file yang belum ditandatangani. Apapun kasusnya, titik sakitnya sama: Anda memiliki PDF, ingin **read PDF signatures**, dan tidak ingin menulis parser setengah jadi.
@@ -259,8 +255,3 @@ Cobalah, ubah format output, atau sambungkan kode ke pipeline pemrosesan dokumen
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Image alt text: load pdf document c# console output displaying list of signature names*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

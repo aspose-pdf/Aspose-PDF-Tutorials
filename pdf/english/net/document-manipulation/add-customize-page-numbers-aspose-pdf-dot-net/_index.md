@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add and Customize Page Numbers in PDF Documents Using Aspose.PDF for .NET
 
 ## Introduction
@@ -200,11 +193,3 @@ Ready to get started? Implement this solution today!
 - **Support:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 By incorporating these techniques into your workflow, you can ensure that your PDF documents are both professional and easy to navigate. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

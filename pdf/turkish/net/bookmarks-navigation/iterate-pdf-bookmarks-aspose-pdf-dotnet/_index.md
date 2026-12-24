@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Yer İşaretleri Nasıl Yinelenir
 
 .NET için Aspose.PDF kullanarak bir PDF belgesindeki yer imleri arasında yineleme yapma konusunda bu kapsamlı kılavuza hoş geldiniz. Bu eğitim, PDF dosyalarını etkili bir şekilde yüklemenize ve ayrıştırmanıza, yer imi verilerini çıkarmanıza ve bu yeteneklerin pratik uygulamalarını keşfetmenize yardımcı olacaktır.
@@ -180,12 +173,3 @@ A: Bu eğitimde gösterilen yönteme benzer bir yöntem kullanarak alt yer imler
 - **Destek Forumu**: [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu teknikleri bugün uygulamaya başlayın ve .NET uygulamalarınızda PDF yer imlerini yönetmenin tüm potansiyelini ortaya çıkarın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

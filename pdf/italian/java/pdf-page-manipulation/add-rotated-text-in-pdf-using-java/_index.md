@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere testo ruotato in PDF utilizzando Java
-
 
 ## Introduzione
 
@@ -122,11 +115,3 @@ Migliora i tuoi documenti PDF incorporando facilmente testo ruotato, grazie alle
 
 ### 5. Esistono altre librerie per lavorare con i PDF in Java?
    Sì, sono disponibili diverse librerie, come iText e PDFBox, per la manipolazione di PDF in Java. Ogni libreria ha le sue caratteristiche e capacità uniche, quindi scegli quella più adatta alle esigenze del tuo progetto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

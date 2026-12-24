@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إزالة جداول متعددة من ملفات PDF بكفاءة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -177,11 +170,3 @@ document = new Document("input.pdf");
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية المتاحة على [إصدارات Aspose](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:احصل عليه من [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

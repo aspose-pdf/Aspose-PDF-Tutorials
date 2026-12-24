@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-manipuláció elsajátítása .NET-ben az Aspose.PDF segítségével
 
 ## Bevezetés
@@ -226,12 +219,3 @@ Az Aspose.PDF az alapvető manipuláción túl számos lehetőséget kínál. Fe
 - Biztonsági intézkedések, például titkosítás és digitális aláírások bevezetése
 
 Az Aspose.PDF for .NET elsajátításával jelentősen javíthatja dokumentumfeldolgozási munkafolyamatait.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

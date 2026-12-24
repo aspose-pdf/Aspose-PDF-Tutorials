@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa thứ tự tab biểu mẫu PDF với Aspose.PDF .NET
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Sẵn sàng đưa kỹ năng quản lý PDF của bạn lên một tầm cao m�
 
 4. **Aspose.PDF có miễn phí sử dụng không?**
    Trong khi có phiên bản dùng thử miễn phí, chức năng đầy đủ yêu cầu phải mua giấy phép hoặc xin giấy phép tạm thời từ [Trang web của Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

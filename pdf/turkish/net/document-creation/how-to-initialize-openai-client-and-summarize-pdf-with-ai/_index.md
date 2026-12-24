@@ -33,10 +33,6 @@ title: OpenAI istemcisini nasıl başlatır ve AI ile PDF özetleme
 url: /tr/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI istemcisini başlatma ve AI ile PDF özetleme
 
 Bir .NET projesinde **OpenAI istemcisini başlatmanız** ve **AI ile PDF özetlemeniz** gerektiğinde, bu kılavuz size eksiksiz, çalıştırılabilir bir çözüm sunar. İstemciyi nasıl kuracağınızı, bir özet yardımcı programı (summary copilot) oluşturacağınızı, PDF’den özlü bir özet çıkaracağınızı ve son olarak **özeti PDF’ye dönüştürmeyi**—tüm bunları net kod ve açıklamalarla öğreneceksiniz.
@@ -202,17 +198,10 @@ Sonraki adımlarınız şunlar olabilir:
 
 Sıcaklık değerleri, özel istemler veya çok‑dilli özetler ile deneyler yaparak çıktıyı kendi alanınıza göre özelleştirin. Kodlamanın tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak eksiksiz çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

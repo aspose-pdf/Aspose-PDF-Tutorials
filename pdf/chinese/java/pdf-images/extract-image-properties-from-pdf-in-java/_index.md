@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 从 PDF 中提取图像属性
-
 
 Aspose.PDF for Java 是一个功能强大的库，可让您在 Java 应用程序中处理 PDF 文档。在本分步指南中，我们将探索如何使用 Aspose.PDF for Java 从 PDF 文档中提取图像属性。我们将提供源代码示例，以便您轻松理解该过程。
 
@@ -111,12 +104,3 @@ pdfDocument.save("updated.pdf");
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多文档和示例？
 
 您可以在 Aspose.PDF for Java API 文档网站上访问全面的文档和示例： [https://reference.aspose.com/pdf/java/](https://reference。aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام الإشارات المرجعية
 
 دروس Aspose.PDF لـ .NET حول البرمجة باستخدام الإشارات المرجعية، تشرح لك خطوات التعامل مع الإشارات المرجعية وإدارتها في مستندات PDF. تعلّم كيفية إنشاء الإشارات المرجعية وتحريرها وحذفها لتسهيل التنقل وتنظيم ملفات PDF.
@@ -32,11 +26,3 @@
 | [وراثة التكبير في ملف PDF](./inherit-zoom/) تعرّف على كيفية وراثة تكبير ملفات PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل المفصّل. حسّن تجربة عرض ملفات PDF لديك.  
 | [تحديث الإشارات المرجعية في ملف PDF](./update-bookmarks/) تعرّف على كيفية تحديث الإشارات المرجعية في ملفات PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل. مثالي للمطورين الذين يرغبون في تعديل إشارات PDF المرجعية بفعالية.  
 | [تحديث الإشارات المرجعية للأطفال في ملف PDF](./update-child-bookmarks/) تعرّف على كيفية تحديث الإشارات المرجعية الفرعية في ملفات PDF باستخدام Aspose.PDF لـ .NET من خلال هذا الدليل المفصل. حسّن تصفح ملفات PDF.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

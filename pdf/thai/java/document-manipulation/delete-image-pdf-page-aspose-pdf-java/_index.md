@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบภาพเฉพาะจากหน้า PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ A5: ใช้ `decrypt` วิธีการด้วยรหัสผ่า�
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เมื่อคุณมีความรู้เหล่านี้แล้ว ลองนำไปใช้ในโครงการของคุณได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

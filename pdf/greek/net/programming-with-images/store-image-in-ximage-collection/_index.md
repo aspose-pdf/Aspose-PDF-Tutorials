@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση εικόνας στη συλλογή XImage
 
 ## Εισαγωγή
@@ -169,11 +163,3 @@ document.Save(dataDir + "FlateDecodeCompression.pdf");
 
 ### Υπάρχει τρόπος να εφαρμόσω συμπίεση στις εικόνες που προστίθενται στο PDF;
 Ναι, κατά την προσθήκη εικόνων στο PDF, μπορείτε να καθορίσετε τον τύπο φίλτρου εικόνας για να χρησιμοποιήσετε μεθόδους συμπίεσης όπως το Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

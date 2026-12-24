@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg cseréje a reguláris kifejezésben PDF fájlban
 
 ## Bevezetés
@@ -147,11 +141,3 @@ A reguláris kifejezést módosíthatod úgy, hogy kis- és nagybetűket ne hasz
 
 ### Lecserélhetem a képeket egy PDF fájlban?
 Igen, az Aspose.PDF for .NET támogatja a képek cseréjét és manipulálását a PDF dokumentumokon belül is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Hoe PDF samenvatten met Aspose.Pdf.AI – volledige gids
 url: /nl/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF samenvatten met Aspose.Pdf.AI – volledige gids
 
 Als je **hoe PDF samen te vatten** in een .NET‑applicatie nodig hebt, laat deze tutorial je een kant‑klaar werkende oplossing zien. Je ziet hoe je een PDF naar een samenvatting converteert, PDF‑samenvattingsbestanden genereert en een samenvatting uit een PDF haalt met Aspose.Pdf.AI en de OpenAI‑service.
@@ -271,8 +267,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF‑pagina‑eigenschappen extraheren met Aspose.PDF .NET: Een stapsgewijze gids](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Hoe afbeeldingen uit PDF's extraheren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Hoe hyperlinks uit PDF's extraheren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

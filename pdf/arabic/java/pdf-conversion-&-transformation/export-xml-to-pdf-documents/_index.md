@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير XML إلى مستندات PDF
-
 
 ## تصدير XML إلى مستندات PDF باستخدام Aspose.PDF لـ Java
 
@@ -87,11 +80,3 @@ doc.save("output.pdf");
 ### هل يمكنني تحويل ملفات XML ذات الهياكل المعقدة إلى PDF؟
 
 بالتأكيد! يدعم Aspose.PDF لجافا ملفات XML ذات الهياكل المعقدة. يمكنك ربط عناصر XML بعناصر PDF وإنشاء تخطيطات PDF مخصصة للغاية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

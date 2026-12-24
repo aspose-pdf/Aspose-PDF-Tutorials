@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 콜아웃 속성 설정
 
 ## 소개
@@ -160,11 +154,3 @@ doc.Save(dataDir + "SetCalloutProperty.pdf");
 ### 서식 있는 텍스트 콘텐츠는 HTML로 제한됩니까?
 
 그만큼 `RichText` 이 속성은 HTML 하위 집합을 지원하므로 스타일이 지정된 텍스트와 기본 서식을 포함할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Aspose.Pdf.AI를 사용하여 PDF에서 요약 생성하는 방법
 url: /ko/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI를 사용하여 PDF에서 요약 생성하는 방법
 
 PDF에서 요약을 생성하는 것은 긴 보고서, 계약서 또는 연구 논문의 핵심을 추출해야 할 때 흔히 필요한 작업입니다. 이 가이드는 Aspose.Pdf.AI의 summary copilot을 사용하여 **how to generate summary**(요약 생성 방법)을 보여주며, 모든 PDF를 간결한 일반 텍스트 또는 PDF 문서로 변환합니다. 또한 **how to summarize pdf** 파일, **convert pdf to summary**, **create summary copilot** 객체를 사용하여 작업을 자동화하는 방법을 배울 수 있습니다.
@@ -238,8 +234,3 @@ temperature, chunk size, 출력 형식 등을 자유롭게 조정하여 특정 �
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [C#에서 Aspose.Pdf.AI를 사용하여 PDF를 요약으로 변환하는 방법](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

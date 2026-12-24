@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：套用計量授權並擷取 PDF 頁數
 
 ## 介紹
@@ -179,11 +172,3 @@ Aspose.PDF 的功能不僅限於應用程式授權和計算頁數：
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 本教學課程旨在為希望在 .NET 應用程式中利用 Aspose.PDF 功能的開發人員提供全面的指南。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建指向另一个 PDF 文档的链接
-
 
 ## 使用 Java 创建指向另一个 PDF 文档的链接简介
 
@@ -106,11 +99,3 @@ link.getBorder().setWidth(1);
 ### 我可以进一步自定义链接外观吗？
 
 当然！Aspose.PDF for Java 提供了丰富的选项来自定义链接外观，包括颜色、样式等。请参阅文档，了解高级自定义技巧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

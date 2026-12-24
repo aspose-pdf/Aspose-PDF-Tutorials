@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 插图结构元素
 
 ## 介绍
@@ -141,11 +135,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 
 ### 创建 PDF 后可以修改图形元素吗？
 一旦保存了 PDF，您就无法直接修改它，但您可以重新打开文档，进行更改，然后使用 Aspose.PDF 再次保存它。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

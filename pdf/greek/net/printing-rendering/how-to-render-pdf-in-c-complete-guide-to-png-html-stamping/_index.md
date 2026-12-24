@@ -24,10 +24,6 @@ title: Πώς να αποδώσετε PDF σε C# – Πλήρης οδηγός 
 url: /el/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποδώσετε PDF σε C# – Πλήρης Οδηγός για PNG, HTML & Σφραγίδωση
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποδώσετε PDF** σε μια εφαρμογή .NET χωρίς να χάσετε ούτε ένα γλύφη; Ίσως δοκιμάσατε γρήγορα το `PdfRenderer` και παρατηρήσατε ελλείποντες χαρακτήρες, ή χρειάζεστε ένα καθαρό PNG για μικρογραφία αλλά το αποτέλεσμα φαίνεται σκαμπό. Από την εμπειρία μου, ο σωστός συνδυασμός επιλογών απόδοσης και διαχείρισης γραμματοσειρών κάνει τη διαφορά μεταξύ μιας χαλασμένης προεπισκόπησης και μιας εικόνας pixel‑perfect.
@@ -271,8 +267,3 @@ namespace AsposePdfDemo
 Α: Σίγουρα. Απλώς επαναλάβετε πάνω από `sourcePdf.Pages` και καλέστε `pngDevice.Process(page, $"page{page.Number}.png")`. Θυμηθείτε να απελευθερώσετε κάθε `Document` αν τα ανοίγετε ξεχωριστά.
 
 **Ε: Τι γίνεται αν
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

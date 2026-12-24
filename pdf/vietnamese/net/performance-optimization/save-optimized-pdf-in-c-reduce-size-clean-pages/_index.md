@@ -22,10 +22,6 @@ title: Lưu PDF tối ưu trong C# – Giảm kích thước & Làm sạch các 
 url: /vi/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PDF Được Tối Ưu – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm sao **save optimized PDF** mà không phải tốn hàng giờ chỉnh các thiết lập? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi một PDF được tạo ra lại nở ra tới vài megabyte, hoặc khi các tài nguyên thừa khiến tệp trở nên cồng kềnh. Tin tốt là gì? Chỉ với một vài dòng code, bạn có thể làm sạch một trang PDF, giảm kích thước tệp, và có được một tài liệu gọn nhẹ, sẵn sàng cho môi trường production.
@@ -212,8 +208,3 @@ Bằng cách thực hiện các bước này, bạn sẽ luôn **optimize PDF si
 **Next steps** you might explore include batch‑processing entire folders, integrating the optimizer into an ASP.NET API, or experimenting with password protection after compression. Each of those topics naturally extends the concepts we’ve discussed—so feel free to experiment and share your findings.
 
 Got questions or a tricky PDF that refuses to shrink? Drop a comment below, and let’s troubleshoot together. Happy coding, and enjoy those leaner PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

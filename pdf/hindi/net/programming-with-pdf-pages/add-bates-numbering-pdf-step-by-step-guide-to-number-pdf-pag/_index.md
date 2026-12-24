@@ -23,10 +23,6 @@ title: PDF में बेट्स नंबरिंग जोड़ें �
 url: /hi/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates नंबरिंग PDF जोड़ें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **bates numbering pdf जोड़ें** फ़ाइलों की ज़रूरत पड़ी है लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं—कानूनी टीमें, ऑडिटर, और अभिलेखपाल सभी इसी समस्या से जूझते हैं। अच्छी खबर? कुछ ही C# लाइनों और Aspose.Pdf लाइब्रेरी के साथ आप **pdf पृष्ठों को नंबर दें** स्वचालित रूप से, और कस्टम प्रीफ़िक्स, सफ़िक्स और प्लेसमेंट के साथ **क्रमिक pdf नंबर जोड़ें** की लचीलापन भी प्राप्त कर सकते हैं।
@@ -233,8 +229,3 @@ A: बिल्कुल। वही कोड .NET Core, .NET 5+, और .
 बिना झिझक प्रयोग करें, अपने निष्कर्ष साझा करें, या कमेंट्स में प्रश्न पूछें। हैप्पी कोडिंग, और आपके PDFs हमेशा पूरी तरह से इंडेक्स्ड रहें!
 
 ![बेट्स नंबरों के साथ PDF पृष्ठ का स्क्रीनशॉट, नीचे‑दाएँ कोने में](https://example.com/images/bates-numbered.png "बेट्स नंबरिंग PDF उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

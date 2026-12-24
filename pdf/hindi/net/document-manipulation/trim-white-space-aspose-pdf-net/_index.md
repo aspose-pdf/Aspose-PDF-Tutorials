@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से रिक्त स्थान कैसे काटें: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -197,11 +190,3 @@ Console.WriteLine("White-space trimmed successfully around a page.\nFile saved a
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही समाधान को क्रियान्वित करने का प्रयास करें और .NET के लिए Aspose.PDF के साथ सुव्यवस्थित PDF प्रसंस्करण का अनुभव करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Lấy Chữ ký Nhúng PDF trong C# – Hướng Dẫn Toàn Diện
 url: /vi/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Chữ ký Nhúng PDF trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm sao **get embedded signatures PDF** mà không phải đào sâu vào tài liệu khó hiểu chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ kiểm tra tuân thủ hay chỉ cần kiểm toán các hợp đồng đã ký, việc trích xuất các trường chữ ký ẩn là một vấn đề phổ biến.
@@ -317,8 +313,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

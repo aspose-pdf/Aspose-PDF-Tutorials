@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل EPUB إلى PDF
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.PDF هي مكتبة قوية لإنشاء مستندات PDF ومعالج
 
 ### كيف أحصل على ترخيص مؤقت؟
 يمكنك طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

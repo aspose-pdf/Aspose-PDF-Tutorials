@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-pagina's verwijderen met Aspose.PDF en C# Streams: een complete handleiding
 Met Aspose.PDF voor .NET kunt u PDF-bestanden efficiënt beheren en bewerken. Deze handleiding laat zien hoe u specifieke pagina's verwijdert met behulp van streams in C#. Of u nu bestandsgroottes wilt verkleinen of documenten wilt stroomlijnen, deze tutorial helpt u op weg.
 
@@ -156,11 +149,3 @@ Wilt u de functies van Aspose.PDF verder verkennen of verdere hulp nodig hebben?
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vol vertrouwen aan uw PDF-bewerkingsreis en maak gebruik van de robuuste functies van Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή κειμένου χρησιμοποιώντας τμήμα κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -175,11 +169,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated1_out.pdf");
 
 ### Μπορώ να τροποποιήσω τμήματα κειμένου αφού τα προσθέσω;
 Ναι, μόλις προστεθεί ένα τμήμα κειμένου, μπορείτε να ενημερώσετε τις ιδιότητές του ή να το αφαιρέσετε από τη σελίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

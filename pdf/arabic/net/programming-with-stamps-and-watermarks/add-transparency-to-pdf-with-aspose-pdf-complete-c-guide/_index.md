@@ -71,10 +71,6 @@ title: إضافة الشفافية إلى ملفات PDF باستخدام Aspose
 url: /ar/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة شفافية إلى PDF باستخدام Aspose.PDF – دليل C# كامل
 
 هل تساءلت يومًا كيف **تضيف شفافية إلى ملفات PDF** دون الحاجة إلى محرر رسومات ثقيل؟ لست وحدك. يحتاج العديد من المطورين إلى تعديل ملفات PDF بسرعة—مثل العلامات المائية، الرسومات المتراكبة، أو التظليل الخفيف—وأبسط طريقة هي تعديل موارد PDF الأساسية مباشرة.
@@ -257,8 +253,3 @@ using (var pdfDocument = new Document(inputPath))
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add a Line Object in PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

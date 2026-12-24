@@ -44,10 +44,6 @@ title: Sloučit vrstvy PDF v C# – Jak kombinovat vrstvy PDF
 url: /cs/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení vrstev PDF v C# – Jak kombinovat vrstvy PDF
 
 Už jste někdy potřebovali **merge pdf layers**, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když se snaží upravit vícevrstvý PDF pro tisk nebo archivaci. Dobrá zpráva? S několika řádky C# a Aspose.PDF můžete vrstvy během několika sekund sloučit do nové kombinované vrstvy a dokonce **access first pdf page** pro ověření výsledku.
@@ -214,8 +210,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

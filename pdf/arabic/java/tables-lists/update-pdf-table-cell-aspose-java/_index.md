@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحديث خلية جدول في ملفات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -172,11 +167,3 @@ A5: يوفر Aspose.PDF ميزات قوية وسهولة في الاستخدام
 - **نسخة تجريبية مجانية**: [البدء](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

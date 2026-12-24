@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerden Metin Çıkarma: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -187,11 +180,3 @@ C5: Aspose.PDF Unicode'u destekler ve çeşitli dil kodlamalarına sahip belgele
 - **Destek**: Yardım için toplulukla iletişime geçin [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 Bu kılavuzun, Aspose.PDF kullanarak .NET projelerinizde PDF metin çıkarma işlemini etkili bir şekilde yönetmenize yardımcı olmasını umuyoruz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

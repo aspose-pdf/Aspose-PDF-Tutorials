@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aplanar anotaciones PDF con Aspose.PDF para .NET: una guía completa
 ## Introducción
 Lidiar con archivos PDF desordenados y llenos de anotaciones es un desafío común para muchos profesionales. Este completo tutorial le mostrará cómo usar Aspose.PDF para .NET para simplificar todas las anotaciones en un documento PDF, garantizando que sus archivos estén limpios, profesionales y listos para su distribución final.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

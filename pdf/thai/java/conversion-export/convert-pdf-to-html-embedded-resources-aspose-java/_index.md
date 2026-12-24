@@ -84,10 +84,6 @@ url: /th/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง PDF เป็น HTML พร้อมทรัพยากรที่ฝังไว้โดยใช้ Aspose.PDF สำหรับ Java
 
 ## บทนำ
@@ -255,11 +251,3 @@ doc.save(outputDir, options);
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF สำหรับ Java](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [การแปลง PDF เป็น HTML: จับคำเตือนการแทนที่ฟอนต์โดยใช้ Aspose.PDF สำหรับ Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [วิธีแปลง PDF เป็น HTML ใน Java โดยใช้ Aspose.PDF: ยกเว้นฟอนต์เฉพาะ](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

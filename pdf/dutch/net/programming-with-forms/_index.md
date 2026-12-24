@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met formulieren
 
 De Aspose.PDF voor .NET-tutorials "Programming with Forms" zijn essentiële bronnen voor ontwikkelaars die interactieve PDF-formulieren willen maken en bewerken. Deze tutorials bieden een gedetailleerde introductie tot de functionaliteit van het maken, bewerken en invullen van PDF-formulieren met behulp van de Aspose.PDF-bibliotheek voor .NET. U leert hoe u formuliervelden kunt maken, knoppen kunt toevoegen, validaties en berekeningen kunt uitvoeren en gegevens uit ingevulde formulieren kunt extraheren. Met deze tutorials kunt u krachtige applicaties ontwikkelen voor het bewerken van PDF-formulieren in uw .NET-project.
@@ -57,10 +51,3 @@ Deze tutorials bieden ook gedetailleerde codevoorbeelden, duidelijke uitleg en i
 | [Veld aan collectie toevoegen](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Leer hoe u een veld toevoegt aan een collectie in een PDF met Aspose.PDF voor .NET in deze stapsgewijze tutorial. |  
 
 | [PDF-document maken met meerdere tekstvak-widgets – Stapsgewijze handleiding](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Leer hoe u een PDF-document maakt met meerdere tekstvak-widgets met Aspose.PDF voor .NET in deze stapsgewijze tutorial. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 単語を消す
 
 ## 導入
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### 文書を保存した後に取り消し線を元に戻す方法はありますか?
 
 文書を保存すると、取り消し線は永続的に適用されます。取り消し線のない元のテキストを保持する必要がある場合は、変更を適用する前に元の文書のバックアップを保存することを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

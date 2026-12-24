@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Dimensi Halaman PDF
 
 ## Perkenalan
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Sekarang, dimensi halaman akan diperbarui berdasarkan orientasi baru. Mirip seperti memutar foto di ponsel Anda – tiba-tiba, lebarnya berubah menjadi tinggi, dan sebaliknya.
 
-
 ## Kesimpulan
 
 Selamat! Anda telah berhasil mempelajari cara mengambil dan mengubah dimensi halaman PDF menggunakan Aspose.PDF untuk .NET. Sekarang, Anda seharusnya dapat memuat PDF, memeriksa dimensi halamannya, dan bahkan memutar halaman jika diperlukan.
@@ -127,11 +120,3 @@ Dimensi halaman hanya mengubah ukuran kanvas, bukan konten. Namun, mengubah ukur
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF untuk .NET?
 Anda dapat mengunjungi [dokumentasi disini](https://reference.aspose.com/pdf/net/) untuk informasi lebih rinci dan kasus penggunaan lanjutan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

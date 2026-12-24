@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce textu z každé stránky pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -171,11 +164,3 @@ Jste připraveni jít ještě dál? Implementujte tyto techniky ve svém další
 - **Dočasná licence**Získejte více času na hodnocení prostřednictvím [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/)
 
 Využijte sílu Aspose.PDF pro .NET ve svém dalším projektu a odemkněte si efektivní extrakci textu PDF ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

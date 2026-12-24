@@ -43,10 +43,6 @@ title: Cara Menambahkan Watermark PDF – Menambahkan Teks Overlay PDF dengan As
 url: /id/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Watermark PDF – Menambahkan Teks Overlay PDF dengan Aspose
 
 Pernah bertanya-tanya **cara menambahkan watermark PDF** tanpa harus mencari editor yang berat? Anda tidak sendirian. Dalam banyak proyek—misalnya pembuatan laporan otomatis atau pemrosesan batch faktur—watermark halus atau overlay teks khusus dapat membuat perbedaan antara deliverable yang profesional dan tumpukan halaman yang berantakan.
@@ -284,8 +280,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

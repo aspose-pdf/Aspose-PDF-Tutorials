@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Lampiran ke File PDF Menggunakan Aspose.PDF untuk .NET di C#
 
 Di dunia digital, manajemen dokumen yang efisien sangat penting untuk penggunaan pribadi dan profesional. Pengembang sering menghadapi tantangan saat menambahkan lampiran ke berkas PDF tanpa mengandalkan perangkat lunak pihak ketiga seperti Adobe Acrobat. Tutorial ini menunjukkan cara menambahkan lampiran ke berkas PDF secara terprogram menggunakan pustaka Aspose.PDF for .NET dalam C#, yang akan menyederhanakan proses manajemen dokumen Anda.
@@ -160,12 +153,3 @@ Langkah selanjutnya termasuk bereksperimen dengan manipulasi dokumen lain dan me
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Panduan ini dapat menjadi titik awal yang komprehensif bagi siapa pun yang ingin meningkatkan kemampuan pengelolaan PDF mereka menggunakan Aspose.PDF dalam .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

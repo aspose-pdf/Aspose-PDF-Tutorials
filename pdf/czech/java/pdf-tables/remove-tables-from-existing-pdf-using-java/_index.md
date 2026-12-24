@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání tabulek z existujícího PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -97,11 +90,3 @@ Ano, Aspose.PDF pro Javu je navržen pro práci s PDF dokumenty různých veliko
 ### Kde mohu získat další zdroje a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a zdroje pro Aspose.PDF pro Javu naleznete na adrese [zde](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

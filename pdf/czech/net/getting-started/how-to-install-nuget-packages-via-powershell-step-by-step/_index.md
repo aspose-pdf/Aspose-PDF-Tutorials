@@ -24,10 +24,6 @@ title: Jak nainstalovat NuGet balíčky pomocí PowerShellu – krok za krokem
 url: /cs/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak nainstalovat nuget balíčky pomocí PowerShellu – krok za krokem
 
 Už jste se někdy zamysleli **jak nainstalovat nuget** balíčky bez otevírání Visual Studio? Nejste sami. V mnoha CI pipelinech nebo na nových počítačích je nejrychlejší cesta vstoupit do PowerShellu—ideálně *run powershell as admin*—a nechat správce balíčků udělat svou práci.
@@ -152,8 +148,3 @@ Probrali jsme **how to install nuget** balíčky pomocí PowerShellu od začátk
 Další kroky? Zkuste přidat více balíčků do jednoho skriptu, prozkoumejte parametr `-Scope` pro lokální instalaci pro projekt, nebo zkombinujte tyto příkazy s `Invoke-Expression` a vytvořte lehký instalátor pro svůj tým. A pokud narazíte na problém, pamatujte na krok **how to verify package**—zobrazení verze v `Get-Package` je často nejrychlejší způsob, jak odhalit problém.
 
 Šťastné PowerShellování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay thế hình ảnh trong PDF bằng Aspose.PDF .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -145,11 +138,3 @@ Bạn đã sẵn sàng đưa nó lên tầm cao mới chưa? Hãy thử áp dụ
 - **Dùng thử miễn phí:** [Bắt đầu tại đây](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Nhận được ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

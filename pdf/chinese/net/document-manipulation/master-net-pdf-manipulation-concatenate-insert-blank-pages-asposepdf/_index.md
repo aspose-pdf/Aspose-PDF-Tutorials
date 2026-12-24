@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 .NET 和 Aspose.PDF 在 PDF 中连接和插入空白页
 
 ## 介绍
@@ -177,11 +170,3 @@ pdfEditor.Concatenate(inputFile1, inputFile2, blankPagePath, outputPath);
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 本教程将帮助您掌握使用 Aspose.PDF for .NET 高效实现 PDF 连接和空白页插入的知识。探索更多功能，自定义您的工作流程，提升您的文档处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विकल्पों के साथ रेडियो बटन
 
 ## परिचय
@@ -208,11 +202,3 @@ Console.WriteLine("\nRadio button field with three options added successfully.\n
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 सहायता के लिए आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10) विशेषज्ञों और समुदाय के सदस्यों से सहायता के लिए संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

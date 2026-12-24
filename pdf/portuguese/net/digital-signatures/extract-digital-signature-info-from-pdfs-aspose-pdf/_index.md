@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como extrair informações de assinatura digital de PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -238,11 +231,3 @@ Para mais informações e suporte:
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você agora está preparado para extrair e verificar assinaturas digitais em documentos PDF com segurança usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

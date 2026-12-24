@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u duplexafdrukeigenschappen in PDF's instelt met Aspose.PDF voor .NET
 
 ## Invoering
@@ -174,11 +167,3 @@ Voor meer gedetailleerde voorbeelden en geavanceerde functionaliteiten, bezoek d
 - **Steun:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het beheersen van PDF-manipulaties met Aspose.PDF voor .NET en verbeter uw mogelijkheden voor documentverwerking!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Buat PDF Ringkasan dengan Aspose.Pdf.AI – panduan langkah demi langkah
 url: /id/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF Ringkasan dengan Aspose.Pdf.AI – panduan langkah demi langkah
 
 Jika Anda perlu **create summary PDF** dari dokumen yang ada, Aspose.Pdf.AI mempermudahnya. Tutorial ini menunjukkan cara **summarize PDF with AI**, mengambil ringkasan teks biasa, dan menyimpan hasilnya sebagai file PDF baru.
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Cara membuat klien OpenAI dan menghasilkan ringkasan PDF dalam C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Cara mengonversi PDF ke ringkasan dengan Aspose.Pdf.AI dalam C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

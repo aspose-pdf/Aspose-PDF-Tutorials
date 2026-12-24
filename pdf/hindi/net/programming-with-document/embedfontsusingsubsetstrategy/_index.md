@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सबसेट रणनीति के साथ पीडीएफ फाइल में फ़ॉन्ट एम्बेड करें
 
 ## परिचय
@@ -123,11 +117,3 @@ doc.Save(dataDir + "Output_out.pdf");
 
 ### यदि मुझे कोई समस्या आए तो क्या होगा?
 यदि आपको कोई समस्या आती है, तो आप Aspose सहायता फ़ोरम पर सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

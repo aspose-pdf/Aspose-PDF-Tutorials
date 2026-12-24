@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تغيير لغة توقيع PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -186,11 +179,3 @@ A5: يدعم Aspose.PDF مجموعة واسعة من إصدارات .NET. تحق
 - **التوثيق**: [الوثائق الرسمية](https://reference.aspose.com/pdf/net/)
 - **تحميل**: [أحدث الإصدارات](https://releases.aspose.com/pdf/net/)
 - **شراء**: [شراء ترخيص](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

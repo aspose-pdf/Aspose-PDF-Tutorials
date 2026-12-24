@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके मौजूदा पीडीएफ फाइल में छवि बदलें
-
 
 ## जावा का उपयोग करके मौजूदा पीडीएफ फाइल में छवि बदलने का परिचय
 
@@ -114,11 +107,3 @@ Aspose.PDF for Java कई तरह के इमेज फॉर्मेट �
 ### मैं समर्थन या अतिरिक्त सहायता कैसे प्राप्त कर सकता हूं?
 
 अतिरिक्त सहायता और संसाधनों के लिए, आप Java के लिए Aspose.PDF के दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

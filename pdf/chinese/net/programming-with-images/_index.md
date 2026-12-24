@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用图像进行编程
-
 
 Aspose.PDF for .NET 的“图像编程”教程将指导您完成操作和管理 PDF 文档中图像的步骤。学习如何插入、提取、调整大小和编辑图像，以创建视觉效果丰富的 PDF 文档。这些分步教程提供了清晰的代码示例和深入的讲解，帮助您掌握 Aspose.PDF for .NET 的图像相关功能。通过这些实用的教程，您可以提高 PDF 编程技能，并使用美观且信息丰富的图像丰富您的文档。
 
@@ -51,11 +44,3 @@ Aspose.PDF for .NET 的“图像编程”教程将指导您完成操作和管理
 | [将图像存储在 XImage 集合中](./store-image-in-ximage-collection/) 通过本完整的分步指南了解如何使用 Aspose.PDF for .NET 将图像存储在 XImage 集合中。|  
 | [创建空白 PDF 页面 – 添加、裁剪和调整图像的完整指南](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) 学习如何使用 Aspose.PDF for .NET 创建空白 PDF 页面，并添加、裁剪和调整图像，完整分步指南。|  
 | [使用 Aspose.PDF 在 PDF 中裁剪图像 – 完整指南](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) 学习如何使用 Aspose.PDF for .NET 在 PDF 文档中裁剪图像的完整步骤和代码示例。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

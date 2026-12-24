@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg elforgatása szövegbekezdés és szerkesztő használatával PDF fájlban
 
 ## Bevezetés
@@ -161,11 +155,3 @@ Igen, találhatsz támogatást és felteheted a kérdéseidet a következő olda
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF fájlhoz?
 Ideiglenes engedélyt tesztelési célokra a következő címen szerezhet be: [Ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

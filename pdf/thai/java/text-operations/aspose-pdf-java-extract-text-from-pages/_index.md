@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกข้อความจากหน้า PDF แต่ละหน้าโดยใช้ Aspose.PDF Java
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ for (int pageNumber = 1; pageNumber <= pdfDocument.getPages().size(); pageNumber
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose PDF ฟรี](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

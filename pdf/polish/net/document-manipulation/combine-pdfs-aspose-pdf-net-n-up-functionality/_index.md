@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj sztukę łączenia plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ Gotowy, aby to wypróbować? Zanurz się w naszych zasobach i zacznij wdrażać 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten samouczek pomoże Ci opanować sztukę łączenia plików PDF przy użyciu Aspose.PDF dla platformy .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

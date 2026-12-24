@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML zu PDFBildpfad festlegen
 
 ## Einführung
@@ -140,11 +134,3 @@ Erwägen Sie bei großen XML-Dateien, diese in kleinere Abschnitte aufzuteilen o
 
 ### Kann ich Aspose.PDF mit anderen Programmiersprachen verwenden?
 Aspose.PDF ist für mehrere Plattformen verfügbar, einschließlich Java, aber die .NET-Version ist speziell für C# und VB.NET konzipiert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

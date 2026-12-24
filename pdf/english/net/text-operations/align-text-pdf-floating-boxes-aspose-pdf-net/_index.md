@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Text Alignment in PDF Floating Boxes with Aspose.PDF for .NET
 
 ## Introduction
@@ -204,12 +197,3 @@ To further explore what Aspose.PDF offers, consider diving into its [documentati
 - **Support:** For assistance, visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 With this guide, you're well-equipped to implement text alignment within floating boxes using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

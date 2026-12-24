@@ -68,23 +68,11 @@ og_description: Secure your PDF by adding both user and owner passwords with AES
 og_image_alt: Guide showing how to encrypt a PDF with user and owner passwords using AES‑256 in Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encrypt PDF with User and Owner Passwords Using Aspose.PDF
 This tutorial walks you through loading an existing PDF with Aspose.PDF, applying permission restrictions, and securing the document by encrypting it with both a user (client) password and an owner (admin) password using the AES‑256 algorithm, before saving the protected file.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -122,12 +110,3 @@ A: The user password (`clientPwd`) is required to open the PDF and enforces the 
 
 **Q: What happens if I set the same string for both the client and admin passwords?**  
 A: The PDF will still be encrypted, but the distinction between user and owner privileges disappears; anyone who knows the single password gets full access, effectively making the permissions setting moot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

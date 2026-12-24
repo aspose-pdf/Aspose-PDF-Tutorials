@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將字體嵌入 PDF：綜合教學課程
 
 ## 介紹
@@ -177,11 +170,3 @@ doc.Save(outputDir);
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 在 PDF 中實現字體嵌入可以顯著提高文件的可靠性和簡報品質。深入研究上述資源，探索有關這個強大的圖書館的更多資訊！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

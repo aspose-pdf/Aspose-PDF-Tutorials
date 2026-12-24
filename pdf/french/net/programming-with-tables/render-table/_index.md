@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tableau de rendu dans un document PDF
 
 ## Introduction
@@ -181,11 +175,3 @@ Oui, la version d'essai peut présenter certaines limitations, comme l'ajout de 
 
 ### Où puis-je trouver plus d'informations sur les fonctionnalités d'Aspose.PDF ?  
 Vous pouvez explorer la documentation complète disponible [ici](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

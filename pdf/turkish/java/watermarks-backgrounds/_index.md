@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java için PDF Filigranları ve Arkaplanlar Eğitimleri
 
 Java geliştiricileri için Aspose.PDF filigranları ve arka plan eğitimlerimizle belge markalama ve koruma konusunda uzmanlaşın. Bu pratik kılavuzlar, metin ve resim filigranlarının nasıl ekleneceğini, özel arka planların nasıl uygulanacağını, sayfa dekorasyon öğelerinin nasıl uygulanacağını ve şeffaflığın ve konumlandırmanın nasıl kontrol edileceğini gösterir. Her eğitim, okunabilirliği korurken belge durumunu, mülkiyeti veya gizliliği belirtmek için PDF belgelerinizi profesyonel görünümlü filigranlar ve arka planlarla nasıl geliştireceğinizi gösteren çalışan Java kod örnekleri içerir.
@@ -29,11 +24,3 @@ Aspose.PDF for Java kullanarak PDF belgelerinize sayfa damgalarını nasıl kola
 - [Java için Aspose.PDF'yi indirin](https://releases.aspose.com/pdf/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

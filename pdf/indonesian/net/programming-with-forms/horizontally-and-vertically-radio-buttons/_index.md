@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tombol Radio Horizontal dan Vertikal
 
 ## Perkenalan
@@ -141,11 +135,3 @@ Tentu saja! Aspose.PDF mendukung berbagai elemen formulir, termasuk kolom teks, 
 
 ### Di mana saya dapat membeli Aspose.PDF untuk .NET?
 Anda dapat membeli Aspose.PDF untuk .NET dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Tablolarda Yuvarlak Köşeler Nasıl Uygulanır: Kapsamlı Bir Geliştirici Kılavuzu
 
 ## giriiş
@@ -169,11 +162,3 @@ Aspose.PDF'nin sunduklarını keşfetmeye devam etmek için, belgelerini daha de
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bugün Aspose.PDF for .NET ile belge işleme iş akışlarınızı geliştirmek için bu teknikleri uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

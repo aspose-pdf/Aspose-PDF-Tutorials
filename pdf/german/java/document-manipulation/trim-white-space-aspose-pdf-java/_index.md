@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Schneiden Sie Leerraum um PDF-Seiten mit Aspose.PDF für Java ab
 ## Einführung
 Übermäßiger Leerraum in PDF-Dokumenten kann zu einer ineffizienten Platznutzung führen, insbesondere beim Drucken oder der digitalen Anzeige. Mit **Aspose.PDF für Java**, können Sie diese unnötigen Ränder einfach abschneiden, um die Professionalität und Kompaktheit Ihrer Dokumente zu verbessern.
@@ -114,11 +109,3 @@ Das Beschneiden von Leerraum um Seiten in PDF-Dokumenten mit Aspose.PDF für Jav
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu erkunden unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz über [Aspose Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Holen Sie sich Unterstützung von der Aspose-Community auf ihrer [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

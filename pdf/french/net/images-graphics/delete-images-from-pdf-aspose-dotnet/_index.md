@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer des images d'un PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -176,11 +169,3 @@ Oui, Aspose.PDF propose des API basées sur le cloud qui permettent l'intégrati
 - **Soutien**: [Visitez le forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez sur la bonne voie pour maîtriser la suppression d'images dans les PDF avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

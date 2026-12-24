@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 인라인 구조 요소
-
 
 ## Java를 사용한 PDF의 인라인 구조 요소 소개
 
@@ -220,11 +213,3 @@ Java용 Aspose.PDF를 설치하려면 Aspose 웹사이트를 방문하세요. [�
 ### PDF에 하이퍼링크를 어떻게 만들 수 있나요?
 
 PDF에 하이퍼링크를 만들려면 Java용 Aspose.PDF를 사용하여 하이퍼링크를 만듭니다. `LinkAnnotation` 원하는 텍스트나 요소와 연결합니다. 하이퍼링크의 대상 URL이나 동작을 지정합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

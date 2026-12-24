@@ -7,12 +7,6 @@ weight: 270
 url: /net/programming-with-document/removeunusedstreams/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Unused Streams In PDF File
 
 ## Introduction
@@ -27,7 +21,6 @@ Before diving into the step-by-step guide, let's go over the essential prerequis
 2. .NET Framework: Ensure you have the .NET framework installed. Aspose.PDF for .NET works seamlessly with various versions of .NET.
 3. Basic Understanding of C#: You should have a basic understanding of C# and object-oriented programming to follow along with the code snippets and explanations.
 4. Temporary License (Optional): For advanced functionalities without limitations, you can request a [temporary license](https://purchase.aspose.com/temporary-license/).
-
 
 ## Import Packages
 
@@ -116,11 +109,3 @@ Aspose.PDF for .NET offers a free trial with limited functionality. For full acc
 
 ### How do I get a temporary license?
 You can easily request a [temporary license](https://purchase.aspose.com/temporary-license/) for testing the full capabilities of Aspose.PDF for .NET before making a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

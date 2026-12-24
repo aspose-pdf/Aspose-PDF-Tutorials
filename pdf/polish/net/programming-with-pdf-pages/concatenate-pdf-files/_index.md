@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie plików PDF
 
 ## Wstęp
@@ -117,7 +111,6 @@ W każdej aplikacji informacja zwrotna jest ważna. Ta wiadomość potwierdza, �
 
 Gratulacje! Właśnie nauczyłeś się łączyć pliki PDF za pomocą Aspose.PDF dla .NET! Ta potężna biblioteka sprawia, że zadania takie jak scalanie dokumentów są proste i wydajne. Niezależnie od tego, czy usprawniasz swój przepływ pracy, czy przygotowujesz dokumenty do udostępniania, wiedza o tym, jak programowo manipulować plikami PDF, niewątpliwie okaże się przydatna.
 
-
 ## Najczęściej zadawane pytania
 
 ### Czym jest Aspose.PDF dla .NET?  
@@ -134,11 +127,3 @@ Oczywiście! Możesz uzyskać wsparcie od [Forum Aspose](https://forum.aspose.co
 
 ### Czy mogę otrzymać tymczasową licencję na Aspose.PDF?  
 Tak, Aspose oferuje tymczasową licencję, o którą możesz poprosić [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

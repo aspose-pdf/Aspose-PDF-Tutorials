@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الجدول في قسم الرأس والتذييل
 
 ## مقدمة
@@ -257,11 +251,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### هل يمكنني إنشاء جداول في أقسام أخرى من ملف PDF؟
 بالتأكيد! يمكنك إنشاء جداول في التذييلات وأقسام النص أيضًا؛ فقط اتبع الخطوات نفسها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete a Bookmark in PDF using Aspose.PDF .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -195,11 +188,3 @@ A: Consider encrypting your PDFs or setting permissions using Aspose.PDF’s sec
 - **Support:** [Aspose PDF Community Forum](https://forum.aspose.com/c/pdf/10)
 
 With this comprehensive guide, you're well-equipped to manage bookmarks in your PDF documents effectively using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

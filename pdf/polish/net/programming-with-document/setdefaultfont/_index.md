@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw domyślną czcionkę w pliku PDF
 
 ## Wstęp
@@ -135,11 +129,3 @@ Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.PDF?
 Możesz uzyskać pomoc poprzez forum Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

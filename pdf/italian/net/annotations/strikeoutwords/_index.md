@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parole cancellate
 
 ## Introduzione
@@ -178,11 +172,3 @@ Assolutamente! Il `TextFragmentAbsorber` può essere utilizzato per cercare qual
 ### Esiste un modo per annullare la barratura dopo aver salvato il documento?
 
 Una volta salvato il documento, il testo barrato è permanente. Se è necessario conservare il testo originale senza il testo barrato, si consiglia di salvare un backup del documento originale prima di apportare modifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

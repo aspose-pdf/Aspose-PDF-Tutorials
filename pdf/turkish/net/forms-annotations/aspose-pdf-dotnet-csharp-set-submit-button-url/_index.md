@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET'te Ustalaşma: C#'ta PDF Gönder Düğmesi URL'lerini Ayarlama
 
 ## giriiş
@@ -172,11 +165,3 @@ Daha fazla araştırma için Aspose.PDF tarafından sunulan form doldurma veya a
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Belge iş akışlarınızı kolaylaştırmak için Aspose.PDF for .NET'in gücünü bugünden kucaklayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

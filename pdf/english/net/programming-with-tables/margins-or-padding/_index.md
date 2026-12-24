@@ -7,12 +7,6 @@ weight: 140
 url: /net/programming-with-tables/margins-or-padding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Margins Or Padding
 
 ## Introduction
@@ -207,11 +201,3 @@ The Aspose community offers detailed support through their [support forum](https
 
 ### Is there a way to obtain a temporary license?
 Absolutely! For testing purposes, you can apply for a temporary license [here](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

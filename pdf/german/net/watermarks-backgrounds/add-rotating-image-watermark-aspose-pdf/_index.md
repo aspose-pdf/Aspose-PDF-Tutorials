@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie PDFs mit Aspose.PDF für .NET ein rotierendes Bildwasserzeichen hinzu
 
 ## Einführung
@@ -175,12 +168,3 @@ Um Ihr Verständnis zu vertiefen, nutzen Sie diese Ressourcen:
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um rotierende Bildwasserzeichen mit Aspose.PDF für .NET in Ihre PDFs zu implementieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

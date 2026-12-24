@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 向 PDF 添加链接和自由文本注释
 
 ## 介绍
@@ -200,11 +195,3 @@ document.save(outputDir);
 ## 资源
 - **文档：** [Aspose.PDF for Java 参考](https://reference.aspose.com/pdf/java/)
 - **下载：** [最新发布](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

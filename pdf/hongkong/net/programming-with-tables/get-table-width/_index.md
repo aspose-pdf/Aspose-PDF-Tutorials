@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 PDF 檔案中的表格寬度
 
 ## 介紹
@@ -140,11 +134,3 @@ Aspose.PDF for .NET 是一個功能強大的程式庫，旨在使用 .NET 框架
 
 ### Aspose.PDF 的系統需求是什麼？  
 您需要一個與 .NET 相容的開發環境。具體要求請參見 [Aspose 文件頁面](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

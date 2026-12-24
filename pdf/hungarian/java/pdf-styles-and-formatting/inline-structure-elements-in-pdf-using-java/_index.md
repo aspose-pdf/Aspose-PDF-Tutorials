@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott szerkezeti elemek PDF-ben Java használatával
-
 
 ## Bevezetés a PDF-ben található beágyazott szerkezeti elemekbe Java használatával
 
@@ -220,11 +213,3 @@ Az akadálymentes PDF-ek olyan funkciókat kínálnak, mint a képernyőolvasó-
 ### Hogyan hozhatok létre hiperhivatkozásokat egy PDF-ben?
 
 PDF-ben hiperhivatkozások létrehozásához használja az Aspose.PDF for Java programot. `LinkAnnotation` és társítsa a kívánt szöveghez vagy elemhez. Adja meg a hiperhivatkozás cél URL-címét vagy műveletét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień obraz w pliku PDF
 
 ## Wstęp
@@ -146,11 +140,3 @@ Musisz upewnić się, że plik PDF nie jest chroniony hasłem ani szyfrowany. W 
 
 ### Czy mogę używać Aspose.PDF w innych językach?
 Aspose.PDF jest przeznaczony głównie dla platformy .NET, ale istnieją również wersje dla innych języków programowania, np. Java i Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

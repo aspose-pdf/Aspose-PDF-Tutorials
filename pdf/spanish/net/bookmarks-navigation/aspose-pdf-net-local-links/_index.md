@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar enlaces locales en archivos PDF con Aspose.PDF para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -185,12 +178,3 @@ Verifique los permisos de archivos, asegúrese de que las rutas sean correctas y
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explora estos recursos para profundizar tu comprensión y mejorar tus habilidades con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

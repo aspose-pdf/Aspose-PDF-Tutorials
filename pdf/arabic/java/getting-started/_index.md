@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس Aspose.PDF للمبتدئين لمطوري Java
 
 ابدأ رحلتك مع هذه الدروس التعليمية الأساسية لـ Aspose.PDF، والتي ترشدك خلال عملية التثبيت، وتكوين الترخيص، وإنشاء أولى مستندات PDF بلغة Java. توضح أدلة المبتدئين كيفية إعداد بيئة التطوير، وتهيئة مكتبة Aspose.PDF، وإجراء عمليات PDF الأساسية. اتبع هذه الدروس التعليمية لإتقان الأساسيات بسرعة والاستعداد لمهام معالجة PDF أكثر تقدمًا في تطبيقات Java.
@@ -32,11 +27,3 @@
 - [تنزيل Aspose.PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

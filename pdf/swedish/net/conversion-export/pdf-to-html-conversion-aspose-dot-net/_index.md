@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF till HTML-konvertering med resursinbäddning med Aspose.PDF för .NET
 
 ## Introduktion
@@ -184,11 +177,3 @@ A5: Profilera din applikation, hantera minne effektivt och överväg att minska 
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du på god väg att bemästra PDF till HTML-konverteringar med inbäddade resurser med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

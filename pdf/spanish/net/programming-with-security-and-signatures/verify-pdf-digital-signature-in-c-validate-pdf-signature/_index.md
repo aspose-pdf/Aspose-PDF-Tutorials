@@ -34,10 +34,6 @@ title: Verificar la firma digital de PDF en C# – validar la firma del PDF
 url: /es/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar firma digital PDF en C# – validar firma PDF
 
 Si necesita **verificar firma digital PDF** en una aplicación .NET, esta guía le muestra cómo **validar la firma PDF** programáticamente con Aspose.PDF. Verá un ejemplo completo y ejecutable que carga un PDF firmado, inspecciona cada firma y reporta si alguna firma ha sido alterada.
@@ -233,8 +229,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 
 - [verificar firma PDF en C# – Guía completa para validar firma digital PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verificar firma digital](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

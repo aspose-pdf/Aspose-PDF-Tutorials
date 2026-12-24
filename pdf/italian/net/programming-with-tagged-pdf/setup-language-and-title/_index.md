@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta lingua e titolo
 
 ## Introduzione
@@ -164,7 +158,6 @@ E in un attimo, la tua creazione è completata e archiviata! Considera questo co
 
 Creare PDF con tag con Aspose.PDF per .NET non significa solo programmare; significa rendere i documenti accessibili e intuitivi per tutti i lettori. Hai imparato a impostare titoli, lingue e persino ad aggiungere diversi paragrafi multilingue al tuo PDF. Con queste competenze, sei sulla buona strada per produrre contenuti digitali inclusivi. 
 
-
 ## Domande frequenti
 
 ### Che cosa è un PDF taggato?
@@ -181,11 +174,3 @@ Sebbene sia possibile provarlo gratuitamente, è richiesta una licenza per l'uso
 
 ### Dove posso trovare maggiori informazioni su Aspose.PDF?
 Puoi trovare documentazione completa e supporto per Aspose.PDF [Qui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

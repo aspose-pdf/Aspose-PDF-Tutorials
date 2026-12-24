@@ -27,10 +27,6 @@ title: 如何使用 Aspose.Pdf 编辑标记 PDF – 完整指南
 url: /zh/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 编辑带标签的 PDF – 完整指南
 
 是否曾想过 **如何编辑带标签的 PDF** 而不破坏其结构？也许你需要插入隐藏备注、调整可访问性标签，或仅仅为了合规而重新定位一段文字。无论何种需求，你来对地方了。在本教程中，我们将通过一个实用示例，使用 **Aspose.Pdf** 演示 *带标签的 PDF 编辑* 基础，同时保持文档的逻辑流不变。
@@ -214,8 +210,3 @@ class TaggedPdfEditor
 - [如何在 .NET 中使用 Aspose.PDF 创建带图像的带标签 PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [使用 Aspose.PDF for .NET 创建带标签 PDF 的高级指南](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [使用 Aspose.PDF for .NET 创建带标签 PDF：提升可访问性](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

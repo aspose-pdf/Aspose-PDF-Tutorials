@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera text från PDF-kolumner med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -204,12 +197,3 @@ Vad händer härnäst? Utforska fler funktioner i [Aspose-dokumentation](https:/
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Börja utnyttja Aspose.PDFs fulla potential för .NET idag och förändra hur du hanterar PDF-data i dina applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

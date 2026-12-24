@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak konwertować strony internetowe do formatu PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -177,11 +170,3 @@ A5: Aspose.PDF koncentruje się na statycznej zawartości. Elementy interaktywne
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/pdf/10)
 
 Teraz, gdy jesteś wyposażony w tę wiedzę, dlaczego by nie spróbować? Eksperymentuj z konwersją stron internetowych do plików PDF i odkryj niezliczone sposoby, w jakie możesz wykorzystać tę potężną funkcję w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

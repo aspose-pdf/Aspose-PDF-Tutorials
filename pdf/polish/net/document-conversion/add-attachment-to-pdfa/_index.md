@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj załącznik do PDFA
 
 ## Wstęp
@@ -131,11 +125,3 @@ Możesz sprawdzić zgodność pliku PDF ze standardami PDF/A za pomocą różnyc
 
 ### Czy można usunąć załącznik z dokumentu PDF?  
 Tak, możesz usunąć załącznik z dokumentu PDF za pomocą Aspose.PDF, uzyskując dostęp do `EmbeddedFiles` zbieranie i usuwanie konkretnych `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

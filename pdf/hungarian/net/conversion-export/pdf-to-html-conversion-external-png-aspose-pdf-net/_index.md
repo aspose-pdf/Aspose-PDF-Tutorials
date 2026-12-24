@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF dokumentumok konvertálása HTML-be az Aspose.PDF .NET használatával: Képek mentése külső PNG-ként
 
 ## Bevezetés
@@ -170,12 +163,3 @@ A következő lépések közé tartozik a különböző konfigurációkkal való
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével hatékonyan konvertálhatsz PDF fájlokat külső képeket tartalmazó HTML formátumba az Aspose.PDF for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

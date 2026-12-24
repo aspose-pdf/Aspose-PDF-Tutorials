@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomfactor in PDF-bestand verkrijgen
 
 ## Invoering
@@ -119,11 +113,3 @@ U kunt ondersteuning krijgen door de [Aspose-ondersteuningsforum](https://forum.
 
 ### Kan ik Aspose.PDF gebruiken in webapplicaties?
 Absoluut! Aspose.PDF kan gebruikt worden in zowel desktop- als webapplicaties, waardoor het veelzijdig is voor diverse ontwikkelbehoeften.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

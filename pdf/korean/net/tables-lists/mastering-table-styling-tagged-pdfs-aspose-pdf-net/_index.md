@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF의 테이블 스타일링 마스터하기: 종합 가이드
 ## 소개
 시각적으로 매력적이고 접근성이 뛰어난 PDF 문서를 만드는 것은 필수적이며, 특히 표와 같은 복잡한 데이터를 다룰 때는 더욱 그렇습니다. 미적으로 보기 좋고 접근성 기준을 준수하는 스타일이 적용된 표를 만드는 것은 어려울 수 있습니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF에서 스타일이 적용된 표 셀을 만드는 방법을 안내합니다. Aspose.PDF for .NET은 이러한 작업을 간편하고 효율적으로 수행할 수 있도록 설계된 강력한 도구입니다.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## 결론
 이 가이드에서는 Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF의 표 스타일을 지정하는 포괄적인 방법을 제시했습니다. 다음 단계를 따르면 PDF/UA와 같은 업계 표준을 준수하면서 PDF 문서의 미적 감각과 접근성을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

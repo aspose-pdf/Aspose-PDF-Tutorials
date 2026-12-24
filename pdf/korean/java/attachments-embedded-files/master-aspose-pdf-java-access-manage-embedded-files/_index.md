@@ -71,11 +71,6 @@ url: /ko/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF for Java를 사용한 첨부 파일 추출 방법
 
 ## 소개
@@ -267,12 +262,3 @@ A: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)을 방문하거나 
 - [Aspose.PDF for Java를 사용한 PDF 내장 첨부 파일 생성 방법 - 개발자 가이드](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용한 PDF 첨부 파일 효율적 제거 방법](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Aspose.PDF Java로 PDF 포트폴리오에서 포함된 파일 추출](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

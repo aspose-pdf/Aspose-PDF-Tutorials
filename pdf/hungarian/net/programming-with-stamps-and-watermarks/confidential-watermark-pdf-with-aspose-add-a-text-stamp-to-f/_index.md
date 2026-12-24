@@ -24,15 +24,6 @@ title: 'Bizalmas vízjel PDF-hez Aspose-szal: Szöveges pecsét hozzáadása az 
 url: /hu/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bizalmas vízjel PDF – Hogyan adjunk szöveges pecsétet az első oldalra
 
 Valaha szükséged volt egy **confidential watermark PDF**-re, de nem tudtad, hogyan helyezz el egy címkét csak az első oldalra? Nem vagy egyedül – sok fejlesztő küzd azzal a kérdéssel, hogy „Hogyan adhatok hozzá egy bizalmas címkét anélkül, hogy tönkretenném a elrendezést?”
@@ -254,8 +245,3 @@ Most már van egy stabil, termelés‑kész módszered arra, hogy **confidential
 * Integráld a kódot egy ASP.NET Core API‑ba, hogy a felhasználók PDF‑eket tölthessenek fel, és azonnal megkapják a vízjelezett változatot.
 
 Próbáld ki, finomítsd a méreteket, és engedd, hogy a **add text stamp pdf** technika a dokumentum‑biztonsági eszköztárad alapdarabja legyen. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

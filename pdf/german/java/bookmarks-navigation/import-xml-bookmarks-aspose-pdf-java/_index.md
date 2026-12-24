@@ -64,11 +64,6 @@ url: /de/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man Lesezeichen zu PDFs mit Aspose.PDF für Java hinzufügt
 
 ## Einführung
@@ -247,17 +242,8 @@ A: Nach dem Speichern öffnen Sie das PDF in einem beliebigen Viewer und prüfen
 **Getestet mit:** Aspose.PDF for Java v25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man PDF-Lesezeichen erstellt und Navigation mit Aspose.PDF für Java verwaltet](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF-Lesezeichen nach XML exportieren mit Aspose.PDF für Java: Ein umfassender Leitfaden](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [PDF-TOC in Java erstellen – Aspose.PDF Lesezeichen & Navigation](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

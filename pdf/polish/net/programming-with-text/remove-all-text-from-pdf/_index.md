@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń cały tekst z pliku PDF
 
 ## Wstęp
@@ -136,11 +130,3 @@ Tak, obrazami w pliku PDF można manipulować w podobny sposób jak tekstem, sto
 
 ### Jak uzyskać tymczasową licencję na Aspose.PDF?
 Licencję tymczasową możesz uzyskać na stronie internetowej Aspose, klikając poniższy link: [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

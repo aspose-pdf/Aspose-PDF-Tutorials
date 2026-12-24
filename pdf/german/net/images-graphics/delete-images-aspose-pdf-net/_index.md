@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie Bilder aus PDF-Dateien mit Aspose.PDF für .NET
 
 ## Einführung
@@ -163,12 +156,3 @@ Zu den nächsten Schritten gehören die Erkundung erweiterter Funktionen zur Dok
 - **Support-Forum:** [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um Bilder in PDFs mit Aspose.PDF für .NET zu verwalten. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

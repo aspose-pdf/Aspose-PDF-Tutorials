@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enkripsi Dokumen PDF Menggunakan Enkripsi AES-256 dengan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -33,7 +28,6 @@ Sebelum melanjutkan, pastikan Anda memiliki pengaturan berikut:
 
 - **Aspose.PDF untuk Java**: Gunakan versi 25.3 atau yang lebih baru.
   
-
 ### Persyaratan Pengaturan Lingkungan
 
 - Instal Java Development Kit (JDK) di sistem Anda
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

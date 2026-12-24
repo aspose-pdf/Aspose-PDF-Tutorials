@@ -53,10 +53,6 @@ title: Comment créer un document PDF avec une page blanche et un rectangle
 url: /fr/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un document PDF avec une page vierge et un rectangle
 
 Si vous devez **créer un document PDF** de manière programmatique, ce guide présente une solution complète en C#. Vous apprendrez comment ajouter une page vierge, dessiner un rectangle sur cette page, puis enregistrer le fichier PDF. L'exemple utilise la bibliothèque Aspose.PDF, qui fonctionne avec .NET 6+ et .NET Framework 4.5+.
@@ -241,9 +237,3 @@ Ensuite, explorez des sujets connexes comme **ajouter du texte**, **intégrer de
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

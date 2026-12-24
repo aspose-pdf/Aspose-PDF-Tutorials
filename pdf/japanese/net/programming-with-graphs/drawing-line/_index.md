@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 線を引く
 
 ## 導入
@@ -155,11 +149,3 @@ Aspose.PDF for .NET を使って PDF ドキュメントに線を引くのは、�
 
 ### 新しい PDF を作成するのではなく、既存の PDF に行を追加したい場合はどうすればよいでしょうか?
 既存のPDFを読み込むには `Document` その後、同様の方法を使用して既存のページに行を追加します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

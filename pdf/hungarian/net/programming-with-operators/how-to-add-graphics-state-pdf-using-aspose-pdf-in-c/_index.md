@@ -37,10 +37,6 @@ title: Hogyan adjon hozzá grafikai állapotot PDF-hez az Aspose.PDF segítség�
 url: /hu/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá grafikai állapotot PDF-hez az Aspose.PDF használatával C#-ban
 
 Ha **add graphics state pdf**-t kell hozzáadnia az átlátszóság vagy keverési mód vezérléséhez, ez az útmutató pontosan megmutatja, hogyan. Az Aspose.PDF segítségével szerkesztheti egy oldal erőforrás‑szótárát, és néhány kódsorral beilleszthet egy egyéni grafikai állapotot.
@@ -196,7 +192,6 @@ Nyugodtan kísérletezzen különböző átlátszósági értékekkel, keverési
 
 ---
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -204,8 +199,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan adjunk pecsétet PDF-hez az Aspose.Pdf‑vel – Lépésről‑lépésre útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Hogyan adjunk képeket PDF-ekhez az Aspose.PDF for .NET&#58; Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Hogyan távolítsunk el grafikákat PDF-ekből az Aspose.PDF .NET&#58; Teljes útmutató](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

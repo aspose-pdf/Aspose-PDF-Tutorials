@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Objek Garis dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 Membuat dokumen PDF yang menarik secara visual sering kali melibatkan penambahan elemen grafis seperti garis atau bentuk. Panduan langkah demi langkah ini akan membantu Anda membuat dan menambahkan objek garis ke berkas PDF menggunakan Aspose.PDF for .NET, yang memungkinkan Anda menyempurnakan dokumen dengan grafis khusus secara efisien.
 
@@ -143,11 +136,3 @@ A: Kunjungi [dokumentasi resmi](https://reference.aspose.com/pdf/net/) untuk pan
 - **Uji Coba Gratis**: https://releases.aspose.com/pdf/net/
 - **Lisensi Sementara**: https://purchase.aspose.com/lisensi-sementara/
 - **Mendukung**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

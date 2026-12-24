@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce textu z anotací razítek v PDF pomocí Aspose.PDF v Javě
 
 ## Zavedení
@@ -169,11 +164,3 @@ Jste připraveni začít? Ponořte se do toho [Dokumentace Aspose.PDF](https://r
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Přeji vám příjemné programování a objevte svět manipulace s PDF s Aspose.PDF pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

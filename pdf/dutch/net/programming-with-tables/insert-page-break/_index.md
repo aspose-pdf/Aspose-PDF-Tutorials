@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-einde invoegen in PDF-bestand
 
 ## Invoering
@@ -160,11 +154,3 @@ Absoluut! U kunt pagina-einden invoegen door direct nieuwe pagina's toe te voege
 
 ### Is het mogelijk om PDF-indelingen dynamisch te beheren?  
 Ja, Aspose.PDF biedt verschillende hulpmiddelen om de lay-out dynamisch te beheren, waaronder het verwerken van pagina-einden, marges en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการจัดลำดับแท็บฟอร์ม PDF ด้วย Aspose.PDF .NET
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ foreach (Field field in fields)
 
 4. **Aspose.PDF ใช้ได้ฟรีหรือไม่?**
    แม้ว่าจะมีเวอร์ชันทดลองใช้งานฟรี แต่ฟังก์ชันทั้งหมดจะต้องซื้อใบอนุญาตหรือขอใบอนุญาตชั่วคราวจาก [เว็บไซต์ของ Aspose](https://purchase-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat seřazený seznam HTML do PDF pomocí Aspose.PDF pro Javu
 ## Zavedení
 Vytváření dynamických a vizuálně přitažlivých dokumentů PDF je v dnešní digitální krajině nezbytné. Tento tutoriál vás provede procesem přidání seřazeného seznamu HTML do nového dokumentu PDF pomocí Aspose.PDF pro Javu a vylepší tak váš pracovní postup při tvorbě dokumentace.
@@ -111,11 +106,3 @@ Zkuste toto řešení implementovat ve svém dalším projektu! Prozkoumejte rů
 - **Nákup**: [Koupit licenci Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose zdarma](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

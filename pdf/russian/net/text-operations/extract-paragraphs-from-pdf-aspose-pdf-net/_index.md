@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь абзацы из PDF-файла с помощью Aspose.PDF .NET: подробное руководство
 
 ## Введение
@@ -173,11 +166,3 @@ A5: Приведенный пример фокусируется на текст
 - **Документация**: [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Скачать**: [Последние релизы](https://releases.aspose.com/pdf/net/)
 - **Покупка**: [Купить лицензию](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

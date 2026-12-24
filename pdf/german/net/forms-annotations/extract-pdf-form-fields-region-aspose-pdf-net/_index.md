@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie PDF-Formularfelder aus einem bestimmten Bereich mit Aspose.PDF .NET
 
 ## Einführung
@@ -166,12 +159,3 @@ A5: Alternativen sind iTextSharp und Pdfium. Aspose.PDF bietet jedoch umfassende
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.PDF und optimieren Sie Ihre PDF-Verarbeitungsaufgaben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

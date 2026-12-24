@@ -22,10 +22,6 @@ title: PDF 簽名提取教學 – 如何在 C# 中列出 PDF 簽名
 url: /zh-hant/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf 簽名提取教學 – 列出 PDF 簽名與 Aspose.PDF
 
 是否曾需要一個 **pdf 簽名提取教學**，因為客戶寄來已簽署的合約，而你不確定使用了哪些欄位？你並不孤單。在許多專案中，開發人員首先會問：「如何在不開啟檔案的情況下列出 PDF 簽名並驗證它們？」  
@@ -219,8 +215,3 @@ class Program
 歡迎自行實驗——若在建置 Web 服務，可將主控台輸出改為 JSON 負載；或將程式碼整合至 Azure Function 以實現即時處理。其可能性如同 PDF 規範般寬廣。
 
 對數位簽名、PDF 操作或 Aspose 其他功能有更多疑問嗎？在下方留言，或查看我們的下一篇 **在 .NET 中驗證 PDF 簽名** 教學。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

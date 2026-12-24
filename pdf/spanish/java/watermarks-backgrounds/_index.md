@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de marcas de agua y fondos PDF para Aspose.PDF Java
 
 Domine la marca y la protección de documentos con nuestros tutoriales de marcas de agua y fondos de Aspose.PDF para desarrolladores Java. Estas guías prácticas muestran cómo agregar marcas de agua de texto e imagen, implementar fondos personalizados, aplicar elementos de decoración de página y controlar la transparencia y el posicionamiento. Cada tutorial incluye ejemplos de código Java que muestran cómo mejorar sus documentos PDF con marcas de agua y fondos de aspecto profesional para indicar el estado, la propiedad o la confidencialidad del documento, manteniendo la legibilidad.
@@ -29,11 +24,3 @@ Aprenda a añadir fácilmente sellos de página a sus documentos PDF con Aspose.
 - [Descargar Aspose.PDF para Java](https://releases.aspose.com/pdf/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

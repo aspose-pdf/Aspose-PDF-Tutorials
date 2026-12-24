@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tabelstyling in gelabelde PDF's onder de knie krijgen met Aspose.PDF voor .NET: een uitgebreide handleiding
 ## Invoering
 Het creëren van visueel aantrekkelijke en toegankelijke PDF-documenten is essentieel, vooral bij het werken met complexe gegevens zoals tabellen. Het maken van gestileerde tabellen die zowel esthetisch aantrekkelijk zijn als voldoen aan de toegankelijkheidsnormen kan een uitdaging zijn. Deze tutorial begeleidt u bij het maken van gestileerde tabelcellen in getagde PDF's met Aspose.PDF voor .NET, een krachtige tool die is ontworpen om deze taak eenvoudig en efficiënt te maken.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Conclusie
 Deze handleiding biedt een uitgebreide aanpak voor het stylen van tabellen in getagde PDF's met Aspose.PDF voor .NET. Door deze stappen te volgen, kunt u de esthetiek en toegankelijkheid van uw PDF-documenten verbeteren en ervoor zorgen dat ze voldoen aan industriestandaarden zoals PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

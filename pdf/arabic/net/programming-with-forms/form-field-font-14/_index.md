@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خط حقل النموذج 14
 
 ## مقدمة
 
 عند العمل مع مستندات PDF، من الشائع التفاعل مع حقول النماذج، مثل مربعات النص والقوائم المنسدلة ومربعات الاختيار. ولكن ماذا يحدث عندما تحتاج إلى تغيير مظهر هذه الحقول؟ على سبيل المثال، ماذا لو أردت تحديث خط مربع نص في نموذج PDF لتحسين قابلية القراءة أو إضفاء مظهر احترافي عليه؟ يُسهّل Aspose.PDF لـ .NET هذه المهمة. 
-
 
 ## المتطلبات الأساسية
 
@@ -124,11 +117,3 @@ Console.WriteLine("\nForm field font setup successfully.\nFile saved at " + data
 
 ### كيف يمكنني التحقق من الخط الحالي لحقل النموذج قبل إجراء التغييرات؟
 يمكنك استرداد إعدادات الخط الحالية عن طريق الوصول إلى `DefaultAppearance` خاصية حقل النموذج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

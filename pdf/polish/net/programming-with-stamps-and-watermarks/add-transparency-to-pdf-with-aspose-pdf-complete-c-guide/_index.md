@@ -71,10 +71,6 @@ title: Dodaj przezroczystość do PDF za pomocą Aspose.PDF – Kompletny przewo
 url: /pl/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj przezroczystość do PDF przy użyciu Aspose.PDF – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś, jak **dodać przezroczystość do plików PDF** bez ciężkiego edytora graficznego? Nie jesteś sam. Wielu programistów musi modyfikować PDF‑y w locie — myśl o znakach wodnych, nakładkach graficznych czy subtelnym cieniowaniu — a najprostszą drogą jest edycja zasobów PDF bezpośrednio.
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak dodać znak tekstowy do PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Jak dodać znaki stron w PDF przy użyciu Aspose.PDF dla .NET: Pełny przewodnik](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Jak dodać obiekt linii w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

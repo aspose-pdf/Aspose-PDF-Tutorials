@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات PDF: استخراج وتحويل مناطق صفحات PDF محددة إلى صور باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -204,11 +197,3 @@ ms.Close();
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 استمتع بقوة Aspose.PDF .NET لتعزيز قدراتك في التعامل مع ملفات PDF وتبسيط سير عمل معالجة المستندات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

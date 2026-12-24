@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء جداول PDF وتنسيقها باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -188,11 +183,3 @@ document.save(outputDir + "/StyleTableElement.pdf");
    - فكر في تحسين هياكل البيانات لديك وتقليل العمليات داخل الحلقات.
 3. **هل هناك دعم لملفات PDF متعددة اللغات؟**
    - نعم، يدعم Aspose.PDF لغات متعددة؛ تأكد من ضبط ترميز النص بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

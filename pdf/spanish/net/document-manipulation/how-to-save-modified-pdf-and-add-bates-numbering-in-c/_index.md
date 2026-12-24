@@ -36,10 +36,6 @@ title: Cómo guardar PDF modificado y agregar numeración Bates en C#
 url: /es/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar PDF modificado y agregar numeración Bates en C#
 
 Si necesitas **guardar archivos PDF modificados** después de aplicar numeración Bates al estilo legal, la solución está aquí. Este tutorial te guía a través de la carga de un documento PDF en C#, la adición de números Bates, la inserción de una forma personalizada y, finalmente, **guardar el PDF modificado** con Aspose.PDF. Ya sea que estés preparando expedientes de casos o automatizando flujos de trabajo de documentos, obtendrás un ejemplo completo y ejecutable.
@@ -247,8 +243,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cómo agregar forma a PDF con Aspose.PDF en C# – Guía paso a paso](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Crear documento PDF con Aspose.PDF – Agregar página, forma y guardar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

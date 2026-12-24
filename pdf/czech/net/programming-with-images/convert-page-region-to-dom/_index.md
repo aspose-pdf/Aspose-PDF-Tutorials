@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převést oblast stránky na DOM
 
 ## Zavedení
@@ -149,11 +143,3 @@ Komplexní návody a příklady naleznete v [dokumentace](https://reference.aspo
 
 ### Jak mohu získat podporu, pokud narazím na problémy?  
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/pdf/10), kde můžete klást otázky a sdílet své poznatky s ostatními uživateli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

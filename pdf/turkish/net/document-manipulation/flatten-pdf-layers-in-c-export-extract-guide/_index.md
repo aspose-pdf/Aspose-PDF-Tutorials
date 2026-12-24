@@ -53,10 +53,6 @@ title: C#'ta PDF Katmanlarını Düzleştirme – Dışa Aktarma ve Çıkarma Re
 url: /tr/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF Katmanlarını Düzleştirme – Dışa Aktarma ve Çıkarma Kılavuzu
 
 Hiç **PDF katmanlarını düzleştirmek** gerekti, ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz. Çok katmanlı bir tasarım dosyasını temizliyor ya da bir PDF'yi arşivleme için hazırlıyor olun, **katmanları nasıl düzleştireceğinizi** öğrenmek ileride çok baş ağrısı önler.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
 - [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

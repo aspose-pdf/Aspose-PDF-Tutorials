@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ファイルの領域からフィールドを取得する
 
 ## 導入
@@ -169,11 +163,3 @@ Aspose.PDF は主に .NET アプリケーションを対象としていますが
 
 ### ドキュメントとサポートはどこで見つかりますか?
 詳細なドキュメントは以下をご覧ください [ここ](https://reference.aspose.com/pdf/net/) コミュニティに参加してサポートを受けましょう [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

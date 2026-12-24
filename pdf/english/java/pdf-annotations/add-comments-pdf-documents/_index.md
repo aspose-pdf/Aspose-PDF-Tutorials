@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-annotations/add-comments-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comments to PDF Documents
-
 
 ## Introduction to Add Comments to PDF Documents
 
@@ -91,11 +84,3 @@ The number of comments you can add to a PDF document depends on various factors,
 ### How can I extract comments from a PDF programmatically?
 
 You can extract comments from a PDF document using Aspose.PDF for Java by iterating through the document's annotations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

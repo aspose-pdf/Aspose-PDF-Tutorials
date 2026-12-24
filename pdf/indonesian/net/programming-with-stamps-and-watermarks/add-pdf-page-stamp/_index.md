@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Stempel Halaman PDF Dalam File PDF
 
 ## Perkenalan
@@ -158,11 +152,3 @@ Ya, Anda dapat membuat sebanyak mungkin `PdfPageStamp` objek sesuai kebutuhan da
 
 ### Di mana saya dapat menemukan lebih banyak contoh atau dokumentasi?  
 Anda dapat memeriksa [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk rincian dan contoh lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

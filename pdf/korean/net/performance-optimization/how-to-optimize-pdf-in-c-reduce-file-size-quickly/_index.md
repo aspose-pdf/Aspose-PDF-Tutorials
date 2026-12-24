@@ -22,10 +22,6 @@ title: C#에서 PDF 최적화 방법 – 파일 크기 빠르게 줄이기
 url: /ko/net/performance-optimization/how-to-optimize-pdf-in-c-reduce-file-size-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 최적화하기 – 파일 크기 빠르게 줄이기
 
 PDF 파일이 계속 커지는 것이 궁금했나요? 여러분만 그런 것이 아닙니다—개발자들은 이미지와 폰트가 전체 해상도로 삽입될 때 PDF가 필요 이상으로 커지는 문제와 끊임없이 싸우고 있습니다. 좋은 소식은? C# 몇 줄만으로 큰 PDF 파일을 압축하고, 대역폭을 절감하며, 저장 공간을 깔끔하게 유지할 수 있다는 것입니다.
@@ -166,8 +162,3 @@ Console.WriteLine($"PDF archived to {zipPath}");
 다음 단계는? 전체 폴더의 PDF를 일괄 처리해 보거나, 다양한 `OptimizationOptions`를 실험해 보세요. 혹은 OCR과 결합해 스캔된 PDF를 검색 가능하게 만들면서도 파일을 가볍게 유지할 수 있습니다.
 
 궁금한 점이나 라이브러리별 설정에 대한 질문이 있으면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

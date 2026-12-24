@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リンク注釈線幅
 
 ## 導入
@@ -156,11 +150,3 @@ Console.WriteLine("\nInk annotation line width setup successfully.\nFile saved a
 
 ### PDF からインク注釈を削除するにはどうすればよいですか?  
 注釈を削除するには、 `doc.Pages[1].Annotations.Delete(a1)` 方法、ここで `a1` 注釈オブジェクトです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

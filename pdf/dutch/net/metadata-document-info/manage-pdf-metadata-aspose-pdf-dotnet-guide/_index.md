@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-metagegevens beheren met Aspose.PDF voor .NET: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -170,11 +163,3 @@ Je hebt met succes geleerd hoe je PDF-metadata beheert met Aspose.PDF voor .NET.
 - **Steun**: Krijg toegang tot community-ondersteuning op de [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
 
 Zet vandaag nog de volgende stap in het onder de knie krijgen van Aspose.PDF voor .NET en verbeter uw documentbeheermogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

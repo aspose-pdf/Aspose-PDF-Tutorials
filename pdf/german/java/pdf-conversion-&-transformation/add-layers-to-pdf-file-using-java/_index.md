@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Ebenen zu einer PDF-Datei mit Java
 
 In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mithilfe der Aspose.PDF-Bibliothek für Java Ebenen zu einer PDF-Datei hinzufügen. Ebenen, auch als optionale Inhaltsgruppen (OCGs) bekannt, ermöglichen es Ihnen, Inhalte in einem PDF-Dokument zu organisieren und deren Sichtbarkeit zu steuern. Dies ist besonders nützlich, wenn Sie interaktive PDFs erstellen oder verschiedene Ansichten desselben Dokuments bereitstellen möchten.
@@ -116,13 +110,4 @@ Sie können einzelnen Ebenen unterschiedliche Eigenschaften zuweisen, indem Sie 
 ### Wo finde ich weitere Dokumentation und Beispiele für Aspose.PDF für Java?
 Eine umfassende Dokumentation und Codebeispiele zu Aspose.PDF für Java finden Sie auf der Aspose-Website: [Aspose.PDF für Java-Dokumentation](https://reference.aspose.com/pdf/java/).
 
-
 In dieser umfassenden Anleitung haben wir das Hinzufügen von Ebenen zu einer PDF-Datei mit Aspose.PDF für Java beschrieben. Sie haben gelernt, wie Sie Ihre Entwicklungsumgebung einrichten, die Bibliothek integrieren, ein PDF-Dokument erstellen, Ebenen hinzufügen, organisieren und das bearbeitete PDF speichern. Wir hoffen, dieses Tutorial war informativ und hilfreich für Ihre PDF-Bearbeitung. Bei weiteren Fragen lesen Sie bitte die FAQs oder besuchen Sie die Dokumentation zu Aspose.PDF für Java für weitere Informationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

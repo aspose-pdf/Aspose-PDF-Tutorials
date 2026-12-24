@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg hozzáadása PDF dokumentumokhoz az Aspose.PDF for .NET segítségével
 
 Az Aspose.PDF for .NET egy hatékony PDF-feldolgozó API, amely lehetővé teszi a fejlesztők számára PDF-dokumentumok létrehozását, módosítását és konvertálását Adobe Acrobat-függőségek nélkül. Ez a példa bemutatja, hogyan adhatunk hozzá formázott szöveget egy meglévő PDF-dokumentumhoz pontos pozicionálással, egyéni betűtípusokkal és színtulajdonságokkal. Az Aspose.PDF könyvtár átfogó funkciókat biztosít a szövegmanipulációhoz PDF-dokumentumokban egyszerű és intuitív programozási felületeken keresztül.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Telepítési utasítások
 
@@ -46,11 +34,3 @@ PM> Install-Package Aspose.PDF
 ## További források
 - [Aspose.PDF .NET dokumentációhoz](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF .NET API referenciafájlhoz](https://reference.aspose.com/pdf/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

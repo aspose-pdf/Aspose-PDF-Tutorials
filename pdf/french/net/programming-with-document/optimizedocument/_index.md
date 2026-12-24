@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimiser le document PDF
 
 ## Introduction
@@ -117,11 +111,3 @@ Vous pouvez comparer la taille des fichiers avant et après optimisation. De plu
 
 ### Puis-je annuler l’optimisation ?
 Non, une fois un PDF optimisé et enregistré, les modifications sont permanentes. Il est conseillé de toujours conserver une sauvegarde du fichier d'origine.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

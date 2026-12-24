@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat všechny záložky v souboru PDF
 
 ## Zavedení
@@ -114,11 +108,3 @@ Rozhodně! Nové záložky můžete přidat pomocí `Outlines` vlastnost po odst
 
 ### Kde najdu další dokumentaci k Aspose.PDF?
 Komplexní dokumentaci naleznete na [Webové stránky Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

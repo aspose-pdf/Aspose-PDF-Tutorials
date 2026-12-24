@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε και προσαρμόστε πίνακες PDF με το Aspose.PDF για Java
 
 Στο σημερινό ψηφιακό περιβάλλον, η αποτελεσματική δομή των εγγράφων είναι ζωτικής σημασίας για τις επιχειρήσεις και τους προγραμματιστές. Είτε δημιουργείτε αναφορές είτε αυτοματοποιείτε τη δημιουργία εγγράφων, οι πίνακες μπορούν να βελτιώσουν σημαντικά την αναγνωσιμότητα και τον επαγγελματισμό των PDF σας. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.PDF για Java για να δημιουργείτε και να προσαρμόζετε εύκολα πίνακες σε έγγραφα PDF.
@@ -206,11 +201,3 @@ row2.getCells().add("item3");
 - [Απόδειξη με έγγραφα](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF για Java GitHub Repository](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Κεντρικό Αποθετήριο Maven - Aspose.PDF για Java](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

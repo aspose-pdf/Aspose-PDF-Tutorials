@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF táblázatok létrehozása és formázása az Aspose.PDF segítségével Java-hoz: Átfogó útmutató
 
 ## Bevezetés
@@ -214,11 +209,3 @@ A4: Használjon olyan módszereket, mint például `setColSpan()` és `setBackgr
 **5. kérdés: Hozzáadhatok képeket a PDF táblázataimhoz?**
 
 V5: Igen, az Aspose.PDF API-jával képeket szúrhat be a táblázat celláiba. A képek hozzáadásával kapcsolatos részletes utasításokért lásd a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

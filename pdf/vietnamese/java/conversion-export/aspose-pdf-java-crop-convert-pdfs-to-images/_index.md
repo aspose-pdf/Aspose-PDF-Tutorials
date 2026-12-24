@@ -52,11 +52,6 @@ url: /vi/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi trang PDF sang hình ảnh và cắt với Aspose.PDF Java
 
 Nếu bạn cần **chuyển đổi một trang PDF sang hình ảnh** đồng thời cắt một vùng cụ thể, bạn đang ở đúng nơi. Hướng dẫn này sẽ chỉ cho bạn cách cắt một hình chữ nhật từ một trang PDF và sau đó render vùng đó thành ảnh BMP độ phân giải cao bằng Aspose.PDF cho Java. Khi kết thúc, bạn sẽ có một đoạn mã có thể tái sử dụng, phù hợp với bất kỳ quy trình xử lý tài liệu nào.
@@ -226,17 +221,8 @@ Bằng cách làm theo hướng dẫn này, bạn đã có nền tảng vững c
 **Kiểm thử với:** Aspose.PDF for Java 25.3  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Trích xuất hình ảnh trang PDF sang BMP với Aspose.PDF cho Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Chuyển đổi PDF sang HTML trong Java với hình ảnh PNG nhúng bằng Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Chuyển đổi PDF sang PNG bằng Aspose.PDF cho Java – Hướng dẫn toàn diện](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Décrypter le fichier PDF
 
 ## Introduction
@@ -140,11 +134,3 @@ Oui, il prend en charge divers formats tels que DOC, XML et images ainsi que les
 
 ### Où puis-je obtenir de l’aide si j’en ai besoin ?
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

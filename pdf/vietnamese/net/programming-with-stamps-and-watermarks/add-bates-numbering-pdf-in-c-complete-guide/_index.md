@@ -23,10 +23,6 @@ title: Thêm số Bates vào PDF trong C# – Hướng dẫn toàn diện
 url: /vi/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Số Bates vào PDF – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **add bates numbering pdf** vào một bộ tài liệu pháp lý khổng lồ nhưng không chắc bắt đầu từ đâu chưa? Thêm số Bates là một công việc thường xuyên, nhưng lại bất ngờ phức tạp, trong quy trình xem xét tài liệu. Tin tốt là gì? Với Aspose.Pdf cho .NET, bạn có thể tự động hoá toàn bộ quá trình chỉ trong vài dòng mã.
@@ -251,8 +247,3 @@ Tiếp theo, bạn có thể muốn khám phá:
 - Tích hợp logic này vào một API ASP.NET Core để dịch vụ web của bạn có thể gắn thẻ PDF theo yêu cầu.
 
 Hãy thử nghiệm, điều chỉnh tiền tố, chơi với phông chữ, và để tự động hoá gánh bỏ công việc nặng nhọc trong quy trình xem xét tài liệu của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF टेबल सेल में SVG छवि कैसे एम्बेड करें
 
 ## परिचय
@@ -171,12 +164,3 @@ Aspose.PDF का उपयोग करके PDF लोड करें, आ�
 - **सहायता:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इस व्यापक गाइड का उद्देश्य आपको .NET के लिए Aspose.PDF का उपयोग करके अपने PDF को बेहतर बनाने के लिए आवश्यक ज्ञान और उपकरणों से सशक्त बनाना है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

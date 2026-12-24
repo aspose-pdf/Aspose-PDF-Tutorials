@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट डेटा को तालिका में निर्यात करें
 
 ## परिचय
@@ -201,11 +195,3 @@ pdfDocument.Save(dataDir + "Exceldata_toPdf_table.pdf");
 
 ### मैं पीडीएफ में और अधिक पृष्ठ कैसे जोड़ सकता हूं?
 आप उपयोग कर सकते हैं `pdfDocument.Pages.Add()` जितने पृष्ठ आपको आवश्यक हों, उन्हें जोड़ने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

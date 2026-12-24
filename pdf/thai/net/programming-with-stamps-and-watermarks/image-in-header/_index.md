@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปภาพในส่วนหัว
 
 ## การแนะนำ
@@ -153,11 +147,3 @@ Console.WriteLine("\nImage in header added successfully.\nFile saved at " + data
 
 ### ฉันจะแทรกข้อความพร้อมกับรูปภาพในส่วนหัวได้อย่างไร?
 คุณสามารถใช้ `TextStamp` ชั้นเรียนร่วมกับ `ImageStamp` เพื่อแทรกทั้งข้อความและรูปภาพในส่วนหัว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

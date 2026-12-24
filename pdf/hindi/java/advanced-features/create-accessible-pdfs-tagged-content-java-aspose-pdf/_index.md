@@ -57,11 +57,6 @@ url: /hi/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF को टैग कैसे करें: जावा में Aspose.PDF का उपयोग करके एक्सेसिबल PDFs बनाएं
 
 Creating **accessible PDF** documents is essential for ensuring that all users, including those who rely on assistive technologies, can read and interact with your content. In this tutorial you’ll learn **how to tag PDF** files with logical structure, generate styled tables, set the document language, and add alternative text so screen readers interpret the PDF correctly.
@@ -290,17 +285,8 @@ You now have a complete, step‑by‑step guide to **how to tag PDF** documents 
 **परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
 **लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.PDF for Java का उपयोग करके इमेजेज़ के साथ एक्सेसिबल PDFs बनाएं: टैग्ड PDF निर्माण के लिए पूर्ण गाइड](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके PDFs में एक्सेसिबल टैग्ड टेबल्स बनाएं](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके टैग्ड PDFs बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में एक्सेसिबिलिटी बढ़ाएँ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ränder oder Polsterung
 
 ## Einführung
@@ -207,11 +201,3 @@ Die Aspose-Community bietet detaillierte Unterstützung durch ihre [Support-Foru
 
 ### Gibt es eine Möglichkeit, eine vorläufige Lizenz zu erhalten?
 Selbstverständlich! Zu Testzwecken können Sie eine temporäre Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

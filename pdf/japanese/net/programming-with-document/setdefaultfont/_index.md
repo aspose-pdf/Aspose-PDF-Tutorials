@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのデフォルトフォントを設定する
 
 ## 導入
@@ -135,11 +129,3 @@ Aspose.PDF は無料試用版を提供していますが、完全な機能を使
 
 ### Aspose.PDF のサポートを受けるにはどうすればよいですか?
 Asposeフォーラムを通じてサポートを受けることができます [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

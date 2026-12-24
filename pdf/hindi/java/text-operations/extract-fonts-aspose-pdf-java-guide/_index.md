@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java का उपयोग करके PDF से फ़ॉन्ट निकालें: एक व्यापक गाइड
 
 ## परिचय
@@ -138,11 +133,3 @@ A5: हां, Aspose अन्य के अलावा .NET और C++ मे
 - **मुफ्त परीक्षण:** [Aspose.PDF निःशुल्क परीक्षण](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

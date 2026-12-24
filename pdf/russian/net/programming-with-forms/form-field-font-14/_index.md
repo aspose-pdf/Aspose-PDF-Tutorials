@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шрифт поля формы 14
 
 ## Введение
 
 При работе с PDF-документами часто приходится взаимодействовать с полями форм, такими как текстовые поля, раскрывающиеся списки или флажки. Но что делать, если нужно изменить внешний вид этих полей форм? Например, что делать, если нужно обновить шрифт текстового поля в PDF-форме, чтобы улучшить читаемость или придать ей профессиональный вид? Aspose.PDF для .NET упрощает эту задачу. 
-
 
 ## Предпосылки
 
@@ -124,11 +117,3 @@ Console.WriteLine("\nForm field font setup successfully.\nFile saved at " + data
 
 ### Как проверить текущий шрифт поля формы перед внесением изменений?
 Текущие настройки шрифта можно получить, перейдя в `DefaultAppearance` свойство поля формы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

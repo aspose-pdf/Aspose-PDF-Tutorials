@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardlettertypenaam instellen
 
 ## Invoering
@@ -141,11 +135,3 @@ Ja, hogere resoluties resulteren in grotere afbeeldingsbestanden en kunnen de re
 
 ### Kan ik de PDF omzetten naar andere afbeeldingsformaten dan PNG?
 Ja, Aspose.PDF ondersteunt rendering naar verschillende afbeeldingformaten, zoals JPEG, BMP en TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

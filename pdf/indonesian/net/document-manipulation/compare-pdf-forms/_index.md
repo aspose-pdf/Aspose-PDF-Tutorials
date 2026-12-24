@@ -77,23 +77,11 @@ og_description: Dapatkan laporan JSON yang jelas dan visual diff side‑by‑sid
 og_image_alt: Panduan yang menunjukkan cara membandingkan form PDF dan menghasilkan laporan diff JSON serta visual diff side‑by‑side menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan Form PDF dan Hasilkan JSON & Visual Diff Menggunakan Aspose.Pdf untuk .NET
 Tutorial ini menunjukkan cara membandingkan dua dokumen PDF yang berisi bidang formulir dengan Aspose.Pdf untuk .NET. Ia secara otomatis mengevaluasi nilai setiap bidang, menghasilkan laporan JSON terperinci tentang perbedaan apa pun, dan membuat PDF visual diff side‑by‑side sehingga Anda dapat melihat perubahan sekilas.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: Pastikan file berhasil dimuat (pemeriksaan `File.Exists`) dan Anda menggunaka
 
 **Q: Apakah PDF diff side‑by‑side akan mempertahankan bidang formulir asli?**  
 A: Visual diff yang dihasilkan oleh `SideBySidePdfComparer.Compare` adalah dokumen baru yang menampilkan perbedaan side‑by‑side dan tidak mempertahankan bidang formulir interaktif dari PDF sumber.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบวัตถุกราฟิกออกจากไฟล์ PDF
 
 ## การแนะนำ
@@ -159,11 +153,3 @@ Aspose.PDF เสนอรุ่นทดลองใช้งานฟรีท
 ### ฉันจะติดต่อฝ่ายสนับสนุนสำหรับ Aspose.PDF ได้อย่างไร
 
 สำหรับการสนับสนุนด้านเทคนิค โปรดเยี่ยมชม [ฟอรั่มสนับสนุน Aspose.PDF](https://forum.aspose.com/c/pdf/10) เพื่อรับความช่วยเหลือจากทีมงาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

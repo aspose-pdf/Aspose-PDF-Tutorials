@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل PDF إلى EPUB باستخدام Aspose.PDF لـ .NET: دليل المطور
 
 ## مقدمة
@@ -151,11 +144,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PDFToEPUB_out.epub", options);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 نتمنى لك تحويلًا سعيدًا! إذا كانت لديك أي أسئلة أخرى، فلا تتردد في استكشاف الموارد والانضمام إلى مناقشات المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

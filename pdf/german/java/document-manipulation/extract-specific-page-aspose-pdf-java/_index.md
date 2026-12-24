@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie bestimmte Seiten aus PDFs mit Aspose.PDF für Java
 
 ## Einführung
@@ -173,11 +168,3 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren Projekten zu implementieren und da
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/java/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community-Unterstützung](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de texte dans l'en-tête ou le pied de page d'un fichier PDF à l'aide de Java
-
 
 ## Introduction à l'ajout de texte dans l'en-tête ou le pied de page d'un fichier PDF à l'aide de Java
 
@@ -94,11 +87,3 @@ Absolument ! Aspose.PDF pour Java vous permet d'ajouter du contenu dynamique, c
 ### Où puis-je trouver plus d'informations et d'exemples pour Aspose.PDF pour Java ?
 
 Vous pouvez explorer la documentation Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/) pour des informations détaillées et des exemples de code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

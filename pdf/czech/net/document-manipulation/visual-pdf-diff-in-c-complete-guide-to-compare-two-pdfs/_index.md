@@ -51,10 +51,6 @@ title: Vizualizovaný PDF rozdíl v C# – Kompletní průvodce porovnáním dvo
 url: /cs/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizální PDF diff v C# – Kompletní průvodce porovnáním dvou PDF
 
 Už jste se někdy zamýšleli, jak vytvořit **vizuální PDF diff** bez ručního otevírání každého souboru? Nejste jediní – vývojáři neustále potřebují spolehlivý způsob, jak odhalit změny rozvržení, úpravy textu nebo grafické aktualizace mezi verzemi PDF.  
@@ -249,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak zvýraznit text v PDF pomocí Aspose.PDF .NET: Komplexní průvodce](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Šifrování a dešifrování PDF pomocí Aspose.PDF pro .NET: Jednoduše zabezpečte své dokumenty](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

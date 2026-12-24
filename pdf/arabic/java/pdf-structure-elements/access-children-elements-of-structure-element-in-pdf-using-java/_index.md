@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى عناصر الأطفال لعنصر البنية في PDF باستخدام Java
-
 
 ## مقدمة إلى عناصر Access Children من عناصر البنية في PDF باستخدام Java
 
@@ -125,11 +118,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تتطلب ترخي�
 ### أين يمكنني العثور على المزيد من الأمثلة والموارد للعمل مع Aspose.PDF لـ Java؟
 
 للحصول على أمثلة ووثائق وموارد إضافية حول استخدام Aspose.PDF لـ Java، تفضل بزيارة [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

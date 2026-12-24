@@ -23,10 +23,6 @@ title: Como marcar PDF com Aspose – Guia completo de tags de acessibilidade em
 url: /pt/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como marcar PDF com Aspose – Guia completo de tags de acessibilidade em PDF
 
 Já se perguntou **como marcar PDF** para que leitores de tela o leiam como um livro? Você não está sozinho—muitos desenvolvedores encontram dificuldades quando precisam tornar PDFs acessíveis, mas não sabem quais chamadas de API realmente criam a estrutura lógica. Neste tutorial, percorreremos um exemplo prático, de ponta a ponta, que mostra exatamente como marcar arquivos PDF com Aspose, definir a ordem dos elementos e adicionar um elemento de título PDF. Ao final, você terá um documento totalmente marcado pronto para verificações de conformidade.
@@ -245,8 +241,3 @@ Tem mais dúvidas? Deixe um comentário ou consulte a documentação oficial da 
 ![how to tag pdf example](/images/how-to-tag-pdf.png "Screenshot showing a tagged PDF outline – how to tag pdf")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

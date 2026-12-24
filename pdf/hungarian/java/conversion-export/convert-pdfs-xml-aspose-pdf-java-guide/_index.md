@@ -41,11 +41,6 @@ url: /hu/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to xml aspose: PDF-ek XML-re konvertálása Aspose PDF Java-val
 
 ## Bevezetés
@@ -210,12 +205,3 @@ A: Tekintse meg a [hivatalos dokumentációt](https://reference.aspose.com/pdf/j
 - [PDF könyvjelzők exportálása XML-re Aspose.PDF for Java használatával: Átfogó útmutató](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Szövegszegmensek kinyerése PDF-ekből Aspose.PDF for Java használatával: Lépésről‑lépésre útmutató](/pdf/java/text-operations/aspose-pdf-java-extract-text-segments-guide/)
 - [Mértékelt licenc bevezetése Aspose.PDF for Java-ban: Lépésről‑lépésre útmutató](/pdf/java/getting-started/implement-metered-license-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

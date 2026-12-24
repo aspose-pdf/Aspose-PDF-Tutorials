@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить штамп изображения в качестве фона в плавающем поле PDF-файла с помощью Java
-
 
 ## Введение в штампы изображений
 
@@ -114,11 +107,3 @@ Aspose.PDF для Java предлагает множество варианто�
 ### Где я могу найти больше примеров и документации по Aspose.PDF для Java?
 
 Подробную документацию и примеры можно найти на странице документации Aspose.PDF для Java: [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

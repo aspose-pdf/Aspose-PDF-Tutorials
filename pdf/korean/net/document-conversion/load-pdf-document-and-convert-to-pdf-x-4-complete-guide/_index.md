@@ -57,10 +57,6 @@ title: PDF 문서 로드 및 PDF/X‑4 변환 – 완전 가이드
 url: /ko/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 로드 및 PDF/X‑4 변환 – 완전 가이드
 
 .NET 앱에서 **load PDF document**가 필요했지만 PDF/X‑4 규격을 어떻게 맞출지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 인쇄 표준을 만족시키려다 이 장벽에 부딪히곤 합니다. 이 튜토리얼에서는 **how to convert pdfx4** 과정을 단계별로 살펴보고, 최종 단계에서 **save converted pdf** 코드를 보여드립니다.  
@@ -220,8 +216,3 @@ PDF 변환에 대해 더 궁금한 점이 있거나 여기서 다루지 않은 �
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

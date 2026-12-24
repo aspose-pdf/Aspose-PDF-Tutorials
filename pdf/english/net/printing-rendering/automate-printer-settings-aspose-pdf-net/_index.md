@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automating Printer Settings with Aspose.PDF .NET for Enhanced PDF Printing
 
 Tired of manually adjusting printer settings every time you print a PDF? This comprehensive guide shows how to automate your printing process using the powerful Aspose.PDF for .NET library. Learn how to effortlessly configure auto-resize, auto-rotate pages, specify printers, and optimize font rendering.
@@ -159,11 +152,3 @@ Ready to take control of your printing processes? Dive deeper by experimenting w
 - Free Trial: [Aspose.PDF Trials](https://releases.aspose.com/pdf/net/)
 - Temporary License: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - Support: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

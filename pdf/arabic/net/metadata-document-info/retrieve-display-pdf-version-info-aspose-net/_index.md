@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استرداد معلومات إصدار PDF وعرضها باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -163,12 +156,3 @@ cvar assemblyVersion = BuildVersionInfo.AssemblyVersion;
 - [منتدى الدعم والمجتمع](https://forum.aspose.com/c/pdf/10)
 
 مع هذا الدليل الشامل، ستكون جاهزًا لإدارة معلومات الإصدار في تطبيقات .NET الخاصة بك باستخدام Aspose.PDF. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

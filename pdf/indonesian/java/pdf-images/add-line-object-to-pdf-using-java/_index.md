@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Objek Garis ke PDF menggunakan Java
-
 
 ## Pengantar untuk Menambahkan Objek Garis ke PDF menggunakan Java
 
@@ -128,11 +121,3 @@ Ya, Anda dapat menambahkan garis lengkung ke dokumen PDF. Aspose.PDF untuk Java 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap untuk Aspose.PDF untuk Java di halaman dokumentasi [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

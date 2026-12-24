@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a správa tagovaných PDF souborů pomocí Aspose.PDF pro Javu: Zlepšení přístupnosti ve vašich dokumentech
 
 ## Zavedení
@@ -195,11 +190,3 @@ Vytváření tagovaných PDF souborů pomocí Aspose.PDF pro Javu je účinný z
 
 ## Zdroje
 - [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

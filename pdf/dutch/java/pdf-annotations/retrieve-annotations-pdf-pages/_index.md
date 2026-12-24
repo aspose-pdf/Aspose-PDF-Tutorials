@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annotaties ophalen uit PDF-pagina's
-
 
 ## Invoering
 
@@ -90,11 +83,3 @@ Ja, Aspose.PDF voor Java is geschikt voor zowel persoonlijk als zakelijk gebruik
 ### Kan ik het annotatie-ophaalproces automatiseren met Aspose.PDF voor Java?
 
 Ja, u kunt het ophalen van annotaties automatiseren met Aspose.PDF voor Java. U kunt scripts of applicaties maken die programmatisch annotaties uit PDF-documenten ophalen, wat het een waardevolle tool maakt voor documentverwerkingsworkflows.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

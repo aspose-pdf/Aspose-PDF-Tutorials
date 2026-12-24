@@ -49,10 +49,6 @@ title: 使用 Aspose.PDF 验证 PDF 签名 – 完整 C# 指南
 url: /zh/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证 PDF 签名使用 Aspose.PDF – 完整 C# 指南
 
 是否曾经需要在合同上 **verify pdf signature**，但不确定使用哪个 API 调用？您并不孤单。许多开发者在尝试 **validate pdf digital signature** 时会遇到障碍，因为缺乏清晰的端到端示例。在本教程中，我们将演示一个实用的解决方案，不仅 **check pdf signature validity**，还解释每行代码为何重要。完成后，您将准确了解在真实 C# 项目中 **how to verify pdf signature** 的方法。
@@ -246,8 +242,3 @@ Signature2 – valid? True
 
 - [Aspose Pdf Net 验证数字签名](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net 验证数字签名](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengubah Ukuran Halaman PDF ke A4 Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -141,11 +134,3 @@ Anda kini telah mempelajari cara memperbarui dimensi halaman PDF menggunakan Asp
 - [Akses Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

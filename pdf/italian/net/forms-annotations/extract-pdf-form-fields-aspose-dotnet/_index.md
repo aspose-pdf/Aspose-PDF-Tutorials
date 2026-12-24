@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrazione dei campi del modulo PDF con Aspose.PDF .NET
 
 ## Introduzione
@@ -177,12 +170,3 @@ Come passo successivo, valuta l'opportunità di esplorare funzionalità più ava
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Licenza di prova gratuita](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk एनोटेशन लाइन चौड़ाई
 
 ## परिचय
@@ -156,11 +150,3 @@ Console.WriteLine("\nInk annotation line width setup successfully.\nFile saved a
 
 ### मैं पीडीएफ से इंक एनोटेशन कैसे हटाऊं?  
 आप इसका उपयोग करके एनोटेशन हटा सकते हैं `doc.Pages[1].Annotations.Delete(a1)` विधि, जहां `a1` आपका एनोटेशन ऑब्जेक्ट है.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

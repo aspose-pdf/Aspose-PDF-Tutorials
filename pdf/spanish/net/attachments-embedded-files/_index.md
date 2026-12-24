@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales sobre archivos PDF adjuntos e incrustados para Aspose.PDF .NET
 
 Domine la funcionalidad de adjuntos PDF con nuestros tutoriales detallados de Aspose.PDF para desarrolladores .NET. Estas guías paso a paso muestran cómo agregar, extraer y administrar archivos adjuntos, incrustar recursos como fuentes e imágenes, trabajar con contenido vinculado y crear documentos compuestos mediante programación. Cada tutorial proporciona ejemplos prácticos de código C# que muestran cómo implementar documentos PDF enriquecidos con contenido incrustado de diversas fuentes, mejorando sus documentos con materiales y recursos complementarios.
@@ -57,11 +51,3 @@ Aprenda a extraer y gestionar fácilmente la información incrustada en archivos
 - [Descargar Aspose.PDF para Net](https://releases.aspose.com/pdf/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

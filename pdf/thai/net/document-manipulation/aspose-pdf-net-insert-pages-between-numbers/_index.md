@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แทรกหน้าใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือครอบคลุมสำหรับการจัดการเอกสารอย่างราบรื่น
 
 ## การแนะนำ
@@ -161,12 +154,3 @@ pdfEditor.Insert(sourcePdf, 1, insertPdf, 2, 5, outputPdf);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มใช้งานฟีเจอร์การจัดการ PDF ที่ทรงพลังนี้วันนี้ และยกระดับการจัดการเอกสารของคุณไปสู่อีกระดับ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

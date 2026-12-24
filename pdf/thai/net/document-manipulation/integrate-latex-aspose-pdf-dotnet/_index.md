@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.PDF .NET: การบูรณาการ LaTeX ในตารางและเซลล์ PDF ได้อย่างราบรื่น
 ## การแนะนำ
 การสร้างเอกสาร PDF แบบมืออาชีพและไดนามิกถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อเอกสารดังกล่าวเกี่ยวข้องกับเนื้อหาที่ซับซ้อน เช่น นิพจน์ทางคณิตศาสตร์และสูตรทางวิทยาศาสตร์ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับวิธีการผสาน LaTeX เข้ากับ PDF ของคุณอย่างราบรื่นโดยใช้ไลบรารี Aspose.PDF สำหรับ .NET ที่ทรงพลัง เมื่อปฏิบัติตามคู่มือนี้ คุณจะปรับปรุงเอกสาร PDF ของคุณได้โดยการรวมข้อความ LaTeX ไว้ในตารางและเซลล์ ทำให้เอกสารมีข้อมูลมากขึ้นและดูน่าสนใจยิ่งขึ้น
@@ -148,11 +141,3 @@ document.Save("YOUR_DOCUMENT_DIRECTORY/LatextScriptInPdf_withTable_out.pdf");
    - เพิ่มประสิทธิภาพเนื้อหาก่อนฝังและจัดการทรัพยากรอย่างรอบคอบ
 4. **สามารถรวมเนื้อหา LaTeX ประเภทใดได้บ้าง?**
    - ข้อความที่จัดรูปแบบ LaTeX รวมถึงนิพจน์ทางคณิตศาสตร์และสัญลักษณ์ทางวิทยาศาสตร์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

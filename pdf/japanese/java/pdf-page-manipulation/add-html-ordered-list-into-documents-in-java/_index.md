@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでドキュメントにHTMLの順序付きリストを追加する
-
 
 このチュートリアルでは、Aspose.PDF for Java を使用して、ドキュメントにHTMLの順序付きリストを追加する手順を説明します。Aspose.PDF for Java は、Java アプリケーションで PDF ドキュメントを作成、操作、変換できる強力なライブラリです。 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Javaは商用ライブラリであり、特定の使用シナリ�
 ### Aspose.PDF for Java には他に何か機能がありますか?
 
 はい、Aspose.PDF for Javaは、テキスト抽出、PDF変換など、PDFドキュメントを操作するための幅広い機能を提供しています。ドキュメントは以下からご覧いただけます。 [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) 詳細情報については。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

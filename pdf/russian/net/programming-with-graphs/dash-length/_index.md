@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Длина тире
 
 ## Введение
@@ -150,11 +144,3 @@ Console.WriteLine("\nLength dashed successfully in black and white.\nFile saved 
 
 ### Где я могу приобрести лицензию на Aspose.PDF для .NET?
 Вы можете приобрести лицензию [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

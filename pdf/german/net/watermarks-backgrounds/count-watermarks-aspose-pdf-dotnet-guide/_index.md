@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wasserzeichen in PDFs zählen mit Aspose.PDF für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -178,12 +171,3 @@ A5: Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net
 - **Support-Foren:** https://forum.aspose.com/c/pdf/10
 
 Implementieren Sie diese Lösung noch heute in Ihren Projekten und optimieren Sie Ihren Dokumentenverwaltungsprozess wie nie zuvor!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

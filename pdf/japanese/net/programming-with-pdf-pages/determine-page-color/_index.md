@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページの色を決定する
 
 ## 導入
@@ -132,11 +126,3 @@ C#の基礎知識と.NETの知識があれば十分です。このライブラ�
 
 ### 困ったときはどこで助けを得られますか?
 Asposeサポートフォーラムをご利用いただけます [ここ](https://forum.aspose.com/c/pdf/10) 遭遇する可能性のあるあらゆる課題についてサポートします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

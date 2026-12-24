@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dostosować pliki PDF za pomocą Aspose.PDF dla .NET: ustawianie marginesów stron i rysowanie linii
 
 ## Wstęp
@@ -175,11 +168,3 @@ Tworzenie plików PDF z niestandardowymi marginesami stron i rysowanie linii to 
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze sztuką tworzenia i dostosowywania plików PDF dzięki Aspose.PDF dla platformy .NET i już dziś wykorzystaj jego zaawansowane funkcje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

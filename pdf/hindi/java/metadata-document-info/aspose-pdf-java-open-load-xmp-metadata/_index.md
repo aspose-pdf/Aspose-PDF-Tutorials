@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF जावा ट्यूटोरियल: PDF खोलें, लोड करें और XMP मेटाडेटा को प्रभावी ढंग से एक्सेस करें
 ## परिचय
 क्या आप PDF फ़ाइलों को कुशलतापूर्वक प्रबंधित करने में संघर्ष कर रहे हैं? चाहे वह जानकारी निकालना हो या मेटाडेटा संशोधित करना हो, PDF को संभालना सही टूल के बिना एक बोझिल कार्य हो सकता है। Java के लिए Aspose.PDF दर्ज करें - एक मजबूत लाइब्रेरी जो अपनी शक्तिशाली विशेषताओं के साथ PDF हेरफेर कार्यों को सरल बनाती है। इस ट्यूटोरियल में, हम Java में Aspose.PDF का उपयोग करके PDF दस्तावेज़ों को खोलने और लोड करने और XMP मेटाडेटा तक पहुँचने का तरीका जानेंगे।
@@ -136,11 +131,3 @@ Aspose.PDF का उपयोग करके जावा में PDF के
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/pdf/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hoe PDF te converteren naar een samenvatting met Aspose.Pdf.AI in C#
 url: /nl/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF naar samenvatting te converteren met Aspose.Pdf.AI in C#
 
 Als je snel **PDF naar samenvatting** wilt converteren, laat deze gids je een volledige, uitvoerbare oplossing zien. Je ziet hoe je **grote PDF** documenten kunt **samenvatten**, **samenvatting als PDF opslaan**, en **samenvatting copilot maken** met de Aspose.Pdf.AI SDK voor .NET.
@@ -194,8 +190,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe MHT‑bestanden naar PDF te converteren met Aspose.PDF voor .NET - Een stapsgewijze gids](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Hoe CGM‑bestanden naar PDF te converteren met Aspose.PDF voor .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Hoe CGM‑bestanden naar PDF te converteren met Aspose.PDF voor .NET: Een ontwikkelaarsgids](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

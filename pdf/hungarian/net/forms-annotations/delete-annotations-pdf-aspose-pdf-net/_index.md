@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ben lévő egyes jegyzetek törlése az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -149,11 +142,3 @@ Készen állsz mélyebbre merülni? Alkalmazd ezeket a technikákat a következ�
 - **Vásárlás**: Vásároljon licencet itt: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbálja ki az Aspose.PDF fájlt próbaverziókkal, vagy igényeljen ideiglenes licenceket.
 - **Támogatás**Csatlakozz a közösséghez, és kérj segítséget a következővel kapcsolatban: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinare l'interruzione di riga nel file PDF
 
 ## Introduzione
@@ -108,11 +102,3 @@ Sì, puoi trovare supporto tramite [Forum PDF di Aspose](https://forum.aspose.co
 
 ### Posso provare Aspose.PDF prima di acquistarlo?
 Certamente! Puoi richiedere un [prova gratuita](https://releases.aspose.com/) per testare le funzionalità della libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

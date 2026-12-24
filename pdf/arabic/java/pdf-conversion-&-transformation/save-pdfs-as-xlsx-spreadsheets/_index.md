@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملفات PDF كجداول بيانات XLSX
-
 
 Aspose.PDF لجافا هي واجهة برمجة تطبيقات فعّالة تُمكّن المطورين من العمل مع مستندات PDF في تطبيقات جافا. في هذا الدليل المُفصّل، سنستكشف كيفية استخدام Aspose.PDF لجافا لتحويل ملفات PDF إلى جداول بيانات XLSX. يُعدّ هذا التحويل مفيدًا للغاية عند الحاجة إلى استخراج بيانات جدولية من ملفات PDF لمزيد من التحليل أو المعالجة في Excel. سنشرح العملية بأكملها، بدءًا من إعداد بيئة جافا وحتى كتابة الشيفرة البرمجية وحفظ بيانات PDF في ملف XLSX.
 
@@ -91,11 +84,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، ويتطلب استخدام
 ### هل هناك أي قيود على تحويل PDF إلى XLSX؟
 
 قد تختلف دقة التحويل تبعًا لتعقيد وبنية مستند PDF. من الضروري مراجعة الملف المُحوّل وإجراء أي تعديلات ضرورية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

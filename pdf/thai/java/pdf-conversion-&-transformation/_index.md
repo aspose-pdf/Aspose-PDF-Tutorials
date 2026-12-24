@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงและการแปลง PDF
-
 
 ## บทนำสู่ Aspose.PDF สำหรับ Java
 
@@ -75,11 +68,3 @@ Aspose.PDF for Java เป็นไลบรารีที่มีความ
 เรียนรู้วิธีเพิ่มเลเยอร์ในไฟล์ PDF โดยใช้ Java ด้วย Aspose.PDF สำหรับ Java คำแนะนำทีละขั้นตอนนี้ประกอบด้วยโค้ดต้นฉบับและครอบคลุมการจัดการ PDF อย่างง่ายดาย
 ### [เพิ่มสารบัญลงใน PDF ที่มีอยู่แล้วใน Java](./add-table-of-contents-to-existing-pdf-in-java/)
 เรียนรู้วิธีเพิ่มสารบัญใน PDF ใน Java โดยใช้ Aspose.PDF สำหรับ Java ปรับปรุงการนำทางเอกสารด้วยคู่มือทีละขั้นตอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية رسم أشكال شفافة في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -226,11 +219,3 @@ document.Save(outputFilePath);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 من خلال استكشاف هذه الموارد، يمكنك تعميق فهمك وتوسيع قدراتك مع Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

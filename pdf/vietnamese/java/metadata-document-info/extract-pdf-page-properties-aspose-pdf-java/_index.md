@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất Thuộc tính Trang PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Tối ưu hóa bằng cách quản lý bộ nhớ hiệu quả, sử dụng các
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai giải pháp này vào các dự án Java của bạn và khai thác toàn bộ tiềm năng của Aspose.PDF để quản lý tài liệu tốt hơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

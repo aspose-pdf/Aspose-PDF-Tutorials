@@ -64,10 +64,6 @@ title: Textfeld zu PDF-Formular hinzufügen – Vollständiger C#‑Leitfaden
 url: /de/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textfeld zu PDF-Formular hinzufügen – Vollständige C#‑Anleitung
 
 Haben Sie schon einmal **ein Textfeld zu einem PDF‑Formular hinzufügen** müssen, waren sich aber nicht sicher, welche API‑Aufrufe Sie verwenden sollen? Sie sind nicht allein. Egal, ob Sie einen Feedback‑Sammler, ein Vertrags‑Signatur‑Portal oder ein einfaches Kommentarfeld bauen – ein ausfüllbares Textfeld ist die Standard‑Lösung. In diesem Leitfaden gehen wir Schritt für Schritt durch, wie Sie **ein ausfüllbares PDF‑Textfeld erstellen** und beantworten außerdem die häufig gestellte Frage **wie man ein Kommentarfeld PDF hinzufügt** mit Aspose.PDF für .NET.
@@ -260,17 +256,10 @@ All diese Punkte bauen auf den Kernkonzepten auf, die wir behandelt haben, sodas
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten und wir helfen Ihnen weiter.*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

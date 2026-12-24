@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF có gắn thẻ có thể truy cập bằng Aspose.PDF cho .NET: Cải thiện tiêu đề, văn bản thay thế và bố cục
 
 ## Giới thiệu
@@ -202,11 +195,3 @@ Hãy thử triển khai những cải tiến này trên nhiều loại tài li�
 - [Tài liệu](https://reference.aspose.com/pdf/net/)
 - [Tải về](https://releases.aspose.com/pdf/net/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

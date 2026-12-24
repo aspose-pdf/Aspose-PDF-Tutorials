@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين LaTeX في ملفات PDF باستخدام Aspose.PDF لـ Java: دليل شامل للمطورين
 
 ## مقدمة
@@ -196,11 +191,3 @@ doc.save("output/Script_out.pdf");
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة:** التقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** احصل على المساعدة من المجتمع في [منتديات أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中构建元素属性
-
 
 ## PDF结构元素简介
 
@@ -119,11 +112,3 @@ pdfDocument.save("accessible-document.pdf", SaveFormat.Pdf_A_1A);
 ### Aspose.PDF 适合商业项目吗？
 
 是的，Aspose.PDF 是一个功能强大的库，适用于个人和商业项目，为 Java 中的 PDF 操作提供了广泛的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

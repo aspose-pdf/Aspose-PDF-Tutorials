@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handledning: Extrahera bildstämplar från PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -180,11 +173,3 @@ För att utforska Aspose.PDFs möjligheter ytterligare, överväg att dyka ner i
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att bemästra dessa tekniker kan du förbättra dina PDF-bearbetningsmöjligheter och effektivisera dokumentarbetsflöden med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come concatenare flussi PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -157,12 +150,3 @@ A5: Esplora la libreria completa di Aspose che supporta vari formati di document
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, dovresti ora avere una soluzione solida per concatenare i PDF utilizzando flussi con `Aspose.PDF for .NET`Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

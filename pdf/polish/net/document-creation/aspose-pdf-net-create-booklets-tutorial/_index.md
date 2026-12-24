@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie broszur PDF za pomocą Aspose.PDF dla .NET: kompleksowy samouczek
 
 ## Wstęp
@@ -154,11 +147,3 @@ Ten samouczek wyposaży Cię w umiejętności tworzenia i konfigurowania obiektu
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/) 
 
 Dzięki temu kompleksowemu przewodnikowi jesteś gotowy wykorzystać moc Aspose.PDF dla .NET w swoich aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels de conformité PDF/A pour Aspose.PDF .NET
 
 Apprenez à créer des documents PDF de qualité archivistique grâce à nos tutoriels Aspose.PDF complets pour la conformité PDF/A dans .NET. Ces guides détaillés expliquent comment créer des documents conformes aux normes PDF/A-1b, PDF/A-2b et PDF/A-3b, valider des PDF existants selon les normes de conformité, convertir des PDF standard au format archivistique et résoudre les problèmes de conformité courants. Chaque tutoriel fournit des exemples de code C# fonctionnels pour les scénarios d'archivage de documents, vous aidant à créer des applications permettant de produire des documents de conservation à long terme conformes aux normes internationales.
@@ -23,7 +17,6 @@ Un tutoriel de code pour Aspose.PDF Net
 ### [Convertir un PDF en PDF/A avec Aspose.PDF .NET : Guide de conformité étape par étape](./convert-pdf-to-pdfa-aspose-dotnet-guide/)
 Apprenez à convertir des PDF classiques en documents conformes à la norme PDF/A-1b avec Aspose.PDF .NET. Assurez la qualité et la conformité de vos archives grâce à ce guide détaillé, étape par étape.
 
-
 ### [Convertir un PDF en PDF/A-3B avec Aspose.PDF pour .NET](./convert-pdf-to-pdfa-3b-aspose-net/)
 Un tutoriel de code pour Aspose.PDF Net
 
@@ -35,7 +28,6 @@ Découvrez comment convertir des documents PDF standard au format PDF/X-4 robust
 
 ### [Aspose.PDF enregistrer au format PDF/X‑4 : guide étape par étape](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Guide détaillé pour enregistrer un PDF au format PDF/X‑4 avec Aspose.PDF en .NET.
-
 
 ### [Comment valider PDF/A-1a avec Aspose.PDF pour .NET : guide complet](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Découvrez comment valider la conformité PDF/A-1a avec Aspose.PDF pour .NET. Ce guide propose des instructions étape par étape, des exemples de code et des conseils d'intégration.
@@ -57,11 +49,3 @@ Apprenez à configurer le profil ICC dans Aspose PDF avec un exemple complet e
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

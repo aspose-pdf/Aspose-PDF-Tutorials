@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có Bảng bằng Aspose.PDF
 
 Aspose.PDF for .NET cho phép các nhà phát triển tạo tài liệu PDF theo chương trình với các tính năng phong phú như tạo bảng, định dạng trang, v.v. Trong hướng dẫn này, bạn sẽ học cách tạo PDF có bảng, đặt lề và chèn nhiều bảng trên các trang khác nhau. Cho dù bạn cần báo cáo có cấu trúc, hóa đơn hay bảng dữ liệu, hướng dẫn này sẽ giúp bạn bắt đầu hiệu quả.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/render-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt:  
 Để sử dụng Aspose.PDF cho .NET, hãy làm theo các bước sau:  
 
@@ -41,11 +30,3 @@ Aspose.PDF for .NET cho phép các nhà phát triển tạo tài liệu PDF theo
 ## Để biết thêm chi tiết:  
 [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)  
 [Tài liệu tham khảo Aspose.PDF cho API .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

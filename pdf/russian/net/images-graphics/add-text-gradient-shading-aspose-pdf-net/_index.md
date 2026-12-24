@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление текста с градиентной заливкой в Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -156,11 +149,3 @@ A: В настоящее время градиенты можно применя
 - **Временная лицензия**: Подать заявку на временную лицензию [здесь](https://purchase.aspose.com/temporary-license/)
 
 Начните свой путь к освоению работы с PDF-файлами в .NET уже сегодня и откройте для себя безграничные возможности с Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

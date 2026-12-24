@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF إلى EPUB
 
 ## مقدمة
@@ -119,11 +113,3 @@ EPUB هو تنسيق نشر إلكتروني يسمح بإعادة تدفق ال
 
 ### هل يمكنني استخدام Aspose.PDF لتنسيقات أخرى؟
 بالتأكيد! يدعم Aspose.PDF تنسيقات متنوعة، بما في ذلك DOCX وHTML وغيرها. راجع الوثائق لمزيد من التفاصيل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

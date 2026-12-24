@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyszukaj i uzyskaj cały tekst
 
 ## Wstęp
@@ -145,11 +139,3 @@ Aspose.PDF nie obsługuje OCR. W przypadku zeskanowanych plików PDF potrzebne j
 
 ### Jak postępować z zaszyfrowanymi plikami PDF?  
 Jeśli Twój plik PDF jest zabezpieczony hasłem, możesz go odblokować za pomocą programu Aspose.PDF, podając hasło podczas ładowania dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

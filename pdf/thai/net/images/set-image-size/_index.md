@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างและแก้ไข PDF ด้วยรูปภาพโดยใช้ Aspose.PDF
 
 Aspose.PDF สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถสร้าง แก้ไข และจัดการเอกสาร PDF ได้ด้วยโปรแกรม ในตัวอย่างนี้ คุณจะได้เรียนรู้วิธีสร้างเอกสาร PDF เพิ่มรูปภาพ ปรับขนาด และปรับเปลี่ยนคุณสมบัติของหน้าโดยใช้ C# โค้ดจะสาธิตการเริ่มต้นเอกสาร PDF การแทรกรูปภาพ การตั้งค่าขนาดหน้า และการบันทึกไฟล์สุดท้าย ไม่ว่าคุณจะทำงานกับรายงาน ใบแจ้งหนี้ หรือเนื้อหาแบบไดนามิก บทช่วยสอนนี้จะให้วิธีการที่เรียบง่ายแต่มีประสิทธิภาพในการจัดการรูปภาพภายใน PDF โดยใช้ Aspose.PDF สำหรับ .NET  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/set-image-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง:  
 
@@ -41,11 +29,3 @@ using Aspose.Pdf;
 ## สำหรับรายละเอียดเพิ่มเติม โปรดไปที่:  
 [Aspose.PDF สำหรับเอกสาร .NET](https://docs.aspose.com/pdf/net/)  
 [เอกสารอ้างอิง API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

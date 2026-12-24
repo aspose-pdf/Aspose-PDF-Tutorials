@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFに回転したテキストを追加する
-
 
 ## 導入
 
@@ -122,11 +115,3 @@ Aspose.PDF for Java の機能により、回転したテキストを簡単に組
 
 ### 5. Java で PDF を操作するための他のライブラリはありますか?
    はい、iTextやPDFBoxなど、JavaでPDFを操作するためのライブラリがいくつかあります。各ライブラリには独自の機能と性能があるため、プロジェクトのニーズに最適なものを選択してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

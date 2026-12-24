@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawaj prostokąty i konfiguruj strony za pomocą Aspose.PDF .NET
 
 ## Opanowanie manipulacji plikami PDF: przewodnik krok po kroku
@@ -208,12 +201,3 @@ Gotowy na głębsze zanurzenie? Wdróż te techniki w swoim kolejnym projekcie l
 - [Dokumentacja Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF dla .NET API Reference](https://apireference.aspose.com/pdf/net) 
 - [Informacje o licencjonowaniu Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

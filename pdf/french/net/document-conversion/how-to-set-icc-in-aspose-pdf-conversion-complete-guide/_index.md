@@ -25,10 +25,6 @@ title: Comment définir l’ICC lors de la conversion PDF avec Aspose – Guide 
 url: /fr/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir l'ICC dans la conversion PDF Aspose – Guide complet
 
 Vous êtes‑vous déjà demandé **comment définir l'ICC** lorsque vous convertissez des PDF avec Aspose ? Peut‑être avez‑vous rencontré un cauchemar de décalage de couleur après l'exportation d'une brochure, ou un client exige la conformité PDF/X‑1a pour l'impression. La bonne nouvelle, c’est que la solution est assez simple une fois que vous connaissez les bonnes options.
@@ -202,8 +198,3 @@ Nous venons de couvrir **comment définir l'ICC** dans un pipeline de conversion
 Prêt pour l’étape suivante ? Essayez d’échanger le profil ICC contre une norme d’impression différente, ou expérimentez avec `PdfFormat.PDF_A_2U` pour des PDF d’archivage. Le même schéma s’applique — il suffit d’ajuster le `PdfFormat` et de fournir le profil approprié.
 
 Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez la documentation Aspose.PDF pour des approfondissements sur la gestion des couleurs. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

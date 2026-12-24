@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างองค์ประกอบโครงสร้างใน PDF โดยใช้ Java
 
 ในบทช่วยสอนนี้ เราจะมาสำรวจวิธีการสร้างองค์ประกอบโครงสร้างใน PDF โดยใช้ Java ด้วยไลบรารี Aspose.PDF องค์ประกอบโครงสร้างมีความจำเป็นสำหรับการทำให้เอกสาร PDF สามารถเข้าถึงได้และให้โครงสร้างที่เป็นตรรกะสำหรับเนื้อหา
@@ -93,11 +87,3 @@ pdfDocument.save("structured_document.pdf");
 ### องค์ประกอบโครงสร้างจำเป็นสำหรับ PDF ทั้งหมดหรือไม่
 
 แม้ว่าองค์ประกอบโครงสร้างจะมีความจำเป็นสำหรับการเข้าถึง แต่การใช้งานจะขึ้นอยู่กับข้อกำหนดเฉพาะของเอกสาร PDF ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

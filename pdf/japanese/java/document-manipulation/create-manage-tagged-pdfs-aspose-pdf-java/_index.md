@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用してタグ付き PDF を作成および管理: ドキュメントのアクセシビリティを強化
 
 ## 導入
@@ -195,11 +190,3 @@ Aspose.PDF for Java でタグ付き PDF を作成することは、デジタル�
 
 ## リソース
 - [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

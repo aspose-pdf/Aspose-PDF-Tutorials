@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Datei validieren
 
 ## Einführung
@@ -142,11 +136,3 @@ Sie können die [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/
 
 ### Kann ich eine Testversion von Aspose.PDF erhalten?  
 Ja! Sie können eine kostenlose Testversion herunterladen von [Aspose-Veröffentlichungsseite](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

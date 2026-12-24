@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-tekstfragmenten extraheren met Aspose.PDF voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -219,11 +214,3 @@ Door deze handleiding te volgen, beschikt u nu over de vaardigheden om tekstfrag
    - Er is een gratis proefversie beschikbaar, maar voor volledige functionaliteit kunt u overwegen een licentie aan te schaffen of een tijdelijke licentie aan te schaffen.
 5. **Waar kan ik aanvullende bronnen en ondersteuning voor Aspose.PDF vinden?**
    - Bezoek de officiële [Aspose-documentatie](https://docs.aspose.com/pdf/java/) en communityforums voor meer informatie en assistentie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

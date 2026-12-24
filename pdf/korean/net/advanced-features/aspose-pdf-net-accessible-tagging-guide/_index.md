@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF 접근성 향상
 
 디지털 환경에서 접근성 높은 문서를 만드는 것은 필수적입니다. 공식 보고서든 교육 자료든, 적절한 도구 없이는 PDF 문서의 접근성을 확보하는 것이 복잡할 수 있습니다. 이 가이드에서는 Aspose.PDF .NET을 사용하여 PDF 문서에 효과적으로 태그를 지정하고 접근성을 높이는 방법을 설명합니다. 다음 단계를 따라 문서 제목과 언어를 설정하고, 논리적 구조를 만드는 방법 등을 배우게 됩니다.
@@ -177,11 +170,3 @@ document.Save(outputDirectory + "CustomTag.pdf");
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 기술을 작업 흐름에 통합하면 PDF가 접근성 표준을 준수할 뿐만 아니라 모든 사람에게 더 나은 사용자 경험을 제공할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

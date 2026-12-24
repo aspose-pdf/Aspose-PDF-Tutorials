@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF テーブルに二重罫線を実装する
 
 ## 導入
@@ -167,11 +160,3 @@ PDF カスタマイズ スキルを次のレベルに引き上げる準備はで
 - [無料トライアルダウンロード](https://releases.aspose.com/pdf/net/)
 - [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - [サポートとコミュニティフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

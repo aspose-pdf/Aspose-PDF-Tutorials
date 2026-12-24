@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF 테이블 만들기: 종합 가이드
 
 ## 소개
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## 결론
 이 가이드를 따라 Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF 표를 만드는 방법을 알아보았습니다. 이러한 기술을 사용하면 문서의 접근성과 구조가 향상됩니다. Aspose.PDF 기능을 계속 탐색하여 문서 처리 기능을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

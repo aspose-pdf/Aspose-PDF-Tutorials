@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texte en PDF
 
 ## Introduction
@@ -140,11 +134,3 @@ Vous pouvez acheter une licence pour Aspose.PDF [ici](https://purchase.aspose.co
 
 ### Que dois-je faire si je rencontre des problèmes ?
 Si vous rencontrez des problèmes, vous pouvez demander de l'aide à la communauté Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

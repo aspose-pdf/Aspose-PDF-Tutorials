@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شجرة عناصر الهيكل في PDF باستخدام Java
 
 في هذا البرنامج التعليمي، سنشرح لك عملية إنشاء شجرة عناصر هيكلية في مستند PDF باستخدام Aspose.PDF لجافا. تُعد أشجار عناصر الهيكلية أساسية لجعل مستندات PDF سهلة الوصول ومنظمة بشكل جيد، خاصةً للمستخدمين ضعاف البصر الذين يعتمدون على قارئات الشاشة. سنزودك بتعليمات خطوة بخطوة وشيفرة مصدر جافا لتحقيق ذلك.
@@ -105,11 +99,3 @@ pdfDocument.save("output.pdf");
 ### ما هي بعض أفضل الممارسات لإنشاء مستندات PDF يمكن الوصول إليها؟
 
 تتضمن بعض أفضل الممارسات إضافة نص بديل للصور، واستخدام بنية عنوان مناسبة، وتوفير روابط وصفية، وضمان ترتيب قراءة منطقي للمحتوى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

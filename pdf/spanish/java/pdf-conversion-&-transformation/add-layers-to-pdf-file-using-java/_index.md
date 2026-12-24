@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar capas a un archivo PDF usando Java
 
 En esta guía paso a paso, exploraremos cómo agregar capas a un archivo PDF usando Java con la biblioteca Aspose.PDF para Java. Las capas, también conocidas como grupos de contenido opcional (OCG), permiten organizar el contenido dentro de un documento PDF y controlar su visibilidad. Esto puede ser especialmente útil al crear PDF interactivos o proporcionar diferentes vistas del mismo documento.
@@ -116,13 +110,4 @@ Puedes aplicar diferentes propiedades a capas individuales accediendo a sus prop
 ### ¿Dónde puedo encontrar más documentación y ejemplos de Aspose.PDF para Java?
 Puede encontrar documentación completa y ejemplos de código de Aspose.PDF para Java en el sitio web de Aspose: [Documentación de Aspose.PDF para Java](https://reference.aspose.com/pdf/java/).
 
-
 En esta guía completa, hemos explicado el proceso de añadir capas a un archivo PDF usando Java con Aspose.PDF para Java. Ha aprendido a configurar su entorno de desarrollo, integrar la biblioteca, crear un documento PDF, añadir capas, organizarlas y guardar el PDF modificado. Esperamos que este tutorial le haya resultado informativo y útil para la manipulación de PDF. Si tiene alguna otra pregunta, consulte las preguntas frecuentes o visite la documentación de Aspose.PDF para Java para obtener más información.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

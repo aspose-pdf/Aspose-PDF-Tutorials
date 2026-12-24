@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 目次内のページ番号を非表示にする
 
 ## 導入
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## ステップ1：PDF文書を初期化する
 
 最初に、新しい PDF ドキュメントを作成し、目次 (TOC) のページを追加する必要があります。
-
 
 ```csharp
 // ドキュメント ディレクトリへのパス。
@@ -157,11 +150,3 @@ PDFに目次を作成し、ページ番号を非表示にするのは難しそ�
 
 ### Aspose.PDF にはライセンスが必要ですか?
 はい、本番環境での使用には有効なライセンスが必要です。一時ライセンスを取得できます。 [ここ](https://purchase.aspose.com/temporary-license/) 機能をテストします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

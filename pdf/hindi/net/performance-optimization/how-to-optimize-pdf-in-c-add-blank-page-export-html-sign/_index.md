@@ -26,10 +26,6 @@ title: 'C# में PDF को ऑप्टिमाइज़ कैसे क�
 url: /hi/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF को ऑप्टिमाइज़ कैसे करें – ब्लैंक पेज जोड़ें, HTML एक्सपोर्ट करें, साइन करें
 
 क्या आपने कभी सोचा है कि **PDF को कैसे ऑप्टिमाइज़** किया जाए एक .NET प्रोजेक्ट में बिना गुणवत्ता खोए? आप अकेले नहीं हैं। कई डेवलपर्स को भारी PDFs को छोटा करने, एक अतिरिक्त पेज डालने, या ऊपर डिजिटल सिग्नेचर लगाने में दिक्कत आती है—और साथ ही ब्राउज़रों को HTML संस्करण सर्व करने की आवश्यकता भी होती है।  
@@ -203,8 +199,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

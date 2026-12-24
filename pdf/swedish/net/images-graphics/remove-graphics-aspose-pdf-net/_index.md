@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort grafikobjekt från PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -154,11 +147,3 @@ I den här guiden har vi utforskat hur man tar bort grafik från PDF-filer med h
 - **Gratis provperiod:** [Starta din gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Gå med i gemenskapsstödet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF vers XLS
 
 ## Introduction
@@ -105,12 +99,3 @@ Vous pouvez demander de l'aide sur le forum d'assistance Aspose [ici](https://fo
 
 ### Où puis-je acheter Aspose.PDF pour .NET ?
 Vous pouvez acheter Aspose.PDF pour .NET [ici](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

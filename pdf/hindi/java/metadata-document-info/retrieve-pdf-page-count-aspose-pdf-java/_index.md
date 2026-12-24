@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java का उपयोग करके PDF पृष्ठ गणना कैसे प्राप्त करें: एक व्यापक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -157,11 +152,3 @@ Aspose.PDF के साथ काम करते समय, इन प्र�
 - **सहायता:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for Java के साथ PDF प्रोसेसिंग की दुनिया में प्रवेश करें और अपनी परियोजनाओं में दस्तावेज़-संबंधी कार्यों को संभालने के तरीके में बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

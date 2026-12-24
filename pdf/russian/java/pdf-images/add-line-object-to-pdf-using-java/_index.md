@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить объект Line в PDF с помощью Java
-
 
 ## Введение в добавление объекта Line в PDF с помощью Java
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // Создает пунктирную 
 ### Где я могу найти более подробную информацию об Aspose.PDF для Java?
 
 Подробную документацию и примеры для Aspose.PDF для Java можно найти на странице документации. [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

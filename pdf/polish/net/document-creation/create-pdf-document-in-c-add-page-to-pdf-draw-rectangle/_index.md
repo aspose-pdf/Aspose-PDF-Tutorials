@@ -23,10 +23,6 @@ title: Tworzenie dokumentu PDF w C# – Dodaj stronę do PDF i narysuj prostoką
 url: /pl/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument PDF w C# – Dodaj stronę do PDF i narysuj prostokąt
 
 Czy kiedykolwiek potrzebowałeś **utworzyć dokument pdf** w C#, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — większość programistów napotyka tę barierę, gdy po raz pierwszy zajmuje się programowym generowaniem PDF. Dobrą wiadomością jest to, że dzięki Aspose.Pdf możesz w kilku linijkach utworzyć PDF, dodać stronę do pdf, umieścić na niej prostokąt i **zapisać pdf do pliku**.
@@ -214,8 +210,3 @@ Jeśli jesteś ciekawy bardziej zaawansowanego stylizacji — takich jak gradien
 Omówiliśmy wszystko, co potrzebne, aby **utworzyć dokument pdf** w C# przy użyciu Aspose.Pdf: inicjalizacja dokumentu, **dodanie strony do pdf**, rysowanie prostokąta przy **jak dodać prostokąt**, oraz w końcu **zapisanie pdf do pliku**. Pełny przykład działa od razu, a powyższe wskazówki pomogą uniknąć najczęstszych problemów.
 
 Wypróbuj to
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

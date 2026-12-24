@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFをXML形式に変換する
-
 
 ## Aspose.PDF for Java を使用して PDF を XML 形式に変換する方法の紹介
 
@@ -117,11 +110,3 @@ PDF を XML に変換すると、構造化されたデータの抽出、コン�
 ### Aspose.PDF for Java に関するその他のリソースはどこで入手できますか?
 
 Aspose.PDF for Java のドキュメントをご覧ください [ここ](https://reference.aspose.com/pdf/java/) 包括的なリソース、チュートリアル、API リファレンスについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

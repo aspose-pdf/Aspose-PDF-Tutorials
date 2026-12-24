@@ -36,10 +36,6 @@ title: Créer un état graphique personnalisé dans un PDF avec Aspose.Pdf
 url: /fr/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un état graphique personnalisé dans un PDF avec Aspose.Pdf
 
 Si vous devez **créer un état graphique personnalisé** dans un PDF, ce guide vous montre exactement comment le faire avec Aspose.Pdf pour .NET. À la fin du tutoriel, vous serez capable de **modifier les ressources PDF**, d’injecter un nouveau dictionnaire d’état graphique, et d’**ajouter du contenu PDF avec transparence** sans quitter votre projet C#.
@@ -198,16 +194,9 @@ Lorsque vous ouvrez `output_with_custom_gs.pdf` dans un visualiseur PDF, vous de
 
 ## Exemple complet fonctionnel
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment créer des tables personnalisées dans les PDF avec Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Créer des tampons PDF personnalisés Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter un en-tête d'image aux fichiers PDF avec Aspose.PDF pour .NET : un guide complet étape par étape
 ## Introduction
 La personnalisation et la mise en forme des documents PDF peuvent s'avérer complexes, notamment lorsqu'il est nécessaire d'ajouter des en-têtes d'image, comme des logos d'entreprise ou des titres, sur chaque page. Ce guide vous explique comment utiliser Aspose.PDF pour .NET pour ajouter efficacement un en-tête d'image à vos PDF.
@@ -122,11 +115,3 @@ A5 : Un essai gratuit est disponible. Envisagez l'achat d'une licence pour une 
 - **Essai gratuit :** [Essayez Aspose.PDF gratuitement](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forums Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

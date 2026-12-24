@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να συνενώσετε και να εισαγάγετε κενές σελίδες σε PDF χρησιμοποιώντας .NET και Aspose.PDF
 
 ## Εισαγωγή
@@ -177,11 +170,3 @@ pdfEditor.Concatenate(inputFile1, inputFile2, blankPagePath, outputPath);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Αυτό το σεμινάριο θα σας εξοπλίσει με τις γνώσεις για την αποτελεσματική εφαρμογή της συνένωσης PDF και της εισαγωγής κενών σελίδων χρησιμοποιώντας το Aspose.PDF για .NET. Εξερευνήστε περισσότερες λειτουργίες, προσαρμόστε τις ροές εργασίας σας και βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

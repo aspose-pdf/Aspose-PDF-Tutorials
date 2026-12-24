@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come unire file PDF utilizzando Aspose.PDF per .NET: concatenazione di flussi e conservazione della struttura logica
 
 ## Introduzione
@@ -190,11 +183,3 @@ In questo tutorial, hai imparato come unire file PDF utilizzando flussi di input
 
 3. **Cosa devo fare se riscontro errori durante la concatenazione?**
    - Assicurati che i file di input non siano danneggiati e che tutti i percorsi dei file siano specificati correttamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

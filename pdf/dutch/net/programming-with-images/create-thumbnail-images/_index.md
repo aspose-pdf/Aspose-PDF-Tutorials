@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuurafbeeldingen maken in PDF-bestand
 
 ## Invoering
@@ -153,11 +147,3 @@ Ja, grotere bestanden kunnen meer tijd nodig hebben om te verwerken, afhankelijk
 
 ### Waar kan ik meer informatie en ondersteuning vinden?  
 Meer bronnen en community-ondersteuning vindt u op de [Aspose-forums](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

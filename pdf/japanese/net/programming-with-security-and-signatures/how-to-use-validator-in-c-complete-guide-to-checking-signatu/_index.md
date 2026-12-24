@@ -30,10 +30,6 @@ title: C#でバリデータを使用する方法 – 署名の有効性をチェ
 url: /ja/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Validator を使用する方法 – 署名の有効性を確認する完全ガイド
 
 Word 文書のデジタル署名が依然として信頼できるかどうか、**validator の使い方**を疑問に思ったことはありませんか？ あなただけではありません。コンプライアンスが厳しい多くのプロジェクトでは、破損したり偽造された署名がワークフロー全体を停止させることがあります。良いニュースは？ 数行の C# コードで DOCX を読み込み、`SignatureValidator` を CA サーバーに向けるだけで、署名が合格かどうかを即座に判断できます。  
@@ -253,8 +249,3 @@ Press any key to exit...
 
 - [C# で PDF 署名を検証 – デジタル署名 PDF を検証する完全ガイド](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose.PDF .NET を使用して PDF 署名情報を抽出する方法：ステップバイステップガイド](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

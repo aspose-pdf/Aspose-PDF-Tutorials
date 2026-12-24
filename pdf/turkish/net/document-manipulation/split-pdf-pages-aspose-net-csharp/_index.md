@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile PDF Sayfalarını Ayrı Dosyalara Ayırın
 
 ## giriiş
@@ -199,12 +192,3 @@ Bu çözümü projelerinize uygulamayı deneyin ve yarattığı farkı görün!
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuz, PDF'leri verimli bir şekilde işlemeniz için gereken bilgiyle sizi güçlendirmeyi amaçlamaktadır. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

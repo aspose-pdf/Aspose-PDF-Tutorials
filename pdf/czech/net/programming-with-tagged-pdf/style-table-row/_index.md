@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Řádek tabulky stylů
 
 ## Zavedení
@@ -196,11 +190,3 @@ Rozhodně! Můžete načítat data z databáze nebo jakéhokoli jiného zdroje a
 
 ### Je Aspose.PDF pro .NET zdarma k použití?  
 Aspose.PDF pro .NET je licencovaný produkt, ale můžete si ho vyzkoušet s [bezplatná zkušební verze](https://releases.aspose.com/) nebo si pořiďte [dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,11 +39,6 @@ url: /vi/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mở PDF Java và Tạo Dấu Trang với Aspose.PDF cho Java
 
 Trong tutorial này, bạn sẽ khám phá cách **mở PDF Java** tệp, **lưu PDF Java** tài liệu, và **tạo PDF với dấu trang** bằng Aspose.PDF cho Java. Dù bạn đang xây dựng hệ thống quản lý nội dung, trình tạo e‑book, hay cổng tài liệu pháp lý, các bước này cho phép bạn kiểm soát hoàn toàn việc điều hướng và xuất PDF.
@@ -232,17 +227,8 @@ A: Tham khảo [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) ho�
 **Đã kiểm tra với:** Aspose.PDF 25.3 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Tạo Dấu Trang PDF và Quản lý Điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Cách Xóa Dấu Trang trong PDF với Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Hướng dẫn Aspose PDF Java: Cách Kiểm soát Hành động Mở PDF – Hướng dẫn Nâng cao](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

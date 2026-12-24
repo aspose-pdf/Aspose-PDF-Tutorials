@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter anotação específica em arquivo PDF
 
 ## Introdução
@@ -126,11 +120,3 @@ Adicionar anotações também é simples com Aspose.PDF. Você pode usar método
 
 ### Posso editar as propriedades de uma anotação depois de recuperá-la?  
 Com certeza! Depois de ter a anotação, você pode modificar suas propriedades como `Title`, `Subject`, e `Contents` antes de salvar o documento novamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

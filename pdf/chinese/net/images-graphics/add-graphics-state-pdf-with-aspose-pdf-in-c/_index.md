@@ -29,10 +29,6 @@ title: 在 C# 中使用 Aspose.Pdf 添加图形状态 PDF
 url: /zh/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf 在 C# 中添加图形状态 PDF
 
 如果您需要在文档中**添加图形状态 PDF**，本教程将向您展示如何使用 Aspose.Pdf for .NET 完成此操作。完成本指南后，您还将了解如何**修改 PDF 透明度**，从而能够为任何绘图操作设置自定义的不透明度值。
@@ -182,16 +178,9 @@ if (!resourcesEditor.ContainsKey("ExtGState"))
 
 下面是完整的程序示例，您可以复制粘贴到控制台应用中。示例包括许可证加载、错误处理以及解释每个非显而易见步骤的注释。
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每篇资源都提供完整的可运行代码示例和逐步说明，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [使用 Aspose PDF 在 C# 中为 PDF 添加透明度 – 步骤指南](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [使用 Aspose.PDF for .NET 为 PDF 添加图像水印的完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak ověřit podpisy v PDF pomocí Aspose – C# tutoriál
 url: /cs/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ověřit podpisy v PDF pomocí Aspose – C# tutoriál
 
 Už jste se někdy zamýšleli **jak ověřit podpisy** v PDF, které jste právě obdrželi? Možná soubor tvrdí, že je podepsaný, ale potřebujete mít jistotu, že podpis nebyl pozměněn. V tomto průvodci projdeme kompletním, připraveným příkladem, který **kontroluje stav digitálního podpisu PDF**, **ověřuje podpisy PDF**, a dokonce vám ukáže, jak **ověřit kód pro podpis PDF v C#** s Aspose.PDF.
@@ -223,8 +219,3 @@ Now that you know **how to validate signatures** with Aspose, you might want to 
 
 - **Signing PDFs yourself** – podívejte se na náš tutoriál “Add a Digital Signature to PDF using Aspose”.  
 - **Checking PDF digital signature** with other libraries (e.g.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

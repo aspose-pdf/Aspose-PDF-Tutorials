@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile Çok Dilli Etiketli PDF'ler Oluşturun: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -212,11 +205,3 @@ Becerilerinizi daha da geliştirmek için güvenliği ve işlevselliği artıran
 - **Destek Forumu**: [Aspose PDF Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile belge iş akışlarınızı geliştirmek için bu özellikleri bugün uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

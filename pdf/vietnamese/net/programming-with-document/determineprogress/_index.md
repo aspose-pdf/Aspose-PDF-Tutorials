@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định tiến độ cho tệp PDF
 
 ## Giới thiệu
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Xin chúc mừng! Bạn vừa học được cách xác định tiến trình chuyển đổi PDF bằng Aspose.PDF cho .NET. Bằng cách làm theo các bước đơn giản này, bạn có thể tích hợp hiệu quả các tính năng thao tác PDF vào ứng dụng của mình. Hãy nhớ rằng, thư viện này cung cấp nhiều khả năng khác nhau ngoài tiến trình chuyển đổi, vì vậy đừng ngần ngại khám phá tài liệu hướng dẫn mở rộng của nó [đây](https://reference.aspose.com/pdf/net/).
 
-
 ## Câu hỏi thường gặp
 
 ### Aspose.PDF dành cho .NET là gì?  
@@ -126,11 +119,3 @@ Chắc chắn rồi! Bạn có thể tìm thấy sự hỗ trợ của cộng đ
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?  
 Để yêu cầu cấp giấy phép tạm thời để đánh giá, bạn có thể theo liên kết này: [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

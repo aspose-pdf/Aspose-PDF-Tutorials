@@ -20,10 +20,6 @@ title: 打开 PDF 文档 C# – 转换为 PDF/X‑4 以进行打印
 url: /zh/net/document-conversion/open-pdf-document-c-convert-to-pdf-x-4-for-printing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打开 PDF 文档 C# – 转换为 PDF/X‑4 以进行打印
 
 是否曾经需要 **open PDF document C#** 并将其发送到印刷店而不必担心颜色空间不匹配或缺少字体？你并不是唯一遇到这种情况的人。在许多生产流水线中，第一步通常只是加载源 PDF，但真正的魔法发生在你 **convert PDF for printing** 为像 PDF/X‑4 这样的印前就绪格式时。  
@@ -180,8 +176,3 @@ namespace PdfX4ConversionDemo
 接下来，尝试实现文件夹批量转换或实验其他 PDF/X 变体。你在此学到的技能——**how to convert PDF to PDFX‑4** 以及 PDF/X‑4 的重要性——将在你需要在 .NET 中生成印前就绪 PDF 时大有帮助。
 
 祝编码愉快，愿你的打印始终精准无误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงสตรีมภาพเป็นไฟล์ PDF
 
 ## การแนะนำ
@@ -172,11 +166,3 @@ Aspose.PDF เป็นผลิตภัณฑ์ที่ต้องชำร
 
 ### Aspose.PDF รองรับ PDF ที่มีการป้องกันด้วยรหัสผ่านหรือไม่
 ใช่ Aspose.PDF ช่วยให้คุณสามารถสร้างและจัดการไฟล์ PDF ที่มีการป้องกันด้วยรหัสผ่านได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

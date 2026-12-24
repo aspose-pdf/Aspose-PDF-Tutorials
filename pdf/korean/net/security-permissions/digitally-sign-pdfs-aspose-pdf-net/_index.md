@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 타임스탬프가 있는 PDF에 디지털 서명하는 방법
 
 ## 소개
@@ -169,11 +162,3 @@ PFX(개인 정보 교환) 파일에는 개인 키와 인증서가 포함되어 �
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

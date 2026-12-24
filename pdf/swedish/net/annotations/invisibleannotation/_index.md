@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osynlig anteckning i PDF-fil
 
 ## Introduktion
@@ -124,11 +118,3 @@ Upprepa helt enkelt processen för att skapa anteckningar för varje anteckning 
 
 ### Vad händer om mitt PDF-dokument har flera sidor?  
 Du kan ange sidnumret när du skapar anteckningen genom att ändra `doc.Pages[1]` till önskat sidindex.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

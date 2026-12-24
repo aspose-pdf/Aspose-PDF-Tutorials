@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-szerkesztés elsajátítása: SWF-jegyzetek hozzáadása az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -234,11 +227,3 @@ Készen állsz, hogy PDF-készségeidet a következő szintre emeld? Kezdd el al
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a dinamikus multimédiás tartalmak integrálását PDF-fájljaiba még ma az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

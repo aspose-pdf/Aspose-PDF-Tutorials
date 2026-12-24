@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa hình ảnh khỏi tệp PDF
 
 ## Giới thiệu
@@ -117,11 +111,3 @@ Bạn có thể kiểm tra trực quan PDF bằng cách mở nó trong trình xe
 
 ### Có thể hoàn tác việc xóa hình ảnh không?
 Không, sau khi xóa hình ảnh và lưu tệp PDF, bạn không thể hoàn tác hành động đó. Luôn nên sao lưu tệp PDF gốc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

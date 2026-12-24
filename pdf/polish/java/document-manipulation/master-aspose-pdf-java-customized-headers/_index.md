@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie dostosowywania nagłówków PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -191,11 +186,3 @@ Opanowałeś już sztukę dodawania nagłówków do dokumentów PDF za pomocą A
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.PDF dzięki bezpłatnej wersji próbnej dostępnej na stronie internetowej.
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję, aby odblokować wszystkie funkcje w trakcie opracowywania.
 - **Wsparcie**:W razie pytań odwiedź stronę [Forum PDF Aspose](https://forum.aspose.com/c/pdf/) w celu uzyskania wsparcia i pomocy społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

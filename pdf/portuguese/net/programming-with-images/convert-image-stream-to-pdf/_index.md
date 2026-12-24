@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter fluxo de imagens em arquivo PDF
 
 ## Introdução
@@ -172,11 +166,3 @@ Você pode solicitar um [licença temporária](https://purchase.aspose.com/tempo
 
 ### O Aspose.PDF suporta PDFs protegidos por senha?
 Sim, o Aspose.PDF permite que você crie e manipule arquivos PDF protegidos por senha.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

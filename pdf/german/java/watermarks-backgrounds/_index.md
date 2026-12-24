@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PDF-Wasserzeichen und Hintergründen für Aspose.PDF Java
 
 Meistern Sie Dokumenten-Branding und -Schutz mit unseren Aspose.PDF-Tutorials für Java-Entwickler zu Wasserzeichen und Hintergründen. Diese praktischen Anleitungen zeigen, wie Sie Text- und Bildwasserzeichen hinzufügen, benutzerdefinierte Hintergründe implementieren, Seitendekorationselemente anwenden und Transparenz und Positionierung steuern. Jedes Tutorial enthält funktionierende Java-Codebeispiele, die zeigen, wie Sie Ihre PDF-Dokumente mit professionellen Wasserzeichen und Hintergründen aufwerten, um Dokumentstatus, Eigentümerschaft oder Vertraulichkeit anzuzeigen und gleichzeitig die Lesbarkeit zu gewährleisten.
@@ -29,11 +24,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF für Java ganz einfach Seitenstempel zu Ihr
 - [Laden Sie Aspose.PDF für Java herunter](https://releases.aspose.com/pdf/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать PDF в HTML с заменой шрифтов
-
 
 В этом пошаговом руководстве мы рассмотрим, как преобразовать PDF-документ в HTML с заменой шрифтов с помощью Aspose.PDF для Java. Замена шрифтов является важной функцией при работе с PDF-документами, в которых используются шрифты, недоступные в HTML. К концу этого руководства вы сможете выполнять бесшовные преобразования, сохраняя целостность документа.
 
@@ -120,11 +113,3 @@ Aspose.PDF для Java автоматически обнаруживает шр�
 ### Подходит ли Aspose.PDF для Java для крупномасштабного преобразования PDF в HTML?
 
 Да, Aspose.PDF for Java хорошо подходит как для небольших, так и для крупных преобразований PDF в HTML. Его надежная производительность и возможности настройки делают его надежным выбором для различных проектов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

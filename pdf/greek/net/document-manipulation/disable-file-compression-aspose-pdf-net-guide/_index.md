@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να απενεργοποιήσετε τη συμπίεση αρχείων στο Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ Console.WriteLine("\nFile compression disabled successfully.\nFile saved at " + 
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμές σε μορφή PDF για Aspose](https://releases.aspose.com/pdf/net/)
 - **Αίτηση Προσωρινής Άδειας**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Κοινότητα υποστήριξης PDF του Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

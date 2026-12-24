@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimera PDF-dokument
 
 ## Introduktion
@@ -117,11 +111,3 @@ Du kan jämföra filstorlekarna före och efter optimering. Dessutom kan du kont
 
 ### Kan jag återställa optimeringen?
 Nej, när en PDF-fil har optimerats och sparats är ändringarna permanenta. Du bör alltid ha en säkerhetskopia av originalfilen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

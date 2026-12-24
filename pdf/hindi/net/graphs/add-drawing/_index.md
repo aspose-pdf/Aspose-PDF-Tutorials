@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF का उपयोग करके पारदर्शी ग्राफ़ के साथ एक PDF बनाएं  
 
 .NET के लिए Aspose.PDF प्रोग्रामेटिक रूप से PDF दस्तावेज़ों को बनाना और उनमें हेरफेर करना आसान बनाता है। इस उदाहरण में, हम प्रदर्शित करते हैं कि PDF दस्तावेज़ कैसे बनाएँ और पारदर्शी भरण रंग के साथ एक आयत वाला ग्राफ़ कैसे जोड़ें। आप सीखेंगे कि पारदर्शिता पर सटीक नियंत्रण के साथ रंग कैसे सेट करें, पृष्ठ कैसे जोड़ें और आकृतियाँ कैसे बनाएँ। यह ट्यूटोरियल एक चरण-दर-चरण मार्गदर्शिका प्रदान करता है, जिसमें कोड स्निपेट और स्पष्टीकरण शामिल हैं जो आपको अपने .NET अनुप्रयोगों में Aspose.PDF को एकीकृत करने में मदद करते हैं।    
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/add-drawing" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश:  
 
 .NET के लिए Aspose.PDF का उपयोग करने के लिए, इन चरणों का पालन करें:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## उपयोगी कड़ियां 
 दस्तावेज़ीकरण: [.NET दस्तावेज़ीकरण के लिए Aspose.PDF](https://docs.aspose.com/pdf/net/)  
 एपीआई संदर्भ: [.NET API संदर्भ के लिए Aspose.PDF](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

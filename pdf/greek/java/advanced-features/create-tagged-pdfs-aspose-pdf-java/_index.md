@@ -58,10 +58,6 @@ url: /el/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf accessibility – δημιουργία ετικετοποιημένων PDF με Aspose.PDF for Java
 
 ## Εισαγωγή
@@ -273,10 +269,3 @@ A: Ναι. Η βιβλιοθήκη λειτουργεί καλά μαζί με �
 - [Δημιουργία και Διαχείριση Ετικετοποιημένων PDF με Aspose.PDF for Java: Βελτίωση της Προσβασιμότητας στα Έγγραφά σας](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων PDF με Εικόνες Χρησιμοποιώντας Aspose.PDF for Java: Πλήρης Οδηγός Δημιουργίας Ετικετοποιημένων PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων Ετικετοποιημένων Πινάκων σε PDF με Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

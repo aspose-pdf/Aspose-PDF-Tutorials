@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat textové razítko do PDF souboru
 
 ## Zavedení
@@ -165,11 +159,3 @@ O dočasnou licenci můžete požádat na adrese [odkaz na nákup](https://purch
 
 ### Kde najdu podporu pro Aspose.PDF?
 Podpora pro Aspose.PDF je k dispozici na jejich [fórum podpory](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

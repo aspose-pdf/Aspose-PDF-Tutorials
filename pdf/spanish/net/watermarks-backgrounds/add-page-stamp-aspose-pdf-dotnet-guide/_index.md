@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo añadir sellos de página en archivos PDF con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -153,11 +146,3 @@ En esta guía, hemos explorado cómo añadir sellos de página con Aspose.PDF pa
 - **Prueba gratuita**:Empieza a experimentar con [Pruebas gratuitas de Aspose](https://releases.aspose.com/pdf/net/) 
 
 Esperamos que esta guía te ayude a integrar el estampado de páginas en tus aplicaciones sin problemas. Si te resultó útil, ¡compártela con otras personas a quienes les pueda interesar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

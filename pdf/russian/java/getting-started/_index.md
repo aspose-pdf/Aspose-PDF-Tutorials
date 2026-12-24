@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Учебники по началу работы для разработчиков Java
 
 Начните свой путь с этих основных учебных пособий Aspose.PDF, которые проведут вас через установку, настройку лицензирования и создание ваших первых документов PDF на Java. Наши руководства для новичков покажут, как настроить среду разработки, инициализировать библиотеку Aspose.PDF и выполнить основные операции PDF. Следуйте этим учебным пособиям, чтобы быстро освоить основы и подготовиться к более сложным задачам обработки PDF в ваших приложениях Java.
@@ -32,11 +27,3 @@
 - [Загрузить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

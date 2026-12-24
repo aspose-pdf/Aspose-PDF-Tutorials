@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java için PDF Güvenlik ve İzinler Eğitimleri
 
 Güvenlik ve izinler eğitimlerimiz, Java için Aspose.PDF kullanarak PDF belgelerinin nasıl korunacağını gösterir. Bu adım adım kılavuzlar, parola korumasını nasıl uygulayacağınızı, dijital imzaları nasıl uygulayacağınızı, belge izinlerini nasıl yapılandıracağınızı, hassas içerikleri nasıl düzenleyeceğinizi ve PDF dosyalarınıza erişimi nasıl programlı olarak kontrol edeceğinizi öğretir. Her eğitim, belge gizliliğini ve bütünlüğünü koruyan uygulamalar oluşturmanıza yardımcı olan yaygın güvenlik senaryoları için eksiksiz Java kod örnekleri içerir.
@@ -44,11 +39,3 @@ Aspose.PDF Java için bir kod öğreticisi
 - [Java için Aspose.PDF'yi indirin](https://releases.aspose.com/pdf/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

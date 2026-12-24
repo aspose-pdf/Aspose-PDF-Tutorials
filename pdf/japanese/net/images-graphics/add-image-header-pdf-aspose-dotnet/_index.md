@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に画像ヘッダーを追加する方法: 包括的なステップバイステップガイド
 ## 導入
 PDFドキュメントのブランディングやフォーマット設定は、特に各ページに企業ロゴやタイトルなどの画像ヘッダーを追加する必要がある場合は、非常に困難です。このガイドでは、Aspose.PDF for .NETを使用してPDFに画像ヘッダーを効率的に追加する方法を説明します。
@@ -122,11 +115,3 @@ A5: 無料トライアルをご利用いただけます。商用利用の場合�
 - **無料トライアル:** [Aspose.PDFを無料でお試しください](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose フォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

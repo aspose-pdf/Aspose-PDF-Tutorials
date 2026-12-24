@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على عدد الصفحات في ملف PDF
 
 ## مقدمة
@@ -119,11 +113,3 @@ Console.WriteLine("Number of pages in document = " + doc.Pages.Count);
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.PDF لـ .NET؟  
 يمكنك تجربته مع [نسخة تجريبية مجانية](https://releases.aspose.com/)ولكن للاستفادة الكاملة من الميزات، ستحتاج إلى ترخيص. يمكنك أيضًا الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لأغراض التقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

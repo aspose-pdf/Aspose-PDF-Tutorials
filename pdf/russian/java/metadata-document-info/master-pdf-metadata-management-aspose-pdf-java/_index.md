@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления метаданными PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -194,11 +189,3 @@ xmpMetaData.close();
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к оптимизации управления документами с помощью Aspose.PDF для Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

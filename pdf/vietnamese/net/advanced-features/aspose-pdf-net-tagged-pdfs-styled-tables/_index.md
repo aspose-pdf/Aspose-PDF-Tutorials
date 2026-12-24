@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo PDF có thể truy cập được với Aspose.PDF .NET: Tạo PDF được gắn thẻ với các bảng có kiểu
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Bây giờ bạn đã thành thạo việc tạo tài liệu PDF có gắn thẻ
 
 ## Đề xuất từ khóa:
 ["PDF có gắn thẻ có thể truy cập", "Aspose.PDF .NET", "Bảng có kiểu trong PDF", "Tuân thủ PDF/UA", "Tạo PDF có cấu trúc"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

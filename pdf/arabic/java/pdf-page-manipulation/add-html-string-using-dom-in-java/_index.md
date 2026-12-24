@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة سلسلة HTML باستخدام DOM في Java
-
 
 # مقدمة
 في هذا البرنامج التعليمي، سنستكشف كيفية إضافة سلاسل HTML إلى مستندات PDF باستخدام مكتبة Aspose.PDF لجافا. Aspose.PDF أداة فعّالة للعمل مع ملفات PDF في تطبيقات جافا. إضافة محتوى HTML إلى ملف PDF مفيدة في الحالات التي ترغب فيها بتضمين نص ديناميكي أو منسق في مستند PDF. سنشرح لك العملية بأمثلة برمجية، فلنبدأ.
@@ -89,11 +82,3 @@ pdfDocument.save("output.pdf");
 
 ### هل يمكنني إضافة الصور مع محتوى HTML في ملف PDF؟
    نعم، يمكنك تضمين الصور داخل محتوى HTML، وسيقوم Aspose.PDF بمعالجتها في مستند PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

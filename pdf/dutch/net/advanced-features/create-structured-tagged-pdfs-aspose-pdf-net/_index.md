@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak toegankelijke, gestructureerde, getagde PDF's met Aspose.PDF voor .NET
 
 In het huidige digitale landschap is het cruciaal om ervoor te zorgen dat documenten toegankelijk zijn. Deze tutorial begeleidt je bij het maken van gestructureerde, getagde PDF-documenten met Aspose.PDF voor .NET, wat de toegankelijkheid en leesbaarheid van je PDF's verbetert.
@@ -230,11 +223,3 @@ U kunt het installeren via de .NET CLI, Package Manager of NuGet Package Manager
 
 **V3: Kan ik Aspose.PDF gratis gebruiken?**
 Ja, u kunt beginnen met een tijdelijke licentie om de functies ervan te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

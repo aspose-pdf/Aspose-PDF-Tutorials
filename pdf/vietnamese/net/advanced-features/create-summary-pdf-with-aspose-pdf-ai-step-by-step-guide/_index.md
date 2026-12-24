@@ -46,10 +46,6 @@ title: Tạo PDF tóm tắt với Aspose.Pdf.AI – hướng dẫn từng bướ
 url: /vi/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF tóm tắt với Aspose.Pdf.AI – hướng dẫn từng bước
 
 Nếu bạn cần **tạo PDF tóm tắt** từ một tài liệu hiện có, Aspose.Pdf.AI giúp thực hiện một cách đơn giản. Hướng dẫn này chỉ cho bạn cách **tóm tắt PDF bằng AI**, lấy bản tóm tắt dạng văn bản thuần và lưu kết quả dưới dạng file PDF mới.
@@ -266,16 +262,9 @@ Những mở rộng này cho phép bạn xây dựng các pipeline trí tuệ t�
 
 *Bạn đã học cách **tạo PDF tóm tắt** với Aspose.Pdf.AI, cách **tóm tắt PDF bằng AI**, và cách **tạo PDF tóm tắt** một cách lập trình. Hãy thoải mái thử nghiệm các thiết lập temperature, bố cục tùy chỉnh và xử lý batch để phù hợp với trường hợp sử dụng cụ thể của bạn.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

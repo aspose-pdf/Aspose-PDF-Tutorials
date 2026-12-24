@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera mätta licensnycklar i PDF-fil
 
 ## Introduktion
@@ -117,12 +111,3 @@ Om den uppmätta licensen inte är korrekt inställd kanske ditt program inte ha
 
 ### Kan jag växla mellan olika licenstyper i Aspose.PDF?  
 Ja, Aspose.PDF låter dig växla mellan olika licenstyper (som vanliga och mätta) genom att konfigurera lämpliga licensnycklar i din applikation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

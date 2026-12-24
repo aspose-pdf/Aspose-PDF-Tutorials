@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET PDF-afdrukken onder de knie krijgen met Aspose.PDF: standaard- en aangepaste printerinstellingen
 
 ## Invoering
@@ -191,12 +184,3 @@ Overweeg om verdere integratiemogelijkheden met andere systemen te onderzoeken o
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Door de krachtige functies van Aspose.PDF te benutten, kunt u uw .NET-applicaties uitbreiden met robuuste PDF-afdrukmogelijkheden, afgestemd op uw behoeften. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

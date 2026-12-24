@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina's uit een PDF verwijderen met Aspose.PDF .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -145,11 +138,3 @@ Klaar voor de volgende stap? Duik dieper in onze [Aspose.PDF-documentatie](https
 - **Gratis proefperiode**: Begin met een proefversie voor testdoeleinden vanaf [deze link](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: Vraag kosteloos uitgebreide toegang aan [hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Doe mee aan de discussie op onze [Aspose Forum](https://forum.aspose.com/c/pdf/10) om hulp te krijgen en kennis te delen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést webové stránky do PDF pomocí Aspose.PDF .NET: Komplexní průvodce
 
 ## Zavedení
@@ -177,11 +170,3 @@ A5: Aspose.PDF se zaměřuje na statický obsah. Interaktivní prvky se během p
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nyní, když máte tyto znalosti, proč to nezkusit? Experimentujte s převodem webových stránek do PDF a objevte nespočet způsobů, jak můžete tuto výkonnou funkci využít ve svých projektech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

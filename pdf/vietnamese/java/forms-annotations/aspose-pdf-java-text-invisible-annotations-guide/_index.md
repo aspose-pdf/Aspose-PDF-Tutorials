@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm văn bản và chú thích ẩn vào PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ A: Có, Aspose.PDF hỗ trợ nhiều loại nội dung tương tác trong chú 
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, giờ đây bạn đã được trang bị để nâng cao các ứng dụng Java của mình với khả năng chú thích PDF nâng cao bằng Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

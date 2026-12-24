@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 여백 또는 패딩
 
 ## 소개
@@ -207,11 +201,3 @@ Aspose 커뮤니티는 다음을 통해 자세한 지원을 제공합니다. [�
 
 ### 임시면허를 얻을 수 있는 방법이 있나요?
 물론입니다! 테스트 목적으로 임시 면허를 신청하실 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

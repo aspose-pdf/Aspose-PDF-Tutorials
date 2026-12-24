@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak pobrać informacje o załączniku PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -161,11 +154,3 @@ Wypróbuj rozwiązanie w swoim kolejnym projekcie i przekonaj się na własne oc
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi będziesz teraz wyposażony w narzędzia do efektywnej obsługi załączników PDF przy użyciu Aspose.PDF dla platformy .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

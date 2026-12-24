@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XFA-formulierautomatisering onder de knie krijgen met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -176,11 +169,3 @@ A: Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor u
 - **Steun:** Bezoek de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor hulp.
 
 Door deze handleiding te volgen, heb je een solide basis in het gebruik van Aspose.PDF om XFA-velden effectief in te vullen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

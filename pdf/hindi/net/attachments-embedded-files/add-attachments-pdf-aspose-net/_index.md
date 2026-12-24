@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों में अनुलग्नक कैसे जोड़ें
 
 डिजिटल दुनिया में, व्यक्तिगत और व्यावसायिक उपयोग दोनों के लिए कुशल दस्तावेज़ प्रबंधन आवश्यक है। डेवलपर्स को अक्सर Adobe Acrobat जैसे तृतीय-पक्ष सॉफ़्टवेयर पर निर्भर किए बिना PDF फ़ाइलों में अनुलग्नक जोड़ते समय चुनौतियों का सामना करना पड़ता है। यह ट्यूटोरियल दर्शाता है कि C# में .NET लाइब्रेरी के लिए Aspose.PDF का उपयोग करके PDF फ़ाइल में प्रोग्रामेटिक रूप से अनुलग्नक कैसे जोड़ें, जिससे आपकी दस्तावेज़ प्रबंधन प्रक्रिया सरल हो जाए।
@@ -160,12 +153,3 @@ Aspose.PDF का उपयोग करते हुए .NET में PDF अ�
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 यह गाइड उन सभी लोगों के लिए एक व्यापक शुरुआती बिंदु के रूप में काम करेगी जो .NET में Aspose.PDF का उपयोग करके अपनी PDF प्रबंधन क्षमताओं को बढ़ाना चाहते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszó módosítása PDF fájlban
 
 ## Bevezetés
@@ -129,11 +123,3 @@ Egy ciklus segítségével több PDF-et is feldolgozhat, ha azok egy könyvtárb
 
 ### Hol találok további információt az Aspose.PDF-ről?
 Részletes dokumentációért látogasson el a következő oldalra: [Aspose.Reference](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

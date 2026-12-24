@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าขนาดหน้า PDF และแปลงเป็น HTML โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -205,11 +198,3 @@ exportDoc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedWithBorders_out.html", htmlOption
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดสอบคุณสมบัติด้วยการทดลองใช้ฟรีหรือขอใบอนุญาตชั่วคราวได้ที่ [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 บทช่วยสอนนี้มุ่งหวังที่จะมอบความรู้และเครื่องมือที่จำเป็นแก่คุณเพื่อใช้ Aspose.PDF สำหรับ .NET ในโครงการของคุณได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

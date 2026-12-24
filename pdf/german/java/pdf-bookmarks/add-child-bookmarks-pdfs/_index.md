@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Untergeordnete Lesezeichen zu PDFs hinzufügen
-
 
 ## Einführung in das Hinzufügen untergeordneter Lesezeichen zu PDFs
 
@@ -199,11 +192,3 @@ Neben „Gehe zu“-Aktionen können Sie Aktionen wie „URI“-Aktionen zum Öf
 ### Ist Aspose.PDF für Java für kommerzielle Projekte geeignet?
 
 Ja, Aspose.PDF für Java eignet sich sowohl für persönliche als auch für kommerzielle Projekte und bietet eine breite Palette an Funktionen zur PDF-Bearbeitung und -Erstellung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเชื่อมโยงและแทรกหน้าว่างในไฟล์ PDF โดยใช้ .NET และ Aspose.PDF
 
 ## การแนะนำ
@@ -177,11 +170,3 @@ pdfEditor.Concatenate(inputFile1, inputFile2, blankPagePath, outputPath);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 บทช่วยสอนนี้ควรช่วยให้คุณมีความรู้ในการใช้การเรียงต่อกันของ PDF และการแทรกหน้าว่างอย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET สำรวจคุณลักษณะเพิ่มเติม ปรับแต่งเวิร์กโฟลว์ของคุณ และเพิ่มความสามารถในการประมวลผลเอกสารของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

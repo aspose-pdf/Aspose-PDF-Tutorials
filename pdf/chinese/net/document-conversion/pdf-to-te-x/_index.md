@@ -7,12 +7,7 @@ weight: 190
 url: /zh/net/document-conversion/pdf-to-te-x/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 到 Te X
-
 
 在本教程中，我们将引导您完成使用 Aspose.PDF for .NET 将 PDF 文件转换为 TeX 格式的过程。 TeX 是一种用于创建科学和数学文档的排版语言。按照以下步骤，您将能够将 PDF 文件转换为 TeX 格式。
 
@@ -91,9 +86,3 @@ doc.Save(dataDir + "PDFToTeX_out.tex", saveOptions);
 
 ## 结论
 在本教程中，我们介绍了使用 Aspose.PDF for .NET 将 PDF 文件转换为 TeX 格式的分步过程。按照上述说明，您现在应该能够将 PDF 文件转换为 TeX 格式。当您想要使用 TeX 格式的科学和数学文档时，此功能非常有用。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

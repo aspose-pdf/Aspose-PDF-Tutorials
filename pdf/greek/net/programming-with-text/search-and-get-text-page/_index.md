@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναζήτηση και λήψη σελίδας κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### Τι γίνεται αν χρειαστώ περισσότερη βοήθεια ή υποστήριξη;  
 Μπορείτε πάντα να λάβετε βοήθεια από το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

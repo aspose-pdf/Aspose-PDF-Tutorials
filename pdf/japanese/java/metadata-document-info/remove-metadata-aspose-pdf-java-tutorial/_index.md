@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF から特定のメタデータを削除する方法
 
 ## 導入
@@ -132,11 +127,3 @@ Aspose.PDF を使用する場合は、次のパフォーマンスのヒントを
 - **無料トライアル:** まずは無料トライアルをご利用ください [リリースページ](https://releases。aspose.com/pdf/java/).
 - **一時ライセンス:** 延長テストをリクエストするには、 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム:** ご質問は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

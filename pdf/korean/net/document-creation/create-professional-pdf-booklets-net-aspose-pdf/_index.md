@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF를 사용하여 .NET에서 전문적인 PDF 소책자 만들기
 
 Aspose.PDF for .NET을 사용하여 전문적인 PDF 소책자를 효율적으로 제작하는 방법에 대한 종합 가이드에 오신 것을 환영합니다. PDF 소책자 제작 자동화를 원하는 개발자든, PDF 조작 기술을 마스터하고 싶은 개발자든, 이 튜토리얼은 여러분에게 꼭 필요한 도구입니다.
@@ -176,12 +169,3 @@ class Example {
 - **지원하다**: 문의사항은 다음 사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
 
 자신감을 가지고 PDF 프로젝트에 착수하고 Aspose.PDF의 강력한 기능을 활용하여 작업 흐름을 간소화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

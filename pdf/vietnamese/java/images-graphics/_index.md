@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về hình ảnh và đồ họa PDF với Aspose.PDF cho Java
 
 Khám phá cách nâng cao tài liệu PDF bằng các thành phần trực quan bằng hướng dẫn Java Aspose.PDF toàn diện của chúng tôi. Các hướng dẫn từng bước này hướng dẫn bạn cách chèn, trích xuất và thao tác hình ảnh, tạo và sửa đổi đồ họa vector, triển khai độ trong suốt và hiệu ứng, và làm việc với không gian màu. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế cho các hoạt động đồ họa phổ biến, giúp bạn xây dựng các tài liệu PDF phong phú về mặt hình ảnh kết hợp hiệu quả các thành phần văn bản và đồ họa.
@@ -83,11 +78,3 @@ Tìm hiểu cách tải và xử lý hình ảnh hiệu quả trong tài liệu 
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

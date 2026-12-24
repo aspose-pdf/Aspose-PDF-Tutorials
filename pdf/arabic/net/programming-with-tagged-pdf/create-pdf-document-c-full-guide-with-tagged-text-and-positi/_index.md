@@ -28,10 +28,6 @@ title: إنشاء مستند PDF باستخدام C# – دليل كامل مع 
 url: /ar/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF C# – دليل كامل مع النص الموسوم وتحديد الموضع
 
 هل تساءلت يومًا كيف **تنشئ مستند PDF C#** لا يبدو جميلًا فحسب، بل يحتوي أيضًا على بنية صحيحة لإمكانية الوصول؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إضافة صفحة فارغة pdf، تضمين محتوى موسوم، وتحديد موضع النص بدقة—كل ذلك في خطوة واحدة.
@@ -182,8 +178,3 @@ using (var doc = new Document())
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

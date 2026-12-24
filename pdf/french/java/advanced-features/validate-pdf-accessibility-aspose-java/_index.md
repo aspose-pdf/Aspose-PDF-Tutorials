@@ -43,11 +43,6 @@ url: /fr/java/advanced-features/validate-pdf-accessibility-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment valider un PDF avec Aspose.PDF Java pour la conformité PDF/UA-1
 
 ## Introduction
@@ -190,12 +185,3 @@ R5 : Consultez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/1
 - [Créer un PDF balisé Java – Fonctionnalités avancées d'Aspose.PDF](/pdf/java/advanced-features/create-tagged-pdf-aspose-java/)
 - [Comment baliser un PDF en Java avec Aspose.PDF : améliorer l'accessibilité et la structure](/pdf/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/)
 - [Comment valider les PDF pour la conformité PDF/A-1b avec Aspose.PDF pour Java](/pdf/java/pdfa-compliance/validate-pdfs-aspose-pdf-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

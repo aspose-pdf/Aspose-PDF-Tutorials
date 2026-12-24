@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 扁平化 PDF 文件中的注释
 
 ## 介绍
@@ -125,11 +119,3 @@ Console.WriteLine("\nFlattened annotations successfully.\nFile saved at " + data
 
 ### 我可以将扁平化的注释恢复为交互式的吗？
 不可以，一旦注释被扁平化，它们就会成为静态内容的一部分，并且无法恢复到其交互形式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

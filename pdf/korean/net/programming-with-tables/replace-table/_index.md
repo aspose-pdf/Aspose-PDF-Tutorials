@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에서 표 바꾸기
 
 ## 소개
@@ -164,11 +158,3 @@ Aspose 포럼을 통해 지원을 받을 수 있습니다. [여기](https://foru
 
 ### 임시면허는 어떻게 받을 수 있나요?  
 구매하기 전에 제품을 평가하기 위한 임시 라이센스를 요청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

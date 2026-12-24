@@ -51,10 +51,6 @@ title: So sánh PDF trực quan trong C# – Hướng dẫn toàn diện để s
 url: /vi/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visual PDF Diff trong C# – Hướng dẫn đầy đủ để so sánh hai PDF
 
 Bạn đã bao giờ tự hỏi làm sao để tạo **visual pdf diff** mà không phải mở từng file một? Bạn không phải là người duy nhất—các nhà phát triển luôn cần một cách đáng tin cậy để phát hiện các thay đổi bố cục, chỉnh sửa văn bản hoặc cập nhật đồ họa giữa các phiên bản PDF.  
@@ -245,13 +241,7 @@ Hãy thoải mái thử nghiệm các ngưỡng, màu sắc và độ phân gi�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Highlight Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET: Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

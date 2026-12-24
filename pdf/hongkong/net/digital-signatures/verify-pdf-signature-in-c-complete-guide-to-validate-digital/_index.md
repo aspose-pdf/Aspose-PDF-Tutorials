@@ -20,10 +20,6 @@ title: 在 C# 中驗證 PDF 簽名 – 完整的 PDF 數位簽章驗證指南
 url: /zh-hant/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中驗證 PDF 簽章 – 完整指南：驗證 PDF 數位簽章
 
 需要在 .NET 應用程式中 **驗證 PDF 簽章** 嗎？驗證 PDF 簽章可確保文件未被竄改，且簽署者的身份仍然可信。無論您是在建構發票審批工作流程，或是法律文件入口網站，都應在文件交付給最終使用者前 **驗證 PDF 數位簽章**。
@@ -203,8 +199,3 @@ for (int i = 1; i <= totalSignatures; i++)
 接下來，可將此邏輯整合至 Web API，讓前端即時顯示驗證狀態，或探索憑證撤銷檢查以增強安全層級。同樣的模式也適用於批次處理——只要遍歷資料夾中的 PDF 並記錄每筆結果即可。
 
 對於憑證鏈處理或程式化簽署 PDF 有任何疑問嗎？歡迎留言，或參考我們的相關指南 **在 Web 服務中驗證 PDF 簽章**。祝開發順利，讓 PDF 更安全！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

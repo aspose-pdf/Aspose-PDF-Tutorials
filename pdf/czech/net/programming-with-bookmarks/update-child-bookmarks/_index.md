@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat podřízené záložky v souboru PDF
 
 ## Zavedení
@@ -133,11 +127,3 @@ Ano, Aspose poskytuje dočasnou licenci, kterou můžete získat [zde](https://p
 
 ### Kde si mohu koupit Aspose.PDF pro .NET?
 Aspose.PDF pro .NET si můžete zakoupit na jejich webových stránkách. [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

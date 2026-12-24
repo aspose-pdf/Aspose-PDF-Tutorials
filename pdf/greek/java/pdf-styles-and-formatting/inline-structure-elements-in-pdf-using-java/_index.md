@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία ενσωματωμένης δομής σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στα στοιχεία ενσωματωμένης δομής σε PDF χρησιμοποιώντας Java
 
@@ -220,11 +213,3 @@ textFragment.getTextState().setStructureElement(inlineTextElement);
 ### Πώς μπορώ να δημιουργήσω υπερσυνδέσμους σε ένα PDF;
 
 Για να δημιουργήσετε υπερσυνδέσμους σε ένα PDF, χρησιμοποιήστε το Aspose.PDF για Java για να δημιουργήσετε ένα `LinkAnnotation` και συσχετίστε το με το επιθυμητό κείμενο ή στοιχείο. Καθορίστε τη διεύθυνση URL ή την ενέργεια προορισμού για τον υπερσύνδεσμο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

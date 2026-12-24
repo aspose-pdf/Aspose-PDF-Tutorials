@@ -23,10 +23,6 @@ title: تحسين صور PDF – تقليل حجم ملف PDF باستخدام C
 url: /ar/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين صور PDF – تقليل حجم ملف PDF باستخدام C#  
 
 هل احتجت يوماً إلى **تحسين صور PDF** لكن مستنداتك لا تزال ضخمة؟ يمكن لتحسين صور PDF أن يزيل عدة ميغابايت من الملف مع الحفاظ على الجودة البصرية التي تتوقعها. في هذا الدرس ستكتشف طريقة بسيطة لـ **تقليل حجم ملف PDF**، **حفظ PDF المُحسّن**، وحتى الإجابة على سؤال “**كيفية ضغط صور PDF**” الذي يطرحه العديد من المطورين.
@@ -210,8 +206,3 @@ class OptimizePdfImagesDemo
 جرّبه، عدّل الخيارات، وشاهد ملفات PDF تتقلص دون فقدان الجودة. برمجة سعيدة!  
 
 ![لقطة شاشة توضح أحجام الملفات قبل وبعد تحسين صور PDF](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

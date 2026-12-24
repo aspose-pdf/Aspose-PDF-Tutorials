@@ -22,10 +22,6 @@ title: Create PDF Document C# – Add Bates Numbering
 url: /net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Document C# – Add Bates Numbering
 
 Ever needed to **create PDF document C#** and then tag each page with a unique identifier for legal or archival purposes? You're not the only one—law firms, courts, and even large corporations constantly ask, “How do I add Bates numbers to my PDFs automatically?” The good news is that with a few lines of code you can generate a PDF, sprinkle Bates numbers across every page, and save the result without ever opening an editor.
@@ -42,7 +38,6 @@ If you haven’t installed it yet, run:
 ```bash
 dotnet add package Aspose.PDF
 ```
-
 
 ## Step 1: Open (or Create) the Source PDF Document
 
@@ -177,8 +172,3 @@ Ready for the next step? Try combining this with Aspose’s **watermark** featur
 Happy coding, and may your PDFs always be perfectly numbered! 
 
 ![Screenshot of a PDF viewer showing create pdf document c# with Bates numbers applied](image-placeholder.png "create pdf document c# with Bates numbers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

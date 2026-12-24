@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать PDF в многостраничный TIFF с помощью Aspose.PDF .NET
 
 ## Введение
@@ -183,11 +176,3 @@ A: Aspose.PDF поддерживает преобразование очень �
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Погрузитесь в мир преобразования документов с Aspose.PDF для .NET и измените свой подход к работе с PDF-файлами уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

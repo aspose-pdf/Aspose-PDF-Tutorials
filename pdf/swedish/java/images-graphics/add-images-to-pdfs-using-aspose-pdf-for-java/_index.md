@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildintegration i PDF-filer: En steg-för-steg-guide med Aspose.PDF för Java
 
 ## Introduktion
@@ -212,11 +207,3 @@ Den här guiden utforskade hur man lägger till bilder i befintliga eller nya PD
 
 4. **Hur hanterar jag undantag när jag arbetar med Aspose.PDF?**
    - Använd try-catch-block för att hantera IOExceptions eller andra undantag som kan uppstå under filoperationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

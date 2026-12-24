@@ -22,10 +22,6 @@ title: Vytvořit označený PDF v C# – Přidat nadpis a přístupný text
 url: /cs/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření označeného PDF v C# – Přidání nadpisu a přístupného textu
 
 Už jste někdy potřebovali **create tagged PDF** soubory, ale nebyli jste si jisti, kde začít? V tomto tutoriálu projdeme přesně kroky, jak přidat nadpis do PDF, nastavit přístupný text a dokonce přidat novou stránku do PDF — vše pomocí Aspose.Pdf pro .NET.  
@@ -190,8 +186,3 @@ Všechny tyto staví na základu, který nyní máte pro **create tagged pdf** s
 ### TL;DR
 
 Nyní víte, jak **create tagged pdf** pomocí Aspose.Pdf, **add heading to pdf**, **set accessible text** a **add page to pdf**, když je potřeba. Kompletní, spustitelný příklad výše je připraven k vložení do jakéhokoli .NET projektu. Experimentujte s různými úrovněmi nadpisů, fonty a dalšími značkami — vaše další přístupné PDF je jen pár řádků daleko. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

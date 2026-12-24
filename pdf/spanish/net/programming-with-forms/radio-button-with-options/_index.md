@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Botón de radio con opciones
 
 ## Introducción
@@ -208,11 +202,3 @@ Sí, puedes explorar las funcionalidades de Aspose.PDF descargando un [versión 
 
 ### ¿Dónde puedo obtener soporte para Aspose.PDF?
 Para obtener ayuda, puede visitar el sitio [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para obtener ayuda de expertos y miembros de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

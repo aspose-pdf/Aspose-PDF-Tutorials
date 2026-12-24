@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML rendezett lista hozzáadása dokumentumokhoz Java-ban
-
 
 Ebben az oktatóanyagban végigvezetünk egy HTML rendezett lista dokumentumokba való hozzáadásának folyamatán az Aspose.PDF for Java használatával. Az Aspose.PDF for Java egy hatékony könyvtár, amely lehetővé teszi PDF dokumentumok létrehozását, kezelését és konvertálását Java alkalmazásokban. 
 
@@ -92,11 +85,3 @@ Az Aspose.PDF for Java egy kereskedelmi forgalomban kapható könyvtár, így bi
 ### Vannak más funkciók is, amiket az Aspose.PDF for Java biztosít?
 
 Igen, az Aspose.PDF for Java számos funkciót kínál a PDF dokumentumokkal való munkához, beleértve a szöveg kinyerését, a PDF konvertálását és egyebeket. A dokumentációt itt tekintheti meg: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) részletes információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

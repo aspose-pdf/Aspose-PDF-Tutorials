@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide handleiding: PDF naar TIFF converteren met Aspose.PDF .NET
 
 ## Invoering
@@ -171,12 +164,3 @@ A: De proefversie kan watermerken op uitvoerbestanden plaatsen en de gebruikstij
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Neem gerust contact op via de forums als je vragen hebt of je ervaringen met de implementatie van deze oplossing wilt delen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

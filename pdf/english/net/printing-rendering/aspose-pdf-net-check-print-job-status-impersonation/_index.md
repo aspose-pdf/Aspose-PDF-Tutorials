@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.PDF .NET: Check Print Job Status and Use Impersonation for Secure Printing
 
 In today's fast-paced digital environment, businesses often face challenges in managing print jobs programmatically within enterprise applications. This comprehensive guide demonstrates how to leverage Aspose.PDF .NET to check the status of a print job and execute printing under different user contexts using impersonation. These features are essential for enhanced security and flexibility.
@@ -183,12 +176,3 @@ Take these steps further by exploring additional features in the Aspose.PDF libr
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to dive deeper into the capabilities of Aspose.PDF and enhance your document processing workflows. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

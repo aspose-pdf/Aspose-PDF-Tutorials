@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Numéro de page dans l'en-tête et le pied de page à l'aide d'une boîte flottante
 
 ## Introduction
@@ -153,11 +147,3 @@ Vous pouvez parcourir toutes les pages de votre document et appliquer la boîte 
 
 ### Que faire si j’ai besoin d’assistance pour des fonctionnalités supplémentaires ?  
 Pour toute question ou assistance supplémentaire, vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

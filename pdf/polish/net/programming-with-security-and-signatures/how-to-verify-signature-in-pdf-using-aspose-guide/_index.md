@@ -23,10 +23,6 @@ title: Jak zweryfikować podpis w PDF przy użyciu Aspose – przewodnik
 url: /pl/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zweryfikować podpis w PDF przy użyciu Aspose – Poradnik
 
 Zastanawiałeś się kiedyś **jak zweryfikować podpis** w PDF, nie tracąc włosów? Nie jesteś sam. Wielu programistów napotyka trudności, gdy muszą *sprawdzić ważność podpisu PDF* w aplikacji .NET, szczególnie gdy podpis opiera się na Urzędzie Certyfikacji (CA) i odpowiedziach OCSP.
@@ -233,8 +229,3 @@ Omówiliśmy **jak zweryfikować podpis** w PDF przy użyciu Aspose.Pdf, od zał
 Gotowy na kolejny krok? Spróbuj podmienić URL OCSP na własny CA, poeksperymentuj z wieloma podpisami lub zintegrować logikę weryfikacji z API ASP.NET, które sprawdza PDF-y przesyłane przez użytkowników w locie. Koncepcje, które tu poznałeś — *weryfikacja podpisu cyfrowego PDF*, *sprawdzanie ważności podpisu PDF* i *jak zweryfikować podpis* — są przenośne między wieloma projektami .NET, więc przydadzą Ci się wielokrotnie.
 
 Masz więcej pytań? zostaw komentarz, i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

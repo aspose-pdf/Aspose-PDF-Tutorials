@@ -24,10 +24,6 @@ title: C# में PDF दस्तावेज़ बनाएं – बे�
 url: /hi/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF दस्तावेज़ बनाना – बेट्स नंबरिंग गाइड
 
 क्या आपने कभी सोचा है कि **create PDF document C#** को इस तरह कैसे बनाएं कि हर पृष्ठ पर पहले से ही एक अनोखा पहचानकर्ता हो? यह अक्सर तब समस्या बन जाता है जब आपको कानूनी फ़ाइलें, कोर्ट फ़ाइलिंग्स, या किसी भी PDF बैच को नंबर द्वारा खोजने योग्य बनाना हो। अच्छी खबर? Aspose.PDF के साथ आप कुछ ही लाइनों के कोड में बेट्स नंबर जोड़ सकते हैं—कोई मैन्युअल एडिटिंग नहीं चाहिए।
@@ -207,8 +203,3 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 इस बुनियादी वर्कफ़्लो को लेकर प्रयोग करें: विभिन्न विभागों के लिए अलग‑अलग प्रीफ़िक्स आज़माएँ, कई फ़ाइलों में नंबरिंग को चेन करें, या Bates नंबर के साथ QR कोड एम्बेड करके ट्रेसेबिलिटी बढ़ाएँ। एक बार कोर वर्कफ़्लो सेट हो जाए तो संभावनाएँ अनंत हैं।
 
 यदि यह ट्यूटोरियल आपके काम आया, तो इसे शेयर करें, कमेंट छोड़ें, या C# के साथ PDF मैनिपुलेशन पर हमारे अन्य गाइड्स देखें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

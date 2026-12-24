@@ -34,10 +34,6 @@ title: Come verificare le firme PDF e rilevare manomissioni in C#
 url: /it/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come verificare le firme PDF e rilevare manomissioni in C#
 
 Se hai bisogno di **how to verify pdf** file programmaticamente, questa guida ti mostra un modo affidabile per convalidare una firma PDF e verificare le modifiche al PDF usando la libreria Aspose.Pdf. Alla fine del tutorial sarai in grado di rilevare se un documento è stato alterato dopo la firma.
@@ -219,13 +215,7 @@ Sentiti libero di sperimentare con firme multiple, PDF criptati o log personaliz
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

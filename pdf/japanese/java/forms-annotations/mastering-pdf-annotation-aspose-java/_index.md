@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java による PDF 注釈処理のマスター: 総合ガイド
 
 ## 導入
@@ -181,11 +176,3 @@ PDF 操作機能をアプリケーションに統合すると、次のような�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Java で Aspose.PDF を使用して PDF 操作をマスターする旅に乗り出し、ドキュメント管理ソリューションの可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,11 +44,6 @@ url: /id/java/conversion-export/convert-pdfs-searchable-text-aspose-tesseract-oc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat PDF Dapat Dicari dengan Aspose.PDF & Tesseract OCR di Java
 
 ## Pendahuluan
@@ -264,17 +259,8 @@ A: Tesseract berjalan di Windows, Linux, dan macOS. Pastikan Java 8+ terpasang d
 **Diuji Dengan:** Aspose.PDF 24.11 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Ekstrak Teks dari PDF Menggunakan Aspose.PDF Java: Panduan Komprehensif untuk Pengembang](/pdf/java/text-operations/aspose-pdf-java-extract-text-pdfs/)
 - [Cara Mengonversi PDF ke XPS dengan Teks yang Dapat Dipilih Menggunakan Aspose.PDF untuk Java](/pdf/java/conversion-export/convert-pdf-to-xps-aspose-pdf-java-selectable-text/)
 - [Cara Mengonversi PDF ke XML Menggunakan Aspose.PDF untuk Java: Panduan Langkah‑per‑Langkah](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -53,10 +53,6 @@ title: Come impostare le opzioni di numerazione Bates in C# – guida completa
 url: /it/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare le opzioni di numerazione Bates in C# – guida completa
 
 Se hai bisogno di **come impostare le opzioni di numerazione Bates** in C#, questa guida ti accompagna passo passo. Imparerai a configurare il numero di partenza, aggiungere un prefisso e applicare la numerazione durante la conversione di un documento Word in PDF usando le API GroupDocs.
@@ -247,8 +243,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Aggiungi numerazione Bates PDF in C# – Guida completa](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Come aggiungere e personalizzare i numeri di pagina nei PDF usando Aspose.PDF per .NET | Guida alla manipolazione dei documenti](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Come aggiungere un piè di pagina con timbro di testo nei PDF usando Aspose.PDF per .NET: Guida passo‑a‑passo](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

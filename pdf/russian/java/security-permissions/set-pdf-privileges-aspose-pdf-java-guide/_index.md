@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить привилегии PDF с помощью Aspose.PDF Java: безопасное руководство по управлению документами
 
 ## Введение
@@ -152,11 +147,3 @@ finally {
 - **Бесплатная пробная версия:** [Попробуйте Aspose PDF для Java](https://releases.aspose.com/pdf/java/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

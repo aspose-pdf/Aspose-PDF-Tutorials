@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa tillgängliga taggade PDF-filer med Aspose.PDF för .NET: Förbättra titlar, alt-text och layout
 
 ## Introduktion
@@ -202,11 +195,3 @@ Försök att implementera dessa förbättringar på olika dokumenttyper och utfo
 - [Dokumentation](https://reference.aspose.com/pdf/net/)
 - [Ladda ner](https://releases.aspose.com/pdf/net/)
 - [Köplicens](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des pieds de page d'image aux fichiers PDF avec Aspose.PDF .NET en C#
 
 ## Introduction
@@ -171,12 +164,3 @@ Prêt à améliorer vos PDF ? Essayez-le dès aujourd'hui !
 - **Forum d'assistance**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce tutoriel vous a été utile. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

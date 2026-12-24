@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε μορφή XPS
-
 
 ## Εισαγωγή στη μετατροπή PDF σε μορφή XPS
 
@@ -112,11 +105,3 @@ pdfDocument.save("customized-output.xps", saveOptions);
 ### Υπάρχουν περιορισμοί στη μετατροπή PDF σε XPS;
 
 Οι περιορισμοί ενδέχεται να διαφέρουν ανάλογα με την άδειά σας και την πολυπλοκότητα του εγγράφου PDF. Ελέγξτε την τεκμηρίωση και τις λεπτομέρειες της άδειας χρήσης για συγκεκριμένες πληροφορίες σχετικά με τους περιορισμούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

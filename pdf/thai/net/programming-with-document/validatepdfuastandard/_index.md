@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบมาตรฐาน PDF UA
 
 ## การแนะนำ
@@ -103,7 +97,6 @@ else
 
 การตรวจสอบความถูกต้องของ PDF ว่าสามารถเข้าถึงได้นั้นถือเป็นสิ่งสำคัญในสภาพแวดล้อมดิจิทัลในปัจจุบัน การตรวจสอบให้แน่ใจว่า PDF ของคุณเป็นไปตามมาตรฐาน PDF/UA จะทำให้ทุกคนเข้าถึงเนื้อหาของคุณได้ รวมถึงผู้พิการด้วย การใช้ Aspose.PDF สำหรับ .NET ทำให้กระบวนการนี้ตรงไปตรงมาและมีประสิทธิภาพ ช่วยให้คุณสามารถตรวจสอบเอกสารของคุณได้อย่างรวดเร็ว
 
-
 ## คำถามที่พบบ่อย
 
 ### PDF/UA คืออะไร และเหตุใดจึงสำคัญ?  
@@ -120,11 +113,3 @@ PDF/UA ย่อมาจาก Universal Accessibility และเป็นม
 
 ### รูปแบบผลลัพธ์การตรวจสอบจะมีผลลัพธ์อย่างไร  
 ผลการตรวจสอบจะถูกบันทึกในไฟล์ XML ซึ่งให้ข้อมูลโดยละเอียดเกี่ยวกับปัญหาการปฏิบัติตามมาตรฐาน PDF/UA
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

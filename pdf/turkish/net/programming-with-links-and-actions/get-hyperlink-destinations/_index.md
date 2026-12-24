@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Köprü Bağlantısı Hedeflerini Alın
 
 ## giriiş
@@ -161,11 +155,3 @@ C# veya başka bir .NET dilinde temel programlama becerilerine sahip olmak, örn
 
 ### Ek destek ve dokümanları nerede bulabilirim?
 Göz atabilirsiniz [belgeleme](https://reference.aspose.com/pdf/net/) veya [destek forumu](https://forum.aspose.com/c/pdf/10) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

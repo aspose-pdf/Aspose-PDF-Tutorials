@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till textstämpel i PDF-fil
 
 ## Introduktion
@@ -165,11 +159,3 @@ Du kan ansöka om ett tillfälligt körkort genom att besöka [köplänk](https:
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Stöd för Aspose.PDF finns tillgängligt på deras [supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सुरक्षा और हस्ताक्षर के साथ प्रोग्रामिंग
 
 सुरक्षा और हस्ताक्षर के साथ प्रोग्रामिंग ट्यूटोरियल आपको पीडीएफ दस्तावेजों के लिए सुरक्षा और हस्ताक्षर सुविधाओं के बारे में बताता है। आप सीखेंगे कि पासवर्ड के साथ अपनी पीडीएफ फाइलों की सुरक्षा कैसे करें, डिजिटल हस्ताक्षर कैसे जोड़ें और हस्ताक्षरित दस्तावेजों की अखंडता को कैसे सत्यापित करें।
@@ -19,9 +13,6 @@
 यह ट्यूटोरियल आपको अपनी PDF फ़ाइलों की गोपनीयता और प्रामाणिकता सुनिश्चित करने के तरीकों और तकनीकों का विस्तृत अवलोकन देता है। आप सीखेंगे कि डिजिटल प्रमाणपत्रों को कैसे प्रबंधित करें, सुरक्षा अनुमतियाँ कैसे जोड़ें, सुरक्षा नीतियाँ कैसे लागू करें, और भी बहुत कुछ। इन ट्यूटोरियल का उपयोग करके, आप अपने PDF दस्तावेज़ों को विश्वसनीय और पेशेवर तरीके से सुरक्षित कर पाएँगे।
 
 ## ट्यूटोरियल
-
-{{< tutorial-card link="./encrypt-pdf/" title="Aspose.PDF for .NET का उपयोग करके उपयोगकर्ता और मालिक पासवर्ड के साथ PDF एन्क्रिप्ट करें" imgSrc="./encrypt-pdf/images/thumb.png" >}}
-
 
 | शीर्षक | विवरण |
 | --- | --- | 
@@ -68,20 +59,9 @@
 | [C# में प्रमाणपत्र प्राधिकरण के साथ PDF हस्ताक्षर सत्यापित करें](./how-to-validate-pdf-signatures-with-a-certificate-authority/) | C# और Aspose.PDF का उपयोग करके प्रमाणपत्र प्राधिकरण के माध्यम से PDF हस्ताक्षर कैसे सत्यापित करें, सीखें। |
 | [Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर कैसे सत्यापित करें](./how-to-validate-pdf-signatures-using-aspose-pdf-in-c/) | .NET के लिए Aspose.PDF का उपयोग करके PDF हस्ताक्षर सत्यापित करने की चरण‑दर‑शरण गाइड। |
 
-
-
-
-
-
 | [C# में PDF हस्ताक्षर सत्यापित करें – पूर्ण गाइड](./validate-pdf-signature-in-c-complete-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर कैसे सत्यापित करें, इस पूर्ण गाइड में जानें। |
 | [C# में PDF हस्ताक्षर सत्यापित करें – पूर्ण Aspose.Pdf गाइड](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर सत्यापित करने की पूर्ण गाइड। |
 | [साइन किए गए PDF को खोलें – इसके डिजिटल हस्ताक्षर कैसे पढ़ें](./open-signed-pdf-how-to-read-its-digital-signatures/) | .NET के लिए Aspose.PDF का उपयोग करके साइन किए गए PDF के डिजिटल हस्ताक्षर पढ़ना सीखें। |
-
-
-
-
-
-
 
 | [Aspose का उपयोग करके PDF में हस्ताक्षर कैसे सत्यापित करें – C# ट्यूटोरियल](./how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/) | .NET के लिए Aspose.PDF का उपयोग करके PDF में डिजिटल हस्ताक्षर की वैधता कैसे जांचें, इस चरण‑दर‑शरण मार्गदर्शिका में सीखें। |  
 | [PDF हस्ताक्षर निष्कर्षण ट्यूटोरियल – C# में PDF हस्ताक्षर कैसे सूचीबद्ध करें](./pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/) | C# में Aspose.PDF का उपयोग करके PDF हस्ताक्षर कैसे सूचीबद्ध करें, इस चरण‑दर‑शरण मार्गदर्शन में सीखें। |  
@@ -96,10 +76,3 @@
 | [C# में PDF हस्ताक्षर सत्यापित करें – चरण‑दर‑शरण गाइड](./verify-pdf-signature-in-c-step-by-step-guide/) | .NET के लिए Aspose.PDF का उपयोग करके C# में PDF हस्ताक्षर कैसे सत्यापित करें, सीखें। |  
 | [Aspose.Pdf के साथ PDF हस्ताक्षर सत्यापित करें – चरण‑दर‑शरण गाइड](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | .NET के लिए Aspose.PDF का उपयोग करके PDF हस्ताक्षर कैसे सत्यापित करें, इस चरण‑दर‑शरण मार्गदर्शिका में सीखें। |  
 | [PDF कैसे सत्यापित करें – डिजिटल हस्ताक्षर के लिए पूर्ण C# गाइड](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | .NET के लिए Aspose.PDF का उपयोग करके PDF हस्ताक्षर सत्यापन की पूरी प्रक्रिया सीखें। |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

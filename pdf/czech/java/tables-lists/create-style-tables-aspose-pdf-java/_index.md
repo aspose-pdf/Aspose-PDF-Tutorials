@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a stylování tabulek PDF pomocí Aspose.PDF pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -214,11 +209,3 @@ A4: Používejte metody jako `setColSpan()` a `setBackgroundColor()` stylovat je
 **Q5: Mohu do tabulek PDF přidávat obrázky?**
 
 A5: Ano, obrázky můžete vkládat do buněk tabulky pomocí API Aspose.PDF. Podrobné pokyny k přidávání obrázků naleznete v jejich dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 创建可访问的带标签 PDF：分步指南
 
 创建可访问的 PDF 文档对于确保每个人（包括残障人士）都能有效访问您的内容至关重要。本教程将指导您使用 Aspose.PDF for Java 创建带标签的 PDF 文档。通过以下步骤，您将学习如何增强可访问性并改进 PDF 文件的结构。
@@ -179,11 +174,3 @@ document.save(outputDir + "AccessibleTaggedPDF.pdf");
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始创建可访问的 PDF 并增强文档的覆盖范围！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

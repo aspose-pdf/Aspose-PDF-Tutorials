@@ -75,11 +75,6 @@ url: /tr/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java Kullanarak PDF Form Verilerini FDF'ye Dışa Aktarma
 
 ## Giriş
@@ -237,11 +232,3 @@ C: Evet – Aspose.PDF, işaretli ve işaretsiz durumları kaydeder, orijinal ku
 - [Java'da Aspose.PDF Kullanarak PDF Form Alanlarını Değiştirme: Kapsamlı Bir Rehber](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Java için Aspose.PDF Kullanarak PDF Form Alanlarında Özel Yazı Tipi Ayarlama](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Aspose PDF Java Eğitimi: PDF'lerde Gömülü Dosyalara Erişim ve Yönetim](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

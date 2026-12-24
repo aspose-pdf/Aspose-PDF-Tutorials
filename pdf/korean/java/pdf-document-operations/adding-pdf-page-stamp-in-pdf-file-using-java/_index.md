@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 파일에 PDF 페이지 스탬프 추가
-
 
 ## Java를 사용하여 PDF 파일에 PDF 페이지 스탬프를 추가하는 방법 소개
 
@@ -128,11 +121,3 @@ Java용 Aspose.PDF는 상업용 라이브러리이지만, 무료 평가판 라�
 ### 더 많은 문서와 예제는 어디에서 찾을 수 있나요?
 
 자세한 문서와 예제는 Java 문서 페이지인 Aspose.PDF에서 확인할 수 있습니다. [여기](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

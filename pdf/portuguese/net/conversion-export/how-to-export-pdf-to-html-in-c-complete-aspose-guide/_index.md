@@ -42,10 +42,6 @@ title: Como Exportar PDF para HTML em C# – Guia Completo da Aspose
 url: /pt/net/conversion-export/how-to-export-pdf-to-html-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar PDF para HTML em C# – Guia Completo da Aspose
 
 Já se perguntou **como exportar PDF** para um formato amigável à web sem perder o layout? Você não está sozinho. Em muitos projetos—pense em relatórios automatizados ou portais de visualização de documentos—**como exportar PDF** rapidamente se torna o gargalo.  
@@ -291,8 +287,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Converter PDF para HTML usando Aspose.PDF para .NET: Guia de Saída de Stream](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [Converter PDF para HTML com Aspose.PDF para .NET: Preservar Fontes nos Formatos TTF e WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
 - [Converter HTML para PDF em C# usando Aspose.PDF: Guia Completo](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

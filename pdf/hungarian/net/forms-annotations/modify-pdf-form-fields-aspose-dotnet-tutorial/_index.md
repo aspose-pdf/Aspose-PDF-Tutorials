@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapmezők módosítása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -174,11 +167,3 @@ További olvasmányokért és letöltésekért tekintse meg az alábbi linkeket:
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedélykérelem**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Közösségi támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

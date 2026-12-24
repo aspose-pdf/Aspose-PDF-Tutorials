@@ -65,10 +65,6 @@ title: Jak shrnout PDF pomocí Aspose.Pdf.AI – kompletní průvodce
 url: /cs/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak shrnout PDF pomocí Aspose.Pdf.AI – kompletní průvodce
 
 Pokud potřebujete **shrnutí PDF** v .NET aplikaci, tento tutoriál vám ukáže připravené řešení k okamžitému spuštění. Uvidíte, jak převést PDF na shrnutí, generovat soubory se shrnutím PDF a extrahovat shrnutí z PDF pomocí Aspose.Pdf.AI a služby OpenAI.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat vlastnosti stránek PDF pomocí Aspose.PDF .NET: krok za krokem](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Jak extrahovat obrázky z PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Jak extrahovat hypertextové odkazy z PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

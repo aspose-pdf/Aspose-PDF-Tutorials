@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.PDF का उपयोग करके PDF को कैसे जोड़ें
 
 ## परिचय
@@ -158,11 +151,3 @@ Aspose.PDF क्या प्रदान करता है, इसके ब
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 इस व्यापक गाइड का पालन करके, अब आपके पास .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को प्रभावी ढंग से जोड़ने के लिए आवश्यक ज्ञान और कौशल होना चाहिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

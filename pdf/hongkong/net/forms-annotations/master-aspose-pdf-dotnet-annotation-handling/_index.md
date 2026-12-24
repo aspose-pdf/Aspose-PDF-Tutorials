@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 高效處理 PDF 註釋
 
 ## 介紹
@@ -169,12 +162,3 @@ A5：確保檔案路徑正確，並檢查是否有檔案缺失或權限錯誤的
 - **支援**： [Aspose 論壇支持](https://forum.aspose.com/c/pdf/10)
 
 本綜合指南可以幫助您開始使用 Aspose.PDF for .NET 並釋放 PDF 註解處理的強大功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

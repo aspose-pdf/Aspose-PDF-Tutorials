@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Pdf for .NET 向 PDF 添加表单字段：综合指南
 
 ## 介绍
@@ -200,11 +193,3 @@ using Aspose.Pdf.Facades;
 
 **问题 4：我可以以编程方式添加表单字段而不修改现有内容吗？**
 - 是的，您可以添加表单字段而不改变现有内容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

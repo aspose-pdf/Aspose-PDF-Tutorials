@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimisation PDF efficace : suppression des objets inutilisés avec Aspose.PDF pour .NET
 
 **Introduction**
@@ -140,11 +133,3 @@ Prêt à passer à l'étape suivante ? Expérimentez d'autres fonctionnalités 
 - **Essai gratuit :** [Commencez votre essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

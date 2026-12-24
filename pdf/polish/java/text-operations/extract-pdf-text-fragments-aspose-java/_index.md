@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić fragmenty tekstu PDF za pomocą Aspose.PDF dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -219,11 +214,3 @@ Postępując zgodnie z tym przewodnikiem, posiadasz teraz umiejętności wyodrę
    - Dostępna jest bezpłatna wersja próbna, jednak aby uzyskać pełną funkcjonalność, należy rozważyć zakup licencji lub uzyskanie licencji tymczasowej.
 5. **Gdzie mogę znaleźć dodatkowe zasoby i pomoc dotyczącą Aspose.PDF?**
    - Odwiedź oficjalną stronę [Dokumentacja Aspose](https://docs.aspose.com/pdf/java/) i na forach społecznościowych, gdzie znajdziesz więcej informacji i pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

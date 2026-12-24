@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić metadane PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -155,12 +148,3 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć te techniki w s
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Dzięki tym zasobom będziesz dobrze wyposażony, aby opanować manipulację plikami PDF przy użyciu Aspose.PDF dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

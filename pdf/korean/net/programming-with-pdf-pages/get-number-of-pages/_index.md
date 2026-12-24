@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 페이지 수 가져오기
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose는 질문하고 도움을 받을 수 있는 포괄적인 지원 포럼을
 
 ### 임시면허를 신청할 수 있나요?
 물론입니다! Aspose.PDF의 모든 기능을 사용해 볼 수 있는 임시 라이선스를 요청하려면 다음 사이트를 방문하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

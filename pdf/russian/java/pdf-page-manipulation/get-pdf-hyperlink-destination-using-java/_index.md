@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить гиперссылку PDF-файла с помощью Java
-
 
 ## Введение
 
@@ -93,11 +86,3 @@ Aspose.PDF для Java позволяет извлекать как внутре
 ### Где я могу найти дополнительную документацию по Aspose.PDF для Java?
 
 Подробную документацию по Aspose.PDF для Java можно найти по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

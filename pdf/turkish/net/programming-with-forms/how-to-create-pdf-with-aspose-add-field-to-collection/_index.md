@@ -22,10 +22,6 @@ title: Aspose ile PDF Oluşturma – Koleksiyona Alan Ekle
 url: /tr/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile PDF Oluşturma – Koleksiyona Alan Ekleme
 
 Programlı olarak **PDF nasıl oluşturulur** dosyalarını merak ettiniz mi ve birden çok sayfada görünen bir form alanına mı ihtiyacınız var? Tek başınıza değilsiniz. Birçok iş uygulamasında fatura, sözleşme veya rapor üretmemiz gerekir ve kullanıcı aynı bilgiyi birden fazla sayfada doldurabilmelidir. İyi haber? Aspose.PDF bunu çocuk oyuncağı haline getiriyor.
@@ -228,8 +224,3 @@ Bu konular, burada ele aldığımız temeller üzerine inşa edilmiştir; deneme
 ## Son Düşünceler
 
 Artık Aspose ile **how to create PDF** dosyaları oluşturma, **add field to collection** ekleme, **add widget** ekleme ve **save PDF** kaydetme konularında sağlam, uçtan uca bir örneğe sahipsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

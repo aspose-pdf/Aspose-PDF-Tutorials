@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bildhintergründe in PDFs mit Aspose.PDF für .NET festlegen
 
 ## Einführung
@@ -177,11 +170,3 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie Textbearbeitung oder das Hi
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

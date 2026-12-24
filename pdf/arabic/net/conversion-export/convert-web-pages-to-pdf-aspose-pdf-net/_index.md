@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل صفحات الويب إلى PDF باستخدام Aspose.PDF .NET: دليل شامل
 
 ## مقدمة
@@ -177,11 +170,3 @@ A3: على الرغم من أن Aspose.PDF يتعامل جيدًا مع المس
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 الآن وقد اكتسبتَ هذه المعرفة، لمَ لا تُجرّبها؟ جرّب تحويل صفحات الويب إلى ملفات PDF واكتشف الطرق العديدة التي تُمكّنك من الاستفادة من هذه الميزة الفعّالة في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF- en Aspose.Words-licenties voor PDF-creatie in Java onder de knie krijgen
 
 ## Invoering
@@ -181,11 +176,3 @@ Maak vandaag nog gebruik van deze hulpmiddelen om uw Java-applicaties te verbete
 - **Ondersteuningsforum:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Deze gids is bedoeld om u de vaardigheden te geven die u nodig hebt om Aspose.PDF en Aspose.Words effectief te gebruiken in uw Java-projecten, en zo de mogelijkheden voor documentverwerking te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

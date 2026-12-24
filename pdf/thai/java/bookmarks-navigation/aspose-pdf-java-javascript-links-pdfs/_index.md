@@ -55,11 +55,6 @@ url: /th/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มลิงก์ JavaScript แบบโต้ตอบใน PDF ด้วย Aspose.PDF for Java
 
 ## บทนำ
@@ -236,12 +231,3 @@ editor.save("YOUR_OUTPUT_DIRECTORY/JavaScriptAdded_output.pdf");
 - [Master JavaScript Integration in PDFs with Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/master-javascript-integration-aspose-pdf-java/)
 - [Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide](/pdf/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

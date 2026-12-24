@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bilder und Seitenzahlen zu PDFs hinzufügen mit Aspose.PDF für .NET: Eine vollständige Anleitung
 
 In der heutigen digitalen Welt ist die Erstellung professioneller PDF-Dokumente unerlässlich, egal ob Sie Berichte, Newsletter oder andere Geschäftsdokumente erstellen. Das Hinzufügen persönlicher Details wie Bilder und Seitenzahlen kann die Präsentation Ihrer Dokumente deutlich verbessern. Diese Anleitung führt Sie durch die nahtlose Integration dieser Funktionen in Ihre PDFs mit Aspose.PDF für .NET.
@@ -174,11 +167,3 @@ Für detailliertere Informationen und zusätzliche Funktionen:
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 350
 url: /net/programming-with-text/replace-text-all/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Text All In PDF File
 
 ## Introduction
@@ -170,11 +164,3 @@ The Aspose community forum is a great place for help. You can visit [Support](ht
 
 ### Is there a cost to use Aspose.PDF after the trial?
 Yes, Aspose.PDF is a paid product. You can view purchasing options [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u koppelingen en vrije tekstannotaties aan een PDF kunt toevoegen met Aspose.PDF voor Java
 
 ## Invoering
@@ -200,11 +195,3 @@ Als u klaar bent om deze oplossingen zelf te implementeren, raadpleeg dan de ond
 ## Bronnen
 - **Documentatie:** [Aspose.PDF voor Java-referentie](https://reference.aspose.com/pdf/java/)
 - **Downloaden:** [Nieuwste releases](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

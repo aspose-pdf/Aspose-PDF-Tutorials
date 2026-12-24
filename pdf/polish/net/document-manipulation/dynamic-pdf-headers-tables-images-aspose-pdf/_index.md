@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie dynamicznych nagłówków PDF z tabelami i obrazami przy użyciu Aspose.PDF .NET
 
 ## Wstęp
@@ -160,11 +153,3 @@ W celu dalszej eksploracji rozważ eksperymentowanie z różnymi elementami nag�
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij już dziś tworzenie dynamicznych i atrakcyjnych wizualnie plików PDF z Aspose.PDF dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

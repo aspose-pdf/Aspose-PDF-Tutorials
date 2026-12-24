@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare lo stile di numerazione nell'intestazione del PDF utilizzando Java
-
 
 ## Introduzione ad Aspose.PDF per Java
 
@@ -123,11 +116,3 @@ Sì, Aspose.PDF per Java offre la possibilità di esportare documenti PDF con in
 ### Dove posso trovare altri esempi e documentazione per Aspose.PDF per Java?
 
 È possibile trovare documentazione completa, esempi di codice e riferimenti API per Aspose.PDF per Java sul sito Web della documentazione all'indirizzo [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

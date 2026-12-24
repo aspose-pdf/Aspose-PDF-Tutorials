@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET による XMP メタデータ操作のマスター: 総合ガイド
 
 ## 導入
@@ -178,12 +171,3 @@ XMP メタデータの管理が有益な実際のシナリオをいくつか示�
 - **サポート**サポートとコミュニティフォーラムにアクセスするには [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドを読めば、Aspose.PDF for .NET を使用して PDF ファイル内の XMP メタデータを効率的に管理できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

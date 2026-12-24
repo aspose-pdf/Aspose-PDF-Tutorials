@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين أداء تحويل TIFF إلى PDF
 
 ## مقدمة
@@ -205,11 +199,3 @@ doc.Save(dataDir + "PerformaceImprovement_out.pdf");
 
 ### هل من الممكن إضافة علامات مائية إلى ملف PDF الناتج؟  
 نعم، يتيح لك Aspose.PDF إضافة علامات مائية إلى ملف PDF. يمكنك القيام بذلك بعد إضافة جميع الصور إلى المستند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

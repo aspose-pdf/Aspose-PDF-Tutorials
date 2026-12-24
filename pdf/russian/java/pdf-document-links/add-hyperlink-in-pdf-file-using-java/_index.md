@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить гиперссылку в PDF-файл с помощью Java
-
 
 ## Введение в добавление гиперссылки в PDF-файл с использованием Java
 
@@ -107,11 +100,3 @@ Aspose.PDF для Java предлагает как бесплатную проб
 ### Как настроить внешний вид гиперссылок в PDF-файле?
 
 Вы можете задать различные свойства гиперссылок, такие как цвет, стиль границы и подсветку, чтобы настроить их внешний вид.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

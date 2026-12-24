@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met PDF-pagina's
 
 De documentatie "Programmeren met PDF-pagina's" voor Aspose.PDF voor .NET biedt stapsgewijze tutorials die u helpen de manipulatie en het beheer van pagina's in een PDF-bestand onder de knie te krijgen. U leert hoe u pagina's kunt toevoegen, verwijderen, extraheren en herschikken, en hoe u pagina-eigenschappen zoals grootte, afdrukstand en marges kunt configureren. Deze tutorials begeleiden u door praktische voorbeelden en geven u de kennis om effectief met PDF-pagina's in uw .NET-toepassingen te werken.
@@ -19,16 +13,6 @@ De documentatie "Programmeren met PDF-pagina's" voor Aspose.PDF voor .NET biedt 
 Tutorials bevatten stapsgewijze instructies, gedetailleerde codevoorbeelden en duidelijke uitleg, zodat het gemakkelijk te begrijpen is. Of u nu een beginner of een ervaren ontwikkelaar bent, deze bronnen helpen u de PDF-paginabewerkingsfuncties van Aspose.PDF voor .NET onder de knie te krijgen, wat nieuwe mogelijkheden biedt voor uw applicatieontwikkelingsprojecten.
 
 ## Zelfstudies
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Roteer een enkele PDF‑pagina 180 graden met Aspose.PDF for .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="PDF splitsen na pagina tien met Aspose.Pdf for .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Draai elke PDF-pagina 180° met Aspose.Pdf voor .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Vergelijk PDF‑pagina's pagina‑voor‑pagina met Aspose.Pdf for .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="PDF's vergelijken met verschillende paginagroottes met Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
 
 | Titel | Beschrijving |
 | --- | --- | 
@@ -57,13 +41,4 @@ Tutorials bevatten stapsgewijze instructies, gedetailleerde codevoorbeelden en d
 | [Lege pagina toevoegen aan PDF met Aspose.PDF – Complete gids](./add-blank-page-pdf-with-aspose-pdf-complete-guide/) | Leer hoe u een lege pagina aan een PDF toevoegt met Aspose.PDF in deze volledige stap‑voor‑stap handleiding. |
 | [Bates-nummers toevoegen aan PDF met Aspose – stapsgewijze handleiding](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Leer hoe u Bates‑nummering aan PDF‑bestanden toevoegt met Aspose.PDF voor .NET in deze stapsgewijze handleiding. |
 
-
 | [Hoe PDF-paginaressources bewerken met Aspose.PDF in C#](./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/) | Leer hoe u PDF-paginaressources kunt aanpassen met Aspose.PDF voor .NET in C# via een stapsgewijze handleiding. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

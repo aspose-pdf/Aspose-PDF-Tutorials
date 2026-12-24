@@ -73,23 +73,11 @@ og_description: कुछ .NET कोड लाइनों के साथ PDF
 og_image_alt: Aspose.PDF for .NET का उपयोग करके PDF में हेडिंग जोड़ने, भाषा और शीर्षक सेट करने का मार्गदर्शक
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET का उपयोग करके PDF में हेडिंग, भाषा और शीर्षक जोड़ें
 यह ट्यूटोरियल आपको Aspose.PDF for .NET के साथ एक नया PDF दस्तावेज़ बनाने, डिफ़ॉल्ट भाषा और दस्तावेज़ शीर्षक असाइन करने, और लेवल‑1 हेडिंग डालने की प्रक्रिया में मार्गदर्शन करता है। आप देखेंगे कि Document, ITaggedContent, StructureElement, और HeaderElement क्लासों का उपयोग करके एक सही तरीके से टैग्ड PDF कैसे बनाएं जो एक्सेसिबिलिटी टूल्स के लिए उपयुक्त हो।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -130,12 +118,3 @@ A: `SetTitle` प्रदान किए गए स्ट्रिंग क�
 
 **Q: यदि मैं `rootElement.AppendChild(header)` को छोड़ दूँ तो क्या होगा?**  
 A: हेडिंग एलिमेंट लॉजिकल स्ट्रक्चर ट्री में नहीं जोड़ा जाएगा, इसलिए वह PDF आउटपुट में नहीं दिखेगा और एक्सेसिबिलिटी टूल्स द्वारा हेडिंग के रूप में पहचाना नहीं जाएगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MobiXML generálása PDF fájlokból
-
 
 ## Bevezetés
 
@@ -80,11 +73,3 @@ MobiXML-nek bizonyos korlátai vannak más e-könyv formátumokhoz képest. Miel
 ### Hol találok további dokumentációt és forrásokat az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját és forrásait itt találja: [Aspose.PDF Java API referenciákhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

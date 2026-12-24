@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre i font e ottimizzare i file PDF
 
 ## Introduzione
@@ -136,11 +130,3 @@ Puoi estrarre i font, comprimere le immagini, rimuovere oggetti inutilizzati e a
 
 ### Dove posso acquistare Aspose.PDF per .NET?
 Puoi acquistare una licenza da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

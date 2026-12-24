@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapkitöltés automatizálása XML adatokkal az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -159,11 +152,3 @@ Készen áll alkalmazásai fejlesztésére? Vezesse be ezt a megoldást, és né
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Az XML adatok PDF űrlapokba importálásának megvalósítása az Aspose.PDF for .NET segítségével egyszerűen megvalósítható, és jelentősen növelheti a termelékenységet. Kezdje el a kísérletezést még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

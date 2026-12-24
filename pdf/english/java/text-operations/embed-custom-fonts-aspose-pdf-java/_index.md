@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Embed Custom Fonts in PDFs Using Aspose.PDF for Java
 
 ## Introduction
@@ -167,11 +162,3 @@ To continue exploring the capabilities of Aspose.PDF, consider diving into other
 - [Free Trial and Temporary License](https://releases.aspose.com/pdf/java/)
 
 For further assistance, join the community on the [Aspose Forum](https://forum.aspose.com/c/pdf/10). Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

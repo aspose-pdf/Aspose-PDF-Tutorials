@@ -20,10 +20,6 @@ title: C# में PDF हस्ताक्षर जांचें – ड�
 url: /hi/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF हस्ताक्षर जांचें – डिजिटल हस्ताक्षर सत्यापित करने के लिए त्वरित गाइड
 
 क्या आपने कभी सोचा है कि **PDF हस्ताक्षर जांचें** बिना सिर दर्द के? आप अकेले नहीं हैं। कई डेवलपर्स को **extract digital signature pdf** जानकारी जल्दी चाहिए, विशेष रूप से दस्तावेज़ वर्कफ़्लो को स्वचालित करते समय। इस ट्यूटोरियल में आप एक पूर्ण, तैयार‑चलाने योग्य समाधान देखेंगे जो PDF लोड करता है, हर हस्ताक्षर का नाम निकालता है, और उन्हें कंसोल पर प्रिंट करता है। कोई अस्पष्ट संदर्भ नहीं—सिर्फ ठोस कोड और स्पष्ट व्याख्याएँ।
@@ -224,8 +220,3 @@ class Program
 कोई प्रश्न हैं, या कोई ऐसा किनारा मामला मिला जो हमने नहीं कवर किया? नीचे टिप्पणी छोड़ें या GitHub पर मुझे पिंग करें। कोडिंग का आनंद लें, और आपके PDFs हमेशा सही तरीके से साइन रहें!
 
 ![PDF हस्ताक्षर जांच का उदाहरण](/images/check-pdf-signatures.png "कंसोल आउटपुट दिखाते हुए स्क्रीनशॉट जिसमें PDF हस्ताक्षर जांच दिखाया गया है")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم الصورة في ملف PDF باستخدام Java
-
 
 ## مقدمة حول إضافة ختم الصورة في ملف PDF باستخدام Java
 
@@ -97,11 +90,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تحتاج إلى ش
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وأمثلة شاملة على موقع Aspose.PDF for Java على [هنا](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

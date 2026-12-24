@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-pagina's naar liggend formaat roteren met Aspose.PDF voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -158,11 +153,3 @@ A: Ja, hoewel er een gratis proefperiode beschikbaar is, moet u voor volledige t
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat deze handleiding je op weg heeft geholpen met Aspose.PDF voor Java. Heb je vragen? Neem dan gerust contact met ons op via de hierboven vermelde supportkanalen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

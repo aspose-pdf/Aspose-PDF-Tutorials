@@ -7,12 +7,6 @@ weight: 160
 url: /net/programming-with-tagged-pdf/style-table-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style Table Cell
 
 ## Introduction
@@ -190,11 +184,3 @@ Absolutely! You can specify different fonts using the `TextState` object for eac
 
 ### How do I download Aspose.PDF for .NET?  
 You can download it from the [releases page](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

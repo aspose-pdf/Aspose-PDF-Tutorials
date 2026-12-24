@@ -38,10 +38,6 @@ title: Comment créer un client OpenAI et générer un résumé PDF en C#
 url: /fr/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un client OpenAI et générer un résumé PDF en C#
 
 Si vous devez **créer un client OpenAI** pour des tâches de traitement de documents, ce guide vous montre une solution complète, de bout en bout. Vous verrez comment convertir un fichier PDF en un résumé concis, récupérer le résumé à la fois sous forme de texte brut et sous forme de nouveau PDF, puis enfin enregistrer ce résumé PDF sur le disque.
@@ -196,16 +192,9 @@ L’exécution du programme affiche le résumé en texte brut dans la console et
 - **Pro tip** : mettez en cache l’instance `OpenAIClient` pendant toute la durée de vie de votre application si vous résumez de nombreux documents. Cela réduit la surcharge de connexion.  
 - **Attention** : utiliser une temperature supérieure à 0,7 peut introduire des détails halluciné·s, ce qui est
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

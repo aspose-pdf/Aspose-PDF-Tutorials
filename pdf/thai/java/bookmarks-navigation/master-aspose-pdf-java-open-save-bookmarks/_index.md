@@ -39,11 +39,6 @@ url: /th/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เปิดไฟล์ PDF Java และสร้างบุ๊กมาร์กด้วย Aspose.PDF สำหรับ Java
 
 ในบทเรียนนี้คุณจะได้เรียนรู้วิธี **เปิดไฟล์ PDF Java** , **บันทึกเอกสาร PDF Java** และ **สร้าง PDF พร้อมบุ๊กมาร์ก** ด้วย Aspose.PDF สำหรับ Java ไม่ว่าคุณจะกำลังสร้างระบบจัดการเนื้อหา, ตัวสร้างอี‑บุ๊ก, หรือพอร์ทัลเอกสารทางกฎหมาย ขั้นตอนเหล่านี้จะให้คุณควบคุมการนำทางและผลลัพธ์ของ PDF ได้อย่างเต็มที่
@@ -231,17 +226,8 @@ A: เยี่ยมชม [Aspose Documentation](https://reference.aspose.com/
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีสร้างบุ๊กมาร์ก PDF และจัดการการนำทางด้วย Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [วิธีลบบุ๊กมาร์กใน PDF ด้วย Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [บทแนะนำ Aspose PDF Java: วิธีควบคุมการเปิด PDF – คู่มือขั้นสูง](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

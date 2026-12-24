@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη διαστάσεων SVG
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ svgDoc.Save(dataDir + "GetSVGDimensions_out.pdf");
 
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) από την ιστοσελίδα Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

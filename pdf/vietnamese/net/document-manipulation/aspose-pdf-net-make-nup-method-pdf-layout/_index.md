@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phương pháp MakeNUp của Aspose.PDF .NET để có bố cục PDF hiệu quả
 
 ## Giới thiệu
@@ -151,11 +144,3 @@ Hãy nắm bắt kiến thức này và bắt đầu chuyển đổi quy trình 
 - **Mua:** Nhận giấy phép để truy cập đầy đủ tính năng tại [Trang web mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng bằng cách truy cập [trang tải xuống](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời thông qua đây [liên kết](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

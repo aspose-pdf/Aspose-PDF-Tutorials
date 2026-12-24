@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание элемента структуры заметки в PDF с использованием Java
-
 
 ## Введение в создание элемента структуры заметки в PDF с использованием Java
 
@@ -111,11 +104,3 @@ Aspose.PDF для Java — это коммерческая библиотека 
 ### Могу ли я прикрепить файлы к заметке?
 
 Да, вы можете прикрепить к заметке файлы, содержащие дополнительные ресурсы или ссылки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

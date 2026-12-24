@@ -53,11 +53,6 @@ url: /ru/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить закладки PDF в Java с помощью Aspose.PDF for Java
 
 ## Введение
@@ -230,9 +225,3 @@ A: Используйте `outlineItem.setTitle("New Title")`, а затем в�
 - [Мастер извлечения и сохранения PDF‑метаданных с Aspose.PDF for Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Как создать закладки PDF и управлять навигацией с помощью Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Как импортировать закладки в PDF с помощью Aspose.PDF for Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

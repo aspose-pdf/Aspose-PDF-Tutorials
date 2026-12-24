@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar dica de ferramenta ao texto em arquivo PDF
 
 ## Introdução
@@ -185,11 +179,3 @@ Com certeza! O Aspose.PDF permite adicionar vários elementos interativos, como 
 
 ### Onde posso encontrar mais documentação sobre o Aspose.PDF?
 Você pode verificar a documentação [aqui](https://reference.aspose.com/pdf/net/) para obter orientações mais detalhadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

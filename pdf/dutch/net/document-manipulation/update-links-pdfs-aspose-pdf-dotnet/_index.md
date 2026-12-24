@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Koppelingen in PDF-bestanden bijwerken met Aspose.PDF voor .NET
 
 ## Invoering
@@ -135,12 +128,3 @@ Als u de mogelijkheden verder wilt verkennen, kunt u experimenteren met andere f
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat deze tutorial je helpt om links in je PDF-documenten efficiënt te beheren en bij te werken met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

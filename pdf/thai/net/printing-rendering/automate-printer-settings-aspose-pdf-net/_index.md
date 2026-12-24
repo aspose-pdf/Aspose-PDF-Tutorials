@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตั้งค่าเครื่องพิมพ์อัตโนมัติด้วย Aspose.PDF .NET สำหรับการพิมพ์ PDF ที่ได้รับการปรับปรุง
 
 เบื่อกับการปรับการตั้งค่าเครื่องพิมพ์ด้วยตนเองทุกครั้งที่พิมพ์ไฟล์ PDF หรือไม่ คู่มือฉบับสมบูรณ์นี้จะแสดงวิธีทำให้กระบวนการพิมพ์ของคุณเป็นแบบอัตโนมัติโดยใช้ไลบรารี Aspose.PDF สำหรับ .NET ที่มีประสิทธิภาพ เรียนรู้วิธีการกำหนดค่าการปรับขนาดอัตโนมัติ หมุนหน้าอัตโนมัติ ระบุเครื่องพิมพ์ และเพิ่มประสิทธิภาพการแสดงผลแบบอักษรได้อย่างง่ายดาย
@@ -153,11 +146,3 @@ viewer.RenderingOptions.SystemFontsNativeRendering = true;
 - ทดลองใช้งานฟรี: [การทดลอง Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - ใบอนุญาตชั่วคราว: [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

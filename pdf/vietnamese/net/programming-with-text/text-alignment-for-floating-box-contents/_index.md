@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh văn bản cho nội dung hộp nổi trong tệp PDF
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Hoàn toàn có thể! Bạn có thể thêm nhiều loại nội dung khác nha
 
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF ở đâu?  
 Có thể tìm thấy tài liệu chi tiết [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

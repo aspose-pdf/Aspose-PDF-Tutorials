@@ -5,21 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro tvorbu PDF dokumentů s Aspose.PDF pro .NET
 
 Naše tutoriály pro vytváření dokumentů poskytují komplexní návod pro programově generování PDF souborů v .NET. Postupujte podle těchto podrobných návodů a naučte se, jak vytvářet PDF dokumenty od nuly, používat šablony, převádět z jiných formátů a implementovat vlastnosti na úrovni dokumentu. Tyto praktické tutoriály obsahují kompletní příklady kódu pro různé scénáře vytváření dokumentů, které vám pomohou vybudovat robustní funkce pro generování PDF ve vašich .NET aplikacích.
 
 ## Dostupné tutoriály
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Vytvořte PDF/X‑3 dokument se třemi stránkami pomocí Aspose.Pdf pro .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 ### [Jak vytvořit PDF/X‑1 dokument pomocí Aspose.PDF pro .NET](./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/)
 Naučte se, jak vytvořit PDF/X‑1 dokument pomocí Aspose.PDF pro .NET.
 
@@ -94,7 +85,6 @@ Naučte se, jak přidat Batesovo číslování do PDF dokumentů v C# pomocí As
 ### [Vytvořte PDF dokument – přidejte prázdnou stránku, nakreslete obdélník a uložte](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Naučte se, jak pomocí Aspose.PDF pro .NET přidat prázdnou stránku, nakreslit obdélník a uložit PDF dokument.
 
-
 ### [Vytvořte PDF dokument pomocí Aspose.PDF – Kompletní průvodce C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Naučte se, jak kompletně vytvořit PDF dokument v C# pomocí Aspose.PDF s podrobnými ukázkami kódu.
 ### [Vytvořte PDF dokument v C# – Přidejte stránku do PDF a nakreslete obdélník](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
@@ -121,8 +111,6 @@ Naučte se, jak vytvořit PDF s odstavcem, přidat grafiku a vložit novou strá
 ### [Jak inicializovat klienta OpenAI a shrnout PDF pomocí AI](./how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 Naučte se, jak inicializovat klienta OpenAI a pomocí AI vytvořit souhrn PDF dokumentu.
 
-{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Jak vytvořit souhrnný PDF pomocí Aspose.Pdf.AI a OpenAI" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
-
 ## Další zdroje
 
 - [Aspose.PDF pro síťovou dokumentaci](https://docs.aspose.com/pdf/net/)
@@ -130,11 +118,3 @@ Naučte se, jak inicializovat klienta OpenAI a pomocí AI vytvořit souhrn PDF d
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

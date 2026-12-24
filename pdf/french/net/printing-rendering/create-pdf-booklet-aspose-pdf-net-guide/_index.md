@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un livret PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -174,12 +167,3 @@ R : Bien qu'Aspose.PDF soit robuste, les documents extrêmement volumineux peuve
 - **Soutien:** [Forums Aspose](https://forum.aspose.com/c/pdf/10)
 
 Maintenant, implémentez ces techniques dans vos projets .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Truy cập và sửa đổi các phần tử con trong các tệp PDF được gắn thẻ bằng cách sử dụng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -178,12 +171,3 @@ A: Có, bạn có thể truy cập hỗ trợ thông qua diễn đàn Aspose ho�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên con đường quản lý và cải thiện hiệu quả các tệp PDF được gắn thẻ bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

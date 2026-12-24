@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างปุ่มตัวเลือก PDF แบบโต้ตอบโดยใช้ Aspose.PDF สำหรับ .NET
 ## แบบฟอร์มและคำอธิบายประกอบ
 ### วิธีการสร้างและกำหนดค่าปุ่มตัวเลือกใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
@@ -200,11 +193,3 @@ public class FeatureSavePDFDocument
    - ใช่ Aspose.PDF อนุญาตให้ปรับแต่งรายละเอียดเกี่ยวกับเส้นขอบ ขนาด และเค้าโครงได้
 4. **จำนวนฟิลด์ปุ่มตัวเลือกที่ฉันสามารถเพิ่มได้มีขีดจำกัดหรือไม่**
    - แม้ว่าจะมีข้อจำกัดในทางปฏิบัติขึ้นอยู่กับขนาดและความซับซ้อนของเอกสาร แต่ Aspose.PDF รองรับการกำหนดค่าแบบฟอร์มที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

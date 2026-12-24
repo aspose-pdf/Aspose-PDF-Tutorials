@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF A1 με Aspose Pdf
 
 ## Εισαγωγή
@@ -134,11 +128,3 @@ pdf1.Save(dataDir + "CreatePdfA1_out.pdf");
 
 ### Ποια είναι τα οφέλη από τη χρήση PDF/A-1;  
 Το PDF/A-1 διασφαλίζει την ακεραιότητα των εγγράφων, είναι ευρέως αποδεκτό για αρχειοθέτηση και διασφαλίζει ότι τα έγγραφά σας θα παραμείνουν προσβάσιμα στο μέλλον.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

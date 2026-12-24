@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Тегированный PDF-контент
 
 ## Введение
@@ -136,11 +130,3 @@ Aspose.PDF предлагает надежный набор функций дл�
 
 ### Как я могу получить поддержку по Aspose.PDF?
 По любым вопросам или проблемам поддержки обращайтесь по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

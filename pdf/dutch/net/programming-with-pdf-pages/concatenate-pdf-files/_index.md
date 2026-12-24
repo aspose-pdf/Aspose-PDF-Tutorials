@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bestanden samenvoegen
 
 ## Invoering
@@ -117,7 +111,6 @@ Feedback is belangrijk in elke applicatie. Deze melding bevestigt dat het samenv
 
 Gefeliciteerd! Je hebt zojuist geleerd hoe je PDF-bestanden kunt samenvoegen met Aspose.PDF voor .NET! Deze krachtige bibliotheek maakt taken zoals het samenvoegen van documenten eenvoudig en efficiënt. Of je nu je workflow wilt stroomlijnen of documenten wilt voorbereiden om te delen, kennis van het programmatisch bewerken van PDF's komt ongetwijfeld goed van pas.
 
-
 ## Veelgestelde vragen
 
 ### Wat is Aspose.PDF voor .NET?  
@@ -134,11 +127,3 @@ Absoluut! Je kunt ondersteuning krijgen van de [Aspose-forum](https://forum.aspo
 
 ### Kan ik een tijdelijke licentie voor Aspose.PDF krijgen?  
 Ja, Aspose biedt een tijdelijke licentie aan die u kunt aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

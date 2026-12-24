@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Ekleri Nasıl Çıkarılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -189,11 +182,3 @@ Aspose.PDF, iş akışlarını otomatikleştirmek için AWS Lambda veya Azure Fu
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for .NET'i kullanarak PDF eklerini verimli bir şekilde işlemek için iyi donanımlı olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

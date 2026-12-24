@@ -44,10 +44,6 @@ url: /zh/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspise.PDF for Java 创建带标签的 PDF
 
 在本教程中，您将学习 **如何创建带标签的 PDF** 文件，使用 Aspose.PDF for Java。标签添加了屏幕阅读器可以解释的逻辑结构，使您能够满足 PDF/UA 合规性，设置 PDF 语言，并嵌入标题和段落，以实现完全可访问的文档。让我们一步一步地完成此过程。
@@ -211,10 +207,3 @@ A: 访问 [Aspose 的官方文档](https://reference.aspose.com/pdf/java/) 获�
 - [使用 Aspose.PDF for Java 创建和管理带标签的 PDF：提升文档可访问性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 创建带图像的可访问 PDF：完整的带标签 PDF 创建指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 创建可访问的带标签表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

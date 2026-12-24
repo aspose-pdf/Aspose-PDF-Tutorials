@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Ngày Giờ Vào Tệp PDF
 
 ## Giới thiệu
@@ -192,11 +186,3 @@ Bạn có thể sử dụng bất kỳ IDE C# hoặc trình soạn thảo văn b
 
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?
 Bạn có thể khám phá thêm các ví dụ và hướng dẫn trong [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

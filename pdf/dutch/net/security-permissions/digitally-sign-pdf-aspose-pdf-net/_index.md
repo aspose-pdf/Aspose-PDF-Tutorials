@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF-document digitaal ondertekenen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -188,11 +181,3 @@ Klaar om uw PDF-verwerkingsmogelijkheden naar een hoger niveau te tillen? Probee
    - Ja, u kunt meerdere PDF-bestanden doorlopen en het ondertekeningsproces iteratief toepassen met behulp van batchverwerkingstechnieken.
 3. **Hoe ga ik om met verschillende soorten toegangsrechten tijdens de handtekeningverificatie?**
    - Gebruik `DocMDPAccessPermissions` om verschillende machtigingsniveaus op te geven en te controleren bij het verifiëren van ondertekende documenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

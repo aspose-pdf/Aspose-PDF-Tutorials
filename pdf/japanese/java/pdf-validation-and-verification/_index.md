@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFの検証と確認
-
 
 PDFドキュメントの世界では、その妥当性と整合性の確保が最も重要です。Aspose.PDF for Javaを使用したPDF検証と検証に関する一連のチュートリアルでは、PDFファイルの真正性を検証し、改ざんを検出し、業界標準への準拠を確保するための専門知識を習得できます。これらのチュートリアルは、開発者、品質保証担当者、そしてPDFドキュメントの信頼性に関心を持つすべての方を対象としています。
 
@@ -33,11 +26,3 @@ PDFドキュメントの世界では、その妥当性と整合性の確保が�
 ## PDF 検証と確認のチュートリアル
 ### [JavaでPDFを検証する](./validate-pdf-in-java/)
 Aspose.PDF を使用して Java で PDF ドキュメントを検証し、PDF ファイルの整合性とコンプライアンスを確保する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

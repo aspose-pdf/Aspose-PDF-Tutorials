@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter et extraire des champs de formulaire PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -184,11 +177,3 @@ Vérifiez si le PDF est correctement formaté et assurez-vous que toutes les aut
 - **Soutien:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage vers la maîtrise de la manipulation PDF avec Aspose.PDF pour .NET et libérez le potentiel du traitement automatisé des documents !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

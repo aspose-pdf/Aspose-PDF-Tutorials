@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ポストスクリプトからPDFへ
 
 ## 導入
@@ -124,11 +118,3 @@ Asposeフォーラムにアクセスしてサポートを受けることがで�
 
 ### 一時ライセンスはありますか?
 はい、Aspose.PDFの一時ライセンスをリクエストできます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

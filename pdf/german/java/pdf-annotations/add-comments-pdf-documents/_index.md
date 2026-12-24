@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kommentare zu PDF-Dokumenten hinzufügen
-
 
 ## Einführung zum Hinzufügen von Kommentaren zu PDF-Dokumenten
 
@@ -91,11 +84,3 @@ Die Anzahl der Kommentare, die Sie einem PDF-Dokument hinzufügen können, häng
 ### Wie kann ich programmgesteuert Kommentare aus einer PDF-Datei extrahieren?
 
 Sie können mit Aspose.PDF für Java Kommentare aus einem PDF-Dokument extrahieren, indem Sie die Anmerkungen des Dokuments durchlaufen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

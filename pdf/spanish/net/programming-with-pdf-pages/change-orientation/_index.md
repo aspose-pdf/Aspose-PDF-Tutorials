@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar la orientación
 
 ## Introducción
@@ -143,11 +137,3 @@ Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/) o sol
 
 ### ¿Puedo deshacer los cambios una vez guardados?  
 Una vez que guarde el documento, los cambios serán permanentes. Asegúrese de trabajar en una copia o guardar una copia de seguridad del archivo original.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: C#でPDF署名を検証する – 完全ステップバイステップガ
 url: /ja/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF 署名を検証する – 完全ステップバイステップガイド
 
 .NET アプリケーションで **PDF 署名を検証** したいけど、どこから始めればいいかわからない…という経験はありませんか？ 同じ壁にぶつかる開発者は多いです。ドキュメントワークフローで信頼性が求められる場面で特に重要です。嬉しいことに、数行のコードで **PDF デジタル署名を検証** し、整合性をチェックし、OCSP サーバーから失効情報を取得することができます。
@@ -227,8 +223,3 @@ OCSP エンドポイントを調整したり、独自の証明書ストアを組
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une pièce jointe dans un fichier PDF
 
 ## Introduction
@@ -127,11 +121,3 @@ Vous trouverez une documentation complète sur le [Site Web d'Aspose](https://re
 
 ### Comment obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez obtenir de l'aide en visitant le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

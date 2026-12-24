@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie dostępnych, ustrukturyzowanych, oznaczonych plików PDF przy użyciu Aspose.PDF dla .NET
 
 W dzisiejszym cyfrowym krajobrazie zapewnienie dostępności dokumentów jest kluczowe. Ten samouczek przeprowadzi Cię przez proces tworzenia ustrukturyzowanych, oznaczonych dokumentów PDF przy użyciu Aspose.PDF dla .NET, co zwiększa dostępność i czytelność Twoich plików PDF.
@@ -230,11 +223,3 @@ Można go zainstalować za pomocą interfejsu wiersza poleceń .NET CLI, Menedż
 
 **P3: Czy mogę używać Aspose.PDF bezpłatnie?**
 Tak, możesz zacząć od licencji tymczasowej, aby zapoznać się z jej funkcjami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

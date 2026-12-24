@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst vervangen in reguliere expressie in PDF-bestand
 
 ## Invoering
@@ -147,11 +141,3 @@ U kunt de reguliere expressie aanpassen zodat deze niet hoofdlettergevoelig is. 
 
 ### Kan ik afbeeldingen in een PDF-bestand vervangen?
 Ja, Aspose.PDF voor .NET ondersteunt ook het vervangen en manipuleren van afbeeldingen in PDF-documenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

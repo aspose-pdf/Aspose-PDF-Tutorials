@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat a uložit konkrétní stránky PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -157,11 +150,3 @@ Pochopením těchto aspektů můžete s jistotou dále vylepšit své schopnosti
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ponořte se do těchto zdrojů a rozšířte si znalosti a schopnosti s Aspose.PDF pro .NET, abyste byli dobře vybaveni k řešení jakékoli výzvy s PDF. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

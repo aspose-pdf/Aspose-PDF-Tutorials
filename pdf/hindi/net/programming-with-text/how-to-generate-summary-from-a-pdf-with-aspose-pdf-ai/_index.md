@@ -50,10 +50,6 @@ title: Aspose.Pdf.AI के साथ PDF से सारांश कैसे
 url: /hi/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI के साथ PDF से सारांश कैसे उत्पन्न करें
 
 PDF से सारांश उत्पन्न करना एक सामान्य आवश्यकता है जब आपको लंबी रिपोर्टों, अनुबंधों या शोध पत्रों का सार निकालना होता है। यह गाइड आपको Aspose.Pdf.AI के सारांश कोपायलट का उपयोग करके **how to generate summary** दिखाता है, जिससे किसी भी PDF को संक्षिप्त प्लेन‑टेक्स्ट या PDF दस्तावेज़ में बदला जा सकता है। आप **how to summarize pdf** फ़ाइलें, **convert pdf to summary**, और **create summary copilot** ऑब्जेक्ट्स के बारे में भी सीखेंगे जो आपके लिए भारी काम संभालते हैं।
@@ -239,8 +235,3 @@ class Program
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
 - [C# में Aspose.Pdf.AI के साथ PDF को सारांश में कैसे बदलें](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst uit PDF extraheren met Aspose.PDF voor .NET
 
 In het digitale tijdperk is het extraheren van tekst uit PDF-documenten een veelvoorkomende vereiste in sectoren zoals financiën, uitgeverijen en juridische dienstverlening. Of u nu werkt met facturen, rapporten of manuscripten, deze tutorial begeleidt u bij het efficiënt extraheren van tekst met Aspose.PDF voor .NET.
@@ -145,11 +138,3 @@ Voor meer informatie en hulpmiddelen:
 - **Gratis proefperiode**: [Aan de slag met gratis proefversies](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke vergunningen aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

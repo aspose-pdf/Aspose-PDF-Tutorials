@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree anotaciones de línea con Aspose.PDF para .NET: una guía completa
 
 ## Introducción
@@ -204,11 +197,3 @@ Ya aprendió a crear anotaciones de línea con Aspose.PDF para .NET. Siguiendo l
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Si sigue esta guía completa, estará bien equipado para implementar anotaciones de línea utilizando Aspose.PDF para .NET en sus proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

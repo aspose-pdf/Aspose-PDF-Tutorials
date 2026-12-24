@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF Java 检索 PDF 页数：全面的分步指南
 
 ## 介绍
@@ -157,11 +152,3 @@ System.out.printf("Simulated Page Count :- " + simulatedPageCount);
 - **支持：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for Java 深入 PDF 处理的世界，并改变您在项目中处理文档相关任务的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

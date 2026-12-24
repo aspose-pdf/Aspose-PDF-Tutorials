@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en PDF med textjustering för tabellradinnehåll
 
 Aspose.PDF för .NET tillhandahåller ett kraftfullt API för att skapa, redigera och manipulera PDF-dokument programmatiskt. Det här exemplet visar hur man genererar en PDF-fil som innehåller en strukturerad tabell med 10 rader och 3 kolumner. Varje rad fylls dynamiskt med innehåll och tabellen formateras med ljusgrå ramar. Steg-för-steg-guiden guidar dig genom att initiera dokumentet, definiera tabellen, ställa in egenskaper och slutligen spara utdata-PDF-filen. Aspose.PDF för .NET förenklar PDF-generering i C#-applikationer, vilket gör det idealiskt för automatiserad rapportgenerering, fakturaskapande och strukturerad datapresentation.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:  
 För att använda Aspose.PDF för .NET i ditt projekt, följ dessa steg:  
 
@@ -45,11 +34,3 @@ För att använda Aspose.PDF för .NET i ditt projekt, följ dessa steg:
 ## För mer information
 - Dokumentation: [Aspose.PDF för .NET-dokumentation](https://docs.aspose.com/pdf/net/)  
 - API-referens: [Aspose.PDF för .NET API-referens](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のリンク先を設定する
 
 ## 導入
@@ -134,11 +128,3 @@ Aspose.PDF は無料トライアル版を提供しています。本格的なご
 
 ### Aspose.PDF のサポートを受けるにはどうすればよいですか?
 アクセスできます [サポートフォーラム](https://forum.aspose.com/c/pdf/10) ヘルプやお問い合わせはこちらまで。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

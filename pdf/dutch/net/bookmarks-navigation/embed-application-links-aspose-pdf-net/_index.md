@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toepassingskoppelingen in PDF's insluiten met Aspose.PDF voor .NET
 
 ## Invoering
@@ -157,11 +150,3 @@ Voor meer gedetailleerde begeleiding of assistentie, bezoek [Aspose's Support Fo
 - **Documentatie**: Ontdek handleidingen en API-referenties op [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/).
 - **Download**: Haal Aspose.PDF op van [Aspose-releases](https://releases.aspose.com/pdf/net/).
 - **Aankoop & gratis proefperiode**: Krijg toegang tot alle functies via een gratis proefperiode of koop bij [Aspose Aankoop](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 190
 url: /net/programming-with-document/getwarningsforfontsubstitution/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Warnings For Font Substitution
 
 ## Introduction
@@ -124,11 +118,3 @@ You can find detailed documentation on Aspose.PDF for .NET [here](https://refere
 
 ### How do I get support for Aspose.PDF?
 You can get support by visiting the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak rozbalit všechny záložky v PDF pomocí Aspose.PDF pro .NET
 
 Efektivní správa dokumentů je v dnešní digitální krajině klíčová, zejména při práci s PDF soubory obsahujícími více záložek. Tento tutoriál vás provede používáním Aspose.PDF pro .NET k snadnému rozbalení všech záložek, což ušetří čas a zefektivní váš pracovní postup.
@@ -150,11 +143,3 @@ Dodržováním tohoto návodu můžete efektivně používat Aspose.PDF pro .NET
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

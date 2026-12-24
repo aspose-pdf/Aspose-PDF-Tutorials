@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σελίδα προς EMF
 
 ## Εισαγωγή
@@ -157,11 +151,3 @@ System.Console.WriteLine("PDF page is converted to EMF successfully!");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Μπορείτε να βρείτε υποστήριξη από την κοινότητα στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10), όπου μπορείτε να κάνετε ερωτήσεις και να αλληλεπιδράσετε με άλλους χρήστες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

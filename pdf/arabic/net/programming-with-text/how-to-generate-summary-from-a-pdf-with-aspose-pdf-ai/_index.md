@@ -49,10 +49,6 @@ title: كيفية إنشاء ملخص من ملف PDF باستخدام Aspose.Pd
 url: /ar/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملخص من ملف PDF باستخدام Aspose.Pdf.AI
 
 إنشاء ملخص من ملف PDF هو حاجة شائعة عندما تحتاج إلى استخراج جوهر التقارير الطويلة أو العقود أو الأوراق البحثية. يوضح لك هذا الدليل **كيفية إنشاء ملخص** باستخدام ملخص الـ copilot الخاص بـ Aspose.Pdf.AI، حيث يحول أي PDF إلى نص عادي مختصر أو مستند PDF. ستتعلم أيضًا **كيفية تلخيص ملفات pdf**، **تحويل pdf إلى ملخص**، و **إنشاء كائنات summary copilot** التي تتولى الجزء الأكبر من العمل نيابةً عنك.
@@ -240,8 +236,3 @@ class Program
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

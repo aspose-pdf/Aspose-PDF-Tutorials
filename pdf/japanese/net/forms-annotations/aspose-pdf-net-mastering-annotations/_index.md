@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET による PDF 注釈操作の習得
 
 ## 導入
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 Aspose.PDFの機能の詳細については、公式の [Aspose.PDF ドキュメント](https://docs。aspose.com/pdf/net/).
 
 **キーワード:** Aspose.PDF .NET で PDF 注釈をマスターし、PDF 注釈を操作し、.NET で PDF を読み込んでアクセスする
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中添加页面图章：完整指南
 
 ## 介绍
@@ -153,11 +146,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - **免费试用**：开始尝试 [Aspose 免费试用](https://releases.aspose.com/pdf/net/) 
 
 我们希望本指南能帮助您将页面标记无缝集成到您的应用程序中。如果您觉得它有用，请考虑分享给其他可能受益的人！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

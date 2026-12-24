@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak měřit šířku řetězce v Aspose.PDF pro .NET: Průvodce používáním fontů a TextState
 
 ## Zavedení
@@ -199,11 +192,3 @@ A5: Aspose.PDF podporuje širokou škálu verzí .NET, včetně starších i nov
 - **Podpora**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu s Aspose.PDF pro .NET ještě dnes a zrevolucionizujte způsob, jakým pracujete s textem v PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: เพิ่มหมายเลข Bates ลงใน PDF – การ
 url: /th/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหมายเลข Bates ลงใน PDF – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **add bates numbers** ลงใน PDF แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—ทีมกฎหมาย, ผู้ตรวจสอบ, และผู้ที่ต้องจัดการกับชุดเอกสารขนาดใหญ่ต่างเผชิญกับปัญหานี้ทุกวัน ข่าวดีคืออะไร? ด้วย Aspose.Pdf for .NET คุณสามารถใส่หมายเลขเหล่านั้นลงบนทุกหน้าได้ด้วยเพียงไม่กี่บรรทัดโค้ด.
@@ -180,8 +176,3 @@ class Program
 ต่อไปทำอะไร? ลองสลับการวาง `BottomCenter` เป็นสไตล์ส่วนหัว, ทดลองใช้ prefix แบบไดนามิก (เช่น ID ของคดีจากฐานข้อมูล), หรือรวมกับฟีเจอร์การดึงข้อความของ Aspose เพื่อสร้างดัชนีที่ค้นหาได้ของเอกสารที่เพิ่งเพิ่มหมายเลข. ไม่มีขีดจำกัด, และคุณเพิ่งได้เครื่องมือที่ทรงพลังสำหรับการควบคุมเอกสาร.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ PDF ของคุณมีหมายเลขที่สมบูรณ์แบบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

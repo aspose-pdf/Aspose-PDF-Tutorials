@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Tabel Gaya
 
 ## Perkenalan
@@ -198,11 +192,3 @@ Ya, Anda dapat menyesuaikan baris atau sel individual dengan menyesuaikannya `Te
 
 ### Apa manfaat menggunakan konten yang diberi tag?
 Konten yang diberi tag meningkatkan aksesibilitas dokumen dan membantu memastikan kepatuhan terhadap standar seperti PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

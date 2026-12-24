@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF konvertálása PPTX-be az Aspose.PDF for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -191,11 +184,3 @@ Készen állsz kipróbálni? Merülj el a [Aspose.PDF dokumentáció](https://re
 - **Vásárlás és licencelés**Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Próbálja ki az Aspose.PDF funkcióit egy ingyenes próbaverzióval a következő címen: [Letöltések oldal](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: Igényeljen ideiglenes licencet a teljes funkcióhozzáféréshez a következőtől: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

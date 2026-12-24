@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить лицензию Aspose.PDF с использованием потока в Java
 
 ## Введение
@@ -185,11 +180,3 @@ Aspose.PDF для Java универсален и может быть интег�
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Цель этого руководства — предоставить вам прочную основу для работы с Aspose.PDF для Java, гарантируя, что ваши проекты будут эффективными и поддерживаемыми. Приятного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل وتحويل ملفات PDF
-
 
 ## مقدمة إلى Aspose.PDF لـ Java
 
@@ -75,11 +68,3 @@ Aspose.PDF لجافا هي مكتبة متعددة الاستخدامات تُم
 تعرّف على كيفية إضافة طبقات إلى ملف PDF باستخدام جافا مع Aspose.PDF لجافا. يتضمن هذا الدليل خطوة بخطوة شيفرة المصدر ويشرح كيفية التعامل مع ملفات PDF بسهولة.
 ### [إضافة جدول المحتويات إلى ملف PDF موجود في Java](./add-table-of-contents-to-existing-pdf-in-java/)
 تعرّف على كيفية إضافة جدول محتويات إلى ملف PDF في جافا باستخدام Aspose.PDF لجافا. حسّن تصفح المستندات باتباع هذا الدليل المفصل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

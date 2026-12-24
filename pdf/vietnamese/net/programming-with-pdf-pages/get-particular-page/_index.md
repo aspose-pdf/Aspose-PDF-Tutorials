@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận trang cụ thể
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Có, bạn có thể. Aspose.PDF cho phép bạn chuyển đổi các trang PDF 
 
 ### Có giới hạn số trang tôi có thể trích xuất không?  
 Không, không có giới hạn về số trang bạn có thể trích xuất hoặc làm việc, miễn là giấy phép của bạn hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

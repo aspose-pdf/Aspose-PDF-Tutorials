@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из аннотации штампа в формате PDF с помощью Java
-
 
 ## Введение в извлечение текста из аннотации штампа в PDF с помощью Java
 
@@ -115,11 +108,3 @@ Aspose.PDF для Java предназначен для обработки PDF-д
 ### Как получить доступ к дополнительным ресурсам и документации по Aspose.PDF для Java?
 
 Для получения полной документации и дополнительных ресурсов посетите документацию Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικαταστάσιμα σύμβολα στην κεφαλίδα και το υποσέλιδο
 
 ## Εισαγωγή
@@ -213,11 +207,3 @@ Console.WriteLine("Symbols replaced successfully in header and footer. File save
 
 ### Πώς μπορώ να προσαρμόσω τις θέσεις της κεφαλίδας και του υποσέλιδου;  
 Μπορείτε να προσαρμόσετε τα περιθώρια και τις ιδιότητες στοίχισης για να ελέγξετε τη θέση των κεφαλίδων και των υποσέλιδων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

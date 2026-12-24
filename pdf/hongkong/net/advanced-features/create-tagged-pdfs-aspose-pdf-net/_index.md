@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 建立標籤的 PDF：綜合指南
 
 ## 介紹
@@ -194,12 +187,3 @@ document.Save(dataDir + "TaggedPdfExample.pdf");
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始使用 Aspose.PDF 建立更容易存取、結構化的 PDF 文件！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول مرفقات PDF والملفات المضمنة لـ Aspose.PDF .NET
 
 أتقن وظيفة إرفاق ملفات PDF مع دروسنا التعليمية المفصلة حول Aspose.PDF لمطوري .NET. توضح هذه الأدلة خطوة بخطوة كيفية إضافة مرفقات الملفات واستخراجها وإدارتها، وتضمين موارد مثل الخطوط والصور، والعمل مع المحتوى المرتبط، وإنشاء مستندات مركبة برمجيًا. يوفر كل درس أمثلة عملية على أكواد C# توضح كيفية إنشاء مستندات PDF غنية بمحتوى مضمن من مصادر متنوعة، مما يُحسّن مستنداتك بمواد وموارد إضافية.
@@ -57,11 +51,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

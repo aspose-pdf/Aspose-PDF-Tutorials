@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: So erstellen Sie eine PDF-Broschüre mit Aspose.PDF .NET: Seitenanordnung meistern
 
 ## Einführung
@@ -185,11 +178,3 @@ Um die Möglichkeiten von Aspose.PDF weiter zu erkunden, sollten Sie sich mit er
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Viel Spaß beim Programmieren! Wir hoffen, dass Ihnen dieser Leitfaden dabei hilft, den Erstellungsprozess Ihrer PDF-Broschüre zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

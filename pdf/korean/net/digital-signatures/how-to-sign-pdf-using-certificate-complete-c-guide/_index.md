@@ -39,10 +39,6 @@ title: 인증서를 사용하여 PDF 서명하는 방법 – 완전한 C# 가이
 url: /ko/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인증서를 사용한 PDF 서명 – 완전한 C# 가이드
 
 모호한 명령줄 도구와 씨름하지 않고 **인증서를 사용해 PDF에 서명하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 계약서, 청구서, 혹은 규정 준수 보고서와 같은 PDF에 신뢰할 수 있는 디지털 서명을 삽입해야 하며, 이를 깔끔하고 프로그래밍 방식으로 구현하고 싶어합니다.  
@@ -250,8 +246,3 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 - [Aspose.PDF for .NET를 사용한 PDF 디지털 서명 방법: 종합 가이드](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Aspose.PDF .NET를 사용한 타임스탬프가 포함된 PDF 디지털 서명 방법 | 보안 및 권한 가이드](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Aspose.PDF for .NET를 사용한 맞춤형 외관 PDF 디지털 서명: 단계별 가이드](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

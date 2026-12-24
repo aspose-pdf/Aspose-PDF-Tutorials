@@ -46,10 +46,6 @@ title: แปลง PDF เป็น PDF/X‑1A ด้วย C# – คู่ม
 url: /th/net/document-conversion/convert-pdf-to-pdf-x-1a-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PDF เป็น PDF/X‑1A ด้วย C# – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **แปลง PDF เป็น PDF/X‑1A** แต่ไม่แน่ใจว่าจะเรียก API ตัวไหนทำงานหนัก? คุณไม่ได้เป็นคนเดียว ในหลาย workflow ที่ต้องพร้อมพิมพ์มาตรฐาน PDF/X‑1A ถือเป็นข้อกำหนดที่ไม่อาจต่อรองได้ และการไปถึงจุดนั้นจาก PDF ธรรมดาอาจเหมือนการหาเข็มในกองหญ้า—โดยเฉพาะอย่างยิ่งถ้าคุณยังกำลังค้นหาวิธี **load PDF document in C#** อยู่
@@ -284,8 +280,3 @@ PDF/X‑1A ไม่อนุญาตความโปร่งใส แฟ�
 - [วิธีแปลงขนาดหน้า PDF เป็น A4 ด้วย Aspose.PDF .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
 - [วิธีแปลง PDF เป็น XPS ด้วย Aspose.PDF for .NET: คู่มือสำหรับนักพัฒนา](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
 - [วิธีแปลงหน้าของ PDF เป็นภาพด้วย Aspose.PDF for .NET (คู่มือขั้นตอน) ](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

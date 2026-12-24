@@ -75,10 +75,6 @@ url: /zh-hant/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF 標記指南在 Java 中建立可存取的 PDF
 
 ## 介紹
@@ -304,10 +300,3 @@ A: 可以使用 `document.getTaggedContent().getRootElement()` 匯出結構樹�
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件可存取性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 建立含圖像的可存取 PDF：完整標記 PDF 建立指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立可存取的標記表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

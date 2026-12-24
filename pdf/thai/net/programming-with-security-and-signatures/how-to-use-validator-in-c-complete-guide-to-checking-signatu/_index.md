@@ -32,10 +32,6 @@ title: วิธีใช้ Validator ใน C# – คู่มือเต็
 url: /th/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Validator ใน C# – คู่มือเต็มสำหรับการตรวจสอบความถูกต้องของลายเซ็น
 
 เคยสงสัย **how to use validator** ว่าจะทำให้แน่ใจว่าลายเซ็นดิจิทัลของเอกสาร Word ยังเชื่อถือได้หรือไม่หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่ต้องปฏิบัติตามข้อกำหนดอย่างเคร่งครัด ลายเซ็นที่เสียหายหรือปลอมแปลงสามารถทำให้กระบวนการทำงานทั้งหมดหยุดชะงัก ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถโหลดไฟล์ DOCX, ชี้ `SignatureValidator` ไปยังเซิร์ฟเวอร์ CA, และทราบทันทีว่าลายเซ็นผ่านหรือไม่  
@@ -251,15 +247,9 @@ Press any key to exit...
 
 *Happy coding! หากคุณเจออุปสรรคใด ๆ ฝากคอมเมนต์ด้านล่างหรือทวีตมาหาเราได้เลย เราจะทำให้ลายเซ็นของคุณยังคงเชื่อถือได้เสมอ*
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่อธิบายในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

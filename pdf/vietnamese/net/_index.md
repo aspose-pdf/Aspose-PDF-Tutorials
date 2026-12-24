@@ -5,82 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF cho hướng dẫn trực quan .NET
 Aspose.PDF cho .NET Visual Tutorials cung cấp hướng dẫn toàn diện, từng bước để giúp các nhà phát triển nắm vững cách xử lý PDF bằng C#. Cho dù bạn cần tạo, chỉnh sửa, chuyển đổi hay thao tác PDF, các hướng dẫn này đều cung cấp giải thích rõ ràng và ví dụ mã thực tế. Tập trung vào các tình huống thực tế, chúng giúp các tác vụ PDF phức tạp trở nên đơn giản và hiệu quả.  
 
 Mỗi hướng dẫn đều đề cập đến các khía cạnh thiết yếu khi làm việc với PDF trong .NET, bao gồm xử lý văn bản và hình ảnh, điền biểu mẫu, chú thích, bảo mật và chữ ký số. Cho dù bạn là người mới bắt đầu hay nhà phát triển có kinh nghiệm, những hướng dẫn này sẽ nâng cao kỹ năng của bạn và hợp lý hóa quy trình phát triển PDF của bạn.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tạo đồ thị trong PDF bằng Aspose.PDF cho .NET](./graphs/)
 Tìm hiểu cách tạo và tùy chỉnh biểu đồ trong PDF bằng Aspose.PDF cho .NET. Thêm biểu đồ đường, thanh và hình tròn dễ dàng với các ví dụ mã C#.
 
-{{< tutorial-card link="./graphs/add-drawing/" title="Tạo PDF với Biểu đồ trong suốt bằng Aspose.PDF" imgSrc="./graphs/add-drawing/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/control-rectangle-z-order/" title="Tạo và tùy chỉnh PDF với hình chữ nhật trong .NET" imgSrc="./graphs/control-rectangle-z-order/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/create-rectangle-with-alpha-color/" title="Tạo PDF với Hình chữ nhật & Màu Alpha trong Aspose.PDF" imgSrc="./graphs/create-rectangle-with-alpha-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./graphs/drawing-line/" title="Vẽ các đường chéo trong PDF bằng Aspose.PDF cho .NET" imgSrc="./graphs/drawing-line/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tạo hình ảnh từ PDF bằng Aspose.PDF cho .NET](./images/)
 Tìm hiểu cách tạo hình ảnh từ tệp PDF bằng Aspose.PDF cho .NET. Chuyển đổi các trang PDF sang JPEG, PNG hoặc BMP dễ dàng bằng C# với chất lượng cao.
 
-{{< tutorial-card link="./images/extract-image/" title="Trích xuất hình ảnh từ PDF trong C# bằng Aspose.PDF" imgSrc="./images/extract-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/resize-image/" title="Tối ưu hóa hình ảnh PDF với Aspose.PDF cho .NET" imgSrc="./images/resize-image/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/set-image-size/" title="Tạo và chỉnh sửa PDF bằng hình ảnh bằng Aspose.PDF" imgSrc="./images/set-image-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./images/shrink-image/" title="Tối ưu hóa PDF bằng cách nén hình ảnh trong Aspose.PDF" imgSrc="./images/shrink-image/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Hướng dẫn toàn diện về bảng trong Aspose.PDF cho .NET](./tables/)
 Tìm hiểu cách tạo, định dạng và thao tác bảng trong tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước và ví dụ mã.
 
-{{< tutorial-card link="./tables/add-table/" title="Thêm bảng vào PDF hiện có bằng cách sử dụng Aspose.PDF cho .NET" imgSrc="./tables/add-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/insert-page-break/" title="Tạo PDF có Bảng và Phân trang bằng Aspose.PDF" imgSrc="./tables/insert-page-break/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/render-table/" title="Tạo PDF có Bảng bằng Aspose.PDF cho .NET" imgSrc="./tables/render-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/set-border/" title="Tạo PDF với Bảng có Đường viền kép bằng Aspose.PDF" imgSrc="./tables/set-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/text-alignment-for-table-row-content/" title="Tạo PDF với Căn chỉnh văn bản cho Nội dung hàng bảng" imgSrc="./tables/text-alignment-for-table-row-content/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Hướng dẫn toàn diện về xử lý văn bản trong Aspose.PDF cho .NET](./text/)
 Tìm hiểu cách tạo, định dạng và thao tác bảng trong tài liệu PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước và ví dụ mã.
-
-{{< tutorial-card link="./text/add-text/" title="Thêm văn bản vào tài liệu PDF bằng Aspose.PDF" imgSrc="./text/add-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-text-border/" title="Tạo văn bản có kiểu dáng với đường viền trong tài liệu PDF bằng Aspose.PDF" imgSrc="./text/add-text-border/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-transparent-text/" title="Tạo hiệu ứng văn bản trong suốt trong PDF với Aspose.PDF" imgSrc="./text/add-transparent-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/add-underline-text/" title="Thêm văn bản gạch chân vào PDF bằng Aspose.PDF" imgSrc="./text/add-underline-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/create-multi-column/" title="Tạo PDF nhiều cột bằng Aspose.PDF cho .NET" imgSrc="./text/create-multi-column/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/multicolumn-paragraphs/" title="Đoạn văn nhiều cột trong PDF sử dụng Aspose.PDF" imgSrc="./text/multicolumn-paragraphs/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn
 | Tiêu đề | Mô tả |
@@ -103,11 +43,3 @@ Tìm hiểu cách tạo, định dạng và thao tác bảng trong tài liệu P
 | [Lập trình với tem và hình mờ](./programming-with-stamps-and-watermarks/) Hướng dẫn "Lập trình với tem và hình mờ" của Aspose.PDF dành cho .NET hướng dẫn bạn cách thêm các yếu tố bảo mật và cá nhân hóa vào tài liệu PDF của mình. |
 | [Lập trình với PDF được gắn thẻ](./programming-with-tagged-pdf/) | Hãy xem hướng dẫn "Lập trình với PDF được gắn thẻ" của Aspose.PDF trên .NET để nắm vững cách thao tác và tạo PDF được gắn thẻ. |
 | [Lập trình với văn bản](./programming-with-text/) | Hãy xem hướng dẫn "Lập trình bằng văn bản" của Aspose.PDF dành cho .NET, hướng dẫn bạn cách thao tác văn bản nâng cao trong tài liệu PDF của mình. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

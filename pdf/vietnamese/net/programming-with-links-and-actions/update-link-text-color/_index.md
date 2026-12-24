@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật màu văn bản liên kết trong tệp PDF
 
 ## Giới thiệu
@@ -139,11 +133,3 @@ Có, ngoài màu sắc, bạn có thể sửa đổi nhiều thuộc tính khác
 
 ### Tôi có thể hoàn nguyên những thay đổi như thế nào nếu có sự cố xảy ra?  
 Luôn là một cách làm tốt khi lưu tài liệu đã sửa đổi dưới dạng tệp mới, giữ nguyên bản gốc. Bằng cách này, bạn luôn có thể quay lại bản gốc nếu cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tạo tài liệu PDF C# – Hướng dẫn từng bước để thêm tr
 url: /vi/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo tài liệu PDF C#** cho một tính năng báo cáo nhưng không chắc bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, rào cản đầu tiên là có được một tệp PDF trang trống sạch sẽ và sau đó vẽ các đồ họa đơn giản như một hình chữ nhật.  
@@ -172,8 +168,3 @@ Tất cả các chủ đề này tự nhiên mở rộng từ nền tảng **th�
 ---
 
 *Chúc lập trình vui vẻ!* Nếu bạn gặp bất kỳ khó khăn nào, hãy thoải mái để lại bình luận bên dưới. Và hãy nhớ — một khi bạn nắm vững các kiến thức cơ bản, việc tạo PDF phức tạp sẽ trở nên dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

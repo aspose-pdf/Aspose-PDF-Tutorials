@@ -7,12 +7,6 @@ weight: 160
 url: /net/programming-with-tables/remove-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Table In PDF Document
 
 ## Introduction
@@ -140,11 +134,3 @@ Yes, you can examine the contents of the tables before removing them by accessin
 
 ### Do I need a paid license to use Aspose.PDF for .NET?  
 Aspose.PDF offers a free trial, but for full functionality, you will need to purchase a [license](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

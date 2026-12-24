@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF から画像を抽出して一覧表示する: 包括的なガイド
 
 ## 導入
@@ -167,11 +162,3 @@ A5: Aspose.PDF は、一般的な Java フレームワークとシームレス�
 - **サポート**： [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF を使い始め、Java で PDF 処理タスクを制御しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

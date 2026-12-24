@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้าง PDF แบบมีแท็กด้วย Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -177,11 +170,3 @@ PDF ที่มีแท็กสามารถนำไปใช้ในส�
 - **ซื้อ**:ซื้อใบอนุญาตเพื่อเข้าถึงเต็มรูปแบบได้ที่ [เว็บไซต์ซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ลิงค์นี้](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**: ขอใบอนุญาตชั่วคราวจาก [ที่นี่](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: C# ile Aspose.Pdf Kullanarak Çok Sayfalı Form Oluşturma – Adım Adı
 url: /tr/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Pdf'de Çok Sayfalı Form Oluşturma – Tam Kılavuz
 
 C#'ta düşük seviyeli PDF spesifikasyonlarıyla uğraşmadan **çok sayfalı form oluşturmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. İster bir iş başvuru portalı, ister bir vergi beyannamesi sihirbazı oluşturuyor olun, çok sayfalı bir PDF formu veri toplama sürecini şık ve profesyonel hâle getirebilir.
@@ -225,8 +221,3 @@ Paylaşmak istediğiniz bir farklılık var mı? Aşağıya bir yorum bırakın,
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Aspose.PDF for .NET Kullanarak PDF Form Alanlarını Ekleme ve Çıkarma: Kapsamlı Rehber](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

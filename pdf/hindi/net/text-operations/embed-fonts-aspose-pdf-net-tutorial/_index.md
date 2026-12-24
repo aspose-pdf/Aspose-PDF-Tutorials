@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में कस्टम फ़ॉन्ट कैसे एम्बेड करें
 
 ## परिचय
@@ -173,11 +166,3 @@ doc.Save(dataDir);
 - **सहयता मंच:** [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही अपने PDF में फ़ॉन्ट एम्बेड करना शुरू करें और अपने दस्तावेज़ की प्रस्तुति पर नियंत्रण रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

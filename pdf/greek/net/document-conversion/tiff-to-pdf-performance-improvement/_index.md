@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτίωση απόδοσης TIFF σε PDF
 
 ## Εισαγωγή
@@ -205,11 +199,3 @@ doc.Save(dataDir + "PerformaceImprovement_out.pdf");
 
 ### Είναι δυνατή η προσθήκη υδατογραφημάτων στο δημιουργημένο PDF;  
 Ναι, το Aspose.PDF σάς επιτρέπει να προσθέσετε υδατογραφήματα στο PDF σας. Αυτό μπορεί να γίνει αφού προσθέσετε όλες τις εικόνες στο έγγραφο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

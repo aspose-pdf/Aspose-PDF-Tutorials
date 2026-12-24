@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 填写 XFAFields
 
 ## 介绍
@@ -131,11 +125,3 @@ XFA（XML 表单架构）字段允许在 PDF 文件内进行动态表单布局�
 
 ### 我可以动态自定义字段值吗？
 是的，您可以根据用户输入、数据库记录或其他动态源以编程方式设置字段值。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

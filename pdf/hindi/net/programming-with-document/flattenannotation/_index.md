@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में एनोटेशन को समतल करें
 
 ## परिचय
@@ -125,11 +119,3 @@ PDF फ़ाइल में एनोटेशन को समतल कर�
 
 ### क्या मैं समतल एनोटेशन को पुनः इंटरैक्टिव में बदल सकता हूँ?
 नहीं, एक बार एनोटेशन समतल हो जाने पर, वे स्थैतिक सामग्री का हिस्सा बन जाते हैं और उन्हें उनके इंटरैक्टिव रूप में वापस नहीं लाया जा सकता।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

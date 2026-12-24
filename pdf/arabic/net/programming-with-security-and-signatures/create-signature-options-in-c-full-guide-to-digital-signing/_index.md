@@ -47,10 +47,6 @@ title: إنشاء خيارات التوقيع في C# – دليل كامل لل
 url: /ar/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خيارات التوقيع في C# – دليل كامل للتوقيع الرقمي
 
 إنشاء خيارات التوقيع في C# لتكوين سير عمل التوقيع الرقمي. يوضح هذا الدرس كيفية تطبيق التوقيع الرقمي، وتنفيذ دالة تجزئة مخصصة، وتوقيع مستند باستخدام الفئة `SignatureOptions`. إذا احتجت يومًا إلى توقيع ملف PDF أو XML أو أي حمولة ثنائية من تطبيق .NET، فإن الخطوات أدناه توفر لك حلاً جاهزًا للتنفيذ.
@@ -303,8 +299,3 @@ Signature verified successfully.
 - [كيفية تغيير لغة توقيع PDF باستخدام Aspose.PDF لـ .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [دورة توقيع رقمي Aspose Pdf .NET (ألمانية)](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [دورة توقيع رقمي Aspose Pdf .NET (فرنسية)](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

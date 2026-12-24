@@ -23,10 +23,6 @@ title: إنشاء مستند PDF في C# – دليل خطوة بخطوة
 url: /ar/net/document-creation/create-pdf-document-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF في C# – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **إنشاء مستند pdf** في C# لكن لم تكن متأكدًا من أين تبدأ؟ أنت لست الوحيد—المطورون يسألون باستمرار كيف يمكنهم إنشاء ملفات PDF بشكل فوري للفواتير، التقارير، أو النماذج التفاعلية. في هذا الدرس سنستعرض مثالًا كاملًا وقابلًا للتنفيذ يوضح لك كيفية إضافة صفحات إلى pdf، ربط الحقول عبر تلك الصفحات، وأخيرًا **حفظ pdf c#** إلى القرص.
@@ -243,8 +239,3 @@ namespace PdfDemo
 
             // Step 6: Save the PDF document
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

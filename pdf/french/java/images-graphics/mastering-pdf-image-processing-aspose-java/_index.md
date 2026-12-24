@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le traitement d'images PDF en Java avec Aspose.PDF
 
 ## Introduction
@@ -190,11 +185,3 @@ Pour approfondir vos recherches, pensez à tester d'autres fonctionnalités d'As
 - **Essai gratuit**: https://releases.aspose.com/pdf/java/
 - **Licence temporaire**: https://purchase.aspose.com/temporary-license/
 - **Forum d'assistance**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

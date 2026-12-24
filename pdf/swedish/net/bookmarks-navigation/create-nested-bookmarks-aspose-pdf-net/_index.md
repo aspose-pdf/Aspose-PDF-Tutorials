@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar kapslade bokmärken med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -196,11 +189,3 @@ För att utforska Aspose.PDFs möjligheter ytterligare, överväg att dyka in i 
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Kontakta gärna supportforumet för fler frågor eller hjälp. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Δημιουργία εγγράφου PDF σε C# με το Aspose.Pdf
 url: /el/net/document-creation/create-pdf-document-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία εγγράφου PDF σε C# με Aspose.Pdf
 
 Αν χρειάζεστε να **δημιουργήσετε έγγραφο pdf** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Χρησιμοποιώντας το Aspose.Pdf για .NET μπορείτε να προσθέσετε μια κενή σελίδα pdf, να εισάγετε μια παράγραφο σε pdf και να τοποθετήσετε κείμενο σε pdf με ακρίβεια pixel‑perfect—όλα σε λίγες γραμμές κώδικα C#.
@@ -228,8 +224,3 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerde Belge Bağlantı Açıklamaları Oluşturun: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -213,12 +206,3 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak belge bağlantı açıklamaların
 - **Ücretsiz Deneme**: [Aspose.PDF Ücretsiz Deneme ile başlayın](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/pdf/10) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

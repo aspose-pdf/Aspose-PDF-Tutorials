@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come recuperare e visualizzare le informazioni sulla versione PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -163,12 +156,3 @@ Pronti a fare il passo successivo? Provate a implementare questa soluzione nel v
 - [Forum di supporto e comunità](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida completa, sarai pronto a gestire le informazioni sulla versione nelle tue applicazioni .NET utilizzando Aspose.PDF. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

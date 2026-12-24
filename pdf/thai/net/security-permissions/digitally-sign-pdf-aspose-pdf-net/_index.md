@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลงนามดิจิทัลในเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ using (PdfFileSignature signature = new PdfFileSignature(document))
    - ใช่ คุณสามารถวนซ้ำไฟล์ PDF หลายไฟล์ได้ โดยใช้กระบวนการลงนามแบบวนซ้ำด้วยเทคนิคการประมวลผลแบบแบตช์
 3. **ฉันจะจัดการสิทธิ์การเข้าถึงประเภทต่างๆ ในระหว่างการตรวจสอบลายเซ็นได้อย่างไร**
    - ใช้ `DocMDPAccessPermissions` เพื่อระบุและตรวจสอบระดับการอนุญาตต่าง ๆ เมื่อตรวจสอบเอกสารที่ลงนาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

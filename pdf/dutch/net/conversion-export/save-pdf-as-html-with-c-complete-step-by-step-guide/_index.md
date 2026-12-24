@@ -25,10 +25,6 @@ title: PDF opslaan als HTML met C# – Complete stap‑voor‑stapgids
 url: /nl/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF opslaan als HTML met C# – Complete stap‑voor‑stap gids
 
 Heb je ooit **save PDF as HTML** moeten doen, maar wist je niet hoe je de lay-out intact kon houden terwijl je het brondocument aanpaste? Je bent niet de enige—ontwikkelaars moeten vaak paginering corrigeren, lege pagina's toevoegen en digitale handtekeningen toepassen vóór de conversie. In deze tutorial lopen we een enkel, samenhangend workflow door die precies dat doet, en we voegen toe hoe je **insert page into PDF**, **add blank PDF page**, en **create PKCS7 detached signature** kunt uitvoeren.
@@ -249,8 +245,3 @@ Probeer ze uit, en je hebt een robuuste PDF‑naar‑HTML‑pipeline die zowel S
 ![Diagram dat PDF geladen, pagina's ingevoegd, handtekening toegepast, en vervolgens HTML-output toont](/images/save-pdf-as-html-workflow.png "pdf opslaan als html workflow")
 
 *Afbeeldings‑alt‑tekst:* **pdf opslaan als html workflow diagram**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

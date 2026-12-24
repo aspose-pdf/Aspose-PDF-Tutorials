@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tìm kiếm văn bản PDF và tạo siêu liên kết với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ Bạn đã nắm vững những điều cơ bản về tìm kiếm văn bản v�
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy thực hiện bước tiếp theo trong hành trình quản lý PDF của bạn ngay hôm nay bằng cách triển khai các tính năng mạnh mẽ này với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

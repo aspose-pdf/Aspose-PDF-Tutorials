@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างและจัดรูปแบบตาราง PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -214,11 +209,3 @@ A4: ใช้วิธีการเช่น `setColSpan()` และ `setBack
 **คำถามที่ 5: ฉันสามารถเพิ่มรูปภาพลงในตาราง PDF ของฉันได้หรือไม่**
 
 A5: ใช่ คุณสามารถแทรกภาพลงในเซลล์ตารางได้โดยใช้ API ของ Aspose.PDF โปรดดูคำแนะนำโดยละเอียดเกี่ยวกับการเพิ่มภาพในเอกสารประกอบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

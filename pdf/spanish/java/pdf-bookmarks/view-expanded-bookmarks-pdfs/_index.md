@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ver marcadores ampliados en archivos PDF
-
 
 ## Introducción
 
@@ -90,11 +83,3 @@ Sí, Aspose.PDF para Java ofrece opciones para personalizar la apariencia y el c
 ### ¿Existe una versión de prueba de Aspose.PDF para Java?
 
 Sí, puede probar una versión de evaluación gratuita de Aspose.PDF para Java antes de tomar una decisión de compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

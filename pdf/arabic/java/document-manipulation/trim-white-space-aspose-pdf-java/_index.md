@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قص المسافات البيضاء حول صفحات PDF باستخدام Aspose.PDF لـ Java
 ## مقدمة
 قد تؤدي المساحة البيضاء الزائدة في مستندات PDF إلى استخدام غير فعال للمساحة، خاصةً عند طباعتها أو عرضها رقميًا. **Aspose.PDF لـ Java**يمكنك بسهولة تقليم هذه الهوامش غير الضرورية لتحسين احترافية ودقة مستنداتك.
@@ -114,11 +109,3 @@ document.save(outputFilePath);
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لاستكشاف الميزات في [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/java/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت من خلال [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:احصل على المساعدة من مجتمع Aspose بشأن [المنتدى](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

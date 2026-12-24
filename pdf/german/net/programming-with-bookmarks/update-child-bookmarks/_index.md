@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Untergeordnete Lesezeichen in PDF-Datei aktualisieren
 
 ## Einführung
@@ -133,11 +127,3 @@ Ja, Aspose bietet eine temporäre Lizenz an, die Sie erhalten können [Hier](htt
 
 ### Wo kann ich Aspose.PDF für .NET kaufen?
 Sie können Aspose.PDF für .NET von deren Website kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

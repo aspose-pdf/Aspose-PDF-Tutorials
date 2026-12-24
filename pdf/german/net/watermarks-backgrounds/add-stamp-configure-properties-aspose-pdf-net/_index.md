@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET einen Stempel hinzu und konfigurieren Dokumenteigenschaften in PDFs
 
 ## Einführung
@@ -182,11 +175,3 @@ Zu den nächsten Schritten könnte die Erkundung anderer Möglichkeiten zur Doku
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/pdf/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz zur Evaluierung von [Aspose Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**Brauchen Sie Hilfe? Besuchen Sie das Aspose-Supportforum unter [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

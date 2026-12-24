@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF szövegkinyerés elsajátítása Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -190,11 +185,3 @@ A következő lépések közé tartozik az Aspose.PDF kiterjedt funkcióinak mé
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose.PDF-et ingyen](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

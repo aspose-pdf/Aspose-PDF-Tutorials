@@ -62,10 +62,6 @@ title: Rechteck zu PDF mit Aspose.PDF hinzufügen – Vollständiger Programmier
 url: /de/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechteck zu PDF hinzufügen mit Aspose.PDF – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **add rectangle to PDF** müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Hürde, wenn sie zum ersten Mal mit PDF‑Bibliotheken arbeiten. Die gute Nachricht ist, dass Aspose.PDF den gesamten Prozess zum Kinderspiel macht, und dabei können Sie auch **validate PDF signature** ohne zusätzliche Werkzeuge verwenden.
@@ -249,8 +245,3 @@ Probieren Sie diese Ideen aus, passen Sie die Rechteckkoordinaten an oder ersetz
 - [Wie man ein Linienobjekt in PDF mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Ein vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Wie man eine Textstempel‑Fußzeile in PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

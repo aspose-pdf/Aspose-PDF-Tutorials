@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat stránky do PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -159,11 +152,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém projektu j
 - **Bezplatná zkušební verze**Otestujte si funkce zdarma pomocí [odkaz na bezplatnou zkušební verzi](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence**Získejte přístup k prodlouženým zkušebním verzím s dočasnou licencí od [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí nebo se zeptejte na otázky [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

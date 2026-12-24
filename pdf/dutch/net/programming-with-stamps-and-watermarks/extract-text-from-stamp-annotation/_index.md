@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit stempelannotatie halen
 
 ## Invoering
@@ -128,11 +122,3 @@ Aspose.PDF voor .NET biedt een breed scala aan functies, waaronder tekstmanipula
 
 ### Is Aspose.PDF voor .NET gratis?  
 Aspose.PDF voor .NET biedt een gratis proefperiode, maar om toegang te krijgen tot alle functies moet u een licentie aanschaffen. U kunt ook een licentie aanvragen. [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

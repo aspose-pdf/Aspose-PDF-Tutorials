@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'ye Satır Nesnesi Ekleme
-
 
 ## Java kullanarak PDF'ye Satır Nesnesi Eklemeye Giriş
 
@@ -128,11 +121,3 @@ Evet, bir PDF belgesine eğri çizgiler ekleyebilirsiniz. Java için Aspose.PDF,
 ### Java için Aspose.PDF hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı belgeleri ve örnekleri belgeler sayfasında bulabilirsiniz [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

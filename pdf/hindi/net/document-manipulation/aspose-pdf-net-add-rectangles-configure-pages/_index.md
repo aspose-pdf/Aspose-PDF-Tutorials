@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ आयत जोड़ें और पृष्ठ कॉन्फ़िगर करें
 
 ## पीडीएफ हेरफेर में निपुणता: एक चरण-दर-चरण मार्गदर्शिका
@@ -208,12 +201,3 @@ doc.Save(outputFilePath);
 - [Aspose.PDF दस्तावेज़ीकरण](https://docs.aspose.com/pdf/net/)
 - [.NET API संदर्भ के लिए Aspose.PDF](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF लाइसेंसिंग जानकारी](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

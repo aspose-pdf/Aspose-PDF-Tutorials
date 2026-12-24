@@ -40,12 +40,6 @@ url: /ru/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF Java – Добавить аннотации с Aspose.PDF
 
 Если вы хотите **добавлять аннотации в PDF** файлы программно, вы попали в нужное место. В этом руководстве мы расскажем, почему Aspose.PDF for Java является лучшим выбором для работы с PDF, покажем, как быстро начать, и укажем на подробные уроки, охватывающие всё от создания PDF до применения цифровых подписей.
@@ -256,16 +250,8 @@ A: Да. Сначала примените водяной знак, затем �
 ### [Оптимизация производительности](./performance-optimization/)
 Пошаговые учебники по оптимизации использования памяти, повышению скорости обработки и работе с большими PDF‑файлами с Aspose.PDF for Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Как добавить свободный текст аннотации в PDF с помощью Aspose.PDF for Java: Полное руководство](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Как добавить ссылки и свободный текст аннотации в PDF с помощью Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Учебники по манипуляции PDF документами для Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

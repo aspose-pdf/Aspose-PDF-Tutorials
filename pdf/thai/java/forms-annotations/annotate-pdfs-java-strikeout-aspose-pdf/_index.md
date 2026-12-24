@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใส่คำอธิบายประกอบ PDF ใน Java โดยใช้ Strike-Out Annotations โดยใช้ Aspose.PDF
 
 ปลดล็อกศักยภาพทั้งหมดของการจัดการ PDF โดยใช้ Aspose.PDF สำหรับ Java โดยการเรียนรู้วิธีการใส่คำอธิบายประกอบและบันทึกไฟล์ PDF ด้วยคำอธิบายประกอบแบบขีดฆ่า คำแนะนำที่ครอบคลุมนี้จะแนะนำคุณตลอดขั้นตอนการเริ่มต้นเอกสาร การค้นหาส่วนข้อความ การสร้างคำอธิบายประกอบ และการบันทึกเอกสารที่มีคำอธิบายประกอบของคุณ
@@ -193,11 +188,3 @@ Aspose.PDF สำหรับ Java สามารถใช้ได้ในส
 
 **2. ฉันสามารถใส่คำอธิบายประกอบใน PDF ด้วยวิธีอื่นนอกจากการขีดฆ่าโดยใช้ Aspose.PDF สำหรับ Java ได้หรือไม่**
 ใช่ คุณสามารถสร้างคำอธิบายต่างๆ เช่น ไฮไลท์ ขีดเส้นใต้ และอื่นๆ ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Menggambar Persegi Panjang di PDF dengan C# – Panduan Langkah demi
 url: /id/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggambar Persegi Panjang di PDF dengan C# – Panduan Langkah‑ demi‑ Langkah
 
 Pernah bertanya‑tanya **cara menggambar persegi panjang** di PDF tanpa harus berurusan dengan sintaks PDF tingkat rendah? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus memvisualisasikan kotak pembatas, area sorotan, atau elemen dekoratif sederhana di dalam dokumen yang dihasilkan. Kabar baiknya? Dengan Aspose.Pdf untuk .NET prosesnya menjadi sangat mudah.
@@ -224,8 +220,3 @@ Kami telah membahas **cara menggambar persegi panjang** di PDF menggunakan Aspos
 Selanjutnya, Anda dapat menjelajahi **menggambar bentuk pada pdf** selain persegi panjang—misalnya lingkaran, polyline, atau bahkan jalur SVG khusus. Atau selami rendering teks, penyisipan gambar, dan manipulasi form PDF untuk membangun laporan lengkap. Pustaka Aspose.Pdf menawarkan API yang kaya, dan dengan dasar yang telah dibahas di sini Anda siap bereksperimen.
 
 Selamat coding, semoga PDF Anda selalu tampil persis seperti yang Anda bayangkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

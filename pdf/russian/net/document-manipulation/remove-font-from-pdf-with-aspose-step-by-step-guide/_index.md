@@ -22,10 +22,6 @@ title: Удаление шрифта из PDF с помощью Aspose – по
 url: /ru/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление шрифтов из PDF – Полный учебник на C#
 
 Когда‑нибудь вам нужно было **remove font from PDF** файлы, потому что они увеличивают размер вашего документа или у вас просто нет соответствующей лицензии? Вы не одиноки. Во многих корпоративных конвейерах нагрузка PDF растёт без необходимости, когда шрифты остаются встроенными, а их удаление может сократить несколько мегабайт из конечного файла.  
@@ -252,8 +248,3 @@ foreach (Page page in pdfDocument.Pages)
 Мы только что рассмотрели лаконичный, готовый к продакшену способ **remove font from PDF** с использованием Aspose.Pdf для .NET. Загрузив документ, получив ресурсы страницы, используя `DictionaryEditor` и, наконец, сохранив результат, вы можете удалить нежелательные данные шрифтов за секунды. Та же схема позволяет **edit PDF resources**, **delete PDF fonts** и даже **remove embedded fonts** во всей коллекции документов.
 
 Попробуйте на образце файла, подправьте цикл, чтобы охватить все страницы, и вы увидите мгновенное уменьшение размера без потери читаемости текста. Есть вопросы о крайних случаях или нужна помощь с заменой шрифтов? Оставьте комментарий ниже — счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

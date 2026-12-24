@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.PDF .NETs MakeNUp-metod för effektiva PDF-layouter
 
 ## Introduktion
@@ -151,11 +144,3 @@ Ta med dig denna kunskap och börja omvandla dina PDF-arbetsflöden idag!
 - **Köpa:** Skaffa en licens för åtkomst till alla funktioner på [Asposes köpsajt](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Börja med en gratis provperiod för att utvärdera funktioner genom att besöka [nedladdningssida](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens:** Skaffa en tillfällig licens genom detta [länk](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

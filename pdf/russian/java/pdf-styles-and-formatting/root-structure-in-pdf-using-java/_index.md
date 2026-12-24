@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Структура корня в PDF с использованием Java
-
 
 ## Введение
 
@@ -102,11 +95,3 @@ Aspose.PDF для Java предлагает расширенные функци�
 ### Могу ли я преобразовать PDF-документ в другие форматы, такие как Word или Excel, с помощью Aspose.PDF для Java?
 
 Да, Aspose.PDF для Java поддерживает преобразование PDF-документов в различные форматы, включая Word и Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

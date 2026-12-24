@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java の PDF メタデータとドキュメント情報のチュートリアル
 
 メタデータとドキュメント情報のチュートリアルでは、JavaでAspose.PDFを使用してPDFドキュメントのプロパティを管理する方法を説明します。これらの実践的なガイドでは、標準ドキュメントメタデータへのアクセスと変更、カスタムメタデータフィールドの作成、XMPメタデータの実装、ドキュメント情報辞書の操作について解説します。各チュートリアルには、PDF標準に準拠したメタデータ操作のための詳細なJavaコードサンプルが含まれており、適切なドキュメントの属性と分類を維持するアプリケーションの構築に役立ちます。
@@ -53,11 +48,3 @@ Aspose.PDF for Javaを使ってPDFメタデータを簡単に管理する方法�
 - [Aspose.PDF for Javaをダウンロード](https://releases.aspose.com/pdf/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

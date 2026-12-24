@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők kibontása PDF fájlban
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Természetesen! Támogatást kaphatsz az Aspose közösségtől. [itt](https://f
 
 ### Hogyan vásárolhatok licencet az Aspose.PDF fájlhoz?
 Vásárolhatsz egy licencet az Aspose.PDF-hez [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

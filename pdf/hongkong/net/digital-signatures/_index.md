@@ -5,12 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET PDF 數位簽章教學
 
 我們的數位簽章教學為使用 .NET 中的 Aspose.PDF 實作文件簽章功能提供了全面的指導。這些逐步指南涵蓋應用數位簽章、使用憑證、實作簽章視覺化、驗證簽章文件以及實作時間戳功能。每個教學課程都包含安全簽名工作流程的詳細 C# 程式碼範例，可協助您建立可以驗證文件來源並使用加密安全方法保證內容完整性的應用程式。
@@ -116,11 +110,3 @@ Aspose.PDF Net 程式碼教學
 了解如何使用 Aspose.PDF 驗證 PDF 文件中的數位簽章，提供完整步驟與程式碼範例。
 
 說明如何將 PDF 轉換為 HTML 並驗證其簽章。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

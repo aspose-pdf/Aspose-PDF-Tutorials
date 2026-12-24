@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen interaktiver PDFs mit Aspose.PDF .NET: Implementieren von Hover-Aktionen für verbessertes Engagement
 
 ## Einführung
@@ -199,11 +192,3 @@ Bereit, tiefer einzutauchen? Setzen Sie diese Ideen in Ihren Projekten um und se
 
 3. **Welche Probleme treten häufig auf, wenn PDFs interaktiv gestaltet werden?**
    - Häufige Probleme sind die falsche Positionierung von Elementen oder das Nichtauslösen von Aktionen aufgrund falsch konfigurierter Eigenschaften. Stellen Sie sicher, dass alle Koordinaten und Einstellungen mit Ihrem Dokumentlayout abgeglichen werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

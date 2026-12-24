@@ -22,10 +22,6 @@ title: فتح ملف PDF موقع – كيفية قراءة توقيعاته ا�
 url: /ar/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح PDF موقع – دليل شامل لقراءة التوقيعات الرقمية
 
 هل احتجت يومًا إلى **فتح PDF موقع** وتساءلت ما إذا كان التوقيع موجودًا فعليًا؟ لست وحدك. في العديد من سير عمل المؤسسات—مثل العقود، الفواتير، أو تقارير الامتثال—معرفة *ما إذا* كان PDF يحتوي على توقيع رقمي أمر حاسم بقدر البيانات الموجودة فيه. لحسن الحظ، ببضع أسطر من C# ومكتبة Aspose.Pdf يمكنك **التحقق من وجود توقيعات في PDF**، **قراءة توقيعات PDF**، وحتى **استخراج توقيعات PDF** دون مغادرة الكود الخاص بك.
@@ -209,8 +205,3 @@ foreach (var name in signatureNames)
 لا تتردد في التجربة، وتكييف الكود مع سير عملك، ومشاركة أي صعوبات تواجهها. برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا موقعة بأمان!  
 
 ![مثال على فتح PDF موقع](open-signed-pdf.png "فتح PDF موقع")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

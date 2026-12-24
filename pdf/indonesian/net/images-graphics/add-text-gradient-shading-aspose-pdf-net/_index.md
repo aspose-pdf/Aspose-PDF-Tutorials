@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Teks dengan Gradient Shading di Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -156,11 +149,3 @@ A: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk ban
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi PDF di .NET hari ini, dan buka kemungkinan tak terbatas dengan Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

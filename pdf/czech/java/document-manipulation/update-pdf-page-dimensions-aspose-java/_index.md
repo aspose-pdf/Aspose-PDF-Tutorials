@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aktualizovat rozměry stránky PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -180,11 +175,3 @@ Jste připraveni to vyzkoušet? Implementujte tyto kroky ve svých projektech a 
 - **Fórum podpory:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Tato příručka poskytuje důkladný základ pro práci s Aspose.PDF v Javě. Pro další zkoumání se podívejte na dostupné zdroje a rozšiřte si své schopnosti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

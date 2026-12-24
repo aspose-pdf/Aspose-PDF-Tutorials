@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erforderliche Felder im PDF-Formular ermitteln
 
 ## Einführung
@@ -111,11 +105,3 @@ Der Code wird einfach ausgeführt, ohne etwas auszudrucken, da keine Pflichtfeld
 
 ### Kann ich feststellen, ob ein Feld erforderlich ist, ohne das gesamte PDF zu laden?
 Nein, Sie müssen die PDF-Datei in den Speicher laden, um mit Aspose.PDF für .NET auf ihre Felder zuzugreifen und sie zu analysieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

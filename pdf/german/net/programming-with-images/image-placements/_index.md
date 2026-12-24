@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildplatzierungen
 
 ## Einführung
@@ -128,11 +122,3 @@ Ja, das können Sie, aber Sie müssen die PDF-Datei mit den entsprechenden Anmel
 
 ### Funktioniert Aspose.PDF für .NET auf allen .NET-Frameworks?  
 Ja, es unterstützt .NET Framework, .NET Core und .NET 5 und höher.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

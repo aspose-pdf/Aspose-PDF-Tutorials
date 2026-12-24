@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok létrehozása és formázása PDF dokumentumban az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -212,11 +207,3 @@ A: Testreszabhatja a szegélyeket, a cellakitöltést, a szöveg igazítását, 
 
 **5. kérdés: Hogyan kezelhetem a nagy adathalmazokat, amikor táblázatokat hozok létre PDF-ekben az Aspose.PDF for Java segítségével?**
 A: Optimalizálja a teljesítményt az adatok szükség szerinti oldalazásával és hatékony memóriakezelési technikák alkalmazásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

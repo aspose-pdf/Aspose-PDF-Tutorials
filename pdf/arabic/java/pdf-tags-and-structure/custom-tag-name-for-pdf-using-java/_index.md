@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اسم العلامة المخصص لملف PDF باستخدام Java
-
 
 في هذا الدليل التفصيلي، سنشرح لك عملية تعيين أسماء علامات مخصصة لمستندات PDF باستخدام جافا باستخدام Aspose.PDF لجافا. تُحسّن أسماء العلامات المخصصة إمكانية الوصول إلى مستندات PDF، مما يجعلها أكثر سهولة في الاستخدام للأشخاص ذوي الإعاقة.
 
@@ -111,11 +104,3 @@ pdfDocument.save("CustomTagNames.pdf");
 
 ### 5. هل هناك أي ممارسات أفضل لاختيار أسماء العلامات المخصصة؟
 اختر أسماء العلامات التي تصف المحتوى بدقة واتبع إرشادات إمكانية الوصول لتحقيق الاتساق والوضوح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

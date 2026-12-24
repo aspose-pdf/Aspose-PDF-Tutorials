@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja XPS do PDF za pomocą Aspose.PDF .NET: Przewodnik krok po kroku
 
 ## Wstęp
@@ -144,12 +137,3 @@ Gotowy do rozpoczęcia? Eksperymentuj z konwersją różnych typów dokumentów 
 - **Forum wsparcia**: [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z Aspose.PDF już dziś i usprawnij proces konwersji dokumentów!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

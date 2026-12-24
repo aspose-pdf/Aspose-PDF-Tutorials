@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 為 PDF 文字新增工具提示
 
 ## 介紹
@@ -186,11 +179,3 @@ document.Save(outputFile);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 開始將這些功能整合到您的 PDF 應用程式中，並使用 Aspose.PDF for .NET 增強使用者體驗！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

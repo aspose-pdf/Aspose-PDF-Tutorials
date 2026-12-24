@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppierte Kontrollkästchen im PDF-Dokument
 
 ## Einführung
@@ -166,11 +160,3 @@ Ja, Sie können die Eigenschaften wie Rahmenstil, Breite und Farbe ändern, nach
 
 ### Ist es möglich, Bilder als Optionsfelder zu verwenden?
 Ja, Aspose.PDF ermöglicht Ihnen die Verwendung von benutzerdefinierten Bildern als Optionsfelder, indem Sie die `Appearance` Eigenschaft jeder Optionsfeldoption.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

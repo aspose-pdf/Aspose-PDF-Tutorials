@@ -24,10 +24,6 @@ title: Aggiungi timbro al PDF – Applica filigrana PDF alla prima pagina
 url: /it/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi timbro a PDF – Applica filigrana PDF sulla prima pagina
 
 Ti è mai capitato di dover **add stamp to PDF** ma non sapevi da dove cominciare? Forse vuoi anche **apply watermark PDF** su quella stessa pagina, o semplicemente inserire una rapida **add note to PDF** per i revisori. In questo tutorial percorreremo un esempio completo, pronto‑da‑eseguire in C#, che fa esattamente questo, e spiegheremo il “perché” dietro ogni riga così potrai adattarlo a qualsiasi scenario.
@@ -230,8 +226,3 @@ Hai un caso d’uso diverso, come timbrare un’etichetta “confidenziale” su
 Buona programmazione, e che i tuoi PDF siano sempre timbrati esattamente come desideri! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

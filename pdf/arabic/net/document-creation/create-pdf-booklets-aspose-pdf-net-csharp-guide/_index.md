@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء كتيبات PDF باستخدام Aspose.PDF .NET بلغة C#: دليل خطوة بخطوة
 
 ## مقدمة
@@ -182,11 +175,3 @@ pdfEditor.MakeBooklet(inputStream, outputStream, PageSize.A5, leftPages, rightPa
 - **منتدى الدعم**: [مجتمع Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لإنشاء كتيبات PDF احترافية باستخدام Aspose.PDF لـ .NET في مشاريع C# الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

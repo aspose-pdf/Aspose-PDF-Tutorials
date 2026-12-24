@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania czcionkami PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -146,11 +139,3 @@ A5: Wizyta [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temp
   - Zakup: [Kup teraz](https://purchase.aspose.com/buy)
   - Licencja tymczasowa: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Uzyskaj pomoc od społeczności na [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xóa một trang khỏi PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Khám phá các tính năng bổ sung như hợp nhất, tách hoặc mã hóa t
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Khám phá sâu hơn về thao tác PDF với Aspose.PDF và cải thiện ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

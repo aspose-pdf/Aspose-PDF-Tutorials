@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar esquinas redondeadas en tablas con Aspose.PDF para .NET: una guía completa para desarrolladores
 
 ## Introducción
@@ -169,11 +162,3 @@ Para continuar explorando lo que Aspose.PDF tiene para ofrecer, considere profun
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience a implementar estas técnicas para mejorar sus flujos de trabajo de procesamiento de documentos con Aspose.PDF para .NET hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

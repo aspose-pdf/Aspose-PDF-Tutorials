@@ -66,23 +66,11 @@ og_description: Lihat secara tepat apa yang berubah antara dua PDF dengan perban
 og_image_alt: Panduan yang menunjukkan cara membandingkan halaman PDF berdampingan dan menghasilkan laporan perbedaan menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan Halaman PDF Secara Halaman demi Halaman dengan Aspose.Pdf untuk .NET
 Tutorial ini menunjukkan cara menggunakan TextPdfComparer dari Aspose.Pdf untuk melakukan perbandingan halaman demi halaman dari dua dokumen PDF. Anda akan belajar cara mendeteksi perbedaan pada setiap halaman dan menghasilkan PDF laporan perbedaan yang menyoroti perubahan tersebut. Contoh ini menjelaskan proses memuat PDF sumber, menjalankan perbandingan, dan menyimpan laporan yang dihasilkan.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -120,12 +108,3 @@ A: Contoh ini memeriksa keberadaan file relatif terhadap direktori kerja saat in
 
 **Q: Apakah saya dapat membandingkan PDF yang dilindungi password dengan kode ini?**  
 A: Ya, tetapi Anda harus memuat setiap Document dengan objek LoadOptions yang menyertakan password (misalnya `new Document(path, new LoadOptions { Password = \"pwd\" })`) sebelum memanggil pembanding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

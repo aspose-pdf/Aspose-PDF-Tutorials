@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.PDF .NET: Nastavení URL adres tlačítka pro odeslání PDF v C#
 
 ## Zavedení
@@ -172,11 +165,3 @@ Pro další zkoumání zvažte hlouběji se ponořit do dalších funkcí, kter�
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Využijte sílu Aspose.PDF pro .NET a zefektivnite své pracovní postupy s dokumenty ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

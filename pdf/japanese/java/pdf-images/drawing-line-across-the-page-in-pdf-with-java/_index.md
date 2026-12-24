@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDFページに線を引く
-
 
 ## Java を使って PDF にページを横切る線を描く方法の紹介
 
@@ -137,11 +130,3 @@ line.getGraphInfo().getDashArray().add(2f);
 ### Aspose.PDF for Java のその他の例やドキュメントはどこで入手できますか?
 
 包括的なドキュメントとその他の例については、Aspose.PDF for Java のドキュメント ページをご覧ください。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

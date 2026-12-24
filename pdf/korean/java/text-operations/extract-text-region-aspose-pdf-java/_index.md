@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF의 특정 영역에서 텍스트를 추출하는 방법
 
 오늘날의 디지털 시대에는 다양한 비즈니스 프로세스와 자동화 작업에 있어 문서에서 특정 정보를 효율적으로 추출하는 것이 매우 중요합니다. 개발자들이 흔히 직면하는 과제 중 하나는 Java를 사용하여 PDF 문서 내 지정된 영역에서 텍스트를 정확하게 추출하는 것입니다. 이 종합 가이드는 복잡한 PDF 작업을 원활하게 처리하도록 설계된 강력한 라이브러리인 Aspose.PDF for Java를 사용하여 이 기능을 구현하는 데 도움을 드립니다.
@@ -161,11 +156,3 @@ System.out.println(extractedText);
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for Java를 애플리케이션에 통합하면 문서 처리 작업을 간소화하는 강력한 기능을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort bilder från PDF med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -176,11 +169,3 @@ Ja, Aspose.PDF erbjuder molnbaserade API:er som möjliggör integration med olik
 - **Stöd**: [Besök Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden bör du vara på god väg att bemästra bildborttagning från PDF-filer med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

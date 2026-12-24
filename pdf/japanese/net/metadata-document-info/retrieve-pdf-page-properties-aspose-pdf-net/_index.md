@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ページのプロパティを取得する方法 (ステップバイステップ ガイド)
 
 ## 導入
@@ -207,12 +200,3 @@ pageEditor.BindPdf(dataDir + "/input.pdf");
 - **サポートフォーラム**： [フォーラムで質問する](https://forum.aspose.com/c/pdf/10)
 
 これらのツールと知識があれば、Aspose.PDF for .NET を使用して PDF ページのプロパティを効率的に管理できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

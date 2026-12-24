@@ -20,10 +20,6 @@ title: Guardar cada capa de PDF con Aspose.Pdf – Guía paso a paso
 url: /es/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Cada Capa de PDF – Tutorial Completo en C#
 
 ¿Alguna vez necesitaste **guardar cada capa de PDF** de un documento multicapa pero no sabías por dónde empezar? No estás solo. Muchos desarrolladores se topan con un muro cuando un PDF contiene capas de diseño (piensa en planos CAD o arquitectónicos) y necesitan exportar cada una como un archivo separado. En esta guía recorreremos una solución práctica que te permite **guardar cada capa de PDF** con solo unas pocas líneas de código C#, además de mostrarte cómo **dividir PDF por capas** y responder a la pregunta frecuente **cómo extraer capas de PDF**.
@@ -278,8 +274,3 @@ Entender **cómo extraer capas de PDF** te permite crear pipelines que generan a
 Hemos cubierto todo lo necesario para **guardar cada capa de PDF** con Aspose.Pdf, demostrado una forma limpia de **dividir PDF por capas**, y respondido a la frecuente consulta **cómo extraer capas de PDF** en un entorno real de C#. El ejemplo de código completo está listo para copiar‑pegar, y las explicaciones te dan el “por qué” detrás de cada línea, para que puedas adaptar la solución a documentos multipágina, convenciones de nombres personalizadas o incluso integrarla en una canalización de procesamiento de documentos más grande.
 
 ¿Listo para el siguiente paso? Prueba combinar esta extracción de capas con las funciones de extracción de texto de Aspose.Pdf para generar automáticamente informes específicos por capa, o explora la API de **Aspose.Pdf** para combinar los PDFs recién creados en un único archivo de archivo. Las posibilidades son infinitas, y ahora tú
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile PDF'ye HTML Sıralı Liste Nasıl Eklenir
 ## giriiş
 Günümüzün dijital ortamında dinamik ve görsel olarak çekici PDF belgeleri oluşturmak esastır. Bu eğitim, Aspose.PDF for Java kullanarak yeni bir PDF belgesine HTML sıralı liste ekleme sürecinde size rehberlik edecek ve belge iş akışınızı geliştirecektir.
@@ -111,11 +106,3 @@ Bu çözümü bir sonraki projenizde uygulamaya çalışın! Çeşitli HTML form
 - **Satın almak**: [Aspose Lisansı Satın Al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose'u Ücretsiz Deneyin](https://releases.aspose.com/pdf/java/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

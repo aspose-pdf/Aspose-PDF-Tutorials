@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Etiket Adı
 
 ## giriiş
@@ -223,11 +217,3 @@ Evet, destek için bize ulaşabilirsiniz [Aspose forumu](https://forum.aspose.co
 
 ### Ayrıntılı Aspose.PDF dokümantasyonunu nerede bulabilirim?  
 Tam dokümantasyona buradan ulaşabilirsiniz [Burada](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

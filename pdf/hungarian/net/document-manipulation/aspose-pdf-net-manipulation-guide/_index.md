@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-manipuláció elsajátítása az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -183,12 +176,3 @@ A licencfájl alkalmazásának részleteit lásd vissza a „Licencbeszerzés l�
 - **Ingyenes próbaverzió**: [Ingyenes kezdés](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

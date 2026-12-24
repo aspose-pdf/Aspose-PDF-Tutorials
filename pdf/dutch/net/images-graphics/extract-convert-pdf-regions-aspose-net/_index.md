@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-manipulatie onder de knie krijgen: specifieke PDF-paginagebieden extraheren en converteren naar afbeeldingen met Aspose.PDF .NET
 
 ## Invoering
@@ -204,11 +197,3 @@ Klaar om je PDF-verwerkingsvaardigheden naar een hoger niveau te tillen? Duik di
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Omarm de kracht van Aspose.PDF .NET om uw PDF-verwerkingsmogelijkheden te verbeteren en uw documentverwerkingsworkflows te stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

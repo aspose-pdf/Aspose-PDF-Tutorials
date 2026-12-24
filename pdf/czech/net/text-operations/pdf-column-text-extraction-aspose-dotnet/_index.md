@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce textu ze sloupců PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -204,12 +197,3 @@ Co bude dál? Prozkoumejte další funkce v [Dokumentace Aspose](https://referen
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte plně využívat potenciál Aspose.PDF pro .NET ještě dnes a transformujte způsob, jakým ve svých aplikacích pracujete s PDF daty!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

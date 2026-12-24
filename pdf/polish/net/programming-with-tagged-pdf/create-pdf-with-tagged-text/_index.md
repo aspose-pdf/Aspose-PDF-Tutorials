@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PDF z tekstem oznaczonym
 
 ## Wstęp
@@ -181,11 +175,3 @@ Tak, Aspose.PDF został zaprojektowany do działania na różnych platformach .N
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.PDF?  
 Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) w przypadku jakichkolwiek pytań lub problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

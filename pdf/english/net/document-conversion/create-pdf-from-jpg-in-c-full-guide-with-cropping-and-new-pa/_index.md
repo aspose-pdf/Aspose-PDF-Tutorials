@@ -22,10 +22,6 @@ title: Create PDF from JPG in C# – Full Guide with Cropping and New Pages
 url: /net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF from JPG in C# – Full Guide with Cropping and New Pages
 
 Ever needed to **create PDF from JPG** but weren’t sure how to keep only the part you actually want? You’re not alone. In many apps—think invoices, receipts, or photo‑books—developers must turn a picture into a PDF while discarding the unwanted edges.  
@@ -256,8 +252,3 @@ Give it a try: swap the crop logic, experiment with A4 pages, or chain several i
 - **Merge multiple PDFs** using `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Each of those topics builds on the fundamentals you just mastered, so you’re well‑positioned to explore them
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

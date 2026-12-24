@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صفحة PDF إلى TIFF
 
 ## مقدمة
@@ -142,11 +136,3 @@ System.Console.WriteLine("PDF one page converted to TIFF successfully!");
 
 ### كيف يمكنني تخطي الصفحات الفارغة أثناء التحويل؟
 اضبط `SkipBlankPages` الممتلكات في `TiffSettings` ل `true` لحذف الصفحات الفارغة تلقائيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

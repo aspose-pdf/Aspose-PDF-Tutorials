@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tautan ke Dokumen PDF Lain menggunakan Java
-
 
 ## Pengantar Membuat Tautan ke Dokumen PDF Lain menggunakan Java
 
@@ -106,11 +99,3 @@ Anda dapat menggunakan `GoToAction` kelas di Aspose.PDF untuk Java guna membuat 
 ### Bisakah saya menyesuaikan tampilan tautan lebih lanjut?
 
 Tentu saja! Aspose.PDF untuk Java menyediakan opsi yang luas untuk menyesuaikan tampilan tautan, termasuk warna, gaya, dan banyak lagi. Lihat dokumentasi untuk teknik penyesuaian lanjutan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

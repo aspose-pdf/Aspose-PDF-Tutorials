@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till text och osynliga anteckningar i PDF-filer med Aspose.PDF för Java
 
 ## Introduktion
@@ -170,11 +165,3 @@ A: Ja, Aspose.PDF stöder olika typer av interaktivt innehåll i anteckningar ut
 - **Supportforum:** [Aspose PDF-supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du nu rustad att förbättra dina Java-applikationer med avancerade PDF-anteckningsfunktioner med Aspose.PDF. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

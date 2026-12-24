@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات مستندات PDF
-
 
 في مجال عمليات مستندات PDF، يُعدّ Aspose.PDF لجافا حليفًا قويًا للمطورين. في هذه السلسلة التعليمية، ننطلق في رحلة لاكتشاف كامل إمكانات Aspose.PDF، ونزودك بالمهارات اللازمة للتعامل مع مستندات PDF وإنشائها وتحسينها بسهولة. سواء كنت مطورًا محترفًا أو مبتدئًا، ستمكّنك هذه الدروس التعليمية من إجراء مجموعة واسعة من عمليات PDF بكفاءة باستخدام جافا.
 
@@ -43,11 +36,3 @@
 تعرّف على كيفية إضافة طوابع صفحات PDF في جافا باستخدام Aspose.PDF. يوضح لك هذا الدليل خطوة بخطوة كيفية تخصيص الطوابع لمستندات PDF بسهولة.
 ### [إضافة نص في رأس أو تذييل ملف PDF باستخدام Java](./adding-text-in-header-or-footer-of-pdf-file-using-java/)
 تعرّف على كيفية تحسين مستندات PDF بإضافة نص إلى رأس الصفحة أو تذييلها باستخدام جافا. استكشف التعليمات خطوة بخطوة باستخدام Aspose.PDF لجافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

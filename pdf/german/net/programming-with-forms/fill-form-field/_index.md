@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Formularfeld ausfüllen
 
 ## Einführung
@@ -130,11 +124,3 @@ Sie erhalten Unterstützung durch den Besuch der [Aspose-Supportforum](https://f
 
 ### Wo kann ich Aspose.PDF für .NET kaufen?
 Sie können Aspose.PDF für .NET erwerben von der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

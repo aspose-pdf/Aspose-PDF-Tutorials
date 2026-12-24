@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort alla bilagor i PDF-filen
 
 ## Introduktion
@@ -128,11 +122,3 @@ Du hittar omfattande dokumentation om Aspose.PDF för .NET [här](https://refere
 
 ### Hur får jag support om jag stöter på problem?
 Du kan söka hjälp från Aspose-communityn på deras [supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

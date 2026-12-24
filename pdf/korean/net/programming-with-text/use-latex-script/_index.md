@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 Latex 스크립트 사용
 
 ## 소개
@@ -175,11 +169,3 @@ LaTeX는 복잡한 수학 공식에 일반적으로 사용되는 조판 시스�
 
 ### LaTeX 스크립트를 PDF에 추가한 후에 편집할 수 있나요?
 LaTeX 스크립트를 추가하고 PDF에 저장하면 소스 코드를 수정하고 문서를 다시 생성하여 변경 사항을 적용해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

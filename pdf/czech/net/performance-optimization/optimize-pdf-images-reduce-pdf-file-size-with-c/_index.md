@@ -25,10 +25,6 @@ title: Optimalizujte obrázky PDF – Snižte velikost souboru PDF pomocí C#
 url: /cs/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizace obrázků PDF – Snížení velikosti souboru PDF pomocí C#  
 
 Už jste někdy potřebovali **optimalizovat obrázky PDF**, ale vaše dokumenty jsou stále těžké? Optimalizace obrázků PDF může ušetřit megabajty v souboru a přitom zachovat vizuální kvalitu, kterou očekáváte. V tomto tutoriálu objevíte jednoduchý způsob, jak **snížit velikost souboru PDF**, **uložit optimalizovaný PDF**, a dokonce odpovědět na stále se opakující otázku „**jak komprimovat obrázky PDF**“, kterou mnoho vývojářů klade.
@@ -212,8 +208,3 @@ Připravení na další krok? Vyzkoušejte kombinaci tohoto přístupu s:
 Vyzkoušejte to, upravte možnosti a sledujte, jak se vaše PDF zmenšují bez ztráty kvality. Šťastné programování!  
 
 ![Screenshot showing before‑and‑after file sizes when optimize pdf images](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

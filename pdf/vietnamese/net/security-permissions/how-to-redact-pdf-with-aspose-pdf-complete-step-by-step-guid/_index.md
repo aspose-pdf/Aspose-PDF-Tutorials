@@ -33,10 +33,6 @@ title: Cách xóa thông tin nhạy cảm trong PDF bằng Aspose.Pdf – Hướ
 url: /vi/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xóa Thông Tin Nhạy Cảm trong PDF với Aspose.Pdf – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **how to redact PDF** mà không phải lo lắng chưa? Dù bạn đang xóa các ID cá nhân khỏi hợp đồng hay xoá các bảng bí mật trước khi chia sẻ, nhu cầu **remove sensitive data PDF** là thực tế hàng ngày đối với nhiều nhà phát triển.  
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Xóa Chú Thích PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Toàn Diện](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Cách Xóa Siêu Dữ Liệu Cụ Thể khỏi PDF Sử Dụng Aspose.PDF cho Java&#58; Hướng Dẫn Toàn Diện](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Cách Xóa Tất Cả Tệp Đính Kèm khỏi PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Toàn Diện](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

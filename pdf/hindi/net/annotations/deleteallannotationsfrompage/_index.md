@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पेज से सभी एनोटेशन हटाएं
 
 ## परिचय
@@ -113,11 +107,3 @@ pdfDocument.Save(dataDir);
 
 ### क्या मैं चुनिंदा प्रकार के एनोटेशन हटा सकता हूँ?
 हां, Aspose.PDF आपको आवश्यकता पड़ने पर विशिष्ट एनोटेशन प्रकारों को फ़िल्टर करने और हटाने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

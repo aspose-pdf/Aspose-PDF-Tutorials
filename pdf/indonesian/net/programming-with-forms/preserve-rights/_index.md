@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pertahankan Hak
 
 ## Perkenalan
@@ -148,11 +142,3 @@ Anda dapat menemukan lebih banyak contoh dan tutorial di [dokumentasi](https://r
 
 ### Apa yang harus saya lakukan jika saya menemui masalah?
 Jika Anda mengalami masalah, periksa [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk bantuan dari masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

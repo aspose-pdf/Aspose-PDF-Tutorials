@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # N-up PDF elrendezés létrehozása az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -162,11 +155,3 @@ Az Aspose.PDF képességeinek mélyebb megértéséhez érdemes lehet további f
 - **Támogatás**Kérjen segítséget a közösségtől az Aspose fórumon [itt](https://forum.aspose.com/c/pdf/10). 
 
 Kezdje el N-up PDF elrendezéseinek megvalósítását még ma, és egyszerűsítse dokumentumkezelési folyamatait az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

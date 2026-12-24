@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce textu pomocí textového zařízení
 
 ## Zavedení
@@ -149,11 +143,3 @@ Aspose.PDF nabízí dva režimy: Raw a Pure. Režim Raw se snaží zachovat pův
 
 ### Je Aspose.PDF pro .NET kompatibilní s .NET Core?
 Ano, Aspose.PDF pro .NET je plně kompatibilní s .NET Core a .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

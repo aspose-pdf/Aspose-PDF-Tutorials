@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام المستندات
 
 يتضمن هذا المورد دروسًا تعليمية حول برمجة مكتبة Aspose.PDF لـ .NET باستخدام ميزة المستندات. وهو دليل مُفصّل يشرح كيفية إنشاء مستندات PDF ومعالجتها برمجيًا باستخدام مكتبة Aspose.PDF لـ .NET. تغطي الدروس التعليمية مجموعة واسعة من المواضيع، بما في ذلك إضافة النصوص والصور والجداول والرسوم البيانية إلى مستندات PDF، والعمل مع الإشارات المرجعية والروابط والتعليقات التوضيحية، وإضافة التوقيعات الأمنية والرقمية إلى المستندات، وتحسين حجم وجودة مستندات PDF. تُعد هذه الدروس التعليمية موردًا قيّمًا للمطورين الذين يتطلعون إلى العمل مع مستندات PDF برمجيًا باستخدام مكتبة Aspose.PDF لـ .NET.
@@ -63,10 +57,3 @@
 | [فتح ملف PDF باستخدام C# – كيفية إصلاح ملف PDF تالف في دقائق](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | تعلم كيفية إصلاح ملفات PDF التالفة بسرعة باستخدام Aspose.PDF لـ .NET وC#. |  
 | [كيفية إنشاء قاموس PDF فارغ باستخدام Aspose.PDF في C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | تعلّم كيفية إنشاء قاموس PDF فارغ باستخدام Aspose.PDF في C#. |
 | [كيفية إنشاء قاموس PDF فارغ وتعديل موارد PDF باستخدام Aspose.PDF في C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | تعرّف على إنشاء قاموس PDF فارغ وتعديل الموارد داخل ملف PDF باستخدام Aspose.PDF لـ .NET مع C#. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

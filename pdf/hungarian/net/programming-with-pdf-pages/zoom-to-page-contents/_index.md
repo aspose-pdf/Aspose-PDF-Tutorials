@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájl tartalmának nagyítása
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Egy ideiglenes licenc lehetővé teszi, hogy korlátozott ideig kipróbálhassa 
 
 ### Hol kaphatok támogatást az Aspose termékekhez?
 Támogatás az Aspose fórumon keresztül érhető el. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlok validálása szabványként
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen: [Aspose weboldal](https://
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Támogatást találhatsz és kérdéseket tehetsz fel a következő címen: [Aspose fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε ένα αντικείμενο γραμμής σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 Η δημιουργία οπτικά ελκυστικών εγγράφων PDF συχνά περιλαμβάνει την προσθήκη γραφικών στοιχείων όπως γραμμές ή σχήματα. Αυτός ο οδηγός βήμα προς βήμα θα σας βοηθήσει να δημιουργήσετε και να προσθέσετε αντικείμενα γραμμής στα αρχεία PDF σας χρησιμοποιώντας το Aspose.PDF για .NET, επιτρέποντάς σας να βελτιώσετε αποτελεσματικά τα έγγραφά σας με προσαρμοσμένα γραφικά.
 
@@ -143,11 +136,3 @@ doc.Save(outputDir + dataDir);
 - **Δωρεάν δοκιμή**: https://releases.aspose.com/pdf/net/
 - **Προσωρινή Άδεια**: https://purchase.aspose.com/temporary-license/
 - **Υποστήριξη**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

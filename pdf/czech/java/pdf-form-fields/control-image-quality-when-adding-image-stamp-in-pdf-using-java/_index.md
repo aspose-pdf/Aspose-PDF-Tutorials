@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Řízení kvality obrazu při přidávání obrazového razítka do PDF pomocí Javy
-
 
 ## Úvod do řízení kvality obrazu při přidávání obrazového razítka do PDF pomocí Javy
 
@@ -102,11 +95,3 @@ Tento proces razítka obrázků můžete integrovat do své aplikace Java podle 
 ### Kde najdu další dokumentaci k Aspose.PDF pro Javu?
 
 Dokumentaci k Javě naleznete v souboru Aspose.PDF. [zde](https://reference.aspose.com/pdf/java/) pro podrobné informace o jeho vlastnostech a použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

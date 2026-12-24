@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm TOC vào tệp PDF
 
 ## Giới thiệu
@@ -161,11 +155,3 @@ Có, bạn có thể sử dụng siêu liên kết để liên kết mục lục
 
 ### Aspose.PDF có hỗ trợ mục lục đa cấp không?  
 Có, Aspose.PDF hỗ trợ mục lục nhiều cấp cho các tài liệu phức tạp có nhiều tiểu mục.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

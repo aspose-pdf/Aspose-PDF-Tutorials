@@ -43,10 +43,6 @@ title: C#でPDFレイヤーをマージ – PDFレイヤーの結合方法
 url: /ja/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF レイヤーをマージ – PDF レイヤーを結合する方法
 
 **merge pdf layers** が必要だったけど、どこから始めればいいかわからないことはありませんか？ あなただけではありません。多くの開発者が、印刷やアーカイブ用に多層 PDF を整理しようとしたときに同じ壁にぶつかります。朗報です。C# と Aspose.PDF の数行のコードで、レイヤーを新しい結合レイヤーに数秒でマージでき、さらに **access first pdf page** で結果を確認できます。
@@ -231,8 +227,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

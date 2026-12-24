@@ -35,10 +35,6 @@ title: Создание пользовательского графическо�
 url: /ru/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательского графического состояния в PDF с использованием Aspose.Pdf
 
 Если вам нужно **создать пользовательское графическое состояние** в PDF, это руководство покажет, как сделать это с помощью Aspose.Pdf для .NET. К концу урока вы сможете **редактировать ресурсы PDF**, внедрить новый словарь графического состояния и **добавить прозрачный PDF** контент, не выходя из вашего проекта C#.
@@ -241,15 +237,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Как создать пользовательские таблицы в PDF с использованием Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Создание пользовательских штампов PDF Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

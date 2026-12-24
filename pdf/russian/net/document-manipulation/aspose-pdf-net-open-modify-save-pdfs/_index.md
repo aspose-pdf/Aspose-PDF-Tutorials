@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.PDF для .NET: легкое открытие, изменение и сохранение PDF-файлов
 
 ## Введение
@@ -222,11 +215,3 @@ formEditor.Dispose();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Этот учебник дает основу для использования Aspose.PDF с .NET. Изучите дополнительные функции и возможности для дальнейшего улучшения функций обработки PDF вашего приложения!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

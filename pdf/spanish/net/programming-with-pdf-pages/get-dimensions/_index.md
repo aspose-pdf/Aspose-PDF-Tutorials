@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener dimensiones de página PDF
 
 ## Introducción
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Ahora, las dimensiones de la página se actualizarán según la nueva orientación. Es como girar una foto en el teléfono: de repente, el ancho se convierte en la altura, y viceversa.
 
-
 ## Conclusión
 
 ¡Felicitaciones! Has aprendido a recuperar y modificar las dimensiones de una página PDF con Aspose.PDF para .NET. Ahora deberías poder cargar un PDF, comprobar sus dimensiones e incluso rotarla si es necesario.
@@ -127,11 +120,3 @@ Las dimensiones de la página solo cambian el tamaño del lienzo, no el contenid
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.PDF para .NET?
 Puedes visitar el [documentación aquí](https://reference.aspose.com/pdf/net/) para obtener información más detallada y casos de uso avanzados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

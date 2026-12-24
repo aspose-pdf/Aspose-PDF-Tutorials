@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Lesezeichen und Navigationstutorials für Aspose.PDF .NET
 
 Unsere Lesezeichen- und Navigationstutorials zeigen Ihnen, wie Sie die Benutzerfreundlichkeit von PDF-Dokumenten mit Aspose.PDF in .NET verbessern. Diese Schritt-für-Schritt-Anleitungen behandeln das Erstellen und Verwalten von Lesezeichenhierarchien, die Implementierung interner und externer Hyperlinks, den Aufbau von Inhaltsverzeichnisstrukturen und die programmgesteuerte Optimierung der Dokumentnavigation. Jedes Tutorial enthält praktische C#-Codebeispiele für gängige Navigationsszenarien und unterstützt Sie beim Erstellen benutzerfreundlicher PDF-Dokumente mit intuitiven Navigationssystemen, die das Leseerlebnis verbessern.
@@ -141,11 +135,3 @@ Erfahren Sie, wie Sie PDF-Links mit Aspose.PDF für .NET dynamisch aktualisieren
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

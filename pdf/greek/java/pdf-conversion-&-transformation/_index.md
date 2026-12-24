@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή και Μετασχηματισμός PDF
-
 
 ## Εισαγωγή στο Aspose.PDF για Java
 
@@ -75,11 +68,3 @@
 Μάθετε πώς να προσθέτετε επίπεδα σε ένα αρχείο PDF χρησιμοποιώντας Java με το Aspose.PDF για Java. Αυτός ο οδηγός βήμα προς βήμα περιλαμβάνει πηγαίο κώδικα και καλύπτει τον χειρισμό PDF με ευκολία.
 ### [Προσθήκη πίνακα περιεχομένων σε υπάρχον PDF σε Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Μάθετε πώς να προσθέσετε έναν πίνακα περιεχομένων σε ένα PDF σε Java χρησιμοποιώντας το Aspose.PDF για Java. Βελτιώστε την πλοήγηση στα έγγραφα με αυτόν τον οδηγό βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

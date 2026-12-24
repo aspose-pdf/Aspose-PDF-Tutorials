@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT в PDF
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Могу ли я использовать Aspose.PDF для других форматов файлов?
 Конечно! Aspose.PDF поддерживает различные форматы, включая HTML, DOCX и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

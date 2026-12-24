@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके छवि को पीडीएफ में बदलें
-
 
 ## परिचय
 
@@ -99,11 +92,3 @@ Aspose.PDF for Java उस छवि के आकार पर सख्त स
 ### क्या मैं उत्पन्न पीडीएफ दस्तावेज़ को पासवर्ड से सुरक्षित कर सकता हूँ?
 
 हां, आप जावा के लिए Aspose.PDF का उपयोग करके जेनरेट किए गए PDF दस्तावेज़ में पासवर्ड सुरक्षा जोड़ सकते हैं। अपने PDF दस्तावेज़ों में सुरक्षा सुविधाएँ जोड़ने के लिए मार्गदर्शन के लिए लाइब्रेरी के दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

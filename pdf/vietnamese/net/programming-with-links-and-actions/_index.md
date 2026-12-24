@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với Liên kết và Hành động
 
 Trang hướng dẫn "Lập trình với Liên kết và Hành động" trên Aspose.PDF cho .NET cung cấp một nguồn tài nguyên có giá trị cho các nhà phát triển muốn thành thạo việc tạo và quản lý các liên kết và hành động trong tài liệu PDF. Các hướng dẫn chuyên sâu này cung cấp các ví dụ về mã và giải thích từng bước để giúp bạn thêm siêu liên kết, hành động biểu mẫu và nhiều hơn nữa vào tài liệu PDF của mình. Cho dù bạn là người mới bắt đầu hay người dùng có kinh nghiệm, các hướng dẫn này sẽ hướng dẫn bạn cách sử dụng hiệu quả các tính năng liên kết và hành động của Aspose.PDF cho .NET, cho phép bạn tạo các tài liệu PDF tương tác và động.
@@ -30,11 +24,3 @@ Trang hướng dẫn "Lập trình với Liên kết và Hành động" trên As
 | [Chỉ định trang khi xem](./specify-page-when-viewing/) | Tìm hiểu cách chỉ định trang để xem trong PDF bằng Aspose.PDF cho .NET. Cải thiện khả năng điều hướng của người dùng bằng hướng dẫn đơn giản này. |
 | [Cập nhật liên kết trong tệp PDF](./update-links/) Tìm hiểu cách cập nhật màu văn bản liên kết trong tệp PDF bằng Aspose.PDF cho .NET. Hướng dẫn từng bước này sẽ hướng dẫn bạn từng chi tiết với các ví dụ dễ làm theo. |
 | [Cập nhật màu văn bản liên kết trong tệp PDF](./update-link-text-color/) | Cập nhật liên kết trong tệp PDF của bạn một cách dễ dàng bằng Aspose.PDF cho .NET với hướng dẫn từng bước toàn diện này. Đơn giản hóa việc chỉnh sửa PDF của bạn. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keresés és szöveges fogadás
 
 ## Bevezetés
@@ -145,11 +139,3 @@ Az Aspose.PDF nem támogatja az OCR-t. Szkennelt PDF-ek esetén OCR eszközre va
 
 ### Hogyan kezelhetem a titkosított PDF fájlokat?  
 Ha a PDF fájl jelszóval védett, az Aspose.PDF segítségével feloldhatja a zárolást a jelszó megadásával a dokumentum betöltésekor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar todos los marcadores en un archivo PDF
 
 ## Introducción
@@ -114,11 +108,3 @@ Asegúrese de que su archivo PDF no esté dañado y de que tenga los permisos ne
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.PDF?
 Puede encontrar documentación completa en el [Sitio web de Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF がパスワード保護されているかどうかを確認する方法
 
 ## 導入
@@ -169,11 +162,3 @@ Aspose.PDF の機能をさらに詳しく知りたい場合は、PDF の編集�
 - **無料トライアル**トライアルを開始する [Aspose 無料ダウンロード](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**申請はこちら [一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 - **サポート**コミュニティのディスカッションに参加しましょう [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

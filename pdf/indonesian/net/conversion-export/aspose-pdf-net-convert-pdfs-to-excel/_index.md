@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi PDF ke Excel Tingkat Lanjut dengan Aspose.PDF .NET
 ## Perkenalan
 Apakah Anda kesulitan mengekstrak data dari PDF ke Excel secara manual? Panduan ini akan menunjukkan kepada Anda cara menyederhanakan proses ini menggunakan Aspose.PDF untuk .NET, mengubah dokumen PDF yang rumit menjadi file Excel yang dapat diedit dengan mudah. Dengan memanfaatkan fitur-fitur canggih Aspose.PDF, Anda dapat menghemat waktu dan meningkatkan produktivitas dalam tugas-tugas pengelolaan data Anda.
@@ -172,11 +165,3 @@ A5: Periksa jalur berkas Anda, pastikan semua izin yang diperlukan telah ditetap
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan kemampuan Anda dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

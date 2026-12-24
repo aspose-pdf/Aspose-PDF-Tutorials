@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in teckensnitt i PDF-fil
 
 ## Introduktion
@@ -154,11 +148,3 @@ Ja, du kan ladda ner en gratis testversion av Aspose.PDF från [webbplats](https
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan hitta stöd och ställa frågor på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

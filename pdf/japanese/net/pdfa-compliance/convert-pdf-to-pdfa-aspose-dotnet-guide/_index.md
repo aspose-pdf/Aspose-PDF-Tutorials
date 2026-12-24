@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET を使用して PDF を PDF/A に変換する: コンプライアンスのためのステップバイステップガイド
 
 ## 導入
@@ -201,11 +194,3 @@ PDF/A 変換が不可欠な実際のシナリオをいくつか示します。
 
 **5. さまざまな PDF/A 標準の取り扱いに関する詳しい情報はどこで入手できますか?**
    - 訪問 [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) さまざまな標準に関する包括的なガイド。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

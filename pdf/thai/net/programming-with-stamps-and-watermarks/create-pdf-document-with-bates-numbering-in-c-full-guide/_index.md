@@ -22,10 +22,6 @@ title: สร้างเอกสาร PDF พร้อมหมายเล�
 url: /th/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF พร้อมหมายเลข Bates ใน C#
 
 เคยต้องการ **สร้างเอกสาร PDF** ใน C# และสงสัยว่าจะเพิ่มหมายเลข Bates อย่างไรโดยไม่ทำให้หัวเสียไหม? คุณไม่ใช่คนเดียว—สำนักงานกฎหมาย, ศาล, และแม้แต่ทีมปฏิบัติตามของบริษัทบางแห่งต้องเผชิญกับปัญหานี้ทุกวัน ข่าวดีคือ? ด้วยไม่กี่บรรทัดของโค้ด Aspose.Pdf คุณสามารถสร้าง PDF ใหม่, เพิ่มหน้าว่าง, และประทับหมายเลข Bates อย่างเป็นระเบียบในขั้นตอนเดียว
@@ -175,8 +171,3 @@ class Program
 - เพิ่มความปลอดภัย (การป้องกันด้วยรหัสผ่าน) ด้วย `pdfDocument.Encrypt(...)`
 
 ทดลอง ปรับเปลี่ยน และถามคำถามในคอมเมนต์ได้เลย ขอให้เขียนโค้ดสนุกและ PDF ของคุณถูกประทับอย่างสมบูรณ์เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

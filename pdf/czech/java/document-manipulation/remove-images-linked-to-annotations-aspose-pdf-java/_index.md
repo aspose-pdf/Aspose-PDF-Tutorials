@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit obrázky propojené s anotacemi v PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -183,11 +178,3 @@ Chcete-li pokračovat v prozkoumávání možností Aspose.PDF, zvažte ponořen
 - [Dokumentace](https://reference.aspose.com/pdf/java/)
 - [Stáhnout knihovnu](https://releases.aspose.com/pdf/java/)
 - [Zakoupit licenci](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

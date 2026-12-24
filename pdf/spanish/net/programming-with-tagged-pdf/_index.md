@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programación con PDF etiquetado
-
 
 Los tutoriales "Programación con PDF etiquetados" de Aspose.PDF para .NET le guiarán en el uso de esta biblioteca para manipular y generar PDF etiquetados. Aprenda a crear estructuras de contenido, administrar elementos etiquetados, validar la compatibilidad con PDF/UA y mejorar la accesibilidad de los documentos PDF. Estos tutoriales le proporcionarán una comprensión profunda de la programación con PDF etiquetados y le ayudarán a aprovechar al máximo la potencia de Aspose.PDF para .NET.
 
@@ -53,11 +46,3 @@ Los tutoriales "Programación con PDF etiquetados" de Aspose.PDF para .NET le gu
 | [Cómo editar PDF etiquetado con Aspose.Pdf – Guía completa](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) | Aprenda a editar PDFs etiquetados con Aspose.PDF para .NET siguiendo esta guía completa paso a paso. |
 | [Cómo etiquetar PDF con Aspose.Pdf – Guía completa de programación](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Aprenda a etiquetar PDFs usando Aspose.Pdf con esta guía completa paso a paso. |
 | [Crear elemento Span en PDF con Aspose – Cargar PDF y etiquetar contenido](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Aprenda a crear un elemento Span en un PDF, cargar el documento y etiquetar su contenido usando Aspose.PDF para .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

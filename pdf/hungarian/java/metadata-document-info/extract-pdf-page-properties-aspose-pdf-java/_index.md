@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF oldal tulajdonságainak kinyerése az Aspose.PDF for Java programmal
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Optimalizáljon a memória hatékony kezelésével, a beépített metódusok meg
 - **Támogatási fórum:** [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el megvalósítani ezt a megoldást Java projektjeiben, és használja ki az Aspose.PDF teljes potenciálját a továbbfejlesztett dokumentumkezelés érdekében!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

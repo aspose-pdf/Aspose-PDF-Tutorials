@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기존 PDF의 이미지 태그
 
 ## 소개
@@ -165,11 +159,3 @@ Aspose.PDF를 사용할 수 있습니다 `Validate` 문서를 수정한 후 PDF/
 
 ### .NET용 Aspose.PDF를 어디서 다운로드할 수 있나요?
 .NET용 Aspose.PDF의 최신 버전을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

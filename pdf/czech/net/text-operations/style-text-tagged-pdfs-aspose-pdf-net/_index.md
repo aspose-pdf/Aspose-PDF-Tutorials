@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stylování textu v tagovaných PDF souborech pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -163,11 +156,3 @@ Doporučujeme vám vyzkoušet dnes diskutované řešení ve vašich projektech 
 - **Nákup**Kupte si licenci prostřednictvím [Nákupní portál Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí prostřednictvím [Bezplatné zkušební verze Aspose](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**Získejte dočasnou licenci na adrese [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

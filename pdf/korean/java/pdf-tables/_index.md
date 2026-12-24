@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 표
-
 
 PDF 문서에서 표는 데이터를 효과적으로 표현하는 데 필수적입니다. Aspose.PDF for Java를 사용하면 PDF 표 작업 기술을 그 어느 때보다 쉽게 익힐 수 있습니다. 포괄적인 튜토리얼을 통해 Java의 강력한 기능을 활용하면서 PDF 파일에서 표를 만들고, 서식을 지정하고, 개선하는 과정을 안내합니다. 문서 생성 기술을 향상시키고자 하는 개발자든, 잘 구성된 PDF 표를 만들고자 하는 개발자든, 이 튜토리얼을 통해 목표를 달성하는 데 필요한 지식과 도구를 얻을 수 있습니다.
 
@@ -37,11 +30,3 @@ Aspose.PDF에서 Java를 사용하여 PDF의 새 페이지에 표 렌더링을 �
 Aspose.PDF for Java를 사용하여 Java로 PDF 표를 조작하는 방법을 알아보세요. 이 단계별 가이드에서는 효과적인 PDF 처리를 위한 표 추출, 수정 등 다양한 방법을 다룹니다.
 ### [Java를 사용하여 기존 PDF에서 테이블 제거](./remove-tables-from-existing-pdf-using-java/)
 Aspose.PDF for Java를 사용하여 PDF에서 표를 쉽게 제거하는 방법을 알아보세요. 효율적인 표 제거를 위한 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

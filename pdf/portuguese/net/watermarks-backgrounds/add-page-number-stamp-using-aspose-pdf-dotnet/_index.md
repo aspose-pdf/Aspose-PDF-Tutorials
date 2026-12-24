@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar carimbos de numeração de página em PDFs usando Aspose.PDF para .NET
 
 Na era digital atual, a gestão eficaz de documentos é crucial para as empresas. Adicionar números de página a PDFs melhora a legibilidade e a organização. Este guia mostrará como adicionar facilmente um carimbo de numeração de página aos seus documentos PDF usando o Aspose.PDF para .NET.
@@ -161,11 +154,3 @@ Para explorar mais os recursos do Aspose.PDF, considere sua extensa documentaç�
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará bem equipado para implementar e personalizar carimbos de numeração de páginas em seus documentos PDF usando o Aspose.PDF para .NET. Explore mais para desbloquear recursos mais poderosos de processamento de documentos com o Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على أبعاد صفحة PDF
 
 ## مقدمة
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 الآن، سيتم تحديث أبعاد الصفحة بناءً على الاتجاه الجديد. الأمر أشبه بتدوير صورة على هاتفك - فجأةً، يصبح العرض هو الارتفاع، والعكس صحيح.
 
-
 ## خاتمة
 
 تهانينا! لقد تعلمت بنجاح كيفية استرداد أبعاد صفحة PDF وتعديلها باستخدام Aspose.PDF لـ .NET. الآن، من المفترض أن تتمكن من تحميل ملف PDF، والتحقق من أبعاد صفحته، وحتى تدوير الصفحة عند الحاجة.
@@ -127,11 +120,3 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.PDF لـ .NET؟
 يمكنك زيارة [التوثيق هنا](https://reference.aspose.com/pdf/net/) لمزيد من المعلومات التفصيلية وحالات الاستخدام المتقدمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

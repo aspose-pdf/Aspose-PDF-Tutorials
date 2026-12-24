@@ -34,10 +34,6 @@ title: Hur man verifierar PDF‑signaturer och upptäcker manipulation i C#
 url: /sv/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man verifierar PDF‑signaturer och upptäcker manipulation i C#
 
 Om du behöver **how to verify pdf** filer programatiskt, visar den här guiden ett pålitligt sätt att validera en PDF‑signatur och kontrollera PDF för förändringar med hjälp av Aspose.Pdf‑biblioteket. I slutet av handledningen kommer du att kunna upptäcka om ett dokument har ändrats efter att det signerats.
@@ -217,16 +213,9 @@ För vidare utforskning, överväg:
 
 Experimentera gärna med flera signaturer, krypterade PDF‑filer eller anpassad loggning. Om du fann den här guiden hjälpsam, dela den med ditt team eller bidra med en pull‑request för att förbättra exemplet. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

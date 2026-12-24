@@ -24,10 +24,6 @@ title: C# में PDF को PNG के रूप में रेंडर �
 url: /hi/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF को PNG के रूप में रेंडर कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आप कभी **PDF को रेंडर** करने के बारे में सोचते हैं, ताकि साफ‑सुथरे PNG फ़ाइलें मिलें बिना लो‑लेवल GDI+ कॉल्स के साथ झंझट किए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस जेनरेटर, थंबनेल सर्विसेज, या ऑटोमेटेड डॉक्यूमेंट प्रीव्यूज़—आपको PDF को ऐसी इमेज में बदलना पड़ता है जिसे ब्राउज़र और मोबाइल ऐप्स तुरंत दिखा सकें।
@@ -241,8 +237,3 @@ namespace PdfToPngDemo
 ---
 
 ![how to render pdf example](image.png){alt="PDF को रेंडर करने का उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginanummerstempel toevoegen aan PDF met behulp van Java
-
 
 ## Inleiding tot het toevoegen van een paginanummerstempel in PDF met behulp van Java
 
@@ -111,11 +104,3 @@ Ja, Aspose.PDF voor Java biedt uitgebreide aanpassingsmogelijkheden voor de pagi
 ### Is Aspose.PDF voor Java compatibel met verschillende PDF-versies?
 
 Absoluut! Aspose.PDF voor Java ondersteunt verschillende PDF-versies en is daardoor compatibel met een breed scala aan documenten, ongeacht hun PDF-versie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

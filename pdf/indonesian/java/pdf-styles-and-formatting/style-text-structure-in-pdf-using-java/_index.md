@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktur Teks Gaya dalam PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -211,11 +204,3 @@ Anda dapat melindungi dokumen PDF Anda dengan tanda air dengan menambahkan fragm
 ### Di mana saya dapat menemukan informasi dan dokumentasi lebih lanjut untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

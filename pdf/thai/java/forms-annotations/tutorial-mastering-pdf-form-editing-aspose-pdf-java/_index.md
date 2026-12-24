@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแก้ไขแบบฟอร์ม PDF ด้วย Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ pdfDocument.save(outputDir + "/output.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มปรับปรุงแอปพลิเคชัน Java ของคุณด้วย Aspose.PDF วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

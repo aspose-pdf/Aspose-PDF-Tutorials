@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 要素に構造要素を追加する
 
 ## 導入
@@ -199,11 +193,3 @@ Aspose.PDFの包括的なドキュメントが見つかります [ここ](https:
 
 ### Aspose.PDF のライセンスを購入するにはどうすればよいですか?
 ライセンスはAsposeのウェブサイトから直接購入できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

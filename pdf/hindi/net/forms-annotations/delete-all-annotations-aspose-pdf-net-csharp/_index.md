@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में .NET के लिए Aspose.PDF का उपयोग करके सभी PDF एनोटेशन कैसे हटाएं
 
 ## परिचय
@@ -187,11 +180,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.PDF के साथ अपनी PDF एनोटेशन प्रक्रियाओं को कुशलतापूर्वक प्रबंधित और सुव्यवस्थित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

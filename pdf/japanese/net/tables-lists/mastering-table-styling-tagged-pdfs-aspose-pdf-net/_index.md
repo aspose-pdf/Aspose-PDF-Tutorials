@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET でタグ付き PDF の表スタイルをマスターする: 総合ガイド
 ## 導入
 視覚的に魅力的でアクセシビリティの高いPDFドキュメントを作成することは、特に表のような複雑なデータを扱う場合には不可欠です。見た目に美しく、アクセシビリティ標準に準拠したスタイル付き表を作成するのは、時に難しい場合があります。このチュートリアルでは、この作業を簡単かつ効率的に行うために設計された強力なツール、Aspose.PDF for .NETを使用して、タグ付きPDFでスタイル付き表セルを作成する方法を説明します。
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## 結論
 このガイドでは、Aspose.PDF for .NET を使用してタグ付きPDF内の表のスタイルを設定するための包括的なアプローチを紹介しました。これらの手順に従うことで、PDF/UAなどの業界標準に準拠しながら、PDFドキュメントの美しさとアクセシビリティを向上させることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

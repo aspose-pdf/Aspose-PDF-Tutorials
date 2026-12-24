@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πίνακας στην ενότητα Κεφαλίδα Υποσέλιδο
 
 ## Εισαγωγή
@@ -257,11 +251,3 @@ pdfDocument.Save(dataDir + "TableInHeaderFooterSection_out.pdf");
 
 ### Μπορώ να δημιουργήσω πίνακες σε άλλες ενότητες του PDF;
 Απολύτως! Μπορείτε επίσης να δημιουργήσετε πίνακες σε υποσέλιδα και ενότητες σώματος. Απλώς ακολουθήστε παρόμοια βήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Spostare i campi del modulo PDF in .NET utilizzando Aspose.PDF: una guida passo passo
 
 ## Introduzione
@@ -189,12 +182,3 @@ Per ulteriori informazioni e ulteriore assistenza:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Padroneggiando queste competenze, sarai pronto a gestire con facilità le attività di manipolazione dei PDF. Buon lavoro di programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

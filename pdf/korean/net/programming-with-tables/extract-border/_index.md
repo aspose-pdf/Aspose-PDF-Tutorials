@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 테두리 추출
 
 ## 소개
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 이제 기본 사항을 다루었으니, 각 코드 부분을 분석하여 자세히 설명하는 단계별 가이드로 넘어가겠습니다.
-
 
 ## 1단계: PDF 문서 로드
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - 행렬은 그래픽이 어떻게 변환될지 정의합니다. PDF와 .NET은 서로 다른 좌표계를 사용하기 때문에 역행렬이 필요합니다.
 
 ## 3단계: PDF 콘텐츠 처리
-
 
 PDF 파일은 일련의 그리기 명령이며, 각 명령을 처리하여 테두리 정보를 식별하고 추출해야 합니다.
 
@@ -172,11 +164,3 @@ PDF에 눈에 보이는 테두리가 없으면 그래픽 추출 과정에서 결
 
 ### PNG 이외의 다른 형식으로 출력물을 저장할 수 있나요?  
 네, 간단히 변경하세요 `ImageFormat.Png` 다른 지원 형식(예: `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

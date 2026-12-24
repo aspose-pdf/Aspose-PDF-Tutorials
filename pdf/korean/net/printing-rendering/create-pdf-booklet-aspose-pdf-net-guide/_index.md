@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 소책자를 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -174,12 +167,3 @@ A: 네. 여백 설정, 페이지 회전, 복잡한 레이아웃을 위한 책갈
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 이제 .NET 프로젝트에 이러한 기술을 구현해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

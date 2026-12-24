@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určit barvu stránky
 
 ## Zavedení
@@ -132,11 +126,3 @@ Základní znalost jazyka C# a znalost .NET je dostačující. Knihovna je navr�
 
 ### Kde můžu najít pomoc, když se dostanu do úzkých?
 Můžete použít fórum podpory Aspose [zde](https://forum.aspose.com/c/pdf/10) za pomoc s jakýmikoli problémy, se kterými se můžete setkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

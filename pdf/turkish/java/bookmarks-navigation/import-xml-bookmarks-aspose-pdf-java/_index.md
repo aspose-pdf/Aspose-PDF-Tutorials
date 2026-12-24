@@ -64,11 +64,6 @@ url: /tr/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF'lere Yer İmleri Ekleme Aspose.PDF for Java Kullanarak
 
 ## Giriş
@@ -247,17 +242,8 @@ A: Kaydettikten sonra PDF'yi herhangi bir görüntüleyicide açıp yer imi pane
 **Test Edilen Versiyon:** Aspose.PDF for Java v25.3  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.PDF for Java Kullanarak PDF Yer İmleri Oluşturma ve Navigasyonu Yönetme](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java Kullanarak PDF Yer İmlerini XML'e Dışa Aktarma: Kapsamlı Rehber](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [PDF İçindekiler Tablosu Oluşturma Java – Aspose.PDF Yer İmleri ve Navigasyon](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u lege pagina's in PDF's kunt samenvoegen en invoegen met behulp van .NET en Aspose.PDF
 
 ## Invoering
@@ -177,11 +170,3 @@ We raden u aan deze oplossing in uw projecten te implementeren en te zien hoe he
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Deze tutorial geeft je de kennis om PDF-samenvoeging en het invoegen van lege pagina's efficiënt te implementeren met Aspose.PDF voor .NET. Ontdek meer functies, pas je workflows aan en verbeter je documentverwerkingsmogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

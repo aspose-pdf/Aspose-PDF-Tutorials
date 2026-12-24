@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak oříznout bílé místo z PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -197,11 +190,3 @@ A: Aspose nabízí zkušební verzi, která zahrnuje všechny funkce s určitým
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vyzkoušejte implementaci řešení ještě dnes a zažijte efektivní zpracování PDF s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

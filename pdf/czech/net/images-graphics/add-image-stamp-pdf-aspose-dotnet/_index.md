@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat obrazové razítko do PDF dokumentu pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -177,11 +170,3 @@ Dodržováním tohoto návodu jste se naučili, jak využít Aspose.PDF pro .NET
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Využitím těchto zdrojů si můžete dále prohloubit znalosti a dovednosti s Aspose.PDF pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

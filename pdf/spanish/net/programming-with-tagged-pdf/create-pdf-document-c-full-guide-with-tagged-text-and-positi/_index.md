@@ -30,10 +30,6 @@ title: Crear documento PDF en C# – Guía completa con texto etiquetado y posic
 url: /es/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear documento PDF C# – Guía completa con texto etiquetado y posicionamiento
 
 ¿Alguna vez te has preguntado cómo **crear documento PDF C#** que no solo se vea bien sino que también contenga una estructura adecuada para la accesibilidad? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan añadir una página en blanco pdf, incrustar contenido etiquetado y posicionar texto con precisión, todo en una sola operación.
@@ -184,8 +180,3 @@ Siéntete libre de ajustar las coordenadas, cambiar fuentes o expandir la jerarq
 
 - [Crear documento PDF con Aspose.PDF – Añadir página, forma y guardar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Crear PDFs etiquetados con Aspose.PDF para .NET: Guía completa para mejorar la accesibilidad y la estructura del documento](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

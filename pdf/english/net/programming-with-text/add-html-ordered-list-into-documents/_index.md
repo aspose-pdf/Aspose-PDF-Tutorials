@@ -7,12 +7,6 @@ weight: 30
 url: /net/programming-with-text/add-html-ordered-list-into-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add HTML Ordered List Into Documents
 
 ## Introduction
@@ -139,11 +133,3 @@ No, once installed, the library operates offline.
 
 ### Where can I find support for Aspose.PDF?
 You can seek support and interact with other users on the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

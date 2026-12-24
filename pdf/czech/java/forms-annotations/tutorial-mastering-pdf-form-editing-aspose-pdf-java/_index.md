@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava hlavních PDF formulářů s Aspose.PDF pro Javu
 
 ## Zavedení
@@ -171,11 +166,3 @@ Nyní jste zvládli načítání, úpravu a ukládání PDF formulářů pomocí
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Začněte vylepšovat své Java aplikace s Aspose.PDF ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'Bates‑numreringshandledning: Lägg till Bates‑nummer i PDF‑filer m
 url: /sv/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # bates numbering handledning – Lägga till Bates‑nummer i PDF‑filer i C#
 
 Har du någonsin undrat hur man lägger till sidnummer i en PDF samtidigt som man inbäddar ett juridiskt stilat Bates‑nummer? Du är inte ensam. I den här **bates numbering handledning** går vi igenom allt du behöver veta för att stämpla varje sida i en PDF med ett eget prefix, ledande nollor och exakt positionering—med Aspose.Pdf för .NET.
@@ -199,8 +195,3 @@ Alla dessa ämnen bygger på samma koncept du just lärt dig, så du är väl ru
 ---
 
 *Lycka till med kodandet! Om du stöter på problem eller har idéer för vidare anpassning, lämna gärna en kommentar nedan. PDF‑manipulationens värld är stor, men med en solid **bates numbering handledning** i bagaget ligger du redan steget före.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

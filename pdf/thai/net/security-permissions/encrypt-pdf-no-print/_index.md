@@ -59,23 +59,11 @@ og_description: ปกป้อง PDF ของคุณด้วยการ�
 og_image_alt: ภาพหน้าจอแสดงโค้ด Aspose.PDF for .NET ที่เข้ารหัส PDF และปิดการพิมพ์.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้ารหัส PDF ด้วยการปิดการพิมพ์โดยใช้ Aspose.PDF
 บทแนะนำนี้แสดงวิธีเปิดไฟล์ PDF ที่มีอยู่ด้วย Aspose.PDF for .NET, ใช้การเข้ารหัส AES‑256 พร้อมไม่ให้สิทธิ์ใด ๆ — ซึ่งทำให้การพิมพ์ไม่ทำงาน — บันทึกเอกสารที่ได้รับการปกป้อง, และยืนยันการปกป้องโดยเปิดไฟล์ด้วยรหัสผ่านผู้ดู. ปฏิบัติตามโค้ดขั้นตอนต่อขั้นตอนเพื่อให้แน่ใจว่า PDF ของคุณไม่สามารถพิมพ์ได้หลังจากการเข้ารหัส.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -116,12 +104,3 @@ A: เปิดไฟล์ที่ได้รับการปกป้อ�
 
 **Q: ข้อผิดพลาดใดจะถูกโยนเมื่อ `original.pdf` ไม่มีอยู่, และควรจัดการอย่างไร?**  
 A: โค้ดตรวจสอบ `File.Exists(sourceFile)` และเขียนข้อความข้อผิดพลาดไปยัง `Console.Error` ก่อนคืนค่า, ป้องกันไม่ให้ `Document` constructor โยน `FileNotFoundException`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

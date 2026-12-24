@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-document-operations/adding-image-stamp-in-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Image Stamp in PDF File using Java
-
 
 ## Introduction to Adding Image Stamp in PDF File using Java
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java supports various image formats like PNG, JPEG, GIF, and BMP 
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation and examples on the Aspose.PDF for Java website at [here](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

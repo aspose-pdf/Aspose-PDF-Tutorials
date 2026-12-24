@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение разделения страниц в PDF-файлах с помощью Aspose.PDF .NET
 
 ## Введение
@@ -184,11 +177,3 @@ A: Проверьте пути к файлам, разрешения и убед
 - **Поддерживать**: Присоединяйтесь к сообществу и задавайте вопросы - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Используя Aspose.PDF для .NET, вы получаете надежный набор инструментов для эффективной обработки PDF-файлов. Погрузитесь в работу и начните преобразовывать свои рабочие процессы с документами уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

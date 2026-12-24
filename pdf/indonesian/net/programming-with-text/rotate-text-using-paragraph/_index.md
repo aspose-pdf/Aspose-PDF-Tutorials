@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memutar Teks Menggunakan Paragraf Dalam File PDF
 
 ## Perkenalan
@@ -180,11 +174,3 @@ Tentu saja! Anda dapat menghubungi [Aspose dukungan](https://forum.aspose.com/c/
 
 ### Bagaimana cara memperoleh lisensi sementara untuk Aspose.PDF?
 Anda dapat membeli lisensi sementara dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/) untuk mencoba semua fitur perpustakaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

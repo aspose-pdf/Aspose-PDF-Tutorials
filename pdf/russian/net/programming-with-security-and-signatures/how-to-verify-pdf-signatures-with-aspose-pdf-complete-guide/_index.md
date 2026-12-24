@@ -23,10 +23,6 @@ title: Как проверять подписи PDF с помощью Aspose.PDF
 url: /ru/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверить подписи PDF с помощью Aspose.PDF – Полное руководство
 
 Когда‑то задавались вопросом **как программно проверить подписи PDF**? Возможно, вы создаёте процесс согласования документов и хотите убедиться, что полученный PDF не был подделан. В этом руководстве мы пройдём все шаги **валидации цифровой подписи PDF** с помощью Aspose.PDF for .NET, а также рассмотрим нюансы **digital signature verification pdf**, с которыми вы можете столкнуться.
@@ -250,8 +246,3 @@ Press any key to exit...
 Мы рассмотрели **как проверить подписи PDF** от начала до конца с помощью Aspose.PDF: от загрузки файла до интерпретации детальных ошибок проверки. Теперь у вас есть надёжный, готовый к продакшену шаблон для **digital signature verification pdf**, вы умеете **check PDF signature validity** и знаете, как справляться с наиболее распространёнными особенностями.
 
 Попробуйте на своих подписанных документах, экспериментируйте с разными алгоритмами хеширования, и скоро вы будете уверенно автоматизировать проверки **validate PDF digital signature** по всему рабочему процессу. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

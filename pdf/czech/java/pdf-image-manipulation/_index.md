@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s obrázky v PDF
-
 
 oblasti manipulace s PDF dokumenty hrají obrázky značný význam. S Aspose.PDF pro Javu můžete odemknout svět možností pro manipulaci s PDF obrázky. V naší sérii tutoriálů vás provedeme složitostmi manipulace s obrázky v PDF souborech pomocí Javy. Ať už chcete extrahovat, upravovat, nahrazovat nebo optimalizovat obrázky, tyto tutoriály vám poskytnou znalosti a praktické zkušenosti k efektivnímu dosažení vašich cílů.
 
@@ -49,11 +42,3 @@ Naučte se, jak pomocí Aspose.PDF pro Javu identifikovat barevné nebo černob�
 Naučte se, jak nahradit obrázky v PDF souborech pomocí Javy pomocí Aspose.PDF pro Javu. Podrobný návod s příklady kódu pro bezproblémovou náhradu obrázků.
 ### [Nastavení DPI nebo PPI obrázků v PDF pomocí Javy](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Optimalizujte kvalitu obrázků PDF pomocí našeho podrobného návodu k nastavení DPI/PPI v PDF pomocí Javy. Naučte se, jak vylepšit své dokumenty pro tisk a digitální zobrazení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

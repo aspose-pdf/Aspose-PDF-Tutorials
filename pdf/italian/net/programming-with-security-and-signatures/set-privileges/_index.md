@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta privilegi nel file PDF
 
 ## Introduzione
@@ -137,11 +131,3 @@ Aspose.PDF supporta vari algoritmi, tra cui AES-128, AES-256 e RC4 (sia a 40 bit
 
 ### Esiste una versione di prova di Aspose.PDF?  
 Sì, puoi ottenere una versione di prova gratuita da [Prova gratuita di Aspose PDF](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

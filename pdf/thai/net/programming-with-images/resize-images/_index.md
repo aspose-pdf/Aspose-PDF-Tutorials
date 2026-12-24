@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับขนาดภาพในไฟล์ PDF
 
 ## การแนะนำ
@@ -167,11 +161,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีคลาส
 
 ### ฉันจะได้รับการสนับสนุนสำหรับปัญหา Aspose.PDF ได้จากที่ไหน
 คุณสามารถหาการสนับสนุนได้จากฟอรั่ม Aspose [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

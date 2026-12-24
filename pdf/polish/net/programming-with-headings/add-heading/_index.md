@@ -72,23 +72,11 @@ og_description: Naucz się tworzyć PDF, ustawiać jego język i tytuł, a nast�
 og_image_alt: Poradnik pokazujący, jak dodać nagłówek, ustawić język i tytuł w PDF przy użyciu Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj nagłówek, język i tytuł do PDF przy użyciu Aspose.PDF
 Ten samouczek przeprowadzi Cię przez tworzenie nowego dokumentu PDF przy użyciu Aspose.PDF for .NET, przypisywanie domyślnego języka i tytułu dokumentu oraz wstawianie nagłówka poziomu 1. Zobaczysz, jak pracować z klasami Document, ITaggedContent, StructureElement i HeaderElement, aby wygenerować prawidłowo otagowany PDF odpowiedni dla narzędzi dostępności.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: `SetTitle` zapisuje podany ciąg znaków w polu tytułu metadanych dokumentu 
 
 **Q: Co się stanie, jeśli pominę `rootElement.AppendChild(header)`?**  
 A: Element nagłówka nie zostanie dodany do drzewa logicznej struktury, więc nie pojawi się w wyjściowym PDF ani nie zostanie rozpoznany jako nagłówek przez narzędzia dostępności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

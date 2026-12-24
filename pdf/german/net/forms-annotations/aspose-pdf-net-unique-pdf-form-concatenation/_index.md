@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verketten Sie PDF-Formulare mit eindeutigen Feld-IDs mit Aspose.PDF .NET
 
 ## Einführung
@@ -170,11 +163,3 @@ Entdecken Sie im nächsten Schritt die erweiterten Funktionen von Aspose.PDF fü
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit Aspose.PDF für .NET optimieren Sie Ihre PDF-Formularverwaltungsprozesse und stellen die Datengenauigkeit in allen Anwendungen sicher. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

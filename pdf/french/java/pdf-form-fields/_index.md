@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Champs de formulaire PDF
-
 
 Les formulaires PDF sont un outil essentiel pour la collecte et le traitement des données. Avec Aspose.PDF pour Java, créez, personnalisez et manipulez facilement les champs de vos documents PDF. Dans cette série de tutoriels, nous vous guiderons à travers les subtilités de la gestion des champs de formulaire PDF avec Java. Des champs de formulaire basiques comme les zones de texte et les boutons aux éléments plus avancés comme les signatures numériques, nos tutoriels couvrent tout.
 
@@ -51,11 +44,3 @@ Découvrez comment contrôler la qualité de l'image lors de l'ajout de tampons 
 Apprenez à aligner précisément les objets de tampon de texte dans les PDF avec Java grâce à Aspose.PDF pour Java. Améliorez l'apparence et la lisibilité de vos documents.
 ### [Extraire le texte d'une annotation de tampon dans un PDF à l'aide de Java](./extract-text-from-stamp-annotation-in-pdf-using-java/)
 Apprenez à extraire du texte des annotations de tampons dans un PDF avec Java grâce à ce guide complet. Utilisez Aspose.PDF pour Java pour un traitement efficace des documents PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

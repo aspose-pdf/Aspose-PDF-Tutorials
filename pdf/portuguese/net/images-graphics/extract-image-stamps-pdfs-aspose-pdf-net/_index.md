@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Extraindo carimbos de imagem de PDFs usando Aspose.PDF .NET
 
 ## Introdução
@@ -180,11 +173,3 @@ Para explorar mais os recursos do Aspose.PDF, considere mergulhar em sua extensa
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ao dominar essas técnicas, você pode aprimorar seus recursos de processamento de PDF e otimizar fluxos de trabalho de documentos usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

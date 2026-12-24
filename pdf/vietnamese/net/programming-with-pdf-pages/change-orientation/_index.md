@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi hướng
 
 ## Giới thiệu
@@ -143,11 +137,3 @@ Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https:
 
 ### Tôi có thể hoàn tác những thay đổi sau khi đã lưu không?  
 Sau khi bạn lưu tài liệu, các thay đổi sẽ có hiệu lực vĩnh viễn. Hãy đảm bảo làm việc trên một bản sao hoặc giữ bản sao lưu của tệp gốc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegszerkezeti elemek PDF-ben Java használatával
-
 
 ## Bevezetés a PDF szövegszerkezeti elemeibe Java használatával
 
@@ -138,11 +131,3 @@ Abszolút! Az Aspose.PDF for Java egy hatékony eszköz számlák, jelentések �
 ### Hol találok további dokumentációt és forrásokat az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájlhoz átfogó dokumentációt és forrásokat a következő weboldalon talál: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

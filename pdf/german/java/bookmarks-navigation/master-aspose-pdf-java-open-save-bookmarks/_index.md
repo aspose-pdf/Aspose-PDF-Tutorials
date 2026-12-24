@@ -40,11 +40,6 @@ url: /de/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF in Java öffnen und Lesezeichen mit Aspose.PDF für Java erstellen
 
 In diesem Tutorial erfahren Sie, wie Sie **PDF Java**‑Dateien öffnen, **PDF Java**‑Dokumente speichern und **PDF mit Lesezeichen** mit Aspose.PDF für Java erzeugen. Egal, ob Sie ein Content‑Management‑System, einen E‑Book‑Generator oder ein Rechtsdokument‑Portal erstellen, diese Schritte geben Ihnen die volle Kontrolle über die PDF‑Navigation und -Ausgabe.
@@ -232,17 +227,8 @@ A: Besuchen Sie die [Aspose Documentation](https://reference.aspose.com/pdf/java
 **Getestet mit:** Aspose.PDF 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man PDF-Lesezeichen erstellt und Navigation mit Aspose.PDF für Java verwaltet](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Wie man Lesezeichen in PDF mit Aspose.PDF für Java löscht](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java Tutorial: Wie man PDF‑Öffnungsaktionen steuert – Fortgeschrittene Anleitung](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

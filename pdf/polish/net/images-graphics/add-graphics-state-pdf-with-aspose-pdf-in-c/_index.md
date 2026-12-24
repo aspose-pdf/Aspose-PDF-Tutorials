@@ -33,10 +33,6 @@ title: Dodaj stan graficzny PDF przy użyciu Aspose.Pdf w C#
 url: /pl/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj stan graficzny PDF przy użyciu Aspose.Pdf w C#
 
 Jeśli potrzebujesz **add graphics state pdf** do dokumentu, ten tutorial pokazuje dokładnie, jak to zrobić przy użyciu Aspose.Pdf dla .NET. Po zakończeniu przewodnika będziesz także wiedział, jak **modify PDF transparency**, umożliwiając ustawienie własnych wartości nieprzezroczystości dla dowolnej operacji rysowania.
@@ -236,15 +232,9 @@ class Program
             newGraphicsState.Add("BM", new CosPdf
 ```
 
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Dodaj przezroczystość do PDF przy użyciu Aspose PDF w C# – przewodnik krok po kroku](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Jak dodać znak wodny obrazu do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

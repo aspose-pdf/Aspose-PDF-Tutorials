@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中添加页码戳
-
 
 ## 使用 Java 在 PDF 中添加页码戳的简介
 
@@ -111,11 +104,3 @@ public class AddPageNumberStamp {
 ### Aspose.PDF for Java 是否与不同版本的 PDF 兼容？
 
 当然！Aspose.PDF for Java 支持各种 PDF 版本，确保与各种文档兼容，无论其 PDF 版本如何。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

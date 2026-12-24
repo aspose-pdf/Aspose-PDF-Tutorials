@@ -25,10 +25,6 @@ title: Maak een lege PDF-pagina – Volledige gids voor het toevoegen, bijsnijde
 url: /nl/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een lege PDF‑pagina – Complete C#‑tutorial
 
 Heb je ooit een **lege PDF‑pagina** moeten maken en er vervolgens een afbeelding op moeten plaatsen, maar wist je niet waar te beginnen? Je bent niet de enige. In veel real‑world toepassingen—denk aan facturen, productcatalogi of snelle rapportgeneratoren—moet je een nieuw PDF‑canvas krijgen, een afbeelding erin zetten, die eventueel bijsnijden en tenslotte de grootte aanpassen.  
@@ -263,8 +259,3 @@ Vervolgens kun je tekstannotaties toevoegen, tabellen genereren, of meerdere PDF
 Heb je een variant waar je nieuwsgierig naar bent? Laat een reactie achter, en laten we het gesprek voortzetten. Veel programmeerplezier!  
 
 ![Maak een lege PDF‑pagina met bijgesneden afbeelding met C#](https://example.com/placeholder-image.png "Maak een lege PDF‑pagina met bijgesneden afbeelding met C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

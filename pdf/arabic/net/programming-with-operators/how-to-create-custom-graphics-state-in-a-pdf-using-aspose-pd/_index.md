@@ -36,10 +36,6 @@ title: كيفية إنشاء حالة رسومات مخصصة في ملف PDF ب
 url: /ar/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء حالة رسومات مخصصة في ملف PDF باستخدام Aspose.Pdf
 
 إذا كنت بحاجة إلى **إنشاء حالة رسومات مخصصة** في ملف PDF، يوضح هذا الدليل العملية الكاملة باستخدام Aspose.Pdf لـ .NET. ستتعرف على كيفية تعديل قاموس موارد الصفحة، وتعريف معلمات الشفافية ووضع المزج، وكتابة الملف المحدث مرة أخرى إلى القرص.
@@ -205,8 +201,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

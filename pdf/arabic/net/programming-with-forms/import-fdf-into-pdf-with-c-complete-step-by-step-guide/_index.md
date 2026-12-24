@@ -41,10 +41,6 @@ title: استيراد FDF إلى PDF باستخدام C# – دليل خطوة �
 url: /ar/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد FDF إلى PDF باستخدام C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا كيف **تستورد FDF إلى PDF** دون الحاجة إلى فتح Acrobat يدويًا؟ لست وحدك. في العديد من سير عمل المؤسسات تتلقى ملف FDF يحتوي على قيم مدخلة من المستخدم، وتحتاج إلى إدخال تلك القيم مباشرةً في نموذج PDF قابل للملء. الخبر السار؟ ببضع أسطر من C# ومكتبة Aspose.PDF for .NET يمكنك أتمتة العملية بالكامل—بدون واجهة رسومية.
@@ -206,7 +202,6 @@ Happy coding! 🚀
 
 ![Diagram showing the import fdf into pdf workflow: PDF template → FDF data → Aspose.PDF library → Filled PDF output](alt="import fdf into pdf workflow diagram")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -214,8 +209,3 @@ Happy coding! 🚀
 - [How to Import XFDF Data into PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [How to Import PDF Form Data Using C# and Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Export PDF Data to FDF Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

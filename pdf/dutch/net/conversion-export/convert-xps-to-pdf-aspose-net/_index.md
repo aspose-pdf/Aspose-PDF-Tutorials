@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XPS naar PDF converteren met Aspose.PDF .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -144,12 +137,3 @@ Klaar om aan de slag te gaan? Experimenteer met het converteren van verschillend
 - **Ondersteuningsforum**: [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met Aspose.PDF en stroomlijn uw documentconversieprocessen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

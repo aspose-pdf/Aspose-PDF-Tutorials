@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Swf-bestand toevoegen als PDF-annotatie
 
 ## Invoering
@@ -126,11 +120,3 @@ De grootte van het SWF-bestand kan de totale grootte van het PDF-document beïnv
 
 ### Kan ik een bestaande SWF-annotatie in een PDF verwijderen of vervangen?
 Ja, u kunt aantekeningen verwijderen of vervangen door de `Annotations` verzameling van een pagina en het gebruiken van de juiste methoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

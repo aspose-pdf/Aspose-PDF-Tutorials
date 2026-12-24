@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd numerisk stil i PDF-fil
 
 ## Introduktion
@@ -177,11 +171,3 @@ Absolut! Du kan anpassa rubrikstilar genom att ändra egenskaper som teckensnitt
 
 ### Hur får jag en tillfällig licens för Aspose.PDF?  
 Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/) för att testa Aspose.PDF utan begränsningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

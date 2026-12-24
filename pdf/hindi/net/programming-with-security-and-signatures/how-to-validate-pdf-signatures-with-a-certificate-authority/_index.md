@@ -52,10 +52,6 @@ title: C# में सर्टिफ़िकेट अथॉरिटी क�
 url: /hi/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में प्रमाणपत्र प्राधिकरण (CA) के साथ PDF हस्ताक्षर कैसे सत्यापित करें
 
 यदि आपको **how to validate pdf** फ़ाइलों को सत्यापित करने की आवश्यकता है जिनमें डिजिटल हस्ताक्षर होते हैं, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान देता है। चाहे आप एक दस्तावेज़‑वर्कफ़्लो सेवा बना रहे हों या अनुपालन जाँचकर्ता, आप PDF हस्ताक्षर को कैसे सत्यापित करें, विश्वसनीय CA के विरुद्ध PDF हस्ताक्षर को कैसे मान्य करें, और परिणाम को एक साफ़ C# प्रोग्राम में कैसे संभालें, यह सीखेंगे।
@@ -255,8 +251,3 @@ bool ValidateWithCache(Signature signature, string caUrl)
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
 
 - [C# में PDF हस्ताक्षर को सत्यापित करने के लिए – पूर्ण गाइड](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

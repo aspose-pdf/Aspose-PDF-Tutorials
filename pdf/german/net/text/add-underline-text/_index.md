@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von unterstrichenem Text in PDF mit Aspose.PDF für .NET
 
 Aspose.PDF für .NET ist eine leistungsstarke PDF-Verarbeitungsbibliothek, mit der Entwickler PDF-Dokumente erstellen, bearbeiten und bearbeiten können, ohne Adobe Acrobat zu benötigen. Dieses Beispiel zeigt, wie Sie mithilfe der Klassen TextBuilder und TextFragment ein neues PDF-Dokument erstellen und Text mit Unterstreichungsformatierung hinzufügen. Der Code erstellt ein einfaches PDF mit einer Testnachricht in Arial-Schriftart mit Unterstreichungsstil und positioniert sie an bestimmten Koordinaten innerhalb der Seite.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 
 1: Installieren Sie Aspose.PDF für .NET
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [Aspose.PDF für .NET-Dokumentation](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF für .NET API-Referenz](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

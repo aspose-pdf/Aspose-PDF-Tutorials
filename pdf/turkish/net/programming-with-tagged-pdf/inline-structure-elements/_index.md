@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Satır İçi Yapı Elemanları
 
 ## giriiş
@@ -187,11 +181,3 @@ Desteğe şuradan erişilebilir: [Aspose destek forumu](https://forum.aspose.com
 
 ### Aspose.PDF for .NET lisansını nasıl satın alabilirim?
 Lisansı doğrudan şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

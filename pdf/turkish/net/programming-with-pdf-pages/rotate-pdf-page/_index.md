@@ -45,23 +45,11 @@ og_description: Aspose.PDF for .NET kodundan birkaç satırla PDF'inizin üçün
 og_image_alt: Aspose.PDF for .NET kullanarak bir PDF'in üçüncü sayfasını 180 derece döndüren kodu gösteren rehber.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET ile Tek Bir PDF Sayfasını 180 Derece Döndürün
 Bu öğreticide, Aspose.PDF for .NET kullanarak bir PDF belgesinin üçüncü sayfasını 180 derece döndürmeyi öğreneceksiniz. Örnek, PDF'yi yüklemeyi, 3. sayfayı seçmeyi, döndürmeyi uygulamayı ve güncellenmiş dosyayı kaydetmeyi adım adım gösterir. Bu yöntem, diğer sayfaların yönünü değiştirmeden belirli bir sayfayı ters çevirmenizi sağlar.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -99,12 +87,3 @@ A: Döndürme yalnızca bellek içindeki `PdfDocument` üzerine uygulanır; değ
 
 **Q: Sayfa döndürüldükten sonra ek açıklamalar veya form alanları ne olur?**  
 A: SDK, ek açıklamaların ve form alanlarının konumlarını otomatik olarak yeniden hesaplayarak, yeni yönelimle doğru şekilde hizalanmalarını sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

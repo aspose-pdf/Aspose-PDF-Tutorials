@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer información de archivo en un archivo PDF
 
 ## Introducción
@@ -135,11 +129,3 @@ Puede comprar la licencia para Aspose.PDF a través de [página de compra](https
 
 ### ¿Qué pasa si necesito ayuda?
 Si tiene alguna pregunta o necesita ayuda, puede visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

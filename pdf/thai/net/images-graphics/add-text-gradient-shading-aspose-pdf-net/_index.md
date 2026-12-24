@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มข้อความด้วยการแรเงาแบบไล่ระดับใน Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -156,11 +149,3 @@ A: ปัญหาทั่วไป ได้แก่ การสร้าง
 - **ใบอนุญาตชั่วคราว**:การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญการจัดการ PDF ใน .NET วันนี้ และปลดล็อกความเป็นไปได้ที่ไม่มีที่สิ้นสุดด้วย Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

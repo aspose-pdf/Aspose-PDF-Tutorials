@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'alignement de l'objet Texte tampon dans un PDF à l'aide de Java
-
 
 ## Introduction
 
@@ -117,11 +110,3 @@ Vous pouvez modifier la police et la couleur d'un tampon texte en configurant se
 ### Existe-t-il des options d’alignement avancées disponibles ?
 
 Oui, Aspose.PDF pour Java offre des options d'alignement avancées, notamment le centrage horizontal et vertical des tampons de texte, l'alignement sur des bords spécifiques, et bien plus encore. Consultez la documentation pour des exemples détaillés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

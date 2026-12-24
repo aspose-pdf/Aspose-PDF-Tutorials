@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีแยกหน้า PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ยินดีต้อนรับสู่บทช่วยสอนโดยละเอียดเกี่ยวกับการแยกหน้า PDF โดยใช้ Aspose.PDF สำหรับ .NET ไม่ว่าคุณจะเป็นนักพัฒนาหรือต้องการจัดการเอกสารอย่างมีประสิทธิภาพ การเรียนรู้การจัดการ PDF ถือเป็นสิ่งสำคัญ คู่มือนี้ให้คำแนะนำที่ชัดเจนและแนวทางปฏิบัติที่ดีที่สุดในการใช้ฟีเจอร์อันทรงพลังของ Aspose.PDF
@@ -121,11 +114,3 @@ pdfEditor.SplitToEnd(dataDir + "MultiplePages.pdf", 3, dataDir + "SplitPagesToEn
 - **ฟอรั่มสนับสนุน**- [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ตอนนี้คุณมีความรู้เกี่ยวกับการแยกหน้า PDF โดยใช้ Aspose.PDF แล้ว ลองนำโซลูชันนี้ไปใช้ในโครงการถัดไปของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

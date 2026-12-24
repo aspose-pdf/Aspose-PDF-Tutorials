@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบไฟล์ PDF
 
 ## การแนะนำ
@@ -142,11 +136,3 @@ PDF/UA ย่อมาจาก PDF Universal Accessibility ซึ่งเป�
 
 ### ฉันสามารถรับเวอร์ชันทดลองใช้ของ Aspose.PDF ได้หรือไม่?  
 ใช่! คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [หน้าวางจำหน่าย Aspose](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

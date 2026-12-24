@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erhalten Sie bestimmte Anmerkungen in der PDF-Datei
 
 ## Einführung
@@ -126,11 +120,3 @@ Das Hinzufügen von Anmerkungen ist mit Aspose.PDF ebenfalls unkompliziert. Sie 
 
 ### Kann ich die Eigenschaften einer Anmerkung nach dem Abrufen bearbeiten?  
 Absolut! Sobald Sie die Anmerkung haben, können Sie ihre Eigenschaften ändern, wie `Title`, `Subject`, Und `Contents` bevor Sie das Dokument erneut speichern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

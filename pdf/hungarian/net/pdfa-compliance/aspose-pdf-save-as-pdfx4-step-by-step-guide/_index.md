@@ -52,10 +52,6 @@ title: 'Aspose.pdf mentése pdfx4 formátumba: lépésről‑lépésre útmutat�
 url: /hu/net/pdfa-compliance/aspose-pdf-save-as-pdfx4-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.pdf mentése pdfx4‑ként: lépésről‑lépésre útmutató
 
 Ha szükséged van **aspose.pdf save as pdfx4**-ra, ez az útmutató megmutatja a pontos kódot, amelyet be tudsz másolni egy .NET projektbe. A PDF PDF/X‑4‑re konvertálása gyakori, amikor egy nyomtató vagy egy előnyomtatási munkafolyamat szabványosnak megfelelő fájlt igényel, és az Aspose.Pdf egyszerűvé teszi a konverziót.  
@@ -224,8 +220,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [pdfx4 konverziós útmutató – PDF szabvány beállítása és PDF konvertálása Aspose használatával](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [Aspose PDF konverzió C#‑ban: betöltés, konvertálás PDF/X-4‑re, mentés](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

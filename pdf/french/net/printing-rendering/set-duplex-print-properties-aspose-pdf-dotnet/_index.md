@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir les propriétés d'impression recto verso dans les fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -174,11 +167,3 @@ Pour des exemples plus détaillés et des fonctionnalités avancées, visitez le
 - **Soutien:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage vers la maîtrise des manipulations PDF avec Aspose.PDF pour .NET et améliorez vos capacités de gestion de documents dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

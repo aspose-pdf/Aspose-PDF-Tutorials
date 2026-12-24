@@ -52,10 +52,6 @@ title: Jak wygenerować streszczenie z pliku PDF przy użyciu Aspose.Pdf.AI
 url: /pl/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować podsumowanie z pliku PDF przy użyciu Aspose.Pdf.AI
 
 Generowanie podsumowania z pliku PDF jest powszechną potrzebą, gdy musisz wydobyć istotę długich raportów, umów lub prac naukowych. Ten przewodnik pokazuje **jak wygenerować podsumowanie** przy użyciu summary copilot Aspose.Pdf.AI, przekształcając dowolny PDF w zwięzły dokument tekstowy lub PDF. Dowiesz się także **jak podsumować pliki pdf**, **konwertować pdf na podsumowanie** oraz **tworzyć obiekty summary copilot**, które wykonują ciężką pracę za Ciebie.
@@ -241,8 +237,3 @@ Teraz wiesz **jak wygenerować podsumowanie** z PDF przy użyciu Aspose.Pdf.AI, 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak konwertować PDF na podsumowanie przy użyciu Aspose.Pdf.AI w C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

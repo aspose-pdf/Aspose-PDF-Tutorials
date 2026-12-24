@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat hozzáadása meglévő PDF-hez az Aspose.PDF használatával
 
 Jelentések, számlák vagy strukturált adatprezentációk létrehozásához gyakori követelmény egy táblázat hozzáadása egy meglévő PDF dokumentumhoz. Az Aspose.PDF for .NET segítségével könnyedén létrehozhat és beszúrhat táblázatokat egy PDF dokumentumba, miközben testreszabhatja annak megjelenését és szerkezetét.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítés  
 
 Az Aspose.PDF .NET-hez való használatához kövesse az alábbi lépéseket:  
@@ -41,11 +30,3 @@ Az Aspose.PDF .NET-hez való használatához kövesse az alábbi lépéseket:
 3. Lásd a dokumentációt  
    - [Aspose.PDF .NET dokumentációhoz](https://docs.aspose.com/pdf/net/)  
    - [Aspose.PDF API referencia](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

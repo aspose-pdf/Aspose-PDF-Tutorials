@@ -21,10 +21,6 @@ title: Thêm Độ Trong Suốt vào PDF với Aspose PDF trong C# – Hướng 
 url: /vi/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Độ Trong Suốt vào PDF với Aspose PDF trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thêm độ trong suốt vào file PDF** mà không phải vật lộn với cú pháp PDF cấp thấp chưa? Bạn không đơn độc. Nhiều nhà phát triển cần một cách nhanh chóng để làm cho các hình dạng hoặc văn bản bán trong suốt — nghĩ đến các dấu bản quyền, đồ họa phủ lên, hoặc các gợi ý UI tinh tế bên trong tài liệu.  
@@ -241,8 +237,3 @@ Mở `ExtGStateAdded.pdf` sẽ hiển thị một hình chữ nhật màu xanh t
 
 ### Điều này có hoạt động trên các trình xem PDF cũ không?
 Hầu hết các trình xem hiện đại (Adobe Reader, Foxit, Chrome) hỗ trợ các khóa `ca`/`CA` cơ bản. Các trình xem rất cũ có thể bỏ qua chúng và hiển thị hình dạng hoàn toàn đục.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

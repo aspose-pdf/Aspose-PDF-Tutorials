@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ PDF फॉर्म टैब ऑर्डर को अनुकूलित करें
 
 ## परिचय
@@ -196,11 +189,3 @@ foreach (Field field in fields)
 
 4. **क्या Aspose.PDF का उपयोग निःशुल्क है?**
    यद्यपि एक निःशुल्क परीक्षण संस्करण उपलब्ध है, लेकिन पूर्ण कार्यक्षमता के लिए लाइसेंस खरीदना या अस्थायी लाइसेंस प्राप्त करना आवश्यक है। [Aspose की साइट](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

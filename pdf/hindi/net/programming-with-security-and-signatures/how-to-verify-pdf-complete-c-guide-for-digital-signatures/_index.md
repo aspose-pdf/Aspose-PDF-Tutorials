@@ -24,10 +24,6 @@ title: PDF को कैसे सत्यापित करें – डि�
 url: /hi/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को कैसे सत्यापित करें – डिजिटल हस्ताक्षरों के लिए पूर्ण C# गाइड
 
 क्या आप कभी सोचते रहे हैं कि **PDF को कैसे सत्यापित करें** फ़ाइलें जो एक साझेदार या ग्राहक से आती हैं? शायद आपको एक अनुबंध दिया गया है और आपको यह सुनिश्चित करना है कि एम्बेडेड डिजिटल सिग्नेचर अभी भी भरोसेमंद है। **यह एक सामान्य समस्या** है उन सभी के लिए जो स्वचालित वर्कफ़्लो में साइन किए गए PDFs से निपटते हैं।
@@ -255,8 +251,3 @@ Signature 'Signature1' validation result: True
 यदि आपको यह walkthrough उपयोगी लगा, तो GitHub पर स्टार दें, टीम के साथ शेयर करें, या नीचे अपनी टिप्स के साथ कमेंट करें। Happy coding, और आपके PDFs भरोसेमंद रहें!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

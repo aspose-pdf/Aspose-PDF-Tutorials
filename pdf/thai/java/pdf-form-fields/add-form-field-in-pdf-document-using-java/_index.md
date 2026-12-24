@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มฟอร์มฟิลด์ในเอกสาร PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -217,11 +210,3 @@ outputStream.close();
 ### ฉันสามารถสร้างแบบฟอร์ม PDF แบบไดนามิกตามข้อมูลที่ผู้ใช้ป้อนได้หรือไม่
 
 ใช่ คุณสามารถสร้างแบบฟอร์ม PDF แบบไดนามิกตามอินพุตของผู้ใช้โดยใช้ Aspose.PDF สำหรับ Java ขึ้นอยู่กับอินพุตของผู้ใช้หรือตรรกะของแอปพลิเคชัน คุณสามารถสร้างเอกสาร PDF ที่มีฟิลด์แบบฟอร์มและเค้าโครงที่หลากหลาย ความยืดหยุ่นนี้ทำให้สามารถสร้างแบบฟอร์มที่กำหนดเองตามความต้องการหรือสถานการณ์เฉพาะของผู้ใช้ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

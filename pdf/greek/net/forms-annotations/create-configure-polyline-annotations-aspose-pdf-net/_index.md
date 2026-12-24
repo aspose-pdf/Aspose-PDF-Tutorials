@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να ρυθμίσετε τις παραμέτρους σχολίων πολυγραμμών σε PDF χρησιμοποιώντας το Aspose.PDF .NET
 
 Η δημιουργία και η διαμόρφωση σχολιασμών polyline μέσω προγραμματισμού μπορεί να βελτιώσει σημαντικά τη λειτουργικότητα των εγγράφων PDF. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.PDF για .NET, μιας ισχυρής βιβλιοθήκης που επιτρέπει στους προγραμματιστές να χειρίζονται αρχεία PDF απρόσκοπτα.
@@ -172,12 +165,3 @@ A5: Το Aspose.PDF υποστηρίζει διάφορες ενσωματώσε
 - **Υποστήριξη:** [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Αξιοποιώντας το Aspose.PDF για .NET, μπορείτε να βελτιστοποιήσετε τις εργασίες επεξεργασίας εγγράφων σας και να δημιουργήσετε πιο δυναμικά, ενημερωτικά PDF. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

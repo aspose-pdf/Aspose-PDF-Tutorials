@@ -33,10 +33,6 @@ title: Wie man den OpenAI-Client initialisiert und PDFs mit KI zusammenfasst
 url: /de/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den OpenAI‑Client initialisiert und PDF mit KI zusammenfasst
 
 Wenn Sie den **OpenAI‑Client** in einem .NET‑Projekt **initialisieren** und **PDF mit KI zusammenfassen** möchten, bietet Ihnen diese Anleitung eine vollständige, ausführbare Lösung. Sie erfahren, wie Sie den Client einrichten, einen Summary‑Copilot erstellen, eine prägnante Zusammenfassung aus einem PDF extrahieren und schließlich **die Zusammenfassung in PDF konvertieren** – alles mit klaren Code‑Beispielen und Erklärungen.
@@ -209,8 +205,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 從 PDF 擷取影像：逐步指南
 
 ## 介紹
@@ -170,12 +163,3 @@ foreach (ImagePlacement imagePlacement in abs.ImagePlacements)
 - [購買 Aspose.PDF](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/pdf/net/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

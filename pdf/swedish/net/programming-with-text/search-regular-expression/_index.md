@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sök efter reguljära uttryck i PDF-fil
 
 ## Introduktion
@@ -154,11 +148,3 @@ Ja, Aspose.PDF låter dig markera eller till och med ersätta texten när den hi
 
 ### Hur hanterar jag fel om mönstret inte hittas?
 Om inga träffar hittas, `TextFragmentCollection` kommer att vara tom. Du kan hantera detta scenario med en enkel kontroll innan du går igenom resultaten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

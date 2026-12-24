@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # العنوان: كيفية إنشاء كتيب PDF باستخدام Aspose.PDF .NET: إتقان ترتيب الصفحات
 
 ## مقدمة
@@ -185,11 +178,3 @@ pdfEditor.MakeBooklet(
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 استمتع بالبرمجة، ونأمل أن يساعدك هذا الدليل في تبسيط عملية إنشاء كتيب PDF الخاص بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

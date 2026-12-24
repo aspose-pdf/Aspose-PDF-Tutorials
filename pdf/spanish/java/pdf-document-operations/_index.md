@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones con documentos PDF
-
 
 En el ámbito de las operaciones con documentos PDF, Aspose.PDF para Java es un aliado sólido para los desarrolladores. En esta serie de tutoriales, nos embarcamos en un viaje para descubrir todo el potencial de Aspose.PDF, brindándote las habilidades para manipular, crear y mejorar documentos PDF con facilidad. Tanto si eres un desarrollador experimentado como si estás empezando, estos tutoriales te permitirán realizar una amplia gama de operaciones con PDF de forma eficiente con Java.
 
@@ -43,11 +36,3 @@ Aprenda a agregar sellos de imagen a archivos PDF usando Java con este completo 
 Aprenda a añadir sellos de página PDF en Java con Aspose.PDF. Esta guía paso a paso le muestra cómo personalizar fácilmente los sellos para sus documentos PDF.
 ### [Cómo agregar texto al encabezado o pie de página de un archivo PDF usando Java](./adding-text-in-header-or-footer-of-pdf-file-using-java/)
 Aprenda a mejorar documentos PDF añadiendo texto al encabezado o pie de página con Java. Explore las instrucciones paso a paso con Aspose.PDF para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

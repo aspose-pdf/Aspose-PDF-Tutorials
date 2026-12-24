@@ -48,10 +48,6 @@ title: 從 HEIC 建立 PDF 圖像 – 完整 C# 指南
 url: /zh-hant/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 HEIC 建立 PDF 圖像 – 完整 C# 指南
 
 有沒有想過如何在不抓狂的情況下 **建立 PDF 圖像** 從 HEIC 檔案？你並不是唯一的。許多以行動為先的應用程式相機會輸出 HEIC，但舊有系統仍需要傳統的 PDF。本教學會完整示範如何 **將 HEIC 轉換為 PDF**、將圖像加入新 PDF 頁面，最後使用 Aspose.Pdf **從圖像產生 PDF**。
@@ -268,8 +264,3 @@ namespace HeicToPdfDemo
 - [如何使用 Aspose.PDF for .NET 為 PDF 加入圖片標頭：逐步指南](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 為 PDF 加入圖片印章：逐步指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [使用 Aspose.PDF .NET 為 PDF 頁腳加入圖片印章：逐步指南](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

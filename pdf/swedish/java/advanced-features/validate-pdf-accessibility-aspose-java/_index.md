@@ -42,11 +42,6 @@ url: /sv/java/advanced-features/validate-pdf-accessibility-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man validerar PDF med Aspose.PDF Java för PDF/UA-1‑kompatibilitet
 
 ## Introduktion
@@ -188,12 +183,3 @@ Besök [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) för hjälp fr�
 - [Skapa taggad PDF Java – Avancerade Aspose.PDF‑funktioner](/pdf/java/advanced-features/create-tagged-pdf-aspose-java/)
 - [Hur man taggar PDF i Java med Aspose.PDF: Förbättra tillgänglighet och struktur](/pdf/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/)
 - [Hur man validerar PDF‑filer för PDF/A-1b‑kompatibilitet med Aspose.PDF för Java](/pdf/java/pdfa-compliance/validate-pdfs-aspose-pdf-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างวัตถุสี่เหลี่ยมผืนผ้าที่เติมสีใน PDF โดยใช้ Java
-
 
 ## บทนำสู่การสร้างวัตถุสี่เหลี่ยมผืนผ้าที่เติมเต็มใน PDF โดยใช้ Java
 
@@ -113,11 +106,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมและเอกสารโดยละเอียดเกี่ยวกับวิธีใช้ Aspose.PDF สำหรับ Java ได้ที่เว็บไซต์ Aspose ได้ที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

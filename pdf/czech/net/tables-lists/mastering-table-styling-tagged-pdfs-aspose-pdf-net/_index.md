@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí stylingu tabulek v tagovaných PDF souborech s Aspose.PDF pro .NET: Komplexní průvodce
 ## Zavedení
 Vytváření vizuálně přitažlivých a přístupných dokumentů PDF je nezbytné, zejména při práci se složitými daty, jako jsou tabulky. Vytváření stylizovaných tabulek, které jsou esteticky příjemné a zároveň splňují standardy přístupnosti, může být náročné. Tento tutoriál vás provede vytvářením stylizovaných buněk tabulky v tagovaných PDF souborech pomocí Aspose.PDF pro .NET – výkonného nástroje navrženého tak, aby tento úkol usnadnil a zefektivnil.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Závěr
 Tato příručka poskytla komplexní přístup ke stylování tabulek v tagovaných PDF souborech pomocí Aspose.PDF pro .NET. Dodržením těchto kroků můžete vylepšit estetiku a přístupnost vašich PDF dokumentů a zajistit tak soulad s oborovými standardy, jako je PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

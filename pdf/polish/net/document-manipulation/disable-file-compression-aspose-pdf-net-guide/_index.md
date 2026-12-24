@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyłączyć kompresję plików w Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -183,11 +176,3 @@ Podstawowym ograniczeniem może być większy rozmiar pliku, dlatego ważne jest
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Wniosek o licencję tymczasową**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność wsparcia Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

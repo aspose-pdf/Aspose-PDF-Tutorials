@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijl tabelcel in PDF met behulp van Java
-
 
 ## Invoering
 
@@ -106,11 +99,3 @@ Ja, Aspose.PDF voor Java is een commercieel product. Afhankelijk van uw gebruik 
 ### Waar kan ik meer Aspose.PDF-tutorials en -bronnen voor Java vinden?
 
 Voor uitgebreide tutorials en documentatie, bezoek de Aspose.PDF voor Java-documentatie op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

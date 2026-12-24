@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Seiten effizient kombinieren mit Aspose.PDF für .NET: N-Up-Methodenhandbuch
 
 ## Einführung
@@ -148,11 +141,3 @@ Bereit, das Gelernte in die Praxis umzusetzen? Experimentieren Sie mit verschied
 - **Kaufen**: Erwerben Sie Lizenzen für Aspose-Produkte über [Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Testen Sie die Funktionen von Aspose.PDF mit einer kostenlosen Testversion von [Seite „Veröffentlichungen“](https://releases.aspose.com/pdf/net/).
 - **Unterstützung**: Holen Sie sich Hilfe und teilen Sie Fragen auf der [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.PDF .NET: Menerapkan Lisensi Terukur dan Mengambil Jumlah Halaman PDF
 
 ## Perkenalan
@@ -179,11 +172,3 @@ Siap menerapkan solusi ini? Mulailah bereksperimen dan lihat bagaimana Anda dapa
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tutorial ini bertujuan untuk menyediakan panduan komprehensif bagi para pengembang yang ingin memanfaatkan kemampuan Aspose.PDF dalam aplikasi .NET mereka. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

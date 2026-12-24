@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إعداد ترخيص Aspose.PDF عبر الموارد المضمنة في .NET
 
 ## مقدمة
@@ -183,12 +176,3 @@ Aspose.PDF لـ .NET متعدد الاستخدامات. إليك بعض التط
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

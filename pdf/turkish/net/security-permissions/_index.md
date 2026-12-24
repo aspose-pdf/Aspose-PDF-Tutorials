@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF Güvenlik ve İzinler Eğitimleri
 
 Güvenlik ve izinler eğitimlerimiz, .NET için Aspose.PDF kullanarak PDF belgelerinin nasıl korunacağını gösterir. Bu adım adım kılavuzlar, parola korumasını nasıl uygulayacağınızı, dijital imzaları nasıl uygulayacağınızı, belge izinlerini nasıl yapılandıracağınızı, hassas içerikleri nasıl düzenleyeceğinizi ve PDF dosyalarınıza erişimi nasıl programlı olarak kontrol edeceğinizi öğretir. Her eğitim, belge gizliliğini ve bütünlüğünü koruyan uygulamalar oluşturmanıza yardımcı olan yaygın güvenlik senaryoları için eksiksiz C# kod örnekleri içerir.
 
 ## Mevcut Eğitimler
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Aspose.Pdf for .NET kullanarak PDF'yi yalnızca form doldurmaya izin verecek şekilde şifreleyin" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Aspose.Pdf for .NET kullanarak AES‑256 ile yalnızca form doldurma için PDF'yi şifreleyin" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Aspose.PDF for .NET kullanarak Yazdırma İzni Olmadan PDF Şifreleme" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Aspose.PDF for .NET ile PDF Parolalarını Değiştirin](./change-pdf-password-aspose-pdf-net-guide/)
 Aspose.PDF Net için bir kod öğreticisi
 
@@ -59,13 +47,11 @@ Aspose.PDF for .NET kullanarak bir PDF'den kullanım haklarını etkili bir şek
 ### [Aspose.PDF for .NET Kullanılarak PDF'lere Son Kullanma Tarihi Nasıl Ayarlanır (C# Eğitimi)](./set-pdf-expiry-date-aspose-dotnet/)
 C# dilinde Aspose.PDF for .NET kullanarak bir PDF'e son kullanma tarihi ayarlamayı öğrenin. Bu eğitim, ayrıntılı kod örnekleriyle kurulum, yapılandırma ve uygulamayı kapsar.
 
-
 ### [Aspose.PDF kullanarak .NET'te PDF İmzalama ve Doğrulamada Ustalaşın: Kapsamlı Bir Kılavuz](./master-pdf-signing-verification-net-aspose-pdf/)
 Aspose.PDF ile .NET'te PDF'ler için güvenli dijital imzaların ve doğrulamanın nasıl uygulanacağını öğrenin. Belge iş akışlarınızı imzalama, doğrulama ve optimize etme konusunda uzmanlaşın.
 
 ### [Aspose.PDF .NET ile PDF Redaksiyonunda Ustalaşma: Güvenli Belge İşleme İçin Kapsamlı Bir Kılavuz](./mastering-pdf-redaction-aspose-pdf-net-guide/)
 Aspose.PDF .NET kullanarak PDF'leri güvenli bir şekilde nasıl düzenleyeceğinizi öğrenin. Bu kılavuz, belgelerinizin uyumlu kalmasını sağlayarak açıklama tabanlı ve cephe yaklaşımlarını kapsar.
-
 
 ### [Aspose.PDF for .NET ile PDF Dosyalarının Kilidini Açın ve Şifresini Çözün: Eksiksiz Bir Kılavuz](./unlock-decrypt-pdf-files-aspose-pdf-net/)
 ### [Aspose.Pdf ile PDF Redaksiyonu Nasıl Yapılır – Tam Adım‑Adım Kılavuz](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
@@ -83,11 +69,3 @@ C# dilinde Aspose.PDF for .NET kullanarak PDF parolalarının nasıl doğrulanac
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

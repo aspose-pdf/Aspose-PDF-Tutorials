@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat pole TextBox pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -168,12 +161,3 @@ Jste připraveni to vyzkoušet? Ponořte se do dokumentace k souboru Aspose.PDF,
 - **Bezplatná zkušební verze a dočasná licence:** Začněte s bezplatnými zkušebními verzemi nebo si vyžádejte dočasnou licenci prostřednictvím [Bezplatná zkušební verze Aspose](https://releases.aspose.com/pdf/net/)
 
 Pusťte se do zvládnutí manipulace s PDF s Aspose.PDF pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

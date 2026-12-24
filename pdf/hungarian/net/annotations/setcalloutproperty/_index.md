@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felhívás tulajdonságának beállítása PDF fájlban
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Igen, az Aspose.PDF különféle annotációtípusokat támogat, beleértve a ki
 ### A rich text tartalom HTML-re korlátozódik?
 
 A `RichText` tulajdonság a HTML egy részhalmazát támogatja, lehetővé téve formázott szöveg és alapvető formázás hozzáadását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

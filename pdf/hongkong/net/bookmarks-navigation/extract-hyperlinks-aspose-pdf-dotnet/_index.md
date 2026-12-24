@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 從 PDF 中提取超鏈接
 
 ## 介紹
@@ -149,11 +142,3 @@ foreach (LinkAnnotation link in list)
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 我們希望本教學對您有所幫助。快樂編碼，並探索 Aspose.PDF 可以為您做的更多事情！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

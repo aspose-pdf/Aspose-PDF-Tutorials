@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um carimbo de imagem a um documento PDF usando Aspose.PDF para .NET
 
 ## Introdução
@@ -177,11 +170,3 @@ Seguindo este guia, você aprendeu a utilizar o Aspose.PDF para .NET para adicio
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ao utilizar esses recursos, você pode aprimorar ainda mais seu conhecimento e suas capacidades com o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

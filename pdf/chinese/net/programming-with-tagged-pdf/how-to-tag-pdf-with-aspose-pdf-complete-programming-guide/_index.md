@@ -57,10 +57,6 @@ title: 如何使用 Aspose.Pdf 为 PDF 添加标签 – 完整编程指南
 url: /zh/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 为 PDF 添加标签 – 完整编程指南
 
 是否曾想过 **如何为 PDF 添加标签**，让屏幕阅读器能够像阅读原生文档一样读取它？你并不是唯一有此需求的人。可访问性不再是可有可无的特性，而是现代应用的必备，而实现它的最快方式就是 **以编程方式为 PDF 添加标签**。在本教程中，我们将逐步演示如何 **生成可访问的 PDF** 文件并使用功能强大的 Aspose.Pdf .NET 库 **保存可访问的 PDF** 输出。
@@ -260,7 +256,6 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 
 有新的实现方式或疑问吗？欢迎在评论区分享或提问。祝你标记愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -268,8 +263,3 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

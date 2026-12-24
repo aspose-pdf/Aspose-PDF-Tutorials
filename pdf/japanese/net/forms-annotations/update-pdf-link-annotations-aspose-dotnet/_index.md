@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF リンク注釈を更新する方法: ステップバイステップガイド
 
 ## 導入
@@ -156,12 +149,3 @@ A: よくある問題としては、ページ/注釈のインデックスが正�
 - **サポートフォーラム**： [質問する](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドに従うことで、Aspose.PDF for .NET を使用して PDF 内のリンク注釈を適切に処理できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

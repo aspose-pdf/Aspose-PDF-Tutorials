@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PDF-manipulation: Lägga till en bildstämpel med Aspose.PDF Java
 
 ## Introduktion
@@ -195,11 +190,3 @@ Redo att testa det? Använd dessa tekniker i dina projekt och höj din PDF-manip
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/pdf/java/)
 
 Utforska dessa resurser för att fördjupa din förståelse och utnyttja Aspose.PDFs fulla potential. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

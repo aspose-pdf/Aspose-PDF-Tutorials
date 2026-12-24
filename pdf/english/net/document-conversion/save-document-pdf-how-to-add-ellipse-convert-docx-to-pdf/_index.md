@@ -22,10 +22,6 @@ title: Save Document PDF – How to Add Ellipse & Convert DOCX to PDF
 url: /net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Document PDF – How to Add an Ellipse and Convert DOCX to PDF
 
 Ever needed to **save document pdf** after tweaking a Word file, but weren’t sure how to drop a shape onto the final PDF? You’re not alone. In many projects – invoices, contracts, or design mock‑ups – you have to **convert docx to pdf** *and* draw a graphic on the resulting file.  
@@ -195,8 +191,3 @@ We started with the problem: **save document pdf** after adding a custom graphic
 Feel free to tweak the coordinates, swap the ellipse for another shape, or chain multiple pages together. The sky’s the limit when you combine **convert docx to pdf** with programmatic drawing.
 
 Got questions? Drop a comment, or check out the library’s official docs for deeper customization. Happy coding, and enjoy your newly‑styled PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

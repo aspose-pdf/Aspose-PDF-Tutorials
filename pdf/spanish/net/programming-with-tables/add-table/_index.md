@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar tabla en archivo PDF
 
 ## Introducción
@@ -144,11 +138,3 @@ Sí, Aspose.PDF permite fusionar celdas horizontal o verticalmente usando el `Co
 
 ### ¿Puedo agregar una tabla a una página específica del PDF?
 ¡Por supuesto! En lugar de `Pages[1]`, puede especificar cualquier número de página donde desea que se inserte la tabla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

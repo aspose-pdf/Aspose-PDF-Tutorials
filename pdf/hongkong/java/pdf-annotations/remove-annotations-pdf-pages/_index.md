@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PDF 頁面中刪除註釋
-
 
 ## Aspose.PDF for Java簡介
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 代替 `"example.pdf"` 以及您的 PDF 文件的路徑。
-
 
 ## 識別和存取註釋
 
@@ -95,11 +87,3 @@ pdfDocument.save("modified.pdf");
 ### 在哪裡可以找到更多 Aspose.PDF for Java 的範例和文件？
 
 您可以在 Aspose.PDF for Java 文件頁面上瀏覽詳細的文件和範例： [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

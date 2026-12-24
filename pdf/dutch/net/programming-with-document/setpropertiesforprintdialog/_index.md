@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschappen instellen voor afdrukdialoog
 
 ## Invoering
@@ -128,11 +122,3 @@ Duplexafdrukken betekent dat u op beide zijden van een pagina afdrukt. Hiermee b
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie um livreto em PDF com Aspose.PDF .NET usando Streams: um guia passo a passo
 
 ## Introdução
@@ -170,11 +163,3 @@ Pronto para começar a criar seus próprios livretos em PDF? Explore os recursos
 - **Apoiar**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Embarque em sua jornada para dominar o Aspose.PDF para .NET e aprimore suas soluções de gerenciamento de documentos hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

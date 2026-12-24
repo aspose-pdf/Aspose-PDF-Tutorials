@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 建立多語言標籤 PDF：綜合指南
 
 ## 介紹
@@ -212,11 +205,3 @@ document.Save(outputDirectory + "/MultilingualParagraphs.pdf");
 - **支援論壇**： [Aspose PDF 社群支持](https://forum.aspose.com/c/pdf/10)
 
 立即開始實作這些功能，以使用 Aspose.PDF for .NET 增強您的文件工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

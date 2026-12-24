@@ -24,10 +24,6 @@ title: Utwórz dokument PDF z wieloma widżetami TextBox – przewodnik krok po 
 url: /pl/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument PDF z wieloma widżetami TextBox – Kompletny samouczek
 
 Kiedykolwiek potrzebowałeś **create pdf document**, które zawiera formularz z więcej niż jednym widżetem pola tekstowego? Nie jesteś sam — programiści często pytają: *„jak dodać pola tekstowe pdf, które pojawiają się w dwóch miejscach?”* Dobra wiadomość jest taka, że Aspose.Pdf robi to łatwo. W tym przewodniku przeprowadzimy Cię przez tworzenie PDF, dodawanie pustej strony pdf, budowanie pola formularza oraz ostatecznie pokazanie **how to add textbox pdf** widżetów programowo.
@@ -209,8 +205,3 @@ Każdy z tych pomysłów opiera się na tej samej podstawie, którą omówiliśm
 ---
 
 *Szczęśliwego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub przeglądaj dokumentację Aspose.Pdf, aby zgłębić temat. Pamiętaj, że najlepszy sposób na opanowanie generowania PDF to eksperymentowanie — więc modyfikuj współrzędne, dodawaj więcej widżetów i obserwuj, jak Twój formularz ożywa.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

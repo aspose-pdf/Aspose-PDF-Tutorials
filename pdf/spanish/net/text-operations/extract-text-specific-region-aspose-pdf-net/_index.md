@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer texto de una región específica en archivos PDF con Aspose.PDF para .NET
 
 Extraer texto de áreas designadas dentro de archivos PDF puede ser complejo, pero es crucial para tareas como la extracción de datos y el análisis de contenido. Este tutorial le guiará en el uso de Aspose.PDF para .NET para extraer texto de regiones específicas de una página.
@@ -149,12 +142,3 @@ Para obtener más información y recursos, consulte:
 - [Prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

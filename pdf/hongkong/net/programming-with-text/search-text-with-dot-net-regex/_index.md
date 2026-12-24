@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Dot Net Regex 搜尋文本
 
 ## 介紹
@@ -160,11 +154,3 @@ Aspose.PDF 是一個 .NET 程式庫，可讓開發人員以程式設計方式建
 
 ### Aspose.PDF 有試用版嗎？
 是的，您可以從 [Aspose 發佈頁面](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

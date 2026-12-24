@@ -67,10 +67,6 @@ title: Cách thay đổi độ trong suốt của PDF trong C# với Aspose.Pdf 
 url: /vi/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi độ trong suốt PDF trong C# với Aspose.Pdf – hướng dẫn chi tiết
 
 Nếu bạn cần **cách thay đổi độ trong suốt PDF** cho các thành phần cụ thể, hướng dẫn này cung cấp một giải pháp hoàn chỉnh, có thể chạy ngay. Bạn sẽ thấy cách chỉnh sửa từ điển ExtGState, đặt độ trong suốt cho đường viền và phần tô, và chọn chế độ hòa trộn — tất cả chỉ với vài dòng mã C# rõ ràng.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 
 - [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [How to change PDF transparency in C# using Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 在 PDF 中建立透明文字效果
 
 使用 Aspose.PDF for .NET 透過透明文字和形狀增強您的 PDF 文件。這個強大的庫允許您透過對文字和圖形元素應用透明效果來創建具有視覺吸引力的文檔，非常適合浮水印、覆蓋和創意文檔設計。
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-transparent-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明
 
@@ -50,11 +38,3 @@
 - [Aspose.PDF for .NET 文檔](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API參考](https://reference.aspose.com/pdf/net/)
 - [下載最新版本](https://releases.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

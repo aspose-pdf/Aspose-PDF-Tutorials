@@ -71,10 +71,6 @@ url: /el/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τη σελίδα σελιδοδείκτη PDF χρησιμοποιώντας το Aspose.PDF για Java: οδηγός βήμα‑βήμα
 
 ## Εισαγωγή
@@ -279,11 +275,3 @@ pdfDocument.save(outputDir + "BookmarkUpdated_output.pdf");
 - [Πώς να δημιουργήσετε σελιδοδείκτες PDF και να διαχειριστείτε την πλοήγηση χρησιμοποιώντας το Aspose.PDF για Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Ανάκτηση σελιδοδεικτών PDF Java με Aspose.PDF – Πλήρης Οδηγός](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Εξαγωγή σελιδοδεικτών PDF σε XML χρησιμοποιώντας το Aspose.PDF για Java: Ένας ολοκληρωμένος οδηγός](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

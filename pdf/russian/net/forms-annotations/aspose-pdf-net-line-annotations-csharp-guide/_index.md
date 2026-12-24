@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение аннотаций строк с помощью Aspose.PDF .NET: подробное руководство по C#
 
 Пытаетесь извлечь и управлять свойствами аннотаций строк из PDF-файлов с помощью C#? Погрузитесь в это всеобъемлющее руководство по использованию возможностей Aspose.PDF для .NET. Это руководство проведет вас через эффективное чтение аннотаций строк, используя их свойства, такие как масштабный коэффициент, метка единицы, коэффициент преобразования и разделитель дробей. Изучите, как настроить свою среду, реализовать функции, изучить практические приложения и оптимизировать производительность.
@@ -160,11 +153,3 @@ Aspose.PDF поддерживает широкий спектр функций, 
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Присоединяйтесь к форуму Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

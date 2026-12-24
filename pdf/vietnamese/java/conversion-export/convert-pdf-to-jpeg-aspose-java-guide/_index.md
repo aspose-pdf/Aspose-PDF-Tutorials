@@ -13,11 +13,6 @@ url: /vi/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PDF sang JPEG trong Java bằng Aspose.PDF: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -232,11 +227,3 @@ A: The free trial adds a small watermark on the first page of each generated ima
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

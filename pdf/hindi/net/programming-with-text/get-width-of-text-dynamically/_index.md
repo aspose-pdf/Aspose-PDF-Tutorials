@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गतिशील रूप से पाठ की चौड़ाई प्राप्त करें
 
 ## परिचय
@@ -135,11 +129,3 @@ PDF में टेक्स्ट को गतिशील रूप से �
 
 ### मैं Aspose.PDF के संबंध में सहायता कहां से प्राप्त कर सकता हूं?
 आप समर्थन और मदद प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

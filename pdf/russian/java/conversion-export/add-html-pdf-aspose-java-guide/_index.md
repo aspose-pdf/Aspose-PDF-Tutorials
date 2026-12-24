@@ -57,11 +57,6 @@ url: /ru/java/conversion-export/add-html-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать PDF из HTML с помощью Aspose.PDF for Java
 
 ## Введение
@@ -237,17 +232,8 @@ Aspose.PDF предлагает множество реальных сценар
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные учебники
 
 - [Полное руководство по конвертации HTML в PDF с помощью Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/conversion-export/html-to-pdf-aspose-java-tutorial/)
 - [aspose pdf html fragment – Добавление HTML в PDF с Java](/pdf/java/conversion-export/add-html-to-pdf-aspose-java/)
 - [Конвертация PDF в многостраничный HTML с помощью Aspose.PDF for Java: Полное руководство](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 이미지 크기 조정
 
 ## 소개
@@ -167,11 +161,3 @@ Console.WriteLine("\nImage resized successfully.\nFile saved at " + dataDir);
 
 ### Aspose.PDF 문제에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

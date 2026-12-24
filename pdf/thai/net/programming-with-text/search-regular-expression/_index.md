@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหานิพจน์ทั่วไปในไฟล์ PDF
 
 ## การแนะนำ
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### ฉันจะจัดการข้อผิดพลาดอย่างไรหากไม่พบรูปแบบ?
 หากไม่พบการจับคู่ `TextFragmentCollection` จะว่างเปล่า คุณสามารถจัดการสถานการณ์นี้ด้วยการตรวจสอบง่ายๆ ก่อนที่จะวนซ้ำผ่านผลลัพธ์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

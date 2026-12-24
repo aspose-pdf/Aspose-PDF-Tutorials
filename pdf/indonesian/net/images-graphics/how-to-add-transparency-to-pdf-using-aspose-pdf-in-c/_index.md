@@ -35,10 +35,6 @@ title: Cara menambahkan transparansi pada PDF menggunakan Aspose.PDF di C#
 url: /id/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan transparansi ke PDF menggunakan Aspose.PDF di C#
 
 Jika Anda perlu **menambahkan transparansi ke PDF** secara programatis, panduan ini menunjukkan solusi yang jelas, end‑to‑end dengan Aspose.PDF untuk .NET. Anda akan belajar cara **mengedit sumber daya PDF**, membuat keadaan grafik khusus, dan **menyimpan PDF yang dimodifikasi** tanpa meninggalkan proyek C# Anda.
@@ -192,8 +188,6 @@ Buka `output.pdf` di penampil PDF apa pun (Adobe Reader, Chrome, dll.) dan Anda 
 
 ## Contoh lengkap yang dapat dijalankan
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -201,8 +195,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun pada teknik yan
 - [Menambahkan transparansi ke PDF dengan Aspose.PDF – Panduan Lengkap C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Cara Menambahkan Stempel Halaman pada PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

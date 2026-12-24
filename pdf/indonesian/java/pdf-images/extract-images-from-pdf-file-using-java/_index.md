@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Gambar dari File PDF menggunakan Java
-
 
 Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara mengekstrak gambar dari berkas PDF menggunakan Java dan pustaka Aspose.PDF untuk Java. Ekstraksi gambar dari PDF dapat menjadi tugas yang berharga dalam berbagai aplikasi, mulai dari analisis konten hingga manipulasi gambar. Di akhir tutorial ini, Anda akan dapat mengekstrak gambar dari PDF secara efisien menggunakan Java.
 
@@ -88,11 +81,3 @@ Aspose.PDF untuk Java mendukung berbagai format PDF dan kompatibel dengan berbag
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi?
 
 Anda dapat menemukan dokumentasi, tutorial, dan contoh lengkap untuk Aspose.PDF untuk Java di situs web: [Dokumentasi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

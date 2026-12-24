@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โต๊ะมุมโค้งมนในเอกสาร PDF
 
 ## การแนะนำ
@@ -172,11 +166,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### จะเกิดอะไรขึ้นถ้าฉันต้องการการสนับสนุน?
 หากต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัมสนับสนุน Aspose ได้ที่ [การสนับสนุน Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

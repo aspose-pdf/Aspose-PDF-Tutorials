@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ヘッダーフッターセクションの表
 
 ## 導入
@@ -257,11 +251,3 @@ Aspose.PDF for .NET は、開発者がプログラムで PDF ドキュメント�
 
 ### PDF の他のセクションに表を作成できますか?
 もちろんです！フッターや本文セクションにも表を作成できます。同様の手順に従ってください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

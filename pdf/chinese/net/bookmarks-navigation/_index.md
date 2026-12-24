@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 书签和导航教程
 
 我们的书签和导航教程将向您展示如何在 .NET 中使用 Aspose.PDF 增强 PDF 文档的可用性。这些分步指南涵盖了创建和管理书签层次结构、实现内部和外部超链接、构建目录结构以及以编程方式优化文档导航。每个教程都包含针对常见导航场景的实用 C# 代码示例，帮助您构建具有直观导航系统的用户友好型 PDF 文档，从而提升阅读体验。
@@ -141,11 +135,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

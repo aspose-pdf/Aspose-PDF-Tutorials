@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラデーション塗りつぶしで描画を追加
 
 ## 導入
@@ -139,11 +133,3 @@ Aspose.PDFライブラリは、 [購入リンク](https://purchase。aspose.com/
 
 ### Aspose.PDF の使用に関してサポートが必要な場合はどうすればよいですか?
 何か問題が発生した場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

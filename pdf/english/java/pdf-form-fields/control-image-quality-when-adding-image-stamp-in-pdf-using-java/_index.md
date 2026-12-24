@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-form-fields/control-image-quality-when-adding-image-stamp-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control Image Quality when Adding Image Stamp in PDF using Java
-
 
 ## Introduction to Control Image Quality when Adding Image Stamp in PDF using Java
 
@@ -102,11 +95,3 @@ You can integrate this image stamping process into your Java application by foll
 ### Where can I find more documentation on Aspose.PDF for Java?
 
 You can refer to the Aspose.PDF for Java documentation [here](https://reference.aspose.com/pdf/java/) for detailed information on its features and usage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

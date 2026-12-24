@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort bilder från en PDF med Aspose.PDF .NET: En omfattande guide
 
 ## Introduktion
@@ -191,11 +184,3 @@ A5: Gå med i [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för support o
 - **Gratis provperiod**Börja med en gratis provperiod för att utvärdera funktioner på [Aspose Gratis Provperiod](https://releases.aspose.com/pdf/net/) 
 
 Omfamna kraften i Aspose.PDF för .NET och förbättra dina dokumentbehandlingsmöjligheter idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

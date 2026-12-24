@@ -19,10 +19,6 @@ title: ベーツ番号付けチュートリアル：C#でPDFにベーツ番号�
 url: /ja/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ベーツ番号付与チュートリアル – C#でPDFにベーツ番号を追加する
 
 ページ番号を PDF に追加しながら、法的スタイルのベーツ番号も埋め込む方法を考えたことはありませんか？ あなただけではありません。この **bates numbering tutorial** では、カスタムプレフィックス、先頭ゼロ、正確な位置指定で PDF の各ページにスタンプを押す方法を、Aspose.Pdf for .NET を使ってすべて解説します。
@@ -198,8 +194,3 @@ namespace BatesNumberingDemo
 ---
 
 *Happy coding! If you hit any snags or have ideas for further customization, feel free to drop a comment below. The world of PDF manipulation is vast, but with a solid **bates numbering tutorial** under your belt, you’re already ahead of the curve.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

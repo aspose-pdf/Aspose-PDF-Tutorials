@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo insertar enlaces de aplicaciones en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -157,11 +150,3 @@ Para obtener orientación o asistencia más detallada, visite [Foro de soporte d
 - **Documentación**:Explore guías y referencias de API en [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Descargar**:Obtener Aspose.PDF desde [Lanzamientos de Aspose](https://releases.aspose.com/pdf/net/).
 - **Compra y prueba gratuita**:Acceda a todas las funciones mediante una prueba gratuita o una compra en [Compra de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

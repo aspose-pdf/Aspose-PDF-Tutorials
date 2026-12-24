@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabela w sekcji nagłówka i stopki
 
 ## Wstęp
@@ -257,11 +251,3 @@ Możesz uzyskać wsparcie za pośrednictwem [Forum Aspose](https://forum.aspose.
 
 ### Czy mogę tworzyć tabele w innych sekcjach pliku PDF?
 Oczywiście! Możesz tworzyć tabele również w stopkach i sekcjach body; po prostu wykonaj podobne kroki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

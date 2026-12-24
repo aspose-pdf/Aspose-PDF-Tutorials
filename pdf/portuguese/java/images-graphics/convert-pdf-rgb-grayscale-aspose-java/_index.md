@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converter PDF RGB para tons de cinza usando Aspose.PDF para Java: um guia passo a passo
 
 ## Introdução
@@ -154,11 +149,3 @@ Para mais informações e ferramentas relacionadas ao Aspose.PDF:
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você pode converter seus PDFs de RGB para tons de cinza com eficiência usando o Aspose.PDF para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

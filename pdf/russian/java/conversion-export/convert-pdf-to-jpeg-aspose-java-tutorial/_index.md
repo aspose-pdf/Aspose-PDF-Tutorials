@@ -14,11 +14,6 @@ url: /ru/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование PDF в JPEG с помощью Aspose.PDF for Java: Полное руководство
 
 ## Введение
@@ -192,11 +187,3 @@ By following this guide you now have a solid, production‑ready method for conv
 **Последнее обновление:** 2026-04-11  
 **Тестировано с:** Aspose.PDF for Java 25.3  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

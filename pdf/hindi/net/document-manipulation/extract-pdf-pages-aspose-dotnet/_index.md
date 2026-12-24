@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से विशिष्ट पृष्ठ कैसे निकालें
 
 ## परिचय
@@ -186,11 +179,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि आपको यह गाइड मददगार लगी होगी। कोडिंग का आनंद लें और .NET के लिए Aspose.PDF की शक्तिशाली विशेषताओं का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

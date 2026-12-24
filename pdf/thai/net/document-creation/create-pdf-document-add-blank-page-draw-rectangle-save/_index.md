@@ -23,10 +23,6 @@ title: สร้างเอกสาร PDF – เพิ่มหน้าว�
 url: /th/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF – เพิ่มหน้าว่าง, วาดสี่เหลี่ยมและบันทึก
 
 เคยต้องการ **create PDF document** ใน C# แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องอัตโนมัติการสร้างรายงานครั้งแรก ข่าวดีคือด้วย Aspose.PDF คุณสามารถสร้าง PDF, เพิ่มหน้าว่าง, วาดรูปสี่เหลี่ยมใน PDF, และสุดท้ายบันทึกไฟล์ PDF ได้เพียงไม่กี่บรรทัด
@@ -209,8 +205,3 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 จากนี้คุณอาจสำรวจการเพิ่มข้อความ, รูปภาพ, หรือแม้แต่ตารางในหน้าเดียว—แต่ละอย่างทำตามรูปแบบ “create → add → verify → draw → save.” ลองเปลี่ยนสี, ความกว้างของเส้น, หรือการวางแนวหน้าเพื่อทำให้ PDF เป็นของคุณเอง
 
 หากเจออุปสรรคใด ๆ ตรวจสอบให้แน่ใจว่าแพคเกจ Aspose.PDF NuGet ตรงกับเฟรมเวิร์กเป้าหมายของคุณ, และตรวจสอบว่าโฟลเดอร์ปลายทางมีอยู่ก่อนเรียก `Save`. Happy PDF‑building!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

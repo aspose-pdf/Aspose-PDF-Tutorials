@@ -23,10 +23,6 @@ title: Lưu PDF dưới dạng HTML bằng C# – Hướng dẫn chi tiết từ
 url: /vi/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PDF dưới dạng HTML bằng C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **save PDF as HTML** nhưng không chắc làm sao để giữ nguyên bố cục đồng thời chỉnh sửa tài liệu nguồn? Bạn không phải là người duy nhất—các nhà phát triển thường phải xử lý các vấn đề về phân trang, trang trắng và chữ ký số trước khi chuyển đổi. Trong hướng dẫn này, chúng tôi sẽ đi qua một quy trình thống nhất thực hiện đúng những việc đó, và sẽ giới thiệu cách **insert page into PDF**, **add blank PDF page**, và **create PKCS7 detached signature**.
@@ -249,8 +245,3 @@ Hãy thử những gợi ý trên, và bạn sẽ có một pipeline PDF‑to‑
 ![Sơ đồ hiển thị PDF được tải, các trang được chèn, chữ ký được áp dụng, sau đó xuất ra HTML](/images/save-pdf-as-html-workflow.png "luồng công việc lưu pdf thành html")
 
 *Image alt text:* **luồng công việc lưu pdf thành html**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

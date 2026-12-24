@@ -24,10 +24,6 @@ title: PDF'yi PNG olarak kaydedin ve Aspose PDF ile PDF/X‑1a'ya dönüştürü
 url: /tr/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PDF as PNG and Convert to PDF/X‑1a with Aspose PDF
 
 PDF'yi **PNG olarak kaydetmek** istediğinizde saçlarınızın çekilmesinden bıktınız mı? Tek başınıza değilsiniz—geliştiriciler sürekli olarak sayfayı rasterleştirip orijinal PDF'i korumanın hızlı bir yolunu soruyor. Bu rehberde tam olarak bunu yapacağız, ayrıca **PDF'yi HTML'e dışa aktarma**, **watermark stamp PDF** ekleme ve **PDFX‑1a** dönüştürme işlemlerini **ASP.NET PDF conversion** hattı içinde nasıl gerçekleştireceğinizi göstereceğiz.
@@ -242,8 +238,3 @@ Bu kodu bir ASP.NET Core denetleyicisine entegre ederken şunları unutmayın:
 
 1. **Sonucu diske yazmak yerine akış olarak gönderin**—`MemoryStream` kullanın ve `FileResult` döndürün.
 2. **Document ve cihaz nesnelerini `using` bloğu içinde **dispose** edin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

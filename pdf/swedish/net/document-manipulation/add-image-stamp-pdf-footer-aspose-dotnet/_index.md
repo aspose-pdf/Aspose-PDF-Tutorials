@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en bildstämpel i sidfoten på en PDF med hjälp av Aspose.PDF .NET
 
 ## Introduktion
@@ -170,12 +163,3 @@ Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt 
 - **Supportforum:** [Aspose PDF Community Support](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa för att förbättra dina PDF-dokument med Aspose.PDF för .NET och dra nytta av dess kraftfulla funktioner idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

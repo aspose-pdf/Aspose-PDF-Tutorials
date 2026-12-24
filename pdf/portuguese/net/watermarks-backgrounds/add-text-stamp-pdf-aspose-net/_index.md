@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um carimbo de texto a um PDF usando Aspose.PDF para .NET
 
 ## Introdução
@@ -208,11 +201,3 @@ Para mais exploração e assistência:
 - **Fórum de Suporte**: [Fórum da Comunidade Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ao dominar essas técnicas, você poderá aprimorar seus fluxos de trabalho com documentos e entregar PDFs com correção profissional e adaptados a necessidades específicas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

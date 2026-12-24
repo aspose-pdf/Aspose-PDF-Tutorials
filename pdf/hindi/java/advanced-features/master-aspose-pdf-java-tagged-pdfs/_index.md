@@ -45,10 +45,6 @@ url: /hi/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for Java के साथ टैग्ड PDF कैसे बनाएं
 
 इस ट्यूटोरियल में आप **टैग्ड PDF** फ़ाइलें Aspose.PDF for Java का उपयोग करके बनाना सीखेंगे। टैगिंग एक तार्किक संरचना जोड़ती है जिसे स्क्रीन रीडर समझ सकते हैं, जिससे आप PDF/UA अनुपालन प्राप्त कर सकते हैं, PDF भाषा सेट कर सकते हैं, और पूर्ण रूप से सुलभ दस्तावेज़ के लिए हेडर और पैराग्राफ एम्बेड कर सकते हैं। आइए प्रक्रिया को चरण दर चरण देखें।
@@ -214,10 +210,3 @@ A: [Aspose की आधिकारिक दस्तावेज़ीकर�
 - [Aspose.PDF for Java का उपयोग करके टैग्ड PDF बनाएं और प्रबंधित करें: अपने दस्तावेज़ों में पहुँच योग्यता बढ़ाएँ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके इमेज के साथ सुलभ PDF बनाएं: टैग्ड PDF निर्माण के लिए पूर्ण गाइड](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java का उपयोग करके PDFs में सुलभ टैग्ड टेबल बनाएं](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

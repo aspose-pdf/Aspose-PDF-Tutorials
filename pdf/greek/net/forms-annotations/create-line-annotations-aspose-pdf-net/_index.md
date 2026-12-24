@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε σχολιασμούς γραμμών με το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -204,11 +197,3 @@ doc.Save(dataDir);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, θα πρέπει να είστε άρτια εξοπλισμένοι για να εφαρμόσετε σχολιασμούς γραμμών χρησιμοποιώντας το Aspose.PDF για .NET στα έργα σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

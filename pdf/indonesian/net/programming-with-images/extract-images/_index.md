@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Gambar Dari File PDF
 
 ## Perkenalan
@@ -135,11 +129,3 @@ Ya, selama Anda memberikan kata sandi yang benar, Aspose.PDF untuk .NET dapat me
 
 ### Bagaimana cara menginstal Aspose.PDF untuk .NET?
 Anda dapat mengunduhnya dari [Aspose.PDF untuk halaman .NET](https://releases.aspose.com/pdf/net/) atau menginstalnya menggunakan NuGet di Visual Studio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

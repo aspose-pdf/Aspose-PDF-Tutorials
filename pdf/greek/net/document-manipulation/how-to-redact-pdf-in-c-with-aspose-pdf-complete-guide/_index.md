@@ -25,10 +25,6 @@ title: Πώς να αποκρύψετε PDF σε C# με το Aspose PDF – Π�
 url: /el/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαγράψετε PDF σε C# με Aspose PDF – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαγράψετε PDF** αρχεία χωρίς καν να ιδρώσετε; Ίσως σας έχουν δώσει ένα συμβόλαιο που κρύβει ένα εμπιστευτικό λογότυπο, ή μια αναφορά που εμφανίζει ακόμη μια εικόνα placeholder που πρέπει να διαγράψετε. Σε αυτές τις στιγμές θα θέλετε έναν αξιόπιστο, προγραμματιζόμενο τρόπο να αφαιρέσετε αυτό το περιεχόμενο — χωρίς χειροκίνητη μαγεία του Acrobat.
@@ -244,8 +240,3 @@ foreach (Page page in pdfDocument.Pages)
 - **Ενσωμάτωση υδατογραφήματος** μετά τη διαγραφή για ένδειξη «καθαρισμένο».
 
 Δοκιμάστε το, προσαρμόστε τη λογική ονομασίας εικόνας στα δικά σας αρχεία,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

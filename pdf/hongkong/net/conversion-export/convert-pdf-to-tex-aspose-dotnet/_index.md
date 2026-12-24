@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將 PDF 轉換為 TeX
 
 ## 介紹
@@ -156,11 +149,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/PDFToTeX_out.tex", saveOptions);
 - **購買許可證**： [購買訂閱](https://purchase.aspose.com/buy)
 - **免費試用**： [試試 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [取得臨時存取權限](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

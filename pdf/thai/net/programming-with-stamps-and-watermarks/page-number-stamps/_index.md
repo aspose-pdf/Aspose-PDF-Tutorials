@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสตมป์หมายเลขหน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -162,11 +156,3 @@ Aspose.PDF เสนอให้ทดลองใช้งานฟรี แ�
 
 ### ฉันสามารถใช้ Aspose.PDF ในภาษาการเขียนโปรแกรมอื่นได้หรือไม่  
 แม้ว่าคู่มือนี้จะเน้นที่ .NET แต่ Aspose ยังมีไลบรารีสำหรับ Java, Python และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

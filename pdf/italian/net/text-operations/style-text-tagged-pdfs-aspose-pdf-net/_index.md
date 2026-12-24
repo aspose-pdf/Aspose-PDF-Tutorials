@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formattazione del testo nei PDF taggati con Aspose.PDF per .NET
 
 ## Introduzione
@@ -163,11 +156,3 @@ Vi invitiamo a provare la soluzione discussa oggi nei vostri progetti e a vedere
 - **Acquistare**: Acquista una licenza tramite [Portale di acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita**: Inizia con una prova gratuita tramite [Prove gratuite di Aspose](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: Ottieni una licenza temporanea presso [Licenze temporanee Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

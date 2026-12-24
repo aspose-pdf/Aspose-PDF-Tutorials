@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 XSL-FO 转换为 PDF 格式
-
 
 在当今的数字时代，高效的数据转换对于企业和组织至关重要。一个常见的需求是将 XSL-FO（可扩展样式表语言格式化对象）文档转换为 PDF（可移植文档格式）。本分步指南将向您展示如何使用 Aspose.PDF for Java API 实现此操作。 
 
@@ -85,11 +78,3 @@ Aspose.PDF for Java 是一个商业库，提供试用版。您可以访问其网
 ## 结论
 
 对于需要处理数据呈现和生成报告的企业来说，轻松地将 XSL-FO 文档转换为 PDF 格式至关重要。使用 Aspose.PDF for Java，这项任务变得轻而易举。按照本指南并使用提供的代码，您可以将此功能无缝集成到您的 Java 应用程序中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

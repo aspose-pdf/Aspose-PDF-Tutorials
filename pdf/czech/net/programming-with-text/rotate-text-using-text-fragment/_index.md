@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočení textu pomocí fragmentu textu v souboru PDF
 
 ## Zavedení
@@ -175,11 +169,3 @@ Ne, můžete přidat libovolný počet fragmentů textu. Jen se ujistěte, že j
 
 ### Mohu upravit fragmenty textu po jejich přidání?
 Ano, po přidání fragmentu textu můžete stále aktualizovat jeho vlastnosti nebo jej ze stránky odebrat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

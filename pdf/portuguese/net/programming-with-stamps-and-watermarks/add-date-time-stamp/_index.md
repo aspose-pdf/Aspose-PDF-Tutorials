@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de data e hora em arquivo PDF
 
 ## Introdução
@@ -192,11 +186,3 @@ Você pode usar qualquer IDE ou editor de texto C#, mas para executar e depurar 
 
 ### Onde posso encontrar mais exemplos de uso do Aspose.PDF?
 Você pode explorar mais exemplos e tutoriais no [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

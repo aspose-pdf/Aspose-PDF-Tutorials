@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti konstrukčních prvků v souboru PDF
 
 ## Zavedení
@@ -172,11 +166,3 @@ Ano! Můžete se zeptat na své otázky. [Fórum podpory Aspose](https://forum.a
 
 ### Jak se mohu dozvědět více o práci s Aspose.PDF?
 Podívejte se na [dokumentace](https://reference.aspose.com/pdf/net/) pro podrobné pokyny a další funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

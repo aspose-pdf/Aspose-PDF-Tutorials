@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mit Smartcard unter Verwendung der PDF-Dateisignatur unterschreiben
 
 ## Einführung
@@ -174,11 +168,3 @@ Sie können ein digitales Zertifikat von einer vertrauenswürdigen Zertifizierun
 
 ### Gibt es eine Testversion von Aspose.PDF?
 Ja, Sie können eine kostenlose Testversion herunterladen von der [Aspose-Website](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

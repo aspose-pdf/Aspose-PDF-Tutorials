@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des annotations PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -213,12 +206,3 @@ Dans ce guide, nous avons expliqué comment utiliser Aspose.PDF pour .NET pour c
 Pour une exploration plus approfondie des fonctionnalités d'Aspose.PDF, reportez-vous au site officiel [Documentation Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Mots-clés:** Maîtriser les annotations PDF avec Aspose.PDF .NET, manipuler les annotations PDF, charger et accéder aux PDF dans .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

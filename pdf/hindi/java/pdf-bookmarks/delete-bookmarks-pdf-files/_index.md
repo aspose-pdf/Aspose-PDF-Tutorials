@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइलों से बुकमार्क हटाएं
-
 
 ## जावा के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों से बुकमार्क हटाने का परिचय
 
@@ -154,11 +147,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### मैं जावा के लिए Aspose.PDF के अधिक दस्तावेज और संसाधन कहां पा सकता हूं?
 
 आप Aspose प्रलेखन लिंक पर Java के लिए Aspose.PDF के लिए व्यापक प्रलेखन और संसाधन पा सकते हैं: [जावा दस्तावेज़ीकरण के लिए Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

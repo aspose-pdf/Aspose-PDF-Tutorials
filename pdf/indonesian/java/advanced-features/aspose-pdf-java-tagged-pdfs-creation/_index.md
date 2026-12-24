@@ -40,10 +40,6 @@ url: /id/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose PDF Maven untuk Menandai PDF dengan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -185,10 +181,3 @@ A: Lihat dokumentasi resmi Aspose.PDF untuk Java pada bagian “Tagged PDF” un
 - [Buat dan Kelola PDF yang Ditandai Menggunakan Aspose.PDF untuk Java : Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java : Panduan Lengkap Pembuatan PDF yang Ditandai](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Buat Tabel yang Ditandai yang Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

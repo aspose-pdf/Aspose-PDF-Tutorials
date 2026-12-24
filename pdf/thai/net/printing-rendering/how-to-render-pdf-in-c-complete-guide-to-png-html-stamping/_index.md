@@ -22,10 +22,6 @@ title: วิธีเรนเดอร์ PDF ด้วย C# – คู่ม
 url: /th/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเรนเดอร์ PDF ใน C# – คู่มือฉบับสมบูรณ์สำหรับ PNG, HTML & การสแตมป์
 
 เคยสงสัย **วิธีเรนเดอร์ PDF** ในแอปพลิเคชัน .NET โดยไม่สูญเสียตัวอักษรแม้ตัวเดียวหรือไม่? บางครั้งคุณอาจลองใช้ `PdfRenderer` อย่างรวดเร็วแล้วเจออักขระหายไป, หรือคุณต้องการ PNG คมชัดสำหรับรูปย่อแต่ผลลัพธ์ดูเป็นหยัก. จากประสบการณ์ของผม, การผสมผสานตัวเลือกการเรนเดอร์และการจัดการฟอนต์ที่เหมาะสมทำให้แตกต่างระหว่างการพรีวิวที่พังและภาพที่พิกเซล‑เพอร์เฟค.
@@ -269,8 +265,3 @@ A: เพิ่มขึ้นเล็กน้อย, เนื่องจา
 A: ทำได้แน่นอน. เพียงวนลูป `sourcePdf.Pages` แล้วเรียก `pngDevice.Process(page, $"page{page.Number}.png")`. อย่าลืม dispose `Document` หากเปิดหลายไฟล์แยกกัน.
 
 **Q: ถ้า
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

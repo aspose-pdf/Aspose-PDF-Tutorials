@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Pdf for .NET 增強 PDF 註解功能：綜合指南
 ## 介紹
 使用資訊豐富且視覺上引人入勝的註釋來增強您的 PDF 文件可以大大提高其清晰度和實用性。無論您是要突出顯示關鍵點還是提供額外的上下文，標註註釋都是有效的解決方案。在本教學中，我們將指導您使用 Aspose.PDF for .NET 建立帶有標註的 FreeTextAnnotations 並匯入 XFDF 註解。
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## 常見問題部分
 **Q：使用 Aspose.PDF for .NET 的主要目的是什麼？**
 答：它允許開發人員以程式設計方式建立、操作和註釋 PDF 文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

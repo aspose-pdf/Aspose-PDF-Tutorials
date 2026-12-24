@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een lijnobject toevoegen aan een PDF met Aspose.PDF voor .NET: een stapsgewijze handleiding
 Het maken van visueel aantrekkelijke PDF-documenten vereist vaak het toevoegen van grafische elementen zoals lijnen of vormen. Deze stapsgewijze handleiding helpt u bij het maken en toevoegen van lijnobjecten aan uw PDF-bestanden met Aspose.PDF voor .NET, zodat u uw documenten efficiënt kunt verfraaien met aangepaste afbeeldingen.
 
@@ -143,11 +136,3 @@ A: Bezoek de [officiële documentatie](https://reference.aspose.com/pdf/net/) vo
 - **Gratis proefperiode**: https://releases.aspose.com/pdf/net/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
 - **Steun**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

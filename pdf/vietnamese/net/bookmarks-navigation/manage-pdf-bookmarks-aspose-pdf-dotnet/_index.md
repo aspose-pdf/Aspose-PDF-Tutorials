@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý dấu trang PDF với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -151,11 +144,3 @@ Sẵn sàng tìm hiểu sâu hơn về quản lý PDF? Hãy thử triển khai c
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tích hợp hiệu quả quản lý dấu trang PDF vào các ứng dụng .NET của mình bằng Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير النص باستخدام فقرة النص والمنشئ في ملف PDF
 
 ## مقدمة
@@ -161,11 +155,3 @@ pdfDocument.Save(dataDir + "TextFragmentTests_Rotated4_out.pdf");
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.PDF؟
 يمكنك الحصول على ترخيص مؤقت لأغراض الاختبار من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

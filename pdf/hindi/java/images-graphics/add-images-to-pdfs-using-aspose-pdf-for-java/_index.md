@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF में छवि एकीकरण में महारत हासिल करना: Java के लिए Aspose.PDF का उपयोग करके चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -212,11 +207,3 @@ Java के लिए Aspose.PDF का उपयोग करते समय, 
 
 4. **Aspose.PDF के साथ काम करते समय मैं अपवादों को कैसे संभालूँ?**
    - फ़ाइल संचालन के दौरान उत्पन्न होने वाले IOExceptions या अन्य अपवादों को प्रबंधित करने के लिए try-catch ब्लॉक का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

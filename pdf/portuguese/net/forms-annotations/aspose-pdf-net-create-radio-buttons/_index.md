@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie botões de opção PDF interativos usando Aspose.PDF para .NET
 ## Formulários e Anotações
 ### Como criar e configurar botões de opção em PDFs usando Aspose.PDF para .NET
@@ -200,11 +193,3 @@ Neste tutorial, você aprendeu a carregar, configurar e salvar documentos PDF co
    - Sim, o Aspose.PDF permite opções detalhadas de personalização de bordas, tamanhos e layouts.
 4. **Existe um limite para o número de campos de botões de opção que posso adicionar?**
    - Embora existam limitações práticas com base no tamanho e na complexidade do documento, o Aspose.PDF suporta configurações de formulário abrangentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

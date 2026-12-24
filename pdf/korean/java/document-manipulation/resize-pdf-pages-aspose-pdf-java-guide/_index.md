@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java를 사용하여 PDF 페이지 크기 조정: 자동화된 레이아웃 관리를 위한 개발자 가이드
 
 ## 소개
@@ -196,11 +191,3 @@ A2: 호출 시 페이지 번호를 지정하여 모든 페이지 또는 특정 �
 
 **질문 3: PDF 처리 중 예외가 발생하면 어떻게 처리하나요?**
 A3: 코드 주변에 try-catch 블록을 사용하여 잠재적인 오류를 우아하게 처리하고 문제 해결을 위한 유익한 메시지를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

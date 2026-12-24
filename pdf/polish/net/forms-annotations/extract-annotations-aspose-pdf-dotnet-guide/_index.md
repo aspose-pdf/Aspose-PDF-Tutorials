@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć adnotacje ekstrakcji za pomocą Aspose.PDF dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -163,11 +156,3 @@ Jako następny krok rozważ zbadanie innych funkcji Aspose.PDF, takich jak tworz
 - **Bezpłatna wersja próbna**:Wypróbuj bibliotekę za darmo na stronie [Wydania Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**Aby uzyskać dodatkową pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

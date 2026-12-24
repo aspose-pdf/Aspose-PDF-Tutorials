@@ -44,10 +44,6 @@ title: Vergelijk twee PDF‑documenten – Complete C#‑gids
 url: /nl/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vergelijk twee PDF-documenten – Complete C# Gids
 
 Heb je je ooit afgevraagd hoe je **twee PDF-documenten vergelijken** kunt **vergelijken** zonder handmatig door de pagina's te bladeren? Je bent niet de enige. Of je nu contracten controleert, ontwerpwijzigingen nagaat, of gewoon wilt zeker weten dat twee rapporten overeenkomen, een betrouwbare side‑by‑side PDF‑vergelijking kan je uren besparen.
@@ -258,8 +254,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je multi‑layer PDF's met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [Hoe meerdere PDF‑bestanden toevoegen met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [Hoe PDF‑wachtwoorden wijzigen met Aspose.PDF voor .NET: Beveilig je documenten eenvoudig](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinare l'interruzione di tabella nel file PDF
 
 ## Introduzione
@@ -200,11 +194,3 @@ Se si supera lo spazio disponibile, la tabella non potrà essere inserita nella 
 
 ### Dove posso acquistare la libreria Aspose.PDF?
 Puoi acquistare la biblioteca da [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

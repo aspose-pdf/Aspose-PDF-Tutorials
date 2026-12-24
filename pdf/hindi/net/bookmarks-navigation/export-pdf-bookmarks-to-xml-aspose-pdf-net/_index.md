@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF बुकमार्क को XML में कैसे निर्यात करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -175,11 +168,3 @@ Aspose.PDF का उपयोग करते समय प्रदर्श�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, अब आप .NET के लिए Aspose.PDF का उपयोग करके PDF बुकमार्क को XML में प्रभावी रूप से निर्यात करने में सक्षम हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

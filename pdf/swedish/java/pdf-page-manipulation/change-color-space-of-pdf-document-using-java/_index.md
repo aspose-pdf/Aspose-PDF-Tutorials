@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra färgrymd i PDF-dokument med Java
-
 
 ## Introduktion till att ändra färgrymd i PDF-dokument med Java
 
@@ -122,11 +115,3 @@ Grundläggande Java-programmeringskunskaper krävs för att effektivt använda A
 ### Kan jag konvertera flera PDF-dokument i en batch?
 
 Ja, du kan automatisera batchbearbetning av flera PDF-dokument med Aspose.PDF för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

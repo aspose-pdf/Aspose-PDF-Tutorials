@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 自动设置打印机以增强 PDF 打印
 
 每次打印 PDF 时都手动调整打印机设置，是不是有点烦？本指南将全面介绍如何使用强大的 Aspose.PDF for .NET 库自动化您的打印流程。学习如何轻松配置自动调整大小、自动旋转页面、指定打印机以及优化字体渲染。
@@ -153,11 +146,3 @@ viewer.RenderingOptions.SystemFontsNativeRendering = true;
 - 免费试用： [Aspose.PDF 试用版](https://releases.aspose.com/pdf/net/)
 - 临时执照： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

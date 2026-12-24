@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat vlastní písma do PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -173,11 +166,3 @@ Vždy testujte PDF soubory ve více prohlížečích, abyste zajistili konzisten
 - **Fórum podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Začněte vkládat písma do svých PDF souborů ještě dnes a převezměte kontrolu nad prezentací svého dokumentu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

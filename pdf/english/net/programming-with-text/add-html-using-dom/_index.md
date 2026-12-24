@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-text/add-html-using-dom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add HTML Using DOM
 
 ## Introduction
@@ -145,11 +139,3 @@ Absolutely! You can repeat the process of creating and adding `HtmlFragment` obj
 
 ### What types of HTML tags are supported?
 Most standard HTML tags like `<p>`, `<b>`, `<i>`, `<table>`, and others are supported, making it flexible for various content types.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

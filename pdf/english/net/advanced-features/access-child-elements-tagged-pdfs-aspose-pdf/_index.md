@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accessing and Modifying Child Elements in Tagged PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -183,12 +176,3 @@ A: Yes, you can access support through the Aspose forums or contact their custom
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you're well on your way to effectively managing and enhancing tagged PDFs using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

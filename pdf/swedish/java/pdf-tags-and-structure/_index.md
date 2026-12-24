@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-taggar och struktur
 
 PDF-taggar och struktur spelar en avgörande roll för att skapa tillgängliga och välorganiserade PDF-dokument. I den här serien av handledningar kommer vi att utforska hur man utnyttjar kraften i Aspose.PDF för Java för att effektivt arbeta med PDF-taggar och strukturelement. Dessa handledningar är skräddarsydda för att hjälpa både nybörjare och erfarna utvecklare att förstå vikten av PDF-tillgänglighet och hur man uppnår det smidigt med hjälp av Java.
@@ -42,11 +36,3 @@ Upptäck hur du skapar och anpassar tabeller i PDF-dokument med Java och Aspose.
 Lär dig hur du ställer in anpassade taggnamn för PDF-dokument med Java och Aspose.PDF för Java.
 ### [Illustrationsstrukturelement i PDF med Java](./illustration-structure-elements-in-pdf-using-java/)
 Lär dig hur du skapar illustrationer och strukturerar element i PDF-filer med hjälp av Java och Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

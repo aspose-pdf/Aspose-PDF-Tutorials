@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como concatenar documentos PDF com páginas em branco usando Aspose.PDF para .NET
 
 No cenário digital atual, o gerenciamento eficiente de documentos PDF é essencial tanto para empresas quanto para pessoas físicas. Seja mesclando relatórios, combinando apresentações ou preparando arquivos para envio, a concatenação de PDFs pode otimizar significativamente seu fluxo de trabalho. Este guia completo orientará você no uso do Aspose.PDF para .NET para adicionar páginas em branco ao concatenar documentos PDF, garantindo uma formatação consistente entre os arquivos combinados.
@@ -174,12 +167,3 @@ Para explorar mais a fundo, considere se aprofundar em outros recursos oferecido
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Com este guia, você está pronto para começar a usar o Aspose.PDF para .NET em seus projetos. Experimente implementar essas etapas hoje mesmo e veja a diferença na forma como você gerencia documentos PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

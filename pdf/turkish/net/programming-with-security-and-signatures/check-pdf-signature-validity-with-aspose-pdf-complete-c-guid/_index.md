@@ -47,10 +47,6 @@ title: Aspose.PDF ile PDF İmza Geçerliliğini Kontrol Edin – Tam C# Rehberi
 url: /tr/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile PDF İmza Geçerliliğini Kontrol Et – Tam C# Rehberi
 
 Saçınızı çekmeden **check PDF signature validity** nasıl yapılır diye hiç merak ettiniz mi? Tek başınıza değilsiniz. **verify digital signature pdf**, **validate pdf signature** ya da sadece **load signed pdf**'yi incelemek isteseniz, süreç biraz gizemli görünebilir.  
@@ -249,8 +245,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

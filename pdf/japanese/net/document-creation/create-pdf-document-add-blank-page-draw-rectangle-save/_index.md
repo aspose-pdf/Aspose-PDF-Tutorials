@@ -21,10 +21,6 @@ title: PDFドキュメントを作成 – 空白ページを追加、矩形を�
 url: /ja/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ドキュメントの作成 – 空白ページの追加、矩形の描画 & 保存
 
 C# で **PDF ドキュメントを作成** したいけど、どこから始めればいいか分からないことはありませんか？ 初めてレポート自動生成に取り組む開発者の多くが同じ壁にぶつかります。Aspose.PDF を使えば、PDF を作成し、空白ページを追加し、矩形の PDF シェイプを描画し、最後に PDF ファイルを数行のコードで保存できます。
@@ -203,8 +199,3 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 次のステップとしては、同じページにテキストや画像、テーブルを追加してみると良いでしょう。すべて同じ「作成 → 追加 → 検証 → 描画 → 保存」の流れで実装できます。色や線幅、ページ向きなどを変えて、あなただけの PDF を作り上げてみてください。
 
 実行時に問題が発生したら、Aspose.PDF の NuGet パッケージがターゲットフレームワークと合っているか、`Save` 呼び出し前に出力フォルダーが存在するかを再確認してください。PDF 作成、楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

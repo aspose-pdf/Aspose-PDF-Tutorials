@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ट्यूटोरियल: Aspose.PDF .NET का उपयोग करके PDF से इमेज स्टैम्प निकालना
 
 ## परिचय
@@ -180,11 +173,3 @@ Aspose.PDF की क्षमताओं को और अधिक जान�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इन तकनीकों में महारत हासिल करके, आप अपनी PDF प्रोसेसिंग क्षमताओं को बढ़ा सकते हैं और .NET के लिए Aspose.PDF का उपयोग करके दस्तावेज़ वर्कफ़्लो को सुव्यवस्थित कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm chú thích đường đo vào PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -195,11 +188,3 @@ Khám phá các tính năng khác do Aspose.PDF .NET cung cấp, chẳng hạn n
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong hành trình thêm chú thích dòng đã đo vào PDF của bạn. Hãy thử nghiệm các tính năng khác nhau của Aspose.PDF .NET để mở khóa nhiều tiềm năng hơn nữa cho tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

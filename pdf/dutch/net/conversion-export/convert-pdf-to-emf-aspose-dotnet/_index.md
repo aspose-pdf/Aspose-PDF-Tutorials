@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een PDF-pagina converteren naar een EMF-afbeelding met Aspose.PDF voor .NET
 
 ## Invoering
@@ -172,11 +165,3 @@ In deze tutorial hebben we uitgelegd hoe je een PDF-pagina kunt converteren naar
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met de implementatie van deze oplossing en stroomlijn uw documentverwerkingsworkflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε εικόνες από ένα PDF χρησιμοποιώντας το Aspose.PDF .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -191,11 +184,3 @@ A5: Γίνετε μέλος του [Φόρουμ Aspose](https://forum.aspose.co
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή για να αξιολογήσετε τις λειτουργίες στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/pdf/net/) 
 
 Αγκαλιάστε τη δύναμη του Aspose.PDF για .NET και βελτιώστε τις δυνατότητες επεξεργασίας εγγράφων σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

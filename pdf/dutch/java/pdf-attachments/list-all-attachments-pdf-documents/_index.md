@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle bijlagen in PDF-documenten weergeven
-
 
 ## Inleiding tot het weergeven van alle bijlagen in PDF-documenten
 
@@ -102,11 +95,3 @@ Aspose.PDF voor Java kan PDF's van verschillende bestandsgroottes verwerken, maa
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.PDF voor Java?
 
 Uitgebreide documentatie en bronnen voor Aspose.PDF voor Java vindt u op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile Erişilebilir PDF Oluşturmada Ustalaşma: Biçimlendirilmiş Tablolarla Etiketli PDF'ler Oluşturma
 
 ## giriiş
@@ -156,11 +149,3 @@ Artık Aspose.PDF .NET ile erişilebilir etiketli PDF belgeleri oluşturma konus
 
 ## Anahtar Kelime Önerileri:
 ["Erişilebilir Etiketli PDF", "Aspose.PDF .NET", "PDF'de Biçimlendirilmiş Tablolar", "PDF/UA Uyumluluğu", "Yapılandırılmış PDF Oluşturma"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

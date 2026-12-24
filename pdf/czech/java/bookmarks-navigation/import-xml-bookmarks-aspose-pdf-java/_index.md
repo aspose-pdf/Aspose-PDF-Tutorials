@@ -63,11 +63,6 @@ url: /cs/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat záložky do PDF pomocí Aspose.PDF pro Java
 
 ## Úvod
@@ -246,17 +241,8 @@ A: Po uložení otevřete PDF v libovolném prohlížeči a zkontrolujte panel z
 **Tested With:** Aspose.PDF for Java v25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Export PDF Bookmarks to XML Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Create PDF TOC Java – Aspose.PDF Bookmarks & Navigation](/pdf/java/bookmarks-navigation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

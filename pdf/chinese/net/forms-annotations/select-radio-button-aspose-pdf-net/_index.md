@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 选择 PDF 中的单选按钮
 
 ## 介绍
@@ -133,11 +126,3 @@ A5：虽然没有严格的限制，但对于非常大的文档或复杂的字段
 - **免费试用**：免费试用 [这里](https://releases。aspose.com/pdf/net/).
 - **临时执照**请求开发目的 [Aspose 的临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持论坛**：加入讨论或寻求帮助 [Aspose PDF 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Anotasi PDF Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -130,11 +125,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menghapus semua anotas
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk pembelajaran dan bantuan lebih lanjut. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

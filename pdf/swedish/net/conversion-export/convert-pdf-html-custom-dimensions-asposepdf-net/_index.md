@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in PDF-siddimensioner och konverterar till HTML med Aspose.PDF .NET
 
 ## Introduktion
@@ -205,11 +198,3 @@ Som nästa steg, utforska ytterligare funktioner som erbjuds av Aspose.PDF eller
 - **Gratis provperiod och tillfällig licens**Testa funktioner med en gratis provperiod eller begär en tillfällig licens på [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Den här handledningen syftar till att ge dig den kunskap och de verktyg som behövs för att effektivt utnyttja Aspose.PDF för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

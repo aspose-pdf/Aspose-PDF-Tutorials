@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan Nomor Halaman Di Daftar Isi
 
 ## Perkenalan
@@ -43,7 +37,6 @@ Sekarang lingkungan Anda sudah siap dan paket-paket telah diimpor, mari kita bah
 ## Langkah 1: Inisialisasi Dokumen PDF Anda
 
 Hal pertama yang perlu kita lakukan adalah membuat dokumen PDF baru dan menambahkan halaman untuk Daftar Isi (TOC).
-
 
 ```csharp
 // Jalur ke direktori dokumen.
@@ -157,11 +150,3 @@ Ya, Anda dapat menautkan setiap entri TOC ke bagian tertentu dalam dokumen mengg
 
 ### Apakah saya memerlukan lisensi untuk Aspose.PDF?
 Ya, lisensi yang valid diperlukan untuk penggunaan produksi. Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/) untuk menguji fitur-fiturnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

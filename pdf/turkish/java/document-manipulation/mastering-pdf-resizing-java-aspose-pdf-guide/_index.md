@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Kullanarak Java'da PDF İçeriği Nasıl Yeniden Boyutlandırılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -209,11 +204,3 @@ C5: Maven veya Gradle depolarını düzenli olarak kontrol edin ve bağımlılı
 - **Satın almak:** [Aspose Ürünlerini Satın Alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose PDF'yi deneyin](https://releases.aspose.com/pdf/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε PDF με πίνακα με διπλό περίγραμμα χρησιμοποιώντας το Aspose.PDF
 
 Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε ένα έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για .NET, το οποίο διαθέτει έναν πίνακα με διπλά περιγράμματα στην επάνω και κάτω πλευρά των κελιών. Ακολουθήστε τις οδηγίες βήμα προς βήμα για να εφαρμόσετε αυτήν τη λειτουργία στις εφαρμογές σας απρόσκοπτα.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Οδηγίες εγκατάστασης
 Για να ξεκινήσετε με το Aspose.PDF για .NET, ακολουθήστε αυτές τις οδηγίες εγκατάστασης:
@@ -46,11 +34,3 @@
 ## Για περισσότερες λεπτομέρειες:  
 [Aspose.PDF για τεκμηρίωση .NET](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF για αναφορά API .NET](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

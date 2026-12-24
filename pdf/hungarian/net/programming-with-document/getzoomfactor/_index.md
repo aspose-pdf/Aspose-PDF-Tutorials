@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nagyítási tényező beolvasása PDF fájlban
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose támogató
 
 ### Használhatom az Aspose.PDF-et webes alkalmazásokban?
 Abszolút! Az Aspose.PDF asztali és webes alkalmazásokban is használható, így sokoldalúan használható különféle fejlesztési igényekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

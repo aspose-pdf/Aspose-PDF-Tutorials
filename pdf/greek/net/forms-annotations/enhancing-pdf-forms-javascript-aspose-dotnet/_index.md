@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιώστε τις φόρμες PDF με JavaScript χρησιμοποιώντας το Aspose.PDF για .NET
 ## Εισαγωγή
 Θέλετε να προσθέσετε διαδραστικότητα στις φόρμες PDF σας με λειτουργίες όπως η επικύρωση εισόδου ή η προσαρμοσμένη μορφοποίηση; Πολλοί προγραμματιστές αντιμετωπίζουν προκλήσεις στην εφαρμογή δυναμικών συμπεριφορών σε πεδία φόρμας PDF. Αυτός ο οδηγός θα σας βοηθήσει να ορίσετε ενέργειες JavaScript σε πεδία φόρμας PDF χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.PDF για .NET, καθιστώντας τα έγγραφά σας πιο διαδραστικά και φιλικά προς το χρήστη.
@@ -153,11 +146,3 @@ doc.Save(outputPath + "/Restricted_out.pdf");
 - **Δωρεάν δοκιμή**: [Aspose.PDF Δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Υποστήριξη Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

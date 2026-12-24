@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Immagine in PDF
 
 ## Introduzione
@@ -181,11 +175,3 @@ Sì, puoi configurare impostazioni come risoluzione e compressione per controlla
 
 ### Dove posso trovare ulteriore supporto?
 Se hai domande specifiche, sentiti libero di consultare il loro forum di supporto [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le nom de police par défaut
 
 ## Introduction
@@ -141,11 +135,3 @@ Oui, des résolutions plus élevées donneront lieu à des fichiers image plus v
 
 ### Puis-je rendre le PDF dans d'autres formats d'image en plus du PNG ?
 Oui, Aspose.PDF prend en charge le rendu dans divers formats d'image tels que JPEG, BMP et TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

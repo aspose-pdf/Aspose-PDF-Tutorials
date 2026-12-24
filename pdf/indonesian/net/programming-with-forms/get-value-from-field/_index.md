@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Nilai Dari Bidang Dalam Dokumen PDF
 
 ## Perkenalan
@@ -111,11 +105,3 @@ Ya, Aspose.PDF untuk .NET memerlukan lisensi untuk penggunaan produksi. Anda dap
 
 ### Apakah Aspose.PDF kompatibel dengan .NET Core?  
 Tentu saja! Aspose.PDF untuk .NET sepenuhnya kompatibel dengan .NET Framework dan .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

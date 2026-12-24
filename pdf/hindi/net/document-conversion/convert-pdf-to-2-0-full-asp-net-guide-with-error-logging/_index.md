@@ -55,10 +55,6 @@ title: PDF को 2.0 में बदलें – एरर लॉगिंग
 url: /hi/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को 2.0 में बदलें – पूर्ण ASP.NET ट्यूटोरियल
 
 क्या आपने कभी सोचा है **कैसे PDF** फ़ाइलों को नवीनतम PDF 2.0 मानक में बिना गुणवत्ता खोए बदलें? यदि आप एक ASP.NET एप्लिकेशन में दस्तावेज़ों से निपट रहे हैं, तो उत्तर यहीं है। इस गाइड में हम PDF को 2.0 में बदलने, फिर उसे PDF/A‑4 अनुपालन तक अपग्रेड करने, किसी भी रूपांतरण त्रुटि को XML लॉग में कैप्चर करने, और अंत में **PDF दस्तावेज़ को** डिस्क पर **सेव** करने की प्रक्रिया को Aspose.Pdf के साथ दिखाएंगे।
@@ -257,8 +253,3 @@ Any conversion errors are logged in: YOUR_DIRECTORY\log.xml
 - [How to Convert PDF to XML Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [How to Convert PDF to TIFF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

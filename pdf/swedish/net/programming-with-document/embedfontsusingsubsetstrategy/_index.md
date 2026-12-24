@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in teckensnitt i PDF-fil med delmängdsstrategi
 
 ## Introduktion
@@ -123,11 +117,3 @@ Du kan komma åt den fullständiga dokumentationen för Aspose.PDF för .NET [h�
 
 ### Vad händer om jag stöter på problem?
 Om du stöter på problem kan du söka hjälp på Asposes supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

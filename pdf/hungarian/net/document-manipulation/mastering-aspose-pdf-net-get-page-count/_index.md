@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan számláljuk az oldalakat egy PDF-ben az Aspose.PDF for .NET használatával?
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Ebben az oktatóanyagban megtanultad, hogyan számolhatod az oldalakat egy PDF d
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az átfogó útmutatóval most már könnyedén kezelheted a PDF oldalszámlálási feladatokat az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

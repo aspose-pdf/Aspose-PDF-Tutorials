@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's digitaal ondertekenen met tijdstempels met Aspose.PDF .NET
 
 ## Invoering
@@ -169,11 +162,3 @@ Zorg ervoor dat de URL van uw tijdstempelserver correct en toegankelijk is. Cont
 - **Gratis proefperiode**: [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

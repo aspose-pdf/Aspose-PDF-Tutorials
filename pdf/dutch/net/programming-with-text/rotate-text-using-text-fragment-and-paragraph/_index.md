@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst roteren met behulp van tekstfragment en alinea
 
 ## Invoering
@@ -191,11 +185,3 @@ kunt tekst roteren door de `Rotation` eigendom van een `TextFragment` object, zo
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 
 Voor ondersteuning of vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

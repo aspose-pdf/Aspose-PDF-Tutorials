@@ -22,10 +22,6 @@ title: 如何使用 Aspose 比較 PDF 檔案 – 逐步指南
 url: /zh-hant/net/document-manipulation/how-to-compare-pdfs-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 比較 PDF – 完整 C# 指南
 
 曾經想過 **如何比較 PDF** 而不必手動翻頁嗎？你並不是唯一有此需求的人。在許多專案中——法律文件審查、QA 測試，或合約的版本控制——都需要一個可靠的視覺差異比對，能捕捉到最細微的變化。好消息是？Aspose.Pdf 的 `GraphicalPdfComparer` 已經幫你搞定繁重的工作，只要幾行程式碼就能 **save pdf diff**。
@@ -183,8 +179,3 @@ A: 有開源方案可用，但往往缺少內建的視覺差異與解析度控�
 ---
 
 *準備好投入正式環境了嗎？取得最新的 Aspose.Pdf NuGet 套件，將程式碼放入專案，即可開始自動化 PDF 比較工作。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

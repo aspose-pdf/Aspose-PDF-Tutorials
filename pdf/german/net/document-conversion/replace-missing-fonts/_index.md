@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fehlende Schriftarten ersetzen
 
 ## Einführung
@@ -117,11 +111,3 @@ Absolut! Aspose.PDF unterstützt die Konvertierung in verschiedene Formate, daru
 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 Im Aspose-Forum finden Sie Unterstützung und können Fragen stellen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

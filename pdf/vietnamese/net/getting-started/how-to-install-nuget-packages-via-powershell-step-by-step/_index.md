@@ -22,10 +22,6 @@ title: Cách cài đặt các gói NuGet qua PowerShell – từng bước
 url: /vi/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách cài đặt các gói nuget qua PowerShell – từng bước
 
 Bạn có bao giờ tự hỏi **cách cài đặt nuget** mà không mở Visual Studio không? Bạn không phải là người duy nhất. Trong nhiều pipeline CI hoặc trên các máy mới, cách nhanh nhất là vào PowerShell—tốt nhất là *run powershell as admin*—và để trình quản lý gói thực hiện công việc của nó.
@@ -152,8 +148,3 @@ Chúng ta đã bao quát **how to install nuget** packages bằng PowerShell t�
 Bước tiếp theo? Hãy thử thêm nhiều gói vào một script duy nhất, khám phá tham số `-Scope` để cài đặt cục bộ cho một dự án, hoặc kết hợp các lệnh này với `Invoke-Expression` để xây dựng một trình cài đặt nhẹ cho đội của bạn. Và nếu gặp vấn đề, hãy nhớ bước **how to verify package**—nhìn thấy phiên bản trong `Get-Package` thường là cách nhanh nhất để phát hiện lỗi.
 
 Chúc bạn PowerShell vui vẻ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

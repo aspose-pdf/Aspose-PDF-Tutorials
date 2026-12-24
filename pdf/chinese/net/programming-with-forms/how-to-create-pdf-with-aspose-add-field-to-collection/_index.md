@@ -20,10 +20,6 @@ title: 如何使用 Aspose 创建 PDF – 向集合添加字段
 url: /zh/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 创建 PDF – 将字段添加到集合
 
 是否曾想过 **如何创建 PDF** 文件并且需要一个在多页上出现的表单字段？你并非唯一。在许多行业应用中，我们需要生成发票、合同或报告，让用户在多个页面填写相同的信息。好消息是？Aspose.PDF 让这变得轻而易举。
@@ -226,8 +222,3 @@ Aspose.PDF 支持多种输出格式（PDF/A、PDF/E、流、字节数组）。�
 ## 最后感想
 
 现在，你已经拥有一个完整的 **how to create PDF** 示例，了解了如何 **add field to collection**、**add widget**，以及如何 **save PDF**。祝你在项目中玩得开心！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo và quản lý các tệp PDF được gắn thẻ bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Khám phá các tính năng nâng cao hơn của Aspose.PDF, như thêm hình �
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Hãy thử triển khai các giải pháp này ngay hôm nay để nâng cao khả năng quản lý tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

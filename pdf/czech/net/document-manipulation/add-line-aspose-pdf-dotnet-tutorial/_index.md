@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat čárový objekt do PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 Vytváření vizuálně atraktivních dokumentů PDF často zahrnuje přidávání grafických prvků, jako jsou čáry nebo tvary. Tato podrobná příručka vám pomůže vytvářet a přidávat čárové objekty do vašich souborů PDF pomocí Aspose.PDF pro .NET, což vám umožní efektivně vylepšit vaše dokumenty vlastní grafikou.
 
@@ -143,11 +136,3 @@ A: Navštivte [oficiální dokumentace](https://reference.aspose.com/pdf/net/) p
 - **Bezplatná zkušební verze**https://releases.aspose.com/pdf/net/
 - **Dočasná licence**https://purchase.aspose.com/temporary-license/
 - **Podpora**https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegbélyegző hozzáadása PDF fájlhoz Java használatával
-
 
 ## Bevezetés a szövegbélyegző PDF fájlokba való hozzáadásába Java használatával
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Hol találok további dokumentációt és példákat az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját és példáit a dokumentációs weboldalon találja: [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,11 +70,6 @@ url: /zh-hant/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 匯出 PDF 為 XML：完整指南
 
 ## 介紹
@@ -285,11 +280,3 @@ form.dispose();
 - [如何使用 Aspose.PDF for Java 將 PDF 轉換為 XML：步驟指南](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [使用 Aspose.PDF for Java 匯出 PDF 書籤為 XML：完整指南](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Aspose.PDF Java 的 PDF 轉換與匯出教學](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

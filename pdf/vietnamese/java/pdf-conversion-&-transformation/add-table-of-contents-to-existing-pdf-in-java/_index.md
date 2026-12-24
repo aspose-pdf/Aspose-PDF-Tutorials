@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Mục lục vào PDF hiện có trong Java
-
 
 ## Giới thiệu
 Trong hướng dẫn từng bước này, chúng ta sẽ tìm hiểu cách thêm mục lục vào PDF hiện có trong Java bằng thư viện Aspose.PDF cho Java. Mục lục là một tính năng hữu ích trong tài liệu PDF cho phép người đọc điều hướng nhanh chóng qua tài liệu.
@@ -106,11 +99,3 @@ Có, bạn có thể tải xuống phiên bản dùng thử của Aspose.PDF cho
 Bạn có thể tìm thấy hướng dẫn và tài liệu toàn diện về Aspose.PDF cho Java trên trang web tại [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 Trong bài viết này, chúng tôi đã khám phá cách thêm mục lục vào tài liệu PDF hiện có bằng thư viện Aspose.PDF cho Java. Tính năng này có thể cải thiện đáng kể khả năng sử dụng tài liệu PDF của bạn, cho phép người đọc dễ dàng điều hướng đến các phần hoặc chương cụ thể. Ngoài ra, chúng tôi đã đề cập đến cách tùy chỉnh giao diện của mục lục và tạo số trang. Aspose.PDF cho Java cung cấp nhiều khả năng thao tác PDF, khiến nó trở thành một công cụ mạnh mẽ để làm việc với PDF trong các ứng dụng Java. Nếu bạn cần thêm trợ giúp hoặc muốn khám phá thêm các tính năng của Aspose.PDF cho Java, hãy nhớ xem tài liệu và hướng dẫn của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

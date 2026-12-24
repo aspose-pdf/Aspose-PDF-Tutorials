@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać numery stron do plików PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -152,11 +147,3 @@ Nauczyłeś się, jak dodawać numery stron do dokumentów PDF za pomocą Aspose
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/pdf/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

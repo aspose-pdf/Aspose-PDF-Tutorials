@@ -56,11 +56,6 @@ url: /id/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tampilan Halaman Tunggal PDF di Java – Ubah Tata Letak & Edit Penanda Buku
 
 ## Pendahuluan
@@ -251,10 +246,3 @@ pdfDocument.save(outputDir);
 - [Cara Mengubah Preferensi Penampil PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Cara Membuat Penanda Buku PDF dan Mengelola Navigasi Menggunakan Aspose.PDF untuk Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Tutorial Penanda Buku PDF dan Navigasi untuk Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

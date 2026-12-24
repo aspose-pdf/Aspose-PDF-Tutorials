@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum létrehozása
 
 ## Bevezetés
@@ -188,11 +182,3 @@ Látogassa meg a [támogatási fórum](https://fvagyum.aspose.com/c/pdf/10) or [
 
 ### Hogyan vásárolhatom meg az Aspose.PDF fájlt?
 A könyvtárat közvetlenül a [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

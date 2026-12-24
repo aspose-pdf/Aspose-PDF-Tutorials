@@ -73,23 +73,11 @@ og_description: Ασφαλίστε το PDF σας προσθέτοντας τό
 og_image_alt: Οδηγός που δείχνει πώς να κρυπτογραφήσετε ένα PDF με κωδικούς χρήστη και ιδιοκτήτη χρησιμοποιώντας AES‑256 στο Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση PDF με κωδικούς χρήστη και ιδιοκτήτη χρησιμοποιώντας Aspose.PDF
 Αυτό το σεμινάριο σας καθοδηγεί στη φόρτωση ενός υπάρχοντος PDF με το Aspose.PDF, στην εφαρμογή περιορισμών δικαιωμάτων, και στην ασφάλεια του εγγράφου κρυπτογραφώντας το με έναν κωδικό χρήστη (client) και έναν κωδικό ιδιοκτήτη (admin) χρησιμοποιώντας τον αλγόριθμο AES‑256, πριν αποθηκευτεί το προστατευμένο αρχείο.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Ο κωδικός χρήστη (`clientPwd`) απαιτείται για το
 
 **Q: Τι συμβαίνει αν ορίσω το ίδιο κείμενο και για τους κωδικούς client και admin;**  
 A: Το PDF θα παραμείνει κρυπτογραφημένο, αλλά η διάκριση μεταξύ των προνομίων χρήστη και ιδιοκτήτη θα εξαφανιστεί· όποιος γνωρίζει τον μοναδικό κωδικό θα έχει πλήρη πρόσβαση, καθιστώντας ουσιαστικά άσχετη τη ρύθμιση των δικαιωμάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

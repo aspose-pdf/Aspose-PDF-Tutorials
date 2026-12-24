@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění záložek ze souborů PDF
-
 
 ## Úvod do mazání záložek z PDF souborů pomocí Aspose.PDF pro Javu
 
@@ -154,11 +147,3 @@ Aspose.PDF pro Javu je komerční knihovna a pro určité použití může vyža
 ### Kde najdu další dokumentaci a zdroje k souboru Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a zdroje pro soubor Aspose.PDF pro Javu naleznete na odkazu na dokumentaci k souboru Aspose: [Aspose.PDF pro dokumentaci k Javě](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

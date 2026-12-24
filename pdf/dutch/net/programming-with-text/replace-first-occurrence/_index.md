@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vervang eerste voorval
 
 ## Invoering
@@ -154,11 +148,3 @@ Absoluut! Je kunt veel eigenschappen van een `TextFragment`, inclusief positie e
 
 ### Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?
 Controleer de [Aspose Tutorial pagina](https://releases.aspose.com/pdf/net/) voor uitgebreide voorbeelden en codefragmenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

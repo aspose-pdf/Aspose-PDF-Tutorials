@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عنصر جدول في PDF باستخدام Java
-
-
 
 الجداول جزء أساسي من مستندات PDF، إذ تتيح لك عرض البيانات بطريقة منظمة ومهيكلة. في هذا الدليل الشامل، سنشرح لك عملية إنشاء الجداول وتخصيصها في مستندات PDF باستخدام جافا ومكتبة Aspose.PDF القوية لجافا. بنهاية هذا البرنامج التعليمي، ستكتسب فهمًا عميقًا لكيفية إنشاء جداول تناسب احتياجاتك الخاصة.
 
@@ -126,11 +118,3 @@ pdfDocument.save("customized_table.pdf");
 
 ### أين يمكنني العثور على خيارات تخصيص الجدول المتقدمة؟
    استكشف [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/) للحصول على قائمة شاملة للميزات وخيارات التخصيص لجداول PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

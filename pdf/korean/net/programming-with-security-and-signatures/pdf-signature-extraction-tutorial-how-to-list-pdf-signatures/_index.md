@@ -24,10 +24,6 @@ title: PDF 서명 추출 튜토리얼 – C#에서 PDF 서명 목록 가져오�
 url: /ko/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf 서명 추출 튜토리얼 – Aspose.PDF로 PDF 서명 목록 가져오기
 
 클라이언트가 서명된 계약서를 보내왔는데 어떤 필드가 사용됐는지 확신이 안 서서 **pdf signature extraction tutorial**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 개발자들이 가장 먼저 묻는 질문은 “PDF 서명을 열어보지 않고 목록을 가져오고 검증하려면 어떻게 해야 하나요?” 입니다.  
@@ -221,8 +217,3 @@ class Program
 실험해 보세요—콘솔 출력을 JSON 페이로드로 바꾸어 웹 서비스에 적용하거나 Azure Function에 통합해 온디맨드 처리로 활용할 수 있습니다. 가능성은 PDF 사양만큼이나 넓습니다.
 
 디지털 서명, PDF 조작, 혹은 Aspose의 다른 기능에 대해 더 궁금한 점이 있나요? 아래 댓글을 남기거나 **.NET에서 PDF 서명 검증** 다음 튜토리얼을 확인해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

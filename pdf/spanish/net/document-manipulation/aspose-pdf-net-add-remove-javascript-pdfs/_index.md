@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar y eliminar funciones de JavaScript en archivos PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -188,12 +181,3 @@ A5: Aunque se utiliza principalmente para la interactividad, puede usar JavaScri
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explora estos recursos para profundizar tu comprensión y mejorar tus habilidades con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแปลงหน้า PDF เป็นรูปภาพใน .NET โดยใช้ Aspose.PDF
 
 **ชื่อ:** เรียนรู้การแปลง PDF เป็นรูปภาพด้วย Aspose.PDF .NET: ตั้งค่าฟอนต์เริ่มต้นได้อย่างง่ายดาย
@@ -177,11 +170,3 @@ pngDevice.Process(pdfDocument.Pages[1], imageStream);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ลองนำขั้นตอนเหล่านี้ไปใช้วันนี้ และยกระดับทักษะการประมวลผลเอกสารของคุณด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

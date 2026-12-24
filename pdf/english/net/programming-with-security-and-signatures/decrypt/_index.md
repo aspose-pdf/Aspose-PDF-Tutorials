@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-security-and-signatures/decrypt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decrypt PDF File
 
 ## Introduction
@@ -140,11 +134,3 @@ Yes, it supports various formats like DOC, XML, and images alongside PDFs.
 
 ### Where can I get help if I need it?
 You can visit the [Aspose support forum](https://forum.aspose.com/c/pdf/10) for assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

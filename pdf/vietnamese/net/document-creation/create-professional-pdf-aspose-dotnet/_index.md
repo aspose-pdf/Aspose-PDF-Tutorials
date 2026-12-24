@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo một tài liệu PDF chuyên nghiệp bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -203,12 +196,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF cho Tài liệu .NET](https://reference.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

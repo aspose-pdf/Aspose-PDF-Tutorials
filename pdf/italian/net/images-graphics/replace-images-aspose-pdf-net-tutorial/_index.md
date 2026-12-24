@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come sostituire un'immagine in un documento PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -148,12 +141,3 @@ A5: Tra i problemi più comuni rientrano percorsi di file o valori di indice err
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, ora sei pronto a gestire la sostituzione delle immagini nei PDF come un professionista. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

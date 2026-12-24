@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Yapı Elemanı Oluşturma
 
 Bu eğitimde, Java kullanarak Aspose.PDF kütüphanesi ile bir PDF'de yapı öğesinin nasıl oluşturulacağını inceleyeceğiz. Yapı öğeleri, PDF belgelerini erişilebilir kılmak ve içerik için mantıksal bir yapı sağlamak için önemlidir.
@@ -93,11 +87,3 @@ PDF belgenizdeki yapı öğelerinin görünümünü özelleştirmek için CSS st
 ### Tüm PDF'ler için yapı elemanları gerekli midir?
 
 Yapısal öğeler erişilebilirlik için önemli olsa da, bunların kullanımı PDF belgelerinizin özel gereksinimlerine bağlıdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

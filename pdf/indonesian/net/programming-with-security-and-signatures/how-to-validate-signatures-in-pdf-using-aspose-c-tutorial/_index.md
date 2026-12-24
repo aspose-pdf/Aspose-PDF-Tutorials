@@ -24,10 +24,6 @@ title: Cara Memvalidasi Tanda Tangan pada PDF menggunakan Aspose – Tutorial C#
 url: /id/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memvalidasi Tanda Tangan dalam PDF menggunakan Aspose – Tutorial C#
 
 Pernah bertanya-tanya **bagaimana cara memvalidasi tanda tangan** di dalam PDF yang baru saja Anda terima? Mungkin file tersebut mengklaim sudah ditandatangani, tetapi Anda perlu memastikan tanda tangan tidak diubah. Dalam panduan ini kami akan membahas contoh lengkap yang siap‑jalan yang **memeriksa status tanda tangan digital PDF**, **memvalidasi tanda tangan PDF**, dan bahkan menunjukkan cara **memverifikasi kode tanda tangan PDF C#** dengan Aspose.PDF.
@@ -225,8 +221,3 @@ Setelah Anda mengetahui **cara memvalidasi tanda tangan** dengan Aspose, Anda mu
 
 - **Menandatangani PDF sendiri** – lihat tutorial “Add a Digital Signature to PDF using Aspose”.  
 - **Memeriksa tanda tangan digital PDF** dengan perpustakaan lain (mis.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

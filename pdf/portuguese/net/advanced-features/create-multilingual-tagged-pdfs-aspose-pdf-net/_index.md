@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie PDFs multilíngues com tags com Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -212,11 +205,3 @@ Para aprimorar ainda mais suas habilidades, explore outros recursos, como assina
 - **Fórum de Suporte**: [Suporte da Comunidade Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Comece a implementar esses recursos hoje mesmo para aprimorar seus fluxos de trabalho de documentos com o Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

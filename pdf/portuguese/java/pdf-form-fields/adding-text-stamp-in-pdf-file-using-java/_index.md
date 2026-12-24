@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de texto em arquivo PDF usando Java
-
 
 ## Introdução à adição de carimbo de texto em arquivo PDF usando Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Onde posso encontrar mais documentação e exemplos do Aspose.PDF para Java?
 
 Você pode encontrar documentação abrangente e exemplos para Aspose.PDF para Java no site de documentação: [Aspose.PDF para documentação Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

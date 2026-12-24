@@ -43,10 +43,6 @@ title: C# ile FDF'yi PDF'ye Aktarın – Tam Adım Adım Kılavuz
 url: /tr/net/programming-with-forms/import-fdf-into-pdf-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FDF'yi PDF'ye C# ile İçe Aktarma – Tam Adım‑Adım Kılavuz
 
 Acrobat'ı manuel olarak açmadan **import FDF into PDF** nasıl yapılır hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal iş akışında, kullanıcı tarafından girilen değerleri tutan bir FDF dosyası alırsınız ve bu değerleri doğrudan doldurulabilir bir PDF formuna yerleştirmeniz gerekir. İyi haber? Birkaç satır C# ve Aspose.PDF for .NET kütüphanesi ile tüm süreci otomatikleştirebilirsiniz—GUI gerekmez.
@@ -215,8 +211,3 @@ Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsa
 - [Aspose.PDF .NET Kullanarak PDF'lere XFDF Verisi Nasıl İçe Aktarılır&#58; Kapsamlı Bir Kılavuz](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
 - [C# ve Aspose.PDF for .NET Kullanarak PDF Form Verisi Nasıl İçe Aktarılır&#58; Tam Bir Kılavuz](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
 - [Aspose.PDF for Java Kullanarak PDF Verisini FDF'ye Aktarma&#58; Kapsamlı Bir Kılavuz](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

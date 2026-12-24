@@ -19,15 +19,6 @@ title: 建立 PDF 簽名處理程式 – 在 C# 中列出簽名
 url: /zh-hant/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 簽署處理程式 – 列出 C# 簽章
 
 Ever needed to **create pdf signature handler** for a signed document but weren’t sure where to start? You’re not alone. In many enterprise workflows—think invoice approval or legal contracts—being able to pull out every digital signature from a PDF is a daily requirement. The good news? With Aspose.Pdf you can spin up a handler, enumerate every signature name, and even verify the signer, all in a handful of lines.
@@ -222,8 +213,3 @@ Next you might explore:
 Give those a try, and you’ll soon have a full‑featured PDF signing toolkit at your fingertips. Got questions or run into a weird PDF edge case? Drop a comment below—happy coding!  
 
 ![建立 PDF 簽署處理程式流程圖](https://example.com/placeholder.png "建立 PDF 簽署處理程式")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

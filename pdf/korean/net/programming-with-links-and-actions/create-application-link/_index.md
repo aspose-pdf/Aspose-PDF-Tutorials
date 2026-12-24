@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일로 애플리케이션 링크 만들기
 
 ## 소개
@@ -159,11 +153,3 @@ Console.WriteLine("\nApplication link created successfully.\nFile saved at " + d
 
 ### Aspose에 대한 임시 라이센스를 받으려면 어떻게 해야 하나요?  
 임시면허를 취득할 수 있습니다. [이 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

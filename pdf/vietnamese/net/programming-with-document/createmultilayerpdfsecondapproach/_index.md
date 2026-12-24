@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp PDF nhiều lớp theo cách tiếp cận thứ hai
 
 ## Giới thiệu
@@ -153,11 +147,3 @@ Có, bạn có thể sửa đổi độ mờ đục bằng cách điều chỉnh
 
 ### Làm thế nào tôi có thể di chuyển các thành phần đến các vị trí khác nhau trong PDF?  
 Bạn có thể điều chỉnh `Left` Và `Top` tính chất của `FloatingBox` để định vị lại bất kỳ phần tử nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

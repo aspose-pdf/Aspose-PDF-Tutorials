@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Penanganan Anotasi PDF yang Efisien dengan Aspose.PDF .NET
 
 ## Perkenalan
@@ -169,12 +162,3 @@ A5: Pastikan jalur berkas sudah benar, dan periksa pengecualian yang mungkin men
 - **Mendukung**: [Dukungan Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Panduan lengkap ini akan membantu Anda memulai dengan Aspose.PDF untuk .NET dan memanfaatkan kekuatan penanganan anotasi PDF. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifikasi Gambar Dalam File PDF
 
 ## Perkenalan
@@ -155,11 +149,3 @@ Ya, Aspose.PDF mendukung ruang warna lain seperti CMYK.
 
 ### Dapatkah saya menggunakan Aspose.PDF untuk mengekstrak gambar dan mengonversinya ke format lain?  
 Ya, Anda dapat mengekstrak gambar dan menyimpannya dalam berbagai format seperti PNG, JPEG, dll.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een gemeten lijnannotatie toevoegen aan een PDF met Aspose.PDF .NET
 
 ## Invoering
@@ -195,11 +188,3 @@ Ontdek andere functies van Aspose.PDF .NET, zoals tekstannotaties of formulierve
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat deze tutorial nuttig is geweest bij het toevoegen van annotaties met gemeten lijnen aan PDF's. Experimenteer met de verschillende functies van Aspose.PDF .NET om nog meer uit uw documenten te halen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

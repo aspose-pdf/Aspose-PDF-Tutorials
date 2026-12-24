@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 文件的页眉或页脚中添加文本
-
 
 ## 使用 Java 在 PDF 文件的页眉或页脚中添加文本的简介
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多信息和示例？
 
 您可以在以下位置浏览 Aspose.PDF for Java 文档 [这里](https://reference.aspose.com/pdf/java/) 以获得详细信息和代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

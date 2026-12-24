@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF 조작 마스터하기: Aspose.PDF for .NET을 사용하여 사용자 정의 확대/축소 비율 설정
 
 ## 소개
@@ -139,11 +132,3 @@ A: 네, 디렉토리 내의 파일을 반복하고 각 파일에 동일한 논�
 - **무료 체험**: [무료 체험판을 시작하세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [질문하고 도움을 받으세요](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

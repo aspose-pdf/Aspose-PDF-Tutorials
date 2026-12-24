@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'ye Döndürülmüş Metin Ekleme
-
 
 ## giriiş
 
@@ -122,11 +115,3 @@ Aspose.PDF for Java'nın yetenekleri sayesinde, döndürülmüş metni kolayca e
 
 ### 5. Java'da PDF'lerle çalışmak için başka kütüphaneler var mı?
    Evet, iText ve PDFBox gibi çeşitli kütüphaneler Java'da PDF düzenleme için kullanılabilir. Her kütüphanenin kendine özgü özellikleri ve yetenekleri vardır, bu yüzden projenizin ihtiyaçlarına en uygun olanı seçin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

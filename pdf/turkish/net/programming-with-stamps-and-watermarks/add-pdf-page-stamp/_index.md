@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına PDF Sayfa Damgası Ekle
 
 ## giriiş
@@ -158,11 +152,3 @@ Evet, istediğiniz kadar yaratabilirsiniz `PdfPageStamp` İhtiyacınız olan nes
 
 ### Daha fazla örnek veya dokümanı nerede bulabilirim?  
 Şunu kontrol edebilirsiniz: [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/) Daha fazla ayrıntı ve örnek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

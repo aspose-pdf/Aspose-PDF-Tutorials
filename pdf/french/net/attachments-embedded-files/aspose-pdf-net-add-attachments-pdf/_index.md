@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des pièces jointes à des fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -167,11 +160,3 @@ A : Utilisez le `RemoveAttachments` méthode pour détacher les fichiers précé
 - **Soutien**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explorez ces ressources pour approfondir votre compréhension et exploiter tout le potentiel d'Aspose.PDF pour .NET dans vos applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

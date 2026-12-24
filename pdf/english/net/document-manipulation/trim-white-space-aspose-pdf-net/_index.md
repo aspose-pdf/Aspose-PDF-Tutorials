@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Trim White Space from PDFs Using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -202,11 +195,3 @@ A: Aspose offers a trial version that includes all features with some limitation
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Try implementing the solution today and experience streamlined PDF processing with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

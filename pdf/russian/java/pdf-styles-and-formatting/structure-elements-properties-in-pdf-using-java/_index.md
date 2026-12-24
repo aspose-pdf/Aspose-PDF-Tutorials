@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства элементов структуры в PDF с использованием Java
-
 
 ## Введение в элементы структуры PDF
 
@@ -119,11 +112,3 @@ pdfDocument.save("accessible-document.pdf", SaveFormat.Pdf_A_1A);
 ### Подходит ли Aspose.PDF для коммерческих проектов?
 
 Да, Aspose.PDF — это мощная библиотека, подходящая как для личных, так и для коммерческих проектов, предлагающая обширные возможности для работы с PDF-файлами на Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

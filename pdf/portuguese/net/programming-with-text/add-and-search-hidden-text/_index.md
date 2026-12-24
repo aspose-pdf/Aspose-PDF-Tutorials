@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar e pesquisar texto oculto em arquivo PDF
 
 ## Introdução
@@ -167,11 +161,3 @@ Você pode acessar a documentação [aqui](https://reference.aspose.com/pdf/net/
 
 ### Como posso obter suporte se tiver problemas?  
 Para obter suporte, você pode visitar os fóruns do Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lerden Liste Öğeleri Nasıl Silinir: Adım Adım Kılavuz
 
 ## giriiş
@@ -172,12 +165,3 @@ C5: Lisans yolunuzun doğru olduğundan ve yukarıda gösterildiği gibi kodunuz
 - **Destek**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kaynakları inceleyerek ve belge işleme yeteneklerinizi geliştirerek Aspose.PDF for .NET'te ustalaşma yolculuğunuza başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

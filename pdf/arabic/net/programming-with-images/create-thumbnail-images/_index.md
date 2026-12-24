@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صور مصغرة في ملف PDF
 
 ## مقدمة
@@ -153,11 +147,3 @@ Aspose.PDF هو منتج تجاري، ولكن يمكنك تنزيل نسخة ت
 
 ### أين يمكنني العثور على المزيد من الموارد والدعم؟  
 يمكنك العثور على المزيد من الموارد ودعم المجتمع على [منتديات Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

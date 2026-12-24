@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablolarla Programlama
 
 Tablolarla Programlama eğitimleri, Aspose.PDF'de tablolarla çalışmak için temel kavramlar ve teknikler konusunda size rehberlik eder. Bu eğitimler, tabloları nasıl oluşturacağınızı ve özelleştireceğinizi, hücre ekleyeceğinizi, stilleri nasıl ayarlayacağınızı ve verileri nasıl biçimlendireceğinizi anlamanıza yardımcı olacaktır. Ayrıca hücreleri nasıl birleştireceğinizi ve böleceğinizi, sütun ve satır başlıklarını nasıl ekleyeceğinizi ve tablo verilerine nasıl hesaplamalar uygulayacağınızı da öğreneceksiniz. Net kod örnekleri ve adım adım açıklamalar, .NET için Aspose.PDF'de tablo düzenleme konusunda hızla ustalaşmanıza yardımcı olacaktır.
@@ -42,11 +36,3 @@ Tablolarla Programlama eğitimleri, Aspose.PDF'de tablolarla çalışmak için t
 | [Yuvarlak Köşe Masası PDF Belgesinde](./rounded-corner-table/) | Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF belgelerinizde güzel yuvarlak köşeli bir tablonun nasıl oluşturulacağını öğrenin.  
 | [PDF'deki Kenarlığı Tabloya Ayarla](./set-border/) | Aspose.PDF for .NET'i kullanarak adım adım kılavuzumuzla PDF tablosunda kenarlıkların nasıl ayarlanacağını öğrenin. Belgenizin görünümünü kolayca geliştirin. |  
 | [Tablo Satır İçeriği İçin Metin Hizalaması](./text-alignment-for-table-row-content/) .NET için Aspose.PDF'yi kullanarak tablo satırlarındaki metinleri nasıl hizalayacağınızı öğrenin. Profesyonel PDF belgeleri oluşturmak için kod örnekleriyle adım adım kılavuz. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

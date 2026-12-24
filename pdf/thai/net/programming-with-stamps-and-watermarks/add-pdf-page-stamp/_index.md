@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตราประทับหน้า PDF ในไฟล์ PDF
 
 ## การแนะนำ
@@ -158,11 +152,3 @@ Console.WriteLine("\nPdf page stamp added successfully.\nFile saved at " + dataD
 
 ### ฉันสามารถหาตัวอย่างหรือเอกสารเพิ่มเติมได้ที่ไหน  
 คุณสามารถตรวจสอบได้ [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/net/) สำหรับรายละเอียดและตัวอย่างเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

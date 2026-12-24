@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image dans le pied de page
 
 ## Introduction
@@ -140,11 +134,3 @@ Vous pouvez demander de l'aide sur le [Forum d'assistance Aspose](https://forum.
 
 ### Puis-je automatiser ce processus pour plusieurs PDF ?
 Oui ! Vous pouvez parcourir plusieurs fichiers et appliquer le même processus à chacun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

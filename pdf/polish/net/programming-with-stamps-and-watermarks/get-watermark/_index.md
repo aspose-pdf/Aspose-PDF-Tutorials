@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz znak wodny z pliku PDF
 
 ## Wstęp
@@ -121,11 +115,3 @@ Oczywiście! Pętla przechodzi przez wszystkie artefakty na stronie, więc jeśl
 
 ### Czy Aspose.PDF jest zgodny z platformą .NET Core?
 Tak, Aspose.PDF jest kompatybilny zarówno z .NET Framework, jak i .NET Core, co czyni go uniwersalnym rozwiązaniem dla różnych typów projektów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

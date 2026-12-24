@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Cara Mengatur dan Mendapatkan Tingkat Zoom PDF untuk Presentasi Dokumen yang Lebih Baik
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Tindakan buka menerapkan pembesaran saat dokumen dibuka. Pembesaran khusus halam
 - **Unduh Aspose.PDF**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/pdf/java/).
 - **Pembelian dan Uji Coba Gratis**: Mulailah dengan uji coba atau beli lisensi melalui [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Mendukung**: Bergabunglah dalam diskusi dan dapatkan bantuan di [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg kinyerése bélyegzőjegyzetekből PDF-ekben az Aspose.PDF Java használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Készen állsz a kezdésre? Merülj el a [Aspose.PDF dokumentáció](https://ref
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Jó kódolást, és fedezd fel a PDF-manipuláció világát az Aspose.PDF for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

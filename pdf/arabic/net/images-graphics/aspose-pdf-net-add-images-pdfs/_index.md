@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة الصور إلى ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل
 
 ## مقدمة
@@ -179,12 +172,3 @@ A3: قم بتحسين الكود الخاص بك عن طريق معالجة ال
 - **التوثيق**: [توثيق Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **تحميل**: [إصدارات Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **المنتدى**:انضم إلى منتدى مجتمع Aspose للحصول على الدعم والمناقشات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

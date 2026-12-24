@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从文件加载许可证
 
 ## 介绍
@@ -111,11 +105,3 @@ Console.WriteLine("License set successfully.");
 
 ### 可以申请计量许可证吗？  
 是的，Aspose.PDF 支持计量许可，您只需为实际使用的资源付费。您可以通过类似的方式进行设置，只需初始化 `Metered` 类并设置键。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

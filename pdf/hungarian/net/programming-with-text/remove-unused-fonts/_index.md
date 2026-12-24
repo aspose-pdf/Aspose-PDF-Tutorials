@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem használt betűtípusok eltávolítása a PDF fájlból
 
 ## Bevezetés
@@ -151,11 +145,3 @@ Lehetséges, attól függően, hogy mely betűtípusokat távolítják el, és h
 
 ### Van alternatív módszer a nem használt betűtípusok eltávolítására?
 Az Aspose.PDF for .NET rendkívül hatékony erre a célra, bár más könyvtárak vagy eszközök is kínálhatnak hasonló funkciókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

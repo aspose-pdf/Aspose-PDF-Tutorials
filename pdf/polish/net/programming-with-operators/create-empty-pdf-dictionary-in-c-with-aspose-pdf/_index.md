@@ -46,10 +46,6 @@ title: Utwórz pusty słownik PDF w C# przy użyciu Aspose.Pdf
 url: /pl/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie pustego słownika PDF w C# z Aspose.Pdf
 
 Jeśli potrzebujesz **tworzyć puste słowniki PDF** podczas pracy z plikami PDF, ten przewodnik pokaże Ci dokładnie, jak to zrobić w C# przy użyciu biblioteki Aspose.Pdf. Niezależnie od tego, czy budujesz własny stan graficzny, dodajesz nowy zasób, czy przygotowujesz szablon do późniejszego użycia, poniższe kroki dostarczają kompletną, gotową do uruchomienia rozwiązanie.
@@ -267,8 +263,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

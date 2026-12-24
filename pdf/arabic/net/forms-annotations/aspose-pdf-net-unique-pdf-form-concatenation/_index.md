@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ربط نماذج PDF بمعرفات حقول فريدة باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -170,11 +163,3 @@ Install-Package Aspose.PDF
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 باستخدام Aspose.PDF لـ .NET، يمكنك تبسيط عمليات إدارة نماذج PDF وضمان دقة البيانات في جميع التطبيقات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

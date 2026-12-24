@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji plikami PDF: dodawanie stempla graficznego za pomocą Aspose.PDF Java
 
 ## Wstęp
@@ -195,11 +190,3 @@ Gotowy, aby to wypróbować? Zastosuj te techniki w swoich projektach i podnieś
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/pdf/java/)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i wykorzystać pełen potencjał Aspose.PDF. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání textu s přechodovým stínováním v Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -156,11 +149,3 @@ A: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10) za komu
 - **Dočasná licence**Žádost o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se ještě dnes na cestu k zvládnutí manipulace s PDF v .NET a odemkněte nekonečné možnosti s Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

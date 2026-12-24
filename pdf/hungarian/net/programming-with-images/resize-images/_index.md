@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek átméretezése PDF fájlban
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Nem, az Aspose.PDF számos platformon elérhető, többek között Javán és An
 
 ### Hol kaphatok támogatást az Aspose.PDF problémáival kapcsolatban?
 Támogatást találhatsz az Aspose fórumon [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

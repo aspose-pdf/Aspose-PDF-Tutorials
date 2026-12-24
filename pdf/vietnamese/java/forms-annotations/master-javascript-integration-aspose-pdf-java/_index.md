@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tích hợp JavaScript trong PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/afterPrintingAndSaving.pdf");
 
 ## Phần kết luận
 Trong hướng dẫn này, bạn đã học cách triển khai các tính năng động trong tài liệu PDF của mình bằng Aspose.PDF cho Java. Từ việc thêm các hành động JavaScript ở các cấp độ tài liệu khác nhau đến việc tăng cường các trường biểu mẫu bằng định dạng và xác thực, những khả năng này có thể cải thiện đáng kể tính tương tác và chức năng của PDF của bạn. Để khám phá thêm tiềm năng của Aspose.PDF, hãy cân nhắc thử nghiệm các chức năng bổ sung như chữ ký số hoặc mã hóa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

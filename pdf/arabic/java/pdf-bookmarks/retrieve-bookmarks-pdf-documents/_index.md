@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع الإشارات المرجعية من مستندات PDF
-
 
 ## مقدمة
 
@@ -121,11 +114,3 @@ for (OutlineItem bookmark : bookmarks)
 ### أين يمكنني الوصول إلى مزيد من الوثائق والدعم؟
 
 يمكنك العثور على وثائق ودعم شامل لـ Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

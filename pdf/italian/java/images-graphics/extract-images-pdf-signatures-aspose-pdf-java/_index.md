@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrarre immagini dalle firme PDF utilizzando Aspose.PDF Java: una guida completa
 
 L'estrazione automatizzata di immagini dai campi firma all'interno di documenti PDF tramite Java può migliorare significativamente l'efficienza del flusso di lavoro per la gestione di contratti, documenti legali o qualsiasi modulo che includa firme elettroniche. Questa guida completa vi guiderà nell'utilizzo della libreria Aspose.PDF in Java per estrarre in modo efficiente queste immagini incorporate.
@@ -169,11 +164,3 @@ passaggi successivi potrebbero includere l'integrazione di queste funzionalità 
 - [Versione di prova gratuita](https://releases.aspose.com/pdf/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

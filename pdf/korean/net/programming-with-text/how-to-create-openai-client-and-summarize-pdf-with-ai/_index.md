@@ -34,10 +34,6 @@ title: OpenAI 클라이언트를 만들고 AI로 PDF 요약하는 방법
 url: /ko/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI 클라이언트를 생성하고 AI로 PDF 요약하기
 
 .NET 프로젝트에서 **OpenAI 클라이언트를 생성**해야 한다면, 이 가이드는 정확히 어떻게 수행하고 그 클라이언트를 사용해 **AI로 PDF를 요약**하는지 보여줍니다. 간결한 요약 문서와 어디에든 삽입할 수 있는 일반 텍스트 버전을 얻을 수 있습니다.
@@ -234,8 +230,3 @@ catch (Exception ex)
 
 - [C#에서 Aspose.Pdf.AI와 함께 OpenAI API 클라이언트를 초기화하고 AI로 PDF를 요약하는 방법](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [C#에서 Aspose.Pdf.AI를 사용해 PDF를 요약으로 변환하는 방법](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

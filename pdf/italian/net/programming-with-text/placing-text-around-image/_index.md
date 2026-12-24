@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserimento di testo attorno all'immagine in un file PDF
 
 ## Introduzione
@@ -193,11 +187,3 @@ Sì, utilizzando il `MarginInfo` L'oggetto consente di controllare la spaziatura
 
 ### È possibile aggiungere dei link al testo?
 Certamente! Puoi incorporare collegamenti ipertestuali nel testo formattato in HTML utilizzando `<a>` etichetta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

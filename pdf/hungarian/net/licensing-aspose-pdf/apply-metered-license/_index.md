@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mért licenckulcsok konfigurálása PDF fájlban
 
 ## Bevezetés
@@ -117,12 +111,3 @@ Ha a mért licenc nincs megfelelően beállítva, előfordulhat, hogy az alkalma
 
 ### Válthatok a különböző licenctípusok között az Aspose.PDF-ben?  
 Igen, az Aspose.PDF lehetővé teszi a különböző licenctípusok (például normál és mért) közötti váltást a megfelelő licenckulcsok konfigurálásával az alkalmazásban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

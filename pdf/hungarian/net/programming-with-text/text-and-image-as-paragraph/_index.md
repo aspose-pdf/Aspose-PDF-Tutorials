@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg és kép bekezdésként PDF fájlban
 
 ## Bevezetés
@@ -172,11 +166,3 @@ Igen, az Aspose.PDF lehetővé teszi hiperhivatkozások hozzáadását a szöveg
 
 ### Testreszabhatom a szöveg betűtípusát és stílusát?  
 Természetesen! Könnyedén testreszabhatod a szövegrészek betűtípusait, színeit és egyéb stílustulajdonságait.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

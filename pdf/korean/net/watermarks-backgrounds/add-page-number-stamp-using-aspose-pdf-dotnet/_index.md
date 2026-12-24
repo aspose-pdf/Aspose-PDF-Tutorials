@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 페이지 번호 스탬프를 추가하는 방법
 
 오늘날 디지털 시대에 효과적인 문서 관리는 기업에 매우 중요합니다. PDF에 페이지 번호를 추가하면 가독성과 정리 기능이 향상됩니다. 이 가이드에서는 Aspose.PDF for .NET을 사용하여 PDF 문서에 페이지 번호 스탬프를 매끄럽게 추가하는 방법을 보여줍니다.
@@ -161,11 +154,3 @@ Aspose.PDF의 기능을 더 자세히 알아보려면 광범위한 설명서나 
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 PDF 문서에 페이지 번호 스탬프를 구현하고 사용자 정의하는 데 필요한 모든 기능을 갖추게 될 것입니다. Aspose.PDF의 더욱 강력한 문서 처리 기능을 활용하는 방법을 더 자세히 알아보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képméret beállítása PDF fájlban
 
 ## Bevezetés
 
 A PDF-fájlokkal való munka számos alkalmazás alapvető követelménye, és a PDF-fájlokon belüli elemek manipulálásának képessége kulcsfontosságú lehet. Akár jelentésgenerátort készít, akár dinamikus tartalmat ad hozzá a PDF-hez, a dokumentumban található képek méretének szabályozása alapvető fontosságú. Ebben az oktatóanyagban bemutatjuk, hogyan állíthatja be a képméretet egy PDF-fájlban az Aspose.PDF for .NET használatával. Ez a hatékony könyvtár széleskörű szabályozási lehetőségeket kínál a PDF-tartalom felett, és lépésről lépésre lebontva bemutatjuk, milyen egyszerű is ez. A végére magabiztosan fog átméretezni képeket, és megérti, hogyan javíthatja ez a funkció a PDF-munkafolyamatait.
-
 
 ## Előfeltételek
 
@@ -166,11 +159,3 @@ Az Aspose.PDF elsősorban pontokkal működik, de más mértékegységeket, pél
 
 ### Hogyan tudok egy képet egy adott helyre elhelyezni az oldalon?  
 Beállíthatja a `Image.LowerLeftX` és `Image.LowerLeftY` tulajdonságok a kép elhelyezéséhez az oldalon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استرداد معلومات مرفقات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -161,11 +154,3 @@ if (fileSpecification.Params != null)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع مرفقات PDF بفعالية باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

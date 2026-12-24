@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFページから注釈を取得する
-
 
 ## 導入
 
@@ -90,11 +83,3 @@ Aspose.PDF for Java は、テキスト注釈、ハイライト注釈など、様
 ### Aspose.PDF for Java を使用して注釈の取得プロセスを自動化できますか?
 
 はい、Aspose.PDF for Java を使えば、注釈の取得プロセスを自動化できます。PDF ドキュメントから注釈をプログラム的に取得するスクリプトやアプリケーションを作成できるため、ドキュメント処理ワークフローにとって非常に便利なツールとなります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

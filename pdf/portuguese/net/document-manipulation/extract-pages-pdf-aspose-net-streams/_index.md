@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como extrair páginas de um PDF usando fluxos no .NET com Aspose.PDF
 
 ## Introdução
@@ -157,12 +150,3 @@ Explore outros recursos do Aspose.PDF, como mesclar PDFs ou adicionar marcas d'�
 - **Fórum de Suporte**: [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial tenha sido útil. Se tiver alguma dúvida ou precisar de mais ajuda, não hesite em entrar em contato pelo fórum de suporte. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

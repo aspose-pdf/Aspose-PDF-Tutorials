@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'estrazione di PDF con Aspose.PDF per .NET
 
 ## Introduzione
@@ -238,11 +231,3 @@ Ora hai imparato a estrarre testo e immagini dai PDF utilizzando Aspose.PDF per 
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per gestire in modo efficiente i PDF con Aspose.PDF per .NET e porta le tue capacità di elaborazione dati a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

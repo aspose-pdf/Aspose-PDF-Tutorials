@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como assinar digitalmente um documento PDF usando Aspose.PDF para .NET
 
 ## Introdução
@@ -188,11 +181,3 @@ Pronto para levar seus recursos de processamento de PDF para o próximo nível? 
    - Sim, você pode percorrer vários arquivos PDF, aplicando o processo de assinatura iterativamente usando técnicas de processamento em lote.
 3. **Como lidar com diferentes tipos de permissões de acesso durante a verificação de assinatura?**
    - Usar `DocMDPAccessPermissions` para especificar e verificar vários níveis de permissão ao verificar documentos assinados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

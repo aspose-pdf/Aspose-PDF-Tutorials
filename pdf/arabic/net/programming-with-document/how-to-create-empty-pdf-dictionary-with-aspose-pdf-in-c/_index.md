@@ -34,10 +34,6 @@ title: كيفية إنشاء قاموس PDF فارغ باستخدام Aspose.PDF
 url: /ar/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء قاموس PDF فارغ باستخدام Aspose.PDF في C#
 
 إذا كنت بحاجة إلى **إنشاء قاموس PDF فارغ** أثناء معالجة ملف PDF، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.PDF لـ .NET. سواءً كنت تعدل الشفافية، أو أوضاع المزج، أو أي حالة رسومية مخصصة، فإن الخطوات أدناه تتيح لك تعديل قاموس `ExtGState` بأمان وكفاءة.
@@ -224,8 +220,3 @@ class Program
 - [إنشاء وتعبئة المستطيلات في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [كيفية إنشاء خطوط متقطعة في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [كيفية إضافة صفحة فارغة في نهاية ملف PDF باستخدام Aspose.PDF لـ .NET | دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

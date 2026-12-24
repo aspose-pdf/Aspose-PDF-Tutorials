@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoek tekstsegmentenpagina in PDF-bestand
 
 ## Invoering
@@ -42,7 +36,6 @@ using System;
 ```
 
 Nu we de basisprincipes onder de knie hebben, kunnen we direct met de stapsgewijze handleiding beginnen.
-
 
 ## Stap 1: Het PDF-document laden
 
@@ -161,11 +154,3 @@ Ja, zodra je een `TextFragment`, kunt u de teksteigenschappen wijzigen.
 
 ### Is deze methode toepasbaar op gecodeerde PDF's?
 Ja, zolang u de PDF ontgrendelt met het juiste wachtwoord.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiornare una cella di tabella nei PDF utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -172,11 +167,3 @@ A5: Aspose.PDF offre funzionalità affidabili, semplicità d'uso e un'eccellente
 - **Prova gratuita**: [Per iniziare](https://releases.aspose.com/pdf/java/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum della comunità](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

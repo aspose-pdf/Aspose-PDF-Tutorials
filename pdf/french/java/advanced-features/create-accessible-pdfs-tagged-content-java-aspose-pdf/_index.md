@@ -57,11 +57,6 @@ url: /fr/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment baliser un PDF : créer des PDF accessibles en Java avec Aspose.PDF
 
 Créer des documents **PDF accessibles** est essentiel pour garantir que tous les utilisateurs, y compris ceux qui utilisent des technologies d'assistance, puissent lire et interagir avec votre contenu. Dans ce tutoriel, vous apprendrez **comment baliser un PDF** avec une structure logique, générer des tables stylisées, définir la langue du document et ajouter du texte alternatif afin que les lecteurs d'écran interprètent correctement le PDF.
@@ -288,17 +283,8 @@ Vous disposez désormais d’un guide complet, étape par étape, pour **comment
 **Testé avec :** Aspose.PDF for Java 25.3  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer des PDF accessibles avec des images en utilisant Aspose.PDF pour Java : guide complet de création de PDF balisés](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Créer des tables balisées accessibles dans les PDF en utilisant Aspose.PDF pour Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Créer et gérer des PDF balisés avec Aspose.PDF pour Java : améliorer l’accessibilité de vos documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

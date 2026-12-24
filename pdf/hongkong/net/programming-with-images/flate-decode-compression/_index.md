@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 平面解碼壓縮
 
 ## 介紹
@@ -116,11 +110,3 @@ Flate 解碼壓縮是一種用於壓縮 PDF 中的圖片資料的方法，可在
 
 ### 我可以在 Aspose 中處理哪些類型的文件？  
 Aspose.PDF 可以處理各種類型的 PDF 文檔，包括文字、圖像和更複雜的佈局。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểu hàng bảng
 
 ## Giới thiệu
@@ -196,11 +190,3 @@ Hoàn toàn có thể! Bạn có thể lấy dữ liệu từ cơ sở dữ li�
 
 ### Aspose.PDF cho .NET có miễn phí sử dụng không?  
 Aspose.PDF cho .NET là một sản phẩm được cấp phép, nhưng bạn có thể dùng thử với [dùng thử miễn phí](https://releases.aspose.com/) hoặc nhận được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

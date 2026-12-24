@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linkstructuurelementen
 
 ## Invoering
@@ -208,11 +202,3 @@ Ja, u kunt tekststijlen toepassen met behulp van de span-elementen.
 
 ### Is het mogelijk om interne documentlinks te maken?  
 Absoluut! Je kunt naar specifieke secties binnen hetzelfde document linken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

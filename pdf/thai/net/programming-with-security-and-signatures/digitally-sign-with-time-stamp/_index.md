@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลงนามดิจิทัลพร้อมประทับเวลาในไฟล์ PDF
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ PDF ที่คุณเซ็นชื่อและประทับเว�
 
 ### ฉันสามารถทำให้ลายเซ็นมองไม่เห็นได้ไหม?  
 ใช่ครับผ่านได้ `false` ไปที่ `Sign` พารามิเตอร์ visibility ของวิธีการเพื่อทำให้ลายเซ็นมองไม่เห็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

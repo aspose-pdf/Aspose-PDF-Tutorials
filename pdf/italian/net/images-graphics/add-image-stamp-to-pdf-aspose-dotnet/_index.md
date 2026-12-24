@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere timbri immagine ai PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -145,11 +138,3 @@ A: Sì, regola il `Rotation` proprietà del `Stamp` oggetto in qualsiasi angolaz
 - **Prova gratuita:** [Prova Aspose gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

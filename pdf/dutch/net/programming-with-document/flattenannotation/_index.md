@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annotatie in PDF-bestand afvlakken
 
 ## Invoering
@@ -125,11 +119,3 @@ U kunt een gratis proefperiode krijgen door naar [hier](https://releases.aspose.
 
 ### Kan ik afgevlakte annotaties weer interactief maken?
 Nee, zodra annotaties zijn afgeplat, worden ze onderdeel van de statische inhoud en kunnen ze niet worden teruggezet naar hun interactieve vorm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: PDF-dokumentum létrehozása C#-ban – Üres oldal, címkék és span ho
 url: /hu/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása C#‑ban – Üres oldal, címkék és Span hozzáadása
 
 Valaha szükséged volt **create pdf document** C#‑ban, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor először próbál programozottan PDF‑eket generálni. A jó hír, hogy az Aspose.Pdf‑vel néhány sor kóddal fel tudsz hozni egy PDF‑et, **add blank page**, hozzáadhatsz néhány címkét, és még **how to create span** elemeket is létrehozhatsz a finomhangolt hozzáférhetőség érdekében.
@@ -208,8 +204,3 @@ Ezek a témák mind a most felépített alapra épülnek, így a átmenet zökke
 ---
 
 *Boldog kódolást! Ha bármilyen problémába ütköztél, hagyj egy megjegyzést alább, és segítek a hibaelhárításban.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

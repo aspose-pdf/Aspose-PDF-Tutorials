@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบรูปภาพจากไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -163,12 +156,3 @@ foreach (var img in pdfDocument.Pages[1].Resources.Images)
 - **ฟอรั่มการสนับสนุน:** [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณจัดการรูปภาพใน PDF ได้อย่างดีโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

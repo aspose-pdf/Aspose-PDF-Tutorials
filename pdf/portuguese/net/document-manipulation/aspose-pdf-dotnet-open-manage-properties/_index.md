@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de PDF: Abra e gerencie propriedades de documentos com Aspose.PDF para .NET
 
 ## Introdução
@@ -166,11 +159,3 @@ Para uma exploração mais aprofundada, considere integrar esses recursos com ou
 - **Teste grátis**: Experimente o Aspose.PDF com um [teste gratuito](https://releases.aspose.com/pdf/net/).
 - **Licença Temporária**: Solicite uma licença temporária de [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e busque ajuda no [Fórum Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

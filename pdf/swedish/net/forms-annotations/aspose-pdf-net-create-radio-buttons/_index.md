@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa interaktiva PDF-radioknappar med Aspose.PDF för .NET
 ## Formulär och anteckningar
 ### Hur man skapar och konfigurerar radioknappar i PDF-filer med Aspose.PDF för .NET
@@ -200,11 +193,3 @@ I den här handledningen har du lärt dig hur du laddar, konfigurerar och sparar
    - Ja, Aspose.PDF tillåter detaljerade anpassningsalternativ för ramar, storlekar och layouter.
 4. **Finns det en gräns för antalet fält för radioknappar jag kan lägga till?**
    - Även om det finns praktiska begränsningar baserat på dokumentstorlek och komplexitet, stöder Aspose.PDF omfattande formulärkonfigurationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

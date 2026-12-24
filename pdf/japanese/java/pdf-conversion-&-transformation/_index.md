@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF変換と変換
-
 
 ## Aspose.PDF for Java の紹介
 
@@ -75,11 +68,3 @@ Aspose.PDF for Java を使用して、JavaScript で PDF のインタラクテ�
 Aspose.PDF for Javaを使って、JavaでPDFファイルにレイヤーを追加する方法を学びましょう。このステップバイステップガイドにはソースコードが含まれており、PDFの操作方法を簡単に説明します。
 ### [Javaで既存のPDFに目次を追加する](./add-table-of-contents-to-existing-pdf-in-java/)
 Aspose.PDF for Javaを使用して、JavaでPDFに目次を追加する方法を学びましょう。このステップバイステップガイドで、ドキュメントのナビゲーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

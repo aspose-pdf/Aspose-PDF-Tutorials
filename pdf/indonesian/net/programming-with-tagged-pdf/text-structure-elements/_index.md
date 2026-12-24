@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Teks Dalam File PDF
 
 ## Perkenalan
@@ -165,11 +159,3 @@ Penggunaan konten yang diberi tag secara efektif meningkatkan aksesibilitas PDF 
 
 ### Bisakah saya membuat PDF dalam bahasa pemrograman lain dengan Aspose?  
 Ya, Aspose menawarkan pustaka untuk berbagai bahasa pemrograman termasuk Java, Python, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

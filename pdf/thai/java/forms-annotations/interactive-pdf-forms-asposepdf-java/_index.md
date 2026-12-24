@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแบบฟอร์ม PDF แบบโต้ตอบได้อย่างง่ายดายโดยใช้ Aspose.PDF Java
 
 ## การแนะนำ
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - ตรวจสอบตารางและพิกัดเซลล์อีกครั้งหากตัวเลือกไม่แสดงอย่างถูกต้อง
 
 คู่มือนี้ให้เครื่องมือที่จำเป็นในการสร้างแบบฟอร์ม PDF แบบโต้ตอบโดยใช้ Aspose.PDF สำหรับ Java ทดลองใช้ประเภทฟิลด์และการกำหนดค่าต่างๆ เพื่อปรับแต่งเอกสารของคุณให้ตรงกับความต้องการเฉพาะ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

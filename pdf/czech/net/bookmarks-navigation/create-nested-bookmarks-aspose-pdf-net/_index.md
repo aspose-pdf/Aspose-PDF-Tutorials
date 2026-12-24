@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit vnořené záložky pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -196,11 +189,3 @@ Chcete-li dále prozkoumat možnosti Aspose.PDF, zvažte ponoření se do jejich
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 V případě dalších dotazů nebo potřeby pomoci se neváhejte obrátit na fórum podpory. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

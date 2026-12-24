@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak rysować linie ukośne na stronie PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -176,11 +171,3 @@ Nauczyłeś się, jak używać Aspose.PDF dla Java do tworzenia dokumentów PDF 
 - **Pobierać**:Pobierz najnowszą wersję z [Centrum wydań Aspose](https://releases.aspose.com/pdf/java/).
 - **Zakup i wersja próbna**: Odwiedzać [Zakup Aspose](https://purchase.aspose.com/buy) w celu uzyskania licencji i wersji próbnych.
 - **Wsparcie**Dołącz do dyskusji lub poszukaj pomocy na [Fora Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

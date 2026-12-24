@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορισμός αλλαγής γραμμής σε αρχείο PDF
 
 ## Εισαγωγή
@@ -108,11 +102,3 @@ File.WriteAllText(dataDir + "notifications_out.txt", notifications);
 
 ### Μπορώ να δοκιμάσω το Aspose.PDF πριν το αγοράσω;
 Σίγουρα! Μπορείτε να ζητήσετε ένα [δωρεάν δοκιμή](https://releases.aspose.com/) για να δοκιμάσετε τις δυνατότητες της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przyciski radiowe poziomo i pionowo
 
 ## Wstęp
@@ -141,11 +135,3 @@ Oczywiście! Aspose.PDF obsługuje różne elementy formularzy, w tym pola tekst
 
 ### Gdzie mogę kupić Aspose.PDF dla .NET?
 Aspose.PDF dla .NET można kupić na stronie [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

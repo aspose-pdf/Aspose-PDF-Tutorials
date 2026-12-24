@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF interactifs avec annotations d'écran dans .NET avec Aspose.PDF
 ## Introduction
 Transformez vos documents PDF statiques en expériences dynamiques en intégrant du contenu multimédia, comme des vidéos ou du son, via des annotations d'écran. Ce tutoriel complet vous guidera dans l'implémentation des annotations d'écran dans .NET grâce à la puissante bibliothèque Aspose.PDF.
@@ -143,11 +136,3 @@ Assurez-vous que les chemins d'accès aux fichiers sont corrects et accessibles.
 - [Essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

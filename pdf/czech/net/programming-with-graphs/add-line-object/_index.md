@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat čárový objekt do souboru PDF
 
 ## Zavedení
@@ -174,11 +168,3 @@ Můžete si koupit licenci pro Aspose.PDF [zde](https://purchase.aspose.com/buy)
 
 ### Co mám dělat, když narazím na problémy?
 Pokud narazíte na jakékoli problémy, můžete vyhledat pomoc na fóru podpory Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

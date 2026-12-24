@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer un saut de page dans un fichier PDF
 
 ## Introduction
@@ -160,11 +154,3 @@ Absolument ! Vous pouvez insérer des sauts de page en ajoutant directement de 
 
 ### Est-il possible de gérer les mises en page PDF de manière dynamique ?  
 Oui, Aspose.PDF fournit divers outils pour gérer dynamiquement la mise en page, notamment la gestion des sauts de page, des marges, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

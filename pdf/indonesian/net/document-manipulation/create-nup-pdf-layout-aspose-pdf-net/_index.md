@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Tata Letak PDF N-up Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -162,11 +155,3 @@ Untuk memperdalam pemahaman Anda tentang kemampuan Aspose.PDF, pertimbangkan unt
 - **Mendukung**: Dapatkan bantuan dari komunitas di forum Aspose [Di Sini](https://forum.aspose.com/c/pdf/10). 
 
 Mulailah menerapkan tata letak PDF N-up Anda hari ini dan sederhanakan proses manajemen dokumen Anda dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

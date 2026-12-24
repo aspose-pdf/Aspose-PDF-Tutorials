@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल के हेडर या फूटर में टेक्स्ट जोड़ना
-
 
 ## जावा का उपयोग करके पीडीएफ फाइल के हेडर या फूटर में टेक्स्ट जोड़ने का परिचय
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### मैं Java के लिए Aspose.PDF के बारे में अधिक जानकारी और उदाहरण कहां पा सकता हूं?
 
 आप जावा दस्तावेज़ के लिए Aspose.PDF का पता लगा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/) गहन जानकारी और कोड नमूनों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

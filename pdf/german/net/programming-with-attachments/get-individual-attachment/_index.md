@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einzelne Anhänge in PDF-Datei abrufen
 
 ## Einführung
@@ -141,12 +135,3 @@ Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/pdf
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Sie können Unterstützung über das Aspose-Forum erhalten [Hier](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

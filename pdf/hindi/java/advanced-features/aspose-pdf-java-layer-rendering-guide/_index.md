@@ -92,10 +92,6 @@ url: /hi/java/advanced-features/aspose-pdf-java-layer-rendering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को HTML के रूप में सहेजें और Aspose.PDF Java के साथ PDF लेयर्स को रेंडर करें
 ## उन्नत सुविधाएँ
 
@@ -286,10 +282,3 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 - [Aspose.PDF for Java के साथ PDF लेयर्स कैसे बनाएं – चरण-दर-चरण गाइड](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)
 - [Aspose.PDF for Java का उपयोग करके PDF को मल्टीपेज HTML में बदलें: एक पूर्ण गाइड](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [pdf to html java – Aspose.PDF for Java का उपयोग करके एम्बेडेड रिसोर्सेज़ के साथ PDF को HTML में बदलें](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

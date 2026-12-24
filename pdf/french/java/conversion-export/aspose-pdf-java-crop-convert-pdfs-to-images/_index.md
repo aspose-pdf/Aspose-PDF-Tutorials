@@ -52,11 +52,6 @@ url: /fr/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir une page PDF en image et recadrer avec Aspose.PDF Java
 
 Si vous devez **convertir une page PDF en image** tout en recadrant une région spécifique, vous êtes au bon endroit. Ce guide vous montre comment recadrer un rectangle d’une page PDF puis rendre cette région sous forme d’image BMP haute résolution à l’aide d’Aspose.PDF pour Java. À la fin, vous disposerez d’un extrait réutilisable qui s’intègre à n’importe quel pipeline de traitement de documents.
@@ -226,17 +221,8 @@ En suivant ce guide, vous disposez désormais d’une base solide pour la conver
 **Testé avec :** Aspose.PDF for Java 25.3  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Extraire l’image d’une page PDF en BMP avec Aspose.PDF pour Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Convertir un PDF en HTML en Java avec des images PNG intégrées à l’aide d’Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Convertir un PDF en PNG avec Aspose.PDF pour Java – Guide complet](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

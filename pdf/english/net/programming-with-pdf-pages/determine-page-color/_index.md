@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-pdf-pages/determine-page-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determine Page Color
 
 ## Introduction
@@ -132,11 +126,3 @@ Basic knowledge of C# and familiarity with .NET is sufficient. The library is de
 
 ### Where can I find help if I get stuck?
 You can use the Aspose support forum [here](https://forum.aspose.com/c/pdf/10) for assistance with any challenges you may encounter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

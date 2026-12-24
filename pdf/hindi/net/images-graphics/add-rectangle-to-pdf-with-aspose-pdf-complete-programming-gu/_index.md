@@ -61,10 +61,6 @@ title: Aspose.PDF के साथ PDF में आयत जोड़ें �
 url: /hi/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ PDF में आयत जोड़ें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **add rectangle to PDF** पड़ी लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को PDF लाइब्रेरीज़ के साथ पहली बार काम करते समय यही समस्या आती है। अच्छी बात यह है कि Aspose.PDF पूरी प्रक्रिया को आसान बना देता है, और साथ ही आप **validate PDF signature** भी कर सकते हैं बिना अतिरिक्त टूल्स के।
@@ -248,8 +244,3 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 - [Aspose.PDF for .NET का उपयोग करके PDF में लाइन ऑब्जेक्ट कैसे जोड़ें: स्टेप‑बाय‑स्टेप गाइड](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज स्टैम्प कैसे जोड़ें: पूर्ण गाइड](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में टेक्स्ट स्टैम्प फुटर कैसे जोड़ें: स्टेप‑बाय‑स्टेप गाइड](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

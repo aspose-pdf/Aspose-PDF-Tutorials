@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy chú thích từ các trang PDF
-
 
 ## Giới thiệu
 
@@ -90,11 +83,3 @@ Có, Aspose.PDF for Java phù hợp cho cả mục đích sử dụng cá nhân 
 ### Tôi có thể tự động hóa quá trình truy xuất chú thích bằng Aspose.PDF cho Java không?
 
 Có, bạn có thể tự động hóa quy trình truy xuất chú thích bằng Aspose.PDF cho Java. Bạn có thể tạo các tập lệnh hoặc ứng dụng để truy xuất chú thích theo chương trình từ các tài liệu PDF, biến nó thành một công cụ có giá trị cho quy trình xử lý tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء PDF معلم في C# – دليل خطوة بخطوة
 url: /ar/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF مع علامات في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء PDF مع علامات** بسرعة، فإن هذا الدليل يوضح لك بالضبط كيف. هل تواجه صعوبة في إضافة فقرة إلى PDF مع الحفاظ على إمكانية الوصول إلى المستند؟ سنستعرض كل سطر من الشيفرة، نشرح لماذا كل جزء مهم، ونختتم بمثال جاهز للتنفيذ يمكنك إدراجه في مشروعك.
@@ -240,8 +236,3 @@ paragraph.Segments.Add(tf);
 هل أنت مستعد للخطوة التالية؟ جرّب دمج هذا النهج مع الجداول، الصور، أو علامات العناوين المخصصة لبناء تقرير مُهيكل بالكامل. أو استكشف *PdfConverter* من Aspose لتحويل ملفات PDF الحالية إلى إصدارات معلمة تلقائيًا.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك جميلة **وم** قابلة للوصول!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

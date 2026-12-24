@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplanar anotaciones en archivos PDF
 
 ## Introducción
@@ -125,11 +119,3 @@ Puede obtener una prueba gratuita visitando [aquí](https://releases.aspose.com/
 
 ### ¿Puedo revertir las anotaciones aplanadas a interactivos?
 No, una vez que las anotaciones se aplanan, se convierten en parte del contenido estático y no se pueden revertir a su forma interactiva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

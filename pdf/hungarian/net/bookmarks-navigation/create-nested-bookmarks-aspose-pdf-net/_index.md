@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beágyazott könyvjelzők létrehozása az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet belemerü
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 További kérdésekkel vagy segítséggel fordulj bizalommal a támogatási fórumhoz. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

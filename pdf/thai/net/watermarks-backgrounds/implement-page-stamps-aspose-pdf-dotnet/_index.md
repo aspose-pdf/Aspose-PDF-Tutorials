@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มแสตมป์หน้าในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การแก้ไขเอกสาร PDF ด้วยโปรแกรมถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา การเพิ่มลายน้ำ โลโก้ หรือตราประทับจะช่วยให้เอกสารมีความสอดคล้องกัน บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มตราประทับหน้าโดยใช้ Aspose.PDF สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพสำหรับการจัดการ PDF
@@ -154,11 +147,3 @@ fileStamp.Close();
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

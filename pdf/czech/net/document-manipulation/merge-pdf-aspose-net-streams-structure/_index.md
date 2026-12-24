@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sloučit PDF soubory pomocí Aspose.PDF pro .NET: Zřetězení streamů a zachování logické struktury
 
 ## Zavedení
@@ -190,11 +183,3 @@ V tomto tutoriálu jste se naučili, jak slučovat PDF soubory pomocí vstupníc
 
 3. **Co mám dělat, když během zřetězení narazím na chyby?**
    - Ujistěte se, že vstupní soubory nejsou poškozené a že všechny cesty k souborům jsou správně zadány.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar marcadores de documentos PDF
-
 
 ## Introducción
 
@@ -121,11 +114,3 @@ Sí, Aspose.PDF para Java puede requerir una licencia válida para ciertos casos
 ### ¿Dónde puedo acceder a más documentación y soporte?
 
 Puede encontrar documentación completa y soporte para Aspose.PDF para Java en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

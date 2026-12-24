@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yapı Elemanları Oluştur
 
 ## giriiş
@@ -202,11 +196,3 @@ Ayrıntılı dokümanlara erişebilirsiniz [Burada](https://reference.aspose.com
 
 ### Ücretsiz deneme imkanı var mı?
 Kesinlikle! Ücretsiz denemeyi kontrol edin [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

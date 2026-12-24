@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 태그 및 구조
 
 PDF 태그와 구조는 접근성이 높고 체계적인 PDF 문서를 만드는 데 중요한 역할을 합니다. 이 튜토리얼 시리즈에서는 Aspose.PDF for Java의 강력한 기능을 활용하여 PDF 태그 및 구조 요소를 효율적으로 처리하는 방법을 살펴보겠습니다. 이 튜토리얼은 초보 개발자와 숙련된 개발자 모두 PDF 접근성의 중요성을 이해하고 Java를 사용하여 PDF 접근성을 원활하게 구현하는 방법을 이해하도록 돕습니다.
@@ -42,11 +36,3 @@ Java와 Aspose.PDF for Java를 사용하여 PDF 문서에서 표를 만들고 �
 Aspose.PDF for Java를 사용하여 Java를 사용하여 PDF 문서에 사용자 정의 태그 이름을 설정하는 방법을 알아보세요.
 ### [Java를 이용한 PDF의 일러스트레이션 구조 요소](./illustration-structure-elements-in-pdf-using-java/)
 Aspose.PDF를 사용하여 Java를 사용하여 PDF 파일에 일러스트레이션과 구조 요소를 만드는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

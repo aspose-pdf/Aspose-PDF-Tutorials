@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Lisensi Dari File
 
 ## Perkenalan
@@ -111,11 +105,3 @@ Pastikan jalur ke berkas lisensi sudah benar dan berkas tersebut dapat diakses o
 
 ### Apakah mungkin untuk menerapkan lisensi terukur?  
 Ya, Aspose.PDF mendukung lisensi terukur, yang memungkinkan Anda membayar hanya untuk sumber daya yang Anda konsumsi. Ini dapat diatur dengan cara yang sama dengan menginisialisasi `Metered` kelas dan pengaturan kunci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

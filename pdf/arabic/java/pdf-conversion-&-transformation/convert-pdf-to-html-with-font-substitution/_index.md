@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PDF إلى HTML مع استبدال الخط
-
 
 في هذا الدليل التفصيلي، سنستكشف كيفية تحويل مستند PDF إلى HTML مع استبدال الخطوط باستخدام Aspose.PDF لجافا. يُعد استبدال الخطوط ميزة أساسية عند التعامل مع مستندات PDF التي تستخدم خطوطًا غير متوفرة بسهولة في HTML. بنهاية هذا البرنامج التعليمي، ستتمكن من إجراء تحويلات سلسة مع الحفاظ على سلامة المستند.
 
@@ -120,11 +113,3 @@ try {
 ### هل برنامج Aspose.PDF لـ Java مناسب لتحويل ملفات PDF إلى HTML على نطاق واسع؟
 
 نعم، يُعدّ Aspose.PDF لجافا مثاليًا لتحويل ملفات PDF إلى HTML، سواءً على نطاق صغير أو واسع. بفضل أدائه القوي وخيارات التخصيص المُتاحة، يُعدّ خيارًا موثوقًا به لمشاريع مُختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

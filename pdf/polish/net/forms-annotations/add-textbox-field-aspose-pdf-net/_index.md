@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać pole tekstowe za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -168,12 +161,3 @@ Gotowy, aby to wypróbować? Zanurz się w dokumentacji Aspose.PDF, aby poznać 
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Zacznij od bezpłatnych wersji próbnych lub poproś o tymczasową licencję za pośrednictwem [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/net/)
 
 Zacznij już dziś opanowywać manipulację plikami PDF z Aspose.PDF dla platformy .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

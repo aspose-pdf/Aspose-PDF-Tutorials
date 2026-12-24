@@ -24,10 +24,6 @@ title: Создание PDF‑документа на C# – Руководст�
 url: /ru/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF документа C# – Руководство по добавлению нумерации Бейтса
 
 Когда‑нибудь задумывались, как **create PDF document C#**, который уже содержит уникальный идентификатор на каждой странице? Это частая проблема, когда нужно отслеживать юридические файлы, судебные документы или любую партию PDF‑файлов, которые должны быть доступны для поиска по номеру. Хорошая новость? С помощью Aspose.PDF вы можете добавить нумерацию Бейтса всего в несколько строк кода — без ручного редактирования.
@@ -207,8 +203,3 @@ We’ve just demonstrated how to **create PDF document C#** and instantly **add 
 Take this foundation and experiment: try different prefixes for different departments, chain the numbering across multiple files, or embed QR codes alongside the Bates numbers for extra traceability. The sky’s the limit once you have the core workflow nailed down.
 
 If you found this tutorial useful, give it a share, leave a comment, or explore our other guides on PDF manipulation with C#. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

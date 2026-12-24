@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 访问 PDF 中结构元素的子元素
-
 
 ## 使用 Java 访问 PDF 中结构元素的子元素简介
 
@@ -125,11 +118,3 @@ Aspose.PDF for Java 是一个商业库，在某些使用场景下可能需要许
 ### 在哪里可以找到更多使用 Aspose.PDF for Java 的示例和资源？
 
 有关使用 Aspose.PDF for Java 的更多示例、文档和资源，请访问 [Aspose.PDF for Java 文档](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

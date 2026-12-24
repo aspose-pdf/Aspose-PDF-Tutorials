@@ -51,11 +51,6 @@ url: /id/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara menambahkan bookmark PDF di Java dengan Aspose.PDF
 
 Menambahkan bookmark PDF secara programatik memungkinkan Anda mengubah dokumen statis menjadi sumber daya interaktif yang mudah dinavigasi. Dalam panduan ini Anda akan belajar **cara menambahkan bookmark PDF** menggunakan Aspose.PDF untuk Java, membuat Daftar Isi (TOC), mengedit preferensi penampil, dan menyimpan file yang diperbarui—semua tanpa penyuntingan manual atau alat pihak ketiga.
@@ -181,12 +176,3 @@ J: Satu lisensi mencakup semua aplikasi pada mesin yang sama, namun tinjau keten
 - [Cara Memperbarui Bookmark PDF Menggunakan Aspose.PDF untuk Java API: Panduan Langkah‑per‑Langkah](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Buat Daftar Isi (TOC) di PDF Menggunakan Aspose.PDF untuk Java: Panduan Pengembang](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Ambil Bookmark PDF Java dengan Aspose.PDF – Panduan Lengkap](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

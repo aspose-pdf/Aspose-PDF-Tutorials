@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec annotations
 
 Une collection complète de tutoriels expliquant comment utiliser les annotations dans les documents PDF avec Aspose.PDF pour .NET. Elle propose un large éventail d'extraits de code expliquant comment créer et manipuler différents types d'annotations, telles que du texte, des lignes, des cercles, des rectangles, des polygones, des hyperliens, et bien d'autres. Chaque exemple inclut le code C# complet, ainsi qu'une explication détaillée de ses fonctionnalités et du résultat attendu. C'est une excellente ressource pour les développeurs .NET souhaitant apprendre à utiliser les annotations dans les documents PDF avec Aspose.PDF.
@@ -35,11 +29,3 @@ Une collection complète de tutoriels expliquant comment utiliser les annotation
 | [Définir le formatage des annotations de texte libre](./setfreetextannotationformatting/) | Apprenez à définir un formatage d'annotation de texte libre dans les documents PDF à l'aide d'Aspose.PDF pour .NET avec ce guide étape par étape. |  
 | [Barrer les mots](./strikeoutwords/) | Apprenez à barrer des mots dans un PDF avec Aspose.PDF pour .NET grâce à ce guide complet étape par étape. Améliorez vos compétences en édition de documents. |  
 | [Mettre à jour l'annotation PDF en texte libre](./updatefreetextannotation/) Apprenez à mettre à jour les annotations de texte libre dans les documents PDF à l'aide d'Aspose.PDF pour .NET avec ce guide étape par étape. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

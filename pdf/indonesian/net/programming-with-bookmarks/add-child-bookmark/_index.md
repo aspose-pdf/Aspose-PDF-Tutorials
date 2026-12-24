@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Penanda Anak Dalam File PDF
 
 ## Perkenalan
@@ -158,12 +152,3 @@ Anda dapat menemukan dokumentasi lengkap di Aspose.PDF untuk .NET [Di Sini](http
 
 ### Bagaimana jika saya mengalami masalah?
 Jika Anda mengalami masalah, Anda dapat mencari bantuan di [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

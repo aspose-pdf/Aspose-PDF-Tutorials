@@ -47,23 +47,11 @@ og_description: 了解如何仅用几行 C# 代码将 PDF 的所有页面翻转�
 og_image_alt: 指南展示如何使用 Aspose.Pdf for .NET 将 PDF 的每页旋转 180 度
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 将每页 PDF 旋转 180°
 本教程展示如何使用 Aspose.Pdf Document 类将现有 PDF 文档的每页旋转 180 度。通过对整页进行旋转，您可以快速纠正倒置的扫描件或重新定位文档，而无需重新生成。示例使用 C# 编写，适用于 .NET 平台。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -101,12 +89,3 @@ A: Aspose.Pdf 的 `Pages` 集合是基于 1 的，但 `foreach` 迭代器对其�
 
 **Q: 如果我对 `destinationFile` 使用相同的文件名，原始 PDF 会被覆盖吗？**  
 A: 调用 `pdfDoc.Save(destinationFile)` 会覆盖同名的已有文件，因此如果需要保留原文件，请使用不同的文件名或先备份原文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

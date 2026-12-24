@@ -32,10 +32,6 @@ title: C#와 Aspose.PDF를 사용한 PDF 서명 검증 – 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.PDF를 사용한 PDF 서명 검증 – 완전 가이드
 
 .NET 애플리케이션에서 **PDF 서명 검증**이 필요하다면, 이 가이드는 Aspose.PDF를 사용하여 간결하게 수행하는 방법을 보여줍니다. **디지털 서명 PDF 검증**, **PDF 서명 목록 조회**, 그리고 손상된 서명을 몇 줄의 코드만으로 감지하는 방법을 배우게 됩니다.
@@ -275,8 +271,3 @@ The following tutorials cover closely related topics that build on the technique
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

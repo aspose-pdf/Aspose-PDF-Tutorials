@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt text i reguljärt uttryck i PDF-fil
 
 ## Introduktion
@@ -147,11 +141,3 @@ Du kan ändra det reguljära uttrycket så att det inte är skiftlägeskänsligt
 
 ### Kan jag ersätta bilder i en PDF-fil?
 Ja, Aspose.PDF för .NET stöder även bildbyte och manipulation i PDF-dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

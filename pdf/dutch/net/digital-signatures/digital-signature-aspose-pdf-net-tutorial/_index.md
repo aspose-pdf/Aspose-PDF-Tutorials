@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Digitale handtekeningen in PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -169,11 +162,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF's digitaal kunt ondert
 - **Steun**: [Aspose PDF-ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om uw begrip te verdiepen en uw toepassingen te verbeteren met digitale handtekeningen met behulp van Aspose.PDF voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

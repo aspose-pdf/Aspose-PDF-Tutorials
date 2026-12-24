@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีอัปเดตชื่อและรูปแบบของบุ๊กมาร์กในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 ## การแนะนำ
 ปรับปรุงความสวยงามของเอกสาร PDF ของคุณด้วยการปรับแต่งบุ๊กมาร์ก ด้วย Aspose.PDF สำหรับ .NET การอัปเดตชื่อบุ๊กมาร์กและการใช้รูปแบบต่างๆ เช่น ตัวเอียงและตัวหนาทำได้อย่างราบรื่น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF เพื่ออัปเดตบุ๊กมาร์ก PDF อย่างมีประสิทธิภาพ
@@ -141,11 +134,3 @@ A5: นำบล็อก try-catch มาใช้งานรอบตรร�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.PDF ฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [เข้าร่วมฟอรั่ม Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

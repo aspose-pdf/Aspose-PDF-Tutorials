@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phóng to nội dung trang trong tệp PDF
 
 ## Giới thiệu
@@ -166,11 +160,3 @@ Giấy phép tạm thời cho phép bạn dùng thử Aspose.PDF với đầy đ
 
 ### Tôi có thể nhận hỗ trợ cho các sản phẩm Aspose ở đâu?
 Có thể tìm thấy sự hỗ trợ thông qua diễn đàn Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

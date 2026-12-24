@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vízjel beszerzése PDF fájlból
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Abszolút! A ciklus végigmegy az oldalon található összes elemen, így ha t�
 
 ### Az Aspose.PDF kompatibilis a .NET Core-ral?
 Igen, az Aspose.PDF kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel, így sokoldalúan használható különféle projektekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

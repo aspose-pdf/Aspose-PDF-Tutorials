@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tampon d'image dans un fichier PDF
 
 ## Introduction
@@ -141,11 +135,3 @@ Vous pouvez définir le `Rotate` propriété de la `ImageStamp` objet pour faire
 
 ### Où puis-je trouver plus de documentation sur Aspose.PDF ?  
 Vous pouvez explorer la référence et la documentation complètes de l'API [ici](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

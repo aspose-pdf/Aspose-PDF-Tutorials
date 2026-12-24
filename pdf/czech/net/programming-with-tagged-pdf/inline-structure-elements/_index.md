@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložené strukturní prvky
 
 ## Zavedení
@@ -187,11 +181,3 @@ Podporu lze získat prostřednictvím [Fórum podpory Aspose](https://forum.aspo
 
 ### Jak si mohu zakoupit licenci Aspose.PDF pro .NET?
 Licenci si můžete zakoupit přímo od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

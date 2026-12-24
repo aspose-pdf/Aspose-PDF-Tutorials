@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế trang văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -145,11 +139,3 @@ Nếu phông chữ không có sẵn tại địa phương, bạn có thể nhún
 
 ### Thư viện Aspose.PDF có hỗ trợ thay thế văn bản trong các tệp PDF được bảo vệ bằng mật khẩu không?
 Có, nhưng bạn cần mở khóa PDF bằng cách cung cấp mật khẩu trước khi thực hiện thay thế văn bản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

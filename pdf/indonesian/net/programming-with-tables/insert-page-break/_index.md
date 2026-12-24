@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Hentian Halaman Dalam File PDF
 
 ## Perkenalan
@@ -160,11 +154,3 @@ Tentu saja! Anda dapat memasukkan pemisah halaman dengan menambahkan halaman bar
 
 ### Apakah mungkin untuk mengelola tata letak PDF secara dinamis?  
 Ya, Aspose.PDF menyediakan berbagai alat untuk mengelola tata letak secara dinamis, termasuk menangani jeda halaman, margin, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

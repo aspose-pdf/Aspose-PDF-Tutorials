@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF Filigranları ve Arkaplanlar Eğitimleri
 
 .NET geliştiricileri için Aspose.PDF filigranları ve arka plan eğitimlerimizle belge markalama ve koruma konusunda uzmanlaşın. Bu pratik kılavuzlar, metin ve resim filigranlarının nasıl ekleneceğini, özel arka planların nasıl uygulanacağını, sayfa dekorasyon öğelerinin nasıl uygulanacağını ve şeffaflığın ve konumlandırmanın nasıl kontrol edileceğini gösterir. Her eğitim, okunabilirliği korurken belge durumunu, mülkiyeti veya gizliliği belirtmek için PDF belgelerinizi profesyonel görünümlü filigranlar ve arka planlarla nasıl geliştireceğinizi gösteren çalışan C# kod örnekleri içerir.
@@ -54,11 +48,3 @@ Aspose.PDF for .NET kullanarak PDF dosyalarından filigranları kolayca nasıl �
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

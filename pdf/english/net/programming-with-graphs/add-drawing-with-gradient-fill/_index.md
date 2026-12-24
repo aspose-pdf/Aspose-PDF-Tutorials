@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-graphs/add-drawing-with-gradient-fill/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Drawing With Gradient Fill
 
 ## Introduction
@@ -139,11 +133,3 @@ You can buy the Aspose.PDF library through their [purchase link](https://purchas
 
 ### What if I need help using Aspose.PDF?
 If you run into any issues, you can seek help on the [Aspose support forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Data Lembar Kerja Excel Ke Tabel
 
 ## Perkenalan
@@ -201,11 +195,3 @@ Ya, Aspose.Cells dirancang untuk menangani file Excel berukuran besar secara efi
 
 ### Bagaimana cara menambahkan lebih banyak halaman ke PDF?
 Anda dapat menggunakan `pdfDocument.Pages.Add()` untuk menambahkan halaman sebanyak yang Anda perlukan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

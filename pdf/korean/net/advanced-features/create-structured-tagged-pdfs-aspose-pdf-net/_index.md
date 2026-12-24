@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 접근 가능한 구조화된 태그가 지정된 PDF 만들기
 
 오늘날의 디지털 환경에서는 문서 접근성을 확보하는 것이 매우 중요합니다. 이 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 구조화되고 태그가 지정된 PDF 문서를 만드는 방법을 안내합니다. 이 기능은 PDF의 접근성과 가독성을 향상시켜 줍니다.
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **질문 3: Aspose.PDF를 무료로 사용할 수 있나요?**
 네, 임시 라이선스로 시작하여 기능을 평가해 볼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

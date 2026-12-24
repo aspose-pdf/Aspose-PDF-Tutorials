@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 驗證 PDF AB 標準
 
 ## 介紹
@@ -20,7 +14,6 @@
 在當今快節奏的數位世界中，PDF 合規標準在確保數位文件的壽命、可近性和可靠性方面發揮著至關重要的作用。如果您經常使用 PDF，您可能遇到過 PDF/A 標準，該標準旨在以長期保存電子文檔內容和外觀的方式存檔電子文檔。但是如何驗證 PDF 是否符合此標準？
 
 使用 Aspose.PDF for .NET，驗證 PDF 是否符合 PDF/A 比您想像的還要容易。讓我們深入了解如何僅用幾行程式碼就根據 PDF/A 標準驗證 PDF。 
-
 
 ## 先決條件
 
@@ -106,11 +99,3 @@ PDF/A 是 PDF 格式的子集，專為電子文件的存檔和長期保存而設
 
 ### 如果我的 PDF 沒有通過 PDF/A 驗證怎麼辦？
 如果您的 PDF 驗證失敗，XML 結果檔案將提供有關特定問題的詳細資訊。然後，您可以使用 Aspose.PDF 強大的編輯功能來相應地修改文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

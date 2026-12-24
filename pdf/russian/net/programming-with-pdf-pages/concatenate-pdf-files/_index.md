@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединить PDF-файлы
 
 ## Введение
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 Поздравляем! Вы только что узнали, как объединять файлы PDF с помощью Aspose.PDF для .NET! Эта мощная библиотека делает такие задачи, как объединение документов, простыми и эффективными. Независимо от того, оптимизируете ли вы свой рабочий процесс или готовите документы для совместного использования, знание того, как программно манипулировать файлами PDF, несомненно, пригодится.
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое Aspose.PDF для .NET?  
@@ -134,11 +127,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Могу ли я получить временную лицензию на Aspose.PDF?  
 Да, Aspose предлагает временную лицензию, которую вы можете запросить [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

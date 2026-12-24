@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Manipulation: Extract and Convert Specific PDF Page Regions into Images Using Aspose.PDF .NET
 
 ## Introduction
@@ -212,11 +205,3 @@ Ready to take your PDF processing skills to the next level? Dive deeper into Asp
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embrace the power of Aspose.PDF .NET to elevate your PDF handling capabilities and streamline your document processing workflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη διαφανούς κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -163,11 +157,3 @@ doc.Save(dataDir);
 
 ### Μπορώ να προσθέσω πολλά διαφανή τμήματα κειμένου;  
 Απολύτως! Μπορείτε να δημιουργήσετε και να προσθέσετε πολλά `TextFragment` στιγμιότυπα με διαφορετικά επίπεδα διαφάνειας και περιεχόμενο κειμένου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

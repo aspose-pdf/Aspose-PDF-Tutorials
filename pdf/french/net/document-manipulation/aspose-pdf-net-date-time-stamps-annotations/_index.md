@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des horodatages aux fichiers PDF à l'aide d'Aspose.PDF pour .NET
 
 ## Introduction
@@ -182,11 +175,3 @@ Pour des performances optimales lors de l'utilisation d'Aspose.PDF pour .NET :
 L'intégration d'Aspose.PDF pour .NET vous permet d'ajouter des fonctionnalités d'horodatage et d'annotation aux documents PDF, améliorant ainsi leurs fonctionnalités. Ces outils améliorent l'intégrité des données et simplifient la gestion des documents.
 
 Expérimentez différentes configurations et explorez les fonctionnalités supplémentaires fournies par Aspose.PDF pour répondre à vos besoins spécifiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

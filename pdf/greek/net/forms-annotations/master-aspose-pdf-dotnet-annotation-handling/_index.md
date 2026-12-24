@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματικός χειρισμός σχολίων PDF με το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -169,12 +162,3 @@ A5: Βεβαιωθείτε ότι η διαδρομή του αρχείου εί
 - **Υποστήριξη**: [Υποστήριξη Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Αυτός ο περιεκτικός οδηγός θα σας βοηθήσει να ξεκινήσετε με το Aspose.PDF για .NET και να ξεκλειδώσετε τη δύναμη του χειρισμού σχολιασμών PDF. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meerdere PDF's efficiënt samenvoegen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -172,11 +165,3 @@ Klaar om de controle te nemen over uw PDF-samenvoegingstaken? Probeer deze oplos
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze hulpmiddelen tot uw beschikking bent u goed toegerust om alle PDF-samenvoegingsproblemen aan te pakken met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

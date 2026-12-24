@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير النص إلى ملفات PDF
-
 
 ## مقدمة حول تحويل النص إلى ملفات PDF
 
@@ -112,11 +105,3 @@ public class TextToPDFConverter {
 ### كيف أتعامل مع الأخطاء عند استخدام Aspose.PDF لـ Java؟
 
 يمكنك تنفيذ معالجة الأخطاء في تطبيق Java الخاص بك لمعالجة أي استثناءات قد تحدث أثناء معالجة ملفات PDF. راجع الوثائق للاطلاع على أفضل الممارسات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

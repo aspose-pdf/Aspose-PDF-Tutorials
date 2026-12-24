@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDFs interativos com anotações de tela em .NET usando Aspose.PDF
 ## Introdução
 Transforme seus documentos PDF estáticos em experiências dinâmicas incorporando conteúdo multimídia, como vídeos ou áudio, por meio de anotações na tela. Este tutorial abrangente orientará você sobre como implementar anotações na tela em .NET usando a poderosa biblioteca Aspose.PDF.
@@ -143,11 +136,3 @@ Certifique-se de que os caminhos dos arquivos estejam corretos e acessíveis. O 
 - [Teste grátis](https://releases.aspose.com/pdf/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

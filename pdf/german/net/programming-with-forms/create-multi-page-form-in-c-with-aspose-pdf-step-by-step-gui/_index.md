@@ -46,10 +46,6 @@ title: Mehrseitiges Formular in C# mit Aspose.Pdf erstellen – Schritt‑für�
 url: /de/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multi‑Seiten‑Formular in C# mit Aspose.Pdf erstellen – Komplett‑Anleitung
 
 Haben Sie sich schon einmal gefragt, wie man **ein mehrseitiges Formular** in C# erstellt, ohne sich mit den Low‑Level‑PDF‑Spezifikationen herumzuschlagen? Sie sind nicht allein. Egal, ob Sie ein Bewerbungsportal oder einen Steuer‑Wizard bauen, ein mehrseitiges PDF‑Formular kann die Datenerfassung elegant und professionell wirken lassen.
@@ -222,15 +218,8 @@ All das baut auf denselben Konzepten auf, die wir beim **Erstellen eines mehrsei
 
 Haben Sie eine besondere Anwendung, die Sie teilen möchten? Hinterlassen Sie einen Kommentar unten – und happy coding!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

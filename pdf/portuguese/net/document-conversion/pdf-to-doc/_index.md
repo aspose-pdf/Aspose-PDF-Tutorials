@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF para DOC
 
 ## Introdução
@@ -100,11 +94,3 @@ Você pode encontrar suporte e fazer perguntas no [Fórum Aspose](https://forum.
 
 ### Como obtenho uma licença temporária para o Aspose.PDF?
 Você pode solicitar uma licença temporária através do [link de licença temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

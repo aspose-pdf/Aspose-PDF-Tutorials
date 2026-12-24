@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 특정 PDF 페이지의 텍스트 바꾸기: 종합 가이드
 
 ## 소개
@@ -201,11 +196,3 @@ Java와 함께 Aspose.PDF를 사용할 때 모범 사례를 준수하면 원활�
 - **라이센스 구매:** 라이센스를 보호하세요 [구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스:** 무료 평가판을 통해 기능을 탐색하거나 임시 라이선스를 받으세요. [Aspose 무료 체험판](https://releases.aspose.com/pdf/java/) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 커뮤니티에 가입하거나 도움을 요청하세요. [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Bağlantısı Oluştur
 
 ## giriiş
@@ -160,11 +154,3 @@ Bize ulaşabilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10) 
 
 ### Geçici ehliyet nasıl alınır?
 Geçici bir lisansı şu şekilde alabilirsiniz: [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

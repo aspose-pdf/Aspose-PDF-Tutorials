@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中添加圖像印章時控制圖像質量
-
 
 ## 使用 Java 在 PDF 中新增影像印章時控制影像品質的介紹
 
@@ -102,11 +95,3 @@ pdfDocument.getPages().get_Item(1).addStamp(imageStamp);
 ### 在哪裡可以找到更多有關 Aspose.PDF for Java 的文件？
 
 您可以參考 Aspose.PDF for Java 文檔 [這裡](https://reference.aspose.com/pdf/java/) 了解有關其功能和用途的詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

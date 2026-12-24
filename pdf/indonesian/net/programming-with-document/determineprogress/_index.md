@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Kemajuan Ke File PDF
 
 ## Perkenalan
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Selamat! Anda baru saja mempelajari cara menentukan kemajuan konversi PDF menggunakan Aspose.PDF untuk .NET. Dengan mengikuti langkah-langkah sederhana ini, Anda dapat mengintegrasikan fitur manipulasi PDF ke dalam aplikasi Anda secara efektif. Ingat, pustaka ini menawarkan berbagai macam kemampuan selain hanya kemajuan konversi, jadi jangan ragu untuk menjelajahi dokumentasinya yang lengkap [Di Sini](https://reference.aspose.com/pdf/net/).
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu Aspose.PDF untuk .NET?  
@@ -126,11 +119,3 @@ Tentu saja! Anda dapat menemukan dukungan komunitas di forum Aspose [Di Sini](ht
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?  
 Untuk meminta lisensi sementara untuk evaluasi, Anda dapat mengikuti tautan ini: [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET 마스터링: PDF 파일의 디지털 서명 확인
 
 오늘날의 디지털 시대에는 문서의 진위성과 무결성을 보장하는 것이 매우 중요합니다. 보안 문서 관리 시스템을 개발하는 개발자든 규정 준수를 위해 디지털 서명을 확인해야 하는 개인이든, 적절한 도구를 활용하는 것이 매우 중요합니다. 이 튜토리얼에서는 Aspose.PDF .NET을 사용하여 PDF 파일의 디지털 서명을 확인하고 문서의 진위성과 변조 방지를 보장하는 방법을 안내합니다.
@@ -152,12 +145,3 @@ class VerifyValidSignature
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이러한 리소스를 활용하면 Aspose.PDF for .NET을 사용하여 PDF 문서의 디지털 서명을 검증할 준비가 완료되었습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

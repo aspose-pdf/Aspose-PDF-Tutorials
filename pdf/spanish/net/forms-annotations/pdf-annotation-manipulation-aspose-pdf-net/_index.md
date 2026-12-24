@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulación eficiente de anotaciones en PDF en .NET con la biblioteca Aspose.PDF
 
 ## Introducción
@@ -194,12 +187,3 @@ En este tutorial, exploramos cómo manipular anotaciones en PDF con Aspose.PDF p
 - [Descargar Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Descarga de prueba gratuita](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

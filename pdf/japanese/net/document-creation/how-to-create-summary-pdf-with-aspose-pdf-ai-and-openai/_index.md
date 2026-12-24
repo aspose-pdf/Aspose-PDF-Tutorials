@@ -33,10 +33,6 @@ title: Aspose.Pdf.AI と OpenAI を使用して要約 PDF を作成する方法
 url: /ja/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI と OpenAI を使用して要約 PDF を作成する方法
 
 PDF の **要約ファイル** を自動的に作成したい場合、Aspose.Pdf.AI を使えば簡単です。このチュートリアルでは、OpenAI API キーの設定、要約の構成、C# での PDF 要約生成までを順を追って解説します。最後まで読むと、**PDF を要約する方法**、**要約ファイルを作成する方法**、そして **OpenAI API キーを安全に設定する方法** が分かります。
@@ -247,16 +243,9 @@ class Program
 
 **期待される出力**
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
 
 - [C# で OpenAI クライアントを作成し、PDF 要約を生成する方法](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Aspose.Pdf.AI API を使った C# の要約 PDF 作成 – ステップバイステップガイド](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

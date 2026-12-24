@@ -22,10 +22,6 @@ title: C#で最適化されたPDFを保存 – サイズを削減し、ページ
 url: /ja/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Optimized PDF – Complete C# Tutorial
 
 最適化された PDF を **保存** するのに、設定をいちいち調整して何時間も費やしたことはありませんか？ あなただけではありません。生成された PDF が数メガバイトに膨れ上がったり、不要なリソースが残ってファイルが肥大化したりして、壁にぶつかる開発者は多いです。朗報です！数行のコードで PDF ページをクリーンアップし、ファイルサイズを縮小し、軽量で本番環境にすぐ使えるドキュメントにできます。
@@ -212,8 +208,3 @@ C# で **save optimized pdf** ファイルを作成するために必要な手�
 **Next steps** としては、フォルダー全体のバッチ処理、ASP.NET API への組み込み、圧縮後のパスワード保護などが考えられます。これらは本チュートリアルで学んだ概念を自然に拡張できるテーマですので、ぜひ試してみて成果を共有してください。
 
 質問や「縮小できない」PDF があれば、下のコメント欄で教えてください。一緒にトラブルシュートしましょう。コーディングを楽しみながら、よりスリムな PDF を手に入れましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

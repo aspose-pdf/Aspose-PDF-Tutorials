@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس معالجة نصوص PDF باستخدام Aspose.PDF Java
 
 تقدم دروسنا التعليمية حول عمليات النصوص إرشادات مفصلة للتعامل مع محتوى النصوص في مستندات PDF باستخدام جافا. اتبع هذه الأدلة العملية لتتعلم كيفية إضافة نص وتنسيقه واستبداله واستخراجه، والعمل مع خطوط وأنماط نصية مختلفة، وتطبيق خاصية البحث عن النصوص، وإنشاء مستندات PDF غنية بالنصوص. تتضمن هذه الدروس أمثلة برمجية كاملة بلغة جافا لعمليات النصوص الشائعة، مما يساعدك على بناء تطبيقات تتحكم بدقة في محتوى النصوص في ملفات PDF.
@@ -107,11 +102,3 @@
 - [تنزيل Aspose.PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

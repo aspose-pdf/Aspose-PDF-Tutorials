@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định hướng trang theo kích thước hình ảnh
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn Aspose](https://
 
 ### Tôi có thể chuyển đổi những loại tệp nào sang PDF bằng Aspose?
 Aspose.PDF hỗ trợ nhiều định dạng tệp, bao gồm hình ảnh, tài liệu Word, bảng tính Excel, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

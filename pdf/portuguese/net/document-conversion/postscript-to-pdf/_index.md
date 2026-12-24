@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posfácio para PDF
 
 ## Introdução
@@ -124,11 +118,3 @@ Você pode obter suporte visitando o fórum Aspose [aqui](https://forum.aspose.c
 
 ### Existe uma licença temporária disponível?
 Sim, você pode solicitar uma licença temporária para Aspose.PDF [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

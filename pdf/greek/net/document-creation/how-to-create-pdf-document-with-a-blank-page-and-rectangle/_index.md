@@ -53,10 +53,6 @@ title: Πώς να δημιουργήσετε έγγραφο PDF με κενή �
 url: /el/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε έγγραφο PDF με κενή σελίδα και ορθογώνιο
 
 Αν χρειάζεται να **δημιουργήσετε έγγραφο PDF** προγραμματιστικά, αυτός ο οδηγός παρουσιάζει μια πλήρη λύση σε C#. Θα μάθετε πώς να προσθέσετε μια κενή σελίδα, να σχεδιάσετε ένα ορθογώνιο σε αυτή τη σελίδα και, τέλος, να αποθηκεύσετε το αρχείο PDF. Το παράδειγμα χρησιμοποιεί τη βιβλιοθήκη Aspose.PDF, η οποία λειτουργεί με .NET 6+ και .NET Framework 4.5+.
@@ -243,9 +239,3 @@ class Program
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

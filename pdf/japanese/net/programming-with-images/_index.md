@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像を使ったプログラミング
-
 
 Aspose.PDF for .NET の「画像を使ったプログラミング」チュートリアルでは、PDF ドキュメント内の画像を操作および管理する手順を段階的に解説します。画像の挿入、抽出、サイズ変更、編集を行い、視覚的に豊かな PDF ドキュメントを作成する方法を習得できます。これらのステップバイステップのチュートリアルでは、わかりやすいコード例と詳細な説明が提供され、Aspose.PDF for .NET の画像関連機能を習得するのに役立ちます。これらの実践的なチュートリアルで PDF プログラミングスキルを向上させ、魅力的で情報豊富な画像でドキュメントを充実させましょう。
 
@@ -51,11 +44,3 @@ Aspose.PDF for .NET の「画像を使ったプログラミング」チュート
 | [PDFファイル内の画像を縮小する](./shrink-images/) このステップバイステップ ガイドに従って Aspose.PDF for .NET を使用して PDF ファイル内の画像を簡単に縮小し、品質を維持しながらファイル サイズを小さくすることができます。 |  
 | [XImageコレクションに画像を保存する](./store-image-in-ximage-collection/) この完全なステップバイステップ ガイドでは、Aspose.PDF for .NET を使用して XImage コレクションに画像を保存する方法を学習します。 |  
 | [Aspose.PDF で PDF の画像をトリミングする – 完全ガイド](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) Aspose.PDF for .NET を使用して、PDF 内の画像をトリミングする方法をステップバイステップで学びます。コード例と解説付き。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

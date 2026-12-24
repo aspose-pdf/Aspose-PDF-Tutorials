@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi XFA sang AcroForms trong Java với Aspose.PDF
 ## Giới thiệu
 Bạn đang gặp khó khăn với các biểu mẫu PDF sử dụng Kiến trúc biểu mẫu XML (XFA) không phù hợp với nhu cầu của mình? Việc chuyển đổi chúng thành AcroForms tương thích phổ biến hơn có thể hợp lý hóa quy trình làm việc của bạn. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách chuyển đổi biểu mẫu XFA thành AcroForm chuẩn trong Java bằng Aspose.PDF.
@@ -111,11 +106,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - **Mua**: [Mua giấy phép Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời**: [Bắt đầu với Aspose](https://releases.aspose.com/pdf/java/), [Yêu cầu cấp phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

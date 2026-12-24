@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenzeilen in PDF mit Java formatieren
-
 
 ## Einführung in Aspose.PDF für Java
 
@@ -134,11 +127,3 @@ Obwohl Aspose.PDF für Java umfangreiche Anpassungsoptionen für Tabellenzeilen 
 ### Wo finde ich weitere Ressourcen für Aspose.PDF für Java?
 
 Umfassende Dokumentation und zusätzliche Ressourcen finden Sie unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

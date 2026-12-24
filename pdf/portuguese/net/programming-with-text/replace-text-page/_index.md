@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir página de texto em arquivo PDF
 
 ## Introdução
@@ -145,11 +139,3 @@ Para remover o texto, basta substituí-lo por uma string vazia (`""`).
 
 ### A biblioteca Aspose.PDF suporta a substituição de texto em PDFs protegidos por senha?
 Sim, mas você precisa desbloquear o PDF fornecendo a senha antes de executar a substituição de texto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

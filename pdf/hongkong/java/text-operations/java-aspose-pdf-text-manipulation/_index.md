@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 掌握 Java 中的 PDF 文字操作
 
 ## 介紹
@@ -199,11 +194,3 @@ Aspose.PDF for Java 的文字處理功能非常多元。以下是一些實際應
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即開始實作這些強大的 PDF 文字處理技術，並使用 Aspose.PDF for Java 簡化您的文件處理工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

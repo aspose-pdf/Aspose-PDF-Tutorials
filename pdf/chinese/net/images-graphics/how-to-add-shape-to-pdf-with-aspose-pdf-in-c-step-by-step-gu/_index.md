@@ -42,10 +42,6 @@ title: 如何在 C# 中使用 Aspose.PDF 向 PDF 添加形状 – 步骤指南
 url: /zh/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.PDF 向 PDF 添加形状 – 完整教程
 
 是否曾经想过 **如何向 PDF 添加形状** 而不必与底层字节流搏斗？在许多实际应用中，你需要高亮某个区域、为条款加下划线，或仅仅为签名字段绘制一个边框。好消息是 Aspose.PDF 能让这变得轻而易举。在本指南中，我们将使用 C# 加载 PDF 文档，绘制一个矩形，并保存结果——仅此而已。
@@ -264,8 +260,3 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 - [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [使用 Aspose.PDF for .NET 为 PDF 添加并自定义页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [使用 Aspose.PDF for .NET 在 PDF 中添加超链接：全面指南](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何修复 PDF 文件 – 使用 Aspose.Pdf 的分步指南
 url: /zh/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何修复 PDF 文件 – 完整的 Aspose.Pdf 教程
 
 修复无法打开的 pdf 文件是许多开发者常见的头疼问题。如果你曾尝试打开文档却看到“文件已损坏”的警告，你一定体会过这种挫败感。在本教程中，我们将一步步演示如何使用 **Aspose.Pdf** 库以实用、直接的方式修复损坏的 PDF 文件，并顺便介绍将损坏的 PDF 转换为可用格式的方法。
@@ -219,8 +215,3 @@ class PdfRepairDemo
 我们已经介绍了使用 Aspose.Pdf 修复 **how to repair pdf** 文件的全过程，从安装包到批量处理数十个文档。通过调用 `document.Repair()`，你可以 **fix broken pdf**，**convert corrupted pdf** 为可用版本，甚至为进一步的转换奠定基础，例如将 **aspose pdf repair** 转为 Word 或图像。
 
 运用这些知识，尝试更大批量的文件，并将此流程集成到现有的文档处理管道中。接下来你可以探索针对扫描图像的 **repair corrupted pdf**，或将其与 OCR 结合以提取可搜索文本。可能性无限——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

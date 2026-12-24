@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingsstempel toevoegen aan PDF-bestand
 
 ## Invoering
@@ -141,11 +135,3 @@ U kunt de `Rotate` eigendom van de `ImageStamp` object om de afbeelding in de ge
 
 ### Waar kan ik meer documentatie over Aspose.PDF vinden?  
 U kunt de volledige API-referentie en documentatie bekijken [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

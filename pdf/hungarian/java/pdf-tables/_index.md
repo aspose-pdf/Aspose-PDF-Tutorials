@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF táblázatok
-
 
 PDF dokumentumok világában a táblázatok elengedhetetlenek az adatok hatékony bemutatásához. Az Aspose.PDF for Java segítségével a PDF táblázatokkal való munka művészetének elsajátítása még soha nem volt ilyen egyszerű. Átfogó oktatóanyagaink végigvezetnek a PDF fájlokban található táblázatok létrehozásának, formázásának és javításának folyamatán, miközben kihasználod a Java erejét. Akár fejlesztő vagy, aki szeretné fejleszteni a dokumentumgenerálási készségeidet, akár egyszerűen jól strukturált PDF táblázatokat szeretnél létrehozni, ezek az oktatóanyagok felvértezik a céljaid eléréséhez szükséges ismeretekkel és eszközökkel.
 
@@ -37,11 +30,3 @@ Tanuld meg, hogyan rejtheted el a PDF-ben a kifeszített cellaszegélyeket Java 
 Tanulja meg, hogyan manipulálhat PDF-táblázatokat Java használatával az Aspose.PDF for Java segítségével. Ez a lépésről lépésre szóló útmutató a táblázatok kinyerését, módosítását és egyebeket ismerteti a hatékony PDF-kezelés érdekében.
 ### [Táblázatok eltávolítása meglévő PDF-ből Java használatával](./remove-tables-from-existing-pdf-using-java/)
 Tanulja meg, hogyan távolíthat el egyszerűen táblázatokat PDF-ekből Java használatával az Aspose.PDF for Java segítségével. Lépésről lépésre útmutató a táblázatok hatékony eltávolításához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí zarovnání textu v plovoucích rámečcích PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -199,12 +192,3 @@ Chcete-li podrobněji prozkoumat, co Aspose.PDF nabízí, zvažte jeho [dokument
 - **Podpora:** Pro pomoc navštivte [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 S tímto průvodcem jste dobře vybaveni k implementaci zarovnání textu v plovoucích rámečcích pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

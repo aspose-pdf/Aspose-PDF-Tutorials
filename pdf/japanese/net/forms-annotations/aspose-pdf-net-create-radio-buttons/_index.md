@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用してインタラクティブな PDF ラジオ ボタンを作成する
 ## フォームと注釈
 ### Aspose.PDF for .NET を使用して PDF にラジオボタンを作成および構成する方法
@@ -200,11 +193,3 @@ Aspose.PDF を使用する際に最適なパフォーマンスを確保するに
    - はい、Aspose.PDF では、境界線、サイズ、レイアウトの詳細なカスタマイズ オプションが可能です。
 4. **追加できるラジオ ボタン フィールドの数に制限はありますか?**
    - ドキュメントのサイズと複雑さに基づいて実際的な制限は存在しますが、Aspose.PDF は広範なフォーム構成をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

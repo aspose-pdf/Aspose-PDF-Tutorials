@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين ترتيب علامات التبويب في نماذج PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -196,11 +189,3 @@ foreach (Field field in fields)
 
 4. **هل استخدام Aspose.PDF مجاني؟**
    على الرغم من توفر إصدار تجريبي مجاني، فإن الوظائف الكاملة تتطلب شراء ترخيص أو الحصول على ترخيص مؤقت من [موقع Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

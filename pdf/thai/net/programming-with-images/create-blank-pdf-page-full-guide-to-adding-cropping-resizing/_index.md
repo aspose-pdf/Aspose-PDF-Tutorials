@@ -22,10 +22,6 @@ title: สร้างหน้า PDF ว่าง – คู่มือเต
 url: /th/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างหน้า PDF เปล่า – คำแนะนำเต็มสำหรับ C#
 
 เคยต้อง **สร้างหน้า PDF เปล่า** แล้วใส่รูปภาพลงไป แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลาย ๆ ตัว—เช่น ใบแจ้งหนี้, แคตาล็อกสินค้า, หรือเครื่องมือสร้างรายงานอย่างรวดเร็ว—คุณมักต้องการผืนผ้าใบ PDF ใหม่, วางรูปภาพลงไป, อาจตัดขอบและปรับขนาดในที่สุด
@@ -260,8 +256,3 @@ class CreatePdfWithCroppedImage
 มีไอเดียหรือข้อสงสัยเพิ่มเติม? แสดงความคิดเห็นได้เลย แล้วเราจะต่อยอดกันต่อไป ขอให้สนุกกับการเขียนโค้ด!  
 
 ![สร้างหน้า PDF เปล่าพร้อมรูปที่ถูกตัดโดยใช้ C#](https://example.com/placeholder-image.png "สร้างหน้า PDF เปล่าพร้อมรูปที่ถูกตัดโดยใช้ C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

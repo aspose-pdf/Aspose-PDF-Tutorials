@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa tất cả các tệp đính kèm khỏi PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -162,11 +155,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 - **Dùng thử miễn phí**: [Dùng thử Aspose.PDF miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

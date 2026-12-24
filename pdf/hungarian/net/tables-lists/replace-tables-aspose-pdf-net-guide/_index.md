@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Táblázatok cseréje PDF-ekben az Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -207,11 +200,3 @@ Következő lépésként érdemes lehet az Aspose.PDF fejlettebb funkcióit is f
 
 4. **Mit tegyek, ha a dokumentumom túl nagy ahhoz, hogy hatékonyan feldolgozhassam?**
    - Fontold meg a dokumentum felosztását, vagy a kód optimalizálását úgy, hogy csak a szükséges oldalakat dolgozod fel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

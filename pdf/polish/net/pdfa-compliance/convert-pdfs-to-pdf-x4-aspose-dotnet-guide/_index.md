@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak konwertować pliki PDF do formatu PDF/X-4 za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -181,11 +174,3 @@ Następne kroki mogą obejmować eksplorację innych funkcji Aspose.PDF lub inte
 - **Wsparcie:** [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci skutecznie używać Aspose.PDF dla .NET w Twoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

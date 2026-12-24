@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementi della struttura del blocco di testo in PDF utilizzando Java
-
 
 ## Introduzione agli elementi della struttura del blocco di testo in PDF utilizzando Java
 
@@ -94,11 +87,3 @@ Sì, Aspose.PDF per Java supporta varie versioni PDF, garantendo la compatibilit
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.PDF per Java?
 
 È possibile accedere alla documentazione completa e alle risorse per Aspose.PDF per Java su [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

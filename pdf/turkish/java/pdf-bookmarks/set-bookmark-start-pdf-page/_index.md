@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yer İmini PDF Sayfasının Başlangıcına Ayarla
-
 
 ## PDF Sayfasının Başlangıcına Yer İmi Ayarlama Girişi
 
@@ -106,11 +99,3 @@ Java için Aspose.PDF, Java 1.6 veya üzeri ile uyumludur. Java ortamınızın b
 ### Java için Aspose.PDF ile ilgili daha fazla eğitimi nerede bulabilirim?
 
 Aspose web sitesinde daha fazla Aspose.PDF for Java öğreticisi ve belgesi bulabilirsiniz. Ayrıca, yetenekleri ve kullanımı hakkında ayrıntılı bilgi edinmek için Aspose.PDF belgelerini inceleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

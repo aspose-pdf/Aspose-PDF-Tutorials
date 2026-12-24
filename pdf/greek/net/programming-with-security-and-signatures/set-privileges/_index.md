@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός δικαιωμάτων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -137,11 +131,3 @@ document.Save(dataDir + "SetPrivileges_out.pdf");
 
 ### Υπάρχει δοκιμαστική έκδοση του Aspose.PDF;  
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμαστική έκδοση από το [Δωρεάν δοκιμή Aspose PDF](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

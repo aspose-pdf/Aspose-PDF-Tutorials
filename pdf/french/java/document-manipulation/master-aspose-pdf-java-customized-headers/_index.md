@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la personnalisation des en-têtes PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -191,11 +186,3 @@ Vous maîtrisez désormais l'ajout d'en-têtes à vos documents PDF avec Aspose.
 - **Essai gratuit**:Essayez Aspose.PDF avec un essai gratuit disponible sur leur site Web.
 - **Licence temporaire**: Obtenez une licence temporaire pour débloquer toutes les fonctionnalités pendant le développement.
 - **Soutien**: Pour toute question, visitez le [Forum PDF Aspose](https://forum.aspose.com/c/pdf/) pour le soutien et l’assistance de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

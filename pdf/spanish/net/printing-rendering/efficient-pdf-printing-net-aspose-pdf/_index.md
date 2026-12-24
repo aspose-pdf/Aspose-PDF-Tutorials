@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la impresión PDF .NET con Aspose.PDF: Configuración de impresora predeterminada y personalizada
 
 ## Introducción
@@ -191,12 +184,3 @@ Considere explorar más oportunidades de integración con otros sistemas o ampli
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Al aprovechar las potentes funciones de Aspose.PDF, puede mejorar sus aplicaciones .NET con sólidas funciones de impresión PDF adaptadas a sus necesidades. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

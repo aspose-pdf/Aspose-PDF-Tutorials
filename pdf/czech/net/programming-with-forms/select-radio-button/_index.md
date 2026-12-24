@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vybrat přepínač v dokumentu PDF
 
 ## Zavedení
@@ -117,11 +111,3 @@ Ano, můžete zkontrolovat, který přepínač je aktuálně vybrán, přečten�
 
 ### Potřebuji licenci k používání Aspose.PDF pro .NET?  
 Ano, Aspose.PDF vyžaduje pro plnou funkčnost licenci. Můžete si ji pořídit [dočasná licence](https://purchase.aspose.com/temporary-license/) nebo použijte [bezplatná zkušební verze](https://releases.aspose.com/) začít.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

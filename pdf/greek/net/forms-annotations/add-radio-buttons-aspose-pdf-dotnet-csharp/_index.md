@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε κουμπιά επιλογής σε PDF χρησιμοποιώντας το Aspose.PDF για .NET (Οδηγός C#)
 
 ## Εισαγωγή
@@ -187,11 +180,3 @@ pdfDocument.Save(dataDir);
 - **Υποστήριξη**: [Φόρουμ Aspose - Ενότητα PDF](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε την υλοποίηση κουμπιών επιλογής σε PDF με το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Snadné vytváření interaktivních PDF formulářů pomocí Aspose.PDF v Javě
 
 ## Zavedení
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Pokud se možnosti nezobrazují správně, znovu zkontrolujte souřadnice tabulky a buněk.
 
 Tato příručka vám poskytne nástroje potřebné k vytváření interaktivních PDF formulářů pomocí Aspose.PDF pro Javu. Experimentujte s různými typy polí a konfiguracemi, abyste si dokumenty přizpůsobili specifickým požadavkům.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

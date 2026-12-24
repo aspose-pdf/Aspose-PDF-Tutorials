@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta campo modulo
 
 ## Introduzione
@@ -122,11 +116,3 @@ Sì, Aspose.PDF richiede una licenza per l'uso in produzione, ma è possibile ot
 
 ### Posso spostare più campi del modulo contemporaneamente?
 Sì, accedendo a ciascun campo del modulo e modificandone i valori `Rect` proprietà, è possibile spostare più campi contemporaneamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

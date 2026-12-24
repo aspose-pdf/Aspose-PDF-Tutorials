@@ -7,12 +7,6 @@ weight: 160
 url: /net/programming-with-stamps-and-watermarks/page-number-stamps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Page Number Stamps In PDF File
 
 ## Introduction
@@ -162,11 +156,3 @@ The guide's code automatically calculates the total number of pages, making cust
 
 ### Can I use Aspose.PDF in other programming languages?  
 While this guide focuses on .NET, Aspose has libraries for Java, Python, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

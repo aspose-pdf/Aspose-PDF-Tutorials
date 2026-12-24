@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte všechna písma v souboru PDF
 
 ## Zavedení
@@ -118,11 +112,3 @@ Rozhodně! Aspose.PDF umožňuje mimo jiné extrahovat text, obrázky a metadata
 
 ### Jak získám podporu pro Aspose.PDF?
 Podporu můžete získat návštěvou [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

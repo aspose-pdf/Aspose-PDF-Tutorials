@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε εικόνες SVG
-
 
 ## Εισαγωγή στη μετατροπή PDF σε εικόνες SVG χρησιμοποιώντας το Aspose.PDF για Java
 
@@ -129,11 +122,3 @@ try {
 ### Είναι το Aspose.PDF για Java κατάλληλο για μαζική επεξεργασία PDF;
 
 Ναι, το Aspose.PDF για Java είναι ιδανικό για εργασίες μαζικής επεξεργασίας PDF, καθιστώντας το αποτελεσματικό για τον χειρισμό πολλαπλών εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

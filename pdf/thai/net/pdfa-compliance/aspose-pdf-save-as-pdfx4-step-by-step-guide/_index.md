@@ -52,10 +52,6 @@ title: 'Aspose.pdf บันทึกเป็น pdfx4: คู่มือแ�
 url: /th/net/pdfa-compliance/aspose-pdf-save-as-pdfx4-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.pdf บันทึกเป็น pdfx4: คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **aspose.pdf save as pdfx4** บทแนะนำนี้จะแสดงโค้ดที่คุณสามารถคัดลอกและวางลงในโครงการ .NET ได้ การแปลง PDF เป็น PDF/X‑4 เป็นเรื่องทั่วไปเมื่อเครื่องพิมพ์หรือกระบวนการพรีเพรสต้องการไฟล์ที่สอดคล้องกับมาตรฐาน และ Aspose.Pdf ทำให้การแปลงเป็นเรื่องง่าย
@@ -225,8 +221,3 @@ Conversion completed successfully.
 
 - [บทแนะนำการแปลง pdfx4 – ตั้งค่ามาตรฐาน PDF และแปลง PDF ด้วย Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
 - [การแปลง Aspose PDF ใน C#: โหลด, แปลงเป็น PDF/X-4, บันทึก](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

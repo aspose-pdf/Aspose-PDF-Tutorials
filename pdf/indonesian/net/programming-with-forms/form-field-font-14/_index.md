@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulir Bidang Font 14
 
 ## Perkenalan
 
 Saat bekerja dengan dokumen PDF, biasanya Anda akan berinteraksi dengan kolom formulir seperti kotak teks, menu dropdown, atau kotak centang. Namun, apa yang terjadi jika Anda perlu mengubah tampilan kolom formulir tersebut? Misalnya, bagaimana jika Anda ingin memperbarui fon kotak teks dalam formulir PDF agar lebih mudah dibaca atau memberikan tampilan profesional? Aspose.PDF for .NET mempermudah tugas ini. 
-
 
 ## Prasyarat
 
@@ -124,11 +117,3 @@ Ya, Anda dapat menerapkan gaya font seperti tebal atau miring dengan memodifikas
 
 ### Bagaimana cara memeriksa font saat ini di kolom formulir sebelum membuat perubahan?
 Anda dapat mengambil pengaturan font saat ini dengan mengakses `DefaultAppearance` properti bidang formulir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

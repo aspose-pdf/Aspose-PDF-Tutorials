@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informações da imagem em arquivo PDF
 
 ## Introdução
@@ -150,7 +144,6 @@ Aqui, verificamos se o operador é responsável por desenhar uma imagem. Em caso
 
 Parabéns! Você acabou de criar um exemplo prático de como extrair informações de imagem de um arquivo PDF usando o Aspose.PDF para .NET. Esse recurso pode ser extremamente útil para desenvolvedores que precisam analisar ou manipular documentos PDF para diversas aplicações, como relatórios, extração de dados ou até mesmo visualizadores de PDF personalizados. 
 
-
 ## Perguntas frequentes
 
 ### O que é a biblioteca Aspose.PDF?
@@ -167,11 +160,3 @@ Sim, você pode usar os produtos Aspose comercialmente. Para licenciamento, visi
 
 ### Como obtenho suporte para o Aspose?
 Você pode acessar o fórum de suporte [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

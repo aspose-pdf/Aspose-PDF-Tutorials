@@ -55,10 +55,6 @@ title: Hoe PDF Digitale Handtekening te Controleren in C# – Complete Gids
 url: /nl/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF Digitale Handtekening Controleren in C# – Complete Gids
 
 Heb je je ooit afgevraagd **how to check pdf digital signature** in een .NET‑project zonder je haar uit te trekken? Je bent niet de enige—ontwikkelaars hebben voortdurend een betrouwbare manier nodig om ondertekende PDF‑bestanden te valideren, vooral wanneer compliance op het spel staat. In deze tutorial lopen we een eenvoudige, productie‑klare methode door met behulp van Aspose.Pdf voor C# die je direct vertelt of een handtekening intact of gecompromitteerd is.
@@ -265,8 +261,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF Handtekeninginformatie te Extraheren met Aspose.PDF .NET: Een Stapsgewijze Gids](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Hoe Afbeeldingen uit PDF Handtekeningvelden te Extraheren met Aspose.PDF voor .NET: Een Stapsgewijze Gids](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digitale Handtekening Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

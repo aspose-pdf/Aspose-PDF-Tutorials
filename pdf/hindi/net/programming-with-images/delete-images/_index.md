@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल से छवियाँ हटाएँ
 
 ## परिचय
@@ -117,11 +111,3 @@ Console.WriteLine("\nImages deleted successfully.\nFile saved at " + dataDir);
 
 ### क्या छवि को हटाने की प्रक्रिया को पूर्ववत करना संभव है?
 नहीं, एक बार इमेज डिलीट हो जाने और PDF सेव हो जाने के बाद, आप उस कार्रवाई को पूर्ववत नहीं कर सकते। मूल PDF फ़ाइल का बैकअप रखना हमेशा अनुशंसित है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 連接 PDF 文件
 
 ## 介紹
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 恭喜！您剛剛學會如何使用 Aspose.PDF for .NET 連線 PDF 檔案！這個強大的函式庫使得合併文件等任務變得簡單而有效率。無論您是在簡化工作流程還是準備共享文檔，了解如何以程式設計方式操作 PDF 無疑都會派上用場。
 
-
 ## 常見問題解答
 
 ### 什麼是 Aspose.PDF for .NET？  
@@ -134,11 +127,3 @@ Aspose.PDF for .NET 是一個允許開發人員建立、操作和轉換 PDF 檔�
 
 ### 我可以取得 Aspose.PDF 的臨時授權嗎？  
 是的，Aspose 提供您可以申請的臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: PDF margók beállítása és fejlécek/láblécek testreszabása
 
 ## Bevezetés
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Következtetés
 Ez az útmutató részletesen ismerteti az oldalmargók beállítását, a fejlécek/láblécek hozzáadását és a táblázatok testreszabását PDF-ekben az Aspose.PDF for .NET használatával. A következő lépéseket követve javíthatja a dokumentumok elrendezését és javíthatja a PDF-tartalom megjelenítését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

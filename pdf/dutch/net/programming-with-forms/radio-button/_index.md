@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keuzerondje
 
 ## Invoering
@@ -148,11 +142,3 @@ Absoluut! Aspose.PDF ondersteunt verschillende formuliervelden, waaronder tekstv
 
 ### Waar kan ik Aspose.PDF voor .NET kopen?
 U kunt een licentie voor Aspose.PDF aanschaffen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

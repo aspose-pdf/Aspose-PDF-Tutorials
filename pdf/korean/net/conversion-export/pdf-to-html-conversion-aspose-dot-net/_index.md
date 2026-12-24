@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 리소스 임베딩을 통한 PDF-HTML 변환 마스터하기
 
 ## 소개
@@ -184,11 +177,3 @@ A5: 애플리케이션 프로파일을 작성하고, 메모리를 효율적으�
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 내장 리소스를 포함한 PDF를 HTML로 변환하는 방법을 마스터하는 데 한 걸음 더 다가갈 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

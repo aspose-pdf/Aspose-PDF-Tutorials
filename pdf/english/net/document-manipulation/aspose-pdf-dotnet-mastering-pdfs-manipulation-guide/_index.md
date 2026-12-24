@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master PDF Manipulation with Aspose.PDF .NET: Load, Search, Annotate Guide
 ## Introduction
 Struggling to manage PDFs effectively? Whether you need to load files, search for specific text, or apply annotations such as strikeouts, Aspose.PDF for .NET provides powerful solutions. This guide covers three essential functionalities: loading a PDF document, searching for text within it, and applying strikeout annotations. These capabilities enable efficient document processing.
@@ -165,11 +158,3 @@ By mastering the loading, searching, and annotation functionalities of Aspose.PD
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start leveraging the full potential of Aspose.PDF .NET in your applications today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

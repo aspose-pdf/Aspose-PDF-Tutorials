@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εσοχής επόμενων γραμμών σε αρχείο PDF
 
 ## Εισαγωγή
@@ -150,11 +144,3 @@ document.Save(dataDir + "SubsequentIndent_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### Μπορώ να το συνδυάσω αυτό με άλλες επιλογές μορφοποίησης κειμένου;  
 Ναι! Μπορείτε να συνδυάσετε τα `SubsequentLinesIndent` με άλλες επιλογές μορφοποίησης κειμένου, όπως μέγεθος γραμματοσειράς, χρώμα και στοίχιση, για να προσαρμόσετε το κείμενό σας ακόμη περισσότερο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

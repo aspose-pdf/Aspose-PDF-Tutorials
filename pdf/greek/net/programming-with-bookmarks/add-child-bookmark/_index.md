@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη θυγατρικού σελιδοδείκτη σε αρχείο PDF
 
 ## Εισαγωγή
@@ -158,12 +152,3 @@ Console.WriteLine("\nChild bookmark added successfully.\nFile saved at " + dataD
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα;
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

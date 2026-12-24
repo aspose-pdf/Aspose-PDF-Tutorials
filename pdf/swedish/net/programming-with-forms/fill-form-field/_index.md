@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fyll i PDF-formulärfältet
 
 ## Introduktion
@@ -130,11 +124,3 @@ Du kan få stöd genom att besöka [Aspose supportforum](https://forum.aspose.co
 
 ### Var kan jag köpa Aspose.PDF för .NET?
 Du kan köpa Aspose.PDF för .NET från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

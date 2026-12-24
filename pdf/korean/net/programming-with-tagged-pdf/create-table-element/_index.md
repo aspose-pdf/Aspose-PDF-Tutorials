@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블 요소 만들기
 
 ## 소개
@@ -192,11 +186,3 @@ PDF/UA 준수는 국제 접근성 표준을 준수하여 장애가 있는 사용
 
 ### Aspose.PDF에서 PDF/UA 적합성을 테스트하려면 어떻게 해야 하나요?
 당신은 사용할 수 있습니다 `Validate` 문서가 PDF/UA 표준을 준수하는지 확인하는 방법입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

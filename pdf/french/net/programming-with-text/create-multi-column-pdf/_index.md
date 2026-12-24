@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF multicolonne
 
 ## Introduction
@@ -186,11 +180,3 @@ Oui, vous pouvez utiliser des balises HTML dans `HtmlFragment` Objets pour styli
 
 ### Comment puis-je ajouter plus de pages avec la même disposition de colonnes ?
 Vous pouvez ajouter des pages supplémentaires en utilisant `doc.Pages.Add()` et répétez le processus d'ajout de colonnes et de contenu pour chaque page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

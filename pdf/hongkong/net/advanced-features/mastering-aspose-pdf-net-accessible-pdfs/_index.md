@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET 的可存取 PDF：驗證和處理 PDF/UA-1 文檔
 
 ## 介紹
@@ -185,11 +178,3 @@ A5：Aspose.PDF 提供廣泛的 API，方便與各種文件管理和企業系統
 - **支援論壇：** [Aspose PDF 社群支持](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 踏上可存取且高效的 PDF 管理之旅，確保您創造包容性的數位體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

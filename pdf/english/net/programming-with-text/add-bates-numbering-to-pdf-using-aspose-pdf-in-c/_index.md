@@ -30,10 +30,6 @@ title: Add Bates numbering to PDF with Aspose.PDF for .NET (C#)
 url: /net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add bates numbering to PDF using Aspose.PDF in C#
 
 If you need to **add bates numbering** to a PDF file, this guide shows you a complete, ready‑to‑run solution. You’ll see how to **load a PDF document**, configure the Bates numbering artifact, and write the numbered file back to disk—all with Aspose.PDF for .NET.
@@ -124,7 +120,6 @@ string outputPath = @"YOUR_DIRECTORY\output.pdf";
 doc.Save(outputPath);
 ```
 
-
 ## Full example – everything together
 
 Below is a single, self‑contained program you can copy, paste, and run. It demonstrates **how to add bates numbering** from start to finish.
@@ -213,9 +208,3 @@ Ready to automate your legal document workflow? Add the code to your build pipel
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

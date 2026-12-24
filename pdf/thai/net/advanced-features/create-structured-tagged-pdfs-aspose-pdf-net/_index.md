@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้าง PDF ที่มีโครงสร้างและแท็กที่เข้าถึงได้โดยใช้ Aspose.PDF สำหรับ .NET
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การสร้างเอกสารให้สามารถเข้าถึงได้ถือเป็นสิ่งสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างเอกสาร PDF ที่มีแท็กที่มีโครงสร้างโดยใช้ Aspose.PDF สำหรับ .NET ซึ่งช่วยเพิ่มความสามารถในการเข้าถึงและอ่าน PDF ของคุณ
@@ -230,11 +223,3 @@ PDF ที่มีแท็กจะจัดระเบียบเนื้�
 
 **คำถามที่ 3: ฉันสามารถใช้ Aspose.PDF ได้ฟรีหรือไม่?**
 ใช่ คุณสามารถเริ่มต้นด้วยใบอนุญาตชั่วคราวเพื่อประเมินคุณสมบัติของมันได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

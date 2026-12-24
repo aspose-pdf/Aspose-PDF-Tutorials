@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekstrak Bookmark PDF dengan Aspose.PDF untuk .NET
 
 Selamat datang di panduan lengkap tentang cara mengekstrak bookmark dari dokumen PDF menggunakan pustaka Aspose.PDF dalam C#. Tutorial ini sangat cocok bagi pengembang yang ingin meningkatkan kemampuan penanganan dokumen aplikasi mereka atau siapa pun yang tertarik dengan manajemen dokumen yang efisien.
@@ -161,12 +154,3 @@ Jelajahi fitur Aspose.PDF lainnya seperti mengedit atau menambahkan bookmark dan
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan meningkatkan penerapan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

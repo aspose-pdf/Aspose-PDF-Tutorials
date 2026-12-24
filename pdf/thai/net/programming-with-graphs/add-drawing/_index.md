@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปวาดในไฟล์ PDF
 
 ## การแนะนำ
@@ -180,11 +174,3 @@ Aspose นำเสนอ Aspose.PDF รุ่นทดลองใช้งา�
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.PDF สำหรับ .NET ได้อย่างไร
 
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

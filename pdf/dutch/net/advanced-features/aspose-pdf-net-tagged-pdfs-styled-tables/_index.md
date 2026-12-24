@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegankelijke PDF-creatie onder de knie krijgen met Aspose.PDF .NET: Gelabelde PDF's maken met gestileerde tabellen
 
 ## Invoering
@@ -156,11 +149,3 @@ Je beheerst nu het maken van toegankelijke, getagde PDF-documenten met Aspose.PD
 
 ## Aanbevelingen voor trefwoorden:
 ["Toegankelijke PDF met tags", "Aspose.PDF .NET", "Gestileerde tabellen in PDF", "PDF/UA-compatibiliteit", "Gestructureerde PDF-creatie"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

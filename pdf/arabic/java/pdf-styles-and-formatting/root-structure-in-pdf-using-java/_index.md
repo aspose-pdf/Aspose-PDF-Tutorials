@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البنية الجذرية في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -102,11 +95,3 @@ pdfDocument.save("output.pdf");
 ### هل يمكنني تحويل مستند PDF إلى تنسيقات أخرى مثل Word أو Excel باستخدام Aspose.PDF لـ Java؟
 
 نعم، يدعم Aspose.PDF for Java تحويل مستندات PDF إلى تنسيقات مختلفة، بما في ذلك Word وExcel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

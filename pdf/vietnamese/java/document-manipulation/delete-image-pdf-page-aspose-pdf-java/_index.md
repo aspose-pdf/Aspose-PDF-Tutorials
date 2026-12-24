@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa một hình ảnh cụ thể khỏi trang PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ A5: Sử dụng `decrypt` phương pháp này bằng mật khẩu của bạn tr
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bây giờ bạn đã có kiến thức này, hãy thử áp dụng vào dự án của mình nhé!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

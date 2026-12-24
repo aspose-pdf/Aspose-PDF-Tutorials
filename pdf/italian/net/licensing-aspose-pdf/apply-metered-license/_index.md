@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurare le chiavi di licenza a consumo nel file PDF
 
 ## Introduzione
@@ -117,12 +111,3 @@ Se la licenza a consumo non è impostata correttamente, l'applicazione potrebbe 
 
 ### Posso passare da un tipo di licenza all'altro in Aspose.PDF?  
 Sì, Aspose.PDF consente di passare da una tipologia di licenza all'altra (ad esempio normale e a consumo) configurando le chiavi di licenza appropriate nell'applicazione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

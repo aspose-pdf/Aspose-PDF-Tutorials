@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Split PDF Pages from a Specific Page Using .NET Streams with Aspose.PDF
 
 ## Introduction
@@ -160,12 +153,3 @@ By following this guide, you've learned how to split PDF files from a specific p
 - **Free Trial**: Start with a free trial to test all features: [Download Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Apply for a temporary license [here](https://purchase.aspose.com/temporary-license/)
 - **Support**: Need help? Visit the Aspose support forum at [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

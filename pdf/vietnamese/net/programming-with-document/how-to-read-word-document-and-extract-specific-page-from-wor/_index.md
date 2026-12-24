@@ -22,10 +22,6 @@ title: Cách Đọc Tài liệu Word và Trích xuất Trang cụ thể từ Wor
 url: /vi/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Tài Liệu Word và Trích Xuất Trang Cụ Thể từ Word – Hướng Dẫn C# Đầy Đủ  
 
 Bạn đã bao giờ tự hỏi **cách đọc word document** một cách lập trình và chỉ lấy phần bạn cần? Có thể bạn đang xây dựng một hệ thống quản lý vụ án phải lấy số Bates từ trang 2 của một bản tóm tắt pháp lý. Trong trường hợp đó, bạn sẽ cần **trích xuất trang cụ thể từ word** mà không phải tải toàn bộ tệp vào bộ nhớ mỗi lần.  
@@ -208,8 +204,3 @@ namespace WordPageExtractor
 
 * **Mẹo chuyên nghiệp:** Nếu bạn xử lý nhiều tài liệu trong một batch, hãy tái sử dụng một thể hiện giấy phép `Annotation` duy nhất để tránh việc kiểm tra giấy phép lặp lại.  
 * **Cảnh báo:** Các tệp Word có chứa các phần ẩn (ví dụ: chú thích chân trang
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

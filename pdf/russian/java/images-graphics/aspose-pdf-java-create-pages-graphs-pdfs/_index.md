@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастерство создания PDF-файлов с помощью Aspose.PDF Java: легкое добавление страниц и графиков
 
 Создание динамических PDF-документов необходимо в программных приложениях, начиная от создания отчетов и заканчивая разработкой интерактивных форм. С Aspose.PDF для Java разработчики могут эффективно создавать и настраивать PDF-файлы программным способом. Это руководство проведет вас через создание страниц и графических объектов в PDF-документе с использованием мощных возможностей Aspose.PDF Java.
@@ -179,11 +174,3 @@ Aspose.PDF для Java можно использовать в различных
 - [Бесплатный пробный доступ](https://releases.aspose.com/pdf/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форумы поддержки](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

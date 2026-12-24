@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में कलाकृतियों की गिनती
 
 ## परिचय
@@ -122,11 +116,3 @@ Aspose.PDF एक व्यावसायिक उत्पाद है, ल�
 
 ### मैं Aspose.PDF के लिए लाइसेंस कैसे खरीदूं?  
 आप उनके यहां से Aspose.PDF के लिए लाइसेंस खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,23 +77,11 @@ og_description: देखें कि साइड‑बाय‑साइड P
 og_image_alt: Aspose.Pdf for .NET का उपयोग करके बाहर किए गए आयताकार क्षेत्रों के साथ साइड‑बाय‑साइड PDF तुलना का गाइड
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET का उपयोग करके विशिष्ट क्षेत्रों को अनदेखा करते हुए PDF की तुलना करें
 यह ट्यूटोरियल दर्शाता है कि Aspose.Pdf for .NET के साथ दो PDF दस्तावेज़ों की साइड‑बाय‑साइड तुलना कैसे करें, जबकि विशिष्ट आयताकार क्षेत्रों को विश्लेषण से बाहर रखा जाए। प्रत्येक फ़ाइल में बाहर किए गए क्षेत्रों को परिभाषित करके, उत्पन्न डिफ़ PDF केवल महत्वपूर्ण बदलावों को उजागर करता है, जिससे प्रासंगिक अंतर पर ध्यान देना आसान हो जाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -134,12 +122,3 @@ A: Aspose.Pdf उन आयताकारों को चुपचाप अ�
 
 **Q: मैं PDF के प्रत्येक पृष्ठ पर एक ही क्षेत्र को कैसे बाहर कर सकता हूँ?**  
 A: `ExcludeAreas` एरे प्रति पृष्ठ लागू होते हैं, इसलिए आपको प्रत्येक पृष्ठ के संग्रह में वही `Rectangle` जोड़ना होगा (उदाहरण के लिए, `pdf.Pages` पर लूप करके एरे असाइन करें) `SideBySidePdfComparer.Compare` को कॉल करने से पहले।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

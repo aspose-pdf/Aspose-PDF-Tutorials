@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Einbetten von Type 1-Schriftarten in PDFs mit Aspose.PDF .NET
 
 ## Einführung
@@ -175,12 +168,3 @@ Sind Sie bereit, Ihre PDF-Verarbeitungsfähigkeiten auf die nächste Stufe zu he
 - **Unterstützung**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.PDF für .NET und übernehmen Sie die volle Kontrolle über Ihre Dokumentverarbeitungsanforderungen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

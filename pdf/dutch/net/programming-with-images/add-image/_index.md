@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen in PDF-bestand
 
 ## Invoering
@@ -181,11 +175,3 @@ Ja, u kunt afbeeldingen dynamisch laden en invoegen door het bestandspad op te g
 
 ### Is het mogelijk om met Aspose.PDF afbeeldingen in grote hoeveelheden aan meerdere pagina's toe te voegen?  
 Ja, u kunt op dezelfde manier door de pagina's van een document bladeren en afbeeldingen aan meerdere pagina's toevoegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

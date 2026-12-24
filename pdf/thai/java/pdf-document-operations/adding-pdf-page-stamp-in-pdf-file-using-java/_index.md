@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มตราประทับหน้า PDF ในไฟล์ PDF โดยใช้ Java
-
 
 ## การแนะนำการเพิ่มตราประทับหน้า PDF ในไฟล์ PDF โดยใช้ Java
 
@@ -128,11 +121,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันสามารถหาเอกสารและตัวอย่างเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบและตัวอย่างครบถ้วนได้ที่หน้าเอกสาร Aspose.PDF สำหรับ Java: [ที่นี่](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie eine Aspose.PDF-Lizenz mithilfe eines Streams in Java ein
 
 ## Einführung
@@ -185,11 +180,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine Aspose.PDF-Lizenz mithilfe ei
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Dieses Tutorial bietet Ihnen eine solide Grundlage für die Arbeit mit Aspose.PDF für Java und stellt sicher, dass Ihre Projekte effizient und wartungsfreundlich sind. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

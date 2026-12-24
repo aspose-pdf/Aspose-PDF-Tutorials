@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Şeffaf Metin Ekle
 
 ## giriiş
@@ -163,11 +157,3 @@ RGB değerlerini değiştirmeniz yeterlidir. `FromArgb` İstediğiniz rengi ayar
 
 ### Birden fazla şeffaf metin parçası ekleyebilir miyim?  
 Kesinlikle! Birden fazla oluşturabilir ve ekleyebilirsiniz `TextFragment` Farklı şeffaflık seviyelerine ve metin içeriğine sahip örnekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

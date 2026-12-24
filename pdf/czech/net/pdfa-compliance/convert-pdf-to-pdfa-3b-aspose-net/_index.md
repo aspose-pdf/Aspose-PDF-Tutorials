@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést PDF do PDF/A-3B pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -164,11 +157,3 @@ tomto tutoriálu jsme se podívali na to, jak převést soubory PDF do formátu 
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S tímto průvodcem jste dobře vybaveni k zahájení převodu PDF souborů do formátu PDF/A-3B pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

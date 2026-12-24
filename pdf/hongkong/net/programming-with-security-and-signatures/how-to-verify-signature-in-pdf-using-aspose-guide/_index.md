@@ -21,10 +21,6 @@ title: 使用 Aspose 驗證 PDF 簽名 – 指南
 url: /zh-hant/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 驗證 PDF 簽章 – 指南
 
 有沒有想過 **如何驗證簽章** 在 PDF 上而不至於抓狂？你並不孤單。許多開發者在 .NET 應用程式中需要 *檢查 pdf 簽章有效性* 時會卡關，尤其當簽章依賴憑證授權機構 (CA) 與 OCSP 回應時。
@@ -231,8 +227,3 @@ Aspose 會將檢查視為失敗，回傳 `false`。你可以將驗證呼叫包�
 準備好進一步操作了嗎？試著將 OCSP URL 換成自己的 CA，或是測試多簽章情境，甚至將驗證邏輯整合到 ASP.NET API，實時驗證使用者上傳的 PDF。此處學到的概念——*digital signature verification pdf*、*check pdf signature validity*、以及 *how to validate signature*——可在各種 .NET 專案中反覆使用，讓你受益無窮。
 
 還有其他問題嗎？歡迎留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

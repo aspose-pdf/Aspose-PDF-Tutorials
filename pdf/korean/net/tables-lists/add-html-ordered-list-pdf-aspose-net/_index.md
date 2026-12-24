@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO가 풍부한 가이드 만들기: Aspose.PDF .NET을 사용하여 PDF 문서에 HTML 순서 목록 추가
 
 ## 소개
@@ -219,11 +212,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에 HTML 순서 목록을 추가�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라하면 PDF 문서에 HTML 순서 목록을 자신 있게 추가하고 Aspose.PDF for .NET의 다양한 기능을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

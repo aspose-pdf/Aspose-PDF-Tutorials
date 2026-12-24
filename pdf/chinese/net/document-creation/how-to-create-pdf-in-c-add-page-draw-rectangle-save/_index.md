@@ -20,10 +20,6 @@ title: 如何在 C# 中创建 PDF – 添加页面、绘制矩形并保存
 url: /zh/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 PDF – 完整编程演练
 
 有没有想过 **如何创建 PDF** 文件，直接在 C# 代码中生成，而不需要外部工具？你并不孤单。在许多项目中——比如发票、报告或简单的证书——你需要即时生成 PDF，添加新页面，绘制形状，最后 **将 PDF 保存到文件**。
@@ -238,8 +234,3 @@ namespace PdfDemo
 试试看，调整矩形尺寸，加入一些文字，让你的 PDF 活起来。如果遇到奇怪的问题，Aspose 论坛和文档是很好的伙伴，但大多数日常场景都已在这里的模式中得到覆盖。
 
 祝编码愉快，愿你的 PDF 总是如你所想完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

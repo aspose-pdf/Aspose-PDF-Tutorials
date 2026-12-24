@@ -55,11 +55,6 @@ url: /nl/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-bladwijzers maken Java – Navigatie met Aspose.PDF
 
 ## Introductie
@@ -231,12 +226,3 @@ A5: Optimaliseer je omgeving door streaming‑I/O te gebruiken, bestanden in kle
 - [Hoe PDF-bladwijzers bijwerken met Aspose.PDF voor Java: Een stapsgewijze gids](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [PDF-bladwijzers ophalen in Java met Aspose.PDF – Volledige gids](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Een inhoudsopgave (TOC) maken in PDF's met Aspose.PDF voor Java: Een ontwikkelaarsgids](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

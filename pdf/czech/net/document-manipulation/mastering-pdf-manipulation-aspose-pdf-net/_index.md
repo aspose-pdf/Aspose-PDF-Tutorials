@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s počtem stránek v PDF pomocí Aspose.PDF pro .NET
 
 V dnešní digitální krajině je efektivní správa dokumentů nezbytná. Pokud pracujete s PDF soubory – ať už automatizujete proces počítání nebo úpravy stránek – najdete v Aspose.PDF pro .NET výkonné řešení. Tato příručka vám pomůže bezproblémově načíst a připravit se na úpravu počtu stránek v PDF dokumentech.
@@ -153,11 +146,3 @@ Prozkoumejte další funkce souboru Aspose.PDF ponořením se do dokumentace neb
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

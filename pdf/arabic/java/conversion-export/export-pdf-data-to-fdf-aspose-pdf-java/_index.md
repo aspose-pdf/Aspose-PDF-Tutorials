@@ -74,11 +74,6 @@ url: /ar/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير بيانات نموذج PDF إلى FDF باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -239,12 +234,3 @@ fdfOutputStream.close();
 - [تعديل حقول نموذج PDF في Java باستخدام Aspose.PDF: دليل شامل](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [كيفية تعيين خطوط مخصصة في حقول نموذج PDF باستخدام Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [دروس Aspose PDF Java: الوصول إلى الملفات المضمنة وإدارتها في ملفات PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

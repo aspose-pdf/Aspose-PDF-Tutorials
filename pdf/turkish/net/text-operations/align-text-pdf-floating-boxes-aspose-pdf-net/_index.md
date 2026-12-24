@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile PDF Yüzen Kutularında Ana Metin Hizalaması
 
 ## giriiş
@@ -199,12 +192,3 @@ Aspose.PDF'nin sunduklarını daha fazla keşfetmek için, şuraya göz atmayı 
 - **Destek:** Yardım için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla, .NET için Aspose.PDF'yi kullanarak yüzen kutular içinde metin hizalamasını uygulamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

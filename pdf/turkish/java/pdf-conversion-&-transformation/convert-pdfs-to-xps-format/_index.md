@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'leri XPS Formatına Dönüştür
-
 
 ## PDF'leri XPS Formatına Dönüştürmeye Giriş
 
@@ -112,11 +105,3 @@ Evet, görüntü kalitesi, sayfa boyutu ve yönlendirme gibi yönleri kontrol et
 ### PDF'den XPS'e dönüştürmede herhangi bir sınırlama var mı?
 
 Sınırlamalar lisansınıza ve PDF belgesinin karmaşıklığına göre değişebilir. Sınırlamalar hakkında özel bilgi için belgeleri ve lisans ayrıntılarını kontrol edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

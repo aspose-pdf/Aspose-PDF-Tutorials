@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e formattare tabelle PDF utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -188,11 +183,3 @@ I prossimi passi potrebbero includere la sperimentazione di elementi documentali
    - Si consiglia di ottimizzare le strutture dati e di ridurre al minimo le operazioni all'interno dei cicli.
 3. **Sono supportati i PDF multilingua?**
    - Sì, Aspose.PDF supporta più lingue; assicurarsi che la codifica del testo sia impostata correttamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

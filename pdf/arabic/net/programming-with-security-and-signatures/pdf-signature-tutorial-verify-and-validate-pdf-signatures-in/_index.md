@@ -22,10 +22,6 @@ title: دليل توقيع PDF – التحقق من صحة توقيعات PDF �
 url: /ar/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل توقيع PDF – التحقق والتحقق من صحة توقيعات PDF في C#
 
 هل تساءلت يومًا كيف **تتحقق من صحة التوقيع** لملف PDF استلمته من عميل؟ ربما نظرت إلى مستند موقّع وفكرت، “هل تم توقيعه فعلاً من الجهة الصحيحة؟” هذه مشكلة شائعة، خاصة عندما تحتاج إلى أتمتة فحوصات الامتثال. في هذا **pdf signature tutorial** سنستعرض **مثال التوقيع الرقمي** الذي يوضح لك بالضبط كيف **تحقق من توقيع PDF** و **تحقق من صحة توقيع PDF** مقابل خادم سلطة الشهادات (CA) — دون الحاجة إلى التخمين.
@@ -244,8 +240,3 @@ validationContext.CrlFilePath = "path/to/crl.pem";
 لا تتردد في التجربة — غيّر عنوان URL الخاص بـ CA، جرّب أسماء توقيعات مختلفة، أو حتى وقع ملفات PDF بنفسك لتشاهد الدورة الكاملة تعمل. إذا واجهت أي صعوبة، ستوجهك التعليقات داخل الكود إلى الاتجاه الصحيح، والمجتمع دائمًا على بعد بحث واحد.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك محمية من التلاعب!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

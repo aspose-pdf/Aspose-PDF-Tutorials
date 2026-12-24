@@ -20,10 +20,6 @@ title: 在 C# 中验证 PDF 签名 – 完整的 PDF 数字签名验证指南
 url: /zh/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中验证 PDF 签名 – 完整指南：验证数字签名 PDF
 
 需要在 .NET 应用程序中 **验证 pdf 签名** 吗？验证 PDF 签名可以确保文档未被篡改，并且签名者的身份可信。无论是构建发票审批工作流，还是法律文档门户，都需要在文件交付给最终用户之前 **验证 digital signature pdf**。
@@ -203,8 +199,3 @@ for (int i = 1; i <= totalSignatures; i++)
 接下来，考虑将此逻辑集成到 Web API 中，让前端实时显示验证状态，或探索证书吊销检查以增加安全层。相同的模式同样适用于批量处理——只需遍历文件夹中的 PDF 并记录每个结果。
 
 对处理证书链或以编程方式签署 PDF 有疑问？在评论区留言，或查看我们关于 **在 Web 服务中验证 pdf 签名** 的相关指南。祝编码愉快，保持 PDF 安全！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Memulai Aspose.PDF untuk Pengembang .NET
 
 Mulailah perjalanan Anda dengan tutorial Aspose.PDF penting ini yang memandu Anda melalui penginstalan, konfigurasi lisensi, dan pembuatan dokumen PDF pertama Anda dalam .NET. Panduan yang mudah dipahami bagi pemula kami menunjukkan cara menyiapkan lingkungan pengembangan Anda, menginisialisasi pustaka Aspose.PDF, dan melakukan operasi PDF mendasar. Ikuti tutorial ini untuk menguasai dasar-dasar dengan cepat dan mempersiapkan diri untuk tugas manipulasi PDF yang lebih canggih dalam aplikasi .NET Anda.
@@ -46,11 +40,3 @@ Panduan langkah demi langkah menginstal paket NuGet menggunakan PowerShell untuk
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

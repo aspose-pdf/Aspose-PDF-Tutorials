@@ -24,10 +24,6 @@ title: PDF dokumentum létrehozása C#‑ban – Bates‑számozás hozzáadása
 url: /hu/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása C# – Bates számozás hozzáadása
 
 Valaha is szükséged volt **PDF dokumentum C#** létrehozására, majd minden oldalt egyedi azonosítóval ellátni jogi vagy archiválási célokra? Nem vagy egyedül – ügyvédi irodák, bíróságok és nagyvállalatok is gyakran kérdezik: „Hogyan adhatok automatikusan Bates számokat a PDF‑jeimhez?” A jó hír, hogy néhány kódsorral generálhatsz PDF‑et, szórhatod el a Bates számokat minden oldalon, és elmentheted az eredményt anélkül, hogy szerkesztőt nyitnál meg.
@@ -187,8 +183,3 @@ Készen állsz a következő lépésre? Próbáld ki az Aspose **watermark** fun
 Boldog kódolást, és legyenek a PDF‑eid mindig tökéletesen számozottak! 
 
 ![PDF néző képernyőképe, amely a create pdf document c# Bates számokkal ellátott példát mutatja](image-placeholder.png "create pdf document c# Bates számokkal")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

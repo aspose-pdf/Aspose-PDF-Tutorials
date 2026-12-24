@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhledávání textových segmentů na stránce v souboru PDF
 
 ## Zavedení
@@ -42,7 +36,6 @@ using System;
 ```
 
 Když máme základní informace, pojďme rovnou k podrobnému návodu.
-
 
 ## Krok 1: Načtěte dokument PDF
 
@@ -161,11 +154,3 @@ Ano, jakmile najdete `TextFragment`, můžete upravit jeho textové vlastnosti.
 
 ### Je tato metoda použitelná pro šifrované PDF soubory?
 Ano, pokud PDF odemknete správným heslem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

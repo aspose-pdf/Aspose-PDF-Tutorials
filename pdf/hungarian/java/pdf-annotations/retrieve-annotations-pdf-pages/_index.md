@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek lekérése PDF oldalakról
-
 
 ## Bevezetés
 
@@ -90,11 +83,3 @@ Igen, az Aspose.PDF for Java alkalmas személyes és vállalati használatra egy
 ### Automatizálhatom a jegyzetek lekérésének folyamatát az Aspose.PDF for Java használatával?
 
 Igen, automatizálhatja a jegyzetek lekérésének folyamatát az Aspose.PDF for Java segítségével. Létrehozhat szkripteket vagy alkalmazásokat, amelyek programozottan kérik le a jegyzeteket PDF dokumentumokból, így értékes eszközzé válik a dokumentumfeldolgozási munkafolyamatokban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

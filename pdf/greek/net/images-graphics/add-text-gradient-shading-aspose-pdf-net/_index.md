@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη κειμένου με σκίαση διαβάθμισης στο Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -156,11 +149,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον χειρισμό PDF σε .NET σήμερα και ξεκλειδώστε ατελείωτες δυνατότητες με το Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

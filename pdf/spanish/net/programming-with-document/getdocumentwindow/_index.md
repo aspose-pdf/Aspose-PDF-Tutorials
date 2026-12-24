@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ventana Obtener documento
 
 # Introducción
 
 ¿Trabaja con archivos PDF y desea tener más control sobre su apariencia al abrirlos? Ya sea para ocultar la barra de menú o para ajustar el tamaño de la ventana a la primera página, Aspose.PDF para .NET le ofrece todas las herramientas necesarias para personalizar el comportamiento de un PDF al abrirlo en un visor. En este tutorial, explicaremos cómo recuperar y manipular la configuración de la ventana del documento en Aspose.PDF para .NET.
-
 
 # Prerrequisitos
 
@@ -184,11 +177,3 @@ Por supuesto, puedes ocultar las barras de desplazamiento configurando `HideWind
 
 ### ¿Puedo centrar la ventana del documento cuando está abierta?
 Sí, puedes controlar esto configurando el `CenterWindow` propiedad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

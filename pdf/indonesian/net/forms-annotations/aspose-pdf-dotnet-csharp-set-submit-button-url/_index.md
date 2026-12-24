@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.PDF .NET: Mengatur URL Tombol Kirim PDF di C#
 
 ## Perkenalan
@@ -172,11 +165,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami lebih jauh fungsion
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Manfaatkan kekuatan Aspose.PDF untuk .NET untuk menyederhanakan alur kerja dokumen Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

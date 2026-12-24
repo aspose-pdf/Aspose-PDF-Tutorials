@@ -34,10 +34,6 @@ title: C#에서 Aspose.PDF를 이용해 그래픽 상태 PDF를 추가하는 방
 url: /ko/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF를 사용하여 C#에서 그래픽 상태 PDF 추가하는 방법
 
 If you need to **add graphics state pdf** to control opacity or blend mode, this guide shows you exactly how. With Aspose.PDF you can edit a page’s resource dictionary and inject a custom graphics state in just a few lines of code.
@@ -202,8 +198,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Pdf를 사용하여 PDF에 스탬프 추가하기 – 단계별 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Aspose.PDF for .NET를 사용하여 PDF에 이미지 추가하기: 단계별 가이드](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Aspose.PDF .NET를 사용하여 PDF에서 그래픽 제거하기: 완전 가이드](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować adnotacje PDF za pomocą Aspose.PDF .NET
 
 **Eksportuj adnotacje PDF efektywnie dzięki Aspose.PDF .NET**
@@ -163,12 +156,3 @@ Zapewnić `SetLicense` jest wywoływana przed wykonaniem operacji i sprawdzeniem
 - **Kup licencję**: [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Pobierz bezpłatną wersję próbną](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ chú thích tem
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Aspose.PDF cho .NET cung cấp nhiều tính năng bao gồm chỉnh sửa văn 
 
 ### Aspose.PDF cho .NET có miễn phí không?  
 Aspose.PDF cho .NET cung cấp bản dùng thử miễn phí, nhưng để truy cập toàn bộ các tính năng, bạn sẽ cần mua giấy phép. Bạn cũng có thể đăng ký [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till HTML med DOM och skriv över innehåll i Java
-
 
 ## Introduktion
 
@@ -105,12 +98,3 @@ den här handledningen har vi lärt oss hur man lägger till HTML-innehåll i et
 
 ### 5. Finns det några andra Java-bibliotek för att arbeta med PDF-filer?
    Även om Aspose.PDF för Java är ett robust val, kan du utforska alternativa bibliotek som iText och PDFBox för att arbeta med PDF-filer i Java. Varje bibliotek har sina unika funktioner och möjligheter, så välj det som bäst passar ditt projekts behov.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti strukturních prvků v PDF pomocí Javy
-
 
 ## Úvod do strukturních prvků PDF
 
@@ -119,11 +112,3 @@ Ano, kód pro zpracování PDF můžete optimalizovat pomocí efektivních datov
 ### Je Aspose.PDF vhodný pro komerční projekty?
 
 Ano, Aspose.PDF je výkonná knihovna vhodná pro osobní i komerční projekty, která nabízí rozsáhlé funkce pro manipulaci s PDF v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

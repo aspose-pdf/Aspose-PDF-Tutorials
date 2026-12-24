@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formuliergegevens exporteren naar XML met Aspose.PDF voor .NET
 ## Invoering
 Wilt u PDF-formuliergegevens converteren naar XML-formaat? Of u nu workflows wilt automatiseren, gegevens in databases wilt integreren of de toegankelijkheid van gegevens wilt verbeteren, het exporteren van PDF-gegevens naar XML kan een cruciale taak zijn. Deze uitgebreide handleiding laat u zien hoe u dit kunt bereiken met Aspose.PDF voor .NET – een robuuste bibliotheek speciaal ontworpen voor naadloze PDF-bewerking.
@@ -162,11 +155,3 @@ Klaar om deze oplossing te implementeren? Probeer het in uw volgende project en 
 - **Gratis proefperiode**: [Probeer Aspose uit](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

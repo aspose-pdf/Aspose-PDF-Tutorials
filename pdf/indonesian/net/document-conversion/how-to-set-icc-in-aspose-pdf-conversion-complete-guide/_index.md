@@ -25,10 +25,6 @@ title: Cara mengatur ICC dalam konversi PDF Aspose – Panduan Lengkap
 url: /id/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur ICC dalam konversi PDF Aspose – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengatur ICC** saat Anda mengonversi PDF dengan Aspose? Mungkin Anda pernah mengalami mimpi buruk pergeseran warna setelah mengekspor brosur, atau seorang klien menuntut kepatuhan PDF/X‑1a untuk pencetakan. Kabar baiknya, solusinya cukup sederhana setelah Anda mengetahui opsi yang tepat.
@@ -202,8 +198,3 @@ Kami baru saja membahas **bagaimana cara mengatur ICC** dalam alur konversi PDF 
 Siap untuk langkah selanjutnya? Coba ganti profil ICC dengan standar cetak yang berbeda, atau bereksperimen dengan `PdfFormat.PDF_A_2U` untuk PDF arsip. Pola yang sama berlaku—cukup sesuaikan `PdfFormat` dan sediakan profil yang tepat.
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.PDF untuk penjelasan lebih mendalam tentang manajemen warna. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

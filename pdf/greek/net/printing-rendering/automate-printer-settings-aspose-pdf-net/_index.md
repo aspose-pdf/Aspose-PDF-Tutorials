@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση ρυθμίσεων εκτυπωτή με το Aspose.PDF .NET για βελτιωμένη εκτύπωση PDF
 
 Έχετε κουραστεί να προσαρμόζετε χειροκίνητα τις ρυθμίσεις του εκτυπωτή κάθε φορά που εκτυπώνετε ένα PDF; Αυτός ο περιεκτικός οδηγός δείχνει πώς να αυτοματοποιήσετε τη διαδικασία εκτύπωσης χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.PDF για .NET. Μάθετε πώς να ρυθμίζετε εύκολα την αυτόματη αλλαγή μεγέθους, την αυτόματη περιστροφή σελίδων, να καθορίζετε εκτυπωτές και να βελτιστοποιείτε την απόδοση γραμματοσειρών.
@@ -153,11 +146,3 @@ viewer.RenderingOptions.SystemFontsNativeRendering = true;
 - Δωρεάν δοκιμή: [Δοκιμές Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - Προσωρινή Άδεια: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

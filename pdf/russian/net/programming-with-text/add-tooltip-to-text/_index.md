@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить подсказку к тексту в PDF-файле
 
 ## Введение
@@ -185,11 +179,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Где я могу найти дополнительную документацию по Aspose.PDF?
 Вы можете ознакомиться с документацией [здесь](https://reference.aspose.com/pdf/net/) для более подробного руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

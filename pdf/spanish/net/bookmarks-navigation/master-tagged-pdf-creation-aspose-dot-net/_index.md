@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la creación de PDF etiquetados con Aspose.PDF .NET: mejore la accesibilidad y la navegación
 
 En el panorama digital actual, garantizar la accesibilidad de los documentos es vital. Tanto si eres desarrollador como gestor de contenido, crear PDF etiquetados es crucial para que los lectores de pantalla puedan navegar y leer los documentos, fomentando así la inclusión. Este tutorial te guiará en el uso de Aspose.PDF .NET para crear y configurar contenido PDF etiquetado de forma eficiente.
@@ -173,11 +166,3 @@ A: Utilice prácticas de gestión de memoria eficientes y mantenga las estructur
 - **Soporte y foros:** [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Feliz codificación y recuerda mantener la accesibilidad en primer lugar en tus proyectos digitales!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

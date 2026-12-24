@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Σχεδιάστε διαγώνιες γραμμές σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 Το Aspose.PDF για .NET επιτρέπει στους προγραμματιστές να δημιουργούν, να χειρίζονται και να επεξεργάζονται έγγραφα PDF με ευκολία. Σε αυτό το παράδειγμα, παρουσιάζουμε πώς να σχεδιάζετε μέσω προγραμματισμού δύο διαγώνιες γραμμές σε μια σελίδα PDF χρησιμοποιώντας C#. Θα μάθετε πώς να αρχικοποιείτε ένα έγγραφο PDF, να ορίζετε ιδιότητες σελίδας, να προσθέτετε γραφικά στοιχεία και να αποθηκεύετε το τελικό αποτέλεσμα. Αυτός ο οδηγός παρέχει μια βήμα προς βήμα προσέγγιση, διευκολύνοντας την ενσωμάτωση αυτής της λειτουργικότητας στις εφαρμογές .NET σας.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/drawing-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης:  
 
 Για να χρησιμοποιήσετε το Aspose.PDF για .NET στο έργο σας, ακολουθήστε τα εξής βήματα:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## Χρήσιμοι σύνδεσμοι:  
 - Απόδειξη με έγγραφα: [Aspose.PDF για τεκμηρίωση .NET](https://docs.aspose.com/pdf/net/)  
 - Αναφορά API: [Aspose.PDF για αναφορά API .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF बुकमार्क निकालना
 
 C# में Aspose.PDF लाइब्रेरी का उपयोग करके PDF दस्तावेज़ों से बुकमार्क निकालने के बारे में विस्तृत गाइड में आपका स्वागत है। यह ट्यूटोरियल उन डेवलपर्स के लिए एकदम सही है जो अपने एप्लिकेशन की दस्तावेज़ हैंडलिंग क्षमताओं को बढ़ाना चाहते हैं या जो कुशल दस्तावेज़ प्रबंधन में रुचि रखते हैं।
@@ -161,12 +154,3 @@ Aspose.PDF की अन्य विशेषताओं जैसे सं�
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 अपनी समझ को गहरा करने और .NET के लिए Aspose.PDF के अपने कार्यान्वयन को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

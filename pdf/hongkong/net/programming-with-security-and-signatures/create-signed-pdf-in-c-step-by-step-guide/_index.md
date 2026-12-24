@@ -22,13 +22,6 @@ title: 在 C# 中建立已簽署的 PDF – 逐步指南
 url: /zh-hant/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立已簽署的 PDF – 步驟指南
 
 是否曾需要在 .NET 應用程式中**建立已簽署的 PDF**檔案？您並非唯一需求者——公司常常要求合約、發票或法規報告的防篡改 PDF。好消息是，使用 Aspose.Pdf 您只需幾行程式碼，即可產生具法律效力的簽章，且可在任何 PDF 閱讀器中驗證。
@@ -228,8 +221,3 @@ class Program
 試試看——簽署一份測試合約，在 Adobe Acrobat 中驗證，然後將程式碼整合至您的工作流程。若遇到任何問題，歡迎在下方留言或參考 Aspose 官方文件取得更多範例。
 
 祝程式開發順利，願您的 PDF 永遠防篡改！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

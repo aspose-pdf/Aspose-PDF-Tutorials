@@ -59,11 +59,6 @@ url: /pl/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić osadzone pliki z plików PDF przy użyciu Aspose.PDF dla Javy: Kompletny przewodnik
 
 ## Wprowadzenie
@@ -193,8 +188,6 @@ A: Przefiltruj obiekty `FileSpecification` według ich typu MIME (`image/*`) prz
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -206,10 +199,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Jak tworzyć osadzone załączniki PDF przy użyciu Aspose.PDF for Java – przewodnik dewelopera](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Jak wyodrębnić osadzone pliki z portfolio PDF przy użyciu Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Opanuj Aspose.PDF Java: dostęp i zarządzanie osadzonymi plikami w PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

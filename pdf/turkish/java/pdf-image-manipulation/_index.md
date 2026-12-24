@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Görüntü İşleme
-
 
 PDF belge düzenleme alanında, görseller önemli bir öneme sahiptir. Java için Aspose.PDF ile PDF görsel düzenleme için bir olasılıklar dünyasının kilidini açabilirsiniz. Eğitim serimizde, Java kullanarak PDF dosyalarındaki görselleri düzenlemenin inceliklerini size göstereceğiz. İster görselleri çıkarmak, düzenlemek, değiştirmek veya optimize etmek isteyin, bu eğitimler hedeflerinize verimli bir şekilde ulaşmanız için gereken bilgi ve uygulamalı deneyimi size sağlayacaktır.
 
@@ -49,11 +42,3 @@ Aspose.PDF for Java kullanarak PDF'lerin içindeki renkli veya siyah beyaz görs
 Aspose.PDF for Java kullanarak PDF dosyalarındaki görselleri Java ile nasıl değiştireceğinizi öğrenin. Sorunsuz görsel değiştirme için kod örnekleriyle adım adım kılavuz.
 ### [Java kullanarak PDF'deki Görüntülerin DPI veya PPI'sini Ayarlama](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Java kullanarak PDF'de DPI/PPI ayarlamaya yönelik adım adım kılavuzumuzla PDF görüntü kalitesini optimize edin. Belgelerinizi baskı ve dijital görüntüleme için nasıl geliştireceğinizi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

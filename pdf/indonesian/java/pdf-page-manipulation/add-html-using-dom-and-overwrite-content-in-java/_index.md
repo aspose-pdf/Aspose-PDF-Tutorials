@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan HTML menggunakan DOM dan Menimpa Konten di Java
-
 
 ## Perkenalan
 
@@ -105,12 +98,3 @@ Dalam tutorial ini, kita telah mempelajari cara menambahkan konten HTML ke dokum
 
 ### 5. Apakah ada pustaka Java lain untuk bekerja dengan PDF?
    Meskipun Aspose.PDF untuk Java merupakan pilihan yang tangguh, Anda dapat menjelajahi pustaka alternatif seperti iText dan PDFBox untuk bekerja dengan PDF di Java. Setiap pustaka memiliki fitur dan kemampuan uniknya sendiri, jadi pilihlah yang paling sesuai dengan kebutuhan proyek Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

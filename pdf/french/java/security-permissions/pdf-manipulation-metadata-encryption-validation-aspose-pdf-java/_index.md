@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation PDF : extraire les métadonnées et valider le chiffrement avec Aspose.PDF pour Java
 
 ## Introduction
@@ -185,11 +180,3 @@ Vous maîtrisez désormais l'extraction de métadonnées et la validation du chi
 - **Essai gratuit :** Essayez les fonctionnalités avec un essai gratuit disponible sur le [Page d'essais gratuits](https://releases.aspose.com/pdf/java/)
 
 N'hésitez pas à explorer et à mettre en œuvre ces solutions dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

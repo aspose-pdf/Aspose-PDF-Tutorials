@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-streams samenvoegen met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -157,12 +150,3 @@ A5: Ontdek de uitgebreide bibliotheek van Aspose die verschillende documentforma
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, zou u nu een robuuste oplossing moeten hebben voor het samenvoegen van PDF's met behulp van streams met `Aspose.PDF for .NET`Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

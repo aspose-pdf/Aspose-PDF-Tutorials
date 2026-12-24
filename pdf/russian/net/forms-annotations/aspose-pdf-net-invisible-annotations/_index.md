@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и управление невидимыми аннотациями в PDF-файлах с помощью Aspose.PDF .NET
 
 ## Введение
@@ -178,11 +171,3 @@ doc.Save(dataDir);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы будете готовы включить невидимые аннотации в свои задачи обработки PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

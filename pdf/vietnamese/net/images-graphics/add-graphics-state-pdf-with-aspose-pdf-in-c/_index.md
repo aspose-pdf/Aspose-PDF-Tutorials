@@ -34,10 +34,6 @@ title: Thêm trạng thái đồ họa PDF bằng Aspose.Pdf trong C#
 url: /vi/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm graphics state pdf với Aspose.Pdf trong C#
 
 Nếu bạn cần **thêm graphics state pdf** vào một tài liệu, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác với Aspose.Pdf cho .NET. Khi kết thúc hướng dẫn, bạn cũng sẽ biết cách **sửa đổi độ trong suốt PDF**, cho phép bạn đặt các giá trị độ mờ tùy chỉnh cho bất kỳ thao tác vẽ nào.
@@ -237,15 +233,9 @@ class Program
             newGraphicsState.Add("BM", new CosPdf
 ```
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Thêm Độ trong suốt vào PDF với Aspose PDF trong C# – Hướng dẫn từng bước](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Cách Thêm Ấn Hình ảnh vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

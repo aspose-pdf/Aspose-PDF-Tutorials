@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Validate PDFs Against the PDF/UA Standard Using Aspose.PDF for .NET
 
 ## Introduction
@@ -184,12 +177,3 @@ Absolutely, the library can be integrated with .NET applications and services se
 - **Temporary License:** Apply for a temporary license through [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 
 This tutorial provides everything you need to start validating PDFs against accessibility standards using Aspose.PDF in .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

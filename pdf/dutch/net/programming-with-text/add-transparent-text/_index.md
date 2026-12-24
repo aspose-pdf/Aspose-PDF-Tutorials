@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transparante tekst toevoegen aan PDF-bestand
 
 ## Invoering
@@ -163,11 +157,3 @@ Wijzig eenvoudig de RGB-waarden in de `FromArgb` Methode om elke gewenste kleur 
 
 ### Kan ik meerdere transparante tekstfragmenten toevoegen?  
 Absoluut! Je kunt meerdere maken en toevoegen `TextFragment` instanties met verschillende transparantieniveaus en tekstinhoud.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

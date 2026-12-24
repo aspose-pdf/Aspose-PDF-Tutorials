@@ -42,10 +42,6 @@ title: AsposeでPDFにベーツ番号を付ける方法 – ステップバイ�
 url: /ja/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用した PDF への Bates Numbering の追加 – ステップバイステップガイド
 
 GUI で何時間も費やすことなく、法的文書に **Bates Numbering の追加方法** を考えたことがありますか？ あなただけではありません。多くの法律事務所、政府機関、さらには大企業でも、各ページにユニークな識別子をスタンプするのは日常的な作業です—しかし C# の 1 行で簡単にできます。
@@ -269,8 +265,3 @@ A: Aspose.Pdf は 30 日間のトライアルを提供しています。本番�
 - [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET を使用して PDF にページ番号スタンプを追加する方法 | 透かしと背景](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET を使用して PDF にページ番号を追加・カスタマイズする方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

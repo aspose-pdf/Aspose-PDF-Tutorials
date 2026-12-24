@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair texto da anotação do carimbo
 
 ## Introdução
@@ -128,11 +122,3 @@ O Aspose.PDF para .NET oferece uma ampla gama de recursos, incluindo manipulaç�
 
 ### O Aspose.PDF para .NET é gratuito?  
 O Aspose.PDF para .NET oferece um teste gratuito, mas para acessar o conjunto completo de recursos, você precisará adquirir uma licença. Você também pode solicitar uma [licença temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

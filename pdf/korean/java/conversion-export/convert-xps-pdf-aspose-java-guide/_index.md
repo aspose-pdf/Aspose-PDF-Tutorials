@@ -47,11 +47,6 @@ url: /ko/java/conversion-export/convert-xps-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Gradle 종속성 – XPS를 PDF로 변환 (Java)
 
 ## 소개
@@ -224,11 +219,3 @@ public class ConvertXPS2PDF {
 - [Java에서 스트림을 사용해 Aspose.PDF 라이선스 설정하는 방법: 종합 가이드](/pdf/java/getting-started/aspose-pdf-license-setup-java-stream/)
 - [Aspose.PDF for Java를 사용해 PCL을 PDF로 변환하는 방법 - 단계별 가이드](/pdf/java/conversion-export/convert-pcl-to-pdf-aspose-java/)
 - [Aspose.PDF for Java를 사용해 XSL-FO를 PDF로 변환하는 방법: 단계별 가이드](/pdf/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 기존 PDF 문서에 테이블 추가
-
 
 ## Java를 사용하여 기존 PDF 문서에 테이블 추가 소개
 
@@ -144,11 +137,3 @@ Java용 Aspose.PDF를 다음에서 다운로드할 수 있습니다. [여기](ht
 ### PDF 문서의 기존 표에서 데이터를 추출할 수 있나요?
 
 네, Aspose.PDF for Java를 사용하여 PDF 문서의 기존 테이블에서 데이터를 추출할 수 있습니다. 추출 방법과 예시는 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

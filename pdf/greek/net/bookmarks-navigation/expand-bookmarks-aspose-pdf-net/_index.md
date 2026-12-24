@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αναπτύξετε όλους τους σελιδοδείκτες σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 Η αποτελεσματική διαχείριση εγγράφων είναι ζωτικής σημασίας στο σημερινό ψηφιακό τοπίο, ειδικά όταν πρόκειται για αρχεία PDF που περιέχουν πολλαπλούς σελιδοδείκτες. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.PDF για .NET για να επεκτείνετε όλους τους σελιδοδείκτες χωρίς κόπο, εξοικονομώντας χρόνο και βελτιστοποιώντας τη ροή εργασίας σας.
@@ -150,11 +143,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/BookmarksPageView_out.pdf");
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/pdf/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

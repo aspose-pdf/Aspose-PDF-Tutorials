@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PCL إلى PDF
 
 ## مقدمة
@@ -117,11 +111,3 @@ PCL تعني لغة أوامر الطابعة، وهي لغة وصف الصفح�
 
 ### ماذا لو واجهت خطأ أثناء التحويل؟
 تحقق من رسالة الاستثناء للحصول على التفاصيل واستشر منتدى دعم Aspose للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

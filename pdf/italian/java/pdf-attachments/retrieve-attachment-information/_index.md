@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupera informazioni sull'allegato
-
 
 ## Introduzione
 
@@ -89,11 +82,3 @@ Aspose.PDF per Java supporta un'ampia gamma di formati di allegati, inclusi PDF,
 ### Come posso aggiungere nuovi allegati a un PDF?
 
 È possibile aggiungere allegati a un documento PDF utilizzando `AttachmentCollection.add()` metodo. Basta fornire il nome, la descrizione e il contenuto dell'allegato, e questo verrà aggiunto al documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь информацию о подписи
 
 ## Введение
@@ -148,11 +142,3 @@ if (cerStream != null)
 
 ### Как я могу просмотреть сведения об извлеченном сертификате?
 После сохранения сертификата как `.cer` файл, вы можете открыть его с помощью любого средства просмотра сертификатов или импортировать его в системное хранилище сертификатов для дальнейшей проверки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criando PDFs com tags acessíveis com Aspose.PDF para .NET: dominando cabeçalhos e blocos de texto
 ## Introdução
 Criar documentos acessíveis é crucial no mundo digital de hoje. Seja para desenvolver materiais educacionais, relatórios oficiais ou qualquer documento que precise ser universalmente acessível, PDFs marcados desempenham um papel vital. Este tutorial o guiará pelo uso do Aspose.PDF para .NET para criar esses documentos PDF acessíveis com facilidade, com foco na definição de títulos e idiomas, na adição de cabeçalhos de vários níveis e na criação de elementos de parágrafo.
@@ -182,11 +175,3 @@ Pronto para criar seus próprios PDFs com tags? Experimente implementar a soluç
 - [Acesso de teste gratuito](https://releases.aspose.com/pdf/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

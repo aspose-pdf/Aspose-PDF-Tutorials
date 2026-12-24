@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF oldalszámának lekérése Aspose.PDF Java használatával: Átfogó, lépésről lépésre útmutató
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Ebben az útmutatóban megismerkedhettél azzal, hogyan kérhetsz le oldalszámo
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Merülj el a PDF-feldolgozás világában az Aspose.PDF for Java segítségével, és alakítsd át a dokumentumokkal kapcsolatos feladatok kezelését a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hogyan használjuk a Validator-t C#‑ban – Teljes útmutató az aláí
 url: /hu/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a Validator-t C#‑ban – Teljes útmutató az aláírás érvényességének ellenőrzéséhez
 
 Gondolkodtál már azon, **hogyan használjuk a validator‑t**, hogy megbizonyosodjunk arról, egy Word‑dokumentum digitális aláírása még mindig megbízható‑e? Nem vagy egyedül. Sok, megfelelőség‑központú projektben egy hibás vagy hamisított aláírás megállíthatja az egész munkafolyamatot. A jó hír? Néhány C#‑sorral betöltheted a DOCX‑et, egy `SignatureValidator`‑t irányíthatsz egy CA szerver felé, és azonnal megtudhatod, hogy az aláírás megfelel‑e.
@@ -260,8 +256,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 扁平化 PDF 表单字段：开发人员指南
 
 ## 介绍
@@ -152,11 +145,3 @@ doc.Save(outputPath);
 - **支持：** [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源以加深您的理解并增强您对 Aspose.PDF for .NET 的实施。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

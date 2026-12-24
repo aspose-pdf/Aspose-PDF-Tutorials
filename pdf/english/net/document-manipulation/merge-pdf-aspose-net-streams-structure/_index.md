@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation
 
 ## Introduction
@@ -195,11 +188,3 @@ In this tutorial, you’ve learned how to merge PDF files using input streams an
 
 3. **What should I do if I encounter errors during concatenation?**
    - Ensure your input files are not corrupted and that all file paths are correctly specified.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

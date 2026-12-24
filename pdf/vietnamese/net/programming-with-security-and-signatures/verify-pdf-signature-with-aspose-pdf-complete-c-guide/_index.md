@@ -51,10 +51,6 @@ title: Xác minh chữ ký PDF với Aspose.PDF – Hướng dẫn C# đầy đ�
 url: /vi/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác Thực Chữ Ký PDF với Aspose.PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **verify pdf signature** trên một hợp đồng nhưng không chắc nên dùng API nào? Bạn không cô đơn. Nhiều nhà phát triển gặp khó khăn khi cố gắng **validate pdf digital signature** mà không có ví dụ toàn diện. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế không chỉ **check pdf signature validity** mà còn giải thích *tại sao* mỗi dòng lại quan trọng. Khi kết thúc, bạn sẽ biết chính xác **how to verify pdf signature** trong một dự án C# thực tế.
@@ -248,8 +244,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

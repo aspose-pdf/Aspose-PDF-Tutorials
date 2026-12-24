@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keuzelijst
 
 ## Invoering
@@ -131,11 +125,3 @@ Ja, in plaats van een nieuw document te maken, kunt u een bestaand PDF-bestand l
 
 ### Heb ik een licentie nodig om Aspose.PDF voor .NET te gebruiken?
 Hoewel Aspose.PDF voor .NET een gratis proefversie biedt, hebt u een geldige licentie nodig voor volledige functionaliteit. U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om alle functies uit te testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

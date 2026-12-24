@@ -40,12 +40,6 @@ url: /it/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Java – Aggiungi annotazioni con Aspose.PDF
 
 Se stai cercando di **aggiungere annotazioni a file PDF** in modo programmatico, sei nel posto giusto. In questa guida illustreremo perché Aspose.PDF per Java è una scelta eccellente per la manipolazione dei PDF, ti mostreremo come iniziare rapidamente e ti indirizzeremo ai tutorial approfonditi che coprono tutto, dalla creazione di PDF all'applicazione di firme digitali.
@@ -222,17 +216,8 @@ Learn to implement layers, portfolios, accessibility features, and advanced PDF 
 ### [Ottimizzazione delle prestazioni](./performance-optimization/)
 Step-by-step tutorials for optimizing memory usage, improving processing speed, and handling large PDF files with Aspose.PDF for Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come aggiungere annotazioni di testo libero ai PDF usando Aspose.PDF per Java: Guida completa](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Come aggiungere collegamenti e annotazioni di testo libero nei PDF usando Aspose.PDF per Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Tutorial di manipolazione documenti PDF per Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

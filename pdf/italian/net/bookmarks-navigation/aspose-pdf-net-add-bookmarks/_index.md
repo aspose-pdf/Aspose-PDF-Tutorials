@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea e gestisci segnalibri nei PDF con Aspose.PDF .NET
 
 ## Introduzione
@@ -187,11 +180,3 @@ Pronti a provare ad aggiungere segnalibri ai vostri PDF? Provate e guardate i ri
 - **Supporto**: [Forum della comunità](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, hai scoperto un modo potente per migliorare i tuoi documenti PDF con i segnalibri utilizzando Aspose.PDF per .NET. Esplora ulteriormente e integra altre funzionalità in base alle tue esigenze!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

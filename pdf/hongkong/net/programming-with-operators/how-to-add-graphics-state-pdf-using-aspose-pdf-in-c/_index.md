@@ -32,10 +32,6 @@ title: 如何在 C# 中使用 Aspose.PDF 添加圖形狀態 PDF
 url: /zh-hant/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.PDF 新增圖形狀態 (Graphics State) PDF
 
 如果您需要 **新增圖形狀態 PDF** 以控制不透明度或混合模式，本教學將一步步示範操作方式。透過 Aspose.PDF，您只需幾行程式碼即可編輯頁面的資源字典，注入自訂的圖形狀態。
@@ -193,7 +189,6 @@ pdfDocument.Save(outputPath);
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助您掌握更多 API 功能，並在專案中探索其他實作方式。
@@ -201,8 +196,3 @@ pdfDocument.Save(outputPath);
 - [How to Add Stamp to PDF with Aspose.Pdf – Step‑by‑Step Guide](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [How to Add Images to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

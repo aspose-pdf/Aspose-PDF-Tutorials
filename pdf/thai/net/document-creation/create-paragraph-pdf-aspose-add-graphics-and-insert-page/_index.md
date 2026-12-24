@@ -33,10 +33,6 @@ title: 'สร้าง PDF ย่อหน้าโดยใช้ Aspose: เ�
 url: /th/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างย่อหน้าของ PDF ด้วย Aspose: เพิ่มกราฟิกและแทรกหน้า
 
 หากคุณต้องการ **create paragraph PDF aspose** ขณะทำงานกับ PDF ที่มีอยู่ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เห็นวิธีการเพิ่มกราฟิก pdf, เพิ่มย่อหน้าไปยังหน้า pdf, และเข้าถึงหน้าที่เฉพาะของ pdf เพียงไม่กี่บรรทัดของ C#.
@@ -176,8 +172,3 @@ graphic state ช่วยให้คุณควบคุมคุณสมบ
 - [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [วิธีสร้าง PDF ใน C# – เพิ่มหน้า, วาดสี่เหลี่ยม & บันทึก](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [วิธีเพิ่มหน้าว่างที่ท้าย PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอน](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 使用 C# 创建 PDF 文档 – 完整指南，包含标签文本和定�
 url: /zh/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF 文档 C# – 带标签文本和定位的完整指南
 
 有没有想过如何 **create PDF document C#**，不仅外观良好，而且具备可访问性的正确结构？你并不孤单。许多开发者在需要添加空白页 pdf、嵌入标签内容以及精确定位文本时都会遇到瓶颈——一次性完成这些任务。
@@ -180,8 +176,3 @@ using (var doc = new Document())
 
 - [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [使用 Aspose.PDF for .NET 创建标签 PDF&#58; 提升可访问性和文档结构的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

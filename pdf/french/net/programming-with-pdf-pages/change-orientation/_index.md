@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orientation du changement
 
 ## Introduction
@@ -143,11 +137,3 @@ Oui, vous pouvez commencer avec un [essai gratuit](https://releases.aspose.com/)
 
 ### Puis-je annuler les modifications une fois enregistrées ?  
 Une fois le document enregistré, les modifications sont permanentes. Veillez à conserver une copie ou une sauvegarde du fichier original.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

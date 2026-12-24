@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF ile .NET PDF Yazdırmada Ustalaşma: Varsayılan ve Özel Yazıcı Ayarları
 
 ## giriiş
@@ -191,12 +184,3 @@ Diğer sistemlerle daha fazla entegrasyon fırsatını araştırmayı veya kulla
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF'nin güçlü özelliklerinden yararlanarak, ihtiyaçlarınıza göre uyarlanmış sağlam PDF yazdırma yetenekleriyle .NET uygulamalarınızı geliştirebilirsiniz. Mutlu kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

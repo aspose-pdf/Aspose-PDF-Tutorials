@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวาดเส้น
 
 ## การแนะนำ
@@ -155,11 +149,3 @@ Console.WriteLine("\nLine drawn successfully across the page.\nFile saved at " +
 
 ### จะเกิดอะไรขึ้นหากฉันต้องการเพิ่มบรรทัดลงใน PDF ที่มีอยู่แทนที่จะสร้าง PDF ใหม่?
 คุณสามารถโหลด PDF ที่มีอยู่ได้โดยใช้ `Document` แล้วใช้วิธีการที่คล้ายคลึงกันเพื่อเพิ่มบรรทัดลงในหน้าที่มีอยู่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

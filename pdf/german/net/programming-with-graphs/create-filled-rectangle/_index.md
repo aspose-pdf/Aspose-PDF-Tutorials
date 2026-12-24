@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gefülltes Rechteck erstellen
 
 ## Einführung
@@ -179,11 +173,3 @@ Sie können Aspose.PDF kaufen, indem Sie die Kaufseite besuchen [Hier](https://p
 
 ### Welche Arten von Formen kann ich mit Aspose.PDF erstellen?
 Mit der Aspose.PDF-Bibliothek können Sie verschiedene Formen erstellen, darunter Rechtecke, Kreise, Linien und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

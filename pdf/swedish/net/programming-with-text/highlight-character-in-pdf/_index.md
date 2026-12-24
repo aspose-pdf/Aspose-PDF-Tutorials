@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markera tecken i PDF-fil
 
 ## Introduktion
@@ -167,11 +161,3 @@ Ja, en giltig licens krävs för kommersiellt bruk, men du kan skaffa en 30-daga
 
 ### Var kan jag hitta mer dokumentation?
 Du kan hänvisa till [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för mer detaljerad information om implementering och funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

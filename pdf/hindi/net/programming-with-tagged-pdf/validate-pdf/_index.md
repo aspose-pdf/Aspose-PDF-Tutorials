@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल को मान्य करें
 
 ## परिचय
@@ -142,11 +136,3 @@ else
 
 ### क्या मुझे Aspose.PDF का परीक्षण संस्करण मिल सकता है?  
 हाँ! आप यहाँ से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [Aspose रिलीज़ पेज](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

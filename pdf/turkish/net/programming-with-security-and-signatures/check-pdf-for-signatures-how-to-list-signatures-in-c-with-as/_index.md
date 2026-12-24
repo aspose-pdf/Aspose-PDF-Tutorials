@@ -23,10 +23,6 @@ title: PDF'de İmzaları Kontrol Et – C# ve Aspose.PDF ile İmzaları Listelem
 url: /tr/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'de İmzaları Kontrol Et – Tam C# Kılavuzu
 
 Bir **PDF'de imzaları kontrol etmeniz** gerektiğinde ancak hangi API çağrısının gerçekten bunları ortaya çıkaracağını bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok geliştirici, bir sözleşme ya da rapor bilinmeyen bir dijital imza ile geldiğinde ve bu imzanın varlığını programlı olarak doğrulamak zorunda kaldığında bir duvara çarpar.
@@ -271,8 +267,3 @@ Daha ileri gitmek isterseniz, sertifika detayları için **imzaları nasıl alı
 - Bu mantığı PDF render'ı ile birleştirerek UI'da imzalı alanları vurgulamak.
 
 Deneyin, kodu kendi senaryonuza göre uyarlayın ve imzalar kendini anlatsın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

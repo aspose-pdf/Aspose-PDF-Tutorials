@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga tom sida i slutet
 
 ## Introduktion
@@ -133,11 +127,3 @@ Absolut! Biblioteket kan manipulera PDF-filer, inklusive ifyllda formulär.
 
 ### Var kan jag få support för Aspose.PDF?
 Du kan ställa dina frågor på Asposes supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

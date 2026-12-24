@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عدّ القطع الأثرية في ملف PDF
 
 ## مقدمة
@@ -122,11 +116,3 @@ Aspose.PDF هو منتج تجاري، ولكن يمكنك تجربته مجان�
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.PDF؟  
 يمكنك شراء ترخيص لـ Aspose.PDF من موقعهم [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

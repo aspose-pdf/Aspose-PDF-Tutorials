@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhúng và chia nhỏ phông chữ trong PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -178,12 +171,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách qu�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bạn đã sẵn sàng để chuyển đổi kỹ năng quản lý PDF của mình chưa? Hãy bắt đầu thực hiện các kỹ thuật này ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

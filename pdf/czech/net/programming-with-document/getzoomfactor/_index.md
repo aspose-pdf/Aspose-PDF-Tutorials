@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat faktor přiblížení v souboru PDF
 
 ## Zavedení
@@ -119,11 +113,3 @@ Podporu můžete získat návštěvou [Fórum podpory Aspose](https://forum.aspo
 
 ### Mohu použít Aspose.PDF ve webových aplikacích?
 Rozhodně! Aspose.PDF lze použít jak v desktopových, tak i webových aplikacích, což ho činí všestranným pro různé vývojářské potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

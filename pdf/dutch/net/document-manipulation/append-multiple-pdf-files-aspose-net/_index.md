@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meerdere PDF-bestanden toevoegen met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -176,12 +169,3 @@ U hebt succesvol geleerd hoe u meerdere PDF-bestanden kunt toevoegen met behulp 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, beschikt u over de kennis om effectief PDF's toe te voegen met Aspose.PDF in .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

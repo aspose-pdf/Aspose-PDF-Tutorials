@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять и настраивать номера страниц в PDF-документах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -194,11 +187,3 @@ testDocument.Close();
 - **Поддерживать:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Внедряя эти методы в свой рабочий процесс, вы можете быть уверены, что ваши PDF-документы будут и профессиональными, и простыми в навигации. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

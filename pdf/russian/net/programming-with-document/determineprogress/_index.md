@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить прогресс в PDF-файле
 
 ## Введение
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Поздравляем! Вы только что узнали, как определить ход преобразования PDF с помощью Aspose.PDF для .NET. Выполнив эти простые шаги, вы сможете эффективно интегрировать функции обработки PDF в свои приложения. Помните, что эта библиотека предлагает широкий спектр возможностей, выходящих за рамки простого процесса преобразования, поэтому не стесняйтесь изучать ее обширную документацию [здесь](https://reference.aspose.com/pdf/net/).
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое Aspose.PDF для .NET?  
@@ -126,11 +119,3 @@ Aspose.PDF для .NET — это комплексная библиотека, �
 
 ### Как получить временную лицензию на Aspose.PDF?  
 Чтобы запросить временную лицензию для оценки, вы можете перейти по этой ссылке: [Временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

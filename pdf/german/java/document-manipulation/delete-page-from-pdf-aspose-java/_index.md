@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Löschen einer Seite aus PDF mit Aspose.PDF für Java
 
 ## Einführung
@@ -148,11 +143,3 @@ Entdecken Sie zusätzliche Funktionen wie das Zusammenführen, Aufteilen oder Ve
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Tauchen Sie mit Aspose.PDF tiefer in die PDF-Bearbeitung ein und verbessern Sie Ihre Anwendungen noch heute!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

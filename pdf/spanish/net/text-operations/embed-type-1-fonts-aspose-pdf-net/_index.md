@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Incrustar fuentes Tipo 1 en archivos PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -175,12 +168,3 @@ A medida que continúe explorando las capacidades de Aspose.PDF, considere integ
 - **Apoyo**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de Aspose.PDF para .NET y tome el control total de sus necesidades de procesamiento de documentos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

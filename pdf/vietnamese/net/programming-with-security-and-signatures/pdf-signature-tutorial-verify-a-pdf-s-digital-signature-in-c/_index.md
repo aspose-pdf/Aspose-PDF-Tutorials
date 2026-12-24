@@ -23,10 +23,6 @@ title: 'Hướng dẫn chữ ký PDF: Xác minh chữ ký số của PDF trong C
 url: /vi/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn chữ ký pdf – Xác minh Chữ ký Kỹ thuật số của PDF trong C#
 
 Bạn đã bao giờ cần một **hướng dẫn chữ ký pdf** vì không chắc một PDF đã ký còn đáng tin cậy hay không? Bạn không phải là người duy nhất. Trong nhiều dự án yêu cầu tuân thủ nghiêm ngặt, chúng ta phải **kiểm tra trạng thái chữ ký pdf** trước khi cho tài liệu tiếp tục xử lý.
@@ -247,8 +243,3 @@ Chúng ta vừa đi qua một **hướng dẫn chữ ký pdf** ngắn gọn, cho
 Bạn có thể tùy chỉnh ví dụ – chuyển sang `ValidationMode.Integrity` để kiểm tra nhẹ hơn, hoặc tích hợp mã vào một endpoint ASP.NET để xác thực các tệp tải lên ngay lập tức. Các khái niệm cốt lõi vẫn giữ nguyên, và bây giờ bạn đã có nền tảng vững chắc cho bất kỳ thách thức **xác thực chữ ký kỹ thuật số pdf** nào.
 
 Có câu hỏi hoặc gặp PDF khó xử lý? Để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

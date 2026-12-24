@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # معالجة فعالة لملاحظات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -169,12 +162,3 @@ A5: تأكد من صحة مسار الملف، وتحقق من وجود استث
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/pdf/10)
 
 سيساعدك هذا الدليل الشامل على البدء باستخدام Aspose.PDF لـ .NET وإطلاق العنان لقوة معالجة التعليقات التوضيحية في ملفات PDF. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

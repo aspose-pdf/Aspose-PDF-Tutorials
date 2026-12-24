@@ -36,10 +36,6 @@ title: Leeg PDF‑woordenboek maken in C# – Complete Aspose.Pdf‑gids
 url: /nl/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak lege PDF-dictionary in C# – Complete Aspose.Pdf-gids
 
 Heb je je ooit afgevraagd hoe je **leeg PDF-dictionary**‑items kunt maken bij het aanpassen van de grafische toestand van een PDF? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze de dekking of mengmodi programmatisch proberen aan te passen. In deze tutorial lopen we een concrete oplossing door met Aspose.Pdf voor C#, waarbij we precies laten zien hoe je een nieuwe grafische toestand in de *ExtGState*-dictionary van een bestaande PDF kunt injecteren.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe je gestippelde lijnen maakt in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Rechthoeken maken & vullen in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

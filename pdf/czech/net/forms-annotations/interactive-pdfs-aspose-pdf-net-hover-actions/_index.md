@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření interaktivních PDF souborů s Aspose.PDF .NET: Implementace akcí při najetí myší pro lepší zapojení
 
 ## Zavedení
@@ -199,11 +192,3 @@ Jste připraveni ponořit se hlouběji? Implementujte tyto nápady ve svých pro
 
 3. **Jaké jsou některé běžné problémy při přidávání interaktivity do PDF souborů?**
    - Mezi běžné problémy patří nesprávné umístění prvků nebo akce, které se nespustí kvůli špatně nakonfigurovaným vlastnostem. Ujistěte se, že všechny souřadnice a nastavení jsou ověřeny s rozvržením dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

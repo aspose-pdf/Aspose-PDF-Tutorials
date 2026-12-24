@@ -23,10 +23,6 @@ title: Xác minh chữ ký PDF trong C# – Hướng dẫn từng bước
 url: /vi/net/digital-signatures/verify-pdf-signature-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh chữ ký PDF trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **xác minh chữ ký PDF** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một rào cản khi lần đầu tiếp cận việc ký số trong PDF. Tin tốt là chỉ với vài dòng C# bạn có thể **kiểm tra trạng thái chữ ký số PDF**, **xác thực tính toàn vẹn của chữ ký số PDF**, và thậm chí **load pdf document c#** một cách dễ dàng.
@@ -207,8 +203,3 @@ Mỗi chủ đề này dựa trên những kiến thức nền tảng của Aspo
 ---
 
 *Chúc lập trình vui vẻ!* Nếu bạn gặp bất kỳ vấn đề nào khi **xác minh chữ ký PDF**, hãy để lại bình luận bên dưới. Tôi sẽ cập nhật hướng dẫn dựa trên phản hồi của bạn và cùng cộng đồng tiến bộ hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dấu trang PDF
-
 
 Trong lĩnh vực thao tác tài liệu PDF, dấu trang là một tính năng vô giá để nâng cao khả năng điều hướng và trải nghiệm của người dùng. Với Aspose.PDF for Java, hướng dẫn của chúng tôi sẽ hướng dẫn bạn cách tạo dấu trang PDF tương tác giúp tài liệu của bạn không chỉ mang tính thông tin mà còn dễ truy cập. Trong các hướng dẫn này, bạn sẽ có được kinh nghiệm thực tế trong việc tạo dấu trang, xác định thứ bậc của chúng và liên kết chúng với nội dung cụ thể trong PDF của bạn.
 
@@ -40,11 +33,3 @@ Tìm hiểu cách xem dấu trang mở rộng trong PDF bằng Aspose.PDF cho Ja
 Tìm hiểu cách lấy dấu trang PDF hiệu quả bằng Aspose.PDF cho Java trong hướng dẫn toàn diện này.
 ### [Cập nhật dấu trang trong PDF](./update-bookmarks-pdfs/)
 Tìm hiểu cách cập nhật dấu trang PDF hiệu quả bằng Aspose.PDF cho Java. Hướng dẫn từng bước của chúng tôi giúp đơn giản hóa quy trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in PDF-Dateien ersetzen
 
 ## Einführung
@@ -144,11 +138,3 @@ Ja, aber Sie müssen das PDF zuerst entschlüsseln mit dem `Document.Decrypt` Ve
 
 ### Wie kann ich Hilfe erhalten, wenn ich auf Probleme stoße?
 Sie können sich die [Support-Forum](https://forum.aspose.com/c/pdf/10) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

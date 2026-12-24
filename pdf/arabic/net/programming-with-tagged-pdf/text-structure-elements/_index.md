@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر بنية النص في ملف PDF
 
 ## مقدمة
@@ -165,11 +159,3 @@ Aspose.PDF for .NET هي مكتبة تتيح للمطورين إنشاء مست�
 
 ### هل يمكنني إنشاء ملفات PDF بلغات برمجة أخرى باستخدام Aspose؟  
 نعم، تقدم Aspose مكتبات لمختلف لغات البرمجة بما في ذلك Java وPython والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

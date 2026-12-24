@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีลบรูปภาพที่เชื่อมโยงกับคำอธิบายประกอบใน PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ document.save(outputDir + "ImageRemoved_output_3.pdf");
 - [เอกสารประกอบ](https://reference.aspose.com/pdf/java/)
 - [ดาวน์โหลดห้องสมุด](https://releases.aspose.com/pdf/java/)
 - [ซื้อใบอนุญาต](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

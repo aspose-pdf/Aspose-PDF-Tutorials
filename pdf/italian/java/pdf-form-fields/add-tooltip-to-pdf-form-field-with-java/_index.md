@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un suggerimento al campo del modulo PDF con Java
-
 
 ## Introduzione all'aggiunta di tooltip al campo del modulo PDF con Java
 
@@ -101,11 +94,3 @@ I suggerimenti sono una funzionalità standard dei PDF e sono supportati dalla m
 ### Posso aggiungere descrizioni comandi agli elementi non formali di un PDF?
 
 No, le descrizioni comandi sono in genere associate ai campi modulo nei documenti PDF. Se devi aggiungere descrizioni comandi a elementi non modulo, potresti dover esplorare altre tecniche di modifica dei PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

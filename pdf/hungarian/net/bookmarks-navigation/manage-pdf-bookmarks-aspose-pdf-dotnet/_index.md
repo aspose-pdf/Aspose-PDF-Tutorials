@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF könyvjelzők kezelése az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Készen állsz arra, hogy mélyebben belemerülj a PDF-kezelésbe? Próbáld ki 
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/pdf/10)
 
 Ezt az útmutatót követve hatékonyan integrálhatod a PDF könyvjelzőkezelést .NET alkalmazásaidba az Aspose.PDF segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

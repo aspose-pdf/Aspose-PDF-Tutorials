@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ändrar du PDF-formulärfält med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -174,11 +167,3 @@ För vidare läsning och nedladdningar, se dessa länkar:
 - **Gratis provperiod**: [Kom igång](https://releases.aspose.com/pdf/net/)
 - **Ansökan om tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Samhällsstöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

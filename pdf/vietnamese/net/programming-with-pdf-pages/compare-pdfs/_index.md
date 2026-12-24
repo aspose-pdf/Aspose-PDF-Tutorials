@@ -83,23 +83,11 @@ og_description: Hướng dẫn từng bước để căn chỉnh kích thước 
 og_image_alt: Hướng dẫn cách đồng bộ kích thước trang và so sánh hai PDF bằng Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh PDF với kích thước trang khác nhau bằng Aspose.PDF
 Trong hướng dẫn này, bạn sẽ học cách so sánh hai tài liệu PDF có kích thước trang không khớp. Đầu tiên chúng ta sẽ đồng bộ kích thước của các trang đầu tiên, sau đó thiết lập GraphicalPdfComparer để phát hiện thay đổi, và cuối cùng tạo một PDF làm nổi bật các khác biệt một cách trực quan. Cách tiếp cận này cho phép bạn phát hiện chính xác các biến thể nội dung ngay cả khi các tệp nguồn không có kích thước đồng nhất.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -137,12 +125,3 @@ A: Sao chép `PageInfo` chuyển MediaBox, CropBox và góc quay, vì vậy các
 
 **Q: Tôi có thể tăng độ chính xác phát hiện vượt quá độ phân giải mặc định 200 dpi không?**  
 A: Có, bạn có thể đặt `Resolution` cao hơn (ví dụ, `new Resolution(300)`) trên `GraphicalPdfComparer`; điều này cho phép so sánh pixel chi tiết hơn nhưng sẽ làm chậm quá trình và tăng mức sử dụng bộ nhớ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

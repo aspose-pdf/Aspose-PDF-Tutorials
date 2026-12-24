@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozás annotációkkal
 
 Átfogó oktatóanyag-gyűjtemény, amely bemutatja, hogyan lehet PDF dokumentumokban a .NET-hez készült Aspose.PDF segítségével jegyzetekkel dolgozni. Széleskörű kódrészleteket tartalmaz, amelyek bemutatják, hogyan hozhatók létre és kezelhetők különféle típusú jegyzetek, például szöveg, vonal, kör, téglalap, sokszög, hiperhivatkozás és sok más. Minden példa tartalmazza a teljes C# kódot, valamint a kód működésének és a várható kimenetnek részletes magyarázatát. Kiváló forrás a .NET fejlesztők számára, akik meg szeretnék tanulni, hogyan kell PDF dokumentumokban a jegyzetekkel dolgozni az Aspose.PDF segítségével.
@@ -35,11 +29,3 @@
 | [Szabad szöveges jegyzetformázás beállítása](./setfreetextannotationformatting/) | Tanulja meg, hogyan állíthat be szabad szöveges jegyzetformázást PDF dokumentumokban az Aspose.PDF for .NET használatával ebből a lépésről lépésre szóló útmutatóból. |  
 | [Szavak áthúzása](./strikeoutwords/) | Tanulja meg, hogyan húzhat ki szavakat egy PDF-ben az Aspose.PDF for .NET használatával ezzel az átfogó, lépésről lépésre szóló útmutatóval. Fejlessze dokumentumszerkesztési készségeit. |  
 | [Szabad szövegű PDF jegyzet frissítése](./updatefreetextannotation/) Tanulja meg, hogyan frissítheti a szabad szöveges megjegyzéseket PDF dokumentumokban az Aspose.PDF for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

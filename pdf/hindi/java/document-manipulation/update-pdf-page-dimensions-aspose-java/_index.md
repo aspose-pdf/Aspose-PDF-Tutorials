@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ के आयामों को कैसे अपडेट करें
 
 ## परिचय
@@ -180,11 +175,3 @@ Aspose.PDF का उपयोग करके अपने PDF दस्ता�
 - **सहयता मंच:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 यह गाइड जावा में Aspose.PDF के साथ काम करने के लिए एक संपूर्ण आधार प्रदान करता है। आगे की खोज के लिए, संसाधनों से परामर्श करें और अपनी क्षमताओं का विस्तार करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

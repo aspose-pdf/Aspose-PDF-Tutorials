@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer des annotations spécifiques dans les fichiers PDF
-
 
 ## Introduction à la suppression d'annotations spécifiques dans les fichiers PDF
 
@@ -97,11 +90,3 @@ Oui, Aspose.PDF pour Java nécessite une licence valide pour une utilisation com
 ### Où puis-je trouver plus de documentation et de ressources pour Aspose.PDF pour Java ?
 
 Vous pouvez accéder à une documentation et à des ressources complètes pour Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

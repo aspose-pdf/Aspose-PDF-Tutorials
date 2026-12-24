@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη υπερσυνδέσμου σε αρχείο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην προσθήκη υπερσυνδέσμου σε αρχείο PDF χρησιμοποιώντας Java
 
@@ -107,11 +100,3 @@ pdfDocument.save("hyperlink_example.pdf");
 ### Πώς μπορώ να προσαρμόσω την εμφάνιση των υπερσυνδέσμων σε ένα PDF;
 
 Μπορείτε να ορίσετε διάφορες ιδιότητες των υπερσυνδέσμων, όπως χρώμα, στυλ περιγράμματος και επισήμανση, για να προσαρμόσετε την εμφάνισή τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Ověření digitálního podpisu PDF v C# – Kompletní průvodce
 url: /cs/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření digitálního podpisu PDF v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **ověřit digitální podpis PDF**, ale nevedeli jste, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na problém, když musí potvrdit, zda je podepsané PDF stále důvěryhodné, zejména když dokument putuje napříč několika systémy.  
@@ -271,8 +267,3 @@ Neváhejte experimentovat – změňte cestu k souboru, přidejte více podpisů
 ---
 
 ![Diagram ověření digitálního podpisu PDF](verify-pdf-signature.png "Diagram ověření digitálního podpisu PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

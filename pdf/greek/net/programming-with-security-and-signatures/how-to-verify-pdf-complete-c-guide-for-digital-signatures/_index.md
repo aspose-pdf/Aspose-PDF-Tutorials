@@ -24,10 +24,6 @@ title: Πώς να Επαληθεύσετε PDF – Πλήρης Οδηγός C#
 url: /el/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαληθεύσετε PDF – Πλήρης Οδηγός C# για Ψηφιακές Υπογραφές
 
 Έχετε αναρωτηθεί ποτέ **πώς να επαληθεύσετε PDF** αρχεία που λαμβάνονται από συνεργάτη ή πελάτη; Ίσως σας έχει δοθεί ένα συμβόλαιο και πρέπει να βεβαιωθείτε ότι η ενσωματωμένη ψηφιακή υπογραφή είναι ακόμη αξιόπιστη. **Αυτό είναι ένα κοινό πρόβλημα** για όποιον εργάζεται με υπογεγραμμένα PDFs σε αυτοματοποιημένη ροή εργασίας.
@@ -237,8 +233,3 @@ Signature 'Signature1' validation result: True
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του αστέρι στο GitHub, μοιραστείτε το με συναδέλφους, ή αφήστε ένα σχόλιο παρακάτω με τις δικές σας συμβουλές. Καλή προγραμματιστική δουλειά, και εύχομαι τα PDFs σας να παραμείνουν αξιόπιστα!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

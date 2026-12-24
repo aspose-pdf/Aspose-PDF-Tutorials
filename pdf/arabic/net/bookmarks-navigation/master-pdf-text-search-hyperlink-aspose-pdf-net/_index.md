@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان البحث عن النصوص في ملفات PDF وإنشاء الروابط التشعبية باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -180,11 +173,3 @@ editor.Close();
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 اتخذ الخطوة التالية في رحلة إدارة ملفات PDF الخاصة بك اليوم من خلال تنفيذ هذه الميزات القوية مع Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

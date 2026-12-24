@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.PDF licenc beállítása egy Java-ban található adatfolyam használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be Aspose.PDF licencet
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Ez az oktatóanyag szilárd alapot kíván nyújtani az Aspose.PDF for Java használatához, biztosítva a projektek hatékonyságát és karbantarthatóságát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

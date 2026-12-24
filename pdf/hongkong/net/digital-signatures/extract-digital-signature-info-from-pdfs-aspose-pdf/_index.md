@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 從 PDF 中提取數位簽名訊息
 
 ## 介紹
@@ -238,11 +231,3 @@ if (!string.IsNullOrEmpty(sigName))
 - [社群支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您現在可以使用 Aspose.PDF for .NET 自信地提取和驗證 PDF 文件中的數位簽章。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

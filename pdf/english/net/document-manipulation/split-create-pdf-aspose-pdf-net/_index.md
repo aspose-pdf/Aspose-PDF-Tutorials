@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Split and Create PDF Files Using Aspose.PDF .NET
 
 ## Introduction
@@ -218,12 +211,3 @@ In this guide, you've learned how to leverage Aspose.PDF for .NET to split multi
 
 ## Resources
 - **Documentation:** [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo detectar saltos de página de tabla en archivos PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -228,11 +221,3 @@ Siguiendo este tutorial, ha aprendido a detectar saltos de página de tabla con 
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Al adquirir estas habilidades, estará listo para abordar tareas complejas de generación de PDF con Aspose.PDF para .NET. ¡Disfrute creando documentos impecables y profesionales!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

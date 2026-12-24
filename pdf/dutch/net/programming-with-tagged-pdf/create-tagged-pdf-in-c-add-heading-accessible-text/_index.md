@@ -24,10 +24,6 @@ title: Maak een getagde PDF in C# – Voeg koptekst en toegankelijke tekst toe
 url: /nl/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getagde PDF maken in C# – Koptekst toevoegen & Toegankelijke tekst
 
 Heb je ooit een **getagde PDF** moeten maken maar wist je niet waar te beginnen? In deze tutorial lopen we stap voor stap door hoe je een koptekst aan een PDF toevoegt, toegankelijke tekst instelt en zelfs een nieuwe pagina aan een PDF toevoegt – allemaal met Aspose.Pdf voor .NET.  
@@ -192,8 +188,3 @@ Al deze mogelijkheden bouwen voort op de basis die je nu hebt voor **het maken v
 ### TL;DR
 
 Je weet nu hoe je **een getagde pdf maakt** met Aspose.Pdf, **een koptekst aan pdf toevoegt**, **toegankelijke tekst instelt**, en **een pagina aan pdf toevoegt** wanneer dat nodig is. Het volledige, uitvoerbare voorbeeld hierboven kun je direct in elk .NET‑project plaatsen. Experimenteer met verschillende koptekstniveaus, lettertypen en extra tags – je volgende toegankelijke PDF is slechts een paar regels code verwijderd. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

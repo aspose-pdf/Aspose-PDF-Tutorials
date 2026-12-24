@@ -64,23 +64,11 @@ og_description: सीखें कि केवल कुछ ही C# को�
 og_image_alt: Aspose.Pdf for .NET का उपयोग करके PDF के प्रत्येक पृष्ठ को 180 डिग्री घुमाने का मार्गदर्शक।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET का उपयोग करके प्रत्येक PDF पृष्ठ को 180° घुमाएँ
 यह ट्यूटोरियल दिखाता है कि Aspose.Pdf Document क्लास के साथ मौजूदा PDF दस्तावेज़ के प्रत्येक पृष्ठ को 180 डिग्री कैसे घुमाया जाए। पूर्ण‑पृष्ठ घुमाव लागू करके आप उल्टे स्कैन को जल्दी ठीक कर सकते हैं या दस्तावेज़ों को पुनः व्यवस्थित कर सकते हैं बिना उन्हें फिर से बनाने के। यह उदाहरण C# में लिखा गया है और .NET प्लेटफ़ॉर्म पर काम करता है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: Aspose.Pdf का `Pages` संग्रह 1‑आधारित है, �
 
 **Q: यदि मैं `destinationFile` के लिए वही फ़ाइलनाम उपयोग करूँ तो क्या मूल PDF ओवरराइट हो जाएगा?**  
 A: `pdfDoc.Save(destinationFile)` को कॉल करने से उस नाम की कोई भी मौजूदा फ़ाइल ओवरराइट हो जाएगी, इसलिए यदि आपको इसे रखना है तो अलग फ़ाइलनाम उपयोग करें या मूल की बैकअप बनाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

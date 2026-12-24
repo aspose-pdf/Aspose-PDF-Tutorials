@@ -59,10 +59,6 @@ title: 使用 Aspose.PDF 向 PDF 添加矩形 – 完整程式設計指南
 url: /zh-hant/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.PDF 中向 PDF 添加矩形 – 完整程式指南
 
 是否曾需要 **add rectangle to PDF** 卻不知從何開始？你並不孤單——許多開發人員在首次使用 PDF 函式庫時都會碰到這個問題。好消息是 Aspose.PDF 讓整個過程變得輕鬆，同時你還可以 **validate PDF signature** 而無需額外工具。
@@ -246,8 +242,3 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加線條物件：逐步指南](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加頁面印章：完整指南](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加文字印章頁腳：逐步指南](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

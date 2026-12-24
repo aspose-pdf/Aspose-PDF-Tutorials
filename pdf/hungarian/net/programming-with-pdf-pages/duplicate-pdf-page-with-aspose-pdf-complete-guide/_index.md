@@ -46,10 +46,6 @@ title: PDF oldal duplikálása az Aspose.Pdf segítségével – Teljes útmutat
 url: /hu/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldal duplikálása Aspose.Pdf – Teljes útmutató
 
 Valaha szükséged volt **pdf oldal duplikálására** egy dokumentumban, de nem tudtad, melyik API‑hívás segít? Nem vagy egyedül – a fejlesztők gyakran kérdezik, hogyan lehet másolni, áthelyezni vagy oldalakat hozzáadni anélkül, hogy a meglévő oldalszámozás megsérülne. Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan duplikálj egy oldalt, hogyan szúrj be oldalt a pdf‑be, hogyan adj hozzá üres pdf‑oldalt, hogyan rendezd át a pdf‑oldalakat, és végül hogyan **mentsd el a módosított pdf‑et** a lemezre.
@@ -247,8 +243,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Üres oldal beszúrása PDF‑be Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [Üres oldal hozzáadása PDF végéhez Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Oldaltörések hozzáadása PDF‑hez Aspose.PDF for .NET&#58; Teljes útmutató](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

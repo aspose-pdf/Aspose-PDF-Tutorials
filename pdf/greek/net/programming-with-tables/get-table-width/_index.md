@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πλάτους πίνακα σε αρχείο PDF
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ System.Console.WriteLine("Extracted table width successfully!");
 
 ### Ποιες είναι οι απαιτήσεις συστήματος για το Aspose.PDF;  
 Χρειάζεστε ένα περιβάλλον ανάπτυξης συμβατό με .NET. Μπορείτε να βρείτε συγκεκριμένες απαιτήσεις στο [Σελίδα τεκμηρίωσης Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

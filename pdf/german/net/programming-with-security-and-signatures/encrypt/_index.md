@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Datei verschlüsseln
 
 ## Einführung
@@ -120,11 +114,3 @@ Während der Verschlüsselung können Sie Berechtigungsstufen festlegen, die Akt
 
 ### Wo finde ich weitere Hilfe oder Unterstützung?
 Bei Fragen oder für Unterstützung besuchen Sie bitte die [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

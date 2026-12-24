@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak připojit více PDF souborů pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -176,12 +169,3 @@ Zde je několik reálných případů použití pro přidávání PDF souborů p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste se vybavili znalostmi pro efektivní přidávání PDF souborů pomocí Aspose.PDF v .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

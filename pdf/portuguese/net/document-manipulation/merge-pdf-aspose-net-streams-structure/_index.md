@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como mesclar arquivos PDF usando Aspose.PDF para .NET: concatenação de fluxo e preservação da estrutura lógica
 
 ## Introdução
@@ -190,11 +183,3 @@ Neste tutorial, você aprendeu a mesclar arquivos PDF usando fluxos de entrada e
 
 3. **O que devo fazer se encontrar erros durante a concatenação?**
    - Certifique-se de que seus arquivos de entrada não estejam corrompidos e que todos os caminhos de arquivo estejam especificados corretamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

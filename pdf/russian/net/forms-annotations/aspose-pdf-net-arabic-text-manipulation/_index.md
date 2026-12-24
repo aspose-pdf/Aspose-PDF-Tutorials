@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с PDF-формами в .NET с арабским текстом с помощью Aspose.PDF
 
 ## Введение
@@ -179,11 +172,3 @@ pdfDocument.Save(outputDir);
 - **Форум поддержки**: [Присоединяйтесь к сообществу Aspose](https://forum.aspose.com/c/pdf/10)
 
 Теперь, когда вы вооружились знаниями для работы с PDF-файлами в .NET, приступайте к внедрению этих мощных функций в свои проекты!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

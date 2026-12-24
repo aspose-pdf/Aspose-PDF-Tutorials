@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrázek v zápatí
 
 ## Zavedení
@@ -140,11 +134,3 @@ Pomoc můžete vyhledat na [Fórum podpory Aspose](https://forum.aspose.com/c/pd
 
 ### Mohu tento proces automatizovat pro více PDF souborů?
 Ano! Můžete procházet více souborů a na každý z nich použít stejný postup.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

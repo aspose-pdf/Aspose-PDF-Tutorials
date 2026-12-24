@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere e allineare timbri di testo nei PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -189,11 +182,3 @@ Elaborare i file in sequenza e utilizzarli `using` istruzioni per la gestione au
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, sarai pronto per iniziare ad aggiungere e allineare timbri di testo nei tuoi documenti PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

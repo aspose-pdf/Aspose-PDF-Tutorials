@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से छवियाँ कैसे हटाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -176,11 +169,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - **सहायता**: [Aspose फोरम पर जाएँ](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.PDF का उपयोग करके PDF से छवि हटाने में महारत हासिल करने की दिशा में आगे बढ़ेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

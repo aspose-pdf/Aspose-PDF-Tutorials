@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة الصور وأرقام الصفحات إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل كامل
 
 في عالمنا الرقمي اليوم، يُعد إنشاء مستندات PDF احترافية أمرًا بالغ الأهمية، سواءً كنت تُعدّ تقارير أو رسائل إخبارية أو أي مستند أعمال. إضافة لمسات شخصية، كالصور وأرقام الصفحات، تُحسّن بشكل ملحوظ من عرض مستنداتك. سيرشدك هذا الدليل إلى كيفية دمج هذه الميزات بسلاسة في ملفات PDF باستخدام Aspose.PDF لـ .NET.
@@ -174,11 +167,3 @@ doc.Save(outputFilePath);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

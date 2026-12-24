@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ara ve Tüm Metni Al
 
 ## giriiş
@@ -145,11 +139,3 @@ Aspose.PDF OCR'yi desteklemez. Taranan PDF'ler için metni tanımak için bir OC
 
 ### Şifrelenmiş PDF'leri nasıl işlerim?  
 PDF'niz parola korumalıysa, belgeyi yüklerken parolayı girerek Aspose.PDF'yi kullanarak kilidi açabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

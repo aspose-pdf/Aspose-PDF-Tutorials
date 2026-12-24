@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中建立書籤：逐步指南
 
 ## 介紹
@@ -180,11 +173,3 @@ A5：檢查您的檔案路徑，確保您使用的是相容的程式庫版本，
 - **購買選項：** [購買 Aspose 許可證](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** [嘗試 Aspose PDF for .NET](https://releases.aspose.com/pdf/net/)， [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

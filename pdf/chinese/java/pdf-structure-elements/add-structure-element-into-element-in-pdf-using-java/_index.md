@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将结构元素添加到 PDF 中的元素中
-
 
 ## 使用 Java 将结构元素添加到 PDF 元素中的简介
 
@@ -125,11 +118,3 @@ Aspose.PDF for Java 是一个商业库，提供免费试用版。您可以在其
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多文档？
 
 您可以在以下位置访问 Aspose.PDF for Java 的文档 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

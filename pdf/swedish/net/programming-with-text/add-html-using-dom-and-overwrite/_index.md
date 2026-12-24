@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till HTML med DOM och PDF-överskrivning
 
 ## Introduktion
@@ -157,11 +151,3 @@ Ja, Aspose har SDK:er tillgängliga för .NET, Java, C++ och mer!
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan besöka Asposes supportforum [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

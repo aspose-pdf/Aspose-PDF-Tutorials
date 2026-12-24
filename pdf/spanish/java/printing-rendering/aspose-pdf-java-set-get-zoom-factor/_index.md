@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java: Cómo configurar y obtener niveles de zoom de PDF para una mejor presentación de documentos
 
 ## Introducción
@@ -185,11 +180,3 @@ La acción de abrir aplica el zoom al abrir el documento. El zoom específico de
 - **Descargar Aspose.PDF**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/pdf/java/).
 - **Compra y prueba gratuita**:Comience con una prueba o compre una licencia a través de [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Apoyo**Únase a las discusiones y obtenga ayuda en el [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

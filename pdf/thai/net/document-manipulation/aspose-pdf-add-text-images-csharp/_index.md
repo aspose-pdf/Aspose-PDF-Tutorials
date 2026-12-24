@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเพิ่มข้อความและรูปภาพลงใน PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ในยุคดิจิทัล การสร้างเอกสาร PDF ที่มีไดนามิกและดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับอุตสาหกรรมต่างๆ ไม่ว่าจะเป็นเอกสารทางกฎหมายหรือโบรชัวร์การตลาด นักพัฒนาซอฟต์แวร์มักต้องเพิ่มข้อความและรูปภาพแบบอินไลน์ด้วยโปรแกรมโดยใช้ C# ด้วย Aspose.PDF สำหรับ .NET คุณสามารถทำสิ่งนี้ได้อย่างแม่นยำและง่ายดาย
@@ -185,11 +178,3 @@ doc.Save(Path.Combine(outputDir, "InlineTextAfterImage_out.pdf"));
 - **ฟอรั่มสนับสนุน**- [รับความช่วยเหลือ](https://forum.aspose.com/c/pdf/10)
 
 ด้วยทรัพยากรเหล่านี้และความรู้ใหม่ที่คุณได้มา คุณจะพร้อมแล้วที่จะปรับปรุงความสามารถในการจัดการ PDF ในแอปพลิเคชัน .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

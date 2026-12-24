@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج النص من منطقة محددة في ملف PDF باستخدام Aspose.PDF لـ Java
 
 في عصرنا الرقمي الحالي، يُعدّ استخراج معلومات محددة من المستندات بكفاءة أمرًا بالغ الأهمية لمختلف عمليات الأعمال ومهام الأتمتة. ومن التحديات الشائعة التي يواجهها المطورون استخراج النص بدقة من مناطق محددة داخل مستند PDF باستخدام Java. سيساعدك هذا الدليل الشامل على تطبيق هذه الوظيفة باستخدام Aspose.PDF for Java، وهي مكتبة قوية مصممة للتعامل بسلاسة مع عمليات PDF المعقدة.
@@ -161,11 +156,3 @@ System.out.println(extractedText);
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 بدمج Aspose.PDF لجافا في تطبيقاتك، يمكنك الاستفادة من إمكانيات فعّالة لتبسيط مهام معالجة المستندات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

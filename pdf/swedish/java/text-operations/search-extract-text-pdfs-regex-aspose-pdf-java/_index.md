@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man söker och extraherar text med hjälp av reguljära uttryck i Aspose.PDF för Java
 
 ## Introduktion
@@ -174,11 +169,3 @@ Aspose.PDF stöder öppning av krypterade PDF-filer genom att ange rätt löseno
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Experimentera med Aspose.PDF för Java idag och effektivisera dina PDF-bearbetningsuppgifter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

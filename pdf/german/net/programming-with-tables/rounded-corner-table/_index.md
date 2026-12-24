@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisch mit abgerundeten Ecken im PDF-Dokument
 
 ## Einführung
@@ -172,11 +166,3 @@ Sie können es direkt kaufen bei [Aspose-Kaufseite](https://purchase.aspose.com/
 
 ### Was ist, wenn ich Unterstützung brauche?
 Für Unterstützung können Sie die Aspose-Supportforen unter besuchen [Aspose-Unterstützung](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

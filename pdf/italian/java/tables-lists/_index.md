@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial su tabelle ed elenchi PDF per Aspose.PDF Java
 
 Scopri come creare documenti PDF ben strutturati con i nostri tutorial Java per tabelle ed elenchi di Aspose.PDF. Queste guide dettagliate illustrano come creare e formattare tabelle, implementare elenchi e contenuti puntati, estrarre dati tabellari e gestire gli stili delle tabelle a livello di codice. Ogni tutorial include esempi di codice Java funzionante che mostrano come creare documenti PDF professionali con formattazione coerente e contenuti strutturati che migliorano la leggibilità e la presentazione dei dati.
@@ -53,11 +48,3 @@ Scopri come aggiungere e modificare tabelle in modo semplice nei documenti PDF u
 - [Scarica Aspose.PDF per Java](https://releases.aspose.com/pdf/java/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

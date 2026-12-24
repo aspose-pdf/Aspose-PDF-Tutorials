@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 在 PDF 表单字段中设置自定义字体
 
 ## 介绍
@@ -163,11 +158,3 @@ pdfDocument.save(outputDir);
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 有了本指南，您就可以使用自定义字体定制 PDF，并提升应用程序的用户体验。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

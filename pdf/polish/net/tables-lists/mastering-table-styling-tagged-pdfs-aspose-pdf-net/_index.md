@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie stylów tabel w plikach PDF z tagami za pomocą Aspose.PDF dla platformy .NET: kompleksowy przewodnik
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie i dostępnych dokumentów PDF jest niezbędne, zwłaszcza w przypadku złożonych danych, takich jak tabele. Tworzenie stylizowanych tabel, które są zarówno estetyczne, jak i zgodne ze standardami dostępności, może być trudne. Ten samouczek przeprowadzi Cię przez proces tworzenia stylizowanych komórek tabeli w oznaczonych plikach PDF przy użyciu Aspose.PDF dla .NET — potężnego narzędzia zaprojektowanego tak, aby to zadanie było proste i wydajne.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Wniosek
 Ten przewodnik przedstawia kompleksowe podejście do stylizowania tabel w oznaczonych plikach PDF przy użyciu Aspose.PDF dla .NET. Postępując zgodnie z tymi krokami, możesz poprawić estetykę i dostępność swoich dokumentów PDF, zapewniając zgodność ze standardami branżowymi, takimi jak PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

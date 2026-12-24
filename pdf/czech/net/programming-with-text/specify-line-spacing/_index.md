@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadání řádkování v souboru PDF
 
 ## Zavedení
@@ -154,11 +148,3 @@ Ano, pro plnou funkčnost budete potřebovat licenci, kterou si můžete zakoupi
 
 ### Jak nastavím řádkování pro více odstavců?  
 Můžete se přihlásit `TextFormattingOptions` každému `TextFragment` nebo `TextParagraph` pro ovládání mezer mezi více řádky nebo odstavci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

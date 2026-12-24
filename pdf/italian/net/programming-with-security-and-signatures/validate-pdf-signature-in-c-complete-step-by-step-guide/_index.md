@@ -31,10 +31,6 @@ title: Convalida la firma PDF in C# – Guida completa passo passo
 url: /it/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida della firma PDF in C# – Guida completa passo‑passo
 
 Hai mai dovuto **convalidare la firma PDF** in un'applicazione .NET ma non sapevi da dove cominciare? Non sei l'unico—molti sviluppatori si trovano di fronte a questo ostacolo quando costruiscono flussi di lavoro documentali che richiedono fiducia. La buona notizia è che con poche righe di codice puoi **verificare la firma digitale PDF**, controllarne l'integrità e persino recuperare i dati di revoca da un server OCSP.
@@ -230,8 +226,3 @@ Sentiti libero di modificare l'endpoint OCSP, collegare il tuo archivio di certi
 
 - [verifica firma PDF in C# – Guida completa per convalidare la firma digitale PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verifica firma digitale](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

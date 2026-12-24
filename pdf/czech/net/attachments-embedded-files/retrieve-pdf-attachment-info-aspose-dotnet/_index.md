@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst informace o příloze PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -161,11 +154,3 @@ Zkuste implementovat toto řešení ve svém dalším projektu a na vlastní oč
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S touto příručkou jste nyní vybaveni k efektivní práci s PDF přílohami pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

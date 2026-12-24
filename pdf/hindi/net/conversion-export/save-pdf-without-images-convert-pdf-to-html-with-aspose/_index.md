@@ -41,10 +41,6 @@ title: छवियों के बिना PDF सहेजें – Aspose 
 url: /hi/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियों के बिना PDF सहेजें – Aspose के साथ PDF को HTML में बदलें
 
 क्या आपने कभी सोचा है कि जब आपको हल्के वेब पेज के लिए HTML संस्करण चाहिए तो **छवियों के बिना PDF सहेजें** कैसे करें? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब PDF में एम्बेडेड चित्र आउटपुट को भारी बना देते हैं, विशेष रूप से मोबाइल‑फ़र्स्ट साइटों के लिए।  
@@ -244,8 +240,3 @@ class PdfToHtmlWithoutImages
 - [Aspose.PDF .NET का उपयोग करके PDF से HTML रूपांतरण: छवियों को बाहरी PNG के रूप में सहेजें](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Aspose.PDF का उपयोग करके .NET में कस्टम इमेज पाथ्स के साथ PDF को HTML में बदलें](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [व्यापक गाइड: कस्टम स्ट्रैटेजीज़ के साथ Aspose.PDF .NET का उपयोग करके PDF को HTML में बदलें](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'den Tüm Ekler Nasıl Kaldırılır
 
 ## giriiş
@@ -147,11 +140,3 @@ Bu çözümü bugün uygulamaya çalışın ve faydalarını ilk elden deneyimle
 - **Ücretsiz Deneme**: Ücretsiz denemeyle özellikleri test edin [Aspose Ücretsiz Deneme](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans**: Geçici erişim elde edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Yardım isteyin ve geri bildirim paylaşın [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

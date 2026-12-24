@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operadores de PDF
 
 ## Introducción
@@ -202,11 +196,3 @@ La documentación está disponible [aquí](https://reference.aspose.com/pdf/net/
 
 ### ¿Qué debo hacer si tengo problemas al utilizar Aspose.PDF?
 Si tiene algún problema, puede buscar ayuda en la comunidad de Aspose. [foro de soporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

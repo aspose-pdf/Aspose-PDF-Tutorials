@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμόστε τις υποσημειώσεις και τις σημειώσεις τέλους PDF σε Java χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ A5: Ναι, διαχειρίζεστε πάντα τους πόρους αποτ
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose PDF δωρεάν.](https://releases.aspose.com/pdf/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: كيفية التحقق من صحة توقيعات PDF باستخدام �
 url: /ar/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من توقيعات PDF باستخدام سلطة شهادة في C#
 
 إذا كنت بحاجة إلى **how to validate pdf** ملفات تحتوي على توقيعات رقمية، فإن هذا الدليل يقدم لك حلًا كاملاً وجاهزًا للتنفيذ. سواء كنت تبني خدمة تدفق مستندات أو أداة فحص امتثال، ستتعلم كيفية التحقق من توقيع PDF، والتحقق من توقيع PDF مقابل سلطة شهادة موثوقة، ومعالجة النتيجة في برنامج C# نظيف.
@@ -253,8 +249,3 @@ bool ValidateWithCache(Signature signature, string caUrl)
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية التحقق من توقيع PDF في C# – دليل كامل](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

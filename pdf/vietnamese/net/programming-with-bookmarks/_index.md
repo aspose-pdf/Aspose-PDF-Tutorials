@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với Bookmarks
 
 Hướng dẫn lập trình bằng dấu trang của Aspose.PDF cho .NET sẽ hướng dẫn bạn từng bước để thao tác và quản lý dấu trang trong tài liệu PDF của bạn. Tìm hiểu cách tạo, chỉnh sửa và xóa dấu trang để dễ dàng điều hướng và sắp xếp các tệp PDF của bạn.
@@ -32,11 +26,3 @@ Ngoài ra, các hướng dẫn này sẽ chỉ cho bạn cách tùy chỉnh các
 | [Thừa hưởng Phóng to Tệp PDF](./inherit-zoom/) | Tìm hiểu cách kế thừa chức năng phóng to trong tệp PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Nâng cao trải nghiệm xem PDF của bạn. |  
 | [Cập nhật dấu trang trong tệp PDF](./update-bookmarks/) | Tìm hiểu cách cập nhật dấu trang trong tệp PDF bằng Aspose.PDF cho .NET với hướng dẫn này. Hoàn hảo cho các nhà phát triển muốn sửa đổi dấu trang PDF hiệu quả. |  
 | [Cập nhật dấu trang con trong tệp PDF](./update-child-bookmarks/) Tìm hiểu cách cập nhật dấu trang con trong tệp PDF bằng Aspose.PDF cho .NET với hướng dẫn từng bước này. Cải thiện khả năng điều hướng PDF của bạn. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

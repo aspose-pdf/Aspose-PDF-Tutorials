@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.PDF .NET để thêm và tùy chỉnh chú thích trong PDF
 
 Việc tạo các tài liệu PDF năng động và nhiều thông tin thường đòi hỏi bối cảnh hoặc tài liệu tham khảo bổ sung mà chú thích có thể cung cấp. Cho dù đó là trích dẫn nguồn, cung cấp giải thích hay thêm dữ liệu bổ sung, chú thích là những yếu tố thiết yếu cho tài liệu chi tiết. Hướng dẫn này sẽ hướng dẫn bạn quy trình sử dụng **Aspose.PDF cho .NET** để thêm và tùy chỉnh chú thích vào tệp PDF của bạn một cách dễ dàng.
@@ -232,11 +225,3 @@ Hãy cân nhắc khám phá thêm các tính năng như thêm siêu liên kết 
 ### Tài nguyên bổ sung
 - [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/9) để được hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

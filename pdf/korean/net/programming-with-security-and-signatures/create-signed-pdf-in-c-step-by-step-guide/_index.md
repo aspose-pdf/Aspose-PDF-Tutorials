@@ -22,10 +22,6 @@ title: C#에서 서명된 PDF 만들기 – 단계별 가이드
 url: /ko/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 서명된 PDF 만들기 – 단계별 가이드
 
 .NET 애플리케이션에서 **서명된 PDF** 파일을 만들어야 했던 적이 있나요? 여러분만 그런 것이 아닙니다—기업들은 계약서, 청구서, 규제 보고서 등에 대해 변조 방지 PDF를 지속적으로 요구합니다. 좋은 소식은 Aspose.Pdf를 사용하면 몇 줄의 코드만으로 이를 구현할 수 있으며, 모든 PDF 뷰어에서 검증 가능한 법적 구속력 있는 서명을 얻을 수 있다는 것입니다.
@@ -228,8 +224,3 @@ class Program
 한 번 시도해 보세요—테스트 계약서에 서명하고 Adobe Acrobat에서 검증한 뒤, 코드를 자체 워크플로에 통합해 보세요. 문제가 발생하면 아래에 댓글을 남기거나 Aspose 공식 문서에서 추가 예제를 확인하세요.
 
 행복한 코딩 되시고, PDF가 언제나 변조 방지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में टेक्स्ट पेज निकालें
 
 ## परिचय
@@ -140,11 +134,3 @@ Console.WriteLine("\nText extracted successfully from Pages of PDF Document.\nFi
 
 ### मैं Aspose.PDF के लिए तकनीकी सहायता कहां पा सकता हूं?
 आप सहायता और समर्थन मांग सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

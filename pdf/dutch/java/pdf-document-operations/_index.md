@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-documentbewerkingen
-
 
 Op het gebied van PDF-documentbewerkingen is Aspose.PDF voor Java een robuuste bondgenoot voor ontwikkelaars. In deze tutorialserie gaan we op reis om het volledige potentieel van Aspose.PDF te benutten en je de vaardigheden bij te brengen om PDF-documenten eenvoudig te bewerken, te creëren en te verbeteren. Of je nu een ervaren ontwikkelaar bent of net begint, deze tutorials stellen je in staat om een breed scala aan PDF-bewerkingen efficiënt uit te voeren met Java.
 
@@ -43,11 +36,3 @@ Leer hoe u met behulp van Java afbeeldingenstempels aan PDF-bestanden kunt toevo
 Leer hoe u PDF-paginastempels toevoegt in Java met Aspose.PDF. Deze stapsgewijze handleiding laat zien hoe u moeiteloos stempels voor uw PDF-documenten kunt aanpassen.
 ### [Tekst toevoegen aan de kop- of voettekst van een PDF-bestand met behulp van Java](./adding-text-in-header-or-footer-of-pdf-file-using-java/)
 Leer hoe u PDF-documenten kunt verbeteren door tekst toe te voegen aan de kop- of voettekst met behulp van Java. Bekijk stapsgewijze instructies met Aspose.PDF voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 为 PDF 添加图像标题：全面的分步指南
 ## 介绍
 为 PDF 文档添加品牌标识和格式可能颇具挑战性，尤其是在您需要在每一页添加图像页眉（例如公司徽标或标题）时。本指南将指导您使用 Aspose.PDF for .NET 高效地为 PDF 添加图像页眉。
@@ -122,11 +115,3 @@ A5：目前提供免费试用。如需商业使用，请考虑购买许可证。
 - **免费试用：** [免费试用 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

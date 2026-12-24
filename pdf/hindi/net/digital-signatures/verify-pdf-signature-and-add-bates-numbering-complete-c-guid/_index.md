@@ -23,10 +23,6 @@ title: PDF हस्ताक्षर सत्यापित करें औ
 url: /hi/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF हस्ताक्षर सत्यापित करें और Bates नंबरिंग जोड़ें – पूर्ण C# गाइड
 
 क्या आपको कभी **PDF हस्ताक्षर सत्यापित** करने की ज़रूरत पड़ी है किसी अनुबंध को भेजने से पहले, लेकिन यह नहीं पता था कि कौन सा API कॉल इस्तेमाल करना है? आप अकेले नहीं हैं—कई डेवलपर्स को कानूनी‑बाध्यकारी PDFs को संभालते समय यही समस्या आती है। इस ट्यूटोरियल में हम बिल्कुल दिखाएंगे कि **Aspose.Pdf** के साथ **PDF हस्ताक्षर कैसे सत्यापित करें** और फिर आपको **Bates नंबरिंग कैसे जोड़ें** दिखाएंगे ताकि आपकी फ़ाइलें ऑडिट‑तैयार रहें।  
@@ -216,8 +212,3 @@ Bates numbering added. File saved to: YOUR_DIRECTORY\BatesNumbered.pdf
 आगे आप **हस्ताक्षर को विश्वसनीय रूट स्टोर से सत्यापित** करने या कस्टम **Bates नंबरिंग** शैलियों (जैसे तिरछे स्टैम्प या सेक्शन‑प्रति‑प्रीफ़िक्स) के साथ प्रयोग कर सकते हैं। दोनों विषय उस नींव पर आधारित हैं जिसे आपने अभी हासिल किया है, और वे आपके दस्तावेज़‑प्रोसेसिंग पाइपलाइन को और अधिक मजबूत बनाएँगे।
 
 कोडिंग का आनंद लें, और याद रखें—हस्ताक्षर जांचना और पृष्ठों को नंबर देना एक आसान काम है जब आपके पास सही कोड हो! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

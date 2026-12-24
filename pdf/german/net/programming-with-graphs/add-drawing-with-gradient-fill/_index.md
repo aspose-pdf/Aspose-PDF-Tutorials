@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeichnung mit Verlaufsfüllung hinzufügen
 
 ## Einführung
@@ -139,11 +133,3 @@ Sie können die Aspose.PDF-Bibliothek über deren [Kauflink](https://purchase.as
 
 ### Was ist, wenn ich Hilfe bei der Verwendung von Aspose.PDF benötige?
 Wenn Sie auf Probleme stoßen, können Sie Hilfe auf der [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

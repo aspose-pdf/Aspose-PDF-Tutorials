@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -167,11 +160,3 @@ A: Użyj `RemoveAttachments` metoda odłączania plików dodanych wcześniej za 
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i wykorzystać w pełni potencjał Aspose.PDF for .NET w swoich aplikacjach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

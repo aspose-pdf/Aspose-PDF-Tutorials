@@ -21,10 +21,6 @@ title: PDFの署名を読む方法 – 完全なC#ガイド
 url: /ja/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF の署名の読み取り方法 – 完全 C# ガイド
 
 PDF ファイルから **署名を読み取る** 必要があったが、どこから始めればよいか分からないことはありませんか？ あなただけではありません—開発者はデジタル署名情報を検証や監査の目的で抽出しようとすると、壁にぶつかることが多いです。 良いニュースは、数行の C# コードで署名されたドキュメントに埋め込まれたすべての署名名を取得でき、リアルタイムでその仕組みを確認できることです。
@@ -229,8 +225,3 @@ C# で PDF の **署名を読み取る** 方法を網羅しました。Aspose.PD
 次のステップに進みませんか？ 実際の証明書バイト列を抽出したり、署名者名を UI に埋め込んだり、検証結果を自動化ワークフローに流したりしてみてください。同じパターンを使い回せば、コンソール出力を任意の出力先に置き換えるだけで、あらゆるアプリケーションに拡張できます。
 
 Happy coding, and may your PDFs always stay securely signed!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea PDF accessibili con immagini utilizzando Aspose.PDF per Java
 
 **Una guida completa alla creazione di PDF taggati con funzionalità di accessibilità**
@@ -122,11 +117,3 @@ Esplora altre funzionalità di Aspose.PDF immergendoti nelle loro [documentazion
 - [Forum di supporto della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai sulla buona strada per creare documenti PDF accessibili e professionali con Aspose.PDF per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đo chiều rộng chuỗi trong Aspose.PDF cho .NET: Hướng dẫn sử dụng Font và TextState
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ A5: Aspose.PDF hỗ trợ nhiều phiên bản .NET, bao gồm cả các phiên 
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.PDF cho .NET ngay hôm nay và cách mạng hóa cách bạn xử lý văn bản trong tệp PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

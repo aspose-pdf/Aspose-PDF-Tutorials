@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit položky seznamu z PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -172,12 +165,3 @@ A5: Ujistěte se, že je cesta k licenci správná a že jste ji v kódu správn
 - **Podpora**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí Aspose.PDF pro .NET prozkoumáním těchto zdrojů a vylepšením svých schopností práce s dokumenty!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

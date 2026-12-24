@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea immagini in miniatura nel file PDF
 
 ## Introduzione
@@ -153,11 +147,3 @@ Sì, l'elaborazione dei file di grandi dimensioni può richiedere più tempo, a 
 
 ### Dove posso trovare ulteriori risorse e supporto?  
 Puoi trovare ulteriori risorse e supporto della comunità su [Forum di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

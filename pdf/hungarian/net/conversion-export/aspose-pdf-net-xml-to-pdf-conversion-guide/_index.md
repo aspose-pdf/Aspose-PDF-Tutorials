@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET elsajátítása: XML konvertálása PDF dokumentumokká
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Szakértelmed további fejlesztése érdekében:
    - Igen, betölthet egy meglévő PDF-et, és alkalmazhatja a módosításokat az itt bemutatott hasonló módszerekkel.
 3. **Milyen licencelési lehetőségek vannak az Aspose.PDF fájlhoz?**
    - Ingyenes próbaverziót igényelhet a funkciók teszteléséhez, vagy licencet vásárolhat éles használatra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

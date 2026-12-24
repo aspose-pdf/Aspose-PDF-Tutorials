@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek törlése PDF fájlból
 
 ## Bevezetés
@@ -117,11 +111,3 @@ A PDF dokumentumot vizuálisan is ellenőrizheti egy PDF-megjelenítőben megnyi
 
 ### Vissza lehet vonni a kép törlését?
 Nem, miután törölt egy képet és mentette a PDF-et, a művelet nem vonható vissza. Mindig ajánlott biztonsági másolatot készíteni az eredeti PDF-fájlról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

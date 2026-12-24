@@ -46,10 +46,6 @@ title: Δημιουργία Φόρμας Πολλαπλών Σελίδων σε 
 url: /el/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Φόρμας Πολλών Σελίδων σε C# με Aspose.Pdf – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε φόρμα πολλαπλών σελίδων** σε C# χωρίς να παλεύετε με τις χαμηλού επιπέδου προδιαγραφές PDF; Δεν είστε ο μόνος. Είτε δημιουργείτε μια πύλη υποβολής αιτήσεων εργασίας είτε έναν οδηγό υποβολής φορολογικών δηλώσεων, μια φόρμα PDF πολλαπλών σελίδων μπορεί να κάνει τη συλλογή δεδομένων να φαίνεται άψογη και επαγγελματική.
@@ -227,8 +223,3 @@ When you open `output.pdf` in Adobe Acrobat Reader:
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να Προσθέσετε και να Εξάγετε Πεδία Φόρμας PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

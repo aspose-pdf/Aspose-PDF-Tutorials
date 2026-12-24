@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение конфигурации документов и визуализации таблиц с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -225,11 +218,3 @@ Aspose.PDF легко интегрируется в различные сист�
    - Он совместим с .NET Framework 2.0 и более поздними версиями, а также с проектами .NET Core и .NET Standard.
 5. **Каковы наиболее распространенные варианты использования Aspose.PDF в корпоративных средах?**
    - Автоматизация создания документов, интеграция обработки PDF-файлов в бизнес-приложения и расширение возможностей отчетности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

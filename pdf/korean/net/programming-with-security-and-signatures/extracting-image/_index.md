@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 추출
 
 ## 소개
@@ -142,11 +136,3 @@ Aspose.PDF for .NET을 사용하여 PDF에서 이미지를 추출하는 것은 �
 
 ### Aspose.PDF에 대한 추가 자료는 어디에서 찾을 수 있나요?  
 확인할 수 있습니다 [Aspose.PDF 문서](https://reference.aspose.com/pdf/net/) 추가 자료와 예시를 보려면 여기를 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

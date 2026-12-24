@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь информацию из страницы PDF и визуализировать изображения с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -243,12 +236,3 @@ A: Да, вы можете указать диапазон страниц при
 
 **В: Какие форматы изображений поддерживает Aspose.PDF для .NET?**
 A: Поддерживаются такие распространенные форматы, как PNG, JPEG, BMP и TIFF. Полный список смотрите в официальной документации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

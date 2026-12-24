@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek keresése és lekérése PDF fájlban
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Nincs szigorú korlátozás; ez magától a PDF fájltól függ.
 
 ### El tudom menteni a kibontott képeket lemezre?  
 Igen, a képeket lemezre mentheti a következővel: `XImage` objektum a kódodban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

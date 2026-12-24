@@ -26,12 +26,6 @@ title: Criar documento PDF com múltiplos widgets de caixa de texto – Guia pas
 url: /pt/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF com Múltiplos Widgets de Caixa de Texto – Tutorial Completo
 
 Já precisou **criar documento pdf** que contenha um formulário com mais de um widget de caixa de texto? Você não está sozinho—os desenvolvedores frequentemente perguntam, *“como adiciono campos de caixa de texto pdf que aparecem em dois lugares?”* A boa notícia é que o Aspose.Pdf torna isso muito fácil. Neste guia vamos percorrer a criação de um PDF, a adição de uma página em branco pdf, a construção de um campo de formulário e, finalmente, mostrar **como adicionar widgets de caixa de texto pdf** programaticamente.
@@ -213,8 +207,3 @@ Cada um desses se baseia na mesma fundação que cobrimos, portanto você está 
 ---
 
 *Feliz codificação! Se encontrar algum problema, deixe um comentário abaixo ou explore a documentação do Aspose.Pdf para aprofundamentos. Lembre‑se, a melhor maneira de dominar a geração de PDFs é experimentar—então ajuste as coordenadas, adicione mais widgets e veja seu formulário ganhar vida.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

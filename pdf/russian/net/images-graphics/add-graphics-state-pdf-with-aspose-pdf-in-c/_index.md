@@ -33,10 +33,6 @@ title: Добавление графического состояния PDF с �
 url: /ru/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление графического состояния PDF с Aspose.Pdf в C#
 
 Если вам нужно **add graphics state pdf** в документ, этот учебник покажет, как сделать это с помощью Aspose.Pdf для .NET. К концу руководства вы также узнаете, как **modify PDF transparency**, позволяя задавать пользовательские значения непрозрачности для любой операции рисования.
@@ -186,16 +182,9 @@ if (!resourcesEditor.ContainsKey("ExtGState"))
 
 Ниже представлена полная программа, которую можно скопировать в консольное приложение. В ней реализована загрузка лицензии, обработка ошибок и комментарии, поясняющие каждый нетривиальный шаг.
 
-
-
 ## Что следует изучить дальше?
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Добавить прозрачность в PDF с Aspose PDF в C# – пошаговое руководство](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: подробное руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

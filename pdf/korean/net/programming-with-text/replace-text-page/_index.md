@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 텍스트 페이지 바꾸기
 
 ## 소개
@@ -145,11 +139,3 @@ pdfDocument.Save(dataDir + "ReplaceTextPage_out.pdf");
 
 ### Aspose.PDF 라이브러리는 암호로 보호된 PDF의 텍스트를 바꾸는 것을 지원합니까?
 네, 하지만 텍스트 교체를 수행하기 전에 비밀번호를 제공하여 PDF 잠금을 해제해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

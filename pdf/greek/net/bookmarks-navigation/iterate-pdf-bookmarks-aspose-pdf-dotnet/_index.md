@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να επαναλάβετε σελιδοδείκτες PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό για την επανάληψη σελιδοδεικτών σε ένα έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για .NET. Αυτό το σεμινάριο θα σας βοηθήσει να φορτώσετε και να αναλύσετε αποτελεσματικά αρχεία PDF, να εξαγάγετε δεδομένα σελιδοδεικτών και να εξερευνήσετε πρακτικές εφαρμογές αυτών των δυνατοτήτων.
@@ -180,12 +173,3 @@ foreach (OutlineItemCollection outlineItem in pdfDocument.Outlines)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις τεχνικές σήμερα και ξεκλειδώστε όλες τις δυνατότητες της διαχείρισης σελιδοδεικτών PDF στις εφαρμογές .NET που διαθέτετε!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

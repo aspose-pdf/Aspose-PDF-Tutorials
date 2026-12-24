@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir imagens de PDF usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -176,11 +169,3 @@ Sim, o Aspose.PDF oferece APIs baseadas em nuvem que permitem a integração com
 - **Apoiar**: [Visite o Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará no caminho certo para dominar a exclusão de imagens de PDFs usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

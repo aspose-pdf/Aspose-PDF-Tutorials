@@ -47,10 +47,6 @@ title: Ajouter une page blanche à un PDF avec Aspose.PDF – Guide complet
 url: /fr/net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une page PDF vierge avec Aspose.PDF – Guide complet
 
 Vous avez déjà eu besoin d'**ajouter une page PDF vierge** à la volée sans savoir quel appel d'API utiliser ? Vous n'êtes pas seul — les développeurs jonglent constamment avec l’insertion de pages, la copie de sections et le réarrangement de contenu lorsqu’ils automatisent des rapports ou des factures. La bonne nouvelle ? Avec Aspose.PDF for .NET, vous pouvez gérer tout cela en quelques lignes seulement.
@@ -185,8 +181,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um PDF com tabelas usando Aspose.PDF
 
 O Aspose.PDF para .NET permite que desenvolvedores gerem documentos PDF programaticamente com recursos avançados como criação de tabelas, formatação de páginas e muito mais. Neste tutorial, você aprenderá a criar um PDF com tabelas, definir margens e inserir várias tabelas em diferentes páginas. Seja para relatórios estruturados, faturas ou tabelas de dados, este guia ajudará você a começar com eficiência.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/render-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação:  
 Para usar o Aspose.PDF para .NET, siga estas etapas:  
 
@@ -41,11 +30,3 @@ Para usar o Aspose.PDF para .NET, siga estas etapas:
 ## Para mais detalhes:  
 [Documentação do Aspose.PDF para .NET](https://docs.aspose.com/pdf/net/)  
 [Referência da API Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

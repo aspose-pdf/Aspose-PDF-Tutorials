@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Extrahieren von Bildstempeln aus PDFs mit Aspose.PDF .NET
 
 ## Einführung
@@ -180,11 +173,3 @@ Um die Fähigkeiten von Aspose.PDF weiter zu erkunden, sollten Sie in die umfang
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Durch die Beherrschung dieser Techniken können Sie Ihre PDF-Verarbeitungsfunktionen verbessern und Dokument-Workflows mit Aspose.PDF für .NET optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

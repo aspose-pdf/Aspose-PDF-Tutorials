@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συμβουλής εργαλείου στο πεδίο
 
 ## Εισαγωγή
@@ -119,11 +113,3 @@ Console.WriteLine("\nTooltip added successfully.\nFile saved at " + dataDir);
 
 ### Η προσθήκη επεξηγήσεων εργαλείων αυξάνει το μέγεθος του αρχείου PDF;  
 Η προσθήκη συμβουλών εργαλείων έχει ελάχιστη επίδραση στο μέγεθος του αρχείου, επομένως δεν θα πρέπει να παρατηρήσετε κάποια σημαντική διαφορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

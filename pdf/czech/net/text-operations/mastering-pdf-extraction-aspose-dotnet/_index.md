@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí extrakce PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -238,11 +231,3 @@ Nyní jste zvládli extrahování textu a obrázků z PDF souborů pomocí nást
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k efektivnímu zpracování PDF souborů s Aspose.PDF pro .NET a posuňte své schopnosti zpracování dat na další úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

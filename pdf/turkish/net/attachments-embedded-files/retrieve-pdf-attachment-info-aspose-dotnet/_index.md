@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Ek Bilgileri Nasıl Alınır
 
 ## giriiş
@@ -161,11 +154,3 @@ Bu öğreticiyi takip ederek, PDF'lerden ek bilgilerini almak için Aspose.PDF f
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla artık Aspose.PDF for .NET'i kullanarak PDF eklerini etkili bir şekilde işlemeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

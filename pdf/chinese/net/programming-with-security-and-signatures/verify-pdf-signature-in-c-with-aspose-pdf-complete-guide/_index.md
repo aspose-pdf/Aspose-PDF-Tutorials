@@ -30,10 +30,6 @@ title: 使用 Aspose.PDF 在 C# 中验证 PDF 签名 – 完整指南
 url: /zh/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.PDF 验证 PDF 签名 – 完整指南
 
 如果您需要在 .NET 应用程序中**验证 PDF 签名**，本指南将向您展示使用 Aspose.PDF 的简洁方法。您将学习如何**验证数字签名 PDF**、**列出 PDF 签名**，以及仅用几行代码检测受损签名。
@@ -255,8 +251,3 @@ Signature compromised
 
 - [在 C# 中验证 PDF 签名 – 完整的数字签名验证指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net 验证数字签名](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

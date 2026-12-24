@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasını Şifrele
 
 ## giriiş
@@ -120,11 +114,3 @@ Aspose.PDF, RC4, AES vb. dahil olmak üzere çeşitli algoritmaları destekler. 
 
 ### Daha fazla yardım veya desteği nereden bulabilirim?
 Herhangi bir soru veya destek için lütfen şu adresi ziyaret edin: [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

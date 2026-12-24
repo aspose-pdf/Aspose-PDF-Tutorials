@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder alle bladwijzers in een PDF-bestand
 
 ## Invoering
@@ -114,11 +108,3 @@ Absoluut! Je kunt nieuwe bladwijzers toevoegen met behulp van de `Outlines` eige
 
 ### Waar kan ik meer documentatie over Aspose.PDF vinden?
 Uitgebreide documentatie vindt u op de [Aspose-website](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

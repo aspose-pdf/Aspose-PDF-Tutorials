@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός πινάκων σε υπάρχον PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στον χειρισμό πινάκων σε υπάρχον PDF χρησιμοποιώντας Java
 
@@ -140,11 +133,3 @@ pdfDocument.save("modified_document.pdf");
 ### Υποστηρίζει το Aspose.PDF για Java την εξαγωγή πινάκων PDF σε άλλες μορφές;
 
 Ναι, το Aspose.PDF για Java υποστηρίζει την εξαγωγή πινάκων PDF σε άλλες μορφές όπως Excel και CSV. Μπορείτε να μετατρέψετε δεδομένα πίνακα σε αυτές τις μορφές για περαιτέρω ανάλυση ή επεξεργασία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

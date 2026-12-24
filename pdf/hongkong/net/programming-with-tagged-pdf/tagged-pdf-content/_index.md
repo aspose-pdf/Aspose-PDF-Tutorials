@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 標籤的 PDF 內容
 
 ## 介紹
@@ -136,11 +130,3 @@ Aspose.PDF 提供了一組強大的功能，以程式設計方式建立、修改
 
 ### 我如何獲得 Aspose.PDF 的支援？
 如有任何支援疑問或問題，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

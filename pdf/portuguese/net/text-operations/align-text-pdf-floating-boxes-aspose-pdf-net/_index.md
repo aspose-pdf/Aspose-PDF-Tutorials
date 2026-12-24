@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alinhamento de texto mestre em caixas flutuantes de PDF com Aspose.PDF para .NET
 
 ## Introdução
@@ -199,12 +192,3 @@ Para explorar mais o que o Aspose.PDF oferece, considere mergulhar em seu [docum
 - **Apoiar:** Para obter assistência, visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Com este guia, você estará bem equipado para implementar o alinhamento de texto em caixas flutuantes usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

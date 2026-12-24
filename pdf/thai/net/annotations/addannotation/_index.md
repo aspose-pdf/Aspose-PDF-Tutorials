@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคำอธิบาย PDF
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ Console.WriteLine("\nAnnotation added successfully.\nFile saved at " + dataDir);
 
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.PDF สำหรับ .NET หรือไม่?
 ใช่ เพื่อปลดล็อคคุณสมบัติทั้งหมดและหลีกเลี่ยงข้อจำกัดใดๆ คุณจะต้องมี [ใบอนุญาต](https://purchase.aspose.com/buy). คุณยังสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อการประเมินผล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

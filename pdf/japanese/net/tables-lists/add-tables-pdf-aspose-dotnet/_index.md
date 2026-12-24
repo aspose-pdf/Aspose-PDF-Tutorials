@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に表を追加する方法
 ## 導入
 .NET を使って PDF ドキュメントに表を挿入するのに苦労していませんか？この包括的なガイドでは、Aspose.PDF for .NET を使って PDF ファイルに表を簡単に追加するプロセスを詳しく説明します。レポート生成を自動化する開発者の方でも、ドキュメントのプレゼンテーションを強化したい方でも、このチュートリアルは必要なツールと洞察をすべて提供します。
@@ -192,12 +185,3 @@ Aspose.PDF の機能をさらに詳しく調べるには、ドキュメントを
    - はい、境界線のスタイル、幅、色を調整できます。 `BorderInfo` さらにカスタマイズするためのクラス。
 3. **複数のページに表を追加することは可能ですか?**
    - もちろんです！複数のページを反復処理し、必要に応じてテーブルを追加できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

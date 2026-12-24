@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizace velikosti souboru v PDF souboru
 
 ## Zavedení
@@ -137,11 +131,3 @@ Dokumentaci si můžete prohlédnout [zde](https://reference.aspose.com/pdf/net/
 
 ### Jak získám podporu pro Aspose.PDF?
 Pokud potřebujete pomoc, můžete navštívit fórum podpory Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

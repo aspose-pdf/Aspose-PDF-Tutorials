@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建注释结构元素
 
 ## 介绍
@@ -162,11 +156,3 @@ PDF/UA 合规性确保残障人士可以访问 PDF，符合全球标准。
 
 ### 我可以在哪里获得 Aspose.PDF 的支持？
 如需支持，请访问 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 您可以在这里提问并分享您的经验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

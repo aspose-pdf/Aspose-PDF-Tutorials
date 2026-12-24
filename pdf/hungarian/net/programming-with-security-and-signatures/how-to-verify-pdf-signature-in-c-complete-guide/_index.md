@@ -24,10 +24,6 @@ title: Hogyan ellenőrizhetjük a PDF-aláírást C#‑ban – Teljes útmutató
 url: /hu/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a PDF aláírást C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ellenőrizhetjük a pdf aláírást** egy .NET projektben anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Sok szabályozott iparágban egy aláírt PDF a végső szó, ezért a aláírás megbízhatóságának megerősítése több mint egy plusz funkció – kötelező.  
@@ -243,8 +239,3 @@ Készen állsz a következő lépésre? Próbáld meg beépíteni ezt az ellenő
 Nyugodtan kísérletezz, adj hozzá naplózást, vagy akár építs felhasználói felületet a konzolkimenet köré. Az alapok most már a szerszámosládádban vannak, és a lehetőségek határtalanok.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

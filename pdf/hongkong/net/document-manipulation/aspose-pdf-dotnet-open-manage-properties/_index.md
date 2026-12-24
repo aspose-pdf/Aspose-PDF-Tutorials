@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 PDF 管理：使用 Aspose.PDF for .NET 開啟和管理文件屬性
 
 ## 介紹
@@ -166,11 +159,3 @@ license.SetLicense("Aspose.PDF.lic");
 - **免費試用**：嘗試使用 Aspose.PDF [免費試用](https://releases。aspose.com/pdf/net/).
 - **臨時執照**：申請臨時許可證 [Aspose 臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社區並在 [Aspose Forum] 尋求協助
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

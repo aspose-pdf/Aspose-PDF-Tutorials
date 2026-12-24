@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มข้อความใน PDF ด้วย Aspose.PDF สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ A: ใช่ โปรดระบุหมายเลขหน้าที่�
 - **ดาวน์โหลด:** [เผยแพร่ PDF ของ Aspose](https://releases.aspose.com/pdf/java/)
 - **ซื้อ:** [ซื้อใบอนุญาต Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [ทดลองใช้งานใบอนุญาตฟรี](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء طوابع PDF مخصصة باستخدام Aspose.PDF في .NET: دليل المطور
 
 ## مقدمة
@@ -225,11 +218,3 @@ fileStamp.Close(); // تحرير الموارد عن طريق إغلاق كائ�
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لبدء استخدام Aspose.PDF لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

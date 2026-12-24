@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lister toutes les pièces jointes dans les documents PDF
-
 
 ## Introduction à la liste de toutes les pièces jointes dans les documents PDF
 
@@ -102,11 +95,3 @@ Aspose.PDF pour Java peut gérer des PDF de différentes tailles, mais les perfo
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète et des ressources pour Aspose.PDF pour Java sur [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

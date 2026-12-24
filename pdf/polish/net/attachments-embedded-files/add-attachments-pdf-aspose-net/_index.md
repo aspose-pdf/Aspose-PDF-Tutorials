@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF dla .NET w C#
 
 W świecie cyfrowym wydajne zarządzanie dokumentami jest niezbędne zarówno do użytku osobistego, jak i zawodowego. Programiści często stają przed wyzwaniami, dodając załączniki do plików PDF bez polegania na oprogramowaniu innych firm, takim jak Adobe Acrobat. Ten samouczek pokazuje, jak programowo dodawać załączniki do pliku PDF przy użyciu biblioteki Aspose.PDF dla .NET w języku C#, usprawniając proces zarządzania dokumentami.
@@ -160,12 +153,3 @@ Kolejne kroki obejmują eksperymentowanie z innymi możliwościami edycji dokume
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Ten przewodnik powinien służyć jako kompleksowy punkt wyjścia dla każdego, kto chce udoskonalić swoje możliwości zarządzania PDF za pomocą Aspose.PDF w .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

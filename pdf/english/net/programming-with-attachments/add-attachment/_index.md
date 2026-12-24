@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-attachments/add-attachment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Attachment In PDF File
 
 ## Introduction
@@ -127,11 +121,3 @@ You can find comprehensive documentation on the [Aspose website](https://referen
 
 ### How do I get support for Aspose.PDF?
 You can get support by visiting the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

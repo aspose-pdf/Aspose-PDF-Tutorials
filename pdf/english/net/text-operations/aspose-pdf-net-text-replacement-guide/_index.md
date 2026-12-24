@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Text Replacement in PDFs with Aspose.PDF .NET: A Developer's Guide
 
 ## Introduction
@@ -178,11 +171,3 @@ A5: Visit the Aspose forums at [Aspose Support](https://forum.aspose.com/c/pdf/1
 - **Free Trial and Temporary License**: Start with the free trial or apply for a temporary license [here](https://releases.aspose.com/pdf/net/) or [here](https://purchase.aspose.com/temporary-license/)
 
 We hope you found this guide helpful. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

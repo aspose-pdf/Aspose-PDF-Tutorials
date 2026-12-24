@@ -24,10 +24,6 @@ title: PDF dokumentum létrehozása C#‑ban – Bates‑számozás hozzáadása
 url: /hu/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása C# – Bates számozás hozzáadása útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre PDF dokumentumot C#‑ban**, amely már tartalmaz egy egyedi azonosítót minden oldalon? Ez gyakori probléma, ha jogi fájlokat, bírósági beadványokat vagy bármilyen PDF‑csoportot kell nyomon követni, amelyet szám alapján kell keresni. A jó hír? Az Aspose.PDF segítségével néhány sor kóddal hozzáadhatod a Bates‑számokat – manuális szerkesztés nélkül.
@@ -207,8 +203,3 @@ Most bemutattuk, hogyan **hozz létre PDF dokumentumot C#‑ban** és hogyan **a
 Használd ezt az alapot, és kísérletezz: próbálj ki különböző prefixeket a különböző osztályokhoz, láncold a számozást több fájl között, vagy ágyazz be QR‑kódokat a Bates‑számok mellé a további nyomon követhetőségért. A lehetőségek csak a képzeletedre korlátozódnak, ha már a fő munkafolyamatot megvan.
 
 Ha hasznosnak találtad ezt a tutorialt, oszd meg, hagyj kommentet, vagy nézd meg a többi PDF‑manipulációval kapcsolatos útmutatónkat C#‑ban. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

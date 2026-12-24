@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bijlagen toevoegen aan PDF's met Aspose.PDF .NET: een complete handleiding voor ontwikkelaars
 
 ## Invoering
@@ -160,12 +153,3 @@ A: Stream gegevens in plaats van hele bestanden in het geheugen te laden wanneer
 - **Ondersteunings- en communityforum**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat deze gids nuttig is geweest. Duik vandaag nog in Aspose.PDF .NET, verbeter uw PDF-verwerkingsmogelijkheden en stroomlijn uw documentworkflows!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

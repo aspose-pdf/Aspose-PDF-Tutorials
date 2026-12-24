@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Con dấu số trang trong tệp PDF
 
 ## Giới thiệu
@@ -162,11 +156,3 @@ Mã hướng dẫn sẽ tự động tính toán tổng số trang, giúp việc
 
 ### Tôi có thể sử dụng Aspose.PDF bằng các ngôn ngữ lập trình khác không?  
 Mặc dù hướng dẫn này tập trung vào .NET, Aspose cũng có các thư viện cho Java, Python, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

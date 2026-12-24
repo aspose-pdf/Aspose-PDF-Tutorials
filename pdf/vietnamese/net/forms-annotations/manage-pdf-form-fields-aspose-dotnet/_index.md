@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm và trích xuất các trường biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -184,11 +177,3 @@ Kiểm tra xem tệp PDF có được định dạng đúng không và đảm b�
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bắt đầu hành trình làm chủ khả năng thao tác PDF với Aspose.PDF cho .NET và khai phá tiềm năng xử lý tài liệu tự động!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Buat Form Multi Halaman di C# dengan Aspose.Pdf – Panduan Langkah demi 
 url: /id/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Form Multi Halaman di C# dengan Aspose.Pdf – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana **membuat form multi halaman** di C# tanpa harus berurusan dengan spesifikasi PDF tingkat rendah? Anda tidak sendirian. Baik Anda sedang membangun portal lamaran kerja maupun wizard pengembalian pajak, form PDF multi‑halaman dapat membuat proses pengumpulan data terasa mulus dan profesional.
@@ -222,15 +218,8 @@ Semua hal ini dibangun di atas konsep yang sama yang kami bahas saat **membuat f
 
 Ada trik yang ingin Anda bagikan? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Menambahkan dan Mengekstrak Form Field PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

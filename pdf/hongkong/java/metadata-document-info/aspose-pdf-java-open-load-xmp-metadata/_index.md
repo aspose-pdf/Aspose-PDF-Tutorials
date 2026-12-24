@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 教學：開啟、載入 PDF 並有效率地存取 XMP 元數據
 ## 介紹
 您是否正在為高效管理 PDF 文件而苦苦掙扎？無論是提取資訊還是修改元數據，如果沒有合適的工具，處理 PDF 可能是一項繁瑣的任務。輸入 Aspose.PDF for Java——一個強大的函式庫，它利用強大的功能簡化 PDF 操作任務。在本教學中，我們將探討如何使用 Java 中的 Aspose.PDF 開啟和載入 PDF 文件以及存取 XMP 元資料。
@@ -136,11 +131,3 @@ String customProperty = pdfDocument.getMetadata().get_Item("xmp:CustomProperty")
 - [免費試用版下載](https://releases.aspose.com/pdf/java/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

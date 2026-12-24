@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدراج صفحات في ملف PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -159,11 +152,3 @@ count = pdfEditor.Insert(sourcePdf, 1, pagesToInsertPdf, pagesToInsert, outputPd
 - **نسخة تجريبية مجانية**:اختبار الميزات بدون أي تكلفة باستخدام [رابط التجربة المجانية](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:الوصول إلى التجارب الممتدة باستخدام ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات أو اطرح الأسئلة في [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

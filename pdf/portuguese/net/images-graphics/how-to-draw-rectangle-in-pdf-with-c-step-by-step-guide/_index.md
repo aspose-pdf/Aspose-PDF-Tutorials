@@ -24,10 +24,6 @@ title: Como desenhar retângulo em PDF com C# – Guia passo a passo
 url: /pt/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desenhar retângulo em PDF com C# – Guia passo a passo
 
 Já se perguntou **como desenhar retângulo** em um PDF sem lutar com a sintaxe de PDF de baixo nível? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam visualizar uma caixa delimitadora, uma área de destaque ou um simples elemento decorativo dentro de um documento gerado. A boa notícia? Com Aspose.Pdf for .NET o processo é muito fácil.
@@ -224,8 +220,3 @@ Cobremos **how to draw rectangle** em um PDF usando Aspose.Pdf para C#. Ao criar
 Em seguida, você pode explorar **draw shape on pdf** além de retângulos — pense em círculos, polilinhas ou até caminhos SVG personalizados. Ou mergulhar na renderização de texto, inserção de imagens e manipulação de formulários PDF para criar relatórios completos. A biblioteca Aspose.Pdf oferece uma API rica, e com os fundamentos abordados aqui você está pronto para experimentar.
 
 Feliz codificação, e que seus PDFs sempre pareçam exatamente como você imagina!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

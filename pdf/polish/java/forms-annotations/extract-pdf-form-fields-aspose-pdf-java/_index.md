@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić pola formularza PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -147,11 +142,3 @@ Gotowy na więcej wyzwań z Aspose.PDF? Idź i eksperymentuj z różnymi funkcjo
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/java/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wybierz przycisk radiowy w dokumencie PDF
 
 ## Wstęp
@@ -117,11 +111,3 @@ Tak, możesz sprawdzić, który przycisk radiowy jest aktualnie zaznaczony, czyt
 
 ### Czy potrzebuję licencji, aby używać Aspose.PDF na platformie .NET?  
 Tak, Aspose.PDF wymaga licencji dla pełnej funkcjonalności. Możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) lub użyj [bezpłatny okres próbny](https://releases.aspose.com/) aby zacząć.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

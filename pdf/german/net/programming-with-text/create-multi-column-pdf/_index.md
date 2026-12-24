@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrspaltiges PDF erstellen
 
 ## Einführung
@@ -186,11 +180,3 @@ Ja, Sie können HTML-Tags innerhalb von `HtmlFragment` Objekte zum Gestalten Ihr
 
 ### Wie kann ich weitere Seiten mit demselben Spaltenlayout hinzufügen?
 Sie können zusätzliche Seiten hinzufügen mit `doc.Pages.Add()` und wiederholen Sie den Vorgang des Hinzufügens von Spalten und Inhalten für jede Seite.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

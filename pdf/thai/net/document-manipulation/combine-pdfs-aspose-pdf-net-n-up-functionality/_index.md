@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญศิลปะแห่งการรวม PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ using (FileStream inputStream1 = new FileStream(dataDir + "input.pdf", FileMode.
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณเชี่ยวชาญศิลปะในการรวมไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

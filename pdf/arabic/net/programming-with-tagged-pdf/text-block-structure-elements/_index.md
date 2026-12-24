@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر بنية كتلة النص
 
 ## مقدمة
@@ -162,11 +156,3 @@ document.Save(dataDir + "TextBlockStructureElements.pdf");
 
 ### كيف يمكنني تحسين إمكانية الوصول إلى ملف PDF الخاص بي بشكل أكبر؟
 بإمكانك تحسين إمكانية الوصول من خلال إضافة علامات أكثر تفصيلاً، ونص بديل للصور، واستخدام عناصر البنية الدلالية لتوفير تجربة أكثر ثراءً لتقنيات المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

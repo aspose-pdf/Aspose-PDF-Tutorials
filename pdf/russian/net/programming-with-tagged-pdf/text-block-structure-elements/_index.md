@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы структуры текстового блока
 
 ## Введение
@@ -162,11 +156,3 @@ document.Save(dataDir + "TextBlockStructureElements.pdf");
 
 ### Как мне еще больше улучшить доступность моего PDF-файла?
 Вы можете улучшить доступность, добавив более подробные теги, альтернативный текст для изображений и используя элементы семантической структуры, чтобы обеспечить более широкий опыт использования вспомогательных технологий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

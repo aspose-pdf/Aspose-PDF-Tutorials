@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mellékletinformációk lekérése
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Támogatást kaphatsz az Aspose közösségi fórumon [itt](https://forum.aspose
 
 ### Milyen típusú fájlokat ágyazhatok be egy PDF-be?
 Különböző fájltípusokat ágyazhat be, beleértve a képeket, dokumentumokat és táblázatokat, amennyiben azokat támogatja a PDF formátum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

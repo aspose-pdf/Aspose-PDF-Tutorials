@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP-vé konvertálás
 
 ## Bevezetés
@@ -47,7 +41,6 @@ Ezek a PDF dokumentumokkal való interakcióhoz és a fájlfolyamok kezeléséhe
 
 Az első dolog, amit tennünk kell, az a PDF dokumentumunk elérési útjának meghatározása. Ezáltal a folyamat többi része vajpuha lesz. Egy egyszerű változót fogunk használni a fájl könyvtárának tárolására.
 
-
 ```csharp
 // A dokumentumok könyvtárának elérési útja.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ Azzal, hogy meghatározzuk a `dataDir`, megmondjuk a programnak, hol találja a 
 
 Most, hogy meghatároztuk a fájl elérési útját, töltsük be a PDF dokumentumot a memóriába az Aspose.PDF segítségével. `Document` objektum. Ez az objektum lehetővé teszi számunkra, hogy manipuláljuk a PDF-et és képformátumba konvertáljuk.
 
-
 ```csharp
 // Dokumentum megnyitása
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Itt betöltjük a következő nevű fájlt: `AddImage.pdf` egy példányába a `
 ## 3. lépés: PDF oldalak ismétlése
 
 PDF-ek több oldalasak is lehetnek, ugye? Tehát végig kell mennünk minden oldalon, és egyenként BMP képekké kell konvertálnunk őket. Így minden oldalhoz külön képet kapunk.
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ Egy egyszerűt használunk `for` egy ciklus, amely végigfut a PDF összes oldal
 
 Ezután minden oldalhoz létre kell hoznunk egy `FileStream` amely a kimeneti BMP fájlt fogja kezelni. Minden kép dinamikusan kap nevet az oldalszám alapján.
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ Ez `using` utasítás létrehoz egy nevű fájlt `imageX_out.bmp` (ahol `X` az o
 
 Mielőtt BMP formátumba konvertálnánk a PDF-et, meg kell adnunk a kimeneti kép felbontását. 300 DPI-re (Dots Per Inch) állítjuk be, ami jó egyensúlyt biztosít a képminőség és a fájlméret között.
 
-
 ```csharp
 // Felbontás objektum létrehozása
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ Egy `Resolution` Az objektum határozza meg a kép DPI-értékét. A magasabb DP
 ## 6. lépés: BMP eszköz létrehozása
 
 Most jön a varázslat! Létrehozunk egy `BmpDevice` egy objektum, amely paraméterként veszi fel a felbontásunkat. Ez az eszköz felelős a PDF oldal BMP képpé konvertálásáért.
-
 
 ```csharp
 // BMP eszköz létrehozása megadott attribútumokkal
@@ -123,7 +111,6 @@ A `BmpDevice` egy Aspose.PDF segédprogram, amely feldolgozza a PDF oldalakat é
 
 Miután minden beállított, itt az ideje, hogy a PDF oldalt BMP képpé konvertáljuk, és elmentsük a mappába. `FileStream`Ebben a lépésben történik az összes akció!
 
-
 ```csharp
 // Egy adott oldal konvertálása és a kép mentése streamelésre
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ A `Process` a metódus konvertálja az aktuális oldalt (`pdfDocument.Pages[page
 ## 8. lépés: Zárd be a patakot
 
 A BMP kép mentése után elengedhetetlen a bezárás. `FileStream` hogy minden adat a fájlba kerüljön, és az erőforrások megfelelően felszabaduljanak.
-
 
 ```csharp
 // Bezárás
@@ -163,11 +149,3 @@ Az Aspose.PDF fájlt az ingyenes verzióban bizonyos korlátozásokkal használh
 
 ### Hogyan kezelhetem a titkosított PDF fájlokat?
 Az Aspose.PDF titkosított PDF fájlokat tud megnyitni, amennyiben a dokumentum betöltésekor megadja a helyes jelszót.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

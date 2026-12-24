@@ -147,13 +147,6 @@ url: /vi/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Triển khai gắn thẻ PDF Java với Aspose.PDF: nâng cao khả năng truy cập
 
 ## Giới thiệu
@@ -361,10 +354,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **cách gắn th�
 - [Tạo và Quản lý PDF có thẻ bằng Aspose.PDF cho Java: Nâng cao khả năng truy cập trong tài liệu của bạn](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Tạo PDF truy cập được với nội dung có thẻ trong Java bằng Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Cách kiểm tra khả năng truy cập PDF với Aspose.PDF Java cho tuân thủ PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

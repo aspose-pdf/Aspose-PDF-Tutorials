@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइलों को संयोजित करें
 
 ## परिचय
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 बधाई हो! आपने अभी सीखा है कि .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ाइलों को कैसे संयोजित किया जाता है! यह शक्तिशाली लाइब्रेरी दस्तावेज़ों को मर्ज करने जैसे कार्यों को सरल और कुशल बनाती है। चाहे आप अपने वर्कफ़्लो को सुव्यवस्थित कर रहे हों या साझा करने के लिए दस्तावेज़ तैयार कर रहे हों, PDF को प्रोग्रामेटिक रूप से हेरफेर करना जानना निस्संदेह काम आएगा।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### .NET के लिए Aspose.PDF क्या है?  
@@ -134,11 +127,3 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 ### क्या मुझे Aspose.PDF के लिए अस्थायी लाइसेंस मिल सकता है?  
 हां, Aspose एक अस्थायी लाइसेंस प्रदान करता है जिसका आप अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

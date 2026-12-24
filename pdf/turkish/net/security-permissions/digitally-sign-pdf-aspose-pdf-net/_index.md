@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Belgesini Dijital Olarak Nasıl İmzalayabilirsiniz
 
 ## giriiş
@@ -188,11 +181,3 @@ PDF işleme yeteneklerinizi bir üst seviyeye taşımaya hazır mısınız? Bu �
    - Evet, toplu işleme tekniklerini kullanarak imzalama sürecini yinelemeli olarak uygulayarak birden fazla PDF dosyası arasında geçiş yapabilirsiniz.
 3. **İmza doğrulaması sırasında farklı erişim izin türlerini nasıl işlerim?**
    - Kullanmak `DocMDPAccessPermissions` İmzalanmış belgeleri doğrularken çeşitli izin düzeylerini belirlemek ve kontrol etmek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

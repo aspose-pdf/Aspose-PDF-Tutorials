@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea PDF con tag ottimizzati per SEO con Aspose.PDF per .NET: una guida completa
 
 Creare documenti accessibili e ben strutturati è fondamentale nel panorama digitale odierno, soprattutto quando si tratta di file PDF. Questa guida completa vi guiderà attraverso il processo di creazione di PDF con tag utilizzando Aspose.PDF per .NET, concentrandosi sull'accessibilità per migliorare il potenziale SEO e l'usabilità dei vostri documenti su tutte le piattaforme.
@@ -199,11 +192,3 @@ Pronto a provarlo? Applica ciò che hai imparato e guarda come migliora i tuoi d
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con queste risorse, puoi approfondire la tua conoscenza e migliorare ulteriormente le tue competenze nella creazione di documenti PDF accessibili utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

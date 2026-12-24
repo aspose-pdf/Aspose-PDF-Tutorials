@@ -63,10 +63,6 @@ title: Aspose.Pdf.AIでPDFを要約する方法 – 完全ガイド
 url: /ja/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI を使用した PDF の要約方法 – 完全ガイド
 
 .NET アプリケーションで **PDF を要約する方法** が必要な場合、このチュートリアルではすぐに実行できるソリューションを示します。Aspose.Pdf.AI と OpenAI サービスを使用して、PDF を要約に変換し、PDF 要約ファイルを生成し、PDF から要約を抽出する方法が分かります。
@@ -267,8 +263,3 @@ AI を使って **PDF を要約する方法** が分かったので、関連ト�
 - [Aspose.PDF .NET を使用した PDF ページプロパティの抽出方法: ステップバイステップガイド](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [Aspose.PDF for .NET を使用した PDF から画像を抽出する方法: ステップバイステップガイド](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [Aspose.PDF for .NET を使用した PDF からハイパーリンクを抽出する方法: ステップバイステップガイド](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

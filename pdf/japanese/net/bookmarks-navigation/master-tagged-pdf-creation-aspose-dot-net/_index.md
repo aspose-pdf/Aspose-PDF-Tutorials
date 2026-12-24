@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET でタグ付き PDF 作成をマスター: アクセシビリティとナビゲーションを強化
 
 今日のデジタル環境において、ドキュメントのアクセシビリティを確保することは極めて重要です。開発者であれコンテンツ管理者であれ、タグ付きPDFを作成することは、スクリーンリーダーでドキュメントを操作・読み取り可能にし、インクルーシビティ（包括性）を促進する上で不可欠です。このチュートリアルでは、Aspose.PDF .NETを使用して、タグ付きPDFコンテンツを効率的に作成・設定する方法を説明します。
@@ -173,11 +166,3 @@ A: 効率的なメモリ管理手法を活用し、ドキュメント構造を�
 - **サポートとフォーラム:** [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
 
 コーディングを楽しんでください。デジタル プロジェクトではアクセシビリティを常に最優先に考慮してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

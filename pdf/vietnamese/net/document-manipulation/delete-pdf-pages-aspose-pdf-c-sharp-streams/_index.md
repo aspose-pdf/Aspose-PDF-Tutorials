@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa trang PDF bằng Aspose.PDF và C# Streams: Hướng dẫn đầy đủ
 Làm chủ Aspose.PDF cho .NET cho phép bạn quản lý và thao tác hiệu quả các tệp PDF. Hướng dẫn này sẽ chỉ cho bạn cách xóa các trang cụ thể bằng luồng trong C#. Cho dù bạn đang muốn giảm kích thước tệp hay sắp xếp hợp lý các tài liệu, hướng dẫn này sẽ giúp bạn.
 
@@ -156,11 +149,3 @@ Trong hướng dẫn này, bạn đã học cách xóa các trang cụ thể kh�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy tự tin bắt đầu hành trình chỉnh sửa PDF của bạn bằng cách sử dụng các tính năng mạnh mẽ của Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

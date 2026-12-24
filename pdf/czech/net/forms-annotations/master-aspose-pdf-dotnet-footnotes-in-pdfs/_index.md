@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.PDF .NET pro přidávání a úpravu poznámek pod čarou v PDF
 
 Vytváření dynamických a informativních dokumentů PDF často vyžaduje dodatečný kontext nebo odkazy, které mohou poznámky pod čarou poskytnout. Ať už se jedná o citování zdrojů, poskytování vysvětlení nebo přidávání doplňujících údajů, poznámky pod čarou jsou nezbytnými prvky pro podrobnou dokumentaci. Tento tutoriál vás provede procesem používání... **Aspose.PDF pro .NET** snadno přidávat a upravovat poznámky pod čarou v souborech PDF.
@@ -232,11 +225,3 @@ Zvažte prozkoumání dalších funkcí, jako je přidávání hypertextových o
 ### Další zdroje
 - [Dokumentace Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/9) za podporu a diskuze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

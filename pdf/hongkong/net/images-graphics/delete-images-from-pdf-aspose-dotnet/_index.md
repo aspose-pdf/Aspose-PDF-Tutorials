@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 從 PDF 中刪除影像：綜合指南
 
 ## 介紹
@@ -176,11 +169,3 @@ Aspose.PDF 可以與其他系統整合以自動執行文件處理任務，例如
 - **支援**： [參觀 Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 遵循本指南，您應該能夠順利掌握使用 Aspose.PDF for .NET 從 PDF 中刪除影像的方法。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

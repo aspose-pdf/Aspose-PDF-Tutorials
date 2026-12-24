@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sidnummerstämplar i PDF-fil
 
 ## Introduktion
@@ -162,11 +156,3 @@ Guidens kod beräknar automatiskt det totala antalet sidor, vilket gör det enke
 
 ### Kan jag använda Aspose.PDF i andra programmeringsspråk?  
 Även om den här guiden fokuserar på .NET, har Aspose bibliotek för Java, Python och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

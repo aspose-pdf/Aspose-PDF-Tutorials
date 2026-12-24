@@ -7,12 +7,6 @@ weight: 130
 url: /net/programming-with-links-and-actions/update-link-text-color/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Link Text Color In PDF File
 
 ## Introduction
@@ -139,11 +133,3 @@ Yes, besides color, you can modify various properties like font size, style, or 
 
 ### How can I revert the changes if something goes wrong?  
 It’s always a good practice to save the modified document as a new file, leaving the original unchanged. This way, you can always revert to the original if necessary.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

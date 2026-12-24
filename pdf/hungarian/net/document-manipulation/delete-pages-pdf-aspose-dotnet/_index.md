@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan törölhetünk hatékonyan bizonyos oldalakat PDF-ből az Aspose.PDF for .NET használatával?
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Nyugodtan próbáld ki ezt a megoldást a következő .NET alkalmazásodban!
 - **Támogatási fórum**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdhesd használni az Aspose.PDF for .NET fájlt a projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

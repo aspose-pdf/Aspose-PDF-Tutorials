@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में तालिका प्रस्तुत करें
 
 ## परिचय
@@ -181,11 +175,3 @@ Aspose.PDF एक निःशुल्क परीक्षण संस्क
 
 ### मैं Aspose.PDF सुविधाओं के बारे में अधिक जानकारी कहां पा सकता हूं?  
 आप उपलब्ध व्यापक दस्तावेज़ों का पता लगा सकते हैं [यहाँ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

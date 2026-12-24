@@ -36,10 +36,6 @@ url: /ja/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF Maven を使用して Aspose.PDF for Java で PDF にタグ付けする方法
 
 ## はじめに
@@ -180,10 +176,3 @@ A: 公式の Aspose.PDF for Java ドキュメントの “Tagged PDF” セク�
 - [Aspose.PDF for Java を使用したタグ付き PDF の作成と管理 : ドキュメントのアクセシビリティを向上させる](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した画像付きアクセシブル PDF の作成 : タグ付き PDF 作成の完全ガイド](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java を使用した PDF のアクセシブルなタグ付きテーブルの作成](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

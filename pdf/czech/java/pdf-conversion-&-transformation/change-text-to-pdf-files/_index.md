@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna textu do PDF souborů
-
 
 ## Úvod do změny textu v souborech PDF
 
@@ -112,11 +105,3 @@ Aspose.PDF pro Javu podporuje převod různých formátů souborů do PDF, včet
 ### Jak mám řešit chyby při použití Aspose.PDF pro Javu?
 
 Ve své aplikaci Java můžete implementovat ošetření chyb, které zvládne veškeré výjimky, ke kterým může dojít během zpracování PDF. Doporučené postupy naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

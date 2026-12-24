@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet kinyerni és menteni bizonyos PDF oldalakat az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -157,11 +150,3 @@ Ezen szempontok megértésével magabiztosan továbbfejlesztheti PDF-kezelési k
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Merülj el ezekben az anyagokban, hogy bővítsd tudásodat és képességeidet az Aspose.PDF for .NET segítségével, így biztosan felkészült leszel bármilyen PDF-fel kapcsolatos kihívás megválaszolására. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

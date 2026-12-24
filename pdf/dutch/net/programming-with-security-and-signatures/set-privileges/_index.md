@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechten instellen in PDF-bestand
 
 ## Invoering
@@ -137,11 +131,3 @@ Aspose.PDF ondersteunt verschillende algoritmen, waaronder AES-128, AES-256 en R
 
 ### Bestaat er een proefversie van Aspose.PDF?  
 Ja, u kunt een gratis proefversie krijgen van de [Aspose PDF gratis proefversie](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

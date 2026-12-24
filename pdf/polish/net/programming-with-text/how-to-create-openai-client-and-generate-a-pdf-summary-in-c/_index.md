@@ -37,10 +37,6 @@ title: Jak stworzyć klienta OpenAI i wygenerować podsumowanie w PDF w C#
 url: /pl/net/programming-with-text/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#
 
 Jeśli potrzebujesz **utworzyć klienta OpenAI**, który potrafi odczytać plik PDF i zwrócić zwięzłe podsumowanie, ten tutorial pokaże Ci dokładnie, jak to zrobić. Po zakończeniu przewodnika będziesz w stanie **przekształcić PDF w podsumowanie**, wygenerować **dokument podsumowania PDF** oraz **zapisać podsumowanie PDF** na dysku — wszystko przy użyciu Aspose.Pdf.AI.
@@ -255,8 +251,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [How to Create a PDF Booklet Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

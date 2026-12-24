@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Passen Sie die PDF-Anzeigeeinstellungen mit Aspose.PDF für .NET an: Ein umfassender Leitfaden
 
 ## Einführung
@@ -180,11 +173,3 @@ A: Ja. Verwalten Sie Ressourcen immer sorgfältig, um Speicherlecks durch die en
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/pdf/10)
 
 Experimentieren Sie ruhig mit diesen Einstellungen und entdecken Sie, wie sie Ihre PDFs verbessern können!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

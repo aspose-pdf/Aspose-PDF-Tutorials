@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเข้าถึงและแก้ไของค์ประกอบย่อยใน PDF ที่มีแท็กโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -178,12 +171,3 @@ A: PDF ที่มีแท็กมีความจำเป็นสำห�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถจัดการและปรับปรุง PDF ที่ติดแท็กได้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

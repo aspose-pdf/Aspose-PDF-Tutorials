@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textbreite dynamisch ermitteln
 
 ## Einführung
@@ -135,11 +129,3 @@ Absolut! Sie können Aspose.PDF kostenlos testen, indem Sie diesem folgen [Link]
 
 ### Wo kann ich Hilfe zu Aspose.PDF erhalten?
 Unterstützung und Hilfe erhalten Sie von der [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение конкретных аннотаций из PDF-файлов
-
 
 ## Введение
 
@@ -120,11 +113,3 @@ Aspose.PDF для Java поддерживает различные типы ан
 ### Могу ли я настроить формат вывода при извлечении аннотаций?
 
 Да, вы можете настроить выходной формат при извлечении аннотаций в соответствии с вашими требованиями. Aspose.PDF для Java обеспечивает гибкость в обработке и форматировании извлеченных данных аннотаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

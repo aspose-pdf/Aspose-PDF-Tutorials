@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Встраивайте пользовательские шрифты в PDF-файлы с помощью Aspose.PDF для Java
 
 ## Введение
@@ -162,11 +157,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/EmbedFonts.pdf");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/java/)
 
 Для получения дополнительной помощи присоединяйтесь к сообществу на [Форум Aspose](https://forum.aspose.com/c/pdf/10). Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

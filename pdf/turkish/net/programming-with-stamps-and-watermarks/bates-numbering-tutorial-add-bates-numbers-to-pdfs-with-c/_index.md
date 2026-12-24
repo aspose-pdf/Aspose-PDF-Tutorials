@@ -22,12 +22,6 @@ title: 'Bates numaralandırma öğreticisi: C# ile PDF''lere Bates numaraları e
 url: /tr/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates numaralandırma öğreticisi – PDF'lere C# ile Bates Numaraları Ekleme
 
 PDF'lere sayfa numarası eklerken aynı zamanda yasal‑stil bir Bates numarası gömmeyi hiç merak ettiniz mi? Tek başınıza değilsiniz. Bu **bates numbering tutorial**'da, bir PDF'in her sayfasını özel bir önek, sıfır doldurma ve kesin konumlandırma ile damgalamak için bilmeniz gereken her şeyi—Aspose.Pdf for .NET kullanarak—adım adım anlatacağız.
@@ -201,8 +195,3 @@ Tüm bu konular, az önce öğrendiğiniz kavramların üzerine inşa edilmişti
 ---
 
 *Kodlamanın tadını çıkarın! Herhangi bir sorunla karşılaşırsanız veya daha fazla özelleştirme fikriniz olursa, aşağıya yorum bırakın. PDF manipülasyonu geniş bir alan, ancak sağlam bir **bates numbering tutorial** elinizde olduğunda zaten bir adım öndesiniz.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

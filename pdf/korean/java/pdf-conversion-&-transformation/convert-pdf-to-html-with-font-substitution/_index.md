@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 글꼴 대체를 사용하여 PDF를 HTML로 변환
-
 
 이 단계별 가이드에서는 Aspose.PDF for Java를 사용하여 글꼴 대체 기능을 통해 PDF 문서를 HTML로 변환하는 방법을 살펴보겠습니다. 글꼴 대체 기능은 HTML에서 쉽게 사용할 수 없는 글꼴을 사용하는 PDF 문서를 다룰 때 매우 중요한 기능입니다. 이 튜토리얼을 마치면 문서의 무결성을 유지하면서 원활하게 변환할 수 있을 것입니다.
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java는 PDF 문서에서 HTML 렌더링에 사용할 수 없는 �
 ### Aspose.PDF for Java는 대규모 PDF를 HTML로 변환하는 데 적합합니까?
 
 네, Aspose.PDF for Java는 소규모 및 대규모 PDF-HTML 변환에 모두 적합합니다. 강력한 성능과 사용자 정의 옵션을 통해 다양한 프로젝트에 신뢰할 수 있는 선택이 될 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

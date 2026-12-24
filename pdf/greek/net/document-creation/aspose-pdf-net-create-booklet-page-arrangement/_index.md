@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Τίτλος: Πώς να δημιουργήσετε ένα φυλλάδιο PDF χρησιμοποιώντας το Aspose.PDF .NET: Mastering Page Arrangement
 
 ## Εισαγωγή
@@ -185,11 +178,3 @@ pdfEditor.MakeBooklet(
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Καλή κωδικοποίηση και ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να βελτιστοποιήσετε τη διαδικασία δημιουργίας φυλλαδίων PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

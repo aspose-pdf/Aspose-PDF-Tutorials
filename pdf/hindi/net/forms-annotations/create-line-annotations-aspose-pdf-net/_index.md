@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ लाइन एनोटेशन बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -204,11 +197,3 @@ Aspose.PDF को अन्य प्रणालियों, जैसे द�
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/pdf/10)
 
 इस व्यापक गाइड का पालन करके, आपको अपनी परियोजनाओं में .NET के लिए Aspose.PDF का उपयोग करके लाइन एनोटेशन को लागू करने के लिए अच्छी तरह से सुसज्जित होना चाहिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML을 PDF로
 
 ## 소개
@@ -141,11 +135,3 @@ Aspose.PDF의 모든 기능을 사용하려면 라이선스가 필요합니다. 
 
 ### 대용량 XML 파일을 어떻게 처리하나요?
 대용량 XML 파일의 경우 Aspose.PDF의 효율적인 메모리 관리 기능을 사용하여 XML을 세그먼트로 처리하면 성능 문제를 방지할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

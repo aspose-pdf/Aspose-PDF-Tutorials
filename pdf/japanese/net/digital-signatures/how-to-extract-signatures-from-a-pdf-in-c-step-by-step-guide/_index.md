@@ -23,14 +23,6 @@ title: C#でPDFから署名を抽出する方法 – ステップバイステッ
 url: /ja/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF から署名を抽出する方法 – 完全チュートリアル
 
 PDF から **署名を抽出する方法** を知りたくて、髪の毛を引っ張りたくなったことはありませんか？ あなただけではありません。多くの開発者が、署名済み契約書の監査、真正性の検証、またはレポートに署名者一覧を出す必要があります。朗報です！数行の C# と Aspose.PDF ライブラリさえあれば、PDF の署名を読み取り、C# スタイルで PDF ドキュメントをロードし、ファイルに埋め込まれたすべてのデジタル署名を取得できます。
@@ -253,8 +245,3 @@ C# を使って **PDF から署名を抽出する方法** を学びました。P
 Happy coding, and may your PDFs always be properly signed! 
 
 ![how to extract signatures from a PDF using C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

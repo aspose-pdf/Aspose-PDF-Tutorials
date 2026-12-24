@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer des fichiers PDF sous forme de feuilles de calcul XLSX
-
 
 Aspose.PDF pour Java est une API puissante qui permet aux développeurs de travailler avec des documents PDF dans des applications Java. Dans ce guide étape par étape, nous allons découvrir comment utiliser Aspose.PDF pour Java pour convertir des PDF en feuilles de calcul XLSX. Cette conversion peut s'avérer extrêmement utile pour extraire des données tabulaires de fichiers PDF afin de les analyser ou de les manipuler dans Excel. Nous vous guiderons tout au long du processus, de la configuration de votre environnement Java à l'écriture du code et à l'enregistrement des données PDF dans un fichier XLSX.
 
@@ -91,11 +84,3 @@ Oui, vous pouvez personnaliser l'apparence et la mise en forme du fichier XLSX e
 ### Existe-t-il des limitations à la conversion PDF en XLSX ?
 
 La précision de la conversion peut varier en fonction de la complexité et de la structure du document PDF. Il est essentiel de vérifier le fichier converti et d'effectuer les ajustements nécessaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

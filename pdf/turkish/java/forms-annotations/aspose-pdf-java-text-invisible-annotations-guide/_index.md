@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF'yi Kullanarak PDF'lere Metin ve Görünmez Açıklamalar Ekleyin
 
 ## giriiş
@@ -170,11 +165,3 @@ C: Evet, Aspose.PDF metnin ötesinde açıklamalarda çeşitli etkileşimli içe
 - **Destek Forumu:** [Aspose PDF Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla artık Aspose.PDF'yi kullanarak gelişmiş PDF açıklama yetenekleriyle Java uygulamalarınızı geliştirmek için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

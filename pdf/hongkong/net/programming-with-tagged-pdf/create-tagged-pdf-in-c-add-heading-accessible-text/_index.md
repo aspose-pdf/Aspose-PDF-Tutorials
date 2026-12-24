@@ -21,10 +21,6 @@ title: 在 C# 中建立標記 PDF – 加入標題與可存取文字
 url: /zh-hant/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立標記 PDF – 新增標題與可存取文字
 
 是否曾需要 **create tagged PDF** 檔案，但不知從何開始？在本教學中，我們將逐步說明如何在 PDF 中新增標題、設定可存取文字，甚至新增頁面——全部使用 Aspose.Pdf for .NET。  
@@ -188,8 +184,3 @@ using (MemoryStream ms = new MemoryStream())
 ### 重點摘要
 
 現在你已了解如何使用 Aspose.Pdf **create tagged pdf**、**add heading to pdf**、**set accessible text**，以及在需要時 **add page to pdf**。上方完整可執行的範例可直接放入任何 .NET 專案。嘗試不同的標題層級、字型與額外標記——你的下一個可存取 PDF 只需幾行程式碼。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

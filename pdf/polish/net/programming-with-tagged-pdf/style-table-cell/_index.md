@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styl komórki tabeli
 
 ## Wstęp
@@ -190,11 +184,3 @@ Oczywiście! Możesz określić różne czcionki za pomocą `TextState` obiekt d
 
 ### Jak pobrać plik Aspose.PDF dla platformy .NET?  
 Można go pobrać ze strony [strona wydań](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

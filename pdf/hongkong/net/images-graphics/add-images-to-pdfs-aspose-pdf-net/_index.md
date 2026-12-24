@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將影像新增至 PDF：逐步指南
 
 ## 介紹
@@ -225,13 +218,3 @@ Aspose.PDF 支援 JPEG、PNG、BMP、GIF、TIFF 等。
 - **購買許可證**： [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用**： [Aspose PDF 免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [Aspose 購買臨時許可證](https://purchase.aspose.com/temporary-license)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

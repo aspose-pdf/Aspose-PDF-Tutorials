@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u afgeronde hoeken in tabellen implementeert met Aspose.PDF voor .NET: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -169,11 +162,3 @@ Als u verder wilt ontdekken wat Aspose.PDF te bieden heeft, kunt u zich verdiepe
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het implementeren van deze technieken om uw documentverwerkingsworkflows te verbeteren met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

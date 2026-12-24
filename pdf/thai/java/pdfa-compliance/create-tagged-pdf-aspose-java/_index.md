@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างเอกสาร PDF ที่มีแท็กด้วย Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ void createAndConfigureIllustration(ITaggedContent taggedContent) {
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

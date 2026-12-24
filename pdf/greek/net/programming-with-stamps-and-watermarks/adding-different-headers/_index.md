@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη διαφορετικών κεφαλίδων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ Console.WriteLine("\nDifferent headers added successfully.\nFile saved at " + da
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.PDF;  
 Μπορείτε να δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/pdf/net/) για λεπτομερείς οδηγούς και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にブックマークを作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -180,11 +173,3 @@ A5: ファイル パスを確認し、互換性のあるライブラリ バー�
 - **購入オプション:** [Asposeライセンスを購入](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス:** [Aspose PDF for .NET をお試しください](https://releases.aspose.com/pdf/net/)、 [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

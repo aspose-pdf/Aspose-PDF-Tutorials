@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Počítání vodoznaků v PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -178,12 +171,3 @@ A5: Navštivte [Dokumentace Aspose](https://reference.aspose.com/pdf/net/) pro p
 - **Fóra podpory:** https://forum.aspose.com/c/pdf/10
 
 Implementujte toto řešení ve svých projektech ještě dnes a zefektivnite proces správy dokumentů jako nikdy předtím!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

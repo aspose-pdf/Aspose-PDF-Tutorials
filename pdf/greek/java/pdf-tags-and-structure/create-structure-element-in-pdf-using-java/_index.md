@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στοιχείου δομής σε PDF χρησιμοποιώντας Java
 
 Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να δημιουργήσουμε ένα στοιχείο δομής σε ένα PDF χρησιμοποιώντας Java με τη βιβλιοθήκη Aspose.PDF. Τα στοιχεία δομής είναι απαραίτητα για να καταστούν τα έγγραφα PDF προσβάσιμα και να παρέχουν μια λογική δομή για το περιεχόμενο.
@@ -93,11 +87,3 @@ pdfDocument.save("structured_document.pdf");
 ### Απαιτούνται στοιχεία δομής για όλα τα PDF;
 
 Ενώ τα στοιχεία δομής είναι απαραίτητα για την προσβασιμότητα, η χρήση τους εξαρτάται από τις συγκεκριμένες απαιτήσεις των εγγράφων PDF σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

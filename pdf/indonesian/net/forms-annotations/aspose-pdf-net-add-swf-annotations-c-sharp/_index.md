@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi PDF: Menambahkan Anotasi SWF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -234,11 +227,3 @@ Siap untuk meningkatkan keterampilan PDF Anda ke tingkat berikutnya? Mulailah me
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah mengintegrasikan konten multimedia dinamis ke dalam PDF Anda hari ini dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

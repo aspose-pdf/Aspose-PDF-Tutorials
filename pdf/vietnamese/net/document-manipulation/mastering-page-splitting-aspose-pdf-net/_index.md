@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc chia trang trong PDF với Aspose.PDF .NET
 
 ## Giới thiệu
@@ -184,11 +177,3 @@ A: Kiểm tra đường dẫn tệp, quyền và đảm bảo tệp PDF có đ�
 - **Ủng hộ**: Tham gia cộng đồng và đặt câu hỏi - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tận dụng Aspose.PDF cho .NET, bạn được trang bị một bộ công cụ mạnh mẽ để xử lý PDF hiệu quả. Hãy tham gia và bắt đầu chuyển đổi quy trình làm việc tài liệu của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

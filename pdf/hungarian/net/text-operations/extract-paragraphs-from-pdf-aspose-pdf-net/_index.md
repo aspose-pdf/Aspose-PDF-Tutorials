@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bekezdések kinyerése PDF-ből az Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -173,11 +166,3 @@ V5: A megadott példa szövegre összpontosít. A képek kinyeréséhez lásd az
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/pdf/net/)
 - **Vásárlás**: [Licenc vásárlása](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

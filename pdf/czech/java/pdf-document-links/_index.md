@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odkazy na PDF dokumenty
-
 
 Ve světě PDF dokumentů jsou odkazy nezbytné pro navigaci a interaktivitu. S Aspose.PDF pro Javu nebylo zvládnutí odkazů v PDF dokumentech nikdy snazší. Naše návody vás provedou procesem vytváření hypertextových odkazů, záložek a interaktivních prvků ve vašich PDF souborech, a to vše pomocí Javy. Ať už jste zkušený vývojář nebo nováček, tyto návody vám pomohou vylepšit vaše PDF dokumenty pomocí klikatelných odkazů a poskytnou vám poutavý uživatelský zážitek.
 
@@ -37,11 +30,3 @@ Odemkněte potenciál odkazů na PDF dokumenty v Javě s tutoriály Aspose.PDF p
 Naučte se, jak přidávat hypertextové odkazy do PDF souborů pomocí Javy s podrobnými pokyny a zdrojovým kódem. Vylepšete své PDF dokumenty interaktivitou.
 ### [Vytvoření odkazu na jiný PDF dokument pomocí Javy](./create-a-link-to-another-pdf-document-using-java/)
 Naučte se, jak snadno vytvářet odkazy na PDF dokumenty v Javě s Aspose.PDF pro Javu. Podrobný návod pro interaktivní PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

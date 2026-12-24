@@ -24,10 +24,6 @@ title: Pecsét hozzáadása PDF-hez – Vízjel alkalmazása a PDF első oldalá
 url: /hu/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pecsét hozzáadása PDF-hez – Vízjel alkalmazása PDF első oldalán
 
 Szükséged volt már **pecsét hozzáadására PDF-hez**, de nem tudtad, hol kezdjed? Talán azt is szeretnéd **vízjelet alkalmazni PDF-re** ugyanazon az oldalon, vagy csak gyorsan **jegyzetet hozzáadni PDF-hez** a felülvizsgálók számára. Ebben az útmutatóban egy teljes, azonnal futtatható C# példát mutatunk be, amely pontosan ezt teszi, és elmagyarázzuk a „miért” minden sor mögött, hogy bármilyen helyzetben testre szabhassd.
@@ -230,8 +226,3 @@ Van más felhasználási eset, például egy „confidential” címke pecsétel
 Boldog kódolást, és legyenek a PDF-jeid mindig úgy pecsétezve, ahogy csak szeretnéd! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

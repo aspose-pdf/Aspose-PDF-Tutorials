@@ -5,25 +5,11 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentumkészítési oktatóanyagok az Aspose.PDF for .NET segítségével
 
 Dokumentumkészítési oktatóanyagaink átfogó útmutatást nyújtanak PDF-fájlok programozott létrehozásához .NET-ben. Kövesse ezeket a lépésről lépésre haladó útmutatókat, hogy megtudja, hogyan hozhat létre PDF-dokumentumokat a semmiből, hogyan használhat sablonokat, hogyan konvertálhat más formátumokból, és hogyan valósíthat meg dokumentumszintű tulajdonságokat. Ezek a gyakorlati oktatóanyagok teljes kódpéldákat tartalmaznak a különböző dokumentumkészítési forgatókönyvekhez, segítve a robusztus PDF-generálási képességek kiépítését .NET-alkalmazásaiban.
 
 ## Elérhető oktatóanyagok
-
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="PDF/X‑3 dokumentum létrehozása három oldallal az Aspose.Pdf for .NET használatával" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="PDF/X‑1 dokumentum létrehozása az Aspose.PDF for .NET használatával" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
-{{< tutorial-card link="./aspose-pdf-net-create-booklets-tutorial/" title="PDF füzetek létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató" imgSrc="./aspose-pdf-net-create-booklets-tutorial/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="OpenAI kliens létrehozása és PDF összefoglaló generálása C#-ban" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/" title="Összefoglaló PDF létrehozása Aspose.Pdf.AI és OpenAI segítségével" imgSrc="./how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/images/thumb.png" >}}
 
 ### [PDF füzetek létrehozása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató](./aspose-pdf-net-create-booklets-tutorial/)
 Tanuld meg, hogyan készíthetsz professzionális PDF füzeteket az Aspose.PDF for .NET segítségével. Ez az oktatóanyag a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti.
@@ -86,7 +72,6 @@ Tanulja meg, hogyan adjon hozzá új oldalt, rajzoljon téglalapot és mentse a 
 ### [PDF dokumentum létrehozása C# – Bates számozás hozzáadása útmutató](./create-pdf-document-c-add-bates-numbering-guide/)
 Tanulja meg, hogyan adhat hozzá Bates-számozást PDF dokumentumokhoz C#-ban az Aspose.PDF for .NET használatával.
 
-
 ### [PDF dokumentum létrehozása C# – Lépésről‑lépésre útmutató üres oldal hozzáadásához és téglalap rajzolásához](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 Tanulja meg, hogyan adhat hozzá üres oldalt egy PDF-hez, és rajzolhat téglalapot C#-ban az Aspose.PDF for .NET használatával.
 
@@ -126,11 +111,3 @@ Tanulja meg, hogyan hozhat létre bekezdés PDF-et, grafikai elemeket adhat hozz
 - [Aspose.PDF letöltése netre](https://releases.aspose.com/pdf/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

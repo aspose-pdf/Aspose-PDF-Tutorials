@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Digitális aláírási információk kinyerése PDF-ekből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -238,11 +231,3 @@ További információért és támogatásért:
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével most már magabiztosan kinyerheti és ellenőrizheti a digitális aláírásokat PDF dokumentumokban az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

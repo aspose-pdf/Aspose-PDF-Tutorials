@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalobjektum hozzáadása PDF-hez Java használatával
-
 
 ## Bevezetés a vonalobjektum PDF-hez való hozzáadásába Java használatával
 
@@ -128,11 +121,3 @@ Igen, hozzáadhatsz görbe vonalakat egy PDF dokumentumhoz. Az Aspose.PDF for Ja
 ### Hol találok további információt az Aspose.PDF for Java-ról?
 
 Az Aspose.PDF for Java átfogó dokumentációját és példáit a dokumentációs oldalon találja. [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

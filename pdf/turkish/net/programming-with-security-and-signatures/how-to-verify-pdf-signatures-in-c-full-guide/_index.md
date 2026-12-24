@@ -25,10 +25,6 @@ title: C#'ta PDF İmzalarını Doğrulama – Tam Kılavuz
 url: /tr/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF İmzalarını Doğrulama – Tam Kılavuz
 
 Hiç **how to verify pdf** imzalarını merak ettiniz mi, saçınızı çekmeden? Yalnız değilsiniz—birçok geliştirici, bir PDF'in dijital mührünün hâlâ güvenilir olup olmadığını onaylamak zorunda kaldığında bir duvara çarpar. İyi haber şu ki, birkaç satır C# ve doğru kütüphane ile **validate pdf signature** verilerini, **verify digital signature pdf** dosyalarını ve hatta denetim amaçları için **read pdf signatures** işlemini gerçekleştirebilirsiniz.  
@@ -222,8 +218,3 @@ Sizi *“how to verify pdf”* sorusundan, Aspose.PDF kullanarak **validates pdf
 Deneyin, denetim ihtiyaçlarınıza göre günlüğe kaydetmeyi ayarlayın ve ardından **validate pdf signature** zaman damgaları gibi ilgili görevlere geçin ya da kontrolü bir REST uç noktasına açın. Her zaman olduğu gibi, kütüphanelerinizi güncel tutun ve kodlamanın tadını çıkarın!
 
 ![Diagram showing the verification flow](/images/verify-pdf.png){alt="how to verify pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu trữ hình ảnh trong bộ sưu tập XImage
 
 ## Giới thiệu
@@ -169,11 +163,3 @@ Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose [đây](h
 
 ### Có cách nào để áp dụng tính năng nén cho hình ảnh được thêm vào PDF không?
 Có, khi thêm hình ảnh vào PDF, bạn có thể chỉ định loại bộ lọc hình ảnh để sử dụng các phương pháp nén như Flate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

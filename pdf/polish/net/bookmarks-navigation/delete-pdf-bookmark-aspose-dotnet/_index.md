@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć zakładkę w pliku PDF za pomocą Aspose.PDF .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -188,11 +181,3 @@ A: Rozważ zaszyfrowanie plików PDF lub ustawienie uprawnień za pomocą funkcj
 - **Wsparcie:** [Forum społeczności Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony, aby skutecznie zarządzać zakładkami w dokumentach PDF, korzystając z Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

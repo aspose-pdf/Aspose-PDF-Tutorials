@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выделение символа в PDF-файле
 
 ## Введение
@@ -167,11 +161,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Где я могу найти дополнительную документацию?
 Вы можете обратиться к [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/) для получения более подробной информации о реализации и функциях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

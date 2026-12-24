@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Vurgulanan Metni Çıkar
 
 ## giriiş
@@ -120,11 +114,3 @@ Evet, çıkarılan metni bir metin dosyasına veya istediğiniz başka bir biçi
 
 ### Aspose.PDF .NET dışında başka platformları da destekliyor mu?  
 Evet, Aspose.PDF Java ve diğer platformları da destekler ve farklı ortamlarda benzer işlevler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

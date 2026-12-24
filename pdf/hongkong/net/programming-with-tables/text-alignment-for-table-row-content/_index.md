@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表格行內容的文字對齊
 
 ## 介紹
@@ -144,11 +138,3 @@ Aspose.PDF 是一個強大的程式庫，可使用 .NET 以程式設計方式建
 
 ### 我可以在哪裡獲得 Aspose.PDF 的支援？
 如有任何疑問或問題，您可以聯絡 Aspose 社群支持 [這裡](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

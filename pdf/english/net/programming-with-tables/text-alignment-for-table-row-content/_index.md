@@ -7,12 +7,6 @@ weight: 210
 url: /net/programming-with-tables/text-alignment-for-table-row-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text Alignment For Table Row Content
 
 ## Introduction
@@ -144,11 +138,3 @@ Yes, Aspose.PDF can be seamlessly integrated into web applications running on .N
 
 ### Where can I get support for Aspose.PDF?
 For any queries or issues, you can reach out to the Aspose community support [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

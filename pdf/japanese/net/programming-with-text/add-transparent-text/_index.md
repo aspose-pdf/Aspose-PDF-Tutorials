@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに透明テキストを追加する
 
 ## 導入
@@ -163,11 +157,3 @@ RGB値を変更するだけで、 `FromArgb` 好きな色を設定する方法�
 
 ### 複数の透明なテキストフラグメントを追加できますか?  
 もちろんです！複数の `TextFragment` 透明度レベルとテキスト コンテンツが異なるインスタンス。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

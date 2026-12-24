@@ -49,10 +49,6 @@ title: 如何在 C# 中設定 Bates 編號選項 – 完整指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中設定 Bates 編號選項 – 完整指南
 
 如果您需要 **設定 Bates 編號選項**，本指南將逐步說明確切步驟。您將學習如何設定起始編號、加入前綴，並在使用 GroupDocs API 將 Word 文件轉換為 PDF 時套用編號。
@@ -241,8 +237,3 @@ viewer.View(viewOptions); // OCR step
 - [在 C# 中加入 Bates 編號 PDF – 完整指南](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加與自訂頁碼 | 文件操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [如何在 PDF 中使用 Aspose.PDF for .NET 添加文字印章頁腳：逐步指南](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

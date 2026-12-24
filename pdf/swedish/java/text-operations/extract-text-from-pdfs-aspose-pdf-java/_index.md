@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera text från PDF-filer med Aspose.PDF för Java: En utvecklarguide
 
 dagens digitala tidsålder är det en avgörande uppgift för utvecklare att extrahera text från PDF-dokument. Den här handledningen går igenom hur du uppnår detta med Aspose.PDF för Java, vilket ger en robust lösning med minimalt krångel.
@@ -158,11 +153,3 @@ A5. Ja, bibliotek som Apache PDFBox och iText är populära alternativ men kan s
 - **Ladda ner**: [Aspose.PDF-utgåvor](https://releases.aspose.com/pdf/)
 - **Licens**: [Förvärva licens](https://purchase.aspose.com/buy)
 - **Gemenskapsforum**: [Delta i diskussionen](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

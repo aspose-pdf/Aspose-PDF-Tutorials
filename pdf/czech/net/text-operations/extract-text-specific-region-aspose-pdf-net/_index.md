@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat text z určité oblasti v PDF pomocí Aspose.PDF pro .NET
 
 Extrakce textu z určených oblastí v souborech PDF může být složitá, ale je klíčová pro úkoly, jako je extrakce dat a analýza obsahu. Tento tutoriál vás provede použitím Aspose.PDF pro .NET k extrakci textu z konkrétních oblastí na stránce.
@@ -149,12 +142,3 @@ Další informace a zdroje naleznete na:
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

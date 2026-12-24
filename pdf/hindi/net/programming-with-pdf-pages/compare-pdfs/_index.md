@@ -85,23 +85,11 @@ og_description: PDF के पृष्ठ आकारों को संर�
 og_image_alt: Aspose.PDF for .NET के साथ पृष्ठ आकारों को समक्रमित करने और दो PDF की तुलना करने का तरीका दर्शाने वाला गाइड
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET का उपयोग करके विभिन्न पृष्ठ आकारों वाले PDF की तुलना करें
 इस ट्यूटोरियल में आप सीखेंगे कि कैसे दो PDF दस्तावेज़ों की तुलना की जाए जिनके पृष्ठ आयाम मेल नहीं खाते। हम पहले पहले पृष्ठों के आकार को समक्रमित करेंगे, फिर परिवर्तन पहचानने के लिए एक GraphicalPdfComparer सेट करेंगे, और अंत में एक PDF उत्पन्न करेंगे जो दृश्य रूप से अंतर को हाइलाइट करता है। यह तरीका आपको सामग्री में विविधताओं को सटीक रूप से पहचानने में मदद करता है, भले ही स्रोत फ़ाइलें समान आकार की न हों।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -139,12 +127,3 @@ A: `PageInfo` कॉपी करने से MediaBox, CropBox और घू�
 
 **Q: क्या मैं डिफ़ॉल्ट 200 dpi रिज़ॉल्यूशन से अधिक डिटेक्शन सटीकता बढ़ा सकता हूँ?**  
 A: हाँ, आप `GraphicalPdfComparer` पर उच्च `Resolution` (उदाहरण के लिए, `new Resolution(300)`) सेट कर सकते हैं; इससे पिक्सेल तुलना अधिक सूक्ष्म होगी लेकिन प्रोसेसिंग धीमी और मेमोरी उपयोग अधिक होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

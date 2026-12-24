@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a Multi-Layer PDF Using Aspose.PDF for .NET
 
 ## Introduction
@@ -175,11 +168,3 @@ Ready to dive deeper? Start experimenting today!
 - **Free Trial**: Test features with a trial at [Aspose Free Trial](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Get a temporary license from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: Visit the [Aspose Forum](https://forum.aspose.com/c/pdf/10) for assistance
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

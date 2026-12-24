@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 從 PDF 中刪除操作：綜合指南
 
 ## 介紹
@@ -178,11 +171,3 @@ contentEditor.Save(dataDir + "RemoveOpenAction_out.pdf");
 - **免費試用**：開始免費試用測試功能 [這裡](https://releases。aspose.com/pdf/net/).
 - **臨時執照**：如需不受限制的完全存取權限，請申請臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：如果您需要幫助，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

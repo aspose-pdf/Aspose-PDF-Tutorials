@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmniejsz obrazy w pliku PDF
 
 ## Wstęp
@@ -161,11 +155,3 @@ Aspose.PDF oferuje bezpłatną wersję próbną, jednak ciągłe korzystanie z n
 
 ### Gdzie mogę znaleźć dalszą pomoc lub dokumentację?  
 Można znaleźć obszerne zasoby na [Strona dokumentacji PDF Aspose](https://reference.aspose.com/pdf/net/) i zadawaj pytania na [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

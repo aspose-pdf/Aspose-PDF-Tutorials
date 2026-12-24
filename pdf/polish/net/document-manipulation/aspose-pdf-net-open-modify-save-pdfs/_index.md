@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF dla .NET: bezproblemowe otwieranie, modyfikowanie i zapisywanie plików PDF
 
 ## Wstęp
@@ -222,11 +215,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Eksperymentuj z różnymi konfigura
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ten samouczek zapewnia podstawy do używania Aspose.PDF z .NET. Poznaj dodatkowe funkcje i możliwości, aby jeszcze bardziej ulepszyć funkcje obsługi PDF w swojej aplikacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

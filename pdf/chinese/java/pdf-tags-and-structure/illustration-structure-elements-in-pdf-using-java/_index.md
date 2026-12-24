@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中构建插图结构元素
-
 
 # 使用 Java 在 PDF 中构建插图结构元素
 
@@ -124,11 +117,3 @@ pdfDocument.save("Illustration.pdf");
    查看 Aspose.PDF for Java API 文档，获取丰富的示例和资源。
    
 现在，您已准备好使用 Java 和 Aspose.PDF 创建引人入胜且内容丰富的 PDF 文档。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dengan Teks yang Ditandai
 
 ## Perkenalan
@@ -181,11 +175,3 @@ Ya, Aspose.PDF dirancang untuk bekerja di berbagai platform .NET, termasuk .NET 
 
 ### Di mana saya dapat menemukan dukungan untuk Aspose.PDF?  
 Anda dapat mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10) untuk pertanyaan atau masalah apa pun yang Anda temui.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

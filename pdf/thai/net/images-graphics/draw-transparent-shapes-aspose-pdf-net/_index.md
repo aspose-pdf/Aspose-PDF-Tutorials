@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการวาดรูปทรงโปร่งใสในไฟล์ PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -226,11 +219,3 @@ document.Save(outputFilePath);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 การสำรวจทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจและขยายขีดความสามารถด้วย Aspose.PDF สำหรับ .NET ได้อย่างลึกซึ้งยิ่งขึ้น เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

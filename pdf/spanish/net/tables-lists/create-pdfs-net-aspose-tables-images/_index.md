@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree archivos PDF en .NET con Aspose: agregue tablas e imágenes fácilmente
 
 En la era digital actual, gestionar eficientemente los flujos de trabajo de documentos es crucial en todos los sectores. Ya sea para generar informes, facturas o presentaciones, crear archivos PDF de aspecto profesional con contenido incrustado, como tablas e imágenes, suele ser esencial. Este tutorial le guía en el uso de Aspose.PDF para .NET para crear fácilmente archivos PDF dinámicos.
@@ -206,11 +199,3 @@ Al utilizar Aspose.PDF, tenga en cuenta estos consejos para optimizar el rendimi
 
 ## Conclusión
 Crear archivos PDF con tablas e imágenes con Aspose.PDF para .NET es sencillo una vez que comprende los conceptos básicos. Siguiendo esta guía, podrá generar eficientemente documentos de aspecto profesional adaptados a sus necesidades. Explore más funciones de Aspose.PDF para mejorar su capacidad de procesamiento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

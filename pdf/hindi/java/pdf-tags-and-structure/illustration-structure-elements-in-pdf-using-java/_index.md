@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में चित्रण संरचना तत्व
-
 
 # जावा का उपयोग करके पीडीएफ में चित्रण संरचना तत्व
 
@@ -124,11 +117,3 @@ pdfDocument.save("Illustration.pdf");
    उदाहरणों और संसाधनों के भंडार के लिए Aspose.PDF for Java API दस्तावेज़ देखें।
    
 अब आप Java और Aspose.PDF के साथ आकर्षक और जानकारीपूर्ण PDF दस्तावेज़ बनाने के लिए पूरी तरह तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

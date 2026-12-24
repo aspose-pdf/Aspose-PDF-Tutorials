@@ -62,10 +62,6 @@ title: Добавление прямоугольника в PDF с помощь�
 url: /ru/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление прямоугольника в PDF с помощью Aspose.PDF – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **add rectangle to PDF**, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые работают с PDF‑библиотеками. Хорошая новость в том, что Aspose.PDF делает весь процесс простым, и к тому же вы можете **validate PDF signature** без привлечения дополнительных инструментов.
@@ -249,8 +245,3 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 - [Как добавить объект линии в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET: полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Как добавить текстовый штамп‑нижний колонтитул в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

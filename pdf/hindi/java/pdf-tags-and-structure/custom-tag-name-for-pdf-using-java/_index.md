@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ के लिए कस्टम टैग नाम
-
 
 इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.PDF for Java के साथ Java का उपयोग करके PDF दस्तावेज़ों के लिए कस्टम टैग नाम सेट करने की प्रक्रिया से परिचित कराएँगे। कस्टम टैग नाम आपके PDF दस्तावेज़ों की पहुँच को बेहतर बनाने में मदद करते हैं, जिससे वे विकलांग व्यक्तियों के लिए अधिक उपयोगकर्ता-अनुकूल बन जाते हैं।
 
@@ -111,11 +104,3 @@ Aspose.PDF for Java के साथ अधिक उन्नत सुवि�
 
 ### 5. क्या कस्टम टैग नाम चुनने के लिए कोई सर्वोत्तम अभ्यास हैं?
 ऐसे टैग नाम चुनें जो सामग्री का सटीक वर्णन करते हों और एकरूपता और स्पष्टता के लिए पहुँच-योग्यता दिशानिर्देशों का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

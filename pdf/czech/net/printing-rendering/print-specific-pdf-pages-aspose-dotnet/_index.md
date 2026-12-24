@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tisk konkrétních stránek PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -190,12 +183,3 @@ A5: Navštivte [Fóra Aspose](https://forum.aspose.com/c/pdf/10) pro podporu kom
 - **Nákup:** [Koupit licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Požádejte o to zde](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

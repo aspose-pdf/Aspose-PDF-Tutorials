@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как обновить размеры страницы PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -180,11 +175,3 @@ public class Main {
 - **Форум поддержки:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Это руководство дает основательную основу для работы с Aspose.PDF в Java. Для дальнейшего изучения обратитесь к ресурсам и расширьте свои возможности!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

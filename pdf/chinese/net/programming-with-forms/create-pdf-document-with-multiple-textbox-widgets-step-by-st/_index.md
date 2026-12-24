@@ -21,10 +21,6 @@ title: 创建包含多个文本框小部件的 PDF 文档 – 步骤指南
 url: /zh/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建带多个文本框小部件的 PDF 文档 – 完整教程
 
 是否曾需要 **create pdf document**（创建 PDF 文档），其中包含一个包含多个 textbox 小部件的表单？你并不孤单——开发者常常会问，*“如何添加出现在两个位置的 textbox pdf 字段？”* 好消息是 Aspose.Pdf 让这变得轻而易举。在本指南中，我们将逐步演示创建 PDF、添加空白页面 pdf、构建表单字段，最后展示 **how to add textbox pdf**（如何添加 textbox pdf）小部件的编程方式。
@@ -206,8 +202,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *祝编码愉快！如果遇到任何问题，请在下方留言或查阅 Aspose.Pdf 文档以深入了解。记住，掌握 PDF 生成的最佳方式是多加实验——调整坐标、添加更多小部件，观看您的表单活起来。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

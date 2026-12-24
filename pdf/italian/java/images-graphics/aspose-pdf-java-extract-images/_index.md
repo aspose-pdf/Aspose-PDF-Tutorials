@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrarre ed elencare immagini da PDF utilizzando Aspose.PDF per Java: una guida completa
 
 ## Introduzione
@@ -167,11 +162,3 @@ R5: Aspose.PDF è progettato per funzionare perfettamente con i framework Java p
 - **Supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia oggi stesso il tuo viaggio con Aspose.PDF e prendi il controllo delle tue attività di elaborazione PDF in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

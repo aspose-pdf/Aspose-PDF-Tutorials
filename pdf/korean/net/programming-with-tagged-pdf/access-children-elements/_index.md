@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자식 요소에 접근
 
 ## 소개
@@ -178,11 +172,3 @@ Aspose.PDF for .NET을 사용하면 태그가 지정된 PDF 문서의 자식 요
 
 ### Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?
 추가 문서는 다음에서 찾을 수 있습니다. [Aspose 문서 페이지](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

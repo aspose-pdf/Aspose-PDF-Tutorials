@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định căn chỉnh cho đối tượng Text Stamp trong PDF bằng Java
-
 
 ## Giới thiệu
 
@@ -117,11 +110,3 @@ Bạn có thể thay đổi phông chữ và màu sắc của dấu văn bản b
 ### Có bất kỳ tùy chọn căn chỉnh nâng cao nào không?
 
 Có, Aspose.PDF for Java cung cấp các tùy chọn căn chỉnh nâng cao, bao gồm căn giữa các dấu văn bản theo cả chiều ngang và chiều dọc, căn chỉnh theo các cạnh cụ thể, v.v. Khám phá tài liệu để biết các ví dụ chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：檢查列印作業狀態並使用模擬進行安全列印
 
 在當今快節奏的數位環境中，企業在企業應用程式中以程式方式管理列印作業時經常面臨挑戰。本綜合指南示範如何利用 Aspose.PDF .NET 檢查列印作業的狀態並使用模擬在不同使用者環境下執行列印。這些功能對於增強安全性和靈活性至關重要。
@@ -178,12 +171,3 @@ using (new Impersonator("OwnerUserName", "SomeDomain", "OwnerUserNamePassword"))
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 探索這些資源以深入了解 Aspose.PDF 的功能並增強您的文件處理工作流程。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

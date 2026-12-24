@@ -22,10 +22,6 @@ title: PDF dokumentum létrehozása Aspose-szal C#-ban – Lépésről lépésre
 url: /hu/net/document-creation/create-pdf-document-with-aspose-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF dokumentum létrehozása Aspose-szal C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt **PDF dokumentum** létrehozására menet közben, és nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával jelentések, számlák vagy tanúsítványok automatizálásakor. A jó hír, hogy az Aspose.Pdf for .NET segítségével könnyedén előállíthatsz egy PDF‑et, add page to PDF‑t, és még grafikákat is rajzolhatsz anélkül, hogy alacsony szintű adatfolyamokkal kellene bajlódni.
@@ -226,8 +222,3 @@ Ezek a témák közvetlenül az itt bemutatott koncepciókra épülnek, ezért b
 Áttekintettünk egy teljes, vég‑től‑végig példát, amely megmutatja, hogyan **create PDF document** az Aspose.Pdf‑vel, **add page to PDF**, és **how to add graphics PDF** biztonságos, újrahasználható módon. A kód teljesen futtatható, a magyarázatok lefedik a „miért” és a „mi” kérdéseket is, és most már van egy szilárd sablonod, amelyet számlák, tanúsítványok vagy bármely egyedi PDF programozott generálásához testre szabhatsz.
 
 Próbáld ki, finomítsd a színeket, játssz a méretekkel, és hamarosan könnyedén generálsz kifinomult PDF‑eket anélkül, hogy izzadnál. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

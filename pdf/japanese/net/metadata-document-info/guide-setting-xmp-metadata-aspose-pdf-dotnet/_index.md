@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ガイド: Aspose.PDF .NET で XMP メタデータを設定する
 
 ## 導入
@@ -159,11 +152,3 @@ Aspose.PDF for .NET を使用して、PDF ファイルに XMP メタデータを
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/pdf/net/)
 
 これらのリソースを活用して理解を深め、Aspose.PDF の潜在能力をプロジェクトで最大限に活用してください。さらにサポートが必要な場合は、 [Aspose PDF フォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

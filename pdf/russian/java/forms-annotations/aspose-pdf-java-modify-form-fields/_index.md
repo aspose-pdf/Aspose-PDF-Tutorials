@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Изменение полей формы PDF в Java с помощью Aspose.PDF: подробное руководство
 ## Введение
 Хотите автоматизировать изменение полей PDF-форм? **Aspose.PDF для Java**эта задача становится легкой, позволяя разработчикам оптимизировать манипуляции с документами. Это руководство проведет вас через изменение полей формы PDF с помощью Aspose.PDF в Java, обеспечивая как эффективность, так и точность.
@@ -125,11 +120,3 @@ document.save(outputDir + "/output.pdf");
 - [Бесплатная пробная версия](https://releases.aspose.com/pdf/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

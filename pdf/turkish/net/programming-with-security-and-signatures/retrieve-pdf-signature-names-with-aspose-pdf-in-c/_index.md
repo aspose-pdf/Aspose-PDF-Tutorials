@@ -52,10 +52,6 @@ title: C#'ta Aspose.PDF ile PDF İmza İsimlerini Al
 url: /tr/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile C#'ta PDF İmza İsimlerini Almak
 
 PDF imza isimlerini **almanız** gerektiğinde hangi API çağrısını kullanacağınızı bilemiyor musunuz? Yalnız değilsiniz—çok sayıda geliştirici imzalı PDF'lerle çalışırken bu engelle karşılaşıyor. İyi haber? Aspose.PDF for .NET ile bir PDF belgesini C#'ta yükleyebilir ve sadece birkaç satır kodla tüm imza alanı adlarını çıkarabilirsiniz.
@@ -252,8 +248,3 @@ Deneyler yapmaktan, konsol çıktısını özelleştirmekten veya mantığı bir
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

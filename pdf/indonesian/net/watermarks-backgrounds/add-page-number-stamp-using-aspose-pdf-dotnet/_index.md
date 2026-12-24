@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Cap Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET
 
 Di era digital saat ini, manajemen dokumen yang efektif sangat penting bagi bisnis. Menambahkan nomor halaman ke PDF meningkatkan keterbacaan dan pengaturan. Panduan ini akan menunjukkan kepada Anda cara menambahkan stempel nomor halaman ke dokumen PDF Anda dengan mudah menggunakan Aspose.PDF for .NET.
@@ -161,11 +154,3 @@ Untuk mengeksplorasi lebih lanjut kemampuan Aspose.PDF, pertimbangkan dokumentas
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk menerapkan dan menyesuaikan stempel nomor halaman dalam dokumen PDF Anda menggunakan Aspose.PDF untuk .NET. Jelajahi lebih jauh untuk membuka fitur pemrosesan dokumen yang lebih canggih dengan Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar sidor från en PDF med hjälp av strömmar i .NET med Aspose.PDF
 
 ## Introduktion
@@ -157,12 +150,3 @@ Utforska andra funktioner i Aspose.PDF, som att sammanfoga PDF-filer eller lägg
 - **Supportforum**: [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att du tyckte att den här handledningen var hjälpsam. Om du har några frågor eller behöver ytterligare hjälp, tveka inte att kontakta oss via supportforumet. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

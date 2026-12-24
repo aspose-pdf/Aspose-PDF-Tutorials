@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用して PDF 内の画像を置き換える方法: ステップバイステップガイド
 
 ## 導入
@@ -160,11 +155,3 @@ Aspose.PDF for Java を使用して、PDF 内の画像を効率的に置き換�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従えば、PDF内の画像置換をシームレスに処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer páginas de un PDF mediante secuencias en .NET con Aspose.PDF
 
 ## Introducción
@@ -157,12 +150,3 @@ Explora otras funciones de Aspose.PDF, como la fusión de archivos PDF o la adic
 - **Foro de soporte**: [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial te haya resultado útil. Si tienes alguna pregunta o necesitas más ayuda, no dudes en contactarnos a través del foro de soporte. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

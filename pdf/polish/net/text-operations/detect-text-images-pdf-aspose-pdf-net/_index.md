@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykrywać tekst i obrazy w plikach PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -183,11 +176,3 @@ Aspose.PDF obsługuje konwersję do różnych formatów, takich jak DOCX, HTML i
 - **Bezpłatna wersja próbna**:Rozpocznij 30-dniowy okres próbny na [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/pdf/net/).
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję, aby przedłużyć okres testowania.
 - **Wsparcie**:Dołącz do społeczności na [Forum Aspose](https://forum.aspose.com/c/pdf/10) po pomoc i dyskusję.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

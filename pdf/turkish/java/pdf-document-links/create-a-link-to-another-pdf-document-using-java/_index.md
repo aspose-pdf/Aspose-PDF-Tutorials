@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak başka bir PDF Belgesine Bağlantı Oluşturma
-
 
 ## Java Kullanarak Başka Bir PDF Belgesine Bağlantı Oluşturmaya Giriş
 
@@ -106,11 +99,3 @@ Kullanabilirsiniz `GoToAction` Java'da Aspose.PDF'de PDF belgesindeki belirli sa
 ### Bağlantı görünümünü daha fazla özelleştirebilir miyim?
 
 Kesinlikle! Aspose.PDF for Java, renk, stil ve daha fazlası dahil olmak üzere bağlantı görünümlerini özelleştirmek için kapsamlı seçenekler sunar. Gelişmiş özelleştirme teknikleri için belgelere bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

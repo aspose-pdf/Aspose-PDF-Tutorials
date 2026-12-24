@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ों में पृष्ठ संख्या कैसे जोड़ें और अनुकूलित करें
 
 ## परिचय
@@ -194,11 +187,3 @@ testDocument.Close();
 - **सहायता:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इन तकनीकों को अपने वर्कफ़्लो में शामिल करके, आप यह सुनिश्चित कर सकते हैं कि आपके PDF दस्तावेज़ पेशेवर और नेविगेट करने में आसान हों। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

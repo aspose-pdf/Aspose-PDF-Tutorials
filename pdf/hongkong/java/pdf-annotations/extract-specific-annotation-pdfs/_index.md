@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PDF 提取特定註釋
-
 
 ## 介紹
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java 支援各種註解類型，包括文字註解、高亮註解
 ### 提取註解時我可以自訂輸出格式嗎？
 
 是的，您可以根據需要在提取註釋時自訂輸出格式。 Aspose.PDF for Java 在處理和格式化擷取的註解資料方面提供了彈性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

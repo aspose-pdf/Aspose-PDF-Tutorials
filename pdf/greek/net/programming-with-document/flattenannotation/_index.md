@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ισοπέδωση σχολίων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -125,11 +119,3 @@ Console.WriteLine("\nFlattened annotations successfully.\nFile saved at " + data
 
 ### Μπορώ να επαναφέρω τους ισοπεδωμένους σχολιασμούς σε διαδραστικούς;
 Όχι, μόλις οι σχολιασμοί ισοπεδωθούν, γίνονται μέρος του στατικού περιεχομένου και δεν μπορούν να επανέλθουν στην διαδραστική τους μορφή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

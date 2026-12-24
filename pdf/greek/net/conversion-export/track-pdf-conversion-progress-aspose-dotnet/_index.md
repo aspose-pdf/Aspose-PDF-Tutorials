@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να παρακολουθείτε την πρόοδο μετατροπής PDF με το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -173,11 +166,3 @@ A: Εγκαταστήστε το Aspose.PDF μέσω του NuGet και εφα�
 - **Υποστήριξη**Για ερωτήσεις και βοήθεια, επισκεφθείτε την [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Τώρα που έχετε όλες τις απαραίτητες πληροφορίες, ενσωματώστε την παρακολούθηση προόδου του Aspose.PDF στα έργα σας για να βελτιώσετε τις δυνατότητες επεξεργασίας εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

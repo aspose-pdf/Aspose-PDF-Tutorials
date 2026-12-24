@@ -50,10 +50,6 @@ title: 在 C# 中驗證 PDF 簽名 – 完整 Aspose.Pdf 指南
 url: /zh-hant/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中驗證 PDF 簽章 – 完整 Aspose.Pdf 教學
 
 如果您需要在 .NET 應用程式中 **驗證 PDF 簽章**，本教學將一步步示範如何完成。您將學會使用 Aspose.Pdf **驗證 PDF 數位簽章**、選擇正確的雜湊演算法，並 **檢查 PDF 簽章有效性**（單一或多重簽章）。
@@ -250,13 +246,6 @@ class Program
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您在專案中探索更多 API 功能與替代實作方式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

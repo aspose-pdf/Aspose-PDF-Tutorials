@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bestand versleutelen
 
 ## Invoering
@@ -120,11 +114,3 @@ Tijdens het versleutelen kunt u machtigingsniveaus opgeven waarmee u activiteite
 
 ### Waar kan ik verdere hulp of ondersteuning vinden?
 Voor vragen of ondersteuning kunt u gerust een bezoek brengen aan de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

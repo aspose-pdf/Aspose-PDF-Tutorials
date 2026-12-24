@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le style des tableaux dans les PDF balisés avec Aspose.PDF pour .NET : un guide complet
 ## Introduction
 Créer des documents PDF visuellement attrayants et accessibles est essentiel, surtout lorsqu'il s'agit de données complexes comme des tableaux. Créer des tableaux stylisés à la fois esthétiques et conformes aux normes d'accessibilité peut s'avérer complexe. Ce tutoriel vous guide dans la création de cellules de tableau stylisées dans des PDF balisés à l'aide d'Aspose.PDF pour .NET, un outil puissant conçu pour simplifier et optimiser cette tâche.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Conclusion
 Ce guide propose une approche complète de la mise en forme des tableaux dans les PDF balisés à l'aide d'Aspose.PDF pour .NET. En suivant ces étapes, vous pouvez améliorer l'esthétique et l'accessibilité de vos documents PDF, tout en garantissant leur conformité aux normes du secteur, comme PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Замена текста на определенных страницах PDF-файла с помощью Aspose.PDF для Java: подробное руководство
 
 ## Введение
@@ -201,11 +196,3 @@ public class ReplaceTextOnSpecificPage {
 - **Лицензия на покупку:** Защитите свою лицензию через [Страница покупки](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия:** Изучите возможности бесплатной пробной версии или получите временную лицензию по адресу [Бесплатная пробная версия Aspose](https://releases.aspose.com/pdf/java/) и [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к сообществу или обратитесь за помощью на [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF's annoteren in Java met doorstreepte annotaties met Aspose.PDF
 
 Benut het volledige potentieel van PDF-manipulatie met Aspose.PDF voor Java door te leren hoe u PDF-bestanden kunt annoteren en opslaan met doorgehaalde annotaties. Deze uitgebreide handleiding begeleidt u bij het initialiseren van een document, het zoeken naar tekstfragmenten, het maken van annotaties en het opslaan van uw geannoteerde document.
@@ -193,11 +188,3 @@ Je kunt het toevoegen via Maven- of Gradle-afhankelijkheden, zoals in deze tutor
 
 **2. Kan ik met Aspose.PDF voor Java ook aantekeningen maken in PDF's met andere tekstsoorten dan doorhalingen?**
 Ja, u kunt verschillende aantekeningen maken, zoals markeringen, onderstrepingen en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

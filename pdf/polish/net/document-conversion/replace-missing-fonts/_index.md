@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastąp brakujące czcionki
 
 ## Wstęp
@@ -117,11 +111,3 @@ Oczywiście! Aspose.PDF obsługuje konwersję do różnych formatów, w tym PDF/
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.PDF?
 Wsparcie i możliwość zadawania pytań znajdziesz na forum Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

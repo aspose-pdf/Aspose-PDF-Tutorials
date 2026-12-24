@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struttura della radice in PDF utilizzando Java
-
 
 ## Introduzione
 
@@ -102,11 +95,3 @@ Assolutamente sì! Aspose.PDF per Java offre potenti strumenti per generare repo
 ### Posso convertire un documento PDF in altri formati come Word o Excel con Aspose.PDF per Java?
 
 Sì, Aspose.PDF per Java supporta la conversione di documenti PDF in vari formati, tra cui Word ed Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /de/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine benutzerdefinierte PDF-Seitengröße mit Aspose.PDF für Java festlegt
 
 ## Einleitung
@@ -311,12 +307,3 @@ Für weitere Fragen oder detaillierte Anleitungen besuchen Sie das [Support‑Fo
 - [Meistern der PDF-Erstellung und -Anpassung mit Aspose.PDF für Java: Benutzerdefinierte PDFs mühelos erstellen](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Wie man Seitenzahlen zu PDFs mit Aspose.PDF für Java hinzufügt: Ein vollständiger Leitfaden](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Umfassender Leitfaden: PDFs mit Aspose.PDF für Java erstellen und formatieren](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e definizione di tabelle in un documento PDF tramite Aspose.PDF per Java
 
 ## Introduzione
@@ -212,11 +207,3 @@ R: Puoi personalizzare i bordi, la spaziatura delle celle, l'allineamento del te
 
 **D5: Come posso gestire set di dati di grandi dimensioni quando creo tabelle in PDF con Aspose.PDF per Java?**
 A: Ottimizzare le prestazioni mediante la paginazione dei dati, se necessario, e sfruttando tecniche efficienti di gestione della memoria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

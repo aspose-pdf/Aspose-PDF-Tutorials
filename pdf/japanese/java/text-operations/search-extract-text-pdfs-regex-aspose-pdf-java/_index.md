@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Javaで正規表現を使用してテキストを検索・抽出する方法
 
 ## 導入
@@ -174,11 +169,3 @@ Aspose.PDF は強力ですが、複雑なレイアウトや非標準フォント
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐ Aspose.PDF for Java を試して、PDF 処理タスクを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

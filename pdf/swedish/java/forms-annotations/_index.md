@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar för PDF-formulär och annoteringar för Aspose.PDF Java
 
 Bemästra interaktiva PDF-funktioner med våra omfattande handledningar för Aspose.PDF-formulär och anteckningar för Java-utvecklare. Dessa praktiska guider visar hur du skapar och fyller i PDF-formulär, implementerar AcroForms- och XFA-funktioner, lägger till och hanterar anteckningar, kommentarer och markup-element. Varje handledning ger detaljerade Java-kodexempel för att skapa interaktiva PDF-dokument som stöder användarinmatning, samarbete och dynamisk innehållspresentation.
@@ -83,11 +78,3 @@ Lär dig hur du effektivt modifierar PDF-formulärfält med Aspose.PDF för Java
 - [Ladda ner Aspose.PDF för Java](https://releases.aspose.com/pdf/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

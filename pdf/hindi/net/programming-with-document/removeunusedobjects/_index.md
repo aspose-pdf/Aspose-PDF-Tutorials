@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में अप्रयुक्त ऑब्जेक्ट्स को हटाएं
 
 ## परिचय
@@ -120,11 +114,3 @@ pdfDocument.Save(dataDir);
 
 ### क्या .NET के लिए Aspose.PDF का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 हां, .NET के लिए Aspose.PDF को सभी सुविधाओं को अनलॉक करने के लिए लाइसेंस की आवश्यकता होती है। आप एक प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) या पूर्ण लाइसेंस खरीदें [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

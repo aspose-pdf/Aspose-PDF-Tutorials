@@ -39,10 +39,6 @@ title: Egyedi ExtGState PDF hozzáadása az Aspose.PDF segítségével – lép�
 url: /hu/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi ExtGState PDF hozzáadása Aspose.PDF‑vel – lépésről‑lépésre útmutató
 
 Ha **egyedi ExtGState PDF**‑t kell hozzáadnod az átlátszóság és a keverési módok vezérléséhez, ez az útmutató pontosan megmutatja, hogyan kell. Egy teljes, futtatható példát láthatsz, amely bemutatja, hogyan **állíts be átlátszóságot PDF‑ben** az Aspose.PDF for .NET használatával.
@@ -293,8 +289,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [How to Add a Page Stamp to PDFs Using Aspose.PDF for Java (2023 Guide)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

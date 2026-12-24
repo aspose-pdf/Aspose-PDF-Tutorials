@@ -36,10 +36,6 @@ title: วิธีสร้างไคลเอนต์ OpenAI และส�
 url: /th/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง OpenAI client และสร้างสรุป PDF ใน C#
 
 หากคุณต้องการ **create OpenAI client** สำหรับงานประมวลผลเอกสาร คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจร คุณจะได้เห็นวิธีแปลงไฟล์ PDF ให้เป็นสรุปสั้น ๆ ดึงสรุปออกมาเป็นข้อความธรรมดาและเป็น PDF ใหม่ และสุดท้ายบันทึกสรุป PDF นั้นลงดิสก์
@@ -198,8 +194,3 @@ class Program
 
 - [วิธีเริ่มต้น OpenAI API client ใน C# ด้วย Aspose.Pdf.AI และสรุป PDF ด้วย AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java：如何设置和获取 PDF 缩放级别以增强文档演示
 
 ## 介绍
@@ -185,11 +180,3 @@ A4：您可以先免费试用，但商业应用需要许可证。
 - **下载 Aspose.PDF**：从获取最新版本 [Aspose 版本](https://releases。aspose.com/pdf/java/).
 - **购买和免费试用**：开始试用或通过以下方式购买许可证 [Aspose 购买页面](https://purchase。aspose.com/buy).
 - **支持**：加入讨论并获得帮助 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

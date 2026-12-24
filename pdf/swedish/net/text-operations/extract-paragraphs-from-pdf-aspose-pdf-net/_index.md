@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar stycken från en PDF med Aspose.PDF .NET: En omfattande guide
 
 ## Introduktion
@@ -173,11 +166,3 @@ A5: Det givna exemplet fokuserar på text. För bildextraktion, se Aspose.PDF-do
 - **Dokumentation**: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
 - **Ladda ner**: [Senaste utgåvorna](https://releases.aspose.com/pdf/net/)
 - **Köpa**: [Köp en licens](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

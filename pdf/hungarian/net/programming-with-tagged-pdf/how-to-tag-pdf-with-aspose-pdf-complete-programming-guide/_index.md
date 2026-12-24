@@ -63,10 +63,6 @@ title: Hogyan címkézzünk PDF-et az Aspose.Pdf használatával – Teljes prog
 url: /hu/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan címkézzünk PDF-et az Aspose.Pdf segítségével – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan címkézd a PDF-et**, hogy a képernyőolvasók úgy olvassák, mint egy natív dokumentumot? Nem vagy egyedül. A hozzáférhetőség már nem csak egy szép kiegészítő; elengedhetetlen a modern alkalmazások számára, és a leggyorsabb módja ennek elérésének, ha **programozottan hozzáadunk címkéket a PDF-hez**. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **hozzunk létre hozzáférhető PDF** fájlokat és hogyan **mentsük a hozzáférhető PDF** kimenetet a hatékony Aspose.Pdf .NET könyvtár segítségével.
@@ -267,8 +263,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan címkézzünk PDF-et az Aspose.PDF for Java segítségével – Hozzáférhető PDF-ek](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [Hogyan címkézzünk PDF-et Java-ban az Aspose.PDF használatával: Teljes útmutató a hozzáférhetőséghez és struktúrához](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [Hogyan hozzunk létre hozzáférhető PDF-eket képekkel az Aspose.PDF for Java segítségével](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

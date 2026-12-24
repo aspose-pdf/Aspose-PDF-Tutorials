@@ -23,10 +23,6 @@ title: บันทึก PDF เป็น HTML ด้วย C# – คู่ม
 url: /th/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PDF เป็น HTML ด้วย C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **save PDF as HTML** แต่ไม่แน่ใจว่าจะรักษาเลย์เอาต์ให้คงเดิมพร้อมกับปรับเอกสารต้นฉบับได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องจัดการกับการแก้ไขการแบ่งหน้า, หน้าเปล่า, และลายเซ็นดิจิทัลก่อนการแปลง ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนการทำงานแบบครบวงจรที่ทำเช่นนั้น และเราจะสอดแทรกวิธี **insert page into PDF**, **add blank PDF page**, และ **create PKCS7 detached signature** ไปด้วย
@@ -249,8 +245,3 @@ namespace PdfToHtmlDemo
 ![Diagram showing PDF loaded, pages inserted, signature applied, then HTML output](/images/save-pdf-as-html-workflow.png "workflow การบันทึก pdf เป็น html")
 
 *ข้อความแทนภาพ:* **แผนภาพแสดงการโหลด PDF, การแทรกหน้า, การใส่ลายเซ็น, แล้วส่งออกเป็น HTML**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

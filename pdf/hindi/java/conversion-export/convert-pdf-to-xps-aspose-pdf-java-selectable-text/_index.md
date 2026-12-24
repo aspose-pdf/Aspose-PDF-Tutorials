@@ -49,11 +49,6 @@ url: /hi/java/conversion-export/convert-pdf-to-xps-aspose-pdf-java-selectable-te
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF Maven निर्भरता – PDF को XPS में परिवर्तित करें (Java)
 
 ## परिचय
@@ -186,16 +181,7 @@ A: लाइब्रेरी किसी भी OS पर चलती है
 **परीक्षण किया गया:** Aspose.PDF for Java 25.3  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 - [Aspose.PDF for Java का उपयोग करके PDF को JPEG में परिवर्तित करें: चरण‑दर‑चरण गाइड](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
 - [Aspose.PDF for Java का उपयोग करके PDF को Excel में कैसे परिवर्तित करें | चरण‑दर‑चरण गाइड](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [Java में Aspose.PDF का उपयोग करके XPS फ़ाइलों को PDF में कैसे परिवर्तित करें: पूर्ण गाइड](/pdf/java/conversion-export/convert-xps-pdf-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

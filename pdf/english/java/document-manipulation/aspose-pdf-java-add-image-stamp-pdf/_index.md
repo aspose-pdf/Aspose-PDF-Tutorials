@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering PDF Manipulation: Adding an Image Stamp with Aspose.PDF Java
 
 ## Introduction
@@ -200,11 +195,3 @@ Ready to try it out? Apply these techniques to your projects and elevate your PD
 - [Free Trial and Temporary License](https://releases.aspose.com/pdf/java/)
 
 Explore these resources to deepen your understanding and harness the full potential of Aspose.PDF. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

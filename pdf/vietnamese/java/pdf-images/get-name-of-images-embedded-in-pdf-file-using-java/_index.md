@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy tên hình ảnh nhúng trong tệp PDF bằng Java
 
 ## Giới thiệu
@@ -106,11 +100,3 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có thắc mắc về việ
 ### Aspose.PDF cho Java có miễn phí sử dụng không?
 
 Aspose.PDF for Java là một thư viện thương mại có bản dùng thử miễn phí. Bạn có thể khám phá các tính năng của nó trong thời gian dùng thử và cân nhắc mua giấy phép để tiếp tục sử dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

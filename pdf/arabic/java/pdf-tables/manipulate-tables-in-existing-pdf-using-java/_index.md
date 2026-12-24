@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع الجداول في ملف PDF الحالي باستخدام Java
-
 
 ## مقدمة للتعامل مع الجداول في ملف PDF الحالي باستخدام Java
 
@@ -140,11 +133,3 @@ pdfDocument.save("modified_document.pdf");
 ### هل يدعم Aspose.PDF لـ Java تصدير جداول PDF إلى تنسيقات أخرى؟
 
 نعم، يدعم Aspose.PDF لجافا تصدير جداول PDF إلى صيغ أخرى مثل Excel وCSV. يمكنك تحويل بيانات الجدول إلى هذه الصيغ لمزيد من التحليل أو المعالجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de metadados em PDF e informações de documentos para Aspose.PDF .NET
 
 Nossos tutoriais de metadados e informações de documentos mostram como gerenciar propriedades de documentos PDF usando o Aspose.PDF em .NET. Estes guias práticos explicam como acessar e modificar metadados padrão de documentos, criar campos de metadados personalizados, implementar metadados XMP e trabalhar com dicionários de informações de documentos. Cada tutorial inclui exemplos detalhados de código C# para manipular metadados em conformidade com os padrões PDF, ajudando você a criar aplicativos que mantêm a atribuição e a classificação corretas dos documentos.
@@ -66,11 +60,3 @@ Aprenda a definir metadados como autor, título e palavras-chave em PDFs com efi
 - [Baixe Aspose.PDF para a rede](https://releases.aspose.com/pdf/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

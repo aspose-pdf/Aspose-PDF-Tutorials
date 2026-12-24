@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat otevřenou akci
 
 ## Zavedení
@@ -132,11 +126,3 @@ Otevřete uložený soubor PDF a zkontrolujte, zda se provedly nějaké dříve 
 
 ### Kde mohu najít podporu, pokud narazím na problém?
 Navštivte fórum Aspose, kde najdete podporu pro problémy týkající se PDF. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

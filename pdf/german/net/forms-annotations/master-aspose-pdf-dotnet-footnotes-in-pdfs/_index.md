@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET beherrschen zum Hinzufügen und Anpassen von Fußnoten in PDFs
 
 Das Erstellen dynamischer und informativer PDF-Dokumente erfordert oft zusätzlichen Kontext oder Referenzen, die Fußnoten liefern können. Ob Quellenangaben, Erklärungen oder ergänzende Daten – Fußnoten sind unverzichtbar für eine detaillierte Dokumentation. Dieses Tutorial führt Sie durch die Verwendung von **Aspose.PDF für .NET** um Ihren PDFs mühelos Fußnoten hinzuzufügen und anzupassen.
@@ -232,11 +225,3 @@ Erwägen Sie die Erkundung weiterer Funktionen wie das Hinzufügen von Hyperlink
 ### Weitere Ressourcen
 - [Aspose.PDF Dokumentation](https://docs.aspose.com/pdf/net/)
 - [Aspose Community Forum](https://forum.aspose.com/c/pdf/9) für Unterstützung und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

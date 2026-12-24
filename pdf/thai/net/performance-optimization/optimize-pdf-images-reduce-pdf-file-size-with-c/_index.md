@@ -23,10 +23,6 @@ title: เพิ่มประสิทธิภาพรูปภาพ PDF �
 url: /th/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งภาพใน PDF – ลดขนาดไฟล์ PDF ด้วย C#  
 
 เคยต้อง **ปรับแต่งภาพใน PDF** แต่ไฟล์ของคุณยังหนักอยู่หรือไม่? การปรับแต่งภาพใน PDF สามารถลดขนาดไฟล์หลายเมกะไบต์ได้โดยยังคงคุณภาพภาพที่คุณต้องการไว้ ในบทเรียนนี้คุณจะได้พบวิธีง่าย ๆ เพื่อ **ลดขนาดไฟล์ PDF**, **บันทึก PDF ที่ปรับแต่งแล้ว**, และตอบคำถาม “**วิธีบีบอัดภาพใน PDF**” ที่หลายคนถามบ่อย
@@ -210,8 +206,3 @@ class OptimizePdfImagesDemo
 ลองใช้งาน, ปรับตัวเลือกตามต้องการ, และดู PDF ของคุณหดลงโดยไม่สูญเสียคุณภาพ. Happy coding!  
 
 ![ภาพหน้าจอแสดงขนาดไฟล์ก่อนและหลังเมื่อปรับแต่งภาพใน PDF](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

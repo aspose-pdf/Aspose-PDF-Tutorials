@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Type 1-lettertypen in PDF's insluiten met Aspose.PDF .NET
 
 ## Invoering
@@ -175,12 +168,3 @@ Klaar om je PDF-verwerkingsvaardigheden naar een hoger niveau te tillen? Experim
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het onder de knie krijgen van Aspose.PDF voor .NET en neem de volledige controle over uw documentverwerkingsbehoeften!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

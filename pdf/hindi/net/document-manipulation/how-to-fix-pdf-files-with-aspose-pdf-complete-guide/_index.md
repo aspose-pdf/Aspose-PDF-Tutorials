@@ -30,10 +30,6 @@ title: Aspose.Pdf के साथ PDF फ़ाइलें कैसे ठी
 url: /hi/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf के साथ PDF फ़ाइलों को ठीक कैसे करें – पूर्ण गाइड
 
 जो PDF फ़ाइलें खोलने से इनकार करती हैं उन्हें ठीक करना वास्तव में सिरदर्द बन सकता है, विशेषकर जब दस्तावेज़ मिशन‑क्रिटिकल हो। सौभाग्य से, Aspose.Pdf for .NET के साथ आप भ्रष्ट PDF खोल सकते हैं, भ्रष्ट PDF की मरम्मत कर सकते हैं, और बिना किसी मेहनत के एक साफ़ कॉपी प्राप्त कर सकते हैं। इस ट्यूटोरियल में हम **PDF को कैसे ठीक करें** को चरण‑दर‑चरण देखेंगे, टूटे हुए फ़ाइल को लोड करने से लेकर एक ऐसी मरम्मत की गई संस्करण को सहेजने तक जिसे कोई भी PDF रीडर स्वीकार करेगा।
@@ -278,8 +274,3 @@ namespace PdfRepairFullDemo
 - [PDF फ़ाइलों की मरम्मत कैसे करें – Aspose.Pdf के साथ पूर्ण C# गाइड](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Aspose.PDF for .NET का उपयोग करके PDF फ़ाइलों को मर्ज कैसे करें: स्ट्रीम कंकैटनेशन और लॉजिकल स्ट्रक्चर प्रिज़र्वेशन](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Aspose.PDF for .NET का उपयोग करके PDF फ़ाइलों को जोड़ना: एक व्यापक गाइड](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đối tượng hình chữ nhật đã tô đầy trong PDF bằng Java
-
 
 ## Giới thiệu về Tạo đối tượng hình chữ nhật đã tô trong PDF bằng Java
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java là một thư viện thương mại và bạn có thể c�
 ### Tôi có thể tìm thêm ví dụ về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thêm ví dụ và tài liệu chi tiết về cách sử dụng Aspose.PDF cho Java trên trang web Aspose tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

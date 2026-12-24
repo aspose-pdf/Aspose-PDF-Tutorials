@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So drucken Sie bestimmte Seiten aus einer PDF-Datei mit Aspose.PDF für .NET in C#
 
 ## Einführung
@@ -179,12 +172,3 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie das Bearbeiten oder Zusamme
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre PDF-Druckfunktionen mit Aspose.PDF für .NET zu verbessern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

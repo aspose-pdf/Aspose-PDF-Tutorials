@@ -66,10 +66,6 @@ title: Aspose.Pdf.AI के साथ PDF का सारांश कैसे
 url: /hi/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI के साथ PDF का सारांश कैसे बनाएं – पूर्ण गाइड
 
 यदि आपको .NET एप्लिकेशन में **how to summarize PDF** की आवश्यकता है, तो यह ट्यूटोरियल एक तैयार‑से‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे PDF को सारांश में बदलें, PDF सारांश फ़ाइलें जनरेट करें, और Aspose.Pdf.AI तथा OpenAI सेवा का उपयोग करके PDF से सारांश निकालें।
@@ -270,8 +266,3 @@ var options = OpenAISummaryCopilotOptions.Create()
 - [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

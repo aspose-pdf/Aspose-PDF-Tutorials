@@ -25,12 +25,6 @@ title: Jak wyodrębnić podpisy z pliku PDF w C# – przewodnik krok po kroku
 url: /pl/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić podpisy z PDF w C# – Kompletny tutorial
 
 Zastanawiałeś się kiedyś **jak wyodrębnić podpisy** z PDF, nie tracąc przy tym włosów? Nie jesteś sam. Wielu programistów musi audytować podpisane umowy, weryfikować autentyczność lub po prostu wypisać sygnatariuszy w raporcie. Dobra wiadomość? Kilka linii C# i biblioteka Aspose.PDF pozwolą Ci odczytać podpisy PDF, załadować dokument PDF w stylu C# i wyciągnąć każdy cyfrowy podpis osadzony w pliku.
@@ -253,8 +247,3 @@ Gotowy na kolejny krok? Rozważ:
 Miłego kodowania i niech Twoje PDF‑y zawsze będą prawidłowo podpisane! 
 
 ![jak wyodrębnić podpisy z PDF przy użyciu C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat a fejlécben, láblécben
 
 ## Bevezetés
@@ -257,11 +251,3 @@ Támogatást kérhetsz a következőn keresztül: [Aspose fórum](https://forum.
 
 ### Létrehozhatok táblázatokat a PDF más részeiben?
 Természetesen! Létrehozhatsz táblázatokat láblécben és törzsrészekben is; csak kövesd a hasonló lépéseket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

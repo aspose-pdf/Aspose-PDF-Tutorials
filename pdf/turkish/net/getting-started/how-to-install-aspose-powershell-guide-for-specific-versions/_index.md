@@ -23,13 +23,6 @@ title: aspose nasıl kurulur – Belirli sürümler için PowerShell rehberi
 url: /tr/net/getting-started/how-to-install-aspose-powershell-guide-for-specific-versions/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose nasıl kurulur – PowerShell adım‑adım rehberi
 
 Yeni bir Windows makinesinde **aspose nasıl kurulur** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok .NET projesinde Aspose.PDF NuGet paketi PDF manipülasyonu için tercih edilen kütüphanedir, ancak kurulum adımı biraz belirsiz hissedebilir—özellikle belirli bir sürüme ihtiyacınız olduğunda veya kısıtlı bir sunucuda çalışıyorsanız.
@@ -210,8 +203,3 @@ Sonraki adımda, diğer kütüphaneler için **install nuget package powershell*
 Kodlamaktan keyif alın, ve NuGet kurulumlarınızın daima hatasız olmasını dileriz!
 
 ![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

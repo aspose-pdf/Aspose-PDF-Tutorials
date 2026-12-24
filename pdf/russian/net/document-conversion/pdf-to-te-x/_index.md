@@ -7,12 +7,7 @@ weight: 190
 url: /ru/net/document-conversion/pdf-to-te-x/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF в Te X
-
 
 В этом руководстве мы познакомим вас с процессом преобразования файла PDF в формат TeX с помощью Aspose.PDF для .NET. TeX — это язык верстки, используемый для создания научных и математических документов. Следуя приведенным ниже инструкциям, вы сможете преобразовать файл PDF в формат TeX.
 
@@ -91,9 +86,3 @@ doc.Save(dataDir + "PDFToTeX_out.tex", saveOptions);
 
 ## Заключение
 В этом руководстве мы рассмотрели пошаговый процесс преобразования файла PDF в формат TeX с использованием Aspose.PDF для .NET. Следуя инструкциям, изложенным выше, теперь вы сможете преобразовать файл PDF в формат TeX. Эта функция полезна, когда вы хотите работать с научными и математическими документами в формате TeX.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

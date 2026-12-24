@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm đoạn văn bản trang trong tệp PDF
 
 ## Giới thiệu
@@ -42,7 +36,6 @@ using System;
 ```
 
 Sau khi đã có những thông tin cần thiết, chúng ta hãy cùng xem hướng dẫn từng bước.
-
 
 ## Bước 1: Tải Tài liệu PDF
 
@@ -161,11 +154,3 @@ Có, một khi bạn đã xác định được vị trí `TextFragment`, bạn 
 
 ### Phương pháp này có áp dụng được cho các tệp PDF được mã hóa không?
 Có, miễn là bạn mở khóa PDF bằng mật khẩu đúng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

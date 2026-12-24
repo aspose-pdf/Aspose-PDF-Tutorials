@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除頁面所有註釋
 
 ## 介紹
@@ -113,11 +107,3 @@ Aspose.PDF for .NET 是一個多功能函式庫，除了管理註解之外，還
 
 ### 我可以選擇性地刪除某些類型的註解嗎？
 是的，如果需要，Aspose.PDF 允許您篩選和刪除特定的註解類型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

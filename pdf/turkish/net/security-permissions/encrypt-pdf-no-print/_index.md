@@ -70,23 +70,11 @@ og_description: PDF'inizi AES‑256 şifrelemesiyle güvence altına alın ve ya
 og_image_alt: PDF'i şifreleyen ve yazdırmayı devre dışı bırakan Aspose.PDF for .NET kodunu gösteren ekran görüntüsü.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET kullanarak Yazdırma İzni Olmadan PDF Şifreleme
 Bu öğreticide, Aspose.PDF for .NET ile mevcut bir PDF'in nasıl açılacağını, hiçbir izin vermeden (bu da yazdırmayı etkili bir şekilde devre dışı bırakır) AES‑256 şifrelemesi uygulanacağını, güvenli belgeyi kaydedip görüntüleyici parolasıyla açarak korumayı doğrulamayı gösterir. Şifrelemeden sonra PDF'inizin yazdırılamadığından emin olmak için adım adım kodu izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Korumalı dosyayı görüntüleyici parolasıyla (`new Document(securedFile, 
 
 **Q: `original.pdf` mevcut değilse hangi hata fırlatılır ve bunu nasıl ele almalı?**  
 A: Kod `File.Exists(sourceFile)` kontrol eder ve döndürmeden önce hatayı `Console.Error`'a yazar, böylece `Document` yapıcısı tarafından `FileNotFoundException` fırlatılması önlenir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

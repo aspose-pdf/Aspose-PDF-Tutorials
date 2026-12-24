@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर फ़ुटर अनुभाग में छवि और पृष्ठ संख्या
 
 ## परिचय
@@ -165,11 +159,3 @@ Aspose.PDF हेडर और फ़ुटर के लिए JPG, PNG, और
 
 ### क्या तकनीकी सहायता उपलब्ध है?
 हां, Aspose अपने फ़ोरम के ज़रिए समर्पित सहायता प्रदान करता है। आप मदद के लिए संपर्क कर सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

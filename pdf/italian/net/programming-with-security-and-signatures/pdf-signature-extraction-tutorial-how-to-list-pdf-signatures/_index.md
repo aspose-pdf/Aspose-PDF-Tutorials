@@ -25,10 +25,6 @@ title: Tutorial di estrazione delle firme PDF – Come elencare le firme PDF in 
 url: /it/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial di estrazione firme PDF – Elenca firme PDF con Aspose.PDF
 
 Hai mai avuto bisogno di un **tutorial di estrazione firme PDF** perché un cliente ti ha inviato un contratto firmato e non eri sicuro di quali campi fossero stati usati? Non sei solo. In molti progetti la prima domanda degli sviluppatori è: “Come posso elencare le firme PDF e verificarle senza aprire il file?”
@@ -222,8 +218,3 @@ Ora che puoi enumerare le firme, potresti passare a verificare l'integrità di c
 Sentiti libero di sperimentare—sostituisci l'output console con un payload JSON se stai costruendo un servizio web, o integra il codice in una Azure Function per elaborazioni on‑demand. Le possibilità sono aperte quanto la specifica PDF stessa.
 
 Hai altre domande su firme digitali, manipolazione PDF o le altre funzionalità di Aspose? Lascia un commento qui sotto o consulta il nostro prossimo tutorial su **validare firme PDF in .NET**. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

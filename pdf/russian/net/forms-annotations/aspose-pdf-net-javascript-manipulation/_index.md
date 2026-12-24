@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Улучшение PDF-файлов с помощью JavaScript с использованием Aspose.PDF .NET
 
 ## Введение
@@ -172,11 +165,3 @@ doc.Save(outputPath);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните свое путешествие по настройке PDF-файлов с помощью Aspose.PDF для .NET уже сегодня и откройте для себя новые возможности в управлении документами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

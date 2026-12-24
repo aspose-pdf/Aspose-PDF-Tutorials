@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή στυλ αρίθμησης στην επικεφαλίδα ενός PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στο Aspose.PDF για Java
 
@@ -123,11 +116,3 @@ java.awt.Desktop.getDesktop().open(new java.io.File("NumberedDocument.pdf"));
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση, παραδείγματα κώδικα και αναφορά API για το Aspose.PDF για Java στον ιστότοπο τεκμηρίωσης στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

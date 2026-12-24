@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń konkretną stronę w pliku PDF
 
 ## Wstęp
@@ -60,7 +54,6 @@ Następnie otworzymy plik PDF, aby móc nim manipulować. To tutaj dzieje się m
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Używamy `Document` class z Aspose.PDF, aby otworzyć plik PDF. Upewnij się, że zastąpiłeś `"DeleteParticularPage.pdf"` z nazwą twojego rzeczywistego pliku PDF. Ten kod odczytuje plik PDF i przygotowuje go do edycji.
 
 ## Krok 3: Usuń konkretną stronę
@@ -71,7 +64,6 @@ Teraz część, na którą czekałeś – usuwanie strony! Określisz, którą s
 // Usuń konkretną stronę
 pdfDocument.Pages.Delete(2);
 ```
-
 
 W tej linii, `Delete` metoda jest wywoływana na `Pages` kolekcja `pdfDocument`. Usuwamy drugą stronę, pomijając `2` jako argument. Możesz to zmienić na wybrany przez siebie numer strony. I tak po prostu, strona znika!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Tutaj zapisujemy zmodyfikowany plik PDF pod nową nazwą: `"DeleteParticularPage_out.pdf"`. W ten sposób nie nadpiszesz oryginalnego pliku PDF. Oczywiście, możesz wybrać inną nazwę lub ścieżkę, jeśli chcesz.
 
 ## Krok 5: Potwierdź sukces
@@ -95,7 +86,6 @@ Na koniec dodamy krótką wiadomość, aby dać nam znać, że wszystko działa�
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Ten wiersz drukuje komunikat potwierdzający na konsoli. Informuje, że strona została pomyślnie usunięta i podaje lokalizację zapisanego pliku PDF. Rozważ to jako miłe małe poklepanie po plecach!
 
@@ -121,11 +111,3 @@ Możesz skorzystać z bezpłatnego okresu próbnego lub złożyć wniosek o [lic
 
 ### Czy mogę przywrócić usuniętą stronę?
 Po usunięciu strony i zapisaniu pliku nie można go przywrócić. Upewnij się, że masz kopię zapasową oryginalnego dokumentu, jeśli jest to konieczne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

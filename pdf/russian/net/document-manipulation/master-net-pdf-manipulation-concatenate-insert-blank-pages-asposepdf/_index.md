@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить и вставить пустые страницы в PDF-файлы с помощью .NET и Aspose.PDF
 
 ## Введение
@@ -177,11 +170,3 @@ The `Concatenate` Метод объединяет указанные вами ф
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Этот урок должен снабдить вас знаниями для эффективной реализации конкатенации PDF и вставки пустых страниц с помощью Aspose.PDF для .NET. Изучите больше функций, настройте свои рабочие процессы и улучшите свои возможности обработки документов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

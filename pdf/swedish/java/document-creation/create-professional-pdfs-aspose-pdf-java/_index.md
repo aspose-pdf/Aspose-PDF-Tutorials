@@ -50,10 +50,6 @@ url: /sv/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in en anpassad PDF-sidstorlek med Aspose.PDF för Java
 
 ## Introduktion
@@ -310,12 +306,3 @@ För fler frågor eller detaljerad vägledning, se Asposes [supportforum](https:
 - [Behärska PDF‑skapande och anpassning med Aspose.PDF för Java: Skapa anpassade PDF‑filer enkelt](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Hur man lägger till sidnummer i PDF‑filer med Aspose.PDF för Java: En komplett guide](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Omfattande guide: Skapa och formatera PDF‑filer med Aspose.PDF för Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 從 PDF 簽名中提取圖像：綜合指南
 
 使用 Java 自動從 PDF 文件中的簽名欄位中提取影像可以顯著提高管理合約、法律文件或任何包含電子簽名的表格的工作流程效率。本綜合指南將指導您利用 Java 中的 Aspose.PDF 庫有效地提取這些嵌入的圖像。
@@ -169,11 +164,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [免費試用版](https://releases.aspose.com/pdf/java/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 社群論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

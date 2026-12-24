@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przekształć PCL do PDF-ów
-
 
 tym przewodniku krok po kroku pokażemy, jak przekształcać pliki PCL (Printer Command Language) w pliki PDF przy użyciu potężnego interfejsu API Aspose.PDF for Java. Niezależnie od tego, czy pracujesz ze starszymi plikami PCL, czy musisz je przekonwertować na potrzeby nowoczesnego zarządzania dokumentami, ten samouczek przeprowadzi Cię przez proces za pomocą szczegółowych przykładów kodu.
 
@@ -127,11 +120,3 @@ Tak, Aspose.PDF dla Java doskonale nadaje się do przetwarzania wsadowego plikó
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.PDF dla Java?
 
 Dostęp do pomocy technicznej i dokumentacji Aspose.PDF dla Java można uzyskać na stronie internetowej Aspose. Ponadto można znaleźć pomocne zasoby i fora społeczności, aby uzyskać pomoc w przypadku typowych problemów i pytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

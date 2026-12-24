@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用して既存の PDF に表を追加する
 
 既存のPDFドキュメントに表を追加することは、レポート、請求書、構造化データプレゼンテーションを作成する際によく必要となります。Aspose.PDF for .NETを使えば、PDFドキュメントの外観と構造をカスタマイズしながら、簡単に表を作成して挿入できます。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール  
 
 Aspose.PDF for .NET を使用するには、次の手順に従います。  
@@ -41,11 +30,3 @@ Aspose.PDF for .NET を使用するには、次の手順に従います。
 3. ドキュメントを参照してください  
    - [Aspose.PDF for .NET ドキュメント](https://docs.aspose.com/pdf/net/)  
    - [Aspose.PDF API リファレンス](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

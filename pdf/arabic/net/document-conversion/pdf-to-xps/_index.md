@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF إلى XPS
 
 ## مقدمة
@@ -114,11 +108,3 @@ XPS (مواصفات ورق XML) هو تنسيق مستند تم تطويره ب�
 
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.PDF؟
 نعم، يمكنك طلب ترخيص مؤقت لأغراض التقييم من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET için PDF Belge İşleme Eğitimleri
 
 Ayrıntılı Aspose.PDF .NET eğitimlerimizle PDF belge düzenlemede ustalaşın. Bu adım adım kılavuzlar, belge yapısıyla nasıl çalışılacağını, mevcut PDF'leri nasıl değiştireceğinizi, belgeleri nasıl böleceğinizi ve birleştireceğinizi, sayfalar nasıl ekleyeceğinizi ve kaldıracağınızı ve PDF içeriğinizi programatik olarak nasıl düzenleyeceğinizi gösterir. Her eğitim, temiz, sürdürülebilir kodla PDF belgelerini etkili bir şekilde düzenleyen uygulamalar oluşturmanıza yardımcı olmak için çalışan C# kod örnekleri, uygulama notları ve en iyi uygulamaları içerir.
 
 ## Mevcut Eğitimler
-
-{{< tutorial-card link="./compare-pdfs/" title="PDF'leri karşılaştırın ve Aspose.PDF for .NET kullanarak vurgulanan bir Diff belgesi oluşturun" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Aspose.Pdf for .NET kullanarak PDF Formlarını karşılaştırın ve JSON ile Görsel Diff oluşturun" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Aspose.Pdf for .NET kullanarak belirli alanları yok sayarak PDF'leri karşılaştırın" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Aspose.PDF for .NET Kullanarak PDF'lere Tarih ve Saat Damgaları Ekleyin](./aspose-pdf-net-date-time-stamps-annotations/)
 Aspose.PDF for .NET kullanarak PDF belgelerinize tarih ve saat damgalarını veya açıklamaları nasıl etkili bir şekilde ekleyeceğinizi öğrenin. Bu kolay takip edilebilir adımlarla belge yönetimini geliştirin.
@@ -43,7 +31,6 @@ Aspose.PDF for .NET kullanarak düğme alanlarına etkileşimli JavaScript ekley
 
 ### [Aspose.PDF .NET ile Dikdörtgenler Ekleyin ve PDF Sayfalarını Yapılandırın: Kapsamlı Bir Kılavuz](./aspose-pdf-net-add-rectangles-configure-pages/)
 Aspose.PDF for .NET kullanarak PDF'lere dikdörtgen ekleme ve sayfaları yapılandırma konusunda uzmanlaşın. Belge düzenleme tekniklerini etkili bir şekilde öğrenmek için bu kılavuzu izleyin.
-
 
 ### [Aspose.PDF .NET: PDF Kenar Boşluklarını Ayarlayın ve Başlıkları/Altbilgileri Özelleştirin](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Aspose.PDF for .NET ile PDF'lerinizdeki sayfa kenar boşluklarını ayarlama ve üstbilgileri/altbilgileri özelleştirme sanatında ustalaşın. Belge düzeni tutarlılığını artırmak için bu ayrıntılı kılavuzu izleyin.
@@ -274,7 +261,6 @@ Aspose.PDF for .NET kullanarak tablolar ve resimlerle dinamik PDF başlıkları 
 ### [.NET için Aspose.PDF ile PDF Birleştirmede Ustalaşma: Kapsamlı Bir Kılavuz](./mastering-pdf-concatenation-aspose-net-guide/)
 Aspose.PDF for .NET kullanarak birden fazla PDF dosyasını sorunsuz bir şekilde birleştirmeyi öğrenin. Bu kılavuz, kurulum, birleştirme ve bozuk dosyaların işlenmesini kapsar.
 
-
 ### [PDF Manipülasyonunda Ustalaşma: .NET için Aspose.PDF Kullanımına Yönelik Kapsamlı Bir Kılavuz](./aspose-pdf-net-manipulation-guide/)
 Aspose.PDF for .NET ile PDF'leri nasıl verimli bir şekilde işleyeceğinizi öğrenin. Kurulumdan gelişmiş özelliklere kadar, bu kılavuz belge otomasyonu için ihtiyacınız olan her şeyi kapsar.
 
@@ -345,7 +331,6 @@ C# ve Aspose.PDF kullanarak iki PDF dosyasını görsel olarak karşılaştırma
 ### [Aspose.Pdf ile PDF Dosyalarını Düzeltme – Tam Kılavuz](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Aspose.Pdf kullanarak bozuk PDF dosyalarını onarma, hataları düzeltme ve dosya bütünlüğünü sağlama adımlarını öğrenin.
 
-
 ### [C# ile Değiştirilmiş PDF'yi Kaydetme ve Bates Numaralandırması Ekleme](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 
 ## Ek Kaynaklar
@@ -355,11 +340,3 @@ Aspose.Pdf kullanarak bozuk PDF dosyalarını onarma, hataları düzeltme ve dos
 - [Aspose.PDF'yi Net için indirin](https://releases.aspose.com/pdf/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

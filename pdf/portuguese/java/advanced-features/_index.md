@@ -49,10 +49,6 @@ url: /pt/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar camadas PDF java – recursos avançados do Aspose.PDF
 
 Se você está procurando **criar camadas PDF em Java**, chegou ao lugar certo. Este hub reúne os tutoriais mais completos do Aspose.PDF para Java que o guiam através de técnicas sofisticadas de PDF — desde grupos de conteúdo opcional (camadas) até validação de acessibilidade PDF/UA, portfólios e muito mais. Seja construindo documentos interativos, PDFs acessíveis ou pacotes de mídia rica, esses guias fornecem código Java pronto‑para‑executar e explicações claras passo a passo. O Aspose.PDF suporta **mais de 50 formatos de entrada e saída**, para que você possa trabalhar com praticamente qualquer tipo de documento mantendo sua aplicação leve.
@@ -127,17 +123,8 @@ A: Absolutamente. Você pode marcar o conteúdo de cada camada, permitindo que l
 **Testado com:** Aspose.PDF for Java 24.11  
 **Autor:** Aspose
 
-
-
 ## Tutoriais relacionados
 
 - [Converter PDF para HTML e renderizar camadas com Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Aspose PDF Java Tutorial: Como controlar ações de abertura de PDF – Guia avançado](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Como verificar a acessibilidade de PDF com Aspose.PDF Java para conformidade PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Comment valider les signatures PDF avec Aspose.PDF en C#
 url: /fr/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment valider les signatures PDF avec Aspose.PDF en C#
 
 Si vous devez **valider des fichiers pdf** contenant des signatures numériques, ce guide vous fournit une solution complète, prête à l’emploi. Vous apprendrez comment **vérifier la signature numérique pdf**, récupérer l’objet de signature spécifique et extraire des informations utiles après la validation — le tout avec la bibliothèque Aspose.PDF pour .NET.
@@ -231,15 +227,8 @@ Toutes ces extensions continuent d’utiliser les concepts fondamentaux de **val
 
 Vous savez maintenant **comment valider des pdf** avec Aspose.PDF pour .NET, comment **récupérer la signature pdf**, définir un algorithme de hachage approprié et **extraire les informations de la signature pdf** après une vérification réussie. Cet exemple de bout en bout vous offre une base solide pour créer des pipelines automatisés de vérification de documents, garantissant l’intégrité des PDF signés dans toute application .NET.
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants traitent de sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment extraire les informations de signature PDF avec Aspose.PDF .NET : guide étape par étape](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

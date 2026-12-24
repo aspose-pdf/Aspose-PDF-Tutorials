@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte přístupné tagované PDF soubory pomocí Aspose.PDF pro .NET: Vylepšete názvy, alternativní text a rozvržení
 
 ## Zavedení
@@ -202,11 +195,3 @@ Vyzkoušejte implementovat tato vylepšení na různé typy dokumentů a prozkou
 - [Dokumentace](https://reference.aspose.com/pdf/net/)
 - [Stáhnout](https://releases.aspose.com/pdf/net/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

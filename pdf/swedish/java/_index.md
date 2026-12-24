@@ -40,12 +40,6 @@ url: /sv/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF Java – Lägg till kommentarer med Aspose.PDF
 
 Om du vill **lägga till kommentarer i PDF**‑filer programatiskt, har du kommit till rätt ställe. I den här guiden går vi igenom varför Aspose.PDF för Java är ett toppval för PDF‑manipulation, visar hur du snabbt kommer igång och pekar på djupgående handledningar som täcker allt från att skapa PDF‑filer till att applicera digitala signaturer.
@@ -222,17 +216,8 @@ Lär dig implementera lager, portföljer, tillgänglighetsfunktioner och avancer
 ### [Prestandaoptimering](./performance-optimization/)
 Steg‑för‑steg‑handledningar för att optimera minnesanvändning, förbättra bearbetningshastighet och hantera stora PDF‑filer med Aspose.PDF för Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [PDF Document Manipulation Tutorials for Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

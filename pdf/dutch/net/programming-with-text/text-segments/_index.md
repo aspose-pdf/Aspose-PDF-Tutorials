@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstsegmenten in PDF-bestand
 
 ## Invoering
@@ -147,11 +141,3 @@ kunt contact opnemen met de Aspose-ondersteuningscommunity [hier](https://forum.
 
 ### Hoe koop ik een licentie voor Aspose.PDF?
 Je kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

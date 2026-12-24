@@ -32,10 +32,6 @@ title: Lưu PDF đã ký với chữ ký số tùy chỉnh trong C#
 url: /vi/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PDF đã ký với chữ ký số tùy chỉnh trong C#
 
 Nếu bạn cần **lưu PDF đã ký** một cách lập trình, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh. Bạn sẽ học cách thêm **digital signature PDF** bằng Aspose.PDF, chèn logic khóa riêng của mình, và ghi tài liệu cuối cùng ra đĩa.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách xác minh chữ ký trong PDF bằng C# – Hướng dẫn đầy đủ của Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Cách trích xuất thông tin chữ ký PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Xác thực chữ ký số PDF trong C# – Hướng dẫn đầy đủ Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

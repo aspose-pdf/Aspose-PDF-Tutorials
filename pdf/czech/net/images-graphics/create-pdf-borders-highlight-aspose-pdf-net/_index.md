@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte vizuálně přitažlivé PDF dokumenty se zvýrazněním okrajů pomocí Aspose.PDF .NET
 ## Zavedení
 V dnešním digitálním světě je vytváření strukturovaných a vizuálně přitažlivých dokumentů nezbytné pro efektivní komunikaci. Ať už připravujete zprávy, faktury nebo prezentace, klíčové je zajistit, aby váš obsah vynikal. S knihovnou Aspose.PDF .NET můžete bez problémů extrahovat odstavce z PDF a zvýrazňovat je vlastními okraji, čímž budou vaše dokumenty poutavější a profesionálnější. Tento tutoriál vás provede implementací této funkce pomocí C#.
@@ -153,11 +146,3 @@ A5: Rozhodně. Upravený PDF soubor můžete exportovat nebo integrovat do webov
 - Kreslení ohraničení kolem textu
 - Přizpůsobení vzhledu PDF
 - Efektivní manipulace s PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

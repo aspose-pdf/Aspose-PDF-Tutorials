@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia dostępnych plików PDF za pomocą Aspose.PDF .NET: Tworzenie oznaczonych plików PDF za pomocą tabel ze stylami
 
 ## Wstęp
@@ -156,11 +149,3 @@ Opanowałeś już tworzenie dostępnych, oznaczonych dokumentów PDF za pomocą 
 
 ## Rekomendacje słów kluczowych:
 ["Dostępny oznaczony plik PDF", "Aspose.PDF .NET", "Tabele ze stylami w formacie PDF", "Zgodność z PDF/UA", "Tworzenie ustrukturyzowanego pliku PDF"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

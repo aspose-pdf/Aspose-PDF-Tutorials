@@ -63,11 +63,6 @@ url: /zh/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF 转 PPTX 转换（Java） – 完整指南
 
 ## 介绍
@@ -238,12 +233,3 @@ public static void convertPDFToPPTX(String dataDir, String outputDir) {
 - [如何使用 Aspose.PDF for Java 将 PDF 转换为 XML：分步指南](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [如何使用 Aspose.PDF for Java 将 PDF 转换为 Excel | 分步指南](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [使用 Aspose.PDF 将 PDF 转换为 JPEG（Java）：完整指南](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

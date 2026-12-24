@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер Aspose.PDF .NET: простая установка шрифта для полей формы PDF
 
 ## Введение
@@ -145,11 +138,3 @@ A5: Хотя Aspose.PDF надежен, ограничения обработк�
 - **Бесплатная пробная версия**: Попробуйте Aspose.PDF с бесплатной пробной версией от [Бесплатные пробные версии Aspose](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Начните работу с временной лицензией на [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждениям сообщества [Форумы Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

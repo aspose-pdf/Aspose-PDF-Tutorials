@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس طباعة وعرض ملفات PDF باستخدام Aspose.PDF Java
 
 تعلم كيفية إنشاء مستندات PDF جاهزة للطباعة، وتطبيق إمكانيات العرض التقديمي من خلال دروس Aspose.PDF لمطوري جافا. توضح هذه الأدلة الشاملة كيفية التحكم في معلمات الطباعة، وعرض صفحات PDF بتنسيقات مختلفة، وتطبيق ميزات الترقيم والتخطيط، وإنشاء مستندات مُحسّنة للطباعة برمجيًا. يتضمن كل درس أمثلة عملية لأكواد جافا لحالات الطباعة الشائعة، مما يساعدك على بناء تطبيقات ذات إمكانيات إخراج احترافية لتوزيع المستندات الرقمية والورقية.
@@ -35,11 +30,3 @@
 - [تنزيل Aspose.PDF لـ Java](https://releases.aspose.com/pdf/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

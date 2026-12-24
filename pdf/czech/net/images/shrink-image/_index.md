@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimalizace PDF kompresí obrázků v Aspose.PDF
  
 Optimalizace souborů PDF je nezbytná pro zmenšení velikosti souboru při zachování kvality dokumentu. S Aspose.PDF pro .NET můžete efektivně komprimovat obrázky v PDF pomocí vestavěných možností optimalizace. Tato příručka ukazuje jednoduchý příklad v C#, kde je načten soubor PDF, povolena komprese obrázků, upravena nastavení kvality a optimalizovaný dokument uložen. Dodržením těchto kroků zajistíte, že vaše soubory PDF zůstanou lehké a snadno se sdílejí, aniž by došlo ke kompromisům v oblasti jasnosti.  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Pokyny k instalaci:  
 Chcete-li použít Aspose.PDF pro .NET, postupujte takto:  
@@ -54,11 +42,3 @@ Dokumentace: [Průvodce Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)
 Referenční informace k API: [Aspose.PDF pro .NET API](https://reference.aspose.com/pdf/net/)  
 Bezplatná zkušební verze: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/)  
 Fórum podpory: [Podpora Aspose](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

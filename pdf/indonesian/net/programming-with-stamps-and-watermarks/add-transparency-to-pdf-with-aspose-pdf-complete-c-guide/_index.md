@@ -73,10 +73,6 @@ title: Tambahkan transparansi ke PDF dengan Aspose.PDF – Panduan Lengkap C#
 url: /id/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Transparansi ke PDF dengan Aspose.PDF – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **menambahkan transparansi ke PDF** tanpa editor grafis yang berat? Anda tidak sendirian. Banyak pengembang perlu mengubah PDF secara langsung—misalnya watermark, grafik overlay, atau bayangan halus—dan cara termudah adalah mengedit sumber daya PDF yang mendasarinya secara langsung.
@@ -259,8 +255,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menambahkan Stempel Teks ke PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Cara Menambahkan Stempel Halaman pada PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Cara Menambahkan Objek Garis dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah‑demi‑Langkah](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

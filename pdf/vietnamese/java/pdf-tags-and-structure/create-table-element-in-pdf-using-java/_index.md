@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần tử bảng trong PDF bằng Java
-
-
 
 Bảng là một phần cơ bản của tài liệu PDF, cho phép bạn trình bày dữ liệu theo cách có cấu trúc và có tổ chức. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình tạo và tùy chỉnh bảng trong tài liệu PDF bằng Java và thư viện Aspose.PDF mạnh mẽ cho Java. Đến cuối hướng dẫn này, bạn sẽ hiểu sâu sắc về cách tạo bảng phù hợp với nhu cầu cụ thể của mình.
 
@@ -126,11 +118,3 @@ Bằng cách làm theo các bước này, bạn có thể tạo các bảng phù
 
 ### Tôi có thể tìm thấy các tùy chọn tùy chỉnh bảng nâng cao ở đâu?
    Khám phá [Tài liệu Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/) để biết danh sách đầy đủ các tính năng và tùy chọn tùy chỉnh cho bảng PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

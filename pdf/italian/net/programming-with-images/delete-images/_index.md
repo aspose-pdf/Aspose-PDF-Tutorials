@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina immagini dal file PDF
 
 ## Introduzione
@@ -117,11 +111,3 @@ Sì, puoi scorrere le pagine del documento ed eliminare le immagini da ogni pagi
 
 ### È possibile annullare l'eliminazione dell'immagine?
 No, una volta eliminata un'immagine e salvato il PDF, non è possibile annullare l'operazione. Si consiglia sempre di conservare un backup del file PDF originale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

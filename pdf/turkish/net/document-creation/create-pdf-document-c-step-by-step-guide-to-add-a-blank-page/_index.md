@@ -25,10 +25,6 @@ title: C# ile PDF Belgesi Oluşturma – Boş Sayfa Eklemek ve Dikdörtgen Çizm
 url: /tr/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesi Oluşturma C# – Tam Kılavuz
 
 Raporlama özelliği için **create PDF document C#** yapmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok projede ilk engel, temiz bir boş sayfa PDF elde etmek ve ardından bir dikdörtgen gibi basit grafikler çizmektir.  
@@ -171,8 +167,3 @@ Artık **create pdf document c#**, **add blank page pdf** ve **draw rectangle pd
 Bu konuların tümü, burada oluşturduğumuz **add rectangle to pdf** temeli üzerine doğal olarak genişler.
 
 *Kodlamaktan keyif alın!* Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakmaktan çekinmeyin. Ve unutmayın—temelleri öğrendikten sonra karmaşık PDF'ler oluşturmak çocuk oyuncağıdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

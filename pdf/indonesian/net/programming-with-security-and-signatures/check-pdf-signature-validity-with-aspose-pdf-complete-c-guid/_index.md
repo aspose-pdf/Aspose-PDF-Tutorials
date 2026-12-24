@@ -47,10 +47,6 @@ title: Periksa Validitas Tanda Tangan PDF dengan Aspose.PDF – Panduan Lengkap 
 url: /id/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa Validitas Tanda Tangan PDF dengan Aspose.PDF – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **check PDF signature validity** tanpa membuat kepala Anda berhamburan? Anda tidak sendirian. Baik Anda perlu **verify digital signature pdf**, **validate pdf signature**, atau sekadar **load signed pdf** untuk inspeksi, prosesnya bisa terasa agak misterius.  
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [verifikasi tanda tangan pdf di C# – Panduan Lengkap untuk Validasi Tanda Tangan Digital PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah‑per‑Langkah](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

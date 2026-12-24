@@ -25,10 +25,6 @@ title: Jak przekonwertować PDF na PDF/X‑4 w C# przy użyciu Aspose PDF
 url: /pl/net/document-conversion/how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować PDF do PDF/X‑4 w C# przy użyciu Aspose PDF
 
 Zastanawiałeś się kiedyś **jak konwertować PDF** do bardziej rygorystycznego standardu PDF/X‑4, nie tracąc przy tym włosów? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy potrzebują niezawodnego, programowego sposobu wymuszenia zgodności z PDF/X‑4 — szczególnie gdy źródłowe pliki PDF pochodzą z różnych systemów nadrzędnych.
@@ -207,8 +203,3 @@ Miłego kodowania i niech Twoje PDF-y zawsze będą zgodne!
 ![Diagram ilustrujący przepływ konwersji PDF przy użyciu Aspose PDF w C#](https://example.com/convert-pdf-workflow.png "diagram przepływu konwersji PDF")
 
 *Tekst alternatywny obrazu: "Diagram ilustrujący przepływ konwersji PDF przy użyciu Aspose PDF w C#"*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-document/allowresusepagecontent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allow Resuse Page Content
 
 ## Introduction
@@ -117,11 +111,3 @@ Optimizing PDF files reduces their size, making them easier to share and store, 
 
 ### Where can I find support for Aspose.PDF?
 You can find support and ask questions on the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

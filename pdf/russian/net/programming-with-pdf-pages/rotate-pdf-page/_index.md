@@ -47,23 +47,11 @@ og_description: Быстро переверните третью страниц�
 og_image_alt: Руководство, показывающее код, который поворачивает третью страницу PDF на 180 градусов с помощью Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Повернуть одну страницу PDF на 180 градусов с помощью Aspose.PDF
 В этом учебнике вы узнаете, как повернуть третью страницу PDF‑документа на 180 градусов, используя Aspose.PDF for .NET. Пример пошагово показывает загрузку PDF, выбор страницы 3, применение поворота и сохранение обновлённого файла. Такой подход позволяет перевернуть конкретную страницу, не изменяя ориентацию остальных страниц.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -101,12 +89,3 @@ A: Поворот применяется только к объекту `PdfDocu
 
 **Q: Что происходит с аннотациями или полями формы после поворота страницы?**  
 A: SDK автоматически пересчитывает позиции аннотаций и полей формы, чтобы они оставались правильно выровненными относительно новой ориентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

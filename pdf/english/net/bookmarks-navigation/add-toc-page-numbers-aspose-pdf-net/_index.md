@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Table of Contents with Page Numbers in PDFs using Aspose.PDF .NET
 
 ## Introduction
@@ -172,12 +165,3 @@ Absolutely! You can loop through a directory of PDFs and apply the same logic to
 - **Support Forum**: [Join the Aspose Community](https://forum.aspose.com/c/pdf/10)
 
 We hope this guide has been helpful in enhancing your PDF document management capabilities. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

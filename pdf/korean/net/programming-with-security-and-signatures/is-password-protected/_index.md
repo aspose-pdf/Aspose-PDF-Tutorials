@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 비밀번호로 보호되어 있습니까?
 
 ## 소개
@@ -124,11 +118,3 @@ Aspose.PDF for .NET에 대한 라이센스를 다음에서 구매할 수 있습�
 
 ### 임시 면허가 필요한 경우는 어떻게 되나요?
 Aspose에서는 귀하가 요청할 수 있는 임시 라이센스를 제공합니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

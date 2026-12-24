@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Text from a Specific Region in PDFs Using Aspose.PDF for .NET
 
 Extracting text from designated areas within PDF files can be complex but is crucial for tasks like data extraction and content analysis. This tutorial will guide you through using Aspose.PDF for .NET to extract text from specific regions on a page.
@@ -154,12 +147,3 @@ For further reading and resources, refer to:
 - [Free Trial](https://releases.aspose.com/pdf/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

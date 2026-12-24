@@ -7,12 +7,6 @@ weight: 340
 url: /net/document-conversion/xml-to-pdfset-image-path/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML To PDFSet Image Path
 
 ## Introduction
@@ -140,11 +134,3 @@ For large XML files, consider breaking them into smaller sections or using pagin
 
 ### Can I use Aspose.PDF with other programming languages?
 Aspose.PDF is available for multiple platforms, including Java, but the .NET version is specifically designed for C# and VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

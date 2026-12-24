@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Özel Sekme Durakları
 
 ## giriiş
@@ -169,11 +163,3 @@ Hayır, tasarım gereksinimlerinize uyacak şekilde istediğiniz kadar sekme dur
 
 ### Sekme duraklarının konumunu özelleştirebilir miyim?  
 Evet, her sekme durağı için düzeninize uyacak şekilde tam piksel konumunu tanımlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

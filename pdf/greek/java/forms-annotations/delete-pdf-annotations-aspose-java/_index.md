@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαγράψετε σχολιασμούς PDF χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -130,11 +125,3 @@ document.save(outputDir);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους για περαιτέρω μάθηση και βοήθεια. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

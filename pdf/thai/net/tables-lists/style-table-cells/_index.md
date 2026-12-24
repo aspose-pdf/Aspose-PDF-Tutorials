@@ -77,23 +77,11 @@ og_description: จัดรูปแบบเซลล์ตารางใน 
 og_image_alt: คู่มือแสดงวิธีจัดรูปแบบสีพื้นหลัง, เส้นขอบ, และระยะห่างของเซลล์ตารางใน PDF โดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแต่งพื้นหลัง, เส้นขอบ, และระยะห่างของเซลล์ตารางใน PDF ด้วย Aspose.Pdf
 ในบทแนะนำนี้คุณจะได้เห็นวิธีสร้างเอกสาร PDF, เพิ่มตารางสองคอลัมน์, และควบคุมลักษณะของแต่ละเซลล์อย่างแม่นยำ โดยการตั้งค่าสีพื้นหลัง, กำหนดเส้นขอบ, และปรับระยะห่าง คุณสามารถทำให้ข้อมูลในตารางโดดเด่นและดูเรียบร้อย ตัวอย่างใช้คลาส Aspose.Pdf Document และ Table เพื่อสาธิตแต่ละตัวเลือกการจัดรูปแบบ
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: ได้, สร้าง `BorderInfo` พร้อม `BorderSide` ที�
 
 **Q: ฉันจะเพิ่มแถวที่สามลงในตารางหลังจากโค้ดที่แสดงได้อย่างไร?**  
 A: สร้าง `Row` ใหม่ด้วย `Row newRow = dataTable.Rows.Add();` แล้วเพิ่มเซลล์ลงใน `newRow.Cells` เช่นเดียวกับแถวก่อนหน้า
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

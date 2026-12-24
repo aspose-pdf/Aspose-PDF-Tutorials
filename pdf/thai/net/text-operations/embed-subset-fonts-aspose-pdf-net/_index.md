@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการฝังและซับเซ็ตฟอนต์ใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -178,12 +171,3 @@ doc.Save(outputPath + "/Output_Embedded_Fonts_Subset.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 พร้อมที่จะเปลี่ยนแปลงทักษะการจัดการ PDF ของคุณหรือยัง เริ่มนำเทคนิคเหล่านี้ไปใช้ตั้งแต่วันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

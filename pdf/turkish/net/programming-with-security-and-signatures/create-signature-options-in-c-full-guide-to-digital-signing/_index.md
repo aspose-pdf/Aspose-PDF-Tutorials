@@ -49,10 +49,6 @@ title: C#'ta imza seçenekleri oluşturma – dijital imzalama için tam rehber
 url: /tr/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta imza seçenekleri oluşturma – dijital imzalama için tam rehber
 
 C#'ta imza seçenekleri oluşturarak bir dijital‑imza iş akışını yapılandırın. Bu öğreticide dijital imzanın nasıl uygulanacağını, özel bir hash işlevinin nasıl uygulanacağını ve bir belgeyi `SignatureOptions` sınıfı kullanarak nasıl imzalayacağınızı gösterir. .NET uygulamasından bir PDF, XML veya herhangi bir ikili yükü imzalamanız gerektiğinde, aşağıdaki adımlar size çalıştırmaya hazır bir çözüm sunar.
@@ -307,8 +303,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

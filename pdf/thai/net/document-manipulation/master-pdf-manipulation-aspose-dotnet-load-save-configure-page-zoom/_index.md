@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการ PDF ได้อย่างง่ายดาย: คู่มือ Aspose.PDF .NET
 
 ในยุคดิจิทัล การจัดการไฟล์ PDF ถือเป็นสิ่งสำคัญสำหรับอุตสาหกรรมต่างๆ ตั้งแต่การจัดพิมพ์ทางวิชาการไปจนถึงเอกสารทางกฎหมาย ด้วย Aspose.PDF สำหรับ .NET คุณสามารถโหลด บันทึก และปรับการตั้งค่าการแสดงผลของเอกสารได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการโหลดและบันทึก PDF การแยกขนาดหน้า และการกำหนดค่าการซูมหน้าโดยใช้ Aspose.PDF สำหรับ .NET
@@ -163,12 +156,3 @@ ppe.PageSize = new PageSize((float)rect.Height, (float)rect.Width);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.PDF สำหรับ .NET และเปลี่ยนแปลงวิธีการจัดการ PDF ในแอปพลิเคชันของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

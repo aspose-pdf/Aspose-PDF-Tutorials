@@ -23,10 +23,6 @@ title: Aspose Kullanarak PDF'de İmzayı Doğrulama – Rehber
 url: /tr/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Kullanarak PDF'de İmza Nasıl Doğrulanır – Kılavuz
 
 PDF'de **imzanın nasıl doğrulanacağını** merak ettiniz mi, saçınızı yolmak zorunda kalmadan? Yalnız değilsiniz. Birçok geliştirici, özellikle imzanın bir Sertifika Otoritesi (CA) ve OCSP yanıtlarına dayanması gerektiğinde, .NET uygulamasında *pdf imza geçerliliğini kontrol etme* ihtiyacıyla karşılaştığında bir duvara çarpar.
@@ -215,8 +211,3 @@ Aspose.Pdf kullanarak PDF’de **imzanın nasıl doğrulanacağını** belgeyi y
 Bir sonraki adıma hazır mısınız? OCSP URL’sini kendi CA’nızla değiştirin, birden fazla imza ile deney yapın veya doğrulama mantığını, kullanıcıların yüklediği PDF’leri anlık olarak kontrol eden bir ASP.NET API’sine entegre edin. Burada öğrendiğiniz kavramlar—*digital signature verification pdf*, *check pdf signature validity* ve *how to validate signature*—birçok .NET projesinde taşınabilir, bu yüzden onları tekrar tekrar kullanacaksınız.
 
 Daha fazla sorunuz mu var? Bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

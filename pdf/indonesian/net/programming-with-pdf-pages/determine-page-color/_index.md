@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Warna Halaman
 
 ## Perkenalan
@@ -132,11 +126,3 @@ Pengetahuan dasar tentang C# dan keakraban dengan .NET sudah cukup. Pustaka ini 
 
 ### Di mana saya dapat menemukan bantuan jika saya mengalami kendala?
 Anda dapat menggunakan forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/pdf/10) untuk bantuan mengatasi tantangan apa pun yang mungkin Anda hadapi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

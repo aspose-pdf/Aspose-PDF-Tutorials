@@ -45,11 +45,6 @@ url: /pl/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak rozwinąć zakładki w PDF przy użyciu Aspose.PDF dla Javy
 
 Jeśli kiedykolwiek otworzyłeś ogromny plik PDF i musiałeś ręcznie klikać w panel konturów, wiesz, jak frustrujące to może być. W tym **Aspose PDF Java tutorial** pokażemy Ci **jak automatycznie rozwinąć zakładki**, aby czytelnicy widzieli pełny spis treści w momencie otwarcia pliku. Nauczysz się ładować PDF, konfigurować tryb strony przeglądarki, rozwijać każdy wpis konturu i zapisywać wynik — wszystko przy użyciu kilku linii kodu Java.
@@ -201,12 +196,3 @@ A5: Zdecydowanie. Uzyskaj licencję ze [Aspose Purchase page](https://purchase.a
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF dla Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Jak aktualizować zakładki PDF przy użyciu Aspose.PDF dla Java: przewodnik krok po kroku](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Pobieranie zakładek PDF w Javie z Aspose.PDF – pełny przewodnik](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 필드에 도구 설명 추가
 
 ## 소개
@@ -119,11 +113,3 @@ Aspose.PDF for .NET을 사용하면 PDF 문서의 양식 필드에 도구 설명
 
 ### 툴팁을 추가하면 PDF 파일 크기가 커지나요?  
 툴팁을 추가해도 파일 크기에 미치는 영향은 미미하므로 큰 차이를 느낄 수 없습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中添加旋转文本
-
 
 ## 介绍
 
@@ -122,11 +115,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. Java 中还有其他处理 PDF 的库吗？
    是的，Java 中有几个库可用于 PDF 操作，例如 iText 和 PDFBox。每个库都有其独特的特性和功能，因此请选择最适合您项目需求的库。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

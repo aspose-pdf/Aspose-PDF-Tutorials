@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 替換 PDF 文件中的所有文本
 
 ## 介紹
@@ -170,11 +164,3 @@ Aspose 社群論壇是一個尋求幫助的好地方。您可以訪問 [支援](
 
 ### 試用期結束後使用 Aspose.PDF 是否需要付費？
 是的，Aspose.PDF 是付費產品。您可以查看購買選項 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

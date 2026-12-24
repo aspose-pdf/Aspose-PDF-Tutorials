@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar texto para arquivos PDF
-
 
 ## Introdução à conversão de texto em arquivos PDF
 
@@ -112,11 +105,3 @@ O Aspose.PDF para Java suporta a conversão de vários formatos de arquivo para 
 ### Como lidar com erros ao usar o Aspose.PDF para Java?
 
 Você pode implementar o tratamento de erros em seu aplicativo Java para lidar com quaisquer exceções que possam ocorrer durante o processamento de PDF. Consulte a documentação para obter as melhores práticas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

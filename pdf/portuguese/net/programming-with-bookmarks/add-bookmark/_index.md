@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar marcador em arquivo PDF
 
 ## Introdução
@@ -140,11 +134,3 @@ Você pode encontrar documentação abrangente em Aspose.PDF para .NET [aqui](ht
 
 ### Como obtenho suporte para o Aspose.PDF?
 Para obter suporte, você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisansı Dosyadan Yükle
 
 ## giriiş
@@ -111,11 +105,3 @@ Lisans dosyasına giden yolun doğru olduğundan ve dosyanın uygulamanız taraf
 
 ### Ölçülü lisans uygulaması mümkün müdür?  
 Evet, Aspose.PDF yalnızca tükettiğiniz kaynaklar için ödeme yapmanıza olanak tanıyan ölçülü lisanslamayı destekler. Bu, başlatılarak benzer şekilde ayarlanabilir `Metered` sınıf ve anahtarların ayarlanması.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

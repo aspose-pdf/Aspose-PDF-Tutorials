@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer de beeldkwaliteit bij het toevoegen van een beeldstempel aan een PDF met behulp van Java
-
 
 ## Inleiding tot het regelen van de beeldkwaliteit bij het toevoegen van een beeldstempel in PDF met behulp van Java
 
@@ -102,11 +95,3 @@ U kunt dit image stamping-proces integreren in uw Java-applicatie door de stappe
 ### Waar kan ik meer documentatie vinden over Aspose.PDF voor Java?
 
 U kunt de Aspose.PDF raadplegen voor Java-documentatie [hier](https://reference.aspose.com/pdf/java/) voor gedetailleerde informatie over de functies en het gebruik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

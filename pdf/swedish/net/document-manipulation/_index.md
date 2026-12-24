@@ -5,24 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledningar för PDF-dokumentmanipulation för Aspose.PDF .NET
 
 Bemästra PDF-dokumenthantering med våra detaljerade Aspose.PDF .NET-handledningar. Dessa steg-för-steg-guider visar hur du arbetar med dokumentstruktur, ändrar befintliga PDF-filer, delar och sammanfogar dokument, lägger till och tar bort sidor och organiserar ditt PDF-innehåll programmatiskt. Varje handledning innehåller exempel på fungerande C#-kod, implementeringsanteckningar och bästa praxis som hjälper dig att bygga applikationer som effektivt manipulerar PDF-dokument med ren och lättskött kod.
 
 ## Tillgängliga handledningar
-
-
-{{< tutorial-card link="./compare-pdfs/" title="Jämför PDF‑filer och generera ett markerat diff‑dokument med Aspose.PDF för .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Jämför PDF‑formulär och generera JSON‑ och visuell diff med Aspose.Pdf för .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Jämför PDF‑filer medan du ignorerar specifika områden med Aspose.Pdf för .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Hur man jämför PDF-filer med Aspose – steg‑för‑steg‑guide](./how-to-compare-pdfs-with-aspose-step-by-step-guide/)
 Lär dig hur du jämför två PDF-dokument programatiskt med Aspose.PDF för .NET i en enkel steg‑för‑steg‑guide.
@@ -47,7 +34,6 @@ Lär dig hur du lägger till sidbrytningar i PDF-dokument med Aspose.PDF för .N
 
 ### [Lägg till rektanglar och konfigurera PDF-sidor med Aspose.PDF .NET: En omfattande guide](./aspose-pdf-net-add-rectangles-configure-pages/)
 Bemästra hur man lägger till rektanglar och konfigurerar sidor i PDF-filer med Aspose.PDF för .NET. Följ den här guiden för att lära dig tekniker för dokumenthantering effektivt.
-
 
 ### [Aspose.PDF .NET: Ställ in PDF-marginaler och anpassa sidhuvuden/sidfot](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Bemästra konsten att ställa in sidmarginaler och anpassa sidhuvuden/sidfot i dina PDF-filer med Aspose.PDF för .NET. Följ den här detaljerade guiden för att förbättra dokumentlayoutens enhetlighet.
@@ -286,7 +272,6 @@ Lär dig hur du skapar dynamiska PDF-rubriker med tabeller och bilder med Aspose
 ### [Bemästra PDF-sammanfogning med Aspose.PDF för .NET: En omfattande guide](./mastering-pdf-concatenation-aspose-net-guide/)
 Lär dig hur du sömlöst sammanfogar flera PDF-filer med Aspose.PDF för .NET. Den här guiden behandlar installation, sammanfogning och hantering av skadade filer.
 
-
 ### [Mastering PDF Manipulation: En omfattande guide till att använda Aspose.PDF för .NET](./aspose-pdf-net-manipulation-guide/)
 Lär dig hur du effektivt manipulerar PDF-filer med Aspose.PDF för .NET. Från installation till avancerade funktioner täcker den här guiden allt du behöver för dokumentautomation.
 
@@ -338,7 +323,6 @@ Lär dig hur du reparerar skadade PDF-filer i C# med Aspose.PDF för .NET snabbt
 ### [Hur man maskerar PDF i C# med Aspose PDF – Komplett guide](./how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/)
 Lär dig hur du maskerar känslig information i PDF-filer med Aspose PDF för .NET och C# i denna kompletta steg-för-steg-guide.
 
-
 ### [Platta till PDF-lager i C# – Export- och extraheringsguide](./flatten-pdf-layers-in-c-export-extract-guide/)
 Lär dig hur du plattar till PDF-lager och exporterar eller extraherar dem med Aspose.PDF för .NET i C#.
 
@@ -348,10 +332,7 @@ Lär dig hur du visuellt jämför två PDF-filer i C# med Aspose.PDF och identif
 ### [Hur du reparerar PDF-filer med Aspose.PDF – En komplett guide](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Lär dig steg-för-steg hur du reparerar skadade PDF-filer med Aspose.PDF för .NET och återställer deras integritet.
 
-
-
 ### [Hur du sparar modifierad PDF och lägger till Bates-numrering i C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
-
 
 ## Ytterligare resurser
 
@@ -360,11 +341,3 @@ Lär dig steg-för-steg hur du reparerar skadade PDF-filer med Aspose.PDF för .
 - [Ladda ner Aspose.PDF för nätet](https://releases.aspose.com/pdf/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

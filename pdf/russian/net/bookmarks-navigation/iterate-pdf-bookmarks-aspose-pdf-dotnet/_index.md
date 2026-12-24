@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как итерировать закладки PDF с помощью Aspose.PDF для .NET
 
 Добро пожаловать в это всеобъемлющее руководство по итерации закладок в документе PDF с использованием Aspose.PDF для .NET. Это руководство поможет вам эффективно загружать и анализировать файлы PDF, извлекать данные закладок и изучать практическое применение этих возможностей.
@@ -180,12 +173,3 @@ A: Рекурсивно пройдитесь по дочерним заклад�
 - **Форум поддержки**: [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните внедрять эти методы уже сегодня и раскройте весь потенциал управления закладками PDF в ваших приложениях .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

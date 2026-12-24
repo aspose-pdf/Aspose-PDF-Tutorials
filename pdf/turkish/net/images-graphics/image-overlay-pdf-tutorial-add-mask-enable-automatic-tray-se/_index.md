@@ -79,10 +79,6 @@ title: görüntü bindirme pdf öğreticisi – maske ekle ve otomatik tepsi se�
 url: /tr/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntü bindirme pdf öğreticisi – maske ekle ve otomatik tepsi seçimini etkinleştir
 
 Hiç **image overlay pdf**'yi düşük‑seviye PDF akışlarıyla saatlerce uğraşmadan nasıl oluşturacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Bir ticari matbaaya baskıya hazır dosyalar hazırlıyor olun ya da sadece bir logonun arkasına bir filigranı gizlemeniz gerekiyor olsun, bir görüntüyü bindirmenin temiz bir yolu sahip olunması gereken bir beceridir.  
@@ -277,8 +273,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

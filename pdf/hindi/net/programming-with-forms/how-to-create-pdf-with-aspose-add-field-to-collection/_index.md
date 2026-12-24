@@ -22,10 +22,6 @@ title: Aspose के साथ PDF कैसे बनाएं – संग्
 url: /hi/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ PDF कैसे बनाएं – कलेक्शन में फ़ील्ड जोड़ें
 
 क्या आपने कभी प्रोग्रामेटिकली **PDF कैसे बनाएं** फ़ाइलें बनाने और कई पृष्ठों पर दिखाई देने वाला फ़ॉर्म फ़ील्ड चाहिए, इस बारे में सोचा है? आप अकेले नहीं हैं। कई लाइन‑ऑफ़‑बिज़नेस एप्लिकेशन्स में हमें इनवॉइस, कॉन्ट्रैक्ट या रिपोर्ट्स जनरेट करनी पड़ती हैं जो उपयोगकर्ता को कई पृष्ठों पर एक ही जानकारी भरने देती हैं। अच्छी खबर? Aspose.PDF इसे बहुत आसान बना देता है।
@@ -226,8 +222,3 @@ Aspose.PDF कई आउटपुट फ़ॉर्मेट्स (PDF/A, PDF/
 ## अंतिम विचार
 
 अब आपके पास Aspose के साथ **PDF कैसे बनाएं** फ़ाइलों का एक ठोस, एंड‑टू‑एंड उदाहरण है, **फ़ील्ड को कलेक्शन में जोड़ें**, **विजेट जोड़ें**, और **PDF को सेव करें**।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

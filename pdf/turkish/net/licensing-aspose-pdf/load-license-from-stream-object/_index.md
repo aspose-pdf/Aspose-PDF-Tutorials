@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akış Nesnesinden Lisans Yükle
 
 ## giriiş
@@ -128,11 +122,3 @@ Geçerli bir lisans genellikle sürümden bağımsızdır, ancak önemli ölçü
 
 ### Lisansın başarıyla uygulanıp uygulanmadığını nasıl kontrol edebilirim?  
 Lisansın başarıyla uygulanıp uygulanmadığını genellikle çıktı belgelerinizde filigranların yokluğuna bakarak anlayabilirsiniz. Ek olarak, `SetLicense` Başarılı olduğunda yöntem bir istisna oluşturmaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

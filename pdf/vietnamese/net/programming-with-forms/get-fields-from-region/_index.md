@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy các trường từ vùng trong tệp PDF
 
 ## Giới thiệu
@@ -169,11 +163,3 @@ Aspose.PDF chủ yếu nhắm mục tiêu vào các ứng dụng .NET nhưng có
 
 ### Tôi có thể tìm tài liệu và hỗ trợ ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.aspose.com/pdf/net/) và tham gia cộng đồng để được hỗ trợ [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

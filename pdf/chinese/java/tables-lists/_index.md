@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 的 PDF 表格和列表教程
 
 使用我们的 Aspose.PDF Java 表格和列表教程，学习如何创建结构良好的 PDF 文档。这些详细的指南演示了如何创建和格式化表格、实现列表和项目符号内容、提取表格数据以及以编程方式管理表格样式。每个教程都包含可运行的 Java 代码示例，展示如何创建具有一致格式和结构化内容的专业 PDF 文档，从而增强数据的可读性和呈现效果。
@@ -53,11 +48,3 @@
 - [下载 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

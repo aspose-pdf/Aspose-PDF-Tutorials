@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 XFDF 주석을 PDF로 가져오는 방법
 
 ## 소개
@@ -178,11 +171,3 @@ XFDF에서 PDF로 주석을 가져오는 데는 여러 가지 실용적인 용�
 - **무료 체험**: 무료 체험판을 통해 기능을 테스트해 보세요. [다운로드 페이지](https://releases.aspose.com/pdf/net/).
 - **임시 면허**장기 테스트를 위한 임시 라이센스를 얻으세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 질문이나 문제가 있는 경우 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

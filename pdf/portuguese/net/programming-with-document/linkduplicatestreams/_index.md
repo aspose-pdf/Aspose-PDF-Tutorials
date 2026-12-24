@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link Duplicado Streams
 
 ## Introdução
@@ -129,11 +123,3 @@ Fluxos duplicados são fluxos de dados idênticos em um arquivo PDF. Vinculá-lo
 
 ### Onde posso encontrar mais documentação?
 Você pode encontrar documentação abrangente em Aspose.PDF para .NET [aqui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

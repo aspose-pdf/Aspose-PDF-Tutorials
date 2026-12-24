@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Kata Sandi Dalam File PDF
 
 ## Perkenalan
@@ -129,11 +123,3 @@ Anda dapat menggunakan loop untuk memproses beberapa PDF jika berada dalam satu 
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF?
 Untuk dokumentasi lebih rinci, kunjungi [Aspose.Referensi](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

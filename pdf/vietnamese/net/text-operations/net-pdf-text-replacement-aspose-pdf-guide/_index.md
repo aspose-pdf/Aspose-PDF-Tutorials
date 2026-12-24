@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thay thế văn bản PDF hiệu quả trong .NET bằng Aspose.PDF
 ## Giới thiệu
 Bạn có muốn hợp lý hóa quy trình làm việc của tài liệu bằng cách cập nhật văn bản trên nhiều tệp PDF một cách hiệu quả không? Với nhu cầu ngày càng tăng về tự động hóa trong các quy trình kinh doanh, việc thay thế văn bản trong PDF mà không làm mất định dạng có thể là một bước ngoặt. Hướng dẫn này tận dụng **Aspose.PDF cho .NET** để đơn giản hóa nhiệm vụ này, khiến nó trở nên lý tưởng cho cả nhà phát triển doanh nghiệp và cá nhân.
@@ -150,11 +143,3 @@ Tham khảo Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) 
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm các khả năng của Aspose.PDF tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).
 - **Tải xuống:** Truy cập các bản phát hành mới nhất trên [Trang phát hành PDF của Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

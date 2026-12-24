@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 為 PDF 新增單選按鈕（C# 指南）
 
 ## 介紹
@@ -187,11 +180,3 @@ pdfDocument.Save(dataDir);
 - **支援**： [Aspose 論壇 - PDF 部分](https://forum.aspose.com/c/pdf/10)
 
 遵循本指南，您可以順利掌握使用 Aspose.PDF for .NET 在 PDF 中實作單選按鈕的方法。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

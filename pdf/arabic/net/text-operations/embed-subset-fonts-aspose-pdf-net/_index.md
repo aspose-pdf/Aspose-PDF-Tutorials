@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تضمين الخطوط وتقسيمها إلى مجموعات فرعية في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -178,12 +171,3 @@ doc.Save(outputPath + "/Output_Embedded_Fonts_Subset.pdf");
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 هل أنت مستعد لتطوير مهاراتك في إدارة ملفات PDF؟ ابدأ بتطبيق هذه التقنيات اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

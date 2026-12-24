@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου PDF πολλαπλών επιπέδων Δεύτερη προσέγγιση
 
 ## Εισαγωγή
@@ -153,11 +147,3 @@ doc.Save(dataDir + @"Multilayer-2ndApproach_out.pdf");
 
 ### Πώς μπορώ να μετακινήσω στοιχεία σε διαφορετικές θέσεις στο PDF;  
 Μπορείτε να ρυθμίσετε το `Left` και `Top` ιδιότητες του `FloatingBox` για να επανατοποθετήσετε οποιοδήποτε στοιχείο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

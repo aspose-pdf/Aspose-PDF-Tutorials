@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit obrázky z PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -176,11 +169,3 @@ Ano, Aspose.PDF nabízí cloudová API, která umožňují integraci s různými
 - **Podpora**: [Navštivte fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu byste měli být na dobré cestě k zvládnutí mazání obrázků z PDF souborů pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

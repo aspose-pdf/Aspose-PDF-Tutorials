@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelzők frissítése PDF-ekben
-
 
 ## Bevezetés
 
@@ -116,11 +109,3 @@ Bár az Aspose.PDF for Java egy sokoldalú könyvtár, elengedhetetlen a dokumen
 ### Hol találok további forrásokat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java fájlhoz átfogó dokumentációt, oktatóanyagokat és további forrásokat talál az Aspose weboldalán: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

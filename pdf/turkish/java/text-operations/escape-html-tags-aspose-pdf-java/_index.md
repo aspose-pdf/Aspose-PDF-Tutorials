@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak HTML Etiketlerinden ve Özel Karakterlerden Nasıl Kaçılır
 
 ## giriiş
@@ -149,11 +144,3 @@ Aspose.PDF for Java ile becerilerinizi geliştirmek için form oluşturma, dijit
 - **Satın al veya Ücretsiz dene**Lisans edinme hakkında daha fazla bilgi edinin [Aspose Satın Alma](https://purchase.aspose.com/buy) ve bir ile başla [Ücretsiz Deneme](https://releases.aspose.com/pdf/java/).
 
 Herhangi bir sorunuz varsa, bize ulaşın [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

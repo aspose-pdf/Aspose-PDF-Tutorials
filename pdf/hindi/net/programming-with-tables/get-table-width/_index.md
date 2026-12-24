@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में तालिका की चौड़ाई प्राप्त करें
 
 ## परिचय
@@ -140,11 +134,3 @@ Aspose.PDF for .NET एक शक्तिशाली लाइब्रेर�
 
 ### Aspose.PDF के लिए सिस्टम आवश्यकताएँ क्या हैं?  
 आपको .NET संगत विकास वातावरण की आवश्यकता है। विशिष्ट आवश्यकताएँ यहाँ पाई जा सकती हैं [Aspose दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

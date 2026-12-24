@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar cantos arredondados em tabelas usando Aspose.PDF para .NET: um guia abrangente para desenvolvedores
 
 ## Introdução
@@ -169,11 +162,3 @@ Para continuar explorando o que o Aspose.PDF tem a oferecer, considere se aprofu
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Comece a implementar essas técnicas para aprimorar seus fluxos de trabalho de processamento de documentos com o Aspose.PDF para .NET hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

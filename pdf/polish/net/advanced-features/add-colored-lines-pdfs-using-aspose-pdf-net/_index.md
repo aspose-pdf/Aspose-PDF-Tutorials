@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie kolorowych warstw linii do plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -197,11 +190,3 @@ Teraz wiesz, jak dodawać warstwy linii czerwonej, zielonej i niebieskiej do pli
 - „Ulepsz dokumenty PDF”
 - „Dodaj wiersze do pliku PDF”
 - „Techniki wizualizacji PDF”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

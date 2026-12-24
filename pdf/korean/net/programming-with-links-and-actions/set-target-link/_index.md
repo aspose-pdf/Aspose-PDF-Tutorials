@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 대상 링크 설정
 
 ## 소개
@@ -164,11 +158,3 @@ PDF 문서를 만들고, 편집하고, 조작할 수 있으며, 이미지, 주�
 
 ### Aspose.PDF에 대한 더 많은 예제나 지원은 어디에서 찾을 수 있나요?
 광범위한 문서와 커뮤니티 지원은 다음에서 찾을 수 있습니다. [Aspose PDF 문서 페이지](https://reference.aspose.com/pdf/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

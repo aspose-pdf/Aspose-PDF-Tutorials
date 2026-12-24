@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des PDF : comment ajouter une table des matières avec Aspose.PDF .NET
 
 ## Introduction
@@ -169,12 +162,3 @@ Prêt à l'essayer ? Consultez les ressources ci-dessous pour plus d'informatio
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Commencez à mettre en œuvre ces solutions dès aujourd’hui et faites passer votre gestion de documents au niveau supérieur !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

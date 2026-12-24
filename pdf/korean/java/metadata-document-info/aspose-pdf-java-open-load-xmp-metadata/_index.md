@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 튜토리얼: PDF 열기, 로드 및 XMP 메타데이터에 효과적으로 액세스
 ## 소개
 PDF 파일을 효율적으로 관리하는 데 어려움을 겪고 계신가요? 정보 추출이든 메타데이터 수정이든, 적절한 도구 없이는 PDF를 처리하는 것이 번거로울 수 있습니다. 강력한 기능으로 PDF 조작 작업을 간소화하는 강력한 라이브러리인 Aspose.PDF for Java를 사용해 보세요. 이 튜토리얼에서는 Java에서 Aspose.PDF를 사용하여 PDF 문서를 열고 로드하고 XMP 메타데이터에 접근하는 방법을 살펴보겠습니다.
@@ -136,11 +131,3 @@ Aspose.PDF를 사용하여 Java에서 PDF 작업을 수행할 때 다음 최적�
 - [무료 체험판 다운로드](https://releases.aspose.com/pdf/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

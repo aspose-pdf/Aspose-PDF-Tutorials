@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Desabilitar compactação de arquivos em PDFs usando Aspose.PDF para Java: um guia passo a passo
 
 ## Introdução
@@ -136,11 +131,3 @@ Explore mais recursos do Aspose.PDF experimentando diferentes configurações ou
 - **Teste gratuito:** [Obtenha seu teste gratuito](https://releases.aspose.com/pdf/java/)
 - **Licença temporária:** [Inscreva-se aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

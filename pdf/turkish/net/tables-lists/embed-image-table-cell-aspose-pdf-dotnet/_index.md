@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Bir Tablo Hücresine Bir Görüntü Nasıl Gömülür: Pratik Bir Kılavuz
 
 ## giriiş
@@ -199,11 +192,3 @@ A5: Kesinlikle! Kenarlık stillerini ve kalınlığını özelleştirin `BorderI
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF ile PDF düzenlemede ustalaşma yolculuğunuza başlayın ve uygulamalarınızı bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verschillende kopteksten toevoegen aan een PDF met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -168,12 +161,3 @@ Je hebt nu geleerd hoe je verschillende kopteksten aan PDF's kunt toevoegen met 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed voorbereid om verschillende kopteksten aan uw PDF-documenten toe te voegen met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

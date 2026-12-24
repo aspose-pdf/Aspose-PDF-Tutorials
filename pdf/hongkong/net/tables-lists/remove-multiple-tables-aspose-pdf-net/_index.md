@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 從 PDF 中有效刪除多個表格
 
 ## 介紹
@@ -177,11 +170,3 @@ Aspose.PDF for .NET 處理 PDF 的能力有多種實際應用：
 - **免費試用**：從免費試用開始 [Aspose 版本](https://releases。aspose.com/pdf/net/).
 - **臨時執照**：從 [Aspose 的臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入討論或尋求協助 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

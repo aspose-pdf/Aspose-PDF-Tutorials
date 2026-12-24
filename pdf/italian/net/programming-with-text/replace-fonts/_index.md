@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituisci i caratteri nel file PDF
 
 ## Introduzione
@@ -144,11 +138,3 @@ Sì, ma dovrai prima decifrare il PDF utilizzando `Document.Decrypt` metodo.
 
 ### Come posso ottenere assistenza se riscontro dei problemi?
 Puoi controllare il [forum di supporto](https://forum.aspose.com/c/pdf/10) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

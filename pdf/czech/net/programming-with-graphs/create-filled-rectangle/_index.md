@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit vyplněný obdélník
 
 ## Zavedení
@@ -179,11 +173,3 @@ Soubor Aspose.PDF si můžete zakoupit na stránce nákupu. [zde](https://purcha
 
 ### Jaké typy tvarů mohu vytvářet pomocí Aspose.PDF?
 Pomocí knihovny Aspose.PDF můžete vytvářet různé tvary, včetně obdélníků, kruhů, čar a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

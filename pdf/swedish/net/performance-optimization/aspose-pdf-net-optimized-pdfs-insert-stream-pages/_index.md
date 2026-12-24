@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv PDF-hantering i .NET med Aspose.PDF
 ## Prestandaoptimering
 **Nuvarande SEO-URL:** aspose-pdf-net-optimerade-pdfs-insert-stream-pages
@@ -179,11 +172,3 @@ A5: Användning `using` uttalanden för att säkerställa att strömmar stängs 
 - **Gratis provperiod:** [Testa Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

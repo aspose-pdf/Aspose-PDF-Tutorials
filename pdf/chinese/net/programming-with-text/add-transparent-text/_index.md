@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加透明文本
 
 ## 介绍
@@ -163,11 +157,3 @@ doc.Save(dataDir);
 
 ### 我可以添加多个透明文本片段吗？  
 当然！您可以创建并添加多个 `TextFragment` 具有不同透明度级别和文本内容的实例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

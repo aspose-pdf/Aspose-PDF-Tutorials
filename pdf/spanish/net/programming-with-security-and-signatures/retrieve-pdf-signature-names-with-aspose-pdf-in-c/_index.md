@@ -53,10 +53,6 @@ title: Recuperar nombres de firmas PDF con Aspose.PDF en C#
 url: /es/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar nombres de firmas PDF con Aspose.PDF en C#
 
 ¿Alguna vez necesitaste **recuperar nombres de firmas PDF** pero no estabas seguro de qué llamada API usar? No estás solo—muchos desarrolladores se encuentran con este obstáculo al trabajar con PDFs firmados. ¿La buena noticia? Con Aspose.PDF para .NET puedes cargar un documento PDF en C# y extraer el nombre de cada campo de firma en solo unas pocas líneas.
@@ -253,8 +249,3 @@ Siéntete libre de experimentar, ajustar la salida de la consola o integrar la l
 - [Extraer información de firmas digitales de PDFs con Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extraer información de firmas digitales de PDFs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extraer información de firmas digitales de PDFs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accedi agli elementi figlio dell'elemento struttura in PDF utilizzando Java
-
 
 ## Introduzione all'accesso agli elementi figlio dell'elemento struttura in PDF utilizzando Java
 
@@ -125,11 +118,3 @@ Aspose.PDF per Java è una libreria commerciale e potrebbe richiedere una licenz
 ### Dove posso trovare altri esempi e risorse per lavorare con Aspose.PDF per Java?
 
 Per ulteriori esempi, documentazione e risorse sull'utilizzo di Aspose.PDF per Java, visitare il sito [Documentazione di Aspose.PDF per Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

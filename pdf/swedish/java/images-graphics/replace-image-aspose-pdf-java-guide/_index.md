@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ersätter du en bild i en PDF med Aspose.PDF för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -160,11 +155,3 @@ Du har lärt dig hur du effektivt ersätter en bild i en PDF med Aspose.PDF för
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden är du rustad att hantera bildbyten i PDF-filer smidigt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

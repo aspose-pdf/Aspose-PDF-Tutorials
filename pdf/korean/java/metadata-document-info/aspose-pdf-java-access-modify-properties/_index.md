@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 속성에 액세스하고 수정하는 방법
 
 ## 소개
@@ -260,11 +255,3 @@ PDF 속성을 이해하고 조작하는 것은 다양한 시나리오에서 매�
 이 가이드에서는 Aspose.PDF for Java를 사용하여 PDF 속성에 접근하고 수정하는 과정을 안내했습니다. 이러한 기능을 활용하면 애플리케이션과 PDF 파일의 상호 작용을 향상시켜 사용자에게 더욱 맞춤화된 경험을 제공할 수 있습니다.
 
 더 자세히 알아보려면 Aspose.PDF의 광범위한 문서를 살펴보고 프로젝트에 도움이 될 수 있는 추가 기능을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

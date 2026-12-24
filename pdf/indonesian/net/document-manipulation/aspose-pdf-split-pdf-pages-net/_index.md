@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memisahkan Halaman PDF ke dalam File Terpisah dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -144,11 +137,3 @@ Jelajahi lebih jauh dengan mengintegrasikan fungsi ini ke dalam aplikasi yang le
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan sumber daya ini, Anda diperlengkapi dengan baik untuk lebih mengeksplorasi dan menerapkan fitur-fitur Aspose.PDF yang tangguh dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

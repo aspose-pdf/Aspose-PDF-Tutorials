@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yönelimi Değiştir
 
 ## giriiş
@@ -143,11 +137,3 @@ Evet, bir başlangıç yapabilirsiniz [ücretsiz deneme](https://releases.aspose
 
 ### Kaydettiğim değişiklikleri geri alabilir miyim?  
 Belgeyi kaydettiğinizde değişiklikler kalıcı olur. Orijinal dosyanın bir kopyası üzerinde çalıştığınızdan veya yedeğini sakladığınızdan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

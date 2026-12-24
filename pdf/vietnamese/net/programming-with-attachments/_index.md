@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với các tệp đính kèm
 
 Hướng dẫn Aspose.PDF cho .NET về lập trình với tệp đính kèm cung cấp hướng dẫn từng bước để làm việc với tệp đính kèm trong tài liệu PDF. Tìm hiểu cách thêm, trích xuất và xóa tệp đính kèm cũng như quản lý thuộc tính của chúng.
@@ -27,11 +21,3 @@ Các hướng dẫn này sẽ hướng dẫn bạn các bước khác nhau để
 | [Nhận tất cả các tệp đính kèm trong tệp PDF](./get-all-the-attachments/) | Tìm hiểu cách trích xuất tất cả các tệp đính kèm từ tệp PDF bằng Aspose.PDF cho .NET trong hướng dẫn từng bước này. |  
 | [Nhận thông tin đính kèm](./get-attachment-info/) | Tìm hiểu cách lấy thông tin đính kèm từ tệp PDF bằng Aspose.PDF cho .NET trong hướng dẫn toàn diện này. |  
 | [Nhận tệp đính kèm riêng lẻ trong tệp PDF](./get-individual-attachment/) | Tìm hiểu cách trích xuất từng tệp đính kèm từ tệp PDF bằng Aspose.PDF cho .NET trong hướng dẫn từng bước này. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

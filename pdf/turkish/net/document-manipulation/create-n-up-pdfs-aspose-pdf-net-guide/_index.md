@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak N-Up PDF'leri Nasıl Oluşturulur: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -192,12 +185,3 @@ C5: Uygulama kurulum aşamasında lisansınızın geçerli olduğundan ve doğru
 - **Destek Forumu:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile ilgili anlayışınızı derinleştirmek ve yeteneklerinizi genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

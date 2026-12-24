@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML से कनवर्ट करने के बाद हाइपरलिंक हटाएँ
 
 ## परिचय
@@ -171,11 +165,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### मैं .NET के लिए Aspose.PDF कहां से डाउनलोड कर सकता हूं?
 आप इसे यहाँ से डाउनलोड कर सकते हैं [लिंक को डाउनलोड करें](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

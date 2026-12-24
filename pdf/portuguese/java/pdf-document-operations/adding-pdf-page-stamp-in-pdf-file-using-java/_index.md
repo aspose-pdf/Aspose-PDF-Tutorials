@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de página PDF no arquivo PDF usando Java
-
 
 ## Introdução à adição de carimbo de página PDF no arquivo PDF usando Java
 
@@ -128,11 +121,3 @@ Aspose.PDF para Java é uma biblioteca comercial, mas você pode avaliá-la com 
 ### Onde posso encontrar mais documentação e exemplos?
 
 Você pode encontrar documentação abrangente e exemplos na página de documentação do Aspose.PDF para Java: [aqui](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

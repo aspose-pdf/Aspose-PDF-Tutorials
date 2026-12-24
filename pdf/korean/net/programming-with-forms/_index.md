@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 폼을 사용한 프로그래밍
 
 Aspose.PDF for .NET "Forms 프로그래밍" 튜토리얼은 대화형 PDF 양식을 만들고 조작하려는 개발자에게 필수적인 리소스입니다. 이 튜토리얼은 Aspose.PDF for .NET 라이브러리를 사용하여 PDF 양식을 만들고, 편집하고, 작성하는 기능을 자세히 소개합니다. 양식 필드를 생성하고, 버튼을 추가하고, 유효성 검사 및 계산을 수행하고, 작성된 양식에서 데이터를 추출하는 방법을 배우게 됩니다. 이 튜토리얼을 통해 .NET 프로젝트에서 PDF 양식을 조작하는 강력한 애플리케이션을 개발할 수 있습니다.
@@ -56,10 +50,3 @@ Aspose.PDF for .NET "Forms 프로그래밍" 튜토리얼은 대화형 PDF 양식
 | [C#를 사용하여 FDF를 PDF에 가져오기 – 완전 단계별 가이드](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 FDF 파일을 PDF에 가져오는 방법을 단계별로 안내합니다. |  
 
 | [여러 텍스트 박스 위젯이 있는 PDF 문서 만들기 – 단계별 가이드](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Aspose.PDF for .NET을 사용하여 여러 텍스트 박스 위젯이 포함된 PDF 문서를 만드는 방법을 단계별로 안내합니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

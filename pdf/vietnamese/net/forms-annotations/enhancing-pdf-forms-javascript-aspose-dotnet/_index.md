@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cải thiện biểu mẫu PDF bằng JavaScript bằng cách sử dụng Aspose.PDF cho .NET
 ## Giới thiệu
 Bạn có muốn thêm tính tương tác vào biểu mẫu PDF của mình bằng các tính năng như xác thực đầu vào hoặc định dạng tùy chỉnh không? Nhiều nhà phát triển gặp phải thách thức khi triển khai các hành vi động trong các trường biểu mẫu PDF. Hướng dẫn này sẽ giúp bạn thiết lập các hành động JavaScript trên các trường biểu mẫu PDF bằng thư viện Aspose.PDF mạnh mẽ cho .NET, giúp tài liệu của bạn tương tác và thân thiện với người dùng hơn.
@@ -153,11 +146,3 @@ Hãy thử áp dụng các kỹ thuật này vào dự án của bạn để xem
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

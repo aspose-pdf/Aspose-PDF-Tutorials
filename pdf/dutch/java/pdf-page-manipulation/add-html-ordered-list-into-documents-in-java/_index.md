@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een geordende HTML-lijst toe aan documenten in Java
-
 
 In deze tutorial begeleiden we je door het proces van het toevoegen van een geordende HTML-lijst aan documenten met behulp van Aspose.PDF voor Java. Aspose.PDF voor Java is een krachtige bibliotheek waarmee je PDF-documenten kunt maken, bewerken en converteren in Java-applicaties. 
 
@@ -92,11 +85,3 @@ Aspose.PDF voor Java is een commerciële bibliotheek en voor bepaalde gebruikssc
 ### Biedt Aspose.PDF nog andere functies voor Java?
 
 Ja, Aspose.PDF voor Java biedt een breed scala aan functies voor het werken met PDF-documenten, waaronder tekstextractie, PDF-conversie en meer. U kunt de documentatie bekijken op [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) voor gedetailleerde informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

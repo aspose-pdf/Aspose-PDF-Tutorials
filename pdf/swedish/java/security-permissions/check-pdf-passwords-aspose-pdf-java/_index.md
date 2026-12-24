@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man kontrollerar och hanterar PDF-lösenord med Aspose.PDF för Java
 
 Hanterar du säkra PDF-dokument i dina affärsprocesser eller behöver du automatisera åtkomstkontroller? Den här omfattande guiden visar dig hur du använder Aspose.PDF för Java för att avgöra om en PDF är lösenordsskyddad, hämta säkerhetsinformation och identifiera rätt lösenord från en array.
@@ -174,11 +169,3 @@ Som nästa steg, överväg att integrera dessa funktioner i större system eller
 - [Gratis provperiod](https://releases.aspose.com/pdf/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

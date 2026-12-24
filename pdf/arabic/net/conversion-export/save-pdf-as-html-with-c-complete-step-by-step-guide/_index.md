@@ -23,10 +23,6 @@ title: حفظ ملف PDF كـ HTML باستخدام C# – دليل شامل خ�
 url: /ar/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PDF كـ HTML باستخدام C# – دليل خطوة بخطوة كامل
 
 هل احتجت يوماً إلى **حفظ PDF كـ HTML** لكنك لم تكن متأكدًا من كيفية الحفاظ على التخطيط مع تعديل المستند الأصلي؟ لست وحدك—المطورون غالبًا ما يتعاملون مع إصلاحات الترقيم، الصفحات الفارغة، والتوقيعات الرقمية قبل التحويل. في هذا الدرس سنستعرض سير عمل موحد يحقق ذلك، وسنضيف أيضًا كيفية **إدراج صفحة في PDF**، **إضافة صفحة PDF فارغة**، و**إنشاء توقيع PKCS7 منفصل** على طول الطريق.
@@ -249,8 +245,3 @@ namespace PdfToHtmlDemo
 ![Diagram showing PDF loaded, pages inserted, signature applied, then HTML output](/images/save-pdf-as-html-workflow.png "save pdf as html workflow")
 
 *نص بديل للصورة:* **مخطط سير عمل حفظ PDF كـ HTML**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

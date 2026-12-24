@@ -23,10 +23,6 @@ title: كيفية قراءة التوقيعات في ملف PDF – دليل C# 
 url: /ar/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة التوقيعات في ملف PDF – دليل C# الكامل
 
 هل احتجت يوماً إلى **قراءة التوقيعات** من ملف PDF لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—غالبًا ما يواجه المطورون صعوبة عندما يحاولون استخراج معلومات التوقيع الرقمي للتحقق أو لأغراض التدقيق. الخبر السار هو أنه ببضع أسطر من C# يمكنك استرداد كل اسم توقيع مضمّن في مستند موقع، وسترى بالضبط كيف يعمل ذلك في الوقت الفعلي.
@@ -225,8 +221,3 @@ var pdfDocument = new Document(pdfPath, "yourPassword");
 هل أنت مستعد للخطوة التالية؟ جرّب استخراج بايتات الشهادة الفعلية، دمج اسم الموقّع في واجهة المستخدم، أو إمداد نتيجة التحقق إلى سير عمل آلي. النمط نفسه قابل للتوسيع—فقط استبدل مخرجات وحدة التحكم بالوجهة التي يحتاجها تطبيقك.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا موقعة بأمان!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

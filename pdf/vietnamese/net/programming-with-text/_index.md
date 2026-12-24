@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với văn bản
 
 Các hướng dẫn "Lập trình với Văn bản" của Aspose.PDF dành cho .NET cung cấp một loạt hướng dẫn toàn diện để làm việc với văn bản trong tài liệu PDF của bạn. Bạn sẽ học cách thêm văn bản, định dạng văn bản bằng phông chữ và kiểu, chỉnh sửa nội dung hiện có và trích xuất thông tin văn bản. Các hướng dẫn cũng đề cập đến các chủ đề nâng cao như quản lý căn chỉnh, bảng văn bản và nghiên cứu từ khóa. Các tài nguyên từng bước này sẽ giúp bạn nắm vững mọi khía cạnh của việc thao tác văn bản với Aspose.PDF dành cho .NET.
@@ -78,11 +72,3 @@ Các hướng dẫn "Lập trình với Văn bản" của Aspose.PDF dành cho .
 | [Sử dụng Latex Script trong tệp PDF](./use-latex-script/) | Tìm hiểu cách sử dụng tập lệnh Latex để thêm biểu thức toán học hoặc công thức vào tệp PDF bằng Aspose.PDF cho .NET. |  
 | [Tạo phần tử Span trong Word bằng C# – Hướng dẫn đầy đủ](./create-span-element-in-word-with-c-complete-guide/) | Học cách tạo phần tử Span trong tài liệu Word bằng C# với hướng dẫn chi tiết và ví dụ mã. |  
 | [Cách tạo PDF tóm tắt với Aspose.Pdf.AI trong C#](./how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/) | Học cách tạo PDF tóm tắt bằng Aspose.Pdf.AI trong C# với hướng dẫn chi tiết. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink in PDF-Datei mit Java hinzufügen
-
 
 ## Einführung zum Hinzufügen von Hyperlinks in PDF-Dateien mit Java
 
@@ -107,11 +100,3 @@ Ja, es gibt andere Bibliotheken wie iText und PDFBox, die auch zur PDF-Bearbeitu
 ### Wie kann ich das Erscheinungsbild von Hyperlinks in einer PDF-Datei anpassen?
 
 Sie können verschiedene Eigenschaften von Hyperlinks festlegen, beispielsweise Farbe, Rahmenstil und Hervorhebung, um deren Erscheinungsbild anzupassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

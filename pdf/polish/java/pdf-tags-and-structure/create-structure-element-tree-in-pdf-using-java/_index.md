@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz drzewo elementów struktury w formacie PDF za pomocą języka Java
 
 tym samouczku przeprowadzimy Cię przez proces tworzenia drzewa elementów struktury w dokumencie PDF przy użyciu Aspose.PDF dla Java. Drzewa elementów struktury są niezbędne do tworzenia dokumentów PDF dostępnych i dobrze ustrukturyzowanych, szczególnie dla użytkowników z wadami wzroku, którzy polegają na czytnikach ekranu. Zapewnimy Ci instrukcje krok po kroku i kod źródłowy Java, aby to osiągnąć.
@@ -105,11 +99,3 @@ Tak, Aspose.PDF for Java oferuje funkcje umożliwiające programowe tagowanie is
 ### Jakie są najlepsze praktyki tworzenia dostępnych dokumentów PDF?
 
 Do najlepszych praktyk zalicza się dodawanie alternatywnego tekstu do obrazów, stosowanie właściwej struktury nagłówków, udostępnianie opisowych linków i dbanie o logiczną kolejność czytania treści.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

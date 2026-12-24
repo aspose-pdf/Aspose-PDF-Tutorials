@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange sida vid visning
 
 ## Introduktion
@@ -174,11 +168,3 @@ Du kan kontrollera [dokumentation](https://reference.aspose.com/pdf/net/) för f
 
 ### Finns det en gratis testversion av Aspose.PDF för .NET?
 Ja! Du kan ladda ner en gratis testversion av Aspose.PDF [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

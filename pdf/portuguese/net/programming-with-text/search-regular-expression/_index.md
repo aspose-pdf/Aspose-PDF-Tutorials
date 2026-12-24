@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pesquisar expressão regular em arquivo PDF
 
 ## Introdução
@@ -154,11 +148,3 @@ Sim, o Aspose.PDF permite que você destaque ou até mesmo substitua o texto qua
 
 ### Como lidar com erros se o padrão não for encontrado?
 Se nenhuma correspondência for encontrada, o `TextFragmentCollection` estará vazio. Você pode lidar com esse cenário com uma verificação simples antes de percorrer os resultados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

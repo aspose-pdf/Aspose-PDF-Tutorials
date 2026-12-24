@@ -23,10 +23,6 @@ title: Skapa PDF-dokument – Lägg till tom sida, rita rektangel och spara
 url: /sv/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF‑dokument – Lägg till tom sida, rita rektangel och spara
 
 Har du någonsin behövt **skapa PDF‑dokument** i C# och inte vetat var du ska börja? Du är inte ensam – många utvecklare stöter på samma hinder när de första gången automatiserar rapportgenerering. Den goda nyheten är att du med Aspose.PDF kan skapa en PDF, lägga till en tom sida, rita en rektangel‑PDF‑form och slutligen spara PDF‑filen på bara några få rader.
@@ -205,8 +201,3 @@ Vi har just visat dig hur du **create PDF document**, **add blank page**, **draw
 Härifrån kan du utforska att lägga till text, bilder eller till och med tabeller på samma sida – varje steg följer samma mönster “create → add → verify → draw → save.” Experimentera med olika färger, linjebredder eller sidorienteringar för att göra PDF‑filen riktigt din egen.
 
 Om du stöter på problem, dubbelkolla att Aspose.PDF‑NuGet‑paketet matchar ditt mål‑framework, och se till att mål‑mappen finns innan du anropar `Save`. Lycka till med PDF‑byggandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

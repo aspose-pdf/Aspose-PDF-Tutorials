@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Tabel PDF yang Sesuai Secara Otomatis dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -189,11 +182,3 @@ Anda kini telah menguasai cara membuat dokumen PDF dengan tabel yang disesuaikan
 - **Unduh Perpustakaan**: [Rilis NuGet](https://releases.aspose.com/pdf/net/)
 - **Beli Lisensi**: [Halaman Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba dan Lisensi Gratis**: [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كتلة نص مخفية في ملف PDF
 
 ## مقدمة
@@ -197,11 +191,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### ماذا لو كنت بحاجة إلى مساعدة مع Aspose.PDF؟  
 لا تتردد في طلب الدعم على [منتدى Aspose](https://forum.aspose.com/c/pdf/10) لأي أسئلة أو مشكلات قد تواجهها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

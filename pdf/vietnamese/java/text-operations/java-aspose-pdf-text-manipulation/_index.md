@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý văn bản PDF trong Java với Aspose.PDF
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác hi�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai các kỹ thuật xử lý văn bản PDF mạnh mẽ này ngay hôm nay và hợp lý hóa quy trình xử lý tài liệu của bạn với Aspose.PDF cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

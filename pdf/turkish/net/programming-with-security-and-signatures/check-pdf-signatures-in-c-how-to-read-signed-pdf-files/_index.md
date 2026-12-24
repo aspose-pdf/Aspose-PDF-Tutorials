@@ -20,10 +20,6 @@ title: C#'da PDF İmzalarını Kontrol Et – İmzalı PDF Dosyalarını Nasıl 
 url: /tr/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF İmzalarını C#'ta Kontrol Et – İmzalı PDF Dosyalarını Nasıl Okuyabilirsiniz
 
 PDF imzalarını **check PDF signatures** yaparken saçınızı çekmek zorunda kalıp kalmadığınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir PDF'in dijital imzalar içerip içermediğini ve içeriyorsa bu imzaların adlarını doğrulamak zorunda kaldığında bir duvara çarpar. İyi haber? Birkaç satır C# ve **Aspose.Pdf** kütüphanesiyle **read signed PDF** belgelerini anında okuyabilirsiniz.
@@ -222,8 +218,3 @@ Aspose.Pdf kullanarak C# içinde **check PDF signatures** ve **read signed PDF**
 Deney yapmaktan çekinmeyin—belki log ekleyin ya da mantığı yeniden kullanılabilir bir servis sınıfına sarın. Karşılaşacağınız PDF'ler kadar geniş bir olasılık yelpazeniz var.
 
 Sorularınız varsa, bir sorunla karşılaştıysanız ya da bu kod parçacığını nasıl genişlettiğinizi paylaşmak isterseniz aşağıya yorum bırakın. İyi kodlamalar, ve PDF'lerinizde hangi imzaların bulunduğunu tam olarak bilmenin getirdiği huzurun tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

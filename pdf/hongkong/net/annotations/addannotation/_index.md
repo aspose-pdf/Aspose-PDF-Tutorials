@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增 PDF 註釋
 
 ## 介紹
@@ -134,11 +128,3 @@ Console.WriteLine("\nAnnotation added successfully.\nFile saved at " + dataDir);
 
 ### 我需要許可證才能使用 Aspose.PDF for .NET 嗎？
 是的，要解鎖所有功能並避免任何限制，您需要 [執照](https://purchase.aspose.com/buy)。您還可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 以供評估。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

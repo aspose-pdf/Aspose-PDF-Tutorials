@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 북마크를 추출하는 방법: 개발자 가이드
 
 ## 소개
@@ -174,11 +167,3 @@ namespace AsposePdfBookmarkExtractor
 - **지원 포럼**: [질문하거나 문제를 보고하세요](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 PDF 북마크 추출을 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

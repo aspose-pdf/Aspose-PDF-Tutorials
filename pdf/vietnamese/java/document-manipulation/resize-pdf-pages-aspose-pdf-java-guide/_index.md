@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thay đổi kích thước trang PDF bằng Aspose.PDF Java: Hướng dẫn dành cho nhà phát triển về quản lý bố cục tự động
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ A2: Bạn có thể chọn thay đổi kích thước tất cả các trang ho�
 
 **Câu hỏi 3: Tôi phải xử lý những trường hợp ngoại lệ trong quá trình xử lý PDF như thế nào?**
 A3: Sử dụng các khối try-catch xung quanh mã của bạn để xử lý khéo léo mọi lỗi tiềm ẩn và cung cấp thông báo có thông tin để khắc phục sự cố.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 遍历集合 C# – 循环遍历项目的简明指南
 url: /zh/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 遍历集合 C# – 使用 foreach 循环示例进行项目循环
 
 Ever needed to **iterate collection C#** but weren’t sure which construct gives you the cleanest code? You’re not alone. In many projects we end up writing verbose `for` loops just to print a few strings—wasting time and readability. The good news? A single `foreach` loop can pull out every name from an object and **display string list** in seconds.
@@ -218,8 +214,3 @@ From here you might explore:
 - Using `IAsyncEnumerable<T>` for asynchronous streams
 
 Give those a try, and you’ll see how versatile the `foreach` construct really is. Got questions about edge cases or performance? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

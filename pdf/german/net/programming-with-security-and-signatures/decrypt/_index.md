@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Datei entschlüsseln
 
 ## Einführung
@@ -140,11 +134,3 @@ Ja, es unterstützt neben PDFs verschiedene Formate wie DOC, XML und Bilder.
 
 ### Wo bekomme ich Hilfe, wenn ich sie brauche?
 Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

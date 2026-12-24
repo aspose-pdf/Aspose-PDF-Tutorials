@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить информацию о вложении
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Какие типы файлов можно встраивать в PDF-файл?
 Вы можете встраивать различные типы файлов, включая изображения, документы и электронные таблицы, если они поддерживаются форматом PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi kích thước hình ảnh trong tệp PDF
 
 ## Giới thiệu
@@ -167,11 +161,3 @@ Không, Aspose.PDF có sẵn trên nhiều nền tảng khác nhau, bao gồm Ja
 
 ### Tôi có thể nhận hỗ trợ cho các vấn đề về Aspose.PDF ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ trên diễn đàn Aspose [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

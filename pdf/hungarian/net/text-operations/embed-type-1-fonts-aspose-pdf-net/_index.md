@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Type 1 betűtípusok beágyazása PDF-ekbe Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -175,12 +168,3 @@ Készen állsz arra, hogy PDF-feldolgozási készségeidet a következő szintre
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az Aspose.PDF for .NET elsajátításának útját még ma, és vegye át teljes mértékben az irányítást dokumentumfeldolgozási igényei felett!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

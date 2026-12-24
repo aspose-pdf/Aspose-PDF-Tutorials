@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में पृष्ठ संख्या के साथ सामग्री तालिका कैसे जोड़ें
 
 ## परिचय
@@ -167,12 +160,3 @@ doc.Save(outFile);
 - **सहयता मंच**: [Aspose समुदाय में शामिल हों](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि यह गाइड आपकी PDF दस्तावेज़ प्रबंधन क्षमताओं को बढ़ाने में मददगार साबित होगी। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

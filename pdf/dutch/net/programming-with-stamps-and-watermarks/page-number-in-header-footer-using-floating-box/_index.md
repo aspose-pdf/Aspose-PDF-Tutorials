@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginanummer in koptekst/voettekst met behulp van zwevende box
 
 ## Invoering
@@ -153,11 +147,3 @@ kunt door alle pagina's van uw document bladeren en de zwevende box op dezelfde 
 
 ### Wat als ik ondersteuning nodig heb voor extra functies?  
 Voor eventuele aanvullende vragen of ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

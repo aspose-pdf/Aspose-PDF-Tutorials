@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'leri PPTX Formatına Dönüştür
-
 
 ## PDF'leri PPTX Formatına Dönüştürmeye Giriş
 
@@ -107,11 +100,3 @@ Java için Aspose.PDF çeşitli Java sürümlerini destekler. Uyumluluk ayrınt�
 ### Java için Aspose.PDF için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Kapsamlı dokümanları ve kod örneklerini Aspose web sitesinde bulabilirsiniz. [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

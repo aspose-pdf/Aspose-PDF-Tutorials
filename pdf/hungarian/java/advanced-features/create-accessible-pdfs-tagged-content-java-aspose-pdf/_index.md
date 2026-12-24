@@ -59,11 +59,6 @@ url: /hu/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan címkézzük a PDF-et: Hozzon létre hozzáférhető PDF-eket Java-ban az Aspose.PDF használatával
 
 Az **accessible PDF** dokumentumok létrehozása elengedhetetlen ahhoz, hogy minden felhasználó, beleértve a segítő technológiákat használókat is, el tudja olvasni és kezelni a tartalmat. Ebben az útmutatóban megtanulja, hogyan **címkézze a PDF** fájlokat logikai struktúrával, hogyan generáljon formázott táblázatokat, állítsa be a dokumentum nyelvét, és adjon hozzá alternatív szöveget, hogy a képernyőolvasók helyesen értelmezzék a PDF-et.
@@ -290,17 +285,8 @@ You now have a complete, step‑by‑step guide to **how to tag PDF** documents 
 **Tesztelve a következővel:** Aspose.PDF for Java 25.3  
 **Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hozzon létre hozzáférhető PDF-eket képekkel az Aspose.PDF for Java használatával: Teljes útmutató a címkézett PDF létrehozásához](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Hozzon létre hozzáférhető címkézett táblázatokat PDF-ekben az Aspose.PDF for Java használatával](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Címkézett PDF-ek létrehozása és kezelése az Aspose.PDF for Java segítségével: A hozzáférhetőség növelése dokumentumaiban](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

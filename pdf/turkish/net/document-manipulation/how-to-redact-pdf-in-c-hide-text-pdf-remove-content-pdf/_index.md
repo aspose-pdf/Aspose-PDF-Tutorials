@@ -24,10 +24,6 @@ title: C# ile PDF'yi Kırpma – Metni Gizle ve İçeriği Kaldır
 url: /tr/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF Kırpma – Metin Gizleme PDF & İçerik Kaldırma PDF
 
 Hiç **pdf nasıl kırpılır** diye saatlerce üçüncü‑taraf araçlarla uğraşmadan merak ettiniz mi? Yalnız değilsiniz. Uyumluluk‑ağırlıklı birçok projede metin gizleme pdf, gizli verileri ayıklama ve belgenin geri kalanını aynı tutma ihtiyacınız olur.  
@@ -221,8 +217,3 @@ Kendi dosyalarınızda deneyin, birden fazla dikdörtgenle oynayın ve belki de 
 --- 
 
 ![how to redact pdf example](redaction-example.png){: .align-center alt="how to redact pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

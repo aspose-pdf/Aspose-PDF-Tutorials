@@ -22,10 +22,6 @@ title: สร้างเอกสาร PDF ด้วย C# – เพิ่ม
 url: /th/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF ใน C# – เพิ่มหน้าใน PDF & วาดสี่เหลี่ยม
 
 เคยต้อง **สร้างเอกสาร pdf** ด้วย C# แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่มักเจออุปสรรคนี้เมื่อต้องสร้าง PDF ด้วยโปรแกรมครั้งแรก ข่าวดีคือด้วย Aspose.Pdf คุณสามารถสร้าง PDF, เพิ่มหน้าใน pdf, วางสี่เหลี่ยมลงบนหน้า, แล้วบันทึก pdf ลงไฟล์ได้เพียงไม่กี่บรรทัด
@@ -213,8 +209,3 @@ class Program
 เราได้ครอบคลุมทุกอย่างที่คุณต้องการเพื่อ **สร้างเอกสาร pdf** ใน C# ด้วย Aspose.Pdf: การเริ่มต้นเอกสาร, **เพิ่มหน้าใน pdf**, วาดสี่เหลี่ยมด้วย **วิธีเพิ่มสี่เหลี่ยม**, และสุดท้าย **บันทึก pdf ลงไฟล์** ตัวอย่างเต็มทำงานได้ทันที และเคล็ดลับข้างต้นจะช่วยคุณหลีกเลี่ยงปัญหาที่พบบ่อยที่สุด
 
 ลองทำดู
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

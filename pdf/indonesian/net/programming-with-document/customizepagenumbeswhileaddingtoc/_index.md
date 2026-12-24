@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Nomor Halaman Sambil Menambahkan Daftar Isi
 
 ## Perkenalan
@@ -144,11 +138,3 @@ Ya, Anda dapat meminta lisensi sementara untuk Aspose.PDF [Di Sini](https://purc
 
 ### Di mana saya dapat membeli Aspose.PDF untuk .NET?
 Anda dapat membeli Aspose.PDF untuk .NET [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

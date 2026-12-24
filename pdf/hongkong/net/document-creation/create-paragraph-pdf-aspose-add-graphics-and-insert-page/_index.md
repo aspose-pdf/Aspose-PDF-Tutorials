@@ -33,10 +33,6 @@ title: 使用 Aspose 建立段落 PDF：加入圖形與插入頁面
 url: /zh-hant/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立段落 PDF aspose：加入圖形並插入頁面
 
 如果您需要 **建立段落 PDF aspose**，在處理既有 PDF 時，本指南會一步步示範如何操作。您將看到如何在 PDF 中加入圖形、在 PDF 頁面加入段落，以及如何存取特定的 PDF 頁面，全部只需幾行 C# 程式碼。
@@ -176,8 +172,3 @@ Aspose 的頁面索引是從 0 開始計算，因此第二頁的索引為 `1`。
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

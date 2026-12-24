@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm và tùy chỉnh số trang trong tài liệu PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Sẵn sàng bắt đầu chưa? Triển khai giải pháp này ngay hôm nay!
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách kết hợp các kỹ thuật này vào quy trình làm việc của bạn, bạn có thể đảm bảo rằng các tài liệu PDF của bạn vừa chuyên nghiệp vừa dễ điều hướng. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

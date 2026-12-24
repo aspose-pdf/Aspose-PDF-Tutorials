@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce a zobrazení obrázků z PDF pomocí Aspose.PDF pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -167,11 +162,3 @@ A5: Soubor Aspose.PDF je navržen tak, aby bezproblémově fungoval s populárn�
 - **Podpora**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Začněte svou cestu s Aspose.PDF ještě dnes a převezměte kontrolu nad svými úlohami zpracování PDF v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # النص في رأس ملف PDF
 
 ## مقدمة
@@ -150,11 +144,3 @@ Console.WriteLine("\nText in header added successfully.\nFile saved at " + dataD
 
 ### أين يمكنني العثور على المزيد من الأمثلة والبرامج التعليمية؟
 ال [وثائق Aspose.PDF](https://reference.aspose.com/pdf/net/) يحتوي على الكثير من الأمثلة والبرامج التعليمية لمساعدتك على التعمق أكثر!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF .NET: Ustawianie adresów URL przycisków przesyłania plików PDF w języku C#
 
 ## Wstęp
@@ -172,11 +165,3 @@ Jeśli chcesz dowiedzieć się więcej, warto zapoznać się z innymi funkcjonal
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Skorzystaj z potencjału Aspose.PDF dla .NET, aby usprawnić obieg dokumentów już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

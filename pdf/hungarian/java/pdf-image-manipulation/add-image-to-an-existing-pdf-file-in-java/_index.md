@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása egy meglévő PDF fájlhoz Java-ban
-
 
 ## Bevezetés a kép meglévő PDF fájlhoz való hozzáadásához Java nyelven
 
@@ -130,11 +123,3 @@ A kép átlátszóságát a következővel állíthatja be: `setOpacity` Átlát
 ### Elforgathatom a hozzáadott képet?
 
 Igen, használhatod a `setRotate` módszer a kép szükség szerinti elforgatására.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

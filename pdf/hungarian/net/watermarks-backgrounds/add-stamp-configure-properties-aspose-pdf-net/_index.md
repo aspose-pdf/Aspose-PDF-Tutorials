@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bélyegző hozzáadása és dokumentumtulajdonságok konfigurálása PDF-ekben az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -182,11 +175,3 @@ A következő lépések magukban foglalhatják más dokumentumkezelési lehetős
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes engedélyt az értékeléshez a következőtől: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Segítségre van szüksége? Látogassa meg az Aspose támogatási fórumát a következő címen: [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

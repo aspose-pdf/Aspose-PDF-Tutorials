@@ -25,10 +25,6 @@ title: Hogyan vonjunk ki aláírásokat egy PDF-ből C#-ban – Lépésről lép
 url: /hu/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki aláírásokat egy PDF-ből C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan vonjunk ki aláírásokat** egy PDF-ből anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Sok fejlesztőnek kell ellenőriznie aláírt szerződéseket, hitelesíteni a valódiságot, vagy egyszerűen csak felsorolni az aláírókat egy jelentésben. A jó hír? Néhány C# sorral és az Aspose.PDF könyvtárral kiolvashatod a PDF aláírásokat, betöltheted a PDF dokumentumot C# módon, és kinyerheted a fájlba ágyazott minden digitális aláírást.
@@ -251,8 +247,3 @@ Nyugodtan kísérletezz – cseréld le a konzol‑kimenetet egy loggerre, írd 
 Boldog kódolást, és legyenek a PDF-jeid mindig megfelelően aláírva! 
 
 ![hogyan vonjunk ki aláírásokat egy PDF-ből C#-ban](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить заголовок изображения в PDF-файлы с помощью Aspose.PDF для .NET: подробное пошаговое руководство
 ## Введение
 Брендинг и форматирование PDF-документов может быть сложной задачей, особенно когда вам нужно добавить заголовки изображений, такие как логотипы компании или заголовки на каждой странице. Это руководство проведет вас через использование Aspose.PDF для .NET для эффективного добавления заголовка изображения в ваши PDF-файлы.
@@ -122,11 +115,3 @@ A5: Доступна бесплатная пробная версия. Расс�
 - **Бесплатная пробная версия:** [Попробуйте Aspose.PDF бесплатно](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форумы Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

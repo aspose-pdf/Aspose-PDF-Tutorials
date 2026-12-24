@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi segnalibro nel file PDF
 
 ## Introduzione
@@ -140,11 +134,3 @@ Aspose.PDF offre una prova gratuita, ma per la piena funzionalità è necessario
 
 ### Come posso ottenere supporto per Aspose.PDF?
 Per supporto, puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

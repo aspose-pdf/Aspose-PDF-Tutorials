@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแก้ไข PDF ด้วย Aspose.PDF ใน Java
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ editor.save(outputDirectory);
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/pdf/java/)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจเกี่ยวกับการแก้ไข PDF และความสามารถอันทรงพลังของ Aspose.PDF สำหรับ Java ให้ลึกซึ้งยิ่งขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

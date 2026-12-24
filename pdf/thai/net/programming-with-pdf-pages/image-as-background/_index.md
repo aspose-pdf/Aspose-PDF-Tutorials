@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปภาพเป็นพื้นหลังหน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### ฉันสามารถเพิ่มข้อความหรือเนื้อหาอื่น ๆ ทับพื้นหลังได้หรือไม่
 ใช่ ภาพพื้นหลังจะอยู่ที่ด้านหลัง ทำให้คุณสามารถเพิ่มข้อความ ตาราง หรือองค์ประกอบอื่นๆ ทับได้ เช่นเดียวกับเลเยอร์ใน Photoshop
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

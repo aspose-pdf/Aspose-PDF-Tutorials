@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění konkrétní záložky v souboru PDF
 
 ## Zavedení
@@ -115,11 +109,3 @@ Můžete iterovat skrz `Outlines` kolekci a vyhledejte název záložky, kterou 
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 Podporu můžete získat návštěvou [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF Berlabel di C# – Panduan Langkah demi Langkah
 url: /id/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF Ber-tag di C# – Panduan Langkah‑per‑Langkah
 
 Jika Anda perlu **create tagged PDF** dengan cepat, panduan ini menunjukkan secara tepat cara melakukannya. Kesulitan menambahkan paragraf ke PDF sambil menjaga dokumen tetap dapat diakses? Kami akan membahas setiap baris kode, menjelaskan mengapa setiap bagian penting, dan mengakhiri dengan contoh siap‑jalankan yang dapat Anda masukkan ke dalam proyek Anda.
@@ -242,8 +238,3 @@ Anda sekarang tahu cara **create tagged PDF** menggunakan Aspose.Pdf untuk .NET,
 Siap untuk langkah selanjutnya? Cobalah menggabungkan pendekatan ini dengan tabel, gambar, atau tag heading khusus untuk membangun laporan yang sepenuhnya terstruktur. Atau jelajahi *PdfConverter* Aspose untuk mengubah PDF yang ada menjadi versi ber-tag secara otomatis.
 
 Selamat coding, semoga PDF Anda menjadi indah **dan** dapat diakses!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

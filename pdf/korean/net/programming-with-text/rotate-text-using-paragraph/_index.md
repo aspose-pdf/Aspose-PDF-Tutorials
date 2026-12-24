@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 문단을 사용하여 텍스트 회전
 
 ## 소개
@@ -180,11 +174,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 Aspose.PDF를 설치하거�
 
 ### Aspose.PDF에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 임시 라이센스를 구매할 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 라이브러리의 모든 기능을 사용해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

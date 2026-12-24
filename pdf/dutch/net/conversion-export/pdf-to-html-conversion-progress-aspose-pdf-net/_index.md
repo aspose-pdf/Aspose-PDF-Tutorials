@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide handleiding: PDF naar HTML-conversie met realtime voortgangsupdates met Aspose.PDF voor .NET
 
 ## Invoering
@@ -197,11 +190,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PDF-documenten kunt conver
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Duik erin, experimenteer met Aspose.PDF voor .NET en ontdek nieuwe mogelijkheden voor uw PDF-documenten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

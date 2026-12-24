@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle in PDF-Datei hinzufügen
 
 ## Einführung
@@ -144,11 +138,3 @@ Ja, Aspose.PDF ermöglicht das horizontale oder vertikale Zusammenführen von Ze
 
 ### Kann ich einer bestimmten Seite im PDF eine Tabelle hinzufügen?
 Absolut! Anstatt `Pages[1]`können Sie eine beliebige Seitenzahl angeben, auf der die Tabelle eingefügt werden soll.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

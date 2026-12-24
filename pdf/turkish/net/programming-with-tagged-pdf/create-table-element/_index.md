@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo Elemanı Oluştur
 
 ## giriiş
@@ -192,11 +186,3 @@ PDF/UA uyumluluğu, belgenin uluslararası erişilebilirlik standartlarına uygu
 
 ### Aspose.PDF'de PDF/UA uyumluluğunu nasıl test edebilirim?
 Kullanabilirsiniz `Validate` Belgenin PDF/UA standartlarına uygun olup olmadığını kontrol etme yöntemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

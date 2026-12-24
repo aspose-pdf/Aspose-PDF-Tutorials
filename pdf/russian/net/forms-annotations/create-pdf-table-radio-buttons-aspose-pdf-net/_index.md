@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание PDF-файлов с таблицами и переключателями с помощью Aspose.PDF .NET
 ## Пошаговое руководство
 ### Введение
@@ -150,11 +143,3 @@ A: Убедитесь, что пути к файлам указаны прави
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 Начните внедрять эти функции в свои проекты уже сегодня и раскройте весь потенциал обработки PDF-файлов с помощью Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les objets graphiques dans un fichier PDF
 
 ## Introduction
@@ -159,11 +153,3 @@ Oui, Aspose.PDF prend en charge une large gamme de fonctionnalités de manipulat
 ### Comment contacter le support pour Aspose.PDF ?
 
 Pour le support technique, visitez [Forum d'assistance Aspose.PDF](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide de l'équipe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج معلومات صفحة PDF وعرض الصور باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -243,12 +236,3 @@ using (Bitmap bitmap = new Bitmap(595, 842))
 
 **س: ما هي تنسيقات الصور التي يدعمها Aspose.PDF لـ .NET؟**
 ج: التنسيقات الشائعة مثل PNG وJPEG وBMP وTIFF مدعومة. راجع الوثائق الرسمية للاطلاع على القائمة الكاملة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

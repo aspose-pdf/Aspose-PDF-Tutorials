@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida: Impostazione dei metadati XMP con Aspose.PDF .NET
 
 ## Introduzione
@@ -159,11 +152,3 @@ Esplora l'ampia documentazione o sperimenta altre funzionalità come l'estrazion
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/pdf/net/)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare appieno il potenziale di Aspose.PDF nei tuoi progetti. Per ulteriore supporto, visita [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

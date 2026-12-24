@@ -53,10 +53,6 @@ title: C# में PDF लेयर्स को सपाट करें – 
 url: /hi/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF लेयर्स को फ्लैटन करें – निर्यात एवं निष्कर्षण गाइड
 
 क्या आपको कभी **flatten PDF layers** की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। चाहे आप एक बहु‑लेयर डिज़ाइन फ़ाइल को साफ़ कर रहे हों या आर्काइविंग के लिए PDF तैयार कर रहे हों, **how to flatten layers** सीखने से बाद में बहुत सिरदर्द बचता है।
@@ -246,8 +242,3 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 - [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
 - [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

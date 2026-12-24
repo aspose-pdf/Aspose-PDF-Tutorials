@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Márgenes o relleno
 
 ## Introducción
@@ -207,11 +201,3 @@ La comunidad Aspose ofrece soporte detallado a través de su [foro de soporte](h
 
 ### ¿Existe alguna forma de obtener una licencia temporal?
 ¡Por supuesto! Para realizar pruebas, puedes solicitar una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

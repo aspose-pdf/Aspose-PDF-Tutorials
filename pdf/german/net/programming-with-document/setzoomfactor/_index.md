@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomfaktor in PDF-Datei einstellen
 
 ## Einführung
@@ -135,11 +129,3 @@ Eine umfassende Dokumentation finden Sie auf der [Aspose-Website](https://refere
 
 ### Was ist, wenn bei der Verwendung von Aspose.PDF Probleme auftreten?
 Wenn Sie auf Probleme stoßen, können Sie Hilfe auf der [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

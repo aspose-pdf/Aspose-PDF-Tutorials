@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa siêu liên kết sau khi chuyển đổi từ Html
 
 ## Giới thiệu
@@ -171,11 +165,3 @@ Có, Aspose hỗ trợ nhiều định dạng tệp khác nhau để chuyển đ
 
 ### Tôi có thể tải xuống Aspose.PDF cho .NET ở đâu?
 Bạn có thể tải nó xuống từ [liên kết tải xuống](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

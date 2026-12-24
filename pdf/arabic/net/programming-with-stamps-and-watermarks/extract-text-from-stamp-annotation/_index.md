@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من شرح الطوابع
 
 ## مقدمة
@@ -128,11 +122,3 @@ Console.WriteLine(ta.Text);
 
 ### هل Aspose.PDF لـ .NET مجاني؟  
 يقدم Aspose.PDF لـ .NET نسخة تجريبية مجانية، ولكن للوصول إلى مجموعة الميزات الكاملة، ستحتاج إلى شراء ترخيص. يمكنك أيضًا التقدم بطلب للحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

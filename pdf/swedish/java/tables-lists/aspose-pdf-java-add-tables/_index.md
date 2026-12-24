@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.PDF Java: Lägga till och justera tabeller i PDF-dokument
 
 ## Introduktion
@@ -195,11 +190,3 @@ A: Använd API:er för att exportera data direkt till PDF-filer från databaser 
 
 **F: Finns det ett sätt att automatisera tabellgenerering i batchprocesser?**
 A: Ja, du kan skapa skript och automatisera dessa uppgifter med hjälp av Aspose.PDF Java-bibliotek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

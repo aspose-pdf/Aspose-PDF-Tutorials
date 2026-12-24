@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć osadzone czcionki w plikach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -172,12 +165,3 @@ Oczywiście! Aspose.PDF bezproblemowo integruje się z różnymi środowiskami i
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu samouczkowi będziesz mógł skutecznie zoptymalizować pliki PDF przy użyciu Aspose.PDF dla platformy .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

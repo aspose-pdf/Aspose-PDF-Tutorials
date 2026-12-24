@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất văn bản từ PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ A5: Aspose.PDF hỗ trợ Unicode và có thể trích xuất văn bản từ c�
 - **Ủng hộ**:Tham gia cộng đồng để được giúp đỡ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn quản lý hiệu quả việc trích xuất văn bản PDF trong các dự án .NET của mình bằng Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

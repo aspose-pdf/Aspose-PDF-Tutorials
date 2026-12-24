@@ -46,10 +46,6 @@ title: Διπλασιασμός σελίδας PDF με το Aspose.Pdf – Πλ
 url: /el/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διπλασιασμός Σελίδας PDF με Aspose.Pdf – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **αντιγράψετε σελίδα PDF** σε ένα έγγραφο αλλά δεν ήξερες ποια κλήση API θα έκανε τη δουλειά; Δεν είσαι μόνος—οι προγραμματιστές ρωτούν συνεχώς πώς να αντιγράψουν, μετακινήσουν ή προσθέσουν σελίδες χωρίς να σπάσουν την υπάρχουσα αρίθμηση. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πρακτικό παράδειγμα που δείχνει πώς να **αντιγράψετε σελίδα**, να **εισάγετε σελίδα σε PDF**, να **προσθέσετε κενή σελίδα PDF**, να **αναδιατάξετε σελίδες PDF**, και τέλος να **αποθηκεύσετε τροποποιημένο PDF** ξανά στο δίσκο.
@@ -246,8 +242,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [Insert an Empty Page in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

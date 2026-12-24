@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz właściwości PDF
 
 ## Wstęp
@@ -149,11 +143,3 @@ Aby uzyskać pomoc, możesz odwiedzić forum Aspose, na którym możesz zadać p
 
 ### Czy jest dostępna licencja tymczasowa?  
 Tak, możesz poprosić o tymczasową licencję na potrzeby oceny, odwiedzając stronę [ten link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

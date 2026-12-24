@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοίχιση κειμένου για περιεχόμενο γραμμής πίνακα
 
 ## Εισαγωγή
@@ -144,11 +138,3 @@ doc.Save(dataDir + "43620_ByWords_out.pdf");
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Για οποιεσδήποτε ερωτήσεις ή προβλήματα, μπορείτε να επικοινωνήσετε με την υποστήριξη της κοινότητας Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

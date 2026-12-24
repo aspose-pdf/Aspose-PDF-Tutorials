@@ -47,10 +47,6 @@ title: สร้างผู้ลงนาม PKCS7 แบบแยกใน C#
 url: /th/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PKCS7 Detached Signer ใน C# – คู่มือฉบับเต็ม
 
 เคยต้อง **สร้าง PKCS7 detached signer** ใน C# แต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้าง workflow เอกสารที่ปลอดภัยหรือจำเป็นต้องมีลายเซ็นดิจิทัลที่เป็นไปตามกฎหมายสำหรับ PDF, การเชี่ยวชาญ PKCS7 detached signer เป็นทักษะสำคัญสำหรับนักพัฒนา .NET ทุกคน
@@ -205,15 +201,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 ด้านล่างเป็นโปรแกรมที่พร้อมคัดลอก‑วาง ใช้คอมไพล์กับ .NET 6+ และแพคเกจ Aspose.Pdf for .NET ล่าสุด
 
-
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Create Custom Pdf Stamps Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Create Custom Tables In Pdfs Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

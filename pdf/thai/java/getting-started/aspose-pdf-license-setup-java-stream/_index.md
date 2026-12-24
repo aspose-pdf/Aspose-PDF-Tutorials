@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าใบอนุญาต Aspose.PDF โดยใช้ Stream ใน Java
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ Aspose.PDF สำหรับ Java มีความหลากหลายแ
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 บทช่วยสอนนี้มุ่งหวังที่จะมอบพื้นฐานที่มั่นคงให้กับคุณในการใช้งาน Aspose.PDF สำหรับ Java เพื่อให้แน่ใจว่าโปรเจ็กต์ของคุณมีประสิทธิภาพและบำรุงรักษาได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

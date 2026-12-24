@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegankelijke tabellen maken in gelabelde PDF's met Aspose.PDF voor .NET
 
 **Invoering**
@@ -223,12 +216,3 @@ hebt nu geleerd hoe u gestileerde tabellen in getagde PDF's kunt maken met Aspos
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

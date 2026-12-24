@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai góc bo tròn trong bảng bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -169,11 +162,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo bảng có g�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai các kỹ thuật này để nâng cao quy trình xử lý tài liệu của bạn với Aspose.PDF cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

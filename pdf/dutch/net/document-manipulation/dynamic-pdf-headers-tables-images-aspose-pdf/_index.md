@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische PDF-headers met tabellen en afbeeldingen onder de knie krijgen met Aspose.PDF .NET
 
 ## Invoering
@@ -160,11 +153,3 @@ Voor verdere verkenning kunt u experimenteren met verschillende headerelementen 
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het maken van dynamische, visueel aantrekkelijke PDF's met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nagy CGM kép PDF-be
 
 ## Bevezetés
@@ -122,11 +116,3 @@ A [támogatási fórum](https://forum.aspose.com/c/pdf/10) nagyszerű forrás a 
 
 ### Van ideiglenes licenc az Aspose.PDF-hez?
 Igen, szerezhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) teljes funkciókészlet értékeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

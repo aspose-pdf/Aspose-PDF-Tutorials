@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：驗證 PDF 檔案中的數位簽名
 
 在當今數位時代，確保文件的真實性和完整性至關重要。無論您是從事安全文件管理系統的開發人員，還是需要出於合規目的驗證數位簽章的個人，擁有合適的工具都會發揮重要作用。本教學將指導您使用 Aspose.PDF .NET 驗證 PDF 文件中的數位簽名，確保您的文件真實且防篡改。
@@ -152,12 +145,3 @@ class VerifyValidSignature
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 
 有了這些資源，您就可以開始使用 Aspose.PDF for .NET 驗證 PDF 文件中的數位簽章。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

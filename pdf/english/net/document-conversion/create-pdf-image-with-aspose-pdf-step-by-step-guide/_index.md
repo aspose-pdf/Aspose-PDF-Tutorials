@@ -29,10 +29,6 @@ title: Create PDF Image with Aspose.Pdf – Step‑by‑Step Guide
 url: /net/document-conversion/create-pdf-image-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Image – Complete C# Tutorial
 
 Ever wondered how to **create PDF image** from a JPEG without pulling your hair out? You're not the only one. Whether you're building a reporting tool or just need a quick way to embed a photo in a PDF, the process can be surprisingly painless—once you know the right steps. In this guide we’ll also touch on **add blank page pdf**, walk through a clean **jpg to pdf conversion**, show you how to **crop jpg pdf**, and finish with a reliable **save pdf file** routine.
@@ -202,17 +198,10 @@ Ready for the next challenge? Try generating a PDF report that mixes tables, cha
 
 Happy coding, and may your PDFs always look sharp!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

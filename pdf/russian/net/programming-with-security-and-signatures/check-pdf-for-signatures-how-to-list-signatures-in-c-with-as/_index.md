@@ -23,10 +23,6 @@ title: Проверка PDF на подписи – Как вывести сп�
 url: /ru/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка PDF на подписи – Полное руководство на C#
 
 Когда‑нибудь вам нужно было **проверить PDF на подписи**, но вы не знали, какой вызов API действительно их покажет? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда контракт или отчёт приходит с неизвестной цифровой подписью, и им нужно программно проверить её наличие.  
@@ -258,8 +254,3 @@ class Program
 - Комбинирование этой логики с рендерингом PDF для подсветки подписанных полей в UI.
 
 Попробуйте, адаптируйте код под свой сценарий, и позвольте подписям говорить за себя. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

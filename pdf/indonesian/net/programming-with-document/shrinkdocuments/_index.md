@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kecilkan Dokumen PDF
 
 ## Perkenalan
@@ -29,7 +23,6 @@ Sebelum kita masuk ke inti permasalahan, mari pastikan Anda memiliki semua yang 
 4. Contoh PDF: Anda juga memerlukan contoh file PDF untuk digunakan. Dalam tutorial ini, kita akan menggunakan "ShrinkDocument.pdf."
 
 Setelah Anda memiliki semua ini, Anda siap untuk mulai membuat kode!
-
 
 ## Paket Impor
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Itu `"YOUR DOCUMENT DIRECTORY"` hanya sekadar tempat penampung. Ganti dengan jalur sebenarnya tempat dokumen PDF Anda disimpan.
 
 Dengan menentukan jalur berkas, Anda memastikan program mengetahui di mana menemukan dokumen yang ingin Anda perkecil. Tanpa ini, program tidak akan mengetahui berkas mana yang harus dioptimalkan.
-
 
 ## Langkah 2: Buka Dokumen PDF
 
@@ -124,11 +116,3 @@ Tentu saja! Anda dapat menelusuri direktori PDF dan menerapkan metode pengoptima
 
 ### Apakah ada cara untuk mengecilkan PDF lebih jauh lagi jika metode ini tidak cukup mengurangi ukurannya?
 Ya, Anda dapat mengurangi ukuran file lebih lanjut dengan mengompresi gambar, mengurangi resolusi, atau menghapus metadata yang tidak diperlukan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

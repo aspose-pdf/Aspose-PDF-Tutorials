@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair informações de assinatura
 
 ## Introdução
@@ -148,11 +142,3 @@ Sim, o Aspose.PDF permite que você acesse e manipule vários tipos de campos de
 
 ### Como posso visualizar os detalhes do certificado extraído?
 Depois que o certificado for salvo como um `.cer` arquivo, você pode abri-lo usando qualquer visualizador de certificados ou importá-lo para um armazenamento de certificados do sistema para inspeção posterior.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

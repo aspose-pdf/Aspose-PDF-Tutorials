@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Optimize PDF Documents for Web Using Aspose.PDF .NET: A Comprehensive Tutorial
 
 ## Introduction
@@ -130,12 +123,3 @@ Optimizing PDFs using Aspose.PDF for .NET is a straightforward process that sign
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and enhance your PDF optimization skills using Aspose.PDF for .NET. Happy optimizing!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

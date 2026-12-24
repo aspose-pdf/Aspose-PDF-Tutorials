@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # هل هو محمي بكلمة مرور؟
 
 ## مقدمة
@@ -124,11 +118,3 @@ Aspose.PDF for .NET هي مكتبة تسمح للمطورين بإنشاء مل�
 
 ### ماذا لو كنت بحاجة إلى ترخيص مؤقت؟
 توفر Aspose ترخيصًا مؤقتًا يمكنك طلبه [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

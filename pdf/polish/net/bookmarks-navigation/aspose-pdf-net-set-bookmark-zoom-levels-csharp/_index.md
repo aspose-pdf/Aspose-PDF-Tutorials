@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić poziomy powiększenia zakładek w plikach PDF za pomocą Aspose.PDF dla .NET (przewodnik C#)
 
 ## Wstęp
@@ -147,11 +140,3 @@ Gratulacje! Opanowałeś sztukę ustawiania poziomów powiększenia zakładek za
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose za darmo](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

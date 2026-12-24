@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulation PDF simplifiée : Guide Aspose.PDF .NET
 
 À l'ère du numérique, la gestion des fichiers PDF est essentielle dans de nombreux secteurs, de l'édition universitaire à la documentation juridique. Avec Aspose.PDF pour .NET, vous pouvez facilement charger, enregistrer et ajuster les paramètres d'affichage de vos documents. Ce tutoriel vous guidera dans le chargement et l'enregistrement de PDF, l'extraction des dimensions des pages et la configuration du zoom des pages avec Aspose.PDF pour .NET.
@@ -163,12 +156,3 @@ Prêt à passer à l'étape suivante ? Explorez la documentation complète d'As
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage avec Aspose.PDF pour .NET et transformez la façon dont vous gérez les PDF dans vos applications !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

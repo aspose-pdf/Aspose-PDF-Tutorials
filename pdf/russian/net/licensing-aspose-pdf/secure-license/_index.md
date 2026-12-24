@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Безопасная лицензия в PDF-файле
 
 ## Введение
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip: эта строка инициализирует поток для чтения файла лицензии, встроенного в сборку.
 - ZipFile zf: Здесь мы создаем новый экземпляр `ZipFile` чтобы прочитать содержимое zip-файла.
 - MemoryStream ms: Этот поток памяти будет содержать извлеченный файл лицензии.
@@ -121,11 +114,3 @@ Aspose предлагает бесплатную пробную версию, к
 
 ### Что делать, если у меня возникнут проблемы с лицензией?
 Если у вас возникнут какие-либо проблемы, вы можете обратиться за помощью к [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

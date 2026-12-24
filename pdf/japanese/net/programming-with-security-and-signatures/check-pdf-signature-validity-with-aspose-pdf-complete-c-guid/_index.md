@@ -45,10 +45,6 @@ title: Aspose.PDFでPDF署名の有効性を確認する – 完全なC#ガイ�
 url: /ja/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用した PDF 署名の有効性チェック – 完全 C# ガイド
 
 髪の毛を引っ張りたくなるほどの手間なく **PDF 署名の有効性をチェック** したいと思ったことはありませんか？ あなただけではありません。**デジタル署名 PDF を検証** したり、**PDF 署名を検証** したり、単に **署名済み PDF を読み込んで** 検査したりする必要がある場合、プロセスは少し神秘的に感じられることがあります。  
@@ -247,8 +243,3 @@ class Program
 
 - [C# で PDF 署名を検証 – デジタル署名 PDF の検証完全ガイド](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose.PDF .NET を使用して PDF 署名情報を抽出する方法：ステップバイステップガイド](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan távolítsuk el az összes mellékletet egy PDF-ből az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -147,11 +140,3 @@ Próbálja ki ezt a megoldást még ma, és tapasztalja meg az előnyeit első k
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély**: Ideiglenes hozzáférés beszerzése itt: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Kérjen segítséget és ossza meg visszajelzését a következővel kapcsolatban: [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

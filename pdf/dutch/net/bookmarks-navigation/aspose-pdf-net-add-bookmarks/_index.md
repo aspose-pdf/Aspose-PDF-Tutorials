@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bladwijzers maken en beheren in PDF's met Aspose.PDF .NET
 
 ## Invoering
@@ -187,11 +180,3 @@ Klaar om bladwijzers toe te voegen aan je eigen pdf's? Duik erin en bekijk de re
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, hebt u een krachtige manier ontdekt om uw PDF-documenten te verbeteren met bladwijzers met Aspose.PDF voor .NET. Ontdek meer en integreer indien nodig meer functies!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

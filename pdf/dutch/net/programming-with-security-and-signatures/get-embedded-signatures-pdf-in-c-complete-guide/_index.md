@@ -57,10 +57,6 @@ title: Ingesloten handtekeningen PDF ophalen in C# – Complete gids
 url: /nl/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedded Handtekeningen PDF ophalen in C# – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **embedded signatures PDF** kunt krijgen zonder door obscure documentatie te moeten graven? Je bent niet de enige. Of je nu een compliance‑checker bouwt of gewoon ondertekende contracten moet auditen, het ophalen van die verborgen handtekeningvelden is een veelvoorkomend pijnpunt.
@@ -329,8 +325,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

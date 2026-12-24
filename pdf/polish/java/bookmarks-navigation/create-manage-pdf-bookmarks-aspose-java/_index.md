@@ -56,11 +56,6 @@ url: /pl/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie zakładek PDF w Javie – Nawigacja z Aspose.PDF
 
 ## Wprowadzenie
@@ -235,12 +230,3 @@ A5: Optymalizuj środowisko, używając strumieniowego I/O, przetwarzając pliki
 - [Jak zaktualizować zakładki PDF przy użyciu Aspose.PDF dla Javy: Przewodnik krok po kroku](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Pobieranie zakładek PDF w Javie z Aspose.PDF – Pełny przewodnik](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Tworzenie spisu treści (TOC) w PDF przy użyciu Aspose.PDF dla Javy: Przewodnik dla programistów](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

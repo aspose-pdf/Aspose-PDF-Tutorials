@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF ドキュメント内のグループ化されたチェックボックス
 
 ## 導入
@@ -166,11 +160,3 @@ PDFドキュメントにグループ化されたチェックボックスなど�
 
 ### 画像をラジオボタンとして使用することは可能ですか?
 はい、Aspose.PDFでは、カスタム画像をラジオボタンとして使用することができます。 `Appearance` 各ラジオ ボタン オプションのプロパティ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

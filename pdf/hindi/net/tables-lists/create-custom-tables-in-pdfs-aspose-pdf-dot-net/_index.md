@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में कस्टम टेबल कैसे बनाएं
 ## परिचय
 आज की डिजिटल दुनिया में प्रोग्रामेटिक रूप से पेशेवर दिखने वाले PDF दस्तावेज़ बनाना बहुत ज़रूरी है। चाहे रिपोर्ट, इनवॉइस या कोई भी दस्तावेज़ तैयार करना हो जिसके लिए संरचित डेटा प्रस्तुति की आवश्यकता हो, सही उपकरण होने से बहुत फ़र्क पड़ता है। **.NET के लिए Aspose.PDF** पीडीएफ निर्माण और हेरफेर को आसानी से सरल बनाता है।
@@ -136,11 +129,3 @@ Aspose की जाँच करें [सहयता मंच](https://foru
 - **खरीदना:** [Aspose.PDF खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [निशुल्क आजमाइश शुरु करें](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

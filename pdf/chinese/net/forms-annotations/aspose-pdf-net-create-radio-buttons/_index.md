@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 创建交互式 PDF 单选按钮
 ## 表格和注释
 ### 如何使用 Aspose.PDF for .NET 在 PDF 中创建和配置单选按钮
@@ -200,11 +193,3 @@ public class FeatureSavePDFDocument
    - 是的，Aspose.PDF 允许对边框、大小和布局进行详细的自定义选项。
 4. **我可以添加的单选按钮字段数量有限制吗？**
    - 尽管基于文档大小和复杂性存在实际限制，但 Aspose.PDF 支持广泛的表单配置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

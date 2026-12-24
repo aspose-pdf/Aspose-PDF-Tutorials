@@ -24,10 +24,6 @@ title: C# में Aspose PDF के साथ PDF को रीडैक्ट
 url: /hi/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose PDF के साथ PDF को रिडैक्ट कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी **PDF को रिडैक्ट** करने के बारे में सोचा है बिना किसी मेहनत के? शायद आपको एक अनुबंध मिला है जिसमें एक गोपनीय लोगो छिपा है, या एक रिपोर्ट जिसमें अभी भी एक प्लेसहोल्डर इमेज दिख रही है जिसे आपको मिटाना है। ऐसे क्षणों में आप एक भरोसेमंद, प्रोग्रामेटिक तरीका चाहते हैं जिससे वह सामग्री हटाई जा सके—बिना मैन्युअल Acrobat जादू के।
@@ -227,8 +223,3 @@ foreach (Page page in pdfDocument.Pages)
 - **Embedding a watermark** रिडैक्शन के बाद “सैनिटाइज़्ड” संकेत देने के लिए।  
 
 इसे आज़माएँ, अपनी फ़ाइलों के लिए इमेज नाम लॉजिक को समायोजित करें,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

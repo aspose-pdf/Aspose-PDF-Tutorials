@@ -48,10 +48,6 @@ title: 如何使用 Aspose.PDF for .NET 创建 PDF/X‑1 文档
 url: /zh/net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.PDF for .NET 创建 PDF/X‑1 文档
 
 如果您需要以编程方式 **创建 PDF/X‑1 文档**，本指南将向您展示完整的操作步骤。按照以下步骤，您即可 **将 PDF 转换为 PDF/X‑1**，并控制 ICC 配置文件，只需几行 C# 代码。
@@ -199,8 +195,3 @@ foreach (string file in Directory.GetFiles(dataDir, "*.pdf"))
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET&#58; Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

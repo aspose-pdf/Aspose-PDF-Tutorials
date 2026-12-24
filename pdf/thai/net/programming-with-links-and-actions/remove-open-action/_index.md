@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบการดำเนินการเปิด
 
 ## การแนะนำ
@@ -132,11 +126,3 @@ Aspose เสนอให้ทดลองใช้งานฟรี คุณ
 
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากประสบปัญหา?
 เยี่ยมชมฟอรัม Aspose เพื่อรับการสนับสนุนเกี่ยวกับปัญหาที่เกี่ยวข้องกับ PDF [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

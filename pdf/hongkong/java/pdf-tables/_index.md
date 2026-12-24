@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 表格
-
 
 在 PDF 文件中，表格對於有效呈現資料至關重要。透過 Aspose.PDF for Java，要掌握使用 PDF 表格的技巧從未如此簡單。我們全面的教學將引導您完成在 PDF 檔案中建立、格式化和增強表格的過程，同時利用 Java 的強大功能。無論您是希望提高文件生成技能的開發人員，還是只是想創建結構良好的 PDF 表，這些教程都將為您提供實現目標的知識和工具。
 
@@ -37,11 +30,3 @@
 了解如何使用 Java 和 Aspose.PDF for Java 操作 PDF 表。本逐步指南涵蓋表格擷取、修改等內容，以實現有效的 PDF 處理。
 ### [使用 Java 從現有 PDF 中刪除表格](./remove-tables-from-existing-pdf-using-java/)
 了解如何使用 Java 和 Aspose.PDF for Java 輕鬆地從 PDF 中刪除表格。有效率移除表格的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

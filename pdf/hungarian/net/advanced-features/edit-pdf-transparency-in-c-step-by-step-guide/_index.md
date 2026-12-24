@@ -19,10 +19,6 @@ title: PDF átlátszóság szerkesztése C#‑ban – Lépésről lépésre útm
 url: /hu/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF átlátszóság szerkesztése – Teljes C# útmutató
 
 Valaha is szükséged volt **PDF átlátszóság szerkesztésére**, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő akad el, amikor megpróbál egy PDF egy részét félig átlátszóvá tenni anélkül, hogy az egész fájlt újraírná. A jó hír? Az Aspose.Pdf segítségével közvetlenül a resource dictionary-ban módosíthatod az opacitást és a blend módokat, majd **mentheted a módosított PDF** fájlokat néhány kódsorral.
@@ -178,8 +174,3 @@ Ezek a témák természetesen kiterjesztik az alap technikát, és hatékonyabb�
 ---
 
 *Boldog kódolást! Ha elakadsz, nyugodtan hagyj megjegyzést alább, vagy nézd meg az Aspose.Pdf API referenciát a mélyebb részletekért.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

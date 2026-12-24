@@ -24,15 +24,6 @@ title: Birden Çok Metin Kutusu Widget'ı ile PDF Belgesi Oluşturma – Adım A
 url: /tr/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Birden Çok Metin Kutusu Widget'ı ile PDF Belgesi Oluşturma – Tam Kılavuz
 
 Hiç **pdf belgesi oluşturma** ihtiyacı duydunuz mu ve içinde birden fazla metin kutusu widget'ı bulunan bir form barındırıyor? Tek başınıza değilsiniz—geliştiriciler sık sık, *“iki yerde görünen metin kutusu pdf alanlarını nasıl eklerim?”* sorusunu sorar. İyi haber, Aspose.Pdf bunu çocuk oyuncağı haline getiriyor. Bu rehberde bir PDF oluşturmayı, boş bir sayfa pdf eklemeyi, bir form alanı oluşturmayı ve sonunda **metin kutusu pdf** widget'larını programlı olarak nasıl ekleyeceğimizi adım adım göstereceğiz.
@@ -214,8 +205,3 @@ Bu adımlar, ele aldığımız temelin üzerine inşa edildiği için faturalar,
 ---
 
 *Kodlamanın tadını çıkarın! Herhangi bir sorunla karşılaşırsanız aşağıya yorum bırakın ya da daha derinlemesine bilgi için Aspose.Pdf dokümantasyonuna göz atın. PDF üretimini ustalaşmanın en iyi yolu deneme‑yanılma yoluyla öğrenmektir—koordinatları ayarlayın, daha fazla widget ekleyin ve formunuzun canlanmasını izleyin.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

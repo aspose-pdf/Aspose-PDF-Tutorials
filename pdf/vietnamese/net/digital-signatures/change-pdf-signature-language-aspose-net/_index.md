@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay đổi ngôn ngữ chữ ký PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -186,11 +179,3 @@ A5: Aspose.PDF hỗ trợ nhiều phiên bản .NET. Kiểm tra [Tài liệu c�
 - **Tài liệu**: [Tài liệu chính thức](https://reference.aspose.com/pdf/net/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/pdf/net/)
 - **Mua**: [Mua giấy phép](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة ملفات PDF: فتح وإدارة خصائص المستندات باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -166,11 +159,3 @@ license.SetLicense("Aspose.PDF.lic");
 - **نسخة تجريبية مجانية**:جرب Aspose.PDF مع [نسخة تجريبية مجانية](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:طلب ترخيص مؤقت من [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المجتمع واطلب المساعدة في [منتدى Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

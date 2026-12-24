@@ -50,10 +50,6 @@ title: Aspose.PDF के साथ C# में खाली PDF डिक्श
 url: /hi/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ C# में खाली PDF डिक्शनरी कैसे बनाएं और PDF संसाधनों को संपादित करें
 
 यदि आपको C# एप्लिकेशन में **खाली PDF डिक्शनरी बनानी** है और फिर **PDF संसाधनों को संपादित** करना है, तो यह गाइड आपको सटीक चरण दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो मौजूदा PDF के पहले पृष्ठ में एक कस्टम ग्राफ़िक्स स्टेट जोड़ता है।
@@ -278,8 +274,3 @@ PDF updated successfully.
 
 - [Aspose.Pdf का उपयोग करके PDF में कस्टम ग्राफ़िक्स स्टेट बनाएं](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [C# के साथ PDF में खाली ग्राफ़िक्स स्टेट कैसे बनाएं](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

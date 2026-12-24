@@ -25,10 +25,6 @@ title: Hur man lägger till en stämpel i PDF med Aspose.Pdf – Steg‑för‑s
 url: /sv/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till stämpel i PDF med Aspose.Pdf – Steg‑för‑steg‑guide
 
 **How to add stamp** till en PDF är ett vanligt behov när du vill märka, certifiera eller helt enkelt kommentera ett dokument. Har du någonsin funderat på det enklaste sättet att placera en stamp PDF utan att kämpa med låg‑nivå grafik? I den här handledningen går vi igenom en komplett, färdig‑att‑köra lösning som inte bara visar **how to add stamp** utan också förklarar *varför* varje rad är viktig.
@@ -211,8 +207,3 @@ Du vet nu **how to add stamp** till en PDF med Aspose.Pdf, hur du **place stamp 
 Redo för nästa steg? Prova att stämpla varje sida i en loop, experimentera med olika typsnitt, eller kombinera bild‑ och textstämplar för att skapa en professionell seal. Himlen är gränsen, och med Aspose.Pdf har du en pålitlig motor under huven.
 
 Om du stöter på problem, lämna en kommentar eller kolla Aspose.Pdf‑dokumentationen för djupare anpassningsalternativ. Lycka till med stämplingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

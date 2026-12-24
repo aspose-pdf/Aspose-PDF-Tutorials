@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrutura de raiz em PDF usando Java
-
 
 ## Introdução
 
@@ -102,11 +95,3 @@ Você pode extrair texto de um documento PDF iterando pelos fragmentos de texto 
 ### Posso converter um documento PDF para outros formatos, como Word ou Excel, com o Aspose.PDF para Java?
 
 Sim, o Aspose.PDF para Java suporta a conversão de documentos PDF para vários formatos, incluindo Word e Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

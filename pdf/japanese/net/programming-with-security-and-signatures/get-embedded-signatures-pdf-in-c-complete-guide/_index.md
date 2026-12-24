@@ -53,10 +53,6 @@ title: C#で埋め込み署名PDFを取得する – 完全ガイド
 url: /ja/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で埋め込み署名 PDF を取得する – 完全ガイド
 
 曖昧なドキュメントを掘り下げずに **get embedded signatures PDF** を取得する方法を考えたことがありますか？ あなただけではありません。コンプライアンスチェッカーを構築している場合でも、単に署名済み契約書を監査する必要がある場合でも、隠された署名フィールドを取り出すことは一般的な課題です。
@@ -314,8 +310,3 @@ class SignatureExtractor
 
 - [Aspose.PDF for .NET を使用した PDF 署名の検証方法&#58; 包括的ガイド](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Aspose.PDF .NET を使用した PDF デジタル署名の削除方法 | 完全ガイド](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

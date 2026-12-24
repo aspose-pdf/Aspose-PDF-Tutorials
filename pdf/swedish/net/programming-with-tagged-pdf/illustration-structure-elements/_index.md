@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Illustrationsstrukturelement
 
 ## Introduktion
@@ -141,11 +135,3 @@ Ja, Aspose.PDF är ett betalt bibliotek, men du kan få ett [tillfällig licens]
 
 ### Är det möjligt att ändra figurelementet efter att PDF-filen har skapats?
 När PDF-filen har sparats kan du inte ändra den direkt, men du kan öppna dokumentet igen, göra ändringar och spara det igen med Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

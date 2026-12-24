@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-handledning för vattenstämplar och bakgrunder för Aspose.PDF Java
 
 Bemästra dokumentvarumärkesbyggande och -skydd med våra Aspose.PDF-handledningar för Java-utvecklare om vattenstämplar och bakgrunder. Dessa praktiska guider visar hur du lägger till text- och bildvattenstämplar, implementerar anpassade bakgrunder, tillämpar siddekorationselement och kontrollerar transparens och positionering. Varje handledning innehåller fungerande Java-kodexempel som visar hur du förbättrar dina PDF-dokument med professionellt utseende vattenstämplar och bakgrunder för att indikera dokumentstatus, ägarskap eller konfidentialitet samtidigt som läsbarheten bibehålls.
@@ -29,11 +24,3 @@ Lär dig hur du enkelt lägger till sidstämplar i dina PDF-dokument med Aspose.
 - [Ladda ner Aspose.PDF för Java](https://releases.aspose.com/pdf/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

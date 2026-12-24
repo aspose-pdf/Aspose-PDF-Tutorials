@@ -24,10 +24,6 @@ title: Adicionar números de página ao PDF com C# – Guia completo passo a pas
 url: /pt/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar numeração de páginas PDF com C# – Tutorial de Programação Completo
 
 Já precisou **adicionar numeração de páginas PDF** mas não sabia por onde começar? Você não está sozinho—desenvolvedores perguntam constantemente como inserir números, rodapés ou até um identificador no estilo Bates em cada página de um PDF.  
@@ -220,8 +216,3 @@ Cobremos tudo o que você precisa para **add page numbers pdf** usando Aspose.Pd
 Em seguida, você pode explorar cenários mais avançados—como obter o texto do rodapé de um banco de dados, aplicar fontes diferentes por seção ou gerar um PDF de índice separado que liste todos os números Bates. Todas essas extensões se baseiam nas mesmas ideias centrais que mostramos aqui, então você está bem posicionado para expandir a solução conforme suas necessidades evoluam.  
 
 Experimente, ajuste a estilização e conte nos comentários como funcionou para você. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

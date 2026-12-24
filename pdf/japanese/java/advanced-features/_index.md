@@ -48,10 +48,6 @@ url: /ja/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFレイヤーを作成する Java – 高度な Aspose.PDF 機能
 
 ## クイック回答
@@ -154,10 +150,3 @@ A: もちろん可能です。各レイヤーのコンテンツにタグを付�
 - [Aspose.PDF Java を使用した PDF の HTML 変換とレイヤーレンダリング](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Aspose PDF Java チュートリアル: PDF オープンアクションの制御方法 – 高度なガイド](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [PDF/UA-1 準拠のための Aspose.PDF Java による PDF アクセシビリティチェック方法](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

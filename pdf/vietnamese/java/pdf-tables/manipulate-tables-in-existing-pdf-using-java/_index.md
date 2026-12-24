@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác các bảng trong PDF hiện có bằng Java
-
 
 ## Giới thiệu về cách thao tác bảng trong PDF hiện có bằng Java
 
@@ -140,11 +133,3 @@ Có, Aspose.PDF for Java cho phép bạn tạo các bảng phức tạp với c�
 ### Aspose.PDF for Java có hỗ trợ xuất bảng PDF sang các định dạng khác không?
 
 Có, Aspose.PDF for Java hỗ trợ xuất bảng PDF sang các định dạng khác như Excel và CSV. Bạn có thể chuyển đổi dữ liệu bảng sang các định dạng này để phân tích hoặc xử lý thêm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

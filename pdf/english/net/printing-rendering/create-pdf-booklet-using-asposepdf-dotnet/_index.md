@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a PDF Booklet Using Aspose.PDF .NET
 
 ## Introduction
@@ -157,12 +150,3 @@ Feel free to try implementing what you've learned in a project or share your exp
 - **Support**: Join discussions and get help at [Aspose Forum](https://forum.aspose.com/c/pdf/10). 
 
 We hope this guide empowers you to enhance your PDF documents with professional booklet formatting using Aspose.PDF .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

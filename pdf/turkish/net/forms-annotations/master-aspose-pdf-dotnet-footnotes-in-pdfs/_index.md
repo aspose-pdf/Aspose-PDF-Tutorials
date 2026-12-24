@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF'lere Dipnot Eklemek ve Özelleştirmek için Aspose.PDF .NET'te Ustalaşma
 
 Dinamik ve bilgilendirici PDF belgeleri oluşturmak genellikle dipnotların sağlayabileceği ek bağlam veya referanslar gerektirir. Kaynaklara atıfta bulunmak, açıklamalar sağlamak veya ek veri eklemek olsun, dipnotlar ayrıntılı dokümantasyon için temel unsurlardır. Bu eğitim, sizi kullanma sürecinde yönlendirecektir **.NET için Aspose.PDF** PDF'lerinize dipnotları kolaylıkla eklemek ve özelleştirmek için.
@@ -232,11 +225,3 @@ Belge işleme yeteneklerinizi genişletmek için Aspose.PDF ile köprü metinler
 ### Ek Kaynaklar
 - [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)
 - [Aspose Topluluk Forumu](https://forum.aspose.com/c/pdf/9) Destek ve tartışmalar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

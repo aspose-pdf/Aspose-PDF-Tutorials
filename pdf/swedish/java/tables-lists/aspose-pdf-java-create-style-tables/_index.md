@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och formatera tabeller i ett PDF-dokument med Aspose.PDF för Java
 
 ## Introduktion
@@ -212,11 +207,3 @@ A: Du kan anpassa ramar, cellfyllning, textjustering, teckensnittsstilar och mer
 
 **F5: Hur hanterar jag stora datamängder när jag skapar tabeller i PDF-filer med Aspose.PDF för Java?**
 A: Optimera prestandan genom att paginera data om det behövs och utnyttja effektiva minneshanteringstekniker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

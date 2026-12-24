@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Anmerkungen reduzieren mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 ## Einführung
 Der Kampf mit überladenen PDFs voller Anmerkungen ist für viele Profis eine Herausforderung. Dieses umfassende Tutorial zeigt Ihnen, wie Sie mit Aspose.PDF für .NET alle Anmerkungen in einem PDF-Dokument nahtlos reduzieren und so sicherstellen, dass Ihre Dateien sauber, professionell und bereit für die endgültige Verteilung sind.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

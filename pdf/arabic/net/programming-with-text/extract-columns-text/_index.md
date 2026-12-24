@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج نص الأعمدة في ملف PDF
 
 ## مقدمة
@@ -139,11 +133,3 @@ Console.WriteLine("\nColumns text extracted successfully from Pages of PDF Docum
 
 ### كيف أتعامل مع ملفات PDF كبيرة الحجم تحتوي على آلاف الصفحات؟  
 بالنسبة لملفات PDF الكبيرة، قم بمعالجة المستند في أجزاء عن طريق استخراج النص من بضع صفحات في كل مرة لتجنب استخدام قدر كبير من الذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

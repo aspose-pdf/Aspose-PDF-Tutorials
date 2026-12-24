@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить изображения из PDF-файла
 
 ## Введение
@@ -117,11 +111,3 @@ Console.WriteLine("\nImages deleted successfully.\nFile saved at " + dataDir);
 
 ### Можно ли отменить удаление изображения?
 Нет, после удаления изображения и сохранения PDF-файла отменить действие невозможно. Всегда рекомендуется сохранять резервную копию исходного файла PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFの見出しに番号スタイルを適用する
-
 
 ## Aspose.PDF for Java の紹介
 
@@ -123,11 +116,3 @@ Aspose.PDF for Java は、機能を評価する無料の試用版を提供して
 ### Aspose.PDF for Java のその他の例やドキュメントはどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメント、コード例、APIリファレンスは、次のドキュメントWebサイトで参照できます。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

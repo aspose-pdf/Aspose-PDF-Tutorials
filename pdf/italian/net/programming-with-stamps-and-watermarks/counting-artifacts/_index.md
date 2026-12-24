@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conteggio degli artefatti nel file PDF
 
 ## Introduzione
@@ -122,11 +116,3 @@ Puoi dare un'occhiata a Aspose [documentazione](https://reference.aspose.com/pdf
 
 ### Come posso acquistare una licenza per Aspose.PDF?  
 Puoi acquistare una licenza per Aspose.PDF dal loro [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -80,23 +80,11 @@ og_description: Spusťte porovnání PDF vedle sebe, které přeskočí všechny
 og_image_alt: Návod ukazující porovnání PDF vedle sebe, které vylučuje oblasti anotací pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnání PDF vedle sebe s vyloučením anotací pomocí Aspose.Pdf pro .NET
 Tento tutoriál ukazuje, jak porovnat dva PDF soubory pomocí Aspose.Pdf pro .NET při ignorování veškerého obsahu anotací. Extrahuje ohraničující rámečky všech anotací z každého dokumentu, předá tyto oblasti do SideBySideComparisonOptions a poté spustí porovnání vedle sebe. Výsledkem je diff PDF, který zvýrazňuje pouze změny mimo anotace.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -137,12 +125,3 @@ A: Ano, nastavte `compareOpts.ExcludeTables = true;` – tento příznak funguje
 
 **Q: Co když je vlastnost `Rect` anotace null – vyvolá kód výjimku?**  
 A: Kód kontroluje `if (a != null && a.Rect != null)` před přidáním do seznamu, takže nulové obdélníky jsou jednoduše přeskočeny a žádná výjimka není vyvolána.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm chú thích văn bản miễn phí vào PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -202,11 +197,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn để 
 
 **Quý 4**: Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?
 **A4**: Tối ưu hóa việc sử dụng bộ nhớ bằng cách xử lý tài liệu thành từng phần và giải phóng tài nguyên kịp thời.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

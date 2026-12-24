@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中设置目标链接
 
 ## 介绍
@@ -134,11 +128,3 @@ Aspose.PDF提供免费试用版。如需全面使用，请购买许可证。
 
 ### 如何获得 Aspose.PDF 的支持？
 您可以访问 [支持论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助和咨询。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

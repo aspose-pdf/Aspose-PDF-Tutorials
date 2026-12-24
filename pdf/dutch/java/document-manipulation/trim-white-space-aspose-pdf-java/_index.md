@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Witruimte rond PDF-pagina's bijsnijden met Aspose.PDF voor Java
 ## Invoering
 Overmatige witruimte in PDF-documenten kan leiden tot inefficiënt ruimtegebruik, vooral bij het afdrukken of digitaal weergeven ervan. **Aspose.PDF voor Java**kunt u deze onnodige marges eenvoudig bijsnijden om de professionaliteit en compactheid van uw documenten te verbeteren.
@@ -114,11 +109,3 @@ Het verwijderen van witruimte rond pagina's in PDF-documenten met Aspose.PDF voo
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de functies te verkennen op [Aspose gratis proefversies](https://releases.aspose.com/pdf/java/)
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan via [Aspose Tijdelijke Licenties](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Krijg hulp van de Aspose-community op hun [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF พร้อมการจัดตำแหน่งข้อความสำหรับเนื้อหาแถวตาราง
 
 Aspose.PDF สำหรับ .NET มอบ API ที่มีประสิทธิภาพสำหรับการสร้าง แก้ไข และจัดการเอกสาร PDF ด้วยโปรแกรม ตัวอย่างนี้สาธิตวิธีการสร้างไฟล์ PDF ที่มีตารางที่มีโครงสร้าง 10 แถวและ 3 คอลัมน์ แต่ละแถวจะเติมเนื้อหาแบบไดนามิก และตารางจะจัดรูปแบบด้วยเส้นขอบสีเทาอ่อน คำแนะนำทีละขั้นตอนจะแนะนำคุณตั้งแต่การเริ่มเอกสาร การกำหนดตาราง การตั้งค่าคุณสมบัติ และสุดท้ายคือการบันทึก PDF เอาต์พุต Aspose.PDF สำหรับ .NET ทำให้การสร้าง PDF ในแอปพลิเคชัน C# ง่ายขึ้น จึงเหมาะอย่างยิ่งสำหรับการสร้างรายงานอัตโนมัติ การสร้างใบแจ้งหนี้ และการนำเสนอข้อมูลที่มีโครงสร้าง  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง:  
 หากต้องการใช้ Aspose.PDF สำหรับ .NET ในโครงการของคุณ ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -45,11 +34,3 @@ Aspose.PDF สำหรับ .NET มอบ API ที่มีประสิ�
 ## สำหรับรายละเอียดเพิ่มเติม
 - เอกสารประกอบ: [Aspose.PDF สำหรับเอกสาร .NET](https://docs.aspose.com/pdf/net/)  
 - เอกสารอ้างอิง API: [เอกสารอ้างอิง Aspose.PDF สำหรับ API ของ .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

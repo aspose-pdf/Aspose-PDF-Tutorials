@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta enskild bilaga i PDF-fil
 
 ## Introduktion
@@ -141,12 +135,3 @@ Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/pdf/ne
 
 ### Hur får jag support för Aspose.PDF?
 Du kan få support via Aspose-forumet [här](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

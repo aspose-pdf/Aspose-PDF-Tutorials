@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ chuyển đổi PDF sang HTML với xử lý phông chữ bằng Aspose.PDF cho .NET
 ## Giới thiệu
 Chuyển đổi tài liệu PDF sang HTML trong khi vẫn duy trì được độ chính xác của phông chữ là một thách thức thường gặp đối với các nhà phát triển. Hướng dẫn này cung cấp hướng dẫn toàn diện về cách sử dụng Aspose.PDF cho .NET để quản lý phông chữ hiệu quả trong quá trình chuyển đổi, đảm bảo phong cách nhất quán và khả năng đọc trong đầu ra HTML của bạn.
@@ -173,11 +166,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác d
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi trên Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy thực hiện bước tiếp theo trong hành trình chuyển đổi tài liệu của bạn bằng cách triển khai các chiến lược này và khám phá thêm nhiều tính năng hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como girar texto em PDFs usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -190,11 +183,3 @@ R5: Problemas comuns incluem desalinhamento ou rotações inesperadas. Certifiqu
 - **Apoiar**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você agora está preparado para girar texto em seus documentos PDF usando o Aspose.PDF para .NET com confiança e criatividade. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

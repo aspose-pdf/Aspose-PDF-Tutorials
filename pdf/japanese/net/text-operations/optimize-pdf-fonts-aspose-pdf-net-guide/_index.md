@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 包括的なチュートリアル: Aspose.PDF .NET による PDF フォントの最適化
 ## 導入
 PDFファイルのフォント管理は、ファイルサイズを縮小し、効率性を向上させるために不可欠です。このガイドでは、Aspose.PDF .NETを使用して不要なフォントを削除し、Arial Boldなどのプロフェッショナルなフォントに置き換える方法に焦点を当てます。
@@ -139,11 +132,3 @@ doc.Save(outputDir);
 - [無料トライアル](https://releases.aspose.com/pdf/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中搜索文本片段页面
 
 ## 介绍
@@ -42,7 +36,6 @@ using System;
 ```
 
 了解了基本知识后，让我们直接进入分步指南。
-
 
 ## 步骤 1：加载 PDF 文档
 
@@ -161,11 +154,3 @@ Foreground Color : System.Drawing.Color [Black]
 
 ### 此方法适用于加密的PDF吗？
 是的，只要您使用正确的密码解锁 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

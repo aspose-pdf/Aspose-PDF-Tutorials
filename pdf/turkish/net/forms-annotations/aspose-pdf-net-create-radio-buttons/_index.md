@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak Etkileşimli PDF Radyo Düğmeleri Oluşturun
 ## Formlar ve Açıklamalar
 ### Aspose.PDF for .NET Kullanarak PDF'lerde Radyo Düğmeleri Nasıl Oluşturulur ve Yapılandırılır
@@ -200,11 +193,3 @@ Bu eğitimde, .NET için Aspose.PDF kullanarak PDF belgelerini radyo düğmeleri
    - Evet, Aspose.PDF kenarlıklar, boyutlar ve düzenler için ayrıntılı özelleştirme seçeneklerine izin verir.
 4. **Ekleyebileceğim radyo düğmesi alanlarının sayısında bir sınırlama var mı?**
    - Belge boyutu ve karmaşıklığına bağlı olarak pratik sınırlamalar mevcut olsa da Aspose.PDF kapsamlı form yapılandırmalarını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

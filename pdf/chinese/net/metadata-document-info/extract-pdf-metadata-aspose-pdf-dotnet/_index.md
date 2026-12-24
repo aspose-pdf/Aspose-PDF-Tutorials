@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 提取 PDF 元数据
 
 ## 介绍
@@ -155,12 +148,3 @@ namespace PdfInfoExtractor
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 有了这些资源，您就能熟练掌握使用 Aspose.PDF for .NET 进行 PDF 操作的技能了。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

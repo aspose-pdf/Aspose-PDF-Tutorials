@@ -24,10 +24,6 @@ title: Thêm số trang vào PDF bằng C# – Hướng dẫn chi tiết từng 
 url: /vi/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm số trang PDF bằng C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **thêm số trang PDF** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi cách dán số, chân trang, hoặc thậm chí một định danh kiểu Bates lên mỗi trang của PDF.  
@@ -220,8 +216,3 @@ Chúng ta đã bao quát mọi thứ bạn cần để **add page numbers pdf** 
 Tiếp theo, bạn có thể khám phá các kịch bản nâng cao hơn—như lấy văn bản chân trang từ cơ sở dữ liệu, áp dụng phông chữ khác nhau cho từng phần, hoặc tạo một PDF chỉ mục riêng liệt kê tất cả các số Bates. Tất cả các mở rộng này dựa trên cùng những ý tưởng cốt lõi mà chúng tôi đã trình bày, vì vậy bạn đã sẵn sàng mở rộng giải pháp khi yêu cầu tăng lên.  
 
 Hãy thử nghiệm, tinh chỉnh kiểu dáng, và cho chúng tôi biết trong phần bình luận cách nó hoạt động với bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

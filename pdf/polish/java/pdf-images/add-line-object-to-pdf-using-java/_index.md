@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obiekt Line do pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania obiektu liniowego do pliku PDF za pomocą języka Java
 
@@ -128,11 +121,3 @@ Tak, możesz dodać zakrzywione linie do dokumentu PDF. Aspose.PDF for Java zape
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.PDF dla Java?
 
 Pełną dokumentację i przykłady dotyczące Aspose.PDF dla języka Java można znaleźć na stronie dokumentacji [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

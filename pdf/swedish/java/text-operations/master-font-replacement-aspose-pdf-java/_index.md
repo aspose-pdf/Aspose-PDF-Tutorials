@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här byter du ut teckensnitt i PDF-filer med Aspose.PDF för Java: En komplett guide
 
 ## Introduktion
@@ -171,11 +166,3 @@ Försök att implementera den här lösningen i dina projekt och utforska ytterl
 - **Gratis provperiod:** [Få en gratis provversion av Aspose](https://releases.aspose.com/pdf/java/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

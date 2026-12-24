@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi tabella nel file PDF
 
 ## Introduzione
@@ -144,11 +138,3 @@ Sì, Aspose.PDF consente di unire le celle orizzontalmente o verticalmente utili
 
 ### Posso aggiungere una tabella a una pagina specifica del PDF?
 Assolutamente! Invece di `Pages[1]`puoi specificare qualsiasi numero di pagina in cui desideri inserire la tabella.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,11 +54,6 @@ url: /ru/java/conversion-export/html-to-pdf-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование HTML в PDF с помощью Aspose.PDF for Java – Руководство
 
 ## Введение
@@ -224,17 +219,8 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/RenderHTMLwithSVGData_out.pdf");
 **Тестировано с:** Aspose.PDF for Java 24.11  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Похожие руководства
 
 - [How to Convert XSL-FO to PDF Using Aspose.PDF for Java: A Step-by-Step Guide](/pdf/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/)
 - [Convert PDF to Multipage HTML Using Aspose.PDF for Java: A Complete Guide](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [How to Escape HTML Tags and Special Characters Using Aspose.PDF for Java | Text Operations Tutorial](/pdf/java/text-operations/escape-html-tags-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

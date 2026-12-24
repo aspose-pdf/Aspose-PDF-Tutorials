@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में .NET के लिए Aspose.PDF का उपयोग करके PDF से विशिष्ट पृष्ठों को कैसे प्रिंट करें
 
 ## परिचय
@@ -179,12 +172,3 @@ Aspose.PDF का उपयोग करते समय प्रदर्श�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 अपनी समझ को गहरा करने और .NET के लिए Aspose.PDF के साथ अपनी पीडीएफ प्रिंटिंग क्षमताओं को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

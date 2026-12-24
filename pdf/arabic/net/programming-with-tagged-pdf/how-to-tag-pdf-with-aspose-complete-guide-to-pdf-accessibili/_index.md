@@ -24,10 +24,6 @@ title: كيفية وضع وسوم PDF باستخدام Aspose – دليل كا�
 url: /ar/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية وضع وسوم PDF باستخدام Aspose – دليل كامل لوسوم إمكانية الوصول في PDF
 
 هل تساءلت يومًا **how to tag PDF** بحيث يمكن لقارئات الشاشة قراءته ككتاب؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون لجعل ملفات PDF قابلة للوصول لكنهم لا يعرفون أي استدعاءات API تنشئ الهيكل المنطقي فعليًا. في هذا الدرس سنستعرض مثالًا عمليًا من البداية إلى النهاية يوضح لك بالضبط كيفية وضع وسوم PDF باستخدام Aspose، وتحديد ترتيب العناصر، وإضافة عنصر عنوان PDF. في النهاية ستحصل على مستند مُوسوم بالكامل جاهز لفحص الامتثال.
@@ -224,8 +220,3 @@ namespace AsposeTagPdfDemo
 ![مثال على كيفية وضع وسوم PDF](/images/how-to-tag-pdf.png "لقطة شاشة تُظهر مخطط PDF موسوم – كيفية وضع وسوم PDF")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

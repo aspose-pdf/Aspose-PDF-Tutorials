@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ cấu hình tài liệu và kết xuất bảng với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -225,11 +218,3 @@ Khám phá các tính năng nâng cao hơn của Aspose.PDF bằng cách tìm hi
    - Nó tương thích với .NET Framework 2.0 trở lên, cũng như các dự án .NET Core và .NET Standard.
 5. **Một số trường hợp sử dụng phổ biến của Aspose.PDF trong môi trường doanh nghiệp là gì?**
    - Tự động hóa việc tạo tài liệu, tích hợp xử lý PDF vào các ứng dụng kinh doanh và nâng cao khả năng báo cáo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -89,10 +89,6 @@ url: /zh/java/advanced-features/aspose-pdf-java-layer-rendering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 PDF 保存为 HTML 并使用 Aspose.PDF Java 渲染 PDF 图层
 
 ## 高级功能
@@ -291,10 +287,3 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 - [如何使用 Aspose.PDF for Java 创建 PDF 图层 – 步骤指南](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为多页 HTML：完整指南](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [pdf to html java – 使用 Aspose.PDF for Java 将 PDF 转换为带嵌入资源的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

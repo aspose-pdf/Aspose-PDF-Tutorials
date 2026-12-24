@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create SEO-Optimized Tagged PDFs with Aspose.PDF for .NET: A Comprehensive Guide
 
 Creating accessible and well-structured documents is crucial in today’s digital landscape, especially when dealing with PDF files. This comprehensive guide will walk you through the process of creating tagged PDFs using Aspose.PDF for .NET, focusing on accessibility to enhance your document's SEO potential and usability across platforms.
@@ -204,11 +197,3 @@ Ready to try it out? Implement what you’ve learned and watch how it enhances y
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 With these resources, you can deepen your understanding and further enhance your skills in creating accessible PDF documents using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

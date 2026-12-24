@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titolo: Come creare un opuscolo PDF utilizzando Aspose.PDF .NET: padroneggiare la disposizione delle pagine
 
 ## Introduzione
@@ -185,11 +178,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.PDF, valuta la possibilit
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Buona programmazione e speriamo che questa guida ti aiuti a semplificare il processo di creazione del tuo opuscolo PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

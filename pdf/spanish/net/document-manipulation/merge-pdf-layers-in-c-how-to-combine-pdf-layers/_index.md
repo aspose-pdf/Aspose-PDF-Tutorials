@@ -44,10 +44,6 @@ title: Fusionar capas PDF en C# – Cómo combinar capas PDF
 url: /es/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Combinar capas PDF en C# – Cómo combinar capas PDF
 
 ¿Alguna vez necesitaste **merge pdf layers** pero no estabas seguro de por dónde empezar? No eres el único—muchos desarrolladores se encuentran con este obstáculo cuando intentan ordenar un PDF multi‑capa para impresión o archivado. ¿La buena noticia? Con unas pocas líneas de C# y Aspose.PDF puedes combinar capas en una nueva capa combinada en segundos, e incluso **access first pdf page** para verificar el resultado.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

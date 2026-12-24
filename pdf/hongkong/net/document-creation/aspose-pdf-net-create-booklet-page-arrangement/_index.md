@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 標題：如何使用 Aspose.PDF .NET 建立 PDF 小冊子：掌握頁面排列
 
 ## 介紹
@@ -185,11 +178,3 @@ pdfEditor.MakeBooklet(
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 祝您編碼愉快，我們希望本指南能幫助您簡化 PDF 小冊子的創建過程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

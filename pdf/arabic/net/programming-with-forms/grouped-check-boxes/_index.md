@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مربعات الاختيار المجمعة في مستند PDF
 
 ## مقدمة
@@ -166,11 +160,3 @@ Console.WriteLine("Grouped checkboxes added successfully. File saved at " + data
 
 ### هل من الممكن استخدام الصور كأزرار اختيارية؟
 نعم، يسمح لك Aspose.PDF باستخدام الصور المخصصة كأزرار اختيار من خلال ضبط `Appearance` خاصية كل خيار زر الاختيار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

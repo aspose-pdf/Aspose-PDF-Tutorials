@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้วิธี MakeNUp ของ Aspose.PDF .NET เพื่อการจัดวาง PDF ที่มีประสิทธิภาพ
 
 ## การแนะนำ
@@ -151,11 +144,3 @@ pdfEditor.Dispose();
 - **ซื้อ:** รับใบอนุญาตเพื่อเข้าถึงคุณสมบัติเต็มรูปแบบได้ที่ [เว็บไซต์ซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมินคุณสมบัติโดยไปที่ [หน้าดาวน์โหลด](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว:** การขอใบอนุญาตชั่วคราวผ่านทางนี้ [ลิงค์](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

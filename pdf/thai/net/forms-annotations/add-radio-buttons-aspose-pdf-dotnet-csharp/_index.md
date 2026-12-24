@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มปุ่มตัวเลือกในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET (คู่มือ C#)
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ pdfDocument.Save(dataDir);
 - **สนับสนุน**- [ฟอรั่ม Aspose - ส่วน PDF](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเรียนรู้การใช้งานปุ่มตัวเลือกใน PDF ด้วย Aspose.PDF สำหรับ .NET ได้เป็นอย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить изображение в качестве фона страницы в PDF-файле
 
 ## Введение
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### Могу ли я добавить текст или другой контент поверх фона?
 Да, фоновое изображение остается на заднем плане, что позволяет добавлять поверх него текст, таблицы и другие элементы, как слои в Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

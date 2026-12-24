@@ -24,10 +24,6 @@ title: PDF-handtekening verifiëren in C# – Stapsgewijze handleiding
 url: /nl/net/digital-signatures/verify-pdf-signature-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifieer PDF-handtekening in C# – Stapsgewijze gids
 
 Heb je ooit moeten **verify PDF signature** maar wist je niet waar te beginnen? Je bent niet alleen—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst digitale ondertekening in PDF's aanpakken. Het goede nieuws is dat je met een paar regels C# **check pdf digital signature** status, **validate pdf digital signature** integriteit, en zelfs **load pdf document c#** kunt doen zonder hoofdpijn.
@@ -204,8 +200,3 @@ Nu je weet hoe je **verify pdf signature** kunt doen, wil je misschien het volge
 Elk van deze onderwerpen bouwt voort op dezelfde Aspose.Pdf‑fundamenten die je net onder de knie hebt, dus je voelt je meteen thuis.
 
 *Veel programmeerplezier!* Als je tegen problemen aanloopt bij het **verify pdf signature**, laat dan een reactie achter. Ik zal de gids bijwerken met je feedback en de community vooruit helpen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

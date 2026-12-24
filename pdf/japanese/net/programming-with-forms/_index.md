@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォームを使ったプログラミング
 
 Aspose.PDF for .NETの「フォームを使ったプログラミング」チュートリアルは、インタラクティブなPDFフォームの作成と操作を目指す開発者にとって必須のリソースです。これらのチュートリアルでは、Aspose.PDF for .NETライブラリを使用してPDFフォームを作成、編集、入力する機能を詳細に解説します。フォームフィールドの作成、ボタンの追加、検証と計算の実行、そして入力済みフォームからのデータの抽出方法を学習できます。これらのチュートリアルを活用することで、.NETプロジェクトでPDFフォームを操作するための強力なアプリケーションを開発できるようになります。
@@ -54,11 +48,3 @@ Aspose.PDF for .NETの「フォームを使ったプログラミング」チュ�
 | [C# と Aspose.Pdf を使用したマルチページフォームの作成 – ステップバイステップ ガイド](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) Aspose.PDF for .NET を使用し、C# でマルチページ PDF フォームを作成する手順をステップバイステップで紹介します。 |  
 | [C# で FDF を PDF にインポート – 完全ステップバイステップ ガイド](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) Aspose.PDF for .NET を使用して、C# で FDF ファイルを PDF にインポートする方法をステップバイステップで解説します。 |  
 | [Aspose で PDF を作成 – コレクションにフィールドを追加](./how-to-create-pdf-with-aspose-add-field-to-collection/) Aspose.PDF for .NET を使用して、PDF のフィールドコレクションに新しいフィールドを追加する方法をステップバイステップで解説します。 |  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

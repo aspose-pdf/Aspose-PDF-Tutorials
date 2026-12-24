@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo bảng PDF có gắn thẻ với Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Phần kết luận
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo bảng PDF được gắn thẻ bằng Aspose.PDF cho .NET. Các kỹ thuật này đảm bảo tài liệu của bạn có thể truy cập và được cấu trúc hiệu quả. Tiếp tục khám phá các tính năng của Aspose.PDF để nâng cao khả năng xử lý tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

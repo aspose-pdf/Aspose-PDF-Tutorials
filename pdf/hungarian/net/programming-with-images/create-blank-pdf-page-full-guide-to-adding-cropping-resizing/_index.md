@@ -24,10 +24,6 @@ title: Üres PDF oldal létrehozása – Teljes útmutató a képek hozzáadás�
 url: /hu/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres PDF oldal létrehozása – Teljes C# oktatóanyag
 
 Valaha is szükséged volt **üres PDF oldal** létrehozására, majd egy képet ráhelyezni, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok valós alkalmazásban – gondolj csak a számlákra, termékkatalógusokra vagy gyors jelentéskészítőkre – szükség lesz egy friss PDF vászonra, egy kép elhelyezésére, esetleg vágásra, és végül a méretének beállítására.  
@@ -262,8 +258,3 @@ A következő lépésként érdemes lehet szöveges megjegyzéseket hozzáadni, 
 Van valami saját ötleted? Írj kommentet, és folytassuk a beszélgetést. Jó kódolást!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

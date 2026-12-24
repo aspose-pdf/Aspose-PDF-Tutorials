@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập các phần tử con
 
 ## Giới thiệu
@@ -178,11 +172,3 @@ Có, Aspose.PDF hỗ trợ .NET Core cùng với các phiên bản khác của .
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF ở đâu?
 Bạn có thể tìm thấy tài liệu bổ sung trên [Trang tài liệu Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

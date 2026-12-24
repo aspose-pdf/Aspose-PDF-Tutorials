@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bilder in PDF-Dateien verkleinern
 
 ## Einführung
@@ -161,11 +155,3 @@ Aspose.PDF bietet eine kostenlose Testversion an, für die kontinuierliche Nutzu
 
 ### Wo finde ich weitere Unterstützung oder Dokumentation?  
 Umfangreiche Ressourcen finden Sie auf der [Aspose PDF-Dokumentationsseite](https://reference.aspose.com/pdf/net/) und stellen Sie Fragen zum [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

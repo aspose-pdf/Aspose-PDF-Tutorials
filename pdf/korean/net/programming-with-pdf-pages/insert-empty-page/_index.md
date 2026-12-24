@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 빈 페이지 삽입
 
 ## 소개
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 이것으로 끝입니다! Aspose.PDF for .NET을 사용하여 PDF 문서에 빈 페이지를 성공적으로 추가했습니다. 문서 자동화, 구분 기호 추가, PDF 문서 수정 등 어떤 작업이든 Aspose.PDF는 간단하고 효율적인 방법을 제공합니다.
 
-
 ## 자주 묻는 질문
 
 ### 여러 페이지를 한 번에 삽입할 수 있나요?
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### 제한 없이 코드를 테스트하려면 어떻게 해야 하나요?
 요청할 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 테스트 목적으로 Aspose.PDF의 모든 기능을 갖춘 버전을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

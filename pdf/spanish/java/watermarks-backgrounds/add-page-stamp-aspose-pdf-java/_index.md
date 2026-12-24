@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir un sello de página a archivos PDF con Aspose.PDF para Java
 
 ## Agregue sellos de página a sus documentos PDF fácilmente
@@ -177,11 +172,3 @@ Para obtener más información y herramientas, consulte:
 - Prueba gratuita: [Empieza aquí](https://releases.aspose.com/pdf/java/)
 - Licencia temporal: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - Foro de soporte: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

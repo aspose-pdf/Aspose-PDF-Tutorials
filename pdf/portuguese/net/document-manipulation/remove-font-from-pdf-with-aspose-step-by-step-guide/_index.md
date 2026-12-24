@@ -22,10 +22,6 @@ title: Remover Fonte de PDF com Aspose – Guia Passo a Passo
 url: /pt/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover Fonte de PDF – Tutorial Completo em C#
 
 Já precisou **remover fonte de PDF** porque eles aumentam o tamanho do seu documento ou você simplesmente não tem a licença correta? Você não está sozinho. Em muitas pipelines corporativas o payload de PDF cresce desnecessariamente quando as fontes permanecem incorporadas, e removê‑las pode reduzir megabytes do arquivo final.  
@@ -280,8 +276,3 @@ Tudo isso se baseia na ideia central de **remover fontes incorporadas** e fornec
 Acabamos de percorrer uma forma concisa e pronta para produção de **remover fonte de PDF** usando Aspose.Pdf para .NET. Ao carregar o documento, acessar os recursos da página, empregar um `DictionaryEditor` e, finalmente, salvar o resultado, você pode excluir dados de fonte indesejados em segundos. O mesmo padrão permite **editar recursos PDF**, **excluir fontes PDF** e até **remover fontes incorporadas** em toda a coleção de documentos.
 
 Experimente em um arquivo de exemplo, ajuste o loop para cobrir todas as páginas e você verá reduções imediatas de tamanho sem sacrificar a legibilidade do texto. Tem dúvidas sobre casos de borda ou precisa de ajuda com substituição de fontes? Deixe um comentário abaixo — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

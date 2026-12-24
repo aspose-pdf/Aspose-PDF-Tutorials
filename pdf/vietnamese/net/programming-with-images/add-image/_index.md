@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào tệp PDF
 
 ## Giới thiệu
@@ -181,11 +175,3 @@ Có, bạn có thể tải và chèn hình ảnh động bằng cách cung cấp
 
 ### Aspose.PDF có cho phép thêm hình ảnh hàng loạt vào nhiều trang không?  
 Có, bạn có thể lặp qua các trang trong một tài liệu và thêm hình ảnh vào nhiều trang bằng cách sử dụng phương pháp tương tự.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

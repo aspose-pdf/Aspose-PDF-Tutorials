@@ -31,10 +31,6 @@ title: C# में PDF हस्ताक्षर को सत्यापि
 url: /hi/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF हस्ताक्षर सत्यापित करें – पूर्ण चरण‑दर‑चरण मार्गदर्शिका
 
 क्या आपको कभी .NET एप्लिकेशन में **PDF हस्ताक्षर सत्यापित** करने की ज़रूरत पड़ी है लेकिन शुरू कहाँ से करें, यह नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को दस्तावेज़ वर्कफ़्लो बनाते समय, जिन्हें भरोसे की आवश्यकता होती है, यह समस्या आती है। अच्छी बात यह है कि कुछ ही कोड लाइनों के साथ आप **PDF डिजिटल हस्ताक्षर सत्यापित** कर सकते हैं, उसकी अखंडता जाँच सकते हैं, और यहाँ तक कि OCSP सर्वर से रिवोकेशन डेटा भी प्राप्त कर सकते हैं।
@@ -230,8 +226,3 @@ Sig1: Valid ✅
 
 - [C# में PDF हस्ताक्षर सत्यापित करें – डिजिटल हस्ताक्षर PDF सत्यापित करने के लिए पूर्ण गाइड](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net डिजिटल हस्ताक्षर सत्यापित करें](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

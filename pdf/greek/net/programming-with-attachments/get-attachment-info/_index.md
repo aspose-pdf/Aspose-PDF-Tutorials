@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πληροφοριών συνημμένου
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ if (fileSpecification.Params != null)
 
 ### Τι είδους αρχεία μπορώ να ενσωματώσω σε ένα PDF;
 Μπορείτε να ενσωματώσετε διάφορους τύπους αρχείων, όπως εικόνες, έγγραφα και υπολογιστικά φύλλα, εφόσον υποστηρίζονται από τη μορφή PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

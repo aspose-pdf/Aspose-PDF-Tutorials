@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrair texto de anotações de carimbo usando Aspose.PDF .NET: um guia completo para desenvolvedores C#
 
 ## Introdução
@@ -153,11 +146,3 @@ Explore mais recursos do Aspose.PDF, como marca d'água ou preenchimento de form
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

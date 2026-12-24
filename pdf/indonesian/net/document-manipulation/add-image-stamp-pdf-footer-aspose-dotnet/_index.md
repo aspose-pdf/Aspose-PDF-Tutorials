@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Cap Gambar ke Footer PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -170,12 +163,3 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan me
 - **Forum Dukungan:** [Dukungan Komunitas Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menyempurnakan dokumen PDF Anda dengan Aspose.PDF untuk .NET, dan manfaatkan fitur-fiturnya yang hebat hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

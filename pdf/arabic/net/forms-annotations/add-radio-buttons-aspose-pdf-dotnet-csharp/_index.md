@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة أزرار الاختيار إلى ملفات PDF باستخدام Aspose.PDF لـ .NET (دليل C#)
 
 ## مقدمة
@@ -187,11 +180,3 @@ pdfDocument.Save(dataDir);
 - **يدعم**: [منتدى Aspose - قسم PDF](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان استخدام أزرار الاختيار في ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

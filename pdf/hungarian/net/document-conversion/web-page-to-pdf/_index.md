@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weboldal PDF-be
 
 ## Bevezetés
@@ -170,11 +164,3 @@ Az Aspose közösség támogatását a következő címen kaphatod: [támogatás
 
 ### Hogyan szerezhetek ideiglenes jogosítványt?
 Ideiglenes engedélyt igényelhet a következő címen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

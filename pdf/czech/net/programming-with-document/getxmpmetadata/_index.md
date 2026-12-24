@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání metadat XMP
 
 ## Zavedení
@@ -155,11 +149,3 @@ Můžete načíst standardní i vlastní vlastnosti metadat, pokud existují v P
 
 ### Mohu použít Aspose.PDF pro .NET k dávkové extrakci metadat PDF?
 Ano, Aspose.PDF pro .NET podporuje dávkové zpracování, což vám umožňuje zpracovávat více PDF souborů ve smyčce a extrahovat metadata z každého souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

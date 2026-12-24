@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez des PDF balisés optimisés pour le référencement avec Aspose.PDF pour .NET : un guide complet
 
 Créer des documents accessibles et bien structurés est crucial dans le paysage numérique actuel, notamment pour les fichiers PDF. Ce guide complet vous guidera pas à pas dans la création de PDF balisés avec Aspose.PDF pour .NET, en mettant l'accent sur l'accessibilité pour améliorer le potentiel SEO et la convivialité de vos documents sur toutes les plateformes.
@@ -199,11 +192,3 @@ Prêt à l'essayer ? Mettez en pratique ce que vous avez appris et constatez co
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ces ressources, vous pourrez approfondir vos connaissances et améliorer vos compétences en création de documents PDF accessibles avec Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

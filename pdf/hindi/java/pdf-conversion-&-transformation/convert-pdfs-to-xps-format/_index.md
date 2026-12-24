@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को XPS प्रारूप में बदलें
-
 
 ## पीडीएफ को एक्सपीएस प्रारूप में बदलने का परिचय
 
@@ -112,11 +105,3 @@ Aspose.PDF for Java का उपयोग करके PDF को XPS प्र
 ### क्या पीडीएफ से एक्सपीएस रूपांतरण में कोई सीमाएं हैं?
 
 आपके लाइसेंस और PDF दस्तावेज़ की जटिलता के आधार पर सीमाएँ अलग-अलग हो सकती हैं। सीमाओं के बारे में विशेष जानकारी के लिए दस्तावेज़ और लाइसेंसिंग विवरण देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

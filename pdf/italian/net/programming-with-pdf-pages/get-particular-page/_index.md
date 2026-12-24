@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni una pagina specifica
 
 ## Introduzione
@@ -142,11 +136,3 @@ Certo che puoi. Aspose.PDF ti permette di convertire le pagine PDF in vari forma
 
 ### C'è un limite al numero di pagine che posso estrarre?  
 No, non esiste alcun limite al numero di pagine che puoi estrarre o con cui puoi lavorare, purché la tua licenza lo supporti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

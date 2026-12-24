@@ -55,11 +55,6 @@ url: /nl/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Enkele Pagina Weergave PDF in Java – Layout Wijzigen & Bladwijzers Bewerken
 
 ## Introductie
@@ -250,10 +245,3 @@ A: Re‑calculate destinations using the current page indices after any structur
 - [Hoe PDF‑viewervoorkeuren wijzigen met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Hoe PDF‑bladwijzers maken en navigatie beheren met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF‑bladwijzers en navigatietutorials voor Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

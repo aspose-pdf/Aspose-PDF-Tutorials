@@ -21,10 +21,6 @@ title: التحقق من التوقيع الرقمي لملف PDF باستخدا
 url: /ar/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من التوقيع الرقمي للملف PDF باستخدام C# – دليل شامل
 
 هل احتجت يومًا إلى **التحقق من التوقيع الرقمي للملف PDF** لكن لم تعرف من أين تبدأ؟ لست وحدك؛ يواجه العديد من المطورين هذه المشكلة عند التعامل مع ملفات PDF الموقعة في سير العمل الآلي. الخبر السار؟ باستخدام Aspose.Pdf for .NET يمكنك سرد كل توقيع في المستند والتحقق من صحته ببضع أسطر من الشيفرة فقط.  
@@ -244,8 +240,3 @@ Signature 'Signature2' valid: False, Compromise Reason: Certificate revoked
 في المراحل القادمة، قد تستكشف **كيفية التحقق من التوقيع** مقابل بنية PKI داخل مؤسستك، أو تغوص في **كيفية سرد التوقيعات** في خدمة معالجة دفعات تفحص مئات ملفات PDF كل ليلة. أياً كان الاتجاه، فإن المفاهيم الأساسية التي تعلمتها الآن ستشكل قاعدة صلبة لك.
 
 هل لديك أسئلة إضافية أو تريد مشاركة حالة استخدام مميزة؟ اترك تعليقًا أدناه أو تواصل معي عبر Git
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

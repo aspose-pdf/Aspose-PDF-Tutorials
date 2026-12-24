@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση συνημμένων από PDF
-
 
 ## Εισαγωγή στην Αφαίρεση Συνημμένων από PDF
 
@@ -94,11 +87,3 @@ pdfDocument.save("path/to/save/modified/file.pdf");
 ### Πώς μπορώ να λάβω περισσότερη βοήθεια με το Aspose.PDF για Java;
 
 Μπορείτε να επισκεφθείτε το Aspose.PDF για την τεκμηρίωση Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/) για λεπτομερείς πληροφορίες και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

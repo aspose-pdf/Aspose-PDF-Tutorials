@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير كلمة المرور في ملف PDF
 
 ## مقدمة
@@ -129,11 +123,3 @@ Console.WriteLine("\nPDF file password changed successfully.\nFile saved at " + 
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.PDF؟
 للحصول على توثيق مفصل، توجه إلى [Aspose.Reference](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

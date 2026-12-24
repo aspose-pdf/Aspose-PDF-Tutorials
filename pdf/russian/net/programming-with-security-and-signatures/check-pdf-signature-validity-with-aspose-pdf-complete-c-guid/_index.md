@@ -48,10 +48,6 @@ title: Проверка действительности подписи PDF с �
 url: /ru/net/programming-with-security-and-signatures/check-pdf-signature-validity-with-aspose-pdf-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка действительности подписи PDF с помощью Aspose.PDF – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом, как **проверить действительность подписи PDF** без лишних усилий? Вы не одиноки. Независимо от того, нужно ли вам **проверить цифровую подпись pdf**, **валидировать подпись pdf**, или просто **загрузить подписанный pdf** для инспекции, процесс может казаться несколько загадочным.  
@@ -250,8 +246,3 @@ class Program
 
 - [проверка подписи pdf в C# – полное руководство по валидации цифровой подписи PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

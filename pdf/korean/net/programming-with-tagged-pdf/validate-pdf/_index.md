@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 검증
 
 ## 소개
@@ -142,11 +136,3 @@ PDF/UA는 PDF Universal Accessibility의 약자로, 장애가 있는 개인도 P
 
 ### Aspose.PDF의 평가판을 받을 수 있나요?  
 네! 무료 체험판을 다운로드할 수 있습니다. [Aspose 릴리스 페이지](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

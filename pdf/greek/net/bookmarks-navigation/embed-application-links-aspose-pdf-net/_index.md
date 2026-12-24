@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενσωματώσετε συνδέσμους εφαρμογών σε PDF με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -157,11 +150,3 @@ contentEditor.Save(dataDir + "/CreateApplicationLink_out.pdf");
 - **Απόδειξη με έγγραφα**Εξερευνήστε οδηγούς και αναφορές API στη διεύθυνση [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Λήψη**: Λήψη του Aspose.PDF από [Aspose Κυκλοφορίες](https://releases.aspose.com/pdf/net/).
 - **Αγορά & Δωρεάν Δοκιμή**: Αποκτήστε πρόσβαση σε όλες τις λειτουργίες μέσω δωρεάν δοκιμής ή αγοράς στο [Αγορά Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

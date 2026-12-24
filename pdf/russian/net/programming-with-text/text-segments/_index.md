@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Текстовые сегменты в PDF-файле
 
 ## Введение
@@ -147,11 +141,3 @@ Aspose.PDF — мощная библиотека для создания, обр
 
 ### Как приобрести лицензию на Aspose.PDF?
 Вы можете купить лицензию [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

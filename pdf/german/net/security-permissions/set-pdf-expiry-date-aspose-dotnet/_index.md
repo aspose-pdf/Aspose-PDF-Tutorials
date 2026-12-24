@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie mit Aspose.PDF für .NET ein Ablaufdatum für PDFs fest (C#-Tutorial)
 
 ## Einführung
@@ -196,12 +189,3 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser 
 - **Support-Forum:** [Aspose PDF Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieses Tutorial war hilfreich. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحسين صور PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -186,11 +179,3 @@ Console.WriteLine($"Image optimization completed in {elapsedTime} ms.");
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

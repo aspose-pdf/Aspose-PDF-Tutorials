@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF का उपयोग करके .NET में PDF विभाजन के लिए व्यापक गाइड
 
 डिजिटल युग में, दस्तावेज़ों का कुशलतापूर्वक प्रबंधन करना व्यवसायों और व्यक्तियों दोनों के लिए महत्वपूर्ण है। चाहे आप व्यापक रिपोर्ट या खंडित डेटा से निपट रहे हों, पीडीएफ फाइलों को छोटे खंडों में विभाजित करना सीखना उत्पादकता को काफी बढ़ा सकता है। यह मार्गदर्शिका आपको Aspose.PDF .NET का उपयोग करके पीडीएफ में फ़ाइल स्ट्रीम को संभालने और पृष्ठों को विभाजित करने के बारे में बताएगी।
@@ -148,11 +141,3 @@ using (FileStream inputStream = new FileStream(inputDataPath, FileMode.Open))
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ आज ही PDF हेरफेर विशेषज्ञ बनने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

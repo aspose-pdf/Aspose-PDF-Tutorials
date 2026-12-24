@@ -42,10 +42,6 @@ title: How to Add Watermark PDF – Add Text Overlay PDF with Aspose
 url: /net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Watermark PDF – Add Text Overlay PDF with Aspose
 
 Ever wondered **how to add watermark PDF** files without hunting down a heavyweight editor? You're not the only one. In many projects—think automated report generation or batch‑processing invoices—a subtle watermark or a custom text overlay can make the difference between a professional deliverable and a messy dump of pages.
@@ -84,7 +80,6 @@ dotnet new console -n PdfWatermarkDemo
 cd PdfWatermarkDemo
 dotnet add package Aspose.PDF
 ```
-
 
 ---
 
@@ -273,8 +268,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

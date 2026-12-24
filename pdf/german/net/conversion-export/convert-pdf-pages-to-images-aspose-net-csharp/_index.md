@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie PDF-Seiten mit Aspose.PDF für .NET in Bilder
 
 ## Einführung
@@ -192,11 +185,3 @@ Sie haben nun gelernt, wie Sie PDF-Seiten mit Aspose.PDF für .NET in Bilder kon
 - **Support-Forum**: [Aspose PDF-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem Tutorial sind Sie bestens gerüstet, um die PDF-zu-Bild-Konvertierung mit Aspose.PDF für .NET in Ihre Anwendungen zu integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

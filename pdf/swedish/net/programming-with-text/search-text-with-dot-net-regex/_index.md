@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Söktext med punkt-Net Regex
 
 ## Introduktion
@@ -160,11 +154,3 @@ Du kan få tillgång till support på [Aspose PDF-forum](https://forum.aspose.co
 
 ### Finns det en testversion tillgänglig för Aspose.PDF?
 Ja, du kan ladda ner en gratis provversion från [Aspose-utgåvorsida](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

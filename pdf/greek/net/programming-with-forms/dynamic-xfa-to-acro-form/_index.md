@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυναμική μορφή XFA σε Acro
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ Console.WriteLine("\nDynamic XFA form converted to standard AcroForm successfull
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα;
 Μπορείτε να ζητήσετε υποστήριξη από την κοινότητα Aspose [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Tagged PDFs with Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -182,11 +175,3 @@ Ready to try it out? Implement what you've learned today and start creating more
 - **Purchase**: Buy a license for full access at [Aspose Purchase Site](https://purchase.aspose.com/buy)
 - **Free Trial**: Start with a free trial at [this link](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Obtain a temporary license from [here](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

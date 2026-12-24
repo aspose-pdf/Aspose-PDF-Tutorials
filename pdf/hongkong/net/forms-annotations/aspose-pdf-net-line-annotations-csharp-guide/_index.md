@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF .NET 進行行註解：全面的 C# 指南
 
 難以使用 C# 從 PDF 擷取和管理線條註解屬性？深入了解如何利用 Aspose.PDF for .NET 的強大功能的綜合指南。本教學將指導您有效地讀取線註釋，並利用其屬性，例如比例、單位標籤、轉換因子和分數分隔符號。探索如何設定您的環境、實現功能、探索實際應用以及最佳化效能。
@@ -160,11 +153,3 @@ Aspose.PDF 支援多種功能，包括文件轉換、編輯、合併等。
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [取得臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援**： [加入 Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

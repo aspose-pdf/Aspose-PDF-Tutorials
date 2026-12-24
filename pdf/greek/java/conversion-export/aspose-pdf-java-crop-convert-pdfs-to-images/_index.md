@@ -52,11 +52,6 @@ url: /el/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή Σελίδας PDF σε Εικόνα και Περικοπή με το Aspose.PDF Java
 
 Αν χρειάζεστε **μετατροπή μιας σελίδας PDF σε εικόνα** ενώ περικόπτετε μια συγκεκριμένη περιοχή, βρίσκεστε στο σωστό μέρος. Αυτός ο οδηγός σας καθοδηγεί στη περικοπή ενός ορθογωνίου από μια σελίδα PDF και στη συνέχεια στην απόδοση αυτής της περιοχής ως εικόνα BMP υψηλής ανάλυσης χρησιμοποιώντας το Aspose.PDF για Java. Στο τέλος, θα έχετε ένα επαναχρησιμοποιήσιμο απόσπασμα κώδικα που ταιριάζει σε οποιοδήποτε pipeline επεξεργασίας εγγράφων.
@@ -226,17 +221,8 @@ A: Αποδώστε τη σελίδα σε εικόνα πρώτα, εμφανί
 **Δοκιμή με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Εξαγωγή Εικόνας Σελίδας PDF σε BMP με Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Μετατροπή PDF σε HTML σε Java με Ενσωματωμένες Εικόνες PNG χρησιμοποιώντας Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Μετατροπή PDF σε PNG Χρησιμοποιώντας Aspose.PDF for Java – Ένας Πλήρης Οδηγός](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

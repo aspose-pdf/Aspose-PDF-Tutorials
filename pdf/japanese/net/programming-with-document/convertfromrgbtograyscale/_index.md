@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RGBからグレースケールへの変換
 
 ## 導入
@@ -127,11 +121,3 @@ Aspose.PDF for .NETにはライセンスが必要です。 [一時ライセン�
 ### PDF をグレースケールに変換する利点は何ですか?
 
 PDF をグレースケールに変換すると、印刷時のインク使用量が削減され、ファイル サイズが小さくなり、プロフェッショナルでミニマリストな外観が作成されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

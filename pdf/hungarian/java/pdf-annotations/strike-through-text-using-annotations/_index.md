@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg áthúzása jegyzetekkel
-
 
 ## Bevezetés a szöveg áthúzásába jegyzetek segítségével
 
@@ -103,11 +96,3 @@ Igen, az Aspose.PDF for Java különféle típusú annotációkat támogat, bele
 ### Hol találok további forrásokat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Átfogó dokumentációért és további forrásokért látogassa meg az Aspose.PDF for Java dokumentációs oldalt: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

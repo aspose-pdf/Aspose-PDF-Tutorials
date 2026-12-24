@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में पेज नंबर स्टैम्प कैसे जोड़ें
 
 आज के डिजिटल युग में, व्यवसायों के लिए प्रभावी दस्तावेज़ प्रबंधन महत्वपूर्ण है। PDF में पेज नंबर जोड़ने से पठनीयता और संगठन दोनों में सुधार होता है। यह मार्गदर्शिका आपको बताएगी कि .NET के लिए Aspose.PDF का उपयोग करके अपने PDF दस्तावेज़ों में पेज नंबर स्टैम्प को सहजता से कैसे जोड़ा जाए।
@@ -161,11 +154,3 @@ Aspose.PDF की क्षमताओं को और अधिक जान�
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आपको .NET के लिए Aspose.PDF का उपयोग करके अपने PDF दस्तावेज़ों में पेज नंबर स्टैम्प को लागू करने और अनुकूलित करने के लिए अच्छी तरह से सुसज्जित होना चाहिए। Aspose.PDF के साथ और अधिक शक्तिशाली दस्तावेज़ प्रसंस्करण सुविधाओं को अनलॉक करने के लिए आगे अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

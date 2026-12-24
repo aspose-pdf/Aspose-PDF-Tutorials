@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat textové anotace do PDF dokumentu pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -175,11 +168,3 @@ A5: Ano, Aspose.PDF je vhodný pro osobní i komerční projekty. Ujistěte se, 
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si funkce na [Stránka s vydáními](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence:** Získejte dočasnou licenci pro přístup k plným funkcím na [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Zapojte se do diskusí nebo se zeptejte na otázky [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

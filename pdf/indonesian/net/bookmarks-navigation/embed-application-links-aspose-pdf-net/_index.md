@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyematkan Tautan Aplikasi dalam PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -157,11 +150,3 @@ Untuk panduan atau bantuan lebih rinci, kunjungi [Forum Dukungan Aspose](https:/
 - **Dokumentasi**:Jelajahi panduan dan referensi API di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Unduh**:Dapatkan Aspose.PDF dari [Rilis Aspose](https://releases.aspose.com/pdf/net/).
 - **Pembelian & Uji Coba Gratis**:Akses fitur lengkap melalui uji coba gratis atau pembelian di [Aspose Pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

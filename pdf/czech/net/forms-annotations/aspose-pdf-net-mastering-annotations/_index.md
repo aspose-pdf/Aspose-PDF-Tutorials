@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s anotacemi PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -213,12 +206,3 @@ V této příručce jsme se zabývali tím, jak používat Aspose.PDF pro .NET k
 Pro další zkoumání funkcí souboru Aspose.PDF se podívejte na oficiální [Dokumentace Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Klíčová slova:** Zvládnutí anotací PDF s Aspose.PDF .NET, manipulace s anotacemi PDF, načítání a přístup k PDF souborům v .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

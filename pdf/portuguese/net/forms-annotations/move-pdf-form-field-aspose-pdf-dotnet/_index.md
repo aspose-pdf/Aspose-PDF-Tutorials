@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como mover campos de formulário PDF usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -159,12 +152,3 @@ Para expandir ainda mais suas habilidades, explore toda a gama de recursos ofere
 - **Fórum de Suporte**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará bem equipado para aprimorar seus aplicativos com manipulação dinâmica de PDF usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

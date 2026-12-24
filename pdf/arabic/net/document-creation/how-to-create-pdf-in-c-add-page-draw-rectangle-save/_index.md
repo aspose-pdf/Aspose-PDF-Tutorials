@@ -22,10 +22,6 @@ title: كيفية إنشاء PDF في C# – إضافة صفحة، رسم مست
 url: /ar/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء PDF في C# – دليل برمجة شامل
 
 هل تساءلت يومًا **كيفية إنشاء ملفات PDF** مباشرةً من كود C# الخاص بك دون الحاجة إلى أدوات خارجية؟ لست وحدك. في العديد من المشاريع—مثل الفواتير، التقارير، أو الشهادات البسيطة—ستحتاج إلى إنشاء PDF في الوقت الفعلي، إضافة صفحة جديدة، رسم أشكال، وأخيرًا **حفظ PDF إلى ملف**.  
@@ -242,8 +238,3 @@ namespace PdfDemo
 جرّبه، عدّل أبعاد المستطيل، أضف بعض النصوص، وشاهد PDF الخاص بك يتحول إلى واقع. إذا واجهت أي صعوبات، فإن منتديات Aspose والوثائق الرسمية ستكونان رفيقين مفيدين، لكن معظم السيناريوهات اليومية تُغطيها الأنماط المعروضة هنا.
 
 برمجة سعيدة، ولتظهر ملفات PDF دائمًا كما تخيلتها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

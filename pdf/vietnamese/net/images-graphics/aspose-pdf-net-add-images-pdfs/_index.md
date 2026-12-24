@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm hình ảnh vào PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -179,12 +172,3 @@ A5: Đảm bảo đường dẫn tệp của bạn là chính xác, hình ảnh 
 - **Tài liệu**: [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Tải về**: [Bản phát hành Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Diễn đàn**:Tham gia diễn đàn cộng đồng Aspose để được hỗ trợ và thảo luận.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

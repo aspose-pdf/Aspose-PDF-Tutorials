@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF táblázatok létrehozása és formázása Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -188,11 +183,3 @@ A következő lépések magukban foglalhatják további dokumentumelemekkel val�
    - Fontolja meg az adatszerkezetek optimalizálását és a ciklusokon belüli műveletek minimalizálását.
 3. **Van támogatás a többnyelvű PDF fájlokhoz?**
    - Igen, az Aspose.PDF több nyelvet támogat; győződjön meg arról, hogy a szövegkódolás helyesen van beállítva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

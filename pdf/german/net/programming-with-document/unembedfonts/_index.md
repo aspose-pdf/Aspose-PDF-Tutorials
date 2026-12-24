@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einbettung von Schriftarten aufheben und PDF-Dateien optimieren
 
 ## Einführung
@@ -136,11 +130,3 @@ Sie können Schriftarten ausbetten, Bilder komprimieren, nicht verwendete Objekt
 
 ### Wo kann ich Aspose.PDF für .NET kaufen?
 Sie können eine Lizenz erwerben bei der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

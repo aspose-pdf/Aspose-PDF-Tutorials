@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschillende kopteksten toevoegen aan een PDF-bestand
 
 ## Invoering
@@ -149,11 +143,3 @@ Je kunt gebruiken `VerticalAlignment.Center` en ervoor zorgen dat alles perfect 
 
 ### Waar kan ik meer informatie vinden over Aspose.PDF?  
 Je kunt de [documentatie](https://reference.aspose.com/pdf/net/) voor gedetailleerde handleidingen en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

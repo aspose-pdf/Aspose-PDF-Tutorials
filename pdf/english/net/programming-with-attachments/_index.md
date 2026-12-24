@@ -6,12 +6,6 @@ url: /net/programming-with-attachments/
 description: Learn how to manipulate attachments in PDF documents, including adding, extracting and deleting them, to improve the functionality of PDF files.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programming with Attachments
 
 The Aspose.PDF for .NET tutorials on programming with attachments provide step-by-step instructions for working with attachments in PDF documents. Learn how to add, extract and delete attachments, as well as manage their properties.
@@ -27,11 +21,3 @@ These tutorials will guide you through the different steps to manipulate attachm
 | [Get All The Attachments In PDF File](./get-all-the-attachments/) | Learn how to extract all attachments from a PDF file using Aspose.PDF for .NET in this step-by-step tutorial. |  
 | [Get Attachment Info](./get-attachment-info/) | Learn how to retrieve attachment info from PDF files using Aspose.PDF for .NET in this comprehensive tutorial. |  
 | [Get Individual Attachment In PDF File](./get-individual-attachment/) | Learn how to extract individual attachments from PDF files using Aspose.PDF for .NET in this step-by-step tutorial.  |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

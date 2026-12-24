@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μεγάλη εικόνα CGM σε PDF
 
 ## Εισαγωγή
@@ -122,11 +116,3 @@ Console.WriteLine("\nLarge CGM file converted to PDF successfully.\nFile saved a
 
 ### Υπάρχει προσωρινή άδεια χρήσης για το Aspose.PDF;
 Ναι, μπορείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για να αξιολογήσετε το πλήρες σύνολο χαρακτηριστικών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

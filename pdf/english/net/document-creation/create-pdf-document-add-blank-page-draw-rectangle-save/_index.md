@@ -23,10 +23,6 @@ title: Create PDF Document – Add Blank Page, Draw Rectangle & Save
 url: /net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Document – Add Blank Page, Draw Rectangle & Save
 
 Ever needed to **create PDF document** in C# and weren't sure where to start? You're not the only one—many developers hit the same wall when they first automate report generation. The good news is that with Aspose.PDF you can spin up a PDF, add a blank page, draw a rectangle PDF shape, and finally save the PDF file in just a handful of lines.
@@ -191,8 +187,3 @@ We’ve just shown you how to **create PDF document**, **add blank page**, **dra
 From here you might explore adding text, images, or even tables to the same page—each follows the same pattern of “create → add → draw → save.” Experiment with different colors, line widths, or page orientations to make the PDF truly yours.
 
 If you run into any hiccups, double‑check that the Aspose.PDF NuGet package matches your target framework, and ensure the output folder exists before calling `Save`. Happy PDF‑building!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

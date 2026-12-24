@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF को कैसे संपादित करें: फ़ॉर्मेटेड टेक्स्ट जोड़ना आसान बना दिया गया
 
 ## परिचय
@@ -179,11 +172,3 @@ A5: हां, यह .NET कोर और बाद के संस्कर�
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF की शक्ति को अपनाएं और अपनी परियोजनाओं में PDF को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

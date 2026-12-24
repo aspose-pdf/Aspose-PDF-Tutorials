@@ -40,10 +40,6 @@ title: Πώς να δημιουργήσετε προσαρμοσμένη κατ�
 url: /el/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε προσαρμοσμένη κατάσταση γραφικών σε PDF χρησιμοποιώντας Aspose.Pdf
 
 Εάν χρειάζεστε **δημιουργία προσαρμοσμένης κατάστασης γραφικών** σε ένα PDF, αυτό το tutorial δείχνει τη διαδικασία από την αρχή μέχρι το τέλος με το Aspose.Pdf για .NET. Θα δείτε πώς να επεξεργαστείτε το λεξικό πόρων της σελίδας, να ορίσετε παραμέτρους διαφάνειας και λειτουργίας ανάμειξης, και να γράψετε το ενημερωμένο αρχείο ξανά στο δίσκο.
@@ -209,8 +205,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

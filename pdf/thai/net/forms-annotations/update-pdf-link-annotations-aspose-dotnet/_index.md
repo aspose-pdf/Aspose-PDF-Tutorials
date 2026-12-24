@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีอัปเดตคำอธิบายลิงก์ PDF ด้วย Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -156,12 +149,3 @@ A: ปัญหาทั่วไป ได้แก่ การสร้าง
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/pdf/10)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็ควรจะพร้อมสำหรับการจัดการคำอธิบายลิงก์ใน PDF โดยใช้ Aspose.PDF สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

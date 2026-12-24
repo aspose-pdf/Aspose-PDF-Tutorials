@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取特定页面
 
 ## 介绍
@@ -142,11 +136,3 @@ Aspose.PDF 需要许可证才能使用全部功能，但你可以从 [临时执�
 
 ### 我可以提取的页面数量有限制吗？  
 不，只要您的许可证支持，您可以提取或处理的页面数量没有限制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

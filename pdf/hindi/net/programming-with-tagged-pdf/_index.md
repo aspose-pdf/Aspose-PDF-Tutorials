@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टैग की गई पीडीएफ के साथ प्रोग्रामिंग
 
 Aspose.PDF for .NET के "टैग किए गए PDF के साथ प्रोग्रामिंग" ट्यूटोरियल आपको टैग किए गए PDF में हेरफेर करने और उसे बनाने के लिए इस लाइब्रेरी का उपयोग करने के बारे में बताते हैं। जानें कि सामग्री संरचना कैसे बनाएं, टैग किए गए तत्वों को कैसे प्रबंधित करें, PDF/UA अनुपालन को कैसे मान्य करें और PDF दस्तावेज़ों की पहुँच में सुधार कैसे करें। ये ट्यूटोरियल आपको टैग किए गए PDF के साथ प्रोग्रामिंग की गहन समझ देते हैं और आपको Aspose.PDF for .NET की शक्ति का अधिकतम लाभ उठाने में मदद करते हैं।
@@ -53,11 +47,3 @@ Aspose.PDF for .NET के "टैग किए गए PDF के साथ प�
 
 | [Aspose के साथ PDF को टैग कैसे करें – PDF एक्सेसिबिलिटी टैग्स का पूर्ण मार्गदर्शक](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Aspose का उपयोग करके PDF में एक्सेसिबिलिटी टैग जोड़ने की पूरी प्रक्रिया सीखें, जिससे दस्तावेज़ सुलभ और मानकों के अनुरूप बनें। |
 | [C# में टैग की गई PDF बनाएं – शीर्षक और सुलभ टेक्स्ट जोड़ें](./create-tagged-pdf-in-c-add-heading-accessible-text/) | .NET के लिए Aspose.PDF का उपयोग करके C# में शीर्षक और सुलभ टेक्स्ट के साथ टैग्ड PDF बनाने की चरण-दर-चरण मार्गदर्शिका। |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

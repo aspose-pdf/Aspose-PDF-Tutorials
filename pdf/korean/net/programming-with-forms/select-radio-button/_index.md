@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서에서 라디오 버튼 선택
 
 ## 소개
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### Aspose.PDF for .NET을 사용하려면 라이선스가 필요합니까?  
 네, Aspose.PDF의 모든 기능을 사용하려면 라이선스가 필요합니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 또는 사용 [무료 체험](https://releases.aspose.com/) 시작하려면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

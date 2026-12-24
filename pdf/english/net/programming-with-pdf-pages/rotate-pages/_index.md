@@ -61,23 +61,11 @@ og_description: Learn how to flip all pages of a PDF upside‑down in just a few
 og_image_alt: Guide showing how to rotate every page of a PDF by 180 degrees using Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotate Every PDF Page 180° Using Aspose.Pdf
 This tutorial shows how to rotate each page of an existing PDF document by 180 degrees with the Aspose.Pdf Document class. By applying a full‑page rotation you can quickly correct upside‑down scans or re‑orient documents without recreating them. The example is written in C# and works on the .NET platform.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -115,12 +103,3 @@ A: Aspose.Pdf’s `Pages` collection is 1‑based, but the `foreach` iterator ab
 
 **Q: Will the original PDF be overwritten if I use the same filename for `destinationFile`?**  
 A: Calling `pdfDoc.Save(destinationFile)` will overwrite any existing file with that name, so use a different filename or back up the original if you need to keep it.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

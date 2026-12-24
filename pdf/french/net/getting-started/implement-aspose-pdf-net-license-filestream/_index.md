@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.PDF .NET : Implémentation d'une licence avec FileStream
 
 ## Introduction
@@ -188,11 +181,3 @@ Prêt à améliorer vos compétences en manipulation de PDF .NET ? Essayez d'ap
 - **Soutien**: Engagez-vous avec la communauté à [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide complet, vous serez sur la bonne voie pour maîtriser Aspose.PDF .NET et exploiter pleinement ses fonctionnalités dans vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

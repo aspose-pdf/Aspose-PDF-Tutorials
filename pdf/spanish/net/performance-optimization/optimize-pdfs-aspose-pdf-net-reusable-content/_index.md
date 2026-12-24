@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimice documentos PDF con el contenido de página reutilizable de Aspose.PDF .NET
 
 ## Introducción
@@ -191,11 +184,3 @@ Optimizar archivos PDF con contenido de página reutilizable con Aspose.PDF para
 - **Prueba gratuita**: [Obtenga una licencia de prueba gratuita](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**: [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

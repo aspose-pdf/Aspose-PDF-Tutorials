@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF Nhiều Cột
 
 ## Giới thiệu
@@ -186,11 +180,3 @@ Có, bạn có thể sử dụng thẻ HTML trong `HtmlFragment` đối tượng
 
 ### Làm thế nào tôi có thể thêm nhiều trang có cùng bố cục cột?
 Bạn có thể thêm các trang bổ sung bằng cách sử dụng `doc.Pages.Add()` và lặp lại quá trình thêm cột và nội dung cho mỗi trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cerca espressione regolare nel file PDF
 
 ## Introduzione
@@ -154,11 +148,3 @@ Sì, Aspose.PDF consente di evidenziare o addirittura sostituire il testo una vo
 
 ### Come gestisco gli errori se il pattern non viene trovato?
 Se non vengono trovate corrispondenze, il `TextFragmentCollection` sarà vuoto. Puoi gestire questo scenario con un semplice controllo prima di scorrere i risultati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -86,10 +86,6 @@ url: /id/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengonversi PDF ke HTML dengan sumber daya tersemat menggunakan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -257,11 +253,3 @@ A: Konversi formulir terbatas; Anda mungkin perlu mengekstrak data formulir seca
 - [Mengonversi PDF ke HTML Multipage Menggunakan Aspose.PDF untuk Java](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Konversi PDF ke HTML: Menangkap Peringatan Substitusi Font Menggunakan Aspose.PDF untuk Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Cara Mengonversi PDF ke HTML di Java Menggunakan Aspose.PDF: Mengecualikan Font Tertentu](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

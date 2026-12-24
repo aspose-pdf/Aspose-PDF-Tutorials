@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκρυπτογράφηση αρχείου PDF
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ Console.WriteLine("\nPDF file decrypted successfully.\nFile saved at " + dataDir
 
 ### Πού μπορώ να βρω βοήθεια αν τη χρειαστώ;
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

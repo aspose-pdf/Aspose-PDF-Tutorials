@@ -54,11 +54,6 @@ schemas:
       pdf size**.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Interactive JavaScript Links in PDFs Using Aspose.PDF for Java
 
 ## Introduction
@@ -235,12 +230,3 @@ Ready to take it a step further? Integrate these interactive PDFs into web porta
 - [Master JavaScript Integration in PDFs with Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/master-javascript-integration-aspose-pdf-java/)
 - [Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide](/pdf/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [How to Create PDF Bookmarks and Manage Navigation Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

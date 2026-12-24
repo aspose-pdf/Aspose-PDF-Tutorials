@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の子ブックマークを更新する
 
 ## 導入
@@ -133,11 +127,3 @@ Asposeフォーラムにアクセスしてサポートを受けることがで�
 
 ### Aspose.PDF for .NET はどこで購入できますか?
 Aspose.PDF for .NETはウェブサイトから購入できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

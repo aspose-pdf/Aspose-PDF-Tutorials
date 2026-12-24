@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF do PDFA
 
 ## Zavedení
@@ -117,7 +111,6 @@ Tato zpráva jednoduše označuje, že proces byl dokončen a nový soubor najde
 
 tady to máte – jednoduchý a podrobný návod, jak převést PDF do dokumentu kompatibilního s PDF/A pomocí Aspose.PDF pro .NET. S pouhými několika řádky kódu můžete zajistit, aby vaše soubory byly uchovány v kompatibilním formátu, který obstojí ve zkoušce času.
 
-
 ## Často kladené otázky
 
 ### Co je PDF/A?
@@ -134,11 +127,3 @@ Můžete si zvolit protokolování chyb, vyvolání výjimek nebo jejich potlač
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 Pro jakoukoli pomoc neváhejte navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

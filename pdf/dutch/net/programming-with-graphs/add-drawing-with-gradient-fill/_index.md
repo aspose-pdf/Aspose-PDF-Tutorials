@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekening met verloopvulling toevoegen
 
 ## Invoering
@@ -139,11 +133,3 @@ U kunt de Aspose.PDF-bibliotheek kopen via hun [aankooplink](https://purchase.as
 
 ### Wat als ik hulp nodig heb bij het gebruik van Aspose.PDF?
 Als u problemen ondervindt, kunt u hulp zoeken op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

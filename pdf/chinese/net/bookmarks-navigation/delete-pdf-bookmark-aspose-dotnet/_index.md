@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 删除 PDF 中的书签：分步指南
 
 ## 介绍
@@ -188,11 +181,3 @@ bookmarkEditor.Save(dataDir + "DeleteABookmark_out.pdf");
 - **支持：** [Aspose PDF 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 有了这份全面的指南，您将能够使用 Aspose.PDF for .NET 有效地管理 PDF 文档中的书签。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

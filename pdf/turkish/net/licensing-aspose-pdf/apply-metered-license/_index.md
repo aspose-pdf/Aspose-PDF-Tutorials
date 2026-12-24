@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Ölçülü Lisans Anahtarlarını Yapılandırın
 
 ## giriiş
@@ -117,12 +111,3 @@ Evet, ancak ücretsiz sürümün sınırlamaları vardır. Tüm özelliklere sı
 
 ### Aspose.PDF'de farklı lisans türleri arasında geçiş yapabilir miyim?  
 Evet, Aspose.PDF, uygulamanızda uygun lisans anahtarlarını yapılandırarak farklı lisans türleri (normal ve ölçümlü gibi) arasında geçiş yapmanıza olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

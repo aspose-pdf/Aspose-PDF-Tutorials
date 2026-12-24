@@ -65,11 +65,6 @@ url: /ar/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخطط PDF وإدارة الإشارات المرجعية باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -278,12 +273,3 @@ document.save(outputDir + "/PDF_with_ChildBookmarks.pdf");
 - [دروس إشارات PDF والتنقل لـ Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [دليل Aspose PDF Java: كيفية التحكم في إجراءات فتح PDF – دليل متقدم](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [إنشاء PDF تفاعلي - إضافة روابط JavaScript باستخدام Aspose.PDF for Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية تهيئة عميل OpenAI وتلخيص ملف PDF باستخ�
 url: /ar/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تهيئة عميل OpenAI وتلخيص PDF باستخدام الذكاء الاصطناعي
 
 إذا كنت بحاجة إلى **initialize OpenAI client** في مشروع .NET و **summarize PDF with AI**، فإن هذا الدليل يقدم لك حلاً كاملاً قابلاً للتنفيذ. ستتعلم كيفية إعداد العميل، إنشاء summary copilot، استخراج ملخص مختصر من PDF، وأخيرًا **convert summary to PDF**—كل ذلك مع كود واضح وشروحات.
@@ -207,8 +203,3 @@ Summary saved to Summary_out.pdf
 - [استخراج وتحويل مناطق PDF إلى صور باستخدام Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [استخراج وتحويل مناطق PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [استخراج وتحويل مناطق PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

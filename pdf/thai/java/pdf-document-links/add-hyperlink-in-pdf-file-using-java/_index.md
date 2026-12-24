@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มไฮเปอร์ลิงก์ในไฟล์ PDF โดยใช้ Java
-
 
 ## การแนะนำการเพิ่มไฮเปอร์ลิงก์ในไฟล์ PDF โดยใช้ Java
 
@@ -107,11 +100,3 @@ Aspose.PDF สำหรับ Java นำเสนอทั้งเวอร์
 ### ฉันจะปรับแต่งลักษณะที่ปรากฏของไฮเปอร์ลิงก์ใน PDF ได้อย่างไร
 
 คุณสามารถตั้งค่าคุณสมบัติต่างๆ ของไฮเปอร์ลิงก์ เช่น สี รูปแบบของเส้นขอบ และการเน้นข้อความ เพื่อปรับแต่งลักษณะที่ปรากฏของลิงก์ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Adicionar Retângulo ao PDF com Aspose.PDF – Guia Completo de Programa�
 url: /pt/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Retângulo ao PDF com Aspose.PDF – Guia de Programação Completo
 
 Já precisou **add rectangle to PDF** mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram essa barreira quando começam a trabalhar com bibliotecas PDF. A boa notícia é que o Aspose.PDF torna todo o processo simples, e, além disso, você também pode **validate PDF signature** sem precisar de ferramentas adicionais.
@@ -248,8 +244,3 @@ Experimente essas ideias, ajuste as coordenadas do retângulo ou troque a borda 
 - [Como Adicionar um Objeto Linha em PDF Usando Aspose.PDF para .NET: Um Guia Passo a Passo](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Como Adicionar Selos de Página em PDFs Usando Aspose.PDF para .NET: Um Guia Completo](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Como Adicionar um Rodapé de Selo de Texto em PDFs Usando Aspose.PDF para .NET: Um Guia Passo a Passo](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

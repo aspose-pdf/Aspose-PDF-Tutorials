@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF és Aspose.Words licencek elsajátítása PDF készítéséhez Java nyelven
 
 ## Bevezetés
@@ -181,11 +176,3 @@ Használd ki ezeket az eszközöket Java-alkalmazásaid fejlesztéséhez még ma
 - **Támogatási fórum:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ez az útmutató felvértezi Önt az Aspose.PDF és az Aspose.Words hatékony használatához szükséges készségekkel a Java projektjeiben, javítva a dokumentumfeldolgozási képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

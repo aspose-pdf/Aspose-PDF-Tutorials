@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Przenoszenie pól formularza PDF w .NET przy użyciu Aspose.PDF: przewodnik krok po kroku
 
 ## Wstęp
@@ -189,12 +182,3 @@ Więcej informacji i dalszą pomoc:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Opanowując te umiejętności, jesteś dobrze wyposażony, aby z łatwością radzić sobie z zadaniami manipulacji PDF. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

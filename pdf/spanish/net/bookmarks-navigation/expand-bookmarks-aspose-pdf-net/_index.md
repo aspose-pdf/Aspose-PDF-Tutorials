@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo expandir todos los marcadores en archivos PDF con Aspose.PDF para .NET
 
 Gestionar documentos eficazmente es crucial en el panorama digital actual, especialmente al trabajar con archivos PDF con múltiples marcadores. Este tutorial le guiará en el uso de Aspose.PDF para .NET para expandir todos los marcadores sin esfuerzo, ahorrando tiempo y optimizando su flujo de trabajo.
@@ -150,11 +143,3 @@ Siguiendo esta guía, podrá usar Aspose.PDF para .NET eficazmente para expandir
 - [Versión de prueba gratuita](https://releases.aspose.com/pdf/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

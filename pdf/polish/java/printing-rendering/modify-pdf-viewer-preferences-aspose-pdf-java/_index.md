@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić preferencje przeglądarki PDF za pomocą Aspose.PDF dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -176,11 +171,3 @@ W tym przewodniku przyjrzeliśmy się sposobowi modyfikowania preferencji przegl
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do modyfikowania preferencji przeglądarki PDF przy użyciu Aspose.PDF dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

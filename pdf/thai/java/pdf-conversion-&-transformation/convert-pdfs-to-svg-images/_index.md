@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงไฟล์ PDF เป็นภาพ SVG
-
 
 ## บทนำสู่การแปลงไฟล์ PDF เป็นภาพ SVG โดยใช้ Aspose.PDF สำหรับ Java
 
@@ -129,11 +122,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### Aspose.PDF สำหรับ Java เหมาะกับการประมวลผล PDF แบบแบตช์หรือไม่
 
 ใช่ Aspose.PDF สำหรับ Java เหมาะอย่างยิ่งสำหรับงานประมวลผล PDF แบบแบตช์ ทำให้มีประสิทธิภาพในการจัดการเอกสารหลายฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Bates-számozás hozzáadása C#-ban – Lépésről lépésre útmutató
 url: /hu/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates számozás hozzáadása C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **add bates numbering**-t adhatsz egy Word dokumentumhoz anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok jogi vagy megfelelőségi projektben minden oldalnak egyedi azonosítóra van szüksége, és kézzel megcsinálni rémálom.  
@@ -184,8 +180,3 @@ Most már tudod, **how to add bates numbering**-t hozzáadni egy Word fájlhoz C
 Készen állsz a következő kihívásra? Próbáld meg kombinálni egy kötegelt feldolgozóval, amely egy mappában lévő fájlokon iterál, vagy fedezd fel a **add custom page numbers**-t a fejlécben/láblécben egy kifinomultabb megjelenésért. Bármelyik módon is, szilárd alapot szereztél bármely jogi‑tech vagy megfelelőségi automatizálási feladathoz.
 
 Van kérdésed vagy egy menő felhasználási eseted? Hagyj megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

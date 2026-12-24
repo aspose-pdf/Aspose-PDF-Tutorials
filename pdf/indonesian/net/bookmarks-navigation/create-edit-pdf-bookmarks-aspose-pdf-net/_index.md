@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat dan Mengedit Bookmark PDF dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -184,11 +177,3 @@ A: Optimalkan jalur file dan tangani memori secara efisien dengan `using` pernya
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda untuk menguasai manajemen penanda PDF dengan Aspose.PDF untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

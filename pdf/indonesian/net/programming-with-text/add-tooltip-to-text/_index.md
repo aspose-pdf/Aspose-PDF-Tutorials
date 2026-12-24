@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tooltip ke Teks dalam File PDF
 
 ## Perkenalan
@@ -185,11 +179,3 @@ Tentu saja! Aspose.PDF memungkinkan penambahan berbagai elemen interaktif sepert
 
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF?
 Anda dapat memeriksa dokumentasinya [Di Sini](https://reference.aspose.com/pdf/net/) untuk panduan lebih mendalam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

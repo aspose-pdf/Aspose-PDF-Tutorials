@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF를 PPT로
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose.PDF는 이미지를 잘 처리하므로 변환된 PPT 파일에 포함됩
 
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 .NET용 Aspose.PDF에서 포괄적인 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

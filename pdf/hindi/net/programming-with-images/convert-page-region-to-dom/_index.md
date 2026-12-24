@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पृष्ठ क्षेत्र को DOM में बदलें
 
 ## परिचय
@@ -149,11 +143,3 @@ Aspose.PDF .NET Framework, .NET Core, और .NET Standard का समर्�
 
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?  
 आप सहायता तक पहुंच सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10), जहां आप प्रश्न पूछ सकते हैं और अन्य उपयोगकर्ताओं के साथ जानकारी साझा कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

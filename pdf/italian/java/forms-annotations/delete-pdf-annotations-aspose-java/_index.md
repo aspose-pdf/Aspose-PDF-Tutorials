@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come eliminare le annotazioni PDF utilizzando Aspose.PDF per Java: una guida passo passo
 
 ## Introduzione
@@ -130,11 +125,3 @@ Seguendo questa guida, hai imparato come rimuovere in modo efficiente tutte le a
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Sentiti libero di esplorare queste risorse per ulteriore apprendimento e supporto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

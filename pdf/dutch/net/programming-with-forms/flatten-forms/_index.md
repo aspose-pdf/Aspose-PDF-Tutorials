@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulieren in PDF-document afvlakken
 
 ## Invoering
@@ -122,11 +116,3 @@ Uitgebreide documentatie vindt u op Aspose.PDF voor .NET [hier](https://referenc
 
 ### Wat als ik problemen tegenkom?
 Als u problemen ondervindt, kunt u gerust contact opnemen met de ondersteuning op de [Aspose-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

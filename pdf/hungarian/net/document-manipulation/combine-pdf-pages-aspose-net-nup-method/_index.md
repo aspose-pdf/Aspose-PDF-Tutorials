@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldalak hatékony kombinálása az Aspose.PDF for .NET használatával: N-Up módszer útmutató
 
 ## Bevezetés
@@ -148,11 +141,3 @@ Készen állsz arra, hogy a tanultakat a gyakorlatban is alkalmazd? Kísérletez
 - **Vásárlás**: Aspose termékek licenceinek beszerzése a következőn keresztül: [Vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Próbálja ki az Aspose.PDF funkcióit egy ingyenes próbaverzióval a következő címen: [Kiadások oldala](https://releases.aspose.com/pdf/net/).
 - **Támogatás**: Segítségkérés és kérdések megosztása a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

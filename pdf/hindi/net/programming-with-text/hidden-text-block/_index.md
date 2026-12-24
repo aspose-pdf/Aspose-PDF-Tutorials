@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छिपा हुआ टेक्स्ट ब्लॉक
 
 ## परिचय
@@ -197,11 +191,3 @@ document.Save(outputFile);
 
 ### यदि मुझे Aspose.PDF में सहायता की आवश्यकता हो तो क्या होगा?  
 कृपया बेझिझक समर्थन मांगें [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10) आपके सामने आने वाले किसी भी प्रश्न या समस्या के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

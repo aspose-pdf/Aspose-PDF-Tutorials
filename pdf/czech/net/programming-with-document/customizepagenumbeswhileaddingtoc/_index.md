@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení čísel stránek při přidávání obsahu
 
 ## Zavedení
@@ -144,11 +138,3 @@ Ano, můžete požádat o dočasnou licenci pro Aspose.PDF [zde](https://purchas
 
 ### Kde si mohu koupit Aspose.PDF pro .NET?
 Můžete si zakoupit Aspose.PDF pro .NET [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

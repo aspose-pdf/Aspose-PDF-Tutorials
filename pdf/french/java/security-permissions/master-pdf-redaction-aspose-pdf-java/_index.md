@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la rédaction PDF avec Aspose.PDF en Java
 
 ## Introduction
@@ -183,11 +178,3 @@ Prêt à vous lancer ? Explorez d'autres ressources et essayez de mettre en pra
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/pdf/java/)
 
 Explorez ces ressources pour approfondir votre compréhension de la rédaction PDF et des puissantes fonctionnalités d'Aspose.PDF pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

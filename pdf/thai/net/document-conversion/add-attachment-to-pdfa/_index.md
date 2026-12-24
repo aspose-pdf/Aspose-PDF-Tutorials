@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเอกสารแนบใน PDFA
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ PDF/A เป็น PDF เวอร์ชันหนึ่งที่ได้
 
 ### สามารถลบสิ่งที่แนบมาจากเอกสาร PDF ได้หรือไม่?  
 ใช่ คุณสามารถลบสิ่งที่แนบมาจากเอกสาร PDF โดยใช้ Aspose.PDF โดยเข้าถึง `EmbeddedFiles` การเก็บรวบรวมและการกำจัดเฉพาะ `FileSpecification`-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

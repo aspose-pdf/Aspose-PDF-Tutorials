@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.PDF Java: การเพิ่มและการปรับตารางในเอกสาร PDF
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ doc.save(dataDir + "/ResultantFile.pdf");
 
 **ถาม: มีวิธีทำให้การสร้างตารางในกระบวนการแบตช์เป็นแบบอัตโนมัติหรือไม่**
 A: ใช่ คุณสามารถเขียนสคริปต์และควบคุมงานเหล่านี้โดยอัตโนมัติโดยใช้ไลบรารี Aspose.PDF Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

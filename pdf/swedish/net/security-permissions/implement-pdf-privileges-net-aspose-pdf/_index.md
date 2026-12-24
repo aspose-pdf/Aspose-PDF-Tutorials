@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar PDF-privilegier i .NET med hjälp av Aspose.PDF för förbättrad säkerhet
 
 ## Introduktion
@@ -174,11 +167,3 @@ Utforska gärna ytterligare funktioner som erbjuds av Aspose.PDF i [officiell do
 - **Gratis provperiod**Börja med en gratis provperiod på [Asposes lanseringssida](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**Begäran via [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussioner eller ställ frågor på [Aspose-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

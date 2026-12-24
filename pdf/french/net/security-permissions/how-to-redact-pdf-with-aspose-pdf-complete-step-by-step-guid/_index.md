@@ -31,10 +31,6 @@ title: Comment caviarder un PDF avec Aspose.Pdf – Guide complet étape par ét
 url: /fr/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment masquer du texte PDF avec Aspose.Pdf – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment masquer du texte PDF** sans effort ? Que vous supprimiez des pièces d’identité personnelles d’un contrat ou que vous effaciez des tableaux confidentiels avant de les partager, le besoin de **supprimer des données sensibles PDF** est une réalité quotidienne pour de nombreux développeurs.  
@@ -239,8 +235,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment supprimer les annotations PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Comment supprimer des métadonnées spécifiques des PDFs avec Aspose.PDF pour Java : Guide complet](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Comment supprimer toutes les pièces jointes d’un PDF avec Aspose.PDF .NET : Guide complet](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

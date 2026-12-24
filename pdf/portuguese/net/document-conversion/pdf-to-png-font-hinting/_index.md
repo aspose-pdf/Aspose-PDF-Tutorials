@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dica de fonte de PDF para PNG
 
 ## Introdução
@@ -134,11 +128,3 @@ Sim! Você pode obter um teste gratuito [aqui](https://releases.aspose.com/).
 
 ### Onde posso obter suporte para o Aspose.PDF?
 Você pode encontrar suporte e discussões na comunidade [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

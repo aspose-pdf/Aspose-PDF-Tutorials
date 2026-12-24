@@ -50,10 +50,6 @@ title: C#에서 인증 기관을 사용하여 PDF 서명을 검증하는 방법
 url: /ko/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 인증 기관(CA)으로 PDF 서명 검증하기
 
 디지털 서명이 포함된 **how to validate pdf** 파일을 검증해야 한다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 문서 워크플로 서비스나 규정 준수 검사기를 구축하든, PDF 서명을 검증하고, 신뢰할 수 있는 CA에 대해 PDF 서명을 검증하며, 결과를 깔끔한 C# 프로그램에서 처리하는 방법을 배울 수 있습니다.
@@ -251,8 +247,3 @@ bool ValidateWithCache(Signature signature, string caUrl)
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

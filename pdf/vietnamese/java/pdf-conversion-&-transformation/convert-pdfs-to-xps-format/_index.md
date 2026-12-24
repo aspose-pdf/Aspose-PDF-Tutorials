@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PDF sang định dạng XPS
-
 
 ## Giới thiệu về Chuyển đổi PDF sang Định dạng XPS
 
@@ -112,11 +105,3 @@ Có, bạn có thể tùy chỉnh đầu ra chuyển đổi XPS để kiểm so�
 ### Có bất kỳ hạn chế nào khi chuyển đổi PDF sang XPS không?
 
 Các giới hạn có thể khác nhau tùy theo giấy phép và độ phức tạp của tài liệu PDF. Kiểm tra tài liệu và thông tin chi tiết về giấy phép để biết thông tin cụ thể về các giới hạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

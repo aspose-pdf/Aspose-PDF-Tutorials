@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar información sobre herramientas al campo
 
 ## Introducción
@@ -119,11 +113,3 @@ No, cada campo de formulario solo puede tener una descripción emergente. Si nec
 
 ### ¿Agregar información sobre herramientas aumenta el tamaño del archivo PDF?  
 La adición de información sobre herramientas tiene un impacto mínimo en el tamaño del archivo, por lo que no debería notar ninguna diferencia significativa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

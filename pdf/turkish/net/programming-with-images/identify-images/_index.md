@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Resimleri Tanımla
 
 ## giriiş
@@ -155,11 +149,3 @@ Evet, Aspose.PDF CMYK gibi diğer renk uzaylarını da destekler.
 
 ### Resimleri çıkarmak ve başka bir formata dönüştürmek için Aspose.PDF'yi kullanabilir miyim?  
 Evet, resimleri çıkarabilir ve PNG, JPEG vb. gibi farklı formatlarda kaydedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

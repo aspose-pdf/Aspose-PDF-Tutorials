@@ -21,10 +21,6 @@ title: PDF 簽名教學：在 C# 中驗證 PDF 的數位簽名
 url: /zh-hant/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-a-pdf-s-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 簽署教學 – 在 C# 中驗證 PDF 的數位簽章
 
 有沒有曾經需要 **pdf signature tutorial**，因為不確定已簽署的 PDF 是否仍然可信？你並不孤單。在許多合規性要求嚴格的專案中，我們必須在文件往下流轉前 **check pdf signature** 狀態。  
@@ -225,8 +221,3 @@ dotnet run
 歡迎自行調整範例——例如改用 `ValidationMode.Integrity` 進行較輕量的檢查，或將程式碼整合至 ASP.NET 端點即時驗證上傳的檔案。核心概念不變，現在你已具備堅實基礎，能應對任何 **validate pdf digital signature** 的挑戰。  
 
 有任何問題或遇到棘手的 PDF 嗎？在下方留言，我們會盡力協助。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

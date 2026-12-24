@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF ile PDF A1 Oluşturun
 
 ## giriiş
@@ -134,11 +128,3 @@ Kesinlikle! Aspose bir teklif sunuyor [ücretsiz deneme](https://releases.aspose
 
 ### PDF/A-1 kullanmanın faydaları nelerdir?  
 PDF/A-1 belge bütünlüğünü garanti eder, arşivleme için yaygın olarak kabul görür ve belgelerinizin gelecekte de erişilebilir kalmasını sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

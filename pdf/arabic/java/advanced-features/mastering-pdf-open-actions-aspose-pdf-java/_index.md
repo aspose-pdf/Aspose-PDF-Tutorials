@@ -65,11 +65,6 @@ url: /ar/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التحكم في سلوك فتح PDF باستخدام Aspose PDF Java – دليل متقدم
 
 التحكم في كيفية تصرف ملف PDF عند فتحه — المعروف باسم **PDF open behavior** — يمكن أن يحسن بشكل كبير تجربة المستخدم النهائي. في هذا **aspose pdf java tutorial** ستتعلم كيفية تحميل ملف PDF، وإزالة إجراء الفتح الافتراضي، وحفظ النتيجة باستخدام **Aspose.PDF for Java**. سواءً كنت تبني عارضًا مخصصًا، أو خط أنابيب تقارير آلي، أو منصة تعلم إلكتروني، فإن إتقان سلوك فتح PDF يمنحك تحكمًا دقيقًا في عرض المستند.
@@ -229,17 +224,8 @@ A: يمكن لـ Apache PDFBox و iText تعديل إجراءات الفتح، �
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دورة Aspose.PDF Java: فتح، تحميل ملفات PDF والوصول إلى بيانات XMP Metadata بفعالية](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [إنشاء جدول محتويات (TOC) في ملفات PDF باستخدام Aspose.PDF for Java: دليل المطور](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [كيفية تشفير ملفات PDF باستخدام AES-256 مع Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

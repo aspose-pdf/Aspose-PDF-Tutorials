@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi PDF sang TIFF nhiều trang bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ A: Aspose.PDF hỗ trợ chuyển đổi các tài liệu rất lớn, nhưng h�
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá thế giới chuyển đổi tài liệu với Aspose.PDF cho .NET và thay đổi cách bạn xử lý PDF ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

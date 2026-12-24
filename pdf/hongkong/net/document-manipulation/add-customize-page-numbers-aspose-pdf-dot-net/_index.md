@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 文件中新增和自訂頁碼
 
 ## 介紹
@@ -194,11 +187,3 @@ testDocument.Close();
 - **支持：** [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過將這些技術融入您的工作流程，您可以確保您的 PDF 文件既專業又易於瀏覽。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

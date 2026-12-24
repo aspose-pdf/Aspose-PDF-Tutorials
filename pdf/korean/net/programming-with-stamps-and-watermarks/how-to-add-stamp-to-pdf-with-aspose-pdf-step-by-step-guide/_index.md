@@ -23,10 +23,6 @@ title: Aspose.Pdf를 사용하여 PDF에 스탬프 추가하는 방법 – 단�
 url: /ko/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf로 PDF에 스탬프 추가하기 – 단계별 가이드
 
 **PDF에 스탬프를 추가**하는 것은 문서에 브랜드를 넣거나 인증을 표시하거나 단순히 주석을 달고 싶을 때 흔히 필요한 작업입니다. 저수준 그래픽을 다루지 않고도 스탬프 PDF를 가장 쉽게 배치하는 방법이 궁금하셨나요? 이 튜토리얼에서는 **스탬프를 추가하는 방법**을 보여줄 뿐만 아니라 각 코드 라인이 왜 중요한지도 설명하는 완전한 실행 가능한 솔루션을 단계별로 안내합니다.
@@ -211,8 +207,3 @@ pdfDocument.Pages[1].AddStamp(imageStamp);
 다음 단계가 준비되셨나요? 모든 페이지에 루프를 돌며 스탬프를 찍어 보거나, 다양한 폰트를 실험하고, 이미지와 텍스트 스탬프를 결합해 전문적인 인장을 만들어 보세요. 가능성은 무한하며, Aspose.Pdf가 강력한 엔진을 제공해 줍니다.
 
 문제가 발생하면 댓글을 남기거나 Aspose.Pdf 문서를 참고해 더 깊은 커스터마이징 옵션을 확인하세요. 즐거운 스탬핑 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

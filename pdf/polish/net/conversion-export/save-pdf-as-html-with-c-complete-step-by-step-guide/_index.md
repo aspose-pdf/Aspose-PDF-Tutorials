@@ -25,10 +25,6 @@ title: Zapisz PDF jako HTML w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PDF jako HTML w C# – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **zapisz PDF jako HTML**, ale nie wiedziałeś, jak zachować układ dokumentu, jednocześnie modyfikując jego źródło? Nie jesteś sam — programiści często muszą radzić sobie z poprawkami paginacji, pustymi stronami i podpisami cyfrowymi przed konwersją. W tym tutorialu przeprowadzimy Cię przez jedną, spójną procedurę, która robi dokładnie to, a przy okazji pokażemy, jak **insert page into PDF**, **add blank PDF page** oraz **create PKCS7 detached signature**.
@@ -251,8 +247,3 @@ Wypróbuj te możliwości i zbuduj solidny pipeline PDF‑do‑HTML, który jest
 ![Diagram showing PDF loaded, pages inserted, signature applied, then HTML output](/images/save-pdf-as-html-workflow.png "save pdf as html workflow")
 
 *Tekst alternatywny obrazu:* **diagram przepływu zapisu pdf jako html**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

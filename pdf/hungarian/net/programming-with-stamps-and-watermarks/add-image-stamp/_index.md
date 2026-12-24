@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képbélyegző hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Beállíthatja a `Rotate` a tulajdona `ImageStamp` objektumot a kép kívánt sz
 
 ### Hol találok további dokumentációt az Aspose.PDF-ről?  
 A teljes API-referenciát és dokumentációt itt tekintheti meg: [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

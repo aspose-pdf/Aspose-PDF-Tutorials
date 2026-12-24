@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour la couleur du texte du lien dans le fichier PDF
 
 ## Introduction
@@ -139,11 +133,3 @@ Oui, outre la couleur, vous pouvez modifier diverses propriétés comme la taill
 
 ### Comment puis-je annuler les modifications si quelque chose ne va pas ?  
 Il est toujours conseillé d'enregistrer le document modifié comme un nouveau fichier, en laissant l'original inchangé. Ainsi, vous pourrez toujours revenir à l'original si nécessaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp PDF nhiều lớp theo cách tiếp cận đầu tiên
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Bạn có thể sử dụng các định dạng hình ảnh phổ biến như PN
 
 ### Có cách nào để xem trước tệp PDF trước khi lưu không?  
 Bản thân Aspose.PDF không cung cấp tính năng xem trước, nhưng bạn có thể mở tệp đã lưu trong bất kỳ trình xem PDF nào để kiểm tra đầu ra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

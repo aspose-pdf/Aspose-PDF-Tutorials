@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMP मेटाडेटा प्राप्त करें
 
 ## परिचय
@@ -155,11 +149,3 @@ XMP मेटाडेटा किसी फ़ाइल के बारे �
 
 ### क्या मैं बैच PDF मेटाडेटा निष्कर्षण को संभालने के लिए .NET के लिए Aspose.PDF का उपयोग कर सकता हूं?
 हां, .NET के लिए Aspose.PDF बैच प्रोसेसिंग का समर्थन करता है, जिससे आप एक लूप में कई PDF को संभाल सकते हैं और प्रत्येक फ़ाइल से मेटाडेटा निकाल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

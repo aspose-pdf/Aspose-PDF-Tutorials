@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFをXLSXスプレッドシートとして保存する
-
 
 Aspose.PDF for Javaは、開発者がJavaアプリケーションでPDFドキュメントを操作できるようにする強力なAPIです。このステップバイステップガイドでは、Aspose.PDF for Javaを使ってPDFをXLSXスプレッドシートに変換する方法を説明します。この変換機能は、PDFファイルから表形式のデータを抽出し、Excelでさらに分析したり操作したりする必要がある場合に非常に便利です。Java環境の設定からコードの記述、PDFデータのXLSXファイルへの保存まで、プロセス全体を順を追って説明します。
 
@@ -91,11 +84,3 @@ Aspose.PDF for Javaは商用ライブラリであり、使用するにはライ�
 ### PDF から XLSX への変換には制限がありますか?
 
 変換精度は、PDF文書の複雑さや構造によって異なる場合があります。変換されたファイルを確認し、必要に応じて調整することが重要です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

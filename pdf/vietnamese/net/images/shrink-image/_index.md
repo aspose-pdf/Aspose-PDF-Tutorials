@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tối ưu hóa PDF bằng cách nén hình ảnh trong Aspose.PDF
  
 Tối ưu hóa các tệp PDF là điều cần thiết để giảm kích thước tệp trong khi vẫn duy trì chất lượng tài liệu. Với Aspose.PDF cho .NET, bạn có thể nén hiệu quả hình ảnh trong PDF bằng các tùy chọn tối ưu hóa tích hợp. Hướng dẫn này trình bày một ví dụ C# đơn giản trong đó tệp PDF được tải, nén hình ảnh được bật, cài đặt chất lượng được điều chỉnh và tài liệu được tối ưu hóa được lưu. Bằng cách làm theo các bước này, bạn có thể đảm bảo rằng tệp PDF của mình vẫn nhẹ và dễ chia sẻ mà không ảnh hưởng đến độ rõ nét.  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt:  
 Để sử dụng Aspose.PDF cho .NET, hãy làm theo các bước sau:  
@@ -54,11 +42,3 @@ Tài liệu: [Hướng dẫn Aspose.PDF cho .NET](https://docs.aspose.com/pdf/ne
 Tài liệu tham khảo API: [Aspose.PDF cho API .NET](https://reference.aspose.com/pdf/net/)  
 Dùng thử miễn phí: [Dùng thử miễn phí Aspose](https://releases.aspose.com/)  
 Diễn đàn hỗ trợ: [Hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

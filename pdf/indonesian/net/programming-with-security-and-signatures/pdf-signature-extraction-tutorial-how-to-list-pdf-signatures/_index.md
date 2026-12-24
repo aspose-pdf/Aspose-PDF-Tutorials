@@ -27,10 +27,6 @@ title: Tutorial ekstraksi tanda tangan PDF – Cara Menampilkan Daftar Tanda Tan
 url: /id/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial ekstraksi tanda tangan pdf – Daftar Tanda Tangan PDF dengan Aspose.PDF
 
 Pernah membutuhkan **tutorial ekstraksi tanda tangan pdf** karena seorang klien mengirimkan kontrak yang ditandatangani dan Anda tidak yakin bidang mana yang digunakan? Anda tidak sendirian. Dalam banyak proyek hal pertama yang ditanyakan pengembang adalah, “Bagaimana cara saya mendaftar tanda tangan PDF dan memverifikasinya tanpa membuka file?”  
@@ -224,8 +220,3 @@ Sekarang setelah Anda dapat menenumerasi tanda tangan, Anda mungkin ingin melanj
 Silakan bereksperimen—ganti output konsol dengan payload JSON jika Anda membangun layanan web, atau integrasikan kode ke dalam Azure Function untuk pemrosesan on‑demand. Kemungkinannya seluas spesifikasi PDF itu sendiri.
 
 Ada pertanyaan lebih lanjut tentang tanda tangan digital, manipulasi PDF, atau fitur lain Aspose? Tinggalkan komentar di bawah atau lihat tutorial berikutnya tentang **validasi tanda tangan PDF di .NET**. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके एनोटेशन के साथ PDF को बेहतर बनाएं: एक व्यापक गाइड
 ## परिचय
 अपने PDF दस्तावेज़ों को जानकारीपूर्ण और आकर्षक एनोटेशन के साथ बेहतर बनाने से उनकी स्पष्टता और उपयोगिता में काफ़ी सुधार हो सकता है। चाहे आप मुख्य बिंदुओं को हाइलाइट कर रहे हों या अतिरिक्त संदर्भ प्रदान कर रहे हों, कॉलआउट एनोटेशन एक प्रभावी समाधान है। इस ट्यूटोरियल में, हम आपको कॉलआउट के साथ FreeTextAnnotations बनाने और XFDF एनोटेशन आयात करने के लिए .NET के लिए Aspose.PDF का उपयोग करने के बारे में मार्गदर्शन करेंगे।
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 **प्रश्न: .NET के लिए Aspose.PDF का उपयोग करने का प्राथमिक उद्देश्य क्या है?**
 उत्तर: यह डेवलपर्स को प्रोग्रामेटिक रूप से पीडीएफ फाइलों को बनाने, उनमें बदलाव करने और उन पर टिप्पणी करने की अनुमति देता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

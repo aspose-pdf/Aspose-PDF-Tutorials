@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inline-structuurelementen
 
 ## Invoering
@@ -187,11 +181,3 @@ Ondersteuning is toegankelijk via de [Aspose-ondersteuningsforum](https://forum.
 
 ### Hoe kan ik de Aspose.PDF voor .NET-licentie aanschaffen?
 U kunt een licentie rechtstreeks bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

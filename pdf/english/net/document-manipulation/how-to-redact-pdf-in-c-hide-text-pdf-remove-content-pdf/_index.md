@@ -22,10 +22,6 @@ title: How to Redact PDF in C# – Hide Text PDF & Remove Content PDF
 url: /net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Redact PDF in C# – Hide Text PDF & Remove Content PDF
 
 Ever wondered **how to redact pdf** without spending hours fiddling with third‑party tools? You're not alone. In many compliance‑heavy projects you need to hide text pdf, strip out confidential data, and still keep the rest of the document intact.  
@@ -196,8 +192,3 @@ Give it a try on your own files, experiment with multiple rectangles, and maybe 
 --- 
 
 ![how to redact pdf example](redaction-example.png){: .align-center alt="how to redact pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

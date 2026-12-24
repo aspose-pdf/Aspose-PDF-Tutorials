@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenumbruch in PDF-Datei bestimmen
 
 ## Einführung
@@ -108,11 +102,3 @@ Ja, Sie finden Unterstützung durch die [Aspose PDF Forum](https://forum.aspose.
 
 ### Kann ich Aspose.PDF vor dem Kauf ausprobieren?
 Selbstverständlich! Sie können eine [kostenlose Testversion](https://releases.aspose.com/) um die Funktionen der Bibliothek zu testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

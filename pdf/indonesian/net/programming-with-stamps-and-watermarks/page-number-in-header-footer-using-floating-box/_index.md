@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nomor Halaman Di Header Footer Menggunakan Floating Box
 
 ## Perkenalan
@@ -153,11 +147,3 @@ Anda dapat mengulang semua halaman di dokumen Anda dan menerapkan Kotak Mengamba
 
 ### Bagaimana jika saya memerlukan dukungan untuk fitur tambahan?  
 Untuk pertanyaan atau dukungan tambahan, Anda dapat mengunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

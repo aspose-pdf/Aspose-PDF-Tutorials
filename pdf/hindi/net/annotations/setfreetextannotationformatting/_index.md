@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # निःशुल्क टेक्स्ट एनोटेशन स्वरूपण सेट करें
 
 ## परिचय
@@ -155,11 +149,3 @@ pdfDocument.Save(dataDir);
 
 ### मैं .NET के लिए Aspose.PDF कहां से खरीद सकता हूं?
 आप Aspose.PDF के लिए लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

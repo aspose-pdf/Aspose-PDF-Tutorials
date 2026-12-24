@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywna manipulacja adnotacjami PDF w .NET z biblioteką Aspose.PDF
 
 ## Wstęp
@@ -194,12 +187,3 @@ W tym samouczku przyjrzeliśmy się, jak manipulować adnotacjami PDF za pomocą
 - [Pobierz Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

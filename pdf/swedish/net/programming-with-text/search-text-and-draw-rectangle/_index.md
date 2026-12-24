@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sök text och rita rektangel
 
 ## Introduktion
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Detta gör det enklare att komma åt klasser och metoder i Aspose.PDF-biblioteket för dina uppgifter.
-
 
 Nu när du har allt konfigurerat, låt oss dela upp processen att söka efter text i en PDF och rita en rektangel runt den i hanterbara steg.
 
@@ -200,11 +193,3 @@ Du kan besöka Asposes supportforum för att få hjälp med eventuella problem e
 
 ### Var laddar jag ner Aspose.PDF för .NET?
 Du kan ladda ner biblioteket från Asposes webbplats, [här](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.PDF .NET : Vérification des signatures numériques dans les fichiers PDF
 
 À l'ère du numérique, garantir l'authenticité et l'intégrité de vos documents est crucial. Que vous soyez développeur travaillant sur des systèmes de gestion de documents sécurisés ou particulier ayant besoin de vérifier des signatures numériques à des fins de conformité, disposer des bons outils peut faire toute la différence. Ce tutoriel vous guide dans l'utilisation d'Aspose.PDF .NET pour vérifier les signatures numériques de vos fichiers PDF, garantissant ainsi l'authenticité et la sécurité de vos documents.
@@ -152,12 +145,3 @@ Dans les prochaines étapes, envisagez d’explorer davantage de fonctionnalité
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Grâce à ces ressources, vous êtes prêt à commencer à vérifier les signatures numériques de vos documents PDF avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

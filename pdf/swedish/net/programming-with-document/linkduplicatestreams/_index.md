@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Länka duplicerade strömmar
 
 ## Introduktion
@@ -129,11 +123,3 @@ Duplicerade strömmar är identiska dataströmmar i en PDF-fil. Att länka dem k
 
 ### Var kan jag hitta mer dokumentation?
 Du hittar omfattande dokumentation om Aspose.PDF för .NET [här](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

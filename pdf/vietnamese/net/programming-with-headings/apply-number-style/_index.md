@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Kiểu Số Trong Tệp PDF
 
 ## Giới thiệu
@@ -177,11 +171,3 @@ Chắc chắn rồi! Bạn có thể tùy chỉnh kiểu tiêu đề bằng các
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?  
 Bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/) để thử nghiệm Aspose.PDF mà không có hạn chế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

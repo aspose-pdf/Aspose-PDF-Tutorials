@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lere Form Alanları Ekleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -200,11 +193,3 @@ Bu kılavuz, .NET için Aspose.PDF kullanarak çeşitli form alanları eklemeye 
 
 **S4: Mevcut içeriği değiştirmeden form alanlarını program aracılığıyla ekleyebilir miyim?**
 - Evet, mevcut içeriği değiştirmeden form alanları ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

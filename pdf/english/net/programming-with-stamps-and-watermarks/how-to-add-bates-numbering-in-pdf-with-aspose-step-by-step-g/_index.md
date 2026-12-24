@@ -31,10 +31,6 @@ title: How to Add Bates Numbering in PDF with Aspose – Step‑by‑Step Guide
 url: /net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Bates Numbering in PDF with Aspose – Step‑by‑Step Guide
 
 Ever wondered **how to add bates numbering** to a legal document without spending hours in a GUI? You're not the only one. In many law firms, government agencies, and even large enterprises, stamping every page with a unique identifier is a daily chore—yet a single line of C# can make it a piece of cake.
@@ -230,17 +226,10 @@ Ready for the next challenge? Try generating a cover page that lists the Bates r
 
 If you found this guide helpful, give it a share, leave a comment, or explore our other tutorials on PDF merging, watermarking, and digital signatures. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add Page Number Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định dạng bảng trong tài liệu PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -212,11 +207,3 @@ A: Bạn có thể tùy chỉnh đường viền, khoảng cách giữa các ô,
 
 **Câu hỏi 5: Làm thế nào để xử lý các tập dữ liệu lớn khi tạo bảng trong tệp PDF bằng Aspose.PDF cho Java?**
 A: Tối ưu hóa hiệu suất bằng cách phân trang dữ liệu nếu cần và tận dụng các kỹ thuật quản lý bộ nhớ hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

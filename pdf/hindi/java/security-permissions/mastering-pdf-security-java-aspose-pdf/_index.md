@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में पीडीएफ सुरक्षा में महारत हासिल करना: Aspose.PDF के साथ दस्तावेज़ विशेषाधिकारों में हेरफेर करना
 
 ## परिचय
@@ -213,11 +208,3 @@ Aspose.PDF का उपयोग करके अपने अगले प्�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 यह व्यापक गाइड आपको Aspose.PDF for Java का उपयोग करके PDF दस्तावेज़ों को प्रबंधित और सुरक्षित करने के ज्ञान से लैस करती है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

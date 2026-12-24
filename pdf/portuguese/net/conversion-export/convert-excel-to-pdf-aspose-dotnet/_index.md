@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converta planilhas do Excel em tabelas PDF com Aspose.PDF para .NET
 
 No mundo atual, impulsionado por dados, converter planilhas do Excel para um formato mais acessível e portátil, como o PDF, é crucial para o compartilhamento integrado de informações entre plataformas e dispositivos. Este guia completo orientará você na exportação de dados de planilhas do Excel para uma tabela PDF usando o Aspose.PDF para .NET — uma biblioteca poderosa que simplifica a criação e a manipulação de documentos no ambiente .NET.
@@ -190,12 +183,3 @@ Seguindo este guia, você aprendeu a exportar dados de planilhas do Excel para u
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Aproveitando esses recursos e o conhecimento deste tutorial, você estará bem equipado para integrar a conversão de Excel para PDF aos seus aplicativos .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

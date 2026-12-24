@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaokrąglony stół narożny w dokumencie PDF
 
 ## Wstęp
@@ -172,11 +166,3 @@ Można go nabyć bezpośrednio od [Strona zakupu Aspose](https://purchase.aspose
 
 ### A co jeśli będę potrzebować wsparcia?
 Aby uzyskać pomoc, możesz odwiedzić fora pomocy technicznej Aspose pod adresem [Wsparcie Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

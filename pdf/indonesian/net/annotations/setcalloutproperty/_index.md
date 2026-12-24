@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Properti Callout Dalam File PDF
 
 ## Perkenalan
@@ -160,11 +154,3 @@ Ya, Aspose.PDF mendukung berbagai jenis anotasi, termasuk sorotan, stempel, dan 
 ### Apakah konten teks kaya terbatas pada HTML?
 
 Itu `RichText` Properti mendukung sebagian kecil HTML, yang memungkinkan Anda menyertakan teks bergaya dan format dasar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

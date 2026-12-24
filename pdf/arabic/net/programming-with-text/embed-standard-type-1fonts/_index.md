@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط القياسية من النوع 1 في ملف PDF
 
 ## مقدمة
@@ -133,11 +127,3 @@ pdfDocument.Save(dataDir + "EmbeddedFonts-updated_out.pdf");
 
 ###5. أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك العثور على الدعم لمنتجات Aspose في [منتدى الدعم](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

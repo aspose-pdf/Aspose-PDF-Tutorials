@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text suchen und Rechteck zeichnen
 
 ## Einführung
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Dies erleichtert den Zugriff auf Klassen und Methoden innerhalb der Aspose.PDF-Bibliothek für Ihre Aufgaben.
-
 
 Nachdem Sie nun alles eingerichtet haben, unterteilen wir den Vorgang der Textsuche in einer PDF-Datei und des Zeichnens eines Rechtecks darum in überschaubare Schritte.
 
@@ -200,11 +193,3 @@ Sie können das Aspose-Supportforum besuchen, um Hilfe bei allen Problemen oder 
 
 ### Wo lade ich Aspose.PDF für .NET herunter?
 Sie können die Bibliothek von der Aspose-Website herunterladen. [Hier](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

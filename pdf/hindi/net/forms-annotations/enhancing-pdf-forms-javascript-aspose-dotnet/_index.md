@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके जावास्क्रिप्ट के साथ PDF फ़ॉर्म को बेहतर बनाएँ
 ## परिचय
 क्या आप अपने PDF फ़ॉर्म में इनपुट वैलिडेशन या कस्टम फ़ॉर्मेटिंग जैसी सुविधाओं के साथ इंटरेक्टिविटी जोड़ना चाहते हैं? कई डेवलपर्स को PDF फ़ॉर्म फ़ील्ड में गतिशील व्यवहार लागू करने में चुनौतियों का सामना करना पड़ता है। यह गाइड आपको शक्तिशाली Aspose.PDF for .NET लाइब्रेरी का उपयोग करके PDF फ़ॉर्म फ़ील्ड पर JavaScript क्रियाएँ सेट करने में मदद करेगी, जिससे आपके दस्तावेज़ अधिक इंटरैक्टिव और उपयोगकर्ता के अनुकूल बनेंगे।
@@ -153,11 +146,3 @@ Aspose.PDF के साथ काम करते समय, इन प्र�
 - **मुफ्त परीक्षण**: [Aspose.PDF निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

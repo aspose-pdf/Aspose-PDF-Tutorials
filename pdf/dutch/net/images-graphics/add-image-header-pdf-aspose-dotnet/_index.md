@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een afbeeldingsheader toevoegen aan PDF's met Aspose.PDF voor .NET: een uitgebreide stapsgewijze handleiding
 ## Invoering
 Het brandmerken en opmaken van PDF-documenten kan een uitdaging zijn, vooral wanneer u op elke pagina afbeeldingen als kopteksten, zoals bedrijfslogo's of titels, moet toevoegen. Deze handleiding helpt u bij het gebruik van Aspose.PDF voor .NET om efficiënt een afbeelding als koptekst aan uw PDF's toe te voegen.
@@ -122,11 +115,3 @@ A5: Er is een gratis proefversie beschikbaar. Overweeg een licentie aan te schaf
 - **Gratis proefperiode:** [Probeer Aspose.PDF gratis](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

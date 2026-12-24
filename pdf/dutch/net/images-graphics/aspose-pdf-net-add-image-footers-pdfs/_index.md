@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u afbeeldingsvoetteksten aan PDF's toevoegt met Aspose.PDF .NET in C#
 
 ## Invoering
@@ -171,12 +164,3 @@ Klaar om je PDF's te verbeteren? Probeer het vandaag nog!
 - **Ondersteuningsforum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 We hopen dat je deze tutorial nuttig vond. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

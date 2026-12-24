@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συμβουλής εργαλείου σε κείμενο σε αρχείο PDF
 
 ## Εισαγωγή
@@ -185,11 +179,3 @@ document.Save(outputFile);
 
 ### Πού μπορώ να βρω περαιτέρω τεκμηρίωση στο Aspose.PDF;
 Μπορείτε να δείτε την τεκμηρίωση [εδώ](https://reference.aspose.com/pdf/net/) για πιο εμπεριστατωμένη καθοδήγηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में पाठ संरचना तत्व
-
 
 ## जावा का उपयोग करके पीडीएफ में टेक्स्ट संरचना तत्वों का परिचय
 
@@ -138,11 +131,3 @@ Aspose.PDF for Java एक जावा लाइब्रेरी है ज�
 ### मैं Java के लिए Aspose.PDF के लिए अधिक दस्तावेज़ और संसाधन कहां पा सकता हूं?
 
 आप वेबसाइट पर Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज और संसाधन पा सकते हैं: [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv PDF-annoteringshantering i .NET med Aspose.PDF-biblioteket
 
 ## Introduktion
@@ -194,12 +187,3 @@ I den här handledningen utforskade vi hur man manipulerar PDF-annoteringar med 
 - [Ladda ner Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provversion nedladdning](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

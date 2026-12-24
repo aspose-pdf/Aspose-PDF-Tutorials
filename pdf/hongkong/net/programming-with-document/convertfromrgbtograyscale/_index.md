@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 RGB 轉換為灰階
 
 ## 介紹
@@ -127,11 +121,3 @@ Aspose.PDF for .NET 需要許可證。您可以獲得 [臨時執照](https://pur
 ### 將 PDF 轉換為灰階有什麼好處？
 
 將 PDF 轉換為灰階可以減少列印時的墨水使用量、減少檔案大小並創建專業、簡約的外觀。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

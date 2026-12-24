@@ -56,10 +56,6 @@ title: Cách tạo PDF tóm tắt với Aspose.Pdf.AI trong C#
 url: /vi/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo PDF tóm tắt với Aspose.Pdf.AI trong C#
 
 Nếu bạn cần **tạo PDF tóm tắt** một cách tự động, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Pdf.AI, bạn có thể **tóm tắt PDF** tài liệu, lấy các bản tóm tắt dạng văn bản thuần, và tạo một PDF mới chỉ chứa những thông tin quan trọng nhất.
@@ -279,8 +275,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách Tạo PDF Đánh Thẻ với Aspose.PDF cho .NET: Hướng Dẫn Nâng Cao](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Cách Tạo Danh Mục PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

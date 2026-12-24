@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบคำอธิบายจากหน้า PDF
-
 
 ## บทนำสู่ Aspose.PDF สำหรับ Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 แทนที่ `"example.pdf"` พร้อมเส้นทางไปยังไฟล์ PDF ของคุณ
-
 
 ## การระบุและการเข้าถึงคำอธิบายประกอบ
 
@@ -95,11 +87,3 @@ pdfDocument.save("modified.pdf");
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถสำรวจเอกสารโดยละเอียดและตัวอย่างต่างๆ ได้ที่หน้าเอกสาร Aspose.PDF สำหรับ Java: [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriales de navegación y marcadores PDF para Aspose.PDF .NET
 
 Nuestros tutoriales de marcadores y navegación le muestran cómo mejorar la usabilidad de documentos PDF con Aspose.PDF en .NET. Estas guías paso a paso abarcan la creación y gestión de jerarquías de marcadores, la implementación de hipervínculos internos y externos, la creación de estructuras de índice y la optimización programática de la navegación de documentos. Cada tutorial incluye ejemplos prácticos de código C# para escenarios de navegación comunes, lo que le ayudará a crear documentos PDF intuitivos con sistemas de navegación que mejoran la experiencia de lectura.
@@ -141,11 +135,3 @@ Aprenda a actualizar dinámicamente enlaces PDF con Aspose.PDF para .NET. Esta g
 - [Descargar Aspose.PDF para Net](https://releases.aspose.com/pdf/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

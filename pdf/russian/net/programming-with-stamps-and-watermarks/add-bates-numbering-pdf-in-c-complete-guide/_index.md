@@ -25,14 +25,6 @@ title: Добавление нумерации Бейтса в PDF на C# – 
 url: /ru/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление нумерации Бейтса в PDF – Полный обзор
 
 Когда‑нибудь вам нужно было **add bates numbering pdf** в огромный юридический пакет, но вы не знали, с чего начать? Добавление нумерации Бейтса — это рутинная, но удивительно сложная часть процессов проверки документов. Хорошая новость? С Aspose.Pdf для .NET вы можете автоматизировать всё это в несколько строк.
@@ -257,8 +249,3 @@ CASE-1015   (Page 16)
 - Интеграцию этой логики в ASP.NET Core API, чтобы ваш веб‑сервис мог помечать PDF по запросу.
 
 Попробуйте, измените префикс, поиграйте со шрифтами, и позвольте автоматизации снять рутину из вашего конвейера проверки документов. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

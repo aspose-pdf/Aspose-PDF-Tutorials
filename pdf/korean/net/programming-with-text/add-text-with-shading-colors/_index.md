@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 음영 색상이 있는 텍스트 추가
 
 ## 소개
@@ -124,7 +118,6 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 자, 이제 완성했습니다! Aspose.PDF for .NET을 사용하여 몇 가지 간단한 단계만으로 PDF 텍스트에 음영 효과를 성공적으로 적용할 수 있습니다. 이 기능은 특정 텍스트를 강조하는 데 도움이 될 뿐만 아니라 문서에 세련되고 전문적인 느낌을 더해줍니다. 시각적으로 매력적인 보고서를 만들거나 텍스트의 특정 부분을 돋보이게 하고 싶을 때 이 기술은 획기적인 변화를 가져올 것입니다.
 
-
 ## 자주 묻는 질문
 
 ### 여러 텍스트 조각에 동시에 음영을 적용할 수 있나요?
@@ -141,11 +134,3 @@ TextState 객체를 통해 글꼴 크기, 스타일, 두께와 같은 속성을 
 
 ### 새로 추가한 텍스트에 음영을 추가할 수 있나요?
 네, 이 가이드에서 다룬 것과 동일한 방법을 사용하여 PDF에 새 텍스트를 추가하고 음영을 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

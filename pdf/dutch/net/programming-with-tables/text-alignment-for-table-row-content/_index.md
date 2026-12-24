@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstuitlijning voor tabelrijinhoud
 
 ## Invoering
@@ -144,11 +138,3 @@ Ja, Aspose.PDF kan naadloos worden geïntegreerd in webapplicaties die op .NET F
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.PDF?
 Voor vragen of problemen kunt u contact opnemen met de Aspose community support [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

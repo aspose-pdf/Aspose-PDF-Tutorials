@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C#에서 Aspose.PDF for .NET을 사용하여 모든 PDF 주석을 삭제하는 방법
 
 ## 소개
@@ -187,11 +180,3 @@ PDF에서 주석을 삭제하는 것이 특히 유용한 실제 시나리오는 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따르면 Aspose.PDF for .NET을 사용하여 PDF 주석 프로세스를 효율적으로 관리하고 간소화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

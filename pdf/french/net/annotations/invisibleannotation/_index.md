@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annotation invisible dans un fichier PDF
 
 ## Introduction
@@ -124,11 +118,3 @@ Répétez simplement le processus de création d'annotation pour chaque annotati
 
 ### Que faire si mon document PDF comporte plusieurs pages ?  
 Vous pouvez spécifier le numéro de page lors de la création de l'annotation en modifiant le `doc.Pages[1]` à l'index de la page souhaitée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

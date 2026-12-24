@@ -23,10 +23,6 @@ title: Verificar PDF para assinaturas – Como listar assinaturas em C# com Aspo
 url: /pt/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar PDF para Assinaturas – Guia Completo em C#
 
 Já precisou **check PDF for signatures** mas não tinha certeza de qual chamada de API realmente as revelaria? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando um contrato ou relatório chega com uma assinatura digital desconhecida e eles precisam verificar sua presença programaticamente.  
@@ -276,8 +272,3 @@ Os próximos passos podem incluir:
 - Combinar esta lógica com renderização de PDF para destacar campos assinados em uma UI.
 
 Experimente, ajuste o código para seu próprio cenário e deixe as assinaturas falarem por si mesmas. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

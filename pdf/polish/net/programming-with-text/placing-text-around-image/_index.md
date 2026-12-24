@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umieszczanie tekstu wokół obrazu w pliku PDF
 
 ## Wstęp
@@ -193,11 +187,3 @@ Tak, używając `MarginInfo` obiekt umożliwia kontrolowanie odstępu i margines
 
 ### Czy można dodawać linki do tekstu?
 Zdecydowanie! Możesz osadzać hiperłącza w tekście sformatowanym w HTML, używając `<a>` etykietka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

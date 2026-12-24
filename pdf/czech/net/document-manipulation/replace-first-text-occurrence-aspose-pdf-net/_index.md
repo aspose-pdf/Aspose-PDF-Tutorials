@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nahradit první výskyt textu v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -172,12 +165,3 @@ A: Zkontrolujte kritéria vyhledávání, ujistěte se, že používáte správn
 - **Fórum podpory**: [Ptejte se zde](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu manipulace s PDF s Aspose.PDF pro .NET a zefektivnite zpracování dokumentů ve vašich aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

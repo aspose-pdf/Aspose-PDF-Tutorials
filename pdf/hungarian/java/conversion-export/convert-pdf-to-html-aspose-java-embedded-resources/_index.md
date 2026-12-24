@@ -62,10 +62,6 @@ url: /hu/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resourc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása HTML-re minden erőforrás beágyazásával az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -256,10 +252,3 @@ A: Optimalizálja a képeket és tömörítse a CSS/JS-t a beágyazás előtt, v
 - [Hogyan ágyazzunk be PNG képeket HTML-be PDF-ből Aspose.PDF Java használatával](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [PDF konvertálása többoldalas HTML-re az Aspose.PDF for Java használatával: Teljes útmutató](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF HTML konverzió betűtípus helyettesítéssel az Aspose.PDF for Java használatával](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

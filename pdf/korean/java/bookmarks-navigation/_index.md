@@ -49,11 +49,6 @@ url: /ko/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.PDF를 사용하여 PDF 북마크 추가하는 방법
 
 PDF 북마크를 프로그래밍 방식으로 추가하면 정적 문서를 인터랙티브하고 탐색하기 쉬운 리소스로 전환할 수 있습니다. 이 가이드에서는 Aspose.PDF for Java를 사용하여 **PDF 북마크를 추가하는 방법**을 배우고, 목차(TOC)를 만들고, 뷰어 환경설정을 편집하며, 업데이트된 파일을 저장하는 방법을 배웁니다—수동 편집이나 타사 도구 없이.
@@ -179,11 +174,3 @@ A: 동일한 머신에 있는 모든 애플리케이션은 하나의 라이선�
 - [Aspose.PDF for Java API를 사용하여 PDF 북마크 업데이트 방법: 단계별 가이드](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF for Java를 사용하여 PDF에 목차(TOC) 만들기: 개발자 가이드](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Aspose.PDF와 함께 Java에서 PDF 북마크 검색 – 전체 가이드](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

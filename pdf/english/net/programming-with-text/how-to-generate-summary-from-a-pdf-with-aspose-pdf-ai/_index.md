@@ -50,10 +50,6 @@ title: How to generate a summary from a document
 url: /net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate summary from a PDF with Aspose.Pdf.AI
 
 How to generate summary from a PDF is a common need when you must extract the essence of lengthy reports, contracts, or research papers. This guide shows you **how to generate summary** using Aspose.Pdf.AI’s summary copilot, turning any PDF into a concise plain‑text or PDF document. You’ll also learn **how to summarize pdf** files, **convert pdf to summary**, and **create summary copilot** objects that handle the heavy lifting for you.
@@ -238,15 +234,8 @@ You now know **how to generate summary** from a PDF using Aspose.Pdf.AI, from in
 
 Feel free to modify the temperature, chunk size, or output format to suit your specific use case. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

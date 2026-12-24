@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gelabelde PDF-tabellen maken met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Conclusie
 Door deze handleiding te volgen, hebt u geleerd hoe u getagde PDF-tabellen kunt maken met Aspose.PDF voor .NET. Deze technieken zorgen ervoor dat uw documenten toegankelijk en effectief gestructureerd zijn. Blijf de functies van Aspose.PDF verkennen om uw documentverwerkingsmogelijkheden te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

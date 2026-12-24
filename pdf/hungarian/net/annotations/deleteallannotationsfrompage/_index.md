@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes megjegyzés törlése az oldalról
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Bár a könyvtárat licenc nélkül is használhatod, egy [ideiglenes vagy telje
 
 ### Eltávolíthatok bizonyos típusú megjegyzéseket szelektíven?
 Igen, az Aspose.PDF lehetővé teszi bizonyos annotációtípusok szűrését és eltávolítását, ha szükséges.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

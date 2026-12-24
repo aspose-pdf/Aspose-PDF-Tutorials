@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить цифровые подписи PDF с помощью Aspose.PDF .NET | Полное руководство
 
 ## Введение
@@ -196,11 +189,3 @@ pdfSignMany.Save(dataDir + "/MultipleUnSigned.pdf");
 ## Ресурсы
 - **Документация**: [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Скачать**: [Загрузки Aspose.PDF](https://products.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

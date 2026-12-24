@@ -25,10 +25,6 @@ title: Hogyan ellenőrizhet aláírást PDF-ben az Aspose segítségével – Ú
 url: /hu/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a PDF aláírását az Aspose‑szal – Útmutató
 
 Gondolkodtál már azon, **hogyan ellenőrizheted az aláírást** egy PDF‑ben anélkül, hogy a hajadba húznád? Nem vagy egyedül. Sok fejlesztő akad el, amikor *pdf aláírás érvényesség ellenőrzése* feladatot kell megoldania egy .NET alkalmazásban, különösen ha az aláírás egy Tanúsítvány Hatóságra (CA) és OCSP válaszokra támaszkodik.
@@ -235,8 +231,3 @@ Igen. Az ellenőrzés után hívd meg a `pdfSignature.GetSignatureInfo("Sig1")`�
 Készen állsz a következő lépésre? Próbáld ki a saját CA‑d OCSP URL‑jét, kísérletezz több aláírással, vagy integráld az ellenőrzési logikát egy ASP.NET API‑ba, amely a felhasználók által feltöltött PDF‑eket ellenőrzi „on‑the‑fly”. A tanult koncepciók – *digital signature verification pdf*, *check pdf signature validity* és *how to validate signature* – számos .NET projektben újra felhasználhatók, így újra és újra hasznodra válhatnak.
 
 Van még kérdésed? Írj egy megjegyzést, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

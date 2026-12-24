@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일의 이미지 축소
 
 ## 소개
@@ -161,11 +155,3 @@ Aspose.PDF는 무료 체험판을 제공하지만, 지속적으로 사용하려�
 
 ### 추가 지원이나 문서는 어디에서 찾을 수 있나요?  
 광범위한 리소스를 찾을 수 있습니다 [Aspose PDF 문서 페이지](https://reference.aspose.com/pdf/net/) 그리고 질문을 하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka dan Mengekstrak File Tertanam dari PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -182,12 +175,3 @@ A5: Ya, kompatibilitasnya luas, tetapi selalu periksa kompatibilitas versi spesi
 - **Forum Dukungan:** [Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda dengan Aspose.PDF untuk .NET hari ini dan sederhanakan proses manajemen dokumen Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

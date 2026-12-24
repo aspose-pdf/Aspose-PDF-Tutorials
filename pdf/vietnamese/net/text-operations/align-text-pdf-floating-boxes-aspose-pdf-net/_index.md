@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Căn chỉnh văn bản chính trong hộp nổi PDF với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -199,12 +192,3 @@ Bây giờ bạn đã thành thạo việc căn chỉnh văn bản trong các h�
 - **Ủng hộ:** Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để thực hiện căn chỉnh văn bản trong các hộp nổi bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

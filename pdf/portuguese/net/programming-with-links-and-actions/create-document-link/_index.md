@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar link de documento
 
 ## Introdução
@@ -160,11 +154,3 @@ Você pode entrar em contato pelo [Fórum de Suporte Aspose](https://forum.aspos
 
 ### Como obtenho uma licença temporária?
 Você pode adquirir uma licença temporária através do [página de licença temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

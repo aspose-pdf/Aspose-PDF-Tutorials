@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 适合 PDF 文件中的页面内容
 
 ## 介绍
@@ -135,11 +129,3 @@ doc.Save(dataDir + "output_fitted.pdf");
 
 ### 如何请求对 Aspose.PDF 的支持？
 您可以访问支持论坛 [这里](https://forum.aspose.com/c/pdf/10) 以获得任何疑问的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

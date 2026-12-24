@@ -7,12 +7,6 @@ weight: 170
 url: /net/programming-with-images/image-placements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image Placements
 
 ## Introduction
@@ -128,11 +122,3 @@ Yes, you can, but you’ll need to unlock the PDF using the appropriate credenti
 
 ### Does Aspose.PDF for .NET work on all .NET frameworks?  
 Yes, it supports .NET Framework, .NET Core, and .NET 5 and above.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

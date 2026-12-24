@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como extrair anexos em PDF usando o Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -189,11 +182,3 @@ O Aspose.PDF oferece suporte a várias integrações, incluindo serviços de nuv
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará bem equipado para lidar com anexos em PDF usando o Aspose.PDF para .NET com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET으로 PDF 북마크 관리
 
 ## 소개
@@ -151,11 +144,3 @@ PDF 관리에 대해 더 자세히 알아볼 준비가 되셨나요? 이 솔루�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF를 사용하여 PDF 북마크 관리 기능을 .NET 애플리케이션에 효과적으로 통합할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

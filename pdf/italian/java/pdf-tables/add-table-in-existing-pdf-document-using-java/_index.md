@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi tabella in un documento PDF esistente utilizzando Java
-
 
 ## Introduzione all'aggiunta di una tabella in un documento PDF esistente tramite Java
 
@@ -144,11 +137,3 @@ Sì, Aspose.PDF per Java supporta diverse versioni di PDF, incluse PDF 1.5 e suc
 ### Posso estrarre dati da tabelle esistenti in un documento PDF?
 
 Sì, è possibile estrarre dati da tabelle esistenti in un documento PDF utilizzando Aspose.PDF per Java. Consultare la documentazione per metodi di estrazione ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

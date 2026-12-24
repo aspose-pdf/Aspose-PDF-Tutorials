@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj informacje o załączniku
 
 ## Wstęp
@@ -127,11 +121,3 @@ Możesz uzyskać wsparcie na forum społeczności Aspose [Tutaj](https://forum.a
 
 ### Jakie typy plików mogę osadzić w pliku PDF?
 Możesz osadzać różne typy plików, w tym obrazy, dokumenty i arkusze kalkulacyjne, pod warunkiem, że są one obsługiwane przez format PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie Leerzeichen aus PDFs mit Aspose.PDF für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -197,11 +190,3 @@ A: Aspose bietet eine Testversion an, die alle Funktionen mit einigen Einschrän
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Versuchen Sie noch heute, die Lösung zu implementieren, und erleben Sie eine optimierte PDF-Verarbeitung mit Aspose.PDF für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

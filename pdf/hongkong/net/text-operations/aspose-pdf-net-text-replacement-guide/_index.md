@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 中的文字替換：開發人員指南
 
 ## 介紹
@@ -171,11 +164,3 @@ A5：請造訪 Aspose 論壇 [Aspose 支援](https://forum.aspose.com/c/pdf/10) 
 - **免費試用和臨時許可證**：開始免費試用或申請臨時許可證 [這裡](https://releases.aspose.com/pdf/net/) 或者 [這裡](https://purchase.aspose.com/temporary-license/)
 
 我們希望您發現本指南很有幫助。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

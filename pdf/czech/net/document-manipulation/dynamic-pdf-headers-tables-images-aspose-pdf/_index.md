@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí dynamických záhlaví PDF s tabulkami a obrázky pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -160,11 +153,3 @@ Pro další zkoumání zvažte experimentování s různými prvky záhlaví neb
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu k tvorbě dynamických a vizuálně přitažlivých PDF souborů ještě dnes s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

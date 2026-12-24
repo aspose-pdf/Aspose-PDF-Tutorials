@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till textkant i PDF-fil
 
 ## Introduktion
@@ -161,11 +155,3 @@ Absolut! Du kan få support genom att besöka [Aspose supportforum](https://foru
 
 ### Vad händer om jag behöver ett tillfälligt körkort?
 Aspose tillhandahåller en [tillfällig licens](https://purchase.aspose.com/temporary-license/) alternativ för utvecklare som behöver utvärdera biblioteket under en begränsad tid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

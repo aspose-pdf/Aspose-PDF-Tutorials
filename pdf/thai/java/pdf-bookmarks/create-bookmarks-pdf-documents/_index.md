@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบุ๊กมาร์กในเอกสาร PDF
-
 
 ## การแนะนำ
 
@@ -107,11 +100,3 @@ pdfDocument.save("output.pdf");
 ### ฉันสามารถหาเอกสารและตัวอย่างเพิ่มเติมได้ที่ไหน
 
 คุณสามารถเข้าถึงเอกสารประกอบที่ครอบคลุมและตัวอย่างมากมายได้จากไซต์เอกสารประกอบ Aspose [ที่นี่](https://reference.aspose.com/pdf/java/)เป็นแหล่งข้อมูลอันมีค่าสำหรับการเรียนรู้ Aspose.PDF สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

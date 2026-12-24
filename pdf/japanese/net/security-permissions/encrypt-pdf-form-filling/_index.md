@@ -49,23 +49,11 @@ og_description: PDF を AES‑256 で保護し、ユーザーがフォームに�
 og_image_alt: PDF を暗号化し、フォーム入力のみに制限する Aspose.Pdf for .NET のコードを示すスクリーンショット
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET を使用して、PDF をフォーム入力のみ許可するように暗号化する
 このチュートリアルでは、Aspose.Pdf for .NET を使用して既存の PDF を開き、AES‑256 暗号化を適用し、ビューア パスワードとオーナーパスワードを設定し、受取人がフォームフィールドの入力のみできるようにドキュメントの権限を制限する方法を学びます。この方法は、コンテンツを保護しつつ、ユーザーがインタラクティブなフォームを記入できるようにしたい場合に便利です。コードは各手順を順に示し、配布用に保護された PDF を保存します。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -103,12 +91,3 @@ A: はい。最初の引数は限定された権限を付与するユーザー�
 
 **Q: ソース PDF がすでにパスワードで保護されている場合はどうなりますか？**  
 A: Aspose.Pdf は既に暗号化されたファイルを開こうとすると例外をスローします。まず既存のパスワードで開き、保護を解除または変更してから、新しい暗号化設定を適用する必要があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルのヘッダー内のテキスト
 
 ## 導入
@@ -150,11 +144,3 @@ Asposeは無料トライアルを提供していますが、長期間の使用�
 
 ### その他の例やチュートリアルはどこで見つかりますか?
 その [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) より深く理解するのに役立つ例やチュートリアルが豊富に用意されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

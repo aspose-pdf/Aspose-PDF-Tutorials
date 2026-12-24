@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wstawianie stron w PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik po bezproblemowej manipulacji dokumentami
 
 ## Wstęp
@@ -161,12 +154,3 @@ Kolejne kroki obejmują zapoznanie się z dodatkowymi funkcjami oferowanymi prze
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Zacznij już dziś wdrażać tę potężną funkcję edycji plików PDF i przenieś zarządzanie dokumentami na wyższy poziom!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

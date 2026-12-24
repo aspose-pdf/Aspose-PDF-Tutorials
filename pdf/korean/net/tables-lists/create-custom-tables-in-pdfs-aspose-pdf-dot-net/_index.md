@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에 사용자 정의 테이블을 만드는 방법
 ## 소개
 오늘날의 디지털 세상에서 전문적인 PDF 문서를 프로그래밍 방식으로 제작하는 것은 필수적입니다. 보고서, 송장 또는 구조화된 데이터 표현이 필요한 모든 문서를 생성할 때, 적절한 도구를 갖추는 것이 매우 중요합니다. **.NET용 Aspose.PDF** PDF 생성과 조작을 손쉽게 간소화합니다.
@@ -136,11 +129,3 @@ Aspose를 확인하세요 [지원 포럼](https://forum.aspose.com/c/pdf/10) 문
 - **구입:** [Aspose.PDF 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/pdf/net/)
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

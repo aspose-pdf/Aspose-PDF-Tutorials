@@ -34,10 +34,6 @@ title: Como verificar assinaturas de PDF e detectar adulteração em C#
 url: /pt/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como verificar assinaturas PDF e detectar adulteração em C#
 
 Se você precisa **how to verify pdf** arquivos programaticamente, este guia mostra uma maneira confiável de validar uma assinatura PDF e verificar alterações no PDF usando a biblioteca Aspose.Pdf. Ao final do tutorial, você será capaz de detectar se um documento foi alterado após ser assinado.
@@ -221,8 +217,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

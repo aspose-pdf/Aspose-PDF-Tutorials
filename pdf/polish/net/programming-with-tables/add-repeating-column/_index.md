@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj powtarzającą się kolumnę w dokumencie PDF
 
 ## Wstęp
@@ -185,11 +179,3 @@ Tak, Aspose.PDF dla platformy .NET obsługuje dodawanie różnych typów zawarto
 
 ### Czy mogę dodatkowo dostosować układ tabeli?
 Oczywiście! Aspose.PDF oferuje rozbudowane funkcje dostosowywania stylów tabeli, w tym obramowania, wypełnienia, wyrównania i wiele innych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

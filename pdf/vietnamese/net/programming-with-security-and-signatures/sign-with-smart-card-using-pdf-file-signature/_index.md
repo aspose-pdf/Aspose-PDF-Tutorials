@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ký bằng thẻ thông minh sử dụng chữ ký tệp PDF
 
 ## Giới thiệu
@@ -174,11 +168,3 @@ Bạn có thể lấy chứng chỉ số từ một cơ quan cấp chứng chỉ
 
 ### Có phiên bản dùng thử của Aspose.PDF không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [Trang web Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

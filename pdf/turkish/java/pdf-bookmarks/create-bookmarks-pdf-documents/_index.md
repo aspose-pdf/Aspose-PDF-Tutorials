@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgelerinde Yer İşaretleri Oluşturun
-
 
 ## giriiş
 
@@ -107,11 +100,3 @@ Evet, bir sayfadaki belirli bölümlere bağlantı veren yer imleri oluşturabil
 ### Daha fazla doküman ve örneği nerede bulabilirim?
 
 Aspose dokümantasyon sitesinde kapsamlı dokümantasyona ve çok çeşitli örneklere erişebilirsiniz [Burada](https://reference.aspose.com/pdf/java/)Java için Aspose.PDF'i öğrenmek için değerli bir kaynaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليقات إلى مستندات PDF
-
 
 ## مقدمة لإضافة التعليقات إلى مستندات PDF
 
@@ -91,11 +84,3 @@ page.getAnnotations().add(highlight);
 ### كيف يمكنني استخراج التعليقات من ملف PDF برمجيًا؟
 
 بإمكانك استخراج التعليقات من مستند PDF باستخدام Aspose.PDF لـ Java من خلال التكرار عبر تعليقات المستند.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

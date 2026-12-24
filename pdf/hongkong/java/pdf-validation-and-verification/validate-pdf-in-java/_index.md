@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 驗證 PDF
-
 
 在文件處理領域，確保PDF文件的完整性和有效性是首要的。 Java 開發人員經常發現自己肩負著驗證 PDF 的責任，以確保它們沒有錯誤、損壞或任何其他可能妨礙其可用性的問題。幸運的是，有了 Aspose.PDF for Java，這個過程變得簡單又有效率。本綜合指南將引導您完成使用 Aspose.PDF for Java 在 Java 中驗證 PDF 的過程，並附有原始程式碼範例。
 
@@ -84,7 +77,6 @@ public class PDFValidator {
 
 利用 Aspose.PDF for Java 在 Java 中驗證 PDF 是確保文件可靠性和完整性的關鍵措施。透過遵循本綜合指南並利用所提供的原始程式碼，您可以將 PDF 驗證無縫地整合到您的 Java 應用程式中。
 
-
 ## 常見問題解答
 
 ### PDF 驗證需要什麼？
@@ -101,11 +93,3 @@ public class PDFValidator {
 
 ### 在哪裡可以取得更多有關 Aspose.PDF for Java 的資訊？
    您可以仔細閱讀 API 文檔 [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) 以獲得詳盡的見解和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

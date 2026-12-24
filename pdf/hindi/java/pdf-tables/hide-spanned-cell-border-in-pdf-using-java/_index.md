@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में स्पैन्ड सेल बॉर्डर छिपाएं
-
 
 ## जावा का उपयोग करके पीडीएफ में स्पैन्ड सेल बॉर्डर छिपाने का परिचय
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### क्या मैं विशिष्ट कक्षों के लिए चुनिंदा रूप से बॉर्डर छिपा सकता हूँ?
 
 निश्चित रूप से! आप अपनी तालिका संरचना और डिज़ाइन के आधार पर सीमा छिपाने के तर्क को चुनिंदा रूप से लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

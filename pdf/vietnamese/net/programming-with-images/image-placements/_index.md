@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vị trí hình ảnh
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Có, bạn có thể, nhưng bạn sẽ cần mở khóa PDF bằng thông tin x
 
 ### Aspose.PDF cho .NET có hoạt động trên tất cả các nền tảng .NET không?  
 Có, nó hỗ trợ .NET Framework, .NET Core và .NET 5 trở lên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

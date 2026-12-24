@@ -20,10 +20,6 @@ title: Uložte každou vrstvu PDF pomocí Aspose.Pdf – průvodce krok za kroke
 url: /cs/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení každé vrstvy PDF – kompletní C# tutoriál
 
 Už jste někdy potřebovali **uložit každou vrstvu PDF** z dokumentu s více vrstvami, ale nevedeli ste, kde začať? Nie ste sami. Mnoho vývojárov narazí na problém, keď PDF obsahuje dizajnové vrstvy (napríklad CAD výkresy alebo architektonické plány) a potrebujú exportovať každú z nich ako samostatný súbor. V tomto sprievodcovi vás prevedieme praktickým riešením, ktoré vám umožní **uložiť každú vrstvu PDF** pomocou niekoľkých riadkov C# kódu, pričom vám zároveň ukážeme, ako **rozdeľovať PDF podľa vrstiev** a odpovieme na častú otázku **ako extrahovať vrstvy PDF**.
@@ -278,8 +274,3 @@ Pochopenie **ako extrahovať vrstvy PDF** vám umožní vytvoriť pipeline, ktor
 Pokryli jsme vše, co potřebujete k **uložení každé vrstvy PDF** pomocí Aspose.Pdf, ukázali čistý způsob **rozdělení PDF podle vrstev** a odpověděli na častý dotaz **jak extrahovat vrstvy PDF** v reálném prostředí C#. Kompletní ukázkový kód je připravený ke zkopírování a vysvětlení poskytují „proč“ za každým řádkem – takže můžete řešení přizpůsobit více stránkovým dokumentům, vlastním pojmenovacím konvencím nebo jej integrovat do větší pipeline pro zpracování dokumentů.
 
 Jste připraveni na další krok? Zkuste kombinovat tento extraktor vrstev s funkcemi Aspose.Pdf pro extrakci textu a automaticky generovat zprávy specifické pro vrstvy, nebo prozkoumejte **Aspose.Pdf** API pro sloučení nově vytvořených PDF zpět do jedné archivy. Možnosti jsou neomezené a nyní je máte ve svých rukou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.PDF v Javě pro vylepšené úpravy prohlížeče PDF
 ## Zavedení
 V dnešní digitální krajině je efektivní správa prezentací dokumentů klíčová pro firmy i jednotlivce. Ať už připravujete prezentaci nebo sdílíte dokumenty online, zajištění vizuální přitažlivosti a uživatelské přívětivosti vašich PDF souborů může mít zásadní význam. Tato příručka se ponoří do toho, jak můžete využít sílu Aspose.PDF v Javě k snadnému přizpůsobení nastavení prohlížeče PDF. Od vycentrování oken dokumentů na obrazovce až po nastavení směru čtení – tento tutoriál vás vybaví praktickými dovednostmi pro vylepšení vašich PDF souborů.
@@ -224,11 +219,3 @@ Aspose.PDF Java nabízí řadu funkcí pro přizpůsobení, které lze použít 
 3. **Dokumenty elektronického obchodování**Zobrazení názvů dokumentů v záhlaví pro lepší rozpoznání.
 
 Dodržováním tohoto návodu můžete využít Aspose.PDF Java k vytvoření přizpůsobeného prostředí pro prohlížení PDF, které splňuje vaše specifické potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

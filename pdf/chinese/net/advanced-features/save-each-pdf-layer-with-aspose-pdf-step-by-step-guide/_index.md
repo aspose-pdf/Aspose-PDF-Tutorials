@@ -18,10 +18,6 @@ title: 使用 Aspose.Pdf 保存每个 PDF 图层 – 步骤指南
 url: /zh/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存每个 PDF 图层 – 完整 C# 教程
 
 是否曾经需要 **保存多层文档中的每个 PDF 图层**，却不知从何入手？你并不孤单。许多开发者在面对包含设计图层的 PDF（比如 CAD 图纸或建筑平面图）时会卡住，他们需要将每个图层导出为单独的文件。本文将手把手演示一个实用方案，只需几行 C# 代码即可 **保存每个 PDF 图层**，同时展示如何 **按图层拆分 PDF**，并回答常见的 **如何提取 PDF 图层** 问题。
@@ -276,8 +272,3 @@ namespace PdfLayerExtractor
 本文全面讲解了如何使用 Aspose.Pdf **保存每个 PDF 图层**，演示了简洁的 **按图层拆分 PDF** 方法，并解答了常见的 **如何提取 PDF 图层** 问题。完整代码可直接复制粘贴，配套解释帮助你理解每行代码背后的原理，便于将方案扩展到多页文档、自定义命名或更大的文档处理流水线。
 
 准备好进一步探索了吗？尝试将图层提取与 Aspose.Pdf 的文本提取功能结合，自动生成图层专属报告；或研究 **Aspose.Pdf** API，将新生成的 PDF 再合并为单一归档。可能性无限，而现在你已经掌握了关键技术。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

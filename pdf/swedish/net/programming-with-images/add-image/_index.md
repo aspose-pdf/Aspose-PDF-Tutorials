@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bild i PDF-fil
 
 ## Introduktion
@@ -181,11 +175,3 @@ Ja, du kan dynamiskt ladda och infoga bilder genom att ange filsökvägen eller 
 
 ### Tillåter Aspose.PDF att lägga till bilder i bulk på flera sidor?  
 Ja, du kan loopa igenom sidorna i ett dokument och lägga till bilder på flera sidor med samma metod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

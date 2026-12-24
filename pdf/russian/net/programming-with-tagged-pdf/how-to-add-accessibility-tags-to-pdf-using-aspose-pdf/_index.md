@@ -63,10 +63,6 @@ title: Как добавить теги доступности в PDF с пом�
 url: /ru/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить теги доступности в PDF с помощью Aspose.PDF
 
 Если вам нужно **добавить теги доступности в PDF**‑файлы, это руководство покажет полное решение с Aspose.PDF для .NET. Независимо от того, готовите ли вы юридические документы, электронные книги или отчёты, которые должны соответствовать требованиям PDF/UA, вы узнаете, как создать PDF с тегами, который могут интерпретировать программы чтения с экрана.
@@ -261,8 +257,3 @@ namespace PdfTagger
 - [Создание помеченных PDF с Aspose.PDF для .NET: Полное руководство по улучшению доступности и структуры документа](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Создание и управление помеченными PDF с Aspose.PDF для .NET: Улучшение доступности и SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Повышение доступности PDF через тегирование](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

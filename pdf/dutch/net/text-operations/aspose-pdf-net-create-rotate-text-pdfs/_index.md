@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers PDF-tekstmanipulatie met Aspose.PDF voor .NET: roteer en pas tekst in PDF's aan
 
 ## Invoering
@@ -201,12 +194,3 @@ A: Controleer uw `Position` coördinaten en zorg ervoor dat deze binnen de pagin
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF voor .NET-documentatie](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

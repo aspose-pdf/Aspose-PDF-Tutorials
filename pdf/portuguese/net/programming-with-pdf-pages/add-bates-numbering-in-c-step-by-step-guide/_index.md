@@ -24,10 +24,6 @@ title: Adicionar numeração Bates em C# – Guia passo a passo
 url: /pt/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Numeração Bates em C# – Guia Passo a Passo
 
 Já se perguntou como **add bates numbering** a um documento Word sem perder a cabeça? Você não está sozinho. Em muitos projetos jurídicos ou de conformidade, cada página precisa de um identificador único, e fazer isso manualmente é um pesadelo.  
@@ -185,8 +181,3 @@ Agora você sabe **how to add bates numbering** a um arquivo Word usando C#. O t
 Pronto para o próximo desafio? Tente combinar isso com um processador em lote que percorra uma pasta de arquivos, ou explore **add custom page numbers** no cabeçalho/rodapé para um visual mais refinado. De qualquer forma, você tem uma base sólida para qualquer tarefa de legal‑tech ou automação de conformidade.
 
 Tem perguntas ou um caso de uso interessante? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

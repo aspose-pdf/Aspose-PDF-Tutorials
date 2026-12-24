@@ -57,10 +57,6 @@ title: C# में एम्बेडेड सिग्नेचर PDF प्
 url: /hi/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Embedded Signatures PDF प्राप्त करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **get embedded signatures PDF** कैसे प्राप्त किया जाए बिना जटिल दस्तावेज़ों में खोए? आप अकेले नहीं हैं। चाहे आप एक compliance checker बना रहे हों या सिर्फ साइन किए गए अनुबंधों का ऑडिट करना चाहते हों, छिपे हुए सिग्नेचर फ़ील्ड को निकालना एक सामान्य समस्या है।
@@ -329,8 +325,3 @@ class SignatureExtractor
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

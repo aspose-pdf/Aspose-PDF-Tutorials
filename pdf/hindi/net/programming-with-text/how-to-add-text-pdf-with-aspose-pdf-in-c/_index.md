@@ -58,10 +58,6 @@ title: C# में Aspose.PDF के साथ PDF में टेक्स्
 url: /hi/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ C# में टेक्स्ट PDF कैसे जोड़ें
 
 यदि आपको प्रोग्रामेटिक तरीके से **टेक्स्ट PDF कैसे जोड़ें** की आवश्यकता है, तो यह गाइड Aspose.PDF for .NET के साथ इसे करने का सटीक तरीका दिखाता है। आप PDF में टेक्स्ट की स्थिति निर्धारित करना, टेक्स्ट PDF पेज डालना, और अपने IDE से बाहर निकले बिना विशिष्ट PDF पेज तक पहुंचना सीखेंगे।
@@ -201,7 +197,6 @@ namespace PdfTextAdder
 
 ![how to add text PDF example](image.png)
 
-
 ## आपको आगे क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स को मास्टर कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -209,8 +204,3 @@ namespace PdfTextAdder
 - [Aspose.PDF .NET का उपयोग करके PDF में टेक्स्ट स्टैम्प कैसे जोड़ें: व्यापक गाइड](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में टेक्स्ट कैसे घुमाएँ: चरण‑दर‑चरण गाइड](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Aspose.PDF for .NET का उपयोग करके टेक्स्ट जोड़ें, संपादित करें और निकालें](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

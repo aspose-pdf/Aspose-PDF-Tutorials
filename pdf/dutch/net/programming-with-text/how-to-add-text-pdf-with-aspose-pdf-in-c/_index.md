@@ -58,10 +58,6 @@ title: Hoe tekst aan een PDF toe te voegen met Aspose.PDF in C#
 url: /nl/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst toevoegen aan PDF met Aspose.PDF in C#
 
 Als je **tekst aan PDF wilt toevoegen** op een programmeerbare manier, laat deze gids je precies zien hoe je dat doet met Aspose.PDF voor .NET. Je leert tekst positioneren in PDF, tekst op een PDF‑pagina invoegen en een specifieke PDF‑pagina openen zonder je IDE te verlaten.
@@ -199,7 +195,6 @@ Klaar om meer te ontdekken? Probeer afbeeldingen toe te voegen, vormen te tekene
 
 ![voorbeeld van tekst toevoegen aan PDF](image.png)
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -207,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een tekststempel toevoegen aan PDF met Aspose.PDF .NET: Uitgebreide gids](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Hoe tekst roteren in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Tekst toevoegen, bewerken en extraheren met Aspose.PDF voor .NET](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

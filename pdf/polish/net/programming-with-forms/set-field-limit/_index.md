@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw limit pola
 
 ## Wstęp
@@ -132,11 +126,3 @@ Szczegółową dokumentację dla .NET można znaleźć w pliku Aspose.PDF [Tutaj
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 Możesz uzyskać pomoc odwiedzając stronę [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

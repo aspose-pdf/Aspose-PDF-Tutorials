@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление качеством изображения при добавлении штампа изображения в PDF с помощью Java
-
 
 ## Введение в управление качеством изображения при добавлении штампа изображения в PDF с помощью Java
 
@@ -102,11 +95,3 @@ pdfDocument.getPages().get_Item(1).addStamp(imageStamp);
 ### Где я могу найти дополнительную документацию по Aspose.PDF для Java?
 
 Вы можете обратиться к документации Aspose.PDF для Java. [здесь](https://reference.aspose.com/pdf/java/) для получения подробной информации о его функциях и использовании.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

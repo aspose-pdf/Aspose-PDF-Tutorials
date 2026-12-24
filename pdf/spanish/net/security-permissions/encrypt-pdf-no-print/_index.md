@@ -70,23 +70,11 @@ og_description: Asegure su PDF con cifrado AES‑256 y asegúrese de que no pued
 og_image_alt: Captura de pantalla que muestra código de Aspose.PDF para .NET que cifra un PDF y desactiva la impresión.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrar PDF con permiso de No‑Impresión usando Aspose.PDF para .NET
 Este tutorial muestra cómo abrir un PDF existente con Aspose.PDF para .NET, aplicar cifrado AES‑256 sin conceder permisos—deshabilitando efectivamente la impresión—guardar el documento protegido y confirmar la protección abriéndolo con la contraseña de visualización. Siga el código paso a paso para asegurarse de que su PDF no pueda imprimirse después del cifrado.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: Abra el archivo protegido con la contraseña de visualización (`new Document
 
 **Q: ¿Qué error se lanza si `original.pdf` no existe y cómo debo manejarlo?**  
 A: El código verifica `File.Exists(sourceFile)` y escribe un error en `Console.Error` antes de retornar, evitando que el constructor `Document` lance una `FileNotFoundException`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

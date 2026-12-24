@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dengan Tabel dan Paginasi
  
 Aspose.PDF untuk .NET adalah pustaka canggih yang memungkinkan pengembang membuat, memanipulasi, dan mengonversi dokumen PDF secara terprogram. Dalam contoh ini, kami menunjukkan cara membuat file PDF, menambahkan tabel dengan batas merah, mengisinya dengan 200 baris, dan menyisipkan pemisah halaman otomatis setelah setiap 10 baris. Pendekatan ini memastikan pemformatan konten terstruktur dan penomoran halaman yang lancar untuk kumpulan data besar.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/insert-page-break/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi  
 Untuk memulai Aspose.PDF untuk .NET, ikuti langkah-langkah berikut:  
@@ -52,11 +40,3 @@ Untuk memulai Aspose.PDF untuk .NET, ikuti langkah-langkah berikut:
 ## Untuk detailnya
 dokumentasi, kunjungi [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/).  
 Lihat Referensi API di [Referensi API Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

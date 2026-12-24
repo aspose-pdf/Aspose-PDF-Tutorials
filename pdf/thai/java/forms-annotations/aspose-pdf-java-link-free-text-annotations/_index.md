@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มลิงก์และคำอธิบายข้อความอิสระลงใน PDF โดยใช้ Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -200,11 +195,3 @@ document.save(outputDir);
 ## ทรัพยากร
 - **เอกสารประกอบ:** [Aspose.PDF สำหรับการอ้างอิง Java](https://reference.aspose.com/pdf/java/)
 - **ดาวน์โหลด:** [ข่าวล่าสุด](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

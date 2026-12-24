@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenz aus Datei laden
 
 ## Einführung
@@ -111,11 +105,3 @@ Stellen Sie sicher, dass der Pfad zur Lizenzdatei korrekt ist und Ihre Anwendung
 
 ### Ist es möglich, eine gebührenpflichtige Lizenz anzuwenden?  
 Ja, Aspose.PDF unterstützt eine gebührenpflichtige Lizenzierung, sodass Sie nur für die von Ihnen genutzten Ressourcen bezahlen. Dies kann ähnlich eingerichtet werden, indem Sie die `Metered` Klasse und Festlegen der Schlüssel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

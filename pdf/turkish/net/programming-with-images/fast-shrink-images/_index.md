@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hızlı Küçülen Görüntüler
 
 ## giriiş
@@ -188,11 +182,3 @@ Evet! NuGet aracılığıyla eklemek entegrasyonu kolaylaştırır ve dokümanta
 
 ### Sorun yaşarsam nasıl destek alabilirim?
 Herhangi bir soru veya sorun için şuraya gidin: [Destek için Aspose PDF forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

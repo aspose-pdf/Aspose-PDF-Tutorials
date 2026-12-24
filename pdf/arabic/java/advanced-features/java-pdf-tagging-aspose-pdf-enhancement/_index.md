@@ -146,13 +146,6 @@ url: /ar/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # تنفيذ وضع العلامات على ملفات PDF باستخدام Java مع Aspose.PDF: تحسين إمكانية الوصول
 
 ## المقدمة
@@ -365,10 +358,3 @@ A: بالتأكيد. استدعِ `document.convertToPdfA()` بعد وضع ال�
 - [إنشاء وإدارة ملفات PDF الموسومة باستخدام Aspose.PDF لـ Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [إنشاء PDF قابل للوصول مع محتوى موسوم في Java باستخدام Aspose.PDF](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [كيفية فحص إمكانية الوصول لملف PDF باستخدام Aspose.PDF Java للامتثال لـ PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

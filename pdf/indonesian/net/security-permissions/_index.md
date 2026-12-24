@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Keamanan dan Izin PDF untuk Aspose.PDF .NET
 
 Tutorial keamanan dan izin kami menunjukkan cara melindungi dokumen PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini mengajarkan Anda cara menerapkan perlindungan kata sandi, menerapkan tanda tangan digital, mengonfigurasi izin dokumen, menyunting konten sensitif, dan mengendalikan akses ke berkas PDF Anda secara terprogram. Setiap tutorial menyertakan contoh kode C# lengkap untuk skenario keamanan umum, membantu Anda membangun aplikasi yang menjaga kerahasiaan dan integritas dokumen.
 
 ## Tutorial yang Tersedia
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Enkripsi PDF untuk Hanya Mengizinkan Pengisian Formulir Menggunakan Aspose.Pdf for .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Enkripsi PDF untuk Hanya Pengisian Formulir dengan AES‑256 Menggunakan Aspose.Pdf untuk .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Enkripsi PDF dengan Izin Tanpa Cetak Menggunakan Aspose.PDF untuk .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Ubah Kata Sandi PDF dengan Aspose.PDF untuk .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Tutorial kode untuk Aspose.PDF Net
 
@@ -59,7 +47,6 @@ Pelajari cara mengatur dan mengelola izin PDF dengan Aspose.PDF untuk .NET, guna
 ### [Cara Menetapkan Tanggal Kedaluwarsa pada PDF Menggunakan Aspose.PDF untuk .NET (Tutorial C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Pelajari cara menetapkan tanggal kedaluwarsa pada PDF menggunakan Aspose.PDF untuk .NET dalam C#. Tutorial ini mencakup instalasi, konfigurasi, dan implementasi dengan contoh kode terperinci.
 
-
 ### [Kuasai Penandatanganan & Verifikasi PDF di .NET menggunakan Aspose.PDF: Panduan Lengkap](./master-pdf-signing-verification-net-aspose-pdf/)
 Pelajari cara menerapkan tanda tangan digital yang aman dan verifikasi untuk PDF dalam .NET dengan Aspose.PDF. Kuasai penandatanganan, verifikasi, dan pengoptimalan alur kerja dokumen Anda.
 
@@ -75,7 +62,6 @@ Pelajari cara membuka kunci dan mendekripsi file PDF yang dilindungi menggunakan
 ### [Verifikasi Kata Sandi PDF dengan Aspose.PDF .NET: Panduan Langkah demi Langkah untuk Keamanan & Izin](./verify-pdf-passwords-aspose-dot-net-guide/)
 Pelajari cara memverifikasi kata sandi PDF menggunakan Aspose.PDF untuk .NET dalam C#. Panduan lengkap ini menyederhanakan keamanan dokumen dan kontrol akses.
 
-
 ## Sumber Daya Tambahan
 
 - [Dokumentasi Aspose.PDF untuk Net](https://docs.aspose.com/pdf/net/)
@@ -83,11 +69,3 @@ Pelajari cara memverifikasi kata sandi PDF menggunakan Aspose.PDF untuk .NET dal
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

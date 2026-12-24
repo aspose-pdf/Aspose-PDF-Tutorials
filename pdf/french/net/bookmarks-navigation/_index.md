@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Signets PDF et tutoriels de navigation pour Aspose.PDF .NET
 
 Nos tutoriels sur les signets et la navigation vous expliquent comment améliorer l'ergonomie des documents PDF avec Aspose.PDF dans .NET. Ces guides pas à pas couvrent la création et la gestion des hiérarchies de signets, l'implémentation d'hyperliens internes et externes, la création de tables des matières et l'optimisation de la navigation dans les documents par programmation. Chaque tutoriel inclut des exemples pratiques de code C# pour des scénarios de navigation courants, vous aidant à créer des documents PDF conviviaux avec des systèmes de navigation intuitifs qui améliorent l'expérience de lecture.
@@ -141,11 +135,3 @@ Découvrez comment mettre à jour dynamiquement les liens PDF avec Aspose.PDF po
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

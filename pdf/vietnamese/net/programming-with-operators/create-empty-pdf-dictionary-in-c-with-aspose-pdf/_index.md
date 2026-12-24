@@ -45,10 +45,6 @@ title: Tạo từ điển PDF trống trong C# với Aspose.Pdf
 url: /vi/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo từ điển PDF trống trong C# với Aspose.Pdf
 
 Nếu bạn cần **tạo các đối tượng từ điển PDF trống** khi làm việc với các tệp PDF, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C# bằng thư viện Aspose.Pdf. Dù bạn đang xây dựng một trạng thái đồ họa tùy chỉnh, thêm một tài nguyên mới, hay chuẩn bị một mẫu để sử dụng sau, các bước dưới đây cung cấp giải pháp hoàn chỉnh, có thể chạy ngay.
@@ -261,14 +257,8 @@ class Program
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tạo Đường Gạch Đứt trong PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Cách Xóa Đồ Họa khỏi PDF bằng Aspose.PDF .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Cách Tạo PDF Đa Lớp bằng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

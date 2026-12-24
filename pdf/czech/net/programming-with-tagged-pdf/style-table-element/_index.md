@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvek tabulky stylů
 
 ## Zavedení
@@ -198,11 +192,3 @@ Ano, jednotlivé řádky nebo buňky si můžete přizpůsobit úpravou jejich `
 
 ### Jaká je výhoda používání tagovaného obsahu?
 Označený obsah zlepšuje přístupnost dokumentů a pomáhá zajistit soulad se standardy, jako je PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

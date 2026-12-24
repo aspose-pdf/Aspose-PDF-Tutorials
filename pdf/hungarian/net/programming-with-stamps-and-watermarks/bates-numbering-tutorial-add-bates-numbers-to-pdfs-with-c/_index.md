@@ -22,10 +22,6 @@ title: 'Bates számozási útmutató: Bates számok hozzáadása PDF-ekhez C#-va
 url: /hu/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # bates számozási útmutató – Bates-számok hozzáadása PDF-ekhez C#-ban
 
 Gondolkodtál már azon, hogyan lehet PDF oldalakat számozni, miközben egy jogi stílusú Bates-számot is beágyazunk? Nem vagy egyedül. Ebben a **bates numbering tutorial**-ban végigvezetünk minden szükséges lépésen, hogy hogyan lehet minden PDF oldalra egy egyedi előtaggal, vezető nullákkal és pontos pozicionálással pecsételni – az Aspose.Pdf for .NET használatával.
@@ -199,8 +195,3 @@ Ezek a témák mind ugyanazokra a koncepciókra épülnek, amelyeket most megtan
 ---
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl vagy ötleteid vannak a további testreszabáshoz, nyugodtan hagyj megjegyzést alább. A PDF-manipuláció világa hatalmas, de egy szilárd **bates numbering tutorial**-ral már most is előnyben vagy.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

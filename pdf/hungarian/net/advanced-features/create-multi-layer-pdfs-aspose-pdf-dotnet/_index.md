@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Többrétegű PDF létrehozása az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Készen állsz mélyebbre merülni? Kezdj el kísérletezni még ma!
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat egy próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes jogosítványt [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítségért
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

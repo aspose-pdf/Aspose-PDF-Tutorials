@@ -20,15 +20,6 @@ title: PDFドキュメントの読み込み（C#） – 署名の読み取りと
 url: /ja/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFドキュメントのロード（C#） – デジタル署名の読み取りと一覧表示方法
 
 Ever needed to **load PDF document C#** just to see who signed it? Maybe you’re auditing contracts or building a workflow that blocks unsigned files. Whatever the case, the pain point is the same: you have a PDF, you want to **read PDF signatures**, and you don’t want to write a half‑baked parser.
@@ -258,8 +249,3 @@ Give it a spin, tweak the output format, or plug the code into a larger document
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# コンソール出力")
 
 *Image alt text: load pdf document c# コンソール出力（署名名のリストを表示）*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

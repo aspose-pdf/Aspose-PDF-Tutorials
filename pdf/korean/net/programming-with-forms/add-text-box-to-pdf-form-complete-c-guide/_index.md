@@ -62,10 +62,6 @@ title: PDF 양식에 텍스트 상자 추가 – 완전 C# 가이드
 url: /ko/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 양식에 텍스트 박스 추가 – 완전 C# 가이드
 
 PDF 양식에 **텍스트 박스를 추가**해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 피드백 수집기, 계약서 서명 포털, 혹은 간단한 코멘트 필드를 만들든, 입력 가능한 텍스트 박스는 가장 흔히 쓰이는 해결책입니다. 이 가이드에서는 **채워질 수 있는 PDF 텍스트 박스 만들기**와 **Aspose.PDF for .NET**을 사용해 **PDF에 코멘트 필드 추가**하는 일반적인 질문에 답하는 정확한 절차를 단계별로 살펴보겠습니다.
@@ -258,17 +254,10 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 
 *행복한 코딩 되세요! 문제가 발생하면 아래에 댓글을 남겨 주세요. 함께 해결해 드리겠습니다.*
 
-
 ## 다음에 배울 내용은 무엇인가요?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

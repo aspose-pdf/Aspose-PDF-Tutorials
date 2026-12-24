@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Bidang Formulir Dalam Dokumen PDF
 
 ## Perkenalan
@@ -103,11 +97,3 @@ Anda dapat mencantumkan semua bidang formulir dalam dokumen menggunakan `pdfDocu
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Anda bisa mendapatkan dukungan dari forum komunitas Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /el/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε προσαρμοσμένο μέγεθος σελίδας PDF με Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -312,11 +308,3 @@ A: Απόλυτα· καλέστε `document.convertToPdfA()` πριν την α
 - [Κατάκτηση της δημιουργίας και προσαρμογής PDF με το Aspose.PDF για Java: Δημιουργία προσαρμοσμένων PDF χωρίς κόπο](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [Πώς να προσθέσετε αριθμούς σελίδων σε PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας πλήρης οδηγός](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [Ολοκληρωμένος οδηγός: Δημιουργία και στυλιζάρισμα PDF με το Aspose.PDF για Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

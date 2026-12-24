@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Dosyasına Gömülü Resimlerin Adını Alın
 
 ## giriiş
@@ -106,11 +100,3 @@ Aspose.PDF for Java'yı kullanma konusunda herhangi bir sorunla karşılaşırsa
 ### Aspose.PDF for Java'yı kullanmak ücretsiz mi?
 
 Java için Aspose.PDF, ücretsiz deneme sürümü bulunan ticari bir kütüphanedir. Deneme süresi boyunca özelliklerini keşfedebilir ve sürekli kullanım için bir lisans satın almayı düşünebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

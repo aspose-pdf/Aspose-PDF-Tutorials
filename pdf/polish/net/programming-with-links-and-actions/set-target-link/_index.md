@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw link docelowy w pliku PDF
 
 ## Wstęp
@@ -164,11 +158,3 @@ Możesz tworzyć, edytować i manipulować dokumentami PDF, m.in. dodawać obraz
 
 ### Gdzie mogę znaleźć więcej przykładów lub pomoc dotyczącą Aspose.PDF?
 Obszerną dokumentację i wsparcie społeczności można znaleźć na stronie [Strona dokumentacji PDF Aspose](https://reference.aspose.com/pdf/net/) i [Forum wsparcia](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

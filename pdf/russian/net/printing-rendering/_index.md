@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по печати и рендерингу PDF-файлов для Aspose.PDF .NET
 
 Научитесь создавать готовые к печати документы PDF и внедрять возможности рендеринга с помощью наших учебных пособий Aspose.PDF для разработчиков .NET. Эти исчерпывающие руководства демонстрируют, как управлять параметрами печати, преобразовывать страницы PDF в различные форматы, внедрять функции разбиения на страницы и макета, а также программно создавать оптимизированные для печати документы. Каждое учебное пособие включает рабочие примеры кода C# для распространенных сценариев печати, помогая вам создавать приложения с профессиональными возможностями вывода как для цифрового, так и для физического распространения документов.
@@ -55,7 +49,6 @@
 ### [Как отобразить PDF в PNG в C# – пошаговое руководство](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 Узнайте, как конвертировать PDF‑файлы в изображения PNG с помощью Aspose.PDF для .NET, используя C#.
 
-
 ## Дополнительные ресурсы
 
 - [Документация Aspose.PDF для сети](https://docs.aspose.com/pdf/net/)
@@ -63,11 +56,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

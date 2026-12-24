@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มเลเยอร์เส้นสีลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -197,11 +190,3 @@ doc.Save(dataDir);
 - “ปรับปรุงเอกสาร PDF”
 - “เพิ่มบรรทัดลงใน PDF”
 - “เทคนิคการสร้างภาพ PDF”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

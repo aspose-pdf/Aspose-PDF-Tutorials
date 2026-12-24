@@ -22,10 +22,6 @@ title: Tworzenie PDF z JPG w C# – Kompletny przewodnik z przycinaniem i nowymi
 url: /pl/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z JPG w C# – Pełny przewodnik z przycinaniem i nowymi stronami
 
 Kiedykolwiek potrzebowałeś **create PDF from JPG**, ale nie byłeś pewien, jak zachować tylko tę część, której naprawdę potrzebujesz? Nie jesteś sam. W wielu aplikacjach — myśl o fakturach, paragonach lub albumach ze zdjęciami — programiści muszą zamienić obraz na PDF, odrzucając niechciane krawędzie.  
@@ -256,8 +252,3 @@ Spróbuj: zamień logikę przycinania, eksperymentuj ze stronami A4 lub połącz
 - **Scal wiele PDF‑ów** używając `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Każdy z tych tematów opiera się na podstawach, które właśnie opanowałeś, więc jesteś dobrze przygotowany, aby je zgłębiać
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

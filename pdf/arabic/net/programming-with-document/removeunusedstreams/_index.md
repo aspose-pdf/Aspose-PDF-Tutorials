@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة التدفقات غير المستخدمة في ملف PDF
 
 ## مقدمة
@@ -27,7 +21,6 @@
 2. إطار عمل .NET: تأكد من تثبيت إطار عمل .NET. يعمل Aspose.PDF لـ .NET بسلاسة مع مختلف إصدارات .NET.
 3. الفهم الأساسي للغة C#: يجب أن يكون لديك فهم أساسي للغة C# والبرمجة الموجهة للكائنات لمتابعة مقتطفات التعليمات البرمجية والشروحات.
 4. الترخيص المؤقت (اختياري): للحصول على وظائف متقدمة بدون قيود، يمكنك طلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
 
 ## استيراد الحزم
 
@@ -116,11 +109,3 @@ pdfDocument.Save(dataDir);
 
 ### كيف أحصل على رخصة مؤقتة؟
 يمكنك بسهولة طلب [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لاختبار القدرات الكاملة لـ Aspose.PDF لـ .NET قبل إجراء عملية شراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

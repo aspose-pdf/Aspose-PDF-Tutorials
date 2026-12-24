@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFから特定の注釈を抽出する
-
 
 ## 導入
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java は、テキスト注釈、ハイライト注釈、カスタ
 ### 注釈を抽出する際に出力形式をカスタマイズできますか?
 
 はい、要件に応じて注釈を抽出する際に出力形式をカスタマイズできます。Aspose.PDF for Java は、抽出した注釈データの処理とフォーマットを柔軟に行うことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

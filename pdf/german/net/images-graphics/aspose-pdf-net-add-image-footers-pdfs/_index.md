@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF .NET in C# Bildfußzeilen zu PDFs hinzu
 
 ## Einführung
@@ -171,12 +164,3 @@ Bereit, Ihre PDFs zu optimieren? Probieren Sie es noch heute aus!
 - **Support-Forum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieses Tutorial war hilfreich für Sie. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

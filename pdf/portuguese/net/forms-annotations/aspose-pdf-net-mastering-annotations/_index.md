@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de anotações em PDF com Aspose.PDF .NET
 
 ## Introdução
@@ -213,12 +206,3 @@ Neste guia, abordamos como usar o Aspose.PDF para .NET para carregar documentos 
 Para uma exploração mais aprofundada dos recursos do Aspose.PDF, consulte o site oficial [Documentação Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **Palavras-chave:** Dominar anotações em PDF com Aspose.PDF .NET, manipular anotações em PDF, carregar e acessar PDFs em .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

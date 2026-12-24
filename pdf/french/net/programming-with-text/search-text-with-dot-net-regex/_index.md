@@ -7,12 +7,6 @@
 "weight": 480
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechercher du texte avec Dot Net Regex
 
 ## Introduction
@@ -160,11 +154,3 @@ Vous pouvez accéder au support à l'adresse [Forum PDF Aspose](https://forum.as
 
 ### Existe-t-il une version d'essai disponible pour Aspose.PDF ?
 Oui, vous pouvez télécharger une version d'essai gratuite à partir du [Page des versions d'Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

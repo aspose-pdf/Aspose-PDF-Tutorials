@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อมูลสิ่งที่แนบมา
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### ฉันสามารถฝังไฟล์ประเภทใดลงใน PDF ได้บ้าง?
 คุณสามารถฝังไฟล์ประเภทต่างๆ ได้ รวมถึงรูปภาพ เอกสาร และสเปรดชีต ตราบใดที่ไฟล์เหล่านั้นได้รับการรองรับโดยรูปแบบ PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

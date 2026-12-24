@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế hình ảnh trong tệp PDF
 
 ## Giới thiệu
@@ -146,11 +140,3 @@ Bạn cần đảm bảo rằng tệp PDF không được bảo vệ bằng mậ
 
 ### Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ khác không?
 Aspose.PDF chủ yếu dành cho .NET, nhưng cũng có phiên bản dành cho các ngôn ngữ lập trình khác, chẳng hạn như Java hoặc Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

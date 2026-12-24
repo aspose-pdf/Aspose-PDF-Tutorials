@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφιών εικόνων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -153,11 +147,3 @@ imageStream.Close();
 
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη;  
 Μπορείτε να βρείτε περισσότερους πόρους και υποστήριξη από την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập ngôn ngữ và tiêu đề
 
 ## Giới thiệu
@@ -164,7 +158,6 @@ Và cứ như vậy, sáng tạo của bạn đã được hoàn thiện và lư
 
 Tạo PDF có gắn thẻ với Aspose.PDF cho .NET không chỉ là về mã hóa; mà là về việc làm cho tài liệu của bạn dễ tiếp cận và thân thiện với tất cả người đọc. Bạn đã học cách đặt tiêu đề, ngôn ngữ và thậm chí thêm một số đoạn văn đa ngôn ngữ vào PDF của mình. Với những kỹ năng này, bạn đang trên đường tạo ra nội dung kỹ thuật số toàn diện. 
 
-
 ## Câu hỏi thường gặp
 
 ### PDF có gắn thẻ là gì?
@@ -181,11 +174,3 @@ Mặc dù bạn có thể dùng thử miễn phí, nhưng cần có giấy phép
 
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF ở đâu?
 Bạn có thể tìm thấy tài liệu và hỗ trợ toàn diện cho Aspose.PDF [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

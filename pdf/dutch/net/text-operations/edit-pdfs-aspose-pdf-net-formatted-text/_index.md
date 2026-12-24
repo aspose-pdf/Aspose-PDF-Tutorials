@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's bewerken met Aspose.PDF voor .NET: eenvoudig opgemaakte tekst toevoegen
 
 ## Invoering
@@ -179,11 +172,3 @@ A5: Ja, het ondersteunt platformonafhankelijke ontwikkeling met .NET Core en lat
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Omarm de kracht van Aspose.PDF voor .NET en transformeer de manier waarop u PDF's verwerkt in uw projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

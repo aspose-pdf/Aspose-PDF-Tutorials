@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 하이퍼링크를 추출하는 방법
 
 ## 소개
@@ -198,11 +191,3 @@ A5: 고유한 제한은 없습니다. 그러나 매우 큰 문서의 경우 성�
 - **지원 포럼**: [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 .NET용 Aspose.PDF를 완벽하게 활용하는 여정에 착수하고 PDF에서 콘텐츠를 관리하고 추출하는 기능을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

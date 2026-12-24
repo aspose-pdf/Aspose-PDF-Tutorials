@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση πεδίου φόρμας με σειρά tab
 
 ## Εισαγωγή
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### Είναι δυνατή η προσθήκη νέων πεδίων φόρμας μέσω προγραμματισμού;  
 Ναι, το Aspose.PDF σάς επιτρέπει να δημιουργείτε και να προσθέτετε νέα πεδία φόρμας μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

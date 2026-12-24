@@ -24,10 +24,6 @@ title: Simpan PDF yang Dioptimalkan di C# – Kurangi Ukuran & Bersihkan Halaman
 url: /id/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PDF yang Dioptimalkan – Tutorial Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **menyimpan PDF yang dioptimalkan** tanpa menghabiskan berjam‑jam mengatur pengaturan? Anda tidak sendirian. Banyak pengembang menemui kendala ketika PDF yang dihasilkan membengkak menjadi beberapa megabyte, atau ketika sumber daya yang tersisa membuat file menjadi bengkak. Kabar baiknya? Dengan beberapa baris kode Anda dapat membersihkan halaman PDF, memperkecil file, dan menghasilkan dokumen yang ramping serta siap produksi.
@@ -214,8 +210,3 @@ Dengan mengikuti langkah‑langkah ini Anda akan secara konsisten **mengoptimalk
 **Langkah selanjutnya** yang dapat Anda jelajahi meliputi pemrosesan batch seluruh folder, mengintegrasikan optimizer ke dalam API ASP.NET, atau bereksperimen dengan perlindungan kata sandi setelah kompresi. Setiap topik tersebut secara alami memperluas konsep yang telah kami bahas—jadi silakan bereksperimen dan bagikan temuan Anda.
 
 Ada pertanyaan atau PDF sulit yang menolak untuk menyusut? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding, dan nikmati PDF yang lebih ramping!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 PDF 문서 메타데이터 설정: 개발자 가이드
 
 ## 소개
@@ -148,12 +141,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서 정보를 설정하는 방법을 
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF를 사용하여 .NET 애플리케이션에서 PDF 메타데이터 관리를 구현하는 데 필요한 모든 기능을 갖추게 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

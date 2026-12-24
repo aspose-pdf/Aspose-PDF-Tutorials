@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε μια διάταξη PDF N-up χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -162,11 +155,3 @@ pdfEditor.MakeNUp(
 - **Υποστήριξη**Λάβετε βοήθεια από την κοινότητα στο φόρουμ Aspose [εδώ](https://forum.aspose.com/c/pdf/10). 
 
 Ξεκινήστε να εφαρμόζετε τις διατάξεις PDF N-up σήμερα και βελτιστοποιήστε τις διαδικασίες διαχείρισης εγγράφων σας με το Aspose.PDF για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

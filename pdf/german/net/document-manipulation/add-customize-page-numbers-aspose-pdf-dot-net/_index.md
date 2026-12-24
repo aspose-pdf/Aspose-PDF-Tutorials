@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Seitenzahlen in PDF-Dokumenten mit Aspose.PDF für .NET hinzu und passen sie an
 
 ## Einführung
@@ -194,11 +187,3 @@ Bereit loszulegen? Implementieren Sie diese Lösung noch heute!
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Durch die Integration dieser Techniken in Ihren Workflow können Sie sicherstellen, dass Ihre PDF-Dokumente sowohl professionell als auch einfach zu navigieren sind. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen uit een PDF verwijderen met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -176,11 +169,3 @@ Ja, Aspose.PDF biedt cloudgebaseerde API's die integratie met verschillende clou
 - **Steun**: [Bezoek het Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u al goed op weg om afbeeldingen uit PDF's te verwijderen met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดใบอนุญาตจากวัตถุสตรีม
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### ฉันจะตรวจสอบได้อย่างไรว่าใบอนุญาตได้รับการประยุกต์ใช้สำเร็จแล้ว?  
 โดยทั่วไปแล้ว คุณสามารถบอกได้ว่าใบอนุญาตได้รับการนำไปใช้สำเร็จหรือไม่โดยดูจากการไม่มีลายน้ำในเอกสารผลลัพธ์ของคุณ นอกจากนี้ `SetLicense` วิธีการนี้จะไม่โยนข้อยกเว้นถ้าประสบความสำเร็จ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

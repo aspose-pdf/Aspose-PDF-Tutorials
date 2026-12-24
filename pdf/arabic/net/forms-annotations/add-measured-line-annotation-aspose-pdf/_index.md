@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة تعليق خطي مُقاس إلى ملف PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -195,11 +188,3 @@ using Aspose.Pdf;
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا في سعيك لإضافة تعليقات توضيحية للخطوط المقاسة إلى ملفات PDF. جرّب الميزات المتنوعة لـ Aspose.PDF .NET لفتح آفاق جديدة لمستنداتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

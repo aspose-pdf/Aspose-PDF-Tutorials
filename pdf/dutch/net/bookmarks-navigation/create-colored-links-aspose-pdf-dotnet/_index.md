@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u gekleurde links in PDF's kunt maken met Aspose.PDF voor .NET
 
 ## Invoering
@@ -180,11 +173,3 @@ Ontdek meer functies van Aspose.PDF of experimenteer met verschillende configura
 - **Ondersteuningsforum:** [Aspose PDF Community-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, kunt u uw PDF's verbeteren met interactieve en visueel aantrekkelijke links. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

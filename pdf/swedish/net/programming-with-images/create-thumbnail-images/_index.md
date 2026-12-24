@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa miniatyrbilder i PDF-fil
 
 ## Introduktion
@@ -153,11 +147,3 @@ Ja, större filer kan ta längre tid att bearbeta beroende på upplösning och a
 
 ### Var kan jag hitta fler resurser och stöd?  
 Du hittar fler resurser och stöd från samhället på [Aspose-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

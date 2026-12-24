@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Anotasi
 
 Kumpulan tutorial lengkap yang menunjukkan cara bekerja dengan anotasi dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Koleksi ini menyediakan berbagai potongan kode yang menunjukkan cara membuat dan memanipulasi berbagai jenis anotasi seperti teks, garis, lingkaran, persegi panjang, poligon, hyperlink, dan masih banyak lagi. Setiap contoh menyertakan kode C# lengkap beserta penjelasan terperinci tentang fungsionalitas kode dan hasil yang diharapkan. Ini adalah sumber yang sangat baik bagi pengembang .NET yang ingin mempelajari cara bekerja dengan anotasi dalam dokumen PDF menggunakan Aspose.PDF.
@@ -35,11 +29,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Atur Format Anotasi Teks Bebas](./setfreetextannotationformatting/) | Pelajari cara mengatur format anotasi teks bebas dalam dokumen PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. Bahasa Indonesia:  
 | [Coret Kata-kata](./strikeoutwords/) | Pelajari cara mencoret kata-kata dalam PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah yang komprehensif ini. Tingkatkan keterampilan mengedit dokumen Anda. Bahasa Indonesia:  
 | [Perbarui Anotasi PDF Teks Gratis](./updatefreetextannotation/) Pelajari cara memperbarui anotasi teks bebas dalam dokumen PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah ini. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF पृष्ठ को क्रॉप करें और उसे इमेज में बदलें
 
 ## परिचय
@@ -175,11 +168,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - **सहयता मंच:** [Aspose सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप अपने दस्तावेज़ प्रसंस्करण कार्यों को बढ़ाने के लिए Aspose.PDF का प्रभावी ढंग से लाभ उठा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

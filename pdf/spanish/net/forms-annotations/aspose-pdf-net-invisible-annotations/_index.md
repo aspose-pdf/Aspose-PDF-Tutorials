@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree y administre anotaciones invisibles en archivos PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -178,11 +171,3 @@ Ya aprendió a agregar anotaciones invisibles a archivos PDF con Aspose.PDF para
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía, podrá incorporar anotaciones invisibles en sus tareas de procesamiento de PDF con Aspose.PDF para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

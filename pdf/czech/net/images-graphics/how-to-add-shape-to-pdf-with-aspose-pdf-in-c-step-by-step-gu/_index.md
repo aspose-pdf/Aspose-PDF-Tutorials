@@ -44,10 +44,6 @@ title: Jak přidat tvar do PDF pomocí Aspose.PDF v C# – krok za krokem průvo
 url: /cs/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat tvar do PDF pomocí Aspose.PDF v C# – Kompletní tutoriál
 
 Už jste se někdy zamýšleli **jak přidat tvar do PDF** bez toho, abyste se museli potýkat s nízkoúrovňovými bajtovými proudy? V mnoha reálných aplikacích potřebujete zvýraznit oblast, podtrhnout odstavec nebo jednoduše nakreslit ohraničující rámeček pro pole podpisu. Dobrou zprávou je, že Aspose.PDF to dělá hračkou. V tomto průvodci načteme PDF dokument v C#, nakreslíme obdélník a výsledek uložíme – nic víc, nic méně.
@@ -255,17 +251,10 @@ Nebojte se experimentovat – třeba vytvořit vodoznak, zvýraznit buňku tab
 
 Šťastné programování a ať vaše PDF vždy vypadají přesně tak, jak zamýšlíte!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser l'ordre des onglets des formulaires PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -196,11 +189,3 @@ Prêt à améliorer vos compétences en gestion PDF ? Essayez cette solution d�
 
 4. **L'utilisation d'Aspose.PDF est-elle gratuite ?**
    Bien qu'une version d'essai gratuite soit disponible, toutes les fonctionnalités nécessitent l'achat d'une licence ou l'obtention d'une licence temporaire auprès de [Le site d'Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

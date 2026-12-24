@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj spänd cellkant i PDF med Java
-
 
 ## Introduktion till att dölja spända cellkanter i PDF med Java
 
@@ -118,11 +111,3 @@ Ja, det finns andra bibliotek som Apache PDFBox och iText som du kan utforska f�
 ### Kan jag dölja kantlinjer selektivt för specifika celler?
 
 Absolut! Du kan tillämpa logiken för att dölja kantlinjer selektivt baserat på din tabellstruktur och design.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Menambahkan Penomoran Bates pada PDF – Panduan Langkah demi Langkah unt
 url: /id/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Penomoran Bates PDF – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **add bates numbering pdf** file tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—tim hukum, auditor, dan arsiparis semua menghadapi masalah yang sama. Kabar baiknya? Dengan beberapa baris C# dan perpustakaan Aspose.Pdf Anda dapat **number pdf pages** secara otomatis, dan Anda bahkan akan mendapatkan fleksibilitas untuk **add sequential pdf numbers** dengan awalan, akhiran, dan penempatan khusus.
@@ -235,8 +231,3 @@ Siap untuk langkah selanjutnya? Coba menggabungkan pendekatan ini dengan:
 Silakan bereksperimen, bagikan temuan Anda, atau ajukan pertanyaan di komentar. Selamat coding, dan semoga PDF Anda selalu terindeks dengan sempurna!
 
 ![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET でアクセス可能なタグ付き PDF を作成する: ヘッダーとテキストブロックの習得
 ## 導入
 今日のデジタル世界において、アクセシブルなドキュメントの作成は不可欠です。教育資料、公式レポート、あるいはユニバーサルなアクセシビリティが求められるあらゆるドキュメントを作成する場合、タグ付きPDFは重要な役割を果たします。このチュートリアルでは、Aspose.PDF for .NETを使用して、タイトルと言語の設定、様々なレベルのヘッダーの追加、段落要素の作成に焦点を当てながら、アクセシブルなPDFドキュメントを簡単に作成する方法を説明します。
@@ -182,11 +175,3 @@ document.Save(outputPath);
 - [無料トライアルアクセス](https://releases.aspose.com/pdf/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

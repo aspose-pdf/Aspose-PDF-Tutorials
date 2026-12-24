@@ -20,16 +20,6 @@ title: إنشاء مستند PDF باستخدام Aspose في C# – دليل خ
 url: /ar/net/document-creation/create-pdf-document-with-aspose-in-c-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF باستخدام Aspose في C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء مستند PDF** في الوقت الفعلي ولم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند أتمتة التقارير أو الفواتير أو الشهادات. الخبر السار هو أنه باستخدام Aspose.Pdf لـ .NET يمكنك إنشاء PDF، إضافة صفحة إلى PDF، وحتى رسم رسومات دون الحاجة للتعامل مع تدفقات منخفضة المستوى.
@@ -230,8 +220,3 @@ PDF saved to C:\Temp\ShapeCheck.pdf
 لقد استعرضنا مثالًا كاملاً من البداية إلى النهاية يوضح **كيفية إنشاء مستند PDF** باستخدام Aspose.Pdf، **إضافة صفحة إلى PDF**، و**كيفية إضافة رسومات PDF** بطريقة آمنة وقابلة لإعادة الاستخدام. الكود قابل للتنفيذ بالكامل، والشروحات تغطي كلًا من “ما هو” و“لماذا”، والآن لديك قالب قوي يمكنك تكييفه للفواتير، الشهادات، أو أي PDF مخصص تحتاج إلى توليده برمجيًا.
 
 جرّبه، عدّل الألوان، العب بالأبعاد، وستصبح قادرًا على توليد ملفات PDF مصقولة دون عناء. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

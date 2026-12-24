@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý văn bản PDF cho Aspose.PDF Java
 
 Hướng dẫn thao tác văn bản của chúng tôi cung cấp hướng dẫn chi tiết về cách thao tác nội dung văn bản trong tài liệu PDF bằng Java. Thực hiện theo các hướng dẫn thực tế này để tìm hiểu cách thêm, định dạng, thay thế và trích xuất văn bản, làm việc với các phông chữ và kiểu văn bản khác nhau, triển khai chức năng tìm kiếm văn bản và tạo tài liệu PDF giàu văn bản. Các hướng dẫn này bao gồm các ví dụ mã Java hoàn chỉnh cho các thao tác văn bản phổ biến, giúp bạn xây dựng các ứng dụng có thể kiểm soát chính xác nội dung văn bản trong các tệp PDF.
@@ -107,11 +102,3 @@ Tìm hiểu cách thiết lập phông chữ mặc định và trích xuất si�
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

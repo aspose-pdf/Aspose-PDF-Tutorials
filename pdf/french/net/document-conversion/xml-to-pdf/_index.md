@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML vers PDF
 
 ## Introduction
@@ -141,11 +135,3 @@ Oui, Aspose.PDF prend en charge la conversion de divers formats tels que HTML, i
 
 ### Comment gérer les fichiers XML volumineux ?
 Pour les fichiers XML volumineux, vous pouvez utiliser les fonctionnalités efficaces de gestion de la mémoire d'Aspose.PDF et traiter le XML en segments pour éviter les problèmes de performances.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

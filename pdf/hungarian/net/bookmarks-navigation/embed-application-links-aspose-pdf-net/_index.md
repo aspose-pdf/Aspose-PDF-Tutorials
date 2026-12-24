@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alkalmazáslinkek beágyazása PDF-ekbe az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -157,11 +150,3 @@ Részletesebb útmutatásért vagy segítségért látogasson el a következő o
 - **Dokumentáció**Útmutatók és API-referenciák itt: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/).
 - **Letöltés**Szerezd meg az Aspose.PDF fájlt innen [Aspose kiadások](https://releases.aspose.com/pdf/net/).
 - **Vásárlás és ingyenes próbaverzió**: Az összes funkcióhoz hozzáférhet ingyenes próbaverzióval vagy vásárlással a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

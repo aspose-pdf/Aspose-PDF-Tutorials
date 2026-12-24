@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerkezeti elem hozzáadása PDF-elemhez Java használatával
-
 
 ## Bevezetés a szerkezeti elem PDF-elemekhez való hozzáadásába Java használatával
 
@@ -125,11 +118,3 @@ Igen, vannak más könyvtárak is, mint például az Apache PDFBox és az iText,
 ### Hol találok további dokumentációt az Aspose.PDF for Java-ról?
 
 Az Aspose.PDF for Java dokumentációját a következő címen érheti el: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

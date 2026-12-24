@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में अनुलग्नक कैसे जोड़ें: डेवलपर्स के लिए एक संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -160,12 +153,3 @@ pdfDocument.Save(dataDir);
 - **समर्थन और सामुदायिक मंच**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि यह गाइड मददगार रही होगी। Aspose.PDF .NET में गोता लगाएँ, अपनी PDF हैंडलिंग क्षमताओं को बढ़ाएँ, और आज ही अपने दस्तावेज़ वर्कफ़्लो को सुव्यवस्थित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

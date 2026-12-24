@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie przezroczystych kształtów w plikach PDF przy użyciu Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -217,11 +212,3 @@ Gotowy, aby to wypróbować? Pobierz bibliotekę z [Strona internetowa Aspose](h
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

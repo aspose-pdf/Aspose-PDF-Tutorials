@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Properti Gambar dari PDF di Java
-
 
 Aspose.PDF untuk Java adalah pustaka canggih yang memungkinkan Anda bekerja dengan dokumen PDF dalam aplikasi Java. Dalam panduan langkah demi langkah ini, kami akan membahas cara mengekstrak properti gambar dari dokumen PDF menggunakan Aspose.PDF untuk Java. Kami akan memberikan contoh kode sumber agar prosesnya mudah dipahami.
 
@@ -111,12 +104,3 @@ Ya, Anda dapat mengubah properti gambar seperti mengubah ukuran, mengompresi, at
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh untuk Aspose.PDF untuk Java?
 
 Anda dapat mengakses dokumentasi dan contoh lengkap di situs web dokumentasi API Aspose.PDF untuk Java: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

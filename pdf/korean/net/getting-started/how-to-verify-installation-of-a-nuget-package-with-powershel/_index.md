@@ -22,10 +22,6 @@ title: PowerShell을 사용하여 NuGet 패키지 설치 확인 방법
 url: /ko/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerShell로 NuGet 패키지 설치 확인하는 방법
 
 PowerShell에서 NuGet 패키지 설치를 확인하는 것은 Windows 관리자에게 흔한 작업입니다. 패키지가 실제로 시스템에 설치되었는지 궁금했다면, 이 가이드는 추측 없이 정확히 설치를 확인하는 방법을 보여줍니다.  
@@ -183,8 +179,3 @@ catch {
 다음은? `Aspose.PDF`를 다른 라이브러리로 교체해 보거나, `-Scope CurrentUser`를 실험하거나, 새 워크스테이션에 여러 패키지를 한 번에 설치하는 스크립트를 작성해 보세요. 문제가 발생하면 위의 트러블슈팅 팁, 특히 공급자와 ExecutionPolicy 확인을 기억하세요.  
 
 스크립팅을 즐기세요, 그리고 설치가 언제나 검증 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

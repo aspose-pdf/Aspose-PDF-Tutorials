@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में फ़ॉर्म को समतल करें
 
 ## परिचय
@@ -122,11 +116,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### यदि मुझे कोई समस्या आए तो क्या होगा?
 यदि आपको कोई समस्या आती है, तो कृपया सहायता के लिए हमसे संपर्क करें [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

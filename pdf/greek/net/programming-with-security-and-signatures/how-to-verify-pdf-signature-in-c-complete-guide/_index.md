@@ -24,10 +24,6 @@ title: Πώς να επαληθεύσετε την υπογραφή PDF σε C# 
 url: /el/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαληθεύσετε την Υπογραφή PDF σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να επαληθεύσετε την υπογραφή pdf** σε ένα έργο .NET χωρίς να τρελαίνεστε; Δεν είστε ο μόνος. Σε πολλούς ρυθμιζόμενους κλάδους ένα υπογεγραμμένο PDF είναι το τελικό λόγο, επομένως η επιβεβαίωση ότι η υπογραφή είναι ακόμη αξιόπιστη είναι κάτι περισσότερο από ένα ευχάριστο χαρακτηριστικό—είναι απαραίτητο.  
@@ -243,8 +239,3 @@ dotnet run
 Νιώστε ελεύθεροι να πειραματιστείτε, να προσθέσετε logging ή ακόμη και να δημιουργήσετε UI γύρω από την έξοδο του console. Τα θεμέλια είναι τώρα στο toolbox σας, και ο ουρανός είναι το όριο.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

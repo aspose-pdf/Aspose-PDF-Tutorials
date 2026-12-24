@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη συντελεστή ζουμ σε αρχείο PDF
 
 ## Εισαγωγή
@@ -119,11 +113,3 @@ else
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF σε εφαρμογές ιστού;
 Απολύτως! Το Aspose.PDF μπορεί να χρησιμοποιηθεί τόσο σε εφαρμογές για υπολογιστές όσο και σε εφαρμογές ιστού, γεγονός που το καθιστά ευέλικτο για διάφορες ανάγκες ανάπτυξης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

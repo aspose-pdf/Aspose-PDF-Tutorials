@@ -51,10 +51,6 @@ title: Üres PDF szótár létrehozása és PDF erőforrások szerkesztése Aspo
 url: /hu/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre üres PDF szótárat és szerkesszük a PDF erőforrásokat az Aspose.PDF segítségével C#-ban
 
 Ha **create empty PDF dictionary** kell létrehoznod, majd **edit PDF resources** egy C# alkalmazásban, ez az útmutató bemutatja a pontos lépéseket. Egy teljes, futtatható példát láthatsz, amely egy egyedi graphics state‑t ad a meglévő PDF első oldalához.
@@ -279,8 +275,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [Egyedi graphics state létrehozása PDF-ben az Aspose.Pdf használatával](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Hogyan hozzunk létre üres graphics state‑t PDF-ben C#-al](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni címkenév PDF-hez Java használatával
-
 
 Ebben a lépésről lépésre haladó útmutatóban végigvezetjük Önt azon, hogyan állíthat be egyéni címkeneveket PDF dokumentumokhoz Java használatával az Aspose.PDF for Java segítségével. Az egyéni címkenevek segítenek javítani a PDF dokumentumok akadálymentesítését, így azok felhasználóbarátabbak a fogyatékkal élők számára.
 
@@ -111,11 +104,3 @@ Akadálymentesítési tesztelőeszközöket és képernyőolvasókat használhat
 
 ### 5. Vannak-e bevált gyakorlatok az egyéni címkenevek kiválasztására?
 Olyan címkeneveket válasszon, amelyek pontosan leírják a tartalmat, és a következetesség és az érthetőség érdekében kövesse az akadálymentesítési irányelveket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

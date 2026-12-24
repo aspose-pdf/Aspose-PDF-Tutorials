@@ -31,10 +31,6 @@ title: Vytvořte PDF obrázek pomocí Aspose.Pdf – krok za krokem
 url: /cs/net/document-conversion/create-pdf-image-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF obrázku – Kompletní tutoriál v C#
 
 Už jste se někdy zamysleli, jak **create PDF image** z JPEG, aniž byste si trhali vlasy? Nejste v tom sami. Ať už vytváříte nástroj pro reportování nebo jen potřebujete rychlý způsob, jak vložit fotografii do PDF, proces může být překvapivě jednoduchý – jakmile znáte správné kroky. V tomto průvodci se také dotkneme **add blank page pdf**, projdeme čistou **jpg to pdf conversion**, ukážeme vám, jak **crop jpg pdf**, a zakončíme spolehlivou rutinou **save pdf file**.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření PDF dokumentu s Aspose.PDF – Přidání stránky, tvaru a uložení](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Jak přidat obrázkovou hlavičku do PDF pomocí Aspose.PDF pro .NET: Krok za krokem](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

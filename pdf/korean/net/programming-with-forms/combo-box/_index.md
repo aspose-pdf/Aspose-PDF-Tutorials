@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 콤보 상자
 
 ## 소개
@@ -131,11 +125,3 @@ Console.WriteLine("\nCombobox field added successfully.\nFile saved at " + dataD
 
 ### Aspose.PDF for .NET을 사용하려면 라이선스가 필요합니까?
 Aspose.PDF for .NET은 무료 평가판을 제공하지만, 모든 기능을 사용하려면 유효한 라이선스가 필요합니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 모든 기능을 테스트해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

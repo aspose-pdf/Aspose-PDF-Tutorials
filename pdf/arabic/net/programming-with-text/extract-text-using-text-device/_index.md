@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص باستخدام أداة النص
 
 ## مقدمة
@@ -149,11 +143,3 @@ Console.WriteLine("\nText extracted successfully from PDF document.\nFile saved 
 
 ### هل Aspose.PDF لـ .NET متوافق مع .NET Core؟
 نعم، Aspose.PDF لـ .NET متوافق تمامًا مع .NET Core و.NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la manipulación de PDF: Cómo agregar una tabla de contenido con Aspose.PDF .NET
 
 ## Introducción
@@ -169,12 +162,3 @@ Ya dominas la adición de una tabla de contenidos a archivos PDF con Aspose.PDF 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience a implementar estas soluciones hoy y lleve su gestión documental al siguiente nivel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere segnalibri per bambini ai PDF
-
 
 ## Introduzione all'aggiunta di segnalibri figlio ai PDF
 
@@ -199,11 +192,3 @@ Oltre alle azioni "Vai a", è possibile aggiungere azioni come azioni "URI" per 
 ### Aspose.PDF per Java è adatto a progetti commerciali?
 
 Sì, Aspose.PDF per Java è adatto sia a progetti personali che commerciali e offre un'ampia gamma di funzionalità per la generazione e la manipolazione di PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создавайте доступные PDF-файлы с изображениями с помощью Aspose.PDF для Java
 
 **Полное руководство по созданию PDF-файлов с тегами и функциями доступности**
@@ -122,11 +117,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [Форум поддержки сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы на верном пути к созданию доступных и профессиональных PDF-документов с помощью Aspose.PDF для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

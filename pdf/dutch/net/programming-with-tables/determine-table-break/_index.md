@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelonderbreking in PDF-bestand bepalen
 
 ## Invoering
@@ -200,11 +194,3 @@ Als u de beschikbare ruimte overschrijdt, past uw tabel niet op de pagina en moe
 
 ### Waar kan ik de Aspose.PDF-bibliotheek kopen?
 U kunt de bibliotheek aanschaffen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

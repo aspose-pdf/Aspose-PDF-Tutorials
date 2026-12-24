@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF RGB naar grijswaarden converteren met Aspose.PDF voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -154,11 +149,3 @@ Voor meer informatie en hulpmiddelen met betrekking tot Aspose.PDF:
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding kunt u uw PDF's effectief van RGB naar grijstinten converteren met Aspose.PDF voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

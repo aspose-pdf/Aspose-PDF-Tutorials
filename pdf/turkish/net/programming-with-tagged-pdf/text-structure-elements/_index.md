@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Metin Yapısı Öğeleri
 
 ## giriiş
@@ -165,11 +159,3 @@ Etiketli içeriğin etkili bir şekilde kullanılması, yardımcı teknolojiler 
 
 ### Aspose ile diğer programlama dillerinde PDF oluşturabilir miyim?  
 Evet, Aspose Java, Python ve daha fazlası dahil olmak üzere çeşitli programlama dilleri için kütüphaneler sunuyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

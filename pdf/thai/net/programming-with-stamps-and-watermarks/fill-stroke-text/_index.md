@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เติมข้อความเส้นในไฟล์ PDF
 
 ## การแนะนำ
@@ -198,11 +192,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### มีการสนับสนุนหรือไม่หากฉันประสบปัญหา?
 แน่นอน! คุณสามารถรับการสนับสนุนได้จากฟอรั่ม Aspose [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

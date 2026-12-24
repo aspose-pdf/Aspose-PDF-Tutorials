@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yer İşaretleriyle Programlama
 
 Aspose.PDF for .NET'in yer imleriyle programlama eğitimleri, PDF belgelerinizdeki yer imlerini düzenleme ve yönetme adımlarında size yol gösterir. PDF dosyalarınızda gezinmeyi ve düzenlemeyi kolaylaştırmak için yer imlerini nasıl oluşturacağınızı, düzenleyeceğinizi ve sileceğinizi öğrenin.
@@ -32,11 +26,3 @@ Ek olarak, bu eğitimler, kullanıcı deneyimini iyileştirmek ve PDF belgelerin
 | [PDF Dosyasında Yakınlaştırmayı Devral](./inherit-zoom/) | Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF dosyalarında yakınlaştırmayı nasıl devralacağınızı öğrenin. PDF görüntüleme deneyiminizi geliştirin. |  
 | [PDF Dosyasındaki Yer İşaretlerini Güncelle](./update-bookmarks/) | Bu kılavuzla .NET için Aspose.PDF kullanarak bir PDF dosyasındaki yer imlerini nasıl güncelleyeceğinizi öğrenin. PDF yer imlerini etkili bir şekilde değiştirmek isteyen geliştiriciler için mükemmeldir. |  
 | [PDF Dosyasındaki Çocuk Yer İşaretlerini Güncelle](./update-child-bookmarks/) Bu adım adım kılavuzla Aspose.PDF for .NET kullanarak PDF dosyalarındaki alt yer imlerini nasıl güncelleyeceğinizi öğrenin. PDF gezinmenizi geliştirin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

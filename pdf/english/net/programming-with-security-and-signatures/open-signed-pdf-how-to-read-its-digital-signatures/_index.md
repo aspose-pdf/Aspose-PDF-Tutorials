@@ -22,10 +22,6 @@ title: Open Signed PDF – How to Read Its Digital Signatures
 url: /net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open Signed PDF – Full Walkthrough for Reading Digital Signatures
 
 Ever needed to **open signed PDF** files and wonder whether a signature is actually present? You're not the only one. In many enterprise workflows—think contracts, invoices, or compliance reports—knowing *if* a PDF carries a digital signature is as crucial as the data inside it. Luckily, with a few lines of C# and the Aspose.Pdf library you can **check PDF for signatures**, **read PDF signatures**, and even **get PDF signatures** without leaving your code.
@@ -239,8 +235,3 @@ Now you can embed this logic into any C# backend—whether it’s a document‑m
 Feel free to experiment, adapt the code to your own workflow, and share any pitfalls you encounter. Happy coding, and may your PDFs always stay securely signed!  
 
 ![open signed pdf example](open-signed-pdf.png "open signed pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

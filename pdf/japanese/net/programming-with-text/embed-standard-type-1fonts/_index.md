@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに標準Type1フォントを埋め込む
 
 ## 導入
@@ -133,11 +127,3 @@ PDFドキュメントにフォントを埋め込むことは、異なるプラ�
 
 ###5. 問題が発生した場合、どこでサポートを受けられますか?
 Aspose製品のサポートについては、 [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

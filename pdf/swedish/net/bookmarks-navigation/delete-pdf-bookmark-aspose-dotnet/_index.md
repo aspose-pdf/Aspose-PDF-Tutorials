@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort ett bokmärke i PDF med Aspose.PDF .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -188,11 +181,3 @@ A: Överväg att kryptera dina PDF-filer eller ställa in behörigheter med hjä
 - **Stöd:** [Aspose PDF-communityforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här omfattande guiden är du väl rustad för att effektivt hantera bokmärken i dina PDF-dokument med hjälp av Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

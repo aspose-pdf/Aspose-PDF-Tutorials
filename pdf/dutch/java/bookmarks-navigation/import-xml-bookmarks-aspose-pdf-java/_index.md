@@ -63,11 +63,6 @@ url: /nl/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe bladwijzers toevoegen aan PDF's met Aspose.PDF voor Java
 
 ## Introductie
@@ -244,16 +239,8 @@ A: Na het opslaan, open de PDF in een viewer en controleer het bladwijzervenster
 **Getest met:** Aspose.PDF for Java v25.3  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe PDF-bladwijzers maken en navigatie beheren met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF-bladwijzers exporteren naar XML met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [PDF-inhoudsopgave maken Java – Aspose.PDF bladwijzers & navigatie](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

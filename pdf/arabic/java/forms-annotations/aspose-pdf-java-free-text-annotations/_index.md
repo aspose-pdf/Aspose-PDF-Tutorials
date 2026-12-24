@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تعليقات نصية مجانية إلى ملفات PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -202,11 +197,3 @@ class SavePDF {
 
 **الربع الرابع**:كيف أتعامل مع ملفات PDF الكبيرة بكفاءة؟
 **أ4**:تحسين استخدام الذاكرة عن طريق معالجة المستندات في أجزاء وإطلاق الموارد على الفور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF AB szabvány érvényesítése
 
 ## Bevezetés
@@ -20,7 +14,6 @@
 mai gyorsan változó digitális világban a PDF-megfelelőségi szabványok kulcsfontosságú szerepet játszanak a digitális dokumentumok hosszú távú eltarthatóságának, hozzáférhetőségének és megbízhatóságának biztosításában. Ha rendszeresen dolgozik PDF-ekkel, valószínűleg találkozott már a PDF/A szabvánnyal, amelyet az elektronikus dokumentumok archiválására terveztek, oly módon, hogy azok tartalma és megjelenése hosszú távon megőrződjön. De hogyan ellenőrizhető, hogy egy PDF megfelel-e ennek a szabványnak?
 
 Az Aspose.PDF for .NET használatával egy PDF PDF/A megfelelőség ellenőrzése könnyebb, mint gondolnád. Nézzük meg, hogyan ellenőrizheted egy PDF fájl PDF/A szabvány szerinti megfelelőségét mindössze néhány sornyi kóddal. 
-
 
 ## Előfeltételek
 
@@ -106,11 +99,3 @@ Igen, licencre lesz szükséged az Aspose.PDF teljes potenciáljának kiaknázá
 
 ### Mi van, ha a PDF-em nem megy át a PDF/A ellenőrzésen?
 Ha a PDF fájlod nem felel meg az érvényesítési kritériumoknak, az XML eredményfájl részletesen ismerteti a konkrét problémákat. Ezután az Aspose.PDF hatékony szerkesztési funkcióival ennek megfelelően módosíthatod a dokumentumot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

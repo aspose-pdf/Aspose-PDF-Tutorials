@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFをXPS形式に変換する
-
 
 ## PDFをXPS形式に変換する方法の紹介
 
@@ -112,11 +105,3 @@ Aspose.PDF for Java ライブラリを Web サイトからダウンロードし�
 ### PDF から XPS への変換には制限がありますか?
 
 制限事項はライセンスとPDFドキュメントの複雑さによって異なる場合があります。制限事項に関する具体的な情報については、ドキュメントとライセンスの詳細をご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

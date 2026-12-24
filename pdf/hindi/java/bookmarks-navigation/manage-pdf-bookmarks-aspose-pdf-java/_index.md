@@ -65,11 +65,6 @@ url: /hi/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java के साथ PDF रूपरेखा बनाएं और बुकमार्क प्रबंधित करें
 
 ## परिचय
@@ -276,11 +271,3 @@ Aspose.PDF के साथ बड़े PDF प्रोसेस करते 
 - [Aspose.PDF Java के लिए PDF बुकमार्क और नेविगेशन ट्यूटोरियल](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java ट्यूटोरियल: PDF ओपन एक्शन को कैसे नियंत्रित करें – एडवांस्ड गाइड](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [इंटरैक्टिव PDF बनाएं - Aspose.PDF for Java का उपयोग करके जावास्क्रिप्ट लिंक जोड़ें](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrázek v záhlaví
 
 ## Zavedení
@@ -153,11 +147,3 @@ Rozhodně! `ImageStamp` Třída podporuje různé formáty jako JPG, PNG a BMP.
 
 ### Jak vložím text spolu s obrázkem do záhlaví?
 Můžete použít `TextStamp` třída ve spojení s `ImageStamp` vložit do záhlaví text i obrázky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn chuyển đổi và xuất PDF với Aspose.PDF .NET
 
 Hướng dẫn chuyển đổi và xuất của chúng tôi cung cấp hướng dẫn toàn diện để chuyển đổi tài liệu PDF sang và từ nhiều định dạng khác nhau bằng Aspose.PDF trong .NET. Các hướng dẫn từng bước này bao gồm chuyển đổi PDF sang Word, HTML, hình ảnh, SVG, XPS và các định dạng khác, cũng như tạo PDF từ các loại tệp này. Mỗi hướng dẫn bao gồm các ví dụ mã C# thực tế cho nhiều tình huống chuyển đổi khác nhau, giúp bạn xây dựng các đường ống xử lý tài liệu mạnh mẽ duy trì độ trung thực định dạng và tính toàn vẹn của nội dung trong quá trình chuyển đổi.
@@ -104,7 +98,6 @@ Tìm hiểu cách chuyển đổi tệp PDF sang định dạng XML bằng Aspos
 Tìm hiểu cách chuyển đổi dễ dàng các tài liệu PDF/A sang PDF chuẩn bằng Aspose.PDF cho .NET với hướng dẫn từng bước này.
 
 Tìm hiểu cách chuyển đổi tài liệu PDF sang chuẩn PDF/X-1a, xuất trang dưới dạng PNG và thêm dấu văn bản bằng Aspose.PDF cho .NET.
-
 
 ### [Chuyển đổi PDF sang HTML tương tác với CSS tùy chỉnh bằng Aspose.PDF .NET](./convert-pdfs-to-html-custom-css-aspose-pdf-net/)
 Tìm hiểu cách chuyển đổi tài liệu PDF sang định dạng HTML tương tác, thân thiện với web bằng Aspose.PDF .NET, hoàn chỉnh với kiểu CSS tùy chỉnh.
@@ -282,11 +275,3 @@ Hướng dẫn lưu PDF thành HTML trong C# mà vẫn giữ nguyên các phần
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 ### [Cách chuyển đổi HTML sang PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ](./convert-html-pdf-aspose-dotnet-guide/)
 Tìm hiểu cách chuyển đổi hiệu quả các tài liệu HTML thành PDF chuyên nghiệp bằng Aspose.PDF .NET. Khám phá các kỹ thuật xử lý tài nguyên bên ngoài và hiển thị nội dung phức tạp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

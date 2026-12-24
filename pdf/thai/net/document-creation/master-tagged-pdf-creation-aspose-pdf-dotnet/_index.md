@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # หลักการสร้าง PDF ที่แท็กด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -189,11 +182,3 @@ public class AddImageAsLink
 - **ปรับขนาดรูปภาพให้เหมาะสม**:ใช้รูปภาพที่มีขนาดเหมาะสมเพื่อลดเวลาในการโหลดและขนาดไฟล์
 ## บทสรุป
 การสร้าง PDF ที่แท็กโดยใช้ Aspose.PDF สำหรับ .NET นั้นทำได้ง่ายด้วยคำแนะนำที่ถูกต้อง โดยการตั้งค่าคุณสมบัติของเอกสาร เพิ่มลิงก์ และฝังรูปภาพ คุณสามารถสร้างเอกสารที่เข้าถึงได้และเป็นมิตรกับ SEO สำรวจความสามารถของ Aspose.PDF ต่อไปโดยเจาะลึกเอกสารประกอบที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

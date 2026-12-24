@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi kích thước nội dung PDF trong Java bằng Aspose.PDF: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ A5: Kiểm tra kho lưu trữ Maven hoặc Gradle thường xuyên và cập nh�
 - **Mua:** [Mua sản phẩm Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Hãy thử Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

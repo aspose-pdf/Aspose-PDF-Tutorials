@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाइपरलिंक गंतव्यों को PDF फ़ाइल में प्राप्त करें
 
 ## परिचय
@@ -161,11 +155,3 @@ C# या किसी अन्य .NET भाषा में बुनिय�
 
 ### मुझे अतिरिक्त सहायता और दस्तावेज़ कहां मिल सकते हैं?
 आप ब्राउज़ कर सकते हैं [प्रलेखन](https://reference.aspose.com/pdf/net/) या [सहयता मंच](https://forum.aspose.com/c/pdf/10) मदद के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

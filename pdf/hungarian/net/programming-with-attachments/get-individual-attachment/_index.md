@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni melléklet beszerzése PDF fájlban
 
 ## Bevezetés
@@ -141,12 +135,3 @@ Az Aspose.PDF ingyenes próbaverziót kínál, de a teljes funkcionalitás elér
 
 ### Hogyan kaphatok támogatást az Aspose.PDF fájlhoz?
 Támogatást kaphatsz az Aspose fórumon keresztül [itt](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

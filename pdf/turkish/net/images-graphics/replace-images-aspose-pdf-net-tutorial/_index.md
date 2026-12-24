@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Belgesindeki Bir Görüntüyü Nasıl Değiştirirsiniz: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -148,12 +141,3 @@ C5: Yaygın sorunlar arasında yanlış dosya yolları veya dizin değerleri ve 
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla artık PDF'lerdeki resim değiştirme işlemlerini bir profesyonel gibi yapabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

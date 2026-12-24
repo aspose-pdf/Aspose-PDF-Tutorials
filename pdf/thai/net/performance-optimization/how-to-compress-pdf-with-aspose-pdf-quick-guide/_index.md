@@ -22,10 +22,6 @@ title: วิธีบีบอัด PDF ด้วย Aspose.Pdf – คู่�
 url: /th/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบีบอัด pdf ด้วย Aspose.Pdf – คู่มือด่วน
 
 เคยสงสัยไหมว่า **how to compress pdf** อย่างไรโดยไม่ทำให้ไฟล์กลายเป็นภาพเบลอ? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อจำเป็นต้อง **reduce pdf file size** สำหรับแนบอีเมล, อัปโหลดเว็บ, หรือจำกัดพื้นที่จัดเก็บ, แต่กังวลเรื่องคุณภาพภาพสูญหาย.  
@@ -194,8 +190,3 @@ class Program
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเชื่อมต่อตัวเพิ่มประสิทธิภาพนี้กับสคริปต์ batch เพื่อประมวลผลโฟลเดอร์ทั้งหมด, หรือทดลองใช้ `OptimizationOptions` ทางเลือกเพื่อบีบให้เหลือกิโลไบต์สุดท้าย. หลักการเดียวกันใช้ได้ไม่ว่าคุณจะทำงานบนเครื่องเดสก์ท็อป, API เว็บ, หรืองาน batch ฝั่งเซิร์ฟเวอร์.
 
 มีคำถามเพิ่มเติมเกี่ยวกับการจัดการ PDF, ความแปลกของ Aspose.Pdf, หรือการทำ I/O ของไฟล์ใน .NET? แสดงความคิดเห็นด้านล่าง, แล้วเราจะต่อสนทนากันต่อ. ขอให้สนุกกับการบีบอัด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

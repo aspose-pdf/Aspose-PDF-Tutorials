@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Tujuan Tautan PDF dengan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -179,11 +172,3 @@ Siap menghadapi tantangan lebih besar? Terapkan solusi ini hari ini!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk meningkatkan pemahaman dan kemampuan Anda dengan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать все страницы в EMF
 
 ## Введение
@@ -158,11 +152,3 @@ EMF (Enhanced Metafile) — это векторный формат изобра�
 
 ### Можно ли преобразовать защищенный паролем PDF-файл в формат EMF?
 Да, но сначала вам придется разблокировать PDF-файл, указав пароль при загрузке документа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

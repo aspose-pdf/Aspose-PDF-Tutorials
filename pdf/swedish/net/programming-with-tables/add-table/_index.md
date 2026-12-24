@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till tabell i PDF-fil
 
 ## Introduktion
@@ -144,11 +138,3 @@ Ja, Aspose.PDF tillåter sammanfogning av celler horisontellt eller vertikalt me
 
 ### Kan jag lägga till en tabell på en specifik sida i PDF-filen?
 Absolut! Istället för `Pages[1]`, kan du ange valfritt sidnummer där du vill att tabellen ska infogas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,11 +55,6 @@ url: /cs/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření PDF záložek v Javě – Navigace s Aspose.PDF
 
 ## Úvod
@@ -236,12 +231,3 @@ A5: Optimize your environment by using streaming I/O, processing files in smalle
 - [Jak aktualizovat PDF záložky pomocí Aspose.PDF pro Javu: Podrobný návod](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Načíst PDF záložky v Javě s Aspose.PDF – Kompletní průvodce](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Vytvořit obsah (TOC) v PDF pomocí Aspose.PDF pro Javu: Průvodce pro vývojáře](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

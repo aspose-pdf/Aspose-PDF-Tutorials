@@ -67,10 +67,6 @@ title: Jak podsumować PDF za pomocą Aspose.Pdf.AI – kompletny przewodnik
 url: /pl/net/text-operations/how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podsumować PDF przy użyciu Aspose.Pdf.AI – kompletny przewodnik
 
 Jeśli potrzebujesz **jak podsumować PDF** w aplikacji .NET, ten tutorial pokazuje gotowe rozwiązanie. Zobaczysz, jak przekształcić PDF w podsumowanie, wygenerować pliki podsumowań PDF oraz wyodrębnić podsumowanie z PDF przy użyciu Aspose.Pdf.AI i usługi OpenAI.
@@ -271,8 +267,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
 - [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
 - [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

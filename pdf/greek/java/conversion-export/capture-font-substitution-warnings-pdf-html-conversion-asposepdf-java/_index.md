@@ -77,10 +77,6 @@ url: /el/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε HTML: καταγραφή προειδοποιήσεων αντικατάστασης γραμματοσειράς με το Aspose.PDF for Java
 
 ## Εισαγωγή
@@ -229,10 +225,3 @@ pdfDoc.save("YOUR_OUTPUT_DIRECTORY/getWarningForFontSubstitution.html\
 - [Μετατροπή PDF σε HTML με Αντικατάσταση Γραμματοσειράς Χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – Μετατροπή PDF σε HTML με Ενσωματωμένους Πόρους Χρησιμοποιώντας το Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [Μετατροπή PDF σε Πολυσελίδα HTML Χρησιμοποιώντας το Aspose.PDF for Java: Ολοκληρωμένος Οδηγός](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

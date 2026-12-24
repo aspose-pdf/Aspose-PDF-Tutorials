@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение свойств изображения из PDF-файла на Java
-
 
 Aspose.PDF для Java — это мощная библиотека, которая позволяет работать с PDF-документами в приложениях Java. В этом пошаговом руководстве мы рассмотрим, как извлекать свойства изображения из PDF-документа с помощью Aspose.PDF для Java. Мы предоставим вам примеры исходного кода, чтобы сделать процесс простым для понимания.
 
@@ -111,12 +104,3 @@ pdfDocument.save("updated.pdf");
 ### Где я могу найти дополнительную документацию и примеры для Aspose.PDF для Java?
 
 Подробную документацию и примеры можно найти на веб-сайте документации Aspose.PDF for Java API: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

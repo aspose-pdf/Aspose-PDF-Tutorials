@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как рисовать прозрачные фигуры в PDF-файлах с помощью Aspose.PDF .NET
 
 ## Введение
@@ -226,11 +219,3 @@ document.Save(outputFilePath);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Изучая эти ресурсы, вы сможете углубить свои знания и расширить свои возможности с Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

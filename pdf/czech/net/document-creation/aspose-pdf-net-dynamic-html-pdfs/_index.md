@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Snadné vytváření dynamických PDF souborů pomocí Aspose.PDF .NET: Přidávání HTML obsahu
 
 dnešní digitální době je generování dynamických a vizuálně přitažlivých dokumentů PDF nezbytné pro firmy, které chtějí efektivně oslovit své publikum. Ať už vytváříte zprávy, faktury nebo marketingové materiály, začlenění bohatého HTML obsahu do vašich PDF souborů může výrazně zlepšit uživatelský zážitek. Tento tutoriál vás provede používáním Aspose.PDF .NET k bezproblémovému přidávání HTML fragmentů do vašich PDF dokumentů, čímž se vylepší jak funkčnost, tak estetika.
@@ -181,11 +174,3 @@ Prozkoumejte dále integrací těchto technik do větších projektů nebo exper
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Nyní, když máte nástroje a znalosti, proč nezačít experimentovat s Aspose.PDF pro .NET ještě dnes?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

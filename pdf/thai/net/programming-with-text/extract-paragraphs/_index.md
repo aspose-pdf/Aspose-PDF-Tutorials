@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกย่อหน้าในไฟล์ PDF
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Aspose.PDF เข้ากันได้กับหลายเวอร์ช
 
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.PDF หรือไม่
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จากเว็บไซต์ Aspose [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

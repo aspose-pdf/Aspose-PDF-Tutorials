@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere collegamenti ipertestuali locali ai PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -149,12 +142,3 @@ Pronti per l'implementazione? Seguite questi passaggi per migliorare i vostri pr
 - **Prova gratuita**: [Prova gratuita di Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή συγκεκριμένης σελίδας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Χρησιμοποιούμε το `Document` την κλάση από το Aspose.PDF για να ανοίξετε το αρχείο PDF. Βεβαιωθείτε ότι έχετε αντικαταστήσει `"DeleteParticularPage.pdf"` με το όνομα του πραγματικού αρχείου PDF. Αυτός ο κώδικας διαβάζει το PDF και το προετοιμάζει για επεξεργασία.
 
 ## Βήμα 3: Διαγραφή μιας συγκεκριμένης σελίδας
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // Διαγραφή μιας συγκεκριμένης σελίδας
 pdfDocument.Pages.Delete(2);
 ```
-
 
 Σε αυτή τη γραμμή, το `Delete` η μέθοδος καλείται στο `Pages` συλλογή των `pdfDocument`. Διαγράφουμε τη δεύτερη σελίδα περνώντας `2` ως όρισμα. Μπορείτε να το αλλάξετε αυτό στον αριθμό σελίδας της επιλογής σας. Και έτσι απλά, η σελίδα εξαφανίζεται!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Εδώ, αποθηκεύουμε το τροποποιημένο PDF με νέο όνομα: `"DeleteParticularPage_out.pdf"`Με αυτόν τον τρόπο, δεν θα αντικαταστήσετε το αρχικό PDF. Φυσικά, μπορείτε να επιλέξετε διαφορετικό όνομα ή διαδρομή, αν θέλετε.
 
 ## Βήμα 5: Επιβεβαίωση επιτυχίας
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Αυτή η γραμμή εμφανίζει ένα μήνυμα επιβεβαίωσης στην κονσόλα. Σας ενημερώνει ότι η σελίδα διαγράφηκε με επιτυχία και παρέχει τη θέση του αποθηκευμένου αρχείου PDF. Θεωρήστε το ένα ωραίο μικρό χτύπημα στην πλάτη!
 
@@ -121,11 +111,3 @@ System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at
 
 ### Μπορώ να επαναφέρω μια διαγραμμένη σελίδα;
 Μόλις διαγραφεί μια σελίδα και αποθηκευτεί το αρχείο, δεν μπορείτε να την επαναφέρετε. Βεβαιωθείτε ότι έχετε δημιουργήσει αντίγραφο ασφαλείας του αρχικού σας εγγράφου, εάν χρειάζεται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

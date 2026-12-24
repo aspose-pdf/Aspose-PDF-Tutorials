@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hộp văn bản
 
 ## Giới thiệu
@@ -178,11 +172,3 @@ Bạn có thể thêm hộp văn bản, hộp kiểm, nút radio, danh sách th�
 
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.PDF?
 Bạn có thể yêu cầu giấy phép tạm thời từ [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

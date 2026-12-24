@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบโครงสร้าง PDF
-
 
 ## สำรวจพื้นฐานของโครงสร้าง PDF
 
@@ -44,11 +37,3 @@
 เรียนรู้โครงสร้างองค์ประกอบบล็อกข้อความ PDF ขั้นพื้นฐานใน Java - คำแนะนำทีละขั้นตอนในการใช้ Aspose.PDF สำหรับ Java
 ### [องค์ประกอบโครงสร้างข้อความใน PDF โดยใช้ Java](./text-structure-elements-in-pdf-using-java/)
 เรียนรู้วิธีการจัดการโครงสร้างข้อความ PDF ใน Java โดยใช้ Aspose.PDF สำหรับ Java สำรวจคำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการจัดการข้อความ PDF อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

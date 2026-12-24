@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή συγκεκριμένης περιοχής σελίδας σε εικόνα σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στη μετατροπή συγκεκριμένης περιοχής σελίδας σε εικόνα σε PDF χρησιμοποιώντας Java
 
@@ -97,11 +90,3 @@ ImageIO.write(image, "PNG", new File("captured_region.png"));
 ### Υπάρχουν απαιτήσεις αδειοδότησης για τη χρήση του Aspose.PDF για Java;
 
 Ναι, το Aspose.PDF για Java είναι μια εμπορική βιβλιοθήκη και θα χρειαστείτε μια έγκυρη άδεια χρήσης για να τη χρησιμοποιήσετε σε εφαρμογές παραγωγής. Μπορείτε να αποκτήσετε μια άδεια χρήσης από τον ιστότοπο της Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

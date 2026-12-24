@@ -53,10 +53,6 @@ title: Wie man ein PDF‑Dokument mit einer leeren Seite und einem Rechteck erst
 url: /de/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Dokument mit einer leeren Seite und Rechteck erstellen
 
 Wenn Sie **PDF-Dokument** programmgesteuert erstellen müssen, zeigt Ihnen dieses Handbuch eine vollständige Lösung in C#. Sie lernen, wie Sie eine leere Seite hinzufügen, ein Rechteck auf dieser Seite zeichnen und schließlich die PDF‑Datei speichern. Das Beispiel verwendet die Aspose.PDF‑Bibliothek, die mit .NET 6+ und .NET Framework 4.5+ funktioniert.
@@ -240,14 +236,6 @@ Sie wissen jetzt, wie Sie **PDF-Dokument** erstellen, **leere Seite pdf** hinzuf
 
 Als Nächstes können Sie verwandte Themen wie **Text hinzufügen**, **Bilder einbetten** oder **Mehrseitige Berichte erstellen** erkunden. Das gleiche Muster – `Document` instanziieren, Seiten manipulieren, Vektor‑ oder Raster‑Inhalte hinzufügen und dann `Save` – gilt für all diese Szenarien. Experimentieren Sie gern mit verschiedenen Formen, Farben und Seitenlayouts, um die Anforderungen Ihres Projekts zu erfüllen.
 
-
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

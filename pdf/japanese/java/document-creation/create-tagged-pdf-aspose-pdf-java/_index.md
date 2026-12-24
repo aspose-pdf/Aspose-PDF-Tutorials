@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java でアクセス可能なタグ付き PDF を作成する: ステップバイステップ ガイド
 
 アクセシビリティの高いPDFドキュメントを作成することは、障がいのあるユーザーを含むすべての人がコンテンツに効果的にアクセスできるようにするために不可欠です。このチュートリアルでは、Aspose.PDF for Javaを使用してタグ付きPDFドキュメントを作成する手順を説明します。これらの手順に従うことで、アクセシビリティを向上させ、PDFファイルの構造を改善する方法を習得できます。
@@ -179,11 +174,3 @@ Aspose.PDF を使用する場合:
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 今すぐアクセシブルな PDF を作成し、ドキュメントのリーチを拡大しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中实现文本结构元素
-
 
 ## 使用 Java 介绍 PDF 中的文本结构元素
 
@@ -138,11 +131,3 @@ Aspose.PDF for Java 是一个 Java 库，允许开发人员以编程方式创建
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多文档和资源？
 
 您可以在网站上找到 Aspose.PDF for Java 的综合文档和资源： [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

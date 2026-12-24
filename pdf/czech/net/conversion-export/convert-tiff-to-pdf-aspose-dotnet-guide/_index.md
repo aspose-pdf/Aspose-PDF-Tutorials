@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést více obrázků TIFF do jednoho PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -164,11 +157,3 @@ A5: Zkontrolujte rozměry stránky a ujistěte se, že odpovídají rozlišení 
 - **Fórum podpory**: [Fórum komunity Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Přeji vám příjemné programování a zefektivněte si proces správy dokumentů s Aspose.PDF pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

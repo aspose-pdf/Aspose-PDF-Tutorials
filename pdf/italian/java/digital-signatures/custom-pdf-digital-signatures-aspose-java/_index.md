@@ -49,11 +49,6 @@ url: /it/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come firmare PDF con firme digitali personalizzate usando Aspose.PDF per Java
 
 ## Introduzione
@@ -200,16 +195,8 @@ R: Aspose.PDF per Java funziona con Java 8, 11 e 17.
 **Testato con:** Aspose.PDF for Java 25.3  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Crea e firma PDF con Aspose.PDF per Java: Guida completa alle firme digitali in Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Padroneggia le firme digitali nei PDF usando Aspose.PDF per Java: Guida completa](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Tutorial sulle firme digitali PDF per Aspose.PDF Java](/pdf/java/digital-signatures/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

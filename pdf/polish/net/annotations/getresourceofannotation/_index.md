@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz zasób adnotacji
 
 ## Wstęp
@@ -195,11 +189,3 @@ Aby uzyskać pomoc, odwiedź forum Aspose poświęcone plikom PDF [Tutaj](https:
 
 ### Czy mogę kupić Aspose.PDF bezpośrednio?
 Oczywiście! Możesz kupić produkt przez [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

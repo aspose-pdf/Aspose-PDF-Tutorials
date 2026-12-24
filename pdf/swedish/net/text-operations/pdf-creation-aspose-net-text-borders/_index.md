@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa PDF-filer med textkanter med Aspose.PDF för .NET: En omfattande guide
 
 Att skapa professionella och anpassade PDF-dokument är viktigt inom mjukvaruutveckling. Den här handledningen guidar dig genom att skapa ett PDF-dokument från grunden med hjälp av **Aspose.PDF för .NET**med fokus på att lägga till text med en kantlinje på dina PDF-sidor.
@@ -178,11 +171,3 @@ Redo att dyka djupare? Försök att implementera dina lösningar och utforska de
 - **Gratis provperiod:** [Prova Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-gemenskapen](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

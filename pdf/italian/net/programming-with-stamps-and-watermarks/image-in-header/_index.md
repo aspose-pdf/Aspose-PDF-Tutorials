@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Immagine nell'intestazione
 
 ## Introduzione
@@ -153,11 +147,3 @@ Assolutamente! Il `ImageStamp` La classe supporta vari formati come JPG, PNG e B
 
 ### Come faccio a inserire del testo insieme all'immagine nell'intestazione?
 Puoi usare il `TextStamp` classe in collaborazione con `ImageStamp` per inserire sia testo che immagini nell'intestazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

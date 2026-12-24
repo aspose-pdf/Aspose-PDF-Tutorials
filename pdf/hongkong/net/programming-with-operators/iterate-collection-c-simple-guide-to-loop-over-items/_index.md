@@ -20,10 +20,6 @@ title: 遍歷集合 C# – 簡易指南：循環遍歷項目
 url: /zh-hant/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 遍歷集合 C# – 使用 foreach 迴圈範例來循環項目
 
 是否曾經需要 **iterate collection C#**，卻不確定哪種結構能提供最簡潔的程式碼？你並不孤單。在許多專案中，我們常為了印出幾個字串而寫出冗長的 `for` 迴圈——浪費時間且降低可讀性。好消息是，只要一個 `foreach` 迴圈就能從物件中取出所有名稱，並在瞬間 **display string list**。
@@ -202,8 +198,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - 使用 `IAsyncEnumerable<T>` 進行非同步串流  
 
 試試看這些做法，你會發現 `foreach` 結構的多樣性。對於邊緣案例或效能有疑問嗎？在下方留言，我們祝你編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

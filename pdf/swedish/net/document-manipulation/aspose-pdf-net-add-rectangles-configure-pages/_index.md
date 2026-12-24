@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till rektanglar och konfigurera sidor med Aspose.PDF .NET
 
 ## Bemästra PDF-manipulation: En steg-för-steg-guide
@@ -208,12 +201,3 @@ Redo att dyka djupare? Implementera dessa tekniker i ditt nästa projekt eller u
 - [Aspose.PDF-dokumentation](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF för .NET API-referens](https://apireference.aspose.com/pdf/net) 
 - [Aspose.PDF-licensinformation](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # RGB'den Gri Tonlamaya Dönüştür
 
 ## giriiş
@@ -127,11 +121,3 @@ Aspose.PDF for .NET bir lisans gerektirir. Bir lisans edinebilirsiniz [geçici l
 ### PDF'leri gri tonlamaya dönüştürmenin avantajları nelerdir?
 
 PDF'leri gri tonlamalı formata dönüştürmek, baskıda mürekkep kullanımını azaltır, dosya boyutunu küçültür ve profesyonel, minimalist bir görünüm yaratır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

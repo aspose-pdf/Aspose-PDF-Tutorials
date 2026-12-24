@@ -7,23 +7,12 @@ keywords: [Aspose.PDF for .NET, create PDF table, add table to PDF, .NET PDF lib
 url: /net/tables/text-alignment-for-table-row-content/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a PDF with Text Alignment for Table Row Content
 
 Aspose.PDF for .NET provides a powerful API for creating, editing, and manipulating PDF documents programmatically. This example demonstrates how to generate a PDF file containing a structured table with 10 rows and 3 columns. Each row is dynamically populated with content, and the table is formatted with light gray borders. The step-by-step guide walks you through initializing the document, defining the table, setting properties, and finally saving the output PDF. Aspose.PDF for .NET simplifies PDF generation in C# applications, making it ideal for automated report generation, invoice creation, and structured data presentation.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/text-alignment-for-table-row-content" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions:  
 To use Aspose.PDF for .NET in your project, follow these steps:  
 
@@ -47,11 +36,3 @@ To use Aspose.PDF for .NET in your project, follow these steps:
 ## For more details
 - Documentation: [Aspose.PDF for .NET Documentation](https://docs.aspose.com/pdf/net/)  
 - API Reference: [Aspose.PDF for .NET API Reference](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

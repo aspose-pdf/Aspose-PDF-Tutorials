@@ -31,10 +31,6 @@ title: 如何在 C# 中验证 PDF 签名并检测篡改
 url: /zh/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中验证 PDF 签名并检测篡改
 
 如果您需要 **how to verify pdf** 文件的编程验证方式，本指南将展示一种可靠的方法，使用 Aspose.Pdf 库验证 PDF 签名并检查 PDF 是否被修改。教程结束后，您将能够判断文档在签名后是否被篡改。
@@ -214,15 +210,9 @@ Signature 0 compromised: False
 
 欢迎尝试多重签名、加密 PDF 或自定义日志记录。如果本指南对您有帮助，请与团队分享或提交 Pull Request 改进示例。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步使用 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

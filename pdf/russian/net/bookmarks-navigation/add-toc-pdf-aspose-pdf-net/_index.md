@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с PDF-файлами: как добавить оглавление с помощью Aspose.PDF .NET
 
 ## Введение
@@ -169,12 +162,3 @@ Aspose.PDF для .NET автоматизирует эти приложения,
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните внедрять эти решения уже сегодня и выведите управление документами на новый уровень!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

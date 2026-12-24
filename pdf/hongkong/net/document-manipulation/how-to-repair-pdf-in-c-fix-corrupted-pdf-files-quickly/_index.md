@@ -21,10 +21,6 @@ title: 如何在 C# 中修復 PDF – 快速修復損毀的 PDF 檔案
 url: /zh-hant/net/document-manipulation/how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中修復 PDF – 快速修復損壞的 PDF 檔案
 
 有沒有想過 **how to repair PDF** 無法開啟的檔案？你並不是唯一遇到這種情況的人——損壞的 PDF 出現的頻率比想像中還要高，尤其是檔案在網路傳輸或被多個工具編輯時。好消息是？只要幾行 C# 程式碼，你就能 **fix corrupted PDF** 文件，且不必離開 IDE。
@@ -198,8 +194,3 @@ A: 提供帶有浮水印的完整功能試用版。正式投入生產環境需�
 我們已從 *load pdf c#* 的起點，說明了 **how to repair pdf** 的完整流程，直至取得乾淨、可檢視的文件。透過 Aspose.Pdf 的 `Repair()` 方法，你可以 **fix corrupted pdf**、恢復頁數，甚至為可靠的 **convert corrupted pdf** 作好前置作業。上方的完整範例可直接套用於任何 .NET 專案，而關於密碼、超大型檔案與備援策略的技巧，則讓此解決方案在實務環境中更具韌性。
 
 準備好接受下一個挑戰了嗎？試著從已修復的 PDF 中擷取文字，或自動化批次處理，掃描資料夾並修復每一個
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

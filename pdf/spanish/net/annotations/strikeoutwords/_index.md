@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tachar palabras
 
 ## Introducción
@@ -178,11 +172,3 @@ Puede ajustar el grosor de la línea tachada modificando el `Border` propiedad d
 ### ¿Hay alguna forma de deshacer el tachado después de guardar el documento?
 
 Una vez guardado el documento, el tachado es permanente. Si necesita conservar el texto original sin el tachado, considere guardar una copia de seguridad del documento original antes de aplicar cualquier modificación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

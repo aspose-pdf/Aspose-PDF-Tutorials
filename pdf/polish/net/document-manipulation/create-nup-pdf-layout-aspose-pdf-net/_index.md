@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć układ PDF N-up przy użyciu Aspose.PDF .NET
 
 ## Wstęp
@@ -162,11 +155,3 @@ Aby lepiej zrozumieć możliwości programu Aspose.PDF, warto zapoznać się z d
 - **Wsparcie**:Uzyskaj pomoc od społeczności na forum Aspose [Tutaj](https://forum.aspose.com/c/pdf/10). 
 
 Zacznij już dziś wdrażać układy N-up PDF i usprawnij procesy zarządzania dokumentami dzięki Aspose.PDF dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

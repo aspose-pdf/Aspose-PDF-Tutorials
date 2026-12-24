@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Oldal törlése PDF-ből Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Fedezze fel a további funkciókat, mint például a PDF-fájlok egyesítését,
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Merülj el mélyebben a PDF-manipulációban az Aspose.PDF segítségével, és fejlesszd alkalmazásaid még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

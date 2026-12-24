@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-paginastempel toevoegen in PDF-bestand
 
 ## Invoering
@@ -158,11 +152,3 @@ Ja, u kunt zoveel maken als u wilt `PdfPageStamp` Selecteer objecten zoals u ze 
 
 ### Waar kan ik meer voorbeelden of documentatie vinden?  
 Je kunt de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor meer details en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

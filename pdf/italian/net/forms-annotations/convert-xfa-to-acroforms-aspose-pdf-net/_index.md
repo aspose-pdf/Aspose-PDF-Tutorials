@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire i moduli XFA in AcroForms utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -158,12 +151,3 @@ A: Visita il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) 
 - **Supporto:** [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per padroneggiare la manipolazione dei PDF con Aspose.PDF per .NET e trasforma il modo in cui gestisci le conversioni dei moduli nei tuoi progetti!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

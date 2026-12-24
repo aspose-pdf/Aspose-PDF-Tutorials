@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemana Yapı Elemanı Ekle
 
 ## giriiş
@@ -199,11 +193,3 @@ Aspose.PDF için kapsamlı dokümanları bulabilirsiniz [Burada](https://referen
 
 ### Aspose.PDF için lisans nasıl satın alabilirim?
 Lisansı doğrudan Aspose web sitesinden satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

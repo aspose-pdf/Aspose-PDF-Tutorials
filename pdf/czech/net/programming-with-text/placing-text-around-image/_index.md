@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umístění textu kolem obrázku v souboru PDF
 
 ## Zavedení
@@ -193,11 +187,3 @@ Ano, s použitím `MarginInfo` Objekt umožňuje ovládat odsazení a okraje mez
 
 ### Je možné do textu přidat odkazy?
 Rozhodně! Hypertextové odkazy můžete vkládat do textu ve formátu HTML pomocí `<a>` štítek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding in bestaand PDF-bestand vervangen met Java
-
 
 ## Inleiding tot het vervangen van een afbeelding in een bestaand PDF-bestand met behulp van Java
 
@@ -114,11 +107,3 @@ Aspose.PDF voor Java ondersteunt een breed scala aan afbeeldingsformaten, waaron
 ### Hoe kan ik ondersteuning of verdere assistentie krijgen?
 
 Voor aanvullende ondersteuning en bronnen kunt u de documentatie voor Aspose.PDF voor Java bezoeken op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 建立透明 PDF：完整指南
 
 ## 介紹
@@ -205,11 +200,3 @@ doc.save("YOUR_OUTPUT_DIRECTORY/Transparent_Text.pdf");
 - **免費試用**：立即開始免費試用 [免費試用頁面](https://releases。aspose.com/pdf/java/).
 - **臨時執照**：取得臨時許可證來測試此版本的全部功能 [頁](https://purchase。aspose.com/temporary-license/).
 - **支援論壇**：加入討論並尋求協助 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

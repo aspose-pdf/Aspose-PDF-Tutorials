@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar marcadores de archivos PDF
-
 
 ## Introducción a la eliminación de marcadores de archivos PDF con Aspose.PDF para Java
 
@@ -154,11 +147,3 @@ Aspose.PDF para Java es una biblioteca comercial y puede requerir una licencia p
 ### ¿Dónde puedo encontrar más documentación y recursos de Aspose.PDF para Java?
 
 Puede encontrar documentación completa y recursos para Aspose.PDF para Java en el enlace de documentación de Aspose: [Documentación de Aspose.PDF para Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

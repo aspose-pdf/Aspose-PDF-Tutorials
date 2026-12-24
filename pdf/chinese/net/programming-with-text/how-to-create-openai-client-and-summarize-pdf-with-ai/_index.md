@@ -34,10 +34,6 @@ title: 如何创建 OpenAI 客户端并使用 AI 对 PDF 进行摘要
 url: /zh/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建 OpenAI 客户端并使用 AI 对 PDF 进行摘要
 
 如果您需要在 .NET 项目中 **创建 OpenAI 客户端**，本指南将准确展示如何操作，并随后使用该客户端 **使用 AI 对 PDF 进行摘要**。您将得到一个简洁的摘要文档以及一个可嵌入任何位置的纯文本版本。
@@ -236,8 +232,3 @@ catch (Exception ex)
 
 - [如何在 C# 中使用 Aspose.Pdf.AI 初始化 OpenAI API 客户端并使用 AI 对 PDF 进行摘要](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [如何在 C# 中使用 Aspose.Pdf.AI 将 PDF 转换为摘要](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

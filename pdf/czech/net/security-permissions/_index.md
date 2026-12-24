@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro zabezpečení a oprávnění PDF pro Aspose.PDF .NET
 
 Naše tutoriály o zabezpečení a oprávněních ukazují, jak chránit dokumenty PDF pomocí Aspose.PDF pro .NET. Tyto podrobné návody vás naučí, jak implementovat ochranu heslem, používat digitální podpisy, konfigurovat oprávnění dokumentů, redigovat citlivý obsah a programově řídit přístup k vašim souborům PDF. Každý tutoriál obsahuje kompletní příklady kódu C# pro běžné scénáře zabezpečení, které vám pomohou vytvářet aplikace, které zachovávají důvěrnost a integritu dokumentů.
 
 ## Dostupné tutoriály
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Zašifrujte PDF tak, aby bylo povoleno pouze vyplňování formulářů pomocí Aspose.Pdf pro .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Zašifrujte PDF pouze pro vyplňování formulářů pomocí AES‑256 s Aspose.Pdf pro .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Zašifrujte PDF bez oprávnění k tisku pomocí Aspose.PDF pro .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Změna hesel PDF pomocí Aspose.PDF pro .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Výukový program pro kódování Aspose.PDF Net
 
@@ -59,7 +47,6 @@ Naučte se, jak nastavit a spravovat oprávnění PDF pomocí Aspose.PDF pro .NE
 ### [Jak nastavit datum platnosti PDF souborů pomocí Aspose.PDF pro .NET (tutoriál v C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Naučte se, jak nastavit datum platnosti PDF souboru pomocí Aspose.PDF pro .NET v C#. Tento tutoriál se zabývá instalací, konfigurací a implementací s podrobnými příklady kódu.
 
-
 ### [Zvládněte podepisování a ověřování PDF v .NET pomocí Aspose.PDF: Komplexní průvodce](./master-pdf-signing-verification-net-aspose-pdf/)
 Naučte se, jak implementovat zabezpečené digitální podpisy a ověřování PDF souborů v .NET s Aspose.PDF. Zvládněte podepisování, ověřování a optimalizaci pracovních postupů s dokumenty.
 
@@ -82,11 +69,3 @@ Naučte se, jak ověřovat hesla k PDF pomocí Aspose.PDF pro .NET v C#. Tato ko
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

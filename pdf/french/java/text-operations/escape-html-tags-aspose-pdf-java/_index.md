@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment échapper les balises HTML et les caractères spéciaux avec Aspose.PDF pour Java
 
 ## Introduction
@@ -149,11 +144,3 @@ Pour améliorer vos compétences avec Aspose.PDF pour Java, explorez des fonctio
 - **Achat ou essai gratuit**En savoir plus sur l'acquisition d'une licence via [Achat Aspose](https://purchase.aspose.com/buy) et commencer par un [Essai gratuit](https://releases.aspose.com/pdf/java/).
 
 Si vous avez des questions, contactez-nous via le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

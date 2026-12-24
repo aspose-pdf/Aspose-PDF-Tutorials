@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับปลายทางไฮเปอร์ลิงก์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -161,11 +155,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ฉันสามารถค้นหาการสนับสนุนและเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถเลือกดู [เอกสารประกอบ](https://reference.aspose.com/pdf/net/) หรือว่า [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

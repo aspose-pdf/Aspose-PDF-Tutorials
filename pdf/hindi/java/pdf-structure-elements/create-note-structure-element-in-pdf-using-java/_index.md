@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में नोट संरचना तत्व बनाएं
-
 
 ## जावा का उपयोग करके पीडीएफ में नोट संरचना तत्व बनाने का परिचय
 
@@ -111,11 +104,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### क्या मैं नोट में फ़ाइलें संलग्न कर सकता हूँ?
 
 हां, आप नोट में फ़ाइलें संलग्न कर सकते हैं, अतिरिक्त संसाधन या संदर्भ प्रदान कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

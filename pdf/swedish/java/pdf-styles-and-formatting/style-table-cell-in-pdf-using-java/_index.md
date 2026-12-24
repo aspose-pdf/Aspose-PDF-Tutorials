@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stilisera tabellceller i PDF med Java
-
 
 ## Introduktion
 
@@ -106,11 +99,3 @@ Ja, Aspose.PDF för Java är en kommersiell produkt. Du kan behöva skaffa en li
 ### Var kan jag hitta fler Aspose.PDF-handledningar och resurser för Java.
 
 För omfattande handledningar och dokumentation, besök Aspose.PDF för Java-dokumentationen på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

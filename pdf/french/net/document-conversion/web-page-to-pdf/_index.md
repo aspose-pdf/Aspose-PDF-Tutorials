@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Page Web en PDF
 
 ## Introduction
@@ -170,11 +164,3 @@ Vous pouvez obtenir du soutien de la communauté Aspose sur leur [forum d'assist
 
 ### Comment puis-je obtenir un permis temporaire ?
 Vous pouvez demander un permis temporaire sur le [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

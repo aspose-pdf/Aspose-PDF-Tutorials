@@ -29,10 +29,6 @@ title: Come censurare PDF con Aspose.Pdf – Guida completa passo passo
 url: /it/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come censurare PDF con Aspose.Pdf – Guida completa passo‑per‑passo
 
 Ti sei mai chiesto **come censurare PDF** senza alcuno sforzo? Che tu stia rimuovendo ID personali da un contratto o cancellando tabelle riservate prima di condividerle, la necessità di rimuovere dati sensibili da un PDF è una realtà quotidiana per molti sviluppatori.  
@@ -235,8 +231,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come rimuovere le annotazioni PDF usando Aspose.PDF per .NET&#58; Guida completa](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Come rimuovere metadati specifici da PDF usando Aspose.PDF per Java&#58; Guida completa](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Come rimuovere tutti gli allegati da un PDF usando Aspose.PDF .NET&#58; Guida completa](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

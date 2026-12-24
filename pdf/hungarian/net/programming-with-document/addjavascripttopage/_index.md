@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java szkript hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -135,11 +129,3 @@ A legtöbb JavaScript művelet működni fog az interaktív PDF-eket támogató 
 
 ### Aktiválhatok JavaScript műveleteket a PDF-ben megadott felhasználói bevitel alapján?
 Igen, JavaScriptet köthet űrlapmezőkhöz, hogy felhasználói bevitel alapján műveleteket indítson el.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

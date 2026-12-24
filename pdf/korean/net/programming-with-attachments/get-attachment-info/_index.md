@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 첨부 파일 정보 가져오기
 
 ## 소개
@@ -127,11 +121,3 @@ Aspose 커뮤니티 포럼에서 지원을 받을 수 있습니다. [여기](htt
 
 ### PDF에 어떤 유형의 파일을 포함할 수 있나요?
 PDF 형식에서 지원되는 이미지, 문서, 스프레드시트 등 다양한 파일 유형을 포함할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

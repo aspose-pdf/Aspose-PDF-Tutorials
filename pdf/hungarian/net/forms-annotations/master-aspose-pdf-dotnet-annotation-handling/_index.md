@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékony PDF-jegyzetkezelés az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -169,12 +162,3 @@ A3: Különféle annotációtípusokat támogat, beleértve a szöveges, kiemelt
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/pdf/10)
 
 Ez az átfogó útmutató segít elkezdeni az Aspose.PDF for .NET használatát, és feltárni a PDF-ben található annotációk kezelésének lehetőségeit. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

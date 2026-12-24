@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 解密 PDF：完整指南
 
 ## 介绍
@@ -156,12 +149,3 @@ document.Save(dataDir);
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 希望本教程对您有所帮助。如果您有任何疑问或需要进一步帮助，请随时通过支持论坛联系我们！祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

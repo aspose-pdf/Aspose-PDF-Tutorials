@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Gestalten von PDF-Tabellen mit Aspose.PDF für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -214,11 +209,3 @@ A4: Verwenden Sie Methoden wie `setColSpan()` Und `setBackgroundColor()` um einz
 **F5: Kann ich meinen PDF-Tabellen Bilder hinzufügen?**
 
 A5: Ja, Sie können Bilder mithilfe der API von Aspose.PDF in Tabellenzellen einfügen. Detaillierte Anweisungen zum Hinzufügen von Bildern finden Sie in der Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

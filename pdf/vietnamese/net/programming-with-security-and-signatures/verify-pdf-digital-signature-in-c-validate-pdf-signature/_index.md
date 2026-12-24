@@ -33,10 +33,6 @@ title: Xác minh chữ ký số PDF trong C# – xác thực chữ ký PDF
 url: /vi/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh chữ ký số PDF trong C# – xác thực chữ ký PDF
 
 Nếu bạn cần **verify PDF digital signature** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách **validate PDF signature** một cách lập trình bằng Aspose.PDF. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, tải một PDF đã ký, kiểm tra mọi chữ ký và báo cáo liệu có bất kỳ chữ ký nào đã bị thay đổi hay không.
@@ -230,8 +226,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [verify pdf signature in C# – Hướng dẫn đầy đủ để xác thực chữ ký số PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Xác minh Chữ ký Số](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

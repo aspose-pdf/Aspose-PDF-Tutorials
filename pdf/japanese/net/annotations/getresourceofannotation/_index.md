@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 注釈のリソースを取得
 
 ## 導入
@@ -195,11 +189,3 @@ Aspose.PDF for .NET は、.NET アプリケーション用に設計されたラ�
 
 ### Aspose.PDF を直接購入できますか?
 もちろんです！商品は [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

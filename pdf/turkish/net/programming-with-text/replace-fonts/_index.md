@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Yazı Tiplerini Değiştir
 
 ## giriiş
@@ -144,11 +138,3 @@ Evet, ancak öncelikle PDF'yi şifresini çözmeniz gerekecek `Document.Decrypt`
 
 ### Sorun yaşarsam nasıl yardım alabilirim?
 Şunu kontrol edebilirsiniz: [destek forumu](https://forum.aspose.com/c/pdf/10) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

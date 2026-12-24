@@ -25,10 +25,6 @@ title: Jak odczytać dokument Word i wyodrębnić określoną stronę z Word –
 url: /pl/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać dokument Word i wyodrębnić konkretną stronę z Word – Kompletny samouczek C#  
 
 Zastanawiałeś się kiedyś **jak odczytać dokument word** programowo i pobrać tylko potrzebną część? Być może tworzysz system zarządzania sprawami, który musi pobrać numer Batesa ze strony 2 dokumentu prawnego. W takim scenariuszu będziesz musiał **wyodrębnić konkretną stronę z word** bez ładowania całego pliku do pamięci przy każdym użyciu.  
@@ -209,8 +205,3 @@ namespace WordPageExtractor
 
 * **Pro tip:** Jeśli przetwarzasz wiele dokumentów w partii, ponownie użyj jednej instancji licencji `Annotation`, aby uniknąć powtarzających się sprawdzeń licencji.  
 * **Watch out for:** Pliki Word, które zawierają ukryte sekcje (np. footnotes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

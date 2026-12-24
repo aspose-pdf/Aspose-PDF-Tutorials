@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal adott régiójának képpé konvertálása PDF-ben Java használatával
-
 
 ## Bevezetés egy adott oldalrész képpé konvertálásához PDF-ben Java használatával
 
@@ -97,11 +90,3 @@ Az Aspose.PDF for Java számos funkciót kínál, beleértve a PDF-ek létrehoz�
 ### Vannak-e licenckövetelmények az Aspose.PDF Java-ban való használatához?
 
 Igen, az Aspose.PDF for Java egy kereskedelmi célú könyvtár, és érvényes licencre lesz szükséged ahhoz, hogy éles alkalmazásokban használhasd. Licencet az Aspose weboldaláról szerezhetsz be.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Come verificare la firma PDF in C# – Guida completa
 url: /it/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come verificare la firma PDF in C# – Guida completa
 
 Ti sei mai chiesto **come verificare la firma pdf** in un progetto .NET senza impazzire? Non sei l'unico. In molti settori regolamentati un PDF firmato è la parola finale, quindi confermare che la firma sia ancora affidabile è più di un semplice optional—è un obbligo.  
@@ -242,8 +238,3 @@ Pronto per il passo successivo? Prova a integrare questo controllo in un'API ASP
 Sentiti libero di sperimentare, aggiungere logging, o persino creare un'interfaccia UI attorno all'output della console. I fondamenti sono ora nella tua cassetta degli attrezzi, e il cielo è il limite.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

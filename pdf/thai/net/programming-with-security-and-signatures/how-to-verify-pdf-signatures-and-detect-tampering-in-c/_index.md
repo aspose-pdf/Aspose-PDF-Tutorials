@@ -33,10 +33,6 @@ title: วิธีตรวจสอบลายเซ็น PDF และต�
 url: /th/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบลายเซ็น PDF และตรวจจับการดัดแปลงใน C#
 
 หากคุณต้องการ **how to verify pdf** ไฟล์โดยอัตโนมัติ คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ในการตรวจสอบลายเซ็น PDF และตรวจสอบการเปลี่ยนแปลงของ PDF ด้วยไลบรารี Aspose.Pdf เมื่อจบบทเรียนคุณจะสามารถตรวจจับได้ว่าเอกสารมีการแก้ไขหลังจากที่ถูกเซ็นหรือไม่
@@ -222,8 +218,3 @@ Signature 0 compromised: False
 
 - [วิธีดึงข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [ตรวจสอบ PDF สำหรับลายเซ็น – วิธีแสดงรายการลายเซ็นใน C# ด้วย Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

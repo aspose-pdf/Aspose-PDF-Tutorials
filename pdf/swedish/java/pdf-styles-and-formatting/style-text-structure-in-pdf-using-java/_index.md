@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stilisera textstruktur i PDF med Java
-
 
 ## Introduktion
 
@@ -211,11 +204,3 @@ Du kan skydda dina PDF-dokument med vattenstämplar genom att lägga till ett te
 ### Var kan jag hitta mer information och dokumentation för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation för Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

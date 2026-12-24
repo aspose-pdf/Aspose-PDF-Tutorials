@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memodifikasi Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -174,11 +167,3 @@ Untuk bacaan lebih lanjut dan unduhan, pertimbangkan tautan berikut:
 - **Uji Coba Gratis**: [Memulai](https://releases.aspose.com/pdf/net/)
 - **Permintaan Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Dukungan Komunitas**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

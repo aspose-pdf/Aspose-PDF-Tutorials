@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegfájlok konvertálása PDF-be az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Mi a következő lépés? Próbáld ki ezt a megoldást egy valós helyzetben, �
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes licencet a teljes funkcionalitású értékeléshez a következő címen: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Segítségért tekintse meg a [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

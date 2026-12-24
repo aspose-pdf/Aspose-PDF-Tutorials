@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शब्दों को काट दें
 
 ## परिचय
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### क्या दस्तावेज़ को सहेजने के बाद स्ट्राइकआउट को पूर्ववत करने का कोई तरीका है?
 
 एक बार दस्तावेज़ सहेजे जाने के बाद, स्ट्राइकआउट स्थायी हो जाता है। यदि आपको स्ट्राइकआउट के बिना मूल पाठ को बनाए रखने की आवश्यकता है, तो किसी भी संशोधन को लागू करने से पहले मूल दस्तावेज़ का बैकअप सहेजने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần tử cấu trúc trong PDF bằng Java
 
 Trong hướng dẫn này, chúng ta sẽ khám phá cách tạo phần tử cấu trúc trong PDF bằng Java với thư viện Aspose.PDF. Các phần tử cấu trúc rất cần thiết để làm cho tài liệu PDF có thể truy cập được và cung cấp cấu trúc logic cho nội dung.
@@ -93,11 +87,3 @@ Bạn có thể sử dụng các kiểu và thuộc tính CSS để tùy chỉnh
 ### Các thành phần cấu trúc có bắt buộc phải có trong tất cả các tệp PDF không?
 
 Mặc dù các thành phần cấu trúc rất cần thiết cho khả năng truy cập, nhưng việc sử dụng chúng phụ thuộc vào các yêu cầu cụ thể của tài liệu PDF của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

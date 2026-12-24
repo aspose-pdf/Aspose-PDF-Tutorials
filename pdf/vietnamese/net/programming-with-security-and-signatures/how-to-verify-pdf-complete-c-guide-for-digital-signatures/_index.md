@@ -22,10 +22,6 @@ title: Cách xác thực PDF – Hướng dẫn C# toàn diện về chữ ký s
 url: /vi/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra PDF – Hướng Dẫn Toàn Diện C# cho Chữ Ký Số
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra PDF** mà nhận được từ đối tác hoặc khách hàng chưa? Có thể bạn đã nhận được một hợp đồng và cần chắc chắn rằng chữ ký số nhúng vẫn đáng tin cậy. **Đó là một vấn đề phổ biến** đối với bất kỳ ai làm việc với các PDF đã ký trong quy trình tự động.
@@ -235,8 +231,3 @@ Chúng tôi đã trình bày **cách kiểm tra PDF** chữ ký từ đầu đ�
 Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với những mẹo của bạn. Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn đáng tin cậy!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

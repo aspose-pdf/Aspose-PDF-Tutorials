@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحرير ملفات PDF باستخدام Aspose.PDF لـ .NET: إضافة نص منسق بسهولة
 
 ## مقدمة
@@ -179,11 +172,3 @@ mender.Close(); // إغلاق كائن PdfFileMend، وتحرير الموارد
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 استمتع بقوة Aspose.PDF لـ .NET وقم بتغيير طريقة تعاملك مع ملفات PDF في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

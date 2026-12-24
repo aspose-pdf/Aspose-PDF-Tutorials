@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazání obrázků ze souboru PDF pomocí Javy
-
 
 V tomto podrobném návodu se podíváme na to, jak odstranit obrázky ze souboru PDF pomocí programovacího jazyka Java s pomocí knihovny Aspose.PDF pro Javu. Aspose.PDF je výkonná knihovna, která umožňuje vývojářům programově pracovat s PDF soubory, což z ní činí ideální volbu pro tento úkol.
 
@@ -162,11 +155,3 @@ Rozhodně! Proces mazání obrázků můžete automatizovat pomocí Javy a Aspos
 ### Existují nějaká omezení pro odstraňování obrázků pomocí Aspose.PDF pro Javu?
 
 Přestože je Aspose.PDF pro Javu výkonným nástrojem pro práci s PDF soubory, je důležité si být vědom potenciálních omezení. Některé složité PDF soubory se šifrovanými nebo komprimovanými obrázky mohou představovat problém pro odstranění obrázků. Nezapomeňte si prostudovat dokumentaci a v konkrétních případech se obraťte na podporu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

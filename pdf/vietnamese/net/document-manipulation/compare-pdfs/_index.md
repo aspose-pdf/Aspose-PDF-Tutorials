@@ -68,23 +68,11 @@ og_description: Tạo một PDF diff nổi bật để xem các thay đổi gi�
 og_image_alt: Hướng dẫn cho thấy cách so sánh hai PDF và tạo một PDF diff làm nổi bật các thay đổi bằng Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh PDF và Tạo Tài liệu Diff Nổi Bật Sử dụng Aspose.PDF
 Hướng dẫn này trình bày cách sử dụng Aspose.Pdf.Comparison để so sánh hai tệp PDF và tạo một tệp PDF diff làm nổi bật rõ ràng các khác biệt. Bạn sẽ học cách tải tài liệu gốc và đã chỉnh sửa, thực hiện so sánh và lưu tệp diff kết quả. Mã từng bước cho thấy quy trình chính xác để tạo báo cáo so sánh trực quan.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -122,12 +110,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: Tôi có cần giải phóng các đối tượng `Document` một cách thủ công không?**  
 A: Các câu lệnh `using` tự động gọi `Dispose` cho cả `sourceDoc` và `targetDoc` khi khối kết thúc, vì vậy không cần mã giải phóng bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

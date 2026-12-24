@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Local Links in PDFs with Aspose.PDF for .NET: A Developer's Guide
 
 ## Introduction
@@ -190,12 +183,3 @@ Check file permissions, ensure paths are correct, and verify your document isn't
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Explore these resources to deepen your understanding and enhance your skills with Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

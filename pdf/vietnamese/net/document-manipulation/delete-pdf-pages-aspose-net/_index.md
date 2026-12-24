@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa trang khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -145,11 +138,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy khám phá sâu hơn bằng 
 - **Dùng thử miễn phí**: Bắt đầu với phiên bản dùng thử cho mục đích thử nghiệm từ [liên kết này](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: Nộp đơn xin gia hạn quyền truy cập miễn phí [đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để được giúp đỡ và chia sẻ kiến thức.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 250
 url: /net/programming-with-images/resize-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resize Images In PDF File
 
 ## Introduction
@@ -167,11 +161,3 @@ No, Aspose.PDF is available for a variety of platforms, including Java and Andro
 
 ### Where can I get support for Aspose.PDF issues?
 You can find support on the Aspose forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

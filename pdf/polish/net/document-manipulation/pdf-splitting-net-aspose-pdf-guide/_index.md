@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kompleksowy przewodnik po dzieleniu plików PDF w .NET przy użyciu Aspose.PDF
 
 erze cyfrowej efektywne zarządzanie dokumentami jest kluczowe zarówno dla firm, jak i osób prywatnych. Niezależnie od tego, czy masz do czynienia z obszernymi raportami, czy segmentowanymi danymi, nauczenie się dzielenia plików PDF na mniejsze sekcje może znacznie zwiększyć produktywność. Ten przewodnik przeprowadzi Cię przez obsługę strumieni plików i dzielenie stron w pliku PDF przy użyciu Aspose.PDF .NET.
@@ -148,11 +141,3 @@ Gotowy, aby przenieść swoje umiejętności zarządzania dokumentami na wyższy
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij swoją podróż i zostań ekspertem w zakresie obróbki plików PDF już dziś z Aspose.PDF dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

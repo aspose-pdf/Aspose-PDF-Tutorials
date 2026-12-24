@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.PDF .NET használata mellékletek hozzáadásához és PDF-ek PDF/A formátumba konvertálásához
 
 ## Bevezetés
@@ -182,11 +175,3 @@ További információkért tekintse meg ezeket a forrásokat:
 - [Támogatási fórumok](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével felkészültté válik a PDF-mellékletek és -konverziók kezelésére az Aspose.PDF for .NET könyvtár segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

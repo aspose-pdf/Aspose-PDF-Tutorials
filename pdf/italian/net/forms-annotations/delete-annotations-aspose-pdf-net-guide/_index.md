@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rimuovere le annotazioni PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -153,12 +146,3 @@ R5: Sebbene l'anteprima diretta non faccia parte di questa funzionalità, è pos
 - **Forum di supporto**: [Fai domande](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, potrai migliorare il tuo processo di gestione dei documenti e sfruttare al massimo la potenza di Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

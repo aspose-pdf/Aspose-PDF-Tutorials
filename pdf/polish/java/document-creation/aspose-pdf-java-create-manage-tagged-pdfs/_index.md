@@ -88,10 +88,6 @@ url: /pl/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie tworzenia i tagowania PDF przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -307,11 +303,3 @@ Teraz wiesz, jak **tworzyć PDF w Javie**, dodawać tagi dostępności i struktu
 - [Utwórz i zarządzaj otagowanymi PDF‑ami przy użyciu Aspose.PDF for Java: zwiększ dostępność w swoich dokumentach](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Utwórz dostępne PDF‑y z obrazami przy użyciu Aspose.PDF for Java: kompletny przewodnik po tworzeniu otagowanych PDF‑ów](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Utwórz spis treści (TOC) w PDF‑ach przy użyciu Aspose.PDF for Java: przewodnik dla programistów](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Cap Halaman ke PDF Menggunakan Aspose.PDF untuk Java
 
 ## Tambahkan Stempel Halaman ke Dokumen PDF Anda dengan Mudah
@@ -177,11 +172,3 @@ Untuk bacaan dan alat lebih lanjut, rujuk ke:
 - Uji Coba Gratis: [Mulai di sini](https://releases.aspose.com/pdf/java/)
 - Lisensi Sementara: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - Forum Dukungan: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Gestalten von Tabellen in einem PDF-Dokument mit Aspose.PDF für Java
 
 ## Einführung
@@ -212,11 +207,3 @@ A: Sie können Ränder, Zellenauffüllung, Textausrichtung, Schriftarten und meh
 
 **F5: Wie gehe ich mit großen Datensätzen um, wenn ich mit Aspose.PDF für Java Tabellen in PDFs erstelle?**
 A: Optimieren Sie die Leistung, indem Sie Daten bei Bedarf paginieren und effiziente Speicherverwaltungstechniken nutzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

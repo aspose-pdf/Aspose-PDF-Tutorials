@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσανατολισμός Αλλαγής
 
 ## Εισαγωγή
@@ -143,11 +137,3 @@ System.Console.WriteLine("\nPage orientation changed successfully.\nFile saved a
 
 ### Μπορώ να αναιρέσω τις αλλαγές αφού αποθηκευτούν;  
 Μόλις αποθηκεύσετε το έγγραφο, οι αλλαγές είναι οριστικές. Φροντίστε να εργαστείτε σε ένα αντίγραφο ή να διατηρήσετε ένα αντίγραφο ασφαλείας του αρχικού αρχείου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

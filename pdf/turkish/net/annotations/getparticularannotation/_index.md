@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Belirli Açıklamayı Alın
 
 ## giriiş
@@ -126,11 +120,3 @@ Aspose.PDF ile açıklama eklemek de kolaydır. Şu yöntemleri kullanabilirsini
 
 ### Bir açıklamayı aldıktan sonra özelliklerini düzenleyebilir miyim?  
 Kesinlikle! Açıklamaya sahip olduğunuzda, özelliklerini şu şekilde değiştirebilirsiniz: `Title`, `Subject`, Ve `Contents` Belgeyi tekrar kaydetmeden önce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

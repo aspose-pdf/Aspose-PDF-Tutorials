@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 정규 표현식 검색
 
 ## 소개
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### 패턴을 찾을 수 없을 경우 오류를 어떻게 처리합니까?
 일치하는 항목이 발견되지 않으면 `TextFragmentCollection` 비어 있게 됩니다. 결과를 반복하기 전에 간단한 확인을 통해 이 시나리오를 처리할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

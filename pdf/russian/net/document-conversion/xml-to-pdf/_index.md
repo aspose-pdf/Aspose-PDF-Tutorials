@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML в PDF
 
 ## Введение
@@ -141,11 +135,3 @@ Aspose.PDF требует лицензию для полной функцион�
 
 ### Как обрабатывать большие XML-файлы?
 Для больших XML-файлов можно использовать эффективные функции управления памятью Aspose.PDF и обрабатывать XML по сегментам, чтобы избежать проблем с производительностью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

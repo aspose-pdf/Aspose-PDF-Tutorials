@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak iterować zakładki PDF przy użyciu Aspose.PDF dla .NET
 
 Witamy w tym kompleksowym przewodniku dotyczącym iterowania zakładek w dokumencie PDF przy użyciu Aspose.PDF dla .NET. Ten samouczek pomoże Ci skutecznie ładować i analizować pliki PDF, wyodrębniać dane zakładek i odkrywać praktyczne zastosowania tych możliwości.
@@ -180,12 +173,3 @@ A: Rekurencyjnie iteruj zakładki podrzędne, stosując metodę podobną do tej 
 - **Forum wsparcia**: [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Zacznij wdrażać te techniki już dziś i wykorzystaj w pełni potencjał zarządzania zakładkami PDF w aplikacjach .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

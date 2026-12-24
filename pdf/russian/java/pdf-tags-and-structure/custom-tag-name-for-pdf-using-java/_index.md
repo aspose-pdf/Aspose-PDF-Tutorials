@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательское имя тега для PDF с использованием Java
-
 
 В этом пошаговом руководстве мы проведем вас через процесс установки пользовательских имен тегов для документов PDF с использованием Java с Aspose.PDF для Java. Пользовательские имена тегов помогают улучшить доступность ваших документов PDF, делая их более удобными для людей с ограниченными возможностями.
 
@@ -111,11 +104,3 @@ pdfDocument.save("CustomTagNames.pdf");
 
 ### 5. Существуют ли какие-либо рекомендации по выбору пользовательских имен тегов?
 Выбирайте названия тегов, которые точно описывают контент, и следуйте рекомендациям по обеспечению доступности для обеспечения последовательности и ясности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

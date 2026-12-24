@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst licenci z objektu Stream
 
 ## Zavedení
@@ -128,11 +122,3 @@ Platná licence je obvykle nezávislá na verzi, ale vždy je dobré se informov
 
 ### Jak mohu zkontrolovat, zda byla licence úspěšně použita?  
 Úspěšné použití licence obvykle poznáte podle absence vodoznaků ve výstupních dokumentech. Navíc `SetLicense` Metoda v případě úspěchu nevyvolá výjimku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

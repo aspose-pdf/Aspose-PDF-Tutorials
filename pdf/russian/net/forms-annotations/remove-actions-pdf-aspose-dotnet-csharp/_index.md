@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Удаление действий из PDF-файлов с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -178,11 +171,3 @@ contentEditor.Save(dataDir + "RemoveOpenAction_out.pdf");
 - **Бесплатная пробная версия**Начните тестирование функций с помощью бесплатной пробной версии [здесь](https://releases.aspose.com/pdf/net/).
 - **Временная лицензия**: Для полного доступа без ограничений подайте заявку на временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Если вам нужна помощь, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: How to create OpenAI client and generate PDF summary in C#
 url: /net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create OpenAI client and generate PDF summary in C#
 
 If you need to **create OpenAI client** for document‑processing tasks, this guide shows you a complete, end‑to‑end solution. You’ll see how to convert a PDF file into a concise summary, retrieve the summary both as plain text and as a new PDF, and finally save that PDF summary to disk.
@@ -195,16 +191,9 @@ Running the program prints the plain‑text summary to the console and creates `
 - **Pro tip:** Cache the `OpenAIClient` instance for the lifetime of your application if you are summarizing many documents. This reduces connection overhead.  
 - **Watch out for:** Using a temperature above 0.7 can introduce hallucinated details, which is
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

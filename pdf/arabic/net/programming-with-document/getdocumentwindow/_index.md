@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على نافذة المستند
 
 # مقدمة
 
 هل تعمل على ملفات PDF وترغب في تحكم أكبر في مظهرها عند فتحها؟ سواءً بإخفاء شريط القوائم أو تغيير حجم النافذة لتناسب الصفحة الأولى، يوفر لك Aspose.PDF for .NET جميع الأدوات اللازمة لتخصيص مظهر ملف PDF عند فتحه في عارض. في هذا البرنامج التعليمي، سنشرح بالتفصيل كيفية استرداد إعدادات نافذة المستند والتحكم فيها في Aspose.PDF for .NET.
-
 
 # المتطلبات الأساسية
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### هل يمكنني وضع نافذة المستند في المنتصف عند فتحها؟
 نعم، يمكنك التحكم في ذلك عن طريق ضبط `CenterWindow` ملكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

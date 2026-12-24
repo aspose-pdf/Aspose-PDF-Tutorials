@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 PDF 页面尺寸
 
 ## 介绍
@@ -162,11 +156,3 @@ Aspose.PDF 支持多种编程语言，包括 C#、Java 和 Python。
 
 ### 是否有针对 Aspose.PDF 用户的支持论坛？
 是的，Aspose 有一个专门的支持论坛，您可以访问 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

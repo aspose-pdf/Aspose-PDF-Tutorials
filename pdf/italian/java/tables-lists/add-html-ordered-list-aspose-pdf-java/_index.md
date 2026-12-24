@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere un elenco ordinato HTML a un PDF con Aspose.PDF per Java
 ## Introduzione
 Creare documenti PDF dinamici e visivamente accattivanti è essenziale nel panorama digitale odierno. Questo tutorial ti guiderà attraverso il processo di aggiunta di un elenco ordinato HTML a un nuovo documento PDF utilizzando Aspose.PDF per Java, migliorando il flusso di lavoro della documentazione.
@@ -111,11 +106,3 @@ Prova a implementare questa soluzione nel tuo prossimo progetto! Esplora diversi
 - **Acquistare**: [Acquista la licenza Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Prova Aspose gratuitamente](https://releases.aspose.com/pdf/java/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

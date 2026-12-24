@@ -13,11 +13,6 @@ url: /pt/java/conversion-export/convert-pdf-to-tiff-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportar PDF como TIFF em Java
 
 ## Introdução
@@ -185,11 +180,3 @@ Seguindo este tutorial, você agora deve estar apto a **exportar PDF como TIFF**
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

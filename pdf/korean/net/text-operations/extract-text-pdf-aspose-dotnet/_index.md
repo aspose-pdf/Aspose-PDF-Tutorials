@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 텍스트 추출
 
 디지털 시대에 PDF 문서에서 텍스트를 추출하는 것은 금융, 출판, 법률 서비스 등 다양한 산업 분야에서 흔히 요구되는 기능입니다. 송장, 보고서, 원고 등 어떤 작업을 하든, 이 튜토리얼은 Aspose.PDF for .NET을 사용하여 텍스트를 효율적으로 추출하는 방법을 안내합니다.
@@ -145,11 +138,3 @@ Aspose.PDF로 작업할 때 다음과 같은 성능 팁을 고려하세요.
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

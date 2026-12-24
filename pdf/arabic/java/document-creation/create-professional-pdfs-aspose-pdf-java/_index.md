@@ -48,10 +48,6 @@ url: /ar/java/document-creation/create-professional-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين حجم صفحة PDF مخصص باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -307,12 +303,3 @@ pdfDoc.save(dataDir + "RomanNumber.pdf"); // Save to specified path
 - [إتقان إنشاء وتخصيص PDF باستخدام Aspose.PDF for Java: إنشاء ملفات PDF مخصصة بسهولة](/pdf/java/document-creation/aspose-pdf-java-create-custom-pdfs/)
 - [كيفية إضافة أرقام الصفحات إلى PDFs باستخدام Aspose.PDF for Java: دليل كامل](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
 - [دليل شامل: إنشاء وتنسيق PDFs باستخدام Aspose.PDF for Java](/pdf/java/document-creation/create-style-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

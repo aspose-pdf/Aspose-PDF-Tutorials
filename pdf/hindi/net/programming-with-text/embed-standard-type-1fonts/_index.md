@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मानक प्रकार 1 फ़ॉन्ट्स को PDF फ़ाइल में एम्बेड करें
 
 ## परिचय
@@ -133,11 +127,3 @@ pdfDocument.Save(dataDir + "EmbeddedFonts-updated_out.pdf");
 
 ###5. यदि मुझे कोई समस्या आती है तो मैं सहायता कहां पा सकता हूं?
 आप Aspose उत्पादों के लिए समर्थन यहाँ पा सकते हैं [सहयता मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

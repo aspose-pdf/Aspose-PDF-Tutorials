@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení informací o souboru v souboru PDF
 
 ## Zavedení
@@ -135,11 +129,3 @@ Licenci pro Aspose.PDF si můžete zakoupit prostřednictvím [stránka nákupu]
 
 ### Co když budu potřebovat podporu?
 Pokud máte jakékoli dotazy nebo potřebujete pomoc, můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

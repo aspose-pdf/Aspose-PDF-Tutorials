@@ -64,10 +64,6 @@ title: Szövegdoboz hozzáadása PDF-űrlaphoz – Teljes C# útmutató
 url: /hu/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegdoboz hozzáadása PDF űrlaphoz – Teljes C# útmutató
 
 Valaha is szükséged volt **szövegdoboz hozzáadására PDF űrlaphoz**, de nem tudtad, mely API hívásokat kell használni? Nem vagy egyedül. Akár visszajelzésgyűjtőt, szerződés‑aláíró portált, vagy egyszerű megjegyzésmezőt építesz, egy kitölthető szövegdoboz a megoldás. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan **hozzunk létre kitölthető PDF szövegdobozt**, és megválaszoljuk a gyakori kérdést is, **hogyan adhatunk megjegyzésmezőt PDF-hez** az Aspose.PDF for .NET segítségével.
@@ -260,17 +256,10 @@ Mindez ugyanazon az alapelven nyugszik, amelyet eddig bemutattunk, így készen 
 
 *Boldog kódolást! Ha bármilyen akadályba ütköztél, hagyj egy megjegyzést alul, és együtt megoldjuk.*
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 在 PDF 中建立自訂表格
 ## 介紹
 在當今的數位世界中，以程式設計方式建立具有專業外觀的 PDF 文件至關重要。無論是產生報告、發票或任何需要結構化資料呈現的文檔，擁有合適的工具都會產生很大的不同。 **Aspose.PDF for .NET** 輕鬆簡化 PDF 的建立和操作。
@@ -136,11 +129,3 @@ Aspose.PDF for .NET 功能多樣，可用於各種實際場景，例如：
 - **購買：** [購買 Aspose.PDF](https://purchase.aspose.com/buy)
 - **免費試用：** [開始免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

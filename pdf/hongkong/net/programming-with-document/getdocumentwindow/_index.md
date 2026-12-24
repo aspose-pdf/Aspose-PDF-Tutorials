@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得文檔視窗
 
 # 介紹
 
 您是否正在使用 PDF 並希望更好地控制其開啟時的顯示方式？無論是隱藏功能表列或調整視窗大小以適合第一頁，Aspose.PDF for .NET 都為您提供了自訂 PDF 在檢視器中開啟時的行為所需的所有工具。在本教學中，我們將詳細介紹如何在 Aspose.PDF for .NET 中擷取和操作文件視窗設定。
-
 
 # 先決條件
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### 開啟文件視窗時可以將其置於中心嗎？
 是的，您可以透過設定來控制 `CenterWindow` 財產。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,11 +63,6 @@ schemas:
       Run; just include the license file in your deployment package.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF to PPTX Conversion with Java – Complete Guide
 
 ## Introduction
@@ -238,12 +233,3 @@ Embrace the power of Aspose.PDF for Java and start converting PDFs to PPTX effor
 - [How to Convert PDFs to XML Using Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [How to Convert PDF to Excel Using Aspose.PDF for Java | Step-by-Step Guide](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [Convert PDF to JPEG in Java Using Aspose.PDF: A Complete Guide](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

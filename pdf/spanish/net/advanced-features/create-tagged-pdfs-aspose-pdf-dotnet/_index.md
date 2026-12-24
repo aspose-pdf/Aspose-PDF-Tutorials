@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear archivos PDF etiquetados con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -177,11 +170,3 @@ Explore más funciones de Aspose.PDF experimentando con otros tipos de contenido
 - **Compra**: Compre una licencia para acceso completo en [Sitio de compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**:Empiece con una prueba gratuita en [este enlace](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal**:Obtener una licencia temporal de [aquí](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

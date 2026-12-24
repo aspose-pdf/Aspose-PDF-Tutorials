@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter une annotation de ligne mesurée à un PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -195,11 +188,3 @@ Découvrez d’autres fonctionnalités offertes par Aspose.PDF .NET, telles que 
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce tutoriel vous a été utile pour ajouter des annotations de lignes mesurées à vos PDF. Testez les différentes fonctionnalités d'Aspose.PDF .NET pour exploiter pleinement le potentiel de vos documents !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre akadálymentesített PDF-eket képekkel az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -176,11 +171,3 @@ A5: Csatlakozz a fórumokhoz, adj visszajelzést, vagy oszd meg tapasztalataidat
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Indulj el az Aspose.PDF for Java segítségével még ma, és alakítsd át az akadálymentes tartalomkészítés módját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

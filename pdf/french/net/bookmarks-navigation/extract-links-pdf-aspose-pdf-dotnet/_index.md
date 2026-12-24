@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire des hyperliens d'un PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -198,11 +191,3 @@ A5 : Il n’existe aucune limite inhérente. Cependant, il faut tenir compte de
 - **Forum d'assistance**: [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage vers la maîtrise d'Aspose.PDF pour .NET et profitez pleinement de ses capacités de gestion et d'extraction de contenu à partir de PDF !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

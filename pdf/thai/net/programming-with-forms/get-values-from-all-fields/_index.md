@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่าจากฟิลด์ทั้งหมดในเอกสาร PDF
 
 ## การแนะนำ
@@ -108,11 +102,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่ช
 
 ### จะเกิดอะไรขึ้นถ้าฉันต้องการการสนับสนุน?
 หากคุณมีคำถามหรือต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

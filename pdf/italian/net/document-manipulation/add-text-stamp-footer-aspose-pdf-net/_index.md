@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere un timbro di testo a piè di pagina nei PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -179,11 +172,3 @@ I prossimi passi includono l'esplorazione delle funzionalità più avanzate di A
 - [Acquista licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

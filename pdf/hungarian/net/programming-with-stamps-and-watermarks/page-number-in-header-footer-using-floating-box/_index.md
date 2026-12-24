@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszámozás fejlécben és láblécben lebegő doboz használatával
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Végiglépkedhet a dokumentum összes oldalán, és hasonlóképpen alkalmazhatj
 
 ### Mi van, ha további funkciókhoz van szükségem támogatásra?  
 További kérdéseivel vagy támogatásával kapcsolatban látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 从 PDF 中提取特定页面
 
 ## 介绍
@@ -186,11 +179,3 @@ Aspose.PDF 可以与以下产品集成：
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 希望本指南对您有所帮助。祝您编码愉快，并探索 Aspose.PDF for .NET 的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

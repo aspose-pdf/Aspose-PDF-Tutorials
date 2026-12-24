@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení faktoru přiblížení v souboru PDF
 
 ## Zavedení
@@ -135,11 +129,3 @@ Komplexní dokumentaci naleznete na [Webové stránky Aspose](https://reference.
 
 ### Co když narazím na problémy při používání Aspose.PDF?
 Pokud narazíte na nějaké problémy, můžete vyhledat pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

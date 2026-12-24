@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-pagina-afmetingen instellen en converteren naar HTML met Aspose.PDF .NET
 
 ## Invoering
@@ -205,11 +198,3 @@ Ontdek vervolgens de extra functies die Aspose.PDF biedt of integreer deze conve
 - **Gratis proefversie en tijdelijke licentie**: Test functies met een gratis proefperiode of vraag een tijdelijke licentie aan op [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Deze tutorial is bedoeld om je de kennis en tools te geven die je nodig hebt om Aspose.PDF voor .NET effectief in je projecten te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

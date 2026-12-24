@@ -26,10 +26,6 @@ title: Samouczek wyodrębniania podpisów PDF – Jak wyświetlić listę podpis
 url: /pl/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial wyodrębniania podpisów PDF – Lista podpisów PDF z Aspose.PDF
 
 Czy kiedykolwiek potrzebowałeś **tutorial wyodrębniania podpisów PDF**, ponieważ klient przesłał Ci podpisany kontrakt i nie byłeś pewien, które pola zostały użyte? Nie jesteś sam. W wielu projektach pierwsze pytanie deweloperów brzmi: „Jak mogę wyświetlić listę podpisów PDF i zweryfikować je bez otwierania pliku?”
@@ -223,8 +219,3 @@ Teraz, gdy możesz wyliczyć podpisy, możesz przejść do weryfikacji integraln
 Śmiało eksperymentuj — zamień wyjście konsoli na ładunek JSON, jeśli tworzysz usługę webową, lub zintegruj kod z Azure Function, aby przetwarzać pliki na żądanie. Możliwości są tak otwarte, jak sama specyfikacja PDF.
 
 Masz więcej pytań o podpisy cyfrowe, manipulację PDF‑ami lub inne funkcje Aspose? Zostaw komentarz poniżej lub sprawdź nasz kolejny tutorial o **walidacji podpisów PDF w .NET**. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

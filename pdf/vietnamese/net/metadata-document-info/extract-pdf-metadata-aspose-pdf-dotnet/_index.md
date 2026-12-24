@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất siêu dữ liệu PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -155,12 +148,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử áp dụn
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để thành thạo thao tác PDF bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cập nhật liên kết trong tệp PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -135,12 +128,3 @@ Cập nhật liên kết PDF bằng Aspose.PDF cho .NET giúp đơn giản hóa 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn quản lý và cập nhật liên kết hiệu quả trong tài liệu PDF của mình bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

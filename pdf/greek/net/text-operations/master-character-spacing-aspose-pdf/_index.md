@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την απόσταση χαρακτήρων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -221,11 +214,3 @@ pdfDocument.Save(dataDir);
 
 **4. Υπάρχει αντίκτυπος στην απόδοση κατά τη χρήση του Aspose.PDF για μεγάλα έγγραφα;**
 Ενώ το Aspose.PDF είναι βελτιστοποιημένο για απόδοση, η διαχείριση πολύ μεγάλων εγγράφων ενδέχεται να απαιτεί πρόσθετες παραμέτρους, όπως η διαχείριση μνήμης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

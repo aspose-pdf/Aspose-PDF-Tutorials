@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-tags-and-structure/custom-tag-name-for-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Tag Name for PDF using Java
-
 
 In this step-by-step guide, we'll walk you through the process of setting custom tag names for PDF documents using Java with Aspose.PDF for Java. Custom tag names help improve the accessibility of your PDF documents, making them more user-friendly for individuals with disabilities.
 
@@ -111,11 +104,3 @@ You can use accessibility testing tools and screen readers to evaluate the effec
 
 ### 5. Are there any best practices for choosing custom tag names?
 Choose tag names that accurately describe the content and follow accessibility guidelines for consistency and clarity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

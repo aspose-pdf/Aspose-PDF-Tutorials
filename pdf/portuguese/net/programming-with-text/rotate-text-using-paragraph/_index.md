@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Girar texto usando parágrafo em arquivo PDF
 
 ## Introdução
@@ -180,11 +174,3 @@ Com certeza! Você pode entrar em contato com [Suporte Aspose](https://forum.asp
 
 ### Como posso obter uma licença temporária para o Aspose.PDF?
 Você pode comprar uma licença temporária em [Site da Aspose](https://purchase.aspose.com/temporary-license/) para experimentar todos os recursos da biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

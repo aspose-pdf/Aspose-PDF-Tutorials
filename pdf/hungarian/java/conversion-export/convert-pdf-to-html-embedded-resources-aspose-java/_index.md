@@ -86,10 +86,6 @@ url: /hu/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk PDF-et HTML-re beágyazott erőforrásokkal az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -257,11 +253,3 @@ A: Az űrlapkonverzió korlátozott; előfordulhat, hogy az űrlapadatokat kül�
 - [PDF konvertálása többoldalas HTML-re az Aspose.PDF for Java használatával](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF‑HTML konverzió: Betűtípus‑helyettesítési figyelmeztetések rögzítése az Aspose.PDF for Java használatával](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Hogyan konvertáljunk PDF-et HTML-re Java‑ban az Aspose.PDF használatával: Különleges betűtípusok kizárása](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

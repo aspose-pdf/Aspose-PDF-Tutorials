@@ -19,10 +19,6 @@ title: Kontrola PDF podpisů v C# – Jak číst podepsané PDF soubory
 url: /cs/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrola PDF podpisů v C# – Jak číst podepsané PDF soubory
 
 Už jste se někdy zamýšleli, jak **zkontrolovat PDF podpisy** bez ztráty vlasů? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují ověřit, zda PDF obsahuje digitální podpisy a jak se tyto podpisy jmenují. Dobrá zpráva? S několika řádky C# a knihovnou **Aspose.Pdf** můžete **číst podepsané PDF** dokumenty během chvilky.
@@ -221,8 +217,3 @@ Další kroky, které můžete prozkoumat:
 Klidně experimentujte – třeba přidejte logování nebo zabalte logiku do znovupoužitelné servisní třídy. Možnosti jsou tak široké, jako jsou PDF, na které narazíte.
 
 Pokud máte otázky, narazíte na problém, nebo chcete jen sdílet, jak jste tento úryvek rozšířili, zanechte komentář níže. Šťastné kódování a užívejte si klid, který přináší vědomí, co přesně se skrývá v PDF souborech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

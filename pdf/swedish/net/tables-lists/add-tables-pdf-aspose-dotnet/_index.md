@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här lägger du till tabeller i dina PDF-filer med Aspose.PDF för .NET
 ## Introduktion
 Har du svårt att infoga tabeller i dina PDF-dokument med .NET? Den här omfattande guiden guidar dig genom processen att enkelt lägga till tabeller i PDF-filer med Aspose.PDF för .NET. Oavsett om du är en utvecklare som automatiserar rapportgenerering eller behöver förbättra dokumentpresentationen, ger den här handledningen alla verktyg och insikter som behövs.
@@ -192,12 +185,3 @@ För att utforska Aspose.PDFs möjligheter ytterligare, överväg att dyka ner i
    - Ja, du kan justera kantstilar, bredder och färger med hjälp av `BorderInfo` klass för mer anpassning.
 3. **Är det möjligt att lägga till tabeller på flera sidor?**
    - Absolut! Du kan iterera över flera sidor och lägga till tabeller efter behov.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

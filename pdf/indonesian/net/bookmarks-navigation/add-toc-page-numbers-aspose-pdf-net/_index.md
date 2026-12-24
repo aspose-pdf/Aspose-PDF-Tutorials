@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Daftar Isi dengan Nomor Halaman dalam PDF menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -167,12 +160,3 @@ Ya, Aspose.PDF untuk .NET bekerja dengan baik di lingkungan web seperti ASP.NET,
 - **Forum Dukungan**: [Bergabunglah dengan Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Kami harap panduan ini bermanfaat dalam meningkatkan kemampuan pengelolaan dokumen PDF Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

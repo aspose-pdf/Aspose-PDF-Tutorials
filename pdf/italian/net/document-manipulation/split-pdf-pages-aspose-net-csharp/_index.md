@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dividi le pagine PDF in file singoli con Aspose.PDF .NET
 
 ## Introduzione
@@ -199,12 +192,3 @@ Prova a implementare questa soluzione nei tuoi progetti e scopri la differenza!
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Questa guida ha lo scopo di fornirti le conoscenze necessarie per gestire i PDF in modo efficiente. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

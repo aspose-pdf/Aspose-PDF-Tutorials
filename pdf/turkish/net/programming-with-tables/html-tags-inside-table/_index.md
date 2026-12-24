@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Tablo İçindeki HTML Etiketleri
 
 ## giriiş
@@ -159,11 +153,3 @@ Kesinlikle! HTML etiketlerini şu şekilde kullanabilirsiniz: `<b>`, `<i>`, Ve `
 
 ### Bir PDF belgesine birden fazla tablo ekleyebilir miyim?  
 Evet, tablo ekleme adımlarını tekrarlayarak, her birini PDF'in yeni bir sayfasında veya bölümünde olmak üzere PDF belgesine birden fazla tablo ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

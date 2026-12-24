@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Verwalten von Lesezeichen in PDFs mit Aspose.PDF .NET
 
 ## Einführung
@@ -187,11 +180,3 @@ Möchten Sie Ihren PDF-Dateien Lesezeichen hinzufügen? Probieren Sie es aus und
 - **Unterstützung**: [Community-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung haben Sie eine leistungsstarke Möglichkeit gefunden, Ihre PDF-Dokumente mit Lesezeichen mithilfe von Aspose.PDF für .NET zu erweitern. Entdecken Sie weitere Funktionen und integrieren Sie sie bei Bedarf!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

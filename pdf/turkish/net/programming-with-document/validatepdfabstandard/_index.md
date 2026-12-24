@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF AB Standardını doğrulayın
 
 ## giriiş
@@ -20,7 +14,6 @@
 Günümüzün hızlı dijital dünyasında, PDF uyumluluk standartları dijital belgelerin uzun ömürlülüğünü, erişilebilirliğini ve güvenilirliğini sağlamada önemli bir rol oynar. PDF'lerle düzenli olarak çalışıyorsanız, muhtemelen elektronik belgeleri içeriklerini ve görünümlerini uzun vadede koruyacak şekilde arşivlemek için tasarlanmış PDF/A standardıyla karşılaşmışsınızdır. Peki bir PDF'nin bu standardı karşılayıp karşılamadığını nasıl doğrularsınız?
 
 .NET için Aspose.PDF'yi kullanarak, bir PDF'yi PDF/A uyumluluğu için doğrulamak düşündüğünüzden daha kolaydır. Sadece birkaç satır kodla bir PDF'yi PDF/A standardına göre nasıl doğrulayabileceğinize bir göz atalım. 
-
 
 ## Ön koşullar
 
@@ -106,11 +99,3 @@ Evet, Aspose.PDF'nin tüm potansiyelini ortaya çıkarmak için bir lisansa ihti
 
 ### Ya PDF'im PDF/A doğrulamasından geçemezse?
 PDF'niz doğrulamayı geçemezse, XML sonuç dosyası belirli sorunlar hakkında ayrıntılar sağlayacaktır. Daha sonra Aspose.PDF'nin güçlü düzenleme özelliklerini kullanarak belgeyi buna göre değiştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

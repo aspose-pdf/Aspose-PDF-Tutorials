@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cesta k obrázku z XML do PDF
 
 ## Zavedení
@@ -140,11 +134,3 @@ velkých XML souborů zvažte jejich rozdělení na menší části nebo použit
 
 ### Mohu použít Aspose.PDF s jinými programovacími jazyky?
 Aspose.PDF je k dispozici pro více platforem, včetně Javy, ale verze pro .NET je speciálně navržena pro C# a VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

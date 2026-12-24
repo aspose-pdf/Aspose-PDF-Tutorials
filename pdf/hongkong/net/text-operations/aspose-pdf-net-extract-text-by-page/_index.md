@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 從每個頁面中擷取文字：綜合指南
 
 ## 介紹
@@ -171,11 +164,3 @@ while (pdfExtractor.HasNextPageText())
 - **臨時執照**：透過以下方式獲得更多評估時間 [Aspose 臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 在您的下一個專案中擁抱 Aspose.PDF for .NET 的強大功能，立即解鎖高效的 PDF 文字擷取！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

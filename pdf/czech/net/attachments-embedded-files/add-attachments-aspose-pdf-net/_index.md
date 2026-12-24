@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat přílohy k PDF souborům pomocí Aspose.PDF .NET: Kompletní průvodce pro vývojáře
 
 ## Zavedení
@@ -160,12 +153,3 @@ A: Při práci s velkými soubory streamujte data namísto načítání celých 
 - **Fórum podpory a komunity**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento průvodce pomohl. Ponořte se do Aspose.PDF .NET, vylepšete si své možnosti práce s PDF a zefektivnite své pracovní postupy s dokumenty ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

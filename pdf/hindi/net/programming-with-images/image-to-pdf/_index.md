@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि को पीडीएफ में बदलें
 
 ## परिचय
@@ -181,11 +175,3 @@ Aspose.PDF विभिन्न प्रकार के छवि प्र�
 
 ### मुझे आगे सहायता कहां मिल सकती है?
 यदि आपके पास कोई विशिष्ट प्रश्न हैं, तो कृपया उनके सहायता फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

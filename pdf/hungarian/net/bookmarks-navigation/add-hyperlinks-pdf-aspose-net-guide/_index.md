@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hiperhivatkozások hozzáadása PDF-fájlokban az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -179,11 +172,3 @@ V: Bár hatékony, vegye figyelembe a kereskedelmi alkalmazások licencköltség
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd a tudásodat és kiaknázd az Aspose.PDF for .NET teljes potenciálját. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

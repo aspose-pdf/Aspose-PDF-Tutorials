@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać adnotacje do załączników plików w plikach PDF przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -160,12 +153,3 @@ Aby kontynuować eksplorację, rozważ integrację tego rozwiązania z innymi sy
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z Aspose.PDF dla platformy .NET i odkryj potencjał dynamicznej obróbki plików PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

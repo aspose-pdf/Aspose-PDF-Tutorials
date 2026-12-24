@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat hozzáadása meglévő PDF dokumentumhoz Java használatával
-
 
 ## Bevezetés a táblázatok hozzáadásába meglévő PDF dokumentumban Java használatával
 
@@ -144,11 +137,3 @@ A cellaszegélyeket testreszabhatja a `BorderInfo` tulajdonságok. Részletes p�
 ### Kinyerhetek adatokat egy PDF dokumentumban található meglévő táblázatokból?
 
 Igen, az Aspose.PDF for Java segítségével kinyerhet adatokat egy PDF dokumentumban található meglévő táblázatokból. A kinyerési módszerekért és példákért lásd a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

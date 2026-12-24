@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt liên kết đích trong tệp PDF
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Bạn có thể tìm thấy tài liệu mở rộng hơn [đây](https://referen
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF?
 Bạn có thể truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được trợ giúp và giải đáp thắc mắc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

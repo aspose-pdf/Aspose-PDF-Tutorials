@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňte pole XFA
 
 ## Zavedení
@@ -131,11 +125,3 @@ V kódu můžete snadno procházet více PDF souborů a stejnou logiku použít 
 
 ### Mohu dynamicky přizpůsobit hodnoty polí?
 Ano, hodnoty polí můžete nastavit programově na základě uživatelského vstupu, databázových záznamů nebo jiných dynamických zdrojů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

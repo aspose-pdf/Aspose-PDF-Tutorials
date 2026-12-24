@@ -35,10 +35,6 @@ title: C#'de Aspose.PDF kullanarak PDF'ye Bates numaralandırması ekleyin
 url: /tr/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF ile C#'ta PDF'ye Bates Numaralandırması Ekleme
 
 Eğer bir PDF dosyasına **Bates numaralandırması eklemeniz** gerekiyorsa, bu rehber size tamamen çalıştırılabilir bir çözüm sunar. **PDF belgesini nasıl yükleyeceğinizi**, Bates numaralandırma seçeneklerini nasıl yapılandıracağınızı ve numaralandırılmış dosyayı diske nasıl geri yazacağınızı Aspose.PDF for .NET ile göreceksiniz.
@@ -209,16 +205,9 @@ Bundan sonra **su su işareti ekleme**, **birden çok PDF birleştirme** veya **
 
 Yasal belge iş akışınızı otomatikleştirmeye hazır mısınız? Kodu derleme hattınıza ekleyin, dosya partileri üzerinde çalıştırın ve Aspose.PDF'in ağır işi halletmesine izin verin. İyi kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [PDF Belgesi Oluştur C# – Bates Numaralandırması Ekle](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Bates Numaralandırması PDF – PDF Sayfalarını Numaralandırma Adım Adım Kılavuzu](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

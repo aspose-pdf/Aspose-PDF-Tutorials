@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tabellen in PDF's vervangen met Aspose.PDF .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -207,11 +200,3 @@ Overweeg als volgende stap om meer geavanceerde functies van Aspose.PDF te verke
 
 4. **Wat moet ik doen als mijn document te groot is om efficiënt te kunnen verwerken?**
    - Overweeg het document te splitsen of uw code te optimaliseren door alleen de benodigde pagina's te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中建立結構元素
 
 在本教學中，我們將探討如何使用 Java 和 Aspose.PDF 庫在 PDF 中建立結構元素。結構元素對於使 PDF 文件可存取以及為內容提供邏輯結構至關重要。
@@ -93,11 +87,3 @@ PDF 文件中的結構元素定義內容的邏輯結構和閱讀順序，使所�
 ### 所有 PDF 都需要結構元素嗎？
 
 雖然結構元素對於可訪問性至關重要，但它們的使用取決於 PDF 文件的特定要求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

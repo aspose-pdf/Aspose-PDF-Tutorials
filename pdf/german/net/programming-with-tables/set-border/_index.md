@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rahmen in PDF zur Tabelle festlegen
 
 ## Einführung
@@ -184,11 +178,3 @@ Ja! Sie können beliebig viele Tabellen auf derselben Seite erstellen und hinzuf
 
 ### Gibt es eine Möglichkeit, Stile auf die Tabellenzellen anzuwenden?  
 Sicher! Sie können verschiedene Eigenschaften wie Hintergrundfarbe, Textstil und Ausrichtung auf der `Cell` Objekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

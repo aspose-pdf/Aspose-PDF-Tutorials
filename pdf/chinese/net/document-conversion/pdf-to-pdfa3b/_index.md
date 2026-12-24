@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 转 PDFA3b
 
 ## 介绍
@@ -116,11 +110,3 @@ Aspose.PDF 提供免费试用，但也提供付费许可证以获得完整访问
 
 ### 如何获得 Aspose.PDF 的支持？
 如果您遇到任何问题或有疑问，可以访问以下链接寻求社区支持 [Aspose 支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

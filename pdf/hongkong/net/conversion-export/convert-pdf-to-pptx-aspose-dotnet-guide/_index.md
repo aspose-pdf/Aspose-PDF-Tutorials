@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 將 PDF 轉換為 PPTX：逐步指南
 
 ## 介紹
@@ -191,11 +184,3 @@ void ShowProgressOnConsole(PptxSaveOptions.ProgressEventHandlerInfo eventInfo)
 - **購買和許可**： 訪問 [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **免費試用**：免費試用 Aspose.PDF 功能，請造訪 [下載頁面](https://releases.aspose.com/pdf/net/)
 - **臨時執照**：申請臨時許可證，以便存取完整功能 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenabstand in PDF-Datei festlegen
 
 ## Einführung
@@ -154,11 +148,3 @@ Ja, für die volle Funktionalität benötigen Sie eine Lizenz, die Sie erhalten 
 
 ### Wie stelle ich den Zeilenabstand für mehrere Absätze ein?  
 Sie können sich bewerben `TextFormattingOptions` zu jedem `TextFragment` oder `TextParagraph` um den Abstand für mehrere Zeilen oder Absätze zu steuern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

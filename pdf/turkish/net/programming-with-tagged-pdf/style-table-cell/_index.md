@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stil Tablo Hücresi
 
 ## giriiş
@@ -190,11 +184,3 @@ Kesinlikle! Farklı yazı tiplerini kullanarak belirtebilirsiniz. `TextState` He
 
 ### Aspose.PDF for .NET'i nasıl indirebilirim?  
 Bunu şuradan indirebilirsiniz: [sürüm sayfası](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

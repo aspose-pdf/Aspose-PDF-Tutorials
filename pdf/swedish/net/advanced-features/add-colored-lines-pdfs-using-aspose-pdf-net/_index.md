@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till färgade linjelager till PDF-filer med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -197,11 +190,3 @@ Du har nu lärt dig hur du lägger till röda, gröna och blå linjelager i en P
 - "Förbättra PDF-dokument"
 - "Lägg till rader i PDF"
 - "PDF-visualiseringstekniker"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

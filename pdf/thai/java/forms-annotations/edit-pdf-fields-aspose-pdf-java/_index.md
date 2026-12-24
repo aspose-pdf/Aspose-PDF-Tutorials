@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แก้ไขฟิลด์ PDF ด้วย Aspose.PDF สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ List pdfFields = pdfDocument.getForm().getFields(); // ดึงข้อมู�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยความรู้และทรัพยากรที่จัดให้ คุณจะพร้อมที่จะรับมือกับงานการจัดการ PDF ในแอปพลิเคชัน Java ของคุณแล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

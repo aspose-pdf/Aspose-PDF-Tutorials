@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Yapı Elemanının Çocuk Elemanlarına Erişim
-
 
 ## Java kullanarak PDF'de Access Çocuk Elemanlarının Yapı Elemanlarına Giriş
 
@@ -125,11 +118,3 @@ Aspose.PDF gibi kütüphaneleri kullanarak Java'da PDF belge işlemeyi otomatikl
 ### Java için Aspose.PDF ile çalışmaya yönelik daha fazla örnek ve kaynağı nerede bulabilirim?
 
 Java için Aspose.PDF'yi kullanma hakkında ek örnekler, belgeler ve kaynaklar için şu adresi ziyaret edin: [Java belgeleri için Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

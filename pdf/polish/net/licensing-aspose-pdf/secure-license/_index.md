@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezpieczna licencja w pliku PDF
 
 ## Wstęp
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Strumień zip: Ten wiersz inicjuje strumień w celu odczytania pliku licencji osadzonego w zestawie.
 - Plik Zip zf: Tutaj tworzymy nową instancję `ZipFile` aby odczytać zawartość pliku zip.
 - MemoryStream ms: Ten strumień pamięci będzie zawierał wyodrębniony plik licencji.
@@ -121,11 +114,3 @@ Dokumentację można znaleźć pod adresem [Dokumentacja PDF Aspose](https://ref
 
 ### Co powinienem zrobić, jeśli mam problemy z prawem jazdy?
 Jeśli napotkasz jakiekolwiek problemy, możesz zwrócić się o pomoc do [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

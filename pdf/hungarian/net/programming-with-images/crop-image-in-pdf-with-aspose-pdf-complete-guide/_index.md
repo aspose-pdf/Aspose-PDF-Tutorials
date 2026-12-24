@@ -43,10 +43,6 @@ title: Kép levágása PDF-ben az Aspose.PDF segítségével – Teljes útmutat
 url: /hu/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép vágása PDF-ben az Aspose.PDF segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **crop image in PDF** anélkül, hogy grafikus szerkesztőt kellene elővenned? Nem vagy egyedül. Sok jelentésben, számlán vagy e‑könyvben csak egy szeletre van szükséged a képből – legyen az a logó sarka vagy egy diagram részlete – és azt közvetlenül a PDF-be szeretnéd helyezni.  
@@ -257,8 +253,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állítsuk be a kép méretét PDF-ben az Aspose.PDF for .NET használatával](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Hogyan adjunk hozzá képmásolatot PDF-hez az Aspose.PDF for .NET&#58; Átfogó útmutató](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Hogyan nyerjünk ki képinformációkat PDF-ekből az Aspose.PDF for .NET használatával](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

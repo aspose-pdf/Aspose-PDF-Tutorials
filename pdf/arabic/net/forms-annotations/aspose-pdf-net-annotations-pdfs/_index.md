@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين ملفات PDF باستخدام التعليقات التوضيحية باستخدام Aspose.PDF لـ .NET: دليل شامل
 ## مقدمة
 إن تحسين مستندات PDF الخاصة بك بإضافة تعليقات توضيحية غنية بالمعلومات وجذابة بصريًا يُحسّن وضوحها وفائدتها بشكل كبير. سواءً كنت تُبرز نقاطًا رئيسية أو تُضيف سياقًا إضافيًا، فإن التعليقات التوضيحية حلٌّ فعّال. في هذا البرنامج التعليمي، سنرشدك خلال استخدام Aspose.PDF لـ .NET لإنشاء FreeTextAnnotations مع التعليقات التوضيحية واستيراد تعليقات XFDF.
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## قسم الأسئلة الشائعة
 **س: ما هو الغرض الأساسي من استخدام Aspose.PDF لـ .NET؟**
 أ: يسمح للمطورين بإنشاء ملفات PDF ومعالجتها وإضافة التعليقات التوضيحية إليها برمجيًا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

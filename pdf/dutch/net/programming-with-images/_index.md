@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met afbeeldingen
-
 
 De tutorials "Programmeren met afbeeldingen" van Aspose.PDF voor .NET begeleiden u bij het bewerken en beheren van afbeeldingen in uw PDF-documenten. Leer hoe u afbeeldingen kunt invoegen, extraheren, vergroten of verkleinen en bewerken om visueel aantrekkelijke PDF-documenten te maken. Deze stapsgewijze tutorials bieden duidelijke codevoorbeelden en diepgaande uitleg om u te helpen de beeldgerelateerde functies van Aspose.PDF voor .NET onder de knie te krijgen. Verbeter uw PDF-programmeervaardigheden met deze praktische tutorials en verrijk uw documenten met aantrekkelijke en informatieve afbeeldingen.
 
@@ -51,11 +44,3 @@ De tutorials "Programmeren met afbeeldingen" van Aspose.PDF voor .NET begeleiden
 | [Afbeeldingen in PDF-bestand verkleinen](./shrink-images/) | Verklein eenvoudig afbeeldingen in PDF-bestanden met Aspose.PDF voor .NET aan de hand van deze stapsgewijze handleiding. Zo blijven de bestandsgroottes kleiner, terwijl de kwaliteit behouden blijft. |  
 | [Afbeelding opslaan in XImage-collectie](./store-image-in-ximage-collection/) | Leer hoe u afbeeldingen in de XImage-verzameling opslaat met Aspose.PDF voor .NET in deze complete stapsgewijze handleiding. |  
 | [Afbeelding bijsnijden in PDF met Aspose.PDF – Complete gids](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Leer hoe u afbeeldingen in een PDF kunt bijsnijden met Aspose.PDF voor .NET via een stapsgewijze handleiding en voorbeeldcode. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

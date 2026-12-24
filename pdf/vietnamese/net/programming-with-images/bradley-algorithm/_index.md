@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuật toán Bradley
 
 ## Giới thiệu
@@ -161,11 +155,3 @@ Có, bạn có thể sửa đổi `Process` phương pháp chuyển đổi tất
 
 ### Thuật toán Bradley có phù hợp với OCR không?
 Có, Thuật toán Bradley thường được sử dụng trong quá trình xử lý trước OCR vì nó tăng cường độ tương phản của văn bản trong các tài liệu được quét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

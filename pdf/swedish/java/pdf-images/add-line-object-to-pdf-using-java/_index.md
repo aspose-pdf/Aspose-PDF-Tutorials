@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till linjeobjekt till PDF med Java
-
 
 ## Introduktion till att lägga till radobjekt i PDF med Java
 
@@ -128,11 +121,3 @@ Ja, du kan lägga till böjda linjer i ett PDF-dokument. Aspose.PDF för Java ti
 ### Var kan jag hitta mer information om Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation och exempel för Aspose.PDF för Java på dokumentationssidan. [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tambahkan Teks ke PDF dengan Aspose.PDF untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -184,11 +179,3 @@ A: Ya, tentukan nomor halaman yang diinginkan saat menelepon `addText`.
 - **Unduh:** [Rilis PDF Aspose](https://releases.aspose.com/pdf/java/)
 - **Pembelian:** [Beli Lisensi Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Coba Lisensi Gratis](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

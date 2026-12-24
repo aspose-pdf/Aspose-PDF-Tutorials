@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mencetak Halaman Tertentu dari PDF Menggunakan Aspose.PDF untuk .NET di C#
 
 ## Perkenalan
@@ -179,12 +172,3 @@ Jelajahi fitur Aspose.PDF lainnya, seperti mengedit atau menggabungkan dokumen, 
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan meningkatkan kemampuan pencetakan PDF Anda dengan Aspose.PDF untuk .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,11 +37,6 @@ url: /zh/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF 为 Java 标记 PDF – 可访问性与 SEO
 
 ## 简介
@@ -270,17 +265,8 @@ document.save(outputPath);
 **已测试于：** Aspose.PDF for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.PDF for Java 创建和管理标记 PDF：提升文档可访问性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中创建可访问的标记表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [如何使用 Aspose.PDF Java 检查 PDF 可访问性以符合 PDF/UA-1 标准](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

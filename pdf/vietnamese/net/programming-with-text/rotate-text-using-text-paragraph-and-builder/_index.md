@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay văn bản bằng cách sử dụng đoạn văn bản và trình tạo trong tệp PDF
 
 ## Giới thiệu
@@ -161,11 +155,3 @@ Có, bạn có thể tìm thấy sự hỗ trợ và đăng câu hỏi của mì
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.PDF?
 Bạn có thể xin giấy phép tạm thời cho mục đích thử nghiệm từ [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

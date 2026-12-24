@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 在 Java 中建立可存取的標籤 PDF
 
 ## 介紹
@@ -188,11 +183,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/StructureElementsPdfDocument.pdf");
 ## 資源
 - **文件**：查看詳細指南 [Aspose PDF文檔](https://reference.aspose.com/pdf/java/)
 - **下載**：透過以下方式存取最新版本 [Aspose 版本](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

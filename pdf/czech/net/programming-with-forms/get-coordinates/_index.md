@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat souřadnice polí formuláře PDF
 
 ## Zavedení
@@ -153,11 +147,3 @@ Soubor Aspose.PDF je kompatibilní s aplikacemi .NET Framework a .NET Core. Konk
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 Podporu a dotazy můžete najít v Aspose [fórum podpory](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

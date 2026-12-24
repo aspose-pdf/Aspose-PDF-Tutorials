@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillåt återanvändning av sidans innehåll
 
 ## Introduktion
@@ -117,11 +111,3 @@ Att optimera PDF-filer minskar deras storlek, vilket gör dem enklare att dela o
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan hitta stöd och ställa frågor på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

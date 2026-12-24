@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bestand decoderen
 
 ## Invoering
@@ -140,11 +134,3 @@ Ja, het ondersteunt verschillende formaten zoals DOC, XML en afbeeldingen naast 
 
 ### Waar kan ik hulp krijgen als ik die nodig heb?
 U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

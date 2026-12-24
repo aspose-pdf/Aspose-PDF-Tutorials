@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozás űrlapokkal
 
 Az Aspose.PDF for .NET „Űrlapok programozása” című oktatóanyagok nélkülözhetetlen források azoknak a fejlesztőknek, akik interaktív PDF űrlapokat szeretnének létrehozni és kezelni. Ezek az oktatóanyagok részletes bevezetést nyújtanak a PDF űrlapok létrehozásának, szerkesztésének és kitöltésének funkcióiba az Aspose.PDF for .NET könyvtár használatával. Megtanulod, hogyan hozhatsz létre űrlapmezőket, hogyan adhatsz hozzá gombokat, hogyan végezhetsz érvényesítéseket és számításokat, valamint hogyan kinyerhetsz adatokat a kitöltött űrlapokból. Ezekkel az oktatóanyagokkal hatékony alkalmazásokat fejleszthetsz a PDF űrlapok kezeléséhez a .NET projektedben.
@@ -56,10 +50,3 @@ Ezek az oktatóanyagok részletes kódpéldákat, világos magyarázatokat és i
 | [PDF létrehozása az Aspose-szal – Mező hozzáadása a gyűjteményhez](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Tanulja meg, hogyan adhat hozzá mezőt egy gyűjteményhez PDF létrehozásakor az Aspose.PDF for .NET használatával. |  
 
 | [PDF dokumentum létrehozása több szövegdoboz widgettel – Lépésről lépésre útmutató](./create-pdf-document-with-multiple-textbox-widgets-step-by-st/) | Lépésről lépésre bemutatja, hogyan hozhat létre PDF dokumentumot több szövegdoboz widgettel az Aspose.PDF for .NET segítségével. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

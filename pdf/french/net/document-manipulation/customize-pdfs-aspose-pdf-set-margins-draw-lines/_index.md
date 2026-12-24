@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment personnaliser des PDF avec Aspose.PDF pour .NET : définir les marges et tracer des lignes
 
 ## Introduction
@@ -175,11 +168,3 @@ La création de PDF avec des marges de page personnalisées et le traçage de li
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage pour maîtriser la création et la personnalisation de PDF avec Aspose.PDF pour .NET et profitez dès aujourd'hui de ses fonctionnalités robustes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

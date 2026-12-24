@@ -39,10 +39,6 @@ title: Wie man einen OpenAI-Client erstellt und eine PDF‑Zusammenfassung in C#
 url: /de/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen OpenAI‑Client erstellt und eine PDF‑Zusammenfassung in C# generiert
 
 Wenn Sie **einen OpenAI‑Client** für Dokumenten‑Verarbeitungs‑Aufgaben benötigen, zeigt Ihnen diese Anleitung eine vollständige End‑zu‑End‑Lösung. Sie sehen, wie Sie eine PDF‑Datei in eine prägnante Zusammenfassung umwandeln, die Zusammenfassung sowohl als Klartext als auch als neue PDF‑Datei abrufen und schließlich diese PDF‑Zusammenfassung auf der Festplatte speichern.
@@ -199,13 +195,7 @@ Beim Ausführen des Programms wird die Klartext‑Zusammenfassung in der Konsole
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man den OpenAI‑API‑Client in C# mit Aspose.Pdf.AI initialisiert und PDFs mit KI zusammenfasst](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Wie man PDF in eine Zusammenfassung mit Aspose.Pdf.AI in C# konvertiert](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

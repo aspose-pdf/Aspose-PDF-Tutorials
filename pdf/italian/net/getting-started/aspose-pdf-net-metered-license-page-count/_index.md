@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.PDF .NET: applicazione di una licenza a consumo e recupero del conteggio delle pagine PDF
 
 ## Introduzione
@@ -179,11 +172,3 @@ Pronti a implementare queste soluzioni? Iniziate a sperimentare e scoprite come 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Questo tutorial si propone di fornire una guida completa per gli sviluppatori che desiderano sfruttare le funzionalità di Aspose.PDF nelle loro applicazioni .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

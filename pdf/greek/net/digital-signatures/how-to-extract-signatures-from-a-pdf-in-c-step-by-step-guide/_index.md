@@ -25,10 +25,6 @@ title: Πώς να εξάγετε υπογραφές από PDF σε C# – Οδ
 url: /el/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε υπογραφές από ένα PDF σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε υπογραφές** από ένα PDF χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές χρειάζονται να ελέγξουν υπογεγραμμένες συμβάσεις, να επαληθεύσουν την αυθεντικότητα ή απλώς να καταγράψουν τους υπογράφοντες σε μια αναφορά. Το καλό νέο; Με λίγες γραμμές C# και τη βιβλιοθήκη Aspose.PDF μπορείτε να διαβάσετε τις υπογραφές PDF, να φορτώσετε το έγγραφο PDF με στυλ C# και να εξάγετε κάθε ψηφιακή υπογραφή που είναι ενσωματωμένη στο αρχείο.
@@ -251,8 +247,3 @@ No digital signatures were detected in this PDF.
 Καλή προγραμματιστική δουλειά, και ας είναι πάντα τα PDFs σας σωστά υπογεγραμμένα! 
 
 ![πώς να εξάγετε υπογραφές από ένα PDF χρησιμοποιώντας C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

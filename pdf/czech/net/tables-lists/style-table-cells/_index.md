@@ -78,23 +78,11 @@ og_description: Rychle formátujte buňky tabulky v PDF pomocí vlastních barev
 og_image_alt: Příručka ukazující, jak stylovat barvu pozadí, okraj a odsazení buněk tabulky v PDF pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobte pozadí, okraje a odsazení buněk tabulky v PDF pomocí Aspose.Pdf pro .NET
 Cílem tohoto tutoriálu je ukázat, jak vytvořit PDF dokument, přidat dvousloupcovou tabulku a přesně řídit vzhled každé buňky. Nastavením barev pozadí, definováním okrajů a úpravou odsazení můžete zvýraznit data v tabulce a dosáhnout profesionálního vzhledu. Příklad používá třídy Aspose.Pdf Document a Table k demonstraci jednotlivých možností stylování.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -132,12 +120,3 @@ A: Ano, vytvořte `BorderInfo` s konkrétním `BorderSide` (např. `new BorderIn
 
 **Q: Jak mohu po zobrazeném kódu přidat třetí řádek do tabulky?**  
 A: Vytvořte novou instanci `Row` pomocí `Row newRow = dataTable.Rows.Add();` a poté přidejte buňky do `newRow.Cells` stejně jako u předchozích řádků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

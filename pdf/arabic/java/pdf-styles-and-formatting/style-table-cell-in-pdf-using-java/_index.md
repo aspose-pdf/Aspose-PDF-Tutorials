@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نمط خلية الجدول في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -106,11 +99,3 @@ pdfDocument.save("StyledTable.pdf");
 ### أين يمكنني العثور على المزيد من دروس وموارد Aspose.PDF لـ Java؟
 
 للحصول على دروس تعليمية ووثائق شاملة، قم بزيارة ملف Aspose.PDF الخاص بوثائق Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

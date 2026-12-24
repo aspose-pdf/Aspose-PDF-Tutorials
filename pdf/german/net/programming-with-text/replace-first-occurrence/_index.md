@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstes Vorkommen ersetzen
 
 ## Einführung
@@ -154,11 +148,3 @@ Absolut! Sie können viele Eigenschaften eines `TextFragment`, einschließlich P
 
 ### Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?
 Überprüfen Sie die [Aspose-Tutorial-Seite](https://releases.aspose.com/pdf/net/) für ausführliche Beispiele und Codeausschnitte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

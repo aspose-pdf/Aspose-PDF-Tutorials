@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET で PDF に透明なテキスト効果を作成する
 
 Aspose.PDF for .NET を使えば、透明なテキストや図形を使って PDF ドキュメントの魅力を高めることができます。この強力なライブラリを使えば、テキストとグラフィック要素の両方に透明効果を適用し、視覚的に魅力的なドキュメントを作成できます。透かし、オーバーレイ、クリエイティブなドキュメントデザインに最適です。
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-transparent-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## インストール手順
 
@@ -50,11 +38,3 @@ Aspose.PDF for .NET を使えば、透明なテキストや図形を使って PD
 - [Aspose.PDF for .NET ドキュメント](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF for .NET API リファレンス](https://reference.aspose.com/pdf/net/)
 - [最新バージョンをダウンロード](https://releases.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

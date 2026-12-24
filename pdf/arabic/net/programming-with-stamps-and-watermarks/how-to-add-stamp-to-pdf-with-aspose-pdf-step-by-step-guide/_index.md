@@ -23,10 +23,6 @@ title: كيفية إضافة ختم إلى PDF باستخدام Aspose.Pdf – �
 url: /ar/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ختم إلى PDF باستخدام Aspose.Pdf – دليل خطوة‑بخطوة
 
 **كيفية إضافة ختم** إلى ملف PDF هو احتياج شائع عندما تريد وضع علامة تجارية أو توثيق أو ببساطة إضافة ملاحظة إلى المستند. هل تساءلت يوماً عن أسهل طريقة لوضع ختم PDF دون التعامل مع الرسومات منخفضة المستوى؟ في هذا الدرس سنستعرض حلاً كاملاً جاهزاً للتنفيذ يُظهر **كيفية إضافة ختم** ويشرح *لماذا* كل سطر مهم.
@@ -211,8 +207,3 @@ pdfDocument.Pages[1].AddStamp(imageStamp);
 هل أنت مستعد للخطوة التالية؟ جرّب ختم كل صفحة داخل حلقة، جرب خطوطًا مختلفة، أو اجمع بين الختم النصي والصوري لإنشاء ختم احترافي. السماء هي الحد، ومع Aspose.Pdf لديك محرك موثوق تحت الغطاء.
 
 إذا واجهت أي صعوبات، اترك تعليقًا أو راجع وثائق Aspose.Pdf لمزيد من خيارات التخصيص. طباعة خُتم سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

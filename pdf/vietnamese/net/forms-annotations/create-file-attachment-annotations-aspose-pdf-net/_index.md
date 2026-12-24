@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm chú thích tệp đính kèm vào PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -160,12 +153,3 @@ Bây giờ bạn đã có kiến thức để thêm chú thích tệp đính kè
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.PDF cho .NET và khám phá tiềm năng thao tác PDF động!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

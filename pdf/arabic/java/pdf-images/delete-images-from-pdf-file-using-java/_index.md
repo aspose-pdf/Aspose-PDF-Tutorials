@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف الصور من ملف PDF باستخدام Java
-
 
 في هذا الدليل التفصيلي، سنستكشف كيفية حذف الصور من ملف PDF باستخدام لغة برمجة جافا، وذلك بمساعدة Aspose.PDF لجافا. Aspose.PDF مكتبة فعّالة تُمكّن المطورين من العمل مع ملفات PDF برمجيًا، مما يجعلها الخيار الأمثل لهذه المهمة.
 
@@ -162,11 +155,3 @@ pdfDocument.save("modified.pdf");
 ### هل هناك أي قيود على إزالة الصور باستخدام Aspose.PDF لـ Java؟
 
 على الرغم من أن Aspose.PDF لجافا أداة فعّالة للعمل مع ملفات PDF، إلا أنه من الضروري الانتباه إلى القيود المحتملة. قد تُشكّل بعض ملفات PDF المعقدة التي تحتوي على صور مشفرة أو مضغوطة صعوبة في إزالتها. تأكد من مراجعة الوثائق واستشارة دعم Aspose في الحالات الخاصة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

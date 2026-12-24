@@ -23,10 +23,6 @@ title: PDF maken van JPG in C# – Complete gids met bijsnijden en nieuwe pagina
 url: /nl/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van JPG in C# – Volledige gids met bijsnijden en nieuwe pagina's
 
 Heb je ooit **PDF maken van JPG** moeten, maar wist je niet hoe je alleen het deel dat je echt wilt behouden? Je bent niet de enige. In veel apps—denk aan facturen, bonnen of foto‑boeken—moeten ontwikkelaars een afbeelding omzetten naar een PDF terwijl ze de ongewenste randen weggooien.  
@@ -253,8 +249,3 @@ Probeer het: wissel de bijsnijdlogica, experimenteer met A4‑pagina's, of koppe
 - **Meerdere PDF's samenvoegen** met `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Elk van deze onderwerpen bouwt voort op de basis die je net onder de knie hebt, dus je bent goed gepositioneerd om ze te verkennen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

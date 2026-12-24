@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rajz hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -180,11 +174,3 @@ A dokumentáció elérhető a [Aspose dokumentációs oldal](https://reference.a
 ### Hogyan kaphatok támogatást az Aspose.PDF for .NET fájlhoz?
 
 Támogatásért látogassa meg a következőt: [Aspose fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

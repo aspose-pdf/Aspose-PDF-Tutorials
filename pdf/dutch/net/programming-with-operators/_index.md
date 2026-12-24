@@ -6,14 +6,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met operatoren
-
 
 De tutorials "Programmeren met operatoren" van Aspose.PDF voor .NET begeleiden u door de essentiële concepten en technieken voor het werken met operatoren in PDF-programmering. U leert hoe u de inhoud, lay-out en eigenschappen van PDF-documenten kunt bewerken met operatoren. Deze tutorials helpen u veelgebruikte bewerkingen onder de knie te krijgen en aangepaste PDF-documenten te maken met Aspose.PDF voor .NET. Volg deze tutorials om uw PDF-programmeervaardigheden te verbeteren en professioneel ogende documenten te creëren.
 
@@ -32,11 +25,3 @@ De tutorials "Programmeren met operatoren" van Aspose.PDF voor .NET begeleiden u
 | [Lege PDF-dictionary maken in C# met Aspose.Pdf](./create-empty-pdf-dictionary-in-c-with-aspose-pdf/) | Leer hoe u een lege PDF-dictionary maakt met Aspose.Pdf in C#. |  
 | [Lege grafische status maken in een PDF met C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | Leer hoe u een lege grafische status maakt in een PDF met C#. |  
 | [Hoe graphics state PDF toe te voegen met Aspose.PDF in C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | Leer hoe u een graphics state PDF toevoegt met Aspose.PDF in C#. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

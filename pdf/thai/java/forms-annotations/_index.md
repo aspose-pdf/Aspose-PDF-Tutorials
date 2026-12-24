@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แบบฟอร์ม PDF และบทช่วยสอนเกี่ยวกับคำอธิบายประกอบสำหรับ Aspose.PDF Java
 
 เรียนรู้ฟีเจอร์ PDF แบบโต้ตอบด้วยแบบฟอร์มและคำอธิบายประกอบ Aspose.PDF ที่ครอบคลุมสำหรับนักพัฒนา Java คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงให้คุณเห็นถึงวิธีการสร้างและกรอกแบบฟอร์ม PDF การนำฟังก์ชัน AcroForms และ XFA ไปใช้ การเพิ่มและจัดการคำอธิบายประกอบ ความคิดเห็น และองค์ประกอบการมาร์กอัป บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java โดยละเอียดสำหรับการสร้างเอกสาร PDF แบบโต้ตอบที่รองรับการป้อนข้อมูลจากผู้ใช้ การทำงานร่วมกัน และการนำเสนอเนื้อหาแบบไดนามิก
@@ -83,11 +78,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Java](https://releases.aspose.com/pdf/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

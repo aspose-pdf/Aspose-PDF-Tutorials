@@ -64,10 +64,6 @@ title: C#와 Aspose.Pdf를 사용하여 PDF 불투명도 변경 방법 – 단�
 url: /ko/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Pdf를 사용하여 PDF 불투명도 변경 방법 – 단계별 가이드
 
 특정 요소에 대한 **PDF 불투명도 변경 방법**이 필요하다면, 이 튜토리얼은 완전하고 실행 가능한 솔루션을 보여줍니다. ExtGState 사전을 편집하고, 스트로크와 채우기 불투명도를 모두 설정하며, 블렌드 모드를 선택하는 방법을 몇 줄의 C# 코드로 확인할 수 있습니다.
@@ -245,8 +241,3 @@ var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 
 - [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [How to change PDF transparency in C# using Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

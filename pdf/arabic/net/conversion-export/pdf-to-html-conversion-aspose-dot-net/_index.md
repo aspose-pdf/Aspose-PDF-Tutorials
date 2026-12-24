@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحويل PDF إلى HTML باستخدام تضمين الموارد باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -184,11 +177,3 @@ A1: استخدم وحدات em لتحديد موضع الحروف واحفظ ا�
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان تحويل ملفات PDF إلى HTML باستخدام الموارد المضمنة باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

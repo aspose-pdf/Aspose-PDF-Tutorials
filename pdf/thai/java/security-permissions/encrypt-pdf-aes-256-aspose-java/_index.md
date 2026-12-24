@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้ารหัสเอกสาร PDF โดยใช้การเข้ารหัส AES-256 ด้วย Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -33,7 +28,6 @@
 
 - **Aspose.PDF สำหรับ Java**:ใช้เวอร์ชัน 25.3 ขึ้นไป
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 
 - ติดตั้ง Java Development Kit (JDK) บนระบบของคุณ
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

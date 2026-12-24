@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF图像处理
-
 
 在 PDF 文档处理领域，图像至关重要。借助 Aspose.PDF for Java，您可以开启 PDF 图像处理的无限可能。在我们的系列教程中，我们将指导您使用 Java 处理 PDF 文件中图像的复杂细节。无论您是想提取、编辑、替换还是优化图像，这些教程都能为您提供必要的知识和实践经验，帮助您高效地实现目标。
 
@@ -49,11 +42,3 @@
 学习如何使用 Aspose.PDF for Java 替换 PDF 文件中的图像。本指南包含无缝图像替换的分步指南和代码示例。
 ### [使用 Java 设置 PDF 中图像的 DPI 或 PPI](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 遵循我们关于使用 Java 设置 PDF 中 DPI/PPI 的分步指南，优化 PDF 图像质量。了解如何增强文档的打印和数字显示效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

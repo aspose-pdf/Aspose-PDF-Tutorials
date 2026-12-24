@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận tất cả các tệp đính kèm trong tệp PDF
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Có, bạn có thể xin giấy phép tạm thời cho Aspose.PDF [đây](https:
 
 ### Tôi có thể tìm tài liệu ở đâu?
 Tài liệu về Aspose.PDF cho .NET có thể được tìm thấy [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة النص لمحتويات المربع العائم في ملف PDF
 
 ## مقدمة
@@ -140,11 +134,3 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.PDF؟  
 يمكن العثور على وثائق مفصلة [هنا](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

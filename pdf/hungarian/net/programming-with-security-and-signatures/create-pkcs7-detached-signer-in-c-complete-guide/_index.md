@@ -49,10 +49,6 @@ title: PKCS7 leválasztott aláíró létrehozása C#-ban – Teljes útmutató
 url: /hu/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PKCS7 leválasztott aláíró létrehozása C#‑ban – Teljes útmutató
 
 Szükséged volt már **PKCS7 leválasztott aláíró** létrehozására C#‑ban, de nem tudtad, hol kezdjed? Nem vagy egyedül. Legyen szó biztonságos dokumentumfolyamról vagy jogi PDF‑ekhez szükséges megfelelõ digitális aláírásról, a PKCS7 leválasztott aláíró elsajátítása alapvetõ készség minden .NET fejlesztõ számára.
@@ -207,15 +203,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 Az alábbi program teljes, másolás‑beillesztés‑kész kód. .NET 6+ és a legújabb Aspose.Pdf for .NET csomaggal fordítható.
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Create Custom Pdf Stamps Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Create Custom Tables In Pdfs Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

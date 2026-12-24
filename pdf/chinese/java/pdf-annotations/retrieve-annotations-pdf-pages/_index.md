@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PDF 页面检索注释
-
 
 ## 介绍
 
@@ -90,11 +83,3 @@ Aspose.PDF for Java 支持检索各种注释类型，包括文本注释、高亮
 ### 我可以使用 Aspose.PDF for Java 自动化注释检索过程吗？
 
 是的，您可以使用 Aspose.PDF for Java 自动化注释检索过程。您可以创建脚本或应用程序，以编程方式从 PDF 文档中检索注释，使其成为文档处理工作流程中非常有价值的工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

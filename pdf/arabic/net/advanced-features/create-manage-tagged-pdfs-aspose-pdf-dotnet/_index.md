@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF المُعلَّمة وإدارتها باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -189,11 +182,3 @@ document.Save(outputDirectory + "/TaggedPDFContent.pdf");
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 
 حاول تنفيذ هذه الحلول اليوم لتعزيز قدرات إدارة المستندات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

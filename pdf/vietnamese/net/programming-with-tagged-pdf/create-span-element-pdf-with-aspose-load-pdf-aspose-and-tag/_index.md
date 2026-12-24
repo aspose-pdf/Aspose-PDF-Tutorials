@@ -52,10 +52,6 @@ title: Tạo phần tử Span PDF với Aspose – Tải PDF bằng Aspose và G
 url: /vi/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Phần tử Span trong PDF với Aspose – Tải PDF bằng Aspose và Gắn Thẻ Nội Dung
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create span element pdf** một cách lập trình khi làm việc với Aspose.Pdf chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần gắn thẻ các phần của tài liệu hiện có để hỗ trợ truy cập hoặc xử lý tùy chỉnh, và việc “tìm kiếm trong tài liệu” thường mất thời gian.
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tạo PDF Được Gắn Thẻ với Aspose.PDF cho .NET: Nâng Cao Khả Năng Truy Cập](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Tạo và Quản Lý PDF Được Gắn Thẻ với Aspose.PDF cho .NET: Nâng Cao Khả Năng Truy Cập và SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Tạo & Xác Thực PDF Được Gắn Thẻ cho Khả Năng Truy Cập với Aspose.PDF cho .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snel krimpende afbeeldingen
 
 ## Invoering
@@ -188,11 +182,3 @@ Jazeker! Integratie is een fluitje van een cent als je het via NuGet toevoegt, e
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 Voor vragen of problemen kunt u terecht op de [Aspose PDF-forum voor ondersteuning](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

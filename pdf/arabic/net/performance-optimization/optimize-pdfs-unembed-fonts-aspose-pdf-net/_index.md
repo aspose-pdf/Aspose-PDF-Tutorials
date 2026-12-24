@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إلغاء تضمين الخطوط في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -172,12 +165,3 @@ pdfDocument.Save(dataDir + "OptimizeDocument_out.pdf");
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا البرنامج التعليمي، يمكنك تحسين ملفات PDF بفعالية باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

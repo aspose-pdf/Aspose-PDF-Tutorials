@@ -24,10 +24,6 @@ title: PDF renderelése C#‑ban – Teljes útmutató PNG, HTML és pecsételé
 url: /hu/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan rendereljünk PDF-et C#‑ban – Teljes útmutató PNG‑hez, HTML‑hez és pecsételéshez
 
 Gondolkodtál már azon, **hogyan renderelj PDF-et** egy .NET alkalmazásban anélkül, hogy egyetlen glifet is elveszítenél? Lehet, hogy kipróbáltad a gyors `PdfRenderer`‑t, csak hogy hiányzó karaktereket láss, vagy egy éles PNG‑re van szükséged egy bélyegképhez, de a kimenet szaggatottnak tűnik. Tapasztalatom szerint a megfelelő renderelési beállítások és a betűkészlet kezelése a különbséget jelenti egy hibás előnézet és egy pixel‑tökéletes kép között.
@@ -271,8 +267,3 @@ A: Slightly, because Aspose scans each font stream. The trade‑off is usually w
 A: Absolutely. Just iterate over `sourcePdf.Pages` and call `pngDevice.Process(page, $"page{page.Number}.png")`. Remember to dispose of each `Document` if you open them separately.
 
 **Q: What if**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

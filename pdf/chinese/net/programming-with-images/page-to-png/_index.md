@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 页面转PNG
 
 ## 介绍
@@ -143,11 +137,3 @@ Aspose.PDF for .NET 是一个功能强大的库，旨在在 .NET 应用程序中
 
 ### 如何解决使用 Aspose.PDF 时出现的问题？  
 如需支持，您可以访问 Aspose 论坛 [这里](https://forum.aspose.com/c/pdf/10)，社区成员和开发人员在这里讨论问题和解决方案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

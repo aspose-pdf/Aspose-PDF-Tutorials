@@ -44,10 +44,6 @@ title: Hur man lägger till vattenstämpel i PDF – Lägg till textöverlagring
 url: /sv/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till vattenstämpel i PDF – Lägg till textöverlagring i PDF med Aspose
 
 Har du någonsin funderat **hur man lägger till vattenstämpel i PDF**‑filer utan att leta efter en tung redigerare? Du är inte ensam. I många projekt—tänk automatiserad rapportgenerering eller batch‑bearbetning av fakturor—kan en subtil vattenstämpel eller en anpassad textöverlagring göra skillnaden mellan en professionell leverans och en rörig hög av sidor.
@@ -285,8 +281,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

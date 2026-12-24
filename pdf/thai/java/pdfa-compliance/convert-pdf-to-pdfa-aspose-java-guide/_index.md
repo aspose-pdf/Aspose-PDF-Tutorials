@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีแปลงไฟล์ PDF เป็น PDF/A โดยใช้ Aspose.PDF สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ A: รูปแบบแต่ละรูปแบบมีระดับก�
 - **ดาวน์โหลด**:เข้าถึงเวอร์ชั่นห้องสมุดล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/pdf/java/).
 - **ซื้อ**:รับใบอนุญาตของคุณผ่าน [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:เริ่มทดลองใช้งานด้วยการทดลองใช้ฟรี
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

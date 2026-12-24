@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Akadálymentesített, strukturált, címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával
 
 A mai digitális világban kulcsfontosságú a dokumentumok akadálymentesítése. Ez az oktatóanyag végigvezeti Önt strukturált, címkézett PDF dokumentumok létrehozásán az Aspose.PDF for .NET használatával, amely javítja a PDF-ek akadálymentesítését és olvashatóságát.
@@ -230,11 +223,3 @@ Telepítheted a .NET CLI-n, a Package Manageren vagy a NuGet Package Manager fel
 
 **3. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
 Igen, elkezdheti egy ideiglenes licenccel a funkcióinak kiértékelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

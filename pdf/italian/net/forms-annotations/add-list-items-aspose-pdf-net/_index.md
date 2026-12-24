@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere elementi di elenco ai moduli PDF utilizzando Aspose.PDF .NET: una guida completa
 ## Introduzione
 Nell'era digitale, migliorare i moduli PDF aggiungendo opzioni di elenco dinamico è essenziale per automatizzare i flussi di lavoro dei documenti, aggiornare i moduli di sondaggio o aumentare l'interattività. Questa guida illustra come aggiungere elementi di elenco a un modulo PDF esistente utilizzando Aspose.PDF per .NET.
@@ -138,11 +131,3 @@ Pronti a provarci? Implementate queste soluzioni nel vostro prossimo progetto e 
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 Esplora queste risorse per approfondire la tua conoscenza ed espandere le tue capacità con Aspose.PDF per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

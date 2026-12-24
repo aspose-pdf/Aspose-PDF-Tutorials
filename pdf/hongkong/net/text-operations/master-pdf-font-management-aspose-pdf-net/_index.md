@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 字型管理
 
 ## 介紹
@@ -146,11 +139,3 @@ A5：參觀 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/tempor
   - 購買： [立即購買](https://purchase.aspose.com/buy)
   - 臨時執照： [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援**：從社區獲取協助 [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

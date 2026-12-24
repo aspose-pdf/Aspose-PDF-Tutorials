@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till olika rubriker i PDF-fil
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du kan använda `VerticalAlignment.Center` för det, och se till att den är per
 
 ### Var kan jag hitta mer information om Aspose.PDF?  
 Du kan kolla in [dokumentation](https://reference.aspose.com/pdf/net/) för detaljerade guider och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

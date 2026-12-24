@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenausrichtung entsprechend den Bildabmessungen
 
 ## Einführung
@@ -149,11 +143,3 @@ Unterstützung finden Sie auf der [Aspose-Forum](https://forum.aspose.com/c/pdf/
 
 ### Welche Dateitypen kann ich mit Aspose in PDF konvertieren?
 Aspose.PDF unterstützt eine Vielzahl von Dateiformaten, darunter Bilder, Word-Dokumente, Excel-Tabellen und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

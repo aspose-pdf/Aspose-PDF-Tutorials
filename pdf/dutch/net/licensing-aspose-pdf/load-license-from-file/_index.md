@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentie laden uit bestand
 
 ## Invoering
@@ -111,11 +105,3 @@ Controleer of het pad naar het licentiebestand correct is en of het bestand toeg
 
 ### Is het mogelijk om een meterlicentie aan te vragen?  
 Ja, Aspose.PDF ondersteunt gedoseerde licenties, waarmee u alleen betaalt voor de resources die u gebruikt. Dit kan op een vergelijkbare manier worden ingesteld door de `Metered` klasse en het instellen van de sleutels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

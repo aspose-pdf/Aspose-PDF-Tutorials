@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment parcourir les signets PDF avec Aspose.PDF pour .NET
 
 Bienvenue dans ce guide complet sur l'itération des signets dans un document PDF avec Aspose.PDF pour .NET. Ce tutoriel vous aidera à charger et analyser efficacement des fichiers PDF, à extraire les données des signets et à explorer les applications pratiques de ces fonctionnalités.
@@ -180,12 +173,3 @@ A : Parcourez de manière récursive les signets enfants à l'aide d'une métho
 - **Forum d'assistance**: [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Commencez à mettre en œuvre ces techniques dès aujourd’hui et exploitez tout le potentiel de la gestion des signets PDF dans vos applications .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

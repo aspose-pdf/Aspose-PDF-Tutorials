@@ -24,10 +24,6 @@ title: Hur man lägger till Bates – Steg‑för‑steg‑guide för PDF-filer
 url: /sv/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till Bates – Komplett PDF-guide
 
 Har du någonsin undrat **how to add bates** till en juridisk PDF utan att förstöra den sökbara texten? Du är inte ensam. På många advokatbyråer och e‑discovery‑projekt är ett Bates‑nummer ett måste‑fot, men du vill också att det ska vara osynligt för OCR‑verktyg. Den här handledningen visar **how to add bates** med Aspose.Pdf för .NET, och på vägen kommer vi också att gå igenom **add bates number pdf**, **add custom stamp pdf**, **add invisible watermark pdf**, och till och med **add page footer pdf** i en praktisk lösning.
@@ -207,8 +203,3 @@ Vi har gått igenom **how to add bates** till en PDF från början till slut, de
 Nästa steg? Prova att byta textstämpeln mot en bildstämpel, experimentera med olika artefakttyper, eller integrera denna logik i en batch‑bearbetningstjänst som automatiskt Bates‑numrerar varje dokument i en mapp. Möjligheterna är oändliga, och nu har du en solid grund att bygga vidare på.
 
 Lycka till med kodningen, och må dina PDF‑filer alltid vara perfekt numrerade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

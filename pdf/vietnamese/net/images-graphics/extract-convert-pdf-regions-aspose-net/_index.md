@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác PDF: Trích xuất và chuyển đổi các vùng trang PDF cụ thể thành hình ảnh bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -204,11 +197,3 @@ Sẵn sàng nâng cao kỹ năng xử lý PDF của bạn lên một tầm cao m
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Tận dụng sức mạnh của Aspose.PDF .NET để nâng cao khả năng xử lý PDF và hợp lý hóa quy trình xử lý tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

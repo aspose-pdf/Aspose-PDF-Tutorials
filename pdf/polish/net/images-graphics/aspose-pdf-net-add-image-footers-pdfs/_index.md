@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać stopki obrazkowe do plików PDF za pomocą Aspose.PDF .NET w C#
 
 ## Wstęp
@@ -171,12 +164,3 @@ Gotowy, aby zacząć ulepszać swoje pliki PDF? Spróbuj już dziś!
 - **Forum wsparcia**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten samouczek był dla Ciebie pomocny. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

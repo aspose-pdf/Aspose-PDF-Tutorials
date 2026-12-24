@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teks Di Header File PDF
 
 ## Perkenalan
@@ -150,11 +144,3 @@ Anda dapat menargetkan halaman-halaman tertentu dengan menggunakan kondisi dalam
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan tutorial?
 Itu [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) memiliki banyak contoh dan tutorial untuk membantu Anda menyelaminya lebih dalam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملائمة محتويات الصفحة في ملف PDF
 
 ## مقدمة
@@ -135,11 +129,3 @@ doc.Save(dataDir + "output_fitted.pdf");
 
 ### كيف يمكنني طلب الدعم لـ Aspose.PDF؟
 يمكنك الوصول إلى منتدى الدعم [هنا](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة بشأن أي استفسارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

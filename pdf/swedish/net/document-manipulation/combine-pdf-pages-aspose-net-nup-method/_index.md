@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kombinera PDF-sidor effektivt med Aspose.PDF för .NET: Guide till N-Up-metoden
 
 ## Introduktion
@@ -148,11 +141,3 @@ Redo att omsätta det du lärt dig i praktiken? Experimentera med olika N-Up-kon
 - **Köpa**Förvärva licenser för Aspose-produkter via [Köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Testa Aspose.PDF-funktionerna med en gratis provperiod från [Sida med utgåvor](https://releases.aspose.com/pdf/net/).
 - **Stöd**Få hjälp och dela frågor om [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

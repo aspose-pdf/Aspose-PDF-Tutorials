@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ संसाधनों से छवि हटाएं
-
 
 इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.PDF for Java लाइब्रेरी का उपयोग करके PDF दस्तावेज़ से छवियों को हटाने की प्रक्रिया से अवगत कराएँगे। Aspose.PDF एक शक्तिशाली Java API है जो आपको प्रोग्रामेटिक रूप से PDF फ़ाइलों में हेरफेर करने की अनुमति देता है। चाहे आपको PDF से सामग्री जोड़ने, संशोधित करने या हटाने की आवश्यकता हो, Aspose.PDF आपको आवश्यक उपकरण प्रदान करता है।
 
@@ -128,11 +121,3 @@ Java के लिए Aspose.PDF स्थापित करने के ल�
 ### क्या Aspose.PDF for Java अन्य PDF मैनिपुलेशन कार्यों के लिए उपयुक्त है?
 
 हां, Aspose.PDF for Java एक बहुमुखी लाइब्रेरी है जो विभिन्न PDF मैनिपुलेशन कार्यों को संभाल सकती है, जिसमें टेक्स्ट, इमेज, एनोटेशन और बहुत कुछ जोड़ना शामिल है। यह Java अनुप्रयोगों में PDF फ़ाइलों के साथ काम करने के लिए एक व्यापक समाधान है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 从 PDF 文件中删除文档打开操作
-
 
 ## 使用 Java 从 PDF 文件中删除文档打开操作的简介
 
@@ -115,11 +108,3 @@ PDF 文件中的“文档打开操作”功能允许您指定打开 PDF 文档�
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多信息？
 
 您可以在以下位置找到 Aspose.PDF for Java 的全面文档和示例 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

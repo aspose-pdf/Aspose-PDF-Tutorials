@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc chỉnh sửa biểu mẫu PDF với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Bây giờ bạn đã thành thạo việc tải, sửa đổi và lưu biểu m
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu cải tiến ứng dụng Java của bạn với Aspose.PDF ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

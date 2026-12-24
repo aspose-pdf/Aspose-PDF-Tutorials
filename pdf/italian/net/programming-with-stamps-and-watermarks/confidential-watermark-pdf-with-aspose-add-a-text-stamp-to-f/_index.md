@@ -26,10 +26,6 @@ title: 'Filigrana confidenziale PDF con Aspose: Aggiungi un timbro di testo alla
 url: /it/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filigrana PDF confidenziale – Come aggiungere un timbro di testo nella prima pagina
 
 Hai mai avuto bisogno di un **confidential watermark PDF** ma non sapevi come applicare un’etichetta solo alla prima pagina? Non sei solo: molti sviluppatori si chiedono “Come aggiungo un’etichetta confidenziale senza rovinare il layout?”.  
@@ -251,8 +247,3 @@ Ora disponi di un metodo solido, pronto per la produzione, per **aggiungere un�
 * Integrare il codice in un’API ASP.NET Core così gli utenti possono caricare PDF e ricevere versioni con filigrana al volo.
 
 Provalo, modifica le dimensioni e lascia che la tecnica **add text stamp pdf** diventi uno strumento fondamentale nella tua cassetta degli attrezzi per la sicurezza dei documenti. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z dokumentem
 
 Zasób zawiera samouczki dotyczące programowania funkcji dokumentu w bibliotece Aspose.PDF for .NET. Jest to szczegółowy przewodnik, który wyjaśnia, jak programowo tworzyć i manipulować dokumentami PDF przy użyciu biblioteki Aspose.PDF for .NET. Samouczki obejmują szeroki zakres tematów, w tym dodawanie tekstu, obrazów, tabel i wykresów do dokumentów PDF, pracę z zakładkami, linkami i adnotacjami, dodawanie zabezpieczeń i podpisów cyfrowych do dokumentów oraz optymalizację rozmiaru i jakości dokumentów PDF. Samouczki są nieocenionym zasobem dla programistów, którzy chcą programowo pracować z dokumentami PDF przy użyciu biblioteki Aspose.PDF for .NET.
@@ -63,11 +57,3 @@ Zasób zawiera samouczki dotyczące programowania funkcji dokumentu w bibliotece
 | [Jak odczytać dokument Word i wyodrębnić określoną stronę – przewodnik C#](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Dowiedz się, jak w C# odczytać dokument Word i wyodrębnić wybraną stronę przy użyciu Aspose.Words. |  
 | [Jak utworzyć pusty słownik PDF za pomocą Aspose.PDF w C#](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Dowiedz się, jak utworzyć pusty słownik PDF przy użyciu Aspose.PDF w języku C#. |
 | [Jak utworzyć pusty słownik PDF i edytować zasoby PDF przy użyciu Aspose.PDF w C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Dowiedz się, jak utworzyć pusty słownik PDF oraz modyfikować zasoby dokumentu przy pomocy Aspose.PDF w C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment décrypter des fichiers PDF avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -156,12 +149,3 @@ Pour améliorer davantage vos compétences, envisagez d’explorer d’autres fo
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce tutoriel vous a été utile. Si vous avez des questions ou besoin d'aide, n'hésitez pas à nous contacter via le forum d'assistance ! Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

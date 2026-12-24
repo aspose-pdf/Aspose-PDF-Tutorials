@@ -23,10 +23,6 @@ title: Добавление водяного знака в PDF на C# – по
 url: /ru/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить водяной знак в PDF на C# – Полное руководство с Aspose
 
 Когда‑нибудь вам нужно было **add watermark PDF** в отчёт, контракт или счёт, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах требование появляется сразу после генерации PDF, и самый быстрый способ реализовать его в C# — использовать `TextStamp` из Aspose.Pdf.  
@@ -276,8 +272,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 Готовы к следующему вызову? Попробуйте комбинировать эту технику с **add text stamp pdf** для динамически генерируемых счетов, либо изучите **load pdf document c#** для объединения нескольких PDF перед штампованием. Возможностей бесконечно много, а с фундаментальными знаниями, изложенными здесь, вы будете уверенно решать любые задачи, связанные с PDF, в .NET.
 
 Есть вопросы или нашли хитрый приём? Оставьте комментарий ниже — мне нравится слышать, как разработчики развивают эти сниппеты дальше. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

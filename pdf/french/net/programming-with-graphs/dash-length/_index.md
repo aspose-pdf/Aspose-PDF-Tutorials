@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Longueur du tiret
 
 ## Introduction
@@ -150,11 +144,3 @@ Vous pouvez accéder au support via le [Forum Aspose](https://forum.aspose.com/c
 
 ### Où puis-je acheter une licence pour Aspose.PDF pour .NET ?
 Vous pouvez acheter une licence [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

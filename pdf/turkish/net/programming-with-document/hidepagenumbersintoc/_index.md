@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçindekiler Tablosunda Sayfa Numaralarını Gizle
 
 ## giriiş
@@ -43,7 +37,6 @@ Artık ortamınız hazır ve paketler içe aktarılmış olduğuna göre, sürec
 ## Adım 1: PDF Belgenizi Başlatın
 
 İlk yapmamız gereken yeni bir PDF belgesi oluşturmak ve İçindekiler (TOC) sayfası eklemek.
-
 
 ```csharp
 // Belgeler dizinine giden yol.
@@ -157,11 +150,3 @@ Evet, her İçindekiler girişini belgedeki belirli bir bölüme bağlamak için
 
 ### Aspose.PDF için lisansa ihtiyacım var mı?
 Evet, üretim kullanımı için geçerli bir lisans gereklidir. Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/) Özellikleri test etmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

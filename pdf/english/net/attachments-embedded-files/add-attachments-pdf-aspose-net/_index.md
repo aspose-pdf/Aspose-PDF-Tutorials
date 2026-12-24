@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Attachments to PDF Files Using Aspose.PDF for .NET in C#
 
 In the digital world, efficient document management is essential for both personal and professional use. Developers often face challenges when adding attachments to PDF files without relying on third-party software like Adobe Acrobat. This tutorial demonstrates how to programmatically add attachments to a PDF file using the Aspose.PDF for .NET library in C#, streamlining your document management process.
@@ -165,12 +158,3 @@ Next steps include experimenting with other document manipulations and exploring
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 This guide should serve as a comprehensive starting point for anyone looking to enhance their PDF management capabilities using Aspose.PDF in .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका सेल में छवि जोड़ें
 
 ## परिचय
@@ -212,11 +206,3 @@ Aspose.PDF एक निःशुल्क परीक्षण प्रदा
 
 ### मैं Aspose.PDF के संबंध में सहायता कहां पा सकता हूं?  
 आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10) सामुदायिक सहायता और समस्या निवारण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

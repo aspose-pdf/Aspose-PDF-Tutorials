@@ -56,11 +56,6 @@ url: /fr/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des signets PDF Java – Navigation avec Aspose.PDF
 
 ## Introduction
@@ -237,12 +232,3 @@ R5 : Optimisez votre environnement en utilisant des I/O en flux, en traitant l
 - [Comment mettre à jour les signets PDF avec Aspose.PDF pour Java : guide étape par étape](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)  
 - [Récupérer les signets PDF Java avec Aspose.PDF – Guide complet](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)  
 - [Créer une table des matières (TOC) dans les PDF avec Aspose.PDF pour Java : guide du développeur](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

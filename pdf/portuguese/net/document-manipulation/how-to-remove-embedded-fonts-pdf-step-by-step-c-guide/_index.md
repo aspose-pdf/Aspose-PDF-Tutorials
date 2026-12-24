@@ -47,10 +47,6 @@ title: Como Remover Fontes Incorporadas de PDF – Guia passo a passo em C#
 url: /pt/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Remover Fontes Incorporadas de PDFs – Tutorial Completo em C#
 
 Já se perguntou **como remover fontes incorporadas de arquivos PDF** que continuam aumentando de tamanho? Você não está sozinho. Em muitos projetos — pense em geradores automáticos de relatórios ou pipelines de processamento em lote — esses fluxos de fontes ocultas podem acrescentar megabytes sem necessidade. A boa notícia? Com algumas linhas de C# e Aspose.Pdf você pode eliminar essas fontes de forma limpa, e o resultado é um documento mais leve e portátil.
@@ -234,8 +230,3 @@ Tem um caso de uso diferente? Talvez você precise manter certas fontes enquanto
 - [Desincorporar Fontes em PDFs Usando Aspose.PDF para .NET: Reduzir Tamanho de Arquivo e Melhorar Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Como Incorporar e Subconjuntar Fontes em PDFs Usando Aspose.PDF para .NET – Guia Completo](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Como Remover Todos os Anexos de um PDF Usando Aspose.PDF .NET: Guia Completo](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

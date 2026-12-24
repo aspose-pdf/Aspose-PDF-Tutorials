@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawiać strony do pliku PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -159,11 +152,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim projekcie już dzi�
 - **Bezpłatna wersja próbna**:Przetestuj funkcje bezpłatnie, korzystając z [bezpłatny link do wersji próbnej](https://releases.aspose.com/pdf/net/).
 - **Licencja tymczasowa**:Uzyskaj dostęp do rozszerzonych wersji próbnych dzięki tymczasowej licencji od [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji lub zadawaj pytania w [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

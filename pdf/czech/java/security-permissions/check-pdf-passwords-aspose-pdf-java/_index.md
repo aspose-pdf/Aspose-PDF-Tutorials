@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kontrolovat a spravovat hesla PDF pomocí Aspose.PDF pro Javu
 
 Pracujete ve svých obchodních procesech se zabezpečenými PDF dokumenty nebo potřebujete automatizovat kontroly přístupu? Tato komplexní příručka vám ukáže, jak pomocí nástroje Aspose.PDF pro Javu zjistit, zda je PDF soubor chráněn heslem, načíst bezpečnostní údaje a identifikovat správné heslo z pole.
@@ -174,11 +169,3 @@ Jako další kroky zvažte integraci těchto funkcí do větších systémů neb
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

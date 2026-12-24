@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Bookmark di Awal Halaman PDF
-
 
 ## Pengantar untuk Mengatur Bookmark di Awal Halaman PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF untuk Java kompatibel dengan Java 1.6 atau yang lebih tinggi. Pastika
 ### Di mana saya dapat menemukan lebih banyak tutorial Aspose.PDF untuk Java?
 
 Anda dapat menemukan lebih banyak tutorial dan dokumentasi Aspose.PDF untuk Java di situs web Aspose. Selain itu, Anda dapat menjelajahi dokumentasi Aspose.PDF untuk mempelajari kemampuan dan penggunaannya secara mendetail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

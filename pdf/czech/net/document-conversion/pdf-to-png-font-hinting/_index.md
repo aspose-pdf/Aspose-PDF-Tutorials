@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tipy pro převod písma z PDF do PNG
 
 ## Zavedení
@@ -134,11 +128,3 @@ Ano! Můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 Můžete najít podporu a diskuze v komunitě [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

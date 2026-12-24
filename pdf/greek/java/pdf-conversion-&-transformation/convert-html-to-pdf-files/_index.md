@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείων HTML σε PDF
-
 
 ## Εισαγωγή στη μετατροπή αρχείων HTML σε PDF
 
@@ -108,11 +101,3 @@ pdfDocument.save("output.pdf");
 ### Υπάρχουν περιορισμοί στη μετατροπή HTML σε PDF;
 
 Ενώ το Aspose.PDF για Java είναι ευέλικτο, οι σύνθετες ιστοσελίδες με δυναμικό περιεχόμενο ενδέχεται να απαιτούν πρόσθετη διαμόρφωση για βέλτιστη μετατροπή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

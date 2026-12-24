@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omfattande handledning: Optimera PDF-teckensnitt med Aspose.PDF .NET
 ## Introduktion
 Att hantera teckensnitt i PDF-filer är avgörande för att minska filstorleken och förbättra effektiviteten. Den här guiden fokuserar på att använda Aspose.PDF .NET för att ta bort onödiga teckensnitt och ersätta dem med ett professionellt teckensnitt som Arial Bold.
@@ -139,11 +132,3 @@ Genom att följa den här guiden har du lärt dig hur du optimerar PDF-filer med
 - [Gratis provperiod](https://releases.aspose.com/pdf/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

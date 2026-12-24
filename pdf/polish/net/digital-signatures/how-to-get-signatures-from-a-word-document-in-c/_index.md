@@ -32,10 +32,6 @@ title: Jak pobrać podpisy z dokumentu Word w C#
 url: /pl/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pobrać podpisy z dokumentu Word w C#
 
 Jeśli potrzebujesz **jak pobrać podpisy** z pliku Microsoft Word, ten tutorial pokazuje dokładny kod i wyjaśnia, dlaczego każdy krok ma znaczenie. Dowiesz się także, jak **odczytać podpisy cyfrowe**, które zostały zastosowane przy pomocy Microsoft Office lub zewnętrznego narzędzia do podpisywania.
@@ -234,16 +230,9 @@ Następnie możesz zbadać:
 
 Śmiało eksperymentuj z przykładem, dostosuj go do własnego workflow i podziel się wynikami ze społecznością. Szczęśliwego kodowania!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,11 +20,6 @@ title: Tạo tài liệu PDF với Aspose trong C# – Hướng dẫn từng bư
 url: /vi/net/document-creation/create-pdf-document-with-aspose-in-c-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tài liệu PDF với Aspose trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **tạo tài liệu PDF** một cách nhanh chóng mà không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi tự động hoá báo cáo, hoá đơn hoặc chứng chỉ. Tin tốt là với Aspose.Pdf cho .NET, bạn có thể tạo PDF, thêm trang vào PDF và thậm chí vẽ đồ họa mà không phải loay hoay với các luồng dữ liệu cấp thấp.
@@ -225,8 +220,3 @@ Mỗi chủ đề này dựa trực tiếp trên các khái niệm đã được
 Chúng ta đã đi qua một ví dụ hoàn chỉnh, từ đầu đến cuối, cho thấy cách **tạo tài liệu PDF** với Aspose.Pdf, **thêm trang vào PDF**, và **cách thêm đồ họa PDF** một cách an toàn, có thể tái sử dụng. Mã nguồn hoàn toàn chạy được, các giải thích bao gồm cả “cái gì” và “tại sao”, và bạn giờ đã có một mẫu sẵn để tùy biến cho hoá đơn, chứng chỉ, hoặc bất kỳ PDF tùy chỉnh nào cần tạo bằng chương trình.
 
 Hãy thử, thay đổi màu sắc, chơi với kích thước, và bạn sẽ nhanh chóng tạo ra những PDF chuyên nghiệp mà không gặp khó khăn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

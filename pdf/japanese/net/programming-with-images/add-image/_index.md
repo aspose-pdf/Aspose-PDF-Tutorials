@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに画像を追加する
 
 ## 導入
@@ -181,11 +175,3 @@ Aspose.PDF for .NETを使用してPDFファイルに画像を挿入するのは�
 
 ### Aspose.PDF では、複数のページに画像を一括して追加できますか?  
 はい、同じ方法を使用して、ドキュメント内のページをループし、複数のページに画像を追加できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

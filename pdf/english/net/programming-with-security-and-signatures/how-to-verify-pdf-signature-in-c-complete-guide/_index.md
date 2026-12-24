@@ -22,10 +22,6 @@ title: How to Verify PDF Signature in C# – Complete Guide
 url: /net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Verify PDF Signature in C# – Complete Guide
 
 Ever wondered **how to verify pdf signature** in a .NET project without pulling your hair out? You're not the only one. In many regulated industries a signed PDF is the final word, so confirming that the signature is still trustworthy is more than a nice‑to‑have—it's a must.  
@@ -55,7 +51,6 @@ dotnet new console -n PdfSignatureDemo
 cd PdfSignatureDemo
 dotnet add package Aspose.PDF
 ```
-
 
 ## Step 2 – Load the PDF Document
 
@@ -271,8 +266,3 @@ Ready for the next step? Try integrating this check into an ASP.NET Core API so 
 Feel free to experiment, add logging, or even build a UI around the console output. The fundamentals are now in your toolbox, and the sky’s the limit.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

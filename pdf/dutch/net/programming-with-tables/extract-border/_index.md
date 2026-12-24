@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rand in PDF-bestand extraheren
 
 ## Invoering
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Nu we de basis onder de knie hebben, gaan we verder met de stapsgewijze handleiding. Hierin leggen we elk onderdeel van de code gedetailleerd uit.
-
 
 ## Stap 1: Het PDF-document laden
 
@@ -77,7 +70,6 @@ Hier is een overzicht:
 - Matrix definieert hoe afbeeldingen worden getransformeerd. We hebben een inversiematrix nodig omdat PDF en .NET verschillende coördinatensystemen hebben.
 
 ## Stap 3: PDF-inhoud verwerken
-
 
 Het PDF-bestand bevat een reeks tekenopdrachten. We moeten elke opdracht afzonderlijk verwerken om de randinformatie te identificeren en te extraheren.
 
@@ -172,11 +164,3 @@ Als uw PDF geen zichtbare randen bevat, levert het grafische extractieproces mog
 
 ### Kan ik de uitvoer opslaan in andere formaten dan PNG?  
 Ja, verander gewoon de `ImageFormat.Png` naar een ander ondersteund formaat zoals `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

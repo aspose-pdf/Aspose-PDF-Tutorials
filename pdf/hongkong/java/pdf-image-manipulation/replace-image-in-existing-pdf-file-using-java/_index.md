@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 替換現有 PDF 檔案中的影像
-
 
 ## 使用 Java 替換現有 PDF 檔案中的影像簡介
 
@@ -114,11 +107,3 @@ Aspose.PDF for Java 支援多種影像格式，包括 JPEG、PNG、GIF 等。您
 ### 我如何獲得支持或進一步的協助？
 
 如需更多支援和資源，您可以存取 Aspose.PDF for Java 文檔 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

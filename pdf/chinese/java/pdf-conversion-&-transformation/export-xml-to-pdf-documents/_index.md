@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 XML 导出为 PDF 文档
-
 
 ## 使用 Aspose.PDF for Java 将 XML 导出为 PDF 文档
 
@@ -87,11 +80,3 @@ doc.save("output.pdf");
 ### 我可以将结构复杂的 XML 文件转换为 PDF 吗？
 
 当然！Aspose.PDF for Java 可以处理结构复杂的 XML 文件。您可以将 XML 元素映射到 PDF 元素，并创建高度自定义的 PDF 布局。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

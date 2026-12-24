@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man mäter strängbredd i Aspose.PDF för .NET: En guide om användning av teckensnitt och texttillstånd
 
 ## Introduktion
@@ -199,11 +192,3 @@ A5: Aspose.PDF stöder en mängd olika .NET-versioner, inklusive både äldre oc
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa med Aspose.PDF för .NET idag och revolutionera hur du hanterar text i PDF-filer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

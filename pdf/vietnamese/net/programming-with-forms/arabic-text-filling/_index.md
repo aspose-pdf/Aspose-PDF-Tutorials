@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điền văn bản tiếng Ả Rập
 
 ## Giới thiệu
@@ -126,11 +120,3 @@ Có, bạn có thể dùng thử Aspose.PDF miễn phí bằng cách tải xuố
 
 ### Tôi có thể nhận được hỗ trợ cho Aspose.PDF như thế nào?
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

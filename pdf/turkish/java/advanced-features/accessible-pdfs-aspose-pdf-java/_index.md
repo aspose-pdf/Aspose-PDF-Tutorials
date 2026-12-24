@@ -75,10 +75,6 @@ url: /tr/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.PDF'de PDF'yi nasıl etiketlenir – tam rehber
 
 Bu kapsamlı öğreticide, Aspose.PDF for Java kullanarak **PDF'yi nasıl etiketleyeceğinizi** öğrenecek, WCAG PDF erişilebilirlik gereksinimlerini karşılayan tamamen erişilebilir dosyalar oluşturacaksınız. PDF başlığını ayarlamayı, belge dilini tanımlamayı ve uygun başlık (H1‑H6) ve paragraf yapılarıyla **etiketlenmiş PDF** oluşturmayı adım adım göstereceğiz, böylece ekran okuyucular dosyalarınızı sorunsuzca gezinebilir. Sonunda, görseller için **alt text pdf** eklemeyi ve **add paragraph pdf java** yoluyla zengin, erişilebilir içerik üretmeyi de öğreneceksiniz.
@@ -309,10 +305,3 @@ A: Kesinlikle. API, JDK 8 ile geriye dönük uyumludur ve daha yeni Java sür�
 - [Aspose.PDF for Java ile Erişilebilir Etiketli PDF'ler Oluşturma: Adım Adım Rehber](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak Görsellerle Erişilebilir PDF'ler Oluşturma: Etiketli PDF Oluşturma İçin Tam Rehber](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java ile Etiketli PDF'ler Oluşturma ve Yönetme: Belgelerinizde Erişilebilirliği Artırın](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seite zu EMF
 
 ## Einführung
@@ -157,11 +151,3 @@ Aspose.PDF unterstützt mehrere Sprachen, darunter C#, Java, Python und mehr.
 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 Community-Support finden Sie auf deren [Support-Forum](https://forum.aspose.com/c/pdf/10), wo Sie Fragen stellen und mit anderen Benutzern interagieren können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

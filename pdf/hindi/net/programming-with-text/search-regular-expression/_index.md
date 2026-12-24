@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में रेगुलर एक्सप्रेशन खोजें
 
 ## परिचय
@@ -154,11 +148,3 @@ foreach (TextFragment textFragment in textFragmentCollection)
 
 ### यदि पैटर्न नहीं मिलता तो मैं त्रुटियों को कैसे संभालूँ?
 यदि कोई मिलान नहीं मिलता है, तो `TextFragmentCollection` खाली हो जाएगा। आप परिणामों के माध्यम से लूपिंग से पहले एक सरल जाँच के साथ इस परिदृश्य को संभाल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

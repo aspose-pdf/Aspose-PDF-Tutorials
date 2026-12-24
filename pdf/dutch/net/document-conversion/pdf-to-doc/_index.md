@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar DOC
 
 ## Invoering
@@ -100,11 +94,3 @@ U kunt ondersteuning vinden en vragen stellen op de [Aspose-forum](https://forum
 
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.PDF?
 U kunt een tijdelijke vergunning aanvragen via de [tijdelijke licentielink](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

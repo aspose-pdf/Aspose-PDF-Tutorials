@@ -77,10 +77,6 @@ url: /id/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menandai PDF di Java dengan Aspose.PDF – panduan lengkap
 
 Dalam tutorial komprehensif ini Anda akan belajar **cara menandai PDF** menggunakan Aspose.PDF untuk Java, membuat file yang sepenuhnya dapat diakses yang memenuhi persyaratan aksesibilitas PDF WCAG. Kami akan menjelaskan cara mengatur judul PDF, menentukan bahasa dokumen, dan membangun **PDF ber-tag** dengan heading (H1‑H6) dan struktur paragraf yang tepat sehingga pembaca layar dapat menavigasi file Anda dengan mudah. Pada akhir tutorial Anda juga akan mengetahui cara **menambahkan alt text pdf** untuk gambar dan **menambahkan paragraph pdf java** untuk menghasilkan konten yang kaya dan dapat diakses.
@@ -313,10 +309,3 @@ A: Tentu. API ini kompatibel mundur dengan JDK 8 dan bekerja mulus pada versi 
 - [Buat PDF Ber-Tag yang Dapat Diakses dengan Aspose.PDF untuk Java: Panduan Langkah demi Langkah](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java: Panduan Lengkap untuk Pembuatan PDF Ber-Tag](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Buat dan Kelola PDF Ber-Tag Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스탬프와 워터마크를 사용한 프로그래밍
-
 
 Aspose.PDF의 .NET용 "스탬프 및 워터마크 프로그래밍" 튜토리얼은 PDF 문서에 스탬프와 워터마크를 추가하는 방법을 단계별로 안내합니다. 스탬프를 사용자 지정하고, 텍스트 및 그래픽 워터마크를 적용하고, 위치와 모양을 관리하는 방법을 배우게 됩니다. 이 튜토리얼을 통해 PDF 파일에 보안 및 식별 기능을 쉽고 효과적으로 추가할 수 있습니다.
 
@@ -57,11 +50,3 @@ Aspose.PDF의 .NET용 "스탬프 및 워터마크 프로그래밍" 튜토리얼�
 | [C#을 사용하여 PDF에 베이츠 번호 매기기 추가 – 완전 단계별 가이드](./add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/) | Aspose.PDF for .NET을 사용해 C#에서 PDF에 베이츠 번호를 추가하는 방법을 단계별로 안내합니다. |  
 | [Aspose를 사용하여 PDF에 베이츠 번호 매기기 추가하기 – 단계별 가이드](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Aspose.PDF for .NET을 사용하여 PDF 문서에 베이츠 번호를 자동으로 추가하는 방법을 단계별로 안내합니다. |
 | [C#에서 베이츠 번호 매기기 옵션 설정 – 완전 가이드](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Aspose.PDF for .NET을 사용하여 C#에서 베이츠 번호 매기기 옵션을 설정하는 방법을 단계별로 안내합니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sterowanie kolejnością Z prostokąta w PDF za pomocą Java
-
 
 ## Wstęp
 
@@ -111,11 +104,3 @@ Tak, Aspose.PDF for Java jest wszechstronny i można go używać zarówno do pod
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.PDF dla Java?
 
 Możesz zapoznać się ze szczegółową dokumentacją i dodatkowymi przykładami kodu na stronie [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/) strona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

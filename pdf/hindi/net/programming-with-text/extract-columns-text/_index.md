@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कॉलम टेक्स्ट को पीडीएफ फाइल में निकालें
 
 ## परिचय
@@ -139,11 +133,3 @@ Console.WriteLine("\nColumns text extracted successfully from Pages of PDF Docum
 
 ### मैं हजारों पृष्ठों वाली बड़ी पीडीएफ फाइलों को कैसे संभालूँ?  
 बड़े PDF के लिए, उच्च मेमोरी उपयोग से बचने के लिए एक बार में कुछ पृष्ठों से पाठ निकालकर दस्तावेज़ को टुकड़ों में संसाधित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

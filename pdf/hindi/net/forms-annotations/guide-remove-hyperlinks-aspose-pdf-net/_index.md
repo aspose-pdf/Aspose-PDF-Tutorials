@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से हाइपरलिंक हटाने की मार्गदर्शिका
 
 ## परिचय
@@ -202,11 +195,3 @@ A5: सहेजने से पहले दोबारा जांच ल�
 - **मुफ्त परीक्षण:** [शुरू हो जाओ](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी रूप से प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [प्रश्न पूछें](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

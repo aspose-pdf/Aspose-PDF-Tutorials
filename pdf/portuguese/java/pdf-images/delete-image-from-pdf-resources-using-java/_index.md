@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir imagem de recursos PDF usando Java
-
 
 Neste guia passo a passo, mostraremos o processo de exclusão de imagens de um documento PDF usando a biblioteca Aspose.PDF para Java. Aspose.PDF é uma poderosa API Java que permite manipular arquivos PDF programaticamente. Seja para adicionar, modificar ou remover conteúdo de um PDF, o Aspose.PDF oferece as ferramentas necessárias.
 
@@ -128,11 +121,3 @@ Sim, você pode excluir imagens específicas de um PDF usando o Aspose.PDF para 
 ### O Aspose.PDF para Java é adequado para outras tarefas de manipulação de PDF?
 
 Sim, o Aspose.PDF para Java é uma biblioteca versátil que pode lidar com diversas tarefas de manipulação de PDF, incluindo adição de texto, imagens, anotações e muito mais. É uma solução completa para trabalhar com arquivos PDF em aplicativos Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

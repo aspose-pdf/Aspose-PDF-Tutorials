@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst uit een specifiek gebied in PDF's extraheren met Aspose.PDF voor .NET
 
 Het extraheren van tekst uit bepaalde gedeelten van PDF-bestanden kan complex zijn, maar is cruciaal voor taken zoals gegevensextractie en inhoudsanalyse. Deze tutorial begeleidt u bij het gebruik van Aspose.PDF voor .NET om tekst uit specifieke gedeelten van een pagina te extraheren.
@@ -149,12 +142,3 @@ Voor meer informatie en bronnen, zie:
 - [Gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

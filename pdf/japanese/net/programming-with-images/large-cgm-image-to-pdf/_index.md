@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 大きなCGM画像をPDFに変換
 
 ## 導入
@@ -122,11 +116,3 @@ CGM (Computer Graphics Metafile) は、ベクター グラフィックを保存�
 
 ### Aspose.PDF の一時ライセンスはありますか?
 はい、取得できます [一時ライセンス](https://purchase.aspose.com/temporary-license/) 完全な機能セットを評価します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

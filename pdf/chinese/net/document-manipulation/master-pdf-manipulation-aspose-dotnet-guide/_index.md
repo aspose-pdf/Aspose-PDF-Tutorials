@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 操作：文档自动化综合指南
 
 ## 介绍
@@ -213,11 +206,3 @@ Aspose.PDF for .NET 可以集成到众多应用程序中：
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 请随意探索这些资源并在您的项目中充分利用 Aspose.PDF for .NET 的潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

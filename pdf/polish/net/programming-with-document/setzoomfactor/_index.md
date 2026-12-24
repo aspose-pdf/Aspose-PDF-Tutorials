@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw współczynnik powiększenia w pliku PDF
 
 ## Wstęp
@@ -135,11 +129,3 @@ Pełną dokumentację można znaleźć na stronie [Strona internetowa Aspose](ht
 
 ### Co zrobić, jeśli napotkam problemy podczas korzystania z Aspose.PDF?
 Jeśli napotkasz jakiekolwiek problemy, możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

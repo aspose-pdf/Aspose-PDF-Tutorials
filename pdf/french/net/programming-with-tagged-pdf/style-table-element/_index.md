@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Élément de tableau de style
 
 ## Introduction
@@ -198,11 +192,3 @@ Oui, vous pouvez personnaliser des lignes ou des cellules individuelles en ajust
 
 ### Quel est l’avantage d’utiliser du contenu balisé ?
 Le contenu balisé améliore l'accessibilité des documents et contribue à garantir la conformité avec des normes telles que PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกข้อความ PDF
-
 
 ในบทช่วยสอนชุดที่ครอบคลุมของเรา เราจะเจาะลึกเข้าไปในโลกของการแยกข้อความ PDF โดยใช้ Aspose.PDF สำหรับ Java ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเป็นมือใหม่ในการจัดการ PDF บทช่วยสอนเหล่านี้จะช่วยให้คุณมีความรู้และซอร์สโค้ดที่จำเป็นในการแยกข้อความจากเอกสาร PDF อย่างมีประสิทธิภาพ ด้วยไลบรารี Java อันทรงพลังของ Aspose.PDF ที่คุณสามารถใช้ได้ คุณจะค้นพบวิธีการ เทคนิค และแนวทางปฏิบัติที่ดีที่สุดต่างๆ สำหรับการแยกข้อความ รับรองว่าคุณสามารถดึงเนื้อหาข้อความจากไฟล์ PDF ได้อย่างง่ายดาย
 
@@ -29,11 +22,3 @@
 ## บทช่วยสอนการแยกข้อความ PDF
 ### [การแยกเนื้อหา PDF ที่แท็กโดยใช้ Java](./tagged-pdf-content-extraction-using-java/)
 ปลดล็อกพลังการแยกเนื้อหา PDF ที่แท็กใน Java ด้วย Aspose.PDF สำหรับ Java คำแนะนำทีละขั้นตอนนี้ให้ตัวอย่างโค้ดต้นฉบับสำหรับการเข้าถึงเนื้อหา PDF ที่มีโครงสร้างอย่างราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

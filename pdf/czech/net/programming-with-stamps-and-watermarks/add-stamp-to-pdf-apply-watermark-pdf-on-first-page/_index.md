@@ -24,10 +24,6 @@ title: Přidat razítko do PDF – Aplikovat vodoznak PDF na první stránku
 url: /cs/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat razítko do PDF – Použít vodoznak PDF na první stránce
 
 Už jste někdy potřebovali **add stamp to PDF**, ale nebyli jste si jisti, kde začít? Možná také chcete **apply watermark PDF** na té stejné stránce, nebo jen rychle **add note to PDF** pro recenzenty. V tomto tutoriálu projdeme kompletní, připravený příklad v C#, který přesně to dělá, a vysvětlíme „proč“ za každým řádkem, abyste jej mohli přizpůsobit libovolnému scénáři.
@@ -210,8 +206,3 @@ Odtud můžete zkoumat přidávání razítek na každou stránku, výměnu za o
 Máte jiný případ použití, například razítko „confidential“ na desítky PDF v dávkovém úkolu? Zkuste obalit výše uvedenou logiku do `foreach`, který prochází složku se soubory. Nebo pokud potřebujete **add note to pdf** podmíněně na základě obsahu stránky, podívejte se na Aspose `TextFragmentAbsorber` pro vyhledávání textu před razítkem.
 
 Šťastné programování a ať jsou vaše PDF vždy razítkována přesně tak, jak potřebujete!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

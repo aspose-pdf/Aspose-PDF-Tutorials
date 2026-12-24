@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство по разделению PDF-файлов в .NET с использованием Aspose.PDF
 
 В цифровую эпоху эффективное управление документами имеет решающее значение как для предприятий, так и для отдельных лиц. Независимо от того, имеете ли вы дело с обширными отчетами или сегментированными данными, изучение того, как разбить файлы PDF на более мелкие разделы, может значительно повысить производительность. Это руководство проведет вас через обработку потоков файлов и разбиение страниц в PDF с помощью Aspose.PDF .NET.
@@ -148,11 +141,3 @@ using (FileStream inputStream = new FileStream(inputDataPath, FileMode.Open))
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к становлению экспертом по работе с PDF-файлами уже сегодня с Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

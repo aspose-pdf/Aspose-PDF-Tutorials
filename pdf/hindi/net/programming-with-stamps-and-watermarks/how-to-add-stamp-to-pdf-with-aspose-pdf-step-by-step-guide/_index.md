@@ -24,10 +24,6 @@ title: Aspose.Pdf के साथ PDF में स्टैम्प कैस
 url: /hi/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf के साथ PDF में स्टैम्प जोड़ने का तरीका – चरण‑दर‑चरण गाइड
 
 **स्टैम्प कैसे जोड़ें** PDF में एक सामान्य आवश्यकता है जब आप दस्तावेज़ को ब्रांड करना चाहते हैं, प्रमाणित करना चाहते हैं, या बस एनोटेट करना चाहते हैं। क्या आपने कभी सोचा है कि लो‑लेवल ग्राफ़िक्स से जूझे बिना PDF में स्टैम्प रखने का सबसे आसान तरीका क्या है? इस ट्यूटोरियल में हम एक पूर्ण, तैयार‑चलाने‑योग्य समाधान के माध्यम से चलेंगे जो न केवल **स्टैम्प कैसे जोड़ें** दिखाता है बल्कि यह भी समझाता है कि *क्यों* प्रत्येक पंक्ति महत्वपूर्ण है।
@@ -210,8 +206,3 @@ pdfDocument.Pages[1].AddStamp(imageStamp);
 अगले कदम के लिए तैयार हैं? लूप में हर पृष्ठ पर स्टैम्प लगाने की कोशिश करें, विभिन्न फ़ॉन्ट्स के साथ प्रयोग करें, या इमेज और टेक्स्ट स्टैम्प को मिलाकर एक पेशेवर‑दिखावट वाला सील बनाएं। आसमान ही सीमा है, और Aspose.Pdf के साथ आपके पास एक विश्वसनीय इंजन है।
 
 यदि आपको कोई समस्या आती है, तो टिप्पणी छोड़ें या गहरी कस्टमाइज़ेशन विकल्पों के लिए Aspose.Pdf दस्तावेज़ देखें। स्टैम्पिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

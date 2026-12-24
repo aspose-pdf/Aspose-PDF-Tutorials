@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Z-Reihenfolge des Rechtecks in der PDF-Datei steuern
 
 ## Einführung
@@ -147,11 +141,3 @@ Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/pdf/10) um Hil
 
 ### Kann ich eine temporäre Lizenz für Aspose.PDF erhalten?
 Absolut! Sie können eine vorübergehende Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

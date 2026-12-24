@@ -35,10 +35,6 @@ title: Tạo trạng thái đồ họa tùy chỉnh trong PDF bằng Aspose.Pdf
 url: /vi/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo trạng thái đồ họa tùy chỉnh trong PDF bằng Aspose.Pdf
 
 Nếu bạn cần **tạo trạng thái đồ họa tùy chỉnh** trong một PDF, hướng dẫn này sẽ cho bạn thấy chính xác cách thực hiện với Aspose.Pdf cho .NET. Khi kết thúc tutorial, bạn sẽ có thể **chỉnh sửa tài nguyên PDF**, chèn một dictionary trạng thái đồ họa mới, và **thêm nội dung PDF trong suốt** mà không rời khỏi dự án C# của mình.
@@ -239,15 +235,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tạo Bảng Tùy Chỉnh trong PDF bằng Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Tạo Dấu PDF Tùy Chỉnh Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

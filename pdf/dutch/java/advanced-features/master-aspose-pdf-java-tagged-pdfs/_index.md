@@ -46,10 +46,6 @@ url: /nl/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een getagde PDF met Aspose.PDF voor Java
 
 In deze tutorial leer je **hoe je getagde PDF**-bestanden maakt met Aspose.PDF voor Java. Tagging voegt een logische structuur toe die schermlezers kunnen interpreteren, waardoor je kunt voldoen aan PDF/UA-vereisten, de PDF-taal kunt instellen en kopteksten en alinea's kunt insluiten voor een volledig toegankelijk document. Laten we stap voor stap door het proces lopen.
@@ -215,10 +211,3 @@ A: Bezoek de [officiële documentatie van Aspose](https://reference.aspose.com/p
 - [Gepersonaliseerde en beheerde getagde PDF's maken met Aspose.PDF voor Java: Toegankelijkheid verbeteren in je documenten](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Toegankelijke PDF's met afbeeldingen maken met Aspose.PDF voor Java: Een volledige gids voor het maken van getagde PDF's](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Toegankelijke getagde tabellen in PDF's maken met Aspose.PDF voor Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

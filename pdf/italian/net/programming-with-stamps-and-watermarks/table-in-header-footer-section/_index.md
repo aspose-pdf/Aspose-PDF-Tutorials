@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabella nella sezione Intestazione Piè di pagina
 
 ## Introduzione
@@ -257,11 +251,3 @@ Puoi chiedere supporto tramite [Forum di Aspose](https://forum.aspose.com/c/pdf/
 
 ### Posso creare tabelle in altre sezioni del PDF?
 Assolutamente! Puoi creare tabelle anche nei piè di pagina e nelle sezioni del corpo del documento; basta seguire la stessa procedura.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

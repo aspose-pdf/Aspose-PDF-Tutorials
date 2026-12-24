@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất văn bản từ mỗi trang bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -171,11 +164,3 @@ Sẵn sàng để tiến xa hơn? Áp dụng các kỹ thuật này vào dự á
 - **Giấy phép tạm thời**: Có thêm thời gian đánh giá thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 
 Hãy tận dụng sức mạnh của Aspose.PDF cho .NET trong dự án tiếp theo của bạn và mở khóa khả năng trích xuất văn bản PDF hiệu quả ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

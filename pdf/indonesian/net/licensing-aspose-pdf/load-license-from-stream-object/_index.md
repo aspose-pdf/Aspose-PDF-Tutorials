@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Lisensi Dari Objek Aliran
 
 ## Perkenalan
@@ -128,11 +122,3 @@ Lisensi yang valid biasanya tidak bergantung pada versi, tetapi sebaiknya selalu
 
 ### Bagaimana saya dapat memeriksa apakah lisensi telah berhasil diajukan?  
 Anda biasanya dapat mengetahui apakah lisensi telah diterapkan dengan sukses dengan melihat tidak adanya tanda air pada dokumen keluaran Anda. Selain itu, `SetLicense` metode tidak akan memunculkan pengecualian jika berhasil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

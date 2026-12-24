@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มฟิลด์ฟอร์มลงใน PDF โดยใช้ Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -200,11 +193,3 @@ using Aspose.Pdf.Facades;
 
 **คำถามที่ 4: ฉันสามารถเพิ่มฟิลด์ฟอร์มโดยใช้โปรแกรมโดยไม่ต้องแก้ไขเนื้อหาที่มีอยู่ได้หรือไม่**
 - ใช่ คุณสามารถเพิ่มช่องฟอร์มได้โดยไม่ต้องเปลี่ยนแปลงเนื้อหาที่มีอยู่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

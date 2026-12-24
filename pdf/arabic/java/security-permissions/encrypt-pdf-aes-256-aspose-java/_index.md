@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تشفير مستند PDF باستخدام تشفير AES-256 مع Aspose.PDF لـ Java
 
 ## مقدمة
@@ -33,7 +28,6 @@
 
 - **Aspose.PDF لـ Java**:استخدم الإصدار 25.3 أو أحدث.
   
-
 ### متطلبات إعداد البيئة
 
 - قم بتثبيت Java Development Kit (JDK) على نظامك
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Latex-script gebruiken in PDF-bestand
 
 ## Invoering
@@ -175,11 +169,3 @@ Ja, om het volledig te gebruiken, heb je een actieve licentie nodig. Je kunt het
 
 ### Kan ik LaTeX-scripts bewerken nadat ze aan de PDF zijn toegevoegd?
 Nadat u een LaTeX-script hebt toegevoegd en opgeslagen in de PDF, moet u de broncode aanpassen en het document opnieuw genereren om wijzigingen aan te brengen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

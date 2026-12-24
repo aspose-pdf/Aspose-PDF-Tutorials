@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat cílové adresy hypertextových odkazů v souboru PDF
 
 ## Zavedení
@@ -161,11 +155,3 @@ Základní programovací dovednosti v C# nebo jiném jazyce .NET vám pomohou l�
 
 ### Kde najdu další podporu a dokumentaci?
 Můžete si prohlédnout [dokumentace](https://reference.aspose.com/pdf/net/) nebo [fórum podpory](https://forum.aspose.com/c/pdf/10) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

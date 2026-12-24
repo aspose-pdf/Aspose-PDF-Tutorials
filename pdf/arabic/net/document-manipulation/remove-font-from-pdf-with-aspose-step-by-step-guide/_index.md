@@ -22,10 +22,6 @@ title: إزالة الخط من ملف PDF باستخدام Aspose – دليل 
 url: /ar/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الخط من PDF – دليل C# كامل
 
 هل احتجت يوماً إلى **إزالة الخط من ملفات PDF** لأنها تزيد من حجم المستند أو لأنك لا تملك الترخيص المناسب؟ لست وحدك. في العديد من خطوط أنابيب الشركات، يزداد حجم PDF بشكل غير ضروري عندما تبقى الخطوط مدمجة، وإزالتها يمكن أن يقلل من حجم الملف النهائي بمقاييس الميجابايت.
@@ -248,8 +244,3 @@ foreach (Page page in pdfDocument.Pages)
 لقد استعرضنا للتو طريقة مختصرة وجاهزة للإنتاج لـ **إزالة الخط من PDF** باستخدام Aspose.Pdf for .NET. من خلال تحميل المستند، الوصول إلى موارد الصفحة، استخدام `DictionaryEditor`، وأخيرًا حفظ النتيجة، يمكنك حذف بيانات الخط غير المرغوب فيها في ثوانٍ. نفس النمط يتيح لك **تحرير موارد PDF**، **حذف خطوط PDF**، وحتى **إزالة الخطوط المدمجة** عبر مجموعة مستندات كاملة.
 
 جرّبه على ملف تجريبي، عدّل الحلقة لتغطي جميع الصفحات، وستلاحظ تقليلًا فوريًا في الحجم دون التضحية بنص قابل للقراءة. هل لديك أسئلة حول حالات الحافة أو تحتاج مساعدة في استبدال الخطوط؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

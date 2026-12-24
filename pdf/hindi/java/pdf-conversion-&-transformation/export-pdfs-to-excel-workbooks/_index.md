@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को Excel कार्यपुस्तिकाओं में निर्यात करें
-
 
 ## Java के लिए Aspose.PDF का उपयोग करके PDF को Excel कार्यपुस्तिकाओं में निर्यात करें
 
@@ -113,11 +106,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### मैं अधिक दस्तावेज और संसाधन कहां पा सकता हूं?
 
 आप उनकी वेबसाइट पर Aspose.PDF for Java के लिए व्यापक दस्तावेज और अतिरिक्त संसाधन पा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Как создать сводный PDF с помощью Aspose.Pdf.AI 
 url: /ru/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF‑резюме с Aspose.Pdf.AI на C#
 
 Если вам нужно **автоматически создавать PDF‑резюме** файлов, этот учебник покажет, как это сделать. С помощью Aspose.Pdf.AI вы можете **делать резюме PDF** документов, получать текстовые резюме и генерировать новый PDF, содержащий только самую важную информацию.
@@ -282,8 +278,3 @@ class Program
 
 - [Как создать помеченные PDF с Aspose.PDF для .NET&#58; продвинутое руководство](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Как создать PDF‑портфолио с помощью Aspose.PDF для .NET&#58; полное руководство](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

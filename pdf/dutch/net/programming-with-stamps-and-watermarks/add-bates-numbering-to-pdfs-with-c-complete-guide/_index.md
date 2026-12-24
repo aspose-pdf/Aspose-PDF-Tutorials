@@ -24,10 +24,6 @@ title: Bates‑nummering toevoegen aan PDF’s met C# – Complete gids
 url: /nl/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbering to PDFs met C# – Complete Guide
 
 Heb je ooit **add bates numbering** aan een PDF nodig gehad maar wist je niet waar te beginnen? Je bent niet alleen—juridische teams, auditors en iedereen die grote documentenverzamelingen verwerkt, stuiten hier regelmatig op. Het goede nieuws? Met een paar regels C# kun je automatisch elke pagina voorzien van een aangepaste identifier, en je leert ook **how to add custom page numbers**.
@@ -217,8 +213,3 @@ We’ve just covered how to **add bates numbering** to a PDF using C#. By config
 Next steps? Probeer dit te combineren met een batch‑processor die door een map met PDF’s loopt, of experimenteer met verschillende prefixes voor elk zaaktype. Je kunt ook onderzoeken hoe je meerdere PDF’s kunt samenvoegen na het nummeren—handig voor het bouwen van uitgebreide zaakbundels.
 
 Got questions about edge cases, or want to see how to embed the numbers in the footer instead of the header? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

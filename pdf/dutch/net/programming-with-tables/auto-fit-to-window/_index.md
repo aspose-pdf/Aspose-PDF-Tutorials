@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisch aanpassen aan venster
 
 ## Invoering
@@ -166,11 +160,3 @@ kunt de tabel- en celopmaak verder aanpassen met behulp van eigenschappen zoals 
 
 ### Is het mogelijk om deze tabel te exporteren naar andere formaten dan PDF?  
 Absoluut! Aspose.PDF ondersteunt export naar verschillende formaten zoals HTML, DOCX en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

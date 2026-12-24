@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टैग किए गए टेक्स्ट के साथ पीडीएफ बनाएं
 
 ## परिचय
@@ -181,11 +175,3 @@ Aspose.PDF के साथ .NET के लिए टैग की गई PDF �
 
 ### मैं Aspose.PDF के लिए समर्थन कहां पा सकता हूं?  
 आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10) आपके सामने आने वाली किसी भी समस्या या प्रश्न के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

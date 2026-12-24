@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos de estructura de texto en PDF usando Java
-
 
 ## Introducción a los elementos de estructura de texto en PDF usando Java
 
@@ -138,11 +131,3 @@ Sí, puedes crear tablas complejas con diversas opciones de formato usando Aspos
 ### ¿Dónde puedo encontrar más documentación y recursos para Aspose.PDF para Java?
 
 Puede encontrar documentación completa y recursos para Aspose.PDF para Java en el sitio web: [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

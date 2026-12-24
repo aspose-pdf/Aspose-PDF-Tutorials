@@ -5,20 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαιδευτικά βίντεο δημιουργίας εγγράφων PDF με το Aspose.PDF για .NET
 
 Τα εκπαιδευτικά μας βίντεο για τη δημιουργία εγγράφων παρέχουν ολοκληρωμένες οδηγίες για τη δημιουργία αρχείων PDF μέσω προγραμματισμού σε .NET. Ακολουθήστε αυτούς τους αναλυτικούς οδηγούς για να μάθετε πώς να δημιουργείτε έγγραφα PDF από την αρχή, να χρησιμοποιείτε πρότυπα, να μετατρέπετε από άλλες μορφές και να εφαρμόζετε ιδιότητες σε επίπεδο εγγράφου. Αυτά τα πρακτικά εκπαιδευτικά βίντεο περιλαμβάνουν πλήρη παραδείγματα κώδικα για διάφορα σενάρια δημιουργίας εγγράφων, βοηθώντας σας να δημιουργήσετε ισχυρές δυνατότητες δημιουργίας PDF στις εφαρμογές .NET που διαθέτετε.
 
 ## Διαθέσιμα εκπαιδευτικά βίντεο
 
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Δημιουργία εγγράφου PDF/X‑3 με τρεις σελίδες χρησιμοποιώντας το Aspose.Pdf for .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="Πώς να δημιουργήσετε έγγραφο PDF/X‑1 με το Aspose.PDF για .NET" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
 ### [Δημιουργία φυλλαδίων PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα](./aspose-pdf-net-create-booklets-tutorial/)
 Μάθετε πώς να δημιουργείτε επαγγελματικά φυλλάδια PDF με το Aspose.PDF για .NET. Αυτό το σεμινάριο καλύπτει την εγκατάσταση, την υλοποίηση και τις πρακτικές εφαρμογές.
 
@@ -151,11 +143,3 @@
 - [Λήψη Aspose.PDF για το Διαδίκτυο](https://releases.aspose.com/pdf/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

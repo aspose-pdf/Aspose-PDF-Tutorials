@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.PDF pour .NET : création et extraction de documents PDF
 
 ## Introduction
@@ -172,11 +165,3 @@ Prêt à implémenter ces puissantes fonctionnalités ? Lancez-vous et transfor
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Plongez dans le monde de la manipulation PDF avec Aspose.PDF pour .NET et améliorez vos capacités de gestion de documents dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

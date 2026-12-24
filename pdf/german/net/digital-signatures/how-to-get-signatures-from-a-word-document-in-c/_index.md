@@ -33,10 +33,6 @@ title: Wie man Signaturen aus einem Word‑Dokument in C# erhält
 url: /de/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Signaturen aus einem Word-Dokument in C# abruft
 
 Wenn Sie **wie man Signaturen abruft** aus einer Microsoft Word‑Datei benötigen, zeigt Ihnen dieses Tutorial den genauen Code und erklärt, warum jeder Schritt wichtig ist. Sie lernen außerdem, **digitale Signaturen zu lesen**, die mit Microsoft Office oder einem Drittanbieter‑Signaturtool angewendet wurden.
@@ -241,8 +237,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

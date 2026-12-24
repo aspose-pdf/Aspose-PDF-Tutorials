@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Girar texto usando fragmento de texto e parágrafo
 
 ## Introdução
@@ -191,11 +185,3 @@ Você pode girar o texto definindo o `Rotation` propriedade de um `TextFragment`
 ### Onde posso encontrar suporte para o Aspose.PDF?
 
 Para qualquer suporte ou dúvidas, você pode visitar o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

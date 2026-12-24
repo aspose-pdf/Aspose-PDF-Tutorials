@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come appiattire le annotazioni PDF usando Aspose.PDF per .NET: una guida completa
 ## Introduzione
 Avere a che fare con PDF pieni di annotazioni è una sfida comune per molti professionisti. Questo tutorial completo vi mostrerà come utilizzare Aspose.PDF per .NET per appiattire perfettamente tutte le annotazioni in un documento PDF, garantendo che i vostri file siano puliti, professionali e pronti per la distribuzione finale.
@@ -117,11 +110,3 @@ Next steps include experimenting with other features offered by Aspose.PDF, such
 - [Free Trial Download](https://releases.aspose.com/pdf/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre i metadati PDF con Aspose.PDF per .NET
 
 ## Introduzione
@@ -155,12 +148,3 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementare queste tec
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Con queste risorse, sarai pronto a padroneggiare la manipolazione dei PDF con Aspose.PDF per .NET. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

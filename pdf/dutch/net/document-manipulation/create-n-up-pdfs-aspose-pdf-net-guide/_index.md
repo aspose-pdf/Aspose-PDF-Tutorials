@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u N-Up PDF's maakt met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -192,12 +185,3 @@ A5: Zorg ervoor dat uw licentie geldig is en correct is geconfigureerd tijdens d
 - **Ondersteuningsforum:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Ontdek deze bronnen om uw kennis te verdiepen en uw mogelijkheden met Aspose.PDF voor .NET uit te breiden. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

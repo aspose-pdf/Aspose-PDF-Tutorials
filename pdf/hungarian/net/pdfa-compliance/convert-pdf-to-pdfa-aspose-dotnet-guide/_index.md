@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF konvertálása PDF/A formátumra Aspose.PDF .NET használatával: Lépésről lépésre útmutató a megfelelőséghez
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Készen állsz kipróbálni? Látogass el a [Aspose dokumentáció](https://refe
 
 **5. Hol találok további információt a különböző PDF/A szabványok kezeléséről?**
    - Látogassa meg a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókat kínál a különféle szabványokról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

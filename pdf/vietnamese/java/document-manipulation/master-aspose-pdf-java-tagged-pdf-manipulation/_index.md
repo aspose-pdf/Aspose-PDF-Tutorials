@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác PDF được gắn thẻ trong Java với Aspose.PDF
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Sẵn sàng bắt đầu chưa? Áp dụng các kỹ thuật này vào dự án 
 - [Tải xuống phiên bản mới nhất](https://releases.aspose.com/pdf/java/)
 - [Mua đăng ký](https://purchase.aspose.com/buy)
 - [Thông tin dùng thử miễn phí](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

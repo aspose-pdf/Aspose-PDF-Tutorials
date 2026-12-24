@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'in Yüzen Kutusuna Arka Plan Olarak Resim Damgası Ekleme
-
 
 ## Görüntü Damgalarına Giriş
 
@@ -114,11 +107,3 @@ Elbette! PDF belgelerinize ek bilgi veya etiket sağlamak için resim damgaları
 ### Java için Aspose.PDF için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Aspose.PDF for Java dokümantasyon sayfasında kapsamlı dokümantasyon ve örnekler bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání lokálních odkazů do PDF souborů pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -185,12 +178,3 @@ Zkontrolujte oprávnění k souborům, ujistěte se, že jsou cesty správné, a
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a zdokonalili své dovednosti s Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

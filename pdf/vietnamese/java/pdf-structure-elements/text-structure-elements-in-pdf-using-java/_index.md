@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu trúc văn bản trong PDF sử dụng Java
-
 
 ## Giới thiệu về các thành phần cấu trúc văn bản trong PDF bằng Java
 
@@ -138,11 +131,3 @@ Chắc chắn rồi! Aspose.PDF for Java là một công cụ mạnh mẽ để 
 ### Tôi có thể tìm thêm tài liệu và tài nguyên về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và nguồn tài nguyên toàn diện về Aspose.PDF cho Java trên trang web: [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informacje o obrazie w pliku PDF
 
 ## Wstęp
@@ -150,7 +144,6 @@ Tutaj sprawdzamy, czy operator jest odpowiedzialny za rysowanie obrazu. Jeśli t
 
 Gratulacje! Właśnie stworzyłeś działający przykład wyodrębniania informacji o obrazie z pliku PDF przy użyciu Aspose.PDF dla .NET. Ta możliwość może być niezwykle przydatna dla programistów, którzy muszą analizować lub manipulować dokumentami PDF dla różnych aplikacji, takich jak raportowanie, ekstrakcja danych, a nawet niestandardowe przeglądarki PDF. 
 
-
 ## Najczęściej zadawane pytania
 
 ### Czym jest biblioteka Aspose.PDF?
@@ -167,11 +160,3 @@ Tak, możesz używać produktów Aspose komercyjnie. Aby uzyskać licencję, odw
 
 ### Jak uzyskać wsparcie dla Aspose?
 Możesz uzyskać dostęp do forum wsparcia [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

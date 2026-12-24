@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató: PDF konvertálása HTML-be Aspose.PDF .NET használatával egyéni stratégiákkal
 
 ## Bevezetés
@@ -229,11 +222,3 @@ Készen állsz a továbblépésre? Próbáld ki ezt a megoldást a projektjeidbe
    - Hibaelhárítási tippekért tekintse meg az Aspose.PDF dokumentációt, és kérjen támogatást a közösségi fórumokon.
 5. **Van mód a konvertált HTML előnézetére mentés előtt?**
    - Bár a közvetlen előnézet nem érhető el, mentheti a részleges eredményeket, és megtekintheti azokat egy webböngészőben érvényesítés céljából.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

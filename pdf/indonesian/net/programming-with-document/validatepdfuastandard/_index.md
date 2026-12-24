@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi PDF UA Standar
 
 ## Perkenalan
@@ -103,7 +97,6 @@ Ini akan mencetak pesan ke konsol yang memberi tahu Anda apakah PDF mematuhi sta
 
 Memvalidasi PDF untuk aksesibilitas sangat penting dalam lingkungan digital saat ini. Dengan memastikan PDF Anda memenuhi standar PDF/UA, Anda membuat konten Anda dapat diakses oleh semua orang, termasuk penyandang disabilitas. Dengan menggunakan Aspose.PDF untuk .NET, prosesnya mudah dan efisien, sehingga Anda dapat memverifikasi dokumen dengan cepat.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu PDF/UA, dan mengapa itu penting?  
@@ -120,11 +113,3 @@ Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/pdf/net/) untuk
 
 ### Apa format keluaran hasil validasi?  
 Hasil validasi disimpan dalam berkas XML, yang menyediakan informasi terperinci tentang masalah kepatuhan terhadap standar PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

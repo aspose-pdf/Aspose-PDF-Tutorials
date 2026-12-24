@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξαγάγετε πεδία φόρμας PDF από μια συγκεκριμένη περιοχή χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -166,12 +159,3 @@ A5: Οι εναλλακτικές λύσεις περιλαμβάνουν το i
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.PDF και βελτιστοποιήστε τις εργασίες επεξεργασίας PDF σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 20
 url: /java/pdf-conversion-transformation/convert-pdfs-to-svg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PDFs to SVG Images
-
 
 ## Introduction to Convert PDFs to SVG Images using Aspose.PDF for Java
 
@@ -129,11 +122,3 @@ You can customize the SVG output by configuring the `SvgSaveOptions`. Refer to t
 ### Is Aspose.PDF for Java suitable for batch PDF processing?
 
 Yes, Aspose.PDF for Java is well-suited for batch PDF processing tasks, making it efficient for handling multiple documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

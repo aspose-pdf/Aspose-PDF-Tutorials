@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak en beheer onzichtbare annotaties in PDF's met Aspose.PDF .NET
 
 ## Invoering
@@ -178,11 +171,3 @@ Probeer deze concepten in uw projecten te implementeren en zie hoe ze uw workflo
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze handleiding bent u klaar om onzichtbare annotaties toe te voegen aan uw PDF-verwerkingstaken met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

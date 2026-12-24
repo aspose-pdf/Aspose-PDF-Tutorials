@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Учебник: Извлечение штампов изображений из PDF-файлов с помощью Aspose.PDF .NET
 
 ## Введение
@@ -180,11 +173,3 @@ image.Save(dataDir + "image_out.jpg");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Освоив эти методы, вы сможете расширить свои возможности обработки PDF-файлов и оптимизировать рабочие процессы с документами, используя Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

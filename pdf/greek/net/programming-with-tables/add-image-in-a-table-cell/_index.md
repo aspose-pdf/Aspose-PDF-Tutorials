@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας σε κελί πίνακα
 
 ## Εισαγωγή
@@ -212,11 +206,3 @@ pdfDocument.Save(dataDir + "AddImageInTableCell_out.pdf");
 
 ### Πού μπορώ να βρω υποστήριξη σχετικά με το Aspose.PDF;  
 Μπορείτε να επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10) για βοήθεια από την κοινότητα και αντιμετώπιση προβλημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

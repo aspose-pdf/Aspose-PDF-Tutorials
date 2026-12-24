@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh CGM lớn sang PDF
 
 ## Giới thiệu
@@ -122,11 +116,3 @@ Các [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) là nguồn h�
 
 ### Có giấy phép tạm thời cho Aspose.PDF không?
 Vâng, bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá toàn bộ tính năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

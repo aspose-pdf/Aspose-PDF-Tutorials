@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить все закладки в PDF-файле
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Где я могу найти дополнительную документацию по Aspose.PDF?
 Вы можете найти подробную документацию по [Сайт Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

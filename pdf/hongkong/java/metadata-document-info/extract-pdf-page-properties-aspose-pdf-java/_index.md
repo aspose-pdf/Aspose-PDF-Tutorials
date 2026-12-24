@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 擷取 PDF 頁面屬性
 
 ## 介紹
@@ -170,11 +165,3 @@ Box 屬性定義了 PDF 頁面中用於列印和裁剪的各個區域，例如 A
 - **支援論壇：** [Aspose PDF 支持](https://forum.aspose.com/c/pdf/10)
 
 開始在您的 Java 專案中實施此解決方案並充分利用 Aspose.PDF 的潛力來增強文件管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java で PDF ページに斜めの線を描く方法
 
 ## 導入
@@ -176,11 +171,3 @@ Aspose.PDF for Java を使用して、ページ全体に斜めの線が引かれ
 - **ダウンロード**最新バージョンを入手する [Aspose リリース センター](https://releases。aspose.com/pdf/java/).
 - **購入と試用**： 訪問 [Aspose 購入](https://purchase.aspose.com/buy) ライセンスとトライアル用。
 - **サポート**ディスカッションに参加したり、ヘルプを求めたりしてください [Aspose フォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 組合框
 
 ## 介紹
@@ -131,11 +125,3 @@ Console.WriteLine("\nCombobox field added successfully.\nFile saved at " + dataD
 
 ### 我需要許可證才能使用 Aspose.PDF for .NET 嗎？
 雖然 Aspose.PDF for .NET 提供免費試用，但您需要有效的授權才能使用全部功能。您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 測試所有功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

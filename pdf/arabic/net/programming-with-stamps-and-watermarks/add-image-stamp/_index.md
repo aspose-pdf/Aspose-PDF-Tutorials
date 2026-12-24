@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم الصورة في ملف PDF
 
 ## مقدمة
@@ -141,11 +135,3 @@ Console.WriteLine("\nImage stamp added successfully.\nFile saved at " + dataDir)
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.PDF؟  
 يمكنك استكشاف مرجع API الكامل والوثائق [هنا](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

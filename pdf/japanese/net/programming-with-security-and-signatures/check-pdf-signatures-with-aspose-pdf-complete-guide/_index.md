@@ -26,10 +26,6 @@ title: Aspose.PdfでPDF署名をチェックする – 完全ガイド
 url: /ja/net/programming-with-security-and-signatures/check-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PdfでPDF署名をチェック – 完全ガイド
 
 PDF署名を**チェック**したいが、どこから始めればよいか分からないことはありませんか？ あなたは一人ではありません—多くの開発者がデジタル署名PDFファイルの検証を初めて試みるときに壁にぶつかります。 良いニュースは、Aspose.Pdf for .NET を使えば、**verify pdf signature** の整合性を数行のコードで確認できることです。このチュートリアルでは、**check pdf signatures** だけでなく、**validate digital signature pdf** ドキュメントの方法と、改ざんされたケースの処理方法も示す、完全に実行可能なサンプルを順に解説します。
@@ -245,8 +241,3 @@ if (info.Certificate != null)
 
 - [C# で pdf 署名を検証 – デジタル署名 PDF の完全ガイド](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose.PDF .NET マスターガイド: PDF ファイルのデジタル署名を検証する方法](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

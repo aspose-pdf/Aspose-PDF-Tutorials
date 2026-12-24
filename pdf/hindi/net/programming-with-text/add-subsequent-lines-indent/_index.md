@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में अगली पंक्तियों का इंडेंट जोड़ें
 
 ## परिचय
@@ -150,11 +144,3 @@ document.Save(dataDir + "SubsequentIndent_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### क्या मैं इसे अन्य पाठ स्वरूपण विकल्पों के साथ संयोजित कर सकता हूँ?  
 हाँ! आप इन्हें जोड़ सकते हैं `SubsequentLinesIndent` संपत्ति का उपयोग अन्य पाठ स्वरूपण विकल्पों जैसे फ़ॉन्ट आकार, रंग और संरेखण के साथ करें ताकि आप अपने पाठ को और भी अधिक अनुकूलित कर सकें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

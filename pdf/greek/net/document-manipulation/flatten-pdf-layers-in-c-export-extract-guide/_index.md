@@ -52,10 +52,6 @@ title: Ισοπέδωση Στρωμάτων PDF σε C# – Οδηγός Εξα
 url: /el/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ισοπεδίαση Στρωμάτων PDF σε C# – Οδηγός Εξαγωγής & Εξαγωγής
 
 Έχετε ποτέ χρειαστεί να **ισοπεδώσετε τα στρώματα PDF** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Είτε καθαρίζετε ένα αρχείο σχεδίου με πολλαπλά στρώματα είτε προετοιμάζετε ένα PDF για αρχειοθέτηση, η εκμάθηση του **πώς να ισοπεδώνετε τα στρώματα** σας σώζει από πολλή ενόχληση αργότερα.
@@ -245,8 +241,3 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 - [Προσθήκη Στρωμάτων σε Αρχείο PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [Προσθήκη Χρωματιστών Γραμμικών Στρωμάτων σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Πώς να δημιουργήσετε στρώματα pdf με Aspose.PDF για Java – Οδηγός Βήμα-Βήμα](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

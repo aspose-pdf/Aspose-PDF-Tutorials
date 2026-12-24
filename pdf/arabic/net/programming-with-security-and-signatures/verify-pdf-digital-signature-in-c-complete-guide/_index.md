@@ -24,12 +24,6 @@ title: تحقق من التوقيع الرقمي لملف PDF في C# – دلي
 url: /ar/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من التوقيع الرقمي لملف PDF في C# – دليل كامل
 
 هل احتجت يوماً إلى **التحقق من التوقيع الرقمي لملف PDF** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يتعين عليهم التأكد مما إذا كان ملف PDF الموقع لا يزال موثوقًا به، خاصةً عندما ينتقل المستند عبر أنظمة متعددة.  
@@ -273,8 +267,3 @@ Log.Information("Signature {Name} status: {Status}", sigName, compromised ? "Com
 ---
 
 ![مخطط التحقق من التوقيع الرقمي لملف PDF](verify-pdf-signature.png "التحقق من التوقيع الرقمي لملف PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

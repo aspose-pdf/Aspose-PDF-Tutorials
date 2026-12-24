@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PDF z wieloma kolumnami
 
 ## Wstęp
@@ -186,11 +180,3 @@ Tak, możesz używać znaczników HTML w `HtmlFragment` obiekty do stylizacji te
 
 ### Jak mogę dodać więcej stron z tym samym układem kolumn?
 Możesz dodać dodatkowe strony za pomocą `doc.Pages.Add()` i powtórz proces dodawania kolumn i treści dla każdej strony.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

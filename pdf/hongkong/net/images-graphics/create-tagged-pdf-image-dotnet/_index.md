@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF 在 .NET 中建立帶有圖像的標籤 PDF
 
 ## 介紹
@@ -154,12 +147,3 @@ document.Save(outputDir + "PDFwithTaggedImage.pdf");
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以自信地建立適合所有使用者的可存取 PDF 文檔，從而確保包容性和符合可訪問性標準。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

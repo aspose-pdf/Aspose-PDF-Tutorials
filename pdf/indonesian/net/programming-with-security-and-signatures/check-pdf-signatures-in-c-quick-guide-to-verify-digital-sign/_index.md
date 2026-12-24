@@ -21,10 +21,6 @@ title: Periksa Tanda Tangan PDF di C# – Panduan Cepat untuk Memverifikasi Tand
 url: /id/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-quick-guide-to-verify-digital-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Periksa Tanda Tangan PDF di C# – Panduan Cepat untuk Memverifikasi Tanda Tangan Digital
 
 Pernah bertanya-tanya bagaimana **memeriksa tanda tangan PDF** tanpa membuat pusing? Anda tidak sendirian. Banyak pengembang perlu **mengekstrak digital signature pdf** dengan cepat, terutama saat mengotomatisasi alur kerja dokumen. Dalam tutorial ini Anda akan melihat solusi lengkap yang siap‑jalan yang memuat PDF, mengambil setiap nama tanda tangan, dan mencetaknya ke konsol. Tanpa referensi yang samar—hanya kode konkret dan penjelasan yang jelas.
@@ -227,8 +223,3 @@ Ingat, menampilkan daftar tanda tangan hanyalah langkah pertama; untuk verifikas
 Ada pertanyaan, atau menemukan kasus tepi yang belum kami bahas? Tinggalkan komentar di bawah atau hubungi saya di GitHub. Selamat coding, semoga PDF Anda selalu ditandatangani dengan benar! 
 
 ![Contoh memeriksa tanda tangan PDF](/images/check-pdf-signatures.png "Tangkapan layar yang menunjukkan output konsol dari memeriksa tanda tangan PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

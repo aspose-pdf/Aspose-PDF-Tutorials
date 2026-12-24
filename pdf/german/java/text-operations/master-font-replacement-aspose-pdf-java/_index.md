@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ersetzen Sie Schriftarten in PDFs mit Aspose.PDF für Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -171,11 +166,3 @@ Implementieren Sie diese Lösung in Ihren Projekten und entdecken Sie die zusät
 - **Kostenlose Testversion:** [Holen Sie sich die kostenlose Testversion von Aspose](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

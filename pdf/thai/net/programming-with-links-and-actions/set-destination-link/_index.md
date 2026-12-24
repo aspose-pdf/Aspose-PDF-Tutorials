@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าลิงก์ปลายทางในไฟล์ PDF
 
 ## การแนะนำ
@@ -134,11 +128,3 @@ Aspose.PDF นำเสนอเวอร์ชันทดลองใช้ง
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.PDF ได้อย่างไร
 คุณสามารถเข้าถึง [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือและสอบถาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor Data XFDF ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -225,12 +218,3 @@ A5: Kunjungi situs resmi [Dokumentasi Aspose.PDF .NET](https://reference.aspose.
 - **Unduh Aspose.PDF**:Dapatkan versi terbaru dari [Rilis PDF Aspose](https://releases.aspose.com/pdf/net/)
 - **Beli Lisensi**: Selesaikan pembelian Anda di [Beli Produk Aspose](https://purchase.aspose.com/buy)
 - **Forum Komunitas**Bergabunglah dalam diskusi di [Forum PDF Aspose](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

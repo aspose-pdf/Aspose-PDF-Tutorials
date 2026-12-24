@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить все вложения в PDF-файле
 
 ## Введение
@@ -160,11 +154,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Где я могу найти документацию?
 Документацию по Aspose.PDF для .NET можно найти здесь [здесь](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

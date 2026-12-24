@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort alla bokmärken i PDF-filen
 
 ## Introduktion
@@ -114,11 +108,3 @@ Absolut! Du kan lägga till nya bokmärken med hjälp av `Outlines` egendom efte
 
 ### Var kan jag hitta mer dokumentation om Aspose.PDF?
 Du kan hitta omfattande dokumentation om [Aspose webbplats](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ टैग और संरचना
 
 पीडीएफ टैग और संरचना सुलभ और सुव्यवस्थित पीडीएफ दस्तावेज़ बनाने में महत्वपूर्ण भूमिका निभाते हैं। ट्यूटोरियल की इस श्रृंखला में, हम यह पता लगाएंगे कि पीडीएफ टैग और संरचना तत्वों के साथ कुशलतापूर्वक काम करने के लिए जावा के लिए Aspose.PDF की शक्ति का उपयोग कैसे करें। ये ट्यूटोरियल नौसिखिए और अनुभवी डेवलपर्स दोनों को पीडीएफ एक्सेसिबिलिटी के महत्व को समझने और जावा का उपयोग करके इसे सहजता से प्राप्त करने में सहायता करने के लिए तैयार किए गए हैं।
@@ -42,11 +36,3 @@ Aspose.PDF का उपयोग करके जावा में संर�
 जानें कि Aspose.PDF for Java के साथ Java का उपयोग करके PDF दस्तावेज़ों के लिए कस्टम टैग नाम कैसे सेट करें।
 ### [जावा का उपयोग करके पीडीएफ में चित्रण संरचना तत्व](./illustration-structure-elements-in-pdf-using-java/)
 Aspose.PDF के साथ जावा का उपयोग करके पीडीएफ फाइलों में चित्रण और संरचना तत्वों को बनाना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

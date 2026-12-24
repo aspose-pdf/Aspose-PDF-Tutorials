@@ -23,10 +23,6 @@ title: Como Redigir PDF em C# – Ocultar Texto PDF e Remover Conteúdo PDF
 url: /pt/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Redigir PDF em C# – Ocultar Texto PDF e Remover Conteúdo PDF
 
 Já se perguntou **como redigir pdf** sem passar horas mexendo em ferramentas de terceiros? Você não está sozinho. Em muitos projetos com forte conformidade, você precisa ocultar texto pdf, remover dados confidenciais e ainda manter o resto do documento intacto.  
@@ -208,8 +204,3 @@ Agora você tem uma resposta sólida e pronta para produção sobre **como redig
 Experimente em seus próprios arquivos, experimente múltiplos retângulos e talvez até automatize o processo para pipelines de redação em lote. Se encontrar algum problema, deixe um comentário abaixo – feliz codificação!
 
 ![exemplo de como redigir pdf](redaction-example.png){: .align-center alt="exemplo de como redigir pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

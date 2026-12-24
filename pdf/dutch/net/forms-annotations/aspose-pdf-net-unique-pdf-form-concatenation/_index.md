@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formulieren samenvoegen met unieke veld-ID's met Aspose.PDF .NET
 
 ## Invoering
@@ -170,11 +163,3 @@ Verken vervolgens de geavanceerdere functies van Aspose.PDF voor .NET en overwee
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door Aspose.PDF voor .NET te gebruiken, kunt u uw PDF-formulierbeheerprocessen stroomlijnen en de nauwkeurigheid van de gegevens in alle applicaties garanderen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

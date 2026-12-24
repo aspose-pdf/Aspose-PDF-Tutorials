@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF do formátu SVG
 
 ## Zavedení
@@ -125,11 +119,3 @@ Můžete požádat o pomoc od [Fórum podpory Aspose](https://forum.aspose.com/c
 
 ### Mohu použít Aspose.PDF pro komerční účely?
 Ano, licenci pro komerční použití si můžete zakoupit od [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

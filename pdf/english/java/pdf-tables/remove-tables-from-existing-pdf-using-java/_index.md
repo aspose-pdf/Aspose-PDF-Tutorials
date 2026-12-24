@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-tables/remove-tables-from-existing-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Tables from Existing PDF using Java
-
 
 ## Introduction
 
@@ -97,11 +90,3 @@ Yes, Aspose.PDF for Java is designed to handle PDF documents of varying sizes an
 ### Where can I access more resources and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation and resources for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

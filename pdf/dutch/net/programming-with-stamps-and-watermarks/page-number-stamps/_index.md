@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginanummerstempels in PDF-bestand
 
 ## Invoering
@@ -162,11 +156,3 @@ De code van de gids berekent automatisch het totale aantal pagina's, waardoor u 
 
 ### Kan ik Aspose.PDF in andere programmeertalen gebruiken?  
 Hoewel deze gids zich richt op .NET, heeft Aspose bibliotheken voor Java, Python en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

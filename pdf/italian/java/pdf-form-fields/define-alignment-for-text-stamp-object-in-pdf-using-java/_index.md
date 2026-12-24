@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definisci l'allineamento per l'oggetto timbro di testo in PDF utilizzando Java
-
 
 ## Introduzione
 
@@ -117,11 +110,3 @@ Sì, Aspose.PDF per Java è in grado di gestire facilmente documenti PDF di gran
 ### Sono disponibili opzioni di allineamento avanzate?
 
 Sì, Aspose.PDF per Java offre opzioni di allineamento avanzate, tra cui la centratura dei timbri di testo sia orizzontalmente che verticalmente, l'allineamento a bordi specifici e altro ancora. Esplora la documentazione per esempi dettagliati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

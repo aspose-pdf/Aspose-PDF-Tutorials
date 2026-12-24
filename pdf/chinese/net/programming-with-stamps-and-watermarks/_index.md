@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用印章和水印进行编程
-
 
 Aspose.PDF 的“使用图章和水印进行编程”.NET 教程将指导您逐步为 PDF 文档添加图章和水印。您将学习如何自定义图章、应用文本和图形水印以及如何管理它们的位置和外观。这些教程将帮助您轻松有效地为 PDF 文件添加一层安全性和身份识别功能。
 
@@ -56,11 +49,3 @@ Aspose.PDF 的“使用图章和水印进行编程”.NET 教程将指导您逐�
 | [使用 Aspose.PDF 为 PDF 添加透明度 – 完整 C# 指南](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) 学习如何使用 Aspose.PDF for .NET 在 PDF 中设置透明度，提供完整的 C# 示例代码和分步说明。|  
 | [如何使用 Aspose 在 PDF 中添加贝茨编号 – 步骤指南](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) 学习如何使用 Aspose.PDF for .NET 在 PDF 文档中添加贝茨编号，实现文档的唯一标识和追踪。|  
 | [在 C# 中设置 Bates 编号选项 – 完整指南](./how-to-set-bates-numbering-options-in-c-complete-guide/) 学习如何使用 Aspose.PDF for .NET 在 C# 中设置 Bates 编号选项的完整步骤指南。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

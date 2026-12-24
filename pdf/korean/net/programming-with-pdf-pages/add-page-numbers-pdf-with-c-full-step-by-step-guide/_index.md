@@ -22,10 +22,6 @@ title: C#로 PDF에 페이지 번호 추가 – 전체 단계별 가이드
 url: /ko/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 함께 Add page numbers pdf – 완전 프로그래밍 튜토리얼
 
 PDF 파일에 **add page numbers pdf**를 추가해야 할 때가 있었지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 항상 PDF의 모든 페이지에 번호, 푸터, 혹은 Bates‑style 식별자를 스탬프하는 방법을 묻습니다.  
@@ -218,8 +214,3 @@ using (var pdfDocument = new Document(sourcePdfPath))
 다음 단계로는 푸터 텍스트를 데이터베이스에서 가져오거나, 섹션별로 다른 폰트를 적용하거나, 모든 Bates 번호를 나열한 별도 인덱스 PDF를 생성하는 등 더 고급 시나리오를 탐색해 볼 수 있습니다. 여기서 소개한 핵심 아이디어를 기반으로 요구사항이 확대될수록 솔루션을 손쉽게 확장할 수 있습니다.  
 
 한 번 시도해 보고 스타일을 조정한 뒤, 댓글로 결과를 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

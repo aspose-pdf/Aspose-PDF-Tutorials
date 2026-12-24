@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formuliervelden wijzigen met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -188,11 +181,3 @@ A5: De [officiële documentatie](https://reference.aspose.com/pdf/net/) biedt ui
 - **Steun**: https://forum.aspose.com/c/pdf/10
 
 Nu u over de kennis beschikt om PDF-formuliervelden aan te passen met Aspose.PDF voor .NET, kunt u gaan experimenteren en ontdekken hoe het uw documentverwerkingstaken kan stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

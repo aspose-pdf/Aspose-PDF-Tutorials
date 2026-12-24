@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-manipuláció elsajátítása Java-ban az Aspose.PDF használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -197,11 +192,3 @@ Alig várod, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Próbáld 
 - **Vásárlási lehetőségek:** Tudjon meg többet a licencelésről és a vásárlásról [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a következő címen: [Aspose ingyenes letöltések](https://releases.aspose.com/pdf/java/).
 - **Ideiglenes engedély:** Teljes hozzáférés beszerzése ideiglenes licenccel a következőn keresztül: [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

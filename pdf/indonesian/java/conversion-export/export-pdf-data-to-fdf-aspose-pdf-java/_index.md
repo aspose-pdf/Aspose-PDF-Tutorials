@@ -75,11 +75,6 @@ url: /id/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor Data Form PDF ke FDF Menggunakan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -240,11 +235,3 @@ A: Ya – Aspose.PDF mencatat status tercentang dan tidak tercentang, mempertaha
 - [Ubah Bidang Form PDF di Java Menggunakan Aspose.PDF: Panduan Komprehensif](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Cara Menetapkan Font Kustom di Bidang Form PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Tutorial Aspose PDF Java: Akses dan Kelola File Tersemat dalam PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

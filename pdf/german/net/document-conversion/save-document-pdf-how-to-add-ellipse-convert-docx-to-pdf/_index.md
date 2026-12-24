@@ -24,11 +24,6 @@ title: PDF-Dokument speichern – Wie man eine Ellipse hinzufügt & DOCX in PDF 
 url: /de/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokument als PDF speichern – Wie man eine Ellipse hinzufügt und DOCX zu PDF konvertiert
 
 Haben Sie jemals **save document pdf** nach dem Anpassen einer Word‑Datei speichern müssen, waren sich aber nicht sicher, wie Sie eine Form auf das endgültige PDF legen können? Sie sind nicht allein. In vielen Projekten – Rechnungen, Verträge oder Design‑Mock‑Ups – müssen Sie **convert docx to pdf** *und* eine Grafik auf die resultierende Datei zeichnen.  
@@ -198,8 +193,3 @@ Wir begannen mit dem Problem: **save document pdf** nach dem Hinzufügen einer b
 Passen Sie gerne die Koordinaten an, tauschen Sie die Ellipse gegen eine andere Form aus oder verketten Sie mehrere Seiten. Der Himmel ist die Grenze, wenn Sie **convert docx to pdf** mit programmatischem Zeichnen kombinieren.
 
 Haben Sie Fragen? Hinterlassen Sie einen Kommentar oder schauen Sie in die offiziellen Dokumente der Bibliothek für tiefere Anpassungen. Viel Spaß beim Coden und genießen Sie Ihre neu gestalteten PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

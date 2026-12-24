@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat vodoznak s rotujícím obrázkem do PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -175,12 +168,3 @@ Pro prohloubení vašich znalostí se podívejte na tyto zdroje:
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 S touto příručkou jste dobře vybaveni k implementaci rotujících vodoznaků ve vašich PDF souborech pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

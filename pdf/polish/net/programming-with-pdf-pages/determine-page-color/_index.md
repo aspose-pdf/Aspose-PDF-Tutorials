@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ kolor strony
 
 ## Wstęp
@@ -132,11 +126,3 @@ Podstawowa znajomość języka C# i znajomość .NET są wystarczające. Bibliot
 
 ### Gdzie mogę znaleźć pomoc, jeśli utknę?
 Możesz skorzystać z forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc w rozwiązaniu wszelkich problemów, jakie mogą wystąpić.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

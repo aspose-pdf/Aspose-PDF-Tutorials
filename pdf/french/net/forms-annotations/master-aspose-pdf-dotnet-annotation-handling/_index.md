@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion efficace des annotations PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -169,12 +162,3 @@ A5 : Assurez-vous que le chemin du fichier est correct et recherchez les except
 - **Soutien**: [Assistance du forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ce guide complet devrait vous aider à démarrer avec Aspose.PDF pour .NET et à exploiter pleinement la puissance de la gestion des annotations PDF. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

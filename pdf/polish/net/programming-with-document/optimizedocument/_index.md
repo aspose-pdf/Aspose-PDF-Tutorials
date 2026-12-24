@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoptymalizuj dokument PDF
 
 ## Wstęp
@@ -117,11 +111,3 @@ Możesz porównać rozmiary plików przed i po optymalizacji. Dodatkowo możesz 
 
 ### Czy mogę cofnąć optymalizację?
 Nie, po zoptymalizowaniu i zapisaniu pliku PDF zmiany są trwałe. Zawsze należy zachować kopię zapasową oryginalnego pliku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

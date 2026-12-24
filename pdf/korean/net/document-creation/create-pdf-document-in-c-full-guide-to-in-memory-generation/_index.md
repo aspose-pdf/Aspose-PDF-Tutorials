@@ -22,10 +22,6 @@ title: C#에서 PDF 문서 만들기 – 인‑메모리 생성 완전 가이드
 url: /ko/net/document-creation/create-pdf-document-in-c-full-guide-to-in-memory-generation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 문서 생성 – 메모리 내 생성 전체 가이드
 
 파일 시스템에 손대지 않고 메모리만으로 **create pdf document**를 완전히 생성하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—웹 서비스, 백그라운드 워커, 혹은 서버리스 함수를 구축하는 개발자들이 지속적으로 묻습니다. 좋은 소식은 Aspose.Pdf를 사용하면 PDF를 생성하고, 빈 PDF 페이지를 추가하고, 리소스 사전을 조정하며, 전체를 RAM에 보관한 뒤 필요에 따라 처리할 수 있다는 것입니다.
@@ -227,8 +223,3 @@ resourcesEditor["ExtGState2"] = new CosPdfDictionary { {"ca", new CosPdfNumber(0
 자유롭게 실험하고, 문제를 일으키고, 다시 고쳐보세요—PDF 조작을 내재화하는 가장 빠른 방법입니다. 문제가 발생하면 Aspose.Pdf 문서가 좋은 참고 자료가 되지만, 여기서 제시한 패턴은 일상 시나리오의 90 %를 커버합니다.
 
 코딩을 즐기시고, 파일 시스템에 손대지 않고 **create pdf in memory**의 자유를 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

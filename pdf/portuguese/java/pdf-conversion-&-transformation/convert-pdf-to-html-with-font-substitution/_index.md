@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter PDF em HTML com substituição de fonte
-
 
 Neste guia passo a passo, exploraremos como converter um documento PDF para HTML com substituição de fonte usando o Aspose.PDF para Java. A substituição de fonte é um recurso crucial ao lidar com documentos PDF que usam fontes não disponíveis em HTML. Ao final deste tutorial, você será capaz de realizar conversões sem problemas, mantendo a integridade do documento.
 
@@ -120,11 +113,3 @@ Embora a substituição de fontes seja um recurso valioso, ela pode não corresp
 ### O Aspose.PDF para Java é adequado para conversões de PDF para HTML em larga escala?
 
 Sim, o Aspose.PDF para Java é adequado para conversões de PDF para HTML em pequena e grande escala. Seu desempenho robusto e opções de personalização o tornam uma escolha confiável para diversos projetos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

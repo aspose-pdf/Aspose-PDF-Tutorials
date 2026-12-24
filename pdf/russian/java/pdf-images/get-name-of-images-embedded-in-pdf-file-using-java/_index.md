@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить имя изображения, встроенного в PDF-файл, с помощью Java
 
 ## Введение
@@ -106,11 +100,3 @@ for (com.aspose.pdf.XImage image : images) {
 ### Можно ли использовать Aspose.PDF для Java бесплатно?
 
 Aspose.PDF для Java — это коммерческая библиотека с бесплатной пробной версией. Вы можете изучить ее возможности в течение пробного периода и рассмотреть возможность приобретения лицензии для дальнейшего использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

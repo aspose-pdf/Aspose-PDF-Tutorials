@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Webpagina's naar PDF converteren met Aspose.PDF .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -177,11 +170,3 @@ A5: Aspose.PDF richt zich op statische content. Interactieve elementen blijven d
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Nu je over deze kennis beschikt, waarom zou je het dan niet eens proberen? Experimenteer met het converteren van webpagina's naar PDF's en ontdek de talloze manieren waarop je deze krachtige functie in je projecten kunt benutten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से क्रियाएँ हटाना: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -178,11 +171,3 @@ Aspose.PDF का उपयोग करके .NET में PDF हेरफ�
 - **मुफ्त परीक्षण**निःशुल्क परीक्षण के साथ कार्यक्षमताओं का परीक्षण शुरू करें [यहाँ](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**: बिना किसी सीमा के पूर्ण पहुँच के लिए, अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**यदि आपको सहायता की आवश्यकता हो तो कृपया यहां जाएं: [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simbol yang Dapat Diganti di Header Footer
 
 ## Perkenalan
@@ -213,11 +207,3 @@ Ya, Aspose.PDF memungkinkan Anda menentukan header dan footer yang berbeda untuk
 
 ### Bagaimana cara menyesuaikan posisi header dan footer?  
 Anda dapat menyesuaikan margin dan properti perataan untuk mengontrol posisi header dan footer Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

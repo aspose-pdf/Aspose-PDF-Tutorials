@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルにテキストスタンプを追加する
 
 ## 導入
@@ -165,11 +159,3 @@ Aspose.PDF は主に .NET に重点を置いていますが、Java や Python �
 
 ### Aspose.PDF のサポートはどこで受けられますか?
 Aspose.PDFのサポートは、 [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

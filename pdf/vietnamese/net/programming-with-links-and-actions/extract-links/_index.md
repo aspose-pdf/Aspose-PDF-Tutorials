@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất liên kết trong tệp PDF
 
 ## Giới thiệu
@@ -151,11 +145,3 @@ Bạn có thể nhận được sự hỗ trợ của cộng đồng thông qua 
 
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.PDF?
 Nếu bạn cần giấy phép tạm thời, bạn có thể yêu cầu thông qua đây [liên kết](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

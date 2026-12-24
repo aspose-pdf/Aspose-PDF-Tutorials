@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать элемент таблицы в PDF с помощью Java
-
-
 
 Таблицы являются фундаментальной частью документов PDF, позволяя вам представлять данные в структурированном и организованном виде. В этом подробном руководстве мы проведем вас через процесс создания и настройки таблиц в документах PDF с использованием Java и мощной библиотеки Aspose.PDF для Java. К концу этого руководства вы будете иметь глубокое понимание того, как создавать таблицы, которые соответствуют вашим конкретным потребностям.
 
@@ -126,11 +118,3 @@ pdfDocument.save("customized_table.pdf");
 
 ### Где я могу найти расширенные параметры настройки таблиц?
    Исследуйте [Документация Aspose.PDF для Java](https://reference.aspose.com/pdf/java/) для получения полного списка функций и параметров настройки таблиц PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

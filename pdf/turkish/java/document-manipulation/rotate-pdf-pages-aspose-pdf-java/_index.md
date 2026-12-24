@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile PDF Sayfalarını Yatay Olarak Döndürün: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -158,11 +153,3 @@ A: Evet, ücretsiz deneme mevcut olsa da, tam erişim için bir lisans satın al
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzun Java için Aspose.PDF'ye başlamanızda size yardımcı olmasını umuyoruz. Herhangi bir sorunuz varsa, yukarıda listelenen destek kanallarından bize ulaşmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

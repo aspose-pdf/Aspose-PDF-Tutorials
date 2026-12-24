@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất dấu trang PDF bằng Aspose.PDF cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện về cách trích xuất dấu trang từ tài liệu PDF bằng thư viện Aspose.PDF trong C#. Hướng dẫn này hoàn hảo cho các nhà phát triển muốn nâng cao khả năng xử lý tài liệu của ứng dụng hoặc bất kỳ ai quan tâm đến việc quản lý tài liệu hiệu quả.
@@ -161,12 +154,3 @@ Khám phá các tính năng khác của Aspose.PDF như chỉnh sửa hoặc th�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao việc triển khai Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

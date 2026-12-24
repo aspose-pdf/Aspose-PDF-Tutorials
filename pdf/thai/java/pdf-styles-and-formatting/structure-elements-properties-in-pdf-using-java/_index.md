@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติขององค์ประกอบโครงสร้างใน PDF โดยใช้ Java
-
 
 ## บทนำเกี่ยวกับองค์ประกอบโครงสร้าง PDF
 
@@ -119,11 +112,3 @@ pdfDocument.save("accessible-document.pdf", SaveFormat.Pdf_A_1A);
 ### Aspose.PDF เหมาะกับโครงการเชิงพาณิชย์หรือไม่?
 
 ใช่ Aspose.PDF เป็นไลบรารีอันทรงพลังที่เหมาะสำหรับทั้งโปรเจ็กต์ส่วนบุคคลและเชิงพาณิชย์ โดยมีฟีเจอร์มากมายสำหรับการจัดการ PDF ใน Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

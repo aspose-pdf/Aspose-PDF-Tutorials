@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF s tabulkami pomocí Aspose.PDF
 
 Aspose.PDF pro .NET umožňuje vývojářům programově generovat PDF dokumenty s bohatými funkcemi, jako je vytváření tabulek, formátování stránek a další. V tomto tutoriálu se naučíte, jak vytvořit PDF s tabulkami, nastavit okraje a vložit více tabulek na různé stránky. Ať už potřebujete strukturované reporty, faktury nebo datové tabulky, tato příručka vám pomůže efektivně začít.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/render-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:  
 Chcete-li použít Aspose.PDF pro .NET, postupujte takto:  
 
@@ -41,11 +30,3 @@ Chcete-li použít Aspose.PDF pro .NET, postupujte takto:
 ## Pro více informací:  
 [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF pro referenční příručku k .NET API](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

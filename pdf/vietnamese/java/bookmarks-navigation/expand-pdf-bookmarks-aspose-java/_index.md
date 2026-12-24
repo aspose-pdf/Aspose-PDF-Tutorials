@@ -45,11 +45,6 @@ url: /vi/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Mở Rộng Dấu Trang trong PDF bằng Aspose.PDF cho Java
 
 Nếu bạn từng mở một tệp PDF lớn và phải nhấp qua khung đề mục một cách thủ công, bạn sẽ hiểu cảm giác bực bội. Trong **bài hướng dẫn Aspose PDF Java** này, chúng tôi sẽ chỉ cho bạn **cách mở rộng dấu trang** tự động để người đọc thấy đầy đủ mục lục ngay khi tệp được mở. Bạn sẽ học cách tải PDF, cấu hình chế độ trang của trình xem, mở rộng mọi mục đề mục, và lưu kết quả — chỉ với vài dòng mã Java.
@@ -200,11 +195,3 @@ A5: Chắc chắn. Mua giấy phép từ [Trang mua Aspose](https://purchase.asp
 - [Cách tạo Dấu trang PDF và quản lý điều hướng bằng Aspose.PDF cho Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Cách cập nhật Dấu trang PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Lấy Dấu trang PDF Java với Aspose.PDF – Hướng dẫn đầy đủ](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

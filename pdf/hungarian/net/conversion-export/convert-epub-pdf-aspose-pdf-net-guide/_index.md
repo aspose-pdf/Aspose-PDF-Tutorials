@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató: EPUB konvertálása PDF-be az Aspose.PDF .NET használatával
 
 ## Bevezetés
@@ -166,11 +159,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket még ma a projektedb
 - **Licenc vásárlása**A teljes funkcióválasztékért vásárolja meg itt: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licencek**Kezdje egy ingyenes próbaverzióval, vagy szerezzen be ideiglenes licencet a fenti linkeken keresztül.
 - **Támogatási fórum**Csatlakozz a beszélgetésekhez és kérj segítséget a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

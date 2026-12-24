@@ -52,10 +52,6 @@ title: Cara memvalidasi tanda tangan PDF dengan Otoritas Sertifikat di C#
 url: /id/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memvalidasi tanda tangan PDF dengan Otoritas Sertifikat di C#
 
 Jika Anda perlu **how to validate pdf** file yang berisi tanda tangan digital, tutorial ini memberikan solusi lengkap yang siap dijalankan. Baik Anda membangun layanan alur kerja dokumen atau pemeriksa kepatuhan, Anda akan belajar cara memverifikasi tanda tangan PDF, memvalidasi tanda tangan PDF terhadap CA tepercaya, dan menangani hasilnya dalam program C# yang bersih.
@@ -253,8 +249,3 @@ Silakan bereksperimen dengan berbagai CA, penyimpanan kepercayaan khusus, atau p
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Memverifikasi Tanda Tangan PDF di C# – Panduan Lengkap](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

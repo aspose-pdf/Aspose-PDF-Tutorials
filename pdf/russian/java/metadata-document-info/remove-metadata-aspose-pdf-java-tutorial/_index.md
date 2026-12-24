@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить определенные метаданные из PDF-файла с помощью Aspose.PDF для Java
 
 ## Введение
@@ -132,11 +127,3 @@ doc.save(outputDir + "/output.pdf");
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, доступной по адресу [страница релиза](https://releases.aspose.com/pdf/java/).
 - **Временная лицензия:** Запросите один для расширенного тестирования через [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки:** По любым вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση εικόνων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -155,11 +149,3 @@ Console.WriteLine("Total RGB Images: " + rgd);
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF για να εξαγάγω εικόνες και να τις μετατρέψω σε άλλη μορφή;  
 Ναι, μπορείτε να εξαγάγετε εικόνες και να τις αποθηκεύσετε σε διαφορετικές μορφές όπως PNG, JPEG κ.λπ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

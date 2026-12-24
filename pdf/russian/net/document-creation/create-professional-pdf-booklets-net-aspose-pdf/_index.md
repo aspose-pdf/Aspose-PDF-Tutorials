@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создавайте профессиональные PDF-буклеты в .NET с помощью Aspose.PDF
 
 Добро пожаловать в наше всеобъемлющее руководство по использованию Aspose.PDF для .NET для эффективного создания профессиональных PDF-буклетов. Независимо от того, являетесь ли вы разработчиком, желающим автоматизировать создание PDF-буклетов, или просто заинтересованы в освоении манипуляций с PDF, это руководство идеально вам подойдет.
@@ -176,12 +169,3 @@ class Example {
 - **Поддерживать**: Если у вас есть вопросы, посетите [Форум Aspose](https://forum.aspose.com/c/pdf/10).
 
 Погрузитесь в свои PDF-проекты с уверенностью и используйте надежные возможности Aspose.PDF для оптимизации ваших рабочих процессов!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

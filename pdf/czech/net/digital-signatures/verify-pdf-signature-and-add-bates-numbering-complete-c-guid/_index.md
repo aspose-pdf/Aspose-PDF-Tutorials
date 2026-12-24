@@ -23,10 +23,6 @@ title: Ověření PDF podpisu a přidání Batesova číslování – kompletní
 url: /cs/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření PDF podpisu a přidání Bates číslování – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **ověřit PDF podpis** před odesláním smlouvy, ale nebyli jste si jisti, kterou API metodu použít? Nejste sami — mnoho vývojářů narazí na tento problém při práci s právně závaznými PDF. V tomto tutoriálu vám ukážeme, jak **ověřit PDF podpis** pomocí Aspose.Pdf a poté vám ukážeme, **jak přidat Bates číslování**, aby vaše soubory byly připravené na audit.  
@@ -200,8 +196,3 @@ Nyní víte, **jak ověřit PDF podpis** pomocí Aspose.Pdf, rozumíte významu 
 Dále můžete zkoumat **jak ověřit podpis** vůči důvěryhodnému kořenovému úložišti, nebo experimentovat s vlastním stylem **přidání Bates číslování**, například diagonálními razítky nebo předponami podle sekcí. Obě témata staví na základech, které jste právě zvládli, a učiní váš pipeline pro zpracování dokumentů ještě robustnější.  
 
 Šťastné programování a pamatujte — kontrola podpisů a číslování stránek je hračka, jakmile máte správný kód! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

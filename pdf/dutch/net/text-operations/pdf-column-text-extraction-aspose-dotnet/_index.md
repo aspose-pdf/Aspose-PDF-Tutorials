@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst uit PDF-kolommen extraheren met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -204,12 +197,3 @@ Wat is het volgende? Ontdek meer functies in de [Aspose-documentatie](https://re
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het volledig benutten van het potentieel van Aspose.PDF voor .NET en transformeer de manier waarop u PDF-gegevens in uw toepassingen verwerkt!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF檔案中浮動框內容的文字對齊
 
 ## 介紹
@@ -140,11 +134,3 @@ Aspose.PDF 提供免費試用，但要獲得完整功能則需要付費許可。
 
 ### 在哪裡可以找到有關 Aspose.PDF 的更多資訊？  
 詳細文件可查閱 [這裡](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

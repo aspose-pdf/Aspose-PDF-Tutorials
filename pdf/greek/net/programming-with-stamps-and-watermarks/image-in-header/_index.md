@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα στην κεφαλίδα
 
 ## Εισαγωγή
@@ -153,11 +147,3 @@ Console.WriteLine("\nImage in header added successfully.\nFile saved at " + data
 
 ### Πώς μπορώ να εισάγω κείμενο μαζί με την εικόνα στην κεφαλίδα;
 Μπορείτε να χρησιμοποιήσετε το `TextStamp` τάξη σε συνδυασμό με `ImageStamp` για να εισαγάγετε κείμενο και εικόνες στην κεφαλίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

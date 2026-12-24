@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の画像を置き換える
 
 ## 導入
@@ -146,11 +140,3 @@ PDFがパスワード保護または暗号化されていないことを確認�
 
 ### Aspose.PDF を他の言語で使用できますか?
 Aspose.PDF は主に .NET 向けですが、Java や Python などの他のプログラミング言語用のバージョンも用意されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

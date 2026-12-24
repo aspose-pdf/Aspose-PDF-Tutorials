@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή πληροφοριών υπογραφής
 
 ## Εισαγωγή
@@ -148,11 +142,3 @@ if (cerStream != null)
 
 ### Πώς μπορώ να δω τις λεπτομέρειες του εξαγόμενου πιστοποιητικού;
 Μόλις το πιστοποιητικό αποθηκευτεί ως `.cer` Μπορείτε να το ανοίξετε χρησιμοποιώντας οποιοδήποτε πρόγραμμα προβολής πιστοποιητικών ή να το εισαγάγετε σε ένα χώρο αποθήκευσης πιστοποιητικών συστήματος για περαιτέρω έλεγχο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

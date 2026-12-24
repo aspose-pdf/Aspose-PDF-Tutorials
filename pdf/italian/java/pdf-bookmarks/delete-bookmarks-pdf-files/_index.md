@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina i segnalibri dai file PDF
-
 
 ## Introduzione all'eliminazione dei segnalibri dai file PDF utilizzando Aspose.PDF per Java
 
@@ -154,11 +147,3 @@ Aspose.PDF per Java è una libreria commerciale e potrebbe richiedere una licenz
 ### Dove posso trovare ulteriore documentazione e risorse su Aspose.PDF per Java?
 
 È possibile trovare documentazione e risorse complete per Aspose.PDF per Java al link della documentazione di Aspose: [Documentazione di Aspose.PDF per Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

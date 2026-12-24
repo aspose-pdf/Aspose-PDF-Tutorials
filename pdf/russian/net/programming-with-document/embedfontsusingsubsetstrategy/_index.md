@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в PDF-файл с помощью стратегии подмножества
 
 ## Введение
@@ -123,11 +117,3 @@ doc.Save(dataDir + "Output_out.pdf");
 
 ### Что делать, если у меня возникнут проблемы?
 Если у вас возникнут какие-либо проблемы, вы можете обратиться за помощью на форум поддержки Aspose. [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

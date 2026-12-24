@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Metin Sayfasını Değiştir
 
 ## giriiş
@@ -145,11 +139,3 @@ Metni kaldırmak için, onu boş bir dizeyle değiştirmeniz yeterlidir (`""`).
 
 ### Aspose.PDF kütüphanesi parola korumalı PDF'lerdeki metinlerin değiştirilmesini destekliyor mu?
 Evet, ancak metin değiştirme işlemini gerçekleştirmeden önce şifreyi sağlayarak PDF'in kilidini açmanız gerekir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

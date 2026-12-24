@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak digitálně podepsat PDF dokument pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -188,11 +181,3 @@ Jste připraveni posunout své schopnosti práce s PDF na další úroveň? Vyzk
    - Ano, můžete procházet více PDF souborů a iterativním způsobem aplikovat proces podepisování pomocí technik dávkového zpracování.
 3. **Jak mám během ověřování podpisu zvládat různé typy přístupových oprávnění?**
    - Použití `DocMDPAccessPermissions` pro určení a kontrolu různých úrovní oprávnění při ověřování podepsaných dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

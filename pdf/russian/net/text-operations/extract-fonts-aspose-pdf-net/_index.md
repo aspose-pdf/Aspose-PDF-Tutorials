@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение шрифтов из PDF-файлов с помощью Aspose.PDF для .NET
 
 Извлечение шрифтов из документов PDF имеет решающее значение для таких задач, как анализ согласованности документов, подготовка файлов для цифрового сохранения или изучение типографики в ваших документах. Это всеобъемлющее руководство проведет вас через использование Aspose.PDF для .NET для эффективного извлечения всех шрифтов из PDF-файлов.
@@ -147,11 +140,3 @@ foreach (Aspose.Pdf.Text.Font font in fonts)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 В этом руководстве представлено подробное руководство по извлечению шрифтов из PDF-файлов с помощью Aspose.PDF для .NET, обеспечивающее плавную интеграцию этой функциональности в ваши проекты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

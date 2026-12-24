@@ -22,10 +22,6 @@ title: C# ile PDF Nasıl Optimize Edilir – Dosya Boyutunu Hızlıca Azaltma
 url: /tr/net/performance-optimization/how-to-optimize-pdf-in-c-reduce-file-size-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi C#'ta Nasıl Optimize Edilir – Dosya Boyutunu Hızlıca Küçültün
 
 Dosya boyutu sürekli artan **pdf nasıl optimize edilir** sorusunu hiç merak ettiniz mi? Yalnız değilsiniz—geliştiriciler, özellikle görüntüler ve yazı tipleri tam çözünürlükte gömüldüğünde, ihtiyaçlarından çok daha büyük PDF'lerle sürekli mücadele ediyor. İyi haber? Sadece birkaç C# satırıyla büyük PDF dosyalarını küçültebilir, bant genişliğini azaltabilir ve depolamanızı düzenli tutabilirsiniz.
@@ -166,8 +162,3 @@ Artık C#'ta **pdf nasıl optimize edilir** sorusuna tam, kopyala‑yapıştır 
 Sonraki adımlar? Tüm bir klasördeki PDF'leri işleyin, farklı `OptimizationOptions` deneyin veya taranmış PDF'leri arama yapılabilir hâle getirmek için OCR ile birleştirin—hepsini dosyalarınız hafif kalırken yapabilirsiniz.  
 
 Kenar durumları veya kütüphane‑spesifik ayarlar hakkında sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

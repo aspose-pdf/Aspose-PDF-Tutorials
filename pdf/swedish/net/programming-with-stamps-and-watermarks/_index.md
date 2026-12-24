@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med stämplar och vattenstämplar
-
 
 Aspose.PDFs handledningar "Programmering med stämplar och vattenstämplar" för .NET guidar dig genom stegen för att lägga till stämplar och vattenstämplar i dina PDF-dokument. Du lär dig hur du anpassar stämplar, använder text- och grafikvattenstämplar och hanterar deras position och utseende. Dessa handledningar hjälper dig att lägga till ett lager av säkerhet och identifiering i dina PDF-filer på ett enkelt och effektivt sätt.
 
@@ -58,11 +51,3 @@ Aspose.PDFs handledningar "Programmering med stämplar och vattenstämplar" för
 | [Lägg till transparens i PDF med Aspose.PDF – Komplett C#-guide](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Lär dig hur du lägger till transparens i PDF-filer med Aspose.PDF för .NET i en komplett C#-guide. |  
 | [Hur du lägger till Bates-nummerering i PDF med Aspose – Steg‑för‑steg‑guide](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Lär dig hur du lägger till Bates-nummerering i PDF-filer med Aspose.PDF för .NET i en tydlig steg‑för‑steg‑guide. |  
 | [Hur man ställer in Bates-nummereringsalternativ i C# – komplett guide](./how-to-set-bates-numbering-options-in-c-complete-guide/) | Lär dig hur du konfigurerar Bates-nummereringsalternativ i PDF-filer med Aspose.PDF för .NET i C# med en komplett steg-för-steg-guide. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

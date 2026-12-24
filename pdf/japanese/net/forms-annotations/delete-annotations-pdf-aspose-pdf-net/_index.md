@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 内の特定の注釈を削除する方法
 
 ## 導入
@@ -149,11 +142,3 @@ Aspose.PDF for .NET を使用して、PDF から特定の注釈を削除する�
 - **購入**ライセンスを購入する [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**試用版で Aspose.PDF を試すか、一時ライセンスをリクエストしてください。
 - **サポート**コミュニティに参加して、 [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

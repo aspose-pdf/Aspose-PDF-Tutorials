@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแปลง PDF เป็น HTML ด้วยการฝังทรัพยากรโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -184,11 +177,3 @@ A5: สร้างโปรไฟล์แอปพลิเคชันขอ�
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเรียนรู้การแปลง PDF เป็น HTML ด้วยทรัพยากรที่ฝังไว้โดยใช้ Aspose.PDF สำหรับ .NET ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

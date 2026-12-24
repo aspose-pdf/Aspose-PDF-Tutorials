@@ -24,10 +24,6 @@ title: Convalida della firma PDF in C# – Guida completa
 url: /it/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida della firma PDF in C# – Guida completa
 
 Hai mai avuto bisogno di **convalidare la firma PDF** ma non sapevi da dove cominciare? Non sei solo. In molte applicazioni aziendali dobbiamo dimostrare che un PDF provenga davvero da una fonte attendibile, e il modo più semplice è chiamare una Certificate Authority (CA) da C#.  
@@ -255,8 +251,3 @@ Abbiamo appena **convalidato la firma PDF** in C# dall'inizio alla fine, coprend
 Sentiti libero di sperimentare—sostituisci l'URL CA segnaposto con il tuo endpoint reale, prova PDF con firme multiple, o combina questa logica con un'API web che valida i caricamenti al volo. Il cielo è il limite, e ora hai una solida base, degna di citazione, su cui costruire.
 
 Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet hiperhivatkozásokat kinyerni PDF-ből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -198,11 +191,3 @@ A4: Hibakezelés implementálása a kivételek kezelésére érvénytelen URL-c�
 - **Támogatási fórum**: [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az Aspose.PDF for .NET elsajátításának útját, és használja ki a PDF-fájlok tartalmának kezelésében és kinyerésében rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

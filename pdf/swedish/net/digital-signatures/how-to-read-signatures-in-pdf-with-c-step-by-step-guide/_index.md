@@ -23,10 +23,6 @@ title: Hur man läser signaturer i PDF med C# – Steg‑för‑steg‑guide
 url: /sv/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser signaturer i PDF med C# – Komplett guide
 
 Har du någonsin funderat **hur man läser signaturer** som redan är inbäddade i en PDF‑fil? Kanske bygger du en efterlevnads‑dashboard, eller så behöver du bara granska signerade kontrakt innan de hamnar i din databas. Den goda nyheten är att med några rader C# och Aspose.Pdf‑biblioteket kan du hämta signaturernas namn direkt ur filen—utan manuell inspektion.
@@ -226,8 +222,3 @@ Vi har gått igenom **hur man läser signaturer** från en PDF med C#. Genom att
 Redo för nästa steg? Prova att kombinera detta med Aspose:s `DigitalSignatureUtil` för att extrahera signatörscertifikat, eller mata in signaturlistan i en efterlevnads‑dashboard som flaggar osignerade kontrakt. Möjligheterna är oändliga—kom bara ihåg att **ladda PDF‑dokument C#**, **lista PDF‑signaturer** och **hämta digitala signaturer PDF** när du behöver en snabb audit.
 
 Lycka till med kodningen, och må dina PDF‑filer alltid förbli säkert signerade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

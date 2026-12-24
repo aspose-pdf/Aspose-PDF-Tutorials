@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เชี่ยวชาญการแก้ไขข้อความ PDF ที่มีประสิทธิภาพด้วย Aspose.PDF .NET
 
 ## การแนะนำ
@@ -171,11 +164,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/ReplaceTextPage_out.pdf");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ตอนนี้ ให้ดำเนินการต่อไปและเริ่มนำเทคนิคเหล่านี้ไปใช้ในโครงการของคุณเพื่อใช้ประโยชน์จากศักยภาพของ Aspose.PDF สำหรับ .NET อย่างเต็มที่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zeichnen Sie mit Aspose.PDF für Java diagonale Linien über eine PDF-Seite
 
 ## Einführung
@@ -176,11 +171,3 @@ Sie haben gelernt, wie Sie mit Aspose.PDF für Java PDF-Dokumente mit diagonalen
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose Release Center](https://releases.aspose.com/pdf/java/).
 - **Kaufen & Testen**: Besuchen [Aspose Kauf](https://purchase.aspose.com/buy) für Lizenzen und Testversionen.
 - **Unterstützung**Nehmen Sie an Diskussionen teil oder suchen Sie Hilfe unter [Aspose-Foren](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

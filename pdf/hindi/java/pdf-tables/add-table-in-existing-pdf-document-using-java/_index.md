@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके मौजूदा पीडीएफ दस्तावेज़ में तालिका जोड़ें
-
 
 ## जावा का उपयोग करके मौजूदा पीडीएफ दस्तावेज़ में तालिका जोड़ने का परिचय
 
@@ -144,11 +137,3 @@ pdfDocument.save("modified-document.pdf");
 ### क्या मैं PDF दस्तावेज़ में मौजूदा तालिकाओं से डेटा निकाल सकता हूँ?
 
 हां, आप जावा के लिए Aspose.PDF का उपयोग करके PDF दस्तावेज़ में मौजूदा तालिकाओं से डेटा निकाल सकते हैं। निष्कर्षण विधियों और उदाहरणों के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Betűtípusok beágyazása és részhalmaza PDF-ekbe az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -178,12 +171,3 @@ Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan a betűt
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Készen állsz arra, hogy átalakítsd PDF-kezelési készségeidet? Kezdd el alkalmazni ezeket a technikákat még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

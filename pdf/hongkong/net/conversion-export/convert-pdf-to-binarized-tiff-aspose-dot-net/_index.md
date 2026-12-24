@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 將 PDF 轉換為二值化 TIFF
 
 ## 介紹
@@ -206,12 +199,3 @@ using (FileStream inStream = new FileStream(outputImageFile, FileMode.Open))
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 嘗試在您的專案中實施此解決方案以簡化文件處理和分析。如果您遇到任何問題，請隨時透過 Aspose 支援論壇與我們聯繫。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

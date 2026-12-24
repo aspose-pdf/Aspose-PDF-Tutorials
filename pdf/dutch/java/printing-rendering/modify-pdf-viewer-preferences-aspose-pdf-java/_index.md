@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-viewervoorkeuren wijzigen met Aspose.PDF voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -176,11 +171,3 @@ In deze handleiding hebben we besproken hoe u de voorkeuren van PDF-viewers kunt
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed toegerust om de voorkeuren van uw PDF-viewer aan te passen met Aspose.PDF voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

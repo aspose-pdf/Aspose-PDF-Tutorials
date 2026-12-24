@@ -38,12 +38,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 PDF Java – 使用 Aspose.PDF 添加批注
 
 如果您希望以编程方式**向 PDF 文件添加批注**，您来对地方了。在本指南中，我们将阐述为何 Aspose.PDF for Java 是 PDF 操作的首选，快速演示如何入门，并指向深入的教程，涵盖从创建 PDF 到应用数字签名的全部内容。
@@ -253,17 +247,8 @@ A: 可以。先添加水印，然后对文档进行签名；签名将覆盖最�
 ### [性能优化](./performance-optimization/)
 使用 Aspose.PDF for Java 的分步教程，优化内存使用、提升处理速度，并处理大型 PDF 文件。
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [PDF Document Manipulation Tutorials for Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

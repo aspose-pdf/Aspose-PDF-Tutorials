@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将文本转换为 PDF 文件
-
 
 ## 将文本转换为 PDF 文件的简介
 
@@ -112,11 +105,3 @@ Aspose.PDF for Java 支持将各种文件格式转换为 PDF，包括文本、HT
 ### 使用 Aspose.PDF for Java 时如何处理错误？
 
 您可以在 Java 应用程序中实现错误处理，以处理 PDF 处理过程中可能出现的任何异常。请参阅文档了解最佳实践。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

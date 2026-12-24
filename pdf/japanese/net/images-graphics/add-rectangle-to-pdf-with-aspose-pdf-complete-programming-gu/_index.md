@@ -59,10 +59,6 @@ title: Aspose.PDFでPDFに矩形を追加する – 完全プログラミング�
 url: /ja/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用した PDF への矩形追加 – 完全プログラミングガイド
 
 PDF に **矩形を追加** したいと思ったことはありませんか？でもどこから始めればいいか分からない…という方は多いです。PDF ライブラリを初めて扱う開発者は皆この壁にぶつかります。良いニュースは、Aspose.PDF を使えばこのプロセスがとても簡単になり、さらに **PDF 署名の検証** も余分なツールを導入せずに行えることです。
@@ -246,8 +242,3 @@ Aspose.PDF を使って **PDF に矩形を追加** し、**PDF に図形を描�
 - [Aspose.PDF for .NET を使用して PDF に直線オブジェクトを追加する方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Aspose.PDF for .NET を使用して PDF にテキストスタンプフッターを追加する方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

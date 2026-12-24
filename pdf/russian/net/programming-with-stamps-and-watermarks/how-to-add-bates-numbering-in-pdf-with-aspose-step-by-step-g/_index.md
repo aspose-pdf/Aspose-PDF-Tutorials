@@ -45,10 +45,6 @@ title: Как добавить нумерацию Бейтса в PDF с пом�
 url: /ru/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить нумерацию Бейтса в PDF с помощью Aspose – Пошаговое руководство
 
 Когда‑нибудь задавались вопросом, **как добавить нумерацию бейтса** в юридический документ без траты часов в графическом интерфейсе? Вы не одиноки. Во многих юридических фирмах, государственных учреждениях и даже крупных корпорациях проставление уникального идентификатора на каждую страницу — ежедневная рутина, но одна строка кода на C# делает это простым делом.
@@ -272,8 +268,3 @@ A: Aspose.Pdf предлагает 30‑дневную пробную верси
 - [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET: Полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Как добавить штампы номеров страниц в PDF с помощью Aspose.PDF for .NET | Водяные знаки и фоны](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF for .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

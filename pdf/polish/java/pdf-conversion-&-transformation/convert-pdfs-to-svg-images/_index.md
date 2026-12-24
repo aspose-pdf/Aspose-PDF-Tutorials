@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj pliki PDF na obrazy SVG
-
 
 ## Wprowadzenie do konwersji plików PDF na obrazy SVG przy użyciu Aspose.PDF dla języka Java
 
@@ -129,11 +122,3 @@ Możesz dostosować wyjście SVG, konfigurując `SvgSaveOptions`. Zapoznaj się 
 ### Czy Aspose.PDF dla Java nadaje się do przetwarzania wsadowego plików PDF?
 
 Tak, Aspose.PDF dla Java doskonale nadaje się do przetwarzania wsadowego plików PDF, co usprawnia obsługę wielu dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

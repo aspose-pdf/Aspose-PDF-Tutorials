@@ -7,12 +7,6 @@ weight: 240
 url: /net/programming-with-forms/retrieve-form-field-in-tab-order/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Retrieve Form Field In Tab Order
 
 ## Introduction
@@ -148,11 +142,3 @@ If you don’t set the tab order explicitly, the fields will follow the default 
 
 ### Is it possible to programmatically add new form fields?  
 Yes, Aspose.PDF allows you to create and add new form fields programmatically.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

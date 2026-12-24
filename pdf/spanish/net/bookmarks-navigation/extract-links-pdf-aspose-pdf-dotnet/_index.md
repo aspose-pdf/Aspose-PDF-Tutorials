@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer hipervínculos de un PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -198,11 +191,3 @@ A5: No existe un límite inherente. Sin embargo, considere el impacto en el rend
 - **Foro de soporte**: [Soporte para PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese en su viaje para dominar Aspose.PDF para .NET y aproveche al máximo sus capacidades para administrar y extraer contenido de archivos PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

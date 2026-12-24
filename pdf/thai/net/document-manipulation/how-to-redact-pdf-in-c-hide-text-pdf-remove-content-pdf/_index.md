@@ -22,10 +22,6 @@ title: วิธีทำ Redact PDF ด้วย C# – ซ่อนข้อ�
 url: /th/net/document-manipulation/how-to-redact-pdf-in-c-hide-text-pdf-remove-content-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำลบข้อมูล PDF ใน C# – ซ่อนข้อความ PDF & ลบเนื้อหา PDF
 
 เคยสงสัย **how to redact pdf** ว่าไม่มีการใช้เวลาหลายชั่วโมงกับเครื่องมือของบุคคลที่สามหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่ต้องปฏิบัติตามข้อกำหนดอย่างเข้มงวด คุณต้องซ่อนข้อความ pdf, กำจัดข้อมูลที่เป็นความลับ, และยังคงรักษาเอกสารส่วนที่เหลือไว้ครบถ้วน.  
@@ -205,8 +201,3 @@ class Program
 ลองใช้กับไฟล์ของคุณเอง ทดลองหลายสี่เหลี่ยม และอาจทำอัตโนมัติขั้นตอนสำหรับการทำลบข้อมูลเป็นชุด หากเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่าง – โค้ดดิ้งสนุก!
 
 ![ตัวอย่างการทำลบข้อมูล pdf](redaction-example.png){: .align-center alt="ตัวอย่างการทำลบข้อมูล pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

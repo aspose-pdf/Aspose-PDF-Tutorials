@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σελίδα σε PNG
 
 ## Εισαγωγή
@@ -143,11 +137,3 @@ imageStream.Close();
 
 ### Πώς μπορώ να αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.PDF;  
 Για υποστήριξη, μπορείτε να επισκεφθείτε το φόρουμ Aspose [εδώ](https://forum.aspose.com/c/pdf/10), όπου τα μέλη της κοινότητας και οι προγραμματιστές συζητούν προβλήματα και λύσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

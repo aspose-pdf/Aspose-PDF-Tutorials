@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل ملف PDF إلى ملف TIFF متعدد الصفحات باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -183,11 +176,3 @@ tiffDevice.Process(pdfDocument, outputDir + "/AllPagesToTIFF_out.tif");
 - **يدعم**: [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 انغمس في عالم تحويل المستندات باستخدام Aspose.PDF لـ .NET وقم بتغيير طريقة تعاملك مع ملفات PDF اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crittografa file PDF
 
 ## Introduzione
@@ -120,11 +114,3 @@ Durante la crittografia, è possibile specificare livelli di autorizzazione che 
 
 ### Dove posso trovare ulteriore aiuto o supporto?
 Per qualsiasi domanda o supporto, non esitate a visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

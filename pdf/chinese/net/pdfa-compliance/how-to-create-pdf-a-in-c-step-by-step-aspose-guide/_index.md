@@ -23,10 +23,6 @@ title: 如何在 C# 中创建 PDF/A – Aspose 步骤指南
 url: /zh/net/pdfa-compliance/how-to-create-pdf-a-in-c-step-by-step-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 PDF/A – 完整 Aspose 教程
 
 有没有想过 **如何创建 PDF/A** 而不抓狂？你并不是唯一的。许多开发者在需要归档就绪的 PDF/A‑4 文件时，却只有普通的 PDF，碰到了难题。好消息是？使用 Aspose.Pdf，你只需几行代码就能把普通 PDF 转换为符合标准的 PDF/A。
@@ -256,8 +252,3 @@ using (var outputStream = new System.IO.MemoryStream())
 ### 祝编码愉快！
 
 现在你已经拥有了一种稳健、可用于生产的 **how to create pdf/a** 文档生成方式，使用 Aspose.Pdf。随意修改路径、切换转换器版本，或将其集成到更大的文档生成流水线中。有什么问题或遇到奇怪的边缘情况？在下方留言——让我们继续讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

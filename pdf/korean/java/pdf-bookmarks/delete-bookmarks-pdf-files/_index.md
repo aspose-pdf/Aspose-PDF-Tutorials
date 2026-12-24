@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 북마크 삭제
-
 
 ## Java용 Aspose.PDF를 사용하여 PDF 파일에서 북마크 삭제 소개
 
@@ -154,11 +147,3 @@ Aspose.PDF for Java는 상용 라이브러리이므로 특정 용도로는 라�
 ### Java용 Aspose.PDF 문서와 리소스에 대한 추가 정보는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.PDF에 대한 포괄적인 문서와 리소스는 Aspose 문서 링크에서 찾을 수 있습니다. [Java 문서용 Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

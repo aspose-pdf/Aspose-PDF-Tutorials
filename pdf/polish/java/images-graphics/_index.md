@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące obrazów i grafik w formacie PDF z Aspose.PDF dla języka Java
 
 Odkryj, jak wzbogacić dokumenty PDF o elementy wizualne, korzystając z naszych kompleksowych samouczków Aspose.PDF Java. Te przewodniki krok po kroku nauczą Cię, jak wstawiać, wyodrębniać i manipulować obrazami, tworzyć i modyfikować grafikę wektorową, wdrażać przezroczystość i efekty oraz pracować z przestrzeniami kolorów. Każdy samouczek zawiera praktyczne przykłady kodu Java dla typowych operacji graficznych, pomagając Ci tworzyć bogate wizualnie dokumenty PDF, które skutecznie łączą tekst i elementy graficzne.
@@ -83,11 +78,3 @@ Dowiedz się, jak skutecznie ładować i przetwarzać obrazy w dokumentach PDF z
 - [Pobierz Aspose.PDF dla Java](https://releases.aspose.com/pdf/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

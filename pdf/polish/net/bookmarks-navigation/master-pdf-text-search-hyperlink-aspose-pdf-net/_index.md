@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie wyszukiwania tekstu w plikach PDF i tworzenia hiperłączy za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -180,11 +173,3 @@ Opanowałeś podstawy wyszukiwania tekstu i dodawania hiperłączy w plikach PDF
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Zrób już dziś kolejny krok w zarządzaniu plikami PDF, wdrażając te zaawansowane funkcje dzięki Aspose.PDF dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

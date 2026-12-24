@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zidentyfikuj obrazy w pliku PDF
 
 ## Wstęp
@@ -155,11 +149,3 @@ Tak, Aspose.PDF obsługuje inne przestrzenie kolorów, takie jak CMYK.
 
 ### Czy mogę użyć Aspose.PDF do wyodrębnienia obrazów i przekonwertowania ich na inny format?  
 Tak, możesz wyodrębnić obrazy i zapisać je w różnych formatach, takich jak PNG, JPEG itp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

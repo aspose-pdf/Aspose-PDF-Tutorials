@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM'den PDF Dosyalarına
 
 ## giriiş
@@ -109,11 +103,3 @@ Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/pdf/10) 
 
 ### Aspose.PDF için lisans nasıl satın alabilirim?
 Lisansı şuradan satın alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

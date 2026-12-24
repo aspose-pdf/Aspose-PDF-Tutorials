@@ -53,10 +53,6 @@ title: Ανάκτηση ονομάτων υπογραφών PDF με το Aspose
 url: /el/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση Ονομάτων Υπογραφών PDF με το Aspose.PDF σε C#
 
 Έχετε χρειαστεί ποτέ να **ανακτήσετε ονόματα υπογραφών PDF** αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν εργάζονται με υπογεγραμμένα PDF. Τα καλά νέα; Με το Aspose.PDF για .NET μπορείτε να φορτώσετε ένα έγγραφο PDF σε C# και να εξάγετε κάθε όνομα πεδίου υπογραφής με λίγες μόνο γραμμές κώδικα.
@@ -251,8 +247,3 @@ foreach (var name in signatureNames)
 - [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

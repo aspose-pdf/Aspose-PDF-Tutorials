@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java で AES-256 暗号化を使用して PDF ドキュメントを暗号化する
 
 ## 導入
@@ -33,7 +28,6 @@ Aspose.PDF for Java を使用して PDF ファイルを効果的に保護する�
 
 - **Aspose.PDF for Java**: バージョン25.3以降を使用してください。
   
-
 ### 環境設定要件
 
 - システムにJava開発キット（JDK）をインストールします
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

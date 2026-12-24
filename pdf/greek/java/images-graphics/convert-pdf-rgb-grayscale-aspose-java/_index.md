@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PDF RGB σε κλίμακα του γκρι χρησιμοποιώντας το Aspose.PDF για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -154,11 +149,3 @@ document.save(outputDir + "/output.pdf");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να μετατρέψετε αποτελεσματικά τα PDF σας από RGB σε κλίμακα του γκρι χρησιμοποιώντας το Aspose.PDF για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

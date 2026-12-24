@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése a bélyegzőjegyzetből
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Az Aspose.PDF for .NET számos funkciót kínál, beleértve a szövegszerkeszt�
 
 ### Ingyenes az Aspose.PDF .NET-hez?  
 Az Aspose.PDF for .NET ingyenes próbaverziót kínál, de a funkciók teljes körű eléréséhez licencet kell vásárolnia. Igényelhet egyet is [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

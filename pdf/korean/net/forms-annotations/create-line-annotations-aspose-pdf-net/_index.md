@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 선 주석 만들기: 포괄적인 가이드
 
 ## 소개
@@ -204,11 +197,3 @@ Aspose.PDF를 문서 관리 도구 등의 다른 시스템과 통합하면 작�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/pdf/10)
 
 이 포괄적인 가이드를 따르면 프로젝트에서 Aspose.PDF for .NET을 사용하여 줄 주석을 구현하는 데 필요한 모든 것을 갖출 수 있을 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

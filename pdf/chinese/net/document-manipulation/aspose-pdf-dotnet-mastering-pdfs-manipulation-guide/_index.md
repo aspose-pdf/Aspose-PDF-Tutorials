@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 掌握 PDF 操作：加载、搜索、注释指南
 ## 介绍
 还在为如何高效管理 PDF 而苦恼吗？无论您需要加载文件、搜索特定文本，还是应用删除线等注释，Aspose.Pdf for .NET 都能提供强大的解决方案。本指南涵盖三个基本功能：加载 PDF 文档、搜索文档中的文本以及应用删除线注释。这些功能可实现高效的文档处理。
@@ -160,11 +153,3 @@ document.Save(outputDir);
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即开始在您的应用程序中发挥 Aspose.PDF .NET 的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

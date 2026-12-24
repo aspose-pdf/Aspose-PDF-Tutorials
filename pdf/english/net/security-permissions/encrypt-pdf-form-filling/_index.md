@@ -64,23 +64,11 @@ og_description: Secure your PDF with AES‑256 and let users fill forms but noth
 og_image_alt: Screenshot showing Aspose.Pdf for .NET code that encrypts a PDF and restricts it to form‑filling only
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encrypt PDF to Allow Only Form Filling Using Aspose.Pdf
 In this tutorial you’ll learn how to open an existing PDF with Aspose.Pdf for .NET, apply AES‑256 encryption, set viewer and owner passwords, and restrict the document’s permissions so that recipients can only fill out form fields. This approach is useful when you need to protect the content while still permitting users to complete interactive forms. The code walks through each step and saves the secured PDF ready for distribution.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: Yes. The first argument is the user (viewer) password that grants the limited
 
 **Q: What happens if the source PDF is already password‑protected?**  
 A: Aspose.Pdf will throw an exception when trying to open an already encrypted file; you must first open it with its existing password, remove or modify the protection, and then apply the new encryption settings.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

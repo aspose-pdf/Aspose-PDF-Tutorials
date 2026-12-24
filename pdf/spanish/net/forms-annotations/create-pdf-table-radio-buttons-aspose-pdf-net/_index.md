@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree archivos PDF con tablas y botones de opción usando Aspose.PDF .NET
 ## Guía paso a paso
 ### Introducción
@@ -150,11 +143,3 @@ A: Asegúrese de que las rutas de los archivos sean correctas y verifique si hay
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 ¡Comience a implementar estas funciones en sus proyectos hoy mismo y desbloquee todo el potencial de la manipulación de PDF con Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

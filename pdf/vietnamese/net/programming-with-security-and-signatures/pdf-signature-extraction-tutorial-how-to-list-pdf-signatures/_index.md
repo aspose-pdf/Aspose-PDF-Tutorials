@@ -25,10 +25,6 @@ title: Hướng dẫn trích xuất chữ ký PDF – Cách liệt kê các ch�
 url: /vi/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn trích xuất chữ ký PDF – Liệt kê chữ ký PDF với Aspose.PDF
 
 Bạn đã bao giờ cần một **hướng dẫn trích xuất chữ ký PDF** vì một khách hàng gửi cho bạn hợp đồng đã ký và bạn không chắc các trường nào đã được sử dụng? Bạn không phải là người duy nhất. Trong nhiều dự án, điều đầu tiên các nhà phát triển hỏi là, “Làm sao tôi có thể liệt kê các chữ ký PDF và xác thực chúng mà không mở file?”  
@@ -222,8 +218,3 @@ Bây giờ bạn đã có thể liệt kê các chữ ký, có thể tiếp tụ
 Hãy thoải mái thử nghiệm—thay đổi đầu ra console thành payload JSON nếu bạn đang xây dựng một dịch vụ web, hoặc tích hợp mã vào Azure Function để xử lý theo yêu cầu. Các khả năng mở rộng rộng rãi như chính tiêu chuẩn PDF.
 
 Có thêm câu hỏi về chữ ký số, thao tác PDF, hoặc các tính năng khác của Aspose? Hãy để lại bình luận bên dưới hoặc xem tutorial tiếp theo của chúng tôi về **xác thực chữ ký PDF trong .NET**. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

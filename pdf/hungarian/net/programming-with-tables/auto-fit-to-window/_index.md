@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatikus igazítás az ablakhoz
 
 ## Bevezetés
@@ -166,11 +160,3 @@ táblázat- és cellastílusokat további testreszabhatja olyan tulajdonságok h
 
 ### Lehetséges ezt a táblázatot PDF-en kívül más formátumba exportálni?  
 Abszolút! Az Aspose.PDF támogatja az exportálást különféle formátumokba, például HTML, DOCX és egyebekbe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

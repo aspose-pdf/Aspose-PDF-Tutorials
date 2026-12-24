@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Tagged PDF-skapande med Aspose.PDF för .NET
 
 ## Introduktion
@@ -189,11 +182,3 @@ För att optimera prestandan när du arbetar med Aspose.PDF:
 - **Optimera bildstorlekar**Använd bilder av lämplig storlek för att minska laddningstider och filstorlekar.
 ## Slutsats
 Att skapa taggade PDF-filer med Aspose.PDF för .NET är enkelt med rätt vägledning. Genom att ställa in dokumentegenskaper, lägga till länkar och bädda in bilder kan du skapa tillgängliga, SEO-vänliga dokument. Fortsätt utforska Aspose.PDFs möjligheter genom att fördjupa dig i dess omfattande dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

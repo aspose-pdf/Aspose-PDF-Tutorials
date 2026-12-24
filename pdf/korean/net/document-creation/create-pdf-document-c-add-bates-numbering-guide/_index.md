@@ -22,10 +22,6 @@ title: C#로 PDF 문서 만들기 – 베이츠 번호 매기기 가이드
 url: /ko/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 C# 만들기 – 베이츠 번호 매기기 가이드
 
 법률 파일, 법원 제출물 또는 번호로 검색할 수 있어야 하는 PDF 배치를 추적해야 할 때, **PDF 문서 C# 만들기**와 동시에 각 페이지에 고유 식별자를 포함하고 싶었던 적이 있나요? 흔히 겪는 어려움이죠. 좋은 소식은 Aspose.PDF를 사용하면 몇 줄의 코드만으로 베이츠 번호를 추가할 수 있어 수동 편집이 필요 없습니다.
@@ -205,8 +201,3 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 이 기반을 바탕으로 다양한 접두사를 부서별로 적용하거나, 여러 파일에 걸쳐 번호를 연계하거나, 베이츠 번호와 함께 QR 코드를 삽입해 추적성을 높이는 등 실험해 보세요. 핵심 워크플로우만 잡으면 무한히 확장할 수 있습니다.
 
 이 튜토리얼이 도움이 되었다면 공유하고, 댓글을 남기며, C#을 활용한 PDF 조작에 관한 다른 가이드도 살펴보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

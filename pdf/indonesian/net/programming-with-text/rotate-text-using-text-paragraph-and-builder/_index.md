@@ -7,12 +7,6 @@
 "weight": 410
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Putar Teks Menggunakan Paragraf Teks Dan Builder Dalam File PDF
 
 ## Perkenalan
@@ -161,11 +155,3 @@ Ya, Anda dapat menemukan dukungan dan memposting pertanyaan Anda di [Forum Aspos
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.PDF?
 Anda dapat memperoleh lisensi sementara untuk tujuan pengujian dari [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

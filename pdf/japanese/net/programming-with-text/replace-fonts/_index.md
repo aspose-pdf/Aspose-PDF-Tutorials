@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のフォントを置き換える
 
 ## 導入
@@ -144,11 +138,3 @@ Aspose.PDF for .NET を使えば、PDF ファイル内のフォントを置換�
 
 ### 問題が発生した場合、どうすればサポートを受けることができますか?
 ぜひチェックしてみてください [サポートフォーラム](https://forum.aspose.com/c/pdf/10) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

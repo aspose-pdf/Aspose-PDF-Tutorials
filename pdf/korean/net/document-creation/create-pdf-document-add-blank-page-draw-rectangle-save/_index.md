@@ -23,10 +23,6 @@ title: PDF 문서 만들기 – 빈 페이지 추가, 사각형 그리기 및 �
 url: /ko/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 만들기 – 빈 페이지 추가, 사각형 그리기 및 저장
 
 C#에서 **PDF 문서 만들기**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 보고서 자동화를 처음 시도할 때 같은 장벽에 부딪힙니다. 좋은 소식은 Aspose.PDF를 사용하면 몇 줄의 코드만으로 PDF를 생성하고, 빈 페이지를 추가하고, 사각형 PDF 도형을 그린 뒤, 최종적으로 PDF 파일을 저장할 수 있다는 것입니다.
@@ -205,8 +201,3 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 다음 단계로는 같은 페이지에 텍스트, 이미지, 표 등을 추가해 볼 수 있습니다—모두 “생성 → 추가 → 검증 → 그리기 → 저장” 흐름을 따릅니다. 다양한 색상, 선 두께, 페이지 방향을 실험해 보면서 자신만의 PDF를 만들어 보세요.
 
 문제가 발생하면 Aspose.PDF NuGet 패키지가 대상 프레임워크와 일치하는지, `Save` 호출 전에 출력 폴더가 존재하는지 다시 한 번 확인하십시오. 즐거운 PDF 제작 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

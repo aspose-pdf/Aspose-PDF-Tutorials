@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie różnych nagłówków w jednym pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania różnych nagłówków w jednym pliku PDF za pomocą języka Java
 
@@ -118,11 +111,3 @@ Tak, Aspose.PDF for Java wymaga ważnej licencji do użycia w środowisku produk
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.PDF dla Java?
 
 Pełną dokumentację i przykłady można znaleźć na stronie [Aspose.PDF dla odniesień do interfejsu API Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

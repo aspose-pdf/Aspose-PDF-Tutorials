@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Belgesine Resim Damgası Nasıl Eklenir
 
 ## giriiş
@@ -177,11 +170,3 @@ Bu kılavuzu takip ederek, PDF'lerinize çok yönlü resim damgaları eklemek i�
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kaynakları kullanarak, Aspose.PDF for .NET ile ilgili anlayışınızı ve yeteneklerinizi daha da geliştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

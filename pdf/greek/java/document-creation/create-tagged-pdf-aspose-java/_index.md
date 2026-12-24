@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία προσβάσιμων PDF με ετικέτες σε Java χρησιμοποιώντας το Aspose.PDF
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/StructureElementsPdfDocument.pdf");
 ## Πόροι
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς στο [Τεκμηρίωση PDF για το Aspose](https://reference.aspose.com/pdf/java/)
 - **Λήψη**: Αποκτήστε πρόσβαση στις πιο πρόσφατες εκδόσεις μέσω [Aspose Κυκλοφορίες](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

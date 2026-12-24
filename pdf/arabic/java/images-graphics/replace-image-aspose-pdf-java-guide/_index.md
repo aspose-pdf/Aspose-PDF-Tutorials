@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استبدال صورة في ملف PDF باستخدام Aspose.PDF لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -160,11 +155,3 @@ pdfContentEditor.save(outputDir + "/Output.pdf");
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستتمكن من التعامل مع استبدال الصور في ملفات PDF بسلاسة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

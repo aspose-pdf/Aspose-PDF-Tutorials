@@ -27,10 +27,6 @@ title: Hogyan adjon hozzá pecsétet a PDF-hez az Aspose.Pdf segítségével –
 url: /hu/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk pecsétet PDF-hez az Aspose.Pdf segítségével – Lépésről‑lépésre útmutató
 
 **How to add stamp** egy PDF-hez gyakori igény, ha márkázni, tanúsítani vagy egyszerűen csak megjegyzést tenni szeretnél egy dokumentumban. Kíváncsi vagy, mi a legegyszerűbb módja egy stamp PDF elhelyezésének anélkül, hogy alacsony szintű grafikákkal vesződnél? Ebben az oktatóanyagban egy teljes, azonnal futtatható megoldáson vezetünk végig, amely nem csak **how to add stamp**-et mutat be, hanem elmagyarázza, *miért* fontos minden egyes sor.
@@ -215,8 +211,3 @@ Most már tudod, **how to add stamp** egy PDF-hez az Aspose.Pdf használatával,
 Készen állsz a következő lépésre? Próbáld meg minden oldalt pecsételni egy ciklusban, kísérletezz különböző betűtípusokkal, vagy kombináld a kép‑ és szövegpecséteket, hogy professzionális megjelenésű pecsétet hozz létre. A lehetőségek határtalanok, és az Aspose.Pdf egy megbízható motorral áll a rendelkezésedre.
 
 Ha bármilyen akadályba ütköztél, hagyj egy megjegyzést, vagy nézd meg az Aspose.Pdf dokumentációját a mélyebb testreszabási lehetőségekért. Boldog pecsételést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

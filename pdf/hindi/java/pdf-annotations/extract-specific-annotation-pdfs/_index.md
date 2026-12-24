@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ से विशिष्ट एनोटेशन निकालें
-
 
 ## परिचय
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java विभिन्न प्रकार के एनोट
 ### क्या मैं एनोटेशन निकालते समय आउटपुट प्रारूप को अनुकूलित कर सकता हूँ?
 
 हां, आप अपनी आवश्यकताओं के आधार पर एनोटेशन निकालते समय आउटपुट प्रारूप को अनुकूलित कर सकते हैं। Aspose.PDF for Java निकाले गए एनोटेशन डेटा को प्रोसेस करने और फ़ॉर्मेट करने में लचीलापन प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

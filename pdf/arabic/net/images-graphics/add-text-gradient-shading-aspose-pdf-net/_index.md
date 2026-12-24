@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة نص بتظليل متدرج في Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -156,11 +149,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك لإتقان التعامل مع ملفات PDF في .NET اليوم، وافتح إمكانيات لا حصر لها مع Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 C# 中建立 PDF 文件 – 完整的記憶體內生成指南
 url: /zh-hant/net/document-creation/create-pdf-document-in-c-full-guide-to-in-memory-generation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 PDF 文件 – 完整的記憶體內生成指南
 
 有沒有想過如何 **create pdf document** 完全在記憶體中建立而不觸及檔案系統？你並不是唯一有此疑問的人——開發 Web 服務、背景工作程式或無伺服器函式的開發者常常會問這個問題。好消息是，使用 Aspose.Pdf 你可以即時產生 PDF、加入空白 PDF 頁面、調整其資源字典，並將整個檔案保留在 RAM 中，直到你決定要怎麼處理它。
@@ -225,8 +221,3 @@ resourcesEditor["ExtGState2"] = new CosPdfDictionary { {"ca", new CosPdfNumber(0
 盡情實驗、故意弄壞再修正——這是內化 PDF 操作的最快方法。若遇到問題，Aspose.Pdf 文件是很好的參考，但本教學所示的模式應能涵蓋 90 % 的日常情境。
 
 祝程式開發順利，享受 **create pdf in memory** 的自由，無需觸及檔案系統！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

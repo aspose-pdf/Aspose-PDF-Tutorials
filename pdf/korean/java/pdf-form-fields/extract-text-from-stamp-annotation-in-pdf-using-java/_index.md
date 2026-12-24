@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 스탬프 주석에서 텍스트 추출
-
 
 ## Java를 사용하여 PDF의 스탬프 주석에서 텍스트 추출 소개
 
@@ -115,11 +108,3 @@ Aspose.PDF for Java는 다양한 크기의 PDF 문서를 처리하도록 설계�
 ### Java용 Aspose.PDF에 대한 추가 리소스와 문서는 어떻게 볼 수 있나요?
 
 포괄적인 설명서 및 추가 리소스를 보려면 Java 설명서의 Aspose.PDF를 방문하세요. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

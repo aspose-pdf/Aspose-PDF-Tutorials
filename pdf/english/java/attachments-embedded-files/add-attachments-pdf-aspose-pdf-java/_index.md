@@ -47,15 +47,6 @@ schemas:
     answer: Typically under 15 minutes for a basic attachment
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # How to Add an Embedded File to a PDF Using Aspose.PDF for Java – A Developer’s Guide
 
 ## Introduction
@@ -260,17 +251,8 @@ You now know how to **add embedded file to PDF** using Aspose.PDF for Java. This
 **Tested With:** Aspose.PDF 25.3 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Extract Embedded Files from PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-guide/)
 - [Master Aspose.PDF Java: Access and Manage Embedded Files in PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [How to Extract Embedded Files from a PDF Portfolio Using Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

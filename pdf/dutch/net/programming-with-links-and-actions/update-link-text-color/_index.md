@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linktekstkleur in PDF-bestand bijwerken
 
 ## Invoering
@@ -139,11 +133,3 @@ Ja, naast de kleur kunt u verschillende eigenschappen aanpassen, zoals het lette
 
 ### Hoe kan ik de wijzigingen ongedaan maken als er iets fout gaat?  
 Het is altijd een goed idee om het gewijzigde document als een nieuw bestand op te slaan en het origineel ongewijzigd te laten. Zo kunt u indien nodig altijd terug naar het origineel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

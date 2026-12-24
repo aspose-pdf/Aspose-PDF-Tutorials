@@ -22,10 +22,6 @@ title: PDF-document openen C# – Converteren naar PDF/X‑4 voor afdrukken
 url: /nl/net/document-conversion/open-pdf-document-c-convert-to-pdf-x-4-for-printing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document openen C# – Converteren naar PDF/X‑4 voor afdrukken
 
 Heb je ooit **open PDF document C#** moeten doen en het vervolgens naar een drukkerij moeten sturen zonder je zorgen te maken over kleur‑space mismatches of ontbrekende lettertypen? Je bent niet de enige. In veel productie‑pipelines is de eerste stap simpelweg het laden van de bron‑PDF, maar de echte magie gebeurt wanneer je **convert PDF for printing** naar een druk‑klaar formaat zoals PDF/X‑4.  
@@ -182,8 +178,3 @@ We hebben zojuist een beknopte, productie‑klare manier getoond om **open PDF d
 Vervolgens kun je een map‑brede conversie automatiseren of experimenteren met andere PDF/X‑varianten. De vaardigheden die je hier hebt opgedaan — **how to convert PDF to PDFX‑4** en waarom PDF/X‑4 belangrijk is — zullen je goed van pas komen wanneer je druk‑klare PDF‑bestanden nodig hebt in .NET.
 
 Veel plezier met coderen, en moge je afdrukken altijd perfect zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

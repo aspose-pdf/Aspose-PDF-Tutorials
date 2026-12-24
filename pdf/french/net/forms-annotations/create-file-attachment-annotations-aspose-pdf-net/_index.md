@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des annotations aux pièces jointes d'un fichier PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -160,12 +153,3 @@ Pour poursuivre votre exploration, pensez à intégrer cette solution à d'autre
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage avec Aspose.PDF pour .NET et libérez le potentiel de la manipulation dynamique de PDF !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

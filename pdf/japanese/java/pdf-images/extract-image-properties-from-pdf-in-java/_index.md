@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPDFから画像のプロパティを抽出する
-
 
 Aspose.PDF for Javaは、JavaアプリケーションでPDFドキュメントを操作できる強力なライブラリです。このステップバイステップガイドでは、Aspose.PDF for Javaを使用してPDFドキュメントから画像のプロパティを抽出する方法を説明します。ソースコード例も用意しているので、手順を分かりやすくご説明いたします。
 
@@ -111,12 +104,3 @@ Aspose.PDF for Javaはウェブサイトからダウンロードできます。 
 ### Aspose.PDF for Java の詳細なドキュメントや例はどこで入手できますか?
 
 Aspose.PDF for Java API ドキュメント Web サイトで包括的なドキュメントと例にアクセスできます。 [https://reference.aspose.com/pdf/java/](https://reference。aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

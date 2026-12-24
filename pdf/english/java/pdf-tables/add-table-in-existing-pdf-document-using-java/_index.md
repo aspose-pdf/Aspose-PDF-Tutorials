@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-tables/add-table-in-existing-pdf-document-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Table in Existing PDF Document using Java
-
 
 ## Introduction to Add Table in Existing PDF Document using Java
 
@@ -144,11 +137,3 @@ You can customize cell borders by adjusting the `BorderInfo` properties. Refer t
 ### Can I extract data from existing tables in a PDF document?
 
 Yes, you can extract data from existing tables in a PDF document using Aspose.PDF for Java. Refer to the documentation for extraction methods and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

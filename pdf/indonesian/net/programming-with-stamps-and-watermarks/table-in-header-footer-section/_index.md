@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel Di Bagian Header Footer
 
 ## Perkenalan
@@ -257,11 +251,3 @@ Anda dapat menghubungi untuk mendapatkan dukungan melalui [Forum Aspose](https:/
 
 ### Bisakah saya membuat tabel di bagian lain PDF?
 Tentu saja! Anda juga dapat membuat tabel di bagian footer dan body; cukup ikuti langkah-langkah yang sama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

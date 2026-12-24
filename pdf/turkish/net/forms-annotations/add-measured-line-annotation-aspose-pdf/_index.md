@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile PDF'e Ölçülü Çizgi Açıklaması Nasıl Eklenir
 
 ## giriiş
@@ -195,11 +188,3 @@ Belgelerinizi daha da özelleştirmek için Aspose.PDF .NET'in sunduğu metin a�
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitimin PDF'lere ölçülü çizgi ek açıklamaları ekleme arayışınızda yardımcı olmasını umuyoruz. Belgeleriniz için daha fazla potansiyelin kilidini açmak için Aspose.PDF .NET'in çeşitli özelliklerini deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

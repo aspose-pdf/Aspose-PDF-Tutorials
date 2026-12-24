@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 文件中添加文本标记
-
 
 ## 使用 Java 在 PDF 文件中添加文本标记的简介
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多文档和示例？
 
 您可以在文档网站上找到 Aspose.PDF for Java 的全面文档和示例： [Aspose.PDF for Java 文档](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bradley Algoritması
 
 ## giriiş
@@ -161,11 +155,3 @@ Yüksek kaliteli görüntüler için genellikle 300 DPI önerilir. Ancak bu değ
 
 ### Bradley Algoritması OCR için uygun mudur?
 Evet, Bradley Algoritması taranan belgelerdeki metnin kontrastını artırdığı için OCR ön işlemede sıklıkla kullanılır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

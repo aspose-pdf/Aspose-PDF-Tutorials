@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อมูลเมตา XMP
 
 ## การแนะนำ
@@ -155,11 +149,3 @@ else
 
 ### ฉันสามารถใช้ Aspose.PDF สำหรับ .NET เพื่อจัดการการแยกข้อมูลเมตา PDF แบบแบตช์ได้หรือไม่
 ใช่ Aspose.PDF สำหรับ .NET รองรับการประมวลผลแบบแบตช์ ช่วยให้คุณสามารถจัดการ PDF หลายฉบับในลูป และแยกข้อมูลเมตาจากไฟล์แต่ละไฟล์ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#에서 Aspose.PDF를 사용하여 PDF에 베이츠 번호 매기기 추
 url: /ko/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.PDF를 사용해 PDF에 베이츠 번호 추가하기
 
 PDF 파일에 **베이츠 번호(bates numbering)** 를 추가해야 할 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. **PDF 문서를 로드하고**, 베이츠 번호 옵션을 구성한 뒤, 번호가 매겨진 파일을 디스크에 저장하는 전체 과정을 Aspose.PDF for .NET으로 확인할 수 있습니다.
@@ -213,8 +209,3 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [Create PDF Document C# – Add Bates Numbering](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o espaçamento de caracteres em PDFs usando Aspose.PDF para .NET
 
 ## Introdução
@@ -221,11 +214,3 @@ O Aspose.PDF oferece recursos abrangentes e facilidade de uso, o que o torna uma
 
 **4. Há algum impacto no desempenho ao usar o Aspose.PDF para documentos grandes?**
 Embora o Aspose.PDF seja otimizado para desempenho, o manuseio de documentos muito grandes pode exigir considerações adicionais, como gerenciamento de memória.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

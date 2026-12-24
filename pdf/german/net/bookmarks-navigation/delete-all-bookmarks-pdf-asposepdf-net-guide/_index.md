@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effizientes Löschen aller Lesezeichen aus PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -144,12 +137,3 @@ A: Probleme können durch falsche Dateipfade oder den Versuch, nicht vorhandene 
 - **Support-Forum:** [Aspose PDF Community-Support](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.PDF für .NET und optimieren Sie Ihre Dokumentenverwaltungsprozesse!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

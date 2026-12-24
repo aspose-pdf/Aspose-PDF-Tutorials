@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 从 PDF 中提取图像：分步指南
 
 ## 介绍
@@ -180,11 +173,3 @@ A5：虽然 Aspose.PDF 专注于光栅图像，但它也可以处理某些矢量
 - **下载最新版本**： [Aspose 发布 PDF .NET 版本](https://releases.aspose.com/pdf/net/)
 - **购买许可证**： [购买 Aspose 产品](https://purchase.aspose.com/buy)
 - **免费试用**： [获取 Aspose.PDF 免费试用版](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

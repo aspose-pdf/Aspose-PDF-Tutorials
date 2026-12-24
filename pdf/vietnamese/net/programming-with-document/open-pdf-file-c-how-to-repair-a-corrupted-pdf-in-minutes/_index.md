@@ -22,10 +22,6 @@ title: Mở tệp PDF bằng C# – Cách sửa PDF bị hỏng trong vài phút
 url: /vi/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở File PDF bằng C# – Sửa File PDF Bị Hỏng
 
 Bạn đã bao giờ cần **mở file PDF bằng C#** mà lại phát hiện tài liệu bị hỏng chưa? Đó là một khoảnh khắc gây bực bội—ứng dụng của bạn ném ra ngoại lệ, người dùng nhìn vào một tải xuống bị lỗi, và bạn tự hỏi liệu file có thể được cứu lại không. Tin tốt là gì? Hầu hết các trường hợp hỏng PDF đều có thể sửa trong bộ nhớ, và chỉ với vài dòng C# bạn có thể biến một file bị hỏng thành một PDF sạch, có thể xem lại được.
@@ -210,8 +206,3 @@ Chúng ta đã đề cập **mở file pdf C#**, trình bày cách **sửa PDF b
 Bước tiếp theo? Hãy tích hợp đoạn mã này vào một dịch vụ nền giám sát thư mục để nhận các tải lên mới, hoặc mở rộng để xử lý hàng ngàn PDF trong đêm. Bạn cũng có thể khám phá việc thêm OCR để phục hồi văn bản từ các stream hình ảnh bị hỏng, hoặc dùng một API sửa PDF trên cloud cho những file đặc biệt mà các thư viện cục bộ không xử lý được.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn khỏe mạnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

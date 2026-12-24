@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des informations sur les pièces jointes
 
 ## Introduction
@@ -127,11 +121,3 @@ Vous pouvez obtenir de l'aide sur le forum communautaire Aspose [ici](https://fo
 
 ### Quels types de fichiers puis-je intégrer dans un PDF ?
 Vous pouvez intégrer différents types de fichiers, notamment des images, des documents et des feuilles de calcul, à condition qu'ils soient pris en charge par le format PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

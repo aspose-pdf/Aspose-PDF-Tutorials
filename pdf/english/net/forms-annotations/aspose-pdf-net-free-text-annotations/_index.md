@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Annotations with Aspose.PDF .NET: Adding Free Text to Your Documents
 
 ## Introduction
@@ -191,11 +184,3 @@ Explore further features offered by Aspose.PDF, such as adding different types o
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you're well on your way to enhancing PDF documents with free text annotations using Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

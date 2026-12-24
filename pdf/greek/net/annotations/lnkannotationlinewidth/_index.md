@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πλάτος γραμμής σχολιασμού lnk
 
 ## Εισαγωγή
@@ -156,11 +150,3 @@ Console.WriteLine("\nInk annotation line width setup successfully.\nFile saved a
 
 ### Πώς μπορώ να αφαιρέσω μια σχολίαση μελανιού από ένα PDF;  
 Μπορείτε να καταργήσετε μια σημείωση χρησιμοποιώντας το `doc.Pages[1].Annotations.Delete(a1)` μέθοδος, όπου `a1` είναι το αντικείμενο σχολίασής σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

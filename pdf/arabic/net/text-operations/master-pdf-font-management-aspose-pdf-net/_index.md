@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة خطوط PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -146,11 +139,3 @@ A4: استخدم الخطوط المدعومة عالميًا مثل Arial أو 
   - شراء: [اشتري الآن](https://purchase.aspose.com/buy)
   - رخصة مؤقتة: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:احصل على المساعدة من المجتمع على [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

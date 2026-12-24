@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تقسيم صفحات PDF إلى ملفات فردية باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -199,12 +192,3 @@ inputStream.Close();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يهدف هذا الدليل إلى تزويدك بالمعرفة اللازمة للتعامل مع ملفات PDF بكفاءة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

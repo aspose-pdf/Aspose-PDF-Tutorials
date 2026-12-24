@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الهوامش أو الحشو
 
 ## مقدمة
@@ -207,11 +201,3 @@ Aspose.PDF for .NET هي مكتبة قوية تتيح لمطوري .NET إنشا
 
 ### هل هناك طريقة للحصول على ترخيص مؤقت؟
 بالتأكيد! لأغراض الاختبار، يمكنك التقدم بطلب للحصول على ترخيص مؤقت. [هنا](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

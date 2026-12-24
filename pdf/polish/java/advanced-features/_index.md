@@ -50,10 +50,6 @@ url: /pl/java/advanced-features/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz warstwy PDF w Javie – zaawansowane funkcje Aspose.PDF
 
 Jeśli chcesz **tworzyć warstwy PDF w Javie**, trafiłeś we właściwe miejsce. To centrum gromadzi najbardziej kompleksowe samouczki Aspose.PDF dla Javy, które prowadzą Cię przez zaawansowane techniki PDF — od grup opcjonalnej treści (warstw) po walidację dostępności PDF/UA, portfolio i wiele więcej. Niezależnie od tego, czy tworzysz interaktywne dokumenty, dostępne PDF‑y, czy pakiety multimedialne, te przewodniki dostarczają gotowy kod Java oraz klarowne wyjaśnienia krok po kroku. Aspose.PDF obsługuje **ponad 50 formatów wejściowych i wyjściowych**, więc możesz pracować praktycznie z każdym typem dokumentu, zachowując jednocześnie lekkość aplikacji.
@@ -153,17 +149,8 @@ A: Oczywiście. Możesz otagować zawartość każdej warstwy, co pozwala czytni
 **Testowano z:** Aspose.PDF dla Javy 24.11  
 **Autor:** Aspose
 
-
-
 ## Powiązane samouczki
 
 - [Konwertuj PDF do HTML i renderuj warstwy przy użyciu Aspose.PDF Java](/pdf/java/advanced-features/aspose-pdf-java-layer-rendering-guide/)
 - [Samouczek Aspose PDF Java: Jak kontrolować akcje otwarcia PDF – zaawansowany przewodnik](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Jak sprawdzić dostępność PDF przy użyciu Aspose.PDF Java pod kątem zgodności z PDF/UA‑1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

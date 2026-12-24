@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kontrol Kualitas Gambar dalam PDF dengan Aspose.PDF Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan kualitas gambar yang berbeda ata
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
 
 Terjunlah ke dunia manipulasi PDF dan tingkatkan aplikasi Java Anda dengan Aspose.PDF hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

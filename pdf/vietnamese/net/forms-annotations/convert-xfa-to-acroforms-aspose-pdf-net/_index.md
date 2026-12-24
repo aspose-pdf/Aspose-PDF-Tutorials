@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi XFA Forms sang AcroForms bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -158,12 +151,3 @@ A: Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) đ
 - **Ủng hộ:** [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bắt đầu hành trình làm chủ thao tác PDF với Aspose.PDF cho .NET và thay đổi cách bạn xử lý chuyển đổi biểu mẫu trong các dự án của mình!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

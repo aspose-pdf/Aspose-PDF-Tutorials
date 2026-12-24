@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nama Tag Kustom untuk PDF menggunakan Java
-
 
 Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses pengaturan nama tag khusus untuk dokumen PDF menggunakan Java dengan Aspose.PDF untuk Java. Nama tag khusus membantu meningkatkan aksesibilitas dokumen PDF Anda, membuatnya lebih mudah digunakan bagi penyandang disabilitas.
 
@@ -111,11 +104,3 @@ Anda dapat menggunakan alat pengujian aksesibilitas dan pembaca layar untuk meng
 
 ### 5. Apakah ada praktik terbaik untuk memilih nama tag khusus?
 Pilih nama tag yang menggambarkan konten secara akurat dan ikuti panduan aksesibilitas untuk konsistensi dan kejelasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

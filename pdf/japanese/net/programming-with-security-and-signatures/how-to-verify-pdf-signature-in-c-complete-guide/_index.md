@@ -20,10 +20,6 @@ title: C#でPDF署名を検証する方法 – 完全ガイド
 url: /ja/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF 署名を検証する方法 – 完全ガイド
 
 .NET プロジェクトで **PDF 署名を検証する方法** を探して、頭を抱えていませんか？ あなただけではありません。規制の厳しい業界では、署名済み PDF が最終的な証拠となるため、署名が依然として信頼できるかどうかを確認することは、単なる「あると便利」ではなく必須です。
@@ -239,8 +235,3 @@ C# コンソールアプリで **PDF 署名を検証する方法** を学び、*
 ぜひ実験し、ロギングを追加したり、コンソール出力を UI に置き換えてみたりしてください。基礎はすでに手元に揃いました。あとは可能性を広げるだけです。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

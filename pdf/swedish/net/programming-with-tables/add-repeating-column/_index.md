@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till upprepande kolumn i PDF-dokument
 
 ## Introduktion
@@ -185,11 +179,3 @@ Ja, Aspose.PDF för .NET stöder att lägga till olika typer av innehåll, inklu
 
 ### Kan jag anpassa tabelllayouten ytterligare?
 Absolut! Aspose.PDF erbjuder omfattande funktioner för att anpassa tabellstilar, inklusive kantlinjer, utfyllnad, justering och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

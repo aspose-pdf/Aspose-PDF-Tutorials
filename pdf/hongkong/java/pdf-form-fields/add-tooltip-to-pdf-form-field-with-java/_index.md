@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 為 PDF 表單欄位新增工具提示
-
 
 ## 使用 Java 為 PDF 表單欄位新增工具提示的簡介
 
@@ -101,11 +94,3 @@ pdfDocument.save("sample.pdf");
 ### 我可以為 PDF 中的非表單元素新增工具提示嗎？
 
 不，工具提示通常與 PDF 文件中的表單欄位相關聯。如果您需要為非表單元素新增工具提示，則可能需要探索其他 PDF 編輯技術。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

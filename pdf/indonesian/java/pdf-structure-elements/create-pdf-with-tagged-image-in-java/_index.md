@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dengan Gambar yang Ditandai di Java
-
 
 ## Pengantar Membuat PDF dengan Gambar yang Ditandai di Java menggunakan Aspose.PDF untuk Java
 
@@ -103,11 +96,3 @@ Ya, ada beberapa pustaka lain untuk bekerja dengan PDF di Java, seperti Apache P
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap untuk Aspose.PDF untuk Java di [Situs web dokumentasi Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

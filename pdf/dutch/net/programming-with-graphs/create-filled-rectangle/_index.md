@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gevulde rechthoek maken
 
 ## Invoering
@@ -179,11 +173,3 @@ U kunt Aspose.PDF kopen door de aankooppagina te bezoeken [hier](https://purchas
 
 ### Welke soorten vormen kan ik maken met Aspose.PDF?
 Met de Aspose.PDF-bibliotheek kunt u verschillende vormen maken, waaronder rechthoeken, cirkels, lijnen en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

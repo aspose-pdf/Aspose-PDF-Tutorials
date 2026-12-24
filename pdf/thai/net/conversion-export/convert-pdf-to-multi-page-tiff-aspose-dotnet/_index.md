@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลง PDF เป็น TIFF หลายหน้าโดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ A: Aspose.PDF รองรับการแปลงเอกสารขนา
 - **สนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 ก้าวสู่โลกแห่งการแปลงเอกสารด้วย Aspose.PDF สำหรับ .NET และเปลี่ยนแปลงวิธีการจัดการ PDF ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

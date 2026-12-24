@@ -58,23 +58,11 @@ og_description: .NET 코드 몇 줄로 PDF를 생성하고, 언어와 제목을 
 og_image_alt: Aspose.PDF for .NET을 사용하여 PDF에 헤딩을 추가하고, 언어와 제목을 설정하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET을 사용하여 PDF에 헤딩, 언어 및 제목 추가
 이 튜토리얼은 Aspose.PDF for .NET을 사용하여 새 PDF 문서를 만들고, 기본 언어와 문서 제목을 지정하며, 레벨‑1 헤딩을 삽입하는 과정을 단계별로 안내합니다. Document, ITaggedContent, StructureElement, HeaderElement 클래스를 활용하여 접근성 도구에 적합한 올바르게 태그된 PDF를 만드는 방법을 확인할 수 있습니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -115,12 +103,3 @@ A: `SetTitle`은 제공된 문자열을 PDF 문서 메타데이터의 제목 필
 
 **Q: `rootElement.AppendChild(header)`를 생략하면 어떻게 되나요?**  
 A: 헤딩 요소가 논리 구조 트리에 추가되지 않으므로 PDF 출력에 나타나지 않으며 접근성 도구에서 헤딩으로 인식되지 않습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

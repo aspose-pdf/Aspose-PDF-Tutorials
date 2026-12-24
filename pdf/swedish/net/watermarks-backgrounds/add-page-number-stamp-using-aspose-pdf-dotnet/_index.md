@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till sidnummerstämplar i PDF-filer med Aspose.PDF för .NET
 
 I dagens digitala tidsålder är effektiv dokumenthantering avgörande för företag. Att lägga till sidnummer i PDF-filer förbättrar både läsbarheten och organisationen. Den här guiden visar hur du smidigt lägger till en sidnummerstämpel i dina PDF-dokument med Aspose.PDF för .NET.
@@ -161,11 +154,3 @@ För att ytterligare utforska funktionerna i Aspose.PDF, överväg dess omfattan
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden bör du vara väl rustad för att implementera och anpassa sidnummerstämplar i dina PDF-dokument med Aspose.PDF för .NET. Utforska vidare för att låsa upp fler kraftfulla dokumentbehandlingsfunktioner med Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

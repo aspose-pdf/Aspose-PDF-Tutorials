@@ -70,10 +70,6 @@ url: /id/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menandai PDF menggunakan lisensi Aspose.PDF sementara di Java
 
 ## Pendahuluan
@@ -296,11 +292,3 @@ A: Tentu – kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 - [Buat dan Kelola PDF yang Ditandai Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java: Panduan Lengkap Pembuatan PDF yang Ditandai](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Buat Tabel yang Ditandai Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

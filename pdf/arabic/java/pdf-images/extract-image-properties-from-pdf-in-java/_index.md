@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج خصائص الصورة من PDF في Java
-
 
 Aspose.PDF لجافا هي مكتبة فعّالة تتيح لك العمل مع مستندات PDF في تطبيقات جافا. في هذا الدليل المُفصّل، سنستكشف كيفية استخراج خصائص الصور من مستند PDF باستخدام Aspose.PDF لجافا. سنزودك بأمثلة على الكود المصدري لتسهيل فهم العملية.
 
@@ -111,12 +104,3 @@ pdfDocument.save("updated.pdf");
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة لـ Aspose.PDF لـ Java؟
 
 يمكنك الوصول إلى الوثائق والأمثلة الشاملة على موقع الويب الخاص بوثائق واجهة برمجة التطبيقات Aspose.PDF لـ Java: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

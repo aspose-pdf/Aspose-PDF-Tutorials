@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Nama Font Default
 
 ## Perkenalan
@@ -141,11 +135,3 @@ Ya, resolusi yang lebih tinggi akan menghasilkan berkas gambar yang lebih besar 
 
 ### Bisakah saya mengubah PDF ke format gambar lain selain PNG?
 Ya, Aspose.PDF mendukung rendering ke berbagai format gambar seperti JPEG, BMP, dan TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

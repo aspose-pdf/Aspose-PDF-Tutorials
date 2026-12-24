@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stiltabellelement
 
 ## Introduktion
@@ -198,11 +192,3 @@ Ja, du kan anpassa enskilda rader eller celler genom att justera deras `TextStat
 
 ### Vad är fördelen med att använda taggat innehåll?
 Taggat innehåll förbättrar dokumenttillgängligheten och hjälper till att säkerställa efterlevnad av standarder som PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

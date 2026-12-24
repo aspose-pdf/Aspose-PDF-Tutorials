@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ربط مستندات PDF ذات الصفحات الفارغة باستخدام Aspose.PDF لـ .NET
 
 في ظلّ العالم الرقميّ الحالي، تُعدّ إدارة مستندات PDF بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حدّ سواء. سواءً كنتَ تُدمج التقارير، أو تُجمّع العروض التقديمية، أو تُحضّر ملفاتٍ للتقديم، فإنّ ربط ملفات PDF يُبسّط سير عملك بشكلٍ كبير. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.PDF لـ .NET لإضافة صفحات فارغة عند ربط مستندات PDF، مما يضمن تنسيقًا مُتّسقًا بين الملفات المُدمجة.
@@ -174,12 +167,3 @@ using Aspose.Pdf.Facades;
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 مع هذا الدليل، أنت جاهز لاستخدام Aspose.PDF لـ .NET في مشاريعك. جرّب تطبيق هذه الخطوات اليوم وشاهد الفرق في كيفية إدارة مستندات PDF!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

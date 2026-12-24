@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-textutvinning i .NET med hjälp av Aspose.PDF
 
 **Lås upp kraften i Aspose.PDF för .NET: Extrahera och sök text från PDF-dokument effektivt**
@@ -163,12 +156,3 @@ A: Ja, biblioteket innehåller funktioner för att extrahera bilder tillsammans 
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

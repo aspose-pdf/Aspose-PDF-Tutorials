@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Java Aspose.PDF: Kuasai Teks yang Diputar dalam PDF untuk Desain Dokumen yang Lebih Baik
 
 **Tingkatkan desain dokumen Anda dengan membuat dan menata fragmen teks yang diputar dalam PDF menggunakan Aspose.PDF untuk Java. Panduan lengkap ini akan memandu Anda melalui prosesnya, dari penyiapan hingga penerapan.**
@@ -160,11 +155,3 @@ A5: Pastikan jalur file sudah benar, dan sumber daya seperti aliran ditutup deng
 - **Uji Coba Gratis:** [Uji Coba Gratis Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

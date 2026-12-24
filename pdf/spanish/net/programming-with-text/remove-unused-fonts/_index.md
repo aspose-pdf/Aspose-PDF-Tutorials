@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar fuentes no utilizadas en un archivo PDF
 
 ## Introducción
@@ -151,11 +145,3 @@ Podría, dependiendo de qué fuentes se eliminen y cómo se reemplacen los fragm
 
 ### ¿Existe un método alternativo para eliminar fuentes no utilizadas?
 Aspose.PDF para .NET es muy eficiente para este propósito, aunque otras bibliotecas o herramientas pueden ofrecer funcionalidades similares.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

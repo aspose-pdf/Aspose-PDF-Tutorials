@@ -36,10 +36,6 @@ title: pdfx4 रूपांतरण ट्यूटोरियल – PDF म
 url: /hi/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdfx4 conversion tutorial – PDF मानक सेट करें और Aspose का उपयोग करके PDF को कनवर्ट करें
 
 यदि आपको एक **pdfx4 conversion tutorial** चाहिए, तो यह गाइड आपको PDF मानक को PDF/X‑4 पर सेट करने और Aspose का उपयोग करके PDF को कनवर्ट करने की पूरी प्रक्रिया से परिचित कराएगा। चाहे आप प्रिंट‑रेडी फ़ाइलें तैयार कर रहे हों या दीर्घकालिक अभिलेखीय अनुपालन सुनिश्चित कर रहे हों, आप एक विश्वसनीय **aspose pdf format conversion** वर्कफ़्लो सीखेंगे जो .NET 6 और बाद के संस्करणों के साथ काम करता है।
@@ -222,8 +218,3 @@ Console.WriteLine(isCompliant
 - [Aspose.PDF .NET का उपयोग करके PDF/A को स्टैंडर्ड PDF में कनवर्ट करें : एक व्यापक गाइड](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
 - [Aspose.PDF for .NET (C# ट्यूटोरियल) का उपयोग करके PDFs पर समाप्ति तिथि कैसे सेट करें](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
 - [व्यापक गाइड&#58; Aspose.PDF .NET का उपयोग करके PDF को TIFF में कनवर्ट करें सहज दस्तावेज़ कनवर्ज़न के लिए](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

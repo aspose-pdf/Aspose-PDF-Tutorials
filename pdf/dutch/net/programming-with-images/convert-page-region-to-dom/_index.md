@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginaregio converteren naar DOM
 
 ## Invoering
@@ -149,11 +143,3 @@ Uitgebreide tutorials en voorbeelden vindt u in de [documentatie](https://refere
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?  
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/pdf/10), waar u vragen kunt stellen en inzichten kunt delen met andere gebruikers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

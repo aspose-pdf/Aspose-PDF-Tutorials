@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة إلى PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -99,11 +92,3 @@ Aspose.PDF لجافا هي مكتبة تجارية متوفرة بنسخة تج�
 ### هل يمكنني حماية مستند PDF الناتج بكلمة مرور؟
 
 نعم، يمكنك إضافة حماية بكلمة مرور إلى مستند PDF المُنشأ باستخدام Aspose.PDF لجافا. راجع وثائق المكتبة للحصول على إرشادات حول إضافة ميزات الأمان إلى مستندات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 열 텍스트 추출
 
 ## 소개
@@ -139,11 +133,3 @@ Console.WriteLine("\nColumns text extracted successfully from Pages of PDF Docum
 
 ### 수천 페이지가 넘는 대용량 PDF 파일을 어떻게 처리하나요?  
 대용량 PDF의 경우, 메모리 사용량이 높아지는 것을 방지하기 위해 한 번에 몇 페이지에서 텍스트를 추출하여 문서를 청크로 처리하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

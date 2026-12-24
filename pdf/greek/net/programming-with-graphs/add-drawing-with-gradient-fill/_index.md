@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχεδίου με γέμισμα με διαβάθμιση
 
 ## Εισαγωγή
@@ -139,11 +133,3 @@ doc.Save(dataDir + "AddDrawingWithGradientFill_out.pdf");
 
 ### Τι γίνεται αν χρειαστώ βοήθεια με τη χρήση του Aspose.PDF;
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

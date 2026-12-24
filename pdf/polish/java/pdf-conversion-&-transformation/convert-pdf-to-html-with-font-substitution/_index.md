@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja PDF do HTML z zamianą czcionek
-
 
 tym przewodniku krok po kroku pokażemy, jak przekonwertować dokument PDF na HTML z podmianą czcionek za pomocą Aspose.PDF dla Java. Podmiana czcionek jest kluczową funkcją w przypadku dokumentów PDF, które używają czcionek niedostępnych w HTML. Pod koniec tego samouczka będziesz w stanie wykonywać płynne konwersje, zachowując integralność dokumentu.
 
@@ -120,11 +113,3 @@ Chociaż podstawianie czcionek jest cenną funkcją, może nie pasować idealnie
 ### Czy Aspose.PDF for Java nadaje się do konwersji plików PDF na HTML na dużą skalę?
 
 Tak, Aspose.PDF for Java jest dobrze przystosowany do konwersji PDF do HTML na małą i dużą skalę. Jego solidna wydajność i opcje dostosowywania sprawiają, że jest to niezawodny wybór dla różnych projektów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

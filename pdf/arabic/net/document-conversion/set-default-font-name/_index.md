@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين اسم الخط الافتراضي
 
 ## مقدمة
@@ -141,11 +135,3 @@ pdfDocument.Dispose();
 
 ### هل يمكنني تحويل ملف PDF إلى تنسيقات صور أخرى غير PNG؟
 نعم، يدعم Aspose.PDF عرض تنسيقات الصور المختلفة مثل JPEG وBMP وTIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

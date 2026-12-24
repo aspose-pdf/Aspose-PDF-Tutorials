@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 設定和列印 PDF：完整指南
 ## 介紹
 對於依賴文件的企業來說，有效管理 PDF 至關重要。列印或配置 PDF 文件時遇到困難？本指南將協助您使用 Aspose.PDF for Java（一個簡化在 Java 環境中建立和管理 PDF 檔案的程式庫）來掌握這些任務。
@@ -138,11 +133,3 @@ Aspose.PDF for Java 可用於各種場景，例如：
 - **免費試用**：試用 [免費試用](https://releases。aspose.com/pdf/java/).
 - **臨時執照**：取得臨時許可證，以便完全訪問 [此連結](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入討論或提問 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

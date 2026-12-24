@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # दस्तावेज़ विंडो प्राप्त करें
 
 # परिचय
 
 क्या आप PDF के साथ काम कर रहे हैं और चाहते हैं कि खोले जाने पर वे कैसे दिखें, इस पर अधिक नियंत्रण हो? चाहे वह मेनू बार को छिपाना हो या पहले पेज पर फिट करने के लिए विंडो का आकार बदलना हो, Aspose.PDF for .NET आपको वे सभी उपकरण देता है जिनकी आपको PDF को व्यूअर में खोले जाने पर उसके व्यवहार को अनुकूलित करने के लिए आवश्यकता होती है। इस ट्यूटोरियल में, हम Aspose.PDF for .NET में दस्तावेज़ विंडो सेटिंग को पुनः प्राप्त करने और उसमें हेरफेर करने का तरीका बताने जा रहे हैं।
-
 
 # आवश्यक शर्तें
 
@@ -184,11 +177,3 @@ Console.WriteLine("PageMode : {0}", pdfDocument.PageMode);
 
 ### क्या मैं दस्तावेज़ विंडो को खोलते समय उसे केंद्र में रख सकता हूँ?
 हां, आप इसे सेट करके नियंत्रित कर सकते हैं `CenterWindow` संपत्ति।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

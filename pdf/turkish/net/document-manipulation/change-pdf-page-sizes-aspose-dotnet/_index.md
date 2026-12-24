@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Sayfa Boyutları Nasıl Değiştirilir
 
 ## giriiş
@@ -178,12 +171,3 @@ Bu çözümü projelerinizde uygulamaya başlamaya hazır mısınız? [Aspose.PD
 
 **5. Aspose.PDF kullanırken lisanslama sorunlarını nasıl çözebilirim?**
 - Geçici veya tam lisans almak için adımları izleyin [Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

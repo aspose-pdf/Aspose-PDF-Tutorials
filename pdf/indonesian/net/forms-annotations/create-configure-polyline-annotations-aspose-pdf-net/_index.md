@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Mengonfigurasi Anotasi Polyline dalam PDF Menggunakan Aspose.PDF .NET
 
 Membuat dan mengonfigurasi anotasi polyline secara terprogram dapat meningkatkan fungsionalitas dokumen PDF secara signifikan. Tutorial ini akan memandu Anda menggunakan Aspose.PDF untuk .NET, pustaka canggih yang memungkinkan pengembang memanipulasi file PDF dengan mudah.
@@ -172,12 +165,3 @@ A5: Aspose.PDF mendukung berbagai integrasi, termasuk layanan cloud dan sistem m
 - **Mendukung:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan memanfaatkan Aspose.PDF untuk .NET, Anda dapat menyederhanakan tugas pemrosesan dokumen dan membuat PDF yang lebih dinamis dan informatif. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

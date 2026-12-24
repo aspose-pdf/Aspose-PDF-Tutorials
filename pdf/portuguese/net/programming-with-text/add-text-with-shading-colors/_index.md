@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar texto com cores de sombreamento em arquivo PDF
 
 ## Introdução
@@ -124,7 +118,6 @@ O PDF modificado será salvo com o nome `"text_out.pdf"` no diretório que você
 
 pronto! Em apenas alguns passos simples, você aplicou com sucesso o sombreamento ao texto em um PDF usando o Aspose.PDF para .NET. Esse recurso não só ajuda a destacar textos específicos, como também adiciona um toque profissional e elegante aos seus documentos. Seja para criar relatórios visualmente atraentes ou simplesmente para destacar partes específicas do seu texto, essa técnica é revolucionária.
 
-
 ## Perguntas frequentes
 
 ### Posso aplicar sombreamento a vários fragmentos de texto de uma só vez?
@@ -141,11 +134,3 @@ Você pode modificar propriedades como tamanho, estilo e peso da fonte por meio 
 
 ### Posso adicionar sombreamento ao texto recém-adicionado?
 Sim, você pode adicionar novo texto a um PDF e aplicar sombreamento usando o mesmo método abordado neste guia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

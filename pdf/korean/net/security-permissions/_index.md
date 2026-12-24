@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET을 위한 PDF 보안 및 권한 튜토리얼
 
 보안 및 권한 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 문서를 보호하는 방법을 보여줍니다. 이 단계별 가이드는 암호 보호 구현, 디지털 서명 적용, 문서 권한 구성, 민감한 콘텐츠 삭제, PDF 파일에 대한 프로그래밍 방식 액세스 제어 방법을 알려줍니다. 각 튜토리얼에는 일반적인 보안 시나리오에 대한 완전한 C# 코드 예제가 포함되어 있어 문서의 기밀성과 무결성을 유지하는 애플리케이션을 구축하는 데 도움이 됩니다.
 
 ## 사용 가능한 튜토리얼
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Aspose.Pdf for .NET을 사용하여 양식 입력만 허용하도록 PDF 암호화" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Aspose.Pdf for .NET을 사용하여 AES‑256으로 양식 입력 전용 PDF 암호화" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Aspose.PDF for .NET을 사용하여 인쇄 권한이 없는 PDF 암호화" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Aspose.PDF for .NET으로 PDF 비밀번호 변경](./change-pdf-password-aspose-pdf-net-guide/)
 Aspose.PDF Net에 대한 코드 튜토리얼
 
@@ -59,7 +47,6 @@ Aspose.PDF for .NET을 사용하여 PDF 권한을 설정하고 관리하고 안�
 ### [Aspose.PDF for .NET을 사용하여 PDF에 만료 날짜를 설정하는 방법(C# 튜토리얼)](./set-pdf-expiry-date-aspose-dotnet/)
 C#에서 Aspose.PDF for .NET을 사용하여 PDF에 만료일을 설정하는 방법을 알아보세요. 이 튜토리얼에서는 자세한 코드 예제를 통해 설치, 구성 및 구현 방법을 다룹니다.
 
-
 ### [Aspose.PDF를 사용하여 .NET에서 PDF 서명 및 검증 마스터하기: 포괄적인 가이드](./master-pdf-signing-verification-net-aspose-pdf/)
 Aspose.PDF를 사용하여 .NET에서 PDF에 대한 안전한 디지털 서명 및 검증을 구현하는 방법을 알아보세요. 문서 서명, 검증 및 워크플로 최적화를 완벽하게 익히세요.
 
@@ -72,10 +59,8 @@ C#에서 Aspose.PDF for .NET을 사용하여 보호된 PDF 파일의 잠금을 �
 ### [Aspose.Pdf로 PDF 마스킹하는 방법 – 완전 단계별 가이드](./how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/)
 Aspose.Pdf를 사용하여 PDF 문서에서 민감한 정보를 마스킹하고 제거하는 전체 단계별 C# 예제.
 
-
 ### [Aspose.PDF .NET을 사용하여 PDF 비밀번호 확인: 보안 및 권한에 대한 단계별 가이드](./verify-pdf-passwords-aspose-dot-net-guide/)
 C#에서 Aspose.PDF for .NET을 사용하여 PDF 비밀번호를 확인하는 방법을 알아보세요. 이 포괄적인 가이드는 문서 보안 및 액세스 제어를 간소화합니다.
-
 
 ## 추가 자료
 
@@ -84,11 +69,3 @@ C#에서 Aspose.PDF for .NET을 사용하여 PDF 비밀번호를 확인하는 �
 - [Net용 Aspose.PDF 다운로드](https://releases.aspose.com/pdf/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

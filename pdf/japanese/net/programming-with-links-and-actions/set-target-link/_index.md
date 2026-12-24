@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルにターゲットリンクを設定する
 
 ## 導入
@@ -164,11 +158,3 @@ Aspose.PDF for .NET は、開発者が Adobe Acrobat を使用せずにプログ
 
 ### Aspose.PDF のその他の例やサポートはどこで見つかりますか?
 豊富なドキュメントとコミュニティサポートは、 [Aspose PDF ドキュメント ページ](https://reference.aspose.com/pdf/net/) そして [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

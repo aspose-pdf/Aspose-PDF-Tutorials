@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε όλες τις σχολιάσεις PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#
 
 ## Εισαγωγή
@@ -187,11 +180,3 @@ license.SetLicense("path_to_your_license_file.lic");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να διαχειριστείτε και να βελτιστοποιήσετε αποτελεσματικά τις διαδικασίες σχολιασμού PDF με το Aspose.PDF για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

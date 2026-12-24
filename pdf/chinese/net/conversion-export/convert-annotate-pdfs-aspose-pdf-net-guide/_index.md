@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 转换和注释 PDF：综合指南
 
 如今，高效管理数字文档对企业和个人来说至关重要。将 PDF 文件转换为图像或突出显示文本可以增强文档的可视性和可用性。本指南演示了如何使用 **Aspose.PDF for .NET** 完成这些任务。
@@ -187,11 +180,3 @@ using (MemoryStream ms = new MemoryStream())
 ## 常见问题解答部分
 1. **我可以将 PDF 的所有页面转换为图像吗？**
    是的，循环遍历每个页面并应用转换过程从每个页面中提取图像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

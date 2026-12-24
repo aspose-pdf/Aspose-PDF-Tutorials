@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đổi văn bản thành tệp PDF
-
 
 ## Giới thiệu về Chuyển đổi Văn bản thành Tệp PDF
 
@@ -112,11 +105,3 @@ Aspose.PDF for Java hỗ trợ chuyển đổi nhiều định dạng tệp khá
 ### Tôi phải xử lý lỗi như thế nào khi sử dụng Aspose.PDF cho Java?
 
 Bạn có thể triển khai xử lý lỗi trong ứng dụng Java của mình để xử lý mọi ngoại lệ có thể xảy ra trong quá trình xử lý PDF. Tham khảo tài liệu để biết các biện pháp thực hành tốt nhất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

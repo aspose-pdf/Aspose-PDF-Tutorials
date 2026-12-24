@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit obrázky z PDF pomocí Aspose.PDF .NET: Komplexní průvodce
 
 ## Zavedení
@@ -191,11 +184,3 @@ A5: Připojte se k [Fórum Aspose](https://forum.aspose.com/c/pdf/10) za podporu
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte funkce na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/pdf/net/) 
 
 Využijte sílu Aspose.PDF pro .NET a vylepšete své možnosti zpracování dokumentů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

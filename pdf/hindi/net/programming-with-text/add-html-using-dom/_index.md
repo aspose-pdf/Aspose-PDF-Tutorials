@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOM का उपयोग करके HTML जोड़ें
 
 ## परिचय
@@ -145,11 +139,3 @@ Console.WriteLine("\nHTML using DOM added successfully.\nFile saved at " + dataD
 
 ### किस प्रकार के HTML टैग समर्थित हैं?
 अधिकांश मानक HTML टैग जैसे `<p>`, `<b>`, `<i>`, `<table>`, और अन्य समर्थित हैं, जिससे यह विभिन्न सामग्री प्रकारों के लिए लचीला हो जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

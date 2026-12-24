@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文件中的隐形注释
 
 ## 介绍
@@ -124,11 +118,3 @@ Aspose.PDF 支持各种注释，包括文本、链接、突出显示和图章注
 
 ### 如果我的 PDF 文档有多页怎么办？  
 您可以在创建注释时通过更改 `doc.Pages[1]` 到所需的页面索引。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

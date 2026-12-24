@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Définir les métadonnées d'un document PDF à l'aide d'Aspose.PDF pour .NET : Guide du développeur
 
 ## Introduction
@@ -148,12 +141,3 @@ Vous avez appris à définir les informations d'un document PDF avec Aspose.PDF 
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/pdf/10)
 
 En suivant ce guide, vous serez bien équipé pour implémenter la gestion des métadonnées PDF dans vos applications .NET avec Aspose.PDF. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

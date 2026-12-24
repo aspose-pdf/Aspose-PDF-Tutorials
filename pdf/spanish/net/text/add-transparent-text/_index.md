@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de efectos de texto transparentes en PDF con Aspose.PDF para .NET
 
 Mejore sus documentos PDF con texto y formas transparentes con Aspose.PDF para .NET. Esta potente biblioteca le permite crear documentos visualmente atractivos aplicando efectos de transparencia tanto al texto como a los elementos gráficos, ideales para marcas de agua, superposiciones y diseños creativos de documentos.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-transparent-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrucciones de instalación
 
@@ -50,11 +38,3 @@ Mejore sus documentos PDF con texto y formas transparentes con Aspose.PDF para .
 - [Documentación de Aspose.PDF para .NET](https://docs.aspose.com/pdf/net/)
 - [Referencia de la API de Aspose.PDF para .NET](https://reference.aspose.com/pdf/net/)
 - [Descargar la última versión](https://releases.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

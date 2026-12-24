@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man tar bort alla PDF-anteckningar med Aspose.PDF för .NET i C#
 
 ## Introduktion
@@ -187,11 +180,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar och utforska ytter
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kan du effektivt hantera och effektivisera dina PDF-annoteringsprocesser med Aspose.PDF för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

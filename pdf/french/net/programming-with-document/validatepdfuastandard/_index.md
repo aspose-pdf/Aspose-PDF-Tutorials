@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Valider la norme PDF UA
 
 ## Introduction
@@ -103,7 +97,6 @@ Cela imprimera un message sur la console vous informant si le PDF est conforme �
 
 La validation de l'accessibilité des PDF est cruciale dans l'environnement numérique actuel. En garantissant la conformité de vos PDF à la norme PDF/UA, vous rendez votre contenu accessible à tous, y compris aux personnes en situation de handicap. Avec Aspose.PDF pour .NET, le processus est simple et efficace, vous permettant de vérifier rapidement vos documents.
 
-
 ## FAQ
 
 ### Qu'est-ce que PDF/UA et pourquoi est-ce important ?  
@@ -120,11 +113,3 @@ Vous pouvez vous référer à la [documentation](https://reference.aspose.com/pd
 
 ### Quel est le format de sortie des résultats de validation ?  
 Les résultats de validation sont enregistrés dans un fichier XML, qui fournit des informations détaillées sur tout problème de conformité avec la norme PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε μια κεφαλίδα εικόνας σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός βήμα προς βήμα
 ## Εισαγωγή
 Η δημιουργία επωνυμίας και η μορφοποίηση εγγράφων PDF μπορεί να είναι απαιτητική, ειδικά όταν χρειάζεται να προσθέσετε κεφαλίδες εικόνων όπως λογότυπα εταιρειών ή τίτλους σε κάθε σελίδα. Αυτός ο οδηγός θα σας καθοδηγήσει στη χρήση του Aspose.PDF για .NET για την αποτελεσματική προσθήκη κεφαλίδας εικόνας στα PDF σας.
@@ -122,11 +115,3 @@ A5: Διατίθεται δωρεάν δοκιμαστική περίοδος. �
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.PDF δωρεάν](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

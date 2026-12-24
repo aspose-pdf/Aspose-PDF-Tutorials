@@ -5,23 +5,11 @@ weight: 3
 url: "/net/document-manipulation/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Document Manipulation Tutorials for Aspose.PDF .NET
 
 Master PDF document manipulation with our detailed Aspose.PDF .NET tutorials. These step-by-step guides demonstrate how to work with document structure, modify existing PDFs, split and merge documents, add and remove pages, and organize your PDF content programmatically. Each tutorial includes working C# code examples, implementation notes, and best practices to help you build applications that efficiently manipulate PDF documents with clean, maintainable code.
 
 ## Available Tutorials
-
-{{< tutorial-card link="./exclude-areas/" title="Compare PDFs While Ignoring Specific Areas Using Aspose.Pdf for .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Compare PDFs and Generate a Highlighted Diff Document Using Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Compare PDF Forms and Generate JSON & Visual Diff Using Aspose.Pdf for .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
 
 ### [Add Date & Time Stamps to PDFs Using Aspose.PDF for .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Learn how to efficiently add date and time stamps or annotations into your PDF documents using Aspose.PDF for .NET. Enhance document management with these easy-to-follow steps.
@@ -43,7 +31,6 @@ Learn how to add page breaks in PDF documents using Aspose.PDF for .NET. Follow 
 
 ### [Add Rectangles & Configure PDF Pages with Aspose.PDF .NET&#58; A Comprehensive Guide](./aspose-pdf-net-add-rectangles-configure-pages/)
 Master adding rectangles and configuring pages in PDFs using Aspose.PDF for .NET. Follow this guide to learn document manipulation techniques effectively.
-
 
 ### [Aspose.PDF .NET&#58; Set PDF Margins & Customize Headers/Footers](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Master the art of setting page margins and customizing headers/footers in your PDFs with Aspose.PDF for .NET. Follow this detailed guide to enhance document layout consistency.
@@ -278,7 +265,6 @@ Learn how to create dynamic PDF headers with tables and images using Aspose.PDF 
 ### [Mastering PDF Concatenation with Aspose.PDF for .NET&#58; A Comprehensive Guide](./mastering-pdf-concatenation-aspose-net-guide/)
 Learn how to seamlessly concatenate multiple PDF files using Aspose.PDF for .NET. This guide covers setup, concatenation, and handling corrupted files.
 
-
 ### [Mastering PDF Manipulation&#58; A Comprehensive Guide to Using Aspose.PDF for .NET](./aspose-pdf-net-manipulation-guide/)
 Learn how to efficiently manipulate PDFs with Aspose.PDF for .NET. From setup to advanced features, this guide covers all you need for document automation.
 
@@ -311,7 +297,6 @@ Learn how to efficiently rotate PDF pages and retrieve their dimensions using As
 
 ### [Rotate PDF Pages Using Aspose.PDF in .NET&#58; A Developer’s Guide](./rotate-pdf-pages-aspose-pdf-dotnet/)
 Learn how to rotate PDF pages with Aspose.PDF for .NET. This guide covers rotating specific pages by degrees and includes code examples for efficient document manipulation.
-
 
 ### [Split PDF Pages from a Specific Page Using .NET Streams and Aspose.PDF](./split-pdf-pages-with-net-streams-aspose-pdf/)
 Learn how to efficiently split PDF files from a specific page using .NET streams with Aspose.PDF, enhancing document management in your applications.
@@ -354,11 +339,3 @@ Learn how to repair corrupted PDF files using Aspose.PDF for .NET with step-by-s
 - [Download Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

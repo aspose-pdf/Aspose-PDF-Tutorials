@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir SVG a formato PDF
-
 
 ## Introducción
 
@@ -125,11 +118,3 @@ Sí, puede personalizar la apariencia del PDF convertido ajustando el tamaño de
 ### ¿Dónde puedo encontrar más documentación y ejemplos?
 
 Puede encontrar documentación completa y ejemplos de Aspose.PDF para Java en el sitio web de Aspose en [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

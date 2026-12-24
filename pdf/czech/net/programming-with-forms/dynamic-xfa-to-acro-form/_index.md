@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamický formulář XFA do Acro
 
 ## Zavedení
@@ -115,11 +109,3 @@ Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/pdf/net/).
 
 ### Co když narazím na problémy?
 Můžete požádat o podporu komunitu Aspose [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní práce s anotacemi PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -169,12 +162,3 @@ A5: Ujistěte se, že je cesta k souboru správná, a zkontrolujte výjimky, kte
 - **Podpora**: [Podpora fóra Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tato komplexní příručka by vám měla pomoci začít s Aspose.PDF pro .NET a odemknout možnosti práce s anotacemi PDF. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

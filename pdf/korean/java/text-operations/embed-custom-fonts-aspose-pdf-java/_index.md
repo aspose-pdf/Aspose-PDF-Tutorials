@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF에 사용자 정의 글꼴 포함
 
 ## 소개
@@ -162,11 +157,3 @@ Aspose.PDF의 기능을 계속 살펴보려면 양식 처리나 디지털 서명
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/pdf/java/)
 
 추가 지원이 필요하면 커뮤니티에 가입하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10)즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 書籤和導航教學課程
 
 我們的書籤和導航教學向您展示如何使用 .NET 中的 Aspose.PDF 增強 PDF 文件的可用性。這些逐步指南涵蓋建立和管理書籤層次結構、實現內部和外部超連結、建立目錄結構以及以程式設計方式最佳化文件導覽。每個教學課程都包含常見導航場景的實用 C# 程式碼範例，可協助您建立具有直覺式導航系統的使用者友善的 PDF 文檔，從而改善閱讀體驗。
@@ -141,11 +135,3 @@ Aspose.PDF Net 程式碼教學
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

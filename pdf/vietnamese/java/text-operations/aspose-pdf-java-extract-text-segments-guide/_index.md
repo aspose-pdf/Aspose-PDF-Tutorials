@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất các đoạn văn bản từ PDF bằng Aspose.PDF cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Hãy thử triển khai giải pháp này trong một trong các dự án của 
 
 5. **Làm thế nào để cải thiện hiệu suất của ứng dụng xử lý PDF?**  
    Tối ưu hóa việc sử dụng bộ nhớ, xử lý theo từng đợt và cân nhắc các hoạt động không đồng bộ nếu có thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

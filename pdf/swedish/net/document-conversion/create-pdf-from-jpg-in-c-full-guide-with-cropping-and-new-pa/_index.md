@@ -22,10 +22,6 @@ title: Skapa PDF från JPG i C# – Fullständig guide med beskärning och nya s
 url: /sv/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från JPG i C# – Fullständig guide med beskärning och nya sidor
 
 Har du någonsin behövt **create PDF from JPG** men varit osäker på hur du behåller bara den del du faktiskt vill ha? Du är inte ensam. I många appar—tänk fakturor, kvitton eller fotoböcker—måste utvecklare omvandla en bild till en PDF samtidigt som de kastar bort de oönskade kanterna.  
@@ -256,8 +252,3 @@ Prova det: byt ut beskärningslogiken, experimentera med A4‑sidor, eller kedja
 - **Merge multiple PDFs** med `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Var och en av dessa ämnen bygger på de grunder du just behärskat, så du är väl förberedd att utforska dem
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

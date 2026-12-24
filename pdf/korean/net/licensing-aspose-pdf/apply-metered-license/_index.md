@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일로 미터링된 라이선스 키 구성
 
 ## 소개
@@ -117,12 +111,3 @@ Console.WriteLine(doc.Pages.Count);
 
 ### Aspose.PDF에서 다른 라이선스 유형으로 전환할 수 있나요?  
 네, Aspose.PDF를 사용하면 애플리케이션에서 적절한 라이선스 키를 구성하여 다양한 라이선스 유형(일반 및 유료) 간에 전환할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

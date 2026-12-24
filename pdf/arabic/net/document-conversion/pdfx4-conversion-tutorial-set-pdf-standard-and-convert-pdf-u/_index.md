@@ -34,10 +34,6 @@ title: دليل تحويل pdfx4 – تعيين معيار PDF وتحويل PDF 
 url: /ar/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل pdfx4 – تعيين معيار PDF وتحويل PDF باستخدام Aspose
 
 إذا كنت تحتاج إلى **pdfx4 conversion tutorial**، فإن هذا الدليل يشرح لك العملية الكاملة لتعيين معيار PDF إلى PDF/X‑4 وتحويل ملف PDF باستخدام Aspose. سواءً كنت تُعد ملفات جاهزة للطباعة أو تضمن الامتثال للأرشفة طويلة الأمد، ستتعلم سير عمل **aspose pdf format conversion** موثوق يعمل مع .NET 6 وما بعده.
@@ -220,8 +216,3 @@ Console.WriteLine(isCompliant
 - [تحويل PDF/A إلى PDF قياسي باستخدام Aspose.PDF .NET : دليل شامل](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
 - [كيفية تعيين تاريخ انتهاء الصلاحية على ملفات PDF باستخدام Aspose.PDF for .NET (دليل C#)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
 - [دليل شامل: تحويل PDF إلى TIFF باستخدام Aspose.PDF .NET لتحويل المستندات بسلاسة](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

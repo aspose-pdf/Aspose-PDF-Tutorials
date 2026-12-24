@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání Java skriptu do PDF souboru
 
 ## Zavedení
@@ -135,11 +129,3 @@ Většina akcí JavaScriptu bude fungovat v prohlížečích PDF, které podporu
 
 ### Mohu spouštět akce JavaScriptu na základě vstupu uživatele v PDF?
 Ano, můžete navázat JavaScript na pole formuláře a spouštět akce na základě vstupu uživatele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

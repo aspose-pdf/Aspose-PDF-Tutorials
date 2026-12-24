@@ -24,10 +24,6 @@ title: Buat Halaman PDF Kosong – Panduan Lengkap Menambahkan, Memotong, dan Me
 url: /id/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Halaman PDF Kosong – Tutorial Lengkap C#
 
 Pernah perlu **membuat halaman PDF kosong** dan kemudian menambahkan gambar di atasnya, tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—seperti faktur, katalog produk, atau pembuat laporan cepat—Anda akan membutuhkan kanvas PDF baru, menaruh gambar, mungkin memotongnya, dan akhirnya menyesuaikan ukurannya.  
@@ -242,8 +238,3 @@ Selanjutnya, Anda dapat mengeksplorasi menambahkan anotasi teks, menghasilkan ta
 Ada variasi yang Anda penasaran? Tinggalkan komentar, dan mari teruskan diskusi. Selamat coding!  
 
 ![Buat halaman PDF kosong dengan gambar terpotong menggunakan C#](https://example.com/placeholder-image.png "Buat halaman PDF kosong dengan gambar terpotong menggunakan C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

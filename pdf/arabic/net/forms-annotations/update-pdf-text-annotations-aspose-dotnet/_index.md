@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث التعليقات التوضيحية النصية المجانية في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -179,12 +172,3 @@ Console.WriteLine($"Number of Annotations on First Page: {firstPage.Annotations.
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/pdf/net/)
 
 لمزيد من المساعدة، انضم إلى [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

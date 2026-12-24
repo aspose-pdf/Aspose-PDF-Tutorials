@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá egy szövegmezőt az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Készen állsz kipróbálni? Merülj el az Aspose.PDF dokumentációban a halad�
 - **Ingyenes próbaverzió és ideiglenes licenc:** Kezdje ingyenes próbaverziókkal, vagy igényeljen ideiglenes licencet a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 
 Kezdje el elsajátítani a PDF-manipulációt az Aspose.PDF for .NET segítségével még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

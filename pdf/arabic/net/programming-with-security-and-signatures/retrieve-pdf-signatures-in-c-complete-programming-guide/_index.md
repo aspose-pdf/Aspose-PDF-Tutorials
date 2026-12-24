@@ -51,10 +51,6 @@ title: استخراج توقيعات PDF في C# – دليل برمجي كام�
 url: /ar/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع توقيعات PDF في C# – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **استرجاع توقيعات PDF** من مستند موقّع دون أن تشعر بالإحباط؟ لست وحدك. سواء كنت تبني لوحة تحكم للامتثال أو تحتاج فقط إلى تدقيق مجموعة من ملفات PDF، فإن القدرة على **قراءة التوقيعات الرقمية للـ PDF** مهارة مفيدة لأي مطور .NET.
@@ -294,8 +290,3 @@ class Program
 - [تحقق من توقيعات PDF في C# – كيفية قراءة ملفات PDF الموقّعة](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [إتقان Aspose.PDF .NET&#58; كيفية التحقق من التوقيعات الرقمية في ملفات PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [كيفية إزالة التوقيعات الرقمية للـ PDF باستخدام Aspose.PDF .NET | دليل كامل](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

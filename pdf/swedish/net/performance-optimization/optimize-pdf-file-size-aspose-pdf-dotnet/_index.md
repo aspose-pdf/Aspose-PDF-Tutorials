@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omfattande guide: Optimera PDF-filstorleken med Aspose.PDF .NET för snabbare delning och effektiv lagring
 
 ## Introduktion
@@ -174,11 +167,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt optimerar PDF
 - **Gratis provperiod**: [Kom igång med Aspose.PDF gratis provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

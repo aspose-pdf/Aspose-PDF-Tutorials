@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή κενής σελίδας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 Και αυτό είναι όλο! Προσθέσατε με επιτυχία μια κενή σελίδα στο έγγραφο PDF σας χρησιμοποιώντας το Aspose.PDF για .NET. Είτε αυτοματοποιείτε έγγραφα, προσθέτετε διαχωριστικά είτε απλώς τροποποιείτε PDF εν κινήσει, το Aspose.PDF παρέχει έναν απλό και αποτελεσματικό τρόπο για να το κάνετε αυτό.
 
-
 ## Συχνές ερωτήσεις
 
 ### Μπορώ να εισάγω πολλές σελίδες ταυτόχρονα;
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### Πώς μπορώ να δοκιμάσω τον κώδικα χωρίς περιορισμούς;
 Μπορείτε να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για μια πλήρως λειτουργική έκδοση του Aspose.PDF για σκοπούς δοκιμών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

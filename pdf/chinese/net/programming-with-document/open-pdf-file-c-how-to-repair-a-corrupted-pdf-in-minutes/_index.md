@@ -19,10 +19,6 @@ title: 打开 PDF 文件 C# – 如何在几分钟内修复损坏的 PDF
 url: /zh/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 打开 PDF 文件 C# – 修复损坏的 PDF
 
 是否曾经需要 **open PDF file C#**，却发现文档已损坏？这真是令人沮丧——你的应用抛出异常，用户看到破损的下载文件，而你只能猜测文件是否还能挽救。好消息是？大多数 PDF 损坏都可以在内存中修复，只需几行 C# 代码，就能把损坏的文件变回干净、可查看的 PDF。
@@ -210,8 +206,3 @@ A: 可以。提供一个接受 `IFormFile` 的端点，在 `using` 块中运行�
 接下来可以做什么？尝试将此代码片段集成到监控文件夹新上传的后台服务中，或扩展为夜间批量处理数千个 PDF。你也可以探索添加 OCR 来从受损的图像流中恢复文本，或使用云 PDF 修复 API 处理本地库无法修复的极端文件。
 
 祝编码愉快，愿你的 PDF 永远保持健康！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

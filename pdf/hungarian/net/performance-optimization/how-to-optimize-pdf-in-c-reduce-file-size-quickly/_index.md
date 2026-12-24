@@ -23,10 +23,6 @@ title: Hogyan optimalizáljuk a PDF-et C#-ban – Gyorsan csökkentsük a fájlm
 url: /hu/net/performance-optimization/how-to-optimize-pdf-in-c-reduce-file-size-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan optimalizáljuk a PDF-et C#-ban – Gyorsan csökkentsük a fájlméretet
 
 Gondoltad már valaha, **hogyan optimalizáljuk a pdf** fájlokat, amelyek folyamatosan növekednek? Nem vagy egyedül – a fejlesztők állandóan küzdenek olyan PDF-ekkel, amelyek sokkal nagyobbak, mint kellene, különösen, ha a képek és betűtípusok teljes felbontásban vannak beágyazva. A jó hír? Néhány C# sorral lecsökkentheted a nagy PDF fájlokat, csökkentheted a sávszélesség használatát, és rendezetté teheted a tárolást.
@@ -153,8 +149,3 @@ Most már egy teljes, másolás‑beillesztés megoldással rendelkezel a **how 
 Következő lépések? Próbáld meg egy egész PDF mappát feldolgozni, kísérletezz különböző `OptimizationOptions` beállításokkal, vagy kombináld az optimalizálót OCR-rel, hogy a beolvasott PDF-ek kereshetők legyenek – mindezt úgy, hogy a fájlok karcsúak maradnak.  
 
 Van kérdésed a szélhelyzetekkel vagy a könyvtár‑specifikus beállításokkal kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

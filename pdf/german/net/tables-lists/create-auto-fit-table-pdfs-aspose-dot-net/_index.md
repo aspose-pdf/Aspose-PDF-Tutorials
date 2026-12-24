@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie automatisch angepasste PDF-Tabellen mit Aspose.PDF für .NET
 
 ## Einführung
@@ -189,11 +182,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET ein PDF-Dokument mit aut
 - **Download-Bibliothek**: [NuGet-Versionen](https://releases.aspose.com/pdf/net/)
 - **Lizenz erwerben**: [Aspose-Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und Lizenzierung**: [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

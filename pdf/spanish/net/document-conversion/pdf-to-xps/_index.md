@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF a XPS
 
 ## Introducción
@@ -114,11 +108,3 @@ Puede buscar ayuda en la comunidad de Aspose en su [foro de soporte](https://for
 
 ### ¿Puedo obtener una licencia temporal para Aspose.PDF?
 Sí, puede solicitar una licencia temporal para fines de evaluación a la [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

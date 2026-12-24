@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizza l'ordine delle schede dei moduli PDF con Aspose.PDF .NET
 
 ## Introduzione
@@ -196,11 +189,3 @@ Pronti a portare le vostre competenze di gestione PDF a un livello superiore? Pr
 
 4. **Aspose.PDF è gratuito?**
    Sebbene sia disponibile una versione di prova gratuita, la funzionalità completa richiede l'acquisto di una licenza o l'ottenimento di una licenza temporanea da [Il sito di Aspose](https://purchase.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

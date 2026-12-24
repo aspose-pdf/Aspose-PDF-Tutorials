@@ -22,10 +22,6 @@ title: C#에서 태그된 PDF 만들기 – 헤딩 및 접근성 텍스트 추�
 url: /ko/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 태그가 지정된 PDF 만들기 – 제목 및 접근 가능한 텍스트 추가
 
 Ever needed to **create tagged PDF** files but weren’t sure where to start? In this tutorial we’ll walk through the exact steps to add heading to PDF, set accessible text, and even add a new page to PDF—all using Aspose.Pdf for .NET.  
@@ -188,8 +184,3 @@ using (MemoryStream ms = new MemoryStream())
 ### TL;DR
 
 이제 Aspose.Pdf를 사용하여 **create tagged pdf**, 필요할 때 **add heading to pdf**, **set accessible text**, **add page to pdf** 하는 방법을 알게 되었습니다. 위의 완전하고 실행 가능한 예제는 모든 .NET 프로젝트에 바로 삽입할 수 있습니다. 다양한 제목 레벨, 글꼴, 추가 태그를 실험해 보세요—다음 접근 가능한 PDF가 몇 줄만큼 앞에 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

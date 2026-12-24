@@ -74,10 +74,6 @@ url: /th/java/conversion-export/capture-font-substitution-warnings-pdf-html-conv
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลง PDF เป็น HTML: จับคำเตือนการแทนที่ฟอนต์ด้วย Aspose.PDF for Java
 
 ## บทนำ
@@ -226,11 +222,3 @@ Aspose.PDF รองรับรูปแบบอินพุตและเอ
 - [การแปลง PDF เป็น HTML พร้อมการแทนที่ฟอนต์โดยใช้ Aspose.PDF for Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [pdf to html java – แปลง PDF เป็น HTML พร้อมทรัพยากรฝังโดยใช้ Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF for Java: คู่มือครบถ้วน](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: PDF署名チュートリアル – C#でPDF署名を検証・有効性を
 url: /ja/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF署名チュートリアル – C#でPDF署名を検証および検証する
 
 クライアントから受け取ったPDFの**署名の有効性を確認**したことはありませんか？署名された文書を見て「本当に正しい権限者が署名したのか？」と思ったことはありませんか？これは特にコンプライアンスチェックを自動化する必要があるときに共通の課題です。この**pdf signature tutorial**では、**digital signature example**を通じて、Certificate Authority（CA）サーバーに対して**verify pdf signature**および**validate pdf signature**を行う方法を正確に示します—推測は不要です。
@@ -242,8 +238,3 @@ Aspose を iText7 に置き換えても、概念は同じです:
 自由に試してみてください—CA URL を入れ替えたり、異なる署名名を試したり、さらには自分で PDF に署名して全体のサイクルを体感してください。問題が発生した場合は、コード内のコメントが正しい方向へ導き、コミュニティは常に検索一つで助けてくれます。
 
 コーディングを楽しんで、すべての PDF が改ざんから守られますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

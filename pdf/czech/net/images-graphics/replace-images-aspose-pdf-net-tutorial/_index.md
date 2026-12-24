@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nahradit obrázek v PDF dokumentu pomocí Aspose.PDF pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -148,12 +141,3 @@ A5: Mezi běžné problémy patří nesprávné cesty k souborům nebo hodnoty i
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 S tímto průvodcem jste nyní vybaveni k tomu, abyste zvládli nahrazování obrázků v PDF souborech jako profesionál. Přeji vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafikonokkal való programozás
 
 A Grafikonokkal programozás oktatóanyagok végigvezetnek a PDF-fájlokban található grafikák létrehozásának és kezelésének különböző lépésein. Megtanulod, hogyan rajzolhatsz vonalakat, téglalapokat, egyéni alakzatokat, valamint hogyan konfigurálhatod a színeket és a kitöltési mintákat. Ezenkívül az oktatóanyagok bemutatják, hogyan szabályozhatod az objektumok Z sorrendjét, hogyan szabhatod testre a szaggatott vonalak hosszát és hogyan használhatsz átlátszó színeket. Ezzel a tudással vizuálisan vonzó és interaktív prezentációkat hozhatsz létre PDF-dokumentumaidban az Aspose.PDF for .NET használatával.
@@ -29,11 +23,3 @@ Az Aspose.PDF for .NET grafikáit tartalmazó programozási oktatóanyagok minde
 | [Téglalap létrehozása alfa színnel](./create-rectangle-with-alpha-color/) | Tanulja meg, hogyan hozhat létre átlátszó téglalapokat PDF-ben az Aspose.PDF for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Emelje PDF-jeit könnyedén alfa színekkel. |  
 | [Vonószál hossza](./dash-length/) Tanulja meg, hogyan szabhatja testre a PDF-fájlokban található vonalmintákat az Aspose.PDF for .NET segítségével lépésről lépésre szóló útmutatónkkal. Tökéletes a dokumentumok stílusának hozzáadásához. |  
 | [Vonal rajzolása](./drawing-line/) | Tanulja meg, hogyan rajzolhat vonalakat egy PDF dokumentumban az Aspose.PDF for .NET segítségével. Ez a lépésről lépésre szóló útmutató bemutatja a dokumentum beállítását, a vonalak hozzáadását és a fájl mentését. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi PDF di .NET: Menggabungkan Halaman PDF dengan MakeNUp Menggunakan Aspose.PDF
 
 ## Perkenalan
@@ -186,12 +179,3 @@ Siap untuk mencobanya? Mulailah dengan mengunduh uji coba gratis Aspose.PDF dan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan teknik ini hari ini dan tingkatkan keterampilan manipulasi PDF Anda ke tingkat berikutnya dengan Aspose.PDF untuk .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

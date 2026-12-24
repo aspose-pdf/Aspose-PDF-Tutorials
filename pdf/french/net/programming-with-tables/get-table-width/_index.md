@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la largeur du tableau dans un fichier PDF
 
 ## Introduction
@@ -140,11 +134,3 @@ Vous pouvez acheter une licence via le [page d'achat](https://purchase.aspose.co
 
 ### Quelle est la configuration système requise pour Aspose.PDF ?  
 Vous avez besoin d'un environnement de développement compatible .NET. Les exigences spécifiques sont disponibles sur le site [Page de documentation d'Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

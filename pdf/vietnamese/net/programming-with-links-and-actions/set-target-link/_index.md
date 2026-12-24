@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt liên kết mục tiêu trong tệp PDF
 
 ## Giới thiệu
@@ -164,11 +158,3 @@ Bạn có thể tạo, chỉnh sửa và thao tác với các tài liệu PDF, b
 
 ### Tôi có thể tìm thêm ví dụ hoặc hỗ trợ cho Aspose.PDF ở đâu?
 Bạn có thể tìm thấy tài liệu mở rộng và hỗ trợ cộng đồng trên [Trang tài liệu PDF Aspose](https://reference.aspose.com/pdf/net/) và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-attachments/attach-files-pdf-documents/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Attach Files to PDF Documents
-
 
 ## Introduction to Aspose.PDF for Java
 
@@ -102,11 +95,3 @@ Yes, Aspose.PDF for Java is compatible with a range of Java versions. Make sure 
 ### Where can I find more resources and documentation for Aspose.PDF for Java?
 
 You can find comprehensive documentation and additional resources for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกลิงก์ในไฟล์ PDF
 
 ## การแนะนำ
@@ -151,11 +145,3 @@ Aspose.PDF เป็นผลิตภัณฑ์เชิงพาณิชย
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.PDF ได้อย่างไร
 หากคุณต้องการใบอนุญาตชั่วคราว คุณสามารถขอได้ผ่านทางนี้ [ลิงค์](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF で画像を圧縮して PDF を最適化
  
 PDFファイルの最適化は、ドキュメントの品質を維持しながらファイルサイズを縮小するために不可欠です。Aspose.PDF for .NETでは、組み込みの最適化オプションを使用してPDF内の画像を効率的に圧縮できます。このガイドでは、PDFファイルを読み込み、画像圧縮を有効にし、品質設定を調整し、最適化されたドキュメントを保存する簡単なC#の例を示します。これらの手順に従うことで、明瞭性を損なうことなく、PDFを軽量で共有しやすい状態に保つことができます。  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## インストール手順:  
 Aspose.PDF for .NET を使用するには、次の手順に従います。  
@@ -54,11 +42,3 @@ Aspose.PDF for .NET を使用するには、次の手順に従います。
 APIリファレンス: [Aspose.PDF for .NET API](https://reference.aspose.com/pdf/net/)  
 無料トライアル: [Aspose 無料トライアル](https://releases.aspose.com/)  
 サポートフォーラム: [Aspose サポート](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

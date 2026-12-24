@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak przekonwertować PDF do wielostronicowego TIFF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -183,11 +176,3 @@ A: Aspose.PDF obsługuje konwersję bardzo dużych dokumentów, ale należy upew
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zanurz się w świecie konwersji dokumentów z Aspose.PDF dla .NET i zmień sposób, w jaki obsługujesz pliki PDF już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

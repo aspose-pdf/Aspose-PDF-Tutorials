@@ -22,10 +22,6 @@ title: วิธีซ่อมไฟล์ PDF – คู่มือขั้�
 url: /th/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีซ่อมไฟล์ PDF – คู่มือ Aspose.Pdf ฉบับสมบูรณ์
 
 การซ่อมไฟล์ pdf ที่ไม่เปิดได้เป็นปัญหาที่หลายคนเจอบ่อย หากคุณเคยพยายามเปิดเอกสารแล้วเจอข้อความ “ไฟล์เสียหาย” คุณคงเข้าใจความหงุดหงิดนี้ ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนที่เป็นประโยชน์และตรงไปตรงมาเพื่อแก้ไขไฟล์ PDF ที่เสียหายโดยใช้ไลบรารี **Aspose.Pdf** และเราจะพูดถึงการแปลง PDF ที่เสียเป็นรูปแบบที่ใช้งานได้ด้วย
@@ -222,8 +218,3 @@ class PdfRepairDemo
 นำความรู้นี้ไปทดลองกับ batch ขนาดใหญ่ และผสานเข้าไปใน pipeline การประมวลผลเอกสารของคุณ ขั้นต่อไปอาจเป็นการ **repair corrupted pdf** สำหรับภาพสแกน หรือรวมกับ OCR เพื่อดึงข้อความที่ค้นหาได้ ความเป็นไปได้ไม่มีที่สิ้นสุด — Happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

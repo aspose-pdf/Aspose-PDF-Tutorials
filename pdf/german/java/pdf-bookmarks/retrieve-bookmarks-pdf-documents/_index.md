@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen aus PDF-Dokumenten abrufen
-
 
 ## Einführung
 
@@ -121,11 +114,3 @@ Ja, für bestimmte Anwendungsfälle ist für Aspose.PDF für Java möglicherweis
 ### Wo kann ich auf weitere Dokumentation und Support zugreifen?
 
 Umfassende Dokumentation und Support zu Aspose.PDF für Java finden Sie unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

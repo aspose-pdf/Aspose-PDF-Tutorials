@@ -67,10 +67,6 @@ title: Πώς να αλλάξετε τη διαφάνεια PDF σε C# με τ�
 url: /el/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε τη διαφάνεια PDF σε C# με Aspose.Pdf – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **πώς να αλλάξετε τη διαφάνεια PDF** για συγκεκριμένα στοιχεία, αυτό το tutorial παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να επεξεργαστείτε το λεξικό ExtGState, να ορίσετε τη διαφάνεια τόσο για το περίγραμμα όσο και για το γέμισμα, και να επιλέξετε έναν τρόπο ανάμειξης — όλα με μερικές σαφείς γραμμές κώδικα C#.
@@ -248,8 +244,3 @@ var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 
 - [Αλλαγή Διαφάνειας PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [Πώς να αλλάξετε τη διαφάνεια PDF σε C# χρησιμοποιώντας Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

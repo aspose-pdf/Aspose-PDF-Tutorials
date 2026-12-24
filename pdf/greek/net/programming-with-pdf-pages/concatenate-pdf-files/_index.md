@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συνένωση αρχείων PDF
 
 ## Εισαγωγή
@@ -117,7 +111,6 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 Συγχαρητήρια! Μόλις μάθατε πώς να συνενώνετε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET! Αυτή η ισχυρή βιβλιοθήκη κάνει εργασίες όπως η συγχώνευση εγγράφων απλές και αποτελεσματικές. Είτε βελτιστοποιείτε τη ροή εργασίας σας είτε προετοιμάζετε έγγραφα για κοινή χρήση, η γνώση του τρόπου χειρισμού PDF μέσω προγραμματισμού αναμφίβολα θα σας φανεί χρήσιμη.
 
-
 ## Συχνές ερωτήσεις
 
 ### Τι είναι το Aspose.PDF για .NET;  
@@ -134,11 +127,3 @@ System.Console.WriteLine("\nPDFs are concatenated successfully.\nFile saved at "
 
 ### Μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.PDF;  
 Ναι, η Aspose προσφέρει μια προσωρινή άδεια που μπορείτε να ζητήσετε [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

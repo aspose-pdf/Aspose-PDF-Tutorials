@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in anpassade teckensnitt i PDF-filer med Aspose.PDF för Java
 
 ## Introduktion
@@ -162,11 +157,3 @@ För att fortsätta utforska Aspose.PDF:s möjligheter, överväg att utforska a
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/pdf/java/)
 
 För ytterligare hjälp, gå med i communityn på [Aspose-forumet](https://forum.aspose.com/c/pdf/10)Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit obdélník s alfa barvou
 
 ## Zavedení
@@ -139,11 +133,3 @@ Aspose.PDF pro .NET nabízí bezplatnou zkušební verzi. Pro plný přístup je
 ### Jak mohu získat podporu, pokud narazím na problémy?
 
 Pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/pdf/10) kde můžete klást otázky a najít odpovědi na běžné problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

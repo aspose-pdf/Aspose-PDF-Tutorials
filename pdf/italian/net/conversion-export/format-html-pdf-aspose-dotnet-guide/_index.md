@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formattare HTML in PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 ## Introduzione
 Desideri convertire testo HTML in documenti PDF formattati professionalmente utilizzando C#? Molti sviluppatori incontrano difficoltà nel mantenere uno stile coerente durante la conversione. Questa guida presenta la potente funzionalità di Aspose.PDF per .NET, che semplifica la formattazione del contenuto HTML nei PDF.
@@ -121,11 +114,3 @@ Hai imparato a formattare le stringhe HTML nei tuoi documenti PDF utilizzando As
 - **Prova gratuita:** [Per iniziare](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** Unisciti alla comunità su [Forum Aspose](https://forum.aspose.com/c/pdf/10) per domande o problemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrspaltige Absätze in PDF-Dateien
 
 ## Einführung
@@ -174,11 +168,3 @@ Die Dokumentation finden Sie [Hier](https://reference.aspose.com/pdf/net/).
 
 ### Gibt es eine Testversion für Aspose?  
 Ja, Sie können eine kostenlose Testversion herunterladen [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

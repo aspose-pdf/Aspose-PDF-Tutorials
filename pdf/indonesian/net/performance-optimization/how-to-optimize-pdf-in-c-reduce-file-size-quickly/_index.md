@@ -22,10 +22,6 @@ title: Cara Mengoptimalkan PDF di C# – Mengurangi Ukuran File dengan Cepat
 url: /id/net/performance-optimization/how-to-optimize-pdf-in-c-reduce-file-size-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoptimalkan PDF di C# – Mengurangi Ukuran File dengan Cepat
 
 Pernah bertanya-tanya **bagaimana cara mengoptimalkan pdf** yang terus membengkak? Anda tidak sendirian—para pengembang terus berjuang dengan PDF yang jauh lebih besar dari yang seharusnya, terutama ketika gambar dan font disematkan dengan resolusi penuh. Kabar baik? Dengan hanya beberapa baris C# Anda dapat memperkecil file PDF besar, mengurangi penggunaan bandwidth, dan menjaga penyimpanan tetap rapi.
@@ -166,8 +162,3 @@ Anda kini memiliki solusi lengkap, siap salin‑tempel untuk **cara mengoptimalk
 Langkah selanjutnya? Coba proses seluruh folder PDF, bereksperimen dengan berbagai `OptimizationOptions`, atau gabungkan optimizer dengan OCR agar PDF hasil scan dapat dicari—semua sambil menjaga file tetap ringan.  
 
 Punya pertanyaan tentang kasus tepi atau pengaturan khusus pustaka? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

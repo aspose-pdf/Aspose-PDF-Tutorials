@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث لون نص الرابط في ملف PDF
 
 ## مقدمة
@@ -139,11 +133,3 @@ Console.WriteLine("\nLinkAnnotation text color updated successfully.\nFile saved
 
 ### كيف يمكنني التراجع عن التغييرات إذا حدث خطأ ما؟  
 يُنصح دائمًا بحفظ المستند المُعدَّل كملف جديد، مع ترك الأصل دون تغيير. بهذه الطريقة، يمكنك دائمًا الرجوع إلى الأصل عند الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

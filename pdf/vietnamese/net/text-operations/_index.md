@@ -5,12 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn xử lý văn bản PDF cho Aspose.PDF .NET
 
 Hướng dẫn thao tác văn bản của chúng tôi cung cấp hướng dẫn chi tiết về cách thao tác nội dung văn bản trong tài liệu PDF bằng .NET. Thực hiện theo các hướng dẫn thực tế này để tìm hiểu cách thêm, định dạng, thay thế và trích xuất văn bản, làm việc với các phông chữ và kiểu văn bản khác nhau, triển khai chức năng tìm kiếm văn bản và tạo tài liệu PDF giàu văn bản. Các hướng dẫn này bao gồm các ví dụ mã C# hoàn chỉnh cho các thao tác văn bản phổ biến, giúp bạn xây dựng các ứng dụng có thể kiểm soát chính xác nội dung văn bản trong các tệp PDF.
@@ -167,8 +161,6 @@ Hướng dẫn mã cho Aspose.PDF Net
 ### [Cách tóm tắt PDF với Aspose.Pdf.AI – hướng dẫn đầy đủ](./how-to-summarize-pdf-with-aspose-pdf-ai-complete-guide/)
 Tìm hiểu cách tóm tắt nội dung PDF một cách tự động bằng Aspose.Pdf.AI trong .NET.
 
-
-
 ### [Định dạng văn bản trong tệp PDF được gắn thẻ bằng Aspose.PDF cho .NET | Hướng dẫn tạo PDF dễ tiếp cận và thẩm mỹ](./style-text-tagged-pdfs-aspose-pdf-net/)
 Tìm hiểu cách định dạng văn bản trong các tài liệu PDF được gắn thẻ với Aspose.PDF cho .NET. Hướng dẫn này bao gồm cài đặt, kỹ thuật và ứng dụng thực tế để tăng cường khả năng truy cập.
 
@@ -182,11 +174,3 @@ Hướng dẫn từng bước để sử dụng Aspose.Pdf.AI chuyển đổi t�
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

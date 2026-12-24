@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez l'édition efficace de texte PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -171,11 +164,3 @@ Pour approfondir vos compétences, explorez la vaste documentation disponible su
 - **Forum d'assistance**: [Assistance communautaire Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Maintenant, allez-y et commencez à mettre en œuvre ces techniques dans vos projets pour exploiter tout le potentiel d’Aspose.PDF pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

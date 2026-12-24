@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar um PDF multicamadas usando Aspose.PDF para .NET
 
 ## Introdução
@@ -170,11 +163,3 @@ Pronto para mergulhar mais fundo? Comece a experimentar hoje mesmo!
 - **Teste grátis**: Teste os recursos com um teste em [Teste gratuito do Aspose](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: Obtenha uma licença temporária de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Visite o [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para assistência
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

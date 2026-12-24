@@ -7,12 +7,6 @@ weight: 200
 url: /net/programming-with-tables/set-border/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Border In PDF To Table
 
 ## Introduction
@@ -184,11 +178,3 @@ Yes! You can create and add as many tables as you need on the same page by repea
 
 ### Is there a way to apply styles to the table cells?  
 Certainly! You can set various properties such as background color, text style, and alignment on the `Cell` object.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

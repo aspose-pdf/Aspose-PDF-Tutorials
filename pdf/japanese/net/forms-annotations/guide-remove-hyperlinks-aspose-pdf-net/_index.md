@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF からハイパーリンクを削除する方法
 
 ## 導入
@@ -202,11 +195,3 @@ A5: 保存する前に、注釈が正しく識別され削除されているこ�
 - **無料トライアル:** [始める](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス:** [一時的に取得](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [質問する](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

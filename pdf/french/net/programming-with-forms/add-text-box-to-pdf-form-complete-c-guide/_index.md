@@ -64,10 +64,6 @@ title: Ajouter une zone de texte à un formulaire PDF – Guide complet C#
 url: /fr/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une zone de texte à un formulaire PDF – Guide complet C# 
 
 Vous avez déjà eu besoin d'**ajouter une zone de texte à un formulaire PDF** mais vous ne saviez pas quelles appels d'API utiliser ? Vous n'êtes pas le seul. Que vous construisiez un collecteur de retours, un portail de signature de contrats, ou un simple champ de commentaire, une zone de texte remplissable est la solution idéale. Dans ce guide, nous parcourrons les étapes exactes pour **créer une zone de texte PDF remplissable** et répondre également à la question fréquente **comment ajouter un champ de commentaire PDF** en utilisant Aspose.PDF pour .NET.
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment ajouter des champs TextBox dans les PDF avec Aspose.PDF pour .NET&#58; Guide étape par étape](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)  
 - [Comment ajouter et extraire des champs de formulaire PDF avec Aspose.PDF pour .NET&#58; Guide complet](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)  
 - [Comment ajouter des infobulles au texte PDF avec Aspose.PDF pour .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

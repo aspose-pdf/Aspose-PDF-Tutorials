@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Горизонтальные и вертикальные радиокнопки
 
 ## Введение
@@ -141,11 +135,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Где можно купить Aspose.PDF для .NET?
 Вы можете купить Aspose.PDF для .NET на сайте [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

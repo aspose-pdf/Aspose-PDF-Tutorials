@@ -36,10 +36,6 @@ title: Πώς να μετατρέψετε PDF σε σύνοψη με το Aspose
 url: /el/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε PDF σε σύνοψη με το Aspose.Pdf.AI σε C#
 
 Αν χρειάζεστε να **μετατρέψετε PDF σε σύνοψη** γρήγορα, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να **συνοψίσετε μεγάλα PDF** έγγραφα, **αποθηκεύσετε τη σύνοψη ως PDF**, και **δημιουργήσετε summary copilot** χρησιμοποιώντας το Aspose.Pdf.AI SDK για .NET.
@@ -194,8 +190,3 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 - [Πώς να μετατρέψετε αρχεία MHT σε PDF χρησιμοποιώντας το Aspose.PDF για .NET - Οδηγός βήμα προς βήμα](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Πώς να μετατρέψετε αρχεία CGM σε PDF χρησιμοποιώντας το Aspose.PDF για .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Πώς να μετατρέψετε αρχεία CGM σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός προγραμματιστή](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

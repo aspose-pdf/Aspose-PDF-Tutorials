@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將目錄新增至現有 PDF
-
 
 ## 介紹
 在本逐步指南中，我們將學習如何使用 Aspose.PDF for Java 程式庫在 Java 中為現有 PDF 新增目錄。目錄是 PDF 文件中的一個有用功能，它允許讀者快速瀏覽文件。
@@ -106,11 +99,3 @@ pdfDocument.save("output.pdf");
 您可以在以下網站找到 Aspose.PDF for Java 的全面教學和文件： [https://reference.aspose.com/pdf/java/](https://reference。aspose.com/pdf/java/).
 
 在本文中，我們探討如何使用 Aspose.PDF for Java 程式庫為現有 PDF 文件新增目錄。此功能可以大大提高 PDF 文件的可用性，使讀者可以輕鬆導航到特定的部分或章節。此外，我們也介紹如何自訂目錄的外觀和產生頁碼。 Aspose.PDF for Java 提供了廣泛的 PDF 操作功能，使其成為在 Java 應用程式中處理 PDF 的強大工具。如果您需要進一步的協助或想要探索 Aspose.PDF for Java 的更多功能，請務必查看其文件和教學課程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

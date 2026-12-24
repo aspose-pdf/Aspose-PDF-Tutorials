@@ -22,10 +22,6 @@ title: How to Add Bates Numbers to PDFs Using Aspose.Pdf for .NET – Complete G
 url: /net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Bates Numbers to PDF – Complete Guide
 
 Ever needed to **add bates numbers** to a PDF but weren’t sure where to start? You’re not alone—legal teams, auditors, and anyone dealing with massive document sets hit this snag daily. The good news? With Aspose.Pdf for .NET you can sprinkle those numbers onto every page in just a handful of lines.
@@ -93,7 +89,6 @@ foreach (Page page in pdfDocument.Pages)
     page.Artifacts.Add(batesArtifact);
 }
 ```
-
 
 ## Step 4: Add custom page numbering – Save the Updated PDF
 
@@ -165,7 +160,6 @@ class Program
 
 ## Pro Tips for Production Use
 
-
 ## Conclusion
 
 You now have a solid, end‑to‑end recipe for how to **add bates numbers** to any PDF using Aspose.Pdf, complete with options to **add footer to pdf**, **add page numbers pdf**, and **add custom page numbering**. The code is fully self‑contained and can be dropped into any existing automation pipeline.
@@ -173,8 +167,3 @@ You now have a solid, end‑to‑end recipe for how to **add bates numbers** to 
 What’s next? Try swapping the `ArtifactVerticalAlignment` for a header style, experiment with dynamic prefixes (e.g., case IDs from a database), or combine this with Aspose’s text‑extraction features to generate a searchable index of your newly‑numbered documents. The sky’s the limit, and you’ve just earned a powerful tool for document control.
 
 Happy coding, and may your PDFs always stay perfectly numbered!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

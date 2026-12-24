@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET で PDF フォント管理をマスターする
 
 ## 導入
@@ -146,11 +139,3 @@ A5: 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.co
   - 購入： [今すぐ購入](https://purchase.aspose.com/buy)
   - 一時ライセンス: [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**コミュニティから助けを得るには [Aspose PDF フォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

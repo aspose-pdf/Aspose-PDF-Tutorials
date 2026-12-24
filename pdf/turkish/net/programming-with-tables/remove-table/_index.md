@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesindeki Tabloyu Kaldır
 
 ## giriiş
@@ -140,11 +134,3 @@ Evet, tabloları kaldırmadan önce içeriklerini inceleyebilirsiniz. `Rows` Ve 
 
 ### Aspose.PDF for .NET'i kullanmak için ücretli bir lisansa ihtiyacım var mı?  
 Aspose.PDF ücretsiz deneme sürümü sunar, ancak tam işlevsellik için bir tane satın almanız gerekir [lisans](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

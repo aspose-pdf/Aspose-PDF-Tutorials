@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter du texte avec des couleurs d'ombrage dans un fichier PDF
 
 ## Introduction
@@ -124,7 +118,6 @@ Le PDF modifié sera enregistré avec le nom `"text_out.pdf"` dans le répertoir
 
 Et voilà ! En quelques étapes simples, vous avez appliqué avec succès un ombrage au texte d'un PDF avec Aspose.PDF pour .NET. Cette fonctionnalité permet non seulement de mettre en valeur du texte spécifique, mais aussi d'apporter une touche professionnelle et soignée à vos documents. Que vous souhaitiez créer des rapports visuellement attrayants ou simplement mettre en valeur certaines parties de votre texte, cette technique est révolutionnaire.
 
-
 ## FAQ
 
 ### Puis-je appliquer un ombrage à plusieurs fragments de texte à la fois ?
@@ -141,11 +134,3 @@ Vous pouvez modifier des propriétés telles que la taille, le style et le poids
 
 ### Puis-je ajouter un ombrage au texte nouvellement ajouté ?
 Oui, vous pouvez ajouter du nouveau texte à un PDF et appliquer un ombrage en utilisant la même méthode décrite dans ce guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Style de cellule de tableau dans un PDF à l'aide de Java
-
 
 ## Introduction
 
@@ -106,11 +99,3 @@ Oui, Aspose.PDF pour Java est un produit commercial. Vous devrez peut-être obte
 ### Où puis-je trouver plus de tutoriels et de ressources Aspose.PDF pour Java ?
 
 Pour des tutoriels et une documentation complets, visitez la documentation Aspose.PDF pour Java à l'adresse [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

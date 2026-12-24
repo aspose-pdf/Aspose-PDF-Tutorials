@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Страницы в изображения
 
 ## Введение
@@ -164,11 +158,3 @@ System.Console.WriteLine("PDF pages are converted to individual images successfu
 
 ### Где я могу найти поддержку по Aspose.PDF?
 Вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10) за помощь в решении любых проблем или вопросов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

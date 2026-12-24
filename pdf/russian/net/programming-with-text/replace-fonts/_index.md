@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить шрифты в PDF-файле
 
 ## Введение
@@ -144,11 +138,3 @@ catch (Exception ex)
 
 ### Как я могу получить помощь, если у меня возникнут проблемы?
 Вы можете проверить [форум поддержки](https://forum.aspose.com/c/pdf/10) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

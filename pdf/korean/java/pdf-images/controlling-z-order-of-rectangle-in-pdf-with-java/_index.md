@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에서 사각형의 Z 순서 제어
-
 
 ## 소개
 
@@ -111,11 +104,3 @@ Java용 Aspose.PDF를 설치하려면 다음에서 라이브러리를 다운로�
 ### Java용 Aspose.PDF에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 자세한 설명서와 더 많은 코드 예제를 다음에서 살펴볼 수 있습니다. [Java 설명서용 Aspose.PDF](https://reference.aspose.com/pdf/java/) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

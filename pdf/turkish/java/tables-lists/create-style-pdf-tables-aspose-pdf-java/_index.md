@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF Kullanarak PDF Tabloları Nasıl Oluşturulur ve Şekillendirilir
 
 ## giriiş
@@ -188,11 +183,3 @@ Sonraki adımlar, ek belge öğeleriyle denemeler yapmayı veya bu çözümü da
    - Veri yapılarınızı optimize etmeyi ve döngüler içindeki işlemleri en aza indirmeyi düşünün.
 3. **Çok dilli PDF'ler için destek var mı?**
    - Evet, Aspose.PDF birden fazla dili destekler; metin kodlamasının doğru ayarlandığından emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

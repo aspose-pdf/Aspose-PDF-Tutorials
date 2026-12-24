@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần tử cấu trúc ghi chú trong PDF bằng Java
-
 
 ## Giới thiệu về Tạo phần tử cấu trúc ghi chú trong PDF bằng Java
 
@@ -111,11 +104,3 @@ Bạn có thể chỉ định tọa độ và kích thước của ghi chú khi 
 ### Tôi có thể đính kèm tập tin vào ghi chú không?
 
 Có, bạn có thể đính kèm tệp vào ghi chú, cung cấp thêm tài nguyên hoặc tham khảo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

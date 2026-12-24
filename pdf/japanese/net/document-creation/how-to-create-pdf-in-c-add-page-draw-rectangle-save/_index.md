@@ -21,10 +21,6 @@ title: C#でPDFを作成する方法 – ページを追加、矩形を描画、
 url: /ja/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF を作成する方法 – 完全なプログラミングウォークスルー
 
 外部ツールを使わずに C# のコードから直接 **PDF を作成する方法** を考えたことはありませんか？ あなただけではありません。請求書、レポート、シンプルな証明書など、多くのプロジェクトでは、リアルタイムで PDF を生成し、新しいページを追加し、図形を描画し、最後に **PDF をファイルに保存** する必要があります。  
@@ -241,8 +237,3 @@ Aspose.Pdf を使用した PDF 生成の全ライフサイクルを網羅しま�
 ぜひ試してみて、矩形のサイズを調整し、テキストを追加して、PDF が動き出す様子をご確認ください。問題が発生した場合は、Aspose のフォーラムやドキュメントが有用ですが、ここで示したパターンでほとんどの日常的なシナリオは対処できます。
 
 コーディングを楽しんで、PDF が常に思い通りにレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

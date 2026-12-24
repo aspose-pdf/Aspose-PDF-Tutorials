@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF में फ़ॉन्ट कैसे एम्बेड करें: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -177,11 +170,3 @@ doc.Save(outputDir);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ अपने PDF में फ़ॉन्ट एम्बेडिंग लागू करने से दस्तावेज़ की विश्वसनीयता और प्रस्तुति की गुणवत्ता में उल्लेखनीय वृद्धि हो सकती है। इस शक्तिशाली लाइब्रेरी के बारे में अधिक जानने के लिए ऊपर दिए गए संसाधनों में गोता लगाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

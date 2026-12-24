@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zeilenanmerkungen mit Aspose.PDF .NET meistern: Ein umfassender C#-Leitfaden
 
 Haben Sie Schwierigkeiten, Zeilenanmerkungseigenschaften aus PDFs mit C# zu extrahieren und zu verwalten? Entdecken Sie diesen umfassenden Leitfaden zur Nutzung der Leistungsfähigkeit von Aspose.PDF für .NET. Dieses Tutorial führt Sie durch das effiziente Lesen von Zeilenanmerkungen und die Nutzung ihrer Eigenschaften wie Maßstab, Einheitenbezeichnung, Umrechnungsfaktor und Bruchtrennzeichen. Erfahren Sie, wie Sie Ihre Umgebung einrichten, Funktionen implementieren, praktische Anwendungen erkunden und die Leistung optimieren.
@@ -160,11 +153,3 @@ Aspose.PDF unterstützt eine breite Palette von Funktionen, darunter Dokumentkon
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Treten Sie dem Aspose-Forum bei](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

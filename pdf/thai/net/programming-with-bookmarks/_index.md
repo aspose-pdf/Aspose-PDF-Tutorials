@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเขียนโปรแกรมด้วยบุ๊กมาร์ก
 
 บทช่วยสอนการเขียนโปรแกรมด้วยบุ๊กมาร์กของ Aspose.PDF สำหรับ .NET จะแนะนำคุณเกี่ยวกับขั้นตอนต่างๆ ในการจัดการบุ๊กมาร์กในเอกสาร PDF ของคุณ เรียนรู้วิธีการสร้าง แก้ไข และลบบุ๊กมาร์กเพื่อให้การนำทางและจัดระเบียบไฟล์ PDF ของคุณง่ายขึ้น
@@ -32,11 +26,3 @@
 | [สืบทอดการซูมเข้าไฟล์ PDF](./inherit-zoom/) | เรียนรู้วิธีการสืบทอดการซูมในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้ ปรับปรุงประสบการณ์การดู PDF ของคุณ -  
 | [อัปเดตบุ๊กมาร์กในไฟล์ PDF](./update-bookmarks/) | เรียนรู้วิธีอัปเดตบุ๊กมาร์กในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยคู่มือนี้ เหมาะสำหรับนักพัฒนาที่ต้องการปรับเปลี่ยนบุ๊กมาร์ก PDF อย่างมีประสิทธิภาพ -  
 | [อัปเดตบุ๊กมาร์กเด็กในไฟล์ PDF](./update-child-bookmarks/) เรียนรู้วิธีอัปเดตบุ๊กมาร์กย่อยในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้ ปรับปรุงการนำทาง PDF ของคุณ |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

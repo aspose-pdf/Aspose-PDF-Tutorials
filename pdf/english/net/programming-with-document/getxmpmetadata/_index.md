@@ -7,12 +7,6 @@ weight: 200
 url: /net/programming-with-document/getxmpmetadata/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get XMP Metadata
 
 ## Introduction
@@ -155,11 +149,3 @@ You can retrieve both standard and custom metadata properties as long as they ex
 
 ### Can I use Aspose.PDF for .NET to handle batch PDF metadata extraction?
 Yes, Aspose.PDF for .NET supports batch processing, allowing you to handle multiple PDFs in a loop and extract metadata from each file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

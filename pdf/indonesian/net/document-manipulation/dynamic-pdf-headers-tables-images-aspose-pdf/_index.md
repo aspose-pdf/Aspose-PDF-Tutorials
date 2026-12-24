@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Header PDF Dinamis dengan Tabel dan Gambar Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -160,11 +153,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan elemen h
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda untuk membuat PDF yang dinamis dan menarik secara visual hari ini dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

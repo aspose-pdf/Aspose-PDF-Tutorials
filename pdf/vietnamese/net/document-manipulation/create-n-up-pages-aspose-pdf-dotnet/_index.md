@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo trang N-Up trong .NET bằng Aspose.PDF
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Sẵn sàng đưa kiến thức này vào thực tế? Hãy khám phá sâu hơn
 - Dùng thử miễn phí: [Bắt đầu](https://releases.aspose.com/pdf/net/)
 - Giấy phép tạm thời: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

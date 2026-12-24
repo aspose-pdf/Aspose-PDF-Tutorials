@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caixas de seleção agrupadas em documento PDF
 
 ## Introdução
@@ -166,11 +160,3 @@ Sim, você pode modificar propriedades como estilo, largura e cor da borda depoi
 
 ### É possível usar imagens como botões de opção?
 Sim, o Aspose.PDF permite que você use imagens personalizadas como botões de opção, definindo o `Appearance` propriedade de cada opção de botão de rádio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

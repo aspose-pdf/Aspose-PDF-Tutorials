@@ -26,10 +26,6 @@ title: Учебник по извлечению подписей PDF – Как 
 url: /ru/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по извлечению подписей PDF – Список подписей PDF с Aspose.PDF
 
 Когда‑то вам понадобился **учебник по извлечению подписей PDF**, потому что клиент прислал подписанный контракт, а вы не знали, какие поля использовались? Вы не одиноки. Во многих проектах первое, что спрашивают разработчики, – «Как вывести список подписей PDF и проверить их, не открывая файл?»
@@ -223,8 +219,3 @@ class Program
 Экспериментируйте — замените вывод в консоль на JSON‑payload, если создаёте веб‑службу, или интегрируйте код в Azure Function для обработки по запросу. Возможности так же открыты, как и сама спецификация PDF.
 
 Есть дополнительные вопросы о цифровых подписях, работе с PDF или других возможностях Aspose? Оставляйте комментарий ниже или смотрите наш следующий учебник по **валидации подписей PDF в .NET**. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

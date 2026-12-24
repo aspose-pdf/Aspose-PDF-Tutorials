@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF テーブルを作成および構成する方法
 
 ## 導入
@@ -146,11 +139,3 @@ PDF 処理スキルを次のレベルに引き上げる準備はできました�
 - **Aspose.PDF をダウンロード**https://releases.aspose.com/pdf/net/
 - **ライセンスを購入する**https://purchase.aspose.com/buy
 - **無料トライアルと一時ライセンス**https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

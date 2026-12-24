@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพลงใน PDF โดยใช้ Java
-
 
 ## การแนะนำการเพิ่มรูปภาพลงใน PDF โดยใช้ Java
 
@@ -118,11 +111,3 @@ Aspose.PDF สำหรับ Java รองรับรูปแบบภาพ
 ### ฉันสามารถเพิ่มรูปภาพไปยังตำแหน่งที่เจาะจงบนหน้า PDF ได้หรือไม่
 
 ใช่ คุณสามารถระบุตำแหน่งที่แน่นอนของรูปภาพภายในหน้า PDF ได้โดยการตั้งค่าระยะขอบด้านบนและด้านซ้าย ดังที่แสดงในขั้นตอนที่ 4
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

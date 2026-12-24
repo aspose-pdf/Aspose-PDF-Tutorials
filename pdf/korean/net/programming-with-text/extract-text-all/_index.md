@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 전체 텍스트 추출
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose.PDF는 텍스트 추출에 중점을 둡니다. PDF에 이미지가 포�
 
 ### 추출된 텍스트는 어떤 형식으로 저장할 수 있나요?
 다음과 같은 다양한 형식으로 텍스트를 저장할 수 있습니다. `.txt`, `.docx`또는 데이터베이스에 직접 저장할 수도 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

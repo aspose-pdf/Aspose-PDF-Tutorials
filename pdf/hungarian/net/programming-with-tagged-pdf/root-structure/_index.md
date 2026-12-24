@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyökérszerkezet
 
 ## Bevezetés
@@ -165,11 +159,3 @@ Címkézett PDF létrehozása az Aspose.PDF for .NET használatával nem olyan b
 
 5. Az Aspose.PDF kompatibilis a .NET összes verziójával?  
    Igen, az Aspose.PDF for .NET kompatibilis a .NET Core-ral és a .NET keretrendszerrel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

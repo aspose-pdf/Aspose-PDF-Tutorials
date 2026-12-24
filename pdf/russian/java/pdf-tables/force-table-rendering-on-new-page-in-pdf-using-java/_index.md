@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Принудительная отрисовка таблицы на новой странице в PDF с использованием Java
-
 
 ## Введение в принудительную визуализацию таблиц на новой странице в PDF с использованием Java
 
@@ -132,11 +125,3 @@ pdfDocument.save("output.pdf");
 ### Можно ли принудительно разрывать страницы в определенных местах PDF-документа?
 
 Да, вы можете принудительно разрывать страницы в определенных местах PDF-документа, манипулируя `IsInNewPage` свойство, как показано в этой статье.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

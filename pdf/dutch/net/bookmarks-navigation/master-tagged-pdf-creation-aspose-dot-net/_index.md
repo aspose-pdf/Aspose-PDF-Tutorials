@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers het maken van PDF-bestanden met Aspose.PDF .NET: verbeter de toegankelijkheid en navigatie
 
 In het huidige digitale landschap is het essentieel om de toegankelijkheid van documenten te garanderen. Of je nu ontwikkelaar of contentbeheerder bent, het maken van getagde PDF's is cruciaal om documenten navigeerbaar en leesbaar te maken voor schermlezers, en zo inclusiviteit te bevorderen. Deze tutorial begeleidt je bij het gebruik van Aspose.PDF .NET om efficiënt getagde PDF-inhoud te maken en te configureren.
@@ -173,11 +166,3 @@ A: Maak gebruik van efficiënte geheugenbeheerpraktijken en houd documentstructu
 - **Ondersteuning en forums:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Veel plezier met coderen en vergeet niet om toegankelijkheid voorop te stellen bij uw digitale projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

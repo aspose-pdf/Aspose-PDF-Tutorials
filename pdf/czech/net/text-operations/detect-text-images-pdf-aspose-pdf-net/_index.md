@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak detekovat text a obrázky v PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -183,11 +176,3 @@ Aspose.PDF podporuje převod do různých formátů, jako je DOCX, HTML a dalš�
 - **Bezplatná zkušební verze**Začněte s 30denní zkušební verzí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci pro prodloužení zkušebního období.
 - **Podpora**Připojte se ke komunitě na [Fórum Aspose](https://forum.aspose.com/c/pdf/10) pro pomoc a diskuzi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

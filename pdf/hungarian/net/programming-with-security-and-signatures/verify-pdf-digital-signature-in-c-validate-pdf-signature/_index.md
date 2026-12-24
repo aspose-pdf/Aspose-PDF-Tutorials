@@ -34,10 +34,6 @@ title: PDF digitális aláírás ellenőrzése C#‑ban – PDF aláírás valid
 url: /hu/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF digitális aláírás ellenőrzése C#‑ban – PDF aláírás validálása
 
 Ha .NET alkalmazásban **PDF digitális aláírás ellenőrzésére** van szükséged, ez az útmutató megmutatja, hogyan **validálhatod a PDF aláírást** programozottan az Aspose.PDF segítségével. Egy teljes, futtatható példát láthatsz, amely betölt egy aláírt PDF‑et, minden aláírást ellenőriz, és jelentést ad arról, hogy bármely aláírás megváltozott‑e.
@@ -231,8 +227,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 
 - [PDF aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF validálásához](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose PDF .NET digitális aláírás ellenőrzése](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

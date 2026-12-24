@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como alterar as preferências do visualizador de PDF usando o Aspose.PDF para Java: um guia completo
 
 ## Introdução
@@ -176,11 +171,3 @@ Neste guia, exploramos como modificar as preferências do visualizador de PDF us
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará bem equipado para modificar as preferências do visualizador de PDF usando o Aspose.PDF para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

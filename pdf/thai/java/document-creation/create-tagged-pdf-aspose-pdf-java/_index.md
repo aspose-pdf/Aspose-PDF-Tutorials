@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง PDF ที่ติดแท็กที่สามารถเข้าถึงได้ด้วย Aspose.PDF สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 การสร้างเอกสาร PDF ที่สามารถเข้าถึงได้นั้นถือเป็นสิ่งสำคัญเพื่อให้แน่ใจว่าทุกคน รวมถึงผู้ใช้ที่มีความทุพพลภาพ สามารถเข้าถึงเนื้อหาของคุณได้อย่างมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการสร้างเอกสาร PDF ที่มีแท็กโดยใช้ Aspose.PDF สำหรับ Java เมื่อทำตามขั้นตอนเหล่านี้ คุณจะเรียนรู้วิธีปรับปรุงการเข้าถึงและปรับปรุงโครงสร้างของไฟล์ PDF ของคุณ
@@ -179,11 +174,3 @@ document.save(outputDir + "AccessibleTaggedPDF.pdf");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
 
 เริ่มสร้าง PDF ที่สามารถเข้าถึงได้วันนี้และเพิ่มการเข้าถึงเอกสารของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

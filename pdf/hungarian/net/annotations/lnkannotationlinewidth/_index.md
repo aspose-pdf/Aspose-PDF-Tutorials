@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk Annotáció vonalvastagsága
 
 ## Bevezetés
@@ -156,11 +150,3 @@ Természetesen! A folyamat megismétlésével annyi szabadkézi jegyzetet adhats
 
 ### Hogyan távolíthatok el egy tintajelölést egy PDF-ből?  
 Eltávolíthat egy megjegyzést a következővel: `doc.Pages[1].Annotations.Delete(a1)` módszer, ahol `a1` a te annotációs objektumod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

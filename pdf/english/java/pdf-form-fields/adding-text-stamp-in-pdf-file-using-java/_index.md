@@ -7,14 +7,7 @@ weight: 10
 url: /java/pdf-form-fields/adding-text-stamp-in-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Text Stamp in PDF File using Java
-
 
 ## Introduction to Adding Text Stamp in PDF File using Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Where can I find more documentation and examples for Aspose.PDF for Java?
 
 You can find comprehensive documentation and examples for Aspose.PDF for Java on the documentation website: [Aspose.PDF for Java Documentation](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

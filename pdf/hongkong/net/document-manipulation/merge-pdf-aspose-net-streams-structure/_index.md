@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 合併 PDF 檔案：流連接和邏輯結構保存
 
 ## 介紹
@@ -190,11 +183,3 @@ fileInputStream2.Close();
 
 3. **如果我在連線過程中遇到錯誤，該怎麼辦？**
    - 確保您的輸入檔案沒有損壞並且所有檔案路徑都正確指定。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

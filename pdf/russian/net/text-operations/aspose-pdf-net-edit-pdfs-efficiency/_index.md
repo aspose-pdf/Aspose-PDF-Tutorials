@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освойте эффективное редактирование текста PDF с помощью Aspose.PDF .NET
 
 ## Введение
@@ -171,11 +164,3 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/ReplaceTextPage_out.pdf");
 - **Форум поддержки**: [Поддержка сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Теперь приступайте к внедрению этих методов в свои проекты, чтобы раскрыть весь потенциал Aspose.PDF для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

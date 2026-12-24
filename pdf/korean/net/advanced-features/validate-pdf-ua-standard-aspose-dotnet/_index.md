@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF/UA 표준에 따라 PDF를 검증하는 방법
 
 ## 소개
@@ -179,12 +172,3 @@ PDF/UA 표준은 PDF 문서를 특히 장애가 있는 사람들이 보편적으
 - **임시 면허:** 임시 면허 신청은 다음을 통해 신청하세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 
 이 튜토리얼은 .NET에서 Aspose.PDF를 사용하여 PDF의 접근성 표준을 검증하는 데 필요한 모든 것을 제공합니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

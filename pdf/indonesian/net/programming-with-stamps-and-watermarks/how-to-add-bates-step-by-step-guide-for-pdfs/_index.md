@@ -24,10 +24,6 @@ title: Cara Menambahkan Bates – Panduan Langkah demi Langkah untuk PDF
 url: /id/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Bates – Panduan PDF Lengkap
 
 Pernah bertanya-tanya **how to add bates** ke PDF legal tanpa mengacaukan teks yang dapat dicari? Anda bukan satu‑satunya. Di banyak firma hukum dan proyek e‑discovery, nomor Bates adalah footer yang wajib dimiliki, namun Anda juga menginginkannya tidak terlihat oleh alat OCR. Tutorial ini menunjukkan **how to add bates** menggunakan Aspose.Pdf untuk .NET, dan sepanjang jalan kami juga akan membahas **add bates number pdf**, **add custom stamp pdf**, **add invisible watermark pdf**, dan bahkan **add page footer pdf** dalam satu solusi rapi.
@@ -219,8 +215,3 @@ Kami telah membahas **how to add bates** ke PDF dari awal hingga akhir, mendemon
 Langkah selanjutnya? Coba ganti stempel teks dengan stempel gambar, bereksperimen dengan tipe artefak yang berbeda, atau integrasikan logika ini ke dalam layanan pemrosesan batch yang secara otomatis memberi nomor Bates pada setiap dokumen dalam folder. Kemungkinannya tak terbatas, dan kini Anda memiliki fondasi yang kuat untuk dibangun.
 
 Selamat coding, semoga PDF Anda selalu bernomor dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

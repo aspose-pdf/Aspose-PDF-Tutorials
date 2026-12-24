@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة إشارات مرجعية PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -151,11 +144,3 @@ Document pdfDocument = new Document(Path.Combine(dataDir, "GetBookmarks.pdf"));
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، يمكنك دمج إدارة إشارات PDF المرجعية بفعالية في تطبيقات .NET باستخدام Aspose.PDF. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

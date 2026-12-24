@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como converter páginas PDF em imagens usando Aspose.PDF para .NET
 
 ## Introdução
@@ -192,11 +185,3 @@ Agora você aprendeu a converter páginas PDF em imagens usando o Aspose.PDF par
 - **Fórum de Suporte**: [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este tutorial, você estará bem equipado para integrar a conversão de PDF para imagem em seus aplicativos usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

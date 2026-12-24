@@ -6,12 +6,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文件轉換
 
 在 .NET 的 Aspose.PDF 文件轉換教學中，您將學習如何將不同類型的文件（如 Word、Excel、HTML、圖像等）轉換為 PDF 文件。您將學習如何使用進階轉換選項（例如佈局、字體、圖像、表格等）轉換現有文件。本教學課程還將指導您將 PDF 文件轉換為其他格式，例如 Word、Excel、HTML、圖像等。 
@@ -79,11 +73,3 @@
 | [將 Bates 編號新增至 DOCX 並轉換為 PDF – 完整 C# 指南](./add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 為 DOCX 添加 Bates 編號並轉換為 PDF。 |  
 | [儲存文件 PDF – 如何新增橢圓形並將 DOCX 轉換為 PDF](./save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/) |透過本逐步指南了解如何在 PDF 中新增橢圓形，並將 DOCX 檔案轉換為 PDF。 |  
 | [如何在 Aspose PDF 轉換中設定 ICC – 完整指南](./how-to-set-icc-in-aspose-pdf-conversion-complete-guide/) |透過本完整指南了解如何在 Aspose.PDF for .NET 轉換過程中設定 ICC 配置檔，以確保色彩準確性。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

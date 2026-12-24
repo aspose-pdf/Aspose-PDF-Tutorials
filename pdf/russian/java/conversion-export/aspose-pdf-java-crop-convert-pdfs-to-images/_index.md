@@ -52,11 +52,6 @@ url: /ru/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование страницы PDF в изображение и обрезка с помощью Aspose.PDF Java
 
 Если вам нужно **преобразовать страницу PDF в изображение** с обрезкой определённого региона, вы попали в нужное место. Это руководство проведёт вас через обрезку прямоугольника на странице PDF, а затем рендеринг этой области в высоко‑разрешённое BMP‑изображение с использованием Aspose.PDF for Java. К концу у вас будет переиспользуемый фрагмент кода, который подходит для любого конвейера обработки документов.
@@ -226,17 +221,8 @@ A: Render the page to an image first, display it in a UI component, and confirm 
 **Тестировано с:** Aspose.PDF for Java 25.3  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Извлечение изображения страницы PDF в BMP с Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Конвертация PDF в HTML на Java с встроенными PNG‑изображениями с использованием Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Конвертация PDF в PNG с помощью Aspose.PDF for Java – Полное руководство](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

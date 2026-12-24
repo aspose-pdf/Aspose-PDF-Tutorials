@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صيغة SVG إلى صيغة PDF
-
 
 ## مقدمة
 
@@ -125,11 +118,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تحتاج إلى ش
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة؟
 
 يمكنك العثور على وثائق وأمثلة شاملة لـ Aspose.PDF لـ Java على موقع Aspose على الويب [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

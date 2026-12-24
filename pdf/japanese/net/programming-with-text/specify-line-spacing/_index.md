@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの行間隔を指定する
 
 ## 導入
@@ -154,11 +148,3 @@ PDF操作をさらに深く探求したい方は、Aspose.PDFの豊富な機能�
 
 ### 複数の段落の行間隔を設定するにはどうすればよいですか?  
 応募できます `TextFormattingOptions` それぞれに `TextFragment` または `TextParagraph` 複数の行または段落の間隔を制御します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

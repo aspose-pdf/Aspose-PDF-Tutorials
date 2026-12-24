@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como descriptografar PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -156,12 +149,3 @@ Para aprimorar ainda mais suas habilidades, considere explorar outros recursos d
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial tenha sido útil. Se tiver alguma dúvida ou precisar de mais ajuda, não hesite em entrar em contato pelo fórum de suporte! Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

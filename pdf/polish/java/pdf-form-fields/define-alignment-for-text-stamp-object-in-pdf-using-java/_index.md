@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiowanie wyrównania dla obiektu znacznika tekstowego w pliku PDF przy użyciu języka Java
-
 
 ## Wstęp
 
@@ -117,11 +110,3 @@ Możesz zmienić czcionkę i kolor stempla tekstowego, konfigurując właściwo�
 ### Czy są dostępne jakieś zaawansowane opcje wyrównywania?
 
 Tak, Aspose.PDF dla Java oferuje zaawansowane opcje wyrównywania, w tym centrowanie stempli tekstowych zarówno poziomo, jak i pionowo, wyrównywanie do określonych krawędzi i wiele więcej. Zapoznaj się z dokumentacją, aby uzyskać szczegółowe przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

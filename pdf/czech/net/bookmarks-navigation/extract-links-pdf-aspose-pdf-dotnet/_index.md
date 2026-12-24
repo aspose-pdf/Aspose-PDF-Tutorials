@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat hypertextové odkazy z PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -198,11 +191,3 @@ A5: Neexistuje žádné inherentní omezení. U extrémně velkých dokumentů j
 - **Fórum podpory**: [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí Aspose.PDF pro .NET a plně využijte jeho možnosti při správě a extrakci obsahu z PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

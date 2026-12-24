@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire da RGB a scala di grigi
 
 ## Introduzione
@@ -127,11 +121,3 @@ Aspose.PDF per .NET richiede una licenza. È possibile ottenere una [licenza tem
 ### Quali sono i vantaggi della conversione dei PDF in scala di grigi?
 
 La conversione dei PDF in scala di grigi riduce il consumo di inchiostro durante la stampa, riduce le dimensioni dei file e crea un aspetto professionale e minimalista.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

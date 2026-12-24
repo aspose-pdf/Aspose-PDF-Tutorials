@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل: تحويل PDF إلى HTML مع تحديثات التقدم في الوقت الفعلي باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -197,11 +190,3 @@ class ProgressEventHandler
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 انطلق، وابدأ في تجربة Aspose.PDF لـ .NET، واكتشف إمكانيات جديدة لمستندات PDF الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come importare dati da moduli PDF utilizzando C# e Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -156,11 +149,3 @@ Per esplorare ulteriormente le possibilità, valuta la possibilità di speriment
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio con Aspose.PDF per .NET e trasforma subito il modo in cui gestisci i moduli PDF nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

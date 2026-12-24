@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء كتيب PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -152,12 +145,3 @@ pdfEditor.MakeBooklet(inputFilePath, outputFilePath, PageSize.A5);
 - **يدعم**:انضم إلى المناقشات واحصل على المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10). 
 
 نأمل أن يُمكّنك هذا الدليل من تحسين مستندات PDF الخاصة بك بتنسيق كتيبات احترافي باستخدام Aspose.PDF .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

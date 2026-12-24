@@ -51,10 +51,6 @@ title: إنشاء عنصر Span PDF باستخدام Aspose – تحميل
 url: /ar/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عنصر Span في PDF باستخدام Aspose – تحميل PDF باستخدام Aspose ووضع العلامات على المحتوى
 
 هل تساءلت يومًا كيف يمكنك **create span element pdf** برمجيًا أثناء العمل مع Aspose.Pdf؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى وضع علامات على أجزاء من مستند موجود لتسهيل الوصول أو للمعالجة المخصصة، والبحث المعتاد في الوثائق قد يصبح متعبًا.
@@ -227,8 +223,3 @@ namespace AsposeSpanDemo
 - [كيفية إنشاء ملفات PDF ذات علامات مع Aspose.PDF لـ .NET&#58; تحسين إمكانية الوصول](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [إنشاء وإدارة ملفات PDF ذات علامات مع Aspose.PDF لـ .NET&#58; تحسين إمكانية الوصول وتحسين محركات البحث](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [إنشاء والتحقق من ملفات PDF ذات علامات لإمكانية الوصول مع Aspose.PDF لـ .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

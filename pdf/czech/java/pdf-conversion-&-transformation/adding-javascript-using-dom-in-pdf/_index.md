@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání JavaScriptu pomocí DOMu do PDF
-
 
 ## Zavedení
 
@@ -126,11 +119,3 @@ Podpora JavaScriptu v PDF souborech může mít určitá omezení v závislosti 
 ### Kde najdu pokročilejší příklady JavaScriptu pro PDF?
 
 Pro pokročilé příklady a případy použití související s JavaScriptem v PDF si můžete prohlédnout dokumentaci k souboru Aspose.PDF pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

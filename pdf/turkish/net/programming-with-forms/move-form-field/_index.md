@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form Alanını Taşı
 
 ## giriiş
@@ -122,11 +116,3 @@ Evet, Aspose.PDF'nin üretim amaçlı kullanımı için bir lisansa ihtiyacı va
 
 ### Birden fazla form alanını aynı anda taşıyabilir miyim?
 Evet, her form alanına erişerek ve onu değiştirerek `Rect` özelliği ile birden fazla alanı aynı anda taşıyabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

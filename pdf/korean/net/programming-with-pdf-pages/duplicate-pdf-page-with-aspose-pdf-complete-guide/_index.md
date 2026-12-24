@@ -44,10 +44,6 @@ title: Aspose.Pdf를 사용한 PDF 페이지 복제 – 완전 가이드
 url: /ko/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf으로 PDF 페이지 복제 – 완전 가이드
 
 문서에서 **duplicate pdf page**가 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 기존 페이지 번호를 깨뜨리지 않고 페이지를 복사, 이동 또는 추가하는 방법을 지속적으로 묻습니다. 이 튜토리얼에서는 페이지를 복제하고, pdf에 페이지를 삽입하고, 빈 페이지 pdf를 추가하고, pdf 페이지 순서를 재정렬하고, 마지막으로 **save modified pdf**를 디스크에 저장하는 실습 예제를 단계별로 안내합니다.
@@ -245,8 +241,3 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 - [Insert an Empty Page in PDF using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

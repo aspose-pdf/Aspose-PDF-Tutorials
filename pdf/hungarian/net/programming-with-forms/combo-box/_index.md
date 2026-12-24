@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinált mező
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Igen, új dokumentum létrehozása helyett betölthet egy meglévő PDF-et, és 
 
 ### Szükségem van licencre az Aspose.PDF for .NET használatához?
 Bár az Aspose.PDF for .NET ingyenes próbaverziót kínál, a teljes funkcionalitás eléréséhez érvényes licencre van szükség. Szerezhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy minden funkciót kipróbáljon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

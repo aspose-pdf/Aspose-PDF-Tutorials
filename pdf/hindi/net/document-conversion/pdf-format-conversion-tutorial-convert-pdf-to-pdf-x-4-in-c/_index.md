@@ -47,10 +47,6 @@ title: PDF फ़ॉर्मेट रूपांतरण ट्यूटो�
 url: /hi/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF फ़ॉर्मेट रूपांतरण ट्यूटोरियल – C# में PDF को PDF/X-4 में बदलें
 
 क्या आप कभी सोचते थे कि **load PDF document C#** कोड को कैसे लोड करें और फिर उस फ़ाइल को प्रिंट के लिए तैयार PDF/X‑4 में कैसे बदलें? आप अकेले नहीं हैं। कई प्रोडक्शन पाइपलाइनों में साधारण PDF पर्याप्त नहीं होता—PDF/X‑4 जैसी अनुपालन मानकों को बहुत विशिष्ट संरचना की आवश्यकता होती है। यह **pdf format conversion tutorial** आपको ठीक‑ठीक दिखाएगा कि एक सामान्य PDF को कैसे लें, उसे Aspose.Pdf के माध्यम से चलाएँ, और एक साफ़ PDF/X‑4 फ़ाइल प्राप्त करें।
@@ -246,8 +242,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY\batch", "*.pdf"))
 
 - [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [How to Track PDF Conversion Progress with Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Keamanan dan Tanda Tangan
 
 Tutorial Pemrograman dengan Keamanan dan Tanda Tangan memandu Anda melalui fitur keamanan dan tanda tangan untuk dokumen PDF. Anda akan mempelajari cara melindungi berkas PDF Anda dengan kata sandi, menambahkan tanda tangan digital, dan memverifikasi integritas dokumen yang ditandatangani.
@@ -21,8 +15,6 @@ Tutorial ini memberikan gambaran terperinci tentang metode dan teknik untuk mema
 ## Tutorial
 | Judul | Deskripsi |
 Bahasa Indonesia: --- | --- Bahasa Indonesia: 
-
-{{< tutorial-card link="./encrypt-pdf/" title="Enkripsi PDF dengan Password Pengguna dan Pemilik Menggunakan Aspose.PDF untuk .NET" imgSrc="./encrypt-pdf/images/thumb.png" >}}
 
 | [Ubah Kata Sandi Dalam File PDF](./change-password/) | Pelajari cara mengubah kata sandi PDF dengan mudah menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah kami akan memandu Anda melalui proses ini dengan aman. Bahasa Indonesia:  
 | [Dekripsi File PDF](./decrypt/) | Pelajari cara mendekripsi file PDF dengan aman menggunakan Aspose.PDF untuk .NET. Dapatkan panduan langkah demi langkah untuk meningkatkan keterampilan manajemen dokumen Anda. Bahasa Indonesia:  
@@ -82,10 +74,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Verifikasi Tanda Tangan PDF dengan Aspose.Pdf – Panduan Langkah demi Langkah](./verify-pdf-signature-with-aspose-pdf-step-by-step-guide/) | Pelajari cara memverifikasi tanda tangan digital pada file PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah. |
 | [Cara Memverifikasi PDF – Panduan Lengkap C# untuk Tanda Tangan Digital](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Pelajari cara memverifikasi tanda tangan digital pada file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah lengkap. |
 | [Validasi Tanda Tangan PDF di C# – Panduan Lengkap](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Pelajari cara memvalidasi tanda tangan PDF secara lengkap menggunakan Aspose.Pdf di C#. |
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

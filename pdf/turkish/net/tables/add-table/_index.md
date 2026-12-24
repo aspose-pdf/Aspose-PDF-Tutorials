@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF Kullanarak Mevcut Bir PDF'ye Tablo Ekleme
 
 Mevcut bir PDF belgesine tablo eklemek, raporlar, faturalar veya yapılandırılmış veri sunumları oluşturmak için yaygın bir gerekliliktir. Aspose.PDF for .NET ile bir PDF belgesine kolayca tablo oluşturabilir ve ekleyebilirken görünümünü ve yapısını özelleştirebilirsiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/add-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum  
 
 Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:  
@@ -41,11 +30,3 @@ Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:
 3. Belgelere bakın  
    - [.NET için Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)  
    - [Aspose.PDF API Referansı](https://reference.aspose.com/pdf/net/)  
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

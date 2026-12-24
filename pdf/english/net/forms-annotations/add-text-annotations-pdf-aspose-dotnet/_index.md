@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Text Annotations to a PDF Document Using Aspose.PDF for .NET
 
 ## Introduction
@@ -182,11 +175,3 @@ A5: Yes, Aspose.PDF is suitable for both personal and commercial projects. Ensur
 - **Free Trial:** Start with a free trial to test the features at [Releases Page](https://releases.aspose.com/pdf/net/).
 - **Temporary License:** Obtain a temporary license for full feature access on [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Support:** Join discussions or ask questions in the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

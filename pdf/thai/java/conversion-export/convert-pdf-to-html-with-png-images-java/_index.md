@@ -65,10 +65,6 @@ url: /th/java/conversion-export/convert-pdf-to-html-with-png-images-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังภาพ PNG ใน HTML จาก PDF ด้วย Aspose.PDF Java
 
 ### บทนำ
@@ -235,11 +231,3 @@ Aspose.PDF ทำการสตรีมเนื้อหา PDF และส�
 - [แปลง PDF เป็น PNG ด้วย Aspose.PDF สำหรับ Java – คู่มือครบถ้วน](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF สำหรับ Java: คู่มือเต็ม](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [ดึงและแสดงรายการภาพจาก PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือครบถ้วน](/pdf/java/images-graphics/aspose-pdf-java-extract-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

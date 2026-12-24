@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment remplacer des tableaux dans un PDF avec Aspose.PDF .NET : guide complet
 
 ## Introduction
@@ -207,11 +200,3 @@ Pour une prochaine étape, explorez les fonctionnalités plus avancées d'Aspose
 
 4. **Que dois-je faire si mon document est trop volumineux pour être traité efficacement ?**
    - Envisagez de diviser le document ou d’optimiser votre code en traitant uniquement les pages nécessaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

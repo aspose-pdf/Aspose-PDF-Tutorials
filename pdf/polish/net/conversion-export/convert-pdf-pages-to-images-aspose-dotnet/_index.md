@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja stron PDF na obrazy w .NET przy użyciu Aspose.PDF
 
 **Tytuł:** Opanowanie konwersji plików PDF na obrazy za pomocą Aspose.PDF .NET: bezproblemowe ustawianie domyślnych czcionek
@@ -177,11 +170,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ dokładniejsze zapoznanie się z
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Spróbuj wdrożyć te kroki już dziś i przenieś swoje umiejętności przetwarzania dokumentów na wyższy poziom dzięki Aspose.PDF dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

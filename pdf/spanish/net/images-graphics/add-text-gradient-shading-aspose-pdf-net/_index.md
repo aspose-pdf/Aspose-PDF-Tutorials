@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar texto con sombreado degradado en Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -156,11 +149,3 @@ A: Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10) para
 - **Licencia temporal**:Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de la manipulación de PDF en .NET y descubra infinitas posibilidades con Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

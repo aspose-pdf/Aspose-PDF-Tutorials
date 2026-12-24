@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení velikosti obrázku v souboru PDF
 
 ## Zavedení
 
 Práce s PDF soubory je běžným požadavkem pro mnoho aplikací a schopnost manipulovat s prvky v PDF souboru může být klíčová. Ať už vytváříte generátor sestav nebo přidáváte dynamický obsah do PDF souboru, ovládání velikosti obrázků v dokumentu je nezbytnou funkcí. V tomto tutoriálu si ukážeme, jak nastavit velikost obrázku v PDF souboru pomocí Aspose.PDF pro .NET. Tato výkonná knihovna nabízí rozsáhlou kontrolu nad obsahem PDF a my si ji krok za krokem rozebereme, abychom vám ukázali, jak snadné to může být. Na konci budete s jistotou měnit velikost obrázků a pochopíte, jak tato funkce může vylepšit vaše pracovní postupy s PDF.
-
 
 ## Předpoklady
 
@@ -166,11 +159,3 @@ Aspose.PDF pracuje primárně s body, ale můžete převést i jiné jednotky, j
 
 ### Jak umístím obrázek na určité místo na stránce?  
 Můžete nastavit `Image.LowerLeftX` a `Image.LowerLeftY` vlastnosti pro umístění obrázku na stránce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

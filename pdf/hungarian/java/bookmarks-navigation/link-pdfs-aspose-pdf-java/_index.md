@@ -59,11 +59,6 @@ url: /hu/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-hez link hozzáadása az Aspose.PDF for Java segítségével – Gyors útmutató
 
 A mai digitális környezetben a **PDF-hez link hozzáadása** programozott módon elengedhetetlen interaktív dokumentumok létrehozásához, amelyek a olvasókat kapcsolódó forrásokhoz irányítják. Ez a **aspose pdf tutorial java** pontosan megmutatja, hogyan ágyazz be egy hiperhivatkozást, amely egy másik PDF-et nyit meg, a beállítástól, a kódfolyamtól és a legjobb gyakorlatok tippeitől kezdve. Akár jogi értekezést, kutatási jelentést vagy e‑learning modult készítesz, az alábbi lépések segítenek zökkenőmentes navigációs élményt nyújtani.
@@ -210,11 +205,3 @@ Fedezze fel ezeket a forrásokat, hogy mélyítse az Aspose.PDF for Java ismeret
 - [Aspose PDF Java Tutorial - Extract Hyperlinks from a PDF](/pdf/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/)
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [How to Add Page Numbers to PDFs Using Aspose.PDF for Java: A Complete Guide](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

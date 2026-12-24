@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke pagina ophalen
 
 ## Invoering
@@ -142,11 +136,3 @@ Ja, dat kan. Met Aspose.PDF kunt u PDF-pagina's converteren naar verschillende a
 
 ### Zit er een limiet aan het aantal pagina's dat ik kan extraheren?  
 Nee, er is geen limiet aan het aantal pagina's dat u kunt extraheren of bewerken, zolang uw licentie dit ondersteunt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

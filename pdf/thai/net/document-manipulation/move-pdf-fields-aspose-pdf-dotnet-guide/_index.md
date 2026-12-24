@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ย้ายฟิลด์ฟอร์ม PDF ใน .NET โดยใช้ Aspose.PDF: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -189,12 +182,3 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 การฝึกฝนทักษะเหล่านี้จะช่วยให้คุณจัดการกับงานจัดการ PDF ได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

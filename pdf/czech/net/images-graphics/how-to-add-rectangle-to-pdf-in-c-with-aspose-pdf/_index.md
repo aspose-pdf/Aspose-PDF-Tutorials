@@ -33,10 +33,6 @@ title: Jak přidat obdélník do PDF v C# pomocí Aspose.Pdf
 url: /cs/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat obdélník do PDF v C# s Aspose.Pdf
 
 Pokud potřebujete **add rectangle to PDF** v C# aplikaci, tento průvodce ukazuje přesné kroky. Načtete PDF dokument, přistoupíte k první stránce, vytvoříte tvar obdélníku a zapíšete změny zpět na disk. Řešení funguje s Aspose.Pdf .NET 2024‑R2 a nevyžaduje žádné externí nástroje.
@@ -211,9 +207,3 @@ Nyní víte, jak **add rectangle to PDF** v C# načtením a
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

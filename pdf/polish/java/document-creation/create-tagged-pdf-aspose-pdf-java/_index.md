@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie dostępnych oznaczonych plików PDF za pomocą Aspose.PDF dla Java: przewodnik krok po kroku
 
 Tworzenie dostępnych dokumentów PDF jest niezbędne, aby zapewnić, że każdy, w tym użytkownicy niepełnosprawni, będzie mógł skutecznie uzyskać dostęp do Twoich treści. Ten samouczek przeprowadzi Cię przez proces tworzenia oznaczonych dokumentów PDF przy użyciu Aspose.PDF dla Java. Wykonując te kroki, dowiesz się, jak zwiększyć dostępność i poprawić strukturę plików PDF.
@@ -179,11 +174,3 @@ Eksploruj dalej, integrując bardziej złożone elementy, takie jak listy lub ta
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Zacznij tworzyć dostępne pliki PDF już dziś i zwiększ zasięg swoich dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till och justerar textstämplar i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -189,11 +182,3 @@ Bearbeta filer sekventiellt och använd `using` uttalanden för automatisk resur
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du väl rustad för att börja lägga till och justera textstämplar i dina PDF-dokument med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

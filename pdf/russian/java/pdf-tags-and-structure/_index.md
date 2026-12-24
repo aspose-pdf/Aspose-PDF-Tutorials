@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Теги и структура PDF
 
 Теги и структура PDF играют ключевую роль в создании доступных и хорошо организованных документов PDF. В этой серии руководств мы рассмотрим, как использовать возможности Aspose.PDF для Java для эффективной работы с тегами и элементами структуры PDF. Эти руководства предназначены для того, чтобы помочь как начинающим, так и опытным разработчикам понять важность доступности PDF и как добиться ее без проблем с помощью Java.
@@ -42,11 +36,3 @@
 Узнайте, как задать пользовательские имена тегов для PDF-документов с помощью Java с помощью Aspose.PDF для Java.
 ### [Элементы структуры иллюстрации в PDF с использованием Java](./illustration-structure-elements-in-pdf-using-java/)
 Узнайте, как создавать иллюстрации и структурные элементы в файлах PDF с помощью Java и Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

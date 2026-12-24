@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le texte en surbrillance dans un fichier PDF
 
 ## Introduction
@@ -120,11 +114,3 @@ Oui, vous pouvez facilement modifier le code pour enregistrer le texte extrait d
 
 ### Aspose.PDF prend-il en charge d'autres plates-formes en plus de .NET ?  
 Oui, Aspose.PDF prend également en charge Java et d’autres plates-formes, offrant des fonctionnalités similaires dans différents environnements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

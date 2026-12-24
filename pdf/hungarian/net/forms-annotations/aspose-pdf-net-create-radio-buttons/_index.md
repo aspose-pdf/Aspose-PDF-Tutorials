@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interaktív PDF választógombok létrehozása az Aspose.PDF for .NET használatával
 ## Űrlapok és megjegyzések
 ### Rádiógombok létrehozása és konfigurálása PDF fájlokban az Aspose.PDF for .NET használatával
@@ -200,11 +193,3 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be, konfigurálhatsz és
    - Igen, az Aspose.PDF részletes testreszabási lehetőségeket kínál a szegélyekhez, méretekhez és elrendezésekhez.
 4. **Van-e korlátozás a hozzáadható választógomb mezők számára?**
    - Bár a dokumentum mérete és összetettsége miatt gyakorlati korlátozások vannak, az Aspose.PDF támogatja a kiterjedt űrlapkonfigurációkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

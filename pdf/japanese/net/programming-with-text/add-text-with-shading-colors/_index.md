@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルに網掛けカラーのテキストを追加する
 
 ## 導入
@@ -124,7 +118,6 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 これで完了です！わずか数ステップで、Aspose.PDF for .NET を使って PDF のテキストに網掛けを適用できました。この機能は特定のテキストを強調表示するだけでなく、ドキュメントに洗練されたプロフェッショナルな印象を与えます。視覚的に魅力的なレポートを作成する場合でも、テキストの特定の部分を目立たせたい場合でも、このテクニックは画期的な効果を発揮します。
 
-
 ## よくある質問
 
 ### 複数のテキストフラグメントに一度にシェーディングを適用できますか?
@@ -141,11 +134,3 @@ TextStateオブジェクトを通じて、フォントサイズ、スタイル�
 
 ### 新しく追加したテキストに網掛けを追加できますか?
 はい、このガイドで説明されているのと同じ方法を使用して、PDF に新しいテキストを追加し、シェーディングを適用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

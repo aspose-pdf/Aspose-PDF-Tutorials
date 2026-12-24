@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में पारदर्शी आकृतियाँ कैसे बनाएँ
 
 ## परिचय
@@ -226,11 +219,3 @@ document.Save(outputFilePath);
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इन संसाधनों का पता लगाकर, आप अपनी समझ को गहरा कर सकते हैं और .NET के लिए Aspose.PDF के साथ अपनी क्षमताओं का विस्तार कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un archivo PDF multicapa: segundo enfoque
 
 ## Introducción
@@ -153,11 +147,3 @@ Sí, puedes modificar la opacidad ajustando el `Alpha` componente de la `Color` 
 
 ### ¿Cómo puedo mover elementos a diferentes posiciones en el PDF?  
 Puedes ajustar el `Left` y `Top` propiedades de la `FloatingBox` para reposicionar cualquier elemento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

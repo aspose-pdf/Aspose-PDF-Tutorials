@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複数列のPDFを作成する
 
 ## 導入
@@ -186,11 +180,3 @@ Aspose.PDF for .NET を使えば、これらの簡単な手順に従うだけで
 
 ### 同じ列レイアウトでさらにページを追加するにはどうすればよいですか?
 ページを追加するには `doc.Pages.Add()` 各ページに列とコンテンツを追加するプロセスを繰り返します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

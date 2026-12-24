@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek konvertálása XPS formátumba
-
 
 ## Bevezetés a PDF-ek XPS formátumba konvertálásához
 
@@ -112,11 +105,3 @@ Igen, testreszabhatja az XPS konverzió kimenetét olyan szempontok szabályozá
 ### Vannak-e korlátozások a PDF XPS-be konvertálására?
 
 korlátozások a licenctől és a PDF dokumentum összetettségétől függően változhatnak. A korlátozásokkal kapcsolatos konkrét információkért tekintse meg a dokumentációt és a licencelési részleteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

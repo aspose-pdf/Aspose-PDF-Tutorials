@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มข้อความโปร่งใสในไฟล์ PDF
 
 ## การแนะนำ
@@ -163,11 +157,3 @@ doc.Save(dataDir);
 
 ### ฉันสามารถเพิ่มส่วนข้อความโปร่งใสหลายส่วนได้ไหม  
 แน่นอน! คุณสามารถสร้างและเพิ่มหลายรายการได้ `TextFragment` ตัวอย่างที่มีระดับความโปร่งใสและเนื้อหาข้อความที่แตกต่างกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

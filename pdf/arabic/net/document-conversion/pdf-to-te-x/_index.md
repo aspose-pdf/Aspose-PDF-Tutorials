@@ -7,12 +7,7 @@ weight: 190
 url: /ar/net/document-conversion/pdf-to-te-x/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF إلى Te X
-
 
 في هذا البرنامج التعليمي ، سنرشدك خلال عملية تحويل ملف PDF إلى تنسيق TeX باستخدام Aspose.PDF لـ .NET. TeX هي لغة تنضيد تُستخدم لإنشاء مستندات علمية ورياضية. باتباع الخطوات أدناه ، ستتمكن من تحويل ملف PDF إلى تنسيق TeX.
 
@@ -91,9 +86,3 @@ doc.Save(dataDir + "PDFToTeX_out.tex", saveOptions);
 
 ## خاتمة
 في هذا البرنامج التعليمي ، قمنا بتغطية العملية خطوة بخطوة لتحويل ملف PDF إلى تنسيق TeX باستخدام Aspose.PDF لـ .NET. باتباع الإرشادات الموضحة أعلاه ، يجب أن تكون الآن قادرًا على تحويل ملف PDF إلى تنسيق TeX. هذه الميزة مفيدة عندما تريد العمل مع المستندات العلمية والرياضية بتنسيق TeX.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

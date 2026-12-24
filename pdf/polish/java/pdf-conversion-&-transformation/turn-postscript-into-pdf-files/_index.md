@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przekształć PostScript w pliki PDF
-
 
 dzisiejszej erze cyfrowej umiejętność konwersji różnych formatów plików jest niezbędna. PostScript, język opisu strony, jest szeroko stosowany w przemyśle poligraficznym i graficznym. Jednak jeśli chodzi o udostępnianie lub archiwizowanie dokumentów, PDF jest formatem docelowym. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces przekształcania plików PostScript w pliki PDF przy użyciu Aspose.PDF dla Java. 
 
@@ -92,11 +85,3 @@ Konwersja plików PostScript do PDF jest prosta dzięki Aspose.PDF for Java. Pos
 Teraz, gdy wiesz już, jak przeprowadzić taką konwersję, możesz usprawnić procesy zarządzania dokumentami i upewnić się, że Twoje treści będą dostępne dla szerszego grona odbiorców.
 
 Aby uzyskać więcej informacji i uzyskać dostęp do dokumentacji Aspose.PDF dla języka Java, odwiedź stronę [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

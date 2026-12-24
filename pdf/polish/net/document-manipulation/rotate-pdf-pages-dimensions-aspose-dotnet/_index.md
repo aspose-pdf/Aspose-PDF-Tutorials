@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Obróć strony PDF i pobierz wymiary za pomocą Aspose.PDF dla .NET
 
 ### Wstęp
@@ -159,12 +152,3 @@ tym samouczku dowiedziałeś się, jak wykorzystać Aspose.PDF dla .NET do obrac
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Zachęcamy do zapoznania się z tymi zasobami, aby uzyskać bardziej szczegółowe informacje oraz pomoc podczas pracy z Aspose.PDF w swoich projektach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

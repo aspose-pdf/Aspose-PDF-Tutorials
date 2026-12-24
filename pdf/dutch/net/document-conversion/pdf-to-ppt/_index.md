@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar PPT
 
 ## Invoering
@@ -115,11 +109,3 @@ Ja, u kunt de `PptxSaveOptions` om verschillende instellingen voor het uitvoerbe
 
 ### Waar kan ik meer documentatie vinden?
 Uitgebreide documentatie vindt u op Aspose.PDF voor .NET [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

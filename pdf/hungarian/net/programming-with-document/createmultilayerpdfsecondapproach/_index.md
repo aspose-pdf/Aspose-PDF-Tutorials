@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többrétegű PDF fájl létrehozása második megközelítésben
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Igen, módosíthatja az átlátszóságot a `Alpha` a `Color` objektum.
 
 ### Hogyan helyezhetek át elemeket a PDF-ben különböző pozíciókba?  
 Beállíthatja a `Left` és `Top` a tulajdonságai `FloatingBox` bármely elem áthelyezéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

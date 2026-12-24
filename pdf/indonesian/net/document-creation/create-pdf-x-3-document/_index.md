@@ -69,23 +69,11 @@ og_description: Panduan langkah demi langkah untuk membuat PDF, menambahkan hala
 og_image_alt: Panduan yang menunjukkan cara membuat PDF, menambahkan tiga halaman, mengonversi ke PDF/X‑3, dan menyimpan menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Dokumen PDF/X‑3 dengan Tiga Halaman Menggunakan Aspose.Pdf untuk .NET
 Dalam tutorial ini Anda akan belajar cara menghasilkan dokumen PDF baru dengan Aspose.Pdf untuk .NET, menyisipkan tiga halaman kosong, mengonversi file ke kepatuhan PDF/X‑3 sambil menangkap semua kesalahan konversi, dan akhirnya menulis hasilnya ke disk. Pendekatan ini berguna ketika Anda perlu membuat file PDF/X‑3 standar industri dari awal.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -123,12 +111,3 @@ A: Ya, metode `pdfDoc.Convert` membuat atau menimpa file yang ditentukan oleh `c
 
 **Q: Apa yang terjadi jika dokumen tidak dapat dibuat mematuhi PDF/X‑3 bahkan setelah menghapus objek yang bermasalah?**  
 A: Jika konversi masih gagal, Aspose.Pdf akan melemparkan pengecualian; blok `using` tetap akan membuang `Document`, dan output parsial tidak akan disimpan karena `pdfDoc.Save` hanya dipanggil setelah konversi berhasil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

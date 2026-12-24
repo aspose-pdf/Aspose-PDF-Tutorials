@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rétegek hozzáadása PDF fájlhoz Java használatával
 
 Ebben a lépésről lépésre bemutatott útmutatóban megvizsgáljuk, hogyan adhatunk rétegeket egy PDF-fájlhoz Java használatával az Aspose.PDF for Java könyvtár segítségével. A rétegek, más néven opcionális tartalomcsoportok (OCG-k), lehetővé teszik a tartalom rendszerezését egy PDF-dokumentumon belül, és annak láthatóságának szabályozását. Ez különösen hasznos lehet interaktív PDF-fájlok létrehozásakor, vagy ugyanazon dokumentum különböző nézeteinek biztosításakor.
@@ -116,13 +110,4 @@ Az egyes rétegekre különböző tulajdonságokat alkalmazhat a megfelelő tula
 ### Hol találok további dokumentációt és példákat az Aspose.PDF for Java-hoz?
 Az Aspose.PDF for Java fájl átfogó dokumentációját és kódpéldáit az Aspose weboldalán találja: [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/).
 
-
 Ebben az átfogó útmutatóban az Aspose.PDF for Java segítségével PDF-fájlokhoz rétegek hozzáadásának folyamatát ismertettük. Megtanultad, hogyan állíthatod be a fejlesztői környezetet, hogyan integrálhatod a könyvtárat, hogyan hozhatsz létre PDF-dokumentumot, hogyan adhatsz hozzá rétegeket, hogyan rendezheted azokat, és hogyan mentheted el a módosított PDF-et. Reméljük, hogy ez az oktatóanyag informatív és hasznos volt a PDF-szerkesztési igényeid kielégítésére. Ha további kérdéseid vannak, kérjük, olvasd el a GYIK-et, vagy látogass el az Aspose.PDF for Java dokumentációjába a további részletekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

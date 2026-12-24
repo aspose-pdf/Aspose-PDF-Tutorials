@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างลิงก์ไปยังเอกสาร PDF อื่นโดยใช้ Java
-
 
 ## บทนำสู่การสร้างลิงก์ไปยังเอกสาร PDF อื่นโดยใช้ Java
 
@@ -106,11 +99,3 @@ link.getBorder().setWidth(1);
 ### ฉันสามารถปรับแต่งลักษณะที่ปรากฏของลิงค์เพิ่มเติมได้หรือไม่
 
 แน่นอน! Aspose.PDF สำหรับ Java มีตัวเลือกมากมายสำหรับการปรับแต่งรูปลักษณ์ของลิงก์ รวมถึงสี สไตล์ และอื่นๆ อีกมากมาย โปรดดูเอกสารประกอบสำหรับเทคนิคการปรับแต่งขั้นสูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

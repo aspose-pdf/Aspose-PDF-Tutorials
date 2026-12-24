@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Embed an SVG Image in a PDF Table Cell Using Aspose.PDF for .NET
 
 ## Introduction
@@ -176,12 +169,3 @@ Load the PDF using Aspose.PDF, modify it as needed by adding or replacing images
 - **Support:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 This comprehensive guide aims to empower you with the knowledge and tools needed to enhance your PDFs using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

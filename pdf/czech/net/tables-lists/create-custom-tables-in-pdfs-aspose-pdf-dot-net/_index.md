@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet vlastní tabulky v PDF pomocí Aspose.PDF .NET
 ## Zavedení
 Vytváření profesionálně vypadajících PDF dokumentů programově je v dnešním digitálním světě nezbytné. Ať už generujete zprávy, faktury nebo jakýkoli dokument vyžadující strukturovanou prezentaci dat, správné nástroje hrají klíčovou roli. **Aspose.PDF pro .NET** zjednodušuje vytváření a manipulaci s PDF.
@@ -136,11 +129,3 @@ Podívejte se na Aspose's [fórum podpory](https://forum.aspose.com/c/pdf/10) hl
 - **Nákup:** [Koupit Aspose.PDF](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence:** [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

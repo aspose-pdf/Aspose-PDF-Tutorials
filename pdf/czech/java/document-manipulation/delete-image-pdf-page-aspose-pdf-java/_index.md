@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit konkrétní obrázek ze stránky PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -169,11 +164,3 @@ A5: Použijte `decrypt` metodu s heslem před provedením jakýchkoli úprav.
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nyní, když máte tyto znalosti, zkuste je implementovat do svých projektů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

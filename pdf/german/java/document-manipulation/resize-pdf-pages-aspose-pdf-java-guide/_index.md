@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ändern Sie die Größe von PDF-Seiten mit Aspose.PDF Java: Ein Entwicklerhandbuch zur automatisierten Layoutverwaltung
 
 ## Einführung
@@ -196,11 +191,3 @@ A2: Sie können die Größe aller Seiten oder bestimmter Seiten ändern, indem S
 
 **F3: Wie gehe ich mit Ausnahmen während der PDF-Verarbeitung um?**
 A3: Verwenden Sie Try-Catch-Blöcke um Ihren Code, um mögliche Fehler ordnungsgemäß zu verarbeiten und informative Meldungen zur Fehlerbehebung bereitzustellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

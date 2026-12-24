@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 從特定區域提取 PDF 表單字段
 
 ## 介紹
@@ -166,12 +159,3 @@ A5：替代方案包括 iTextSharp 和 Pdfium。但是，Aspose.PDF 提供了全
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 立即踏上 Aspose.PDF 之旅，簡化您的 PDF 處理任務！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

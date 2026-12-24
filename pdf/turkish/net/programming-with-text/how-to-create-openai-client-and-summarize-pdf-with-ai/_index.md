@@ -36,10 +36,6 @@ title: OpenAI istemcisi nasıl oluşturulur ve PDF AI ile özetlenir
 url: /tr/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI istemcisi oluşturma ve PDF'yi AI ile özetleme
 
 Bir .NET projesinde **OpenAI istemcisi oluşturmanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir ve ardından istemciyi **PDF'yi AI ile özetlemek** için nasıl kullanacağınızı anlatır. Sonuçta, her yere gömebileceğiniz özlü bir özet belge ve düz metin sürümü elde edeceksiniz.
@@ -238,8 +234,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 
 - [C# ile Aspose.Pdf.AI kullanarak OpenAI API istemcisini başlatma ve PDF'yi AI ile özetleme](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [C# ile Aspose.Pdf.AI kullanarak PDF'yi özetle dönüştürme](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

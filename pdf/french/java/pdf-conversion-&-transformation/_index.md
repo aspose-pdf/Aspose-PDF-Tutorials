@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion et transformation PDF
-
 
 ## Introduction à Aspose.PDF pour Java
 
@@ -75,11 +68,3 @@ Découvrez comment améliorer l'interactivité de vos PDF avec JavaScript grâce
 Apprenez à ajouter des calques à un fichier PDF avec Java grâce à Aspose.PDF pour Java. Ce guide étape par étape inclut le code source et explique comment manipuler facilement les PDF.
 ### [Ajouter une table des matières à un PDF existant en Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Apprenez à ajouter une table des matières à un PDF en Java avec Aspose.PDF pour Java. Améliorez la navigation dans vos documents grâce à ce guide étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'de Dize Genişliği Nasıl Ölçülür: Font ve TextState Kullanımına İlişkin Bir Kılavuz
 
 ## giriiş
@@ -199,11 +192,3 @@ A5: Aspose.PDF, hem eski hem de yeni yinelemeler dahil olmak üzere geniş bir .
 - **Destek**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET ile yolculuğunuza bugün başlayın ve PDF'lerdeki metinleri işleme biçiminizde devrim yaratın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

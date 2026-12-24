@@ -75,10 +75,6 @@ url: /zh-hant/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.PDF 標記 PDF – 完整指南
 
 在本完整教學中，您將學習**如何標記 PDF**文件，使用 Aspose.PDF for Java，建立符合 WCAG PDF 可及性要求的完整可及檔案。我們將逐步說明設定 PDF 標題、定義文件語言，並建立具備正確標題 (H1‑H6) 與段落結構的 **tagged PDF**，讓螢幕閱讀器能輕鬆導覽您的檔案。最後，您還會了解如何為圖片**add alt text pdf**以及**add paragraph pdf java**，以產生豐富且可及的內容。
@@ -311,10 +307,3 @@ A: 完全相容。API 向後相容於 JDK 8，且在更新的 Java 版本上�
 - [使用 Aspose.PDF for Java 建立可及標記 PDF：逐步指南](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 以圖片建立可及 PDF：完整標記 PDF 建立指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件可及性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

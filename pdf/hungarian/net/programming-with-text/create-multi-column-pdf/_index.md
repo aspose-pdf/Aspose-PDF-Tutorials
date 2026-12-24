@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több oszlopos PDF létrehozása
 
 ## Bevezetés
@@ -186,11 +180,3 @@ Igen, használhatsz HTML-címkéket a `HtmlFragment` objektumok a szöveg formá
 
 ### Hogyan adhatok hozzá több oldalt ugyanazzal az oszlopelrendezéssel?
 További oldalakat adhatsz hozzá a következővel: `doc.Pages.Add()` és ismételje meg az oszlopok és a tartalom hozzáadásának folyamatát minden oldalon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

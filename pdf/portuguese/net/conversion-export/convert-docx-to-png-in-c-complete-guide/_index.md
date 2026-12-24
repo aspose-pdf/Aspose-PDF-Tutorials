@@ -38,10 +38,6 @@ title: Converter docx para png em C# – Guia Completo
 url: /pt/net/conversion-export/convert-docx-to-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter docx para png em C# – Guia Completo
 
 Precisa **converter docx para png** diretamente da sua aplicação .NET? Converter um DOCX para PNG é surpreendentemente simples quando você usa Aspose.Words, e você terá uma imagem pronta‑para‑usar de qualquer página do Word em segundos.  
@@ -232,8 +228,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Converter página PDF para PNG Aspose .NET](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
 - [Converter página PDF para PNG Aspose .NET](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
 - [Converter página PDF para PNG Aspose .NET](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

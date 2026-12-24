@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحويل PDF إلى HTML مع التعامل مع الخطوط باستخدام Aspose.PDF لـ .NET
 ## مقدمة
 يُعد تحويل مستندات PDF إلى HTML مع الحفاظ على دقة عرض الخطوط تحديًا شائعًا يواجهه المطورون. يقدم هذا البرنامج التعليمي دليلاً شاملاً حول استخدام Aspose.PDF لـ .NET لإدارة الخطوط بفعالية أثناء التحويل، مما يضمن تناسق الأسلوب وسهولة القراءة في مخرجات HTML.
@@ -173,11 +166,3 @@ private static string CustomResourcesProcessing(SaveOptions.ResourceSavingInfo r
 - **منتدى الدعم**: [اطرح الأسئلة على منتدى Aspose](https://forum.aspose.com/c/pdf/10)
 
 اتخذ الخطوة التالية في رحلة تحويل المستندات الخاصة بك من خلال تنفيذ هذه الاستراتيجيات واستكشاف المزيد من الميزات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

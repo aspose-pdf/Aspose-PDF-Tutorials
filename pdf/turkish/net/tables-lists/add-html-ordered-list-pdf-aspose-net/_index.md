@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO Zengini Bir Kılavuz Oluşturun: Aspose.PDF .NET Kullanarak Bir PDF Belgesine HTML Sıralı Liste Ekleme
 
 ## giriiş
@@ -219,11 +212,3 @@ Denemeye hazır mısınız? Çözümü uygulayın ve projelerinizi nasıl geliş
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, PDF belgelerinize HTML sıralı listelerini güvenle ekleyebilir ve Aspose.PDF for .NET'in geniş yeteneklerini keşfedebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

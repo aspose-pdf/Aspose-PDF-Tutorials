@@ -75,10 +75,6 @@ url: /ko/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.PDF를 사용한 PDF 태그 지정 방법 – 전체 가이드
 
 이 포괄적인 튜토리얼에서는 Aspose.PDF for Java를 사용하여 **PDF에 태그를 지정하는 방법**을 배우게 되며, WCAG PDF 접근성 요구 사항을 충족하는 완전 접근 가능한 파일을 만들 수 있습니다. PDF 제목 설정, 문서 언어 정의, 적절한 헤딩(H1‑H6) 및 단락 구조를 갖춘 **태그가 지정된 PDF**를 구축하는 과정을 단계별로 안내합니다. 마지막으로 이미지에 **add alt text pdf**를 추가하고 **add paragraph pdf java**를 사용하여 풍부하고 접근 가능한 콘텐츠를 만드는 방법도 알게 됩니다.
@@ -310,10 +306,3 @@ A: 물론입니다. API는 JDK 8과 하위 호환되며 최신 Java 버전에�
 - [Create Accessible Tagged PDFs with Aspose.PDF for Java: Step-by-Step Guide](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)  
 - [Create Accessible PDFs with Images Using Aspose.PDF for Java: A Complete Guide to Tagged PDF Creation](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)  
 - [Create and Manage Tagged PDFs Using Aspose.PDF for Java: Enhance Accessibility in Your Documents](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

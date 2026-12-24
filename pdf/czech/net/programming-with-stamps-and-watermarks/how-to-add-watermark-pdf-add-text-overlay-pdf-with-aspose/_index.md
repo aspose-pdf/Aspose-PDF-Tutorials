@@ -43,10 +43,6 @@ title: Jak přidat vodoznak do PDF – Přidat textový překryv PDF pomocí Asp
 url: /cs/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vodoznak PDF – Přidat textový překryv PDF pomocí Aspose
 
 Už jste se někdy zamýšleli **jak přidat vodoznak PDF** soubory bez hledání těžkopádného editoru? Nejste v tom sami. V mnoha projektech – například automatizované generování reportů nebo hromadné zpracování faktur – nenápadný vodoznak nebo vlastní textový překryv může rozhodnout o rozdílu mezi profesionálním výstupem a nepořádkem stránek.
@@ -284,8 +280,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat a zarovnat textová razítka v PDF pomocí Aspose.PDF for .NET \| Vodoznaky a pozadí](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Jak přidat rotující obrázkový vodoznak do PDF pomocí Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Jak přidat textové razítko do PDF pomocí Aspose.PDF .NET: Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

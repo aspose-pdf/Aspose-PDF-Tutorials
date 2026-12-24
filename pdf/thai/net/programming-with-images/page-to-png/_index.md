@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หน้าไปยัง PNG
 
 ## การแนะนำ
@@ -143,11 +137,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีอันท
 
 ### ฉันจะแก้ไขปัญหาขณะใช้ Aspose.PDF ได้อย่างไร  
 หากต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมฟอรัม Aspose [ที่นี่](https://forum.aspose.com/c/pdf/10)ซึ่งเป็นที่ที่สมาชิกชุมชนและนักพัฒนาหารือถึงปัญหาและแนวทางแก้ไข
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

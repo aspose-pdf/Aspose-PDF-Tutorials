@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF Kullanarak Şeffaf Grafikler İçeren Bir PDF Oluşturun  
 
 .NET için Aspose.PDF, PDF belgelerini programatik olarak oluşturmayı ve düzenlemeyi kolaylaştırır. Bu örnekte, bir PDF belgesinin nasıl oluşturulacağını ve şeffaf dolgu rengine sahip bir dikdörtgen içeren bir grafiğin nasıl ekleneceğini gösteriyoruz. Renkleri nasıl ayarlayacağınızı, sayfalar nasıl ekleyeceğinizi ve şeffaflık üzerinde hassas kontrolle şekiller nasıl çizeceğinizi öğreneceksiniz. Bu eğitim, Aspose.PDF'yi .NET uygulamalarınıza entegre etmenize yardımcı olacak kod parçacıkları ve açıklamalar içeren adım adım bir kılavuz sunar.    
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/add-drawing" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 
 Aspose.PDF for .NET'i kullanmak için şu adımları izleyin:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## Faydalı Bağlantılar 
 Belgeler: [.NET için Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)  
 API Referansı: [Aspose.PDF for .NET API Referansı](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

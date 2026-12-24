@@ -43,10 +43,6 @@ title: PDF에 워터마크 추가 방법 – Aspose를 사용한 텍스트 오�
 url: /ko/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에 워터마크 추가하기 – Aspose를 사용한 텍스트 오버레이 PDF 추가
 
 무거운 편집기를 찾지 않고도 **PDF에 워터마크를 추가하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—예를 들어 자동 보고서 생성이나 일괄 청구서 처리—에서 미묘한 워터마크나 맞춤 텍스트 오버레이는 전문적인 결과물과 지저분한 페이지 집합 사이의 차이를 만들 수 있습니다.
@@ -266,8 +262,3 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 - [Aspose.PDF for .NET을 사용하여 PDF에 텍스트 스탬프 추가 및 정렬 방법 | 워터마크 및 배경](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET을 사용하여 PDF에 회전 이미지 워터마크 추가 방법](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가하기: 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

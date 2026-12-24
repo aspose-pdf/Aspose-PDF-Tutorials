@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce hlavního textu z PDF souborů pomocí Aspose.PDF v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -218,11 +213,3 @@ Pro další zlepšení svých dovedností prozkoumejte další funkce souboru As
 - **Fórum podpory**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento tutoriál poskytl nástroje a znalosti, abyste mohli začít využívat Aspose.PDF pro Javu ve svých projektech. Přejeme vám hodně štěstí s programováním!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

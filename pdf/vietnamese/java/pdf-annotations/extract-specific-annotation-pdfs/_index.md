@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất chú thích cụ thể từ PDF
-
 
 ## Giới thiệu
 
@@ -120,11 +113,3 @@ Có, Aspose.PDF for Java được thiết kế để xử lý hiệu quả cả 
 ### Tôi có thể tùy chỉnh định dạng đầu ra khi trích xuất chú thích không?
 
 Có, bạn có thể tùy chỉnh định dạng đầu ra khi trích xuất chú thích dựa trên yêu cầu của mình. Aspose.PDF for Java cung cấp tính linh hoạt trong việc xử lý và định dạng dữ liệu chú thích đã trích xuất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

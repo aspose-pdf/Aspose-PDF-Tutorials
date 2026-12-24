@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Fragmen Teks PDF dengan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -219,11 +214,3 @@ Dengan mengikuti panduan ini, Anda kini memiliki keterampilan untuk mengekstrak 
    - Uji coba gratis tersedia, tetapi untuk fungsionalitas penuh, pertimbangkan untuk membeli lisensi atau memperoleh lisensi sementara.
 5. **Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.PDF?**
    - Kunjungi situs resminya [Dokumentasi Aspose](https://docs.aspose.com/pdf/java/) dan forum komunitas untuk informasi dan bantuan lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

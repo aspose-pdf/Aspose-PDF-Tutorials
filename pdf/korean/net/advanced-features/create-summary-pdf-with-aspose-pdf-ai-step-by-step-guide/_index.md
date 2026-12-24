@@ -46,10 +46,6 @@ title: Aspose.Pdf.AI로 요약 PDF 만들기 – 단계별 가이드
 url: /ko/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf.AI를 사용하여 요약 PDF 만들기 – 단계별 가이드
 
 기존 문서에서 **요약 PDF 만들기**가 필요하다면 Aspose.Pdf.AI가 간단하게 해줍니다. 이 튜토리얼에서는 **AI로 PDF 요약**하는 방법, 텍스트 요약을 가져오는 방법, 그리고 결과를 새 PDF 파일로 저장하는 방법을 보여줍니다.
@@ -272,8 +268,3 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 - [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

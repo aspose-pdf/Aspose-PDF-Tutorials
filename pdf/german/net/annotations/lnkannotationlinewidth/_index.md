@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linienbreite der lnk-Anmerkung
 
 ## Einführung
@@ -156,11 +150,3 @@ Absolut! Sie können einer Seite beliebig viele Freihandanmerkungen hinzufügen,
 
 ### Wie entferne ich eine Tintenanmerkung aus einer PDF-Datei?  
 Sie können eine Anmerkung entfernen, indem Sie auf `doc.Pages[1].Annotations.Delete(a1)` Methode, wobei `a1` ist Ihr Annotationsobjekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

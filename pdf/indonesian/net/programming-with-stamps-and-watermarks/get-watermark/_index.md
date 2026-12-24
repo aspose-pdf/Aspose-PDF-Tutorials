@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Tanda Air Dari File PDF
 
 ## Perkenalan
@@ -121,11 +115,3 @@ Tentu saja! Perulangan ini akan mengulangi semua artifak pada halaman, jadi jika
 
 ### Apakah Aspose.PDF kompatibel dengan .NET Core?
 Ya, Aspose.PDF kompatibel dengan .NET Framework dan .NET Core, membuatnya serbaguna untuk berbagai jenis proyek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geef referenties op tijdens HTML naar PDF
 
 ## Invoering
@@ -143,11 +137,3 @@ Met Aspose.PDF kunt u een breed scala aan documenten maken, waaronder rapporten,
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?
 U kunt ondersteuning vinden en vragen stellen op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

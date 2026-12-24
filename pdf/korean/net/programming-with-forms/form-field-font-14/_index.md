@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 양식 필드 글꼴 14
 
 ## 소개
 
 PDF 문서 작업 시 텍스트 상자, 드롭다운, 체크박스와 같은 양식 필드를 사용하는 것은 흔한 일입니다. 하지만 이러한 양식 필드의 모양을 변경해야 할 때는 어떻게 해야 할까요? 예를 들어 PDF 양식의 텍스트 상자 글꼴을 변경하여 가독성을 높이거나 전문적인 느낌을 주고 싶다면 어떻게 해야 할까요? Aspose.PDF for .NET을 사용하면 이 작업을 손쉽게 수행할 수 있습니다. 
-
 
 ## 필수 조건
 
@@ -124,11 +117,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서의 양식 필드에 글꼴을 설
 
 ### 변경하기 전에 양식 필드의 현재 글꼴을 확인하려면 어떻게 해야 합니까?
 현재 글꼴 설정을 검색하려면 다음을 수행하세요. `DefaultAppearance` 양식 필드의 속성.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

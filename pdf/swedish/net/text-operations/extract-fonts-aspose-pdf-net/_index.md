@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera teckensnitt från PDF-filer med Aspose.PDF för .NET
 
 Att extrahera teckensnitt från PDF-dokument är avgörande för uppgifter som att analysera dokumentkonsistens, förbereda filer för digital bevaring eller utforska typografi i dina dokument. Den här omfattande guiden guidar dig genom hur du använder Aspose.PDF för .NET för att effektivt extrahera alla teckensnitt från PDF-filer.
@@ -147,11 +140,3 @@ Att extrahera teckensnitt från PDF-filer med Aspose.PDF för .NET är en kraftf
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Den här handledningen ger en omfattande guide till att extrahera teckensnitt från PDF-filer med Aspose.PDF för .NET, vilket säkerställer en smidig integration av denna funktion i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

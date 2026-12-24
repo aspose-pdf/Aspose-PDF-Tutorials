@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET Seitenzahlenstempel in PDFs hinzu
 
 Im digitalen Zeitalter ist effektives Dokumentenmanagement für Unternehmen unerlässlich. Das Hinzufügen von Seitenzahlen zu PDFs verbessert sowohl die Lesbarkeit als auch die Übersichtlichkeit. Diese Anleitung zeigt Ihnen, wie Sie mit Aspose.PDF für .NET nahtlos einen Seitenzahlenstempel in Ihre PDF-Dokumente einfügen.
@@ -161,11 +154,3 @@ Um die Fähigkeiten von Aspose.PDF weiter zu erkunden, ziehen Sie die umfangreic
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Seitenzahlenstempel in Ihren PDF-Dokumenten mit Aspose.PDF für .NET zu implementieren und anzupassen. Entdecken Sie weitere Funktionen zur Dokumentverarbeitung mit Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

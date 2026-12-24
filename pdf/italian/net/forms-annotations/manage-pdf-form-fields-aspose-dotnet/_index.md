@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere ed estrarre campi di moduli PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -184,11 +177,3 @@ Controllare che il PDF sia formattato correttamente e assicurarsi che siano impo
 - **Supporto:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per padroneggiare la manipolazione dei PDF con Aspose.PDF per .NET e scopri il potenziale dell'elaborazione automatizzata dei documenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

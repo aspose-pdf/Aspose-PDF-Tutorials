@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Gambar
-
 
 Tutorial "Pemrograman dengan Gambar" Aspose.PDF untuk .NET memandu Anda melalui langkah-langkah memanipulasi dan mengelola gambar dalam dokumen PDF Anda. Pelajari cara menyisipkan, mengekstrak, mengubah ukuran, dan mengedit gambar untuk membuat dokumen PDF yang kaya secara visual. Tutorial langkah demi langkah ini menyediakan contoh kode yang jelas dan penjelasan mendalam untuk membantu Anda menguasai fitur-fitur terkait gambar dari Aspose.PDF untuk .NET. Tingkatkan keterampilan pemrograman PDF Anda dengan tutorial praktis ini dan perkaya dokumen Anda dengan gambar yang menarik dan informatif.
 
@@ -51,11 +44,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Memotong Gambar dalam PDF dengan Aspose.PDF – Panduan Lengkap](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Pelajari cara memotong gambar dalam file PDF menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah lengkap. Bahasa Indonesia:  
 | [Simpan Gambar Dalam Koleksi XImage](./store-image-in-ximage-collection/) | Pelajari cara menyimpan gambar dalam koleksi XImage menggunakan Aspose.PDF untuk .NET dalam panduan langkah demi langkah lengkap ini. |  
 | [Buat Halaman PDF Kosong – Panduan Lengkap Menambahkan, Memotong & Mengubah Ukuran Gambar](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Pelajari cara membuat halaman PDF kosong dan menambahkan, memotong, serta mengubah ukuran gambar secara terprogram dengan Aspose.PDF untuk .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

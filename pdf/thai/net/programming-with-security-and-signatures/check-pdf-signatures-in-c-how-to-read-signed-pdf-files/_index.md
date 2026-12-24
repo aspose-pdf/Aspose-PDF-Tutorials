@@ -19,10 +19,6 @@ title: ตรวจสอบลายเซ็น PDF ใน C# – วิธี
 url: /th/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบลายเซ็น PDF ใน C# – วิธีอ่านไฟล์ PDF ที่มีลายเซ็น
 
 เคยสงสัยไหมว่า **จะตรวจสอบลายเซ็น PDF** อย่างไรโดยไม่ต้องบีบหัว? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องยืนยันว่า PDF มีลายเซ็นดิจิทัลหรือไม่ และถ้ามี ลายเซ็นเหล่านั้นเรียกว่าอะไร ข่าวดีคือ ด้วยบรรทัดโค้ด C# ไม่กี่บรรทัดและไลบรารี **Aspose.Pdf** คุณก็สามารถ **อ่าน PDF ที่มีลายเซ็น** ได้อย่างรวดเร็ว
@@ -221,8 +217,3 @@ bool isValid = signature.Validate();
 ลองปรับแต่งตามใจ—อาจเพิ่มการบันทึก log หรือห่อหุ้มตรรกะในคลาสบริการที่ใช้ซ้ำได้ ความเป็นไปได้กว้างขวางเท่ากับ PDF ที่คุณเจอ
 
 หากมีคำถาม, พบอุปสรรค, หรืออยากแชร์วิธีที่คุณต่อยอดสคริปต์นี้ อย่าลังเลที่จะคอมเมนต์ด้านล่าง ขอให้สนุกกับการโค้ดและมีความสบายใจที่รู้ว่าลายเซ็นใน PDF ของคุณเป็นอย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

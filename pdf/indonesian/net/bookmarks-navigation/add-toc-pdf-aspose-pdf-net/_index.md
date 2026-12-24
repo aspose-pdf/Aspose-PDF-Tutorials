@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi PDF: Cara Menambahkan Daftar Isi Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -169,12 +162,3 @@ Siap untuk mencobanya? Kunjungi sumber daya di bawah ini untuk informasi lebih l
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan solusi ini hari ini dan bawa manajemen dokumen Anda ke tingkat berikutnya!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

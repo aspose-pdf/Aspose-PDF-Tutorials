@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak používat Aspose.PDF .NET k přidávání příloh a převodu PDF do PDF/A
 
 ## Zavedení
@@ -182,11 +175,3 @@ Další informace naleznete v těchto zdrojích:
 - [Fóra podpory](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni pro práci s PDF přílohami a konverzemi pomocí knihovny Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

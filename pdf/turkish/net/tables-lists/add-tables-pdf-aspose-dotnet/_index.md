@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF'yi Kullanarak PDF'lerinize Tablolar Nasıl Eklenir
 ## giriiş
 .NET kullanarak PDF belgelerinize tablo eklemekte zorlanıyor musunuz? Bu kapsamlı kılavuz, .NET için Aspose.PDF ile PDF dosyalarına zahmetsizce tablo ekleme sürecinde size yol gösterecektir. İster rapor oluşturmayı otomatikleştiren bir geliştirici olun, ister belge sunumunu geliştirmeniz gereksin, bu eğitim gerekli tüm araçları ve içgörüleri sağlar.
@@ -192,12 +185,3 @@ Aspose.PDF'in yeteneklerini daha fazla keşfetmek için dokümanları incelemeyi
    - Evet, kenarlık stillerini, genişliklerini ve renklerini kullanarak ayarlayabilirsiniz. `BorderInfo` daha fazla özelleştirme için sınıf.
 3. **Birden fazla sayfaya tablo eklemek mümkün müdür?**
    - Kesinlikle! Birden fazla sayfada yineleme yapabilir ve ihtiyaç duyduğunuzda tablo ekleyebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

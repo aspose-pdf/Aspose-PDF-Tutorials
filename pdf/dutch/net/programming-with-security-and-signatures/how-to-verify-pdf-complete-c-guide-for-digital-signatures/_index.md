@@ -23,10 +23,6 @@ title: Hoe PDF te verifiëren – Complete C#-gids voor digitale handtekeningen
 url: /nl/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te Verifiëren – Complete C# Gids voor Digitale Handtekeningen
 
 Heb je je ooit afgevraagd **hoe PDF te verifiëren** bestanden die van een partner of klant binnenkomen? Misschien heb je een contract gekregen en moet je ervoor zorgen dat de ingebedde digitale handtekening nog steeds betrouwbaar is. **Dat is een veelvoorkomend pijnpunt** voor iedereen die met ondertekende PDF's werkt in een geautomatiseerde workflow.
@@ -254,8 +250,3 @@ We hebben **hoe PDF te verifiëren** handtekeningen end‑to‑end behandeld met
 Als je deze walkthrough nuttig vond, geef hem een ster op GitHub, deel hem met teamgenoten, of laat een reactie achter met je eigen tips. Veel plezier met coderen, en moge je PDF's betrouwbaar blijven!  
 
 ![voorbeeld hoe PDF te verifiëren](/images/verify-pdf.png "voorbeeld hoe PDF te verifiëren")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

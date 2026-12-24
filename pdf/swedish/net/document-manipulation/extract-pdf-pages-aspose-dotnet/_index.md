@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar specifika sidor från en PDF med hjälp av Aspose.PDF för .NET
 
 ## Introduktion
@@ -186,11 +179,3 @@ Utforska dessa resurser för mer information och stöd:
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att du tyckte att den här guiden var hjälpsam. Lycka till med kodningen och utforska de kraftfulla funktionerna i Aspose.PDF för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

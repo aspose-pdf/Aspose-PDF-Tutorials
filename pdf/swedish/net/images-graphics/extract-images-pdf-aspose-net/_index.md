@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar bilder från PDF-filer med Aspose.PDF .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -180,11 +173,3 @@ För vidare utforskning och stöd:
 - **Ladda ner senaste versionen**: [Aspose-utgåvor för PDF .NET](https://releases.aspose.com/pdf/net/)
 - **Köplicens**: [Köp Aspose-produkter](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Skaffa en gratis provversion av Aspose.PDF](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

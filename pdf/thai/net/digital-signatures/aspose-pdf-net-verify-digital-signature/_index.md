@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.PDF .NET: การตรวจสอบลายเซ็นดิจิทัลในไฟล์ PDF
 
 ในยุคดิจิทัลทุกวันนี้ การรับรองความถูกต้องและความสมบูรณ์ของเอกสารของคุณถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเป็นนักพัฒนาที่ทำงานเกี่ยวกับระบบการจัดการเอกสารที่ปลอดภัยหรือเป็นบุคคลที่ต้องการตรวจสอบลายเซ็นดิจิทัลเพื่อวัตถุประสงค์ด้านการปฏิบัติตามกฎหมาย การมีเครื่องมือที่เหมาะสมจะช่วยให้คุณสร้างความแตกต่างได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF .NET เพื่อตรวจสอบลายเซ็นดิจิทัลในไฟล์ PDF เพื่อให้แน่ใจว่าเอกสารของคุณเป็นของแท้และป้องกันการปลอมแปลง
@@ -152,12 +145,3 @@ class VerifyValidSignature
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วที่จะเริ่มตรวจสอบลายเซ็นดิจิทัลในเอกสาร PDF ของคุณโดยใช้ Aspose.PDF สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

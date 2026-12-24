@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Tabel yang Dapat Diakses dalam PDF yang Ditandai dengan Aspose.PDF untuk .NET
 
 **Perkenalan**
@@ -223,12 +216,3 @@ Anda kini telah mempelajari cara membuat tabel bergaya dalam PDF yang diberi tag
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

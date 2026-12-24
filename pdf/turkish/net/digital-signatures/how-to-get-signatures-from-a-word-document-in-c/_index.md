@@ -32,10 +32,6 @@ title: C#'ta bir Word belgesinden imzaları nasıl alabilirsiniz
 url: /tr/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word belgesinden imzaları C#'ta nasıl alırsınız
 
 Microsoft Word dosyasından **imzaları nasıl alacağınızı** öğrenmeniz gerekiyorsa, bu öğretici size tam kodu gösterir ve her adımın neden önemli olduğunu açıklar. Ayrıca Microsoft Office veya üçüncü‑taraf bir imzalama aracıyla uygulanmış **dijital imzaları okuma** konusunda da bilgi edineceksiniz.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 
 - [Açık İmzalı PDF – Dijital İmzalarını Nasıl Okursunuz](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [PDF'den İmzaları C#'ta Nasıl Çıkarırsınız – Adım‑Adım Kılavuz](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

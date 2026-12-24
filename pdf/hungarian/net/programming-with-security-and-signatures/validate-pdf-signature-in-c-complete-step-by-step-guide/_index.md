@@ -31,10 +31,6 @@ title: PDF-aláírás ellenőrzése C#-ban – Teljes lépésről‑lépésre ú
 url: /hu/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláírás ellenőrzése C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **PDF aláírás ellenőrzésére** egy .NET alkalmazásban, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor olyan dokumentumfolyamatokat építenek, amelyek megbízhatást igényelnek. A jó hír, hogy néhány kódsorral **ellenőrizheted a PDF digitális aláírást**, ellenőrizheted a sértetlenségét, és még az OCSP szerverről is lekérheted a visszavonási adatokat.
@@ -230,8 +226,3 @@ Nyugodtan finomítsd az OCSP végpontot, csatlakoztasd a saját tanúsítványt�
 
 - [PDF aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás ellenőrzéséhez](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf .NET digitális aláírás ellenőrzése](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

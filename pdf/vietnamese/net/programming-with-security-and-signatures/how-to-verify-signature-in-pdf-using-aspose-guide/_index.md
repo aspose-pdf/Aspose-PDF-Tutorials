@@ -23,10 +23,6 @@ title: Cách xác thực chữ ký trong PDF bằng Aspose – Hướng dẫn
 url: /vi/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Chữ Ký trong PDF bằng Aspose – Hướng Dẫn
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra chữ ký** trên một tệp PDF mà không phải rối bời không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần *kiểm tra tính hợp lệ của chữ ký pdf* trong một ứng dụng .NET, đặc biệt khi chữ ký dựa vào Certificate Authority (CA) và các phản hồi OCSP.
@@ -233,8 +229,3 @@ Chúng ta đã đề cập **cách kiểm tra chữ ký** trong PDF bằng Aspos
 Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử thay đổi URL OCSP bằng CA của riêng bạn, thử nghiệm với nhiều chữ ký, hoặc tích hợp logic xác thực vào một API ASP.NET để kiểm tra PDF do người dùng tải lên ngay lập tức. Các khái niệm bạn đã học ở đây — *digital signature verification pdf*, *check pdf signature validity*, và *how to validate signature* — có thể áp dụng trong nhiều dự án .NET, vì vậy bạn sẽ sử dụng chúng lại và lại.
 
 Có câu hỏi thêm? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

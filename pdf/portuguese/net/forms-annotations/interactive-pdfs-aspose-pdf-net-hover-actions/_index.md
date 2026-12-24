@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criando PDFs interativos com Aspose.PDF .NET: Implementando ações de foco para maior engajamento
 
 ## Introdução
@@ -199,11 +192,3 @@ Pronto para se aprofundar? Implemente essas ideias em seus projetos e veja como 
 
 3. **Quais são alguns problemas comuns ao adicionar interatividade a PDFs?**
    - Problemas comuns incluem posicionamento incorreto de elementos ou ações que não são acionadas devido a propriedades mal configuradas. Certifique-se de que todas as coordenadas e configurações sejam verificadas em relação ao layout do seu documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

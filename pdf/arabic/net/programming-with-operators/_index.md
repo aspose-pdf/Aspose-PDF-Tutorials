@@ -6,14 +6,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام المشغلات
-
 
 تُرشدك دروس "البرمجة باستخدام المُعاملات" من Aspose.PDF لـ .NET إلى المفاهيم والتقنيات الأساسية للتعامل مع المُعاملات في برمجة PDF. ستتعلم كيفية التعامل مع محتوى وتخطيط وخصائص مستندات PDF باستخدام المُعاملات. ستساعدك هذه الدروس على إتقان العمليات الشائعة وإنشاء مستندات PDF مُخصصة باستخدام Aspose.PDF لـ .NET. اتبع هذه الدروس لإثراء مهاراتك في برمجة PDF وإنشاء مستندات احترافية.
 
@@ -32,11 +25,3 @@
 | [كيفية إنشاء حالة رسومية فارغة في ملف PDF باستخدام C#](./how-to-create-empty-graphics-state-in-a-pdf-with-c/) | تعلم كيفية إنشاء حالة رسومية فارغة في PDF باستخدام Aspose.PDF لـ .NET مع C#. |  
 | [كيفية إضافة حالة رسومية PDF باستخدام Aspose.PDF في C#](./how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/) | تعلم كيفية إضافة حالة رسومية إلى ملف PDF باستخدام Aspose.PDF في C#. |
 | [إنشاء حالة رسومية مخصصة في PDF باستخدام Aspose.Pdf](./how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/) | تعلم كيفية إنشاء حالة رسومية مخصصة في ملف PDF باستخدام Aspose.Pdf |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

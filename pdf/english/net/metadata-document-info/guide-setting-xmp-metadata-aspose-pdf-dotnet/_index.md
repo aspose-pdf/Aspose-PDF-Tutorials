@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide: Setting XMP Metadata with Aspose.PDF .NET
 
 ## Introduction
@@ -144,7 +137,6 @@ Explore the extensive documentation or experiment with other features like text 
 4. **What are some common errors when setting XMP metadata?**
    - Common issues include incorrect namespace registration or attempting to access non-existent metadata properties.
 
-
 ## Resources
 
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/)
@@ -153,11 +145,3 @@ Explore the extensive documentation or experiment with other features like text 
 - [Free Trial and Temporary License](https://releases.aspose.com/pdf/net/)
 
 Explore these resources to deepen your understanding and leverage Aspose.PDF's full potential in your projects. For additional support, visit the [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

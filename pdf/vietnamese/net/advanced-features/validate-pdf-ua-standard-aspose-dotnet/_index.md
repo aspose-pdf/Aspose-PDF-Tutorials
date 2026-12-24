@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xác thực PDF theo tiêu chuẩn PDF/UA bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -179,12 +172,3 @@ Hoàn toàn có thể tích hợp thư viện này với các ứng dụng và d
 - **Giấy phép tạm thời:** Nộp đơn xin giấy phép tạm thời thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn này cung cấp mọi thứ bạn cần để bắt đầu xác thực PDF theo các tiêu chuẩn trợ năng bằng Aspose.PDF trong .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

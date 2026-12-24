@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF címkék és szerkezet
 
 A PDF-címkék és -szerkezet kulcsszerepet játszanak a hozzáférhető és jól szervezett PDF-dokumentumok létrehozásában. Ebben az oktatóanyag-sorozatban azt vizsgáljuk meg, hogyan lehet kihasználni az Aspose.PDF for Java erejét a PDF-címkékkel és -szerkezeti elemekkel való hatékony munkavégzéshez. Ezek az oktatóanyagok a kezdő és a tapasztalt fejlesztők számára egyaránt segítséget nyújtanak a PDF-akadálymentesítés fontosságának megértésében, és abban, hogyan lehet azt zökkenőmentesen elérni Java használatával.
@@ -42,11 +36,3 @@ Fedezze fel, hogyan hozhat létre és szabhat testre táblázatokat PDF dokument
 Tanulja meg, hogyan állíthat be egyéni címkeneveket PDF dokumentumokhoz Java használatával az Aspose.PDF for Java segítségével.
 ### [Illusztrációs szerkezeti elemek PDF-ben Java használatával](./illustration-structure-elements-in-pdf-using-java/)
 Tanuld meg, hogyan hozhatsz létre illusztrációkat és strukturálhatsz elemeket PDF fájlokban Java használatával az Aspose.PDF segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

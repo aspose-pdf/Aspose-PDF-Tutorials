@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sök och hämta textsida i PDF-fil
 
 ## Introduktion
@@ -141,11 +135,3 @@ Ja, Aspose.PDF låter dig extrahera bilder utöver text. Kontrollera [dokumentat
 
 ### Vad händer om jag behöver mer hjälp eller stöd?  
 Du kan alltid få hjälp från [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

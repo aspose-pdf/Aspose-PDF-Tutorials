@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج أجزاء نصية من ملفات PDF باستخدام Aspose.PDF لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -201,11 +196,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 
 5. **كيف يمكنني تحسين أداء تطبيق معالجة ملفات PDF الخاص بي؟**  
    تحسين استخدام الذاكرة، والمعالجة على دفعات، والنظر في العمليات غير المتزامنة إذا لزم الأمر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

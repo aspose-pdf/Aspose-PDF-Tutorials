@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встроенные элементы структуры в PDF с использованием Java
-
 
 ## Введение во встроенные элементы структуры в PDF с использованием Java
 
@@ -220,11 +213,3 @@ textFragment.getTextState().setStructureElement(inlineTextElement);
 ### Как создать гиперссылки в PDF-файле?
 
 Чтобы создать гиперссылки в PDF-файле, используйте Aspose.PDF для Java. `LinkAnnotation` и свяжите его с нужным текстом или элементом. Укажите целевой URL или действие для гиперссылки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

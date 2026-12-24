@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een bepaalde pagina in een PDF-bestand verwijderen
 
 ## Invoering
@@ -60,7 +54,6 @@ Vervolgens openen we het PDF-bestand om het te bewerken. Dit is waar de magie ge
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Wij gebruiken de `Document` klasse van Aspose.PDF om het PDF-bestand te openen. Zorg ervoor dat u `"DeleteParticularPage.pdf"` met de naam van uw PDF-bestand. Deze code leest de PDF en maakt deze gereed voor bewerking.
 
 ## Stap 3: Een bepaalde pagina verwijderen
@@ -71,7 +64,6 @@ Nu komt het moment waar je op hebt gewacht: de pagina verwijderen! Je geeft aan 
 // Een bepaalde pagina verwijderen
 pdfDocument.Pages.Delete(2);
 ```
-
 
 In deze lijn is de `Delete` methode wordt aangeroepen op de `Pages` verzameling van de `pdfDocument`We verwijderen de tweede pagina door `2` als argument. Je kunt dit wijzigen naar het paginanummer van je keuze. En zo is de pagina verdwenen!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Hier slaan we het gewijzigde PDF-bestand op onder een nieuwe naam: `"DeleteParticularPage_out.pdf"`Zo overschrijf je de originele PDF niet. Je kunt natuurlijk ook een andere naam of pad kiezen als je dat wilt.
 
 ## Stap 5: Bevestig het succes
@@ -95,7 +86,6 @@ Tot slot voegen we een kort berichtje toe om ons te laten weten dat alles naar b
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Deze regel stuurt een bevestigingsbericht naar de console. Het meldt dat de pagina succesvol is verwijderd en geeft de locatie van het opgeslagen PDF-bestand aan. Beschouw het als een klein schouderklopje!
 
@@ -121,11 +111,3 @@ U kunt een gratis proefperiode gebruiken of een aanvraag indienen [tijdelijke li
 
 ### Kan ik een verwijderde pagina herstellen?
 Zodra een pagina is verwijderd en het bestand is opgeslagen, kunt u deze niet meer herstellen. Zorg ervoor dat u indien nodig een back-up van uw originele document hebt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

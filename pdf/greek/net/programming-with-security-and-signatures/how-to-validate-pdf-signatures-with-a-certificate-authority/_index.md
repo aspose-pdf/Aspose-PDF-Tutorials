@@ -53,10 +53,6 @@ title: Πώς να επαληθεύσετε τις υπογραφές PDF με �
 url: /el/net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επαληθεύσετε υπογραφές PDF με Αρχή Πιστοποίησης (CA) σε C#
 
 Εάν χρειάζεστε **πώς να επαληθεύσετε pdf** αρχεία που περιέχουν ψηφιακές υπογραφές, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Είτε δημιουργείτε μια υπηρεσία ροής εγγράφων είτε έναν ελεγκτή συμμόρφωσης, θα μάθετε πώς να επαληθεύσετε την υπογραφή PDF, να επαληθεύσετε την υπογραφή PDF έναντι αξιόπιστης CA και να διαχειριστείτε το αποτέλεσμα σε ένα καθαρό πρόγραμμα C#.
@@ -256,8 +252,3 @@ bool ValidateWithCache(Signature signature, string caUrl)
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

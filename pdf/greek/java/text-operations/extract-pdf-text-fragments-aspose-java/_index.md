@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε τμήματα κειμένου PDF με το Aspose.PDF για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -219,11 +214,3 @@ public class AsposePdfSetup {
    - Διατίθεται δωρεάν δοκιμαστική περίοδος, αλλά για πλήρη λειτουργικότητα, σκεφτείτε να αγοράσετε μια άδεια χρήσης ή να αποκτήσετε μια προσωρινή.
 5. **Πού μπορώ να βρω πρόσθετους πόρους και υποστήριξη για το Aspose.PDF;**
    - Επισκεφθείτε την επίσημη [Τεκμηρίωση Aspose](https://docs.aspose.com/pdf/java/) και φόρουμ κοινότητας για περισσότερες πληροφορίες και βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

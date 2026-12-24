@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-operátorok
 
 ## Bevezetés
@@ -202,11 +196,3 @@ A dokumentáció elérhető [itt](https://reference.aspose.com/pdf/net/).
 
 ### Mit tegyek, ha problémákba ütközöm az Aspose.PDF használata során?
 Ha bármilyen problémába ütközik, segítséget kérhet az Aspose közösségtől a következő címen: [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

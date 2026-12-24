@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapmező beolvasása tabulátorrendben
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Ha nem állítja be explicit módon a tabulációs sorrendet, a mezők az alapé
 
 ### Lehetséges programozottan új űrlapmezőket hozzáadni?  
 Igen, az Aspose.PDF lehetővé teszi új űrlapmezők programozott létrehozását és hozzáadását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Mevcut Bir PDF Dosyasına Resim Ekleme
-
 
 ## Java'da Mevcut Bir PDF Dosyasına Resim Eklemeye Giriş
 
@@ -130,11 +123,3 @@ Bir görüntünün opaklığını şu şekilde ayarlayabilirsiniz: `setOpacity` 
 ### Eklediğim görseli döndürebilir miyim?
 
 Evet, kullanabilirsiniz `setRotate` Görüntüyü gerektiği gibi döndürme yöntemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

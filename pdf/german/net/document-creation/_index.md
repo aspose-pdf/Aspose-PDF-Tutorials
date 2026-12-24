@@ -5,22 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorials zur PDF-Dokumenterstellung mit Aspose.PDF für .NET
 
 Unsere Tutorials zur Dokumenterstellung bieten umfassende Anleitungen zur programmgesteuerten Generierung von PDF-Dateien in .NET. Folgen Sie diesen Schritt‑für‑Schritt‑Anleitungen, um zu lernen, wie Sie PDF-Dokumente von Grund auf neu erstellen, Vorlagen verwenden, aus anderen Formaten konvertieren und Eigenschaften auf Dokumentebene implementieren. Diese praktischen Tutorials enthalten vollständige Codebeispiele für verschiedene Szenarien der Dokumenterstellung und unterstützen Sie beim Aufbau robuster PDF-Generierungsfunktionen in Ihren .NET-Anwendungen.
 
 ## Verfügbare Tutorials
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="PDF/X‑3‑Dokument mit drei Seiten erstellen mit Aspose.Pdf für .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/" title="PDF/X‑1‑Dokument mit Aspose.PDF für .NET erstellen" imgSrc="./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/images/thumb.png" >}}
 ### [Erstellen Sie PDF-Broschüren mit Aspose.PDF für .NET: Eine Schritt‑für‑Schritt‑Anleitung](./aspose-pdf-net-create-booklets-tutorial/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET professionelle PDF-Broschüren erstellen. Dieses Tutorial behandelt Einrichtung, Implementierung und praktische Anwendungen.
 ### [Erstellen Sie PDFs aus XML und XSLT mit Aspose.PDF .NET: Eine Schritt‑für‑Schritt‑Anleitung](./aspose-pdf-net-xml-xslt-to-pdfs-guide/)
@@ -81,7 +71,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# Bates‑Nummerierung zu PDF
 ### [PDF‑Dokument erstellen – Leere Seite hinzufügen, Rechteck zeichnen & speichern](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET ein PDF‑Dokument erstellen, eine leere Seite hinzufügen, ein Rechteck zeichnen und das Dokument speichern.
 
-
 ### [Erstellen Sie ein PDF‑Dokument mit Aspose.PDF – Vollständiger C#‑Leitfaden](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Erfahren Sie, wie Sie mit Aspose.PDF in C# ein PDF‑Dokument von Grund auf erstellen, inklusive Code‑Beispielen und detaillierten Schritten.
 
@@ -126,11 +115,3 @@ Erfahren Sie, wie Sie mit Aspose.Pdf.AI und OpenAI ein zusammenfassendes PDF ers
 - [Laden Sie Aspose.PDF für Net herunter](https://releases.aspose.com/pdf/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

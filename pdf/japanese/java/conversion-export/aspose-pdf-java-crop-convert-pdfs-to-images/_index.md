@@ -51,11 +51,6 @@ url: /ja/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java を使用した PDF ページの画像変換とクロップ
 
 特定の領域をクロップしながら **PDF ページを画像に変換** したい場合は、ここが適切な場所です。このガイドでは、PDF ページから矩形をクロップし、その領域を Aspose.PDF for Java を使用して高解像度 BMP 画像としてレンダリングする手順を説明します。最後まで読むと、任意の文書処理パイプラインに組み込める再利用可能なコードスニペットが手に入ります。
@@ -225,17 +220,8 @@ A: まずページを画像にレンダリングし、UI コンポーネント�
 **テスト環境:** Aspose.PDF for Java 25.3  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.PDF for Java を使用して PDF ページ画像を BMP に抽出](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Aspose.PDF を使用して埋め込み PNG 画像付きで Java で PDF を HTML に変換](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Aspose.PDF for Java を使用した PDF の PNG 変換 – 包括的ガイド](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

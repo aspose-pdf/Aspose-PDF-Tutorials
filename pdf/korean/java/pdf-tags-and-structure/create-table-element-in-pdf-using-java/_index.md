@@ -7,15 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 테이블 요소 만들기
-
-
 
 표는 PDF 문서의 핵심 요소로, 데이터를 체계적이고 체계적으로 표현할 수 있도록 해줍니다. 이 포괄적인 가이드에서는 Java와 강력한 Aspose.PDF for Java 라이브러리를 사용하여 PDF 문서에서 표를 만들고 사용자 지정하는 과정을 안내합니다. 이 튜토리얼을 마치면 특정 요구 사항에 맞는 표를 만드는 방법을 깊이 이해하게 될 것입니다.
 
@@ -126,11 +118,3 @@ Java와 Aspose.PDF for Java를 사용하여 PDF 문서에서 표를 만들고 �
 
 ### 고급 테이블 사용자 지정 옵션은 어디에서 찾을 수 있나요?
    탐색하다 [Java 설명서용 Aspose.PDF](https://reference.aspose.com/pdf/java/) PDF 표의 기능과 사용자 정의 옵션에 대한 포괄적인 목록을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

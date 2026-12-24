@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पोस्टस्क्रिप्ट को पीडीएफ फाइलों में बदलें
-
 
 आज के डिजिटल युग में, विभिन्न फ़ाइल स्वरूपों को परिवर्तित करने की क्षमता आवश्यक है। पोस्टस्क्रिप्ट, एक पृष्ठ विवरण भाषा, मुद्रण और ग्राफ़िक्स उद्योग में व्यापक रूप से उपयोग की जाती है। हालाँकि, जब दस्तावेज़ों को साझा करने या संग्रहीत करने की बात आती है, तो PDF सबसे अच्छा प्रारूप है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Java के लिए Aspose.PDF का उपयोग करके PostScript फ़ाइलों को PDF में बदलने की प्रक्रिया से अवगत कराएँगे। 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Java के साथ PostScript फ़ाइलों को PDF
 अब जब आप यह रूपांतरण करना सीख गए हैं, तो आप अपने दस्तावेज़ प्रबंधन प्रक्रियाओं को सुव्यवस्थित कर सकते हैं और यह सुनिश्चित कर सकते हैं कि आपकी सामग्री व्यापक दर्शकों के लिए सुलभ हो।
 
 अधिक जानकारी के लिए और Java दस्तावेज़ के लिए Aspose.PDF तक पहुंचने के लिए, यहां जाएं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-pagina naar TIFF
 
 ## Invoering
@@ -142,11 +136,3 @@ Ja, door het paginabereik en de TIFF-instellingen aan te passen, kunt u een TIFF
 
 ### Hoe kan ik lege pagina's overslaan tijdens de conversie?
 Stel de `SkipBlankPages` eigendom in de `TiffSettings` naar `true` om lege pagina's automatisch over te slaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าภาษาและชื่อเรื่อง
 
 ## การแนะนำ
@@ -164,7 +158,6 @@ document.Save(dataDir + "SetupLanguageAndTitle.pdf");
 
 การสร้าง PDF แบบมีแท็กด้วย Aspose.PDF สำหรับ .NET ไม่ใช่แค่การเขียนโค้ดเท่านั้น แต่ยังรวมถึงการทำให้เอกสารของคุณเข้าถึงได้และเป็นมิตรต่อผู้อ่านทุกคนอีกด้วย คุณได้เรียนรู้วิธีการกำหนดชื่อ ภาษา และแม้แต่การเพิ่มย่อหน้าหลายภาษาลงใน PDF ของคุณแล้ว ด้วยทักษะเหล่านี้ คุณก็พร้อมที่จะสร้างเนื้อหาดิจิทัลที่ครอบคลุมแล้ว 
 
-
 ## คำถามที่พบบ่อย
 
 ### PDF ที่แท็กคืออะไร?
@@ -181,11 +174,3 @@ Aspose.PDF สำหรับ .NET มีคลาสและวิธีกา
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.PDF ได้จากที่ใด
 คุณสามารถค้นหาเอกสารประกอบและการสนับสนุนที่ครอบคลุมสำหรับ Aspose.PDF ได้ [ที่นี่](https://reference-aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

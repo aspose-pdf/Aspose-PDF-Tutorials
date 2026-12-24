@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定單選按鈕標題
 
 ## 介紹
@@ -156,11 +150,3 @@ Aspose.PDF 支援各種版本的 .NET。確保檢查與特定 .NET 版本的兼�
 
 ### 我可以類似地操作其他表單欄位嗎？
 是的，類似的技術可以應用於 PDF 文件中其他類型的表單欄位。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ एनोटेशन
-
 
 पीडीएफ एनोटेशन स्थिर दस्तावेजों में जान फूंकते हैं, जिससे वे गतिशील और इंटरैक्टिव बन जाते हैं। Aspose.PDF for Java द्वारा संचालित ट्यूटोरियल की हमारी व्यापक श्रृंखला में, आप अपनी पीडीएफ फाइलों में एनोटेशन जोड़ने की कला को उजागर करेंगे। चाहे वह मुख्य बिंदुओं को हाइलाइट करना हो, टिप्पणियाँ जोड़ना हो, या मल्टीमीडिया तत्वों को एम्बेड करना हो, ये ट्यूटोरियल आपको समृद्ध पीडीएफ के माध्यम से अपने दर्शकों को आकर्षित करने के कौशल से लैस करेंगे।
 
@@ -41,11 +34,3 @@ Java के लिए Aspose.PDF का उपयोग करके PDF पृ�
 Java के लिए Aspose.PDF के साथ PDF में संवेदनशील सामग्री को संपादित करने की शक्ति की खोज करें।
 ### [एनोटेशन का उपयोग करके टेक्स्ट को स्ट्राइक करें](./strike-through-text-using-annotations/)
 जानें कि Aspose.PDF for Java का उपयोग करके PDF दस्तावेज़ों में स्ट्राइक-थ्रू टेक्स्ट एनोटेशन कैसे जोड़ें। सटीक दस्तावेज़ हेरफेर के लिए हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

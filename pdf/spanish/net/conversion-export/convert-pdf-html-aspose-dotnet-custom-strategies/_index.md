@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guía completa: Convertir PDF a HTML con Aspose.PDF .NET y estrategias personalizadas
 
 ## Introducción
@@ -229,11 +222,3 @@ Ya aprendió a convertir un PDF a HTML usando Aspose.PDF para .NET con estrategi
    - Consulte la documentación de Aspose.PDF para obtener sugerencias para la solución de problemas y los foros de la comunidad para obtener asistencia.
 5. **¿Hay alguna forma de obtener una vista previa del HTML convertido antes de guardarlo?**
    - Si bien la vista previa directa no está disponible, puede guardar resultados provisionales y verlos en un navegador web para su validación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

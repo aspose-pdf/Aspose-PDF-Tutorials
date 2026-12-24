@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين حجم الصورة في ملف PDF
 
 ## مقدمة
 
 يُعدّ العمل مع ملفات PDF متطلبًا شائعًا للعديد من التطبيقات، وتُعدّ القدرة على التعامل مع عناصر ملف PDF أمرًا بالغ الأهمية. سواء كنت تُنشئ مُنشئ تقارير أو تُضيف محتوى ديناميكيًا إلى ملف PDF، فإنّ التحكّم في حجم الصور في مستندك ميزة أساسية. في هذا البرنامج التعليمي، سنشرح لك كيفية ضبط حجم الصورة في ملف PDF باستخدام Aspose.PDF لـ .NET. تُوفّر هذه المكتبة الفعّالة تحكّمًا شاملًا في محتوى PDF، وسنُفصّلها خطوة بخطوة لنُبيّن لك مدى سهولتها. في النهاية، ستتمكن من تغيير حجم الصور بثقة، وستفهم كيف يُمكن لهذه الوظيفة أن تُحسّن سير عمل ملفات PDF لديك.
-
 
 ## المتطلبات الأساسية
 
@@ -166,11 +159,3 @@ doc.Save(dataDir);
 
 ### كيف أضع صورة في مكان محدد على الصفحة؟  
 يمكنك ضبط `Image.LowerLeftX` و `Image.LowerLeftY` الخصائص لوضع الصورة على الصفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

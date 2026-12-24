@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание миниатюрных изображений в PDF-файле
 
 ## Введение
@@ -153,11 +147,3 @@ Aspose.PDF — это коммерческий продукт, но вы мож�
 
 ### Где я могу найти дополнительные ресурсы и поддержку?  
 Дополнительные ресурсы и поддержку сообщества можно найти на сайте [Форумы Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

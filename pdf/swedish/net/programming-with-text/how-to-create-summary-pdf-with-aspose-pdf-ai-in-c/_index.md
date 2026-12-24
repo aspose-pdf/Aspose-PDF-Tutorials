@@ -58,10 +58,6 @@ title: Hur man skapar en sammanfattnings‑PDF med Aspose.Pdf.AI i C#
 url: /sv/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar sammanfattnings‑PDF med Aspose.Pdf.AI i C#
 
 Om du behöver **skapa sammanfattnings‑PDF**‑filer automatiskt, visar den här handledningen exakt hur. Med Aspose.Pdf.AI kan du **sammanfatta PDF**‑dokument, hämta ren‑text‑sammanfattningar och generera en ny PDF som bara innehåller den viktigaste informationen.
@@ -281,8 +277,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Hur man skapar taggade PDF‑filer med Aspose.PDF för .NET: En avancerad guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Hur man skapar en PDF‑portfölj med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

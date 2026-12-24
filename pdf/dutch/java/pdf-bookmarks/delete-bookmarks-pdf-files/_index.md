@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers uit PDF-bestanden verwijderen
-
 
 ## Inleiding tot het verwijderen van bladwijzers uit PDF-bestanden met Aspose.PDF voor Java
 
@@ -154,11 +147,3 @@ Aspose.PDF voor Java is een commerciële bibliotheek en vereist mogelijk een lic
 ### Waar kan ik meer Aspose.PDF voor Java-documentatie en -bronnen vinden?
 
 Uitgebreide documentatie en bronnen voor Aspose.PDF voor Java vindt u via de Aspose-documentatielink: [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

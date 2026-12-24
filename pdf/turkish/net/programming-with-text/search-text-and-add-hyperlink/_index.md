@@ -7,12 +7,6 @@
 "weight": 450
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metni Ara ve Köprü Bağlantısı Ekle
 
 ## giriiş
@@ -172,11 +166,3 @@ Evet, destek ve topluluk tartışmaları bulabilirsiniz [Burada](https://forum.a
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?  
 Geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

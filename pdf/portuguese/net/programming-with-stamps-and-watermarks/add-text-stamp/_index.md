@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar carimbo de texto em arquivo PDF
 
 ## Introdução
@@ -165,11 +159,3 @@ Você pode solicitar uma licença temporária visitando o [link de compra](https
 
 ### Onde posso encontrar suporte para o Aspose.PDF?
 O suporte para Aspose.PDF está disponível em seu [fórum de suporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

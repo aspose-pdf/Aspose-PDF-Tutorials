@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar PDF-formulärfält från en specifik region med hjälp av Aspose.PDF .NET
 
 ## Introduktion
@@ -166,12 +159,3 @@ A5: Alternativ inkluderar iTextSharp och Pdfium. Aspose.PDF erbjuder dock omfatt
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa med Aspose.PDF och effektivisera dina PDF-bearbetningsuppgifter idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grupperade kryssrutor i PDF-dokument
 
 ## Introduktion
@@ -166,11 +160,3 @@ Ja, du kan ändra egenskaper som kantlinjestil, bredd och färg efter att kryssr
 
 ### Är det möjligt att använda bilder som radioknappar?
 Ja, Aspose.PDF låter dig använda anpassade bilder som radioknappar genom att ställa in `Appearance` egenskapen för varje alternativ för radioknapp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

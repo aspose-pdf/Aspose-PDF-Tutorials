@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление штампа страницы PDF в файл PDF с помощью Java
-
 
 ## Введение в добавление штампа страницы PDF в файл PDF с помощью Java
 
@@ -128,11 +121,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Где я могу найти больше документации и примеров?
 
 Подробную документацию и примеры можно найти на странице документации Aspose.PDF для Java: [здесь](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

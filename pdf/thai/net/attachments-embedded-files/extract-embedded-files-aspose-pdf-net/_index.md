@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปิดและแยกไฟล์ที่ฝังไว้จาก PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -182,12 +175,3 @@ A5: ใช่ มีความเข้ากันได้อย่างก
 - **ฟอรั่มการสนับสนุน:** [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.PDF สำหรับ .NET วันนี้ และปรับปรุงกระบวนการจัดการเอกสารของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

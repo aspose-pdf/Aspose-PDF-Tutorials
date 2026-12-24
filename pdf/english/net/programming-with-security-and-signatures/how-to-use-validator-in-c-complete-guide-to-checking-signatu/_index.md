@@ -28,10 +28,6 @@ title: Learn How to Validate PDF Signatures with Aspose.PDF Validator in C# – 
 url: /net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Validator in C# – Complete Guide to Checking Signature Validity
 
 Ever wondered **how to use validator** to make sure a PDF document’s digital signature is still trustworthy? You’re not the only one. In many compliance‑heavy projects, a broken or forged signature can bring the whole workflow to a halt. The good news?
@@ -265,12 +261,5 @@ Each of these topics naturally incorporates our secondary keywords—so you’ll
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF]({{< relref "/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/" >}})
-- [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide]({{< relref "/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](../../digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step‑By‑Step Guide](../../digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

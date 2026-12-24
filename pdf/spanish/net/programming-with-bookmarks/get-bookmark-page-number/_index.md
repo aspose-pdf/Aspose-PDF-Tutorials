@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el número de página del marcador en un archivo PDF
 
 ## Introducción
@@ -121,11 +115,3 @@ Puede comprar una licencia en [página de compra](https://purchase.aspose.com/bu
 
 ### ¿Qué debo hacer si encuentro problemas?
 Si enfrenta algún problema, puede buscar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

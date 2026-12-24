@@ -62,23 +62,11 @@ og_description: Naučte se, jak převrátit všechny stránky PDF vzhůru nohama
 og_image_alt: Průvodce, který ukazuje, jak otočit každou stránku PDF o 180 stupňů pomocí Aspose.Pdf pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočte každou stránku PDF o 180° pomocí Aspose.Pdf pro .NET
 Tento tutoriál ukazuje, jak otočit každou stránku existujícího PDF dokumentu o 180 stupňů pomocí třídy Aspose.Pdf Document. Použitím otočení celé stránky můžete rychle opravit převrácené skeny nebo přenastavit dokumenty, aniž byste je museli znovu vytvářet. Příklad je napsán v C# a funguje na platformě .NET.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -116,12 +104,3 @@ A: Kolekce `Pages` v Aspose.Pdf je indexována od jedné, ale iterátor `foreach
 
 **Q: Přepíše se původní PDF, pokud použiji stejný název souboru pro `destinationFile`?**  
 A: Volání `pdfDoc.Save(destinationFile)` přepíše jakýkoli existující soubor s tímto názvem, takže použijte jiný název souboru nebo zálohujte originál, pokud jej potřebujete zachovat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

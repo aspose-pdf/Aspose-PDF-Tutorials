@@ -85,23 +85,11 @@ og_description: Formatteer snel tabelcellen in een PDF met aangepaste kleuren, r
 og_image_alt: Gids die laat zien hoe je de achtergrondkleur, rand en opvulling van tabelcellen in een PDF stijlt met Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste achtergrond, randen en opvulling van tabelcellen in PDF's met Aspose.Pdf
 In deze tutorial zie je hoe je een PDF‑document genereert, een tabel met twee kolommen toevoegt en het uiterlijk van elke cel nauwkeurig regelt. Door achtergrondkleuren in te stellen, randen te definiëren en de opvulling aan te passen, kun je tabelgegevens laten opvallen en er verzorgd uit laten zien. Het voorbeeld gebruikt de Aspose.Pdf Document- en Table‑klassen om elke stijloptie te demonstreren.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -139,12 +127,3 @@ A: Ja, maak een `BorderInfo` met een specifieke `BorderSide` (bijv. `new BorderI
 
 **Q: Hoe voeg ik een derde rij toe aan de tabel na de getoonde code?**  
 A: Instantieer een nieuwe `Row` met `Row newRow = dataTable.Rows.Add();` en voeg vervolgens cellen toe aan `newRow.Cells` net als bij de eerdere rijen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texte dans l'en-tête du fichier PDF
 
 ## Introduction
@@ -150,11 +144,3 @@ Vous pouvez cibler des pages spécifiques en utilisant des conditions dans votre
 
 ### Où puis-je trouver plus d’exemples et de tutoriels ?
 Le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) contient de nombreux exemples et tutoriels pour vous aider à approfondir !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

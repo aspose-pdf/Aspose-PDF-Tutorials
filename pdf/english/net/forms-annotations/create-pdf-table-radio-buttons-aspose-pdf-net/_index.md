@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create PDFs with Tables & Radio Buttons Using Aspose.PDF .NET
 ## Step-by-Step Guide
 ### Introduction
@@ -155,11 +148,3 @@ A: Ensure file paths are correct and check for permission issues in the output d
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 Start implementing these features into your projects today and unlock the full potential of PDF manipulation with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

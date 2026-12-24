@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF Java 輕鬆建立互動式 PDF 表單
 
 ## 介紹
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - 如果選項顯示不正確，請仔細檢查表格和儲存格座標。
 
 本指南為您提供使用 Aspose.PDF for Java 建立互動式 PDF 表單所需的工具。嘗試不同的欄位類型和配置，以根據特定要求自訂您的文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

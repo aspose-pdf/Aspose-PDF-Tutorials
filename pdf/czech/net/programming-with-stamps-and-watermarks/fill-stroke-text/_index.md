@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňte text tahu v souboru PDF
 
 ## Zavedení
@@ -198,11 +192,3 @@ K úplné dokumentaci máte přístup [zde](https://reference.aspose.com/pdf/ne
 
 ### Je k dispozici podpora, pokud narazím na problémy?
 Rozhodně! Podporu můžete získat na fóru Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

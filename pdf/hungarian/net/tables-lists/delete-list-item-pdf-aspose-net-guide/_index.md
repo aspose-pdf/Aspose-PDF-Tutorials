@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Listaelemek törlése PDF-ekből az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -172,12 +165,3 @@ V5: Győződjön meg arról, hogy a licenc elérési útja helyes, és hogy megf
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az Aspose.PDF for .NET elsajátításának útját ezen források felfedezésével és dokumentumkezelési képességeinek fejlesztésével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

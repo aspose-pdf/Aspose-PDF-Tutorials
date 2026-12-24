@@ -57,10 +57,6 @@ title: 如何使用 Aspose.Pdf 為 PDF 加上標籤 – 完整程式設計指南
 url: /zh-hant/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 為 PDF 加上標籤 – 完整程式指南
 
 有沒有想過 **如何為 PDF 加上標籤**，讓螢幕閱讀器能像讀取原生文件一樣閱讀它？你並不是唯一有此疑問的人。可及性已不再是可有可無的加分項，而是現代應用程式的必備條件，而最快達成的方法就是 **以程式方式為 PDF 加上標籤**。在本教學中，我們將一步步示範如何 **產生可及性 PDF** 檔案，並使用功能強大的 Aspose.Pdf .NET 函式庫 **儲存可及性 PDF**。
@@ -267,8 +263,3 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tuân thủ PDF/A cho Aspose.PDF .NET
 
 Học cách tạo tài liệu PDF chất lượng lưu trữ với hướng dẫn Aspose.PDF toàn diện của chúng tôi để tuân thủ PDF/A trong .NET. Các hướng dẫn chi tiết này trình bày cách tạo tài liệu tuân thủ PDF/A-1b, PDF/A-2b và PDF/A-3b, xác thực PDF hiện có theo các tiêu chuẩn tuân thủ, chuyển đổi PDF chuẩn sang định dạng lưu trữ và khắc phục sự cố tuân thủ phổ biến. Mỗi hướng dẫn cung cấp các ví dụ mã C# hoạt động cho các tình huống tài liệu lưu trữ, giúp bạn xây dựng các ứng dụng tạo ra các tài liệu bảo quản lâu dài đáp ứng các tiêu chuẩn quốc tế.
@@ -34,21 +28,17 @@ Tìm hiểu cách chuyển đổi tài liệu PDF chuẩn sang định dạng PD
 ### [Aspose.PDF lưu dưới dạng PDF/X-4: hướng dẫn từng bước](./aspose-pdf-save-as-pdfx4-step-by-step-guide/)
 Hướng dẫn chi tiết cách lưu PDF dưới định dạng PDF/X-4 bằng Aspose.PDF cho .NET, bao gồm các bước thực hiện và mã mẫu.
 
-
 ### [Cách xác thực PDF/A-1a với Aspose.PDF cho .NET: Hướng dẫn toàn diện](./validate-pdf-a-1a-aspose-pdf-dotnet/)
 Tìm hiểu cách xác thực sự tuân thủ PDF/A-1a bằng Aspose.PDF cho .NET. Hướng dẫn này cung cấp hướng dẫn từng bước, ví dụ về mã và mẹo tích hợp.
 
 ### [Xác thực PDF/A bằng Aspose.PDF cho .NET trong C#](./master-pdfa-validation-aspose-pdf-net/)
 Tìm hiểu cách xác thực tài liệu PDF theo tiêu chuẩn PDF/A bằng Aspose.PDF .NET. Đảm bảo tuân thủ và nâng cao độ tin cậy của tài liệu với hướng dẫn từng bước của chúng tôi.
 
-
-
 ### [Cách tạo PDF/A trong C# – Hướng dẫn từng bước của Aspose](./how-to-create-pdf-a-in-c-step-by-step-aspose-guide/)
 Hướng dẫn chi tiết cách tạo tài liệu PDF/A trong C# bằng Aspose.PDF, bao gồm các bước thực hiện và mã mẫu.
 
 ### [Chuyển đổi PDF sang PDF/A trong C# – Hướng dẫn chi tiết từng bước](./convert-pdf-to-pdf-a-in-c-complete-step-by-step-guide/)
 Hướng dẫn chi tiết cách chuyển đổi tài liệu PDF sang định dạng PDF/A trong C# bằng Aspose.PDF, bao gồm các bước thực hiện và ví dụ mã.
-
 
 ### [Cách thiết lập ICC trong Aspose PDF – Hướng dẫn C# đầy đủ](./how-to-set-icc-in-aspose-pdf-complete-c-guide/)
 Hướng dẫn chi tiết cách thiết lập hồ sơ màu ICC trong Aspose PDF bằng C#, giúp tài liệu PDF đáp ứng chuẩn màu sắc.
@@ -60,11 +50,3 @@ Hướng dẫn chi tiết cách thiết lập hồ sơ màu ICC trong Aspose P
 - [Tải xuống Aspose.PDF cho Net](https://releases.aspose.com/pdf/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

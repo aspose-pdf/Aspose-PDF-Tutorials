@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szavak áthúzása
 
 ## Bevezetés
@@ -178,11 +172,3 @@ Az áthúzott vonal vastagságát a következő módosításával állíthatja b
 ### Van mód a dokumentum mentése után az áthúzás visszavonására?
 
 dokumentum mentése után az áthúzás végleges. Ha meg kell őriznie az eredeti szöveget az áthúzás nélkül, érdemes lehet biztonsági másolatot készíteni az eredeti dokumentumról, mielőtt bármilyen módosítást alkalmazna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

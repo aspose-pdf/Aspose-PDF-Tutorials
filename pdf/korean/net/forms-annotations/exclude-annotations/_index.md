@@ -60,23 +60,11 @@ og_description: 모든 주석 표시를 건너뛰는 사이드‑바이‑사이
 og_image_alt: Aspose.Pdf for .NET을 사용하여 주석 영역을 제외하는 사이드‑바이‑사이드 PDF 비교를 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용한 주석 제외 사이드‑바이‑사이드 PDF 비교
 이 튜토리얼은 Aspose.Pdf for .NET을 사용하여 두 PDF 파일을 비교하면서 모든 주석 내용을 무시하는 방법을 보여줍니다. 각 문서에서 모든 주석의 경계 상자를 추출하고 해당 영역을 SideBySideComparisonOptions에 전달한 뒤 사이드‑바이‑사이드 비교를 수행합니다. 결과는 주석이 아닌 변경 사항만 강조 표시된 차이 PDF입니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/forms-annotations/exclude-annotations" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -117,12 +105,3 @@ A: 예, `compareOpts.ExcludeTables = true;` 로 설정하면 이 플래그가 `E
 
 **Q: 주석의 `Rect` 속성이 null이면 어떻게 되나요 – 코드가 예외를 발생합니까?**  
 A: 코드는 리스트에 추가하기 전에 `if (a != null && a.Rect != null)` 를 확인하므로 null 사각형은 그냥 건너뛰며 예외가 발생하지 않습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

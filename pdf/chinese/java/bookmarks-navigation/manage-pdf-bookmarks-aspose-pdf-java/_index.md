@@ -64,11 +64,6 @@ url: /zh/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 创建 PDF 大纲并管理书签
 
 ## 介绍
@@ -279,12 +274,3 @@ document.save(outputDir + "/PDF_with_ChildBookmarks.pdf");
 - [Aspose.PDF Java PDF 书签与导航教程](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java 教程：如何控制 PDF 打开操作 – 高级指南](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [创建交互式 PDF - 使用 Aspose.PDF for Java 添加 JavaScript 链接](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang hình ảnh PNG bằng Aspose.PDF .NET với tính năng gợi ý phông chữ nâng cao
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ A5: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để
 - **Dùng thử miễn phí**: Kiểm tra khả năng bằng cách tải xuống bản dùng thử từ [Dùng thử miễn phí Aspose PDF](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tìm kiếm sự hỗ trợ trong [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

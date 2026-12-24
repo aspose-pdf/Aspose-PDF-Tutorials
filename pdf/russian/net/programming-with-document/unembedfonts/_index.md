@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение шрифтов и оптимизация PDF-файлов
 
 ## Введение
@@ -136,11 +130,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Где можно купить Aspose.PDF для .NET?
 Вы можете приобрести лицензию у [Страница покупки Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

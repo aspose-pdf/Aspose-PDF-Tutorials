@@ -25,10 +25,6 @@ title: PDF aláírás ellenőrzése és Bates-számozás hozzáadása – Teljes
 url: /hu/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-aláírás ellenőrzése és Bates-számozás hozzáadása – Teljes C# útmutató
 
 Valaha is szükséged volt **PDF-aláírás ellenőrzésére** mielőtt elküldenéd a szerződést, de nem tudtad, melyik API hívást kell használni? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor jogilag kötelező erejű PDF-ekkel dolgozik. Ebben az útmutatóban pontosan végigvezetünk, hogyan **ellenőrizheted a PDF-aláírást** az Aspose.Pdf segítségével, majd megmutatjuk, **hogyan adhatod hozzá a Bates-számozást**, hogy a fájljaid audit‑kész állapotban legyenek.  
@@ -218,8 +214,3 @@ Most már tudod, **hogyan ellenőrizd a PDF-aláírást** az Aspose.Pdf‑vel, �
 Ezután érdemes lehet felfedezni, **hogyan ellenőrizd az aláírást** egy megbízható gyökértár ellen, vagy kísérletezni egyedi **add bates numbering** stílusokkal, például átlós pecsétekkel vagy szekciónkénti prefixekkel. Mindkét téma az általad most elsajátított alapokra épül, és még robusztusabbá teszi a dokumentum‑feldolgozó csővezetékedet.
 
 Boldog kódolást, és ne feledd – az aláírások ellenőrzése és az oldalak számozása egy könnyű feladat, ha a megfelelő kód a kezedben van! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

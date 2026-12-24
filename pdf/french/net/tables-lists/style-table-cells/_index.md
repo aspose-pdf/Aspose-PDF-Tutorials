@@ -88,23 +88,11 @@ og_description: Formatez rapidement les cellules d'un tableau dans un PDF avec d
 og_image_alt: Guide montrant comment styliser la couleur d'arrière‑plan, la bordure et le remplissage des cellules de tableau dans un PDF en utilisant Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisez l'arrière‑plan, les bordures et le remplissage des cellules de tableau dans les PDF avec Aspose.Pdf
 Dans ce tutoriel, vous verrez comment générer un document PDF, ajouter un tableau à deux colonnes et contrôler précisément l'apparence de chaque cellule. En définissant les couleurs d'arrière‑plan, les bordures et en ajustant le remplissage, vous pouvez faire ressortir les données du tableau et leur donner un aspect soigné. L'exemple utilise les classes Aspose.Pdf Document et Table pour illustrer chaque option de style.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables-lists/style-table-cells" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -142,12 +130,3 @@ A: Oui, créez un `BorderInfo` avec un `BorderSide` spécifique (par ex., `new B
 
 **Q: Comment ajouter une troisième ligne au tableau après le code présenté ?**  
 A: Instanciez une nouvelle `Row` avec `Row newRow = dataTable.Rows.Add();` puis ajoutez des cellules à `newRow.Cells` de la même manière que pour les lignes précédentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

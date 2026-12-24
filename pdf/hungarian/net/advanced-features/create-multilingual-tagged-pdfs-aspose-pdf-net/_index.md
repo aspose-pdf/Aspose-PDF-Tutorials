@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Többnyelvű címkézett PDF-ek létrehozása az Aspose.PDF for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -212,11 +205,3 @@ Készségeid további fejlesztéséhez fedezz fel más funkciókat, például a 
 - **Támogatási fórum**: [Aspose PDF közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el bevezetni ezeket a funkciókat még ma, hogy javítsa dokumentum-munkafolyamatait az Aspose.PDF for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

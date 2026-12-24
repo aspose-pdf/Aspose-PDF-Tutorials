@@ -56,10 +56,6 @@ title: Uzyskaj PDF z osadzonymi podpisami w C# – Kompletny przewodnik
 url: /pl/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie osadzonych podpisów PDF w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **pobrać osadzone podpisy PDF** bez przeszukiwania niejasnej dokumentacji? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz narzędzie do sprawdzania zgodności, czy po prostu musisz audytować podpisane umowy, wyciąganie tych ukrytych pól podpisu jest powszechnym problemem.
@@ -318,8 +314,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Jak usunąć cyfrowe podpisy PDF przy użyciu Aspose.PDF .NET | Kompletny przewodnik](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 SVG 객체 추가
 
 ## 소개
@@ -198,11 +192,3 @@ SVG 파일이 올바르게 포맷되었는지 확인하세요. Aspose 설명서�
 
 ### Aspose.PDF는 모든 버전의 .NET과 호환됩니까?
 Aspose.PDF는 다양한 .NET 프레임워크를 지원합니다. 특정 호환성 정보는 설명서를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

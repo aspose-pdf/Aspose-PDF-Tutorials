@@ -22,10 +22,6 @@ title: บทเรียนการลงนาม PDF – ตรวจสอ�
 url: /th/net/programming-with-security-and-signatures/pdf-signature-tutorial-verify-and-validate-pdf-signatures-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf signature tutorial – ตรวจสอบและยืนยันลายเซ็น PDF ใน C#
 
 เคยสงสัยไหมว่าจะ **check signature validity** ของ PDF ที่คุณได้รับจากลูกค้าอย่างไร? บางครั้งคุณอาจมองดูเอกสารที่ลงลายเซ็นและคิดว่า “นี่ลงลายเซ็นโดยผู้มีอำนาจจริงหรือไม่?” นั่นเป็นปัญหาที่พบบ่อย โดยเฉพาะเมื่อคุณต้องการทำการตรวจสอบความสอดคล้องโดยอัตโนมัติ ใน **pdf signature tutorial** นี้เราจะพาคุณผ่าน **digital signature example** ที่แสดงให้คุณเห็นอย่างชัดเจนว่าอย่างไรในการ **verify pdf signature** และ **validate pdf signature** กับเซิร์ฟเวอร์ Certificate Authority (CA) — ไม่ต้องเดา
@@ -243,8 +239,3 @@ validationContext.CrlFilePath = "path/to/crl.pem";
 อย่าลังเลที่จะทดลอง—เปลี่ยน URL ของ CA, ลองชื่อลายเซ็นต่าง ๆ, หรือแม้แต่ลงลายเซ็น PDF ของคุณเองเพื่อดูวงจรทั้งหมดทำงาน. หากคุณเจออุปสรรค, คอมเมนต์ในโค้ดจะชี้ทางให้คุณ, และชุมชนก็พร้อมให้ความช่วยเหลือเสมอ.
 
 ขอให้สนุกกับการเขียนโค้ด, และขอให้ PDF ของคุณทั้งหมดปลอดจากการดัดแปลง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

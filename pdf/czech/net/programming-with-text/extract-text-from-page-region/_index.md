@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z oblasti stránky v souboru PDF
 
 ## Zavedení
@@ -131,11 +125,3 @@ Ano, můžete použít `TextFragmentAbsorber` pro extrakci textu na základě kl
 
 ### Jak extrahovat text ze zašifrovaného PDF?
 Nejprve budete muset PDF dešifrovat zadáním správného hesla a poté pokračovat v extrakci textu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

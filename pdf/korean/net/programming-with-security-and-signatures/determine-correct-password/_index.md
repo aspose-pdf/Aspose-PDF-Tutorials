@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 올바른 비밀번호 확인
 
 ## 소개
@@ -145,11 +139,3 @@ PDF 잠금 해제는 콘텐츠 접근 권한이 있는 경우에만 합법적입
 
 ### Aspose.PDF에 대한 지원은 어디에서 받을 수 있나요?
 문의사항 및 지원은 다음 사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

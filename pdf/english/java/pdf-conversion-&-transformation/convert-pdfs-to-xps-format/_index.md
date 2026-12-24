@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-conversion-transformation/convert-pdfs-to-xps-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PDFs to XPS Format
-
 
 ## Introduction to Convert PDFs to XPS Format
 
@@ -112,11 +105,3 @@ Yes, you can customize the XPS conversion output to control aspects like image q
 ### Are there any limitations to the PDF to XPS conversion?
 
 The limitations may vary based on your license and the complexity of the PDF document. Check the documentation and licensing details for specific information on limitations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

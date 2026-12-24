@@ -6,12 +6,6 @@ url: /net/programming-with-bookmarks/
 description: Learn how to manipulate, manage and customize bookmarks in your PDF documents for better navigation and improved user experience.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programming with Bookmarks
 
 Aspose.PDF for .NET's tutorials on programming with bookmarks walk you through the steps to manipulate and manage bookmarks in your PDF documents. Learn how to create, edit and delete bookmarks to make it easier to navigate and organize your PDF files.
@@ -32,11 +26,3 @@ Additionally, these tutorials show you how to customize bookmark properties, suc
 | [Inherit Zoom In PDF File](./inherit-zoom/) | Learn how to inherit zoom in PDF files using Aspose.PDF for .NET with this step-by-step guide. Enhance your PDF viewing experience. |  
 | [Update Bookmarks In PDF File](./update-bookmarks/) | Learn how to update bookmarks in a PDF file using Aspose.PDF for .NET with this guide. Perfect for developers looking to modify PDF bookmarks effectively. |  
 | [Update Child Bookmarks In PDF File](./update-child-bookmarks/) | Learn how to update child bookmarks in PDF files using Aspose.PDF for .NET with this step-by-step guide. Enhance your PDF navigation. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Textstempel in PDFs mit Aspose.PDF für .NET hinzu und richten sie aus
 
 ## Einführung
@@ -189,11 +182,3 @@ Verarbeiten Sie Dateien sequenziell und nutzen Sie `using` Anweisungen für die 
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um mit Aspose.PDF für .NET Textstempel in Ihren PDF-Dokumenten hinzuzufügen und auszurichten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

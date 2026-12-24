@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar e iterar em um documento PDF e extrair links usando Aspose.PDF para .NET
 
 Na era digital atual, gerenciar e extrair informações de arquivos PDF com eficiência é essencial para empresas e desenvolvedores. Este tutorial abrangente guiará você passo a passo sobre como carregar um documento PDF, iterar por suas páginas e extrair anotações de hiperlink usando o Aspose.PDF para .NET.
@@ -170,12 +163,3 @@ R: Use blocos try-catch em seu código e registre detalhes de erros para soluç�
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você se equipará com as habilidades necessárias para gerenciar documentos PDF de forma eficaz usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

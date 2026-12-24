@@ -71,12 +71,6 @@ url: /it/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come convalidare PDF con licenza Aspose PDF Java – Guida passo‑passo
 
 ## Introduzione
@@ -232,17 +226,8 @@ Imbarcati nel tuo percorso verso l'accessibilità PDF sfruttando Aspose.PDF per 
 **Testato con:** Aspose.PDF per Java 25.3  
 **Autore:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Create Accessible Tagged PDFs with Aspose.PDF for Java: Step‑Step Guide](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [How to Export PDF to XML Using Aspose.PDF for Java: A Complete Guide](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [How to Convert PDFs to XML Using Aspose.PDF for Java: Step‑by‑Step Guide](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -5,21 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET を使用した PDF ドキュメント作成チュートリアル
 
 ドキュメント作成チュートリアルでは、.NETでプログラム的にPDFファイルを生成するための包括的なガイダンスを提供しています。これらのステップバイステップガイドに従って、PDFドキュメントをゼロから作成する方法、テンプレートを使用する方法、他の形式から変換する方法、ドキュメントレベルのプロパティを実装する方法を習得してください。これらの実践的なチュートリアルには、様々なドキュメント作成シナリオに対応した完全なコード例が含まれており、.NETアプリケーションで堅牢なPDF生成機能を構築するのに役立ちます。
 
 ## 利用可能なチュートリアル
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Aspose.Pdf for .NET を使用して 3 ページの PDF/X‑3 ドキュメントを作成する" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 ### [Aspose.PDF for .NET を使用して PDF/X‑1 ドキュメントを作成する](./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/)
 ### [Aspose.PDF for .NET を使用した PDF ブックレットの作成: ステップバイステップ ガイド](./aspose-pdf-net-create-booklets-tutorial/)
 ### [Aspose.PDF .NET を使用して XML と XSLT から PDF を作成する: ステップバイステップ ガイド](./aspose-pdf-net-xml-xslt-to-pdfs-guide/)
@@ -53,8 +44,6 @@
 ### [PDF ドキュメントを作成する C# – 空白ページの追加と矩形の描画 ステップバイステップ ガイド](./create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/)
 ### [HEIC 画像から PDF を作成 – 完全 C# ガイド](./create-pdf-image-from-heic-complete-c-guide/)
 
-{{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="C# で OpenAI クライアントを作成し、PDF 要約を生成する方法" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
-
 ### [Aspose.Pdf を使用した PDF ドキュメントの作成 – 完全ステップバイステップガイド](./create-pdf-document-with-aspose-pdf-full-step-by-step-guide/)
 Aspose.Pdf を使って .NET で PDF ドキュメントを最初から作成する方法を、詳細な手順で解説します。
 
@@ -80,11 +69,3 @@ Aspose.PDF for .NET を使用して、段落を含む PDF にグラフィック�
 - [Aspose.PDF for Net をダウンロード](https://releases.aspose.com/pdf/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

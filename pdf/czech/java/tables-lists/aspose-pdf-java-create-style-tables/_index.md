@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a stylování tabulek v PDF dokumentu pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -212,11 +207,3 @@ A: Můžete si přizpůsobit ohraničení, odsazení buněk, zarovnání textu, 
 
 **Q5: Jak mám zpracovat velké datové sady při vytváření tabulek v PDF souborech pomocí Aspose.PDF pro Javu?**
 A: Optimalizujte výkon stránkováním dat, pokud je to nutné, a využitím efektivních technik správy paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

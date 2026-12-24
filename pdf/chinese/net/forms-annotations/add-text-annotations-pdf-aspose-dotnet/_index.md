@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 向 PDF 文档添加文本注释
 
 ## 介绍
@@ -175,11 +168,3 @@ A5：是的，Aspose.PDF 适用于个人和商业项目。请确保您遵守所�
 - **免费试用：** 开始免费试用，测试以下功能 [发布页面](https://releases。aspose.com/pdf/net/).
 - **临时执照：** 获取临时许可证以访问完整功能 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入讨论或提问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

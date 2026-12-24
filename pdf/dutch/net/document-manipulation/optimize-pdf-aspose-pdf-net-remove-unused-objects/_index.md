@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënte PDF-optimalisatie: ongebruikte objecten verwijderen met Aspose.PDF voor .NET
 
 **Invoering**
@@ -140,11 +133,3 @@ Klaar voor de volgende stap? Experimenteer verder met andere functies van Aspose
 - **Gratis proefperiode:** [Start uw gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

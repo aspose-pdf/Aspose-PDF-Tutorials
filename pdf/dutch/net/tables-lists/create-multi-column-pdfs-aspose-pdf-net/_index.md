@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak PDF-documenten met meerdere kolommen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -187,11 +180,3 @@ Om verder te ontdekken wat Aspose.PDF te bieden heeft, kunt u zich verdiepen in 
 - [Ontvang een gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

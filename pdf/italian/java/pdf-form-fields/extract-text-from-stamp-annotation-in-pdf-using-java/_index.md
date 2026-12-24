@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre il testo dall'annotazione del timbro in PDF utilizzando Java
-
 
 ## Introduzione all'estrazione del testo dall'annotazione del timbro in PDF utilizzando Java
 
@@ -115,11 +108,3 @@ Aspose.PDF per Java è progettato per gestire documenti PDF di varie dimensioni.
 ### Come posso accedere a risorse e documentazione aggiuntive per Aspose.PDF per Java?
 
 Per una documentazione completa e risorse aggiuntive, visitare la documentazione Aspose.PDF per Java all'indirizzo [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

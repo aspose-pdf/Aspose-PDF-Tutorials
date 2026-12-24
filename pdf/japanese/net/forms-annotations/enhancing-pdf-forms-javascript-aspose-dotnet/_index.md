@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して JavaScript で PDF フォームを強化する
 ## 導入
 入力検証やカスタム書式設定などの機能を使って、PDFフォームにインタラクティブ機能を追加したいとお考えですか？多くの開発者は、PDFフォームフィールドに動的な動作を実装する際に課題に直面しています。このガイドでは、強力なAspose.PDF for .NETライブラリを使用してPDFフォームフィールドにJavaScriptアクションを設定する方法を説明します。これにより、ドキュメントをよりインタラクティブでユーザーフレンドリーなものにすることができます。
@@ -153,11 +146,3 @@ PDF 内でのさらなるカスタマイズと自動化のために、Aspose.PDF
 - **無料トライアル**： [Aspose.PDF 無料トライアル](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose フォーラム サポート](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

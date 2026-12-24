@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Dosyasından Görüntüleri Çıkarma
-
 
 Bu adım adım kılavuzda, Java ve Aspose.PDF for Java kütüphanesini kullanarak bir PDF dosyasından görsellerin nasıl çıkarılacağını inceleyeceğiz. PDF'lerden görsel çıkarma, içerik analizinden görsel düzenlemeye kadar çeşitli uygulamalarda değerli bir görev olabilir. Bu eğitimin sonunda, Java kullanarak PDF'lerden görselleri verimli bir şekilde çıkarabileceksiniz.
 
@@ -88,11 +81,3 @@ Java için Aspose.PDF çeşitli PDF formatlarını destekler ve çok çeşitli P
 ### Daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı dokümanları, eğitimleri ve örnekleri web sitesinde bulabilirsiniz: [Java Belgeleri için Aspose.PDF](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

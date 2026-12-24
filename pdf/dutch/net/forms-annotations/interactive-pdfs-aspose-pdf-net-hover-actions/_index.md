@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interactieve PDF's maken met Aspose.PDF .NET: zweefacties implementeren voor verbeterde betrokkenheid
 
 ## Invoering
@@ -199,11 +192,3 @@ Klaar om er dieper in te duiken? Implementeer deze ideeën in je projecten en zi
 
 3. **Wat zijn enkele veelvoorkomende problemen bij het toevoegen van interactiviteit aan PDF's?**
    - Veelvoorkomende problemen zijn onder andere de onjuiste positionering van elementen of acties die niet worden geactiveerd vanwege verkeerd geconfigureerde eigenschappen. Zorg ervoor dat alle coördinaten en instellingen worden gecontroleerd aan de hand van de lay-out van uw document.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

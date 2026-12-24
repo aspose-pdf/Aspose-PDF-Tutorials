@@ -74,23 +74,11 @@ og_description: Sichern Sie Ihr PDF mit AES‑256‑Verschlüsselung und stellen
 og_image_alt: Screenshot, der den Aspose.PDF für .NET‑Code zeigt, der ein PDF verschlüsselt und das Drucken deaktiviert.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mit Keine‑Druck‑Berechtigung verschlüsseln mit Aspose.PDF für .NET
 Dieses Tutorial zeigt, wie man ein vorhandenes PDF mit Aspose.PDF für .NET öffnet, AES‑256‑Verschlüsselung anwendet, dabei keine Berechtigungen gewährt – wodurch das Drucken effektiv deaktiviert wird – das gesicherte Dokument speichert und den Schutz bestätigt, indem man es mit dem Viewer‑Passwort öffnet. Folgen Sie dem Schritt‑für‑Schritt‑Code, um sicherzustellen, dass Ihr PDF nach der Verschlüsselung nicht gedruckt werden kann.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: Öffnen Sie die geschützte Datei mit dem Viewer‑Passwort (`new Document(se
 
 **Q: Welcher Fehler wird ausgelöst, wenn `original.pdf` nicht existiert, und wie sollte man damit umgehen?**  
 A: Der Code prüft `File.Exists(sourceFile)` und schreibt einen Fehler in `Console.Error`, bevor er zurückkehrt, wodurch verhindert wird, dass der `Document`‑Konstruktor eine `FileNotFoundException` wirft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

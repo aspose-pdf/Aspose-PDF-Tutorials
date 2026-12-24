@@ -45,10 +45,6 @@ title: Bandingkan Dua Dokumen PDF – Panduan Lengkap C#
 url: /id/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membandingkan Dua Dokumen PDF – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **membandingkan dua dokumen PDF** tanpa harus membalik halaman secara manual? Anda tidak sendirian. Baik Anda sedang mengaudit kontrak, memeriksa revisi desain, atau hanya memastikan dua laporan cocok, perbandingan PDF berdampingan yang andal dapat menghemat berjam-jam.
@@ -259,8 +255,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Membuat PDF Multi-Layer Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [Cara Menambahkan Beberapa File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [Cara Mengubah Kata Sandi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datums-/Zeitstempel in PDF-Datei hinzufügen
 
 ## Einführung
@@ -192,11 +186,3 @@ Sie können jede C#-IDE oder jeden Texteditor verwenden, zum Ausführen und Debu
 
 ### Wo finde ich weitere Beispiele zur Verwendung von Aspose.PDF?
 Weitere Beispiele und Tutorials finden Sie im [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

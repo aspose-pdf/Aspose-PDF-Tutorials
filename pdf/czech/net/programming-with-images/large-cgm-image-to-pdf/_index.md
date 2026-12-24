@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Velký CGM snímek do PDF
 
 ## Zavedení
@@ -122,11 +116,3 @@ Ten/Ta/To [fórum podpory](https://forum.aspose.com/c/pdf/10) je skvělým zdroj
 
 ### Existuje dočasná licence pro Aspose.PDF?
 Ano, můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) vyhodnotit celou sadu funkcí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

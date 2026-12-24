@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 多層PDFファイルを作成する最初のアプローチ
 
 ## 導入
@@ -160,11 +154,3 @@ PNG、JPEG、BMP、GIF などの一般的な画像形式を使用できます。
 
 ### PDF を保存する前にプレビューする方法はありますか?  
 Aspose.PDF 自体にはプレビュー機能はありませんが、保存したファイルを任意の PDF ビューアーで開いて出力を確認することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

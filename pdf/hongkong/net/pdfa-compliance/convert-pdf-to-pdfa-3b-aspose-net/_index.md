@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將 PDF 轉換為 PDF/A-3B
 
 ## 介紹
@@ -164,11 +157,3 @@ pdfDocument.Save(dataDir);
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 有了本指南，您就可以開始使用 Aspose.PDF for .NET 將 PDF 檔案轉換為 PDF/A-3B。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

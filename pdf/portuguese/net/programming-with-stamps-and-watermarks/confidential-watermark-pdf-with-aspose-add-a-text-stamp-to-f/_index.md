@@ -26,10 +26,6 @@ title: 'Marca d''água confidencial PDF com Aspose: Adicionar um selo de texto �
 url: /pt/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marca d'água confidencial em PDF – Como Adicionar um Carimbo de Texto na Primeira Página
 
 Já precisou de um **confidential watermark PDF** mas não sabia como colocar um rótulo apenas na primeira página? Você não está sozinho—muitos desenvolvedores lutam com “Como adiciono um rótulo confidencial sem bagunçar o layout?”  
@@ -251,8 +247,3 @@ Agora você tem um método sólido e pronto para produção de **adicionar um r�
 * Integrar o código em uma API ASP.NET Core para que os usuários possam enviar PDFs e receber versões com marca d'água em tempo real.
 
 Experimente, ajuste as dimensões e deixe a técnica **add text stamp pdf** se tornar um recurso essencial na sua caixa de ferramentas de segurança de documentos. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

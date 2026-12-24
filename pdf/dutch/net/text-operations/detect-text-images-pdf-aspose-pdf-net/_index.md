@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst en afbeeldingen in PDF's detecteren met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -183,11 +176,3 @@ Aspose.PDF ondersteunt conversie naar verschillende formaten zoals DOCX, HTML en
 - **Gratis proefperiode**: Begin met een proefperiode van 30 dagen bij [Aspose gratis proefperiode](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijk rijbewijs aan om uw testperiode te verlengen.
 - **Steun**: Sluit je aan bij de community op de [Aspose Forum](https://forum.aspose.com/c/pdf/10) voor hulp en discussies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

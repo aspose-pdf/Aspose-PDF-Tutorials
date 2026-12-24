@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác PDF trong Java bằng Aspose.PDF: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ Bạn có muốn áp dụng những kỹ năng này vào thực tế không? Hã
 - **Tùy chọn mua hàng:** Tìm hiểu thêm về cấp phép và mua hàng [đây](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí tại [Tải xuống miễn phí Aspose](https://releases.aspose.com/pdf/java/).
 - **Giấy phép tạm thời:** Có được quyền truy cập đầy đủ với giấy phép tạm thời thông qua [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulatie van PDF-paginatelling onder de knie krijgen met Aspose.PDF voor .NET
 
 In het huidige digitale landschap is efficiënt documentbeheer essentieel. Als u met PDF's werkt – of u nu het tellen of wijzigen van pagina's automatiseert – vindt u een krachtige oplossing in Aspose.PDF voor .NET. Deze handleiding helpt u naadloos paginatellingen in PDF-documenten op te halen en voor te bereiden op het wijzigen ervan.
@@ -153,11 +146,3 @@ Ontdek de extra functies van Aspose.PDF door de documentatie in te duiken of te 
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

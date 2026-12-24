@@ -23,10 +23,6 @@ title: วิธีอ่านลายเซ็นในไฟล์ PDF – �
 url: /th/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านลายเซ็นใน PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **อ่านลายเซ็น** จากไฟล์ PDF แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อพยายามดึงข้อมูลลายเซ็นดิจิทัลเพื่อการตรวจสอบหรือการตรวจสอบการทำงาน ข่าวดีคือด้วยไม่กี่บรรทัดของ C# คุณสามารถดึงชื่อลายเซ็นทั้งหมดที่ฝังอยู่ในเอกสารที่ลงลายเซ็นได้ และคุณจะเห็นว่ามันทำงานอย่างไรแบบเรียลไทม์
@@ -231,8 +227,3 @@ var pdfDocument = new Document(pdfPath, "yourPassword");
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองดึงไบต์ของใบรับรองจริง, ฝังชื่อผู้ลงลายเซ็นใน UI, หรือส่งผลการตรวจสอบไปยังเวิร์กโฟลว์อัตโนมัติ รูปแบบเดียวกันนี้สามารถขยายได้—เพียงเปลี่ยนการแสดงผลบนคอนโซลเป็นปลายทางที่แอปของคุณต้องการ
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ PDF ของคุณปลอดภัยด้วยลายเซ็นเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

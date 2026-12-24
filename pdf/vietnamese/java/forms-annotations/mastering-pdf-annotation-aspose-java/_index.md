@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý chú thích PDF với Aspose.PDF Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ Bây giờ, bạn đã hiểu rõ cách mở và lặp qua các chú thích PDF 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bắt đầu hành trình làm chủ khả năng thao tác PDF với Aspose.PDF trong Java và khai thác toàn bộ tiềm năng của các giải pháp quản lý tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

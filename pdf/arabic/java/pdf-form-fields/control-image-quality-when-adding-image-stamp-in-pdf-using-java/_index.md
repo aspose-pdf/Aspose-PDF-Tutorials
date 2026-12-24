@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في جودة الصورة عند إضافة ختم الصورة في PDF باستخدام Java
-
 
 ## مقدمة للتحكم في جودة الصورة عند إضافة ختم الصورة في PDF باستخدام Java
 
@@ -102,11 +95,3 @@ pdfDocument.getPages().get_Item(1).addStamp(imageStamp);
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.PDF لـJava؟
 
 يمكنك الرجوع إلى Aspose.PDF للحصول على وثائق Java [هنا](https://reference.aspose.com/pdf/java/) للحصول على معلومات مفصلة حول ميزاته واستخداماته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

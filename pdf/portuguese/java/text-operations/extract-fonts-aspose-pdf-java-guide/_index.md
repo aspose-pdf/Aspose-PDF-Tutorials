@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrair fontes de PDF usando Aspose.PDF Java: um guia completo
 
 ## Introdução
@@ -138,11 +133,3 @@ R5: Sim, o Aspose oferece funcionalidades semelhantes em .NET e C++, entre outro
 - **Teste gratuito:** [Teste grátis do Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

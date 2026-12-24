@@ -88,10 +88,6 @@ url: /it/java/document-creation/aspose-pdf-java-create-manage-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare la creazione e il tagging di PDF con Aspose.PDF per Java
 
 ## Introduzione
@@ -307,11 +303,3 @@ R: Usa `document.compress()` o `document.optimizeResources()` per rimuovere ogge
 - [Crea e gestisci PDF taggati usando Aspose.PDF per Java: migliora l'accessibilità nei tuoi documenti](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Crea PDF accessibili con immagini usando Aspose.PDF per Java: guida completa alla creazione di PDF taggati](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Crea un indice (TOC) nei PDF usando Aspose.PDF per Java: guida per sviluppatori](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

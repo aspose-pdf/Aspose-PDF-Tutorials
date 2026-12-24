@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में .NET के लिए Aspose.PDF का उपयोग करके PDF/A सत्यापन में महारत हासिल करें
 
 ## परिचय
@@ -165,11 +158,3 @@ Aspose.PDF की क्षमताओं के बारे में अध�
 - **मुफ्त परीक्षण:** [Aspose.PDF आज़माएँ](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

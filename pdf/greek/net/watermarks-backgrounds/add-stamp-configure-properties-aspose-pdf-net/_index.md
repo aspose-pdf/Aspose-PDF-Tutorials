@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε μια σφραγίδα και να ρυθμίσετε τις ιδιότητες εγγράφου σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ pdfDocument.Save(outputPath);
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/pdf/net/).
 - **Προσωρινή Άδεια**: Αποκτήστε προσωρινή άδεια για αξιολόγηση από [Προσωρινές Άδειες Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Χρειάζεστε βοήθεια; Επισκεφθείτε το φόρουμ υποστήριξης Aspose στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

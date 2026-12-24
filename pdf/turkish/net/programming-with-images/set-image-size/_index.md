@@ -7,18 +7,11 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Görüntü Boyutunu Ayarla
 
 ## giriiş
 
 PDF'lerle çalışmak birçok uygulama için ortak bir gerekliliktir ve bir PDF dosyasındaki öğeleri düzenleme yeteneği hayati önem taşıyabilir. İster bir rapor oluşturucu oluşturun ister PDF'nize dinamik içerik ekleyin, belgenizdeki resimlerin boyutunu kontrol etmek önemli bir özelliktir. Bu eğitimde, .NET için Aspose.PDF kullanarak bir PDF dosyasındaki resim boyutunu nasıl ayarlayacağınızı adım adım anlatacağız. Bu güçlü kitaplık, PDF içeriği üzerinde kapsamlı bir kontrol sunar ve bunu ne kadar kolay olabileceğini göstermek için adım adım açıklayacağız. Sonunda, resimleri güvenle yeniden boyutlandıracak ve bu işlevselliğin PDF iş akışlarınızı nasıl geliştirebileceğini anlayacaksınız.
-
 
 ## Ön koşullar
 
@@ -166,11 +159,3 @@ Aspose.PDF öncelikle noktalarla çalışır, ancak inç veya milimetre gibi di�
 
 ### Sayfada belirli bir yere bir görseli nasıl yerleştirebilirim?  
 Ayarlayabilirsiniz `Image.LowerLeftX` Ve `Image.LowerLeftY` Resmin sayfada konumlandırılması için özellikler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

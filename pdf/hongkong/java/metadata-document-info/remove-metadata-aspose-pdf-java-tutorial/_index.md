@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 從 PDF 中刪除特定元數據
 
 ## 介紹
@@ -132,11 +127,3 @@ doc.save(outputDir + "/output.pdf");
 - **免費試用：** 從免費試用開始 [發布頁面](https://releases。aspose.com/pdf/java/).
 - **臨時執照：** 透過以下方式申請延長測試 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
 - **支援論壇：** 如有任何疑問，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

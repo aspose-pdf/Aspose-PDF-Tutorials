@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF met getagde tekst maken in Java
-
 
 ## Inleiding tot het maken van PDF met getagde tekst in Java
 
@@ -95,11 +88,3 @@ Aspose.PDF voor Java is een commerciële bibliotheek, maar biedt een proefversie
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.PDF voor Java?
 
 Uitgebreide documentatie en referenties voor Aspose.PDF voor Java vindt u op de site van Aspose [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

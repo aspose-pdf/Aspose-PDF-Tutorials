@@ -49,23 +49,11 @@ og_description: 使用 AES‑256 加密保护您的 PDF，并确保其无法打�
 og_image_alt: 截图显示 Aspose.PDF for .NET 代码，用于加密 PDF 并禁用打印。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 对 PDF 进行加密并禁用打印权限
 本教程展示如何使用 Aspose.PDF for .NET 打开现有 PDF，应用 AES‑256 加密且不授予任何权限——从而实际禁用打印——保存受保护的文档，并通过使用查看者密码打开来确认保护。按照逐步代码操作，以确保 PDF 在加密后无法打印。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-no-print" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -106,12 +94,3 @@ A: 使用查看者密码打开受保护的文件（`new Document(securedFile, vi
 
 **Q: 如果 `original.pdf` 不存在会抛出什么错误，应该如何处理？**  
 A: 代码会检查 `File.Exists(sourceFile)`，在返回前向 `Console.Error` 写入错误信息，从而防止 `Document` 构造函数抛出 `FileNotFoundException`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

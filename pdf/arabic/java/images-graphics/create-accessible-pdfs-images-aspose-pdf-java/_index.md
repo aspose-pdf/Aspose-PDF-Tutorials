@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء ملفات PDF سهلة الوصول تحتوي على صور باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -176,11 +171,3 @@ A3: تحقق من الوثائق، وتأكد من تعيين جميع العل�
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF لـ Java اليوم، وقم بتغيير الطريقة التي تنشئ بها محتوى يمكن الوصول إليه!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

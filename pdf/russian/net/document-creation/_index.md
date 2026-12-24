@@ -5,19 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по созданию PDF-документов с помощью Aspose.PDF для .NET
 
 Наши руководства по созданию документов предоставляют исчерпывающее руководство по программному созданию файлов PDF в .NET. Следуйте этим пошаговым руководствам, чтобы узнать, как создавать документы PDF с нуля, использовать шаблоны, конвертировать из других форматов и реализовывать свойства на уровне документа. Эти практические руководства включают полные примеры кода для различных сценариев создания документов, помогая вам создавать надежные возможности создания PDF в ваших приложениях .NET.
 
 ## Доступные обучающие материалы
 
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Создание PDF/X‑3 Document с тремя страницами с использованием Aspose.Pdf for .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 ### [Как создать PDF/X‑1 документ с помощью Aspose.PDF для .NET](./how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/)
 Узнайте, как создавать PDF/X‑1 документы с помощью Aspose.PDF для .NET, включая настройку, генерацию и сохранение.
 
@@ -77,7 +70,6 @@
 
 ### [Освоение создания PDF-буклетов с помощью Aspose.PDF .NET](./aspose-pdf-net-create-booklet-page-arrangement/)
 Учебник по коду для Aspose.PDF Net
-
 
 ### [Создание PDF-документа – добавление пустой страницы, рисование прямоугольника и сохранение](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Узнайте, как добавить пустую страницу в PDF, нарисовать прямоугольник и сохранить документ с помощью Aspose.PDF для .NET.
@@ -140,11 +132,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

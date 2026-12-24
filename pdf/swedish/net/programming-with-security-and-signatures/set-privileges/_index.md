@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange behörigheter i PDF-fil
 
 ## Introduktion
@@ -137,11 +131,3 @@ Aspose.PDF stöder olika algoritmer, inklusive AES-128, AES-256 och RC4 (både 4
 
 ### Finns det en testversion av Aspose.PDF?  
 Ja, du kan få en gratis testversion från [Aspose PDF Gratis provperiod](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

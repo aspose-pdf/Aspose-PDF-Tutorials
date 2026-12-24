@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formuliervelden toevoegen aan PDF's met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -200,11 +193,3 @@ Deze handleiding biedt een uitgebreide aanpak voor het toevoegen van diverse for
 
 **V4: Kan ik programmatisch formuliervelden toevoegen zonder de bestaande inhoud te wijzigen?**
 - Ja, u kunt formuliervelden toevoegen zonder de bestaande inhoud te wijzigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

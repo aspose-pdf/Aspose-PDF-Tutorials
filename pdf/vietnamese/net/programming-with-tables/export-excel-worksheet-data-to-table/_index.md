@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất dữ liệu bảng tính Excel sang bảng
 
 ## Giới thiệu
@@ -201,11 +195,3 @@ Có, Aspose.Cells được thiết kế để xử lý các tệp Excel lớn m�
 
 ### Làm thế nào để tôi có thể thêm nhiều trang vào PDF?
 Bạn có thể sử dụng `pdfDocument.Pages.Add()` để thêm nhiều trang tùy theo nhu cầu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

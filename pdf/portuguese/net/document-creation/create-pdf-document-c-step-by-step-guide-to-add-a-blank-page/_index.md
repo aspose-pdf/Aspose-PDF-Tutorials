@@ -26,10 +26,6 @@ title: Criar Documento PDF em C# – Guia passo a passo para adicionar uma pági
 url: /pt/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF C# – Guia Completo
 
 Já precisou **criar documento PDF C#** para um recurso de relatório, mas não sabia por onde começar? Você não está sozinho. Em muitos projetos o primeiro obstáculo é obter um PDF de página em branco limpo e, em seguida, desenhar gráficos simples como um retângulo.  
@@ -174,8 +170,3 @@ Todos esses tópicos se estendem naturalmente a partir da base **add rectangle t
 ---
 
 *Feliz codificação!* Se encontrar algum problema, sinta‑se à vontade para deixar um comentário abaixo. E lembre‑se — depois que dominar o básico, gerar PDFs complexos se torna muito fácil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

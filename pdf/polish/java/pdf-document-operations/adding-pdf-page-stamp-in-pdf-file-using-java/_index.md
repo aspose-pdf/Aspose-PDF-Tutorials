@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie znacznika strony PDF w pliku PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania znacznika strony PDF w pliku PDF za pomocą języka Java
 
@@ -128,11 +121,3 @@ Aspose.PDF for Java jest biblioteką komercyjną, ale można ją przetestować, 
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów?
 
 Pełną dokumentację i przykłady można znaleźć na stronie dokumentacji Aspose.PDF dla języka Java: [Tutaj](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

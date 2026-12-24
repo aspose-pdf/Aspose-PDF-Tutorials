@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Açıklamaları
-
 
 PDF açıklamaları statik belgelere hayat verir, onları dinamik ve etkileşimli hale getirir. Java için Aspose.PDF tarafından desteklenen kapsamlı eğitim serimizde, PDF dosyalarınıza açıklama ekleme sanatını keşfedeceksiniz. İster önemli noktaları vurgulamak, ister yorumlar eklemek veya multimedya öğeleri yerleştirmek olsun, bu eğitimler sizi zenginleştirilmiş PDF'ler aracılığıyla hedef kitlenizle etkileşim kurma becerileriyle donatacaktır.
 
@@ -41,11 +34,3 @@ Java için Aspose.PDF kullanarak PDF'lerden belirli açıklamaların nasıl çı
 Aspose.PDF for Java ile PDF'lerdeki hassas içerikleri sansürlemenin gücünü keşfedin.
 ### [Açıklamaları Kullanarak Metnin Üzerini Çizin](./strike-through-text-using-annotations/)
 Java için Aspose.PDF'yi kullanarak PDF belgelerine üstü çizili metin açıklamaları eklemeyi öğrenin. Hassas belge düzenlemesi için adım adım kılavuzumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

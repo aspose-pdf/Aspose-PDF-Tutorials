@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή περιεχομένων σελίδας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ doc.Save(dataDir + "output_fitted.pdf");
 
 ### Πώς μπορώ να ζητήσω υποστήριξη για το Aspose.PDF;
 Μπορείτε να αποκτήσετε πρόσβαση στο φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/pdf/10) για βοήθεια με τυχόν απορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

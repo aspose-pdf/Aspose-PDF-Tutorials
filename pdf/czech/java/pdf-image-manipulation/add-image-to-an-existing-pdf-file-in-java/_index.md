@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrázku do existujícího PDF souboru v Javě
-
 
 ## Úvod do přidání obrázku do existujícího PDF souboru v Javě
 
@@ -130,11 +123,3 @@ Neprůhlednost obrázku můžete nastavit pomocí `setOpacity` metoda pro kontro
 ### Mohu přidaný obrázek otočit?
 
 Ano, můžete použít `setRotate` způsob otáčení obrázku dle potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 노트 구조 요소 만들기
 
 ## 소개
@@ -162,11 +156,3 @@ PDF/UA 규정 준수를 통해 장애가 있는 개인도 PDF에 접근할 수 �
 
 ### Aspose.PDF에 대한 지원은 어디에서 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 질문을 하고 경험을 공유할 수 있는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

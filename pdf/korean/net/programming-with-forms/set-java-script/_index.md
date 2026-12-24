@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 스크립트 설정
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose.PDF는 .NET 애플리케이션 내에서 PDF 파일을 만들고, 편집�
 
 ### 구매하지 않고도 Aspose.PDF를 테스트할 수 있는 방법이 있나요?  
 네! Aspose가 제공합니다 [무료 체험](https://releases.aspose.com/) 구매하기 전에 도서관의 기능을 테스트해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cómo agregar estado gráfico PDF usando Aspose.PDF en C#
 url: /es/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar graphics state pdf usando Aspose.PDF en C#
 
 Si necesitas **add graphics state pdf** para controlar la opacidad o el modo de fusión, esta guía te muestra exactamente cómo. Con Aspose.PDF puedes editar el diccionario de recursos de una página e inyectar un estado gráfico personalizado con solo unas pocas líneas de código.
@@ -197,7 +193,6 @@ Siéntete libre de experimentar con diferentes valores de opacidad, modos de fus
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -205,8 +200,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo agregar una marca de agua a PDF con Aspose.Pdf – Guía paso a paso](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Cómo agregar imágenes a PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Cómo eliminar gráficos de PDFs usando Aspose.PDF .NET: Guía completa](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

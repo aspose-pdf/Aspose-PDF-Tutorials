@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Tệp Đính Kèm Vào Tệp PDF Sử Dụng Aspose.PDF Cho .NET
 
 ## Giới thiệu
@@ -167,11 +160,3 @@ A: Sử dụng `RemoveAttachments` phương pháp tách các tập tin đã thê
 - **Ủng hộ**: [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và tận dụng toàn bộ tiềm năng của Aspose.PDF cho .NET trong các ứng dụng của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

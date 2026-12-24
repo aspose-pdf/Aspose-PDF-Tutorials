@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Elemen Struktur ke Elemen dalam PDF menggunakan Java
-
 
 ## Pengantar Menambahkan Elemen Struktur ke Elemen dalam PDF menggunakan Java
 
@@ -125,11 +118,3 @@ Ya, ada pustaka lain seperti Apache PDFBox dan iText yang juga menyediakan kemam
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.PDF untuk Java?
 
 Anda dapat mengakses dokumentasi untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

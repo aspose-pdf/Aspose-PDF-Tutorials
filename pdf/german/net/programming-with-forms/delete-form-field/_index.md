@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formularfeld im PDF-Dokument löschen
 
 ## Einführung
@@ -103,11 +97,3 @@ Sie können alle Formularfelder im Dokument auflisten, indem Sie das `pdfDocumen
 
 ### Wo erhalte ich Support für Aspose.PDF?
 Sie können Unterstützung vom Aspose-Community-Forum erhalten [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

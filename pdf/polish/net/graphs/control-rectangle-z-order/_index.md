@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i dostosowywanie plików PDF za pomocą prostokątów
 
 Ten przewodnik pokazuje, jak utworzyć dokument PDF przy użyciu Aspose.PDF dla .NET, włączając kolorowe prostokąty z różnymi indeksami Z, aby kontrolować ich warstwowanie. Postępuj zgodnie z instrukcjami krok po kroku, aby dodać kształty do pliku PDF i zapisać dokument, zwiększając możliwości generowania plików PDF w swojej aplikacji.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/graphs/control-rectangle-z-order" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrukcje instalacji
 1. Upewnij się, że masz skonfigurowane środowisko programistyczne .NET (np. Visual Studio).
@@ -36,11 +24,3 @@ Ten przewodnik pokazuje, jak utworzyć dokument PDF przy użyciu Aspose.PDF dla 
 ## Aby zapoznać się ze szczegółową dokumentacją, odwiedź stronę:  
 - [Aspose.PDF dla dokumentacji .NET](https://docs.aspose.com/pdf/net/)  
 - [Dokumentacja API dla Aspose.PDF dla .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

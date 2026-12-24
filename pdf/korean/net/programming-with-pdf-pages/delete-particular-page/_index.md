@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 특정 페이지 삭제
 
 ## 소개
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 우리는 사용하고 있습니다 `Document` PDF 파일을 열려면 Aspose.PDF의 클래스를 사용하세요. `"DeleteParticularPage.pdf"` 실제 PDF 파일 이름을 입력합니다. 이 코드는 PDF를 읽고 편집할 수 있도록 준비합니다.
 
 ## 3단계: 특정 페이지 삭제
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // 특정 페이지 삭제
 pdfDocument.Pages.Delete(2);
 ```
-
 
 이 줄에서는 `Delete` 메서드가 호출됩니다 `Pages` 의 컬렉션 `pdfDocument`. 두 번째 페이지를 삭제하고 있습니다. `2` 인수로 사용하세요. 원하는 페이지 번호로 변경할 수 있습니다. 그러면 페이지가 사라집니다!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 여기서는 수정된 PDF를 새 이름으로 저장합니다. `"DeleteParticularPage_out.pdf"`이렇게 하면 원본 PDF를 덮어쓰지 않습니다. 물론, 원하는 경우 다른 이름이나 경로를 선택해도 됩니다.
 
 ## 5단계: 성공 확인
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 이 줄은 콘솔에 확인 메시지를 출력합니다. 페이지가 성공적으로 삭제되었음을 알려주고 저장된 PDF 파일의 위치도 알려줍니다. 자화자찬이라고 생각해 보세요!
 
@@ -121,11 +111,3 @@ PDF에서 페이지를 삭제하는 것은 까다로울 수 있지만, Aspose.PD
 
 ### 삭제된 페이지를 복구할 수 있나요?
 페이지를 삭제하고 파일을 저장하면 복원할 수 없습니다. 필요한 경우 원본 문서를 백업해 두세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

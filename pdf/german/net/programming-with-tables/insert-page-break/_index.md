@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenumbruch in PDF-Datei einfügen
 
 ## Einführung
@@ -160,11 +154,3 @@ Absolut! Sie können Seitenumbrüche einfügen, indem Sie neue Seiten direkt hin
 
 ### Ist es möglich, PDF-Layouts dynamisch zu verwalten?  
 Ja, Aspose.PDF bietet verschiedene Tools zur dynamischen Verwaltung des Layouts, einschließlich der Handhabung von Seitenumbrüchen, Rändern und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

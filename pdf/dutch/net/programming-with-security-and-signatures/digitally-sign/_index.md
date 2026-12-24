@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitaal ondertekenen in PDF-bestand
 
 ## Invoering
@@ -177,11 +171,3 @@ Ja! U kunt een gratis proefversie downloaden van de [Aspose releases pagina](htt
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 Voor ondersteuning kunt u terecht op de [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ختم صورة إلى مستند PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -177,11 +170,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/" + "AddImageStampAsBackgroundInFloatingBox
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 باستخدام هذه الموارد، يمكنك تعزيز فهمك وقدراتك مع Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

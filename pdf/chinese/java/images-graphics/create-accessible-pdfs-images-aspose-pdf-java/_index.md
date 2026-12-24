@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 创建包含图像的可访问 PDF
 
 ## 介绍
@@ -176,11 +171,3 @@ A5：加入论坛，提供反馈，或分享您的经验和解决方案！
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 立即踏上 Aspose.PDF for Java 之旅，改变您创建可访问内容的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

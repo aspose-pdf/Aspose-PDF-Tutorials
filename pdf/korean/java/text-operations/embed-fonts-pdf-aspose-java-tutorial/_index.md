@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF 파일에 글꼴을 포함하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -178,11 +173,3 @@ Aspose.PDF를 문서 관리 솔루션 등의 다른 시스템과 통합하면 �
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 리소스를 활용하면 어떤 어려움도 극복하고 Aspose.PDF for Java의 방대한 기능을 탐색할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

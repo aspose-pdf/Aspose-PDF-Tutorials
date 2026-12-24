@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में सभी बुकमार्क हटाएं
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### मैं Aspose.PDF पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप यहाँ पर विस्तृत दस्तावेज पा सकते हैं [Aspose वेबसाइट](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG 크기 가져오기
 
 ## 소개
@@ -121,11 +115,3 @@ Visual Studio의 NuGet 패키지 관리자를 통해 Aspose.PDF를 설치하거�
 
 ### Aspose.PDF에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 요청할 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) Aspose 웹사이트에서.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

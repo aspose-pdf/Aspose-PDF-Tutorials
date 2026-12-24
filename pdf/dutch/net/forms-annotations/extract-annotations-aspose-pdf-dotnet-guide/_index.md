@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract-annotaties implementeren met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -163,11 +156,3 @@ Overweeg als volgende stap om andere functies van Aspose.PDF te verkennen, zoals
 - **Gratis proefperiode**: Probeer de bibliotheek uit met een gratis proefperiode op [Aspose-releases](https://releases.aspose.com/pdf/net/)
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie van [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Voor extra hulp, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

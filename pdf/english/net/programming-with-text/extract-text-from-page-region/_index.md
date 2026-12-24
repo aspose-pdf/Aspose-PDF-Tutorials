@@ -7,12 +7,6 @@ weight: 190
 url: /net/programming-with-text/extract-text-from-page-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text From Page Region In PDF File
 
 ## Introduction
@@ -131,11 +125,3 @@ Yes, you can use `TextFragmentAbsorber` for keyword-based text extraction.
 
 ### How do I extract text from an encrypted PDF?
 You’ll need to decrypt the PDF first by providing the correct password, then proceed with the text extraction.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

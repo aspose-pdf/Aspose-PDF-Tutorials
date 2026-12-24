@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء ملف PDF متعدد الطبقات باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -170,11 +163,3 @@ pdf.Save("path\to\your\CreateMultiLayerPdf_out.pdf");
 - **نسخة تجريبية مجانية**:اختبار الميزات مع تجربة في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

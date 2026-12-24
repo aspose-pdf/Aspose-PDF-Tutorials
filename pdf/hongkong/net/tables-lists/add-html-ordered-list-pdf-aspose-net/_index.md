@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 建立 SEO 豐富的指南：使用 Aspose.PDF .NET 為 PDF 文件新增 HTML 有序列表
 
 ## 介紹
@@ -219,11 +212,3 @@ doc.Save(outFile);
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以自信地將 HTML 有序清單新增至您的 PDF 文件中，並探索 Aspose.PDF for .NET 的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

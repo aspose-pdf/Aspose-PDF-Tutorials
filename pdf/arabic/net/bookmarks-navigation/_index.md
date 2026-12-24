@@ -5,12 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إشارات مرجعية PDF ودروس التنقل لـ Aspose.PDF .NET
 
 توضح لك دروسنا التعليمية حول الإشارات المرجعية والتنقل كيفية تحسين سهولة استخدام مستندات PDF باستخدام Aspose.PDF في .NET. تغطي هذه الأدلة خطوة بخطوة إنشاء وإدارة تسلسلات الإشارات المرجعية، وتنفيذ الروابط التشعبية الداخلية والخارجية، وبناء هياكل جدول المحتويات، وتحسين التنقل في المستندات برمجيًا. يتضمن كل درس أمثلة عملية بلغة C# لحالات التنقل الشائعة، مما يساعدك على إنشاء مستندات PDF سهلة الاستخدام مع أنظمة تنقل بديهية تُحسّن تجربة القراءة.
@@ -141,11 +135,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

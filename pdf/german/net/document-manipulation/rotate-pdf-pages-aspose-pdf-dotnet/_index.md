@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Drehen von PDF-Seiten mit Aspose.PDF in .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -215,11 +208,3 @@ Ja, Aspose bietet eine Cloud-API, die in auf Cloud-Plattformen gehostete Anwendu
 - [Kostenlose Testversion](https://releases.aspose.com/pdf/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Cloud-API-Dokumentation](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

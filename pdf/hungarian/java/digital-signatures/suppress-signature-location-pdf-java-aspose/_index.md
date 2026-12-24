@@ -69,11 +69,6 @@ url: /hu/java/digital-signatures/suppress-signature-location-pdf-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aláírás helyének elrejtése PDF-ben Java-val az Aspose.PDF használatával
 
 ## Bevezetés
@@ -273,12 +268,3 @@ A: Nem. A vizuális mezők függetlenek az alapul szolgáló kriptográfiai hash
 - [PDF-ek létrehozása és aláírása Aspose.PDF for Java-val: Teljes útmutató a digitális aláírásokhoz Java-ban](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Digitális aláírások elsajátítása PDF-ekben az Aspose.PDF for Java használatával: Átfogó útmutató](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Hogyan adjon hozzá lejárati dátumot PDF-ekhez az Aspose.PDF Java használatával a dokumentumbiztonság érdekében](/pdf/java/document-manipulation/aspose-pdf-java-expires-pdf-javascript/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

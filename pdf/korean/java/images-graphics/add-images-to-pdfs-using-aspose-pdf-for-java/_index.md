@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF에서 이미지 통합 마스터하기: Java용 Aspose.PDF를 사용한 단계별 가이드
 
 ## 소개
@@ -212,11 +207,3 @@ Java에서 Aspose.PDF를 사용할 때 다음 팁을 고려하세요.
 
 4. **Aspose.PDF로 작업할 때 예외를 어떻게 처리하나요?**
    - try-catch 블록을 사용하여 파일 작업 중 발생할 수 있는 IOExceptions 또는 기타 예외를 관리합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件中区域的字段
 
 ## 介绍
@@ -169,11 +163,3 @@ Aspose.PDF 主要针对 .NET 应用程序，但可以与任何 .NET 兼容语言
 
 ### 在哪里可以找到文档和支持？
 您可以找到详细的文档 [这里](https://reference.aspose.com/pdf/net/) 并加入社区寻求支持 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

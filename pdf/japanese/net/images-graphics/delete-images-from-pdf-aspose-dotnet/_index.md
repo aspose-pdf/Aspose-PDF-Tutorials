@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF から画像を削除する方法: 包括的なガイド
 
 ## 導入
@@ -176,11 +169,3 @@ Aspose.PDF for .NET を使ってPDFドキュメントからすべての画像を
 - **サポート**： [Asposeフォーラムをご覧ください](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従えば、Aspose.PDF for .NET を使って PDF から画像を削除する方法をマスターできるはずです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

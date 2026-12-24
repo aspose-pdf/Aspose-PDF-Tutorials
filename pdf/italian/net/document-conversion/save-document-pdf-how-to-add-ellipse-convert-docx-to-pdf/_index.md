@@ -24,10 +24,6 @@ title: Salva documento PDF – Come aggiungere un'ellisse e convertire DOCX in P
 url: /it/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva PDF del documento – Come aggiungere un'ellisse e convertire DOCX in PDF
 
 Ti è mai capitato di dover **save document pdf** dopo aver modificato un file Word, ma non eri sicuro di come inserire una forma nel PDF finale? Non sei solo. In molti progetti – fatture, contratti o mock‑up di design – devi **convert docx to pdf** *e* disegnare un elemento grafico sul file risultante.  
@@ -197,8 +193,3 @@ Abbiamo iniziato con il problema: **save document pdf** dopo aver aggiunto una g
 Sentiti libero di modificare le coordinate, sostituire l'ellisse con un'altra forma, o concatenare più pagine insieme. Il cielo è il limite quando combini **convert docx to pdf** con il disegno programmatico.
 
 Hai domande? Lascia un commento, o consulta la documentazione ufficiale della libreria per personalizzazioni più approfondite. Buon coding e goditi i tuoi PDF appena stilizzati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

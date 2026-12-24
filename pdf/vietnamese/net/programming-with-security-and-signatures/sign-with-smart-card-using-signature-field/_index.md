@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ký bằng thẻ thông minh sử dụng trường chữ ký
 
 ## Giới thiệu
@@ -197,11 +191,3 @@ Bạn có thể sử dụng `PdfFileSignature` lớp trong Aspose.PDF để xác
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF ở đâu?
 Bạn có thể kiểm tra [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết thêm chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

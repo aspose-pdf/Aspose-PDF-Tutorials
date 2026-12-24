@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ملف Swf كتعليق توضيحي لملف PDF
 
 ## مقدمة
@@ -126,11 +120,3 @@ doc.Save(dataDir);
 
 ### هل يمكنني إزالة أو استبدال تعليق SWF الموجود في ملف PDF؟
 نعم، يمكنك إزالة التعليقات التوضيحية أو استبدالها عن طريق الوصول إلى `Annotations` تجميع الصفحات واستخدام الطرق المناسبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

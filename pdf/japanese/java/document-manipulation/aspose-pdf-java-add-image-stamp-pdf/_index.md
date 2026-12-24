@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF操作をマスターする：Aspose.PDF Javaで画像スタンプを追加する
 
 ## 導入
@@ -195,11 +190,3 @@ Aspose.PDF for Javaを使用してPDFに画像スタンプを追加する方法�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/pdf/java/)
 
 これらのリソースを活用して理解を深め、Aspose.PDF の可能性を最大限に活用しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

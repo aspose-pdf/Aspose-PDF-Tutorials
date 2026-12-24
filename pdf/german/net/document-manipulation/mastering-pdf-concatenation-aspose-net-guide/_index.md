@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Verkettung mit Aspose.PDF für .NET meistern: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -186,12 +179,3 @@ Erkunden Sie diese Ressourcen, um mehr über Aspose.PDF zu erfahren:
 - **Kostenlose Testversion**: [Testen Sie Aspose PDF kostenlos](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Unterstützung](https://www.aspose.com/community/forums/aspose.pdf-product-family/29.aspx)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

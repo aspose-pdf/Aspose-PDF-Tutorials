@@ -53,11 +53,6 @@ url: /nl/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe PDF-bladwijzers op te halen met Java en Aspose.PDF voor Java
 
 ## Inleiding
@@ -229,9 +224,3 @@ A: Gebruik `outlineItem.setTitle("New Title")` en roep vervolgens `document.save
 - [Master PDF-metadata-extractie en -opslaan met Aspose.PDF voor Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Hoe PDF-bladwijzers te maken en navigatie te beheren met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hoe bladwijzers importeren in PDF's met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

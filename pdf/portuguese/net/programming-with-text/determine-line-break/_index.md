@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar quebra de linha em arquivo PDF
 
 ## Introdução
@@ -108,11 +102,3 @@ Sim, você pode encontrar suporte através do [Fórum Aspose PDF](https://forum.
 
 ### Posso testar o Aspose.PDF antes de comprar?
 Certamente! Você pode solicitar um [teste gratuito](https://releases.aspose.com/) para testar os recursos da biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

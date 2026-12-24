@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή κύριου PDF σε HTML με χειρισμό γραμματοσειρών χρησιμοποιώντας το Aspose.PDF για .NET
 ## Εισαγωγή
 Η μετατροπή εγγράφων PDF σε HTML, διατηρώντας παράλληλα την ακριβή απόδοση των γραμματοσειρών, αποτελεί μια συνηθισμένη πρόκληση που αντιμετωπίζουν οι προγραμματιστές. Αυτό το σεμινάριο παρέχει έναν ολοκληρωμένο οδηγό σχετικά με τη χρήση του Aspose.PDF για .NET για την αποτελεσματική διαχείριση των γραμματοσειρών κατά τη μετατροπή, διασφαλίζοντας συνεπές στυλ και αναγνωσιμότητα στην έξοδο HTML.
@@ -173,11 +166,3 @@ private static string CustomResourcesProcessing(SaveOptions.ResourceSavingInfo r
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις στο φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Κάντε το επόμενο βήμα στο ταξίδι σας για τη μετατροπή εγγράφων, εφαρμόζοντας αυτές τις στρατηγικές και εξερευνώντας περισσότερες λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

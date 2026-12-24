@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání textu do PDF pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -184,11 +179,3 @@ A: Ano, při volání uveďte požadované číslo stránky `addText`.
 - **Stáhnout:** [PDF verze Aspose](https://releases.aspose.com/pdf/java/)
 - **Nákup:** [Koupit licenci Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Vyzkoušejte si bezplatnou licenci](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

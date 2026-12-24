@@ -46,10 +46,6 @@ url: /it/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare PDF con tag usando Aspise.PDF per Java
 
 In questo tutorial imparerai **come creare PDF con tag** usando Aspose.PDF per Java. Il tagging aggiunge una struttura logica che i lettori di schermo possono interpretare, consentendoti di soddisfare la conformità PDF/UA, impostare la lingua del PDF e incorporare intestazioni e paragrafi per un documento completamente accessibile. Seguiamo il processo passo dopo passo.
@@ -214,10 +210,3 @@ A: Visita [la documentazione ufficiale di Aspose](https://reference.aspose.com/p
 - [Crea e gestisci PDF con tag usando Aspose.PDF per Java: migliora l'accessibilità nei tuoi documenti](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Crea PDF accessibili con immagini usando Aspose.PDF per Java: guida completa alla creazione di PDF con tag](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Crea tabelle con tag accessibili nei PDF usando Aspose.PDF per Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

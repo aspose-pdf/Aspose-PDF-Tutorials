@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Encrypt a PDF Document Using AES-256 Encryption with Aspose.PDF for Java
 
 ## Introduction
@@ -38,7 +33,6 @@ Before proceeding, ensure you have the following setup:
 
 - **Aspose.PDF for Java**: Use version 25.3 or later.
   
-
 ### Environment Setup Requirements
 
 - Install the Java Development Kit (JDK) on your system
@@ -105,11 +99,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

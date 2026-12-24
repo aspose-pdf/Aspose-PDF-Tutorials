@@ -22,10 +22,6 @@ title: إنشاء PDF مع علامات في C# – دليل Aspose PDF الكا
 url: /ar/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF مع علامات في C# – دليل Aspose PDF الكامل
 
 هل احتجت يومًا إلى **إنشاء PDF مع علامات** لكن لم تكن متأكدًا من أين تبدأ؟ في العديد من سيناريوهات الامتثال—مثل PDF/UA أو القسم 508—سيتعين عليك **كيفية وضع علامات على PDF** حتى يتمكن قارئ الشاشة من التنقل في المحتوى.  
@@ -196,8 +192,3 @@ Document
 ما الخطوات التالية؟ جرّب استبدال الـ span بوسم `/P` (فقرة)، جرب نصًا متعدد اللغات، أو أنشئ فهرسًا يحترم أيضًا تسلسل العلامات. كلما لعبت أكثر مع واجهة برمجة تطبيقات **create tagged pdf**، كلما أصبحت مستنداتك أكثر إمكانية وصول—بدون تكلفة إضافية، فقط بضع أسطر إضافية من الشيفرة.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

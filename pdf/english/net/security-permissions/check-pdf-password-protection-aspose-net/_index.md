@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Check if a PDF is Password Protected Using Aspose.PDF for .NET
 
 ## Introduction
@@ -174,11 +167,3 @@ We encourage you to try implementing the solution discussed here and see how it 
 - **Free Trial**: Start your trial at [Aspose Free Downloads](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: Apply for it through [Temporary License Page](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join the community discussions on the [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบบุ๊กมาร์กใน PDF โดยใช้ Aspose.PDF .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ A: แม้ว่าจะมีรุ่นทดลองใช้งาน�
 - **สนับสนุน:** [ฟอรั่มชุมชน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะจัดการบุ๊กมาร์กในเอกสาร PDF ได้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

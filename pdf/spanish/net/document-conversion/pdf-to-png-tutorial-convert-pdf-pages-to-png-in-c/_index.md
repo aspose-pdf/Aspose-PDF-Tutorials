@@ -22,10 +22,6 @@ title: tutorial de pdf a png – Convierte páginas PDF a PNG en C#
 url: /es/net/document-conversion/pdf-to-png-tutorial-convert-pdf-pages-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial pdf a png – Convertir páginas PDF a PNG en C#
 
 ¿Alguna vez te has preguntado cómo convertir cada página de un PDF en un archivo PNG nítido sin volverte loco? Eso es exactamente lo que resuelve este **tutorial pdf a png**. En solo unos minutos podrás **extraer imágenes de pdf** documentos, **crear png a partir de pdf**, e incluso **exportar pdf como png** para usar en galerías web o informes.
@@ -236,8 +232,3 @@ En este **tutorial pdf a png** cubrimos todo lo necesario para **extraer imágen
 Ahora tienes un fragmento sólido y listo para producción que **convierte pdf a png** de forma rápida y fiable. ¿Próximos pasos? Prueba ajustar el DPI para miniaturas, integra el código en una API web que devuelva PNG bajo demanda, o experimenta con otros dispositivos de Aspose como `JpegDevice` o `TiffDevice` para diferentes formatos de salida.
 
 ¿Tienes alguna variante que quieras compartir—tal vez necesitaste **extraer imágenes de pdf** pero conservar la resolución original? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

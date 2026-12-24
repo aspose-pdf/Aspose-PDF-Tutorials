@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Text with Solid Color in Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -151,11 +144,3 @@ A: Visit the [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) for commu
 - **Temporary License**: Apply for a temporary license [here](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to mastering PDF manipulation in .NET today, and unlock endless possibilities with Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

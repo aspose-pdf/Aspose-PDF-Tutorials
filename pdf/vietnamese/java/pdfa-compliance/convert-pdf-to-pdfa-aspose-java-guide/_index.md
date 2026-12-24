@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi PDF sang PDF/A bằng Aspose.PDF cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ A: Sử dụng `FileSpecification` lớp để đính kèm các tệp như XML t
 - **Tải về**: Truy cập phiên bản thư viện mới nhất từ [Aspose phát hành](https://releases.aspose.com/pdf/java/).
 - **Mua**: Nhận giấy phép của bạn thông qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu thử nghiệm bằng bản dùng thử miễn phí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

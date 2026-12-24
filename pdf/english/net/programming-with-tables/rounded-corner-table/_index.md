@@ -7,12 +7,6 @@ weight: 190
 url: /net/programming-with-tables/rounded-corner-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rounded Corner Table In PDF Document
 
 ## Introduction
@@ -172,11 +166,3 @@ You can purchase it directly from the [Aspose purchase page](https://purchase.as
 
 ### What if I need support?
 For assistance, you can visit the Aspose support forums at [Aspose Support](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

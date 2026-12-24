@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarovnání textu pro obsah řádků tabulky
 
 ## Zavedení
@@ -144,11 +138,3 @@ Ano, Aspose.PDF lze bez problémů integrovat do webových aplikací běžícíc
 
 ### Kde mohu získat podporu pro Aspose.PDF?
 V případě jakýchkoli dotazů nebo problémů se můžete obrátit na podporu komunity Aspose. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF szövegszerkesztés mesteri szintű elsajátítása az Aspose.PDF for .NET segítségével: Szöveg forgatása és testreszabása PDF-ekben
 
 ## Bevezetés
@@ -201,12 +194,3 @@ V: Ellenőrizze még egyszer a `Position` koordinátákat, és győződjön meg 
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

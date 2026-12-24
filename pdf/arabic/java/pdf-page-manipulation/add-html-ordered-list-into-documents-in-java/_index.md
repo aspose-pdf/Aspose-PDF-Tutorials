@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة قائمة HTML مرتبة إلى المستندات في Java
-
 
 في هذا البرنامج التعليمي، سنرشدك خلال عملية إضافة قائمة HTML مرتبة إلى المستندات باستخدام Aspose.PDF لجافا. Aspose.PDF لجافا هي مكتبة فعّالة تتيح لك إنشاء مستندات PDF ومعالجتها وتحويلها في تطبيقات جافا. 
 
@@ -92,11 +85,3 @@ Aspose.PDF لجافا هي مكتبة تجارية، وقد تحتاج إلى ش
 ### هل هناك أي ميزات أخرى يوفرها Aspose.PDF لـJava؟
 
 نعم، يوفر Aspose.PDF لجافا مجموعة واسعة من الميزات للعمل مع مستندات PDF، بما في ذلك استخراج النصوص وتحويلها، وغيرها. يمكنك الاطلاع على الوثائق على [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) لمزيد من المعلومات التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

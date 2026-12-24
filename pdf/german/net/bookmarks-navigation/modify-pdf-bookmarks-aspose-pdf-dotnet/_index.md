@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ändern Sie PDF-Lesezeichen mit Aspose.PDF für .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -188,11 +181,3 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Lösungen in Ihren P
 - **Support-Forum:** [Treten Sie der Community bei](https://forum.aspose.com/c/pdf/10)
 
 Mit diesen Tools und Kenntnissen sind Sie bestens gerüstet, um Ihre PDFs effektiver zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

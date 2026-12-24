@@ -7,12 +7,6 @@ weight: 110
 url: /net/annotations/lnkannotationlinewidth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lnk Annotation Line Width
 
 ## Introduction
@@ -156,11 +150,3 @@ Absolutely! You can add as many ink annotations as you like to a single page by 
 
 ### How do I remove an ink annotation from a PDF?  
 You can remove an annotation using the `doc.Pages[1].Annotations.Delete(a1)` method, where `a1` is your annotation object.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

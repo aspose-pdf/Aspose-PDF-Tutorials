@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Page Stamps in PDFs Using Aspose.PDF for .NET
 
 In today's digital landscape, programmatically modifying PDF documents is essential for businesses and developers. Adding watermarks, logos, or stamps ensures consistency across documents. This tutorial guides you through adding page stamps using Aspose.PDF for .NET, a robust library for PDF manipulation.
@@ -155,11 +148,3 @@ Explore additional features of Aspose.PDF for .NET like merging PDFs or extracti
 - **Free Trial**: [Aspose Free Trials](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

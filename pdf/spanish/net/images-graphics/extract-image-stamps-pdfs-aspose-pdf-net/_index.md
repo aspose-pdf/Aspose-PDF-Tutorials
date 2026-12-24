@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial: Cómo extraer sellos de imagen de archivos PDF con Aspose.PDF .NET
 
 ## Introducción
@@ -180,11 +173,3 @@ Para explorar más a fondo las capacidades de Aspose.PDF, considere sumergirse e
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Al dominar estas técnicas, podrá mejorar sus capacidades de procesamiento de PDF y optimizar los flujos de trabajo de documentos con Aspose.PDF para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

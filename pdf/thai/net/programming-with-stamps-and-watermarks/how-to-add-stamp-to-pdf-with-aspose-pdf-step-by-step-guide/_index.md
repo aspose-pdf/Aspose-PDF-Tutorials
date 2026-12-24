@@ -23,10 +23,6 @@ title: วิธีเพิ่มตราประทับลงใน PDF �
 url: /th/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มตราประทับลงใน PDF ด้วย Aspose.Pdf – คู่มือขั้นตอนโดยละเอียด
 
 **How to add stamp** ไปยัง PDF เป็นความต้องการทั่วไปเมื่อคุณต้องการทำแบรนด์, รับรอง, หรือเพียงแค่ใส่คำอธิบายลงในเอกสาร เคยสงสัยไหมว่าวิธีที่ง่ายที่สุดในการวางตราประทับ PDF โดยไม่ต้องต่อสู้กับกราฟิกระดับต่ำ? ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันที่สมบูรณ์พร้อมรันที่ไม่เพียงแสดง **how to add stamp** แต่ยังอธิบาย *ทำไม* แต่ละบรรทัดถึงสำคัญ
@@ -209,8 +205,3 @@ pdfDocument.Pages[1].AddStamp(imageStamp);
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองใส่ตราประทับทุกหน้าในลูป, ทดลองฟอนต์ต่าง ๆ, หรือรวม Image และ Text Stamp เพื่อสร้างตราประทับแบบมืออาชีพ. ไม่มีขีดจำกัด, และด้วย Aspose.Pdf คุณมีเอนจินที่เชื่อถือได้อยู่เบื้องหลัง
 
 หากคุณเจออุปสรรคใด ๆ ฝากคอมเมนต์หรือดูเอกสาร Aspose.Pdf สำหรับตัวเลือกการปรับแต่งเชิงลึก. ขอให้สนุกกับการตราประทับ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

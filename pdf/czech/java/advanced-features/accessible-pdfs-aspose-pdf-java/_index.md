@@ -75,10 +75,6 @@ url: /cs/java/advanced-features/accessible-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak označit PDF v Javě pomocí Aspose.PDF – kompletní průvodce
 
 V tomto komplexním tutoriálu se naučíte **how to tag PDF** dokumenty pomocí Aspose.PDF pro Javu, vytvářet plně přístupné soubory, které splňují požadavky WCAG PDF accessibility requirements. Provedeme vás nastavením názvu PDF, definováním jazyka dokumentu a vytvořením **tagged PDF** se správnou strukturou nadpisů (H1‑H6) a odstavců, aby čtečky obrazovky mohly vaše soubory snadno procházet. Na konci také zjistíte, jak **add alt text pdf** pro obrázky a **add paragraph pdf java** k vytvoření bohatého, přístupného obsahu.
@@ -308,10 +304,3 @@ A: Rozhodně. API je zpětně kompatibilní s JDK 8 a funguje bez problémů n
 - [Vytvoření přístupných označených PDF pomocí Aspose.PDF pro Java: krok za krokem](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Vytvoření přístupných PDF s obrázky pomocí Aspose.PDF pro Java: kompletní průvodce tvorbou označených PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Vytváření a správa označených PDF pomocí Aspose.PDF pro Java: zlepšení přístupnosti vašich dokumentů](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

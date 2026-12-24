@@ -24,10 +24,6 @@ title: Jak narysować prostokąt w PDF przy użyciu C# – Przewodnik krok po kr
 url: /pl/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narysować prostokąt w PDF przy użyciu C# – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak narysować prostokąt** w PDF bez walki z niskopoziomową składnią PDF? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy muszą zwizualizować ramkę, obszar podświetlenia lub prosty element dekoracyjny w generowanym dokumencie. Dobre wieści? Z Aspose.Pdf dla .NET proces jest dziecinnie prosty.
@@ -224,8 +220,3 @@ Omówiliśmy **how to draw rectangle** w PDF przy użyciu Aspose.Pdf dla C#. Two
 Następnie możesz zbadać **draw shape on pdf** poza prostokątami — pomyśl o kołach, poliliniach lub własnych ścieżkach SVG. Albo zagłębić się w renderowanie tekstu, wstawianie obrazów i manipulację formularzami PDF, aby tworzyć w pełni funkcjonalne raporty. Biblioteka Aspose.Pdf oferuje bogate API, a po opanowaniu podstaw przedstawionych tutaj jesteś gotowy do eksperymentów.
 
 Szczęśliwego kodowania i niech Twoje PDF-y zawsze wyglądają dokładnie tak, jak sobie wyobrażasz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

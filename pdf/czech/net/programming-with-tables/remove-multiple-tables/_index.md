@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání více tabulek v dokumentu PDF
 
 ## Zavedení
@@ -136,11 +130,3 @@ Ano, můžete použít Aspose.PDF s omezenou funkčností nebo požádat o [doč
 
 ### Jak nainstaluji Aspose.PDF pro .NET?
 Soubor Aspose.PDF si můžete nainstalovat pomocí NuGetu ve Visual Studiu nebo si jej stáhnout z [Stránka s vydáním Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

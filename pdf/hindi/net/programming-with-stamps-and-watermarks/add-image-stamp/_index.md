@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में इमेज स्टैम्प जोड़ें
 
 ## परिचय
@@ -141,11 +135,3 @@ Aspose.PDF विभिन्न छवि प्रारूपों का �
 
 ### मैं Aspose.PDF पर अधिक दस्तावेज़ कहां पा सकता हूं?  
 आप संपूर्ण API संदर्भ और दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

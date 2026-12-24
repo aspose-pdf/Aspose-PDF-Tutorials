@@ -21,10 +21,6 @@ title: C#에서 Aspose PDF를 사용하여 PDF에 투명도 추가 – 단계별
 url: /ko/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PDF를 사용한 C# PDF 투명도 추가 – 완전 튜토리얼
 
 저수준 PDF 구문을 다루지 않고 **PDF에 투명도를 추가하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 도형이나 텍스트를 반투명하게 만들 필요가 있습니다—워터마크, 오버레이 그래픽, 혹은 문서 내부의 미묘한 UI 힌트 등을 생각해 보세요.  
@@ -241,8 +237,3 @@ class AddTransparencyDemo
 
 ### 오래된 PDF 뷰어에서도 작동하나요?
 대부분의 최신 뷰어(Adobe Reader, Foxit, Chrome)는 기본 `ca`/`CA` 불투명도 키를 지원합니다. 매우 오래된 뷰어는 이를 무시하고 도형을 완전히 불투명하게 렌더링할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

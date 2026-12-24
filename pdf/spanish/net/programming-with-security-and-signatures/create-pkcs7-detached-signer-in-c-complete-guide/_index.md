@@ -49,10 +49,6 @@ title: Crear firmante PKCS7 desvinculado en C# – Guía completa
 url: /es/net/programming-with-security-and-signatures/create-pkcs7-detached-signer-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear firmante PKCS7 separado en C# – Guía completa
 
 ¿Alguna vez necesitaste **crear firmante PKCS7 separado** en C# pero no sabías por dónde empezar? No eres el único. Ya sea que estés construyendo un flujo de trabajo de documentos seguro o necesites una firma digital conforme para PDFs legales, dominar un firmante PKCS7 separado es una habilidad crucial para cualquier desarrollador .NET.
@@ -205,15 +201,8 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 A continuación se muestra el programa completo, listo para copiar y pegar. Compila con .NET 6+ y el paquete más reciente de Aspose.Pdf para .NET.
 
-
-
 ## Tutoriales relacionados
 
 - [Crear formularios PDF interactivos con Aspose.PDF Java: Guía completa](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Crear sellos PDF personalizados Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Crear tablas personalizadas en PDFs Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

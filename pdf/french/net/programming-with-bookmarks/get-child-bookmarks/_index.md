@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les signets des enfants dans un fichier PDF
 
 ## Introduction
@@ -132,11 +126,3 @@ Vous pouvez acheter une licence pour Aspose.PDF [ici](https://purchase.aspose.co
 
 ### Et si j'ai besoin d'aide ?
 Si vous avez des questions ou avez besoin d'aide, vous pouvez visiter le forum d'assistance Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

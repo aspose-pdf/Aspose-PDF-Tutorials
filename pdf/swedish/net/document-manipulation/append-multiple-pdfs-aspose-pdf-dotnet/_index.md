@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar flera PDF-filer effektivt med Aspose.PDF för .NET
 
 ## Introduktion
@@ -172,11 +165,3 @@ Redo att ta kontroll över dina PDF-sammanslagningsuppgifter? Testa att implemen
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Med dessa resurser till ditt förfogande är du väl rustad för att ta itu med alla PDF-sammanfogningsutmaningar med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

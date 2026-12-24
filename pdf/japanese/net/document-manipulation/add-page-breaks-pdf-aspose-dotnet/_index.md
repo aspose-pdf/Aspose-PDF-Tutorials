@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF ドキュメントに改ページを追加する方法
 
 ## 導入
@@ -200,12 +193,3 @@ Aspose.PDF for .NET を使って、様々な方法で PDF に改ページを追�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 この包括的なガイドを活用すれば、Aspose.PDF for .NET を使った PDF 処理能力を強化できます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

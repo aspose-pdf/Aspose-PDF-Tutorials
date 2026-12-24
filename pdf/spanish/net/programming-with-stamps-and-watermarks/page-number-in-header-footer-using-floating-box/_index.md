@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Número de página en el encabezado y pie de página mediante cuadro flotante
 
 ## Introducción
@@ -153,11 +147,3 @@ Puede recorrer todas las páginas de su documento y aplicar el Cuadro flotante a
 
 ### ¿Qué pasa si necesito ayuda para funciones adicionales?  
 Para cualquier pregunta o soporte adicional, puede visitar el [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

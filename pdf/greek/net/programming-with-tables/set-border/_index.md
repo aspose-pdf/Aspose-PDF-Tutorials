@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιγράμματος σε PDF σε πίνακα
 
 ## Εισαγωγή
@@ -184,11 +178,3 @@ doc.Save(dataDir);
 
 ### Υπάρχει τρόπος να εφαρμόσω στυλ στα κελιά του πίνακα;  
 Σίγουρα! Μπορείτε να ορίσετε διάφορες ιδιότητες όπως χρώμα φόντου, στυλ κειμένου και στοίχιση στο `Cell` αντικείμενο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

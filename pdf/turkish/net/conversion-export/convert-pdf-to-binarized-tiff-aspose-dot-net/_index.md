@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'yi İkili TIFF'e Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -206,12 +199,3 @@ Bu öğreticiyi takip ederek, Aspose.PDF for .NET kullanarak bir PDF'yi ikili bi
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Belge işleme ve analizini kolaylaştırmak için bu çözümü projelerinizde uygulamaya çalışın. Herhangi bir sorunla karşılaşırsanız, Aspose destek forumları aracılığıyla bize ulaşmaktan çekinmeyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

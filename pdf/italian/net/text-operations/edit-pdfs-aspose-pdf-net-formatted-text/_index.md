@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare i PDF con Aspose.PDF per .NET: aggiungere testo formattato è facile
 
 ## Introduzione
@@ -179,11 +172,3 @@ A5: Sì, supporta lo sviluppo multipiattaforma con .NET Core e versioni successi
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sfrutta la potenza di Aspose.PDF per .NET e trasforma il modo in cui gestisci i PDF nei tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

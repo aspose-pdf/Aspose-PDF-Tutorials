@@ -29,10 +29,6 @@ title: Cách sửa các tệp PDF bằng Aspose.Pdf – Hướng dẫn toàn di�
 url: /vi/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sửa Các Tệp PDF bằng Aspose.Pdf – Hướng Dẫn Toàn Diện
 
 Việc sửa các tệp PDF không mở được có thể là một cơn đau đầu thực sự, đặc biệt khi tài liệu quan trọng. May mắn là, với Aspose.Pdf cho .NET bạn có thể mở PDF bị hỏng, sửa PDF bị hỏng và có được một bản sao sạch mà không gặp khó khăn. Trong hướng dẫn này, chúng tôi sẽ đi qua **cách sửa PDF** từng bước, từ việc tải tệp bị hỏng đến lưu phiên bản đã sửa mà bất kỳ trình đọc PDF nào cũng chấp nhận.
@@ -277,8 +273,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Sửa Các Tệp PDF – Hướng Dẫn C# Toàn Diện với Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Cách Gộp Các Tệp PDF Sử Dụng Aspose.PDF cho .NET: Kết Nối Luồng và Bảo Vệ Cấu Trúc Logic](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Cách Thêm Các Tệp PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

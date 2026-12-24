@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật với màu Alpha
 
 ## Giới thiệu
@@ -139,11 +133,3 @@ Aspose.PDF cho .NET cung cấp bản dùng thử miễn phí. Để có quyền 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) nơi bạn có thể đặt câu hỏi và tìm câu trả lời cho những vấn đề thường gặp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie Seiten aus einer PDF-Datei mit Aspose.PDF .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -145,11 +138,3 @@ Bereit für den nächsten Schritt? Tauchen Sie tiefer ein und entdecken Sie unse
 - **Kostenlose Testversion**: Starten Sie mit einer Testversion zu Testzwecken ab [dieser Link](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: Beantragen Sie einen erweiterten Zugang ohne Kosten [Hier](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Diskutieren Sie mit auf unserer [Aspose Forum](https://forum.aspose.com/c/pdf/10) um Hilfe zu erhalten und Wissen auszutauschen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

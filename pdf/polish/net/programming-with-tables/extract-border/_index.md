@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij obramowanie w pliku PDF
 
 ## Wstęp
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Teraz, gdy omówiliśmy już podstawy, możemy przejść do przewodnika krok po kroku, w którym szczegółowo wyjaśnimy każdą część kodu.
-
 
 ## Krok 1: Ładowanie dokumentu PDF
 
@@ -77,7 +70,6 @@ Oto szczegółowe informacje:
 - Macierz definiuje sposób transformacji grafiki. Potrzebujemy macierzy inwersji, ponieważ PDF i .NET mają różne układy współrzędnych.
 
 ## Krok 3: Przetwarzanie zawartości pliku PDF
-
 
 Plik PDF zawiera serię poleceń rysunkowych. Musimy przetworzyć każde z tych poleceń, aby zidentyfikować i wyodrębnić informacje o obramowaniu.
 
@@ -172,11 +164,3 @@ Jeśli Twój plik PDF nie zawiera widocznych obramowań, proces ekstrakcji grafi
 
 ### Czy mogę zapisać dane wyjściowe w formatach innych niż PNG?  
 Tak, po prostu zmień `ImageFormat.Png` do innego obsługiwanego formatu, takiego jak `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

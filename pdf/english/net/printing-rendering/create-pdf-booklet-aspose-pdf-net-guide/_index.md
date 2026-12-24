@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a PDF Booklet Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -179,12 +172,3 @@ A: While Aspose.PDF is robust, extremely large documents might require additiona
 - **Support:** [Aspose Forums](https://forum.aspose.com/c/pdf/10)
 
 Now, go ahead and implement these techniques in your .NET projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

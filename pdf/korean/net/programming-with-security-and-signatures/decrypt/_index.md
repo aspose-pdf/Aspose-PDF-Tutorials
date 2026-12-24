@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 복호화
 
 ## 소개
@@ -140,11 +134,3 @@ Aspose.PDF는 무료가 아니지만 다음을 사용하여 시도할 수 있습
 
 ### 도움이 필요하면 어디에서 도움을 받을 수 있나요?
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 掌握 PDF 标题自定义
 
 ## 介绍
@@ -191,11 +186,3 @@ PDF 中的自定义页眉可应用于各个行业：
 - **免费试用**：尝试一下 Aspose.PDF，其网站上提供免费试用版。
 - **临时执照**：在开发过程中获取临时许可证以解锁所有功能。
 - **支持**：如有任何疑问，请访问 [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/) 寻求社区支持和援助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

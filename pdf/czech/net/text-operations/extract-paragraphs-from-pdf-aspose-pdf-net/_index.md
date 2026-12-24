@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat odstavce z PDF pomocí Aspose.PDF .NET: Komplexní průvodce
 
 ## Zavedení
@@ -173,11 +166,3 @@ A5: Uvedený příklad se zaměřuje na text. Pro extrakci obrázků se podívej
 - **Dokumentace**: [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Stáhnout**: [Nejnovější vydání](https://releases.aspose.com/pdf/net/)
 - **Nákup**: [Koupit licenci](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

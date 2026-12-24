@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Poprawa wydajności konwersji TIFF do PDF
 
 ## Wstęp
@@ -205,11 +199,3 @@ Oczywiście! Aspose.PDF obsługuje różne formaty obrazów i możesz je dodawa�
 
 ### Czy można dodać znaki wodne do wygenerowanego pliku PDF?  
 Tak, Aspose.PDF pozwala na dodawanie znaków wodnych do pliku PDF. Można to zrobić po dodaniu wszystkich obrazów do dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

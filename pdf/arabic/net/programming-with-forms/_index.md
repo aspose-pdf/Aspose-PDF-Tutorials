@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام النماذج
 
 تُعد دروس Aspose.PDF لـ .NET "البرمجة باستخدام النماذج" موارد أساسية للمطورين الذين يرغبون في إنشاء نماذج PDF تفاعلية ومعالجتها. تُقدم هذه الدروس مقدمة مُفصلة حول وظائف إنشاء نماذج PDF وتحريرها وتعبئتها باستخدام مكتبة Aspose.PDF لـ .NET. ستتعلم كيفية إنشاء حقول النماذج، وإضافة الأزرار، وإجراء عمليات التحقق والحسابات، واستخراج البيانات من النماذج المكتملة. ستتمكن من خلال هذه الدروس من تطوير تطبيقات فعّالة لمعالجة نماذج PDF في مشروع .NET الخاص بك.
@@ -55,11 +49,3 @@
 | [استيراد FDF إلى PDF باستخدام C# – دليل شامل خطوة بخطوة](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) تعرّف على كيفية استيراد ملفات FDF إلى مستندات PDF باستخدام Aspose.PDF لـ .NET مع C# خطوة بخطوة. |
 
 | [كيفية إنشاء PDF باستخدام Aspose – إضافة حقل إلى مجموعة](./how-to-create-pdf-with-aspose-add-field-to-collection/) تعرّف على كيفية إضافة حقل إلى مجموعة في مستند PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة.  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

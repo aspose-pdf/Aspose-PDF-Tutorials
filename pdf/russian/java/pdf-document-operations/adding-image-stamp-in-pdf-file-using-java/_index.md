@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление штампа изображения в файл PDF с помощью Java
-
 
 ## Введение в добавление штампа изображения в файл PDF с помощью Java
 
@@ -97,11 +90,3 @@ Aspose.PDF для Java поддерживает различные формат�
 ### Где я могу найти больше примеров и документации по Aspose.PDF для Java?
 
 Подробную документацию и примеры можно найти на веб-сайте Aspose.PDF для Java по адресу [здесь](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

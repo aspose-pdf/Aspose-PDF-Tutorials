@@ -32,10 +32,6 @@ title: Hoe handtekeningen uit een Word‑document te halen in C#
 url: /nl/net/digital-signatures/how-to-get-signatures-from-a-word-document-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe handtekeningen uit een Word‑document halen in C#
 
 Als je **handtekeningen wilt ophalen** uit een Microsoft Word‑bestand, laat deze tutorial je de exacte code zien en legt uit waarom elke stap belangrijk is. Je leert ook hoe je **digitale handtekeningen** kunt lezen die zijn aangebracht met Microsoft Office of een externe ondertekenings‑tool.
@@ -240,8 +236,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Open Signed PDF – How to Read Its Digital Signatures](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
 - [How to Extract Signatures from a PDF in C# – Step‑by‑Step Guide](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

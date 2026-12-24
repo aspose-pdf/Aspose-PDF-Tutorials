@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET で PDF に計測線注釈を追加する方法
 
 ## 導入
@@ -195,11 +188,3 @@ Aspose.PDF を使用する場合は、最適なパフォーマンスを得るた
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このチュートリアルが、PDFに計測線注釈を追加する際のお役に立てば幸いです。Aspose.PDF .NETの様々な機能を試して、ドキュメントの可能性をさらに広げてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

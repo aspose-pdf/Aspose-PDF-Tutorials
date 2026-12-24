@@ -24,10 +24,6 @@ title: Δημιουργία πλήρους σελίδας PDF ειδοποίησ
 url: /el/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πλήρους σελίδας ειδοποίησης PDF – Γρήγορος οδηγός C#
 
 Χρειάζεστε **γρήγορη δημιουργία πλήρους σελίδας ειδοποίησης PDF**; Σε αυτό το tutorial θα σας δείξουμε πώς να προσθέσετε ένα μεγάλο κείμενο επικάλυψης σε οποιαδήποτε σελίδα PDF χρησιμοποιώντας C#.  
@@ -192,8 +188,3 @@ class Program
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να συνδυάσετε αυτήν την τεχνική με δυναμικά δεδομένα—πάρτε το κείμενο της ειδοποίησης από μια βάση δεδομένων, εφαρμόστε διαφορετικά χρώματα ανά τμήμα, ή δημιουργήστε μια παρτίδα σφραγισμένων PDF σε παράλληλη εκτέλεση. Οι δυνατότητες είναι ατελείωτες, και το ίδιο μοτίβο που μόλις μάθατε θα σας εξυπηρετήσει.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα thumbs‑up, μοιραστείτε το με συναδέλφους, ή αφήστε ένα σχόλιο με τις δικές σας παραλλαγές. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

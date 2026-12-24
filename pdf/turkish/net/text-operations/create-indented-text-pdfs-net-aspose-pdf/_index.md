@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF Kullanarak .NET'te Girintili Metinli PDF'ler Nasıl Oluşturulur
 
 ## giriiş
@@ -179,11 +172,3 @@ Artık Aspose.PDF for .NET kullanarak girintili metin satırlarına sahip PDF'le
 - **Destek:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Artık girintili metin PDF'lerini kolaylıkla oluşturabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

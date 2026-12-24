@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση αχρησιμοποίητων αντικειμένων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -120,11 +114,3 @@ pdfDocument.Save(dataDir);
 
 ### Απαιτείται άδεια χρήσης για τη χρήση του Aspose.PDF για .NET;
 Ναι, το Aspose.PDF για .NET απαιτεί άδεια χρήσης για να ξεκλειδώσετε όλες τις λειτουργίες. Μπορείτε να αποκτήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) ή αγοράστε μια πλήρη άδεια χρήσης [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

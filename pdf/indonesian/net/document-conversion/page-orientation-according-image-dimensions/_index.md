@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Orientasi Halaman Berdasarkan Dimensi Gambar
 
 ## Perkenalan
@@ -149,11 +143,3 @@ Anda dapat menemukan dukungan di [Forum Aspose](https://forum.aspose.com/c/pdf/1
 
 ### Jenis berkas apa yang dapat saya ubah ke PDF menggunakan Aspose?
 Aspose.PDF mendukung berbagai format file, termasuk gambar, dokumen Word, lembar kerja Excel, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

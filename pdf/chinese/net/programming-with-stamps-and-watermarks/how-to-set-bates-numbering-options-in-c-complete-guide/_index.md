@@ -49,10 +49,6 @@ title: 如何在 C# 中设置 Bates 编号选项——完整指南
 url: /zh/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中设置 Bates 编号选项 – 完整指南
 
 如果你需要 **如何在 C# 中设置 Bates 编号选项**，本指南将一步步带你完成。你将学习如何配置起始编号、添加前缀，以及在使用 GroupDocs API 将 Word 文档转换为 PDF 时应用编号。
@@ -236,7 +232,6 @@ viewer.View(viewOptions); // OCR step
 
 祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步运用这些技巧。每篇资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并探索替代实现方式。
@@ -244,8 +239,3 @@ viewer.View(viewOptions); // OCR step
 - [在 C# 中为 PDF 添加 Bates 编号 – 完整指南](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [使用 Aspose.PDF for .NET 为 PDF 添加并自定义页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [使用 Aspose.PDF for .NET 在 PDF 中添加文本戳脚注 – 步骤详解](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

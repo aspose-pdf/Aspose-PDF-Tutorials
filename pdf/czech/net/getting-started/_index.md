@@ -5,12 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF Úvodní tutoriály pro .NET vývojáře
 
 Začněte svou cestu s těmito základními tutoriály k Aspose.PDF, které vás provedou instalací, konfigurací licencování a vytvořením vašich prvních PDF dokumentů v .NET. Naše průvodce pro začátečníky ukazují, jak nastavit vývojové prostředí, inicializovat knihovnu Aspose.PDF a provádět základní operace s PDF. Postupujte podle těchto tutoriálů, abyste si rychle osvojili základy a připravili se na pokročilejší úlohy manipulace s PDF ve vašich .NET aplikacích.
@@ -46,11 +40,3 @@ Podrobný návod, jak pomocí PowerShell nainstalovat NuGet balíčky do vašeho
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

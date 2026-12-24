@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontvang bron van annotatie
 
 ## Invoering
@@ -195,11 +189,3 @@ Voor ondersteuning kunt u terecht op het Aspose-forum dat speciaal is gewijd aan
 
 ### Kan ik Aspose.PDF rechtstreeks kopen?
 Absoluut! Je kunt het product kopen via de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

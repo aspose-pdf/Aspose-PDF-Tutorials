@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF文書を縮小する
 
 ## 導入
@@ -29,7 +23,6 @@ PDFファイルのサイズを簡単に縮小したいですか？まさにう�
 4. サンプルPDF：作業に使用するサンプルPDFファイルも必要です。このチュートリアルでは、「ShrinkDocument.pdf」を使用します。
 
 これらすべてが揃ったら、コーディングを始める準備が整います。
-
 
 ## パッケージのインポート
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 その `"YOUR DOCUMENT DIRECTORY"` は単なるプレースホルダです。PDF文書が保存されている実際のパスに置き換えてください。
 
 ファイルパスを指定することで、プログラムは圧縮したいドキュメントの場所を確実に認識できます。パスを指定しないと、プログラムはどのファイルを最適化すべきか判断できません。
-
 
 ## ステップ2: PDFドキュメントを開く
 
@@ -124,11 +116,3 @@ pdfDocument.Save(dataDir);
 
 ### この方法でもサイズが十分に縮小されない場合、PDF をさらに縮小する方法はありますか?
 はい、画像を圧縮したり、解像度を下げたり、不要なメタデータを削除したりすることで、ファイル サイズをさらに削減できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

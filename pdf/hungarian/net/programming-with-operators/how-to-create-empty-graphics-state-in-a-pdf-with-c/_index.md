@@ -34,10 +34,6 @@ title: Üres grafikai állapot létrehozása PDF-ben C#‑val
 url: /hu/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre üres grafikai állapotot PDF-ben C#‑vel
 
 Ha **üres grafikai állapotot** kell létrehoznod egy PDF‑ben, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg C#‑vel és az Aspose.Pdf‑vel. Egy teljes, futtatható példát láthatsz, amely egy új bejegyzést ad a lap ExtGState szótárához anélkül, hogy a meglévő tartalmat befolyásolná.
@@ -242,8 +238,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre szaggatott vonalakat PDF‑ekben az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Hogyan távolítsunk el grafikákat PDF‑ekből az Aspose.PDF .NET‑vel: Teljes útmutató](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Hogyan hozzunk létre és töltsünk ki téglalapokat PDF‑ekben az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

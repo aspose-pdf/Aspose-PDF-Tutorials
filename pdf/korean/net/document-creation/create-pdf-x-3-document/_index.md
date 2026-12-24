@@ -52,23 +52,11 @@ og_description: PDF를 만들고, 페이지를 추가하고, PDF/X‑3로 변환
 og_image_alt: PDF를 생성하고, 세 페이지를 추가하고, PDF/X‑3로 변환한 뒤, Aspose.Pdf for .NET을 사용하여 저장하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 세 페이지가 포함된 PDF/X‑3 문서 만들기
 이 튜토리얼에서는 Aspose.Pdf for .NET을 사용하여 새 PDF 문서를 생성하고, 빈 페이지 세 개를 삽입한 뒤, 변환 오류를 캡처하면서 파일을 PDF/X‑3 규격으로 변환하고, 최종적으로 결과를 디스크에 기록하는 방법을 배웁니다. 처음부터 산업 표준 PDF/X‑3 파일을 만들어야 할 때 유용한 방법입니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -106,12 +94,3 @@ A: 예, `pdfDoc.Convert` 메서드는 `conversionLog`에 지정된 파일을 생
 
 **Q: 문제 객체를 삭제한 후에도 문서를 PDF/X‑3 규격에 맞출 수 없으면 어떻게 되나요?**  
 A: 변환이 여전히 실패하면 Aspose.Pdf가 예외를 발생시킵니다; `using` 블록은 여전히 `Document`를 해제하고, `pdfDoc.Save`는 성공적인 변환 후에만 호출되므로 부분적인 출력은 저장되지 않습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

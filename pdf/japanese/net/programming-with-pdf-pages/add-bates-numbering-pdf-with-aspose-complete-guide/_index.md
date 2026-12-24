@@ -20,10 +20,6 @@ title: AsposeでPDFにベーツ番号付けを追加する – 完全ガイド
 url: /ja/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose でベーツ番号付与 PDF を追加する – 完全ガイド
 
 ベーツ番号付き PDF を **add bates numbering pdf** したいけど、どこから始めればいいか分からないことはありませんか？ 法務チームや監査人、大量の文書バンドルを扱うすべての人がこの壁にぶつかります。 良いニュースは、Aspose.Pdf for .NET を使えば数行のコードで実現でき、**add new page pdf** オブジェクトの追加、**apply bates number**、そして後からの **update bates numbering** 方法も学べます。
@@ -209,8 +205,3 @@ Aspose.Pdf を使って **add bates numbering pdf** を行うための、明確�
 - アーカイブ用途なら Aspose の PDF/A 準拠機能を探る
 
 ぜひ試してみて、配置を微調整したり、スタンプテキストを変えてみたりしてください。問題があれば Aspose コミュニティフォーラムで質問すれば解決への手助けが得られます。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

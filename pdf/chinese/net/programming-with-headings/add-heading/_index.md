@@ -54,23 +54,11 @@ og_description: 学习使用几行 .NET 代码创建 PDF、设置语言和标题
 og_image_alt: 指南：展示如何使用 Aspose.PDF for .NET 在 PDF 中添加标题、设置语言和标题
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 向 PDF 添加标题、语言和文档标题。
 本教程将指导您使用 Aspose.PDF for .NET 创建新 PDF 文档、分配默认语言和文档标题，并插入一级标题。您将了解如何使用 Document、ITaggedContent、StructureElement 和 HeaderElement 类生成符合可访问性工具要求的正确标记的 PDF。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -111,12 +99,3 @@ A: `SetTitle` 将提供的字符串写入 PDF 文档元数据的标题字段，�
 
 **Q: 如果省略 `rootElement.AppendChild(header)` 会怎样？**  
 A: 标题元素将不会被添加到逻辑结构树中，因此不会出现在 PDF 输出中，也不会被可访问性工具识别为标题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo tài liệu PDF C# – Thêm đánh số Bates
 url: /vi/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu PDF C# – Thêm Số Bates
 
 Bạn đã bao giờ **create PDF document C#** và sau đó gắn mỗi trang với một định danh duy nhất cho mục đích pháp lý hoặc lưu trữ chưa? Bạn không phải là người duy nhất—các công ty luật, tòa án, và thậm chí các tập đoàn lớn thường hỏi: “Làm thế nào để tự động **add Bates numbers** vào PDF của tôi?” Tin tốt là chỉ với vài dòng mã, bạn có thể tạo một PDF, rải số Bates lên mọi trang, và lưu kết quả mà không cần mở bất kỳ trình chỉnh sửa nào.
@@ -185,8 +181,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp với tính năng **
 Happy coding, và chúc các PDF của bạn luôn được đánh số hoàn hảo! 
 
 ![Ảnh chụp màn hình của trình xem PDF hiển thị tạo tài liệu pdf c# với số Bates đã áp dụng](image-placeholder.png "tạo tài liệu pdf c# với số Bates")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

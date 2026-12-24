@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strona PDF do TIFF
 
 ## Wstęp
@@ -142,11 +136,3 @@ Tak, poprzez dostosowanie zakresu stron i ustawień TIFF możesz wygenerować wi
 
 ### Jak mogę pominąć puste strony podczas konwersji?
 Ustaw `SkipBlankPages` nieruchomość w `TiffSettings` Do `true` aby automatycznie pomijać puste strony.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

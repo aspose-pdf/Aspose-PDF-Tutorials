@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Karakteri Vurgula
 
 ## giriiş
@@ -167,11 +161,3 @@ Evet, ticari kullanım için geçerli bir lisansa ihtiyacınız var ancak test a
 
 ### Daha fazla dokümanı nerede bulabilirim?
 Şuna başvurabilirsiniz: [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Uygulama ve özellikler hakkında daha detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

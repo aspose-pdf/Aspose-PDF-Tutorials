@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 글꼴을 포함하고 하위 집합으로 지정하는 방법
 
 ## 소개
@@ -178,12 +171,3 @@ Aspose.PDF로 작업할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 PDF 관리 기술을 혁신할 준비가 되셨나요? 지금 바로 이 기술들을 구현해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

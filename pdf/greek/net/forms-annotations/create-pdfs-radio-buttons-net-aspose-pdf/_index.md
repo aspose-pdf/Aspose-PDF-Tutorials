@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε PDF με κουμπιά επιλογής σε .NET χρησιμοποιώντας το Aspose.PDF
 
 ## Εισαγωγή
@@ -227,11 +220,3 @@ Console.WriteLine("\nNew doc with 3 items radio button created successfully.\nFi
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε πλήρως εξοπλισμένοι για να ξεκινήσετε την ενσωμάτωση διαδραστικών κουμπιών ραδιοφώνου στα PDF σας χρησιμοποιώντας το Aspose.PDF σε .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

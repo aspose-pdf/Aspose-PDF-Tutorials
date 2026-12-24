@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukryj numery stron w spisie treści
 
 ## Wstęp
@@ -43,7 +37,6 @@ Teraz, gdy Twoje środowisko jest gotowe, a pakiety zaimportowane, omówmy każd
 ## Krok 1: Zainicjuj swój dokument PDF
 
 Pierwszą rzeczą, którą musimy zrobić, jest utworzenie nowego dokumentu PDF i dodanie strony ze spisem treści.
-
 
 ```csharp
 // Ścieżka do katalogu dokumentów.
@@ -157,11 +150,3 @@ Tak, możesz połączyć każdy wpis spisu treści z konkretną sekcją w dokume
 
 ### Czy potrzebuję licencji na Aspose.PDF?
 Tak, do użytku produkcyjnego wymagana jest ważna licencja. Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/) aby przetestować funkcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Imprimir páginas específicas de PDF usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -190,12 +183,3 @@ A5: Visite o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para apoio comu
 - **Comprar:** [Compre uma licença](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Comece com um teste gratuito](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

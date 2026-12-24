@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Văn Bản Xung Quanh Hình Ảnh Trong Tệp PDF
 
 ## Giới thiệu
@@ -193,11 +187,3 @@ Có, sử dụng `MarginInfo` đối tượng cho phép bạn kiểm soát kho�
 
 ### Có thể thêm liên kết vào văn bản không?
 Chắc chắn rồi! Bạn có thể nhúng siêu liên kết vào văn bản định dạng HTML bằng cách sử dụng `<a>` nhãn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

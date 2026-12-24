@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre collegamenti ipertestuali da un PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -198,11 +191,3 @@ R5: Non esiste alcun limite intrinseco. Tuttavia, è opportuno considerare l'imp
 - **Forum di supporto**: [Supporto PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per padroneggiare Aspose.PDF per .NET e sfrutta appieno le sue capacità di gestione ed estrazione di contenuti dai PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

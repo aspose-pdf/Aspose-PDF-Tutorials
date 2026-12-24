@@ -52,10 +52,6 @@ title: Tambahkan Penomoran Bates pada PDF – Panduan Lengkap dengan Aspose
 url: /id/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Penomoran Bates PDF – Panduan Pemrograman Lengkap
 
 Pernah perlu **menambahkan bates numbering pdf** tetapi tidak yakin harus mulai dari mana? Jika Anda pernah bertanya-tanya *bagaimana menambahkan bates* ke dokumen hukum, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membimbing Anda melalui contoh praktis end‑to‑end yang tidak hanya menambahkan nomor Bates tetapi juga menunjukkan cara **menambahkan nomor halaman pdf**, **menambahkan nomor berurutan pdf**, dan bahkan menyediakan **bates number pdf example** yang siap dijalankan.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menambahkan dan Menyesuaikan Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Cara Menambahkan Stempel Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: Menambahkan Nomor Halaman ke PDF Menggunakan FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

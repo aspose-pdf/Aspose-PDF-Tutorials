@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar tabelas aos seus PDFs usando Aspose.PDF para .NET
 ## Introdução
 Você tem dificuldades para inserir tabelas em seus documentos PDF usando .NET? Este guia completo o guiará pelo processo de adicionar tabelas a arquivos PDF sem esforço com o Aspose.PDF para .NET. Seja você um desenvolvedor que automatiza a geração de relatórios ou precisa aprimorar a apresentação de documentos, este tutorial fornece todas as ferramentas e insights necessários.
@@ -192,12 +185,3 @@ Para explorar mais os recursos do Aspose.PDF, considere analisar a documentaçã
    - Sim, você pode ajustar estilos de borda, larguras e cores usando o `BorderInfo` classe para mais personalização.
 3. **É possível adicionar tabelas em várias páginas?**
    - Com certeza! Você pode iterar em várias páginas e adicionar tabelas conforme necessário.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

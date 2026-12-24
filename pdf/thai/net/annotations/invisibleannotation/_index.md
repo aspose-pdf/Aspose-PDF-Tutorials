@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำอธิบายที่มองไม่เห็นในไฟล์ PDF
 
 ## การแนะนำ
@@ -124,11 +118,3 @@ Aspose.PDF รองรับคำอธิบายประกอบต่า
 
 ### จะเกิดอะไรขึ้นหากเอกสาร PDF ของฉันมีหลายหน้า?  
 คุณสามารถระบุหมายเลขหน้าเมื่อสร้างคำอธิบายโดยการเปลี่ยนแปลง `doc.Pages[1]` ไปยังดัชนีหน้าที่ต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

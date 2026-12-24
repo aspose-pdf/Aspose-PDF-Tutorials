@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल के हेडर में पाठ
 
 ## परिचय
@@ -150,11 +144,3 @@ Aspose एक निःशुल्क परीक्षण प्रदान 
 
 ### मैं और अधिक उदाहरण और ट्यूटोरियल कहां पा सकता हूं?
 The [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/) इसमें आपको गहराई से समझने में मदद करने के लिए बहुत सारे उदाहरण और ट्यूटोरियल हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

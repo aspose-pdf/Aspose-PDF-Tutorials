@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 从 PDF 中提取文本：完整指南
 
 ## 介绍
@@ -187,11 +180,3 @@ A5：Aspose.PDF支持Unicode，可以从各种语言编码的文档中准确提�
 - **支持**：通过以下方式与社区互动寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
 
 我们希望本指南能够帮助您使用 Aspose.PDF 有效地管理 .NET 项目中的 PDF 文本提取！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

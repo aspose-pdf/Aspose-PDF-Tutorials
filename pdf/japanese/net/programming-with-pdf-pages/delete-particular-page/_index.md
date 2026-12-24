@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の特定のページを削除する
 
 ## 導入
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 私たちは `Document` PDFファイルを開くには、Aspose.PDFのクラスを使用します。 `"DeleteParticularPage.pdf"` 実際のPDFファイルの名前を入力します。このコードはPDFを読み取り、編集用に準備します。
 
 ## ステップ3: 特定のページを削除する
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // 特定のページを削除する
 pdfDocument.Pages.Delete(2);
 ```
-
 
 この行では、 `Delete` メソッドは `Pages` コレクションの `pdfDocument`2ページ目を削除するには、 `2` 引数として指定します。この値は任意のページ番号に変更できます。これでページが消えます！
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 ここでは、変更した PDF を新しい名前で保存します。 `"DeleteParticularPage_out.pdf"`こうすることで、元のPDFが上書きされることはありません。もちろん、必要に応じて別の名前やパスを指定することもできます。
 
 ## ステップ5: 成功を確認する
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 この行はコンソールに確認メッセージを出力します。ページが正常に削除されたことと、保存されたPDFファイルの場所が示されています。ちょっとしたご褒美だと思ってください！
 
@@ -121,11 +111,3 @@ PDFからページを削除するのは一見難しい作業に思えるかも�
 
 ### 削除したページを復元できますか?
 ページを削除してファイルを保存すると、復元することはできません。必要に応じて、元のドキュメントのバックアップを作成してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีอัปเดตคำอธิบายข้อความฟรีใน PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -179,12 +172,3 @@ Console.WriteLine($"Number of Annotations on First Page: {firstPage.Annotations.
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/pdf/net/)
 
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดเข้าร่วม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10). สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

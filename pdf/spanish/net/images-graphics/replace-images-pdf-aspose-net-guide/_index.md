@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo reemplazar imágenes en un PDF con Aspose.PDF .NET: Guía para desarrolladores
 
 ## Introducción
@@ -145,11 +138,3 @@ Ya aprendió a reemplazar imágenes en un PDF con Aspose.PDF para .NET. Esta pot
 - **Prueba gratuita:** [Empieza aquí](https://releases.aspose.com/pdf/net/)
 - **Licencia temporal:** [Obtener aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Hacer las cuestiones](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

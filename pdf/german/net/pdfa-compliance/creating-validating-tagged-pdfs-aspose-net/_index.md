@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und validieren Sie getaggte PDFs für Barrierefreiheit mit Aspose.PDF für .NET
 
 Die Erstellung barrierefreier PDF-Dokumente ist für die Kompatibilität mit Bildschirmlesegeräten unerlässlich und erfüllt Barrierefreiheitsstandards wie PDF/UA. Diese Anleitung unterstützt Sie bei der Verwendung von Aspose.PDF für .NET, um getaggte PDF-Dokumente zu erstellen und deren Konformität zu überprüfen. So verbessern Sie die Barrierefreiheit Ihrer Dokumente.
@@ -180,11 +173,3 @@ Entdecken Sie die erweiterten Funktionen von Aspose.PDF oder integrieren Sie die
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Nutzen Sie barrierefreie PDFs und machen Sie Ihre Inhalte mit Aspose.PDF für .NET allgemein verständlich!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

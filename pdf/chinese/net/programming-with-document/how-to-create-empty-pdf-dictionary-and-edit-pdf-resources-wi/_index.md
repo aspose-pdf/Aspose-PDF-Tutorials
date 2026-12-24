@@ -45,10 +45,6 @@ title: 如何使用 Aspose.PDF 在 C# 中创建空 PDF 字典并编辑 PDF 资�
 url: /zh/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.PDF 创建空 PDF 字典并编辑 PDF 资源
 
 如果您需要在 C# 应用程序中**创建空 PDF 字典**并随后**编辑 PDF 资源**，本指南将向您展示具体步骤。您将看到一个完整、可运行的示例，该示例向现有 PDF 的第一页添加自定义图形状态。
@@ -273,8 +269,3 @@ PDF updated successfully.
 
 - [Create custom graphics state in PDF using Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

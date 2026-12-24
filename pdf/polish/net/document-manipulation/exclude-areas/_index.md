@@ -78,23 +78,11 @@ og_description: Zobacz, jak pominąć wybrane obszary w porównaniu PDF side‑b
 og_image_alt: Poradnik pokazujący porównanie PDF side‑by‑side z wykluczonymi prostokątnymi regionami przy użyciu Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porównywanie plików PDF z pomijaniem określonych obszarów przy użyciu Aspose.Pdf
 Ten tutorial demonstruje, jak porównać dwa dokumenty PDF obok siebie przy użyciu Aspose.Pdf for .NET, wykluczając określone prostokątne regiony z analizy. Definiując obszary wykluczenia w każdym pliku, wygenerowany plik diff PDF podświetla tylko istotne zmiany, co ułatwia skupienie się na istotnych różnicach.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -135,12 +123,3 @@ A: Aspose.Pdf cicho pomija prostokąty, które całkowicie znajdują się poza s
 
 **Q: Jak mogę wykluczyć ten sam region na każdej stronie PDF‑a?**  
 A: Tablice `ExcludeAreas` są stosowane per strona, więc musisz dodać ten sam `Rectangle` do kolekcji każdej strony (np. iterując przez `pdf.Pages` i przypisując tablicę) przed wywołaniem `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث تعليقات روابط PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -156,12 +149,3 @@ document.Save(outputPath);
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا للتعامل مع تعليقات الروابط في ملفات PDF باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

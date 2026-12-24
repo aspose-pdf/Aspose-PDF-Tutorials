@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Lesezeichen
-
 
 Im Bereich der PDF-Dokumentenbearbeitung sind Lesezeichen ein wertvolles Feature zur Verbesserung der Navigation und des Benutzererlebnisses. Mit Aspose.PDF für Java führen Sie unsere Tutorials durch die Erstellung interaktiver PDF-Lesezeichen, die Ihre Dokumente nicht nur informativ, sondern auch leicht zugänglich machen. In diesen Tutorials sammeln Sie praktische Erfahrung beim Erstellen von Lesezeichen, der Definition ihrer Hierarchie und der Verknüpfung mit bestimmten Inhalten in Ihren PDFs.
 
@@ -40,11 +33,3 @@ Erfahren Sie, wie Sie mit Aspose.PDF für Java erweiterte Lesezeichen in PDFs an
 Erfahren Sie in diesem umfassenden Handbuch, wie Sie PDF-Lesezeichen mit Aspose.PDF für Java effizient abrufen.
 ### [Lesezeichen in PDFs aktualisieren](./update-bookmarks-pdfs/)
 Erfahren Sie, wie Sie PDF-Lesezeichen mit Aspose.PDF für Java effizient aktualisieren. Unsere Schritt-für-Schritt-Anleitung vereinfacht den Vorgang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

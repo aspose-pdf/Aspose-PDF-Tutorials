@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lagen toevoegen aan een PDF-bestand met behulp van Java
 
 In deze stapsgewijze handleiding leggen we uit hoe je lagen aan een PDF-bestand kunt toevoegen met behulp van Java en de Aspose.PDF voor Java-bibliotheek. Met lagen, ook wel optionele inhoudsgroepen (OCG's) genoemd, kun je de inhoud van een PDF-document ordenen en de zichtbaarheid ervan bepalen. Dit kan met name handig zijn wanneer je interactieve PDF's wilt maken of verschillende weergaven van hetzelfde document wilt bieden.
@@ -116,13 +110,4 @@ U kunt verschillende eigenschappen toepassen op afzonderlijke lagen door toegang
 ### Waar kan ik meer documentatie en voorbeelden vinden voor Aspose.PDF voor Java?
 Uitgebreide documentatie en codevoorbeelden voor Aspose.PDF voor Java vindt u op de Aspose-website: [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/).
 
-
 In deze uitgebreide handleiding hebben we het proces van het toevoegen van lagen aan een PDF-bestand met behulp van Java en Aspose.PDF voor Java behandeld. Je hebt geleerd hoe je je ontwikkelomgeving instelt, de bibliotheek integreert, een PDF-document maakt, lagen toevoegt, deze organiseert en de gewijzigde PDF opslaat. We hopen dat deze tutorial informatief en nuttig is geweest voor je PDF-bewerking. Mocht je nog vragen hebben, raadpleeg dan de veelgestelde vragen of bezoek de documentatie van Aspose.PDF voor Java voor meer informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

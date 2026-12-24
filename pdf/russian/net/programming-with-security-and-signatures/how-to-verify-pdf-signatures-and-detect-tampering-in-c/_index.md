@@ -34,10 +34,6 @@ title: Как проверять подписи PDF и обнаруживать 
 url: /ru/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как проверить подписи PDF и обнаружить их подделку в C#
 
 Если вам нужно **how to verify pdf** файлы программно, это руководство покажет надёжный способ проверить подпись PDF и обнаружить изменения PDF с помощью библиотеки Aspose.Pdf. К концу урока вы сможете определить, был ли документ изменён после подписи.
@@ -217,16 +213,9 @@ For further exploration, consider:
 
 Feel free to experiment with multiple signatures, encrypted PDFs, or custom logging. If you found this guide helpful, share it with your team or contribute a pull request to improve the example. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

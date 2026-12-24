@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textové segmenty v souboru PDF
 
 ## Zavedení
@@ -147,11 +141,3 @@ Můžete se obrátit na komunitu podpory Aspose [zde](https://forum.aspose.com/c
 
 ### Jak si zakoupím licenci pro Aspose.PDF?
 Můžete si koupit licenci [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

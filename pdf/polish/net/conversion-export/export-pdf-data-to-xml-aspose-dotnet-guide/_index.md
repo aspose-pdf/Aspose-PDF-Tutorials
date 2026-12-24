@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj dane formularza PDF do XML za pomocą Aspose.PDF dla .NET
 ## Wstęp
 Czy chcesz przekonwertować dane formularza PDF do formatu XML? Niezależnie od tego, czy Twoim celem jest automatyzacja przepływów pracy, integracja danych z bazami danych czy poprawa dostępności danych, eksportowanie danych PDF do XML może być kluczowym zadaniem. Ten kompleksowy przewodnik pokaże Ci, jak to osiągnąć, używając Aspose.PDF dla .NET — solidnej biblioteki dostosowanej do bezproblemowej manipulacji PDF.
@@ -162,11 +155,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoim kolejnym projekcie 
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

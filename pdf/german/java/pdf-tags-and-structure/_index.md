@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Tags und -Struktur
 
 PDF-Tags und -Struktur spielen eine entscheidende Rolle bei der Erstellung barrierefreier und übersichtlicher PDF-Dokumente. In dieser Tutorial-Reihe erfahren Sie, wie Sie die Leistungsfähigkeit von Aspose.PDF für Java nutzen, um effizient mit PDF-Tags und Strukturelementen zu arbeiten. Diese Tutorials helfen sowohl Anfängern als auch erfahrenen Entwicklern, die Bedeutung der PDF-Barrierefreiheit zu verstehen und diese mit Java nahtlos umzusetzen.
@@ -42,11 +36,3 @@ Erfahren Sie, wie Sie Tabellen in PDF-Dokumenten mit Java und Aspose.PDF für Ja
 Erfahren Sie, wie Sie mit Aspose.PDF für Java benutzerdefinierte Tag-Namen für PDF-Dokumente mit Java festlegen.
 ### [Illustrationsstrukturelemente in PDF mit Java](./illustration-structure-elements-in-pdf-using-java/)
 Erfahren Sie, wie Sie mit Aspose.PDF mit Java Illustrationen und Strukturelemente in PDF-Dateien erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

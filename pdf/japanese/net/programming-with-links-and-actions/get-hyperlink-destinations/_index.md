@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のハイパーリンク先を取得する
 
 ## 導入
@@ -161,11 +155,3 @@ C# または他の .NET 言語の基本的なプログラミング スキルが�
 
 ### 追加のサポートとドキュメントはどこで入手できますか?
 閲覧できます [ドキュメント](https://reference.aspose.com/pdf/net/) または [サポートフォーラム](https://forum.aspose.com/c/pdf/10) 助けを求めて。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

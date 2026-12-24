@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie EPUB in das PDF-Format
-
 
 ## Einführung zum Konvertieren von EPUB in das PDF-Format
 
@@ -96,11 +89,3 @@ Aspose.PDF für Java bietet einen robusten Konvertierungsprozess von EPUB in PDF
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.PDF für Java?
 
 Weitere Beispiele und ausführliche Dokumentation finden Sie in der Aspose.PDF-Dokumentation für Java unter [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 북마크
-
 
 PDF 문서 조작 분야에서 북마크는 탐색 기능과 사용자 경험을 향상시키는 데 매우 중요한 기능입니다. Aspose.PDF for Java를 사용하는 튜토리얼을 통해 문서의 정보를 풍부하게 제공할 뿐만 아니라 접근성도 높여주는 인터랙티브 PDF 북마크를 제작하는 방법을 안내해 드립니다. 이 튜토리얼을 통해 북마크를 만들고, 계층 구조를 정의하고, PDF 내 특정 콘텐츠에 북마크를 연결하는 방법을 직접 경험해 보세요.
 
@@ -40,11 +33,3 @@ Aspose.PDF for Java를 사용하여 PDF에서 확장된 북마크를 보는 방�
 이 포괄적인 가이드에서 Aspose.PDF for Java를 사용하여 PDF 북마크를 효율적으로 검색하는 방법을 알아보세요.
 ### [PDF의 북마크 업데이트](./update-bookmarks-pdfs/)
 Aspose.PDF for Java를 사용하여 PDF 북마크를 효율적으로 업데이트하는 방법을 알아보세요. 단계별 가이드를 통해 프로세스를 간소화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

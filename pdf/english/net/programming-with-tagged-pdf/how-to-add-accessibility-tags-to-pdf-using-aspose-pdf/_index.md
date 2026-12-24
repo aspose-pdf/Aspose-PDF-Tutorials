@@ -58,10 +58,6 @@ title: How to add accessibility tags to PDF using Aspose.PDF for .NET
 url: /net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add accessibility tags to PDF using Aspose.PDF for .NET
 
 If you need to **add accessibility tags to PDF** files, this guide shows you a complete solution with Aspose.PDF for .NET. Whether you are preparing legal documents, e‑books, or reports that must meet PDF/UA compliance, you will learn how to create a tagged PDF that screen readers can interpret.
@@ -152,7 +148,6 @@ Now attach the element to the logical structure of the document.
 // Step 5: Append the paragraph element to the root of the structure tree
 taggedContent.RootElement.AppendChild(paragraphElement);
 ```
-
 
 ### Save the modified PDF
 
@@ -261,9 +256,3 @@ Running the program produces `tagged_out.pdf`, a PDF that now contains a paragra
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

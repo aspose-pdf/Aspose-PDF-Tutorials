@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот текста с использованием абзаца в файле PDF
 
 ## Введение
@@ -180,11 +174,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Как получить временную лицензию на Aspose.PDF?
 Вы можете приобрести временную лицензию у [Сайт Aspose](https://purchase.aspose.com/temporary-license/) чтобы опробовать все возможности библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

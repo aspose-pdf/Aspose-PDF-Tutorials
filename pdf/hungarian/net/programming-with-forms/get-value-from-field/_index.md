@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Érték lekérése a PDF dokumentum mezőjéből
 
 ## Bevezetés
@@ -111,11 +105,3 @@ Igen, az Aspose.PDF for .NET licencet igényel az éles használathoz. Szerezhet
 
 ### Az Aspose.PDF kompatibilis a .NET Core-ral?  
 Abszolút! Az Aspose.PDF for .NET teljes mértékben kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

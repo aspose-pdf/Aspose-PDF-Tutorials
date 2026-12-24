@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυφό μπλοκ κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -197,11 +191,3 @@ document.Save(outputFile);
 
 ### Τι γίνεται αν χρειαστώ βοήθεια με το Aspose.PDF;  
 Μη διστάσετε να ζητήσετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10) για τυχόν ερωτήσεις ή προβλήματα που μπορεί να αντιμετωπίσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

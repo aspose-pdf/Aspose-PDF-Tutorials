@@ -22,10 +22,6 @@ title: Criar documento PDF em C# – Guia completo para geração em memória
 url: /pt/net/document-creation/create-pdf-document-in-c-full-guide-to-in-memory-generation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Documento PDF em C# – Guia Completo para Geração em Memória
 
 Já se perguntou como **criar documento pdf** inteiramente na memória sem tocar no sistema de arquivos? Você não está sozinho—desenvolvedores que constroem serviços web, workers em background ou funções server‑less perguntam isso o tempo todo. A boa notícia é que, com Aspose.Pdf, você pode gerar um PDF, adicionar uma página PDF em branco, ajustar seu dicionário de recursos e manter tudo em RAM até decidir o que fazer com ele.
@@ -249,8 +245,3 @@ Próximos passos sugeridos:
 Sinta‑se à vontade para experimentar, quebrar coisas e depois consertá‑las—é a maneira mais rápida de internalizar a manipulação de PDFs. Se encontrar algum obstáculo, a documentação do Aspose.Pdf é um ótimo companheiro, mas o padrão descrito aqui cobre cerca de 90 % dos cenários do dia a dia.
 
 Bom código, e aproveite a liberdade de **criar pdf em memória** sem nunca tocar no sistema de arquivos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

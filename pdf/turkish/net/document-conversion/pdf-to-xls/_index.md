@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den XLS'e
 
 ## giriiş
@@ -105,12 +99,3 @@ Aspose destek forumundan yardım alabilirsiniz [Burada](https://forum.aspose.com
 
 ### Aspose.PDF for .NET'i nereden satın alabilirim?
 .NET için Aspose.PDF'yi satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

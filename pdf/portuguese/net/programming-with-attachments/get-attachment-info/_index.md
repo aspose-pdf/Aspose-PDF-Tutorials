@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter informações do anexo
 
 ## Introdução
@@ -127,11 +121,3 @@ Você pode obter suporte no fórum da comunidade Aspose [aqui](https://forum.asp
 
 ### Que tipos de arquivos posso incorporar em um PDF?
 Você pode incorporar vários tipos de arquivo, incluindo imagens, documentos e planilhas, desde que sejam compatíveis com o formato PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

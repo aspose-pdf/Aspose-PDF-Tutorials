@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь текст из отдельных страниц PDF с помощью Aspose.PDF Java
 
 ## Введение
@@ -175,11 +170,3 @@ for (int pageNumber = 1; pageNumber <= pdfDocument.getPages().size(); pageNumber
 - **Бесплатная пробная версия**: [Попробуйте Aspose PDF бесплатно](https://releases.aspose.com/pdf/java/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

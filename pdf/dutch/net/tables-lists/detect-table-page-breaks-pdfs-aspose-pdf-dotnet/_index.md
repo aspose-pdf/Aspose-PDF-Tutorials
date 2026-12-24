@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u tabelpagina-einden in PDF's kunt detecteren met Aspose.PDF .NET
 
 ## Invoering
@@ -228,11 +221,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u pagina-einden in tabellen kun
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door jezelf te voorzien van deze vaardigheden, ben je nu klaar om complexe PDF-generatietaken aan te pakken met Aspose.PDF voor .NET. Geniet van het creëren van naadloze en professionele documenten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

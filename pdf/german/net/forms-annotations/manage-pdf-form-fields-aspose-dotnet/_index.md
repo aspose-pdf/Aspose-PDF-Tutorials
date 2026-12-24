@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen und Extrahieren von PDF-Formularfeldern mit Aspose.PDF für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -184,11 +177,3 @@ Ja, Sie können Eigenschaften wie Schriftgröße und Farbe anpassen, um die Feld
 - **Unterstützung:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begeben Sie sich auf Ihre Reise zur Beherrschung der PDF-Bearbeitung mit Aspose.PDF für .NET und schöpfen Sie das Potenzial der automatisierten Dokumentenverarbeitung aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

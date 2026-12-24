@@ -66,11 +66,6 @@ url: /ar/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج ملفات PDF المضمنة باستخدام Aspose.PDF for Java
 
 في هذا الدرس الشامل ستتعلم **كيفية استخراج pdf** الملفات المضمنة داخل مستند PDF باستخدام Aspose.PDF for Java. سواء كنت بحاجة إلى سحب تقارير إضافية أو خطوط مخصصة أو أي مورد آخر، سنستعرض كل خطوة بشرح واضح ومحادث حتى تتمكن من أتمتة الاستخراج، تضمين ملفات جديدة، وإضافة مرفقات PDF بأسلوب Java.
@@ -171,12 +166,3 @@ weight: 11
 - [كيفية إنشاء مرفقات PDF مدمجة باستخدام Aspose.PDF for Java - دليل المطور](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [دورة Aspose PDF Java: الوصول وإدارة الملفات المدمجة في PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [استخراج ملفات PDF المدمجة من محفظة PDF باستخدام Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

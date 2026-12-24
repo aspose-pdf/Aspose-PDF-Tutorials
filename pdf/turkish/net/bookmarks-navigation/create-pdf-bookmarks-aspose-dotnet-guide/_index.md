@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF Kullanarak .NET'te PDF Yer İmleri Oluşturma: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -166,11 +159,3 @@ A5: Resmi ziyaret edin [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/
 - **Ücretsiz Deneme:** [Aspose.PDF'i deneyin](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum Desteği](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

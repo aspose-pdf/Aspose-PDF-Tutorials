@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor Anotasi XFDF ke PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -178,11 +171,3 @@ Siap untuk menerapkan keterampilan baru Anda? Cobalah menerapkan solusinya dan j
 - **Uji Coba Gratis**:Uji coba fitur dengan uji coba gratis yang tersedia di [Halaman Unduhan](https://releases.aspose.com/pdf/net/).
 - **Lisensi Sementara**:Dapatkan lisensi sementara untuk pengujian yang diperpanjang di [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Untuk pertanyaan atau masalah apa pun, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

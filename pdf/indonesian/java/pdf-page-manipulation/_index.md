@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Halaman PDF
-
 
 Dalam ranah manipulasi dokumen PDF, kemampuan untuk mengendalikan dan mengoptimalkan halaman individual sangatlah penting. Dengan Aspose.PDF untuk Java, tugas-tugas ini menjadi mudah. Tutorial kami akan memandu Anda melalui seluk-beluk manipulasi halaman PDF, memungkinkan Anda untuk mengatur ulang, mengekstrak, dan menyempurnakan halaman dengan mudah. Apakah Anda perlu menggabungkan beberapa PDF, membagi dokumen, atau menambahkan tanda air, petunjuk langkah demi langkah dan contoh kode sumber kami akan memberdayakan Anda untuk mencapai tujuan manipulasi halaman PDF secara efisien.
 
@@ -47,11 +40,3 @@ Pelajari cara memanipulasi konten HTML di Java menggunakan DOM (Document Object 
 Pelajari cara menambahkan string HTML ke dokumen PDF menggunakan pustaka Aspose.PDF untuk Java. Panduan langkah demi langkah ini akan menunjukkan prosesnya dengan contoh kode sumber.
 ### [Menambahkan Teks yang Diputar dalam PDF menggunakan Java](./add-rotated-text-in-pdf-using-java/)
 Pelajari cara memasukkan teks yang diputar ke dalam dokumen PDF menggunakan Java. Ikuti panduan langkah demi langkah terperinci ini dengan contoh kode untuk menyempurnakan PDF Anda dengan teks yang diputar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

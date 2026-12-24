@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد زر الراديو في مستند PDF
 
 ## مقدمة
@@ -117,11 +111,3 @@ Console.WriteLine("\nRadioButton from group selected successfully.\nFile saved a
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.PDF لـ .NET؟  
 نعم، يتطلب Aspose.PDF ترخيصًا للعمل بكامل وظائفه. يمكنك الحصول على ترخيص [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) أو استخدم [نسخة تجريبية مجانية](https://releases.aspose.com/) للبدء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

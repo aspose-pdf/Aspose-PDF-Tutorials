@@ -56,11 +56,6 @@ url: /ar/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to html java – تحويل PDF إلى HTML متعدد الصفحات باستخدام Aspose.PDF for Java
 
 ## المقدمة
@@ -208,11 +203,3 @@ doc.save(outputDir, htmlOptions);
 - [تحويل PDF إلى HTML مع موارد مدمجة باستخدام Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
 - [تحويل PDF إلى HTML مع استبدال الخطوط باستخدام Aspose.PDF for Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
 - [تحويل PDF إلى HTML في Java مع صور PNG مدمجة باستخدام Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

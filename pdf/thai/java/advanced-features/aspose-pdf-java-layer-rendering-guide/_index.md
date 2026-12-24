@@ -91,10 +91,6 @@ url: /th/java/advanced-features/aspose-pdf-java-layer-rendering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PDF เป็น HTML และเรนเดอร์เลเยอร์ PDF ด้วย Aspose.PDF Java
 ## คุณลักษณะขั้นสูง
 
@@ -288,10 +284,3 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 - [วิธีสร้างเลเยอร์ PDF ด้วย Aspose.PDF for Java – คู่มือขั้นตอน](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)
 - [แปลง PDF เป็น HTML หลายหน้าโดยใช้ Aspose.PDF for Java: คู่มือครบถ้วน](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [pdf to html java – แปลง PDF เป็น HTML พร้อมทรัพยากรฝังด้วย Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

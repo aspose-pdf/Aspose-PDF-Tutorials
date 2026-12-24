@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildintegration in PDFs meistern: Eine Schritt-für-Schritt-Anleitung mit Aspose.PDF für Java
 
 ## Einführung
@@ -212,11 +207,3 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.PDF für Java Bilder zu bes
 
 4. **Wie gehe ich mit Ausnahmen bei der Arbeit mit Aspose.PDF um?**
    - Verwenden Sie Try-Catch-Blöcke, um IOExceptions oder andere Ausnahmen zu verwalten, die während Dateivorgängen auftreten können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

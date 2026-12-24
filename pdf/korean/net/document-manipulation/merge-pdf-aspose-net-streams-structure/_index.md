@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 파일을 병합하는 방법: 스트림 연결 및 논리 구조 보존
 
 ## 소개
@@ -190,11 +183,3 @@ Aspose.PDF를 사용할 때 성능을 최적화하는 것은 특히 리소스가
 
 3. **연결 중에 오류가 발생하면 어떻게 해야 하나요?**
    - 입력 파일이 손상되지 않았는지, 모든 파일 경로가 올바르게 지정되었는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

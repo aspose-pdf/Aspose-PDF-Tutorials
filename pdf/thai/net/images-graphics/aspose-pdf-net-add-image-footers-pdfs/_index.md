@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มส่วนท้ายของรูปภาพลงในไฟล์ PDF โดยใช้ Aspose.PDF .NET ใน C#
 
 ## การแนะนำ
@@ -171,12 +164,3 @@ fileStamp.Close();
 - **ฟอรั่มสนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 เราหวังว่าคุณจะพบว่าบทช่วยสอนนี้มีประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

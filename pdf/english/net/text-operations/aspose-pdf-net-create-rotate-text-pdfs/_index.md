@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master PDF Text Manipulation with Aspose.PDF for .NET: Rotate and Customize Text in PDFs
 
 ## Introduction
@@ -204,12 +197,3 @@ A: Double-check your `Position` coordinates and ensure they fall within the page
 
 ## Resources
 - **Documentation**: [Aspose.PDF for .NET Documentation](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

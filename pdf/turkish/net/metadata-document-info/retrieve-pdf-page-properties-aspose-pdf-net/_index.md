@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanılarak PDF Sayfa Özellikleri Nasıl Alınır (Adım Adım Kılavuz)
 
 ## giriiş
@@ -207,12 +200,3 @@ Bu kılavuzu takip ederek, PDF belgelerinizden temel sayfa özelliklerini almak 
 - **Destek Forumu**: [Forumda Soru Sorun](https://forum.aspose.com/c/pdf/10)
 
 Bu araçlar ve bilgilerle, Aspose.PDF for .NET'i kullanarak PDF sayfa özelliklerini verimli bir şekilde yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

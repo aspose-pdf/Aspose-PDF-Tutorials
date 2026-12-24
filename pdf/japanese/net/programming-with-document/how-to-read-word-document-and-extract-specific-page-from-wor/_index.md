@@ -21,10 +21,6 @@ title: Word文書の読み取りと特定ページの抽出方法 – C#ガイ�
 url: /ja/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word ドキュメントの読み取りと特定ページの抽出 – 完全 C# チュートリアル  
 
 プログラムで **Word ドキュメントの読み取り** を行い、必要な部分だけを取得したいと思ったことはありませんか？たとえば、法的ブリーフの 2 ページ目にあるベーツ番号を取得しなければならないケース管理システムを構築しているとします。そのようなシナリオでは、**Word から特定ページを抽出** する際に、毎回ファイル全体をメモリに読み込まないようにする必要があります。  
@@ -207,8 +203,3 @@ namespace WordPageExtractor
 
 * **プロのコツ:** バッチ処理で多数のドキュメントを扱う場合、`Annotation` ライセンスインスタンスを 1 つだけ再利用して、ライセンスチェックのオーバーヘッドを削減しましょう。  
 * **注意点:** Word ファイルに隠しセクション（例: フットノート）が含まれると、ページインデックスが期待とずれることがあります。  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

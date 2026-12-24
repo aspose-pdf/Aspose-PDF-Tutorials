@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF फ़ॉर्म फ़ील्ड को कैसे समतल करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -152,11 +145,3 @@ Aspose.PDF का उपयोग करते समय इष्टतम प�
 - **सहायता:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 अपनी समझ को गहरा करने और .NET के लिए Aspose.PDF के अपने कार्यान्वयन को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

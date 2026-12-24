@@ -26,10 +26,6 @@ title: Πώς να διαβάσετε έγγραφο Word και να εξάγε
 url: /el/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διαβάσετε Έγγραφο Word και να Εξάγετε Συγκεκριμένη Σελίδα από το Word – Πλήρες Tutorial C#  
 
 Έχετε αναρωτηθεί ποτέ **πώς να διαβάσετε ένα έγγραφο word** προγραμματιστικά και να πάρετε μόνο το τμήμα που χρειάζεστε; Ίσως να χτίζετε ένα σύστημα διαχείρισης υποθέσεων που πρέπει να εξάγει έναν αριθμό Bates από τη σελίδα 2 ενός νομικού εγγράφου. Σε αυτήν την περίπτωση θα χρειαστείτε να **εξάγετε συγκεκριμένη σελίδα από word** χωρίς να φορτώνετε ολόκληρο το αρχείο στη μνήμη κάθε φορά.  
@@ -212,8 +208,3 @@ namespace WordPageExtractor
 
 * **Pro tip:** Αν επεξεργάζεστε πολλά έγγραφα σε batch, επαναχρησιμοποιήστε ένα ενιαίο αντικείμενο άδειας `Annotation` για να αποφύγετε επαναλαμβανόμενους ελέγχους άδειας.  
 * **Watch out for:** Word files that contain hidden sections (e.g., footnotes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

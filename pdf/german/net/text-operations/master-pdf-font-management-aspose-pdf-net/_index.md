@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-Schriftartenverwaltung mit Aspose.PDF .NET meistern
 
 ## Einführung
@@ -146,11 +139,3 @@ A5: Besuch [Asposes temporäre Lizenzseite](https://purchase.aspose.com/temporar
   - Kaufen: [Jetzt kaufen](https://purchase.aspose.com/buy)
   - Temporäre Lizenz: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Holen Sie sich Hilfe von der Community unter [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

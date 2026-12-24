@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดการบุ๊กมาร์ก PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -151,11 +144,3 @@ Document pdfDocument = new Document(Path.Combine(dataDir, "GetBookmarks.pdf"));
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 หากทำตามคู่มือนี้ คุณจะสามารถผสานการจัดการบุ๊กมาร์ก PDF เข้ากับแอปพลิเคชัน .NET ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

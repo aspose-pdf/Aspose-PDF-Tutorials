@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 하이퍼링크 추가
 
 ## 소개
@@ -159,11 +153,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서에 하이퍼링크를 추가하�
 
 ### 더 많은 Aspose.PDF 튜토리얼을 어디에서 찾을 수 있나요?  
 더 많은 튜토리얼은 다음에서 찾을 수 있습니다. [선적 서류 비치](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

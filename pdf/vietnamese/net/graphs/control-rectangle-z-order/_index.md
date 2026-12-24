@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và tùy chỉnh PDF bằng hình chữ nhật
 
 Hướng dẫn này trình bày cách tạo tài liệu PDF bằng Aspose.PDF cho .NET, kết hợp các hình chữ nhật nhiều màu với các chỉ số Z khác nhau để kiểm soát lớp của chúng. Làm theo hướng dẫn từng bước để thêm hình dạng vào PDF của bạn và lưu tài liệu, nâng cao khả năng tạo PDF của ứng dụng.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/graphs/control-rectangle-z-order" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt
 1. Đảm bảo bạn đã thiết lập môi trường phát triển .NET (như Visual Studio).
@@ -36,11 +24,3 @@ Hướng dẫn này trình bày cách tạo tài liệu PDF bằng Aspose.PDF ch
 ## Để biết tài liệu chi tiết, hãy truy cập:  
 - [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)  
 - [Tài liệu tham khảo API cho Aspose.PDF cho .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sematkan Font Standar Tipe 1 Dalam File PDF
 
 ## Perkenalan
@@ -133,11 +127,3 @@ Ya! Aspose.PDF mendukung penyematan berbagai jenis font selain Standard Type 1. 
 
 ###5. Di mana saya dapat menemukan dukungan jika saya mengalami masalah?
 Anda dapat menemukan dukungan untuk produk Aspose di [forum dukungan](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

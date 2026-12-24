@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszín meghatározása
 
 ## Bevezetés
@@ -132,11 +126,3 @@ A C# alapismeretei és a .NET ismerete elegendő. A könyvtár felhasználóbar�
 
 ### Hol találok segítséget, ha elakadok?
 Használhatod az Aspose támogatási fórumot [itt](https://forum.aspose.com/c/pdf/10) segítségért az esetlegesen felmerülő kihívások esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

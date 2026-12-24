@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατακτήστε τον χειρισμό του αριθμού σελίδων PDF με το Aspose.PDF για .NET
 
 Στο σημερινό ψηφιακό τοπίο, η αποτελεσματική διαχείριση εγγράφων είναι απαραίτητη. Εάν εργάζεστε με PDF—είτε αυτοματοποιείτε τη διαδικασία καταμέτρησης είτε τροποποίησης σελίδων—θα βρείτε μια ισχυρή λύση στο Aspose.PDF για .NET. Αυτός ο οδηγός θα σας βοηθήσει να ανακτήσετε και να προετοιμαστείτε για την τροποποίηση του αριθμού σελίδων σε έγγραφα PDF.
@@ -153,11 +146,3 @@ pdfDocument.Save(outputDir);
 - **Δωρεάν δοκιμή**: [Ξεκινήστε μια δωρεάν δοκιμή](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

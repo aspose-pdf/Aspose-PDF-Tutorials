@@ -147,13 +147,6 @@ url: /tr/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
 # Java PDF etiketleme uygulaması Aspose.PDF ile: erişilebilirliği artırma
 
 ## Giriş
@@ -369,10 +362,3 @@ Bu kılavuzu izleyerek artık **Java'da PDF'yi nasıl etiketleyeceğinizi** bili
 - [Aspose.PDF for Java Kullanarak Etiketli PDF'ler Oluşturma ve Yönetme: Belgelerinizde Erişilebilirliği Artırın](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF ile Java'da Etiketli İçerikli Erişilebilir PDF Oluşturma](/pdf/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/)
 - [Aspose.PDF Java ile PDF/UA-1 Uyumluluğu için PDF erişilebilirliğini nasıl kontrol edersiniz](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

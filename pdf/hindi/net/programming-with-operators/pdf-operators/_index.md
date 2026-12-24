@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ ऑपरेटर
 
 ## परिचय
@@ -202,11 +196,3 @@ pdfDocument.Save(dataDir);
 
 ### यदि मुझे Aspose.PDF का उपयोग करते समय समस्याओं का सामना करना पड़े तो मुझे क्या करना चाहिए?
 यदि आपको कोई समस्या आती है, तो आप Aspose समुदाय से उनकी वेबसाइट पर मदद ले सकते हैं [सहयता मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

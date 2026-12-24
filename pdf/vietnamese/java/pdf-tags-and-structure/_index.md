@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thẻ PDF và Cấu trúc
 
 Thẻ PDF và cấu trúc đóng vai trò then chốt trong việc tạo ra các tài liệu PDF dễ truy cập và được tổ chức tốt. Trong loạt bài hướng dẫn này, chúng ta sẽ khám phá cách khai thác sức mạnh của Aspose.PDF cho Java để làm việc hiệu quả với các thẻ PDF và các thành phần cấu trúc. Các bài hướng dẫn này được thiết kế riêng để hỗ trợ cả nhà phát triển mới vào nghề và có kinh nghiệm hiểu được tầm quan trọng của khả năng truy cập PDF và cách đạt được khả năng này một cách liền mạch bằng Java.
@@ -42,11 +36,3 @@ Khám phá cách tạo và tùy chỉnh bảng trong tài liệu PDF bằng Java
 Tìm hiểu cách đặt tên thẻ tùy chỉnh cho tài liệu PDF bằng Java với Aspose.PDF cho Java.
 ### [Minh họa các thành phần cấu trúc trong PDF sử dụng Java](./illustration-structure-elements-in-pdf-using-java/)
 Tìm hiểu cách tạo hình minh họa và cấu trúc các thành phần trong tệp PDF bằng Java với Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

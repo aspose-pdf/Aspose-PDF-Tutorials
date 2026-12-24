@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z anotace razítka
 
 ## Zavedení
@@ -128,11 +122,3 @@ Aspose.PDF pro .NET nabízí širokou škálu funkcí včetně manipulace s text
 
 ### Je Aspose.PDF pro .NET zdarma?  
 Aspose.PDF pro .NET nabízí bezplatnou zkušební verzi, ale pro přístup ke všem funkcím si budete muset zakoupit licenci. Můžete si také požádat o… [dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

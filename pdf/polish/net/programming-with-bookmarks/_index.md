@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z zakładkami
 
 Samouczki Aspose.PDF for .NET dotyczące programowania z zakładkami przeprowadzą Cię przez kroki manipulowania zakładkami w dokumentach PDF i zarządzania nimi. Dowiedz się, jak tworzyć, edytować i usuwać zakładki, aby ułatwić nawigację i organizowanie plików PDF.
@@ -32,11 +26,3 @@ Ponadto te samouczki pokazują, jak dostosować właściwości zakładek, takie 
 | [Dziedzicz Powiększ w pliku PDF](./inherit-zoom/) | Dowiedz się, jak dziedziczyć powiększenie w plikach PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Ulepsz swoje wrażenia z przeglądania plików PDF. |  
 | [Aktualizuj zakładki w pliku PDF](./update-bookmarks/) | Dowiedz się, jak aktualizować zakładki w pliku PDF za pomocą Aspose.PDF dla .NET z tego przewodnika. Idealne dla programistów, którzy chcą skutecznie modyfikować zakładki PDF. |  
 | [Aktualizuj zakładki dla dzieci w pliku PDF](./update-child-bookmarks/) Dowiedz się, jak aktualizować zakładki podrzędne w plikach PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Ulepsz nawigację w plikach PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

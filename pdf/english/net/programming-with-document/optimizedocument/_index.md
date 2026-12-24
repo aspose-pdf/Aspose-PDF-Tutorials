@@ -7,12 +7,6 @@ weight: 240
 url: /net/programming-with-document/optimizedocument/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimize PDF Document
 
 ## Introduction
@@ -117,11 +111,3 @@ You can compare the file sizes before and after optimization. Additionally, you 
 
 ### Can I revert the optimization?
 No, once a PDF is optimized and saved, the changes are permanent. You should always keep a backup of the original file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

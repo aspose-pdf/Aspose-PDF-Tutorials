@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂標籤名稱
 
 ## 介紹
@@ -223,11 +217,3 @@ Aspose.PDF for .NET 是一個功能強大的程式庫，可讓開發人員使用
 
 ### 在哪裡可以找到詳細的 Aspose.PDF 文件？  
 完整的文檔可以在這裡找到 [這裡](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

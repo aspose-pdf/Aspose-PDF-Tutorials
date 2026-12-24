@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में लाइन स्पेसिंग निर्दिष्ट करें
 
 ## परिचय
@@ -154,11 +148,3 @@ doc.Save(dataDir);
 
 ### मैं एकाधिक पैराग्राफ़ों के लिए लाइन स्पेसिंग कैसे निर्धारित करूँ?  
 आप आवेदन कर सकते हैं `TextFormattingOptions` प्रत्येक के लिए `TextFragment` या `TextParagraph` एकाधिक पंक्तियों या पैराग्राफों के लिए रिक्त स्थान को नियंत्रित करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

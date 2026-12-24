@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ पेज आयाम अपडेट करें
 
 ## परिचय
@@ -162,11 +156,3 @@ Aspose.PDF C#, Java और Python सहित कई प्रोग्रा�
 
 ### क्या Aspose.PDF उपयोगकर्ताओं के लिए कोई सहायता फ़ोरम है?
 हां, Aspose के पास एक समर्पित सहायता फ़ोरम है जिस तक आप पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

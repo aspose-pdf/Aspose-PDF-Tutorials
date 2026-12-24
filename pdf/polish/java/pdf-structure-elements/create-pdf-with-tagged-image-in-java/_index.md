@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PDF z tagowanym obrazem w Javie
-
 
 ## Wprowadzenie do tworzenia plików PDF z tagowanymi obrazami w Javie przy użyciu Aspose.PDF dla Javy
 
@@ -103,11 +96,3 @@ Tak, istnieje kilka innych bibliotek do pracy z plikami PDF w Javie, takich jak 
 ### Gdzie mogę znaleźć więcej dokumentacji dla Aspose.PDF dla Java?
 
 Pełną dokumentację Aspose.PDF dla języka Java można znaleźć na stronie [Strona internetowa dokumentacji Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

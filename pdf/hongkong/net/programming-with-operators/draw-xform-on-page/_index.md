@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在頁面上繪製 XForm
 
 ## 介紹
@@ -199,11 +193,3 @@ XForm 是一種可重複使用的表單，可封裝圖形和內容，從而允�
 
 ### 在哪裡可以找到更詳細的文件？
 您可以找到完整的 Aspose.PDF 文檔 [這裡](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coret Teks Menggunakan Anotasi
-
 
 ## Pengantar untuk Mencoret Teks Menggunakan Anotasi
 
@@ -103,11 +96,3 @@ Ya, Aspose.PDF untuk Java mendukung berbagai jenis anotasi, termasuk teks, sorot
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Untuk dokumentasi lengkap dan sumber daya lainnya, kunjungi halaman dokumentasi Aspose.PDF untuk Java: [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

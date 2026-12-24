@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อความในส่วนหัวของไฟล์ PDF
 
 ## การแนะนำ
@@ -150,11 +144,3 @@ Aspose เสนอให้ทดลองใช้งานฟรี แต่
 
 ### ฉันสามารถหาตัวอย่างและบทช่วยสอนเพิ่มเติมได้ที่ไหน
 การ [เอกสาร Aspose.PDF](https://reference.aspose.com/pdf/net/) มีตัวอย่างและบทช่วยสอนมากมายที่จะช่วยให้คุณเจาะลึกยิ่งขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

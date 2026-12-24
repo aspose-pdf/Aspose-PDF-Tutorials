@@ -40,11 +40,6 @@ url: /es/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrir PDF Java y Crear Marcadores con Aspose.PDF para Java
 
 En este tutorial descubrirá cómo **abrir PDF Java** archivos, **guardar PDF Java** documentos y **generar PDF con marcadores** usando Aspose.PDF para Java. Ya sea que esté construyendo un sistema de gestión de contenido, un generador de libros electrónicos o un portal de documentos legales, estos pasos le brindan control total sobre la navegación y salida de PDFs.
@@ -234,17 +229,8 @@ A: Visite la [Documentación de Aspose](https://reference.aspose.com/pdf/java/) 
 **Probado con:** Aspose.PDF 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales Relacionados
 
 - [Cómo crear marcadores PDF y gestionar la navegación usando Aspose.PDF para Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Cómo eliminar marcadores en PDF con Aspose.PDF para Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Tutorial de Aspose PDF Java: Cómo controlar acciones de apertura de PDF – Guía avanzada](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar objeto de linha ao PDF usando Java
-
 
 ## Introdução à adição de objeto de linha em PDF usando Java
 
@@ -128,11 +121,3 @@ Sim, você pode adicionar linhas curvas a um documento PDF. O Aspose.PDF para Ja
 ### Onde posso encontrar mais informações sobre o Aspose.PDF para Java?
 
 Você pode encontrar documentação abrangente e exemplos para Aspose.PDF para Java na página de documentação [aqui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

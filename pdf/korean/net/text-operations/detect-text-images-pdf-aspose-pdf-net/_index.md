@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 텍스트와 이미지를 감지하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -183,11 +176,3 @@ Aspose.PDF는 DOCX, HTML 등 다양한 형식으로의 변환을 지원합니다
 - **무료 체험**: 30일 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/pdf/net/).
 - **임시 면허**: 시험 기간을 연장하기 위해 임시 면허를 신청하세요.
 - **지원하다**: 커뮤니티에 가입하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 도움과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

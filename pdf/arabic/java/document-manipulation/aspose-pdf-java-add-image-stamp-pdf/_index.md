@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع ملفات PDF: إضافة ختم صورة باستخدام Aspose.PDF Java
 
 ## مقدمة
@@ -195,11 +190,3 @@ pdfDocument.save(outputDir + "/PageNumberStamp_output.pdf");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/pdf/java/)
 
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى من إمكانات Aspose.PDF. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

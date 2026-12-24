@@ -39,10 +39,6 @@ title: Cách ký PDF bằng chứng chỉ – Hướng dẫn C# đầy đủ
 url: /vi/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách ký PDF bằng chứng chỉ – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi **cách ký pdf bằng chứng chỉ** mà không phải vật lộn với các công cụ dòng lệnh khó hiểu chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần nhúng một chữ ký số đáng tin cậy vào PDF—như hợp đồng, hoá đơn, hoặc báo cáo tuân thủ—và họ muốn một cách tiếp cận sạch sẽ, lập trình để thực hiện.  
@@ -250,8 +246,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách ký PDF số bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Cách ký PDF số có dấu thời gian bằng Aspose.PDF .NET | Hướng dẫn Bảo mật & Quyền](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Ký PDF số với Giao diện Tùy chỉnh bằng Aspose.PDF cho .NET: Hướng dẫn Từng bước](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

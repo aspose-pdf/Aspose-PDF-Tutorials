@@ -25,10 +25,6 @@ title: 'Vertrauliches Wasserzeichen-PDF mit Aspose: Textstempel zur ersten Seite
 url: /de/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertrauliches Wasserzeichen‑PDF – So fügen Sie einen Textstempel auf der ersten Seite hinzu
 
 Haben Sie jemals ein **confidential watermark PDF** benötigt, wussten aber nicht, wie Sie ein Etikett nur auf die erste Seite setzen können? Sie sind nicht allein – viele Entwickler kämpfen mit „Wie füge ich ein vertrauliches Etikett hinzu, ohne das Layout zu zerstören?“
@@ -248,8 +244,3 @@ Sie haben jetzt eine solide, produktionsreife Methode, um mit Aspose.Pdf ein **c
 * Integrieren Sie den Code in eine ASP.NET Core API, sodass Benutzer PDFs hochladen und sofort wasserzeichenbehaftete Versionen erhalten können.
 
 Probieren Sie es aus, passen Sie die Abmessungen an, und lassen Sie die **add text stamp pdf**‑Technik zu einem festen Bestandteil Ihrer Dokument‑Sicherheits‑Toolbox werden. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

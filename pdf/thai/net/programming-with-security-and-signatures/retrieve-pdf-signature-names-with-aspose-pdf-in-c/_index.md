@@ -51,10 +51,6 @@ title: ดึงชื่อลายเซ็น PDF ด้วย Aspose.PDF �
 url: /th/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงชื่อลายเซ็น PDF ด้วย Aspose.PDF ใน C#
 
 เคยต้อง **ดึงชื่อลายเซ็น PDF** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องทำงานกับ PDF ที่มีลายเซ็น ข่าวดีคือ? ด้วย Aspose.PDF for .NET คุณสามารถโหลดเอกสาร PDF ใน C# และดึงชื่อฟิลด์ลายเซ็นทั้งหมดได้ในไม่กี่บรรทัด
@@ -251,8 +247,3 @@ foreach (var name in signatureNames)
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gắn thẻ hình ảnh trong PDF hiện có
 
 ## Giới thiệu
@@ -165,11 +159,3 @@ Có, Aspose.PDF cho phép bạn thao tác các bảng, khoảng và các thành 
 
 ### Tôi có thể tải xuống Aspose.PDF cho .NET ở đâu?
 Bạn có thể tải xuống phiên bản mới nhất của Aspose.PDF cho .NET [đây](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi vùng trang cụ thể thành hình ảnh trong PDF bằng Java
-
 
 ## Giới thiệu về Chuyển đổi Vùng Trang Cụ thể thành Hình ảnh trong PDF bằng Java
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java cung cấp nhiều tính năng, bao gồm tạo PDF, chỉnh
 ### Có yêu cầu cấp phép nào khi sử dụng Aspose.PDF cho Java không?
 
 Có, Aspose.PDF for Java là một thư viện thương mại và bạn sẽ cần giấy phép hợp lệ để sử dụng nó trong các ứng dụng sản xuất. Bạn có thể lấy giấy phép từ trang web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

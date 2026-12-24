@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çizgi Uzunluğu
 
 ## giriiş
@@ -150,11 +144,3 @@ Desteğe şu şekilde erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/
 
 ### Aspose.PDF for .NET lisansını nereden satın alabilirim?
 Bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

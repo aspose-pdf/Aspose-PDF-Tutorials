@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak anotovat PDF soubory v Javě s přeškrtnutými anotacemi pomocí Aspose.PDF
 
 Odemkněte plný potenciál manipulace s PDF soubory pomocí Aspose.PDF pro Javu tím, že se naučíte, jak anotovat a ukládat PDF soubory s přeškrtnutými anotacemi. Tato komplexní příručka vás provede inicializací dokumentu, vyhledáváním textových fragmentů, vytvářením anotací a uložením anotovaného dokumentu.
@@ -193,11 +188,3 @@ Můžete jej přidat pomocí závislostí Maven nebo Gradle, jak je znázorněno
 
 **2. Mohu pomocí Aspose.PDF pro Javu anotovat PDF soubory jinak než přeškrtnutím?**
 Ano, můžete vytvářet různé anotace, jako jsou zvýraznění, podtržení a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

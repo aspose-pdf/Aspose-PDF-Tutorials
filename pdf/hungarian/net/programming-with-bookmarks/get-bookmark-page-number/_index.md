@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelző oldalszámának beolvasása PDF fájlban
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Licenc vásárlása a következő címen lehetséges: [vásárlási oldal](https
 
 ### Mit tegyek, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, segítséget kérhet a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

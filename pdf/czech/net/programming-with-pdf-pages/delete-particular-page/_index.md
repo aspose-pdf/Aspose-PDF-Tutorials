@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat konkrétní stránku v souboru PDF
 
 ## Zavedení
@@ -60,7 +54,6 @@ Dále otevřeme PDF soubor, abychom s ním mohli manipulovat. A tady se začne d
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 Používáme `Document` třída z Aspose.PDF pro otevření souboru PDF. Nezapomeňte nahradit `"DeleteParticularPage.pdf"` s názvem vašeho skutečného PDF souboru. Tento kód přečte PDF a připraví ho k úpravě.
 
 ## Krok 3: Smazání konkrétní stránky
@@ -71,7 +64,6 @@ A teď ta část, na kterou jste čekali – smazání stránky! Určíte, ktero
 // Smazat konkrétní stránku
 pdfDocument.Pages.Delete(2);
 ```
-
 
 V tomto řádku, `Delete` metoda je volána na `Pages` sbírka `pdfDocument`Druhou stránku smažeme předáním `2` jako argument. Toto číslo můžete změnit na vámi zvolené číslo stránky. A stránka je prostě pryč!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 Zde ukládáme upravený PDF soubor pod novým názvem: `"DeleteParticularPage_out.pdf"`Tímto způsobem nepřepíšete původní PDF. Samozřejmě si můžete dle libosti zvolit jiný název nebo cestu.
 
 ## Krok 5: Potvrďte úspěch
@@ -95,7 +86,6 @@ Nakonec přidáme krátkou zprávu, která nám dá vědět, že vše fungovalo 
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 Tento řádek vypíše do konzole potvrzovací zprávu. Oznámí vám, že stránka byla úspěšně smazána, a uvede umístění uloženého PDF souboru. Berte to jako milé poplácání po zádech!
 
@@ -121,11 +111,3 @@ Můžete využít bezplatnou zkušební verzi nebo si zažádat o [dočasná lic
 
 ### Mohu obnovit smazanou stránku?
 Jakmile je stránka smazána a soubor uložen, nelze jej obnovit. V případě potřeby si vytvořte zálohu původního dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

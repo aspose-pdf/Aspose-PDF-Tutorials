@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # หมุนหน้า PDF โดยใช้ Aspose.PDF ใน .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -215,11 +208,3 @@ Aspose.PDF นำเสนอเวอร์ชันทดลองใช้ท
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [เอกสารประกอบ API ของคลาวด์](https://products.aspose.cloud/pdf/family/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

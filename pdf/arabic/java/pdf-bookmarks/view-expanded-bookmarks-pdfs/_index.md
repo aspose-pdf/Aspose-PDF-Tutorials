@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الإشارات المرجعية الموسعة في ملفات PDF
-
 
 ## مقدمة
 
@@ -90,11 +83,3 @@ pdfDocument.save("output.pdf");
 ### هل هناك نسخة تجريبية من Aspose.PDF لـ Java؟
 
 نعم، يمكنك تجربة إصدار تقييمي مجاني من Aspose.PDF لـ Java قبل اتخاذ قرار الشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

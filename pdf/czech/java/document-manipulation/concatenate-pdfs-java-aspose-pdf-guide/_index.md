@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zřetězit PDF soubory v Javě pomocí Aspose.PDF
 ## Komplexní průvodce krok za krokem
 
@@ -157,11 +152,3 @@ A5: Používejte bloky try-catch pro zpracování výjimek, jako je `IOException
 - **Bezplatná zkušební verze**: [Aspose PDF verze zdarma](https://releases.aspose.com/pdf/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

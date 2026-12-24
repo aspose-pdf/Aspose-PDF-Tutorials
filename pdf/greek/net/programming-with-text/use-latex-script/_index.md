@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση Latex Script σε αρχείο PDF
 
 ## Εισαγωγή
@@ -175,11 +169,3 @@ doc.Save(dataDir + "LatexScriptInPdf_out.pdf");
 
 ### Μπορώ να επεξεργαστώ σενάρια LaTeX μόλις προστεθούν στο PDF;
 Μόλις προστεθεί και αποθηκευτεί ένα σενάριο LaTeX στο PDF, θα χρειαστεί να τροποποιήσετε τον πηγαίο κώδικα και να δημιουργήσετε ξανά το έγγραφο για να κάνετε αλλαγές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

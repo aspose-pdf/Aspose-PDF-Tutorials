@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alignement du texte pour le contenu flottant d'une boîte dans un fichier PDF
 
 ## Introduction
@@ -140,11 +134,3 @@ Absolument ! Vous pouvez ajouter différents types de contenu, y compris des im
 
 ### Où puis-je trouver plus d'informations sur Aspose.PDF ?  
 Une documentation détaillée peut être trouvée [ici](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

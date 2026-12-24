@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalak kibontása az Aspose.PDF segítségével .NET-ben
 
 ## Bevezetés
@@ -154,12 +147,3 @@ További információkért és támogatásért:
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el útját a dokumentumkezelési munkafolyamatok egyszerűsítése felé még ma az Aspose.PDF for .NET segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

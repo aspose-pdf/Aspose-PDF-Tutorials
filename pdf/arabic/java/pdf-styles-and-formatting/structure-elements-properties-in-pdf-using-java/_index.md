@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص عناصر البنية في PDF باستخدام Java
-
 
 ## مقدمة إلى عناصر بنية PDF
 
@@ -119,11 +112,3 @@ pdfDocument.save("accessible-document.pdf", SaveFormat.Pdf_A_1A);
 ### هل Aspose.PDF مناسب للمشاريع التجارية؟
 
 نعم، Aspose.PDF هي مكتبة قوية مناسبة للمشاريع الشخصية والتجارية على حد سواء، وتوفر ميزات واسعة النطاق لمعالجة PDF في Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

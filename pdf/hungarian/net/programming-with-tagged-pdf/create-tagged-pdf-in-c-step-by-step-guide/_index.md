@@ -24,10 +24,6 @@ title: Címkézett PDF létrehozása C#‑ban – Lépésről lépésre útmutat
 url: /hu/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#‑ban címkézett PDF létrehozása – lépésről‑lépésre útmutató
 
 Ha gyorsan **címkézett PDF‑et** szeretnél **létrehozni**, ez az útmutató pontosan megmutatja, hogyan. Nehezen tudsz bekezdést hozzáadni a PDF‑hez, miközben a dokumentum hozzáférhető marad? Végigvezetünk minden kódsoron, elmagyarázzuk, miért fontos minden részlet, és egy kész, futtatható példával zárunk, amelyet egyszerűen beilleszthetsz a projektedbe.
@@ -241,8 +237,3 @@ Most már tudod, hogyan **hozz létre címkézett PDF‑et** az Aspose.Pdf for .
 Készen állsz a következő lépésre? Próbáld ki ezt a megközelítést táblázatokkal, képekkel vagy egyedi címsor‑címkékkel, hogy teljesen strukturált jelentést építs. Vagy fedezd fel az Aspose *PdfConverter* funkcióját, amely meglévő PDF‑eket automatikusan címkézett változatokká alakítja.
 
 Boldog kódolást, és legyenek a PDF‑jeid egyszerre **szép** **és** hozzáférhető!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή αρχείων από χαρτοφυλάκιο PDF χρησιμοποιώντας το Aspose.PDF για .NET
 ## Εισαγωγή
 Δυσκολεύεστε με την εξαγωγή αρχείων ενσωματωμένων σε χαρτοφυλάκια PDF; Είτε πρόκειται για τιμολόγια, εικόνες είτε για έγγραφα που είναι κρυμμένα μέσα στα PDF σας, η διαχείρισή τους μπορεί να είναι περίπλοκη χωρίς τα κατάλληλα εργαλεία. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στον τρόπο αποτελεσματικής εξαγωγής αυτών των αρχείων χρησιμοποιώντας το Aspose.PDF για .NET, μια ισχυρή βιβλιοθήκη που απλοποιεί την εργασία με PDF σε C#. Αξιοποιώντας τις δυνατότητες του Aspose.PDF, θα βελτιστοποιήσετε τη ροή εργασίας σας και θα εξοικονομήσετε πολύτιμο χρόνο.
@@ -149,12 +142,3 @@ foreach (FileSpecification fileSpecification in embeddedFiles)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε το Aspose.PDF για .NET και να βελτιστοποιήσετε τις εργασίες επεξεργασίας εγγράφων σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegbélyegző hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -165,11 +159,3 @@ Ideiglenes jogosítványt igényelhet a következő címen: [vásárlási link](
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Az Aspose.PDF támogatása elérhető a következő címen: [támogatási fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

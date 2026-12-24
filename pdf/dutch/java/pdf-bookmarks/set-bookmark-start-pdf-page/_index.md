@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzer instellen op begin van PDF-pagina
-
 
 ## Inleiding tot het instellen van een bladwijzer aan het begin van een PDF-pagina
 
@@ -106,11 +99,3 @@ Aspose.PDF voor Java is compatibel met Java 1.6 of hoger. Zorg ervoor dat uw Jav
 ### Waar kan ik meer Aspose.PDF-tutorials voor Java vinden?
 
 Meer Aspose.PDF-tutorials en documentatie voor Java vindt u op de Aspose-website. Daarnaast kunt u de Aspose.PDF-documentatie raadplegen voor meer informatie over de mogelijkheden en het gebruik ervan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

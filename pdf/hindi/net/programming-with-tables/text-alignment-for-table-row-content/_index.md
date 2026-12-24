@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तालिका पंक्ति सामग्री के लिए पाठ संरेखण
 
 ## परिचय
@@ -144,11 +138,3 @@ Aspose.PDF मुफ़्त ट्रायल देता है, लेक�
 
 ### मुझे Aspose.PDF के लिए समर्थन कहां मिल सकता है?
 किसी भी प्रश्न या समस्या के लिए, आप Aspose समुदाय सहायता से संपर्क कर सकते हैं [यहाँ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

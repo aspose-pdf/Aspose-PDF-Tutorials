@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Многоколоночные абзацы в PDF-файле
 
 ## Введение
@@ -174,11 +168,3 @@ Aspose.PDF — мощная библиотека, позволяющая раз�
 
 ### Существует ли пробная версия Aspose?  
 Да, вы можете загрузить бесплатную пробную версию. [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

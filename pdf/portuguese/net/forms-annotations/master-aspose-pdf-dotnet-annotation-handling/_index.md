@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulação eficiente de anotações em PDF com Aspose.PDF .NET
 
 ## Introdução
@@ -169,12 +162,3 @@ R5: Certifique-se de que o caminho do arquivo esteja correto e verifique se há 
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Este guia completo ajudará você a começar a usar o Aspose.PDF para .NET e a desbloquear o poder do processamento de anotações em PDF. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

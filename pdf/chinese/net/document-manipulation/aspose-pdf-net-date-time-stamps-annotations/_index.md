@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 为 PDF 添加日期和时间戳
 
 ## 介绍
@@ -182,11 +175,3 @@ document.Save(outputDir);
 集成 Aspose.PDF for .NET 后，您可以为 PDF 文档添加日期戳和注释功能，从而增强其功能。这些工具可以提高数据完整性并简化文档管理。
 
 尝试不同的配置并探索 Aspose.PDF 提供的附加功能以满足您的特定需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

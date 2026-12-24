@@ -7,23 +7,12 @@ keywords: [Aspose.PDF for .NET, create PDF table, insert tables in PDF, .NET PDF
 url: /net/tables/render-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a PDF with Tables using Aspose.PDF
 
 Aspose.PDF for .NET allows developers to generate PDF documents programmatically with rich features like table creation, page formatting, and more. In this tutorial, you’ll learn how to create a PDF with tables, set margins, and insert multiple tables across different pages. Whether you need structured reports, invoices, or data tables, this guide will help you get started efficiently.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/render-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions:  
 To use Aspose.PDF for .NET, follow these steps:  
 
@@ -43,11 +32,3 @@ To use Aspose.PDF for .NET, follow these steps:
 ## For more details:  
 [Aspose.PDF for .NET Documentation](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF for .NET API Reference](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

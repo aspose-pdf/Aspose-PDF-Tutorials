@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中创建应用程序链接
 
 ## 介绍
@@ -159,11 +153,3 @@ Aspose.PDF for .NET 是一个功能强大的库，用于在使用 .NET 框架开
 
 ### 如何获得 Aspose 的临时许可证？  
 您可以从 [本页](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

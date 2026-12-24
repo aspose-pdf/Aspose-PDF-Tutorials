@@ -51,11 +51,6 @@ url: /tr/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ile Aspose.PDF'de PDF yer imleri nasıl eklenir
 
 PDF yer imlerini programlı olarak eklemek, statik bir belgeyi etkileşimli, kolay‑navigasyonlu bir kaynağa dönüştürmenizi sağlar. Bu rehberde Aspose.PDF for Java kullanarak **PDF yer imlerini nasıl ekleyeceğinizi** öğrenecek, bir İçindekiler Tablosu (TOC) oluşturacak, görüntüleyici tercihlerini düzenleyecek ve güncellenmiş dosyayı kaydedeceksiniz — manuel düzenleme veya üçüncü‑taraf araçları olmadan.
@@ -156,11 +151,3 @@ Yer imi panelini varsayılan olarak görünür şekilde ayarlayabilir, başlang�
 - [Aspose.PDF for Java API Kullanarak PDF Yer İmlerini Güncelleme: Adım‑Adım Kılavuz](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Aspose.PDF for Java Kullanarak PDF'lerde İçindekiler Tablosu (TOC) Oluşturma: Geliştirici Rehberi](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Aspose.PDF ile Java'da PDF Yer İmlerini Al – Tam Kılavuz](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

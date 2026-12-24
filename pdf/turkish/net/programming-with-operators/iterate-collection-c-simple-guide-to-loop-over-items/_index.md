@@ -24,10 +24,6 @@ title: C# Koleksiyonunu Döndür – Öğeler Üzerinde Döngü Yapmanın Basit 
 url: /tr/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koleksiyonları Dolaşma C# – Foreach Döngüsü Örneğiyle Öğeleri Döngüleme
 
 Hiç **koleksiyonları dolaşma C#** ihtiyacı duydunuz mu, ama hangi yapının en temiz kodu verdiğinden emin değildiniz mi? Yalnız değilsiniz. Birçok projede sadece birkaç dizeyi yazdırmak için uzun `for` döngüleri yazıyoruz—zaman ve okunabilirlik kaybına yol açıyor. İyi haber? Tek bir `foreach` döngüsü, bir nesneden tüm adları çekip **dize listesini görüntüleme** işlemini saniyeler içinde yapabilir.
@@ -222,8 +218,3 @@ Bundan sonra keşfedebilecekleriniz:
 - Asenkron akışlar için `IAsyncEnumerable<T>` kullanma
 
 Deneyin, `foreach` yapısının ne kadar çok yönlü olduğunu göreceksiniz. Kenar durumları ya da performans hakkında sorularınız varsa aşağıya yorum bırakın, mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

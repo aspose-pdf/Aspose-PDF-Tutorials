@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-velden bewerken met Aspose.PDF voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -153,11 +148,3 @@ Voor meer gedetailleerde informatie en verdere assistentie:
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze kennis en de aangeboden bronnen bent u goed toegerust om PDF-manipulatietaken in uw Java-toepassingen uit te voeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

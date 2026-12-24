@@ -19,12 +19,6 @@ title: Bates 编号教程：使用 C# 为 PDF 添加 Bates 编号
 url: /zh/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # bates numbering tutorial – 在 C# 中为 PDF 添加 Bates 编号
 
 有没有想过在 PDF 中添加页码的同时嵌入法律风格的 Bates 编号？你并不孤单。在本 **bates numbering tutorial** 中，我们将逐步讲解如何使用 Aspose.Pdf for .NET 在 PDF 的每一页上盖上自定义前缀、前导零以及精确定位的标签。
@@ -198,8 +192,3 @@ namespace BatesNumberingDemo
 ---
 
 *祝编码愉快！如果遇到问题或有进一步自定义的想法，欢迎在下方留言。PDF 操作的世界很广阔，但有了扎实的 **bates numbering tutorial**，你已经走在前列。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

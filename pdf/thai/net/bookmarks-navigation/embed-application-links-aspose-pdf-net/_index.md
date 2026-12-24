@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการฝังลิงก์แอปพลิเคชันในไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +150,3 @@ contentEditor.Save(dataDir + "/CreateApplicationLink_out.pdf");
 - **เอกสารประกอบ**:สำรวจคำแนะนำและการอ้างอิง API ได้ที่ [เอกสาร Aspose.PDF](https://reference-aspose.com/pdf/net/).
 - **ดาวน์โหลด**:รับ Aspose.PDF จาก [การเปิดตัว Aspose](https://releases-aspose.com/pdf/net/).
 - **สั่งซื้อและทดลองใช้ฟรี**:เข้าถึงคุณสมบัติเต็มรูปแบบผ่านการทดลองใช้ฟรีหรือซื้อได้ที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

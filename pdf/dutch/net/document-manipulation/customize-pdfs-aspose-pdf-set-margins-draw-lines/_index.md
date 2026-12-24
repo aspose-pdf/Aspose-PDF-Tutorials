@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's aanpassen met Aspose.PDF voor .NET: paginamarges instellen en lijnen tekenen
 
 ## Invoering
@@ -175,11 +168,3 @@ Het maken van PDF's met aangepaste paginamarges en het tekenen van lijnen zijn k
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag met het maken en aanpassen van PDF's met Aspose.PDF voor .NET en profiteer vandaag nog van de robuuste functies!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

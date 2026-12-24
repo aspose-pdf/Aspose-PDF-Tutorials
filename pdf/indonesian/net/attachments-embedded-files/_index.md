@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Lampiran PDF dan File Tertanam untuk Aspose.PDF .NET
 
 Kuasai fungsionalitas lampiran PDF dengan tutorial Aspose.PDF terperinci kami untuk pengembang .NET. Panduan langkah demi langkah ini menunjukkan cara menambahkan, mengekstrak, dan mengelola lampiran file, menyematkan sumber daya seperti font dan gambar, bekerja dengan konten yang ditautkan, dan membuat dokumen gabungan secara terprogram. Setiap tutorial menyediakan contoh kode C# praktis yang menunjukkan cara mengimplementasikan dokumen PDF lengkap yang berisi konten tersemat dari berbagai sumber, menyempurnakan dokumen Anda dengan materi dan sumber daya tambahan.
@@ -57,11 +51,3 @@ Pelajari cara mengekstrak dan mengelola informasi file yang tertanam dalam PDF d
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

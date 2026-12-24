@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mã hóa tài liệu PDF bằng mã hóa AES-256 với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -33,7 +28,6 @@ Trước khi tiếp tục, hãy đảm bảo bạn đã thiết lập xong các 
 
 - **Aspose.PDF cho Java**: Sử dụng phiên bản 25.3 trở lên.
   
-
 ### Yêu cầu thiết lập môi trường
 
 - Cài đặt Java Development Kit (JDK) trên hệ thống của bạn
@@ -100,11 +94,3 @@ import com.aspose.pdf.CryptoAlgorithm;
 
 document.encrypt("user\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

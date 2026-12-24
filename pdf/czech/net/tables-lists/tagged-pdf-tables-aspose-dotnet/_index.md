@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření tagovaných tabulek PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Závěr
 Dodržováním tohoto návodu jste se naučili, jak vytvářet tagované tabulky v PDF pomocí Aspose.PDF pro .NET. Tyto techniky zajišťují, že vaše dokumenty budou efektivně přístupné a strukturované. Pokračujte v objevování funkcí Aspose.PDF a vylepšete si své možnosti zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

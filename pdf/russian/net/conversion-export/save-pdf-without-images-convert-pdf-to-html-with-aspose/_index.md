@@ -40,10 +40,6 @@ title: Сохранить PDF без изображений – конверт
 url: /ru/net/conversion-export/save-pdf-without-images-convert-pdf-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PDF без изображений – Конвертировать PDF в HTML с помощью Aspose
 
 Задумывались ли вы когда‑нибудь, как **сохранить PDF без изображений**, когда нужен HTML‑вариант для лёгкой веб‑страницы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда встроенные в PDF изображения раздувают вывод, особенно для сайтов, ориентированных на мобильные устройства.  
@@ -245,8 +241,3 @@ class PdfToHtmlWithoutImages
 - [Конвертация PDF в HTML с помощью Aspose.PDF .NET: Сохранить изображения как внешние PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
 - [Конвертировать PDF в HTML в .NET с пользовательскими путями к изображениям с помощью Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
 - [Полное руководство: Конвертировать PDF в HTML с помощью Aspose.PDF .NET с пользовательскими стратегиями](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

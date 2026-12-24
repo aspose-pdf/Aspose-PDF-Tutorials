@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać spis treści z numerami stron w plikach PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -167,12 +160,3 @@ Tak, Aspose.PDF dla .NET dobrze działa w środowiskach internetowych, takich ja
 - **Forum wsparcia**: [Dołącz do społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten przewodnik był pomocny w udoskonaleniu Twoich możliwości zarządzania dokumentami PDF. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

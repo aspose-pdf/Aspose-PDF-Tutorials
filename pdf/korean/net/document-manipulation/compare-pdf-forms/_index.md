@@ -55,23 +55,11 @@ og_description: 두 PDF 양식 파일에 대한 명확한 JSON 보고서와 나�
 og_image_alt: Aspose.Pdf for .NET을 사용하여 PDF 양식을 비교하고 JSON 차이 보고서와 나란히 시각적 차이를 만드는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 PDF 양식을 비교하고 JSON 및 시각적 차이를 생성합니다.
 이 튜토리얼에서는 Aspose.Pdf for .NET을 사용하여 양식 필드가 포함된 두 PDF 문서를 비교하는 방법을 보여줍니다. 각 필드 값을 자동으로 평가하고, 차이점에 대한 상세 JSON 보고서를 생성하며, 한눈에 변경 사항을 확인할 수 있도록 나란히 표시되는 시각적 차이 PDF를 만듭니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: 파일이 정상적으로 로드되었는지(`File.Exists` 확인)와 동일�
 
 **Q: 나란히 차이 PDF가 원본 양식 필드를 보존합니까?**  
 A: `SideBySidePdfComparer.Compare`가 생성하는 시각적 차이는 차이를 나란히 표시하는 새 문서이며, 원본 PDF의 인터랙티브 양식 필드를 유지하지 않습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

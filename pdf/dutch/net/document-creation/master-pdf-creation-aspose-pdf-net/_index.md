@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Leer PDF-bestanden maken en bewerken met Aspose.PDF voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -223,11 +216,3 @@ Aspose.PDF voor .NET biedt talloze mogelijkheden voor diverse branches:
 1. **Financiële verslaggeving**: Genereer gedetailleerde financiële rapporten met behulp van geneste tabellen en herhalende kolommen in PDF's.
 2. **Geautomatiseerde factuurgeneratie**: Maak complexe facturen met dynamische gegevensinvoer en tabelindelingen.
 3. **Dynamische rapportcreatie**: Ontwerp en genereer aangepaste rapporten die programmatisch beheerde inhoud in PDF-documenten vereisen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

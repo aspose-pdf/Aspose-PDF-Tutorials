@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ फाइल में एंबेडेड छवियों का नाम प्राप्त करें
 
 ## परिचय
@@ -106,11 +100,3 @@ for (com.aspose.pdf.XImage image : images) {
 ### क्या Java के लिए Aspose.PDF का उपयोग निःशुल्क है?
 
 Aspose.PDF for Java एक व्यावसायिक लाइब्रेरी है जिसका निःशुल्क परीक्षण उपलब्ध है। आप परीक्षण अवधि के दौरान इसकी विशेषताओं का पता लगा सकते हैं और निरंतर उपयोग के लिए लाइसेंस खरीदने पर विचार कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

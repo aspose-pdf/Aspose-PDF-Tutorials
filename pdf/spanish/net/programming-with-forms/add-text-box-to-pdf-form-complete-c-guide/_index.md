@@ -64,10 +64,6 @@ title: Agregar cuadro de texto a formulario PDF – Guía completa de C#
 url: /es/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir cuadro de texto a formulario PDF – Guía completa en C#
 
 ¿Alguna vez necesitaste **añadir un cuadro de texto a un formulario PDF** pero no estabas seguro de qué llamadas a la API usar? No eres el único. Ya sea que estés construyendo un recopilador de comentarios, un portal de firma de contratos o un simple campo de observaciones, un cuadro de texto rellenable es la solución ideal. En esta guía recorreremos paso a paso los pasos exactos para **crear un cuadro de texto PDF rellenable** y también responderemos la consulta frecuente **cómo añadir un campo de comentario PDF** usando Aspose.PDF para .NET.
@@ -267,8 +263,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

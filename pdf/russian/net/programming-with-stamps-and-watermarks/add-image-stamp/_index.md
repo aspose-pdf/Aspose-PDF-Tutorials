@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить штамп изображения в файл PDF
 
 ## Введение
@@ -141,11 +135,3 @@ Aspose.PDF поддерживает различные форматы изобр
 
 ### Где я могу найти дополнительную документацию по Aspose.PDF?  
 Вы можете изучить полный справочник и документацию по API [здесь](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 두 PDF 문서 비교 – 완전 C# 가이드
 url: /ko/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 두 PDF 문서 비교 – 완전한 C# 가이드
 
 두 PDF 문서를 **수동으로 페이지를 넘기지 않고** 비교하고 싶으신가요? 당신만 그런 것이 아닙니다. 계약서를 감사하거나, 디자인 수정본을 확인하거나, 두 보고서가 일치하는지 확인할 때, 신뢰할 수 있는 나란히 PDF 비교는 몇 시간을 절약해 줍니다.
@@ -252,7 +248,6 @@ class PdfDiffDemo
 
 - CI 파이프라인에 diff 생성을 통합해 매 빌드마다 PDF 출력이 자동으로 검증되도록 합니다.
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 내용으로, 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -260,8 +255,3 @@ class PdfDiffDemo
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [How to Append Multiple PDF Files Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [How to Change PDF Passwords Using Aspose.PDF for .NET&#58; Secure Your Documents Easily](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

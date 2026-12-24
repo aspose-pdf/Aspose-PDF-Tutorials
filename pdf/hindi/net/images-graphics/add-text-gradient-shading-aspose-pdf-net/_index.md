@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF में ग्रेडिएंट शेडिंग के साथ टेक्स्ट जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -156,11 +149,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 
 आज ही .NET में PDF हेरफेर में महारत हासिल करने की अपनी यात्रा शुरू करें, और Aspose.PDF के साथ अनंत संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

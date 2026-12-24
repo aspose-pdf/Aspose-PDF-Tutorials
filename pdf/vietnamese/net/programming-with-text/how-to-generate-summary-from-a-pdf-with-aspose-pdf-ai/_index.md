@@ -49,10 +49,6 @@ title: Cách tạo tóm tắt từ PDF bằng Aspose.Pdf.AI
 url: /vi/net/programming-with-text/how-to-generate-summary-from-a-pdf-with-aspose-pdf-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tóm tắt từ PDF bằng Aspose.Pdf.AI
 
 Việc tạo tóm tắt từ PDF là nhu cầu phổ biến khi bạn cần trích xuất nội dung cốt lõi của các báo cáo dài, hợp đồng hoặc bài nghiên cứu. Hướng dẫn này cho bạn biết **cách tạo tóm tắt** bằng cách sử dụng summary copilot của Aspose.Pdf.AI, biến bất kỳ PDF nào thành tài liệu văn bản thuần hoặc PDF ngắn gọn. Bạn cũng sẽ học **cách tóm tắt pdf**, **chuyển pdf thành tóm tắt**, và **tạo đối tượng summary copilot** giúp thực hiện công việc nặng cho bạn.
@@ -238,8 +234,3 @@ Bạn có thể tự do điều chỉnh temperature, kích thước chunk, hoặ
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

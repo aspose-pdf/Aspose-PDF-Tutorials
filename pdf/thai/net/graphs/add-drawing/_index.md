@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่มีกราฟโปร่งใสโดยใช้ Aspose.PDF  
 
 Aspose.PDF สำหรับ .NET ช่วยให้สร้างและจัดการเอกสาร PDF ด้วยโปรแกรมได้อย่างง่ายดาย ในตัวอย่างนี้ เราจะสาธิตวิธีการสร้างเอกสาร PDF และเพิ่มกราฟที่มีรูปสี่เหลี่ยมผืนผ้าพร้อมสีเติมแบบโปร่งใส คุณจะได้เรียนรู้วิธีตั้งค่าสี เพิ่มหน้า และวาดรูปทรงด้วยการควบคุมความโปร่งใสอย่างแม่นยำ บทช่วยสอนนี้ให้คำแนะนำทีละขั้นตอน รวมถึงตัวอย่างโค้ดและคำอธิบายเพื่อช่วยคุณผสาน Aspose.PDF เข้ากับแอปพลิเคชัน .NET ของคุณ    
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/graphs/add-drawing" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง:  
 
 ในการใช้ Aspose.PDF สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
@@ -48,11 +37,3 @@ using Aspose.Pdf.Drawing;
 ## ลิงค์ที่เป็นประโยชน์ 
 เอกสารประกอบ: [Aspose.PDF สำหรับเอกสาร .NET](https://docs.aspose.com/pdf/net/)  
 เอกสารอ้างอิง API: [เอกสารอ้างอิง Aspose.PDF สำหรับ API ของ .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Hogyan ellenőrizhetjük a PDF digitális aláírását C#-ban – Teljes
 url: /hu/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük a PDF digitális aláírást C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ellenőrizhetjük a pdf digitális aláírást** egy .NET projektben anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül – a fejlesztőknek folyamatosan megbízható módszerre van szükségük a aláírt PDF-ek validálásához, különösen, ha a megfelelőség kérdéses. Ebben az útmutatóban egy egyszerű, termék‑kész módszert mutatunk be az Aspose.Pdf for C# használatával, amely azonnal megmondja, hogy az aláírás érintetlen vagy kompromittált.
@@ -265,8 +261,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

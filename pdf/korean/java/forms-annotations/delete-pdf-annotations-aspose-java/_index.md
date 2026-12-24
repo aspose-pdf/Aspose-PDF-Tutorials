@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF 주석을 삭제하는 방법: 단계별 가이드
 
 ## 소개
@@ -130,11 +125,3 @@ PDF에서 주석을 제거하는 실제 사용 사례는 다음과 같습니다.
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 더 많은 학습과 도움이 필요하면 이 자료들을 자유롭게 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

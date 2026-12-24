@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение текстовых сегментов из PDF-файлов с помощью Aspose.PDF для Java: пошаговое руководство
 
 ## Введение
@@ -201,11 +196,3 @@ for (TextFragment textFragment : (Iterable<TextFragment>) textFragmentCollection
 
 5. **Как повысить производительность приложения для обработки PDF-файлов?**  
    Оптимизируйте использование памяти, выполняйте обработку пакетами и рассмотрите возможность асинхронных операций, если это применимо.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

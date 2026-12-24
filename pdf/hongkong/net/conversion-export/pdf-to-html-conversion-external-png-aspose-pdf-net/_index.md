@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 將 PDF 文件轉換為 HTML：將圖片儲存為外部 PNG
 
 ## 介紹
@@ -170,12 +163,3 @@ doc.Save(YOUR_OUTPUT_DIRECTORY + "/SaveImages_out.html", saveOptions);
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您可以有效地使用 Aspose.PDF for .NET 將 PDF 轉換為具有外部圖像的 HTML。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

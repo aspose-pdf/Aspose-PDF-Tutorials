@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo cây thành phần cấu trúc
 
 ## Giới thiệu
@@ -208,11 +202,3 @@ Có! Bạn có thể dùng thử miễn phí bằng cách sử dụng [dùng th�
 
 ### Tôi có thể xin cấp giấy phép tạm thời bằng cách nào?
 Bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

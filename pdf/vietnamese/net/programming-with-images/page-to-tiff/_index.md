@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trang PDF sang TIFF
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Có, bằng cách điều chỉnh phạm vi trang và cài đặt TIFF, bạn c�
 
 ### Làm thế nào tôi có thể bỏ qua các trang trống trong quá trình chuyển đổi?
 Đặt `SkipBlankPages` tài sản trong `TiffSettings` ĐẾN `true` để tự động bỏ qua các trang trống.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

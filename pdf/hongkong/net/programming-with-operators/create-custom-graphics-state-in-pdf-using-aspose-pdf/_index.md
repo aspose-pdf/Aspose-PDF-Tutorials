@@ -32,10 +32,6 @@ title: 使用 Aspose.Pdf 在 PDF 中建立自訂圖形狀態
 url: /zh-hant/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf 在 PDF 中建立自訂圖形狀態
 
 如果您需要在 PDF 中 **建立自訂圖形狀態**，本指南將向您展示如何使用 Aspose.Pdf for .NET 完成此操作。完成本教學後，您將能夠 **編輯 PDF 資源**、注入新的 graphics‑state 字典，並且 **在 PDF 中加入透明度** 內容，而無需離開您的 C# 專案。
@@ -236,15 +232,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## 接下來您應該學習什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆包含完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
 - [如何在 PDF 中使用 Aspose.PDF .NET 建立自訂表格](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [建立自訂 PDF 印章 Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ομαδοποιημένα πλαίσια ελέγχου σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -166,11 +160,3 @@ Console.WriteLine("Grouped checkboxes added successfully. File saved at " + data
 
 ### Είναι δυνατόν να χρησιμοποιήσω εικόνες ως κουμπιά επιλογής;
 Ναι, το Aspose.PDF σάς επιτρέπει να χρησιμοποιείτε προσαρμοσμένες εικόνες ως κουμπιά επιλογής ορίζοντας το `Appearance` ιδιότητα κάθε επιλογής κουμπιού επιλογής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minh họa các thành phần cấu trúc trong PDF sử dụng Java
-
 
 # Minh họa các thành phần cấu trúc trong PDF sử dụng Java
 
@@ -124,11 +117,3 @@ Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, hãy t
    Tham khảo tài liệu Aspose.PDF dành cho Java API để biết thêm nhiều ví dụ và tài nguyên.
    
 Bây giờ bạn đã sẵn sàng tạo các tài liệu PDF hấp dẫn và nhiều thông tin bằng Java và Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

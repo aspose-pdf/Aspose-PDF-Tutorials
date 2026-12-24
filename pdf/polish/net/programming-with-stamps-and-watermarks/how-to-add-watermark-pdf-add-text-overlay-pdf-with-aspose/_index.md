@@ -43,10 +43,6 @@ title: Jak dodać znak wodny do PDF – Dodaj nakładkę tekstową do PDF z Aspo
 url: /pl/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać znak wodny PDF – Dodaj nakładkę tekstową PDF przy użyciu Aspose
 
 Zastanawiałeś się kiedyś **jak dodać znak wodny PDF** bez konieczności szukania ciężkiego edytora? Nie jesteś jedyny. W wielu projektach — myśl o automatycznym generowaniu raportów lub przetwarzaniu faktur wsadowo — subtelny znak wodny lub niestandardowa nakładka tekstowa może zrobić różnicę między profesjonalnym dostarczonym produktem a chaotycznym zbiorem stron.
@@ -262,8 +258,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

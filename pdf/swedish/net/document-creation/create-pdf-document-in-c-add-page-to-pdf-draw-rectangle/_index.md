@@ -22,10 +22,6 @@ title: Skapa PDF-dokument i C# – Lägg till sida i PDF och rita rektangel
 url: /sv/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF-dokument i C# – Lägg till sida i PDF & rita rektangel
 
 Har du någonsin behövt **skapa pdf-dokument** i C# men inte vetat var du ska börja? Du är inte ensam – de flesta utvecklare stöter på den muren när de första gången tar sig an programmatisk PDF‑generering. Den goda nyheten är att med Aspose.Pdf kan du snabbt skapa en PDF, **lägga till sida i pdf**, placera en rektangel på den och sedan **spara pdf till fil** med bara några få rader kod.
@@ -213,8 +209,3 @@ Om du är nyfiken på mer avancerad formatering – som gradienter, rotationer e
 Vi har gått igenom allt du behöver för att **skapa pdf-dokument** i C# med Aspose.Pdf: initiera dokumentet, **lägga till sida i pdf**, rita en rektangel med **hur man lägger till rektangel**, och slutligen **spara pdf till fil**. Det kompletta exemplet körs direkt, och tipsen ovan bör hålla dig borta från de vanligaste huvudvärken.
 
 Ge det
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

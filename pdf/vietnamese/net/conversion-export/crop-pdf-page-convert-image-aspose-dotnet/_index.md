@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cắt trang PDF và chuyển đổi thành hình ảnh bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Bạn đã học thành công cách cắt một vùng của trang PDF và chuy�
 - **Diễn đàn hỗ trợ:** [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tận dụng Aspose.PDF một cách hiệu quả để nâng cao tác vụ xử lý tài liệu của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Kutusu
 
 ## giriiş
@@ -178,11 +172,3 @@ Metin kutuları, onay kutuları, radyo düğmeleri, açılır listeler ve daha f
 
 ### Aspose.PDF için geçici lisansı nasıl alabilirim?
 Geçici lisans talebinde bulunabilirsiniz [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

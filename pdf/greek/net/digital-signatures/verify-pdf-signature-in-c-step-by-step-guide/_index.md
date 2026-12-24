@@ -24,10 +24,6 @@ title: Επαλήθευση υπογραφής PDF σε C# – Οδηγός βή
 url: /el/net/digital-signatures/verify-pdf-signature-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση Υπογραφής PDF σε C# – Οδηγός Βήμα‑Βήμα
 
 Έχετε ποτέ χρειαστεί να **επαληθεύσετε την υπογραφή PDF** αλλά δεν ήξερτε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν ασχολούνται για πρώτη φορά με την ψηφιακή υπογραφή σε PDF. Τα καλά νέα είναι ότι με μερικές γραμμές C# μπορείτε να **ελέγξετε την κατάσταση της ψηφιακής υπογραφής pdf**, **επαληθεύσετε την ακεραιότητα της ψηφιακής υπογραφής pdf**, και ακόμη **να φορτώσετε ένα έγγραφο pdf c#** χωρίς προβλήματα.
@@ -204,8 +200,3 @@ A: Καλέστε `signatureHandler.GetSignatureInfo(name).SignerInfo.Email` μ�
 Κάθε ένα από αυτά τα θέματα βασίζεται στα ίδια θεμέλια του Aspose.Pdf που μόλις μάθατε, οπότε θα νιώσετε άνετα.
 
 *Καλό προγραμματισμό!* Αν αντιμετωπίσατε κάποιο πρόβλημα προσπαθώντας να **επαληθεύσετε την υπογραφή pdf**, αφήστε ένα σχόλιο παρακάτω. Θα ενημερώσω τον οδηγό με τα σχόλιά σας και θα κρατήσω την κοινότητα σε εξέλιξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Düzenli İfadedeki Metni Değiştir
 
 ## giriiş
@@ -147,11 +141,3 @@ Uygun düzenli ifade işaretlerini kullanarak veya arama seçeneklerini değişt
 
 ### PDF dosyasındaki resimleri değiştirebilir miyim?
 Evet, Aspose.PDF for .NET aynı zamanda PDF belgelerinde resim değiştirme ve düzenlemeyi de destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

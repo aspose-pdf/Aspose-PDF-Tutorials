@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt bild i befintlig PDF-fil med Java
-
 
 ## Introduktion till att ersätta bild i befintlig PDF-fil med Java
 
@@ -114,11 +107,3 @@ Aspose.PDF för Java stöder en mängd olika bildformat, inklusive JPEG, PNG, GI
 ### Hur kan jag få stöd eller ytterligare hjälp?
 
 För ytterligare support och resurser kan du besöka dokumentationen för Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

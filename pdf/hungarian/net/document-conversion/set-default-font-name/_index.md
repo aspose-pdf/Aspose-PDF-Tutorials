@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapértelmezett betűtípus nevének beállítása
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Igen, a nagyobb felbontás nagyobb képfájlokat eredményez, és növelheti a r
 
 ### Renderelhetem a PDF-et a PNG-n kívül más képformátumba is?
 Igen, az Aspose.PDF támogatja a különféle képformátumok, például JPEG, BMP és TIFF renderelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

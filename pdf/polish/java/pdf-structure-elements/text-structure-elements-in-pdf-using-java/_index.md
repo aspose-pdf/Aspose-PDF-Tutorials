@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementy struktury tekstu w PDF przy użyciu Java
-
 
 ## Wprowadzenie do elementów struktury tekstu w PDF przy użyciu Java
 
@@ -138,11 +131,3 @@ Oczywiście! Aspose.PDF for Java to potężne narzędzie do generowania faktur, 
 ### Gdzie mogę znaleźć więcej dokumentacji i zasobów dla pliku Aspose.PDF dla języka Java?
 
 Pełną dokumentację i zasoby dotyczące pliku Aspose.PDF dla języka Java można znaleźć na stronie internetowej: [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

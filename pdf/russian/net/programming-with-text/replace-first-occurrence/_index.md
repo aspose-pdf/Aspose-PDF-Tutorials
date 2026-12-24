@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить первое вхождение
 
 ## Введение
@@ -154,11 +148,3 @@ The `TextFragmentAbsorber` может обрабатывать специаль�
 
 ### Где я могу найти больше примеров использования Aspose.PDF?
 Проверьте [Страница руководства Aspose](https://releases.aspose.com/pdf/net/) для получения подробных примеров и фрагментов кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

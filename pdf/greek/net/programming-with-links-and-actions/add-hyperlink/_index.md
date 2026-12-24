@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη υπερσυνδέσμου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -159,11 +153,3 @@ document.Save(dataDir);
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο Aspose.PDF;  
 Μπορείτε να βρείτε περισσότερα εκπαιδευτικά βοηθήματα στο [απόδειξη με έγγραφα](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Swf Dosyasını PDF Açıklaması Olarak Ekle
 
 ## giriiş
@@ -126,11 +120,3 @@ SWF dosyasının boyutu PDF belgesinin genel boyutunu etkileyebilir, ancak Aspos
 
 ### PDF'deki mevcut bir SWF açıklamasını kaldırabilir veya değiştirebilir miyim?
 Evet, şuraya erişerek açıklamaları kaldırabilir veya değiştirebilirsiniz: `Annotations` bir sayfanın toplanması ve uygun yöntemlerin kullanılması.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire des pages spécifiques d'un PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -186,11 +179,3 @@ Explorez ces ressources pour plus d’informations et de soutien :
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce guide vous a été utile. Bon codage et découvrez les puissantes fonctionnalités d'Aspose.PDF pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

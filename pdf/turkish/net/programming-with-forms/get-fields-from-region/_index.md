@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Bölgeden Alanları Al
 
 ## giriiş
@@ -169,11 +163,3 @@ Aspose.PDF öncelikli olarak .NET uygulamalarını hedef alır ancak C#, VB.NET 
 
 ### Dokümantasyonu ve desteği nerede bulabilirim?
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/pdf/net/) ve destek için topluluğa katılın [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Drehen von Text in PDFs mit Aspose.PDF .NET: Ein umfassender Leitfaden für Entwickler
 
 ## Einführung
@@ -221,11 +214,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.PDF für .NET Text in P
 - **Dokumentation**: Entdecken Sie die umfassende API-Dokumentation unter [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/).
 - **Herunterladen**: Holen Sie sich die neueste Bibliotheksversion von [Aspose Downloads](https://downloads.aspose.com/pdf/net).
 - **Support-Forum**: Nehmen Sie an Diskussionen teil und stellen Sie Fragen zum [Aspose Support Forum](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

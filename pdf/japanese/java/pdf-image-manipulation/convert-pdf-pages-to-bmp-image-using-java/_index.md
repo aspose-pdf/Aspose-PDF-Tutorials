@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFページをBMP画像に変換する
-
 
 ## Javaを使用してPDFページをBMP画像に変換する方法の紹介
 
@@ -110,11 +103,3 @@ Aspose.PDF for Java は強力なライブラリですが、複雑なレイアウ
 ### BMP 画像変換設定をカスタマイズできますか?
 
 はい、Aspose.PDF for Java を使用してPDFページをBMP画像に変換する際、画像の解像度や品質など、さまざまな設定をカスタマイズできます。詳しくはドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

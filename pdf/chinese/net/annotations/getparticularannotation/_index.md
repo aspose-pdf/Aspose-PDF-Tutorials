@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 文件中的特定注释
 
 ## 介绍
@@ -126,11 +120,3 @@ Aspose.PDF for .NET 提供免费试用版，您可以下载 [这里](https://rel
 
 ### 检索注释后我可以编辑其属性吗？  
 当然！一旦你有了注释，你就可以修改它的属性，比如 `Title`， `Subject`， 和 `Contents` 再次保存文档之前。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

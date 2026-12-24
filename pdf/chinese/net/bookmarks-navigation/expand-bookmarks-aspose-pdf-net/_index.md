@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 扩展 PDF 中的所有书签
 
 在当今的数字环境中，有效管理文档至关重要，尤其是在处理包含多个书签的 PDF 文件时。本教程将指导您使用 Aspose.PDF for .NET 轻松扩展所有书签，从而节省时间并简化您的工作流程。
@@ -150,11 +143,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/BookmarksPageView_out.pdf");
 - [免费试用版](https://releases.aspose.com/pdf/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

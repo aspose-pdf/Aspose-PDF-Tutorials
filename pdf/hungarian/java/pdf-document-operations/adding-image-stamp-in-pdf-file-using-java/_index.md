@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képbélyegző hozzáadása PDF fájlhoz Java használatával
-
 
 ## Bevezetés a képbélyegző hozzáadásához PDF fájlokhoz Java használatával
 
@@ -97,11 +90,3 @@ Az Aspose.PDF for Java fájl különféle képformátumokat támogat, például 
 ### Hol találok további példákat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Átfogó dokumentációt és példákat talál az Aspose.PDF for Java weboldalon a következő címen: [itt](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit výchozí název písma
 
 ## Zavedení
@@ -141,11 +135,3 @@ Ano, vyšší rozlišení povedou k větším obrazovým souborům a mohou prodl
 
 ### Mohu PDF vykreslit do jiných obrazových formátů než PNG?
 Ano, Aspose.PDF podporuje vykreslování do různých obrazových formátů, jako jsou JPEG, BMP a TIFF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

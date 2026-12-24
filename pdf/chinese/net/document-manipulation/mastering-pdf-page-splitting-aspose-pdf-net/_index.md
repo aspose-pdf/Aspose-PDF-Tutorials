@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 拆分 PDF 页面
 
 ## 介绍
@@ -166,12 +159,3 @@ foreach (MemoryStream pageStream in outBuffer)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 希望本指南内容翔实，对您有所帮助。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

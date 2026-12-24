@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل من RGB إلى التدرج الرمادي
 
 ## مقدمة
@@ -127,11 +121,3 @@ document.Save(dataDir + "Test-gray_out.pdf");
 ### ما هي مزايا تحويل ملفات PDF إلى التدرج الرمادي؟
 
 يؤدي تحويل ملفات PDF إلى تدرجات الرمادي إلى تقليل استخدام الحبر في الطباعة، وخفض حجم الملف، وإنشاء مظهر احترافي وبسيط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-textmanipulation med Aspose.PDF för .NET: Rotera och anpassa text i PDF-filer
 
 ## Introduktion
@@ -201,12 +194,3 @@ A: Dubbelkolla din `Position` koordinater och se till att de faller inom sidans 
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF för .NET-dokumentation](https://www.aspose.com/docs/display/pdfnet/Home)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

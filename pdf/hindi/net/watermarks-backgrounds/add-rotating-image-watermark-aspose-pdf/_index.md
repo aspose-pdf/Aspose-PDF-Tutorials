@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में रोटेटिंग इमेज वॉटरमार्क कैसे जोड़ें
 
 ## परिचय
@@ -175,12 +168,3 @@ Aspose.PDF की क्षमताओं को और अधिक जान�
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.PDF का उपयोग करके अपने PDF में रोटेटिंग इमेज वॉटरमार्क लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

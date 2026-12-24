@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية قص المسافات البيضاء من ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -197,11 +190,3 @@ Console.WriteLine("White-space trimmed successfully around a page.\nFile saved a
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 حاول تنفيذ الحل اليوم واستمتع بمعالجة PDF المبسطة مع Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

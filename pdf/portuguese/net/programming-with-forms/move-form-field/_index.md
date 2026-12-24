@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover campo de formulário
 
 ## Introdução
@@ -122,11 +116,3 @@ Sim, o Aspose.PDF requer uma licença para uso em produção, mas você pode obt
 
 ### Posso mover vários campos de formulário de uma só vez?
 Sim, acessando cada campo do formulário e modificando seu `Rect` propriedade, você pode mover vários campos simultaneamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

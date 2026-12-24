@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kép beágyazása táblázatcellába az Aspose.PDF for .NET használatával: Gyakorlati útmutató
 
 ## Bevezetés
@@ -199,11 +192,3 @@ A5: Természetesen! Szabja testre a szegélystílusokat és a vastagságot a `Bo
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el utadat a PDF-manipuláció mesterévé válásban az Aspose.PDF segítségével, és emelje alkalmazásait a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldalszámok hozzáadása és testreszabása PDF dokumentumokban az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Készen áll a kezdésre? Vezesse be ezt a megoldást még ma!
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ha ezeket a technikákat beépíted a munkafolyamatodba, biztosíthatod, hogy PDF dokumentumaid professzionálisak és könnyen áttekinthetőek legyenek. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

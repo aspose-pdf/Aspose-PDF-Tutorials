@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wörter durchstreichen
 
 ## Einführung
@@ -178,11 +172,3 @@ Sie können die Dicke der durchgestrichenen Linie anpassen, indem Sie die `Borde
 ### Gibt es eine Möglichkeit, die Durchstreichung nach dem Speichern des Dokuments rückgängig zu machen?
 
 Sobald das Dokument gespeichert ist, ist die Durchstreichung dauerhaft. Wenn Sie den Originaltext ohne Durchstreichung beibehalten möchten, sollten Sie vor dem Anwenden von Änderungen eine Sicherungskopie des Originaldokuments erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

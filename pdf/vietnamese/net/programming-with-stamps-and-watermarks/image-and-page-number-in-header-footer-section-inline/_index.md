@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh và Số trang trong Phần Đầu trang Chân trang Nội tuyến
 
 ## Giới thiệu
@@ -166,11 +160,3 @@ Có, bạn có thể sử dụng `TextState` đối tượng để thay đổi p
 
 ### Tôi có cần giấy phép để sử dụng Aspose.PDF cho .NET không?
 Có, Aspose.PDF yêu cầu giấy phép để sử dụng sản xuất, nhưng bạn có thể bắt đầu bằng [dùng thử miễn phí tại đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

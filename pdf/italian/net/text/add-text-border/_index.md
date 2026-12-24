@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di testo formattato con bordi nei documenti PDF
 
 Aspose.PDF per .NET è una potente API di elaborazione PDF che consente agli sviluppatori di creare, modificare, manipolare e convertire documenti PDF senza dover utilizzare Adobe Acrobat. Questo esempio illustra come creare un documento PDF con un frammento di testo con uno stile specifico e un bordo, particolarmente utile per evidenziare contenuti importanti nei documenti.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Istruzioni per l'installazione
 
@@ -43,11 +31,3 @@ Aspose.PDF per .NET è una potente API di elaborazione PDF che consente agli svi
 
 - [Documentazione di Aspose.PDF per .NET](https://docs.aspose.com/pdf/net/)
 - [Riferimento API Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 사용자 정의 CSS로 PDF를 대화형 HTML로 변환
 
 ## 소개
@@ -207,11 +200,3 @@ private static string Strategy_5_CSS_MAKING_CUSTOM_URL_FOR_MULTIPAGING(HtmlSaveO
 이 튜토리얼에서는 Aspose.PDF .NET을 사용하여 PDF를 인터랙티브 HTML로 변환하는 단계를 안내했습니다. 대상 디렉터리 정리, 문서 변환 설정 초기화 및 구성, 그리고 세련된 웹 프레젠테이션을 위한 사용자 지정 CSS 전략 적용 방법을 알아보았습니다.
 
 더 발전시킬 준비가 되셨나요? Aspose.PDF의 추가 기능을 살펴보고 CMS 플랫폼이나 전자상거래 사이트와 같은 더 광범위한 시스템에 이러한 솔루션을 통합하는 것을 고려해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

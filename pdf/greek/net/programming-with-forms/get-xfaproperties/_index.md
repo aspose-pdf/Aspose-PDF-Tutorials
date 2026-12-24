@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη XFAProperties
 
 ## Εισαγωγή
@@ -133,12 +127,3 @@ Console.WriteLine("\nXFA fields properties retrieved successfully.\nFile saved a
 
 ### Υπάρχει διαθέσιμη προσωρινή άδεια;
 Ναι, μπορείτε να ζητήσετε προσωρινή άδεια χρήσης για το Aspose.PDF [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

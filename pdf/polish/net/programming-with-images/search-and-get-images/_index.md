@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyszukaj i pobierz obrazy w pliku PDF
 
 ## Wstęp
@@ -127,11 +121,3 @@ Nie ma sztywnego limitu, zależy to od samego pliku PDF.
 
 ### Czy mogę zapisać wyodrębnione obrazy na dysku?  
 Tak, możesz zapisać obrazy na dysku za pomocą `XImage` obiekt w kodzie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

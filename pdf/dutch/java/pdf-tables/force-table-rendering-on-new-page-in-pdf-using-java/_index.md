@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forceer tabelweergave op een nieuwe pagina in PDF met behulp van Java
-
 
 ## Inleiding tot het forceren van tabelrendering op een nieuwe pagina in PDF met behulp van Java
 
@@ -132,11 +125,3 @@ Ja, Aspose.PDF voor Java is geschikt voor grootschalige PDF-generatie en biedt f
 ### Kan ik op specifieke punten in het PDF-document pagina-einden afdwingen?
 
 Ja, u kunt pagina-einden op specifieke punten in het PDF-document forceren door de `IsInNewPage` eigendom zoals aangetoond in dit artikel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

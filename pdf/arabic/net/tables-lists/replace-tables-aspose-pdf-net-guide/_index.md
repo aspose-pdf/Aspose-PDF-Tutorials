@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استبدال الجداول في ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل
 
 ## مقدمة
@@ -207,11 +200,3 @@ Install-Package Aspose.PDF
 
 4. **ماذا يجب أن أفعل إذا كانت مستندي كبيرًا جدًا بحيث لا يمكن معالجته بكفاءة؟**
    - فكر في تقسيم المستند أو تحسين الكود الخاص بك عن طريق معالجة الصفحات الضرورية فقط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

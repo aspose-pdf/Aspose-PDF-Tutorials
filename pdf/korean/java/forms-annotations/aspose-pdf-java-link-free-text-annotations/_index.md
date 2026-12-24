@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF에 링크 및 자유 텍스트 주석을 추가하는 방법
 
 ## 소개
@@ -200,11 +195,3 @@ Aspose.PDF로 작업할 때 최적의 성능을 위해 다음 팁을 고려하�
 ## 자원
 - **선적 서류 비치:** [Java 참조용 Aspose.PDF](https://reference.aspose.com/pdf/java/)
 - **다운로드:** [최신 릴리스](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

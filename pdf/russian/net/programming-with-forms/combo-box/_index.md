@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Комбинированное поле
 
 ## Введение
@@ -131,11 +125,3 @@ Console.WriteLine("\nCombobox field added successfully.\nFile saved at " + dataD
 
 ### Нужна ли мне лицензия для использования Aspose.PDF для .NET?
 Хотя Aspose.PDF для .NET предлагает бесплатную пробную версию, для полной функциональности вам понадобится действующая лицензия. Вы можете получить [временная лицензия](https://purchase.aspose.com/temporary-license/) для тестирования всех функций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

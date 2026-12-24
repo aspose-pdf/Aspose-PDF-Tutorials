@@ -49,10 +49,6 @@ title: C#でAspose.PDFを使用してPDF署名名を取得する
 url: /ja/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.PDF を使用して PDF 署名名を取得する方法
 
 **PDF の署名名を取得**したいけど、どの API を呼べばいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。朗報です！Aspose.PDF for .NET を使えば、C# で PDF ドキュメントを読み込み、数行のコードで全ての署名フィールド名を取得できます。
@@ -249,8 +245,3 @@ Aspose.PDF を使って C# で **PDF 署名名を取得**する方法を解説�
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

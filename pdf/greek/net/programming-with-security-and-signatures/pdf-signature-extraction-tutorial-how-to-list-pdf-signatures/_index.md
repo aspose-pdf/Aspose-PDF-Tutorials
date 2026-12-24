@@ -26,10 +26,6 @@ title: Εκμάθηση εξαγωγής υπογραφών PDF – Πώς να 
 url: /el/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκμάθηση εξαγωγής υπογραφών PDF – Λίστα Υπογραφών PDF με Aspose.PDF
 
 Έχετε ποτέ χρειαστεί μια **εκμάθηση εξαγωγής υπογραφών PDF** επειδή ένας πελάτης σας έστειλε ένα υπογεγραμμένο συμβόλαιο και δεν ήσασταν σίγουροι ποια πεδία χρησιμοποιήθηκαν; Δεν είστε μόνοι. Σε πολλά έργα το πρώτο που ρωτούν οι προγραμματιστές είναι: «Πώς μπορώ να απαριθμήσω τις υπογραφές PDF και να τις επαληθεύσω χωρίς να ανοίξω το αρχείο;»
@@ -221,8 +217,3 @@ class Program
 Μη διστάσετε να πειραματιστείτε — αντικαταστήστε την έξοδο της κονσόλας με ένα JSON payload αν δημιουργείτε μια υπηρεσία web, ή ενσωματώστε τον κώδικα σε μια Azure Function για επεξεργασία κατά απαίτηση. Οι δυνατότητες είναι ανοιχτές όσο η ίδια η προδιαγραφή PDF.
 
 Έχετε περισσότερες ερωτήσεις σχετικά με ψηφιακές υπογραφές, επεξεργασία PDF ή άλλες δυνατότητες του Aspose; Αφήστε ένα σχόλιο παρακάτω ή ρίξτε μια ματιά στο επόμενο tutorial μας για **επικύρωση υπογραφών PDF σε .NET**. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un campo modulo nel documento PDF utilizzando Java
-
 
 ## Introduzione
 
@@ -217,11 +210,3 @@ Per estrarre i dati inviati tramite un modulo PDF, è necessario gestire l'invio
 ### Posso generare dinamicamente moduli PDF in base all'input dell'utente?
 
 Sì, è possibile generare dinamicamente moduli PDF in base all'input dell'utente utilizzando Aspose.PDF per Java. A seconda dell'input dell'utente o della logica dell'applicazione, è possibile creare documenti PDF con campi modulo e layout diversi. Questa flessibilità consente di generare moduli personalizzati in base a specifiche esigenze o scenari dell'utente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Επαλήθευση Ψηφιακής Υπογραφής PDF σε C# – 
 url: /el/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση Ψηφιακής Υπογραφής PDF σε C# – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **επαληθεύσετε ψηφιακή υπογραφή PDF** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες όταν πρέπει να επιβεβαιώσουν εάν ένα υπογεγραμμένο PDF παραμένει αξιόπιστο, ειδικά όταν το έγγραφο διασχίζει πολλαπλά συστήματα.  
@@ -273,8 +269,3 @@ Log.Information("Signature {Name} status: {Status}", sigName, compromised ? "Com
 ---
 
 ![Διάγραμμα επαλήθευσης ψηφιακής υπογραφής PDF](verify-pdf-signature.png "Επαλήθευση ψηφιακής υπογραφής PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 刪除 PDF 註解：逐步指南
 
 ## 介紹
@@ -130,11 +125,3 @@ document.save(outputDir);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 請隨意探索這些資源以獲得進一步的學習和幫助。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

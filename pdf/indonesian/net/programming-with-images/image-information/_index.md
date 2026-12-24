@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informasi Gambar Dalam File PDF
 
 ## Perkenalan
@@ -150,7 +144,6 @@ Di sini, kami memeriksa apakah operator bertanggung jawab untuk menggambar sebua
 
 Selamat! Anda baru saja membuat contoh yang berfungsi tentang cara mengekstrak informasi gambar dari file PDF menggunakan Aspose.PDF untuk .NET. Kemampuan ini dapat sangat berguna bagi pengembang yang perlu menganalisis atau memanipulasi dokumen PDF untuk berbagai aplikasi, seperti pelaporan, ekstraksi data, atau bahkan penampil PDF khusus. 
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu pustaka Aspose.PDF?
@@ -167,11 +160,3 @@ Ya, Anda dapat menggunakan produk Aspose secara komersial. Untuk lisensi, kunjun
 
 ### Bagaimana cara mendapatkan dukungan untuk Aspose?
 Anda dapat mengakses forum dukungan [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

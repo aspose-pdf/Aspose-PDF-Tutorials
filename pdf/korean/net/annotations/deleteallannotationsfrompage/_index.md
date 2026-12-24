@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지에서 모든 주석 삭제
 
 ## 소개
@@ -113,11 +107,3 @@ Aspose.PDF for .NET은 주석 관리 외에도 다양한 기능을 제공하는 
 
 ### 특정 유형의 주석을 선택적으로 제거할 수 있나요?
 네, Aspose.PDF를 사용하면 필요한 경우 특정 주석 유형을 필터링하고 제거할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

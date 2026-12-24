@@ -24,10 +24,6 @@ title: Lägg till stämpel i PDF – Applicera vattenstämpel på första sidan
 url: /sv/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till stämpel i PDF – Applicera vattenstämpel PDF på första sidan
 
 Har du någonsin behövt **add stamp to PDF** men varit osäker på var du ska börja? Kanske vill du också **apply watermark PDF** på samma sida, eller bara lägga till en snabb **add note to PDF** för granskare. I den här handledningen går vi igenom ett komplett, färdigt att köra C#‑exempel som gör exakt det, och vi förklarar “varför” bakom varje rad så att du kan anpassa det till vilken situation som helst.
@@ -211,8 +207,3 @@ Härifrån kan du utforska att lägga till stämplar på varje sida, byta ut mot
 Har du ett annat användningsfall, som att stämpla en konfidentiell etikett på dussintals PDF‑filer i ett batch‑jobb? Prova att omsluta logiken ovan i en `foreach` som itererar över en mapp med filer. Eller, om du behöver **add note to pdf** villkorligt baserat på sidinnehåll, kolla in Asposes `TextFragmentAbsorber` för att söka text innan du stämplar.
 
 Lycka till med kodandet, och må dina PDF‑filer alltid vara stämplade exakt som du behöver! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

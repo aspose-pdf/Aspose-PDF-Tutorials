@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงข้อความจากไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java: คู่มือสำหรับนักพัฒนา
 
 ในยุคดิจิทัลทุกวันนี้ การแยกข้อความจากเอกสาร PDF ถือเป็นงานสำคัญสำหรับนักพัฒนาที่ต้องการทำให้การประมวลผลข้อมูลหรือการวิเคราะห์เนื้อหาเป็นแบบอัตโนมัติ บทช่วยสอนนี้จะแนะนำคุณถึงวิธีการดำเนินการดังกล่าวโดยใช้ Aspose.PDF สำหรับ Java ซึ่งเป็นโซลูชันที่มีประสิทธิภาพและยุ่งยากน้อยที่สุด
@@ -158,11 +153,3 @@ A5. ใช่ ไลบรารีเช่น Apache PDFBox และ iText �
 - **ดาวน์โหลด**- [การเปิดตัว Aspose.PDF](https://releases.aspose.com/pdf/)
 - **ใบอนุญาต**- [การขอใบอนุญาต](https://purchase.aspose.com/buy)
 - **ฟอรั่มชุมชน**- [เข้าร่วมการสนทนา](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

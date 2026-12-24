@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere un'intestazione immagine ai PDF utilizzando Aspose.PDF per .NET: una guida completa passo passo
 ## Introduzione
 Il branding e la formattazione dei documenti PDF possono essere complessi, soprattutto quando è necessario aggiungere intestazioni con immagini, come loghi aziendali o titoli, su ogni pagina. Questa guida vi guiderà nell'utilizzo di Aspose.PDF per .NET per aggiungere in modo efficiente un'intestazione con immagini ai vostri PDF.
@@ -122,11 +115,3 @@ A5: È disponibile una prova gratuita. Si consiglia di acquistare una licenza pe
 - **Prova gratuita:** [Prova Aspose.PDF gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

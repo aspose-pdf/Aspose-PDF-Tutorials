@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen in PDF-Datei abrufen
 
 ## Einführung
@@ -114,11 +108,3 @@ Sie können eine temporäre Lizenz anfordern [Hier](https://purchase.aspose.com/
 
 ### Ist es möglich, Aspose.PDF zu kaufen?
 Ja, Sie können Aspose.PDF von deren Website kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

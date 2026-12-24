@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här uppdaterar du bokmärkestitlar och stilar i PDF-filer med Aspose.PDF för .NET
 ## Introduktion
 Förbättra dina PDF-dokuments visuella attraktionskraft genom att anpassa bokmärken. Med Aspose.PDF för .NET är det smidigt att uppdatera bokmärkestitlar och tillämpa stilar som kursiv och fetstil. Den här handledningen guidar dig genom att använda Aspose.PDF för att uppdatera PDF-bokmärken effektivt.
@@ -141,11 +134,3 @@ A5: Implementera try-catch-block runt din sparlogik för att smidigt hantera eve
 - **Gratis provperiod:** [Aspose.PDF Gratis provversioner](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens:** [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Gå med i Aspose PDF-forumet](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

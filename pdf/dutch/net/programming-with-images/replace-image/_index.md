@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding vervangen in PDF-bestand
 
 ## Invoering
@@ -146,11 +140,3 @@ Zorg ervoor dat de PDF niet met een wachtwoord is beveiligd of versleuteld, ande
 
 ### Kan ik Aspose.PDF met andere talen gebruiken?
 Aspose.PDF is primair bedoeld voor .NET, maar er zijn ook versies beschikbaar voor andere programmeertalen, zoals Java of Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

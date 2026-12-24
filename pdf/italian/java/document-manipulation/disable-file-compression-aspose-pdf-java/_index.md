@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Disabilitare la compressione dei file nei PDF utilizzando Aspose.PDF per Java: una guida passo passo
 
 ## Introduzione
@@ -136,11 +131,3 @@ Esplora altre funzionalità di Aspose.PDF sperimentando diverse configurazioni o
 - **Prova gratuita:** [Ottieni la tua prova gratuita](https://releases.aspose.com/pdf/java/)
 - **Licenza temporanea:** [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

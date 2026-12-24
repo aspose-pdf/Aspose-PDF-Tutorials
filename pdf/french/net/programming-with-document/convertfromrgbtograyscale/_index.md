@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de RVB en niveaux de gris
 
 ## Introduction
@@ -127,11 +121,3 @@ Aspose.PDF pour .NET nécessite une licence. Vous pouvez en obtenir une. [permis
 ### Quels sont les avantages de la conversion de PDF en niveaux de gris ?
 
 La conversion de fichiers PDF en niveaux de gris réduit la consommation d’encre lors de l’impression, diminue la taille des fichiers et crée un aspect professionnel et minimaliste.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

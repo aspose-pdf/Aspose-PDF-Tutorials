@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γεμισμένου ορθογωνίου
 
 ## Εισαγωγή
@@ -179,11 +173,3 @@ Console.WriteLine("\nFilled rectangle object created successfully.\nFile saved a
 
 ### Τι είδους σχήματα μπορώ να δημιουργήσω με το Aspose.PDF;
 Μπορείτε να δημιουργήσετε διάφορα σχήματα, όπως ορθογώνια, κύκλους, γραμμές και άλλα, χρησιμοποιώντας τη βιβλιοθήκη Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc trích xuất PDF với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -238,11 +231,3 @@ Bây giờ bạn đã thành thạo việc trích xuất văn bản và hình �
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình xử lý PDF hiệu quả với Aspose.PDF cho .NET và nâng cao khả năng xử lý dữ liệu của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

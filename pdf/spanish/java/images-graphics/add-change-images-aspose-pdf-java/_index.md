@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar y modificar imágenes en archivos PDF con Aspose.PDF para Java: una guía completa
 
 ## Introducción
@@ -176,11 +171,3 @@ Ya dominas cómo añadir nuevas imágenes a archivos PDF y modificar las existen
 - [Acceso de prueba gratuito](https://releases.aspose.com/pdf/java/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

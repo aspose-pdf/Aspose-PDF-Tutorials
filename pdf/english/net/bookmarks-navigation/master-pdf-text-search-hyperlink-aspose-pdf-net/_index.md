@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Text Search and Hyperlinking with Aspose.PDF for .NET
 
 ## Introduction
@@ -185,11 +178,3 @@ You've mastered the essentials of searching text and adding hyperlinks within PD
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Take the next step in your PDF management journey today by implementing these powerful features with Aspose.PDF for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

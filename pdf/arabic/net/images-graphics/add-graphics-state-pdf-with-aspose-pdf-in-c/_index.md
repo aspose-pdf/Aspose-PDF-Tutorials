@@ -31,10 +31,6 @@ title: إضافة حالة الرسومات PDF باستخدام Aspose.Pdf في
 url: /ar/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حالة رسومات PDF باستخدام Aspose.Pdf في C#
 
 إذا كنت بحاجة إلى **إضافة حالة رسومات PDF** إلى مستند، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام Aspose.Pdf لـ .NET. بحلول نهاية الدليل، ستعرف أيضًا كيفية **تعديل شفافية PDF**، مما يتيح لك ضبط قيم التعتيم المخصصة لأي عملية رسم.
@@ -184,16 +180,9 @@ if (!resourcesEditor.ContainsKey("ExtGState"))
 
 فيما يلي البرنامج الكامل الذي يمكنك نسخه ولصقه في تطبيق وحدة تحكم. يتضمن تحميل الترخيص، معالجة الأخطاء، وتعليقات تشرح كل خطوة غير واضحة.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [إضافة شفافية إلى PDF باستخدام Aspose PDF في C# – دليل خطوة بخطوة](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [كيفية إضافة ختم صورة إلى PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

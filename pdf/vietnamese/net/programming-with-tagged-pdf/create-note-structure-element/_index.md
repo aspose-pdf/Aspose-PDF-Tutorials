@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần tử cấu trúc ghi chú
 
 ## Giới thiệu
@@ -162,11 +156,3 @@ Việc tuân thủ PDF/UA đảm bảo rằng người khuyết tật có thể 
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.PDF ở đâu?
 Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) nơi bạn có thể đặt câu hỏi và chia sẻ kinh nghiệm của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

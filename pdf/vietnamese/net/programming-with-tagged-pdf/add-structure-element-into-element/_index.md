@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phần tử cấu trúc vào phần tử
 
 ## Giới thiệu
@@ -199,11 +193,3 @@ Bạn có thể tìm thấy tài liệu toàn diện về Aspose.PDF [đây](htt
 
 ### Làm thế nào để mua giấy phép cho Aspose.PDF?
 Bạn có thể mua giấy phép trực tiếp từ trang web Aspose [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

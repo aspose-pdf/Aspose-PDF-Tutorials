@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-beeldverwerking in Java onder de knie krijgen met Aspose.PDF
 
 ## Invoering
@@ -190,11 +185,3 @@ Overweeg voor verdere verkenning te experimenteren met andere functies van Aspos
 - **Gratis proefperiode**: https://releases.aspose.com/pdf/java/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
 - **Ondersteuningsforum**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

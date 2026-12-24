@@ -30,10 +30,6 @@ title: Δημιουργία εγγράφου PDF C# – Πλήρης οδηγό�
 url: /el/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF Εγγράφου C# – Πλήρης Οδηγός με Ετικετοποιημένο Κείμενο και Τοποθέτηση
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε PDF έγγραφο C#** που όχι μόνο φαίνεται ωραίο αλλά περιέχει και σωστή δομή για προσβασιμότητα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να προσθέσουν μια κενή σελίδα pdf, να ενσωματώσουν ετικετοποιημένο περιεχόμενο και να τοποθετήσουν ακριβώς το κείμενο — όλα σε ένα βήμα.
@@ -184,8 +180,3 @@ using (var doc = new Document())
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить неиспользуемые потоки в PDF-файле
 
 ## Введение
@@ -27,7 +21,6 @@
 2. .NET Framework: Убедитесь, что у вас установлен .NET Framework. Aspose.PDF для .NET без проблем работает с различными версиями .NET.
 3. Базовые знания C#: для понимания фрагментов кода и пояснений вам необходимо иметь базовые знания C# и объектно-ориентированного программирования.
 4. Временная лицензия (необязательно): для расширенных функций без ограничений вы можете запросить [временная лицензия](https://purchase.aspose.com/temporary-license/).
-
 
 ## Импортные пакеты
 
@@ -116,11 +109,3 @@ Aspose.PDF для .NET предлагает бесплатную пробную 
 
 ### Как получить временную лицензию?
 Вы можете легко запросить [временная лицензия](https://purchase.aspose.com/temporary-license/) для тестирования всех возможностей Aspose.PDF для .NET перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

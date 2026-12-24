@@ -56,10 +56,6 @@ title: كيفية إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI 
 url: /ar/net/programming-with-text/how-to-create-summary-pdf-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملخص PDF باستخدام Aspose.Pdf.AI في C#
 
 إذا كنت بحاجة إلى **إنشاء ملخص PDF** تلقائيًا، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. باستخدام Aspose.Pdf.AI يمكنك **تلخيص ملفات PDF**، استرجاع ملخصات نصية بسيطة، وإنشاء PDF جديد يحتوي فقط على أهم المعلومات.
@@ -279,8 +275,3 @@ class Program
 
 - [كيفية إنشاء ملفات PDF ذات وسوم باستخدام Aspose.PDF لـ .NET: دليل متقدم](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [كيفية إنشاء مجموعة PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

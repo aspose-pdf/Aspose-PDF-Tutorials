@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Ukuran Konten PDF di Java Menggunakan Aspose.PDF: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -209,11 +204,3 @@ A5: Periksa repositori Maven atau Gradle secara berkala dan perbarui konfigurasi
 - **Pembelian:** [Beli Produk Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Coba Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

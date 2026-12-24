@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar tillgängliga PDF-filer med bilder med Aspose.PDF för Java
 
 ## Introduktion
@@ -176,11 +171,3 @@ A5: Gå med i forum, ge feedback eller dela dina erfarenheter och lösningar!
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa med Aspose.PDF för Java idag och förändra hur du skapar tillgängligt innehåll!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

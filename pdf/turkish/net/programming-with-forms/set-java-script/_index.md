@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Script'i Ayarla
 
 ## giriiş
@@ -147,11 +141,3 @@ Desteklerine şu adreslerden ulaşabilirsiniz: [forum](https://forum.aspose.com/
 
 ### Aspose.PDF'yi satın almadan test etmenin bir yolu var mı?  
 Evet! Aspose bir [ücretsiz deneme](https://releases.aspose.com/) Satın alma işlemine başlamadan önce kütüphanenin özelliklerini test etmek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

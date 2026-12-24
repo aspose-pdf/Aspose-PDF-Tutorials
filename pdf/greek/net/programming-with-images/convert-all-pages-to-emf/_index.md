@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή όλων των σελίδων σε EMF
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ imageStream.Close();
 
 ### Μπορώ να μετατρέψω ένα PDF που προστατεύεται με κωδικό πρόσβασης σε EMF;
 Ναι, αλλά θα πρέπει πρώτα να ξεκλειδώσετε το PDF παρέχοντας τον κωδικό πρόσβασης κατά τη φόρτωση του εγγράφου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

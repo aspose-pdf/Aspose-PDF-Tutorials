@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Z-tengelyű téglalap sorrendjének vezérlője PDF-fájlban
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10
 
 ### Kaphatok ideiglenes licencet az Aspose.PDF-hez?
 Természetesen! Ideiglenes jogosítványt kérhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

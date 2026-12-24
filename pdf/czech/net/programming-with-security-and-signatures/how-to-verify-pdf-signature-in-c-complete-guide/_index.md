@@ -22,10 +22,6 @@ title: Jak ověřit PDF podpis v C# – kompletní průvodce
 url: /cs/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ověřit PDF podpis v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak ověřit pdf podpis** v .NET projektu, aniž byste si trhali vlasy? Nejste v tom sami. V mnoha regulovaných odvětvích je podepsaný PDF konečným slovem, takže potvrzení, že podpis je stále důvěryhodný, není jen pěkný doplněk – je to nutnost.  
@@ -241,8 +237,3 @@ Ready for the next step? Try integrating this check into an ASP.NET Core API so 
 Feel free to experiment, add logging, or even build a UI around the console output. The fundamentals are now in your toolbox, and the sky’s the limit.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

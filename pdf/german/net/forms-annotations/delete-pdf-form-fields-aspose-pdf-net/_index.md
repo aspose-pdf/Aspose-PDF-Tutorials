@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie PDF-Formularfelder mit Aspose.PDF in .NET: Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -195,11 +188,3 @@ Weitere Informationen finden Sie in diesen Ressourcen:
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Erkunden und nutzen Sie Aspose.PDF für .NET, um Ihre PDF-Verwaltungsfunktionen zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

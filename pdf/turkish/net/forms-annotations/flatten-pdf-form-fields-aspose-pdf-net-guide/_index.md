@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF Form Alanlarını Nasıl Düzleştirirsiniz: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -152,11 +145,3 @@ Kesinlikle. Belge yönetimi iş akışlarını geliştirmek için veritabanları
 - **Destek:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET'i daha iyi anlamak ve uygulamanızı geliştirmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

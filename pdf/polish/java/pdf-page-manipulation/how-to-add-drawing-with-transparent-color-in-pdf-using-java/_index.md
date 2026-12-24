@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać rysunek z przezroczystym kolorem do pliku PDF za pomocą Java
-
 
 ## Wstęp
 
@@ -111,11 +104,3 @@ Podczas wywoływania można określić żądaną ścieżkę i nazwę pliku. `sav
 ### Gdzie mogę znaleźć więcej informacji i dokumentację dotyczącą Aspose.PDF dla Java?
 
 Dokumentację języka Java można znaleźć w pliku Aspose.PDF pod adresem [Tutaj](https://reference.aspose.com/pdf/java/) aby uzyskać kompleksowe informacje na temat korzystania z API, w tym szczegółowe przykłady kodu i przewodniki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

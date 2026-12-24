@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フィールドにツールチップを追加
 
 ## 導入
@@ -119,11 +113,3 @@ Aspose.PDF for .NETを使えば、PDFドキュメントのフォームフィー�
 
 ### ツールチップを追加すると PDF ファイルのサイズは大きくなりますか?  
 ツールチップの追加はファイル サイズに最小限の影響しか与えないので、大きな違いは感じられないはずです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

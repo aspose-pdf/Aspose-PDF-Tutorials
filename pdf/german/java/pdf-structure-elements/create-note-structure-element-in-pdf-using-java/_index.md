@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mit Java ein Notizstrukturelement in PDF
-
 
 ## Einführung in das Erstellen von Notizstrukturelementen in PDF mit Java
 
@@ -111,11 +104,3 @@ Sie können die Koordinaten und Abmessungen der Notiz beim Erstellen angeben und
 ### Kann ich der Notiz Dateien anhängen?
 
 Ja, Sie können der Notiz Dateien anhängen und zusätzliche Ressourcen oder Referenzen bereitstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

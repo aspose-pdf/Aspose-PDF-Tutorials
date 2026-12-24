@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنسيق النصوص في ملفات PDF المُعلَّمة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -163,11 +156,3 @@ document.Save(dataDir + "StyledTaggedPdf.pdf");
 - **شراء**: شراء ترخيص من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية عبر [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت في [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

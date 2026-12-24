@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spłaszcz adnotację w pliku PDF
 
 ## Wstęp
@@ -125,11 +119,3 @@ Możesz otrzymać bezpłatną wersję próbną, odwiedzając stronę [Tutaj](htt
 
 ### Czy mogę przywrócić spłaszczonym adnotacjom formę interaktywną?
 Nie, po spłaszczeniu adnotacji stają się one częścią treści statycznej i nie można ich przywrócić do formy interaktywnej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

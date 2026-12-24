@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere intestazioni diverse in un PDF utilizzando Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -168,12 +161,3 @@ Ora hai imparato come aggiungere diverse intestazioni nei PDF utilizzando Aspose
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguendo questa guida, sarai pronto ad aggiungere diverse intestazioni ai tuoi documenti PDF utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

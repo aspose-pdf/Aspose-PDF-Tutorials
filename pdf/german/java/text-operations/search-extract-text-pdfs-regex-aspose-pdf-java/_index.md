@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So suchen und extrahieren Sie Text mithilfe regulärer Ausdrücke mit Aspose.PDF für Java
 
 ## Einführung
@@ -174,11 +169,3 @@ Obwohl Aspose.PDF leistungsstark ist, können einige komplexe Layouts oder nicht
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Experimentieren Sie noch heute mit Aspose.PDF für Java und optimieren Sie Ihre PDF-Verarbeitungsaufgaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

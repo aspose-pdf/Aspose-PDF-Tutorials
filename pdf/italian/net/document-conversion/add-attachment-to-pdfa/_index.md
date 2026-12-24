@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi allegato al PDFA
 
 ## Introduzione
@@ -131,11 +125,3 @@ Il PDF/A è una versione del PDF ottimizzata per l'archiviazione e la conservazi
 
 ### È possibile rimuovere un allegato da un documento PDF?  
 Sì, puoi rimuovere un allegato da un documento PDF utilizzando Aspose.PDF accedendo a `EmbeddedFiles` raccolta e rimozione dello specifico `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

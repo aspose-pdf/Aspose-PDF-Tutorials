@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET's MakeNUp Method for Efficient PDF Layouts
 
 ## Introduction
@@ -153,11 +146,3 @@ Take this knowledge and start transforming your PDF workflows today!
 - **Purchase:** Acquire a license for full feature access at [Aspose’s purchase site](https://purchase.aspose.com/buy).
 - **Free Trial:** Start with a free trial to evaluate features by visiting the [download page](https://releases.aspose.com/pdf/net/).
 - **Temporary License:** Obtain a temporary license through this [link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

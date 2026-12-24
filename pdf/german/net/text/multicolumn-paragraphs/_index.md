@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrspaltige Absätze in PDF mit Aspose.PDF
 
 Aspose.PDF für .NET bietet eine leistungsstarke API für die Arbeit mit PDF-Dokumenten, einschließlich der Extraktion und Bearbeitung mehrspaltiger Absätze. Dieses Beispiel zeigt, wie Sie eine PDF-Datei laden, Absätze extrahieren und die mehrspaltige Absatzformatierung aktivieren, um die Änderungen zu beobachten. Mit Aspose.PDF können Sie Absatzstrukturen in PDF-Dateien effizient bearbeiten und so die Dokumentformatierung und Inhaltsextraktion nahtlos gestalten.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/multicolumn-paragraphs" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen:  
 Um Aspose.PDF für .NET in Ihrem Projekt zu verwenden, gehen Sie folgendermaßen vor:  
 
@@ -30,7 +19,6 @@ Um Aspose.PDF für .NET in Ihrem Projekt zu verwenden, gehen Sie folgendermaßen
    ```powershell
    Install-Package Aspose.PDF
    ```  
-
 
 2. Eine Lizenz beantragen (optional, aber empfohlen):  
    - Erwerben Sie eine Lizenz von [Aspose Kauf](https://purchase.aspose.com/buy) oder erhalten Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/).  
@@ -42,11 +30,3 @@ Um Aspose.PDF für .NET in Ihrem Projekt zu verwenden, gehen Sie folgendermaßen
 ## Ressourcen
 [Aspose.PDF Dokumentation](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF für .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

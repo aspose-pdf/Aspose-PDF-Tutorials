@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till en uppmätt linjeannotering till en PDF med Aspose.PDF .NET
 
 ## Introduktion
@@ -195,11 +188,3 @@ Utforska andra funktioner som erbjuds av Aspose.PDF .NET, till exempel textantec
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att den här handledningen har varit till hjälp i din strävan att lägga till annoteringar med uppmätta rader i PDF-filer. Experimentera med de olika funktionerna i Aspose.PDF .NET för att frigöra ännu mer potential för dina dokument!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

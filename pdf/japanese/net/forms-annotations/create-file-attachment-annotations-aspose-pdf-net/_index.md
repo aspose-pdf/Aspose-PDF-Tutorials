@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にファイル添付注釈を追加する方法
 
 ## 導入
@@ -160,12 +153,3 @@ Aspose.PDF for .NET を使用して PDF にファイル添付注釈を追加す�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET で旅に乗り出し、動的な PDF 操作の可能性を解き放ちましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

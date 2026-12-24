@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Richtiges Passwort in PDF-Datei ermitteln
 
 ## Einführung
@@ -145,11 +139,3 @@ Das Entsperren einer PDF-Datei ist nur zulässig, wenn Sie Zugriff auf den Inhal
 
 ### Wo erhalte ich Support für Aspose.PDF?
 Für Fragen und Unterstützung besuchen Sie bitte die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

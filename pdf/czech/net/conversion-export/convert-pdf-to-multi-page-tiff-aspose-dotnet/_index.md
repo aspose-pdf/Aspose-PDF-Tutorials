@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést PDF do vícestránkového TIFF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -183,11 +176,3 @@ A: Aspose.PDF podporuje převod velmi velkých dokumentů, ale ujistěte se, že
 - **Podpora**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ponořte se do světa konverze dokumentů s Aspose.PDF pro .NET a transformujte způsob, jakým pracujete s PDF soubory, ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

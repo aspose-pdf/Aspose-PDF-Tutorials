@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على الحقول من المنطقة في ملف PDF
 
 ## مقدمة
@@ -169,11 +163,3 @@ Aspose.PDF for .NET هي مكتبة شاملة تتيح للمطورين إنش�
 
 ### أين يمكنني العثور على الوثائق والدعم؟
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/pdf/net/) وانضم إلى المجتمع للحصول على الدعم [هنا](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

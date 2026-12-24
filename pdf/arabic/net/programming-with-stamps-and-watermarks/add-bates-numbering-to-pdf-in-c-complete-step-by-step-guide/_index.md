@@ -29,10 +29,6 @@ title: إضافة ترقيم بايتس إلى ملف PDF باستخدام C# �
 url: /ar/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ترقيم بايتس إلى PDF باستخدام C# – دليل خطوة بخطوة كامل
 
 هل احتجت يوماً إلى **إضافة ترقيم بايتس** إلى ملف PDF لكن لم تكن تعرف من أين تبدأ في C#؟ لست وحدك. في العديد من سير عمل القانونية، الطبية أو الأرشفة، يُعد ختم كل صفحة بمعرف فريد أمرًا ضروريًا، وإن القيام بذلك برمجياً يوفر جهدًا يدويًا لا نهائيًا.
@@ -204,8 +200,3 @@ class Program
 - [إضافة أرقام صفحات إلى PDF باستخدام C# – دليل خطوة بخطوة كامل](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
 - [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF for .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [إضافة صور وأرقام صفحات إلى PDF باستخدام Aspose.PDF for .NET: دليل شامل](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

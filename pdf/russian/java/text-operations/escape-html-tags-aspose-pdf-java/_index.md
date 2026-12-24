@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экранировать HTML-теги и специальные символы с помощью Aspose.PDF для Java
 
 ## Введение
@@ -149,11 +144,3 @@ doc.save(outputDir + "escapeHTMLTagsAndSpecialCharacters.pdf");
 - **Покупка или бесплатная пробная версия**Узнайте больше о получении лицензии через [Покупка Aspose](https://purchase.aspose.com/buy) и начать с [Бесплатная пробная версия](https://releases.aspose.com/pdf/java/).
 
 Если у вас есть вопросы, свяжитесь с нами через [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

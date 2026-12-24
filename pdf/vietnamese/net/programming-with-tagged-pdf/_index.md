@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lập trình với PDF được gắn thẻ
-
 
 Hướng dẫn "Lập trình với PDF được gắn thẻ" của Aspose.PDF cho .NET hướng dẫn bạn cách sử dụng thư viện này để thao tác và tạo PDF được gắn thẻ. Tìm hiểu cách tạo cấu trúc nội dung, quản lý các thành phần được gắn thẻ, xác thực tính tuân thủ PDF/UA và cải thiện khả năng truy cập của tài liệu PDF. Các hướng dẫn này cung cấp cho bạn hiểu biết sâu sắc về lập trình với PDF được gắn thẻ và giúp bạn tận dụng tối đa sức mạnh của Aspose.PDF cho .NET.
 
@@ -52,12 +45,5 @@ Hướng dẫn "Lập trình với PDF được gắn thẻ" của Aspose.PDF ch
 | [Tạo phần tử Span PDF với Aspose – Tải PDF và gắn thẻ nội dung](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Học cách tạo phần tử Span trong PDF và gắn thẻ nội dung bằng Aspose.PDF cho .NET. |
 | [Cách thêm thẻ truy cập vào PDF bằng Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Hướng dẫn chi tiết cách thêm thẻ truy cập vào tài liệu PDF bằng Aspose.PDF cho .NET. |
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 | [Cách gắn thẻ PDF với Aspose – Hướng dẫn toàn diện về thẻ truy cập PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Hướng dẫn chi tiết cách gắn thẻ PDF để cải thiện khả năng truy cập bằng Aspose.PDF cho .NET. |
 | [Tạo PDF được gắn thẻ trong C# – Thêm tiêu đề và văn bản truy cập được](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Hướng dẫn tạo PDF gắn thẻ trong C# với tiêu đề và văn bản truy cập được, cải thiện khả năng tiếp cận tài liệu. |

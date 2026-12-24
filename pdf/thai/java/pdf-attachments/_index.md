@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ไฟล์แนบ PDF
-
 
 ไฟล์แนบ PDF เป็นฟีเจอร์ที่มีประโยชน์สำหรับการปรับปรุงเนื้อหาและการโต้ตอบของเอกสาร PDF ของคุณ ในชุดบทช่วยสอนของเราซึ่งขับเคลื่อนโดย Aspose.PDF สำหรับ Java เราจะแนะนำคุณตลอดกระบวนการจัดการไฟล์แนบ PDF ได้อย่างง่ายดาย ไม่ว่าคุณต้องการเพิ่มไฟล์ รูปภาพ หรือข้อมูลอื่น ๆ ลงใน PDF ของคุณ หรือแยกไฟล์แนบจากเอกสารที่มีอยู่ บทช่วยสอนเหล่านี้จะช่วยให้คุณมีทักษะในการดำเนินการดังกล่าวอย่างมีประสิทธิภาพ
 
@@ -35,11 +28,3 @@
 เรียนรู้วิธีเรียกค้นไฟล์แนบ PDF ใน Java โดยใช้ Aspose.PDF คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ดสำหรับการจัดการไฟล์แนบเอกสาร PDF
 ### [รายการสิ่งที่แนบมาทั้งหมดในเอกสาร PDF](./list-all-attachments-pdf-documents/)
 ค้นพบวิธีการแสดงรายการไฟล์แนบใน PDF โดยใช้ Aspose.PDF สำหรับ Java คำแนะนำทีละขั้นตอนในการแยกไฟล์แนบ PDF อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

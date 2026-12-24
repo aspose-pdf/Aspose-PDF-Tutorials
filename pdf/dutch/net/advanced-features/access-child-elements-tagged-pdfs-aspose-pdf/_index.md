@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegang krijgen tot en wijzigen van onderliggende elementen in gelabelde PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -178,12 +171,3 @@ A: Ja, u kunt ondersteuning krijgen via de Aspose-forums of contact opnemen met 
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed op weg om getagde PDF's effectief te beheren en te verbeteren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

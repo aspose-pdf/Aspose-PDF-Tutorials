@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavit popisek přepínače
 
 ## Zavedení
@@ -156,11 +150,3 @@ Aspose.PDF podporuje různé verze .NET. Ujistěte se, že jste si ověřili kom
 
 ### Mohu podobným způsobem manipulovat s dalšími poli formuláře?
 Ano, podobné techniky lze použít i na jiné typy formulářových polí v dokumentech PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

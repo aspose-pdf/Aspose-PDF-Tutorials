@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد لون الصفحة
 
 ## مقدمة
@@ -132,11 +126,3 @@ Aspose.PDF for .NET هي مكتبة قوية لمعالجة ملفات PDF، م�
 
 ### أين يمكنني العثور على المساعدة إذا واجهت مشكلة؟
 يمكنك استخدام منتدى دعم Aspose [هنا](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة في أي تحديات قد تواجهها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

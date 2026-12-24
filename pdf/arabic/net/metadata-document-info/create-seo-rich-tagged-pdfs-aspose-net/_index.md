@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF مُعلَّمة ومُحسَّنة لمحركات البحث باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 يُعد إنشاء مستندات سهلة الوصول ومنظمة جيدًا أمرًا بالغ الأهمية في عالمنا الرقمي اليوم، وخاصةً عند التعامل مع ملفات PDF. سيرشدك هذا الدليل الشامل خلال عملية إنشاء ملفات PDF مُعلَّمة باستخدام Aspose.PDF لـ .NET، مع التركيز على سهولة الوصول لتحسين إمكانات تحسين محركات البحث لمستندك وسهولة استخدامه عبر مختلف المنصات.
@@ -199,11 +192,3 @@ document.Save("PDFwithTaggedText.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باستخدام هذه الموارد، يمكنك تعميق فهمك وتطوير مهاراتك في إنشاء مستندات PDF سهلة الاستخدام باستخدام Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

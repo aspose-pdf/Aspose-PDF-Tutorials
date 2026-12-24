@@ -23,10 +23,6 @@ title: Hur man skapar PDF med Aspose – Lägg till fält i samling
 url: /sv/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar PDF med Aspose – Lägg till fält i samling
 
 Har du någonsin funderat på **hur man skapar PDF**‑filer programatiskt och behöver ett formulärfält som visas på flera sidor? Du är inte ensam. I många affärsapplikationer måste vi generera fakturor, kontrakt eller rapporter som låter användaren fylla i samma information på flera sidor. Den goda nyheten? Aspose.PDF gör det enkelt som en smörgås.
@@ -228,8 +224,3 @@ Var och en av dessa bygger på grunderna vi gick igenom, så känn dig fri att e
 ## Avslutande tankar
 
 Du har nu ett gediget, end‑to‑end‑exempel på **how to create PDF**‑filer med Aspose, hur man **add field to collection**, hur man **add widget**, och hur man **save PDF**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

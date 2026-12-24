@@ -75,11 +75,6 @@ url: /vi/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất Dữ Liệu Form PDF sang FDF Sử Dụng Aspose.PDF for Java
 
 ## Giới thiệu
@@ -240,11 +235,3 @@ A: Có – Aspose.PDF ghi lại cả trạng thái đã chọn và chưa chọn,
 - [Chỉnh sửa trường Form PDF trong Java bằng Aspose.PDF: Hướng dẫn toàn diện](/pdf/java/forms-annotations/aspose-pdf-java-modify-form-fields/)
 - [Cách đặt phông chữ tùy chỉnh trong trường Form PDF bằng Aspose.PDF cho Java](/pdf/java/forms-annotations/aspose-pdf-java-custom-font-pdf-forms/)
 - [Hướng dẫn Aspose PDF Java: Truy cập và quản lý tệp nhúng trong PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

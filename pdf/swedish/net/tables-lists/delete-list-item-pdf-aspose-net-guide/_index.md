@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort listobjekt från PDF-filer med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -172,12 +165,3 @@ A5: Se till att din licenssökväg är korrekt och att du har initierat den korr
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra Aspose.PDF för .NET genom att utforska dessa resurser och förbättra dina dokumenthanteringsförmågor!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

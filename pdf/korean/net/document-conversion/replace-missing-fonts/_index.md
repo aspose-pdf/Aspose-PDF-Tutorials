@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 누락된 글꼴 바꾸기
 
 ## 소개
@@ -117,11 +111,3 @@ Aspose.PDF의 글꼴 대체 기능을 사용하면 누락된 글꼴을 더 일�
 
 ### Aspose.PDF에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose 포럼에서 지원을 받고 질문할 수 있습니다. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

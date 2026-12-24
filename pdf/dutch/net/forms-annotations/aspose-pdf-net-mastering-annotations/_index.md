@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-annotatiemanipulatie onder de knie krijgen met Aspose.PDF .NET
 
 ## Invoering
@@ -213,12 +206,3 @@ In deze handleiding hebben we behandeld hoe u Aspose.PDF voor .NET kunt gebruike
 Voor meer informatie over de functies van Aspose.PDF kunt u de officiële website raadplegen. [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/).
 
 **Trefwoorden:** PDF-annotaties onder de knie krijgen met Aspose.PDF .NET, PDF-annotaties bewerken, PDF's laden en openen in .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

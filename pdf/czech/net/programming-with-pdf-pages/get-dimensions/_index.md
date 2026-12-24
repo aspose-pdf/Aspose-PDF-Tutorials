@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte rozměry stránky PDF
 
 ## Zavedení
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Rozměry stránky se nyní aktualizují na základě nové orientace. Je to jako otáčení fotografie v telefonu – najednou se šířka změní na výšku a naopak.
 
-
 ## Závěr
 
 Gratulujeme! Úspěšně jste se naučili, jak načíst a upravit rozměry stránky PDF pomocí Aspose.PDF pro .NET. Nyní byste měli být schopni načíst PDF, zkontrolovat jeho rozměry a v případě potřeby stránku dokonce otočit.
@@ -127,11 +120,3 @@ Rozměry stránky mění pouze velikost plátna, nikoli obsah. Změna velikosti 
 
 ### Kde najdu více informací o souboru Aspose.PDF pro .NET?
 Můžete navštívit [dokumentace zde](https://reference.aspose.com/pdf/net/) pro podrobnější informace a pokročilé případy použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

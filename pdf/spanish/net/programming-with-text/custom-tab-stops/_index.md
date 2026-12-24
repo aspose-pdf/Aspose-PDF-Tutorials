@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulaciones personalizadas en archivos PDF
 
 ## Introducción
@@ -169,11 +163,3 @@ No, puedes agregar tantas tabulaciones como necesites para adaptarlas a tus requ
 
 ### ¿Puedo personalizar la posición de las tabulaciones?  
 Sí, puedes definir la posición exacta en píxeles para cada tabulación para adaptarla a tu diseño.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

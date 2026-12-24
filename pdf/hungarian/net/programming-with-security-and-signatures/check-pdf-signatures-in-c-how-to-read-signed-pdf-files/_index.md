@@ -20,10 +20,6 @@ title: PDF-aláírások ellenőrzése C#-ban – Hogyan olvassuk be az aláírt 
 url: /hu/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-aláírások ellenőrzése C#‑ban – Aláírt PDF‑fájlok olvasása
 
 Gondolkodtál már azon, hogyan **ellenőrizheted a PDF‑aláírásokat** anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor meg kell erősíteni, hogy egy PDF tart‑e digitális aláírásokat, és ha igen, mik a nevük. A jó hír? Néhány C#‑sorral és az **Aspose.Pdf** könyvtárral pillanatok alatt **olvasni tudod az aláírt PDF** dokumentumokat.
@@ -222,8 +218,3 @@ A következő lépések, amelyeket érdemes felfedezni:
 Nyugodtan kísérletezz – például adj hozzá naplózást, vagy csomagold a logikát újrahasználható szolgáltatásosztályba. A lehetőségek olyan szélesek, mint a PDF‑ek, amelyekkel találkozol.
 
 Ha kérdésed van, elakadsz, vagy egyszerűen csak meg szeretnéd osztani, hogyan bővítetted ezt a kódrészletet, írj egy megjegyzést alább. Boldog kódolást, és élvezd a nyugalmat, amelyet az adja, hogy pontosan tudod, milyen aláírások élnek a PDF‑eidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

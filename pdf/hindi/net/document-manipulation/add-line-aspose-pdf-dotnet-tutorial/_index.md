@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में लाइन ऑब्जेक्ट कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 दिखने में आकर्षक PDF दस्तावेज़ बनाने में अक्सर रेखाएँ या आकृतियाँ जैसे ग्राफ़िकल तत्व जोड़ना शामिल होता है। यह चरण-दर-चरण मार्गदर्शिका आपको .NET के लिए Aspose.PDF का उपयोग करके अपनी PDF फ़ाइलों में लाइन ऑब्जेक्ट बनाने और जोड़ने में मदद करेगी, जिससे आप अपने दस्तावेज़ों को कस्टम ग्राफ़िक्स के साथ कुशलतापूर्वक बढ़ा सकते हैं।
 
@@ -143,11 +136,3 @@ Aspose.PDF को अन्य प्रणालियों, जैसे ड�
 - **मुफ्त परीक्षण**: https://releases.aspose.com/pdf/net/
 - **अस्थायी लाइसेंस**: https://purchase.aspose.com/temporary-license/
 - **सहायता**: https://forum.aspose.com/c/pdf/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

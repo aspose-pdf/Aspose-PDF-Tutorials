@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Elemen Struktur
 
 ## Perkenalan
@@ -202,11 +196,3 @@ Anda dapat mengakses dokumentasi terperinci [Di Sini](https://reference.aspose.c
 
 ### Apakah ada uji coba gratis yang tersedia?
 Tentu saja! Lihat uji coba gratisnya [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

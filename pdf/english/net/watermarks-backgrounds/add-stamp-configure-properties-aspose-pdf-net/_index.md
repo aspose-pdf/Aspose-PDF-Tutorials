@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Stamp and Configure Document Properties in PDFs Using Aspose.PDF for .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ Next steps could include exploring other document manipulation capabilities like
 - **Free Trial**: Start with a free trial at [Aspose Free Trials](https://releases.aspose.com/pdf/net/).
 - **Temporary License**: Obtain a temporary license for evaluation from [Aspose Temporary Licenses](https://purchase.aspose.com/temporary-license/).
 - **Support**: Need help? Visit the Aspose support forum at [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

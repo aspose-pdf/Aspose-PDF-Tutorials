@@ -23,10 +23,6 @@ title: Créer un PDF balisé en C# – Guide étape par étape
 url: /fr/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF balisé en C# – Guide étape par étape
 
 Si vous devez **create tagged PDF** rapidement, ce guide vous montre exactement comment faire. Vous avez du mal à ajouter un paragraphe à un PDF tout en conservant l’accessibilité du document ? Nous passerons en revue chaque ligne de code, expliquerons pourquoi chaque élément est important, et terminerons par un exemple prêt à l’exécution que vous pourrez intégrer à votre projet.
@@ -241,8 +237,3 @@ Vous savez maintenant comment **create tagged PDF** avec Aspose.Pdf for .NET, co
 Prêt pour l’étape suivante ? Essayez de combiner cette approche avec des tableaux, des images ou des balises de titre personnalisées pour créer un rapport entièrement structuré. Ou explorez le *PdfConverter* d’Aspose pour transformer automatiquement des PDF existants en versions balisées.
 
 Bon codage, et que vos PDF soient à la fois beaux **et** accessibles !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracción de marcadores PDF con Aspose.PDF para .NET
 
 Bienvenido a una guía completa sobre cómo extraer marcadores de documentos PDF con la biblioteca Aspose.PDF en C#. Este tutorial es perfecto para desarrolladores que buscan mejorar la gestión de documentos de sus aplicaciones o para quienes estén interesados en una gestión documental eficiente.
@@ -161,12 +154,3 @@ Explore otras funciones de Aspose.PDF, como editar o agregar marcadores, y consi
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Explora estos recursos para profundizar tu comprensión y mejorar tu implementación de Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

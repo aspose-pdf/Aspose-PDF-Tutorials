@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में रंगीन लाइन परतें जोड़ें: एक व्यापक गाइड
 
 ## परिचय
@@ -197,11 +190,3 @@ doc.Save(dataDir);
 - "पीडीएफ दस्तावेज़ों को बेहतर बनाएं"
 - "पीडीएफ में लाइनें जोड़ें"
 - "पीडीएफ विज़ुअलाइज़ेशन तकनीक"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

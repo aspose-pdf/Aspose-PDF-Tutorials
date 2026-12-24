@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлекать изображения из PDF-файлов с помощью Aspose.PDF .NET: пошаговое руководство
 
 ## Введение
@@ -180,11 +173,3 @@ A5: Хотя Aspose.PDF ориентирован на растровые изо�
 - **Загрузить последнюю версию**: [Релизы Aspose для PDF .NET](https://releases.aspose.com/pdf/net/)
 - **Лицензия на покупку**: [Купить продукцию Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию Aspose.PDF](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách Vẽ Hình Chữ Nhật trong PDF bằng C# – Hướng Dẫn Từ
 url: /vi/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Vẽ Hình Chữ Nhật trong PDF bằng C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách vẽ hình chữ nhật** trong PDF mà không phải vật lộn với cú pháp PDF cấp thấp chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần hiển thị một bounding box, một vùng nổi bật, hoặc một yếu tố trang trí đơn giản trong tài liệu được tạo ra. Tin tốt là gì? Với Aspose.Pdf cho .NET, quá trình này trở nên cực kỳ đơn giản.
@@ -224,8 +220,3 @@ Chúng ta đã tìm hiểu **cách vẽ hình chữ nhật** trong PDF bằng As
 Tiếp theo, bạn có thể khám phá **vẽ hình dạng trên pdf** ngoài hình chữ nhật—như vòng tròn, polyline, hoặc thậm chí các đường SVG tùy chỉnh. Hoặc đi sâu vào render văn bản, chèn ảnh, và thao tác form PDF để xây dựng các báo cáo đầy đủ tính năng. Thư viện Aspose.Pdf cung cấp API phong phú, và với những kiến thức cơ bản ở đây, bạn đã sẵn sàng thử nghiệm.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn trông đúng như bạn mong muốn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

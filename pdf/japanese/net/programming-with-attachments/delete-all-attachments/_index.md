@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のすべての添付ファイルを削除する
 
 ## 導入
@@ -128,11 +122,3 @@ Aspose.PDF for .NETに関する包括的なドキュメントが見つかりま�
 
 ### 問題が発生した場合、どうすればサポートを受けられますか?
 Asposeコミュニティからサポートを受けることができます。 [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

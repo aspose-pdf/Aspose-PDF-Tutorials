@@ -19,10 +19,6 @@ title: C#でPDFファイルを開く – 数分で壊れたPDFを修復する方
 url: /ja/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open PDF File C# – 破損した PDF の修復
 
 **open PDF file C#** を開こうとして、ドキュメントが破損していることに気付いたことはありませんか？ アプリが例外を投げ、ユーザーは壊れたダウンロード画面を見つめ、ファイルが救えるかどうか悩む――そんなフラストレーションがあります。 良いニュースは、ほとんどの PDF 破損はメモリ上で修復可能で、数行の C# コードで壊れたファイルを再びクリーンで閲覧可能な PDF に変えることができるということです。
@@ -207,8 +203,3 @@ A: 可能です。`IFormFile` を受け取るエンドポイントを作り、`u
 次のステップは？ フォルダを監視して新規アップロードを自動的に修復するバックグラウンドサービスにこのスニペットを組み込むか、数千件の PDF を一晩でバッチ処理できるよう拡張してみてください。さらに、損傷した画像ストリームからテキストを復元する OCR を追加したり、ローカルライブラリで対処できないケース向けにクラウド PDF 修復 API を利用することも検討できます。
 
 コーディングを楽しんで、PDF が常に健全でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

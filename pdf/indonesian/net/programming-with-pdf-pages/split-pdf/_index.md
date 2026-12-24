@@ -54,23 +54,11 @@ og_description: Tutorial singkat untuk memisahkan PDF pada halaman 10 menggunaka
 og_image_alt: Panduan yang menunjukkan cara memisahkan PDF setelah halaman kesepuluh menggunakan Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memisahkan PDF Setelah Halaman Kesepuluh Menggunakan Aspose.Pdf
 Membagi PDF menjadi dokumen terpisah dapat menyederhanakan distribusi dan pemrosesan. Tutorial ini memandu Anda menggunakan Aspose.Pdf for .NET untuk memisahkan PDF tepat setelah halaman kesepuluh, menghasilkan dua file yang berbeda. Ikuti kode langkah demi langkah untuk mengekstrak sepuluh halaman pertama dan halaman sisanya dengan hanya beberapa baris C#.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -108,12 +96,3 @@ A: Ya, Aspose.Pdf mempertahankan semua objek tingkat halaman (bookmark, anotasi,
 
 **Q: Bagaimana saya harus menamai file output untuk dua bagian yang dibuat oleh pemisahan?**  
 A: Setelah memanggil `Split`, Anda akan menerima dua objek `PdfDocument`; Anda harus memanggil `Save(\"FirstPart.pdf\")` pada yang pertama dan `Save(\"SecondPart.pdf\")` pada yang kedua, dengan menyediakan nama file yang berbeda secara manual.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

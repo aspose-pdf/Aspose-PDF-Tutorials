@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 링크 주석을 업데이트하는 방법: 단계별 가이드
 
 ## 소개
@@ -156,12 +149,3 @@ A: 네, 반복할 수 있습니다. `Annotations` 각 페이지의 컬렉션을 
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/pdf/10)
 
 이 포괄적인 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 PDF의 링크 주석을 처리하는 데 필요한 모든 기능을 갖추게 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Ajouter des numéros de page à un PDF avec C# – Guide complet étape p
 url: /fr/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des numéros de page PDF avec C# – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin d'**ajouter des numéros de page PDF** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — les développeurs demandent constamment comment apposer des numéros, des pieds de page, ou même un identifiant de type Bates sur chaque page d’un PDF.  
@@ -220,8 +216,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **add page numbers pdf** a
 Ensuite, vous pourriez explorer des scénarios plus avancés — par exemple récupérer le texte du pied de page depuis une base de données, appliquer des polices différentes selon les sections, ou générer un PDF d’index séparé listant tous les numéros Bates. Toutes ces extensions reposent sur les mêmes concepts de base que nous avons présentés, vous plaçant ainsi dans une position idéale pour faire évoluer la solution selon vos besoins croissants.  
 
 Essayez, ajustez le style, et dites‑nous dans les commentaires comment cela a fonctionné pour vous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

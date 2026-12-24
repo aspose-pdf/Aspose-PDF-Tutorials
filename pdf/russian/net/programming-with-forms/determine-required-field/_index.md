@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определите обязательные поля в форме PDF
 
 ## Введение
@@ -111,11 +105,3 @@ foreach (Field field in pdf.Form.Fields)
 
 ### Можно ли определить, является ли поле обязательным, не загружая весь PDF-файл?
 Нет, вам необходимо загрузить PDF-файл в память, чтобы получить доступ к его полям и проанализировать их с помощью Aspose.PDF для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

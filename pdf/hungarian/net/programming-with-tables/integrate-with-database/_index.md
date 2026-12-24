@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integráció az adatbázissal PDF fájlban
 
 ## Bevezetés
@@ -164,7 +158,6 @@ A folyamat lezárásaként mindig jó, ha kapunk egy visszaigazoló üzenetet, a
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Következtetés
 
 És íme! Megtanultad, hogyan integrálhatsz zökkenőmentesen adatokat egy adatbázisból egy PDF fájlba az Aspose.PDF for .NET segítségével. A következő lépéseket követve dinamikus dokumentumokat hozhatsz létre, amelyek nemcsak funkcionálisak, hanem vizuálisan is vonzóak. Tehát, amikor legközelebb jelentéseket vagy bármilyen strukturált adatokat igénylő dokumentumot kell generálnod, ne feledd ezt az oktatóanyagot.
@@ -185,11 +178,3 @@ Egy ideiglenes licenc lehetővé teszi a szoftver korlátozott ideig tartó, min
 
 ### Testreszabható az adatformátum a PDF-ben?
 Igen! Az Aspose.PDF különféle testreszabási lehetőségeket kínál a táblázatokhoz, beleértve a cellaformázást, a betűtípusokat, a színeket és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

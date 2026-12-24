@@ -46,10 +46,6 @@ title: كيفية إزالة الخطوط المدمجة من ملف PDF – د�
 url: /ar/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة الخطوط المدمجة من ملفات PDF – دليل C# كامل
 
 هل تساءلت يوماً **كيف تُزيل الخطوط المدمجة من ملفات PDF** التي تجعل حجمها ينتفخ؟ لست وحدك. في العديد من المشاريع—مثل مولّدات التقارير الآلية أو خطوط معالجة الدُفعات—يمكن لتدفقات الخطوط المخفية أن تضيف ميغابايتات دون سبب وجيه. الخبر السار؟ ببضع أسطر من C# و Aspose.Pdf يمكنك حذف تلك الخطوط بسهولة، وستحصل على مستند أخف وأكثر قابلية للنقل.
@@ -233,8 +229,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

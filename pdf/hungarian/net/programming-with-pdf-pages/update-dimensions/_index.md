@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF oldalméretek frissítése
 
 ## Bevezetés
@@ -162,11 +156,3 @@ Az Aspose.PDF több programozási nyelvet támogat, beleértve a C#-t, a Java-t 
 
 ### Van támogatói fórum az Aspose.PDF felhasználók számára?
 Igen, az Aspose rendelkezik egy dedikált támogatási fórummal, amelyhez hozzáférhetsz. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

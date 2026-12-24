@@ -36,10 +36,6 @@ title: Δημιουργία προσαρμοσμένης κατάστασης γ
 url: /el/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσαρμοσμένης κατάστασης γραφικών σε PDF χρησιμοποιώντας το Aspose.Pdf
 
 Αν χρειάζεστε να **δημιουργήσετε προσαρμοσμένη κατάσταση γραφικών** σε ένα PDF, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Pdf για .NET. Στο τέλος του tutorial θα μπορείτε να **επεξεργαστείτε πόρους PDF**, να εισάγετε ένα νέο λεξικό κατάστασης γραφικών και να **προσθέσετε διαφάνεια PDF** περιεχόμενο χωρίς να βγείτε από το έργο C# σας.
@@ -242,15 +238,9 @@ class Program
             extGStateDict.Add(graphicsStateName, newGraphics
 ```
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
 - [How to Create Custom Tables in PDFs Using Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Create Custom Pdf Stamps Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

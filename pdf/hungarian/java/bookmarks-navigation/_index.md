@@ -53,11 +53,6 @@ url: /hu/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adjon hozzá PDF könyvjelzőket Java-ban az Aspose.PDF segítségével
 
 A PDF könyvjelzők programozott hozzáadása lehetővé teszi, hogy egy statikus dokumentumot interaktív, könnyen navigálható erőforrássá alakítson. Ebben az útmutatóban megtanulja, hogyan **adhat hozzá PDF könyvjelzőket** az Aspose.PDF for Java használatával, hogyan hozhat létre Tartalomjegyzéket (TOC), szerkesztheti a megjelenítő beállításait, és mentheti a frissített fájlt – mindezt manuális szerkesztés vagy harmadik fél eszközei nélkül.
@@ -158,11 +153,3 @@ A: Egyetlen licenc lefedi az összes alkalmazást ugyanazon a gépen, de ellenő
 - [PDF könyvjelzők frissítése az Aspose.PDF for Java API használatával: Lépésről‑lépésre útmutató](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Tartalomjegyzék (TOC) létrehozása PDF-ekben az Aspose.PDF for Java: Fejlesztői útmutató](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [PDF könyvjelzők lekérése Java-val az Aspose.PDF – Teljes útmutató](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

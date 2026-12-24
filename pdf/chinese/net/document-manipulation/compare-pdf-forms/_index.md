@@ -51,23 +51,11 @@ og_description: 获取两个 PDF 表单文件的清晰 JSON 报告和并排可�
 og_image_alt: 指南：展示如何使用 Aspose.Pdf for .NET 比较 PDF 表单并生成 JSON 差异报告及并排可视化差异。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf for .NET 比较 PDF 表单并生成 JSON 与可视化差异。
 本教程演示如何使用 Aspose.Pdf for .NET 比较包含表单字段的两个 PDF 文档。它会自动评估每个字段的值，生成详细的 JSON 差异报告，并创建并排的可视化差异 PDF，让您一目了然地看到更改。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -105,12 +93,3 @@ A: 确保文件已成功加载（`File.Exists` 检查）并使用相同的 `Comp
 
 **Q: 并排差异 PDF 会保留原始表单字段吗？**  
 A: `SideBySidePdfComparer.Compare` 生成的可视化差异是一个新文档，显示并排差异，并不保留来源 PDF 的交互式表单字段。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

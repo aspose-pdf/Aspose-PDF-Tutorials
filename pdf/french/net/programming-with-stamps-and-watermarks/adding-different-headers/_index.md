@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de différents en-têtes dans un fichier PDF
 
 ## Introduction
@@ -149,11 +143,3 @@ Vous pouvez utiliser `VerticalAlignment.Center` pour cela, en s'assurant qu'il e
 
 ### Où puis-je trouver plus d'informations sur Aspose.PDF ?  
 Vous pouvez consulter le [documentation](https://reference.aspose.com/pdf/net/) pour des guides détaillés et des exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

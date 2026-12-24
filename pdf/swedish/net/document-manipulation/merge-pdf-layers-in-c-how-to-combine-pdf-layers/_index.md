@@ -44,10 +44,6 @@ title: Sammanfoga PDF‑lager i C# – Hur man kombinerar PDF‑lager
 url: /sv/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga PDF‑lager i C# – Hur man kombinerar PDF‑lager
 
 Har du någonsin behövt **merge pdf layers** men var osäker på var du skulle börja? Du är inte ensam—många utvecklare stöter på detta problem när de försöker rensa upp en flerskikts‑PDF för utskrift eller arkivering. Den goda nyheten? Med några rader C# och Aspose.PDF kan du sammanfoga lager till ett nytt kombinerat lager på några sekunder, och till och med **access first pdf page** för att verifiera resultatet.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi PDF sang TeX bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Sẵn sàng để thử thách nhiều hơn nữa? Hãy triển khai giải phá
 - **Mua giấy phép**: [Mua một thuê bao](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Hãy thử Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Nhận quyền truy cập tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

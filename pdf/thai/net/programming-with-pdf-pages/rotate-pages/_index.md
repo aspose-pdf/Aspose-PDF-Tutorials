@@ -55,23 +55,11 @@ og_description: เรียนรู้วิธีการพลิกทุ�
 og_image_alt: คู่มือแสดงวิธีการหมุนทุกหน้าของ PDF โดย 180 องศาโดยใช้ Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนทุกหน้าของ PDF 180° ด้วย Aspose.Pdf
 บทแนะนำนี้แสดงวิธีการหมุนแต่ละหน้าของเอกสาร PDF ที่มีอยู่โดย 180 องศาโดยใช้คลาส Aspose.Pdf Document การใช้การหมุนเต็มหน้าแบบนี้ช่วยให้คุณแก้ไขการสแกนที่กลับหัวหรือปรับทิศทางของเอกสารได้อย่างรวดเร็วโดยไม่ต้องสร้างใหม่ ตัวอย่างเขียนด้วย C# และทำงานบนแพลตฟอร์ม .NET
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -109,12 +97,3 @@ A: คอลเลกชัน `Pages` ของ Aspose.Pdf เป็นแบ�
 
 **Q: ไฟล์ PDF ดั้งเดิมจะถูกเขียนทับหรือไม่หากฉันใช้ชื่อไฟล์เดียวกันสำหรับ `destinationFile`?**  
 A: การเรียก `pdfDoc.Save(destinationFile)` จะเขียนทับไฟล์ที่มีอยู่ที่ใช้ชื่อนั้น ดังนั้นควรใช้ชื่อไฟล์อื่นหรือสำรองไฟล์ต้นฉบับไว้หากต้องการเก็บรักษา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

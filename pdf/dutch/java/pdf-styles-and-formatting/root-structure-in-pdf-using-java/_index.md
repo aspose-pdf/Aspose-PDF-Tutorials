@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wortelstructuur in PDF met behulp van Java
-
 
 ## Invoering
 
@@ -102,11 +95,3 @@ U kunt tekst uit een PDF-document halen door door de tekstfragmenten te itereren
 ### Kan ik met Aspose.PDF voor Java een PDF-document converteren naar andere formaten zoals Word of Excel?
 
 Ja, Aspose.PDF voor Java ondersteunt het converteren van PDF-documenten naar verschillende formaten, waaronder Word en Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

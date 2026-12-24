@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc xử lý biểu mẫu PDF trong .NET với văn bản tiếng Ả Rập bằng Aspose.PDF
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy triển kh
 - **Diễn đàn hỗ trợ**: [Tham gia cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bây giờ bạn đã trang bị cho mình kiến thức để làm việc với PDF trong .NET, hãy bắt đầu triển khai những tính năng mạnh mẽ này vào các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

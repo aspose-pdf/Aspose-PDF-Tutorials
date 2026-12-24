@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF dokumentumok optimalizálása webes használatra az Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -125,12 +118,3 @@ PDF-ek optimalizálása az Aspose.PDF for .NET segítségével egy egyszerű fol
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Fedezze fel ezeket az erőforrásokat, hogy elmélyítse ismereteit és fejlessze PDF-optimalizálási készségeit az Aspose.PDF for .NET használatával. Jó optimalizálást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

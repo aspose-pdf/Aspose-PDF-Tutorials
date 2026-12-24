@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn in và kết xuất PDF cho Aspose.PDF Java
 
 Học cách tạo tài liệu PDF sẵn sàng in và triển khai khả năng kết xuất với hướng dẫn Aspose.PDF của chúng tôi dành cho các nhà phát triển Java. Các hướng dẫn toàn diện này trình bày cách kiểm soát các thông số in, kết xuất các trang PDF sang nhiều định dạng khác nhau, triển khai các tính năng phân trang và bố cục, và tạo tài liệu được tối ưu hóa để in theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho các tình huống in phổ biến, giúp bạn xây dựng các ứng dụng có khả năng xuất chuyên nghiệp cho cả phân phối tài liệu kỹ thuật số và vật lý.
@@ -35,11 +30,3 @@ Tìm hiểu cách tùy chỉnh trình xem PDF của bạn bằng Aspose.PDF Java
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

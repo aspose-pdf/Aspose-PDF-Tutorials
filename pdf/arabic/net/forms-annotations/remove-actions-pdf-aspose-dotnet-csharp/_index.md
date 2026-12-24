@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إزالة الإجراءات من ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -178,11 +171,3 @@ contentEditor.Save(dataDir + "RemoveOpenAction_out.pdf");
 - **نسخة تجريبية مجانية**:ابدأ باختبار الوظائف باستخدام نسخة تجريبية مجانية متاحة [هنا](https://releases.aspose.com/pdf/net/).
 - **رخصة مؤقتة**:للحصول على الوصول الكامل دون قيود، قم بالتقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:إذا كنت بحاجة إلى مساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

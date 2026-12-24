@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e definizione di stili per tabelle PDF con Aspose.PDF per Java: una guida completa
 
 ## Introduzione
@@ -214,11 +209,3 @@ A4: Utilizzare metodi come `setColSpan()` E `setBackgroundColor()` per definire 
 **D5: Posso aggiungere immagini alle mie tabelle PDF?**
 
 R5: Sì, puoi inserire immagini nelle celle di una tabella utilizzando l'API di Aspose.PDF. Consulta la documentazione per istruzioni dettagliate sull'aggiunta di immagini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

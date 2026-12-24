@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF σε XPS
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ pdfDocument.Save("PDFToXPS_out.xps", saveOptions);
 
 ### Μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.PDF;
 Ναι, μπορείτε να ζητήσετε προσωρινή άδεια για σκοπούς αξιολόγησης από το [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

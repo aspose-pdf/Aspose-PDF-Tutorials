@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des métadonnées XMP avec Aspose.PDF pour .NET : votre guide complet
 
 ## Introduction
@@ -178,12 +171,3 @@ Vous devriez maintenant maîtriser parfaitement la manipulation des métadonnée
 - **Soutien**:Accédez aux forums d'assistance et de communauté à l'adresse [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide complet, vous êtes désormais équipé pour gérer efficacement les métadonnées XMP de vos fichiers PDF avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

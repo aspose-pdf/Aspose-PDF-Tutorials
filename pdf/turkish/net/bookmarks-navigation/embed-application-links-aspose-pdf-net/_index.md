@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile PDF'lere Uygulama Bağlantıları Nasıl Gömülür
 
 ## giriiş
@@ -157,11 +150,3 @@ Daha detaylı rehberlik veya yardım için şu adresi ziyaret edin: [Aspose'un D
 - **Belgeleme**: Kılavuzları ve API referanslarını inceleyin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/).
 - **İndirmek**: Aspose.PDF'yi şuradan edinin: [Aspose Sürümleri](https://releases.aspose.com/pdf/net/).
 - **Satın Al ve Ücretsiz Deneme**: Ücretsiz deneme veya satın alma yoluyla tüm özelliklere erişin [Aspose Satın Alma](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

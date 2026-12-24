@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -147,11 +140,3 @@ Cobalah menerapkan solusi ini hari ini dan rasakan manfaatnya secara langsung!
 - **Uji Coba Gratis**: Uji fitur dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/).
 - **Lisensi Sementara**: Dapatkan akses sementara melalui [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Cari bantuan dan bagikan umpan balik tentang [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

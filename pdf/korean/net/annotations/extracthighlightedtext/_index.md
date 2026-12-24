@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 강조된 텍스트 추출
 
 ## 소개
@@ -120,11 +114,3 @@ Aspose.PDF for .NET을 사용하여 PDF에서 강조 표시된 텍스트를 추�
 
 ### Aspose.PDF는 .NET 이외의 다른 플랫폼을 지원합니까?  
 네, Aspose.PDF는 Java와 다른 플랫폼도 지원하여 다양한 환경에서 비슷한 기능을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

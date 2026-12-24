@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter PDFs para PDF/A usando Aspose.PDF para Java: um guia passo a passo
 
 ## Introdução
@@ -165,11 +160,3 @@ A: Utilize o `FileSpecification` classe para anexar arquivos como XMLs durante o
 - **Download**: Acesse a versão mais recente da biblioteca em [Lançamentos Aspose](https://releases.aspose.com/pdf/java/).
 - **Comprar**: Obtenha sua licença através de [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste grátis**: Comece a experimentar com um teste gratuito.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

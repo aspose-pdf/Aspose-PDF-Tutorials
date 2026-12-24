@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi luồng hình ảnh sang tệp PDF
 
 ## Giới thiệu
@@ -172,11 +166,3 @@ Bạn có thể nộp đơn xin một [giấy phép tạm thời](https://purcha
 
 ### Aspose.PDF có hỗ trợ tệp PDF được bảo vệ bằng mật khẩu không?
 Có, Aspose.PDF cho phép bạn tạo và chỉnh sửa các tệp PDF được bảo vệ bằng mật khẩu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

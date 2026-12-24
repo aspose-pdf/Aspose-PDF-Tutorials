@@ -79,23 +79,11 @@ og_description: Amankan PDF Anda sehingga pengguna hanya dapat mengisi formulir,
 og_image_alt: Tangkapan layar yang menunjukkan langkah-langkah untuk mengenkripsi PDF dan membatasinya pada pengisian formulir menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi PDF untuk Hanya Pengisian Formulir dengan AES‑256 Menggunakan Aspose.Pdf untuk .NET
 Tutorial ini menunjukkan cara melindungi PDF yang sudah ada sehingga pengguna hanya dapat mengisi formulirnya. Panduan ini meliputi membuka dokumen dengan Aspose.Pdf untuk .NET, membatasi izin hanya untuk pengisian formulir, menerapkan enkripsi AES‑256, mengatur kata sandi penampil dan pemilik, dan akhirnya menyimpan file yang aman.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -133,12 +121,3 @@ A: Kata sandi penampil (`readPass`) diperlukan untuk membuka PDF dan menerapkan 
 
 **Q: Jika saya menghilangkan argumen `permissionSet` atau mengirim `Permissions.None`, izin apa yang akan dimiliki PDF setelah dienkripsi?**  
 A: Mengirim `Permissions.None` (atau menghilangkan argumen) menghasilkan PDF tanpa pembatasan khusus, artinya kata sandi penampil tetap melindungi file tetapi pengguna dapat melakukan semua tindakan standar seperti mencetak dan menyalin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

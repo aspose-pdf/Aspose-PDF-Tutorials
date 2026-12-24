@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مواضع الصور
 
 ## مقدمة
@@ -128,11 +122,3 @@ using (MemoryStream imageStream = new MemoryStream())
 
 ### هل يعمل Aspose.PDF لـ .NET على كافة أطر عمل .NET؟  
 نعم، فهو يدعم .NET Framework، و.NET Core، و.NET 5 وما فوق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

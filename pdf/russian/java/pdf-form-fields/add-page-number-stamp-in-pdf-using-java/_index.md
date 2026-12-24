@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить штамп номера страницы в PDF с помощью Java
-
 
 ## Введение в добавление штампа номера страницы в PDF с помощью Java
 
@@ -111,11 +104,3 @@ public class AddPageNumberStamp {
 ### Совместим ли Aspose.PDF для Java с различными версиями PDF?
 
 Конечно! Aspose.PDF для Java поддерживает различные версии PDF, обеспечивая совместимость с широким спектром документов, независимо от их версии PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

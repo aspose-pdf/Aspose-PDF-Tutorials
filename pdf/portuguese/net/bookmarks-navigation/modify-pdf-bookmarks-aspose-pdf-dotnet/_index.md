@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como modificar marcadores de PDF usando Aspose.PDF para .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -188,11 +181,3 @@ Pronto para dar o próximo passo? Implemente essas soluções em seus projetos e
 - **Fórum de suporte:** [Junte-se à Comunidade](https://forum.aspose.com/c/pdf/10)
 
 Com essas ferramentas e conhecimento, você estará bem equipado para gerenciar seus PDFs com mais eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

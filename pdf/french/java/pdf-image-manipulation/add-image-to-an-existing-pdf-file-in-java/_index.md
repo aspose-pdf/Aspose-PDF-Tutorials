@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une image à un fichier PDF existant en Java
-
 
 ## Introduction à l'ajout d'image à un fichier PDF existant en Java
 
@@ -130,11 +123,3 @@ Vous pouvez définir l'opacité d'une image à l'aide de la `setOpacity` méthod
 ### Puis-je faire pivoter l'image ajoutée ?
 
 Oui, vous pouvez utiliser le `setRotate` méthode pour faire pivoter l'image selon les besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

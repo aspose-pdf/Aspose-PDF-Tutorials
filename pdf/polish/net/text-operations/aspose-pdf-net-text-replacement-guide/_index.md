@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zamiany tekstu w plikach PDF za pomocą Aspose.PDF .NET: Podręcznik programisty
 
 ## Wstęp
@@ -171,11 +164,3 @@ A5: Odwiedź fora Aspose pod adresem [Wsparcie Aspose](https://forum.aspose.com/
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Rozpocznij od bezpłatnego okresu próbnego lub złóż wniosek o tymczasową licencję [Tutaj](https://releases.aspose.com/pdf/net/) Lub [Tutaj](https://purchase.aspose.com/temporary-license/)
 
 Mamy nadzieję, że ten przewodnik okazał się pomocny. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

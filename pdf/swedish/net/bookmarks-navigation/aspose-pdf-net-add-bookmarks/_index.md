@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och hantera bokmärken i PDF-filer med Aspose.PDF .NET
 
 ## Introduktion
@@ -187,11 +180,3 @@ Redo att prova att lägga till bokmärken i dina egna PDF-filer? Kör hårt och 
 - **Stöd**: [Gemenskapsforum](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden har du fått tillgång till ett kraftfullt sätt att förbättra dina PDF-dokument med bokmärken med hjälp av Aspose.PDF för .NET. Utforska vidare och integrera fler funktioner efter behov!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

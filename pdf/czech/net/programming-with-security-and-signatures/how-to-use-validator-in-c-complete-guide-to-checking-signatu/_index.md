@@ -32,10 +32,6 @@ title: Jak používat Validator v C# – Kompletní průvodce kontrolou platnost
 url: /cs/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Validator v C# – Kompletní průvodce kontrolou platnosti podpisu
 
 Už jste se někdy zamýšleli **jak používat validator**, aby bylo jisté, že digitální podpis Word dokumentu je stále důvěryhodný? Nejste v tom sami. V mnoha projektech s vysokými požadavky na soulad může poškozený nebo padělaný podpis zastavit celý pracovní postup. Dobrá zpráva? Několika řádky C# můžete načíst DOCX, nasměrovat `SignatureValidator` na server CA a okamžitě zjistit, zda podpis projde.  
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [ověřit PDF podpis v C# – Kompletní průvodce ověřením digitálního PDF podpisu](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Jak extrahovat informace o PDF podpisu pomocí Aspose.PDF .NET: krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

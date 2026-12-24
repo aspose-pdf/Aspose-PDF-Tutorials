@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordem Z do retângulo de controle em arquivo PDF
 
 ## Introdução
@@ -147,11 +141,3 @@ Você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/1
 
 ### Posso obter uma licença temporária para o Aspose.PDF?
 Com certeza! Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

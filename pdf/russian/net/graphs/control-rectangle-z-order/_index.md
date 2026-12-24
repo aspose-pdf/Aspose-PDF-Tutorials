@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и настройка PDF-файлов с помощью прямоугольников
 
 В этом руководстве показано, как создать документ PDF с помощью Aspose.PDF для .NET, включив цветные прямоугольники с различными индексами Z для управления их наслоением. Следуйте пошаговым инструкциям, чтобы добавить фигуры в ваш PDF и сохранить документ, расширяя возможности генерации PDF вашего приложения.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/graphs/control-rectangle-z-order" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Инструкция по установке
 1. Убедитесь, что у вас настроена среда разработки .NET (например, Visual Studio).
@@ -36,11 +24,3 @@
 ## Подробную документацию можно найти на сайте:  
 - [Документация Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/)  
 - [Справочник API для Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

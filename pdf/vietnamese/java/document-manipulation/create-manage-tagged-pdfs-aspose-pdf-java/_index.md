@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và quản lý các tệp PDF được gắn thẻ bằng Aspose.PDF cho Java: Tăng cường khả năng truy cập trong tài liệu của bạn
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ Tạo PDF có gắn thẻ bằng Aspose.PDF for Java là một cách mạnh mẽ
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

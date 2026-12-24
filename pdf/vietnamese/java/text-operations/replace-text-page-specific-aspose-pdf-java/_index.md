@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thay thế văn bản trên các trang PDF cụ thể bằng Aspose.PDF cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Tại sao không thử và xem bạn có thể sắp xếp hợp lý các tác v
 - **Mua giấy phép:** Bảo vệ giấy phép của bạn thông qua [Trang mua hàng](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Khám phá các tính năng với bản dùng thử miễn phí hoặc nhận giấy phép tạm thời tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/pdf/java/) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Tham gia cộng đồng hoặc tìm kiếm sự giúp đỡ trên [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

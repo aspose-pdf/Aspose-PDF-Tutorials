@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XFDF adatok importálása PDF-ekbe Aspose.PDF .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -225,12 +218,3 @@ A5: Látogassa meg a hivatalos [Aspose.PDF .NET dokumentáció](https://referenc
 - **Aspose.PDF letöltése**: Szerezd meg a legújabb verziót innen: [Aspose PDF kiadások](https://releases.aspose.com/pdf/net/)
 - **Licenc vásárlása**: Fejezze be a vásárlást itt: [Aspose termékek vásárlása](https://purchase.aspose.com/buy)
 - **Közösségi fórum**Csatlakozz a beszélgetésekhez a következő címen: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

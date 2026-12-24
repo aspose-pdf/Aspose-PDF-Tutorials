@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 파일에 레이어 추가
 
 이 단계별 가이드에서는 Aspose.PDF for Java 라이브러리를 사용하여 Java를 사용하여 PDF 파일에 레이어를 추가하는 방법을 살펴보겠습니다. 레이어는 선택적 콘텐츠 그룹(OCG)이라고도 하며, PDF 문서 내 콘텐츠를 구성하고 가시성을 제어할 수 있도록 합니다. 특히 대화형 PDF를 만들거나 동일한 문서에 다양한 보기를 제공하려는 경우 유용합니다.
@@ -116,13 +110,4 @@ Java용 Aspose.PDF를 사용하여 레이어의 가시성을 제어할 수 있�
 ### Java용 Aspose.PDF에 대한 추가 문서와 예제는 어디에서 찾을 수 있나요?
 Aspose.PDF for Java에 대한 포괄적인 설명서와 코드 예제는 Aspose 웹사이트에서 찾을 수 있습니다. [Java 문서용 Aspose.PDF](https://reference.aspose.com/pdf/java/).
 
-
 이 종합 가이드에서는 Java용 Aspose.PDF를 사용하여 Java를 사용하여 PDF 파일에 레이어를 추가하는 과정을 살펴보았습니다. 개발 환경 설정, 라이브러리 통합, PDF 문서 생성, 레이어 추가 및 구성, 수정된 PDF 저장 방법을 알아보았습니다. 이 튜토리얼이 PDF 조작 관련 작업에 유익하고 도움이 되었기를 바랍니다. 추가 질문이 있으시면 FAQ를 참조하거나 Aspose.PDF for Java 설명서를 방문하여 자세한 내용을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

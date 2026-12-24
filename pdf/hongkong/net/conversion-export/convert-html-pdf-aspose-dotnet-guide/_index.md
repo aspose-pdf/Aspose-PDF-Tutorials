@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 將 HTML 轉換為 PDF 的綜合指南
 
 ## 介紹
@@ -193,11 +186,3 @@ A5：當然。 Aspose.PDF 允許轉換後進行額外的自訂，例如修改文
 - **下載：** 取得最新版本 [Aspose 版本](https://releases.aspose.com/pdf/net/)
 - **購買：** 欲了解更多信息，請訪問 [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **免費試用：** 免費試用 Aspose.PDF [Aspose的產品頁面](https://products.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat obrázky z PDF pomocí Aspose.PDF pro .NET: Podrobný návod
 
 ## Zavedení
@@ -170,12 +163,3 @@ Doporučujeme vám vyzkoušet implementaci těchto řešení a prozkoumat plný 
 - [Zakoupit Aspose.PDF](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/pdf/net/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

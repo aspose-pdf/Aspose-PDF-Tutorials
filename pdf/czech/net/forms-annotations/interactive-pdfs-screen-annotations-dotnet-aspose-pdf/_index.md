@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interaktivní PDF soubory s anotacemi na obrazovce v .NET s využitím Aspose.PDF
 ## Zavedení
 Proměňte své statické PDF dokumenty na dynamické zážitky vložením multimediálního obsahu, jako jsou videa nebo zvuk, prostřednictvím anotací na obrazovce. Tento komplexní tutoriál vás provede implementací anotací na obrazovce v .NET pomocí výkonné knihovny Aspose.PDF.
@@ -143,11 +136,3 @@ Ujistěte se, že cesty k souborům jsou správné a přístupné. Výkon se mů
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

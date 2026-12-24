@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε μια σφραγίδα κειμένου σε ένα PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -208,11 +201,3 @@ fileStamp.Close();
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Κοινότητας Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Κατακτώντας αυτές τις τεχνικές, μπορείτε να βελτιώσετε τις ροές εργασίας των εγγράφων σας και να δημιουργήσετε επαγγελματικά επισημασμένα PDF, προσαρμοσμένα στις συγκεκριμένες ανάγκες σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta bokmärken från PDF-dokument
-
 
 ## Introduktion
 
@@ -121,11 +114,3 @@ Ja, Aspose.PDF för Java kan kräva en giltig licens för vissa användningsfall
 ### Var kan jag få tillgång till ytterligare dokumentation och support?
 
 Du hittar omfattande dokumentation och support för Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα χαρτοφυλάκιο PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -168,12 +161,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/CreatePDFPortfolio_out.pdf");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας εξοπλίσει με τις δεξιότητες που απαιτούνται για την αποτελεσματική δημιουργία και διαχείριση χαρτοφυλακίων PDF χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

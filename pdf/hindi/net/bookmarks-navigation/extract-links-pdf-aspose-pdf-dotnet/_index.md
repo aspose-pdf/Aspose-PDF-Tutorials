@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF से हाइपरलिंक कैसे निकालें
 
 ## परिचय
@@ -198,11 +191,3 @@ A5: कोई अंतर्निहित सीमा मौजूद नह
 - **सहयता मंच**: [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF में महारत हासिल करने की अपनी यात्रा शुरू करें और PDF से सामग्री को प्रबंधित करने और निकालने में इसकी क्षमताओं का पूरा लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan törölhetünk képeket PDF fájlokból az Aspose.PDF for .NET segítségével
 
 ## Bevezetés
@@ -163,12 +156,3 @@ A következő lépések közé tartozik a fejlettebb dokumentumszerkesztési leh
 - **Támogatási fórum:** [Aspose PDF-támogatás](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az átfogó útmutatóval felkészülhetsz a PDF-fájlokban található képek kezelésére az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

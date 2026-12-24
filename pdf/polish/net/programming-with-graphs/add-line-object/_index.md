@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obiekt linii w pliku PDF
 
 ## Wstęp
@@ -174,11 +168,3 @@ Możesz kupić licencję na Aspose.PDF [Tutaj](https://purchase.aspose.com/buy).
 
 ### Co powinienem zrobić, jeśli napotkam problemy?
 Jeśli napotkasz jakiekolwiek problemy, możesz zwrócić się o pomoc na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Overnemen Zoom In PDF-bestand
 
 ## Invoering
@@ -139,11 +133,3 @@ U kunt een licentie voor Aspose.PDF voor .NET kopen [hier](https://purchase.aspo
 
 ### Wat als ik ondersteuning nodig heb?
 Als u hulp nodig heeft, kunt u het Aspose-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

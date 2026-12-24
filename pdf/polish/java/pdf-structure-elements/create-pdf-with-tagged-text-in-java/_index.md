@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PDF z tekstem oznaczonym w Javie
-
 
 ## Wprowadzenie do tworzenia plików PDF z tekstem oznaczonym w Javie
 
@@ -95,11 +88,3 @@ Aspose.PDF for Java jest komercyjną biblioteką, ale oferuje wersję próbną, 
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla pliku Aspose.PDF dla języka Java?
 
 Pełną dokumentację i odnośniki do pliku Aspose.PDF dla języka Java można znaleźć na stronie internetowej Aspose [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

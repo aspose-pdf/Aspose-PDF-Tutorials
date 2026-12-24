@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のブックマークを展開する
 
 ## 導入
@@ -131,11 +125,3 @@ Aspose.PDF for .NETに関する包括的なドキュメントが見つかりま�
 
 ### Aspose.PDF のライセンスを購入するにはどうすればよいですか?
 Aspose.PDFのライセンスを購入することができます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

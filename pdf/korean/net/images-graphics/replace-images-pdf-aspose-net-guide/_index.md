@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF의 이미지를 바꾸는 방법: 개발자 가이드
 
 ## 소개
@@ -145,11 +138,3 @@ using (FileStream stream = new FileStream(replacementImagePath, FileMode.Open))
 - **무료 체험:** [여기서 시작하세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허:** [여기에서 얻으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [질문하기](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'Watermark PDF Rahasia dengan Aspose: Tambahkan Stempel Teks ke Halaman P
 url: /id/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confidential watermark PDF – Cara Menambahkan Stempel Teks pada Halaman Pertama
 
 Pernah membutuhkan **confidential watermark PDF** tetapi tidak yakin cara menempelkan label hanya pada halaman pertama? Anda tidak sendirian—banyak pengembang bergumul dengan “Bagaimana cara menambahkan label rahasia tanpa mengacaukan tata letak?”  
@@ -248,8 +244,3 @@ Anda kini memiliki cara yang solid dan siap produksi untuk **menambahkan label r
 * Integrasikan kode ke dalam API ASP.NET Core sehingga pengguna dapat mengunggah PDF dan menerima versi ber‑watermark secara langsung.
 
 Cobalah, sesuaikan dimensinya, dan biarkan teknik **add text stamp pdf** menjadi andalan dalam kotak peralatan keamanan dokumen Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

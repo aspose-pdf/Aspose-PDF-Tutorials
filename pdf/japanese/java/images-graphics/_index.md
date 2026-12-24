@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java を使用した PDF 画像とグラフィックのチュートリアル
 
 Aspose.PDF Javaチュートリアルを活用すれば、PDFドキュメントにビジュアル要素を加えることで、より魅力的なPDFドキュメントを作成できます。これらのステップバイステップガイドでは、画像の挿入、抽出、操作、ベクターグラフィックの作成と変更、透明度やエフェクトの実装、カラースペースの操作方法を段階的に学習できます。各チュートリアルでは、一般的なグラフィック操作の実践的なJavaコード例が提供されており、テキストとグラフィック要素を効果的に組み合わせた、視覚的に豊かなPDFドキュメントの作成に役立ちます。
@@ -83,11 +78,3 @@ Aspose.PDF for Java を使用して、PDF ドキュメント内の画像を効�
 - [Aspose.PDF for Javaをダウンロード](https://releases.aspose.com/pdf/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprache und Titel einrichten
 
 ## Einführung
@@ -164,7 +158,6 @@ Und schon ist Ihre Kreation fertig und verstaut! Betrachten Sie dies als das Ver
 
 Beim Erstellen getaggter PDFs mit Aspose.PDF für .NET geht es nicht nur ums Programmieren; es geht darum, Ihre Dokumente für alle Leser zugänglich und benutzerfreundlich zu gestalten. Sie haben gelernt, wie Sie Titel und Sprachen festlegen und sogar mehrere mehrsprachige Absätze zu Ihrem PDF hinzufügen. Mit diesen Fähigkeiten sind Sie auf dem besten Weg, inklusive digitale Inhalte zu erstellen. 
 
-
 ## Häufig gestellte Fragen
 
 ### Was ist ein getaggtes PDF?
@@ -181,11 +174,3 @@ Sie können es zwar kostenlos testen, für den produktiven Einsatz ist jedoch ei
 
 ### Wo finde ich weitere Informationen zu Aspose.PDF?
 Sie finden umfassende Dokumentation und Support für Aspose.PDF [Hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

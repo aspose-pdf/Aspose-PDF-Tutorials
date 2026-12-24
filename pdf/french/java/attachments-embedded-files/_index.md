@@ -67,11 +67,6 @@ url: /fr/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire les fichiers PDF intégrés avec Aspose.PDF pour Java
 
 Dans ce tutoriel complet, vous apprendrez **comment extraire pdf** intégrés dans un document PDF à l'aide d'Aspose.PDF pour Java. Que vous ayez besoin d'extraire des rapports supplémentaires, des polices personnalisées ou toute autre ressource, nous parcourrons chaque étape avec des explications claires et conversationnelles afin que vous puissiez automatiser l'extraction, intégrer de nouveaux fichiers et ajouter des pièces jointes PDF à la manière java.
@@ -172,12 +167,3 @@ Les portefeuilles PDF sont des conteneurs pouvant contenir plusieurs PDF et d'au
 - [Comment créer des pièces jointes PDF intégrées avec Aspose.PDF pour Java - Guide du développeur](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Tutoriel Aspose PDF Java : Accéder et gérer les fichiers intégrés dans les PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Extraire des fichiers PDF intégrés d'un portefeuille PDF avec Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

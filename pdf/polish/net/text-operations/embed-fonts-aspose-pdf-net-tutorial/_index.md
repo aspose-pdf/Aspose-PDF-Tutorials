@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak osadzać niestandardowe czcionki w plikach PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -173,11 +166,3 @@ Zawsze testuj pliki PDF na różnych przeglądarkach, aby mieć pewność, że b
 - **Forum wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zacznij osadzać czcionki w swoich plikach PDF już dziś i przejmij kontrolę nad wyglądem swoich dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Cách chỉnh sửa PDF có thẻ bằng Aspose.Pdf – Hướng dẫn đ
 url: /vi/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chỉnh sửa PDF có thẻ bằng Aspose.Pdf – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi **cách chỉnh sửa file PDF có thẻ** mà không làm hỏng cấu trúc chưa? Có thể bạn cần chèn một ghi chú ẩn, điều chỉnh các thẻ truy cập, hoặc chỉ đơn giản là di chuyển một đoạn văn bản để đáp ứng tiêu chuẩn. Dù là gì, bạn đang ở đúng nơi. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế sử dụng **Aspose.Pdf**, cho bạn thấy những điều cần thiết của *việc chỉnh sửa PDF có thẻ* đồng thời giữ nguyên luồng logic của tài liệu.
@@ -217,8 +213,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tạo PDF Có Thẻ với Hình Ảnh trong .NET Sử dụng Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [Cách Tạo PDF Có Thẻ với Aspose.PDF for .NET: Hướng Dẫn Nâng Cao](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [Cách Tạo PDF Có Thẻ với Aspose.PDF for .NET: Tăng Cường Truy Cập](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

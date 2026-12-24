@@ -51,23 +51,11 @@ og_description: Aspose.Pdf for .NET kullanarak bir PDF'i sayfa 10'da bölmek iç
 og_image_alt: Aspose.Pdf for .NET kullanarak bir PDF'i onuncu sayfadan sonra nasıl bölüneceğini gösteren rehber
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET Kullanarak PDF'i Onuncu Sayfadan Sonra Böl
 Bir PDF'i ayrı belgelere bölmek dağıtım ve işleme sürecini basitleştirebilir. Bu öğretici, Aspose.Pdf for .NET kullanarak bir PDF'i onuncu sayfadan hemen sonra bölmeyi, iki ayrı dosya oluşturmayı adım adım gösterir. İlk on sayfayı ve kalan sayfaları birkaç satır C# kodu ile çıkarmak için adım adım kodu izleyin.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -105,12 +93,3 @@ A: Evet, Aspose.Pdf sonuçtaki bölünmüş belgelerde tüm sayfa‑düzeyi nesn
 
 **Q: Bölünme ile oluşturulan iki parçanın çıktı dosyalarını nasıl adlandırmalıyım?**  
 A: `Split` metodunu çağırdıktan sonra iki `PdfDocument` nesnesi elde edersiniz; birincisine `Save("FirstPart.pdf")`, ikincisine `Save("SecondPart.pdf")` çağırarak kendiniz farklı dosya adları sağlamalısınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

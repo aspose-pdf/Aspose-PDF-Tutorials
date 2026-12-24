@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Οδηγός: Ορισμός μεταδεδομένων XMP με το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -159,11 +152,3 @@ pdfDocument.Save(dataDir);
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/pdf/net/)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.PDF στα έργα σας. Για επιπλέον υποστήριξη, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

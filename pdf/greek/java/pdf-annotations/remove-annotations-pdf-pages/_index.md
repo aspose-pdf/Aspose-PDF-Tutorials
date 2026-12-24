@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση σχολίων από σελίδες PDF
-
 
 ## Εισαγωγή στο Aspose.PDF για Java
 
@@ -36,7 +29,6 @@ Document pdfDocument = new Document("example.pdf");
 ```
 
 Αντικαθιστώ `"example.pdf"` με τη διαδρομή προς το αρχείο PDF σας.
-
 
 ## Αναγνώριση και πρόσβαση σε σχολιασμούς
 
@@ -95,11 +87,3 @@ pdfDocument.save("modified.pdf");
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να εξερευνήσετε λεπτομερή τεκμηρίωση και παραδείγματα στη σελίδα τεκμηρίωσης Aspose.PDF για Java: [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

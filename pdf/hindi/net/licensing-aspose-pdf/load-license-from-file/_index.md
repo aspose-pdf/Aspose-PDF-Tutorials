@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल से लाइसेंस लोड करें
 
 ## परिचय
@@ -111,11 +105,3 @@ Console.WriteLine("License set successfully.");
 
 ### क्या मीटर्ड लाइसेंस के लिए आवेदन करना संभव है?  
 हां, Aspose.PDF मीटर्ड लाइसेंसिंग का समर्थन करता है, जो आपको केवल आपके द्वारा उपयोग किए जाने वाले संसाधनों के लिए भुगतान करने की अनुमति देता है। इसे आरंभ करके इसी तरह सेट किया जा सकता है `Metered` क्लास और कुंजियाँ सेट करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

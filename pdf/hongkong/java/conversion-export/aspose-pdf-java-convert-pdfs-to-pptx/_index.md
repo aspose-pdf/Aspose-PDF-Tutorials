@@ -63,11 +63,6 @@ url: /zh-hant/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose PDF 轉換為 PPTX（使用 Java）完整指南
 
 ## 介紹
@@ -234,12 +229,3 @@ A: 可以，函式庫可在 AWS Lambda、Azure Functions 與 Google Cloud Run �
 - [如何使用 Aspose.PDF for Java 將 PDF 轉換為 XML：逐步指南](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [如何使用 Aspose.PDF for Java 將 PDF 轉換為 Excel | 逐步指南](/pdf/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
 - [使用 Aspose.PDF 在 Java 中將 PDF 轉換為 JPEG：完整指南](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

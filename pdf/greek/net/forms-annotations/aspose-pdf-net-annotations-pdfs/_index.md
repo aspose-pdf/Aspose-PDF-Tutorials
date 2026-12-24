@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιώστε τα PDF με σχολιασμούς χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 ## Εισαγωγή
 Η βελτίωση των εγγράφων PDF σας με ενημερωτικές και οπτικά ελκυστικές σχολιασμούς μπορεί να βελτιώσει σημαντικά τη σαφήνεια και τη χρησιμότητά τους. Είτε επισημαίνετε βασικά σημεία είτε παρέχετε επιπλέον περιεχόμενο, οι σχολιασμοί επεξηγήσεων αποτελούν μια αποτελεσματική λύση. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη χρήση του Aspose.PDF για .NET για να δημιουργήσετε FreeTextAnnotations με επεξηγήσεις και να εισαγάγετε σχολιασμούς XFDF.
@@ -161,12 +154,3 @@ static void CreateXfdf(ref StringBuilder pXfdf)
 ## Ενότητα Συχνών Ερωτήσεων
 **Ε: Ποιος είναι ο κύριος σκοπός χρήσης του Aspose.PDF για .NET;**
 Α: Επιτρέπει στους προγραμματιστές να δημιουργούν, να χειρίζονται και να προσθέτουν σχόλια σε αρχεία PDF μέσω προγραμματισμού.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

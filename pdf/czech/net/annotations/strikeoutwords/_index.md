@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přeškrtnutá slova
 
 ## Zavedení
@@ -178,11 +172,3 @@ Tloušťku přeškrtnuté čáry můžete upravit úpravou `Border` majetek `Str
 ### Existuje způsob, jak vrátit zpět přeškrtnutí po uložení dokumentu?
 
 Jakmile je dokument uložen, je přeškrtnutí trvalé. Pokud potřebujete zachovat původní text bez přeškrtnutí, zvažte před provedením jakýchkoli úprav uložení zálohy původního dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

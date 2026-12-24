@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ ऑटो-फिटिंग PDF टेबल कैसे बनाएं
 
 ## परिचय
@@ -189,11 +182,3 @@ doc.Save(dataDir);
 - **लाइब्रेरी डाउनलोड करें**: [नुगेट रिलीज़](https://releases.aspose.com/pdf/net/)
 - **खरीद लाइसेंस**: [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और लाइसेंसिंग**: [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

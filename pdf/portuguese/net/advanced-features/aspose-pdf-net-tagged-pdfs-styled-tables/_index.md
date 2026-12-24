@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação de PDF acessível com Aspose.PDF .NET: Criando PDFs marcados com tabelas estilizadas
 
 ## Introdução
@@ -156,11 +149,3 @@ Agora você domina a criação de documentos PDF acessíveis com tags usando o A
 
 ## Recomendações de palavras-chave:
 ["PDF com tags acessíveis", "Aspose.PDF .NET", "Tabelas estilizadas em PDF", "Conformidade com PDF/UA", "Criação de PDF estruturado"]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

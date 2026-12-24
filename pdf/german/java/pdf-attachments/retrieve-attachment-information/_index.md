@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anhangsinformationen abrufen
-
 
 ## Einführung
 
@@ -89,11 +82,3 @@ Aspose.PDF für Java unterstützt eine Vielzahl von Anhangsformaten, darunter PD
 ### Wie kann ich einem PDF neue Anhänge hinzufügen?
 
 Sie können Anhänge zu einem PDF-Dokument hinzufügen, indem Sie `AttachmentCollection.add()` Methode. Geben Sie einfach den Namen, die Beschreibung und den Inhalt des Anhangs ein, und er wird dem Dokument hinzugefügt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

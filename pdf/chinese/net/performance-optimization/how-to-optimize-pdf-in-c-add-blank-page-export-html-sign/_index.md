@@ -20,10 +20,6 @@ title: 如何在 C# 中优化 PDF：添加空白页、导出 HTML、签名
 url: /zh/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中优化 PDF – 添加空白页、导出 HTML、签名
 
 是否曾想过 **如何在 .NET 项目中优化 PDF** 文件而不牺牲质量？你并不是唯一的遇到此问题的人。许多开发者在需要压缩大型 PDF、插入额外页面或在顶部添加数字签名，同时还能向浏览器提供 HTML 版本时，常常感到束手无策。
@@ -199,8 +195,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

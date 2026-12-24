@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer toutes les annotations de la page
 
 ## Introduction
@@ -113,11 +107,3 @@ Bien que vous puissiez utiliser la bibliothèque sans licence, l'application d'u
 
 ### Puis-je supprimer de manière sélective certains types d’annotations ?
 Oui, Aspose.PDF vous permet de filtrer et de supprimer des types d'annotations spécifiques si nécessaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

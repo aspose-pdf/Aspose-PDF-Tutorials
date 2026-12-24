@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματισμός με σελίδες PDF
 
 Η τεκμηρίωση "Προγραμματισμός με σελίδες PDF" για το Aspose.PDF για .NET παρέχει αναλυτικά εκπαιδευτικά βίντεο που θα σας βοηθήσουν να κατανοήσετε τον χειρισμό και τη διαχείριση σελίδων σε ένα αρχείο PDF. Θα μάθετε πώς να προσθέτετε, να αφαιρείτε, να εξάγετε και να αναδιατάξετε σελίδες, καθώς και πώς να ρυθμίζετε ιδιότητες σελίδας όπως το μέγεθος, τον προσανατολισμό και τα περιθώρια. Αυτά τα εκπαιδευτικά βίντεο θα σας καθοδηγήσουν μέσα από πρακτικά παραδείγματα και θα σας παρέχουν τις γνώσεις για να εργαστείτε αποτελεσματικά με σελίδες PDF στις εφαρμογές .NET σας.
@@ -19,18 +13,6 @@
 Τα εκπαιδευτικά σεμινάρια περιλαμβάνουν οδηγίες βήμα προς βήμα, λεπτομερή παραδείγματα κώδικα και σαφείς εξηγήσεις για να είναι εύκολο να τα κατανοήσετε. Είτε είστε αρχάριος είτε έμπειρος προγραμματιστής, αυτοί οι πόροι θα σας βοηθήσουν να κατανοήσετε τις λειτουργίες χειρισμού σελίδων PDF που προσφέρει το Aspose.PDF για .NET, ανοίγοντας νέες δυνατότητες για τα έργα ανάπτυξης εφαρμογών σας.
 
 ## Εκπαιδευτικά σεμινάρια
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Περιστροφή μιας μόνο σελίδας PDF κατά 180 μοίρες με το Aspose.PDF for .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Διαχωρισμός PDF μετά τη Δέκατη Σελίδα χρησιμοποιώντας Aspose.Pdf for .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Περιστροφή κάθε σελίδας PDF κατά 180° χρησιμοποιώντας το Aspose.Pdf for .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Σύγκριση σελίδων PDF σελίδα προς σελίδα με το Aspose.Pdf for .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Συγκρίνετε PDF με διαφορετικά μεγέθη σελίδας χρησιμοποιώντας το Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="Πώς να επεξεργαστείτε τους πόρους σελίδας PDF χρησιμοποιώντας Aspose.PDF σε C#" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | Τίτλος | Περιγραφή |
 | --- | --- | 
@@ -58,12 +40,3 @@
 | [Προσθήκη αρίθμησης Bates σε PDF με Aspose – Πλήρης οδηγός](./add-bates-numbering-pdf-with-aspose-complete-guide/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον πλήρη οδηγό βήμα‑βήμα. |
 | [Αντιγραφή σελίδας PDF με Aspose.Pdf – Πλήρης οδηγός](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Μάθετε πώς να αντιγράψετε μια σελίδα PDF χρησιμοποιώντας το Aspose.PDF για .NET με αυτόν τον πλήρη οδηγό βήμα‑βήμα. |
 | [Προσθήκη αρίθμησης Bates σε PDF με Aspose – οδηγός βήμα‑βήμα](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Μάθετε πώς να προσθέσετε αρίθμηση Bates σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET με αναλυτικές οδηγίες βήμα‑βήμα. |
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

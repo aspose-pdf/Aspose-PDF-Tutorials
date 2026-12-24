@@ -69,11 +69,6 @@ url: /zh/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose PDF for Java 提取附件
 
 ## 介绍
@@ -268,12 +263,3 @@ long sizeInBytes = fileSpec.getSize();
 - [如何使用 Aspose.PDF for Java 创建 PDF 嵌入附件 - 开发者指南](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [如何使用 Aspose.PDF for Java 高效删除 PDF 附件](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [使用 Aspose.PDF Java 从 PDF 组合文档中提取嵌入文件](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

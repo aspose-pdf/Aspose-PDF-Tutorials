@@ -81,23 +81,11 @@ og_description: Postupný návod, jak zarovnat velikosti stránek a zvýraznit r
 og_image_alt: Návod ukazující, jak synchronizovat velikosti stránek a porovnat dva PDF soubory pomocí Aspose.PDF pro .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnejte PDF soubory s různými velikostmi stránek pomocí Aspose.PDF pro .NET
 Cílem tohoto tutoriálu je naučit se, jak porovnat dva PDF dokumenty s neodpovídajícími rozměry stránek. Nejprve synchronizujeme velikost první stránky, poté nastavíme GraphicalPdfComparer k detekci změn a nakonec vygenerujeme PDF, které vizuálně zvýrazní rozdíly. Tento přístup vám umožní přesně odhalit odchylky v obsahu, i když zdrojové soubory nemají jednotnou velikost.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -135,12 +123,3 @@ A: Kopírování `PageInfo` přenáší MediaBox, CropBox a otočení, takže st
 
 **Q: Mohu zvýšit přesnost detekce nad výchozí rozlišení 200 dpi?**  
 A: Ano, můžete nastavit vyšší `Resolution` (např. `new Resolution(300)`) u `GraphicalPdfComparer`; to poskytne jemnější porovnání pixelů za cenu pomalejšího zpracování a vyšší spotřeby paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

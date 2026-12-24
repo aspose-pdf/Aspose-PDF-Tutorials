@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak bir Görüntüyü PDF'ye Dönüştürme
-
 
 ## giriiş
 
@@ -99,11 +92,3 @@ Java için Aspose.PDF, PDF'ye dönüştürülebilecek görüntünün boyutu konu
 ### Oluşturulan PDF belgesini parola ile koruyabilir miyim?
 
 Evet, Aspose.PDF for Java kullanarak oluşturulan PDF belgesine parola koruması ekleyebilirsiniz. PDF belgelerinize güvenlik özellikleri ekleme konusunda rehberlik için kütüphanenin belgelerine bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

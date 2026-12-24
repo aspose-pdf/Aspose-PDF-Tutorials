@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń określone adnotacje w plikach PDF
-
 
 ## Wprowadzenie do usuwania określonych adnotacji w plikach PDF
 
@@ -97,11 +90,3 @@ Tak, Aspose.PDF dla Java wymaga ważnej licencji do użytku komercyjnego. Licenc
 ### Gdzie mogę znaleźć więcej dokumentacji i zasobów dla pliku Aspose.PDF dla języka Java?
 
 Pełną dokumentację i zasoby dotyczące Aspose.PDF dla języka Java można uzyskać pod adresem [Tutaj](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

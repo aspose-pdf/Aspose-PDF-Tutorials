@@ -34,10 +34,6 @@ title: Simpan PDF yang ditandatangani dengan tanda tangan digital khusus di C#
 url: /id/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PDF yang ditandatangani dengan tanda tangan digital khusus di C#
 
 Jika Anda perlu **save signed PDF** secara programatis, panduan ini menunjukkan solusi lengkap. Anda akan belajar cara menambahkan digital signature PDF menggunakan Aspose.PDF, menyuntikkan logika kunci pribadi Anda, dan menulis dokumen akhir ke disk.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Cara Memverifikasi Tanda Tangan di PDF menggunakan C# – Panduan Lengkap Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Validasi Tanda Tangan Digital PDF di C# – Panduan Lengkap Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

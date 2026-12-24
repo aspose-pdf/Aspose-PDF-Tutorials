@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML 轉 PDF
 
 ## 介紹
@@ -141,11 +135,3 @@ Aspose.PDF 需要許可證才能實現全部功能。但是，你可以 [下載�
 
 ### 如何處理大型 XML 檔案？
 對於大型 XML 文件，您可以使用 Aspose.PDF 的高效記憶體管理功能並分段處理 XML 以避免效能問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

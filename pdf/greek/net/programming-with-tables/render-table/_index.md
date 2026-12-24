@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πίνακας απόδοσης σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -181,11 +175,3 @@ Console.WriteLine("\nTable rendered successfully on a page.\nFile saved at " + d
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με τις λειτουργίες του Aspose.PDF;  
 Μπορείτε να εξερευνήσετε την πλήρη διαθέσιμη τεκμηρίωση [εδώ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

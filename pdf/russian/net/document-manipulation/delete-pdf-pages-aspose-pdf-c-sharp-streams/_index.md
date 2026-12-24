@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Удаление страниц PDF с помощью Aspose.PDF и C# Streams: полное руководство
 Освоение Aspose.PDF для .NET позволяет вам эффективно управлять и манипулировать файлами PDF. Это руководство покажет вам, как удалять определенные страницы с помощью потоков в C#. Если вы хотите уменьшить размер файлов или оптимизировать документы, это руководство поможет вам.
 
@@ -156,11 +149,3 @@ cpdfEditor.Delete(inputStream, pagesToDelete, outputStream);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Отправляйтесь в путешествие по работе с PDF с уверенностью, используя надежные функции Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

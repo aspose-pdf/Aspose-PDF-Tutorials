@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uitlijning voor tekststempelobjecten in PDF definiëren met behulp van Java
-
 
 ## Invoering
 
@@ -117,11 +110,3 @@ U kunt het lettertype en de kleur van een tekststempel wijzigen door de eigensch
 ### Zijn er geavanceerde uitlijningsopties beschikbaar?
 
 Ja, Aspose.PDF voor Java biedt geavanceerde uitlijningsopties, waaronder het centreren van tekststempels zowel horizontaal als verticaal, uitlijnen op specifieke randen en meer. Raadpleeg de documentatie voor gedetailleerde voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

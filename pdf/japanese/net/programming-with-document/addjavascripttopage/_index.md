@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルにJava Scriptを追加する
 
 ## 導入
@@ -135,11 +129,3 @@ Aspose.PDF for .NET を使用してPDFファイルにJavaScriptを追加する�
 
 ### PDF でのユーザー入力に基づいて JavaScript アクションをトリガーできますか?
 はい、JavaScript をフォーム フィールドにバインドして、ユーザー入力に基づいてアクションをトリガーできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

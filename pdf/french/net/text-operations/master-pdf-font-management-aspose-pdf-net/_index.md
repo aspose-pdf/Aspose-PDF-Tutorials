@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des polices PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -146,11 +139,3 @@ A5 : Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/te
   - Achat: [Acheter maintenant](https://purchase.aspose.com/buy)
   - Licence temporaire : [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Obtenez de l'aide de la communauté à [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

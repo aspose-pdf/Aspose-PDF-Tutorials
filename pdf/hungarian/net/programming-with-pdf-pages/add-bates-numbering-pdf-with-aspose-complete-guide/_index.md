@@ -24,10 +24,6 @@ title: Bates-számozás hozzáadása PDF-hez az Aspose segítségével – Telje
 url: /hu/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates számozás hozzáadása PDF-hez Aspose-szal – Teljes útmutató
 
 Valaha szükséged volt **add bates numbering pdf** fájlok hozzáadására, de nem tudtad, hol kezdjed? Nem vagy egyedül – jogi csapatok, auditorok és mindenki, aki nagy dokumentumcsomagokkal dolgozik, rendszeresen szembesül ezzel a problémával. A jó hír? Az Aspose.Pdf for .NET segítségével néhány sorban megoldhatod, és megtanulod, hogyan **add new page pdf** objektumokat, **apply bates number**, és **update bates numbering** később.
@@ -213,8 +209,3 @@ Most már egy világos, vég‑től‑végig recepted van a **add bates numberin
 - Fedezd fel az Aspose PDF/A megfelelőségi funkcióit, ha archiválható dokumentumokra van szükséged.
 
 Próbáld ki, finomítsd az igazítást, kísérletezz különböző pecsét szövegekkel, és hagyd, hogy a könyvtár elvégezze a nehéz munkát. Ha elakadsz, az Aspose közösségi fórumok remek helyek a kérdések feltevésére – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

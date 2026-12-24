@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中将 PDF 转换为 HTML，无需保存图像
 
 ## 介绍
@@ -159,11 +152,3 @@ pdfDocument.Save(dataDir + "/AvoidSavingImages_out.html", saveOptions);
 - **免费试用**：从试用开始 [releases.aspose.com/pdf/net/](https://releases.aspose.com/pdf/net/)
 - **临时执照**：申请临时驾照 [purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**：加入社区并提问 [forum.aspose.com/c/pdf/10](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

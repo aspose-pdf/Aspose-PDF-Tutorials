@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF med taggad bild i Java
-
 
 ## Introduktion till att skapa PDF med taggad bild i Java med Aspose.PDF för Java
 
@@ -103,11 +96,3 @@ Ja, det finns flera andra bibliotek för att arbeta med PDF-filer i Java, till e
 ### Var kan jag hitta mer dokumentation för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation för Aspose.PDF för Java på [Aspose dokumentationswebbplats](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: PowerShell を使用して NuGet パッケージをインストールす�
 url: /ja/net/getting-started/how-to-install-nuget-packages-via-powershell-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerShell を使用した NuGet パッケージのインストール方法 – ステップバイステップ
 
 Visual Studio を開かずに **how to install nuget** パッケージをインストールする方法を考えたことがありますか？ あなたは一人ではありません。多くの CI パイプラインや新しいマシンでは、最速の方法は PowerShell に入ることです—できれば *run powershell as admin* —そしてパッケージマネージャに任せます。
@@ -150,8 +146,3 @@ PowerShell を使用した **how to install nuget** パッケージのインス�
 次のステップは？ 複数のパッケージを1つのスクリプトに追加してみたり、プロジェクトごとにローカルインストールするための `-Scope` パラメーターを試したり、`Invoke-Expression` と組み合わせてチーム向けの軽量インストーラを作成したりしてください。また、問題が発生した場合は **how to verify package** 手順を思い出してください—`Get-Package` でバージョンを確認するのが問題発見の最速手段です。
 
 PowerShell を楽しんでください！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

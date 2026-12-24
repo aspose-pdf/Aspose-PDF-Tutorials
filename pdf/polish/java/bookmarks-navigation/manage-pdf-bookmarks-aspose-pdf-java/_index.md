@@ -65,11 +65,6 @@ url: /pl/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utwórz konspekt PDF i zarządzaj zakładkami przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -276,12 +271,3 @@ A: Wrap `document.save(...)` in a try‑catch block for `IOException` and `Aspos
 - [Samouczki dotyczące zakładek PDF i nawigacji dla Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Samouczek Aspose PDF Java: Jak kontrolować akcje otwierania PDF – przewodnik zaawansowany](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Utwórz interaktywny PDF – Dodaj linki JavaScript przy użyciu Aspose.PDF dla Javy](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

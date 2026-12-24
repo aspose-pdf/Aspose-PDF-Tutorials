@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní tutoriál: Optimalizace písem PDF pomocí Aspose.PDF .NET
 ## Zavedení
 Správa písem v PDF souborech je klíčová pro zmenšení velikosti souboru a zvýšení efektivity. Tato příručka se zaměřuje na použití Aspose.PDF .NET k odstranění nepotřebných písem a jejich nahrazení profesionálním písmem, jako je Arial Bold.
@@ -139,11 +132,3 @@ Dodržováním tohoto návodu jste se naučili, jak optimalizovat PDF soubory po
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

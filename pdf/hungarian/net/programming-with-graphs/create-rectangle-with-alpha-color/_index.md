@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap létrehozása alfa színnel
 
 ## Bevezetés
@@ -139,11 +133,3 @@ Az Aspose.PDF for .NET ingyenes próbaverziót kínál. A teljes hozzáféréshe
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 
 Támogatásért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/pdf/10) ahol kérdéseket tehet fel és válaszokat találhat a gyakori problémákra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

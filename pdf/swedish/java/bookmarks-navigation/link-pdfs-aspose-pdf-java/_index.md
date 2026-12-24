@@ -59,11 +59,6 @@ url: /sv/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till länk i PDF med Aspose.PDF för Java – Snabbguide
 
 I dagens digitala landskap är **adding link to PDF**‑filer programatiskt avgörande för att skapa interaktiva dokument som guidar läsare över relaterade resurser. Denna **aspose pdf tutorial java** visar exakt hur du bäddar in en hyperlänk som öppnar en annan PDF, komplett med installation, kodflöde och bästa praxis‑tips. Oavsett om du bygger ett juridiskt memorandum, en forskningsrapport eller en e‑learning‑modul, hjälper stegen nedan dig att leverera en sömlös navigationsupplevelse.
@@ -211,11 +206,3 @@ Utforska dessa resurser för att fördjupa din kunskap om Aspose.PDF för Java. 
 - [Aspose PDF Java Tutorial - Extract Hyperlinks from a PDF](/pdf/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/)  
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)  
 - [How to Add Page Numbers to PDFs Using Aspose.PDF for Java: A Complete Guide](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

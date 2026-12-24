@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер редактирования PDF-форм с помощью Aspose.PDF для Java
 
 ## Введение
@@ -171,11 +166,3 @@ pdfDocument.save(outputDir + "/output.pdf");
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните совершенствовать свои приложения Java с помощью Aspose.PDF уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

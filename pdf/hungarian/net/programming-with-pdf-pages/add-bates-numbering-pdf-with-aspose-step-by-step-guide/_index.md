@@ -51,10 +51,6 @@ title: Bates-számozás hozzáadása PDF-hez az Aspose segítségével – lép�
 url: /hu/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates számolás hozzáadása PDF-hez az Aspose segítségével – lépésről‑lépésre útmutató
 
 A Bates számolás hozzáadása PDF-hez az Aspose.Pdf segítségével egyszerű, ha megérted az alapvető lépéseket. Ha emellett üres oldal PDF-et is hozzá kell adnod, vagy programozottan kell PDF-et generálnod, ez az útmutató mindent lefed, amire szükséged van.
@@ -267,8 +263,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF-ekben az Aspose.PDF for .NET használatával | Dokumentumkezelési útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Hogyan adjunk hozzá egy üres oldalt egy PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [PDF dokumentum létrehozása az Aspose.PDF‑vel – oldal, alakzat hozzáadása és mentés](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

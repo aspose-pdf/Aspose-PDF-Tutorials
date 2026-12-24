@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的 PDF 安全性：使用 Aspose.PDF 操作文件權限
 
 ## 介紹
@@ -213,11 +208,3 @@ fileSecurity.save(outputDir + "/output.pdf");
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 本綜合指南為您提供使用 Aspose.PDF for Java 管理和保護 PDF 文件的知識。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

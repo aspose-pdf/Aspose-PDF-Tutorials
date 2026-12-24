@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 PDF 操作：使用 Aspose.PDF .NET 提取特定 PDF 页面区域并将其转换为图像
 
 ## 介绍
@@ -204,11 +197,3 @@ ms.Close();
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 利用 Aspose.PDF .NET 的强大功能来提升您的 PDF 处理能力并简化您的文档处理工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

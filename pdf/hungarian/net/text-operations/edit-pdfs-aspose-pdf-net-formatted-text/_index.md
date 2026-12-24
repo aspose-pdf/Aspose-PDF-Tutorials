@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek szerkesztése az Aspose.PDF for .NET segítségével: Formázott szöveg hozzáadása egyszerűen
 
 ## Bevezetés
@@ -179,11 +172,3 @@ V5: Igen, támogatja a platformfüggetlen fejlesztést a .NET Core-ral és újab
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/pdf/10)
 
 Használja ki az Aspose.PDF for .NET erejét, és alakítsa át a PDF-ek kezelését projektjeiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

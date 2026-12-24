@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasının Başlığındaki Metin
 
 ## giriiş
@@ -150,11 +144,3 @@ Sayfalar üzerindeki döngünüzde koşullar kullanarak belirli sayfaları hedef
 
 ### Daha fazla örnek ve öğreticiyi nerede bulabilirim?
 The [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Daha derinlere dalmanıza yardımcı olacak birçok örnek ve eğitim videosu var!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

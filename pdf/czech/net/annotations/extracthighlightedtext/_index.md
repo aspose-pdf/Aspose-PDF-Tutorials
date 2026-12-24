@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat zvýrazněný text v souboru PDF
 
 ## Zavedení
@@ -120,11 +114,3 @@ Ano, kód můžete snadno upravit a uložit extrahovaný text do textového soub
 
 ### Podporuje Aspose.PDF i jiné platformy než .NET?  
 Ano, Aspose.PDF také podporuje Javu a další platformy a nabízí podobné funkce v různých prostředích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

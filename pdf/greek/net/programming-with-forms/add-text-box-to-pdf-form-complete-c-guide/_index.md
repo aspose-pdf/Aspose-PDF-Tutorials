@@ -64,10 +64,6 @@ title: Προσθήκη Πλαισίου Κειμένου σε Φόρμα PDF �
 url: /el/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Πλαισίου Κειμένου σε Φόρμα PDF – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **προσθέσετε πλαίσιο κειμένου σε φόρμα PDF** αλλά δεν ήσασταν σίγουροι ποιες κλήσεις API να χρησιμοποιήσετε; Δεν είστε οι μόνοι. Είτε δημιουργείτε έναν συλλέκτη σχολίων, μια πύλη υπογραφής συμβάσεων, είτε ένα απλό πεδίο σχολίου, ένα επεξεργάσιμο πλαίσιο κειμένου είναι η λύση. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα τις ακριβείς διαδικασίες για **δημιουργία επεξεργάσιμου πλαισίου κειμένου PDF** και θα απαντήσουμε επίσης στο συχνό ερώτημα **πώς να προσθέσετε πεδίο σχολίου PDF** χρησιμοποιώντας το Aspose.PDF για .NET.
@@ -267,8 +263,3 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 - [Πώς να Προσθέσετε Πεδία TextBox σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Πώς να Προσθέσετε και να Εξάγετε Πεδία Φόρμας PDF χρησιμοποιώντας Aspose.PDF για .NET: Αναλυτικός Οδηγός](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Πώς να Προσθέσετε Tooltips σε Κείμενο PDF χρησιμοποιώντας Aspose.PDF για .NET (Φόρμες & Σημειώσεις)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hur man skapar en tom PDF-ordbok och redigerar PDF-resurser med Aspose.PD
 url: /sv/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en tom PDF-ordbok och redigerar PDF-resurser med Aspose.PDF i C#
 
 Om du behöver **create empty PDF dictionary** och sedan **edit PDF resources** i en C#-applikation, visar den här guiden de exakta stegen. Du kommer att se ett komplett, körbart exempel som lägger till ett anpassat graphics state på den första sidan i en befintlig PDF.
@@ -276,8 +272,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Skapa anpassat graphics state i PDF med Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Hur man skapar ett tomt graphics state i en PDF med C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

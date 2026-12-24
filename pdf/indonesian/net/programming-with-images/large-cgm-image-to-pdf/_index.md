@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar CGM Besar ke PDF
 
 ## Perkenalan
@@ -122,11 +116,3 @@ Itu [forum dukungan](https://forum.aspose.com/c/pdf/10) merupakan sumber bantuan
 
 ### Apakah ada lisensi sementara untuk Aspose.PDF?
 Ya, Anda bisa mendapatkannya [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi set fitur lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนหมายเลขหน้าในสารบัญ
 
 ## การแนะนำ
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## ขั้นตอนที่ 1: เริ่มต้นเอกสาร PDF ของคุณ
 
 สิ่งแรกที่เราต้องทำคือสร้างเอกสาร PDF ใหม่และเพิ่มหน้าสำหรับสารบัญ (TOC)
-
 
 ```csharp
 // เส้นทางไปยังไดเร็กทอรีเอกสาร
@@ -157,11 +150,3 @@ doc.Save(outFile);
 
 ### ฉันต้องมีใบอนุญาตสำหรับ Aspose.PDF หรือไม่?
 ใช่ ต้องมีใบอนุญาตที่ถูกต้องสำหรับการใช้ในการผลิต คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อทดสอบคุณสมบัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

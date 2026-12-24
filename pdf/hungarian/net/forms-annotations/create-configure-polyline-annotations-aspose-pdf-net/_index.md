@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhatunk létre és konfigurálhatunk vonallánc-jegyzeteket PDF-ekben az Aspose.PDF .NET használatával
 
 A vonallánc-annotációk programozott létrehozása és konfigurálása jelentősen javíthatja a PDF-dokumentumok funkcionalitását. Ez az oktatóanyag végigvezeti Önt az Aspose.PDF for .NET használatán, amely egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára a PDF-fájlok zökkenőmentes kezelését.
@@ -172,12 +165,3 @@ V5: Az Aspose.PDF számos integrációt támogat, beleértve a felhőszolgáltat
 - **Támogatás:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Az Aspose.PDF for .NET használatával egyszerűsítheti dokumentumfeldolgozási feladatait, és dinamikusabb, informatívabb PDF-eket hozhat létre. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

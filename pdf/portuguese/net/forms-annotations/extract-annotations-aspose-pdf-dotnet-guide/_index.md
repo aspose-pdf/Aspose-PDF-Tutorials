@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar anotações de extração com Aspose.PDF para .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -163,11 +156,3 @@ Como próximo passo, considere explorar outros recursos do Aspose.PDF, como a cr
 - **Teste grátis**: Experimente a biblioteca com um teste gratuito em [Lançamentos Aspose](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: Adquira uma licença temporária de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Para obter ajuda adicional, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

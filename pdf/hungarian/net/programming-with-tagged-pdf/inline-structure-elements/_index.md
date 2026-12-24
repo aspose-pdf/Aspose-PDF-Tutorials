@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott szerkezeti elemek
 
 ## Bevezetés
@@ -187,11 +181,3 @@ A támogatás a következőn keresztül érhető el: [Aspose támogatói fórum]
 
 ### Hogyan vásárolhatom meg az Aspose.PDF for .NET licencet?
 Licenc vásárlása közvetlenül a következő címen lehetséges: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

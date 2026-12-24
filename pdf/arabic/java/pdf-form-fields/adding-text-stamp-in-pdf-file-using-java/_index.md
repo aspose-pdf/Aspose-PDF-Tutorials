@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم نصي في ملف PDF باستخدام Java
-
 
 ## مقدمة حول إضافة ختم نصي في ملف PDF باستخدام Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة لـ Aspose.PDF لـ Java؟
 
 يمكنك العثور على وثائق وأمثلة شاملة لـ Aspose.PDF لـ Java على موقع الويب الخاص بالوثائق: [توثيق Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

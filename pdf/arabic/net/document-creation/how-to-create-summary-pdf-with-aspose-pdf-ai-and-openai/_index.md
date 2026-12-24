@@ -34,10 +34,6 @@ title: كيفية إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI 
 url: /ar/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملخص PDF باستخدام Aspose.Pdf.AI و OpenAI
 
 إذا كنت بحاجة إلى **إنشاء ملفات PDF ملخصة** تلقائيًا، فإن Aspose.Pdf.AI يجعل ذلك بسيطًا. يوضح هذا الدليل كيفية ضبط مفتاح API الخاص بـ OpenAI، وتكوين التلخيص، وإنشاء ملخص PDF باستخدام C#. في النهاية ستعرف **كيفية تلخيص مستندات PDF**، **كيفية إنشاء ملفات ملخص**، وكيفية **ضبط مفتاح API الخاص بـ OpenAI** بأمان.
@@ -248,16 +244,9 @@ class Program
 
 **الناتج المتوقع**
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة للكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI API في C# – دليل خطوة بخطوة](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

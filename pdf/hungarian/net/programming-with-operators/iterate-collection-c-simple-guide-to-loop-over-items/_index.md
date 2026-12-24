@@ -23,10 +23,6 @@ title: Gyűjtemény iterálása C# – Egyszerű útmutató az elemek bejárás�
 url: /hu/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyűjtemény bejárása C# – Hogyan iteráljunk elemeket foreach ciklussal példával
 
 Valaha is szükséged volt **iterate collection C#**-re, de nem tudtad, melyik szerkezet adja a legletisztább kódot? Nem vagy egyedül. Sok projektben hosszadalmas `for` ciklusokat írunk csak néhány karakterlánc kiírásához—időt és olvashatóságot pazarolva. A jó hír? Egyetlen `foreach` ciklus ki tudja húzni az összes nevet egy objektumból, és **display string list**-et másodpercek alatt.
@@ -221,8 +217,3 @@ Innen tovább felfedezheted:
 - `IAsyncEnumerable<T>` használata aszinkron streamekhez
 
 Próbáld ki őket, és meglátod, mennyire sokoldalú a `foreach` szerkezet. Van kérdésed a szélhelyzetekről vagy a teljesítményről? Írj kommentet alább, és boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

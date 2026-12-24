@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Anmerkungen
 
 Eine umfassende Sammlung von Tutorials zeigt, wie Sie mit Aspose.PDF für .NET mit Anmerkungen in PDF-Dokumenten arbeiten. Sie bietet zahlreiche Codeausschnitte, die das Erstellen und Bearbeiten verschiedener Anmerkungstypen wie Text, Linie, Kreis, Rechteck, Polygon, Hyperlink und vielem mehr demonstrieren. Jedes Beispiel enthält den vollständigen C#-Code sowie eine detaillierte Erklärung der Funktionsweise und der erwarteten Ausgabe. Es ist eine hervorragende Ressource für .NET-Entwickler, die lernen möchten, wie sie mit Aspose.PDF mit Anmerkungen in PDF-Dokumenten arbeiten.
@@ -35,11 +29,3 @@ Eine umfassende Sammlung von Tutorials zeigt, wie Sie mit Aspose.PDF für .NET m
 | [Festlegen der Formatierung für freie Textanmerkungen](./setfreetextannotationformatting/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET die Formatierung von Freitextanmerkungen in PDF-Dokumenten festlegen. |  
 | [Wörter durchstreichen](./strikeoutwords/) | Erfahren Sie in dieser umfassenden Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET Wörter in einer PDF-Datei durchstreichen. Verbessern Sie Ihre Fähigkeiten zur Dokumentbearbeitung. |  
 | [Freitext-PDF-Anmerkungen aktualisieren](./updatefreetextannotation/) Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET Freitextanmerkungen in PDF-Dokumenten aktualisieren. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

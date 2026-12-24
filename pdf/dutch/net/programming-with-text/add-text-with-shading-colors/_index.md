@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst met schaduwkleuren toevoegen in PDF-bestand
 
 ## Invoering
@@ -124,7 +118,6 @@ Het gewijzigde PDF-bestand wordt opgeslagen met de naam `"text_out.pdf"` in de m
 
 En voilà! In slechts een paar eenvoudige stappen hebt u met Aspose.PDF voor .NET succesvol schaduw toegepast op tekst in een PDF. Deze functie helpt niet alleen om specifieke tekst te markeren, maar geeft uw documenten ook een gepolijste, professionele uitstraling. Of u nu visueel aantrekkelijke rapporten maakt of gewoon bepaalde delen van uw tekst wilt laten opvallen, deze techniek is een echte revolutie.
 
-
 ## Veelgestelde vragen
 
 ### Kan ik schaduw toepassen op meerdere tekstfragmenten tegelijk?
@@ -141,11 +134,3 @@ kunt eigenschappen zoals lettergrootte, stijl en dikte wijzigen via het TextStat
 
 ### Kan ik schaduw toevoegen aan nieuw toegevoegde tekst?
 Ja, u kunt nieuwe tekst aan een PDF toevoegen en arcering toepassen met behulp van dezelfde methode die in deze handleiding wordt beschreven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

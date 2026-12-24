@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie plików PDF z tabelami i przyciskami radiowymi przy użyciu Aspose.PDF .NET
 ## Przewodnik krok po kroku
 ### Wstęp
@@ -150,11 +143,3 @@ A: Upewnij się, że ścieżki do plików są poprawne i sprawdź, czy w katalog
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 Zacznij wdrażać te funkcje w swoich projektach już dziś i wykorzystaj pełen potencjał edycji plików PDF dzięki Aspose.PDF dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

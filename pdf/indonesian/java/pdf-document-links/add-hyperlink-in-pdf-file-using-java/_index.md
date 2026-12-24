@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Hyperlink dalam File PDF menggunakan Java
-
 
 ## Pengantar untuk Menambahkan Hyperlink dalam File PDF menggunakan Java
 
@@ -107,11 +100,3 @@ Ya, ada pustaka lain seperti iText dan PDFBox yang juga dapat digunakan untuk ma
 ### Bagaimana saya dapat menyesuaikan tampilan hyperlink dalam PDF?
 
 Anda dapat mengatur berbagai properti hyperlink, seperti warna, gaya batas, dan penyorotan, untuk menyesuaikan tampilannya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

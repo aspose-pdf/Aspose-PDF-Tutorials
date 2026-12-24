@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta vattenstämpel från PDF-fil
 
 ## Introduktion
@@ -121,11 +115,3 @@ Absolut! Loopen itererar genom alla artefakter på sidan, så om det finns flera
 
 ### Är Aspose.PDF kompatibel med .NET Core?
 Ja, Aspose.PDF är kompatibel med både .NET Framework och .NET Core, vilket gör den mångsidig för olika projekttyper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

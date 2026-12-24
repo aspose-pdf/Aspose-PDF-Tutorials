@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe u een tekening met transparante kleur in een PDF kunt toevoegen met behulp van Java
-
 
 ## Invoering
 
@@ -111,11 +104,3 @@ U kunt het gewenste bestandspad en de naam opgeven wanneer u de `save` methode o
 ### Waar kan ik meer informatie en documentatie vinden over Aspose.PDF voor Java?
 
 U kunt de Aspose.PDF voor Java-documentatie raadplegen op [hier](https://reference.aspose.com/pdf/java/) voor uitgebreide informatie over het gebruik van de API, inclusief gedetailleerde codevoorbeelden en handleidingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

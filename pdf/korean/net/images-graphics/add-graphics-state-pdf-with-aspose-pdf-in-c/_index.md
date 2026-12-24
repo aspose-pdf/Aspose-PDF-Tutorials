@@ -31,10 +31,6 @@ title: C#에서 Aspose.Pdf를 사용하여 그래픽 상태 PDF 추가
 url: /ko/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Pdf로 그래픽 상태 PDF 추가하기
 
 문서에 **add graphics state pdf**를 추가해야 한다면, 이 튜토리얼에서는 Aspose.Pdf for .NET을 사용하여 정확히 수행하는 방법을 보여줍니다. 가이드가 끝날 때쯤에는 **modify PDF transparency**를 수행하는 방법도 알게 되어, 모든 그리기 작업에 사용자 정의 불투명도 값을 설정할 수 있게 됩니다.
@@ -184,16 +180,9 @@ if (!resourcesEditor.ContainsKey("ExtGState"))
 
 아래는 콘솔 애플리케이션에 복사‑붙여넣기 할 수 있는 전체 프로그램입니다. 라이선스 로드, 오류 처리 및 각 단계에 대한 설명이 포함된 주석이 들어 있습니다.
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [C#에서 Aspose PDF로 PDF 투명도 추가 – 단계별 가이드](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Aspose.PDF for .NET를 사용하여 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

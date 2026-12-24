@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のデータベースとの統合
 
 ## 導入
@@ -164,7 +158,6 @@ doc.Save(dataDir);
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## 結論
 
 これで完了です！Aspose.PDF for .NET を使って、データベースのデータをシームレスに PDF ファイルに統合する方法を学習しました。これらの手順に従うことで、機能的であるだけでなく視覚的にも魅力的な、動的なドキュメントを作成できます。次回、レポートや構造化データを必要とするドキュメントを作成する必要があるときは、このチュートリアルを思い出してください。
@@ -185,11 +178,3 @@ Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDi
 
 ### PDF でデータ形式をカスタマイズできますか?
 はい！Aspose.PDF では、セルの書式設定、フォント、色など、テーブルに関するさまざまなカスタマイズ オプションが提供されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالجة التعليقات التوضيحية في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -213,12 +206,3 @@ namespace PDFAnnotationPropertiesExample {
 لمزيد من الاستكشاف لميزات Aspose.PDF، راجع الموقع الرسمي [وثائق Aspose.PDF](https://docs.aspose.com/pdf/net/).
 
 **الكلمات المفتاحية:** إتقان تعليقات PDF باستخدام Aspose.PDF .NET، ومعالجة تعليقات PDF، وتحميل ملفات PDF والوصول إليها في .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ استخراج التعليقات التوضيحية باستخدام Aspose.PDF لـ .NET: دليل المطور
 
 ## مقدمة
@@ -163,11 +156,3 @@ namespace PdfAnnotationExtractor
 - **نسخة تجريبية مجانية**:جرب المكتبة من خلال تجربة مجانية على [إصدارات Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:للحصول على مساعدة إضافية، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir et annoter des PDF avec Aspose.PDF pour .NET : un guide complet
 
 Gérer efficacement les documents numériques est aujourd'hui essentiel pour les entreprises et les particuliers. Convertir des fichiers PDF en images ou surligner du texte améliore la visibilité et la convivialité des documents. Ce guide explique comment les utiliser. **Aspose.PDF pour .NET** pour ces tâches.
@@ -187,11 +180,3 @@ Les prochaines étapes pourraient impliquer l’exploration de fonctionnalités 
 ## Section FAQ
 1. **Puis-je convertir toutes les pages d’un PDF en images ?**
    Oui, parcourez chaque page et appliquez le processus de conversion pour extraire les images de chaque page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

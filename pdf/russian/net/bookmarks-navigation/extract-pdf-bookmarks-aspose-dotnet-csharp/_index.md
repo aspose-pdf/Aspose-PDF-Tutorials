@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Извлечение закладок PDF с помощью Aspose.PDF для .NET
 
 Добро пожаловать в полное руководство по извлечению закладок из PDF-документов с использованием библиотеки Aspose.PDF в C#. Это руководство идеально подходит для разработчиков, желающих улучшить возможности обработки документов в своих приложениях, или для тех, кто заинтересован в эффективном управлении документами.
@@ -161,12 +154,3 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDFFacades.Bookmarks
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и улучшить реализацию Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

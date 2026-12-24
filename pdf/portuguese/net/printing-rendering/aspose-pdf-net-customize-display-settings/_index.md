@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalize as configurações de exibição de PDF com Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -180,11 +173,3 @@ R: Sim, sempre gerencie os recursos com cuidado para evitar vazamentos de memór
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sinta-se à vontade para experimentar essas configurações e explorar como elas podem aprimorar seus PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

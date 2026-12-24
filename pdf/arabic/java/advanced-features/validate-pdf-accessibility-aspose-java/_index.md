@@ -42,11 +42,6 @@ url: /ar/java/advanced-features/validate-pdf-accessibility-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التحقق من صحة PDF باستخدام Aspose.PDF Java للامتثال لمعيار PDF/UA-1
 
 ## المقدمة
@@ -189,12 +184,3 @@ Boolean isValid = document.validate("YOUR_OUTPUT_DIRECTORY" + "ua-20.xml", PdfFo
 - [إنشاء PDF مع وسوم Java – ميزات متقدمة في Aspose.PDF](/pdf/java/advanced-features/create-tagged-pdf-aspose-java/)
 - [كيفية إضافة وسوم PDF في Java باستخدام Aspose.PDF: تحسين إمكانية الوصول والبنية](/pdf/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/)
 - [كيفية التحقق من PDFs للامتثال لمعيار PDF/A-1b باستخدام Aspose.PDF for Java](/pdf/java/pdfa-compliance/validate-pdfs-aspose-pdf-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

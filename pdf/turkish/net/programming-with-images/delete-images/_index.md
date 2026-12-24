@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasından Resimleri Sil
 
 ## giriiş
@@ -117,11 +111,3 @@ PDF'yi bir PDF görüntüleyicide açarak görsel olarak inceleyebilirsiniz. Alt
 
 ### Resim silme işlemini geri almak mümkün müdür?
 Hayır, bir resim silindiğinde ve PDF kaydedildiğinde, eylemi geri alamazsınız. Orijinal PDF dosyasının bir yedeğini tutmanız her zaman önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

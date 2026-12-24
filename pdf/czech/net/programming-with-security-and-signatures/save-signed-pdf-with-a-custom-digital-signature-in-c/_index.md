@@ -32,10 +32,6 @@ title: Uložit podepsaný PDF s vlastním digitálním podpisem v C#
 url: /cs/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte podepsaný PDF s vlastní digitální podpisem v C#
 
 Pokud potřebujete **save signed PDF** soubory programově, tento návod vám poskytne kompletní řešení. Naučíte se, jak přidat digitální podpis PDF pomocí Aspose.PDF, vložit vlastní logiku pro soukromý klíč a zapsat finální dokument na disk.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak ověřit podpis v PDF pomocí C# – Kompletní průvodce Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Jak extrahovat informace o podpisu PDF pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Ověřit digitální podpis PDF v C# – Kompletní průvodce Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

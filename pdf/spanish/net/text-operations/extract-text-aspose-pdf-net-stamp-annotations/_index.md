@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraer texto de anotaciones de sellos con Aspose.PDF .NET: una guía completa para desarrolladores de C#
 
 ## Introducción
@@ -153,11 +146,3 @@ Explora más funciones de Aspose.PDF, como la marca de agua o el rellenado de fo
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

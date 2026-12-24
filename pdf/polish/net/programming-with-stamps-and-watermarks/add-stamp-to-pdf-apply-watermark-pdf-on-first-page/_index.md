@@ -24,10 +24,6 @@ title: Dodaj stempel do PDF – zastosuj znak wodny PDF na pierwszej stronie
 url: /pl/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pieczątkę do PDF – zastosuj znak wodny PDF na pierwszej stronie
 
 Czy kiedykolwiek potrzebowałeś **dodać pieczątkę do PDF**, ale nie wiedziałeś od czego zacząć? Może chcesz także **zastosować znak wodny PDF** na tej samej stronie, albo po prostu dodać szybkie **dodaj notatkę do PDF** dla recenzentów. W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład w C#, który robi dokładnie to, i wyjaśnimy „dlaczego” każdej linii, abyś mógł dostosować go do dowolnego scenariusza.
@@ -230,8 +226,3 @@ Masz inny przypadek użycia, np. stemplowanie etykiet „confidential” na dzie
 Miłego kodowania i niech Twoje PDF‑y zawsze będą stemplowane dokładnie tak, jak potrzebujesz! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

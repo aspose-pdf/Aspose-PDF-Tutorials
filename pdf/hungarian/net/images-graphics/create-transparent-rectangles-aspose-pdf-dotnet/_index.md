@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átlátszó téglalapok létrehozása PDF fájlokban az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -187,12 +180,3 @@ Ingyenes próbaverzió érhető el. A teljes hozzáféréshez érdemes licencet 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezen technikák elsajátításával jó úton haladsz a dinamikus és vizuálisan gazdag PDF dokumentumok létrehozása felé. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

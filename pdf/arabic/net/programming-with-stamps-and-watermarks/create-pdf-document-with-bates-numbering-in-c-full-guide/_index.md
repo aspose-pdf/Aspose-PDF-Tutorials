@@ -22,10 +22,6 @@ title: إنشاء مستند PDF مع ترقيم بيتس في C# – دليل �
 url: /ar/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF مع ترقيم Bates في C#
 
 هل احتجت يوماً إلى **إنشاء مستند PDF** باستخدام C# وتساءلت كيف تضيف رقم Bates دون أن تفقد أعصابك؟ لست وحدك—مكاتب المحاماة والمحاكم وحتى بعض فرق الامتثال في الشركات تواجه هذا اللغز يوميًا. الخبر السار؟ ببضع أسطر من كود Aspose.Pdf يمكنك إنشاء PDF جديد تمامًا، إضافة صفحة فارغة، وختم رقم Bates بشكل صحيح في تدفق واحد سلس.
@@ -175,8 +171,3 @@ class Program
 - إضافة أمان (حماية بكلمة مرور) عبر `pdfDocument.Encrypt(...)`.
 
 لا تتردد في التجربة، واكتشاف الأخطاء، وطرح الأسئلة في التعليقات. برمجة سعيدة، ولتكن ملفات PDF دائمًا مختومة بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

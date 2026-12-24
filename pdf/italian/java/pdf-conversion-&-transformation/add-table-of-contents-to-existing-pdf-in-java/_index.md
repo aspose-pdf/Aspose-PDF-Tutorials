@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un indice a un PDF esistente in Java
-
 
 ## Introduzione
 In questa guida passo passo, impareremo come aggiungere un indice a un PDF esistente in Java utilizzando la libreria Aspose.PDF per Java. L'indice è una funzionalità utile nei documenti PDF che consente ai lettori di navigare rapidamente nel documento.
@@ -106,11 +99,3 @@ Sì, puoi scaricare una versione di prova di Aspose.PDF per Java da [Aspose.Acqu
 Puoi trovare tutorial e documentazione completi per Aspose.PDF per Java sul sito web all'indirizzo [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 In questo articolo, abbiamo illustrato come aggiungere un indice a un documento PDF esistente utilizzando la libreria Aspose.PDF per Java. Questa funzionalità può migliorare notevolmente l'usabilità dei documenti PDF, consentendo ai lettori di navigare facilmente tra sezioni o capitoli specifici. Inoltre, abbiamo spiegato come personalizzare l'aspetto dell'indice e generare la numerazione delle pagine. Aspose.PDF per Java offre un'ampia gamma di funzionalità di manipolazione dei PDF, rendendolo uno strumento potente per lavorare con i PDF nelle applicazioni Java. Per ulteriore assistenza o per esplorare altre funzionalità di Aspose.PDF per Java, consulta la documentazione e i tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

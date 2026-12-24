@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programación con marcadores
 
 Los tutoriales de Aspose.PDF para .NET sobre programación con marcadores te guían paso a paso para manipular y administrar marcadores en tus documentos PDF. Aprende a crear, editar y eliminar marcadores para facilitar la navegación y la organización de tus archivos PDF.
@@ -32,11 +26,3 @@ Además, estos tutoriales te muestran cómo personalizar las propiedades de los 
 | [Heredar zoom en archivo PDF](./inherit-zoom/) Aprenda a heredar el zoom en archivos PDF con Aspose.PDF para .NET con esta guía paso a paso. Mejore su experiencia de visualización de PDF.  
 | [Actualizar marcadores en un archivo PDF](./update-bookmarks/) Aprenda a actualizar marcadores en un archivo PDF con Aspose.PDF para .NET con esta guía. Ideal para desarrolladores que buscan modificar marcadores PDF eficazmente.  
 | [Actualizar marcadores infantiles en un archivo PDF](./update-child-bookmarks/) Aprenda a actualizar marcadores secundarios en archivos PDF con Aspose.PDF para .NET con esta guía paso a paso. Mejore su navegación en PDF.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

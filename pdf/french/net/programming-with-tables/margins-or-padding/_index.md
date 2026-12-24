@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marges ou remplissage
 
 ## Introduction
@@ -207,11 +201,3 @@ La communauté Aspose offre un support détaillé via leur [forum d'assistance](
 
 ### Existe-t-il un moyen d’obtenir un permis temporaire ?
 Absolument ! À des fins d'essai, vous pouvez demander un permis temporaire. [ici](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni i segnalibri per bambini in formato PDF
 
 ## Introduzione
@@ -132,11 +126,3 @@ Puoi acquistare una licenza per Aspose.PDF [Qui](https://purchase.aspose.com/buy
 
 ### Cosa succede se ho bisogno di supporto?
 Se hai domande o hai bisogno di assistenza, puoi visitare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

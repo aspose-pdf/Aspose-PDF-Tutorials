@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte PDF brožuru s Aspose.PDF .NET pomocí streamů: Podrobný návod
 
 ## Zavedení
@@ -170,11 +163,3 @@ Jste připraveni začít vytvářet vlastní brožury ve formátu PDF? Ponořte 
 - **Podpora**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí Aspose.PDF pro .NET a vylepšete svá řešení pro správu dokumentů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

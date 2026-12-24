@@ -7,12 +7,6 @@ weight: 20
 url: /net/programming-with-forms/arabic-text-filling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arabic Text Filling
 
 ## Introduction
@@ -126,11 +120,3 @@ Yes, you can try Aspose.PDF for free by downloading the trial version [here](htt
 
 ### How can I get support for Aspose.PDF?
 You can get support by visiting the [Aspose forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

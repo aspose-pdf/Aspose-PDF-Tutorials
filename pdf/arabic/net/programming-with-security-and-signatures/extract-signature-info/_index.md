@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج معلومات التوقيع
 
 ## مقدمة
@@ -148,11 +142,3 @@ if (cerStream != null)
 
 ### كيف يمكنني الاطلاع على تفاصيل الشهادة المستخرجة؟
 بمجرد حفظ الشهادة كملف `.cer` الملف، يمكنك فتحه باستخدام أي عارض شهادات أو استيراده إلى مخزن شهادات النظام لمزيد من الفحص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

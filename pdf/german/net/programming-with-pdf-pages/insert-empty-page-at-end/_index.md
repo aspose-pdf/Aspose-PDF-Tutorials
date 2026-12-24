@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leere Seite am Ende einfügen
 
 ## Einführung
@@ -133,11 +127,3 @@ Absolut! Die Bibliothek kann PDFs bearbeiten, einschließlich ausgefüllter Form
 
 ### Wo erhalte ich Support für Aspose.PDF?
 Sie können Ihre Fragen im Aspose-Supportforum stellen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

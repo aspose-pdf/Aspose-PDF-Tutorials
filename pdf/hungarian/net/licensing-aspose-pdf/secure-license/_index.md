@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biztonságos licenc PDF fájlban
 
 ## Bevezetés
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip: Ez a sor inicializál egy streamet az assemblybe ágyazott licencfájl beolvasásához.
 - ZipFile zf: Itt létrehozunk egy új példányt a következőből: `ZipFile` zip fájl tartalmának beolvasásához.
 - MemoryStream ms: Ez a memóriafolyam fogja tárolni a kibontott licencfájlt.
@@ -121,11 +114,3 @@ A dokumentáció megtalálható a következő címen: [Aspose PDF dokumentáció
 
 ### Mit tegyek, ha problémákba ütközöm a jogosítványommal?
 Ha bármilyen problémába ütközik, segítséget kérhet a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,11 +56,6 @@ url: /th/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีบันทึก PDF โดยไม่มีไฟล์แนบอย่างมีประสิทธิภาพโดยใช้ Aspose.PDF for Java
 
 ## บทนำ
@@ -226,17 +221,8 @@ A: โพสต์คำถามหรือรายงานบั๊กบ�
 **ทดสอบด้วย:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [ทำความเชี่ยวชาญ Aspose.PDF Java: การเข้าถึงและจัดการไฟล์ฝังใน PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [วิธีสกัดไฟล์ฝังจาก PDF Portfolio ด้วย Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [เพิ่มประสิทธิภาพไฟล์ PDF อย่างรวดเร็วด้วย Aspose.PDF for Java: คู่มือครบวงจร](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

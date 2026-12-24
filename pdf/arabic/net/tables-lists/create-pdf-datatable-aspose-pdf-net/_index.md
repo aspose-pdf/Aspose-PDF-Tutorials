@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مستند PDF بجدول من DataTable باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -193,12 +186,3 @@ void CreatePdfWithTable(DataTable dataTable)
 - [توثيق Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [تنزيل Aspose.PDF](https://products.aspose.com/pdf/net)
 - [حزمة NuGet لـ Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

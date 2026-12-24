@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste eigenschappen in PDF's onder de knie krijgen met Aspose.PDF voor .NET
 
 ## Invoering
@@ -158,12 +151,3 @@ Ontdek de mogelijkheden verder door deze technieken te integreren in uw bestaand
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u nu goed toegerust om aangepaste PDF-eigenschappen eenvoudig te beheren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

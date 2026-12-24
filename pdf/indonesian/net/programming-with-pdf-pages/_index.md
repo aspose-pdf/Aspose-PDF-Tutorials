@@ -6,12 +6,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Halaman PDF
 
 Dokumentasi "Pemrograman dengan Halaman PDF" untuk Aspose.PDF untuk .NET menyediakan tutorial langkah demi langkah untuk membantu Anda menguasai manipulasi dan pengelolaan halaman dalam file PDF. Anda akan mempelajari cara menambahkan, menghapus, mengekstrak, dan mengatur ulang halaman, serta cara mengonfigurasi properti halaman seperti ukuran, orientasi, dan margin. Tutorial ini akan memandu Anda melalui contoh-contoh praktis dan memberi Anda pengetahuan untuk bekerja secara efektif dengan halaman PDF dalam aplikasi .NET Anda.
@@ -21,18 +15,6 @@ Tutorial mencakup petunjuk langkah demi langkah, contoh kode terperinci, dan pen
 ## Tutorial
 | Judul | Deskripsi |
 Bahasa Indonesia: --- | Bahasa Indonesia: 
-
-{{< tutorial-card link="./rotate-pdf-page/" title="Putar Satu Halaman PDF 180 Derajat dengan Aspose.PDF for .NET" imgSrc="./rotate-pdf-page/images/thumb.png" >}}
-
-{{< tutorial-card link="./split-pdf/" title="Memisahkan PDF Setelah Halaman Kesepuluh Menggunakan Aspose.Pdf for .NET" imgSrc="./split-pdf/images/thumb.png" >}}
-
-{{< tutorial-card link="./rotate-pages/" title="Putar Setiap Halaman PDF 180° Menggunakan Aspose.Pdf untuk .NET" imgSrc="./rotate-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-pages/" title="Bandingkan Halaman PDF Secara Halaman demi Halaman dengan Aspose.Pdf untuk .NET" imgSrc="./compare-pdf-pages/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdfs/" title="Bandingkan PDF dengan Ukuran Halaman Berbeda Menggunakan Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/" title="Cara mengedit sumber daya halaman PDF menggunakan Aspose.PDF di C#" imgSrc="./how-to-edit-pdf-page-resources-using-aspose-pdf-in-c/images/thumb.png" >}}
 
 | [Ubah Orientasi](./change-orientation/) | Panduan langkah demi langkah untuk mengubah orientasi halaman PDF dengan Aspose.PDF untuk .NET. Mudah diikuti dan diterapkan dalam proyek Anda. Bahasa Indonesia:  
 | [Gabungkan File PDF](./concatenate-pdf-files/) | Gabungkan file PDF dengan mudah menggunakan Aspose.PDF untuk .NET dengan panduan langkah demi langkah yang komprehensif ini. Bahasa Indonesia:  
@@ -58,12 +40,3 @@ Bahasa Indonesia: --- | Bahasa Indonesia:
 | [Menambahkan Penomoran Bates di C# – Panduan Langkah demi Langkah](./add-bates-numbering-in-c-step-by-step-guide/) | Panduan lengkap menambahkan penomoran Bates pada PDF menggunakan Aspose.PDF untuk .NET dengan C#. |
 | [Duplikat Halaman PDF dengan Aspose.Pdf – Panduan Lengkap](./duplicate-pdf-page-with-aspose-pdf-complete-guide/) | Panduan lengkap untuk menduplikasi halaman PDF menggunakan Aspose.Pdf dalam aplikasi .NET Anda. |  
 | [Menambahkan penomoran Bates pada PDF dengan Aspose – panduan langkah demi langkah](./add-bates-numbering-pdf-with-aspose-step-by-step-guide/) | Panduan lengkap menambahkan penomoran Bates pada file PDF menggunakan Aspose.PDF untuk .NET. |  
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

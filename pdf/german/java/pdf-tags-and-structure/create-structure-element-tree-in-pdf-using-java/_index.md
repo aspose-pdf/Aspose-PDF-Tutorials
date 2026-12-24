@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen Strukturelementbaum in PDF mit Java
 
 In diesem Tutorial führen wir Sie durch die Erstellung eines Strukturelementbaums in einem PDF-Dokument mit Aspose.PDF für Java. Strukturelementbäume sind unerlässlich, um PDF-Dokumente barrierefrei und gut strukturiert zu gestalten, insbesondere für sehbehinderte Benutzer, die auf Bildschirmleseprogramme angewiesen sind. Wir stellen Ihnen dazu eine Schritt-für-Schritt-Anleitung und Java-Quellcode zur Verfügung.
@@ -105,11 +99,3 @@ Ja, Aspose.PDF für Java bietet Funktionen zum programmgesteuerten Markieren vor
 ### Was sind bewährte Methoden zum Erstellen barrierefreier PDF-Dokumente?
 
 Zu den bewährten Vorgehensweisen gehören das Hinzufügen von Alternativtext zu Bildern, die Verwendung einer geeigneten Überschriftenstruktur, die Bereitstellung beschreibender Links und die Gewährleistung einer logischen Lesereihenfolge für Inhalte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация и преобразование PDF-файлов
-
 
 ## Введение в Aspose.PDF для Java
 
@@ -75,11 +68,3 @@ Aspose.PDF для Java — это универсальная библиотек�
 Узнайте, как добавлять слои в файл PDF с помощью Java с Aspose.PDF для Java. Это пошаговое руководство включает исходный код и охватывает простые манипуляции с PDF.
 ### [Добавить оглавление в существующий PDF-файл на Java](./add-table-of-contents-to-existing-pdf-in-java/)
 Узнайте, как добавить оглавление в PDF-файл на Java с помощью Aspose.PDF для Java. Улучшите навигацию по документу с помощью этого пошагового руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

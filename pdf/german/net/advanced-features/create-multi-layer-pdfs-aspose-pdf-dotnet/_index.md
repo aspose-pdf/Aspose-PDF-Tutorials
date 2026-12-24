@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie ein mehrschichtiges PDF mit Aspose.PDF für .NET
 
 ## Einführung
@@ -170,11 +163,3 @@ Bereit, tiefer einzutauchen? Beginnen Sie noch heute mit dem Experimentieren!
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit einer Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/pdf/10) für Unterstützung
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

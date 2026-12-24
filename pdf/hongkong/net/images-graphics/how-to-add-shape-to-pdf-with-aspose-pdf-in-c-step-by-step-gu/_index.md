@@ -42,10 +42,6 @@ title: 如何在 C# 中使用 Aspose.PDF 為 PDF 添加形狀 – 步驟指南
 url: /zh-hant/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.PDF 為 PDF 新增圖形 – 完整教學
 
 有沒有想過 **如何在 PDF 中新增圖形**，卻不必與低階位元組串流糾纏？在許多實務應用中，你可能需要標示區域、底線條款，或僅僅為簽名欄位畫一個框。好消息是 Aspose.PDF 讓這件事變得輕而易舉。在本指南中，我們會在 C# 中載入 PDF 文件、繪製矩形，然後儲存結果——簡單直接。
@@ -253,7 +249,6 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 
 祝開發順利，願你的 PDF 總是如你所願呈現！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，並在專案中探索其他實作方式。
@@ -261,8 +256,3 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

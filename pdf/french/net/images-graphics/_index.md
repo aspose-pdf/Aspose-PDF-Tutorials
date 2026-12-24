@@ -5,19 +5,11 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels sur les images et graphiques PDF avec Aspose.PDF pour .NET
 
 Découvrez comment enrichir vos documents PDF avec des éléments visuels grâce à nos tutoriels complets Aspose.PDF .NET. Ces guides pas à pas vous expliquent comment insérer, extraire et manipuler des images, créer et modifier des graphiques vectoriels, appliquer la transparence et les effets, et utiliser les espaces colorimétriques. Chaque tutoriel fournit des exemples pratiques de code C# pour les opérations graphiques courantes, vous aidant à créer des documents PDF visuellement riches combinant efficacement texte et éléments graphiques.
 
 ## Tutoriels disponibles
-
-
 
 ### [Ajouter des tampons d'image aux fichiers PDF à l'aide d'Aspose.PDF pour .NET : guide étape par étape](./add-image-stamp-to-pdf-aspose-dotnet/)
 Découvrez comment ajouter facilement des tampons d'image, tels que des logos, à chaque page d'un PDF avec Aspose.PDF pour .NET. Améliorez vos documents avec une image de marque professionnelle.
@@ -37,10 +29,8 @@ Apprenez à convertir facilement des fichiers SVG en PDF de haute qualité avec 
 ### [Créer et remplir des rectangles dans des fichiers PDF avec Aspose.PDF pour .NET : guide étape par étape](./create-fill-rectangle-aspose-pdf-net/)
 Apprenez à créer et remplir des rectangles dans des documents PDF avec Aspose.PDF pour .NET. Ce guide étape par étape couvre toutes les étapes, de la configuration à l'implémentation en C#.
 
-
 ### [Ajouter un rectangle à un PDF avec Aspose.PDF – Guide complet de programmation](./add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/)
 Apprenez à ajouter un rectangle à un PDF avec Aspose.PDF grâce à un guide complet de programmation en C#.
-
 
 ### [Créez des tampons PDF personnalisés avec Aspose.PDF dans .NET](./create-custom-pdf-stamps-aspose-pdf-net/)
 Un tutoriel de code pour Aspose.PDF Net
@@ -57,7 +47,6 @@ Apprenez à appliquer la transparence aux éléments PDF en C# avec Aspose PDF g
 Apprenez à appliquer la transparence aux éléments PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
 ### [Ajouter l'état graphique PDF avec Aspose.PDF en C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Apprenez à manipuler l'état graphique d'un PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
-
 
 ### [Comment dessiner un rectangle dans un PDF avec C# – Guide étape par étape](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Apprenez à dessiner un rectangle dans un PDF en C# avec Aspose.PDF .NET grâce à ce guide détaillé étape par étape.
@@ -110,7 +99,6 @@ Découvrez comment ajouter des en-têtes d'image à vos documents PDF à l'aide 
 ### [Comment ajouter un tampon d'image aux en-têtes PDF avec Aspose.PDF pour .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Découvrez comment ajouter des tampons d'image à vos en-têtes PDF avec Aspose.PDF pour .NET, améliorant ainsi l'image de marque et le professionnalisme.
 
-
 ### [Comment ajouter un tampon d'image à un PDF avec Aspose.PDF pour .NET : guide complet](./add-image-stamp-pdf-aspose-dotnet/)
 Découvrez comment ajouter des tampons d'image, tels que des logos ou des filigranes, à vos PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques.
 
@@ -125,7 +113,6 @@ Découvrez comment créer des PDF balisés accessibles et intégrant des images 
 
 ### [Comment créer des rectangles transparents dans un fichier PDF avec Aspose.PDF pour .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Découvrez comment améliorer vos documents PDF en créant des rectangles avec transparence alpha grâce à Aspose.PDF pour .NET. Suivez ce guide étape par étape.
-
 
 ### [Comment supprimer des images de fichiers PDF avec Aspose.PDF pour .NET – Guide complet](./delete-images-aspose-pdf-net/)
 Découvrez comment supprimer efficacement des images de fichiers PDF avec Aspose.PDF pour .NET. Ce guide présente la configuration, des exemples de code et les bonnes pratiques.
@@ -160,7 +147,6 @@ Découvrez comment extraire efficacement des images de pages spécifiques d'un P
 ### [Comment extraire les informations d'une page PDF et afficher des images avec Aspose.PDF pour .NET (Guide 2023)](./extract-pdf-info-render-images-aspose-dotnet/)
 Apprenez à extraire les dimensions des pages et à afficher les images des PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la mise en œuvre et les applications pratiques.
 
-
 ### [Comment optimiser les images PDF avec Aspose.PDF pour .NET](./optimize-pdf-images-aspose-dotnet/)
 Apprenez à redimensionner, compresser et ajuster efficacement la qualité des images PDF avec Aspose.PDF pour .NET. Améliorez les performances de vos documents et l'expérience utilisateur.
 
@@ -185,7 +171,6 @@ Apprenez à compresser et optimiser les images de vos documents PDF avec Aspose.
 ### [Rendu LaTeX au format PDF avec Aspose.PDF .NET : guide étape par étape](./render-latex-aspose-pdf-net-guide/)
 Découvrez comment restituer des scripts LaTeX complexes dans des documents PDF à l'aide d'Aspose.PDF pour .NET, y compris des conseils de configuration, de mise en œuvre et d'optimisation.
 
-
 ### [Tutoriel de superposition d'image PDF – ajouter un masque et activer la sélection automatique du plateau](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Apprenez à superposer des images sur un PDF, ajouter un masque et activer la sélection automatique du plateau avec Aspose.PDF pour .NET.
 
@@ -203,11 +188,3 @@ Découvrez comment améliorer vos documents PDF en définissant des images d'arr
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlinkbestemmingen in PDF-bestand ophalen
 
 ## Invoering
@@ -161,11 +155,3 @@ Basisprogrammeervaardigheden in C# of een andere .NET-taal helpen u beter door d
 
 ### Waar kan ik aanvullende ondersteuning en documentatie vinden?
 U kunt door de [documentatie](https://reference.aspose.com/pdf/net/) of de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) om hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

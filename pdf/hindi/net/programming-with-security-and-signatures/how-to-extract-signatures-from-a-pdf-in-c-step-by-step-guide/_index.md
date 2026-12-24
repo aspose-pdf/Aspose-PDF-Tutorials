@@ -36,10 +36,6 @@ title: C# में PDF से हस्ताक्षर निकालने
 url: /hi/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF से सिग्नेचर निकालने का स्टेप‑बाय‑स्टेप गाइड
 
 यदि आपको C# में PDF फ़ाइल से **सिग्नेचर निकालने** की आवश्यकता है, तो यह ट्यूटोरियल वह सटीक कोड दिखाता है जिसे आपको लिखना है। आप सीखेंगे कि **load pdf document c#** कैसे करें, हर डिजिटल सिग्नेचर को प्राप्त करें, और **print signature names** को कंसोल में कैसे प्रदर्शित करें।
@@ -247,8 +243,3 @@ class Program
 - [Aspose.PDF के साथ .NET में डिजिटल सिग्नेचर को लागू करने का व्यापक गाइड](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [Aspose.PDF .NET में PDF फ़ाइलों में डिजिटल सिग्नेचर को वेरिफ़ाई करने की मास्टर क्लास](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET का उपयोग करके PDF डिजिटल सिग्नेचर को हटाने की पूरी गाइड](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

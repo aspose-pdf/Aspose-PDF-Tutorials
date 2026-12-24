@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar carimbos de página em PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -153,11 +146,3 @@ Neste guia, exploramos como adicionar carimbos de página usando o Aspose.PDF pa
 - **Teste grátis**: Comece a experimentar com [Testes gratuitos do Aspose](https://releases.aspose.com/pdf/net/) 
 
 Esperamos que este guia ajude você a integrar a marcação de páginas aos seus aplicativos com perfeição. Se você achou útil, compartilhe com outras pessoas que possam se beneficiar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất hình ảnh từ PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ A5: Mặc dù Aspose.PDF tập trung vào hình ảnh raster nhưng nó cũng c�
 - **Tải xuống phiên bản mới nhất**: [Aspose phát hành cho PDF .NET](https://releases.aspose.com/pdf/net/)
 - **Mua giấy phép**: [Mua sản phẩm Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí Aspose.PDF](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

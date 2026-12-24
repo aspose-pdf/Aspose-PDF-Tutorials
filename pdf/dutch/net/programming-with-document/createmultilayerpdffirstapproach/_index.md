@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een meerlaags PDF-bestand Eerste aanpak
 
 ## Invoering
@@ -160,11 +154,3 @@ U kunt populaire afbeeldingsformaten gebruiken, zoals PNG, JPEG, BMP en GIF.
 
 ### Is er een manier om een voorbeeld van de PDF te bekijken voordat ik deze opsla?  
 Aspose.PDF zelf biedt geen voorbeeldfunctie, maar u kunt het opgeslagen bestand in elke PDF-viewer openen om het resultaat te bekijken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

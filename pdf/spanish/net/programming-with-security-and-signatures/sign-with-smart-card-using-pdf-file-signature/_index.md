@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Firmar con tarjeta inteligente usando la firma de archivo PDF
 
 ## Introducción
@@ -174,11 +168,3 @@ Puede obtener un certificado digital de una autoridad de certificación (CA) con
 
 ### ¿Hay una versión de prueba de Aspose.PDF disponible?
 Sí, puedes descargar una versión de prueba gratuita desde [Sitio web de Aspose](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

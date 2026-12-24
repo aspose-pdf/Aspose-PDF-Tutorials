@@ -7,12 +7,6 @@ weight: 130
 url: /net/programming-with-tagged-pdf/root-structure/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Root Structure
 
 ## Introduction
@@ -165,11 +159,3 @@ Creating a tagged PDF using Aspose.PDF for .NET isn’t as complex as it might s
 
 5. Is Aspose.PDF compatible with all versions of .NET?  
    Yes, Aspose.PDF for .NET is compatible with .NET Core and the .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

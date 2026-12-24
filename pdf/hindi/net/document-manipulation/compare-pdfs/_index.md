@@ -69,23 +69,11 @@ og_description: Aspose.PDF for .NET का उपयोग करके दो �
 og_image_alt: Aspose.PDF for .NET का उपयोग करके दो PDF की तुलना और एक डिफ़ PDF बनाने की गाइड, जो परिवर्तन को हाइलाइट करता है।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET का उपयोग करके PDF की तुलना करें और हाइलाइटेड डिफ़ दस्तावेज़ बनाएं।
 यह ट्यूटोरियल दिखाता है कि Aspose.Pdf.Comparison का उपयोग करके दो PDF फ़ाइलों की तुलना कैसे करें और एक डिफ़ PDF बनाएं जो स्पष्ट रूप से अंतर को उजागर करता है। आप सीखेंगे कि मूल और संशोधित दस्तावेज़ों को कैसे लोड करें, तुलना चलाएँ, और परिणामी डिफ़ फ़ाइल को सहेजें। चरण‑दर‑चरण कोड विज़ुअल तुलना रिपोर्ट बनाने की सटीक प्रक्रिया दिखाता है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -123,12 +111,3 @@ A: `TextPdfComparer.CompareFlatDocuments(sourceDoc, targetDoc, compareOpts, outp
 
 **Q: क्या मुझे `Document` ऑब्जेक्ट्स को मैन्युअली डिस्पोज़ करना चाहिए?**  
 A: `using` स्टेटमेंट ब्लॉक समाप्त होने पर स्वचालित रूप से `sourceDoc` और `targetDoc` दोनों पर `Dispose` कॉल करता है, इसलिए अतिरिक्त डिस्पोज़ल कोड की आवश्यकता नहीं है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

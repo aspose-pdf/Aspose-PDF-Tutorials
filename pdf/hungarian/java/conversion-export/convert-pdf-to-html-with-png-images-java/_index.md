@@ -69,10 +69,6 @@ url: /hu/java/conversion-export/convert-pdf-to-html-with-png-images-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be PNG képeket HTML-be PDF-ből az Aspose.PDF Java segítségével
 
 ### Bevezetés
@@ -240,11 +236,3 @@ V: Igen – az Aspose online konverziós eszközöket biztosít a gyors, kód‑
 - [PDF konvertálása PNG‑re az Aspose.PDF for Java használatával – Átfogó útmutató](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [PDF konvertálása többoldalas HTML‑re az Aspose.PDF for Java&#58; Teljes útmutató](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Képek kinyerése és listázása PDF‑ekből az Aspose.PDF for Java&#58; Átfogó útmutató](/pdf/java/images-graphics/aspose-pdf-java-extract-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

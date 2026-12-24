@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT σε PDF
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ document.Save(dataDir + "MHTToPDF_out.pdf");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.PDF για άλλες μορφές αρχείων;
 Απολύτως! Το Aspose.PDF υποστηρίζει διάφορες μορφές, όπως HTML, DOCX και άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

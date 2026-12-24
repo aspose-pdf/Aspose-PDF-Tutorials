@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriel : Extraction de tampons d'image à partir de fichiers PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ Pour explorer davantage les capacités d'Aspose.PDF, pensez à vous plonger dans
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 En maîtrisant ces techniques, vous pouvez améliorer vos capacités de traitement PDF et optimiser vos flux de travail documentaires grâce à Aspose.PDF pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

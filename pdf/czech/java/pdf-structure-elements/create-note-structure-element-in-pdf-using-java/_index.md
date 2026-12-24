@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prvku struktury poznámky v PDF pomocí Javy
-
 
 ## Úvod do vytváření prvků struktury poznámky v PDF pomocí Javy
 
@@ -111,11 +104,3 @@ Při vytváření poznámky můžete zadat její souřadnice a rozměry, což v�
 ### Mohu k poznámce přiložit soubory?
 
 Ano, k poznámce můžete přiložit soubory s dalšími zdroji nebo referencemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

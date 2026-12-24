@@ -46,10 +46,6 @@ title: Créer un PDF récapitulatif avec Aspose.Pdf.AI – guide étape par éta
 url: /fr/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF de résumé avec Aspose.Pdf.AI – guide étape par étape
 
 Si vous devez **créer un PDF de résumé** à partir d'un document existant, Aspose.Pdf.AI le rend simple. Ce tutoriel vous montre comment **résumer un PDF avec l'IA**, récupérer le résumé en texte brut et enregistrer le résultat dans un nouveau fichier PDF.
@@ -272,8 +268,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment créer un client OpenAI et générer un résumé PDF en C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Comment convertir un PDF en résumé avec Aspose.Pdf.AI en C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

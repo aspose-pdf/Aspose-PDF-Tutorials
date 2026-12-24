@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление полей форм в PDF-файлы с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -200,11 +193,3 @@ using Aspose.Pdf.Facades;
 
 **В4: Могу ли я добавлять поля формы программно, не изменяя существующее содержимое?**
 - Да, вы можете добавлять поля формы, не изменяя существующее содержимое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

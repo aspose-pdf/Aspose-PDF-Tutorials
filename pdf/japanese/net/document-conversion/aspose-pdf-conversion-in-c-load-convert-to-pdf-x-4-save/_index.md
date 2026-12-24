@@ -20,10 +20,6 @@ title: C#でのAspose PDF変換：読み込み、PDF/X‑4へ変換、保存
 url: /ja/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# での Aspose PDF 変換: 読み込み、PDF/X-4 への変換、保存
 
 C# で通常の PDF を PDF/X‑4 ファイルに変換する際、**aspose pdf conversion** がどのように動作するか疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が、特にエラーハンドリングが必須の場合、正確な呼び出し順序を把握しようとして壁にぶつかります。  
@@ -202,8 +198,3 @@ class Program
 ---
 
 *コーディングを楽しんでください！問題が発生したら、下にコメントを残してください。一緒にトラブルシュートしましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

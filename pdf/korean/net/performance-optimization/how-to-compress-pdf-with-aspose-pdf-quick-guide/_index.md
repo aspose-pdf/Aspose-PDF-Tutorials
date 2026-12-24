@@ -22,10 +22,6 @@ title: Aspose.Pdf로 PDF 압축하기 – 빠른 가이드
 url: /ko/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf로 PDF 압축하기 – 빠른 가이드
 
 Ever wondered **how to compress pdf** files without turning them into a blurry mess? You’re not alone. Most developers hit a wall when they need to **reduce pdf file size** for email attachments, web uploads, or storage limits, yet they fear losing image quality.  
@@ -194,8 +190,3 @@ class Program
 다음 도전에 준비되셨나요? 이 옵티마이저를 배치 스크립트와 연결해 전체 폴더를 처리해 보거나, 선택적인 `OptimizationOptions`를 실험해 마지막 몇 킬로바이트를 짜내 보세요. 데스크톱 도구, 웹 API, 서버‑사이드 배치 작업 등 어디에서든 동일한 원칙이 적용됩니다.
 
 PDF 처리, Aspose.Pdf 특성, .NET 파일 I/O에 대해 더 궁금한 점이 있나요? 아래에 댓글을 남겨 주세요. 대화를 이어갑시다. 즐거운 압축 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

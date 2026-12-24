@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar PDF-filer med radioknappar i .NET med hjälp av Aspose.PDF
 
 ## Introduktion
@@ -227,11 +220,3 @@ Redo att omsätta denna kunskap i praktiken? Försök att skapa dina egna intera
 - **Stöd**: [Aspose-forum för support](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att börja integrera interaktiva radioknappar i dina PDF-filer med Aspose.PDF i .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

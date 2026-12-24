@@ -38,10 +38,6 @@ title: Hogyan hozzunk létre OpenAI klienst, és generáljunk PDF összefoglaló
 url: /hu/net/programming-with-text/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre OpenAI klienset és generálhatunk PDF összefoglalót C#-ban
 
 Ha **OpenAI klienset** kell létrehoznod, amely képes PDF-et olvasni és egy tömör összefoglalót visszaadni, ez a tutorial pontosan megmutatja, hogyan teheted meg. A útmutató végére képes leszel **PDF-et összefoglalóvá konvertálni**, **PDF összefoglaló** dokumentumot létrehozni, és **az összefoglaló PDF-et** lemezre menteni – mindezt az Aspose.Pdf.AI segítségével.
@@ -254,8 +250,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Hogyan konvertáljunk PDF-et összefoglalóvá Aspose.Pdf.AI használatával C#-ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
 - [PDF füzet létrehozása Aspose.PDF .NET használatával: Átfogó útmutató](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

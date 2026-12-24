@@ -32,10 +32,6 @@ title: Lägg till grafikstatus i PDF med Aspose.Pdf i C#
 url: /sv/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till grafikstatus pdf med Aspose.Pdf i C#
 
 Om du behöver **add graphics state pdf** till ett dokument, visar den här handledningen exakt hur du gör det med Aspose.Pdf för .NET. I slutet av guiden kommer du också att veta hur du **modify PDF transparency**, så att du kan ange anpassade opacitetsvärden för alla ritningsoperationer.
@@ -235,15 +231,9 @@ class Program
             newGraphicsState.Add("BM", new CosPdf
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Lägg till transparens i PDF med Aspose PDF i C# – Steg‑för‑steg‑guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

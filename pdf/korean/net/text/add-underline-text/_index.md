@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET을 사용하여 PDF에 밑줄이 그어진 텍스트 추가
 
 Aspose.PDF for .NET은 개발자가 Adobe Acrobat 없이도 PDF 문서를 생성, 수정 및 조작할 수 있도록 지원하는 강력한 PDF 처리 라이브러리입니다. 이 예제에서는 TextBuilder 및 TextFragment 클래스를 사용하여 새 PDF 문서를 만들고 밑줄 서식이 적용된 텍스트를 추가하는 방법을 보여줍니다. 이 코드는 Arial 글꼴로 서식이 지정되고 밑줄 스타일이 적용된 테스트 메시지가 포함된 간단한 PDF를 생성하며, 페이지 내 특정 좌표에 배치됩니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 
 1: .NET용 Aspose.PDF 설치
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [.NET 설명서용 Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [.NET API 참조용 Aspose.PDF](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm biểu thức chính quy trong tệp PDF
 
 ## Giới thiệu
@@ -154,11 +148,3 @@ Có, Aspose.PDF cho phép bạn đánh dấu hoặc thậm chí thay thế văn 
 
 ### Tôi phải xử lý lỗi như thế nào nếu không tìm thấy mẫu?
 Nếu không tìm thấy kết quả khớp, `TextFragmentCollection` sẽ trống. Bạn có thể xử lý tình huống này bằng cách kiểm tra đơn giản trước khi lặp qua các kết quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

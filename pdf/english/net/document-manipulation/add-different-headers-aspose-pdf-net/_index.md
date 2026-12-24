@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Different Headers in PDF Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -172,12 +165,3 @@ You've now learned how to add different headers in PDFs using Aspose.PDF for .NE
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you should be well-equipped to add different headers to your PDF documents using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

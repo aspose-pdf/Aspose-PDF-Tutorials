@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào tệp PDF hiện có trong Java
-
 
 ## Giới thiệu về Thêm Hình ảnh vào Tệp PDF Hiện có trong Java
 
@@ -130,11 +123,3 @@ Bạn có thể thiết lập độ mờ đục của hình ảnh bằng cách s
 ### Tôi có thể xoay hình ảnh đã thêm vào không?
 
 Có, bạn có thể sử dụng `setRotate` phương pháp xoay hình ảnh khi cần thiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

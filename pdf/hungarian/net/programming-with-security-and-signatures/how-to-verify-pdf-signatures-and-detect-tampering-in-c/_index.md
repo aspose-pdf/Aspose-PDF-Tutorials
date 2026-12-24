@@ -36,10 +36,6 @@ title: Hogyan ellenőrizhetjük a PDF-aláírásokat és észlelhetjük a manipu
 url: /hu/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetők a PDF aláírások és észlelhetők a manipulációk C#-ban
 
 Ha programozott módon szeretne **how to verify pdf** fájlokat ellenőrizni, ez az útmutató megbízható módot mutat be egy PDF aláírás érvényesítésére és a PDF változások ellenőrzésére az Aspose.Pdf könyvtár segítségével. A tutorial végére képes lesz felismerni, hogy egy dokumentum módosult-e az aláírás után.
@@ -223,8 +219,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [Hogyan nyerhetők ki a PDF aláírás információk az Aspose.PDF .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [PDF aláírások ellenőrzése – Hogyan listázhatók az aláírások C#-ban az Aspose.PDF segítségével](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

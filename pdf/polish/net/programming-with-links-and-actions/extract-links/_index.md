@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij linki w pliku PDF
 
 ## Wstęp
@@ -151,11 +145,3 @@ Możesz uzyskać wsparcie społeczności za ich pośrednictwem [forum wsparcia](
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.PDF?
 Jeśli potrzebujesz tymczasowej licencji, możesz o nią poprosić za pośrednictwem tej strony [połączyć](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

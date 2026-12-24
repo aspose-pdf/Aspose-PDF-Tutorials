@@ -5,12 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Tanda Air dan Latar Belakang PDF untuk Aspose.PDF .NET
 
 Kuasai pencitraan merek dan perlindungan dokumen dengan tutorial tanda air dan latar belakang Aspose.PDF kami untuk pengembang .NET. Panduan praktis ini menunjukkan cara menambahkan tanda air teks dan gambar, menerapkan latar belakang khusus, menerapkan elemen dekorasi halaman, dan mengendalikan transparansi dan posisi. Setiap tutorial menyertakan contoh kode C# yang berfungsi yang menunjukkan cara menyempurnakan dokumen PDF Anda dengan tanda air dan latar belakang yang tampak profesional untuk menunjukkan status dokumen, kepemilikan, atau kerahasiaan sambil tetap menjaga keterbacaan.
@@ -54,11 +48,3 @@ Pelajari cara mengekstrak tanda air dari berkas PDF dengan mudah menggunakan Asp
 - [Unduh Aspose.PDF untuk Net](https://releases.aspose.com/pdf/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

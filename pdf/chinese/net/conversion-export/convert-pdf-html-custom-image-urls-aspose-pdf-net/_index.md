@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 将 PDF 转换为带有自定义图像 URL 的 HTML
 
 ## 介绍
@@ -192,11 +185,3 @@ document.Save("output.html", options);
    - 是的，使用 `CustomResourceSavingStrategy`，您可以定义自定义逻辑来在转换后的 HTML 文件中保存和引用图像。
 3. **是否可以将 Aspose.PDF for .NET 与其他语言或平台一起使用？**
    - 虽然本教程重点介绍 C# 和 .NET，但 Aspose.PDF 适用于多种编程语言和平台，如 Java、Python、PHP 等，提供类似的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

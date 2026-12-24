@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la manipulación de PDF con Aspose.PDF .NET: Guía para cargar, buscar y anotar
 ## Introducción
 ¿Tiene dificultades para gestionar archivos PDF eficazmente? Ya sea que necesite cargar archivos, buscar texto específico o aplicar anotaciones como tachados, Aspose.PDF para .NET ofrece soluciones potentes. Esta guía abarca tres funciones esenciales: cargar un documento PDF, buscar texto dentro de él y aplicar anotaciones de tachado. Estas funciones permiten un procesamiento eficiente de documentos.
@@ -160,11 +153,3 @@ Al dominar las funciones de carga, búsqueda y anotación de Aspose.PDF .NET, po
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 ¡Comience hoy mismo a aprovechar todo el potencial de Aspose.PDF .NET en sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

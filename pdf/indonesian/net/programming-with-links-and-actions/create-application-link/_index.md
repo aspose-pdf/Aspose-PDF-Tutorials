@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Tautan Aplikasi Dalam File PDF
 
 ## Perkenalan
@@ -159,11 +153,3 @@ Tentu saja! Untuk pertanyaan terkait dukungan, kunjungi [Forum Dukungan Aspose P
 
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose?  
 Anda dapat memperoleh lisensi sementara dari [halaman ini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

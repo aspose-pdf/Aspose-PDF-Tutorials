@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat razítko stránky do PDF pomocí Aspose.PDF pro Javu
 
 ## Snadné přidávání razítek stránek do PDF dokumentů
@@ -177,11 +172,3 @@ Další informace a nástroje naleznete na adrese:
 - Bezplatná zkušební verze: [Začněte zde](https://releases.aspose.com/pdf/java/)
 - Dočasná licence: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - Fórum podpory: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

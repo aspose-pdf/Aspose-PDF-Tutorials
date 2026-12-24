@@ -24,10 +24,6 @@ title: Δημιουργία PDF με ετικέτες σε C# – Πλήρης �
 url: /el/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Tagged PDF σε C# – Πλήρης Οδηγός Aspose PDF
 
 Έχετε ποτέ χρειαστεί να **create tagged PDF** αρχεία αλλά δεν ήξερτε από πού να ξεκινήσετε; Σε πολλές περιπτώσεις συμμόρφωσης—σκεφτείτε PDF/UA ή Section 508—θα πρέπει να **how to tag PDF** ώστε τα προγράμματα ανάγνωσης οθόνης να μπορούν να περιηγηθούν στο περιεχόμενο.  
@@ -198,8 +194,3 @@ Document
 Επόμενα βήματα; Δοκιμάστε να αντικαταστήσετε το span με μια ετικέτα `/P` (παράγραφος), πειραματιστείτε με πολυγλωσσικό κείμενο, ή δημιουργήστε έναν πίνακα περιεχομένων που επίσης σέβεται την ιεραρχία ετικετών. Όσο περισσότερο παίζετε με το API **create tagged pdf**, τόσο πιο προσβάσιμα γίνονται τα έγγραφά σας—χωρίς επιπλέον κόστος, μόνο με λίγες επιπλέον γραμμές κώδικα.
 
 Καλό κώδικα, και μη διστάσετε να αφήσετε ένα σχόλιο αν αντιμετωπίσετε κάποιο πρόβλημα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

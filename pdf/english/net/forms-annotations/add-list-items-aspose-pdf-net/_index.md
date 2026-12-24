@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add List Items to PDF Forms Using Aspose.PDF .NET: A Complete Guide
 ## Introduction
 In the digital age, enhancing PDF forms by adding dynamic list options is essential for automating document workflows, updating survey forms, or increasing interactivity. This guide teaches you how to add list items to an existing PDF form using Aspose.PDF for .NET.
@@ -143,11 +136,3 @@ Ready to give it a try? Implement these solutions in your next project and see h
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 Explore these resources to deepen your understanding and expand your capabilities with Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

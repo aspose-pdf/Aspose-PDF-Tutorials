@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إشارات مرجعية فرعية إلى ملفات PDF
-
 
 ## مقدمة حول إضافة إشارات مرجعية فرعية إلى ملفات PDF
 
@@ -199,11 +192,3 @@ pdfDocument.save("output.pdf");
 ### هل Aspose.PDF لـ Java مناسب للمشاريع التجارية؟
 
 نعم، يعد برنامج Aspose.PDF for Java مناسبًا للمشاريع الشخصية والتجارية على حد سواء، كما أنه يوفر مجموعة واسعة من الميزات لمعالجة وإنشاء ملفات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

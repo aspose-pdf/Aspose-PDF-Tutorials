@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Стилизация элемента таблицы в PDF с использованием Java
-
 
 ## Введение
 
@@ -147,11 +140,3 @@ pdfDocument.save("styled_table_example.pdf");
 ### Где я могу найти дополнительную документацию по Aspose.PDF для Java?
 
 Подробную документацию и справочные материалы по API для Aspose.PDF для Java можно найти по адресу [Документация Aspose.PDF для Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

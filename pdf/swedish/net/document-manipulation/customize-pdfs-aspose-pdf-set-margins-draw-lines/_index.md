@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här anpassar du PDF-filer med Aspose.PDF för .NET: Ställ in sidmarginaler och rita linjer
 
 ## Introduktion
@@ -175,11 +168,3 @@ Att skapa PDF-filer med anpassade sidmarginaler och ritning av linjer är kraftf
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa för att bemästra PDF-skapande och anpassning med Aspose.PDF för .NET, och dra nytta av dess robusta funktioner idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

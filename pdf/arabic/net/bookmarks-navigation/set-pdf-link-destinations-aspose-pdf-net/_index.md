@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين وجهات روابط PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -179,11 +172,3 @@ doc.Save(outputPath);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 استكشف هذه الموارد لتعزيز فهمك وقدراتك مع Aspose.PDF لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

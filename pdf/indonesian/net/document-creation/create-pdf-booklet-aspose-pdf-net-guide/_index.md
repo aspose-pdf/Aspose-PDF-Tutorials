@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Buklet PDF dengan Aspose.PDF .NET Menggunakan Streams: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -170,11 +163,3 @@ Siap untuk mulai membuat buklet PDF Anda sendiri? Pelajari sumber daya di bawah 
 - **Mendukung**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.PDF untuk .NET dan tingkatkan solusi manajemen dokumen Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

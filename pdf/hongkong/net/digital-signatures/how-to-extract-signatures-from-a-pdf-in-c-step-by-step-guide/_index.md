@@ -22,10 +22,6 @@ title: 如何在 C# 中從 PDF 提取簽名 – 逐步指南
 url: /zh-hant/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中從 PDF 提取簽名 – 完整教學
 
 有沒有想過 **如何從 PDF 提取簽名** 而不讓自己抓狂？你並不是唯一有此需求的人。許多開發者需要稽核已簽署的合約、驗證真偽，或僅僅在報表中列出簽署者。好消息是，只要幾行 C# 程式碼加上 Aspose.PDF 函式庫，就能讀取 PDF 簽名、以 C# 方式載入 PDF 文件，並把檔案中嵌入的每個數位簽名全部抽出來。
@@ -248,8 +244,3 @@ No digital signatures were detected in this PDF.
 祝開發順利，願你的 PDF 永遠簽名完整！ 
 
 ![how to extract signatures from a PDF using C#](/images/how-to-extract-signatures-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

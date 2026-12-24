@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内の未使用のストリームを削除する
 
 ## 導入
@@ -27,7 +21,6 @@
 2. .NET Framework: .NET Framework がインストールされていることを確認してください。Aspose.PDF for .NET は、さまざまなバージョンの .NET でシームレスに動作します。
 3. C# の基本的な理解: コード スニペットと説明を理解するには、C# とオブジェクト指向プログラミングの基本的な理解が必要です。
 4. 一時ライセンス（オプション）：制限のない高度な機能については、 [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
 
 ## パッケージのインポート
 
@@ -116,11 +109,3 @@ Aspose.PDF for .NETは機能が制限された無料トライアルを提供し�
 
 ### 一時ライセンスを取得するにはどうすればいいですか?
 簡単にリクエストできます [一時ライセンス](https://purchase.aspose.com/temporary-license/) 購入前に Aspose.PDF for .NET の全機能をテストできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen uit PDF's extraheren en weergeven met Aspose.PDF voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -167,11 +162,3 @@ A5: Aspose.PDF is ontworpen om naadloos te werken met populaire Java-frameworks.
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met Aspose.PDF en neem de controle over uw PDF-verwerkingstaken in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

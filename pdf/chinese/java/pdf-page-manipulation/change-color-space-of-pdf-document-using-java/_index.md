@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 更改 PDF 文档的颜色空间
-
 
 ## 使用 Java 更改 PDF 文档颜色空间的简介
 
@@ -122,11 +115,3 @@ Aspose.PDF for Java 是一个商业库，但它提供了免费试用版，您可
 ### 我可以批量转换多个 PDF 文档吗？
 
 是的，您可以使用 Aspose.PDF for Java 自动批量处理多个 PDF 文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

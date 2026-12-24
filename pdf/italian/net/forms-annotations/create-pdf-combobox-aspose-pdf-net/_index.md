@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare un campo ComboBox PDF utilizzando Aspose.PDF per .NET: una guida completa per sviluppatori
 
 ## Introduzione
@@ -167,11 +160,3 @@ Pronti a portare le vostre competenze al livello successivo? Approfondite la doc
 - **Prova gratuita**: Inizia con una prova gratuita per testare le capacità di Aspose.PDF
 - **Licenza temporanea**: Ottieni un accesso esteso senza limitazioni
 - **Supporto**: Ottieni aiuto e discuti i problemi nel forum della comunità
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

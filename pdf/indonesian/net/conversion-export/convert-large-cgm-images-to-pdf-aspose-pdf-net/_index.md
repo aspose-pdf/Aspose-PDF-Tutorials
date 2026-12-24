@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi Gambar CGM Besar ke PDF Menggunakan Aspose.PDF .NET
 
 ### Perkenalan
@@ -143,11 +136,3 @@ Berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspose.PDF atau mengi
 - **Mendukung**: Bergabunglah dalam diskusi atau ajukan pertanyaan di forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
 
 Dengan mengikuti panduan lengkap ini, Anda kini siap mengonversi gambar CGM berukuran besar ke dalam PDF menggunakan Aspose.PDF .NET, yang akan meningkatkan kemampuan pemrosesan dokumen Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

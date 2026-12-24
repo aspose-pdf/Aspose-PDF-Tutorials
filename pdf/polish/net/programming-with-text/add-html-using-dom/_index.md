@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj HTML za pomocą DOM
 
 ## Wstęp
@@ -145,11 +139,3 @@ Oczywiście! Możesz powtórzyć proces tworzenia i dodawania `HtmlFragment` obi
 
 ### Jakie typy znaczników HTML są obsługiwane?
 Większość standardowych znaczników HTML, takich jak `<p>`, `<b>`, `<i>`, `<table>`i inne są obsługiwane, co zapewnia elastyczność w przypadku różnych typów treści.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

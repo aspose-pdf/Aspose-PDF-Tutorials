@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestäm radbrytning i PDF-fil
 
 ## Introduktion
@@ -108,11 +102,3 @@ Ja, du kan få stöd via [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10).
 
 ### Kan jag testa Aspose.PDF innan jag köper?
 Visst! Du kan begära en [gratis provperiod](https://releases.aspose.com/) för att testa bibliotekets funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

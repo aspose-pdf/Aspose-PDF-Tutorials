@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 在 PDF 页面上绘制对角线
 
 ## 介绍
@@ -176,11 +171,3 @@ doc.save(outputDir + "Line_Across_Page.pdf");
 - **下载**：从获取最新版本 [Aspose 发布中心](https://releases。aspose.com/pdf/java/).
 - **购买和试用**： 访问 [Aspose 购买](https://purchase.aspose.com/buy) 获得许可证和试用版。
 - **支持**：加入讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

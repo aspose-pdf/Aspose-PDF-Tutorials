@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione di PDF con tag con Aspose.PDF .NET: migliora l'accessibilità e la navigazione
 
 Nell'attuale panorama digitale, garantire l'accessibilità dei documenti è fondamentale. Che siate sviluppatori o content manager, creare PDF con tag è fondamentale per rendere i documenti navigabili e leggibili dagli screen reader, promuovendo così l'inclusività. Questo tutorial vi guiderà nell'utilizzo di Aspose.PDF .NET per creare e configurare in modo efficiente contenuti PDF con tag.
@@ -173,11 +166,3 @@ A: Per ottenere prestazioni ottimali, utilizzare pratiche efficienti di gestione
 - **Supporto e forum:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Buona programmazione e ricordatevi di dare priorità all'accessibilità nei vostri progetti digitali!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

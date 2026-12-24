@@ -42,23 +42,11 @@ og_description: Aspose.Pdf for .NET을 사용하여 페이지 10에서 PDF를 �
 og_image_alt: Aspose.Pdf for .NET을 사용하여 열 번째 페이지 이후에 PDF를 분할하는 방법을 보여주는 가이드
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 열 번째 페이지 이후 PDF 분할
 PDF를 별개의 문서로 분할하면 배포와 처리를 단순화할 수 있습니다. 이 튜토리얼에서는 Aspose.Pdf for .NET을 사용하여 열 번째 페이지 직후에 PDF를 분할하고 두 개의 별도 파일을 만드는 방법을 단계별로 안내합니다. 몇 줄의 C# 코드만으로 처음 열 페이지와 나머지 페이지를 추출하는 과정을 따라해 보세요.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -96,12 +84,3 @@ A: 예, Aspose.Pdf는 결과 분할 문서에서 모든 페이지 수준 객체(
 
 **Q: 분할로 생성된 두 부분의 출력 파일 이름은 어떻게 지정해야 하나요?**  
 A: `Split`을 호출하면 두 개의 `PdfDocument` 객체를 받게 되며, 첫 번째에는 `Save(\"FirstPart.pdf\")`를, 두 번째에는 `Save(\"SecondPart.pdf\")`를 호출하여 각각 별도의 파일 이름을 지정해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

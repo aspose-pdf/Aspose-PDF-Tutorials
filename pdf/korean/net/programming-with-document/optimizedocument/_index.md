@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 문서 최적화
 
 ## 소개
@@ -117,11 +111,3 @@ PDF를 최적화하면 이미지를 압축하고, 글꼴을 단순화하고, 중
 
 ### 최적화를 되돌릴 수 있나요?
 아니요, PDF를 최적화하고 저장하면 변경 사항이 영구적으로 적용됩니다. 원본 파일은 항상 백업해 두셔야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

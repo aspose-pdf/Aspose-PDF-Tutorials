@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ टैग किए गए PDF में सुलभ तालिकाएँ बनाना
 
 **परिचय**
@@ -223,12 +216,3 @@ Aspose.PDF के साथ काम करते समय:
 
 ## संसाधन
 - [Aspose.PDF दस्तावेज़ीकरण](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

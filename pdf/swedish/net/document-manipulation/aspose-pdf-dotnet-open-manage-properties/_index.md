@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-hantering: Öppna och hantera dokumentegenskaper med Aspose.PDF för .NET
 
 ## Introduktion
@@ -166,11 +159,3 @@ För vidare utforskning, överväg att integrera dessa funktioner med andra syst
 - **Gratis provperiod**Testa Aspose.PDF med en [gratis provperiod](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Begär en tillfällig licens från [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen och sök hjälp på [Aspose Forum]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

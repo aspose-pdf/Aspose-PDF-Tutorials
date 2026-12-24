@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแทนที่แบบอักษรในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ System.out.println("Document Saved Successfully!");
 - **ทดลองใช้งานฟรี:** [รับทดลองใช้ Aspose ฟรี](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

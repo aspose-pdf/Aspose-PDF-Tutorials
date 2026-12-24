@@ -47,11 +47,6 @@ url: /th/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีลงนาม PDF ด้วยลายเซ็นดิจิทัลแบบกำหนดเองโดยใช้ Aspose.PDF for Java
 
 ## บทนำ
@@ -197,17 +192,8 @@ A: Aspose.PDF for Java ทำงานกับ Java 8, 11, และ 17
 **ทดสอบกับ:** Aspose.PDF for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [สร้างและลงนาม PDF ด้วย Aspose.PDF for Java: คู่มือเต็มสำหรับลายเซ็นดิจิทัลใน Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [เชี่ยวชาญลายเซ็นดิจิทัลใน PDF ด้วย Aspose.PDF for Java: คู่มือเชิงลึก](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [บทเรียนลายเซ็นดิจิทัล PDF สำหรับ Aspose.PDF Java](/pdf/java/digital-signatures/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient PDF Annotation Handling with Aspose.PDF .NET
 
 ## Introduction
@@ -174,12 +167,3 @@ A5: Ensure the file path is correct, and check for exceptions that may indicate 
 - **Support**: [Aspose Forum Support](https://forum.aspose.com/c/pdf/10)
 
 This comprehensive guide should help you get started with Aspose.PDF for .NET and unlock the power of PDF annotation handling. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

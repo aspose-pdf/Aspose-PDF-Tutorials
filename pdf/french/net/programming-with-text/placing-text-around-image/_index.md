@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Placer du texte autour de l'image dans un fichier PDF
 
 ## Introduction
@@ -193,11 +187,3 @@ Oui, en utilisant le `MarginInfo` L'objet vous permet de contrôler le remplissa
 
 ### Est-il possible d'ajouter des liens au texte ?
 Absolument ! Vous pouvez intégrer des hyperliens dans le texte au format HTML en utilisant l' `<a>` étiqueter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ hiệu quả chỉnh sửa văn bản PDF với Aspose.PDF .NET
 
 ## Giới thiệu
@@ -171,11 +164,3 @@ Bây giờ, bạn đã hiểu rõ cách mở, tìm kiếm, chỉnh sửa và lư
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Bây giờ, hãy bắt đầu triển khai các kỹ thuật này vào dự án của bạn để khai thác hết tiềm năng của Aspose.PDF dành cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

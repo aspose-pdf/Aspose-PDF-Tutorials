@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare una data di scadenza sui PDF utilizzando Aspose.PDF per .NET (tutorial C#)
 
 ## Introduzione
@@ -196,12 +189,3 @@ Pronti a provarlo? Iniziate a implementare questa soluzione oggi stesso!
 - **Forum di supporto:** [Forum di supporto PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Speriamo che questo tutorial ti sia stato utile. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

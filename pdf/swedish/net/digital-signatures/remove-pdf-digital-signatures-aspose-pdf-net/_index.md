@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort digitala PDF-signaturer med Aspose.PDF .NET | Komplett guide
 
 ## Introduktion
@@ -196,11 +189,3 @@ Ja, du kan skapa skript eller bygga en applikation som bearbetar en batch av dok
 ## Resurser
 - **Dokumentation**: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
 - **Ladda ner**: [Aspose.PDF-nedladdningar](https://products.aspose.com/pdf/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

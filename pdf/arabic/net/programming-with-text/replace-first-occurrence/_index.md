@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الحدوث الأول
 
 ## مقدمة
@@ -154,11 +148,3 @@ Console.WriteLine("\nText replaced successfully.\nFile saved at " + dataDir);
 
 ### أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.PDF؟
 التحقق من [صفحة البرنامج التعليمي لـ Aspose](https://releases.aspose.com/pdf/net/) للحصول على أمثلة موسعة ومقاطع من التعليمات البرمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

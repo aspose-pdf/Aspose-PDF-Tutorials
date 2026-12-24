@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met bladwijzers
 
 De tutorials van Aspose.PDF voor .NET over programmeren met bladwijzers leiden u door de stappen voor het bewerken en beheren van bladwijzers in uw PDF-documenten. Leer hoe u bladwijzers kunt maken, bewerken en verwijderen om het navigeren door en organiseren van uw PDF-bestanden te vergemakkelijken.
@@ -32,11 +26,3 @@ Bovendien laten deze tutorials zien hoe u bladwijzereigenschappen, zoals titels,
 | [Overnemen Zoom In PDF-bestand](./inherit-zoom/) | Leer hoe u zoomen in PDF-bestanden kunt overnemen met Aspose.PDF voor .NET met deze stapsgewijze handleiding. Verbeter uw PDF-leeservaring. |  
 | [Bladwijzers in PDF-bestand bijwerken](./update-bookmarks/) | Leer hoe u bladwijzers in een PDF-bestand kunt bijwerken met Aspose.PDF voor .NET met deze handleiding. Perfect voor ontwikkelaars die PDF-bladwijzers effectief willen wijzigen. |  
 | [Kinderbladwijzers in PDF-bestand bijwerken](./update-child-bookmarks/) Leer hoe u onderliggende bladwijzers in PDF-bestanden kunt bijwerken met Aspose.PDF voor .NET met deze stapsgewijze handleiding. Verbeter uw PDF-navigatie. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

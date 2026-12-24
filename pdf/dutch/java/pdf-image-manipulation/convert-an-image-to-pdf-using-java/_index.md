@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer een afbeelding naar PDF met Java
-
 
 ## Invoering
 
@@ -99,11 +92,3 @@ Aspose.PDF voor Java stelt geen strikte beperkingen aan de grootte van de afbeel
 ### Kan ik het gegenereerde PDF-document met een wachtwoord beveiligen?
 
 Ja, u kunt wachtwoordbeveiliging toevoegen aan het gegenereerde PDF-document met Aspose.PDF voor Java. Raadpleeg de documentatie van de bibliotheek voor instructies over het toevoegen van beveiligingsfuncties aan uw PDF-documenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

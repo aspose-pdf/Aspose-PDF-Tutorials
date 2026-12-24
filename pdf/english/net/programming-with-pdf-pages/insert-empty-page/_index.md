@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-pdf-pages/insert-empty-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Empty Page In PDF File
 
 ## Introduction
@@ -127,7 +121,6 @@ Once the script runs, you should see this message in the console.
 
 And that’s it! You’ve successfully added an empty page to your PDF document using Aspose.PDF for .NET. Whether you're automating documents, adding separators, or simply modifying PDFs on the fly, Aspose.PDF provides a simple, efficient way to do so.
 
-
 ## FAQ's
 
 ### Can I insert multiple pages at once?
@@ -144,11 +137,3 @@ Yes, Aspose.PDF supports both .NET Framework and .NET Core.
 
 ### How do I test the code without limitations?
 You can request a [temporary license](https://purchase.aspose.com/temporary-license/) for a fully functional version of Aspose.PDF for testing purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

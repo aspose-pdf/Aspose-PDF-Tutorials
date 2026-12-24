@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ podział tabeli w pliku PDF
 
 ## Wstęp
@@ -200,11 +194,3 @@ Jeśli przekroczysz dostępną ilość miejsca, tabela nie zmieści się na stro
 
 ### Gdzie mogę kupić bibliotekę Aspose.PDF?
 Bibliotekę można nabyć w [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

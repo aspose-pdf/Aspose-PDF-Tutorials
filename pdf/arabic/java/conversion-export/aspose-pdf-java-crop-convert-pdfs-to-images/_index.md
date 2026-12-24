@@ -52,11 +52,6 @@ url: /ar/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل صفحة PDF إلى صورة واقتصاصها باستخدام Aspose.PDF Java
 
 إذا كنت بحاجة إلى **تحويل صفحة PDF إلى صورة** مع اقتصاص منطقة محددة، فأنت في المكان المناسب. يُرشدك هذا الدليل إلى كيفية اقتصاص مستطيل من صفحة PDF ثم تحويل تلك المنطقة إلى صورة BMP عالية الدقة باستخدام Aspose.PDF for Java. في النهاية، ستحصل على قطعة شفرة قابلة لإعادة الاستخدام تتناسب مع أي خط أنابيب لمعالجة المستندات.
@@ -226,17 +221,8 @@ bmpDevice.process(document.getPages().get_Item(1), "YOUR_OUTPUT_DIRECTORY/Output
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [استخراج صورة صفحة PDF إلى BMP باستخدام Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [تحويل PDF إلى HTML في Java مع صور PNG مدمجة باستخدام Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [تحويل PDF إلى PNG باستخدام Aspose.PDF for Java – دليل شامل](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

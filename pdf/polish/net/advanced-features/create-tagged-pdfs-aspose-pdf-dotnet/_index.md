@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć oznaczone pliki PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -177,11 +170,3 @@ Gotowy, aby to wypróbować? Wdróż to, czego nauczyłeś się dzisiaj i zaczni
 - **Zakup**:Kup licencję na pełny dostęp na [Witryna zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [ten link](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

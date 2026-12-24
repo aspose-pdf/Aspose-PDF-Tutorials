@@ -35,10 +35,6 @@ title: Comment créer un PDF de synthèse avec Aspose.Pdf.AI et OpenAI
 url: /fr/net/document-creation/how-to-create-summary-pdf-with-aspose-pdf-ai-and-openai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF de résumé avec Aspose.Pdf.AI et OpenAI
 
 Si vous devez **créer automatiquement des fichiers PDF de résumé**, Aspose.Pdf.AI rend cela simple. Ce tutoriel vous guide à travers la configuration de la clé API OpenAI, la mise en place de la synthèse, et la génération d’un résumé PDF en C#. À la fin, vous saurez **comment résumer des documents PDF**, **comment créer des fichiers de résumé**, et **comment définir la clé API OpenAI** de manière sécurisée.
@@ -249,16 +245,9 @@ class Program
 
 **Sortie attendue**
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment créer un client OpenAI et générer un résumé PDF en C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Générer un PDF de résumé avec l’API Aspose.Pdf.AI en C# – guide étape par étape](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

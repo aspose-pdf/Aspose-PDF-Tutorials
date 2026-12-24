@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ربط تدفقات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -157,12 +150,3 @@ A5: استكشف مكتبة Aspose الشاملة التي تدعم تنسيقا
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، يجب أن يكون لديك الآن حل قوي لربط ملفات PDF باستخدام التدفقات مع `Aspose.PDF for .NET`.برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

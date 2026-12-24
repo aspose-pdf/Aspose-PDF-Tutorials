@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.PDF .NET per aggiungere e personalizzare le note a piè di pagina nei PDF
 
 La creazione di documenti PDF dinamici e informativi richiede spesso contesto o riferimenti aggiuntivi che le note a piè di pagina possono fornire. Che si tratti di citare fonti, fornire spiegazioni o aggiungere dati supplementari, le note a piè di pagina sono elementi essenziali per una documentazione dettagliata. Questo tutorial ti guiderà attraverso il processo di utilizzo. **Aspose.PDF per .NET** per aggiungere e personalizzare facilmente le note a piè di pagina nei tuoi PDF.
@@ -232,11 +225,3 @@ Prendi in considerazione l'esplorazione di ulteriori funzionalità, come l'aggiu
 ### Risorse aggiuntive
 - [Documentazione Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Forum della comunità Aspose](https://forum.aspose.com/c/pdf/9) per supporto e discussioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

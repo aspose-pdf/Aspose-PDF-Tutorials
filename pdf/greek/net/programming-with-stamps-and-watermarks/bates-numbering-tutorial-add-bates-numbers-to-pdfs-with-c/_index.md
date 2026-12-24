@@ -23,10 +23,6 @@ title: 'Μάθημα αρίθμησης Bates: Προσθήκη αριθμών B
 url: /el/net/programming-with-stamps-and-watermarks/bates-numbering-tutorial-add-bates-numbers-to-pdfs-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # bates numbering tutorial – Adding Bates Numbers to PDFs in C#
 
 Έχετε αναρωτηθεί ποτέ πώς να προσθέσετε αριθμούς σελίδας σε PDF ενώ ταυτόχρονα ενσωματώνετε έναν νομικό‑στυλ αριθμό Bates; Δεν είστε μόνοι. Σε αυτό το **bates numbering tutorial** θα περάσουμε από όλα όσα χρειάζεται να γνωρίζετε για να σφραγίσετε κάθε σελίδα ενός PDF με προσαρμοσμένο πρόθεμα, μηδενικά μπροστά και ακριβή τοποθέτηση — χρησιμοποιώντας το Aspose.Pdf για .NET.
@@ -200,8 +196,3 @@ namespace BatesNumberingDemo
 ---
 
 *Happy coding! If you hit any snags or have ideas for further customization, feel free to drop a comment below. The world of PDF manipulation is vast, but with a solid **bates numbering tutorial** under your belt, you’re already ahead of the curve.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

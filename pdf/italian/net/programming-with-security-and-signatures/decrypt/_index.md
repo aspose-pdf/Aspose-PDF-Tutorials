@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decrittografare file PDF
 
 ## Introduzione
@@ -140,11 +134,3 @@ Sì, supporta vari formati come DOC, XML e immagini oltre ai PDF.
 
 ### Dove posso trovare aiuto se ne ho bisogno?
 Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/pdf/10) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

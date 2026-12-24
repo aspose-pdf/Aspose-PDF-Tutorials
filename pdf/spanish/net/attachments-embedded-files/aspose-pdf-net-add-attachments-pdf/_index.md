@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar archivos adjuntos a archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -167,11 +160,3 @@ A: Utilice el `RemoveAttachments` Método para separar archivos previamente agre
 - **Apoyo**: [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Explore estos recursos para profundizar su comprensión y aprovechar todo el potencial de Aspose.PDF para .NET en sus aplicaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

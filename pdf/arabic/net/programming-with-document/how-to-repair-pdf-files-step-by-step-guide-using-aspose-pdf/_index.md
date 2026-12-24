@@ -22,10 +22,6 @@ title: كيفية إصلاح ملفات PDF – دليل خطوة بخطوة ب�
 url: /ar/net/programming-with-document/how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إصلاح ملفات PDF – دليل Aspose.Pdf الكامل
 
 إصلاح ملفات PDF التي ترفض الفتح هو صداع شائع للعديد من المطورين. إذا حاولت فتح مستند ورأيت تحذيرًا بأن "الملف تالف"، فأنت تعرف الإحباط. في هذا الدرس سنستعرض طريقة عملية ومباشرة لإصلاح ملفات PDF المكسورة باستخدام مكتبة **Aspose.Pdf**، وسنتطرق أيضًا إلى تحويل PDF التالف إلى صيغة قابلة للاستخدام.
@@ -222,8 +218,3 @@ class PdfRepairDemo
 استخدم هذه المعرفة، جربها على دفعات أكبر، ودمج الروتين في خط معالجة المستندات الحالي لديك. الخطوة التالية قد تكون استكشاف **إصلاح PDF التالف** للصور الممسوحة ضوئيًا، أو دمج ذلك مع OCR لاستخراج نص قابل للبحث. الاحتمالات لا حصر لها — برمجة سعيدة!  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

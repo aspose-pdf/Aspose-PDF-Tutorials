@@ -20,10 +20,6 @@ title: C#でベーツ番号付きPDFドキュメントを作成する – 完全
 url: /ja/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でベーツ番号付き PDF ドキュメントを作成する
 
 PDF ドキュメントを **C# で作成** したいとき、ベーツ番号をどうやって追加すればいいのか悩んだことはありませんか？ あなた一人だけではありません。法律事務所や裁判所、さらには企業のコンプライアンスチームでも、毎日この課題に直面しています。朗報です！ Aspose.Pdf の数行のコードで、真っ新な PDF を生成し、空白ページを追加し、スムーズにベーツ番号をスタンプできるようになります。
@@ -173,8 +169,3 @@ class Program
 - `pdfDocument.Encrypt(...)` でパスワード保護などのセキュリティを追加する
 
 ぜひ実験し、試行錯誤しながらコメントで質問を共有してください。コーディングを楽しみながら、常に完璧にスタンプされた PDF を手に入れましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

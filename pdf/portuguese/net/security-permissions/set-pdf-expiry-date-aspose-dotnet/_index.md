@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir uma data de validade em PDFs usando Aspose.PDF para .NET (Tutorial em C#)
 
 ## Introdução
@@ -196,12 +189,3 @@ Pronto para experimentar? Comece a implementar esta solução hoje mesmo!
 - **Fórum de suporte:** [Fórum de Suporte do Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que este tutorial tenha sido útil. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

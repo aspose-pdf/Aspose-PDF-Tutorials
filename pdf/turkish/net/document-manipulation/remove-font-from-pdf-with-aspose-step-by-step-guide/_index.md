@@ -24,10 +24,6 @@ title: Aspose ile PDF'den Yazı Tipini Kaldırma – Adım Adım Rehber
 url: /tr/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den Yazı Tipi Kaldırma – Tam C# Öğreticisi
 
 Belge boyutunu şişiren ya da doğru lisansa sahip olmadığınız **PDF'den yazı tipi kaldırma** ihtiyacı hiç duydunuz mu? Tek başınıza değilsiniz. Birçok kurumsal iş akışında, yazı tipleri gömülü kaldığında PDF yükü gereksiz yere büyür ve bunları ayıklamak dosyanın megabaytlarca küçülmesini sağlar.  
@@ -282,8 +278,3 @@ Tüm bu konular, **gömülü yazı tiplerini kaldırma** temel fikri üzerine in
 Aspose.Pdf for .NET kullanarak **PDF'den yazı tipi kaldırma** işlemini kısa, üretim‑hazır bir yöntemle tamamladık. Belgeyi yükleyip, sayfa kaynaklarına erişip, bir `DictionaryEditor` kullanıp ve son olarak sonucu kaydederek istenmeyen yazı tipi verilerini saniyeler içinde silebilirsiniz. Aynı desen, **PDF kaynaklarını düzenleme**, **PDF yazı tiplerini silme** ve hatta **gömülü yazı tiplerini kaldırma** işlemlerini bir belge koleksiyonu üzerinde de gerçekleştirmenizi sağlar.
 
 Örnek bir dosyada deneyin, döngüyü tüm sayfaları kapsayacak şekilde ayarlayın ve hemen boyut tasarrufu sağlayın, metin okunurluğu bozulmadan. Kenar durumları hakkında sorularınız varsa ya da yazı tipi değiştirme konusunda yardıma ihtiyacınız varsa, aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek testreszabása az Aspose.PDF for .NET segítségével: Oldalmargók és vonalak beállítása
 
 ## Bevezetés
@@ -175,11 +168,3 @@ Az Aspose.PDF for .NET hatékony funkciói közé tartozik az egyéni oldalmarg�
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a PDF-készítés és -testreszabás mesteri útját az Aspose.PDF for .NET segítségével, és használja ki robusztus funkcióit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

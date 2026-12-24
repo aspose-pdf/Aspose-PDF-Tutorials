@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 웹 페이지를 PDF로
 
 ## 소개
@@ -170,11 +164,3 @@ Aspose 커뮤니티에서 지원을 받을 수 있습니다. [지원 포럼](htt
 
 ### 임시면허를 어떻게 얻을 수 있나요?
 임시면허를 신청할 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här dekrypterar du PDF-filer med Aspose.PDF för .NET: En komplett guide
 
 ## Introduktion
@@ -156,12 +149,3 @@ För att ytterligare förbättra dina färdigheter kan du överväga att utforsk
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Vi hoppas att du tyckte att den här handledningen var hjälpsam. Om du har några frågor eller behöver ytterligare hjälp, tveka inte att kontakta oss via supportforumet! Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

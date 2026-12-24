@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contenu PDF balisé
 
 ## Introduction
@@ -136,11 +130,3 @@ Oui ! Vous pouvez commencer avec une version d'essai gratuite en visitant le [L
 
 ### Comment puis-je obtenir de l'aide pour Aspose.PDF ?
 Pour toute question ou problème d'assistance, rendez-vous sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

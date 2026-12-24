@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione di PDF taggati accessibili con Aspose.PDF per .NET: padronanza di intestazioni e blocchi di testo
 ## Introduzione
 Creare documenti accessibili è fondamentale nel mondo digitale odierno. Che si tratti di sviluppare materiale didattico, report ufficiali o qualsiasi documento che debba essere universalmente accessibile, i PDF con tag svolgono un ruolo fondamentale. Questo tutorial vi guiderà nell'utilizzo di Aspose.PDF per .NET per creare facilmente questi documenti PDF accessibili, concentrandosi sull'impostazione di titoli e lingue, sull'aggiunta di intestazioni di vari livelli e sulla creazione di elementi paragrafo.
@@ -182,11 +175,3 @@ Pronti a creare i vostri PDF taggati? Provate a implementare la soluzione oggi s
 - [Accesso di prova gratuito](https://releases.aspose.com/pdf/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

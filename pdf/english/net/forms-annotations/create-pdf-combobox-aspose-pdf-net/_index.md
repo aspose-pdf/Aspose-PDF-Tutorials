@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a PDF ComboBox Field Using Aspose.PDF for .NET: A Comprehensive Developer's Guide
 
 ## Introduction
@@ -172,11 +165,3 @@ Ready to take your skills to the next level? Dive deeper into Aspose.PDF documen
 - **Free Trial**: Start with a free trial to test Aspose.PDF's capabilities
 - **Temporary License**: Obtain extended access without limitations
 - **Support**: Get help and discuss issues in the community forum
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

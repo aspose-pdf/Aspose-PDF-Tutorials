@@ -40,11 +40,6 @@ url: /tr/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java ile PDF Java Açma ve Yer İşaretleri Oluşturma
 
 Bu öğreticide, Aspose.PDF for Java kullanarak **PDF Java** dosyalarını **açma**, **PDF Java** belgelerini **kaydetme** ve **yer işaretli PDF oluşturma** yöntemlerini keşfedeceksiniz. İçerik yönetim sistemi, e‑kitap oluşturucu veya yasal belge portalı oluşturuyor olsanız da, bu adımlar PDF gezinmesi ve çıktısı üzerinde tam kontrol sağlar.
@@ -232,17 +227,8 @@ C: Ayrıntılı kılavuzlar ve topluluk yardımı için [Aspose Documentation](h
 **Test Edilen Versiyon:** Aspose.PDF 25.3 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.PDF for Java Kullanarak PDF Yer İşaretleri Oluşturma ve Navigasyonu Yönetme](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java ile PDF'de Yer İşaretlerini Silme](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java Öğreticisi: PDF Açma Eylemlerini Kontrol Etme – İleri Düzey Kılavuz](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

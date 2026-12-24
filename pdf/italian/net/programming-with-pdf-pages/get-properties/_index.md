@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni proprietà PDF
 
 ## Introduzione
@@ -149,11 +143,3 @@ Puoi visitare il forum Aspose per supporto dove puoi porre domande sui tuoi prob
 
 ### È disponibile una licenza temporanea?  
 Sì, puoi richiedere una licenza temporanea per la valutazione visitando [questo collegamento](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

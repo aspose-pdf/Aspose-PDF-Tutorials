@@ -7,12 +7,6 @@ weight: 180
 url: /net/programming-with-tables/replace-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Table In PDF Document
 
 ## Introduction
@@ -164,11 +158,3 @@ You can get support through the Aspose forum [here](https://forum.aspose.com/c/p
 
 ### How do I obtain a temporary license?  
 You can request a temporary license to evaluate the product before making a purchase [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

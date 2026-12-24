@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tất cả các trang sang PNG
 
 ## Giới thiệu
@@ -153,11 +147,3 @@ Bạn có thể chỉ định bất kỳ độ phân giải nào, nhưng hãy nh
 
 ### Tôi có thể tìm thêm tài liệu và nguồn tài nguyên về cách sử dụng Aspose.PDF ở đâu?
 Bạn có thể truy cập tài liệu mở rộng và hỗ trợ cộng đồng [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

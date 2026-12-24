@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF पृष्ठों के चारों ओर सफ़ेद स्थान को ट्रिम करें
 ## परिचय
 पीडीएफ दस्तावेजों में अतिरिक्त सफेद स्थान के कारण स्थान का अकुशल उपयोग हो सकता है, खासकर जब उन्हें डिजिटल रूप से प्रिंट या प्रदर्शित किया जाता है। **जावा के लिए Aspose.PDF**आप अपने दस्तावेजों की व्यावसायिकता और संक्षिप्तता में सुधार करने के लिए इन अनावश्यक मार्जिन को आसानी से ट्रिम कर सकते हैं।
@@ -114,11 +109,3 @@ Aspose.PDF के साथ काम करते समय, प्रदर्
 - **मुफ्त परीक्षण**: सुविधाओं का पता लगाने के लिए एक निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/java/)
 - **अस्थायी लाइसेंस**: के माध्यम से अस्थायी लाइसेंस के लिए आवेदन करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: Aspose समुदाय से सहायता प्राप्त करें [मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

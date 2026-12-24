@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra tabellformatering i taggade PDF-filer med Aspose.PDF för .NET: En omfattande guide
 ## Introduktion
 Att skapa visuellt tilltalande och tillgängliga PDF-dokument är viktigt, särskilt när man hanterar komplex data som tabeller. Att skapa formaterade tabeller som både är estetiskt tilltalande och följer tillgänglighetsstandarder kan vara utmanande. Den här handledningen guidar dig genom att skapa formaterade tabellceller i taggade PDF-filer med Aspose.PDF för .NET – ett kraftfullt verktyg som är utformat för att göra denna uppgift enkel och effektiv.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Slutsats
 Den här guiden gav en omfattande metod för att utforma tabeller i taggade PDF-filer med Aspose.PDF för .NET. Genom att följa dessa steg kan du förbättra estetiken och tillgängligheten hos dina PDF-dokument och säkerställa att du följer branschstandarder som PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

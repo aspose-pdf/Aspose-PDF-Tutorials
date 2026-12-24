@@ -60,10 +60,6 @@ title: Πώς να ετικετοποιήσετε PDF με το Aspose.Pdf – �
 url: /el/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ετικετοποιήσετε PDF με Aspose.Pdf – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να ετικετοποιήσετε PDF** ώστε οι αναγνώστες οθόνης να το διαβάζουν σαν εγγενές έγγραφο; Δεν είστε μόνοι. Η προσβασιμότητα δεν είναι πια κάτι προαιρετικό· είναι απαραίτητη για τις σύγχρονες εφαρμογές, και ο πιο γρήγορος τρόπος για να το πετύχετε είναι να **προσθέσετε ετικέτες σε PDF** προγραμματιστικά. Σε αυτό το σεμινάριο θα περάσουμε βήμα‑βήμα τις ακριβείς διαδικασίες για **δημιουργία προσβάσιμων PDF** αρχείων και **αποθήκευση προσβάσιμου PDF** χρησιμοποιώντας τη δυναμική βιβλιοθήκη Aspose.Pdf για .NET.
@@ -268,8 +264,3 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 - [Πώς να Ετικετοποιήσετε PDF με Aspose.PDF για Java - Προσβάσιμα PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [Πώς να Ετικετοποιήσετε PDF σε Java χρησιμοποιώντας Aspose.PDF: Πλήρης Οδηγός για Προσβασιμότητα και Δομή](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [Πώς να Δημιουργήσετε Προσβάσιμα PDFs με Εικόνες Χρησιμοποιώντας Aspose.PDF για Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

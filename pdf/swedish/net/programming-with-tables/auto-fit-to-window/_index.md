@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa automatiskt till fönster
 
 ## Introduktion
@@ -166,11 +160,3 @@ Du kan anpassa tabell- och cellstilarna ytterligare genom att använda egenskape
 
 ### Är det möjligt att exportera den här tabellen till andra format än PDF?  
 Absolut! Aspose.PDF stöder export till olika format som HTML, DOCX och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

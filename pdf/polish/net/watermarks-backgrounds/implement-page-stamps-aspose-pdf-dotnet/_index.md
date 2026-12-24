@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać stemple stron w plikach PDF za pomocą Aspose.PDF dla .NET
 
 dzisiejszym cyfrowym krajobrazie programowe modyfikowanie dokumentów PDF jest niezbędne dla firm i deweloperów. Dodawanie znaków wodnych, logo lub pieczątek zapewnia spójność w dokumentach. Ten samouczek przeprowadzi Cię przez proces dodawania pieczątek stron za pomocą Aspose.PDF dla .NET, solidnej biblioteki do manipulacji plikami PDF.
@@ -154,11 +147,3 @@ Poznaj dodatkowe funkcje Aspose.PDF dla .NET, takie jak scalanie plików PDF lub
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/pdf/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

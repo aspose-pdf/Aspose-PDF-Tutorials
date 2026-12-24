@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi PDF sang TIFF nhị phân bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -206,12 +199,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy thử triển khai giải pháp này trong các dự án của bạn để hợp lý hóa quá trình xử lý và phân tích tài liệu. Nếu bạn gặp bất kỳ vấn đề nào, hãy liên hệ qua diễn đàn hỗ trợ Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактировать страницу
 
 ## Введение
@@ -155,11 +149,3 @@ doc.Save(dataDir);
 
 ### Где я могу найти поддержку по вопросам Aspose.PDF?
 Вы можете найти поддержку и задать вопросы на форуме поддержки Aspose по адресу [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

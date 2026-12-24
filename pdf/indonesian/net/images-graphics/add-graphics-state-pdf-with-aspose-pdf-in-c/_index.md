@@ -32,10 +32,6 @@ title: Menambahkan state grafis PDF dengan Aspose.Pdf di C#
 url: /id/net/images-graphics/add-graphics-state-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan graphics state PDF dengan Aspose.Pdf di C#
 
 Jika Anda perlu **menambahkan graphics state PDF** ke sebuah dokumen, tutorial ini menunjukkan secara tepat cara melakukannya dengan Aspose.Pdf untuk .NET. Pada akhir panduan, Anda juga akan mengetahui cara **memodifikasi transparansi PDF**, yang memungkinkan Anda mengatur nilai opacity khusus pada operasi menggambar apa pun.
@@ -235,15 +231,9 @@ class Program
             newGraphicsState.Add("BM", new CosPdf
 ```
 
-
 ## What Should You Learn Next?
 
 Tutorial berikut mencakup topik terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

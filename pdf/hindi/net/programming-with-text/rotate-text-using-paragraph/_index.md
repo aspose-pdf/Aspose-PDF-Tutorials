@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पैराग्राफ का उपयोग करके टेक्स्ट घुमाएं
 
 ## परिचय
@@ -180,11 +174,3 @@ PDF में टेक्स्ट को घुमाना आपके द�
 
 ### मैं Aspose.PDF के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 आप यहां से अस्थायी लाइसेंस खरीद सकते हैं [Aspose की वेबसाइट](https://purchase.aspose.com/temporary-license/) लाइब्रेरी की सम्पूर्ण सुविधाओं का लाभ उठाने के लिए यहां क्लिक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

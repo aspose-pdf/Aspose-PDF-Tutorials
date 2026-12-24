@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penghentian Tab Kustom Dalam File PDF
 
 ## Perkenalan
@@ -169,11 +163,3 @@ Tidak, Anda dapat menambahkan tab stop sebanyak-banyaknya sesuai kebutuhan desai
 
 ### Bisakah saya menyesuaikan posisi tab stop?  
 Ya, Anda dapat menentukan posisi piksel yang tepat untuk setiap perhentian tab agar sesuai dengan tata letak Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

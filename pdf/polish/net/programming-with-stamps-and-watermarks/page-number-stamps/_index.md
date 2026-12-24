@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znaczki z numerami stron w pliku PDF
 
 ## Wstęp
@@ -162,11 +156,3 @@ Kod przewodnika automatycznie oblicza całkowitą liczbę stron, co ułatwia dos
 
 ### Czy mogę używać Aspose.PDF w innych językach programowania?  
 Chociaż niniejszy przewodnik skupia się na platformie .NET, Aspose oferuje biblioteki dla języków Java, Python i innych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

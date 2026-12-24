@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bookmark Anak ke PDF
-
 
 ## Pengantar untuk Menambahkan Bookmark Anak ke PDF
 
@@ -199,11 +192,3 @@ Selain tindakan "GoTo", Anda dapat menambahkan tindakan seperti tindakan "URI" u
 ### Apakah Aspose.PDF untuk Java cocok untuk proyek komersial?
 
 Ya, Aspose.PDF untuk Java cocok untuk proyek pribadi dan komersial, dan menawarkan berbagai fitur untuk manipulasi dan pembuatan PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

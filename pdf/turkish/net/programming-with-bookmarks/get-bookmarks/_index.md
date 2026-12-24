@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yer İşaretlerini PDF Dosyasında Alın
 
 ## giriiş
@@ -114,11 +108,3 @@ Geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/t
 
 ### Aspose.PDF'i satın almak mümkün mü?
 Evet, Aspose.PDF'yi web sitelerinden satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar cor do texto do link no arquivo PDF
 
 ## Introdução
@@ -139,11 +133,3 @@ Sim, além da cor, você pode modificar várias propriedades, como tamanho da fo
 
 ### Como posso reverter as alterações se algo der errado?  
 É sempre uma boa prática salvar o documento modificado como um novo arquivo, deixando o original inalterado. Dessa forma, você sempre pode reverter para o original, se necessário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tworzenie oznaczonego PDF w C# – Przewodnik krok po kroku
 url: /pl/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie oznaczonego PDF w C# – Przewodnik krok po kroku
 
 Jeśli potrzebujesz szybko **utworzyć oznaczony PDF**, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Masz problem z dodaniem akapitu do PDF, zachowując dostępność dokumentu? Przejdziemy przez każdy wiersz kodu, wyjaśnimy, dlaczego każdy element ma znaczenie, i zakończymy gotowym do uruchomienia przykładem, który możesz wstawić do swojego projektu.
@@ -241,8 +237,3 @@ Teraz wiesz, jak **utworzyć oznaczony PDF** przy użyciu Aspose.Pdf dla .NET, j
 Gotowy na kolejny krok? Spróbuj połączyć to podejście z tabelami, obrazami lub własnymi znacznikami nagłówków, aby zbudować w pełni ustrukturyzowany raport. Albo zapoznaj się z *PdfConverter* firmy Aspose, aby automatycznie przekształcić istniejące PDF‑y w wersje oznaczone.
 
 Szczęśliwego kodowania i niech Twoje PDF‑y będą zarówno piękne **i** dostępne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

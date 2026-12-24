@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textjustering för flytande rutors innehåll i PDF-fil
 
 ## Introduktion
@@ -140,11 +134,3 @@ Absolut! Du kan lägga till olika typer av innehåll, inklusive bilder, i flytan
 
 ### Var kan jag hitta mer information om Aspose.PDF?  
 Detaljerad dokumentation finns [här](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

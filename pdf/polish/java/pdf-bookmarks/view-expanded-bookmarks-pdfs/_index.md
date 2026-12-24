@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetl rozszerzone zakładki w plikach PDF
-
 
 ## Wstęp
 
@@ -90,11 +83,3 @@ Tak, Aspose.PDF for Java oferuje opcje umożliwiające dostosowanie wyglądu i z
 ### Czy istnieje wersja próbna Aspose.PDF dla Java?
 
 Tak, możesz wypróbować bezpłatną wersję ewaluacyjną Aspose.PDF dla Java przed podjęciem decyzji o zakupie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

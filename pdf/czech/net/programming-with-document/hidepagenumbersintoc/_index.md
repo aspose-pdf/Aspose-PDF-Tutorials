@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt čísla stránek v obsahu
 
 ## Zavedení
@@ -43,7 +37,6 @@ Nyní, když je vaše prostředí připravené a balíčky jsou importovány, po
 ## Krok 1: Inicializace dokumentu PDF
 
 První věc, kterou musíme udělat, je vytvořit nový PDF dokument a přidat stránku pro obsah (TOC).
-
 
 ```csharp
 // Cesta k adresáři s dokumenty.
@@ -157,11 +150,3 @@ Ano, každou položku obsahu můžete propojit s konkrétní sekcí v dokumentu 
 
 ### Potřebuji licenci pro Aspose.PDF?
 Ano, pro produkční použití je vyžadována platná licence. Můžete získat dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/) otestovat funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hoe een stempel‑pdf toe te voegen – Complete gids met automatisch pas
 url: /nl/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een stempel‑pdf toe te voegen – Complete gids met automatisch passend tekst
 
 Hoe een stempel‑pdf toe te voegen is een veelgestelde vraag wanneer je een document wilt annoteren zonder een GUI‑editor te openen. Heb je ooit geprobeerd een lange label op een PDF‑pagina te plaatsen en zag je dat het over de randen heen liep? In deze tutorial lossen we dat probleem op met **Aspose.PDF for .NET** en laten we je zien hoe je **automatisch de lettergrootte kunt aanpassen**.
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een tekststempel toevoegen aan PDF‑s met Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Hoe tekststempels toevoegen en uitlijnen in PDF‑s met Aspose.PDF for .NET | Watermerken & Achtergronden](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Hoe een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF for .NET: Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

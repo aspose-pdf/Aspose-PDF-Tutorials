@@ -37,12 +37,6 @@ url: /ar/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية وضع علامات على PDF Java باستخدام Aspose.PDF – إمكانية الوصول وتحسين محركات البحث
 
 ## المقدمة
@@ -271,17 +265,8 @@ document.save(outputPath);
 **تم الاختبار مع:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء وإدارة ملفات PDF ذات العلامات باستخدام Aspose.PDF for Java: تحسين إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [إنشاء جداول ذات علامات قابلة للوصول في ملفات PDF باستخدام Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [كيفية فحص إمكانية وصول PDF باستخدام Aspose.PDF Java للامتثال لـ PDF/UA-1](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

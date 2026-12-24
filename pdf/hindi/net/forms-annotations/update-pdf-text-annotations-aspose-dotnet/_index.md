@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में निःशुल्क टेक्स्ट एनोटेशन कैसे अपडेट करें
 
 ## परिचय
@@ -179,12 +172,3 @@ Aspose.PDF का उपयोग करते समय प्रदर्श�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/pdf/net/)
 
 अधिक सहायता के लिए, हमसे जुड़ें [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10). हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

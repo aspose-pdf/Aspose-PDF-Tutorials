@@ -42,10 +42,6 @@ title: 如何使用 Aspose 在 PDF 中添加贝茨编号 – 步骤指南
 url: /zh/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 PDF 中添加 Bates 编号 – 步骤指南
 
 是否曾想过 **如何在法律文档中添加 Bates 编号** 而无需在 GUI 中花费数小时？你并非唯一有此需求的人。在许多律所、政府机构乃至大型企业中，为每页加上唯一标识是一项日常工作——然而只需一行 C# 代码即可轻松实现。
@@ -269,8 +265,3 @@ A: Aspose.Pdf 提供 30 天试用。生产环境需要购买许可证，但 API 
 - [如何使用 Aspose.PDF for .NET 在 PDF 中添加页面印章：完整指南](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [如何使用 Aspose.PDF for .NET 在 PDF 中添加页码印章 | 水印与背景](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [如何使用 Aspose.PDF for .NET 添加并自定义 PDF 页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

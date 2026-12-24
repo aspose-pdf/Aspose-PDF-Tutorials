@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός υπότιτλου κουμπιού ραδιοφώνου
 
 ## Εισαγωγή
@@ -156,11 +150,3 @@ PDF_Template_PDF_HTML.Save(dataDir + "RadioButtonField_out.pdf");
 
 ### Μπορώ να χειριστώ άλλα πεδία φόρμας με παρόμοιο τρόπο;
 Ναι, παρόμοιες τεχνικές μπορούν να εφαρμοστούν και σε άλλους τύπους πεδίων φόρμας σε έγγραφα PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Suppression efficace de tous les signets des fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -144,12 +137,3 @@ R : Des problèmes peuvent survenir en raison de chemins de fichiers incorrects
 - **Forum d'assistance :** [Assistance communautaire Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage vers la maîtrise d'Aspose.PDF pour .NET et rationalisez vos processus de gestion de documents dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

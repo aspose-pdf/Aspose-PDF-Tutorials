@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s PDF formuláři v .NET s arabským textem pomocí Aspose.PDF
 
 ## Zavedení
@@ -179,11 +172,3 @@ Jste připraveni uvést tyto dovednosti do praxe? Implementujte toto řešení j
 - **Fórum podpory**: [Připojte se ke komunitě Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nyní, když jste se vybavili znalostmi pro práci s PDF soubory v .NET, můžete začít implementovat tyto výkonné funkce do svých projektů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

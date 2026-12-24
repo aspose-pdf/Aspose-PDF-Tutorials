@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงองค์ประกอบย่อยของโครงสร้างองค์ประกอบใน PDF โดยใช้ Java
-
 
 ## บทนำเกี่ยวกับการเข้าถึงองค์ประกอบย่อยของโครงสร้างองค์ประกอบใน PDF โดยใช้ Java
 
@@ -125,11 +118,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีเชิง
 ### ฉันสามารถหาตัวอย่างและแหล่งข้อมูลเพิ่มเติมเกี่ยวกับการทำงานกับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 สำหรับตัวอย่างเพิ่มเติม เอกสาร และทรัพยากรเกี่ยวกับการใช้ Aspose.PDF สำหรับ Java โปรดไปที่ [เอกสาร Aspose.PDF สำหรับ Java](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

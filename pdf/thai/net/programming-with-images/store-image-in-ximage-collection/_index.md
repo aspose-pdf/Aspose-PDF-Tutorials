@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดเก็บภาพในคอลเลคชัน XImage
 
 ## การแนะนำ
@@ -169,11 +163,3 @@ Aspose เสนอบริการทดลองใช้ฟรีและ�
 
 ### มีวิธีการบีบอัดให้กับรูปภาพที่เพิ่มลงใน PDF หรือไม่
 ใช่ เมื่อเพิ่มรูปภาพลงใน PDF คุณสามารถระบุประเภทตัวกรองรูปภาพเพื่อใช้การบีบอัด เช่น Flate ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

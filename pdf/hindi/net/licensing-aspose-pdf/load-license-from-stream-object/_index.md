@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रीम ऑब्जेक्ट से लाइसेंस लोड करें
 
 ## परिचय
@@ -128,11 +122,3 @@ Console.WriteLine("License set successfully.");
 
 ### मैं कैसे जांच सकता हूं कि लाइसेंस सफलतापूर्वक लागू हुआ है या नहीं?  
 आप आमतौर पर अपने आउटपुट दस्तावेज़ों में वॉटरमार्क की अनुपस्थिति को देखकर बता सकते हैं कि लाइसेंस सफलतापूर्वक लागू किया गया था या नहीं। `SetLicense` सफल होने पर विधि कोई अपवाद नहीं फेंकती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

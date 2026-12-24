@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में दस्तावेज़ों में HTML क्रमबद्ध सूची जोड़ें
-
 
 इस ट्यूटोरियल में, हम आपको Aspose.PDF for Java का उपयोग करके दस्तावेज़ों में HTML क्रमबद्ध सूची जोड़ने की प्रक्रिया के बारे में बताएँगे। Aspose.PDF for Java एक शक्तिशाली लाइब्रेरी है जो आपको Java अनुप्रयोगों में PDF दस्तावेज़ बनाने, उनमें हेरफेर करने और उन्हें परिवर्तित करने की अनुमति देती है। 
 
@@ -92,11 +85,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### क्या Aspose.PDF द्वारा Java के लिए कोई अन्य सुविधाएं प्रदान की गई हैं?
 
 हां, Aspose.PDF for Java पीडीएफ दस्तावेजों के साथ काम करने के लिए कई तरह की सुविधाएं प्रदान करता है, जिसमें टेक्स्ट निष्कर्षण, पीडीएफ रूपांतरण और बहुत कुछ शामिल है। आप यहां पर दस्तावेज़ीकरण देख सकते हैं [https://reference.aspose.com/pdf/जावा/](https://reference.aspose.com/pdf/java/) विस्तृत जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk szöveges megjegyzéseket PDF dokumentumhoz az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -175,11 +168,3 @@ V5: Igen, az Aspose.PDF személyes és kereskedelmi projektekhez egyaránt alkal
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval a funkciók tesztelését a következő címen: [Kiadások oldala](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély:** Szerezzen be ideiglenes licencet a teljes funkcióhozzáféréshez a következőn: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozzon a beszélgetésekhez, vagy tegyen fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

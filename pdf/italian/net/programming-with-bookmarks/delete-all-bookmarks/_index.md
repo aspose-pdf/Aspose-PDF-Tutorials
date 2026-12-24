@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina tutti i segnalibri nel file PDF
 
 ## Introduzione
@@ -114,11 +108,3 @@ Assolutamente! Puoi aggiungere nuovi segnalibri utilizzando `Outlines` propriet√
 
 ### Dove posso trovare ulteriore documentazione su Aspose.PDF?
 Puoi trovare una documentazione completa su [Sito web di Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

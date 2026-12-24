@@ -63,10 +63,6 @@ title: PDF Formuna Metin Kutusu Ekle – Tam C# Rehberi
 url: /tr/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Formuna Metin Kutusu Ekle – Tam C# Rehberi
 
 Hiç **PDF formuna metin kutusu ekleme** ihtiyacı duydunuz mu ama hangi API çağrılarını kullanacağınızdan emin değildiniz? Tek başınıza değilsiniz. İster bir geri bildirim toplayıcı, bir sözleşme‑imzalama portalı, ister basit bir yorum alanı oluşturuyor olun, doldurulabilir bir metin kutusu en uygun çözümdür. Bu rehberde **doldurulabilir PDF metin kutusu oluşturma** adımlarını adım adım gösterecek ve ayrıca **PDF'e yorum alanı nasıl eklenir** sorusuna Aspose.PDF for .NET kullanarak yanıt vereceğiz.
@@ -266,8 +262,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.PDF for .NET Kullanarak PDF'lere TextBox Alanı Ekleme: Adım Adım Rehber](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [Aspose.PDF for .NET Kullanarak PDF Form Alanları Ekleme ve Çıkarma: Kapsamlı Rehber](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [Aspose.PDF for .NET (Forms & Annotations) Kullanarak PDF Metnine Araç İpuçları Ekleme](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

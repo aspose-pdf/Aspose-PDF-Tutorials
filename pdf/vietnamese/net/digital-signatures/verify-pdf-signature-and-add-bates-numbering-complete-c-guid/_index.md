@@ -23,10 +23,6 @@ title: Xác minh chữ ký PDF và Thêm số Bates – Hướng dẫn C# đầy
 url: /vi/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh chữ ký PDF và Thêm số Bates – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **verify PDF signature** trước khi gửi hợp đồng, nhưng không chắc gọi API nào nên dùng? Bạn không cô đơn—nhiều nhà phát triển gặp khó khăn này khi xử lý các PDF có tính pháp lý. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **verify PDF signature** bằng Aspose.Pdf và sau đó cho bạn **how to add bates numbering** để các tệp của bạn luôn sẵn sàng kiểm toán.  
@@ -216,8 +212,3 @@ Bạn đã biết **how to verify PDF signature** bằng Aspose.Pdf, hiểu ý n
 Tiếp theo, bạn có thể khám phá **how to verify signature** so với kho lưu trữ gốc tin cậy, hoặc thử nghiệm các kiểu **add bates numbering** tùy chỉnh như dấu chéo hoặc tiền tố theo phần. Cả hai chủ đề đều dựa trên nền tảng bạn vừa nắm vững, và chúng sẽ làm cho quy trình xử lý tài liệu của bạn mạnh mẽ hơn.  
 
 Chúc lập trình vui vẻ, và nhớ—kiểm tra chữ ký và đánh số trang sẽ rất dễ dàng khi bạn có mã đúng! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

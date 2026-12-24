@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 문서를 로드하고 반복하며 링크를 추출하는 방법
 
 오늘날의 디지털 시대에 PDF 파일에서 정보를 효율적으로 관리하고 추출하는 것은 기업과 개발자 모두에게 필수적입니다. 이 포괄적인 튜토리얼은 Aspose.PDF for .NET을 사용하여 PDF 문서를 로드하고, 페이지를 반복하고, 하이퍼링크 주석을 추출하는 방법을 단계별로 안내합니다.
@@ -170,12 +163,3 @@ Aspose.PDF의 다른 기능들을 자세히 살펴보고 프로젝트를 더욱 
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 Aspose.PDF for .NET을 사용하여 PDF 문서를 효과적으로 관리하는 기술을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế bảng trong tài liệu PDF
 
 ## Giới thiệu
@@ -164,11 +158,3 @@ Bạn có thể nhận được hỗ trợ thông qua diễn đàn Aspose [đây
 
 ### Làm thế nào để tôi có thể xin được giấy phép tạm thời?  
 Bạn có thể yêu cầu giấy phép tạm thời để đánh giá sản phẩm trước khi mua hàng [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Java Script Ekle
 
 ## giriiş
@@ -135,11 +129,3 @@ Yazdırma, uyarılar ve form düzenlemeleri gibi Adobe Acrobat'ın JavaScript mo
 
 ### PDF'deki kullanıcı girdisine dayalı olarak JavaScript eylemlerini tetikleyebilir miyim?
 Evet, kullanıcı girdisine göre eylemleri tetiklemek için JavaScript'i form alanlarına bağlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

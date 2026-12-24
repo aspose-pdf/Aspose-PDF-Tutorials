@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 고유 필드 ID가 있는 PDF 양식을 연결하는 방법
 
 ## 소개
@@ -170,11 +163,3 @@ PDF 양식을 연결하면 필드 이름이 중복되어 오류가 발생하는 
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 활용하면 PDF 양식 관리 프로세스를 간소화하고 여러 애플리케이션에서 데이터 정확성을 보장할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

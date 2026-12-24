@@ -25,10 +25,6 @@ title: Leere PDF-Seite erstellen – Vollständige Anleitung zum Hinzufügen, Zu
 url: /de/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leere PDF-Seite erstellen – Vollständiges C#-Tutorial
 
 Haben Sie jemals **eine leere PDF-Seite erstellen** und dann ein Bild darauf platzieren müssen, waren sich aber nicht sicher, wo Sie anfangen sollen? Sie sind nicht allein. In vielen realen Anwendungen – denken Sie an Rechnungen, Produktkataloge oder schnelle Berichtsgeneratoren – benötigen Sie letztlich eine frische PDF-Leinwand, ein Bild darauf legen, es eventuell zuschneiden und schließlich die Größe anpassen.
@@ -263,8 +259,3 @@ Als Nächstes könnten Sie das Hinzufügen von Textanmerkungen, das Erzeugen von
 Haben Sie eine Variante, die Sie interessiert? Hinterlassen Sie einen Kommentar, und wir führen die Diskussion weiter. Viel Spaß beim Coden!  
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

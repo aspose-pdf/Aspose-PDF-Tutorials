@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Tooltip ke Teks PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -186,11 +179,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda dan lihat bagaimana mereka mengu
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah mengintegrasikan fitur-fitur ini ke dalam aplikasi PDF Anda dan tingkatkan pengalaman pengguna dengan Aspose.PDF untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

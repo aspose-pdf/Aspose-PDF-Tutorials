@@ -64,10 +64,6 @@ title: Hogyan adjon hozzá hozzáférhetőségi címkéket a PDF-hez az Aspose.P
 url: /hu/net/programming-with-tagged-pdf/how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjon hozzá hozzáférhetőségi címkéket a PDF-hez az Aspose.PDF használatával
 
 Ha **hozzáférhetőségi címkéket kell hozzáadnia a PDF** fájlokhoz, ez az útmutató egy teljes megoldást mutat be az Aspose.PDF for .NET segítségével. Akár jogi dokumentumokat, e‑könyveket vagy jelentéseket készít, amelyeknek meg kell felelniük a PDF/UA szabványnak, megtanulja, hogyan hozzon létre egy címkézett PDF-et, amelyet a képernyőolvasók értelmezni tudnak.
@@ -260,8 +256,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával: Teljes útmutató a hozzáférhetőség és a dokumentumszerkezet javításához](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
 - [Címkézett PDF-ek létrehozása és kezelése az Aspose.PDF for .NET használatával: Hozzáférhetőség és SEO javítása](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF .NET: PDF hozzáférhetőség javítása címkézésen keresztül](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

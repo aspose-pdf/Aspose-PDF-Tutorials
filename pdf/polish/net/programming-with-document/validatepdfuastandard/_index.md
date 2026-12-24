@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź PDF UA Standard
 
 ## Wstęp
@@ -103,7 +97,6 @@ Spowoduje to wydrukowanie na konsoli komunikatu informującego, czy plik PDF jes
 
 Walidacja plików PDF pod kątem dostępności jest kluczowa w dzisiejszym środowisku cyfrowym. Zapewniając zgodność plików PDF ze standardem PDF/UA, udostępniasz swoją treść wszystkim, w tym osobom niepełnosprawnym. Używając Aspose.PDF dla .NET, proces jest prosty i wydajny, umożliwiając szybką weryfikację dokumentów.
 
-
 ## Najczęściej zadawane pytania
 
 ### Czym jest PDF/UA i dlaczego jest ważny?  
@@ -120,11 +113,3 @@ Możesz zapoznać się z [dokumentacja](https://reference.aspose.com/pdf/net/) a
 
 ### Jaki jest format wyjściowy wyników walidacji?  
 Wyniki walidacji są zapisywane w pliku XML, który zawiera szczegółowe informacje o wszelkich kwestiach zgodności ze standardem PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF Dosyalarını Nasıl Onarılır – Aspose.Pdf ile Tam C# Kılavuzu
 url: /tr/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyalarını Onarma – Aspose.Pdf ile Tam C# Rehberi
 
 Hiç **how to repair pdf** dosyalarının açılmayı reddettiği ya da ek açıklama hataları verdiği zaman merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler belge hatlarını otomatikleştirirken sürekli kırık PDF'lerle karşılaşıyor. Bu öğreticide, PDF'yi sadece onarmakla kalmayıp aynı zamanda dijital imzaları çıkartan, belgeyi PDF/X‑4'e dönüştüren, tüm imzaları listeleyen ve sonunda üretime hazır **save processed pdf** dosyalarını kaydeden pratik bir çözümü adım adım göstereceğiz.
@@ -225,8 +221,3 @@ Sonraki adımlar? Bu rutini, gelen PDF'leri izleyen bir arka plan servisine ente
 PDF manipülasyonu, lisanslama veya uç durumlarla ilgili daha fazla sorunuz mu var? Aşağıya bir yorum bırakın ya da Aspose forumlarında yeni bir konu açın. Kodlamanız keyifli olsun ve PDF'leriniz her zaman sağlıklı kalsın! 
 
 ![how to repair pdf example](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

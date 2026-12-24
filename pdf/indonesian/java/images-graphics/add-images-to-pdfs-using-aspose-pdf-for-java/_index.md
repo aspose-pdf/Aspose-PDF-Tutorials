@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Integrasi Gambar dalam PDF: Panduan Langkah demi Langkah Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -212,11 +207,3 @@ Panduan ini membahas cara menambahkan gambar ke dokumen PDF yang sudah ada atau 
 
 4. **Bagaimana cara menangani pengecualian saat bekerja dengan Aspose.PDF?**
    - Gunakan blok try-catch untuk mengelola IOExceptions atau pengecualian lain yang mungkin muncul selama operasi file.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

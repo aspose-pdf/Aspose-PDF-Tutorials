@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับให้พอดีกับหน้าต่างโดยอัตโนมัติ
 
 ## การแนะนำ
@@ -166,11 +160,3 @@ doc.Save(dataDir);
 
 ### สามารถส่งออกตารางนี้ไปเป็นรูปแบบอื่นนอกเหนือจาก PDF ได้หรือไม่  
 แน่นอน! Aspose.PDF รองรับการส่งออกเป็นรูปแบบต่างๆ เช่น HTML, DOCX และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

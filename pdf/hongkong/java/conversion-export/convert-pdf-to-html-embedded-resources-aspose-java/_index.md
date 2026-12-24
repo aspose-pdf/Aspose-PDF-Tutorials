@@ -82,10 +82,6 @@ url: /zh-hant/java/conversion-export/convert-pdf-to-html-embedded-resources-aspo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for Java 將 PDF 轉換為內嵌資源的 HTML
 
 ## 介紹
@@ -254,11 +250,3 @@ A: 表單轉換有限制；您可能需要另行提取表單資料，並在 HTML
 - [Convert PDF to Multipage HTML Using Aspose.PDF for Java](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [PDF to HTML Conversion: Capture Font Substitution Warnings Using Aspose.PDF for Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [How to Convert PDF to HTML in Java Using Aspose.PDF: Exclude Specific Fonts](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

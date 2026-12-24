@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man delar PDF-sidor med Aspose.PDF för .NET
 
 ## Introduktion
@@ -195,11 +188,3 @@ A5: Även om det är kraftfullt, var uppmärksam på licensmodellen och systemre
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Nu när du är utrustad med kunskapen och verktygen, varför inte prova att implementera den här lösningen i dina projekt? Utforska mer om Aspose.PDF för .NET för att frigöra dess fulla potential!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

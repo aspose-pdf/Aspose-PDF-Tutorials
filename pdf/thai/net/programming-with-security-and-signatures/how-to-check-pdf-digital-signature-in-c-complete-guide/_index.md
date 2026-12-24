@@ -53,10 +53,6 @@ title: วิธีตรวจสอบลายเซ็นดิจิทั�
 url: /th/net/programming-with-security-and-signatures/how-to-check-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบลายเซ็นดิจิทัลของ PDF ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจสอบลายเซ็นดิจิทัลของ PDF** ในโปรเจกต์ .NET โดยไม่ต้องบีบหัวของคุณไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องการวิธีที่เชื่อถือได้ในการตรวจสอบ PDF ที่ลงลายเซ็นโดยเฉพาะเมื่อเรื่องการปฏิบัติตามกฎระเบียบเป็นเรื่องสำคัญ ในบทแนะนำนี้เราจะพาคุณผ่านวิธีที่เรียบง่ายและพร้อมใช้งานในระดับ production ด้วย Aspose.Pdf for C# ที่บอกคุณทันทีว่าลายเซ็นยังคงสมบูรณ์หรือถูกทำลาย
@@ -267,8 +263,3 @@ Thumbprint: A1B2C3D4E5F60718293A...
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

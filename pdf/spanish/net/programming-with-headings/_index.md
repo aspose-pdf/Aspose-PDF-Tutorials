@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programación con encabezados
 
 Los tutoriales de Aspose.PDF para .NET te guían paso a paso para dominar la programación con encabezados en tus documentos PDF. Aprende a agregar, aplicar estilo y manipular encabezados para mejorar la estructura de tus archivos PDF.
@@ -20,16 +14,6 @@ Explore las funciones de Aspose.PDF para .NET con tutoriales dedicados. Aprenda 
 
 ## Tutoriales
 
-{{< tutorial-card link="./add-heading/" title="Agregar Encabezado, Idioma y Título a un PDF usando Aspose.PDF for .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Título | Descripción |
 | --- | --- | 
 | [Aplicar estilo de número en un archivo PDF](./apply-number-style/) | Aprenda a aplicar diferentes estilos de números (números romanos, alfabéticos) a los encabezados de un PDF usando Aspose.PDF para .NET con esta guía paso a paso. |   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoeken en afbeeldingen ophalen in PDF-bestand
 
 ## Invoering
@@ -127,11 +121,3 @@ Er is geen vaste limiet; het hangt af van het PDF-bestand zelf.
 
 ### Kan ik de uitgepakte afbeeldingen op schijf opslaan?  
 Ja, u kunt de afbeeldingen op schijf opslaan met behulp van de `XImage` object in uw code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

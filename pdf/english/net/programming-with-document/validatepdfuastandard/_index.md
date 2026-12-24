@@ -7,12 +7,6 @@ weight: 400
 url: /net/programming-with-document/validatepdfuastandard/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validate PDF UA Standard
 
 ## Introduction
@@ -103,7 +97,6 @@ This will print a message to the console informing you whether the PDF complies 
 
 Validating PDFs for accessibility is crucial in today’s digital-first environment. By ensuring your PDFs meet the PDF/UA standard, you make your content accessible to everyone, including individuals with disabilities. Using Aspose.PDF for .NET, the process is straightforward and efficient, allowing you to quickly verify your documents.
 
-
 ## FAQ's
 
 ### What is PDF/UA, and why is it important?  
@@ -120,11 +113,3 @@ You can refer to the [documentation](https://reference.aspose.com/pdf/net/) for 
 
 ### What is the output format of the validation results?  
 The validation results are saved in an XML file, which provides detailed information about any compliance issues with the PDF/UA standard.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

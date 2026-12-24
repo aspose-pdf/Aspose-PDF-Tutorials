@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek kinyerése PDF fájlból
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Igen, amennyiben megadja a helyes jelszót, az Aspose.PDF for .NET képes megnyi
 
 ### Hogyan telepíthetem az Aspose.PDF fájlt .NET-hez?
 Letöltheted innen: [Aspose.PDF .NET oldalhoz](https://releases.aspose.com/pdf/net/) vagy telepítse a NuGet használatával a Visual Studio-ban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

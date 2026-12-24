@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.PDF .NET: Mengintegrasikan LaTeX dengan Sempurna dalam Tabel & Sel PDF
 ## Perkenalan
 Membuat dokumen PDF yang profesional dan dinamis sangatlah penting, terutama jika melibatkan konten yang rumit seperti ekspresi matematika dan rumus ilmiah. Tutorial ini akan memandu Anda tentang cara mengintegrasikan LaTeX ke dalam PDF Anda dengan lancar menggunakan pustaka Aspose.PDF for .NET yang canggih. Dengan mengikuti panduan ini, Anda akan menyempurnakan dokumen PDF Anda dengan memasukkan teks LaTeX ke dalam tabel dan sel, sehingga membuatnya lebih informatif dan menarik secara visual.
@@ -148,11 +141,3 @@ Tutorial ini menyediakan panduan lengkap tentang cara menggunakan Aspose.PDF unt
    - Optimalkan konten sebelum menanamkan dan kelola sumber daya dengan hati-hati.
 4. **Jenis konten LaTeX apa yang dapat diintegrasikan?**
    - Semua teks berformat LaTeX, termasuk ekspresi matematika dan notasi ilmiah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

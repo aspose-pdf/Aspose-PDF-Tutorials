@@ -36,10 +36,6 @@ title: Comment ajouter de la transparence à un PDF avec Aspose.PDF en C#
 url: /fr/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter de la transparence à un PDF avec Aspose.PDF en C#
 
 Si vous devez **ajouter de la transparence à un PDF** de manière programmatique, ce guide vous présente une solution claire, de bout en bout, avec Aspose.PDF pour .NET. Vous apprendrez comment **modifier les ressources PDF**, créer un état graphique personnalisé et **enregistrer le PDF modifié** sans quitter votre projet C#.
@@ -193,8 +189,6 @@ Ouvrez `output.pdf` dans n’importe quel lecteur PDF (Adobe Reader, Chrome, etc
 
 ## Exemple complet et exécutable
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -202,8 +196,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Ajouter de la transparence à un PDF avec Aspose.PDF – Guide complet C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [Comment ajouter des tampons de page aux PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Comment ajouter des images aux PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

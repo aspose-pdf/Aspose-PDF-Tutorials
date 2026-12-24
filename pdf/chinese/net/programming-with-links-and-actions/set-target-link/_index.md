@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中设置目标链接
 
 ## 介绍
@@ -164,11 +158,3 @@ Aspose.PDF for .NET 是一个库，允许开发人员以编程方式操作 PDF �
 
 ### 在哪里可以找到更多 Aspose.PDF 的示例或支持？
 您可以在 [Aspose PDF 文档页面](https://reference.aspose.com/pdf/net/) 和 [支持论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

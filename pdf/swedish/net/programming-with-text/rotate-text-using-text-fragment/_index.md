@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotera text med hjälp av textfragment i PDF-fil
 
 ## Introduktion
@@ -175,11 +169,3 @@ Nej, du kan lägga till så många textfragment som behövs. Se bara till att de
 
 ### Kan jag ändra textfragment efter att jag har lagt till dem?
 Ja, när ett textfragment har lagts till kan du fortfarande uppdatera dess egenskaper eller ta bort det från sidan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

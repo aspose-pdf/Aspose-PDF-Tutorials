@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định hình ảnh trong tệp PDF
 
 ## Giới thiệu
@@ -155,11 +149,3 @@ Có, Aspose.PDF hỗ trợ các không gian màu khác như CMYK.
 
 ### Tôi có thể sử dụng Aspose.PDF để trích xuất hình ảnh và chuyển đổi chúng sang định dạng khác không?  
 Có, bạn có thể trích xuất hình ảnh và lưu chúng ở nhiều định dạng khác nhau như PNG, JPEG, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

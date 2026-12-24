@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματισμός με Συνημμένα
 
 Τα εκπαιδευτικά σεμινάρια Aspose.PDF για .NET σχετικά με τον προγραμματισμό με συνημμένα παρέχουν αναλυτικές οδηγίες για την εργασία με συνημμένα σε έγγραφα PDF. Μάθετε πώς να προσθέτετε, να εξάγετε και να διαγράφετε συνημμένα, καθώς και να διαχειρίζεστε τις ιδιότητές τους.
@@ -27,11 +21,3 @@
 | [Λάβετε όλα τα συνημμένα σε αρχείο PDF](./get-all-the-attachments/) | Μάθετε πώς να εξαγάγετε όλα τα συνημμένα από ένα αρχείο PDF χρησιμοποιώντας το Aspose.PDF για .NET σε αυτό το βήμα προς βήμα εκπαιδευτικό βίντεο. |  
 | [Λήψη πληροφοριών συνημμένου](./get-attachment-info/) | Μάθετε πώς να ανακτάτε πληροφορίες συνημμένων από αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET σε αυτό το ολοκληρωμένο σεμινάριο. |  
 | [Λήψη μεμονωμένου συνημμένου σε αρχείο PDF](./get-individual-attachment/) | Μάθετε πώς να εξαγάγετε μεμονωμένα συνημμένα από αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET σε αυτό το βήμα προς βήμα εκπαιδευτικό βίντεο. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar favoritos filhos em arquivo PDF
 
 ## Introdução
@@ -133,11 +127,3 @@ Sim, a Aspose fornece uma licença temporária que você pode obter [aqui](https
 
 ### Onde posso comprar o Aspose.PDF para .NET?
 Você pode comprar Aspose.PDF para .NET no site deles [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

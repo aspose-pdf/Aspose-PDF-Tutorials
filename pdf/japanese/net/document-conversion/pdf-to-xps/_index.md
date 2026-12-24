@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからXPSへ
 
 ## 導入
@@ -114,11 +108,3 @@ Asposeコミュニティからサポートを受けることができます。 [
 
 ### Aspose.PDF の一時ライセンスを取得できますか?
 はい、評価目的で一時ライセンスを申請することができます。 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

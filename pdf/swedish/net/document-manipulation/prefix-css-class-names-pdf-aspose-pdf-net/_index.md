@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man använder prefix för CSS-klassnamn i PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -173,11 +166,3 @@ Redo att testa det? Fördjupa dig i dina projekt och se hur den här lösningen 
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och utöka funktionerna i Aspose.PDF för .NET i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

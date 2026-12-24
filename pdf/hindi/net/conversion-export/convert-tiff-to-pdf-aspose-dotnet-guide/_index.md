@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके एकाधिक TIFF छवियों को एकल PDF में कैसे परिवर्तित करें: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -164,11 +157,3 @@ A5: अपने पेज के आयामों की जाँच कर�
 - **सहयता मंच**: [Aspose PDF समुदाय मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ कोडिंग का आनंद लें और अपने दस्तावेज़ प्रबंधन प्रक्रिया को और अधिक कुशल बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

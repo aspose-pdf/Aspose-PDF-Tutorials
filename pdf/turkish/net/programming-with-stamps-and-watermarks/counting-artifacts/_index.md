@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Eserlerin Sayımı
 
 ## giriiş
@@ -122,11 +116,3 @@ Aspose'un [belgeleme](https://reference.aspose.com/pdf/net/) Daha fazla öğreti
 
 ### Aspose.PDF için lisans nasıl satın alabilirim?  
 Aspose.PDF için bir lisansı şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

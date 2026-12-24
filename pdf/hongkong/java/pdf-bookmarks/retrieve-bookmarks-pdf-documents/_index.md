@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PDF 文件中檢索書籤
-
 
 ## 介紹
 
@@ -121,11 +114,3 @@ Aspose.PDF for Java 提供了大量自訂書籤檢索的選項。您可以根據
 ### 我可以在哪裡獲得更多文件和支援？
 
 您可以在以下位置找到有關 Aspose.PDF for Java 的全面文件和支持 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

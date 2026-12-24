@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกบุ๊กมาร์กจาก PDF โดยใช้ Aspose.PDF .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ namespace AsposePdfBookmarkExtractor
 - **ฟอรั่มสนับสนุน**- [ถามคำถามหรือรายงานปัญหา](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางของคุณสู่การเชี่ยวชาญการแยกบุ๊กมาร์ก PDF วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

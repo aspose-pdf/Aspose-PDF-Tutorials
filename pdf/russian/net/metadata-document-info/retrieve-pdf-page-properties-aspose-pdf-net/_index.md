@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить свойства страницы PDF с помощью Aspose.PDF для .NET (пошаговое руководство)
 
 ## Введение
@@ -207,12 +200,3 @@ pageEditor.BindPdf(dataDir + "/input.pdf");
 - **Форум поддержки**: [Задавайте вопросы на форуме](https://forum.aspose.com/c/pdf/10)
 
 С этими инструментами и знаниями вы хорошо подготовлены к эффективному управлению свойствами страницы PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

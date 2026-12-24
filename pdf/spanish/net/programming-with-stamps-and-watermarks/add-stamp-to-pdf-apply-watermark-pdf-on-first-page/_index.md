@@ -24,10 +24,6 @@ title: Añadir sello al PDF – Aplicar marca de agua en la primera página
 url: /es/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir sello a PDF – Aplicar marca de agua PDF en la primera página
 
 ¿Alguna vez necesitaste **añadir sello a PDF** pero no sabías por dónde empezar? Tal vez también quieras **aplicar marca de agua PDF** en esa misma página, o simplemente insertar una rápida **añadir nota a PDF** para los revisores. En este tutorial recorreremos un ejemplo completo y listo‑para‑ejecutar en C# que hace exactamente eso, y explicaremos el “por qué” de cada línea para que puedas adaptarlo a cualquier escenario.
@@ -230,8 +226,3 @@ Desde aquí puedes explorar añadir sellos a cada página, sustituir por imágen
 ¡Feliz codificación, y que tus PDFs siempre estén sellados exactamente como los necesitas!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

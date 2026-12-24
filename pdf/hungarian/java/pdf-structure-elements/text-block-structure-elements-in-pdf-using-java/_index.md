@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegblokk-szerkezeti elemek PDF-ben Java használatával
-
 
 ## Bevezetés a PDF szövegblokk-szerkezeti elemeibe Java használatával
 
@@ -94,11 +87,3 @@ Az Aspose.PDF for Java segítségével formázhatja a szöveget egy szövegblokk
 ### Hol találok további forrásokat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java átfogó dokumentációját és forrásait itt érheti el: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

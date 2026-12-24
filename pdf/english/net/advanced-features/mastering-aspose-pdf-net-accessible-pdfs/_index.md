@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET for Accessible PDFs: Validate & Process PDF/UA-1 Documents
 
 ## Introduction
@@ -190,11 +183,3 @@ For further exploration and support, consider these resources:
 - **Support Forum:** [Aspose PDF Community Support](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to accessible and efficient PDF management with Aspose.PDF for .NET, ensuring you create inclusive digital experiences.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

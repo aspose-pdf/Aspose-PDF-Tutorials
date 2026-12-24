@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bijlagen
-
 
 PDF-bijlagen zijn een waardevolle functie om de inhoud en interactiviteit van uw PDF-documenten te verbeteren. In onze reeks tutorials, mogelijk gemaakt door Aspose.PDF voor Java, begeleiden we u door het proces van het eenvoudig beheren van PDF-bijlagen. Of u nu bestanden, afbeeldingen of andere gegevens aan uw PDF's wilt toevoegen of bijlagen uit bestaande documenten wilt halen, deze tutorials geven u de vaardigheden om dit efficiënt te doen.
 
@@ -35,11 +28,3 @@ Leer hoe u bijlagen uit PDF's verwijdert in Java met Aspose.PDF. Stapsgewijze ha
 Leer hoe u PDF-bijlagen in Java kunt ophalen met Aspose.PDF. Stapsgewijze handleiding met codevoorbeelden voor het beheren van PDF-documentbijlagen.
 ### [Alle bijlagen in PDF-documenten weergeven](./list-all-attachments-pdf-documents/)
 Ontdek hoe u bijlagen in PDF's kunt weergeven met Aspose.PDF voor Java. Stapsgewijze handleiding voor het eenvoudig extraheren van PDF-bijlagen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

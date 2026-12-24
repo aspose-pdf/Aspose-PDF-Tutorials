@@ -23,14 +23,6 @@ title: สร้างเอกสาร PDF พร้อมหลายวิ�
 url: /th/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเอกสาร PDF พร้อมหลายวิดเจ็ต TextBox – คำแนะนำเต็ม
 
 เคยต้องการ **create pdf document** ที่มีแบบฟอร์มที่มีวิดเจ็ต TextBox มากกว่าหนึ่งหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า *“จะเพิ่มฟิลด์ textbox pdf ที่ปรากฏในสองตำแหน่งได้อย่างไร?”* ข่าวดีคือ Aspose.Pdf ทำให้เรื่องนี้ง่ายมาก ในคู่มือนี้เราจะพาไปสร้าง PDF, เพิ่มหน้าเปล่า pdf, สร้างฟิลด์ฟอร์ม, และสุดท้ายแสดง **how to add textbox pdf** วิดเจ็ตโดยโปรแกรม
@@ -212,8 +204,3 @@ namespace AsposePdfMultiWidget
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากเจอปัญหาใดๆ ฝากคอมเมนต์ด้านล่างหรือสำรวจเอกสาร Aspose.Pdf เพื่อเรียนรู้เพิ่มเติม จำไว้ว่า วิธีที่ดีที่สุดในการเชี่ยวชาญการสร้าง PDF คือการทดลอง—ปรับพิกัด, เพิ่มวิดเจ็ต, แล้วดูฟอร์มของคุณมีชีวิตชีวา*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

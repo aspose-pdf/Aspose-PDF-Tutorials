@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Batas Dalam PDF Ke Tabel
 
 ## Perkenalan
@@ -184,11 +178,3 @@ Ya! Anda dapat membuat dan menambahkan tabel sebanyak yang Anda perlukan di hala
 
 ### Apakah ada cara untuk menerapkan gaya ke sel tabel?  
 Tentu saja! Anda dapat mengatur berbagai properti seperti warna latar belakang, gaya teks, dan perataan pada `Cell` obyek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

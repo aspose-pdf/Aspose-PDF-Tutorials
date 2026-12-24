@@ -22,10 +22,6 @@ title: Aspose를 사용하여 PDF에서 글꼴 제거 – 단계별 가이드
 url: /ko/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 폰트 제거 – 완전 C# 튜토리얼
 
 PDF 파일에서 **PDF에서 폰트 제거**가 필요했던 적이 있나요? 문서 크기가 커지거나 올바른 라이선스가 없을 때 말이죠. 당신만 그런 것이 아닙니다. 많은 기업 파이프라인에서 폰트가 삽입된 채로 PDF 페이로드가 불필요하게 커지고, 이를 제거하면 최종 파일에서 메가바이트를 절감할 수 있습니다.
@@ -250,8 +246,3 @@ foreach (Page page in pdfDocument.Pages)
 우리는 Aspose.Pdf for .NET을 사용해 **remove font from PDF**를 수행하는 간결하고 프로덕션에 적합한 방법을 살펴보았습니다. 문서를 로드하고 페이지 리소스에 접근한 뒤 `DictionaryEditor`를 활용하고 최종적으로 저장하면 원하지 않는 폰트 데이터를 몇 초 만에 삭제할 수 있습니다. 동일한 패턴을 사용하면 **edit PDF resources**, **delete PDF fonts**, 그리고 전체 문서 컬렉션에서 **remove embedded fonts**까지 수행할 수 있습니다.
 
 샘플 파일에 적용해 보고, 모든 페이지를 다루도록 루프를 조정하면 텍스트 가독성을 유지하면서 즉시 크기 감소를 확인할 수 있습니다. 가장자리 사례에 대한 질문이나 폰트 대체에 도움이 필요하면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

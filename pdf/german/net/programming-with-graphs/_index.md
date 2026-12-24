@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Graphen
 
 Die Tutorials zum Programmieren mit Graphen führen Sie durch die einzelnen Schritte zum Erstellen und Bearbeiten von Grafiken in Ihren PDF-Dateien. Sie lernen, wie Sie Linien, Rechtecke und benutzerdefinierte Formen zeichnen sowie Farben und Füllmuster konfigurieren. Darüber hinaus zeigen Ihnen die Tutorials, wie Sie die Z-Reihenfolge von Objekten steuern, die Länge von Strichen anpassen und transparente Farben verwenden. Mit diesem Wissen können Sie mit Aspose.PDF für .NET optisch ansprechende und interaktive Präsentationen in Ihren PDF-Dokumenten erstellen.
@@ -29,11 +23,3 @@ Die Programmier-Tutorials mit Grafiken von Aspose.PDF für .NET richten sich an 
 | [Rechteck mit Alphafarbe erstellen](./create-rectangle-with-alpha-color/) | Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.PDF für .NET transparente Rechtecke in einer PDF-Datei erstellen. Optimieren Sie Ihre PDF-Dateien mühelos mit Alphafarben. |  
 | [Strichlänge](./dash-length/) Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie Strichmuster in PDFs mit Aspose.PDF für .NET anpassen. Perfekt, um Ihren Dokumenten Stil zu verleihen. |  
 | [Zeichnungslinie](./drawing-line/) | Erfahren Sie, wie Sie mit Aspose.PDF für .NET Linien in ein PDF-Dokument zeichnen. Diese Schritt-für-Schritt-Anleitung beschreibt das Einrichten Ihres Dokuments, das Hinzufügen von Linien und das Speichern der Datei. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

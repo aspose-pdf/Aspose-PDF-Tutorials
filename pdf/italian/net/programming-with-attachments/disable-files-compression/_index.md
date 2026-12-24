@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disabilita la compressione dei file nel file PDF
 
 ## Introduzione
@@ -130,11 +124,3 @@ Puoi trovare una documentazione completa su [Sito web di Aspose](https://referen
 
 ### Come posso ottenere supporto per Aspose.PDF?
 Puoi ottenere supporto visitando il [Forum di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

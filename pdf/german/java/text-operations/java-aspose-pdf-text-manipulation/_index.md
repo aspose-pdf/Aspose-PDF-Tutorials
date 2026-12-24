@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-Textbearbeitung in Java mit Aspose.PDF meistern
 
 ## Einführung
@@ -199,11 +194,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie PDF-Text mit Aspose.PDF für Java
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Beginnen Sie noch heute mit der Implementierung dieser leistungsstarken PDF-Textbearbeitungstechniken und optimieren Sie Ihre Dokumentverarbeitungs-Workflows mit Aspose.PDF für Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

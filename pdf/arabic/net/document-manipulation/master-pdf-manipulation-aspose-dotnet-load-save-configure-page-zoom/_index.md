@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التعامل مع ملفات PDF بسهولة: دليل Aspose.PDF .NET
 
 في العصر الرقمي، يُعدّ التعامل مع ملفات PDF أمرًا بالغ الأهمية في مختلف القطاعات، من النشر الأكاديمي إلى التوثيق القانوني. مع Aspose.PDF لـ .NET، يمكنك تحميل مستنداتك وحفظها وتعديل إعدادات عرضها بكل سهولة. سيرشدك هذا البرنامج التعليمي خلال تحميل ملفات PDF وحفظها، واستخراج أبعاد الصفحة، وضبط تكبير/تصغير الصفحة باستخدام Aspose.PDF لـ .NET.
@@ -163,12 +156,3 @@ ppe.PageSize = new PageSize((float)rect.Height, (float)rect.Width);
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF لـ .NET وغيّر طريقة تعاملك مع ملفات PDF في تطبيقاتك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

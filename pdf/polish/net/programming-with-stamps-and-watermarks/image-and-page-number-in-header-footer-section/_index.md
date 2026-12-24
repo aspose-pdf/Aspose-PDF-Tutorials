@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obraz i numer strony w sekcji nagłówka i stopki
 
 ## Wstęp
@@ -165,11 +159,3 @@ Tak, możesz łatwo dostosować tekst i format stopki według swoich potrzeb.
 
 ### Czy jest dostępne wsparcie techniczne?
 Tak, Aspose zapewnia dedykowane wsparcie poprzez swoje forum. Możesz zwrócić się o pomoc [Tutaj](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

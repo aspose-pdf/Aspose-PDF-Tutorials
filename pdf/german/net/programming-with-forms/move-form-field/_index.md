@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formularfeld verschieben
 
 ## Einführung
@@ -122,11 +116,3 @@ Ja, Aspose.PDF erfordert eine Lizenz für den Produktionseinsatz, aber Sie könn
 
 ### Kann ich mehrere Formularfelder gleichzeitig verschieben?
 Ja, indem Sie auf jedes Formularfeld zugreifen und dessen Inhalt ändern. `Rect` Eigenschaft können Sie mehrere Felder gleichzeitig verschieben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

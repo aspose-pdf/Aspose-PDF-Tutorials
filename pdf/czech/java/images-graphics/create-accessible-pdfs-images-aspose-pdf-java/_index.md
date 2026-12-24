@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet přístupné PDF soubory s obrázky pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -176,11 +171,3 @@ A5: Zapojte se do fór, poskytněte zpětnou vazbu nebo se podělte o své zkuš
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na svou cestu s Aspose.PDF pro Javu ještě dnes a proměňte způsob, jakým vytváříte přístupný obsah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

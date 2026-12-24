@@ -33,10 +33,6 @@ title: วิธีเริ่มต้นไคลเอนต์ OpenAI แ�
 url: /th/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเริ่มต้น OpenAI client และสรุป PDF ด้วย AI
 
 หากคุณต้องการ **initialize OpenAI client** ในโครงการ .NET และ **summarize PDF with AI** คู่มือนี้จะให้วิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เรียนรู้วิธีตั้งค่า client, สร้าง summary copilot, ดึงสรุปสั้น ๆ จาก PDF, และสุดท้าย **convert summary to PDF**—ทั้งหมดด้วยโค้ดและคำอธิบายที่ชัดเจน
@@ -209,8 +205,3 @@ Summary saved to Summary_out.pdf
 - [สกัดและแปลงส่วนของ PDF เป็นรูปภาพด้วย Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

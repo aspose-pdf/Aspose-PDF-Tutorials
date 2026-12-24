@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi timbro pagina PDF nel file PDF
 
 ## Introduzione
@@ -158,11 +152,3 @@ Sì, puoi crearne quanti ne vuoi `PdfPageStamp` oggetti in base alle tue esigenz
 
 ### Dove posso trovare altri campioni o documentazione?  
 Puoi controllare il [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/net/) per maggiori dettagli ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

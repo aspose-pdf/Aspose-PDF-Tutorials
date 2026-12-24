@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recherches d'expressions régulières avancées dans les fichiers PDF avec Aspose.PDF .NET : un guide complet
 
 ## Introduction
@@ -206,11 +199,3 @@ Découvrez-en davantage sur Aspose.PDF et améliorez vos compétences :
 - **Essai gratuit :** [Commencez avec un essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

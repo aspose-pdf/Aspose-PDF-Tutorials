@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungi rettangoli e configura pagine con Aspose.PDF .NET
 
 ## Padroneggiare la manipolazione dei PDF: una guida passo passo
@@ -208,12 +201,3 @@ Pronti ad approfondire? Implementate queste tecniche nel vostro prossimo progett
 - [Documentazione Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Riferimento API Aspose.PDF per .NET](https://apireference.aspose.com/pdf/net) 
 - [Informazioni sulla licenza Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

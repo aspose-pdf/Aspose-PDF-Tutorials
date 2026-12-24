@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET のライセンス
 
 「Aspose.PDF for .NET のライセンス」チュートリアルでは、Aspose.PDF for .NET を使用するためのライセンス管理方法を詳しく説明します。これらのチュートリアルでは、外部ライセンスファイルや埋め込みライセンスチェーンの使用など、ライセンスのアップロードと適用のさまざまな方法について順を追って説明します。また、ライセンスステータスの確認方法やライセンス例外の管理方法についても学習します。これらのリソースは、プロジェクトにおける Aspose.PDF for .NET ライセンス管理の重要な側面を理解するのに役立ちます。
@@ -24,11 +18,3 @@
 | [ストリームオブジェクトからライセンスを読み込む](./load-license-from-stream-object/) この包括的なステップバイステップ ガイドでは、Aspose.PDF for .NET のストリーム オブジェクトからライセンスを読み込む方法を学習します。 |  
 | [PDFファイルで安全なライセンス](./secure-license/) このステップバイステップガイドで、Aspose.PDFライセンスをPDFファイルで保護する方法を学びましょう。高度な機能を活用し、コンプライアンスを簡単に確保できます。 |  
 | [埋め込みリソースを使用してライセンスを設定する](./set-license-using-embedded-resource/) この包括的なガイドで、Aspose.PDF for .NET のパワーを解き放ちましょう。ライセンスの設定、PDF の操作方法などを学習できます。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

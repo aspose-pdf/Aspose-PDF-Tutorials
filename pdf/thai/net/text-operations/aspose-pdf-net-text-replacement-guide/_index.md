@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแทนที่ข้อความใน PDF ด้วย Aspose.PDF .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -171,11 +164,3 @@ A5: เยี่ยมชมฟอรัม Aspose ได้ที่ [การ
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มต้นด้วยการทดลองใช้ฟรีหรือสมัครใบอนุญาตชั่วคราว [ที่นี่](https://releases.aspose.com/pdf/net/) หรือ [ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 เราหวังว่าคุณจะพบว่าคู่มือนี้มีประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

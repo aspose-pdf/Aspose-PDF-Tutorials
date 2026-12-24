@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइलों में विशिष्ट एनोटेशन हटाएं
-
 
 ## पीडीएफ फाइलों में विशिष्ट एनोटेशन हटाने का परिचय
 
@@ -97,11 +90,3 @@ Aspose.PDF for Java अन्य Java लाइब्रेरी के सा�
 ### मैं Java के लिए Aspose.PDF के लिए अधिक दस्तावेज़ और संसाधन कहां पा सकता हूं?
 
 आप Java के लिए Aspose.PDF के लिए व्यापक दस्तावेज़ और संसाधनों तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

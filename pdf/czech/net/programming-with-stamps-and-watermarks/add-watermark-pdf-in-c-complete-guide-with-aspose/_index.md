@@ -21,10 +21,6 @@ title: Přidání vodoznaku do PDF v C# – Kompletní průvodce s Aspose
 url: /cs/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vodoznaku PDF v C# – Kompletní průvodce s Aspose
 
 Už jste někdy potřebovali **add watermark PDF** do zprávy, smlouvy nebo faktury, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha projektech se požadavek objeví hned po vygenerování PDF a nejrychlejší způsob, jak to v C# splnit, je pomocí `TextStamp` z Aspose.Pdf.  
@@ -274,8 +270,3 @@ Právě jsme vám ukázali, jak **add watermark PDF** pomocí C# a Aspose.Pdf, o
 Jste připraveni na další výzvu? Zkuste kombinovat tuto techniku s **add text stamp pdf** na dynamicky generovaných fakturách, nebo prozkoumejte **load pdf document c#** pro sloučení více PDF před razítkem. Možnosti jsou neomezené a s těmito základy se budete cítit jistě při řešení jakéhokoli úkolu souvisejícího s PDF v .NET.
 
 Máte otázky nebo jste objevili chytrý zkratkový postup? Zanechte komentář níže – rád slyším, jak vývojáři posouvají tyto úryvky dál. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

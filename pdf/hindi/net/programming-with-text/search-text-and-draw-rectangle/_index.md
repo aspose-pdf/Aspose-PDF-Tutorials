@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट खोजें और आयत बनाएं
 
 ## परिचय
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 इससे आपके कार्यों के लिए Aspose.PDF लाइब्रेरी के भीतर कक्षाओं और विधियों तक पहुंचना आसान हो जाता है।
-
 
 अब जब आपने सब कुछ सेट कर लिया है तो आइए पीडीएफ में पाठ खोजने और उसके चारों ओर एक आयत बनाने की प्रक्रिया को प्रबंधनीय चरणों में विभाजित करें।
 
@@ -200,11 +193,3 @@ Console.WriteLine("\nRectangle drawn successfully on searched text.\nFile saved 
 
 ### मैं .NET के लिए Aspose.PDF कहां से डाउनलोड करूं?
 आप लाइब्रेरी को Aspose वेबसाइट से डाउनलोड कर सकते हैं, [यहाँ](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

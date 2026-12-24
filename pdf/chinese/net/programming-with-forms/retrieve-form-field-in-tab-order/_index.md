@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按 Tab 键顺序检索表单字段
 
 ## 介绍
@@ -148,11 +142,3 @@ foreach (Field field in doc1.Form)
 
 ### 是否可以通过编程添加新的表单字段？  
 是的，Aspose.PDF 允许您以编程方式创建和添加新的表单字段。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

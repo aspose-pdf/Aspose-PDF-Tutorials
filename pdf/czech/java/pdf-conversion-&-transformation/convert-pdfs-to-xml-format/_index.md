@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF do formátu XML
-
 
 ## Úvod do převodu PDF do formátu XML pomocí Aspose.PDF pro Javu
 
@@ -117,11 +110,3 @@ Převod PDF do XML nabízí výhody, jako je extrakce strukturovaných dat, snad
 ### Kde najdu další zdroje o Aspose.PDF pro Javu?
 
 Dokumentaci k Javě naleznete v souboru Aspose.PDF [zde](https://reference.aspose.com/pdf/java/) pro komplexní zdroje, návody a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

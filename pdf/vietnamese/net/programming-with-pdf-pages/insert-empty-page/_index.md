@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn trang trống vào tệp PDF
 
 ## Giới thiệu
@@ -127,7 +121,6 @@ Sau khi tập lệnh chạy, bạn sẽ thấy thông báo này trong bảng đi
 
 Và thế là xong! Bạn đã thêm thành công một trang trống vào tài liệu PDF của mình bằng Aspose.PDF cho .NET. Cho dù bạn đang tự động hóa tài liệu, thêm dấu phân cách hay chỉ đơn giản là sửa đổi PDF khi đang di chuyển, Aspose.PDF đều cung cấp một cách đơn giản và hiệu quả để thực hiện.
 
-
 ## Câu hỏi thường gặp
 
 ### Tôi có thể chèn nhiều trang cùng một lúc không?
@@ -144,11 +137,3 @@ Có, Aspose.PDF hỗ trợ cả .NET Framework và .NET Core.
 
 ### Làm thế nào để tôi kiểm tra mã mà không có giới hạn?
 Bạn có thể yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để có phiên bản Aspose.PDF đầy đủ chức năng phục vụ mục đích thử nghiệm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

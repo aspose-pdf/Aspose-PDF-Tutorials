@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มข้อความในส่วนหัวหรือส่วนท้ายของไฟล์ PDF โดยใช้ Java
-
 
 ## บทนำเกี่ยวกับการเพิ่มข้อความในส่วนหัวหรือส่วนท้ายของไฟล์ PDF โดยใช้ Java
 
@@ -94,11 +87,3 @@ pdfDocument.save("output.pdf");
 ### ฉันสามารถหาข้อมูลและตัวอย่างเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถสำรวจเอกสาร Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference.aspose.com/pdf/java/) สำหรับข้อมูลเชิงลึกและตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

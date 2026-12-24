@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Dosyasına Katmanlar Ekleme
 
 Bu adım adım kılavuzda, Java kullanarak Aspose.PDF for Java kütüphanesini kullanarak bir PDF dosyasına katmanların nasıl ekleneceğini inceleyeceğiz. Katmanlar, isteğe bağlı içerik grupları (OCG'ler) olarak da bilinir ve bir PDF belgesindeki içeriği düzenlemenize ve görünürlüğünü kontrol etmenize olanak tanır. Bu, özellikle etkileşimli PDF'ler oluşturmak veya aynı belgenin farklı görünümlerini sağlamak istediğinizde yararlı olabilir.
@@ -116,13 +110,4 @@ Ad, görünürlük ve içerik gibi ilgili özelliklerine erişerek, her bir katm
 ### Java için Aspose.PDF hakkında daha fazla doküman ve örneği nerede bulabilirim?
 Java için Aspose.PDF'e ilişkin kapsamlı dokümanları ve kod örneklerini Aspose web sitesinde bulabilirsiniz: [Java Belgeleri için Aspose.PDF](https://reference.aspose.com/pdf/java/).
 
-
 Bu kapsamlı kılavuzda, Java ile Aspose.PDF for Java kullanarak bir PDF dosyasına katman ekleme sürecini ele aldık. Geliştirme ortamınızı nasıl kuracağınızı, kütüphaneyi nasıl entegre edeceğinizi, bir PDF belgesi nasıl oluşturacağınızı, katmanları nasıl ekleyeceğinizi, bunları nasıl düzenleyeceğinizi ve değiştirilmiş PDF'yi nasıl kaydedeceğinizi öğrendiniz. Bu eğitimin PDF düzenleme ihtiyaçlarınız için bilgilendirici ve yararlı olmasını umuyoruz. Başka sorularınız varsa lütfen SSS'ye bakın veya daha fazla ayrıntı için Aspose.PDF for Java belgelerini ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

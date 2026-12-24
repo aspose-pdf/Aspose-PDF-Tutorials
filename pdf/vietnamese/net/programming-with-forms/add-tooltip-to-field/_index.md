@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chú giải công cụ vào trường
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Không, mỗi trường biểu mẫu chỉ có thể có một chú giải công
 
 ### Việc thêm chú giải công cụ có làm tăng kích thước tệp PDF không?  
 Việc thêm chú giải công cụ có tác động tối thiểu đến kích thước tệp, do đó bạn sẽ không nhận thấy bất kỳ sự khác biệt đáng kể nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

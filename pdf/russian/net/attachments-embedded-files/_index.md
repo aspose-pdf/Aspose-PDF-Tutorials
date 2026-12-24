@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по вложениям PDF и встроенным файлам для Aspose.PDF .NET
 
 Освойте функциональность вложений PDF с помощью наших подробных учебных пособий Aspose.PDF для разработчиков .NET. Эти пошаговые руководства показывают, как добавлять, извлекать и управлять вложениями файлов, встраивать ресурсы, такие как шрифты и изображения, работать со связанным содержимым и программно создавать составные документы. Каждое учебное пособие содержит практические примеры кода C#, которые показывают, как реализовать насыщенные документы PDF, содержащие встроенное содержимое из различных источников, улучшая ваши документы дополнительными материалами и ресурсами.
@@ -57,11 +51,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-page-manipulation/remove-document-open-action-from-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Document Open Action from PDF File using Java
-
 
 ## Introduction to Remove Document Open Action from PDF File using Java
 
@@ -115,11 +108,3 @@ No, there are other libraries and tools available for working with PDFs in Java.
 ### Where can I find more information about Aspose.PDF for Java?
 
 You can find comprehensive documentation and examples for Aspose.PDF for Java at [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

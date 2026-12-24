@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desincrustar fuentes y optimizar archivos PDF
 
 ## Introducción
@@ -136,11 +130,3 @@ Puede desincrustar fuentes, comprimir imágenes, eliminar objetos no utilizados 
 
 ### ¿Dónde puedo comprar Aspose.PDF para .NET?
 Puede adquirir una licencia en [Página de compra de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

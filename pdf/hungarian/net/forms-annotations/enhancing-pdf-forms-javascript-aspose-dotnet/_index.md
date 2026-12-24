@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF űrlapok JavaScript-tel való bővítése az Aspose.PDF for .NET használatával
 ## Bevezetés
 Interaktivitást szeretne adni PDF űrlapjaihoz olyan funkciókkal, mint a beviteli ellenőrzés vagy az egyéni formázás? Sok fejlesztő kihívásokba ütközik a dinamikus viselkedések PDF űrlapmezőkben való megvalósítása során. Ez az útmutató segít JavaScript műveletek beállításában a PDF űrlapmezőkön a hatékony Aspose.PDF for .NET könyvtár használatával, így dokumentumai interaktívabbak és felhasználóbarátabbak lesznek.
@@ -153,11 +146,3 @@ Próbáld ki ezeket a technikákat a projektjeidben, hogy lásd, hogyan javítha
 - **Ingyenes próbaverzió**: [Aspose.PDF Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

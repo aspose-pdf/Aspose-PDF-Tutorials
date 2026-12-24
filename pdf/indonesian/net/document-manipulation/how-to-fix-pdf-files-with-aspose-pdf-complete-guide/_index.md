@@ -30,10 +30,6 @@ title: Cara Memperbaiki File PDF dengan Aspose.Pdf – Panduan Lengkap
 url: /id/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memperbaiki File PDF dengan Aspose.Pdf – Panduan Lengkap
 
 Cara memperbaiki file PDF yang tidak dapat dibuka bisa menjadi sakit kepala yang nyata, terutama ketika dokumen tersebut sangat penting. Untungnya, dengan Aspose.Pdf untuk .NET Anda dapat membuka PDF yang rusak, memperbaiki PDF yang rusak, dan mendapatkan salinan bersih tanpa mengeluarkan keringat. Dalam tutorial ini kami akan membimbing Anda melalui **how to fix PDF** langkah demi langkah, mulai dari memuat file yang rusak hingga menyimpan versi yang telah diperbaiki yang dapat diterima oleh semua pembaca PDF.
@@ -203,8 +199,6 @@ Menyadari skenario ini akan menyelamatkan Anda dari mengejar bug hantu di kemudi
 
 Berikut adalah program lengkap yang menggabungkan semua praktik terbaik yang telah dibahas. Salin‑tempel ke proyek konsol baru dan jalankan – Anda akan melihat output konsol yang menunjukkan keberhasilan atau kegagalan.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -212,8 +206,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Memperbaiki File PDF – Panduan C# Lengkap dengan Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Cara Menggabungkan File PDF Menggunakan Aspose.PDF untuk .NET: Penggabungan Stream dan Pelestarian Struktur Logis](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Cara Menambahkan File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

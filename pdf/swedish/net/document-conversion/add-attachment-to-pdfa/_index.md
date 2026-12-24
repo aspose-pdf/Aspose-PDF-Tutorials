@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bilaga till PDF-fil
 
 ## Introduktion
@@ -131,11 +125,3 @@ Du kan kontrollera en PDF-fils överensstämmelse med PDF/A-standarder med hjäl
 
 ### Är det möjligt att ta bort en bilaga från ett PDF-dokument?  
 Ja, du kan ta bort en bilaga från ett PDF-dokument med Aspose.PDF genom att öppna `EmbeddedFiles` insamling och borttagning av de specifika `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

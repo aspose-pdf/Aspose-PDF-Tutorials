@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Anotasi Baris dengan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -204,11 +197,3 @@ Anda kini telah mempelajari cara membuat anotasi baris menggunakan Aspose.PDF un
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan komprehensif ini, Anda akan siap menerapkan anotasi baris menggunakan Aspose.PDF untuk .NET dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

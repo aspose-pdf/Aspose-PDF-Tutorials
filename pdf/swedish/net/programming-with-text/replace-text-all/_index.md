@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt all text i PDF-filen
 
 ## Introduktion
@@ -170,11 +164,3 @@ Aspose communityforum är ett utmärkt ställe att få hjälp på. Du kan besök
 
 ### Kostar det något att använda Aspose.PDF efter testperioden?
 Ja, Aspose.PDF är en betalprodukt. Du kan se köpalternativ [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

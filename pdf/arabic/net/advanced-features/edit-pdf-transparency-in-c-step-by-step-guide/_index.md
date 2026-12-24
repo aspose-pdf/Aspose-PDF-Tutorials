@@ -19,10 +19,6 @@ title: تحرير شفافية PDF في C# – دليل خطوة بخطوة
 url: /ar/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير شفافية PDF – دليل C# كامل
 
 هل احتجت يومًا إلى **تحرير شفافية PDF** لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحاولون جعل أجزاء من PDF شبه شفافة دون إعادة كتابة الملف بالكامل. الخبر السار؟ باستخدام Aspose.Pdf يمكنك تعديل التعتيم (opacity) وأنماط الدمج (blend modes) مباشرة في قاموس الموارد، ثم **حفظ PDF المعدل** في بضع أسطر من الشيفرة فقط.
@@ -178,8 +174,3 @@ pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، لا تتردد في ترك تعليق أدناه أو مراجعة مرجع Aspose.Pdf API للمزيد من التفاصيل.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

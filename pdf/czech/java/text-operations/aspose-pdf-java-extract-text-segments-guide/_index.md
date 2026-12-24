@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce textových segmentů z PDF pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -201,11 +196,3 @@ Zkuste implementovat toto řešení v jednom ze svých projektů! Pokud máte do
 
 5. **Jak mohu zlepšit výkon mé aplikace pro zpracování PDF?**  
    Optimalizujte využití paměti, zpracovávejte dávkově a v případě potřeby zvažte asynchronní operace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

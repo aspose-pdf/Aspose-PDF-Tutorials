@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση αντικαταστάσιμων συμβόλων σε αρχείο PDF
 
 ## Εισαγωγή
@@ -185,11 +179,3 @@ Console.WriteLine("\nReplaceable symbols rendered successfully during PDF creati
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση στο Aspose.PDF;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Ιστότοπος Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

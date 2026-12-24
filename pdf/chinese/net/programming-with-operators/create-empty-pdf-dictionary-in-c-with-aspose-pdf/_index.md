@@ -44,10 +44,6 @@ title: 使用 Aspose.Pdf 在 C# 中创建空 PDF 字典
 url: /zh/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf 在 C# 中创建空 PDF 字典
 
 如果您需要在处理 PDF 文件时 **创建空 PDF 字典** 对象，本指南将向您展示如何在 C# 中使用 Aspose.Pdf 库完成此操作。无论是构建自定义图形状态、添加新资源，还是为后续使用准备模板，下面的步骤都提供了完整、可运行的解决方案。
@@ -265,8 +261,3 @@ class Program
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

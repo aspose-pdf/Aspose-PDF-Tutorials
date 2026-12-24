@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie obsługi adnotacji PDF za pomocą Aspose.PDF Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -181,11 +176,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak otwierać i przechodzić przez 
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę ze sztuką manipulowania plikami PDF dzięki Aspose.PDF w Javie i odkryj pełen potencjał rozwiązań do zarządzania dokumentami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

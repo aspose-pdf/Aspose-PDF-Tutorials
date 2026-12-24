@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن النص ورسم المستطيل
 
 ## مقدمة
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 يجعل هذا من الأسهل الوصول إلى الفئات والطرق داخل مكتبة Aspose.PDF لمهامك.
-
 
 الآن بعد أن قمت بإعداد كل شيء، دعنا نقوم بتقسيم عملية البحث عن نص في ملف PDF ورسم مستطيل حوله إلى خطوات يمكن التحكم فيها.
 
@@ -200,11 +193,3 @@ Aspose.PDF for .NET هي مكتبة توفر طريقة شاملة لإنشاء 
 
 ### أين يمكنني تنزيل Aspose.PDF لـ .NET؟
 يمكنك تنزيل المكتبة من موقع Aspose، [هنا](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

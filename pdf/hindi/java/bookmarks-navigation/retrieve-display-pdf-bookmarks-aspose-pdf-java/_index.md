@@ -52,11 +52,6 @@ url: /hi/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java के साथ PDF बुकमार्क्स को Java में प्राप्त करने का तरीका
 
 ## परिचय
@@ -227,8 +222,3 @@ A: `outlineItem.setTitle("New Title")` का उपयोग करें औ�
 - [Aspose.PDF for Java के साथ PDF मेटाडेटा एक्सट्रैक्शन और सेविंग में महारत](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Aspose.PDF for Java का उपयोग करके PDF बुकमार्क्स बनाना और नेविगेशन प्रबंधन](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java का उपयोग करके PDFs में बुकमार्क्स इम्पोर्ट करना](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -25,10 +25,6 @@ title: Dokumentum PDF mentése – Hogyan adjunk hozzá ellipszist és konvertá
 url: /hu/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum PDF mentése – Hogyan adjunk hozzá ellipszist és konvertáljunk DOCX-et PDF-be
 
 Valaha szükséged volt **save document pdf**-re egy Word fájl szerkesztése után, de nem tudtad, hogyan helyezz el egy alakzatot a végső PDF-ben? Nem vagy egyedül. Sok projektben – számlák, szerződések vagy tervezési makettek – **convert docx to pdf**-t kell végrehajtani *és* grafikát kell rajzolni a kapott fájlra.
@@ -198,8 +194,3 @@ Kezdtük a problémával: **save document pdf** egy egyedi grafika hozzáadása 
 Nyugodtan módosítsd a koordinátákat, cseréld le az ellipszist egy másik alakzatra, vagy láncolj több oldalt egymás után. A határ csak a képzeleted, ha a **convert docx to pdf**-t programozott rajzolással kombinálod.
 
 Van kérdésed? Hagyj egy megjegyzést, vagy nézd meg a könyvtár hivatalos dokumentációját a mélyebb testreszabáshoz. Boldog kódolást, és élvezd az új stílusú PDF-eket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

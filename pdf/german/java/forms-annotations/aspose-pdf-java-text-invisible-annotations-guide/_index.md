@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fügen Sie mit Aspose.PDF für Java Text und unsichtbare Anmerkungen in PDFs hinzu
 
 ## Einführung
@@ -170,11 +165,3 @@ A: Ja, Aspose.PDF unterstützt verschiedene interaktive Inhaltstypen in Anmerkun
 - **Support-Forum:** [Aspose PDF Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesem Leitfaden sind Sie nun in der Lage, Ihre Java-Anwendungen mit erweiterten PDF-Anmerkungsfunktionen mithilfe von Aspose.PDF zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

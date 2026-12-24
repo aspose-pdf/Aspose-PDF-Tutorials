@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルから画像を抽出する
 
 ## 導入
@@ -135,11 +129,3 @@ PDFに画像がない場合、Aspose.PDF for .NETはエラーをスローしま�
 
 ### Aspose.PDF for .NET をインストールするにはどうすればよいですか?
 ダウンロードはこちらから [Aspose.PDF for .NET ページ](https://releases.aspose.com/pdf/net/) または、Visual Studio で NuGet を使用してインストールします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

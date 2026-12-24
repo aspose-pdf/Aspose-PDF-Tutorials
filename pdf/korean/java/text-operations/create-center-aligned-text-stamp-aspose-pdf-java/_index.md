@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF에 중앙 정렬 텍스트 스탬프 만들기
 
 ## 소개
@@ -189,11 +184,3 @@ PDF를 더욱 향상할 준비가 되셨나요? 지금 바로 이 기술들을 �
 - 무료 체험: [Java용 Aspose PDF를 사용해 보세요](https://releases.aspose.com/pdf/java/)
 - 임시 면허: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

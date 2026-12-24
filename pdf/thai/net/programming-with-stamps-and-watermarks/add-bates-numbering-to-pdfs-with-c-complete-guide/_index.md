@@ -22,10 +22,6 @@ title: เพิ่มหมายเลข Bates ให้กับไฟล์
 url: /th/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหมายเลข Bates ให้กับ PDF ด้วย C# – คู่มือฉบับเต็ม
 
 เคยต้องการ **add bates numbering** ให้กับ PDF แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—ทีมกฎหมาย, ผู้ตรวจสอบ, และผู้ที่ต้องจัดการชุดเอกสารขนาดใหญ่มักเจออุปสรรคนี้บ่อยครั้ง ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถใส่ตราประทับอัตโนมัติบนแต่ละหน้าโดยใช้ตัวระบุที่กำหนดเอง และคุณยังจะได้เรียนรู้ **how to add custom page numbers** ไปพร้อมกัน
@@ -215,8 +211,3 @@ We’ve just covered how to **add bates numbering** to a PDF using C#. By config
 Next steps? Try combining this with a batch processor that walks through a folder of PDFs, or experiment with different prefixes for each case type. You might also explore merging multiple PDFs after numbering them—useful for building comprehensive case bundles.
 
 Got questions about edge cases, or want to see how to embed the numbers in the footer instead of the header? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

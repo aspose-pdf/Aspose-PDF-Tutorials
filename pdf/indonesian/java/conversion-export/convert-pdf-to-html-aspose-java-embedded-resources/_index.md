@@ -62,10 +62,6 @@ url: /id/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resourc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PDF ke HTML dengan semua sumber daya tersemat menggunakan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -256,11 +252,3 @@ A: Optimalkan gambar dan kompres CSS/JS sebelum menyematkan, atau beralih ke mod
 - [Cara Menyematkan Gambar PNG dalam HTML dari PDF Aspose.PDF Java](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Mengonversi PDF ke HTML Multi‑halaman Menggunakan Aspose.PDF untuk Java: Panduan Lengkap](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Konversi PDF ke HTML dengan Substitusi Font Menggunakan Aspose.PDF untuk Java](/pdf/java/conversion-export/pdf-to-html-conversion-font-substitution-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

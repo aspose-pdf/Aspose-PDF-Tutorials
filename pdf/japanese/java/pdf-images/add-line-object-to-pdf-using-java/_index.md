@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFに線オブジェクトを追加する
-
 
 ## Javaを使用してPDFに線オブジェクトを追加する方法の紹介
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // 破線を作成します
 ### Aspose.PDF for Java の詳細情報はどこで入手できますか?
 
 Aspose.PDF for Javaの包括的なドキュメントとサンプルは、ドキュメントページにあります。 [ここ](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

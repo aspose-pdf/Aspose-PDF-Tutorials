@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF fájlok összefűzése
 
 ## Bevezetés
@@ -117,7 +111,6 @@ Minden alkalmazásban fontos a visszajelzés. Ez az üzenet megerősíti, hogy a
 
 Gratulálunk! Most megtanultad, hogyan fűzhetsz össze PDF fájlokat az Aspose.PDF for .NET segítségével! Ez a hatékony könyvtár egyszerűvé és hatékonnyá teszi az olyan feladatokat, mint a dokumentumok egyesítése. Akár a munkafolyamatodat egyszerűsíted, akár megosztásra készíted elő a dokumentumokat, a PDF fájlok programozott kezelésének ismerete kétségtelenül hasznos lesz.
 
-
 ## GYIK
 
 ### Mi az Aspose.PDF .NET-hez?  
@@ -134,11 +127,3 @@ Természetesen! Támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com
 
 ### Kaphatok ideiglenes licencet az Aspose.PDF-hez?  
 Igen, az Aspose ideiglenes licencet kínál, amelyet igényelhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

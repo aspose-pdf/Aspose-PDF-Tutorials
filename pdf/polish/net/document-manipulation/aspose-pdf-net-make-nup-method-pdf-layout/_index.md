@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie metody MakeNUp w Aspose.PDF .NET w celu uzyskania wydajnych układów PDF
 
 ## Wstęp
@@ -151,11 +144,3 @@ Skorzystaj z tej wiedzy i zacznij już dziś przekształcać swoje procesy zwią
 - **Zakup:** Uzyskaj licencję na pełny dostęp do funkcji na stronie [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby ocenić funkcje, odwiedzając stronę [strona do pobrania](https://releases.aspose.com/pdf/net/).
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję za pośrednictwem tego [połączyć](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

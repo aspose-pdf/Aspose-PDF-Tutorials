@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Bảng Trong Tài Liệu PDF
 
 ## Giới thiệu
@@ -140,11 +134,3 @@ Có, bạn có thể kiểm tra nội dung của các bảng trước khi xóa c
 
 ### Tôi có cần giấy phép trả phí để sử dụng Aspose.PDF cho .NET không?  
 Aspose.PDF cung cấp bản dùng thử miễn phí, nhưng để có đầy đủ chức năng, bạn sẽ cần phải mua [giấy phép](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για φόρμες PDF και σχολιασμούς για το Aspose.PDF Java
 
 Εξασκηθείτε στις διαδραστικές λειτουργίες PDF με τα ολοκληρωμένα εκπαιδευτικά μας σεμινάρια για φόρμες και σχολιασμούς Aspose.PDF για προγραμματιστές Java. Αυτοί οι πρακτικοί οδηγοί σάς δείχνουν πώς να δημιουργείτε και να συμπληρώνετε φόρμες PDF, να εφαρμόζετε λειτουργίες AcroForms και XFA, να προσθέτετε και να διαχειρίζεστε σχολιασμούς, σχόλια και στοιχεία σήμανσης. Κάθε εκπαιδευτικό σεμινάριο παρέχει λεπτομερή παραδείγματα κώδικα Java για τη δημιουργία διαδραστικών εγγράφων PDF που υποστηρίζουν την εισαγωγή δεδομένων από τον χρήστη, τη συνεργασία και τη δυναμική παρουσίαση περιεχομένου.
@@ -83,11 +78,3 @@
 - [Λήψη Aspose.PDF για Java](https://releases.aspose.com/pdf/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

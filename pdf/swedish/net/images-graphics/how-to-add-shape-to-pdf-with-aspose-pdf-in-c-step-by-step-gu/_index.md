@@ -44,10 +44,6 @@ title: Hur man lägger till en form i PDF med Aspose.PDF i C# – Steg‑för‑
 url: /sv/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lägger du till en form i PDF med Aspose.PDF i C# – Komplett handledning
 
 Har du någonsin undrat **hur man lägger till en form i PDF** utan att kämpa med lågnivå‑byte‑strömmar? I många verkliga applikationer behöver du markera ett område, understryka ett villkor eller helt enkelt rita en avgränsningsruta för ett signaturfält. Den goda nyheten är att Aspose.PDF gör detta till en barnlek. I den här guiden laddar vi ett PDF‑dokument i C#, ritar en rektangel och sparar resultatet – inget mer, inget mindre.
@@ -255,17 +251,10 @@ Känn dig fri att experimentera – kanske rita ett vattenstämpel, markera en t
 
 Lycka till med kodandet, och må dina PDF‑filer alltid se precis ut som du tänkt dig!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [How to Add Hyperlinks in PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

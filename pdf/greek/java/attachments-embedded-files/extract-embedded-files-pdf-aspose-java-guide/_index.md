@@ -58,11 +58,6 @@ url: /el/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξάγετε ενσωματωμένα αρχεία από PDF χρησιμοποιώντας το Aspose.PDF για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -194,8 +189,6 @@ A: Φιλτράρετε τα αντικείμενα `FileSpecification` με β�
 **Δοκιμή με:** Aspose.PDF for Java 25.3  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -207,10 +200,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Πώς να δημιουργήσετε ενσωματωμένα συνημμένα PDF με το Aspose.PDF για Java - Οδηγός προγραμματιστή](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Πώς να εξάγετε ενσωματωμένα αρχεία από ένα PDF Portfolio χρησιμοποιώντας το Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Κατακτήστε το Aspose.PDF Java: Πρόσβαση και διαχείριση ενσωματωμένων αρχείων σε PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

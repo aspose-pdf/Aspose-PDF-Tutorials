@@ -20,10 +20,6 @@ title: PDF-handtekeningen controleren in C# – Hoe ondertekende PDF-bestanden t
 url: /nl/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer PDF-handtekeningen in C# – Hoe ondertekende PDF-bestanden te lezen
 
 Heb je je ooit afgevraagd hoe je **PDF-handtekeningen** kunt **controleren** zonder je haar uit je hoofd te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze moeten verifiëren of een PDF digitale handtekeningen bevat en, zo ja, hoe die handtekeningen heten. Het goede nieuws? Met een paar regels C# en de **Aspose.Pdf**-bibliotheek kun je **ondertekende PDF**-documenten in een handomdraai **lezen**.
@@ -222,8 +218,3 @@ Volgende stappen die je kunt verkennen:
 Voel je vrij om te experimenteren—voeg bijvoorbeeld logging toe, of wikkel de logica in een herbruikbare service‑klasse. De mogelijkheden zijn net zo breed als de PDF’s die je tegenkomt.
 
 Als je vragen hebt, tegen een probleem aanloopt, of gewoon wilt delen hoe je dit fragment hebt uitgebreid, laat dan een reactie achter. Veel plezier met coderen, en geniet van de gemoedsrust die ontstaat wanneer je precies weet welke handtekeningen er in je PDF’s staan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

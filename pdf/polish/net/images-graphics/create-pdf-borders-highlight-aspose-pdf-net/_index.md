@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Twórz atrakcyjne wizualnie dokumenty PDF z wyróżnieniami obramowania za pomocą Aspose.PDF .NET
 ## Wstęp
 W dzisiejszym cyfrowym świecie tworzenie ustrukturyzowanych i wizualnie atrakcyjnych dokumentów jest niezbędne do skutecznej komunikacji. Niezależnie od tego, czy przygotowujesz raporty, faktury czy prezentacje, kluczowe jest zadbanie o to, aby Twoja treść się wyróżniała. Dzięki bibliotece Aspose.PDF .NET możesz bezproblemowo wyodrębniać akapity z plików PDF i wyróżniać je niestandardowymi obramowaniami, dzięki czemu Twoje dokumenty będą bardziej angażujące i profesjonalne. Ten samouczek przeprowadzi Cię przez proces wdrażania tej funkcji przy użyciu języka C#.
@@ -153,11 +146,3 @@ A5: Oczywiście. Możesz wyeksportować zmodyfikowany plik PDF lub zintegrować 
 - Narysuj obramowania wokół tekstu
 - Dostosuj wygląd PDF
 - Efektywna manipulacja plikami PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

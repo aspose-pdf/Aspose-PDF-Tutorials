@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wypełniony prostokąt
 
 ## Wstęp
@@ -179,11 +173,3 @@ Możesz kupić Aspose.PDF odwiedzając stronę zakupu [Tutaj](https://purchase.a
 
 ### Jakie typy kształtów mogę tworzyć za pomocą Aspose.PDF?
 Za pomocą biblioteki Aspose.PDF możesz tworzyć różne kształty, w tym prostokąty, okręgi, linie i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία Tagged PDF σε C# – Προσθήκη Επικεφ
 url: /el/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Tagged PDF σε C# – Προσθήκη Επικεφαλίδας & Προσβάσιμου Κειμένου
 
 Έχετε ποτέ χρειαστεί να **create tagged PDF** αρχεία αλλά δεν ήξερες από πού να ξεκινήσεις; Σε αυτό το οδηγό θα περάσουμε βήμα‑βήμα τις ακριβείς ενέργειες για να προσθέσετε επικεφαλίδα σε PDF, να ορίσετε προσβάσιμο κείμενο, και ακόμη να προσθέσετε μια νέα σελίδα σε PDF—όλα χρησιμοποιώντας το Aspose.Pdf για .NET.  
@@ -190,8 +186,3 @@ using (MemoryStream ms = new MemoryStream())
 ### TL;DR
 
 Τώρα γνωρίζετε πώς να **create tagged pdf** χρησιμοποιώντας το Aspose.Pdf, **add heading to pdf**, **set accessible text**, και **add page to pdf** όταν χρειάζεται. Το πλήρες, εκτελέσιμο παράδειγμα παραπάνω είναι έτοιμο να ενσωματωθεί σε οποιοδήποτε .NET project. Πειραματιστείτε με διαφορετικά επίπεδα επικεφαλίδας, γραμματοσειρές και επιπλέον ετικέτες—το επόμενο προσβάσιμο PDF σας είναι μόλις μερικές γραμμές μακριά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handtekeninginfo extraheren
 
 ## Invoering
@@ -148,11 +142,3 @@ Ja, met Aspose.PDF kunt u verschillende typen formuliervelden in een PDF openen 
 
 ### Hoe kan ik de details van het geëxtraheerde certificaat bekijken?
 Zodra het certificaat is opgeslagen als een `.cer` Als u een bestand hebt, kunt u het openen met een certificaatviewer of importeren in een certificaatarchief van het systeem voor nadere inspectie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

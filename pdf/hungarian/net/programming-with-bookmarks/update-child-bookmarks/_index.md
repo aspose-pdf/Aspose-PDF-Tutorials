@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyermekkönyvjelzők frissítése PDF fájlban
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Igen, az Aspose ideiglenes licencet biztosít, amelyet beszerezhet. [itt](https:
 
 ### Hol tudom megvásárolni az Aspose.PDF .NET-hez készült fájlt?
 Az Aspose.PDF for .NET fájlt a weboldalukról vásárolhatod meg. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

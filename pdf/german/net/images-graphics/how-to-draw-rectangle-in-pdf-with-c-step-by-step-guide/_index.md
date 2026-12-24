@@ -24,10 +24,6 @@ title: Wie man ein Rechteck in PDF mit C# zeichnet – Schritt‑für‑Schritt�
 url: /de/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Rechteck in PDF mit C# zeichnet – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man ein Rechteck** in ein PDF zeichnet, ohne sich mit der Low‑Level‑PDF‑Syntax herumzuschlagen? Sie sind nicht allein. Viele Entwickler stoßen auf Schwierigkeiten, wenn sie einen Begrenzungsrahmen, einen Hervorhebungsbereich oder ein einfaches dekoratives Element in einem erzeugten Dokument visualisieren müssen. Die gute Nachricht? Mit Aspose.Pdf für .NET ist das ein Kinderspiel.
@@ -224,8 +220,3 @@ Wir haben **wie man ein Rechteck in ein PDF zeichnet** mit Aspose.Pdf für C# be
 Als Nächstes können Sie **Formen in PDFs zeichnen** über Rechtecke hinaus erkunden – denken Sie an Kreise, Polylinien oder sogar benutzerdefinierte SVG‑Pfade. Oder Sie tauchen ein in Textdarstellung, Bildinsertion und PDF‑Formularmanipulation, um vollwertige Berichte zu erstellen. Die Aspose.Pdf‑Bibliothek bietet ein umfangreiches API, und mit den hier behandelten Grundlagen sind Sie bereit zu experimentieren.
 
 Viel Spaß beim Coden, und mögen Ihre PDFs immer genau so aussehen, wie Sie es sich vorstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

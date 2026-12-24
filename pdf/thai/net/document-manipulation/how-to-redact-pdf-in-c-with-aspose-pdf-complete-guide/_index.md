@@ -22,10 +22,6 @@ title: วิธีลบข้อมูลใน PDF ด้วย C# และ 
 url: /th/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบข้อมูลใน PDF ด้วย C# และ Aspose PDF – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีลบข้อมูลใน PDF** โดยไม่ต้องเสียเวลาไหม? บางทีคุณอาจได้รับสัญญาที่ซ่อนโลโก้ที่เป็นความลับ, หรือรายงานที่ยังคงแสดงรูปภาพตัวแทนที่คุณต้องการลบออก ในช่วงเวลานั้นคุณต้องการวิธีที่เชื่อถือได้และทำแบบโปรแกรมเมติกเพื่อกำจัดเนื้อหานั้น—โดยไม่ต้องใช้ Acrobat แบบแมนนวล
@@ -241,8 +237,3 @@ foreach (Page page in pdfDocument.Pages)
 - **การใส่ลายน้ำ** หลังการลบข้อมูลเพื่อบ่งบอกว่า “ผ่านการทำความสะอาด”
 
 ลองใช้ดู, ปรับตรรกะชื่อรูปภาพให้เหมาะกับไฟล์ของคุณ,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

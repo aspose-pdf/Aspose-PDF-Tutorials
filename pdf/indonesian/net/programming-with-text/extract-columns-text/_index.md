@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks Kolom Dalam File PDF
 
 ## Perkenalan
@@ -139,11 +133,3 @@ Ya, tetapi Anda perlu menggunakan teknologi OCR (Optical Character Recognition).
 
 ### Bagaimana cara menangani berkas PDF besar dengan ribuan halaman?  
 Untuk PDF berukuran besar, proses dokumen dalam potongan-potongan dengan mengekstrak teks dari beberapa halaman sekaligus untuk menghindari penggunaan memori yang tinggi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

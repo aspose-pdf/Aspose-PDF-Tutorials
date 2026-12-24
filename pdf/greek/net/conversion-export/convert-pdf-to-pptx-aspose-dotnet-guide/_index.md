@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή PDF σε PPTX με το Aspose.PDF για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -191,11 +184,3 @@ void ShowProgressOnConsole(PptxSaveOptions.ProgressEventHandlerInfo eventInfo)
 - **Αγορά και Άδεια Χρήσης**: Επίσκεψη [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες του Aspose.PDF με μια δωρεάν δοκιμαστική περίοδο διαθέσιμη στη διεύθυνση [Σελίδα λήψεων](https://releases.aspose.com/pdf/net/)
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας χρήσης για πλήρη πρόσβαση σε λειτουργίες από [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar tabelas PDF de ajuste automático com Aspose.PDF para .NET
 
 ## Introdução
@@ -189,11 +182,3 @@ Agora você domina como criar um documento PDF com uma tabela ajustada automatic
 - **Baixar Biblioteca**: [Lançamentos do NuGet](https://releases.aspose.com/pdf/net/)
 - **Licença de compra**: [Página de compra da Aspose](https://purchase.aspose.com/buy)
 - **Teste gratuito e licenciamento**: [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

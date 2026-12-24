@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ασφαλής Άδεια Χρήσης σε Αρχείο PDF
 
 ## Εισαγωγή
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Zip ροής: Αυτή η γραμμή αρχικοποιεί μια ροή για να διαβάσει το αρχείο άδειας χρήσης που είναι ενσωματωμένο στη συναρμολόγηση.
 - ZipFile zf: Εδώ, δημιουργούμε μια νέα παρουσία του `ZipFile` για να διαβάσετε τα περιεχόμενα του αρχείου zip.
 - MemoryStream ms: Αυτή η ροή μνήμης θα περιέχει το εξαγόμενο αρχείο άδειας χρήσης.
@@ -121,11 +114,3 @@ pdfDocument.Save("TestDocument.pdf");
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα με την άδειά μου;
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια από τον [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

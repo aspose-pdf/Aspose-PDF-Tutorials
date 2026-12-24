@@ -35,10 +35,6 @@ title: Как преобразовать PDF в резюме с помощью A
 url: /ru/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать PDF в резюме с помощью Aspose.Pdf.AI в C#
 
 Если вам нужно быстро **convert PDF to summary**, это руководство покажет полное, исполняемое решение. Вы увидите, как **summarize large PDF** документы, **save summary as PDF**, и **create summary copilot** с использованием Aspose.Pdf.AI SDK для .NET.
@@ -195,8 +191,3 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 - [Как конвертировать файлы MHT в PDF с помощью Aspose.PDF для .NET — пошаговое руководство](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [Как конвертировать файлы CGM в PDF с помощью Aspose.PDF для .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [Как конвертировать файлы CGM в PDF с помощью Aspose.PDF для .NET: руководство разработчика](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

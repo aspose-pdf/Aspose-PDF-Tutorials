@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-security-and-signatures/extract-signature-info/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Signature Info
 
 ## Introduction
@@ -148,11 +142,3 @@ Yes, Aspose.PDF allows you to access and manipulate various types of form fields
 
 ### How can I view the details of the extracted certificate?
 Once the certificate is saved as a `.cer` file, you can open it using any certificate viewer or import it into a system certificate store for further inspection.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

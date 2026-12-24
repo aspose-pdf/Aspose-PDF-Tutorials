@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट ब्लॉक संरचना तत्व
 
 ## परिचय
@@ -162,11 +156,3 @@ document.Save(dataDir + "TextBlockStructureElements.pdf");
 
 ### मैं अपनी पीडीएफ की पहुंच को और कैसे बेहतर बना सकता हूं?
 आप सहायक प्रौद्योगिकियों के लिए अधिक समृद्ध अनुभव प्रदान करने के लिए अधिक विस्तृत टैगिंग, छवियों के लिए वैकल्पिक पाठ, तथा अर्थ संरचना तत्वों का उपयोग करके पहुंच-क्षमता को बढ़ा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

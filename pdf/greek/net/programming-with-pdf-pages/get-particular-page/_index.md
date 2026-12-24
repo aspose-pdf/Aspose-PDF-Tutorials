@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη συγκεκριμένης σελίδας
 
 ## Εισαγωγή
@@ -142,11 +136,3 @@ System.Console.WriteLine("\nParticular page accessed successfully.\nFile saved a
 
 ### Υπάρχει όριο στον αριθμό των σελίδων που μπορώ να εξαγάγω;  
 Όχι, δεν υπάρχει όριο στον αριθμό των σελίδων που μπορείτε να εξαγάγετε ή να εργαστείτε, εφόσον η άδειά σας το υποστηρίζει.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

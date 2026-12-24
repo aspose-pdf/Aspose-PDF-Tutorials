@@ -52,10 +52,6 @@ title: C#에서 PDF 서명 검증 – 완전한 Aspose.Pdf 가이드
 url: /ko/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증 – 완전한 Aspose.Pdf 가이드
 
 .NET 애플리케이션에서 **PDF 서명을 검증**해야 하는 경우, 이 튜토리얼에서 정확한 방법을 보여드립니다. Aspose.Pdf를 사용해 **PDF 디지털 서명 검증**을 수행하고, 올바른 해시 알고리즘을 선택하며, 하나 또는 여러 서명에 대해 **PDF 서명 유효성 검사**를 하는 방법을 배울 수 있습니다.
@@ -252,14 +248,6 @@ class Program
 
 ---
 
-
 ## 다음에 배워야 할 내용은 무엇인가요?
 
-
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료는 단계별 설명과 완전한 코드 예제를 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

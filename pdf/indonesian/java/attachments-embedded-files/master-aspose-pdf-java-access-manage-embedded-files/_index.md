@@ -71,11 +71,6 @@ url: /id/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara mengekstrak lampiran dengan Aspose PDF untuk Java
 
 ## Pendahuluan
@@ -269,12 +264,3 @@ A: Kunjungi [forum dukungan Aspose](https://forum.aspose.com/c/pdf/10) atau kons
 - [Cara Membuat Lampiran PDF Tersemat dengan Aspose.PDF untuk Java - Panduan Pengembang](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Cara Menghapus Lampiran PDF Secara Efisien Menggunakan Aspose.PDF untuk Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Ekstrak file PDF tersemat dari PDF Portfolio dengan Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

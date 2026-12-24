@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में खाली पेज डालें
 
 ## परिचय
@@ -127,7 +121,6 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 और बस! आपने .NET के लिए Aspose.PDF का उपयोग करके अपने PDF दस्तावेज़ में सफलतापूर्वक एक खाली पृष्ठ जोड़ दिया है। चाहे आप दस्तावेज़ों को स्वचालित कर रहे हों, विभाजक जोड़ रहे हों, या बस PDF को तुरंत संशोधित कर रहे हों, Aspose.PDF ऐसा करने का एक सरल, कुशल तरीका प्रदान करता है।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न
 
 ### क्या मैं एक साथ कई पृष्ठ सम्मिलित कर सकता हूँ?
@@ -144,11 +137,3 @@ System.Console.WriteLine("\nEmpty page inserted successfully.\nFile saved at " +
 
 ### मैं बिना किसी सीमा के कोड का परीक्षण कैसे करूँ?
 आप अनुरोध कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) परीक्षण प्रयोजनों के लिए Aspose.PDF के पूर्ण कार्यात्मक संस्करण के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية التحقق من توقيعات PDF واكتشاف التلا
 url: /ar/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من توقيعات PDF واكتشاف التلاعب في C#
 
 إذا كنت بحاجة إلى **how to verify pdf** ملفات برمجياً، يوضح لك هذا الدليل طريقة موثوقة للتحقق من صحة توقيع PDF والتحقق من وجود تغييرات في PDF باستخدام مكتبة Aspose.Pdf. في نهاية البرنامج التعليمي ستكون قادرًا على اكتشاف ما إذا كان المستند قد تم تغييره بعد توقيعه.
@@ -222,8 +218,3 @@ Signature 0 compromised: False
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

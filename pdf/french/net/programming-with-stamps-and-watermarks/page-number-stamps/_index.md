@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tampons de numérotation de page dans le fichier PDF
 
 ## Introduction
@@ -162,11 +156,3 @@ Le code du guide calcule automatiquement le nombre total de pages, ce qui facili
 
 ### Puis-je utiliser Aspose.PDF dans d’autres langages de programmation ?  
 Bien que ce guide se concentre sur .NET, Aspose dispose de bibliothèques pour Java, Python et plus encore.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

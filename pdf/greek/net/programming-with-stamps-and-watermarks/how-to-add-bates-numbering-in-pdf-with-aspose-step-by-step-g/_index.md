@@ -46,10 +46,6 @@ title: Πώς να προσθέσετε αρίθμηση Bates σε PDF με τ�
 url: /el/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Αρίθμηση Bates σε PDF με το Aspose – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί **πώς να προσθέσετε αρίθμηση bates** σε ένα νομικό έγγραφο χωρίς να ξοδέψετε ώρες σε γραφικό περιβάλλον; Δεν είστε οι μόνοι. Σε πολλά δικηγορικά γραφεία, κυβερνητικούς οργανισμούς και ακόμη και μεγάλες επιχειρήσεις, η σήμανση κάθε σελίδας με ένα μοναδικό αναγνωριστικό είναι καθημερινή εργασία—και όμως μια μόνο γραμμή C# μπορεί να το κάνει παιχνιδάκι.
@@ -273,8 +269,3 @@ Saved Bates-numbered PDF to 'C:\Temp\BatesNumbered.pdf'.
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add Page Number Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo personalizar campos de formulario PDF con Aspose.PDF para .NET: guía paso a paso
 
 ## Introducción
@@ -168,11 +161,3 @@ Siguiendo esta guía, ha aprendido a usar Aspose.PDF para .NET eficazmente para 
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 
 Explora estos recursos para profundizar tu comprensión y ampliar tus capacidades con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

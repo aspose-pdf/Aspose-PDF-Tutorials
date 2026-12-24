@@ -19,10 +19,6 @@ title: แก้ไขความโปร่งใสของ PDF ใน C# �
 url: /th/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขความโปร่งใสของ PDF – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **แก้ไขความโปร่งใสของ PDF** แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายามทำให้บางส่วนของ PDF มีความโปร่งใสโดยไม่ต้องเขียนไฟล์ใหม่ทั้งหมด ข่าวดีคือ? ด้วย Aspose.Pdf คุณสามารถปรับค่า opacity และโหมดผสมโดยตรงใน resource dictionary แล้ว **บันทึก PDF ที่แก้ไข** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด  
@@ -176,8 +172,3 @@ pdfDocument.Save("YOUR_DIRECTORY/output.pdf");
 หัวข้อเหล่านี้ต่อยอดเทคนิคหลักและทำให้กระบวนการทำงานกับ PDF ของคุณมีประสิทธิภาพยิ่งขึ้น
 
 *เขียนโค้ดให้สนุก! หากเจออุปสรรคใด ๆ อย่าลังเลที่จะคอมเมนต์ด้านล่างหรือดูเอกสารอ้างอิง Aspose.Pdf API เพื่อศึกษาเชิงลึกต่อไป*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

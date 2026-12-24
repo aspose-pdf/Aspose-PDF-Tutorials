@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Platzieren von Text um das Bild in der PDF-Datei
 
 ## Einführung
@@ -193,11 +187,3 @@ Ja, mit dem `MarginInfo` Mit dem Objekt können Sie die Polsterung und Ränder z
 
 ### Ist es möglich, Links zum Text hinzuzufügen?
 Auf jeden Fall! Sie können Hyperlinks in den HTML-formatierten Text einbetten, indem Sie `<a>` Etikett.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

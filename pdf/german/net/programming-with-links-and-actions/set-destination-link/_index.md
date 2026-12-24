@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ziellink in PDF-Datei festlegen
 
 ## Einführung
@@ -134,11 +128,3 @@ Eine ausführlichere Dokumentation finden Sie [Hier](https://reference.aspose.co
 
 ### Wie erhalte ich Support für Aspose.PDF?
 Sie können auf die [Support-Forum](https://forum.aspose.com/c/pdf/10) für Hilfe und Anfragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

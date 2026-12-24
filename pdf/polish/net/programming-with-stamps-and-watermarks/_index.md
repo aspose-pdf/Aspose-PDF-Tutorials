@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie za pomocą pieczątek i znaków wodnych
-
 
 Samouczki „Programowanie ze stemplami i znakami wodnymi” dla .NET firmy Aspose.PDF przeprowadzą Cię przez kroki dodawania stempli i znaków wodnych do dokumentów PDF. Dowiesz się, jak dostosowywać stemple, stosować znaki wodne tekstowe i graficzne oraz zarządzać ich położeniem i wyglądem. Te samouczki pomogą Ci dodać warstwę zabezpieczeń i identyfikacji do plików PDF w łatwy i skuteczny sposób.
 
@@ -60,11 +53,3 @@ Samouczki „Programowanie ze stemplami i znakami wodnymi” dla .NET firmy Aspo
 | [Jak dodać znak wodny PDF – Dodaj nakładkę tekstową PDF z Aspose](./how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/) | Dowiedz się, jak dodać znak wodny tekstowy do pliku PDF przy użyciu Aspose.PDF dla .NET w prostym przewodniku krok po kroku. |
 | [Dodaj przezroczystość do PDF przy użyciu Aspose.PDF – Kompletny przewodnik C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Dowiedz się, jak zastosować przezroczystość w dokumentach PDF przy użyciu Aspose.PDF dla .NET w języku C# – krok po kroku. |
 | [Jak dodać numerację Bates w pliku PDF za pomocą Aspose – przewodnik krok po kroku](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) | Dowiedz się, jak w prosty sposób dodać numerację Bates do dokumentów PDF przy użyciu Aspose.PDF dla .NET, krok po kroku. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

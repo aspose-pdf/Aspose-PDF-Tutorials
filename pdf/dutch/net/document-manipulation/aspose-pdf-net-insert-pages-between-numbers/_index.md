@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina's invoegen in PDF met Aspose.PDF voor .NET: een uitgebreide handleiding voor naadloze documentmanipulatie
 
 ## Invoering
@@ -161,12 +154,3 @@ De volgende stappen zijn het verkennen van de aanvullende functies die Aspose.PD
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het implementeren van deze krachtige PDF-manipulatiefunctie en til uw documentbeheer naar een hoger niveau!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

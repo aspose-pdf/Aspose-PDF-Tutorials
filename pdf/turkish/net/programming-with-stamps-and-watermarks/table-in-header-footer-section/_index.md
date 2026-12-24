@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üstbilgi Altbilgi Bölümündeki Tablo
 
 ## giriiş
@@ -257,11 +251,3 @@ Destek için bize ulaşabilirsiniz [Aspose forumu](https://forum.aspose.com/c/pd
 
 ### PDF'in diğer bölümlerinde tablo oluşturabilir miyim?
 Kesinlikle! Altbilgilerde ve gövde bölümlerinde de tablolar oluşturabilirsiniz; sadece benzer adımları izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

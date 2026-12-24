@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξαγάγετε εικόνες από PDF χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ A5: Ενώ το Aspose.PDF εστιάζει σε εικόνες ράστερ, μ
 - **Λήψη τελευταίας έκδοσης**: [Εκδόσεις Aspose για PDF .NET](https://releases.aspose.com/pdf/net/)
 - **Αγορά Άδειας Χρήσης**: [Αγοράστε προϊόντα Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Αποκτήστε μια δωρεάν δοκιμή του Aspose.PDF](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

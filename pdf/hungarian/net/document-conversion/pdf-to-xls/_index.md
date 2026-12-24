@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ből XLS-be
 
 ## Bevezetés
@@ -105,12 +99,3 @@ Segítséget kérhetsz az Aspose támogatói fórumán [itt](https://forum.aspos
 
 ### Hol tudom megvásárolni az Aspose.PDF for .NET fájlt?
 Megvásárolhatod az Aspose.PDF fájlt .NET-hez [itt](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

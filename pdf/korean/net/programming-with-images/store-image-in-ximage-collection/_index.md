@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XImage 컬렉션에 이미지 저장
 
 ## 소개
@@ -169,11 +163,3 @@ Aspose 커뮤니티에서 도움을 요청할 수 있습니다. [여기](https:/
 
 ### PDF에 추가된 이미지에 압축을 적용할 수 있는 방법이 있나요?
 네, PDF에 이미지를 추가할 때 이미지 필터 유형을 지정하여 Flate와 같은 압축 방법을 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

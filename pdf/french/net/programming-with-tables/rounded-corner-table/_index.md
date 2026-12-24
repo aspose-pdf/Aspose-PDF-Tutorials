@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Table à coins arrondis en document PDF
 
 ## Introduction
@@ -172,11 +166,3 @@ Vous pouvez l'acheter directement auprès du [Page d'achat Aspose](https://purch
 
 ### Et si j'ai besoin d'aide ?
 Pour obtenir de l'aide, vous pouvez visiter les forums d'assistance Aspose à l'adresse [Assistance Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

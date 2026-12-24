@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.PDF ile Erişilebilir Etiketli PDF'ler Oluşturun: Adım Adım Kılavuz
 
 Engelli kullanıcılar da dahil olmak üzere herkesin içeriğinize etkili bir şekilde erişebilmesini sağlamak için erişilebilir PDF belgeleri oluşturmak esastır. Bu eğitim, Aspose.PDF for Java kullanarak etiketli bir PDF belgesi oluşturma sürecinde size rehberlik edecektir. Bu adımları izleyerek, erişilebilirliği nasıl artıracağınızı ve PDF dosyalarınızın yapısını nasıl iyileştireceğinizi öğreneceksiniz.
@@ -179,11 +174,3 @@ Listeler veya tablolar gibi daha karmaşık öğeleri etiketli belgelerinize ent
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bugün erişilebilir PDF'ler oluşturmaya başlayın ve belgelerinizin erişimini artırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

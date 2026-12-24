@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegankelijke getagde PDF's maken in Java met Aspose.PDF
 
 ## Invoering
@@ -188,11 +183,3 @@ De volgende stappen omvatten het experimenteren met geavanceerdere functies van 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose PDF-documentatie](https://reference.aspose.com/pdf/java/)
 - **Download**: Krijg toegang tot de nieuwste versies via [Aspose-releases](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

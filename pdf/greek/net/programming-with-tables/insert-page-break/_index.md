@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή αλλαγής σελίδας σε αρχείο PDF
 
 ## Εισαγωγή
@@ -160,11 +154,3 @@ Console.WriteLine("\nPage break inserted successfully.\nFile saved at " + dataDi
 
 ### Είναι δυνατή η δυναμική διαχείριση των διατάξεων PDF;  
 Ναι, το Aspose.PDF παρέχει διάφορα εργαλεία για τη δυναμική διαχείριση της διάταξης, συμπεριλαμβανομένου του χειρισμού αλλαγών σελίδας, περιθωρίων και άλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

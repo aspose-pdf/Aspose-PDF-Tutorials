@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất hình ảnh từ tệp PDF bằng Java
-
 
 Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách trích xuất hình ảnh từ tệp PDF bằng Java và thư viện Aspose.PDF cho Java. Trích xuất hình ảnh từ PDF có thể là một nhiệm vụ có giá trị trong nhiều ứng dụng khác nhau, từ phân tích nội dung đến thao tác hình ảnh. Đến cuối hướng dẫn này, bạn sẽ có thể trích xuất hình ảnh hiệu quả từ PDF bằng Java.
 
@@ -88,11 +81,3 @@ Aspose.PDF for Java hỗ trợ nhiều định dạng PDF và tương thích v�
 ### Tôi có thể tìm thêm tài liệu và nguồn lực ở đâu?
 
 Bạn có thể tìm thấy tài liệu, hướng dẫn và ví dụ chi tiết về Aspose.PDF cho Java trên trang web: [Tài liệu Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

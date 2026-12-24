@@ -7,12 +7,6 @@ weight: 150
 url: /net/annotations/strikeoutwords/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strike Out Words
 
 ## Introduction
@@ -178,11 +172,3 @@ You can adjust the thickness of the strikeout line by modifying the `Border` pro
 ### Is there a way to undo the strikeout after saving the document?
 
 Once the document is saved, the strikeout is permanent. If you need to retain the original text without the strikeout, consider saving a backup of the original document before applying any modifications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

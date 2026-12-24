@@ -44,10 +44,6 @@ url: /ko/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for Java를 사용하여 태그가 있는 PDF 만들기
 
 이 튜토리얼에서는 Aspose.PDF for Java를 사용하여 **태그가 있는 PDF** 파일을 만드는 방법을 배웁니다. 태깅은 화면 판독기가 해석할 수 있는 논리적 구조를 추가하여 PDF/UA 준수를 충족하고, PDF 언어를 설정하며, 완전한 접근성을 위한 헤더와 단락을 삽입할 수 있게 합니다. 단계별로 과정을 살펴보겠습니다.
@@ -213,10 +209,3 @@ A: [Aspose 공식 문서](https://reference.aspose.com/pdf/java/)에서 포괄�
 - [Aspose.PDF for Java를 사용하여 태그가 있는 PDF 만들기 및 관리: 문서 접근성 향상](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용한 이미지가 포함된 접근성 PDF 만들기: 태그가 있는 PDF 생성 완전 가이드](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용한 접근성 태그가 있는 표 만들기](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

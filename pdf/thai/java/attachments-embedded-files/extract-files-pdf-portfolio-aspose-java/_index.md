@@ -64,11 +64,6 @@ url: /th/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีดึงไฟล์ที่ฝังอยู่ใน PDF จากพอร์ตโฟลิโอ PDF โดยใช้ Aspose.PDF Java
 
 ## บทนำ
@@ -290,17 +285,8 @@ A5: แน่นอน! โปรดปฏิบัติตามเงื่�
 **ทดสอบกับ:** Aspose.PDF 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างไฟล์แนบ PDF ที่ฝังอยู่ด้วย Aspose.PDF for Java - คู่มือสำหรับนักพัฒนา](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [วิธีลบไฟล์แนบ PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF for Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Aspose PDF Java Tutorial: การเข้าถึงและจัดการไฟล์ฝังใน PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

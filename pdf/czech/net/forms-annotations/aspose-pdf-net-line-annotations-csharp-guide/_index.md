@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí anotací čar s Aspose.PDF .NET: Komplexní průvodce C#
 
 Máte potíže s extrakcí a správou vlastností řádkových anotací z PDF souborů pomocí C#? Ponořte se do tohoto komplexního průvodce o využití možností Aspose.PDF pro .NET. Tento tutoriál vás provede efektivním čtením řádkových anotací a využitím jejich vlastností, jako je poměr měřítka, označení jednotky, převodní faktor a oddělovač zlomků. Prozkoumejte, jak nastavit prostředí, implementovat funkce, prozkoumat praktické aplikace a optimalizovat výkon.
@@ -160,11 +153,3 @@ Aspose.PDF podporuje širokou škálu funkcí, včetně konverze dokumentů, úp
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Připojte se k fóru Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

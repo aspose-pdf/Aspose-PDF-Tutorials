@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validazione e verifica PDF
-
 
 Nell'ambito dei documenti PDF, garantirne la validità e l'integrità è fondamentale. La serie di tutorial che offriamo sulla convalida e la verifica dei PDF utilizzando Aspose.PDF per Java vi fornirà le competenze necessarie per verificare l'autenticità dei file PDF, rilevare eventuali alterazioni e garantire la conformità agli standard di settore. Questi tutorial sono rivolti a sviluppatori, professionisti del controllo qualità e chiunque abbia a cuore l'affidabilità dei propri documenti PDF.
 
@@ -33,11 +26,3 @@ L'ultima sezione dei nostri tutorial riguarda l'integrità e la conformità dei 
 ## Tutorial sulla convalida e la verifica dei PDF
 ### [Convalidare PDF in Java](./validate-pdf-in-java/)
 Scopri come convalidare i documenti PDF in Java utilizzando Aspose.PDF, garantendo l'integrità e la conformità dei tuoi file PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

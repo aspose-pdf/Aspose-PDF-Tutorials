@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Στοίχιση κύριου κειμένου σε PDF Floating Boxes με Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -199,12 +192,3 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 - **Υποστήριξη:** Για βοήθεια, επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να εφαρμόσετε στοίχιση κειμένου μέσα σε αιωρούμενα πλαίσια χρησιμοποιώντας το Aspose.PDF για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

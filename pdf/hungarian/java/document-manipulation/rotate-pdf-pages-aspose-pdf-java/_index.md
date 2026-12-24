@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF oldalak elforgatása fekvő helyzetbe az Aspose.PDF segítségével Java-hoz: Átfogó útmutató
 
 ## Bevezetés
@@ -158,11 +153,3 @@ V: Igen, bár elérhető egy ingyenes próbaverzió, a teljes hozzáféréshez l
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Reméljük, hogy ez az útmutató segített az Aspose.PDF for Java használatának megkezdésében. Ha bármilyen kérdése van, forduljon bizalommal a fent felsorolt támogatási csatornákon keresztül. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

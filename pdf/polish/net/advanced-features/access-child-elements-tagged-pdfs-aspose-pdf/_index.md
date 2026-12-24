@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uzyskiwanie dostępu i modyfikowanie elementów podrzędnych w oznaczonych plikach PDF przy użyciu Aspose.PDF dla .NET
 
 ## Wstęp
@@ -178,12 +171,3 @@ O: Tak, możesz uzyskać pomoc poprzez fora Aspose lub skontaktować się z dzia
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do efektywnego zarządzania i ulepszania oznaczonych plików PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

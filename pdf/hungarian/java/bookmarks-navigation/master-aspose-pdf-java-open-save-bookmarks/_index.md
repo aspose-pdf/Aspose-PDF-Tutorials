@@ -40,11 +40,6 @@ url: /hu/java/bookmarks-navigation/master-aspose-pdf-java-open-save-bookmarks/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF Java megnyitása és könyvjelzők létrehozása az Aspose.PDF for Java-val
 
 Ebben a bemutatóban megtudja, hogyan **PDF Java fájlok megnyitása**, **PDF Java dokumentumok mentése**, és **PDF generálása könyvjelzőkkel** az Aspose.PDF for Java segítségével. Akár tartalomkezelő rendszert, e‑könyv generátort vagy jogi dokumentum portált épít, ezek a lépések teljes irányítást adnak a PDF navigáció és kimenet felett.
@@ -224,17 +219,8 @@ A: Látogassa meg az [Aspose Documentation](https://reference.aspose.com/pdf/jav
 **Tesztelve a következővel:** Aspose.PDF 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Hogyan hozzunk létre PDF könyvjelzőket és kezeljük a navigációt az Aspose.PDF for Java használatával](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hogyan töröljünk könyvjelzőket PDF-ben az Aspose.PDF for Java segítségével](/pdf/java/bookmarks-navigation/aspose-pdf-java-bookmark-management/)
 - [Aspose PDF Java bemutató: PDF megnyitási műveletek vezérlése – Haladó útmutató](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

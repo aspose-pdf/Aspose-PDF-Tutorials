@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm văn bản vào tài liệu PDF bằng Aspose.PDF cho .NET
 
 Aspose.PDF for .NET là một API xử lý PDF mạnh mẽ cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi tài liệu PDF mà không cần phụ thuộc vào Adobe Acrobat. Ví dụ này minh họa cách thêm văn bản có kiểu vào tài liệu PDF hiện có với vị trí chính xác, phông chữ tùy chỉnh và thuộc tính màu. Thư viện Aspose.PDF cung cấp chức năng toàn diện để thao tác văn bản trong tài liệu PDF với giao diện lập trình đơn giản và trực quan.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt
 
@@ -46,11 +34,3 @@ PM> Install-Package Aspose.PDF
 ## Tài nguyên bổ sung
 - [Aspose.PDF cho Tài liệu .NET](https://docs.aspose.com/pdf/net/)
 - [Tài liệu tham khảo Aspose.PDF cho API .NET](https://reference.aspose.com/pdf/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

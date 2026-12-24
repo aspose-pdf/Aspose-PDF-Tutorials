@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg keresése és téglalap rajzolása
 
 ## Bevezetés
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Ez megkönnyíti az Aspose.PDF könyvtáron belüli osztályok és metódusok elérését a feladatokhoz.
-
 
 Most, hogy minden elő van készítve, bontsuk le kezelhető lépésekre a PDF-ben való szövegkeresés és a köré rajzolt téglalap folyamatát.
 
@@ -200,11 +193,3 @@ Bármilyen problémával vagy kérdéssel kapcsolatban felkeresheted az Aspose t
 
 ### Honnan tudom letölteni az Aspose.PDF fájlt .NET-hez?
 A könyvtárat letöltheted az Aspose weboldaláról, [itt](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Daftar Isi ke File PDF
 
 ## Perkenalan
@@ -161,11 +155,3 @@ Ya, Anda dapat menggunakan hyperlink untuk menautkan entri TOC ke PDF atau URL e
 
 ### Apakah Aspose.PDF mendukung TOC multi-level?  
 Ya, Aspose.PDF mendukung TOC multi-level untuk dokumen kompleks dengan sub-bagian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

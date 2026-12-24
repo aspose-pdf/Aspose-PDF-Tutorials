@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد مسافة السطور في ملف PDF
 
 ## مقدمة
@@ -154,11 +148,3 @@ doc.Save(dataDir);
 
 ### كيف أقوم بتعيين مسافة السطور للفقرات المتعددة؟  
 يمكنك التقديم `TextFormattingOptions` لكل واحد `TextFragment` أو `TextParagraph` للتحكم في المسافة بين الأسطر أو الفقرات المتعددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

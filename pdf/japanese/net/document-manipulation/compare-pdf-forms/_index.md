@@ -54,23 +54,11 @@ og_description: 2 つの PDF フォームファイルの明確な JSON レポー
 og_image_alt: Aspose.Pdf for .NET を使用して PDF フォームを比較し、JSON 差分レポートとサイドバイサイドのビジュアル差分を作成する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET を使用して PDF フォームを比較し、JSON とビジュアル差分を生成する
 このチュートリアルでは、Aspose.Pdf for .NET を使用してフォームフィールドを含む 2 つの PDF ドキュメントを比較する方法を示します。各フィールドの値を自動的に評価し、差分の詳細な JSON レポートを作成し、変更点を一目で確認できるサイドバイサイドのビジュアル差分 PDF を生成します。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -108,12 +96,3 @@ A: ファイルが正常にロードされていること（`File.Exists` のチ
 
 **Q: サイドバイサイド差分 PDF は元のフォームフィールドを保持しますか？**  
 A: `SideBySidePdfComparer.Compare` によって生成されるビジュアル差分は、差分をサイドバイサイドで示す新しいドキュメントであり、元の PDF のインタラクティブなフォームフィールドは保持されません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

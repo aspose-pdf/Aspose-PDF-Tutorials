@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση πληροφοριών συνημμένου
-
 
 ## Εισαγωγή
 
@@ -89,11 +82,3 @@ if (attachments.size() > 0) {
 ### Πώς μπορώ να προσθέσω νέα συνημμένα σε ένα PDF;
 
 Μπορείτε να προσθέσετε συνημμένα σε ένα έγγραφο PDF χρησιμοποιώντας το `AttachmentCollection.add()` μέθοδος. Απλώς δώστε το όνομα, την περιγραφή και το περιεχόμενο του συνημμένου και αυτό θα προστεθεί στο έγγραφο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

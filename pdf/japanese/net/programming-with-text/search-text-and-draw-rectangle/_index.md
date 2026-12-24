@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストを検索して四角形を描く
 
 ## 導入
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 これにより、タスクの Aspose.PDF ライブラリ内のクラスとメソッドに簡単にアクセスできるようになります。
-
 
 すべての設定が完了したら、PDF 内のテキストを検索し、その周囲に四角形を描画するプロセスを管理しやすい手順に分解してみましょう。
 
@@ -200,11 +193,3 @@ Aspose.PDF for .NET は、C# およびその他の .NET 言語で使用するよ
 
 ### Aspose.PDF for .NET はどこからダウンロードできますか?
 ライブラリはAsposeのウェブサイトからダウンロードできます。 [ここ](https://releases。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

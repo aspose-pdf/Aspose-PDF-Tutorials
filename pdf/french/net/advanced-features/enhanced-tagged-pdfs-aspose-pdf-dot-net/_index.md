@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez des PDF balisés accessibles avec Aspose.PDF pour .NET : améliorez les titres, le texte alternatif et la mise en page.
 
 ## Introduction
@@ -202,11 +195,3 @@ Essayez d’implémenter ces améliorations sur différents types de documents e
 - [Documentation](https://reference.aspose.com/pdf/net/)
 - [Télécharger](https://releases.aspose.com/pdf/net/)
 - [Licence d'achat](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

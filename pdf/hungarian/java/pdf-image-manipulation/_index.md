@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF képmanipuláció
-
 
 PDF dokumentumok manipulálásában a képek kiemelt fontossággal bírnak. Az Aspose.PDF for Java segítségével a PDF képmanipuláció lehetőségeinek tárházát tárhatod fel. Oktatóanyag-sorozatunkban végigvezetünk a PDF fájlokban található képek Java használatával történő manipulálásának bonyolultságain. Akár képeket szeretne kinyerni, szerkeszteni, cserélni vagy optimalizálni, ezek az oktatóanyagok felvértezik Önt a céljai hatékony eléréséhez szükséges tudással és gyakorlati tapasztalattal.
 
@@ -49,11 +42,3 @@ Tanuld meg, hogyan azonosíthatod a színes vagy fekete-fehér képeket PDF-fáj
 Tanuld meg, hogyan cserélhetsz képeket PDF fájlokban Java nyelven az Aspose.PDF for Java segítségével. Lépésről lépésre útmutató kódpéldákkal a zökkenőmentes képcseréhez.
 ### [PDF képek DPI vagy PPI beállítása Java használatával](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 Optimalizálja a PDF képminőségét lépésről lépésre szóló útmutatónkkal, amely bemutatja a DPI/PPI beállítását PDF-ben Java használatával. Ismerje meg, hogyan javíthatja dokumentumai minőségét nyomtatásra és digitális megjelenítésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

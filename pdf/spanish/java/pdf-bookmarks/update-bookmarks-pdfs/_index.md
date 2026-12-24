@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar marcadores en archivos PDF
-
 
 ## Introducción
 
@@ -116,11 +109,3 @@ Aunque Aspose.PDF para Java es una biblioteca versátil, es fundamental revisar 
 ### ¿Dónde puedo encontrar más recursos y documentación para Aspose.PDF para Java?
 
 Puede encontrar documentación completa, tutoriales y recursos adicionales para Aspose.PDF para Java en el sitio web de Aspose: [aquí](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

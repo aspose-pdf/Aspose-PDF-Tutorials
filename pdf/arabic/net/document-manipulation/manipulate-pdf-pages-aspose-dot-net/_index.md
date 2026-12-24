@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # معالجة صفحات PDF بكفاءة باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -190,11 +183,3 @@ pageEditor.Save(outputDir);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ في معالجة ملفات PDF بكفاءة باستخدام Aspose.PDF اليوم واكتشف إمكانات جديدة في مهام معالجة المستندات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

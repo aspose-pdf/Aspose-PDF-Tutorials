@@ -34,10 +34,6 @@ title: Jak vytvořit prázdný PDF slovník pomocí Aspose.PDF v C#
 url: /cs/net/programming-with-document/how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný PDF slovník pomocí Aspose.PDF v C#
 
 Pokud potřebujete **vytvořit prázdný PDF slovník** při zpracování PDF souboru, tento návod vám ukáže, jak to provést pomocí Aspose.PDF pro .NET. Ať už upravujete průhlednost, režimy míchání nebo jakýkoli vlastní grafický stav, níže uvedené kroky vám umožní bezpečně a efektivně editovat slovník `ExtGState`.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create & Fill Rectangles in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

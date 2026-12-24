@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเพิ่มภาพวาดด้วยสีโปร่งใสใน PDF โดยใช้ Java
-
 
 ## การแนะนำ
 
@@ -111,11 +104,3 @@ public class AddDrawingToPDF {
 ### ฉันสามารถหาข้อมูลและเอกสารเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถดูเอกสาร Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference.aspose.com/pdf/java/) เพื่อรับข้อมูลที่ครอบคลุมเกี่ยวกับการใช้ API รวมถึงตัวอย่างโค้ดและคำแนะนำโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

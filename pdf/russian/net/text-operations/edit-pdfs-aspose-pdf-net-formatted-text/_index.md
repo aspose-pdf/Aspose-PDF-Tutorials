@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как редактировать PDF-файлы с помощью Aspose.PDF для .NET: легкое добавление форматированного текста
 
 ## Введение
@@ -179,11 +172,3 @@ A5: Да, он поддерживает кроссплатформенную р�
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/pdf/10)
 
 Воспользуйтесь возможностями Aspose.PDF для .NET и измените способ обработки PDF-файлов в своих проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

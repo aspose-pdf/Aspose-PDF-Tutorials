@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabellen maken en stylen in een PDF-document met Aspose.PDF voor Java
 
 ## Invoering
@@ -212,11 +207,3 @@ A: U kunt de randen, celopvulling, tekstuitlijning, lettertypen en meer aanpasse
 
 **V5: Hoe ga ik om met grote datasets bij het maken van tabellen in PDF's met Aspose.PDF voor Java?**
 A: Optimaliseer de prestaties door indien nodig gegevens te pagineren en gebruik te maken van efficiënte geheugenbeheertechnieken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中新增圖像印章
 
 ## 介紹
@@ -141,11 +135,3 @@ Aspose.PDF 支援各種影像格式，包括 JPEG、PNG 和 BMP。
 
 ### 在哪裡可以找到有關 Aspose.PDF 的更多文件？  
 您可以探索完整的 API 參考和文檔 [這裡](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

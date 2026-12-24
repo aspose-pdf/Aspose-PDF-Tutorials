@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guía: Configuración de metadatos XMP con Aspose.PDF .NET
 
 ## Introducción
@@ -159,11 +152,3 @@ Explore la extensa documentación o experimente con otras funciones como la extr
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/pdf/net/)
 
 Explore estos recursos para profundizar su comprensión y aprovechar al máximo el potencial de Aspose.PDF en sus proyectos. Para obtener más ayuda, visite [Foro de PDF de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

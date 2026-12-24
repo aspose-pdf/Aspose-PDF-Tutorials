@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पासवर्ड बदलें
 
 ## परिचय
@@ -129,11 +123,3 @@ PDF फ़ाइल का पासवर्ड बदलना एक चु�
 
 ### मैं Aspose.PDF के बारे में अधिक जानकारी कहां पा सकता हूं?
 विस्तृत दस्तावेज़ीकरण के लिए, यहां जाएं [Aspose.रेफरेंस](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

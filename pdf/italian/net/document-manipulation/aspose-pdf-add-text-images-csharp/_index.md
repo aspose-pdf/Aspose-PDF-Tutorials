@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere testo e immagini ai PDF con Aspose.PDF per .NET: una guida completa
 
 Nell'era digitale, creare documenti PDF dinamici e visivamente accattivanti è fondamentale in diversi settori. Che si tratti di documentazione legale o brochure di marketing, gli sviluppatori spesso devono aggiungere frammenti di testo e immagini in linea tramite codice C#. Con Aspose.PDF per .NET, è possibile ottenere questo risultato con precisione e semplicità.
@@ -185,11 +178,3 @@ Pronti a portare le vostre capacità di manipolazione PDF a un livello superiore
 - **Forum di supporto**: [Ottieni aiuto](https://forum.aspose.com/c/pdf/10)
 
 Con queste risorse e le tue nuove conoscenze, sarai pronto a migliorare le tue capacità di gestione dei PDF nelle applicazioni .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

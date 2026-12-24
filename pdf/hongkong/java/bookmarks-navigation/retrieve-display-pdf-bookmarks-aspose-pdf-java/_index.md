@@ -51,11 +51,6 @@ url: /zh-hant/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pd
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 取得 PDF 書籤
 
 ## 簡介
@@ -225,8 +220,3 @@ A: 使用 `outlineItem.setTitle("New Title")`，然後呼叫 `document.save("upd
 - [精通 Aspose.PDF for Java 的 PDF 中繼資料擷取與儲存](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [如何使用 Aspose.PDF for Java 建立 PDF 書籤與管理導航](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [如何使用 Aspose.PDF for Java 匯入書籤至 PDF](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

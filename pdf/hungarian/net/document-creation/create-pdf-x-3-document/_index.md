@@ -69,23 +69,11 @@ og_description: Lépésről lépésre útmutató egy PDF felépítéséhez, olda
 og_image_alt: Útmutató, amely bemutatja, hogyan hozhatunk létre PDF-et, adhatunk hozzá három oldalt, konvertálhatunk PDF/X‑3 formátumba és menthetjük el az Aspose.Pdf for .NET használatával.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/X‑3 dokumentum létrehozása három oldallal az Aspose.Pdf for .NET használatával
 Ebben a bemutatóban megtanulja, hogyan generáljon egy új PDF dokumentumot az Aspose.Pdf for .NET segítségével, hogyan szúrjon be három üres oldalt, hogyan konvertálja a fájlt PDF/X‑3 kompatibilitásra a konverziós hibák rögzítése mellett, és végül hogyan írja az eredményt a lemezre. Ez a megközelítés hasznos, ha a semmiből ipari szabványú PDF/X‑3 fájlokat kell előállítani.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-creation/create-pdf-x-3-document" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -123,12 +111,3 @@ A: Igen, a `pdfDoc.Convert` metódus létrehozza vagy felülírja a `conversionL
 
 **Q: Mi történik, ha a dokumentumot nem lehet PDF/X‑3 kompatibilissé tenni még a problémás objektumok törlése után sem?**  
 A: Ha a konverzió továbbra is sikertelen, az Aspose.Pdf kivételt dob; a `using` blokk továbbra is felszabadítja a `Document`-et, és a részleges kimenet nem kerül mentésre, mivel a `pdfDoc.Save` csak sikeres konverzió után kerül meghívásra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

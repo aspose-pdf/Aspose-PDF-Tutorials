@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 특정 주석 추출
-
 
 ## 소개
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java는 텍스트 주석, 강조 주석, 사용자 지정 스탬�
 ### 주석을 추출할 때 출력 형식을 사용자 정의할 수 있나요?
 
 네, 필요에 따라 주석을 추출할 때 출력 형식을 사용자 지정할 수 있습니다. Aspose.PDF for Java는 추출된 주석 데이터를 처리하고 서식을 지정하는 데 있어 유연성을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

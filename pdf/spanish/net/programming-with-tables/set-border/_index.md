@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer borde en PDF a tabla
 
 ## Introducción
@@ -184,11 +178,3 @@ Puede definir cada ancho de columna por separado utilizando una cadena de anchos
 
 ### ¿Hay alguna forma de aplicar estilos a las celdas de la tabla?  
 ¡Por supuesto! Puedes configurar varias propiedades, como el color de fondo, el estilo del texto y la alineación. `Cell` objeto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

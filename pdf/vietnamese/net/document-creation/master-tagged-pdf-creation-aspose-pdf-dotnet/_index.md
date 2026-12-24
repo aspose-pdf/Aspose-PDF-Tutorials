@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo PDF có gắn thẻ với Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Sau đây là một số ứng dụng thực tế để tạo tệp PDF có gắ
 - **Tối ưu hóa kích thước hình ảnh**: Sử dụng hình ảnh có kích thước phù hợp để giảm thời gian tải và kích thước tệp.
 ## Phần kết luận
 Tạo PDF có gắn thẻ bằng Aspose.PDF cho .NET rất đơn giản với hướng dẫn phù hợp. Bằng cách thiết lập thuộc tính tài liệu, thêm liên kết và nhúng hình ảnh, bạn có thể tạo tài liệu dễ truy cập, thân thiện với SEO. Tiếp tục khám phá các khả năng của Aspose.PDF bằng cách tìm hiểu sâu hơn về tài liệu toàn diện của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

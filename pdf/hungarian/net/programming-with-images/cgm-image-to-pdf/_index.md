@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM kép PDF-be
 
 ## Bevezetés
@@ -134,11 +128,3 @@ A teljes dokumentációt megtekintheti [itt](https://reference.aspose.com/pdf/ne
 
 ### Van elérhető próbaverzió az Aspose.PDF-hez?  
 Igen, az ingyenes próbaverzióval kipróbálhatod az Aspose.PDF for .NET összes funkcióját. Töltsd le. [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

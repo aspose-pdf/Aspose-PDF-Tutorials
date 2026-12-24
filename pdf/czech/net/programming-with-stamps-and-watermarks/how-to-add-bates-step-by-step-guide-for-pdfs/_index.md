@@ -23,10 +23,6 @@ title: Jak přidat Bates – krok za krokem průvodce pro PDF
 url: /cs/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat Bates – Kompletní PDF průvodce
 
 Už jste se někdy zamýšleli **jak přidat bates** do právního PDF, aniž byste narušili prohledávatelný text? Nejste v tom sami. V mnoha advokátních kancelářích a e‑discovery projektech je číslo Bates nezbytným zápatím, ale zároveň ho chcete, aby byl neviditelný pro OCR nástroje. Tento tutoriál ukazuje **jak přidat bates** pomocí Aspose.Pdf pro .NET a zároveň se podíváme na **add bates number pdf**, **add custom stamp pdf**, **add invisible watermark pdf** a dokonce i **add page footer pdf** v jedné přehledné řešení.
@@ -218,8 +214,3 @@ Probrali jsme **jak přidat bates** do PDF od začátku až do konce, předvedli
 Další kroky? Zkuste nahradit textové razítko obrázkovým, experimentujte s různými typy artefaktů nebo integrujte tuto logiku do služby pro hromadné zpracování, která automaticky očísluje každý dokument ve složce. Možnosti jsou nekonečné a nyní máte pevný základ, na kterém můžete stavět.
 
 Šťastné kódování a ať jsou vaše PDF vždy perfektně očíslovaná!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

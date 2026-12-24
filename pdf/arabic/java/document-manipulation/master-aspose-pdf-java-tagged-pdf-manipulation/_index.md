@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع ملفات PDF المُعلَّمة في Java باستخدام Aspose.PDF
 
 ## مقدمة
@@ -191,11 +186,3 @@ document.save(dataDir + "/ModifiedTaggedPDF.pdf");
 - [تنزيل أحدث إصدار](https://releases.aspose.com/pdf/java/)
 - [شراء الاشتراكات](https://purchase.aspose.com/buy)
 - [معلومات عن النسخة التجريبية المجانية](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

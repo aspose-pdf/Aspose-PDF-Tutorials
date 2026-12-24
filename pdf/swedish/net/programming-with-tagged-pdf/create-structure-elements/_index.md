@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa strukturelement
 
 ## Introduktion
@@ -202,11 +196,3 @@ Du kan få tillgång till detaljerad dokumentation [här](https://reference.aspo
 
 ### Finns det en gratis provperiod tillgänglig?
 Absolut! Kolla in den kostnadsfria provperioden [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

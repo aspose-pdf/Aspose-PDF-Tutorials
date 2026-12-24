@@ -25,10 +25,6 @@ title: Πώς να επαληθεύσετε την εγκατάσταση ενό
 url: /el/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαληθεύσετε την Εγκατάσταση ενός Πακέτου NuGet με το PowerShell
 
 Η επαλήθευση της εγκατάστασης ενός πακέτου NuGet στο PowerShell είναι μια συνηθισμένη εργασία για διαχειριστές Windows. Αν ποτέ αναρωτηθήκατε αν το πακέτο πραγματικά εγκαταστάθηκε στο σύστημά σας, αυτός ο οδηγός σας δείχνει ακριβώς πώς να επαληθεύσετε την εγκατάσταση — χωρίς εικασίες.  
@@ -186,8 +182,3 @@ catch {
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε το `Aspose.PDF` με άλλη βιβλιοθήκη, πειραματιστείτε με το `-Scope CurrentUser`, ή γράψτε ένα script για μαζική εγκατάσταση πολλαπλών πακέτων για έναν νέο υπολογιστή. Και αν αντιμετωπίσετε ιδιόμορφα προβλήματα, θυμηθείτε τις παραπάνω συμβουλές αντιμετώπισης – ειδικά τους ελέγχους παρόχου και πολιτικής εκτέλεσης.
 
 Καλή προγραμματιστική, και εύχομαι οι εγκαταστάσεις σας να είναι πάντα επαληθεύσιμες!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή κειμένου σε αρχεία PDF
-
 
 ## Εισαγωγή στην Αλλαγή Κειμένου σε Αρχεία PDF
 
@@ -112,11 +105,3 @@ public class TextToPDFConverter {
 ### Πώς μπορώ να χειριστώ σφάλματα κατά τη χρήση του Aspose.PDF για Java;
 
 Μπορείτε να εφαρμόσετε χειρισμό σφαλμάτων στην εφαρμογή Java σας για να χειριστείτε τυχόν εξαιρέσεις που ενδέχεται να προκύψουν κατά την επεξεργασία PDF. Συμβουλευτείτε την τεκμηρίωση για βέλτιστες πρακτικές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

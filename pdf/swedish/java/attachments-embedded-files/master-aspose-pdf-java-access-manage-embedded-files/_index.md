@@ -71,11 +71,6 @@ url: /sv/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar bilagor med Aspose PDF för Java
 
 ## Introduktion
@@ -267,12 +262,3 @@ A: Besök [Aspose's support forum](https://forum.aspose.com/c/pdf/10) eller kons
 - [Hur man skapar inbäddade PDF‑bilagor med Aspose.PDF för Java – En utvecklarguide](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Hur man tar bort PDF‑bilagor effektivt med Aspose.PDF för Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Extrahera inbäddade PDF‑filer från en PDF‑portfölj med Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

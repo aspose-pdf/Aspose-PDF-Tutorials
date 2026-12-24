@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képelhelyezések
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Igen, megteheti, de a képek kibontása előtt fel kell oldania a PDF zárolás�
 
 ### Az Aspose.PDF for .NET minden .NET keretrendszeren működik?  
 Igen, támogatja a .NET Framework, a .NET Core és a .NET 5 és újabb verziókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

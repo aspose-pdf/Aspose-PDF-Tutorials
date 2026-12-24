@@ -58,10 +58,6 @@ title: Cargar documento PDF y convertir a PDF/X‑4 – Guía completa
 url: /es/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar documento PDF y convertir a PDF/X‑4 – Guía completa
 
 ¿Alguna vez necesitaste **cargar documento PDF** en una aplicación .NET y no estabas seguro de cómo lograr la conformidad con PDF/X‑4? No estás solo—muchos desarrolladores se topan con ese obstáculo al intentar cumplir con los estándares de impresión. En este tutorial recorreremos paso a paso **cómo convertir pdfx4**, mostrándote el código para **guardar el PDF convertido** al final del proceso.  
@@ -221,8 +217,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Cómo convertir PDFs a PDF/X-4 usando Aspose.PDF for .NET: Guía paso a paso](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Cómo convertir páginas PDF a imágenes usando Aspose.PDF for .NET (Guía paso a paso)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

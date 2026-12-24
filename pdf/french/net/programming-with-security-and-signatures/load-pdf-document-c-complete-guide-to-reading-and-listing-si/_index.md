@@ -24,10 +24,6 @@ title: Charger un document PDF en C# – Guide complet pour lire et lister les s
 url: /fr/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un document PDF C# – Comment lire et lister toutes les signatures numériques
 
 Vous avez déjà eu besoin de **charger un document PDF C#** juste pour savoir qui l’a signé ? Peut‑être que vous auditez des contrats ou que vous construisez un workflow qui bloque les fichiers non signés. Dans tous les cas, le problème est le même : vous avez un PDF, vous voulez **lire les signatures PDF**, et vous ne voulez pas écrire un analyseur à moitié fini.
@@ -259,8 +255,3 @@ Essayez‑la, modifiez le format de sortie, ou intégrez le code dans un pipelin
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *Texte alternatif de l’image : sortie console du chargement du document PDF C# affichant la liste des noms de signature*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

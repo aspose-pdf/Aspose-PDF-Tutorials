@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Tutorial: Optimizing PDF Fonts with Aspose.PDF .NET
 ## Introduction
 Managing fonts in PDFs is crucial for reducing file size and improving efficiency. This guide focuses on using Aspose.PDF .NET to remove unnecessary fonts, replacing them with a professional font like Arial Bold.
@@ -144,11 +137,3 @@ By following this guide, you’ve learned how to optimize PDFs using Aspose.PDF 
 - [Free Trial](https://releases.aspose.com/pdf/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

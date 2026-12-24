@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में दोहराए जाने वाले कॉलम जोड़ें
 
 ## परिचय
@@ -185,11 +179,3 @@ doc.Save(outFile);
 
 ### क्या मैं टेबल लेआउट को और अधिक अनुकूलित कर सकता हूँ?
 बिल्कुल! Aspose.PDF टेबल शैलियों को अनुकूलित करने के लिए व्यापक सुविधाएँ प्रदान करता है, जिसमें बॉर्डर, पैडिंग, संरेखण और बहुत कुछ शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF にローカル リンクを追加する: 開発者ガイド
 
 ## 導入
@@ -185,12 +178,3 @@ Aspose.PDF は、Windows 環境全体で .NET Framework 4.5 以降と互換性�
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用して、Aspose.PDF for .NET の理解を深め、スキルを向上させましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat PDF dari JPG di C# – Panduan Lengkap dengan Pemotongan dan Halaman
 url: /id/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dari JPG di C# – Panduan Lengkap dengan Pemotongan dan Halaman Baru
 
 Pernah perlu **membuat PDF dari JPG** tetapi tidak yakin bagaimana cara menyimpan hanya bagian yang Anda inginkan? Anda tidak sendirian. Dalam banyak aplikasi—seperti faktur, kwitansi, atau buku foto—pengembang harus mengubah gambar menjadi PDF sambil membuang tepi yang tidak diinginkan.  
@@ -257,8 +253,3 @@ Cobalah: ubah logika pemotongan, bereksperimen dengan halaman A4, atau rangkaika
 - **Menggabungkan beberapa PDF** menggunakan `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Setiap topik tersebut dibangun di atas dasar yang baru saja Anda kuasai, sehingga Anda berada pada posisi yang tepat untuk mengeksplorasinya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

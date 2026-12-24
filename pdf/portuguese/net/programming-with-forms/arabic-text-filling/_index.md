@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preenchimento de texto em árabe
 
 ## Introdução
@@ -126,11 +120,3 @@ Sim, você pode experimentar o Aspose.PDF gratuitamente baixando a versão de te
 
 ### Como posso obter suporte para o Aspose.PDF?
 Você pode obter suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

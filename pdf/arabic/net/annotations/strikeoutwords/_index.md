@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # شطب الكلمات
 
 ## مقدمة
@@ -178,11 +172,3 @@ document.Save(dataDir);
 ### هل هناك طريقة للتراجع عن الشطب بعد حفظ المستند؟
 
 بمجرد حفظ المستند، يصبح الشطب نهائيًا. إذا كنت ترغب في الاحتفاظ بالنص الأصلي دون الشطب، ففكّر في حفظ نسخة احتياطية من المستند الأصلي قبل إجراء أي تعديلات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

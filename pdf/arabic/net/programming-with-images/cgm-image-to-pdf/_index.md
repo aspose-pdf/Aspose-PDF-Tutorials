@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صورة CGM إلى PDF
 
 ## مقدمة
@@ -134,11 +128,3 @@ Aspose.PDF for .NET هي مكتبة قوية تسمح للمطورين بإنش�
 
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.PDF؟  
 نعم، يمكنك استخدام النسخة التجريبية المجانية لتجربة جميع ميزات Aspose.PDF لـ .NET. حمّلها. [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملفات PDF سهلة الوصول تحتوي على صور باستخدام Aspose.PDF لـ Java
 
 **دليل كامل لإنشاء ملفات PDF مع ميزات إمكانية الوصول**
@@ -122,11 +117,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - [منتدى دعم مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإنشاء مستندات PDF سهلة الاستخدام واحترافية باستخدام Aspose.PDF لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

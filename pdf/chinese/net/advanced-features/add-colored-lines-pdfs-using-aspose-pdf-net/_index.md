@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 为 PDF 添加彩色线条图层：综合指南
 
 ## 介绍
@@ -197,11 +190,3 @@ doc.Save(dataDir);
 - “增强 PDF 文档”
 - “向 PDF 添加线条”
 - 《PDF可视化技术》
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

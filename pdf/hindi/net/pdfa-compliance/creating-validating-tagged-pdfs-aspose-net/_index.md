@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ एक्सेसिबिलिटी के लिए टैग किए गए PDF बनाएं और सत्यापित करें
 
 स्क्रीन रीडर अनुकूलता के लिए सुलभ PDF दस्तावेज़ बनाना आवश्यक है, जो PDF/UA जैसे पहुँच मानकों को पूरा करता है। यह मार्गदर्शिका आपको टैग किए गए PDF बनाने और उनके अनुपालन को सत्यापित करने, दस्तावेज़ पहुँच को बढ़ाने के लिए .NET के लिए Aspose.PDF का उपयोग करने में मदद करेगी।
@@ -180,11 +173,3 @@ Aspose.PDF की उन्नत सुविधाओं का अन्व�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 .NET के लिए Aspose.PDF के साथ सुलभ PDF को अपनाएं और अपनी सामग्री को सार्वभौमिक रूप से समझने योग्य बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

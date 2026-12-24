@@ -21,10 +21,6 @@ title: PDFにスタンプを追加 – 最初のページにウォーターマ�
 url: /ja/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFにスタンプを追加 – 1ページ目にウォーターマークPDFを適用
 
 Ever needed to **add stamp to PDF** but weren't sure where to start? Maybe you also want to **apply watermark PDF** on that same page, or just drop a quick **add note to PDF** for reviewers. In this tutorial we'll walk through a complete, ready‑to‑run C# example that does exactly that, and we’ll explain the “why” behind each line so you can adapt it to any scenario.
@@ -219,8 +215,3 @@ Got a different use case, like stamping a confidential label on dozens of PDFs i
 Happy coding, and may your PDFs always be stamped exactly the way you need! 
 
 コーディングを楽しんで、PDF が常に必要な通りにスタンプされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

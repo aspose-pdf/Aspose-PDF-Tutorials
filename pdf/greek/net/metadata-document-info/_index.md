@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαιδευτικά βίντεο για μεταδεδομένα PDF και πληροφορίες εγγράφων για το Aspose.PDF .NET
 
 Τα εκπαιδευτικά μας σεμινάρια για μεταδεδομένα και πληροφορίες εγγράφων σάς δείχνουν πώς να διαχειρίζεστε τις ιδιότητες εγγράφων PDF χρησιμοποιώντας το Aspose.PDF σε .NET. Αυτοί οι πρακτικοί οδηγοί καθοδηγούν στην πρόσβαση και την τροποποίηση τυπικών μεταδεδομένων εγγράφων, στη δημιουργία προσαρμοσμένων πεδίων μεταδεδομένων, στην εφαρμογή μεταδεδομένων XMP και στην εργασία με λεξικά πληροφοριών εγγράφων. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα C# για τον χειρισμό μεταδεδομένων σύμφωνα με τα πρότυπα PDF, βοηθώντας σας να δημιουργήσετε εφαρμογές που διατηρούν την σωστή απόδοση και ταξινόμηση εγγράφων.
@@ -66,11 +60,3 @@
 - [Λήψη Aspose.PDF για το Διαδίκτυο](https://releases.aspose.com/pdf/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

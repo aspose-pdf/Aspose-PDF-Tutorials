@@ -44,10 +44,6 @@ title: C# と Aspose.Pdf でマルチページフォームを作成する – �
 url: /ja/net/programming-with-forms/create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Pdf でマルチページフォームを作成 – 完全ガイド
 
 低レベルの PDF 仕様に悩まされずに C# で **マルチページフォームを作成** したいと思ったことはありませんか？ あなただけではありません。求人応募ポータルや確定申告ウィザードを構築する場合でも、マルチページ PDF フォームはデータ収集をスマートでプロフェッショナルに感じさせてくれます。
@@ -223,8 +219,3 @@ Got a twist you’d like to share? Drop a comment below, and happy coding!
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
 - [Aspose.PDF for .NET を使用して PDF フォームフィールドを追加・抽出する完全ガイド](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

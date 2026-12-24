@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την αυτοματοποίηση φορμών XFA με το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -176,11 +169,3 @@ doc.Save(outputPath);
 - **Υποστήριξη:** Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10) για βοήθεια.
 
 Ακολουθώντας αυτόν τον οδηγό, θα έχετε μια σταθερή βάση για τη χρήση του Aspose.PDF για την αποτελεσματική συμπλήρωση των πεδίων XFA. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

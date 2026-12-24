@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flate Kod Çözme Sıkıştırması
 
 ## giriiş
@@ -116,11 +110,3 @@ Evet, ticari kullanım için lisans satın alabilirsiniz [Burada](https://purcha
 
 ### Aspose'da hangi tür belgelerle çalışabilirim?  
 Aspose.PDF, metin, resim ve daha karmaşık düzenler dahil olmak üzere çeşitli PDF belgelerini işleyebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

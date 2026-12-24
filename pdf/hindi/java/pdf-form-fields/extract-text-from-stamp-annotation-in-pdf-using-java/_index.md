@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में स्टाम्प एनोटेशन से टेक्स्ट निकालें
-
 
 ## जावा का उपयोग करके पीडीएफ में स्टैम्प एनोटेशन से टेक्स्ट निकालने का परिचय
 
@@ -115,11 +108,3 @@ Aspose.PDF for Java को विभिन्न आकारों के PDF �
 ### मैं Java के लिए Aspose.PDF के लिए अतिरिक्त संसाधनों और दस्तावेज़ों तक कैसे पहुँच सकता हूँ?
 
 व्यापक दस्तावेज़ीकरण और अतिरिक्त संसाधनों के लिए, Java दस्तावेज़ीकरण के लिए Aspose.PDF पर जाएँ [यहाँ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

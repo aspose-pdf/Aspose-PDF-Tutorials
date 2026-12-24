@@ -23,10 +23,6 @@ title: كيفية إضافة بايتس – دليل خطوة بخطوة لمل�
 url: /ar/net/programming-with-stamps-and-watermarks/how-to-add-bates-step-by-step-guide-for-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة Bates – دليل PDF كامل
 
 هل تساءلت يومًا **how to add bates** إلى ملف PDF قانوني دون إفساد النص القابل للبحث؟ لست الوحيد. في العديد من مكاتب المحاماة ومشاريع الاكتشاف الإلكتروني، رقم Bates هو تذييل لا غنى عنه، ومع ذلك تريد أن يكون غير مرئي لأدوات OCR. يوضح هذا الدرس **how to add bates** باستخدام Aspose.Pdf for .NET، وخلال الشرح سنغطي أيضًا **add bates number pdf**، **add custom stamp pdf**، **add invisible watermark pdf**، وحتى **add page footer pdf** في حل واحد منظم.
@@ -218,8 +214,3 @@ page.AddStamp(footerStamp);
 الخطوات التالية؟ جرب استبدال الختم النصي بختم صورة، جرب أنواع مختلفة من الـ artifact، أو دمج هذه المنطق في خدمة معالجة دفعات تقوم تلقائيًا بترقيم كل مستند في مجلد. الاحتمالات لا حصر لها، والآن لديك أساس قوي للبناء عليه.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا مرقمة بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

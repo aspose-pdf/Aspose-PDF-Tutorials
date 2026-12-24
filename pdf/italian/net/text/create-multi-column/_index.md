@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un PDF multicolonna utilizzando Aspose.PDF per .NET  
 
 Aspose.PDF per .NET è una potente libreria per la creazione, la modifica e la manipolazione di documenti PDF a livello di codice. In questo tutorial, mostreremo come creare un documento PDF multicolonna utilizzando Aspose.PDF per .NET. Vedremo come impostare i margini, aggiungere testo formattato con HTML, disegnare linee orizzontali e organizzare i contenuti in più colonne. Questo esempio garantisce che i contenuti siano strutturati in modo professionale, rendendoli ideali per riviste, articoli o report.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Istruzioni per l'installazione  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## Per una documentazione dettagliata 
 [Documentazione di Aspose.PDF per .NET](https://docs.aspose.com/pdf/net/)  
 [Riferimento API](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة جدول محتويات مع أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -167,12 +160,3 @@ doc.Save(outFile);
 - **منتدى الدعم**: [انضم إلى مجتمع Aspose](https://forum.aspose.com/c/pdf/10)
 
 نأمل أن يكون هذا الدليل قد ساعدك في تحسين قدراتك على إدارة مستندات PDF. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

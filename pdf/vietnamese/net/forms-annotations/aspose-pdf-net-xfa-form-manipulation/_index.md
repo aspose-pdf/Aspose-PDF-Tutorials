@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác biểu mẫu XFA với Aspose.PDF .NET: Hướng dẫn toàn diện
 
 Trong bối cảnh kỹ thuật số ngày nay, việc quản lý biểu mẫu PDF hiệu quả là điều cần thiết đối với các doanh nghiệp và nhà phát triển. Sự phức tạp của XFA (Kiến trúc biểu mẫu XML) trong PDF đòi hỏi các công cụ hiệu quả để trích xuất tên trường, đặt giá trị và lưu các bản cập nhật. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.PDF cho .NET để đơn giản hóa các tác vụ này, nâng cao năng suất của bạn.
@@ -186,11 +179,3 @@ A5: Cả hai nền tảng đều được hỗ trợ, nhưng hiệu suất có t
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

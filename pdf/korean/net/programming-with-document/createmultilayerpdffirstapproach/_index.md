@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다층 PDF 파일 만들기 첫 번째 방법
 
 ## 소개
@@ -160,11 +154,3 @@ PNG, JPEG, BMP, GIF와 같은 인기 있는 이미지 형식을 사용할 수 �
 
 ### PDF를 저장하기 전에 미리 볼 수 있는 방법이 있나요?  
 Aspose.PDF 자체는 미리보기 기능을 제공하지 않지만, 저장된 파일을 모든 PDF 뷰어에서 열어서 출력 결과를 확인할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

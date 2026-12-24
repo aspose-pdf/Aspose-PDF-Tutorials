@@ -25,10 +25,6 @@ title: Πώς να επαληθεύσετε τις υπογραφές PDF σε C
 url: /el/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαληθεύσετε τις Υπογραφές PDF σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να επαληθεύσετε pdf** υπογραφές χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να επιβεβαιώσουν αν η ψηφιακή σφραγίδα ενός PDF είναι ακόμη αξιόπιστη. Τα καλά νέα είναι ότι με λίγες γραμμές C# και τη σωστή βιβλιοθήκη, μπορείτε να **validate pdf signature** δεδομένα, **verify digital signature pdf** αρχεία, και ακόμη **read pdf signatures** για σκοπούς ελέγχου.  
@@ -216,8 +212,3 @@ Console.WriteLine($"Certificate Valid: {info.IsCertificateValid}");
 Δοκιμάστε το, προσαρμόστε την καταγραφή ώστε να ταιριάζει στις ανάγκες ελέγχου σας, και μετά προχωρήστε σε συναφή καθήκοντα όπως **validate pdf signature** timestamps ή η έκθεση του ελέγχου μέσω ενός REST endpoint. Όπως πάντα, κρατήστε τις βιβλιοθήκες σας ενημερωμένες, και καλή προγραμματιστική!
 
 ![Diagram showing the verification flow](/images/verify-pdf.png){alt="πώς να επαληθεύσετε pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een bladwijzer in een PDF verwijderen met Aspose.PDF .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -188,11 +181,3 @@ A: Overweeg om uw PDF's te versleutelen of stel machtigingen in met de beveiligi
 - **Steun:** [Aspose PDF Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Met deze uitgebreide handleiding bent u goed toegerust om bladwijzers in uw PDF-documenten effectief te beheren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 460
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναζήτηση κειμένου και σχεδίαση ορθογωνίου
 
 ## Εισαγωγή
@@ -60,7 +54,6 @@ using Aspose.Pdf.Facades;
 ```
 
 Αυτό διευκολύνει την πρόσβαση σε κλάσεις και μεθόδους εντός της βιβλιοθήκης Aspose.PDF για τις εργασίες σας.
-
 
 Τώρα που έχετε ρυθμίσει τα πάντα, ας αναλύσουμε τη διαδικασία αναζήτησης κειμένου σε ένα PDF και τη σχεδίαση ενός ορθογωνίου γύρω του σε διαχειρίσιμα βήματα.
 
@@ -200,11 +193,3 @@ Console.WriteLine("\nRectangle drawn successfully on searched text.\nFile saved 
 
 ### Πού μπορώ να κατεβάσω το Aspose.PDF για .NET;
 Μπορείτε να κατεβάσετε τη βιβλιοθήκη από την ιστοσελίδα Aspose, [εδώ](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

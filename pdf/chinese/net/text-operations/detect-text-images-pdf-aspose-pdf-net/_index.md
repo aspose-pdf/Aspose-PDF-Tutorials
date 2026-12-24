@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 检测 PDF 中的文本和图像：综合指南
 
 ## 介绍
@@ -183,11 +176,3 @@ Aspose.PDF 支持转换为各种格式，例如 DOCX、HTML 等。查看 [转换
 - **免费试用**：立即开始 30 天试用 [Aspose 免费试用](https://releases。aspose.com/pdf/net/).
 - **临时执照**：申请临时许可证以延长您的测试期限。
 - **支持**：加入社区 [Aspose 论坛](https://forum.aspose.com/c/pdf/10) 寻求帮助和讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

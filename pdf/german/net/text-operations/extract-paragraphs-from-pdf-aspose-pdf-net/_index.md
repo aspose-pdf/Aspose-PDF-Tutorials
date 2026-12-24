@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So extrahieren Sie Absätze aus einer PDF-Datei mit Aspose.PDF .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -173,11 +166,3 @@ A5: Das Beispiel konzentriert sich auf Text. Zur Bildextraktion finden Sie in de
 - **Dokumentation**: [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)
 - **Herunterladen**: [Neuerscheinungen](https://releases.aspose.com/pdf/net/)
 - **Kaufen**: [Kaufen Sie eine Lizenz](https://purchase.aspose.com/pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

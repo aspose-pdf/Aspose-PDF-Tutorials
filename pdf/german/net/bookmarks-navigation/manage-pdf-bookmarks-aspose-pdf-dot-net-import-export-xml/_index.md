@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die PDF-Lesezeichenverwaltung mit Aspose.PDF .NET: Importieren und Exportieren von XML-Lesezeichen
 
 Im digitalen Dokumentenmanagement ist die effiziente Organisation und der Zugriff auf Inhalte entscheidend für die Produktivität. Ob Entwickler, der Systeme automatisiert, oder Fachkraft, die schnellen Zugriff auf Dokumentabschnitte benötigt – die Verwaltung von Lesezeichen in PDF-Dateien kann die Effizienz deutlich steigern. Diese umfassende Anleitung führt Sie durch den Import und Export von Lesezeichen mit Aspose.PDF für .NET und ermöglicht so eine nahtlose Lesezeichenverwaltung mit XML.
@@ -183,11 +176,3 @@ Möchten Sie Ihre digitalen Dokumente optimieren? Probieren Sie diese Lösungen 
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie nun in der Lage, PDF-Lesezeichen wie ein Profi zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

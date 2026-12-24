@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XFDF-annotaties importeren in PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -178,11 +171,3 @@ Klaar om je nieuwe vaardigheden in de praktijk te brengen? Probeer de oplossing 
 - **Gratis proefperiode**: Test functies met een gratis proefversie die beschikbaar is op [Downloadpagina](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**Verkrijg een tijdelijke licentie voor uitgebreide tests op [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor vragen of problemen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

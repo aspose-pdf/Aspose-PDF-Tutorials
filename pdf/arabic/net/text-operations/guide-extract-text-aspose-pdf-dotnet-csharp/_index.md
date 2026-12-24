@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخراج النصوص من ملفات PDF: دليل كامل باستخدام Aspose.PDF لـ .NET في C#
 
 ## مقدمة
@@ -155,12 +148,3 @@ File.WriteAllText(dataDir + "/output_out.txt", text);
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/pdf/net/) 
 
 انطلق في رحلتك لإدارة مستندات PDF بكفاءة مع Aspose.PDF لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

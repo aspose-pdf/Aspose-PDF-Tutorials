@@ -5,12 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET के लिए पीडीएफ पोर्टफोलियो और पैकेज ट्यूटोरियल
 
 .NET डेवलपर्स के लिए हमारे विस्तृत Aspose.PDF ट्यूटोरियल के साथ PDF पोर्टफोलियो निर्माण में महारत हासिल करें। ये व्यापक गाइड प्रदर्शित करते हैं कि कैसे कई फ़ाइलों वाले PDF पोर्टफोलियो बनाएं, पोर्टफोलियो लेआउट और नेविगेशन को कस्टमाइज़ करें, एम्बेडेड दस्तावेज़ों को निकालें और उनमें हेरफेर करें, और प्रोग्रामेटिक रूप से उन्नत पोर्टफोलियो सुविधाओं को लागू करें। प्रत्येक ट्यूटोरियल परिष्कृत दस्तावेज़ पैकेज बनाने के लिए काम करने वाले C# कोड उदाहरण प्रदान करता है जो कई फ़ाइलों को एक एकल, नेविगेट करने योग्य PDF कंटेनर में जोड़ता है, जो संबंधित दस्तावेज़ों को एक सुसंगत इकाई के रूप में वितरित करने के लिए आदर्श है।
@@ -30,11 +24,3 @@
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

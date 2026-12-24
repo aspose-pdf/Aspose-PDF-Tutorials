@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF fájlok gyors optimalizálása az Aspose.PDF for Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Látogassa meg a [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 - **Licenc vásárlása:** A teljes funkciólistáért látogassa meg a [vásárlási oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** Próbálja ki az Aspose.PDF fájlt ingyenesen, vagy igényeljen ideiglenes licencet a következő címen: [itt](https://releases.aspose.com/pdf/java/) és [itt](https://purchase.aspose.com/temporary-license/), rendre.
 - **Támogatás:** Lépj kapcsolatba a közösséggel a következőn: [Aspose Fórum](https://forum.aspose.com/c/pdf/10) bármilyen kérdés vagy segítség esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

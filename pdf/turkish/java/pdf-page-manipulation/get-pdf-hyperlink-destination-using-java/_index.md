@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Köprü Bağlantısı Hedefini Alın
-
 
 ## giriiş
 
@@ -93,11 +86,3 @@ PDF belgesindeki bağlantı açıklamalarına ve bunlarla ilişkili eylemlere er
 ### Java için Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin ayrıntılı belgeleri şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

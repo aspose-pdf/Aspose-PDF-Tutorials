@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar capas a un archivo PDF
 
 ## Introducción
@@ -157,11 +151,3 @@ Sí, puedes acceder a una versión de prueba gratuita. [aquí](https://releases.
 
 ### ¿Dónde puedo encontrar soporte para Aspose.PDF?
 Puedes solicitar ayuda en el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

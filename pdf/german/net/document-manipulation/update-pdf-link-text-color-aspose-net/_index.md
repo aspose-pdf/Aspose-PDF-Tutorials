@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie die Textfarbe eines PDF-Links mit Aspose.PDF .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -159,11 +152,3 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.PDF zu erkunden
 - **Kostenlose Testversion**: [Testen Sie Aspose.PDF kostenlos](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแปลง PDF เป็น HTML ด้วย Aspose.PDF .NET
 
 **คู่มือที่ครอบคลุมเกี่ยวกับการเชี่ยวชาญการเข้าถึงเอกสารและการมีส่วนร่วมผ่านการแปลง**
@@ -250,12 +243,3 @@ Document pdfDocument = new Document(dataDir + "/PDFToHTML.pdf");
 
 ## บทสรุป
 หากทำตามคำแนะนำนี้ คุณจะสามารถแปลงเอกสาร PDF เป็น HTML ได้อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ด้วยตัวเลือกที่ปรับแต่งได้ คุณสามารถปรับแต่งกระบวนการแปลงให้ตรงตามข้อกำหนดเฉพาะได้ ช่วยเพิ่มการเข้าถึงและการมีส่วนร่วมกับเอกสาร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

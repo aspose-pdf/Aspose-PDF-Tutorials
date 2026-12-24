@@ -44,10 +44,6 @@ title: Hoe een watermerk aan een PDF toevoegen – Tekstoverlay aan PDF toevoege
 url: /nl/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Watermerk aan PDF toe te voegen – Tekst‑overlay PDF toevoegen met Aspose
 
 Heb je je ooit afgevraagd **hoe je een watermerk aan PDF**‑bestanden kunt toevoegen zonder een zware editor te zoeken? Je bent niet de enige. In veel projecten—denk aan geautomatiseerde rapportgeneratie of batch‑verwerking van facturen—kan een subtiel watermerk of een aangepaste tekst‑overlay het verschil maken tussen een professioneel opleveringsresultaat en een rommelige stapel pagina's.
@@ -287,8 +283,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe tekststempels toe te voegen en uit te lijnen in PDF's met Aspose.PDF for .NET | Watermerken & Achtergronden](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Hoe een roterende afbeelding‑watermerk toe te voegen aan PDF's met Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Hoe een tekststempel toe te voegen aan PDF met Aspose.PDF .NET: Uitgebreide gids](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

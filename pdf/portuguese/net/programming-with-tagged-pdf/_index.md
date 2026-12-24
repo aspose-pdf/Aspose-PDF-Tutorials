@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com PDF marcado
-
 
 Os tutoriais "Programação com PDFs Marcados" do Aspose.PDF para .NET orientam você no uso desta biblioteca para manipular e gerar PDFs marcados. Aprenda a criar estruturas de conteúdo, gerenciar elementos marcados, validar a conformidade com PDF/UA e melhorar a acessibilidade de documentos PDF. Esses tutoriais oferecem uma compreensão aprofundada da programação com PDFs marcados e ajudam você a aproveitar ao máximo o poder do Aspose.PDF para .NET.
 
@@ -53,11 +46,3 @@ Os tutoriais "Programação com PDFs Marcados" do Aspose.PDF para .NET orientam 
 | [Como editar PDF marcado com Aspose.Pdf – Guia completo](./how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/) | Aprenda a editar PDFs marcados usando Aspose.PDF para .NET neste guia completo passo a passo. |  
 | [Como marcar PDF com Aspose.Pdf – Guia completo de programação](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Aprenda a marcar PDFs usando Aspose.Pdf com este guia completo de programação passo a passo. |  
 | [Criar elemento Span PDF com Aspose – Carregar PDF Aspose e marcar conteúdo](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Aprenda a criar um elemento Span em PDF usando Aspose, carregando o PDF e marcando o conteúdo, passo a passo. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

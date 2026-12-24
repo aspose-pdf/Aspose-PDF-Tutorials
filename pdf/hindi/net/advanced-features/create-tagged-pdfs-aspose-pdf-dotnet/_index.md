@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ टैग की गई PDF कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -177,11 +170,3 @@ document.Save(dataDir + "IllustrationStructureElements.pdf");
 - **खरीदना**: पूर्ण पहुँच के लिए लाइसेंस खरीदें [Aspose खरीद साइट](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: यहां निःशुल्क परीक्षण के साथ शुरुआत करें [इस लिंक](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

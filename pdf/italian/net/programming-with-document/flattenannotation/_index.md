@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appiattisci annotazioni nel file PDF
 
 ## Introduzione
@@ -125,11 +119,3 @@ Puoi ottenere una prova gratuita visitando [Qui](https://releases.aspose.com/).
 
 ### Posso ripristinare le annotazioni appiattite in modo che tornino interattive?
 No, una volta appiattite, le annotazioni diventano parte del contenuto statico e non possono essere ripristinate nella loro forma interattiva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

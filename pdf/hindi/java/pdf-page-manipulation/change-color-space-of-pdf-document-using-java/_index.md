@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ दस्तावेज़ का रंग स्थान बदलें
-
 
 ## जावा का उपयोग करके पीडीएफ दस्तावेज़ का रंग स्थान बदलने का परिचय
 
@@ -122,11 +115,3 @@ Aspose.PDF को Java के लिए प्रभावी ढंग से �
 ### क्या मैं एक बैच में कई PDF दस्तावेज़ों को परिवर्तित कर सकता हूँ?
 
 हां, आप Java के लिए Aspose.PDF का उपयोग करके एकाधिक PDF दस्तावेज़ों के बैच प्रसंस्करण को स्वचालित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF für .NET Seitenstempel in PDFs hinzu: Eine vollständige Anleitung
 
 ## Einführung
@@ -153,11 +146,3 @@ In dieser Anleitung haben wir gezeigt, wie Sie mit Aspose.PDF für .NET Seitenst
 - **Kostenlose Testversion**: Experimentieren Sie mit [Kostenlose Aspose-Testversionen](https://releases.aspose.com/pdf/net/) 
 
 Wir hoffen, dieser Leitfaden hilft Ihnen dabei, Seitenstempel nahtlos in Ihre Anwendungen zu integrieren. Wenn Sie ihn hilfreich fanden, teilen Sie ihn gerne mit anderen, die davon profitieren könnten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

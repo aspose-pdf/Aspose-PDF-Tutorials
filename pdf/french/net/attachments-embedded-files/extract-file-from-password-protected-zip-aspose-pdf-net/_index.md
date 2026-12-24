@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment extraire des fichiers d'archives ZIP protégées par mot de passe dans Aspose.PDF pour .NET
 
 ## Introduction
@@ -189,11 +182,3 @@ Explorez d'autres fonctionnalités d'Aspose.PDF en vous plongeant dans sa docume
 - **Essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

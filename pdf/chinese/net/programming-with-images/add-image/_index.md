@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加图像
 
 ## 介绍
@@ -181,11 +175,3 @@ pdfDocument.Save(dataDir);
 
 ### Aspose.PDF 是否允许将图像批量添加到多个页面？  
 是的，您可以循环遍历文档中的页面并使用相同的方法将图像添加到多个页面。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

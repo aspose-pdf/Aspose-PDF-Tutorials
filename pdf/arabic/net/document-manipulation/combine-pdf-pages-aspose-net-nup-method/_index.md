@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دمج صفحات PDF بكفاءة باستخدام Aspose.PDF لـ .NET: دليل طريقة N-Up
 
 ## مقدمة
@@ -148,11 +141,3 @@ Console.WriteLine("Output will be saved to: " + outputDirectory);
 - **شراء**:الحصول على تراخيص لمنتجات Aspose عبر [صفحة الشراء](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:جرب ميزات Aspose.PDF من خلال النسخة التجريبية المجانية من [صفحة الإصدارات](https://releases.aspose.com/pdf/net/).
 - **يدعم**:احصل على المساعدة وشارك الاستفسارات حول [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

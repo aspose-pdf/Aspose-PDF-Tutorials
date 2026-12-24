@@ -23,10 +23,6 @@ title: Maak een ondertekende PDF in C# – Stapsgewijze handleiding
 url: /nl/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een ondertekende PDF in C# – Stapsgewijze handleiding
 
 Heb je ooit een **ondertekende PDF** moeten maken vanuit een .NET‑applicatie? Je bent niet de enige—bedrijven vragen voortdurend om manipulatie‑veilige PDF's voor contracten, facturen of regelgevende rapporten. Het goede nieuws is dat je met Aspose.Pdf dit in een handvol regels kunt doen, en je krijgt een juridisch bindende handtekening die in elke PDF‑viewer kan worden geverifieerd.
@@ -225,8 +221,3 @@ Bekijk vervolgens **hoe je PDF ondertekent met timestamp‑authorities** of **he
 Probeer het—onderteken een testcontract, verifieer het in Adobe Acrobat, en integreer de code vervolgens in je eigen workflow. Als je tegen problemen aanloopt, laat dan een reactie achter of raadpleeg de officiële documentatie van Aspose voor extra voorbeelden.
 
 Veel plezier met coderen, en moge je PDF's manipulatie‑vrij blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

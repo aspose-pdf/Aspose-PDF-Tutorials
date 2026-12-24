@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer la page de texte dans un fichier PDF
 
 ## Introduction
@@ -145,11 +139,3 @@ Pour supprimer du texte, remplacez-le simplement par une chaîne vide (`""`).
 
 ### La bibliothèque Aspose.PDF prend-elle en charge le remplacement de texte dans les fichiers PDF protégés par mot de passe ?
 Oui, mais vous devez déverrouiller le PDF en fournissant le mot de passe avant d'effectuer le remplacement de texte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

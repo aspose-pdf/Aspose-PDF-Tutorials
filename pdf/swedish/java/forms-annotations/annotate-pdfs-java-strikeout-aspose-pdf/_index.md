@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man kommenterar PDF-filer i Java med Strike-Out-annoteringar med Aspose.PDF
 
 Frigör den fulla potentialen hos PDF-manipulation med Aspose.PDF för Java genom att lära dig hur du kommenterar och sparar PDF-filer med överstrukna anteckningar. Den här omfattande guiden guidar dig genom hur du initierar ett dokument, söker efter textfragment, skapar anteckningar och sparar ditt kommenterade dokument.
@@ -193,11 +188,3 @@ Du kan lägga till den via Maven- eller Gradle-beroenden som visas i den här ha
 
 **2. Kan jag kommentera PDF-filer på annat sätt än med överstrukna tecken med Aspose.PDF för Java?**
 Ja, du kan skapa olika anteckningar som markeringar, understrykningar och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

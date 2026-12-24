@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm dấu văn bản vào tệp PDF bằng Java
-
 
 ## Giới thiệu về cách thêm dấu văn bản vào tệp PDF bằng Java
 
@@ -125,11 +118,3 @@ textStamp.setRotation(45);
 ### Tôi có thể tìm thêm tài liệu và ví dụ về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện về Aspose.PDF cho Java trên trang web tài liệu: [Tài liệu Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

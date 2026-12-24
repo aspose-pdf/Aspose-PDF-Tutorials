@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDFにページ番号スタンプを追加する
-
 
 ## Javaを使用してPDFにページ番号スタンプを追加する方法の紹介
 
@@ -111,11 +104,3 @@ Aspose.PDF for Javaは次のウェブサイトからダウンロードできま�
 ### Aspose.PDF for Java はさまざまな PDF バージョンと互換性がありますか?
 
 もちろんです! Aspose.PDF for Java はさまざまな PDF バージョンをサポートしており、PDF バージョンに関係なく幅広いドキュメントとの互換性が確保されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vložit obrázek do buňky tabulky pomocí Aspose.PDF pro .NET: Praktický průvodce
 
 ## Zavedení
@@ -199,11 +192,3 @@ A5: Rozhodně! Styly a tloušťku okrajů si můžete upravit pomocí `BorderInf
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu k zvládnutí manipulace s PDF s Aspose.PDF a posuňte své aplikace na další úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

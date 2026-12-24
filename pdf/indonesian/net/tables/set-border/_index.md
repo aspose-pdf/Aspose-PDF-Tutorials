@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dengan Tabel Berbatas Ganda menggunakan Aspose.PDF
 
 Contoh ini menunjukkan cara membuat dokumen PDF menggunakan Aspose.PDF untuk .NET, yang menampilkan tabel dengan batas ganda di sisi atas dan bawah sel. Ikuti petunjuk langkah demi langkah untuk menerapkan fitur ini di aplikasi Anda dengan lancar.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 Untuk memulai Aspose.PDF untuk .NET, ikuti petunjuk instalasi berikut:
@@ -46,11 +34,3 @@ Untuk memulai Aspose.PDF untuk .NET, ikuti petunjuk instalasi berikut:
 ## Untuk lebih jelasnya:  
 [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)  
 [Referensi API Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

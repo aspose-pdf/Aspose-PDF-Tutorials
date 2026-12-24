@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar imágenes de un archivo PDF
 
 ## Introducción
@@ -117,11 +111,3 @@ Puede inspeccionar visualmente el PDF abriéndolo en un visor de PDF. También p
 
 ### ¿Es posible deshacer la eliminación de una imagen?
 No, una vez eliminada una imagen y guardado el PDF, no se puede deshacer la acción. Se recomienda siempre guardar una copia de seguridad del PDF original.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

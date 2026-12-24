@@ -23,10 +23,6 @@ title: Verificar la firma PDF y agregar numeración Bates – Guía completa de 
 url: /es/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar la firma PDF y agregar numeración Bates – Guía completa en C#
 
 ¿Alguna vez necesitaste **verificar la firma PDF** antes de enviar un contrato, pero no sabías qué llamada API usar? No estás solo: muchos desarrolladores se topan con ese obstáculo al manejar PDFs legalmente vinculantes. En este tutorial recorreremos paso a paso **cómo verificar la firma PDF** con Aspose.Pdf y luego te mostraremos **cómo agregar numeración Bates** para que tus archivos estén listos para auditorías.  
@@ -216,8 +212,3 @@ Ahora sabes **cómo verificar la firma PDF** con Aspose.Pdf, entiendes el signif
 A continuación, podrías explorar **cómo verificar la firma** contra un almacén de raíces confiables, o experimentar con estilos personalizados de **add bates numbering** como sellos diagonales o prefijos por sección. Ambos temas se basan en la base que acabas de dominar y harán que tu canal de procesamiento de documentos sea aún más robusto.
 
 ¡Feliz codificación, y recuerda—comprobar firmas y numerar páginas es pan comido una vez que tienes el código correcto! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

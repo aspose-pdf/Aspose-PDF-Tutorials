@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-tabellen maken en configureren met Aspose.PDF voor .NET
 
 ## Invoering
@@ -146,11 +139,3 @@ Klaar om je vaardigheden in PDF-verwerking naar een hoger niveau te tillen? Prob
 - **Download Aspose.PDF**: https://releases.aspose.com/pdf/net/
 - **Licenties kopen**: https://purchase.aspose.com/buy
 - **Gratis proefversie en tijdelijke licentie**: https://releases.aspose.com/pdf/net/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

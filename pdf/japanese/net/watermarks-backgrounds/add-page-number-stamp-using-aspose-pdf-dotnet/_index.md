@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF にページ番号スタンプを追加する方法
 
 今日のデジタル時代において、効果的なドキュメント管理はビジネスにとって不可欠です。PDFにページ番号を追加すると、読みやすさと整理性が向上します。このガイドでは、Aspose.PDF for .NETを使用してPDFドキュメントにページ番号スタンプをシームレスに追加する方法について説明します。
@@ -161,11 +154,3 @@ Aspose.PDF の機能をさらに詳しく調べるには、豊富なドキュメ
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドに従うことで、Aspose.PDF for .NET を使用してPDFドキュメントにページ番号スタンプを実装およびカスタマイズできるようになります。さらに詳しく調べて、Aspose.PDFのより強力なドキュメント処理機能を活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

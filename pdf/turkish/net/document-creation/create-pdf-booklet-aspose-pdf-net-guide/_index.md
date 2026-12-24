@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile Akışları Kullanarak PDF Kitapçığı Oluşturma: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,11 +163,3 @@ Kendi PDF kitapçıklarınızı oluşturmaya hazır mısınız? Aşağıdaki kay
 - **Destek**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET'te ustalaşma yolculuğunuza başlayın ve belge yönetimi çözümlerinizi bugün geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

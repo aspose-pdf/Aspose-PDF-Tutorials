@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lề hoặc đệm
 
 ## Giới thiệu
@@ -207,11 +201,3 @@ Cộng đồng Aspose cung cấp hỗ trợ chi tiết thông qua [diễn đàn 
 
 ### Có cách nào để xin được giấy phép tạm thời không?
 Chắc chắn rồi! Vì mục đích thử nghiệm, bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

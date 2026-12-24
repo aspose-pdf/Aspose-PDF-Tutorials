@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الروابط التشعبية بعد التحويل من HTML
 
 ## مقدمة
@@ -171,11 +165,3 @@ doc.Save(dataDir + "RemoveHyperlinksFromText_out.pdf");
 
 ### أين يمكنني تنزيل Aspose.PDF لـ .NET؟
 يمكنك تنزيله من [رابط التحميل](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

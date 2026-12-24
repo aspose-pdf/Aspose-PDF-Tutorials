@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres oldal beszúrása a végére
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Természetesen! A könyvtár képes PDF-fájlok, beleértve a kitöltött űrlap
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Kérdéseidet az Aspose támogatási fórumán teheted fel. [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

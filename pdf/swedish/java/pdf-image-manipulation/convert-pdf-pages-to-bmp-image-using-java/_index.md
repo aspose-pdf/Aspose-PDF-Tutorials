@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PDF-sidor till BMP-bilder med Java
-
 
 ## Introduktion till att konvertera PDF-sidor till BMP-bilder med hjälp av Java
 
@@ -110,11 +103,3 @@ Aspose.PDF för Java är ett kraftfullt bibliotek, men det är viktigt att vara 
 ### Kan jag anpassa inställningarna för BMP-bildkonvertering?
 
 Ja, du kan anpassa olika inställningar, till exempel bildupplösning och kvalitet, när du konverterar PDF-sidor till BMP-bilder med Aspose.PDF för Java. Se dokumentationen för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

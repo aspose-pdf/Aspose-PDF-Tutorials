@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में पेज स्टैम्प कैसे जोड़ें
 
 आज के डिजिटल परिदृश्य में, व्यवसायों और डेवलपर्स के लिए प्रोग्रामेटिक रूप से PDF दस्तावेज़ों को संशोधित करना आवश्यक है। वॉटरमार्क, लोगो या स्टैम्प जोड़ना दस्तावेज़ों में एकरूपता सुनिश्चित करता है। यह ट्यूटोरियल आपको .NET के लिए Aspose.PDF का उपयोग करके पेज स्टैम्प जोड़ने के बारे में मार्गदर्शन करता है, जो PDF हेरफेर के लिए एक मजबूत लाइब्रेरी है।
@@ -154,11 +147,3 @@ fileStamp.Close();
 - **मुफ्त परीक्षण**: [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/pdf/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

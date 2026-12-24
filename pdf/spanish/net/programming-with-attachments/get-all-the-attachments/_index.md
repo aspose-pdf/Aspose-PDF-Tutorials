@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenga todos los archivos adjuntos en un archivo PDF
 
 ## Introducción
@@ -160,11 +154,3 @@ Sí, puedes obtener una licencia temporal para Aspose.PDF [aquí](https://purcha
 
 ### ¿Dónde puedo encontrar la documentación?
 La documentación de Aspose.PDF para .NET se puede encontrar [aquí](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

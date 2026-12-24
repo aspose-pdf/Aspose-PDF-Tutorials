@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm mục lục có số trang vào tệp PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -167,12 +160,3 @@ Có, Aspose.PDF cho .NET hoạt động tốt trong môi trường web như ASP.
 - **Diễn đàn hỗ trợ**: [Tham gia cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc nâng cao khả năng quản lý tài liệu PDF của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Képréteg PDF útmutató – maszk hozzáadása és automatikus tálcav�
 url: /hu/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image overlay pdf tutorial – maszk hozzáadása és automatikus tálca kiválasztás engedélyezése
 
 Valaha is elgondolkodtál, hogyan lehet **image overlay pdf**-t létrehozni anélkül, hogy órákat töltenél alacsony szintű PDF adatfolyamokkal kísérletezve? Nem vagy egyedül. Akár nyomtatásra kész fájlokat készítesz egy kereskedelmi nyomdához, akár csak egy vízjelet kell elrejteni egy logó mögött, egy tiszta mód az kép átfedésére elengedhetetlen készség.  
@@ -270,17 +266,10 @@ Készen állsz a következő kihívásra? Próbálj meg több maszkot rétegezni
 
 Van még kérdésed az Aspose.Pdf‑ről vagy a PDF‑nyomtatásról?
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

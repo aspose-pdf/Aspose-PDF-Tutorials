@@ -33,10 +33,6 @@ title: Weryfikacja cyfrowego podpisu PDF w C# – walidacja podpisu PDF
 url: /pl/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź cyfrowy podpis PDF w C# – walidacja podpisu PDF
 
 Jeśli potrzebujesz **zweryfikować cyfrowy podpis PDF** w aplikacji .NET, ten przewodnik pokaże Ci, jak **zwalidować podpis PDF** programowo przy użyciu Aspose.PDF. Zobaczysz kompletny, uruchamialny przykład, który ładuje podpisany PDF, sprawdza każdy podpis i raportuje, czy którykolwiek podpis został zmieniony.
@@ -230,8 +226,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [zweryfikuj podpis PDF w C# – Kompletny przewodnik po walidacji cyfrowego podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Weryfikacja cyfrowego podpisu](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

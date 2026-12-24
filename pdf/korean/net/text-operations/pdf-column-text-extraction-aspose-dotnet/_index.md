@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 열에서 텍스트 추출: 종합 가이드
 
 ## 소개
@@ -204,12 +197,3 @@ PDF 열 텍스트를 추출하는 실제 사용 사례는 다음과 같습니다
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 지금 당장 Aspose.PDF for .NET의 모든 잠재력을 활용하고 애플리케이션에서 PDF 데이터를 처리하는 방식을 혁신해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

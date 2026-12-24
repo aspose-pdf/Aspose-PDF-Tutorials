@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التوقيع رقميًا على ملفات PDF باستخدام الطوابع الزمنية باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -169,11 +162,3 @@ signature.Save(dataDir + "DigitallySignWithTimeStamp_out.pdf");
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**: [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

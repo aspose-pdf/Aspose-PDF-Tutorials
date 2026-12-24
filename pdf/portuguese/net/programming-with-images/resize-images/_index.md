@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redimensionar imagens em arquivo PDF
 
 ## Introdução
@@ -167,11 +161,3 @@ Não, o Aspose.PDF está disponível para diversas plataformas, incluindo Java e
 
 ### Onde posso obter suporte para problemas com o Aspose.PDF?
 Você pode encontrar suporte no fórum Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

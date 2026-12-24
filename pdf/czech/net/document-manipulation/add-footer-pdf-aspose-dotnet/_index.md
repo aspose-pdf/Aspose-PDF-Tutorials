@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat zápatí na každou stránku PDF dokumentu pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -187,11 +180,3 @@ A: Rozhodně. Aspose.PDF lze integrovat s různými systémy pro vylepšené pra
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a vylepšili své používání Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

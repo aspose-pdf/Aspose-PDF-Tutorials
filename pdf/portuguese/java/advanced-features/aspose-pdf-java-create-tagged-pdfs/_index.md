@@ -70,10 +70,6 @@ url: /pt/java/advanced-features/aspose-pdf-java-create-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como marcar PDF usando uma licença temporária Aspose.PDF em Java
 
 ## Introdução
@@ -294,11 +290,3 @@ A: Absolutamente – visite o [Fórum de Suporte da Aspose](https://forum.aspose
 - [Criar e Gerenciar PDFs Marcados Usando Aspose.PDF para Java: Melhorar a Acessibilidade em Seus Documentos](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Criar PDFs Acessíveis com Imagens Usando Aspose.PDF para Java: Um Guia Completo para Criação de PDF Marcado](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Criar Tabelas Marcadas Acessíveis em PDFs Usando Aspose.PDF para Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать создание цветных ссылок в PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -180,11 +173,3 @@ contentEditor.Save(outputFilePath);
 - **Форум поддержки:** [Поддержка сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы сможете улучшить свои PDF-файлы с помощью интерактивных и визуально привлекательных ссылок. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort alla bilagor från en PDF med Aspose.PDF .NET
 
 ## Introduktion
@@ -147,11 +140,3 @@ Testa att implementera den här lösningen idag och upplev fördelarna på nära
 - **Gratis provperiod**Testa funktioner med en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Få tillfällig åtkomst via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Sök hjälp och dela feedback om [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tooltip toevoegen aan veld
 
 ## Invoering
@@ -119,11 +113,3 @@ Nee, elk formulierveld kan slechts één tooltip bevatten. Als u meer informatie
 
 ### Wordt het PDF-bestand groter als ik tooltips toevoeg?  
 Het toevoegen van tooltips heeft nauwelijks invloed op de bestandsgrootte. U zult dus geen noemenswaardig verschil merken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

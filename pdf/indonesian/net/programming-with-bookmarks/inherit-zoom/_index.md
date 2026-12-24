@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mewarisi Perbesaran File PDF
 
 ## Perkenalan
@@ -139,11 +133,3 @@ Anda dapat membeli lisensi untuk Aspose.PDF untuk .NET [Di Sini](https://purchas
 
 ### Bagaimana jika saya butuh dukungan?
 Jika Anda memerlukan bantuan, Anda dapat mengunjungi forum dukungan Aspose [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

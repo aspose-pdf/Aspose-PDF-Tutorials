@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลิงก์เอกสาร PDF
-
 
 ในโลกของเอกสาร PDF ลิงก์มีความสำคัญต่อการนำทางและการโต้ตอบ ด้วย Aspose.PDF สำหรับ Java การเรียนรู้ลิงก์เอกสาร PDF ไม่เคยง่ายอย่างนี้มาก่อน บทช่วยสอนของเราจะแนะนำคุณตลอดกระบวนการสร้างไฮเปอร์ลิงก์ บุ๊กมาร์ก และองค์ประกอบเชิงโต้ตอบภายใน PDF ของคุณ โดยใช้ Java ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเป็นมือใหม่ บทช่วยสอนเหล่านี้จะช่วยให้คุณปรับปรุงเอกสาร PDF ของคุณด้วยลิงก์ที่คลิกได้และมอบประสบการณ์การใช้งานที่น่าดึงดูด
 
@@ -37,11 +30,3 @@ Aspose.PDF สำหรับ Java ช่วยให้คุณสามาร
 เรียนรู้วิธีเพิ่มไฮเปอร์ลิงก์ไปยังไฟล์ PDF โดยใช้ Java พร้อมคำแนะนำทีละขั้นตอนและโค้ดต้นฉบับ ปรับปรุงเอกสาร PDF ของคุณด้วยการโต้ตอบ
 ### [สร้างลิงก์ไปยังเอกสาร PDF อื่นโดยใช้ Java](./create-a-link-to-another-pdf-document-using-java/)
 เรียนรู้วิธีสร้างลิงก์เอกสาร PDF ใน Java ได้อย่างง่ายดายด้วย Aspose.PDF สำหรับ Java คำแนะนำทีละขั้นตอนสำหรับการโต้ตอบกับ PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

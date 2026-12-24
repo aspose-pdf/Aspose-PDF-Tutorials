@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj sidnummer i innehållsförteckningen
 
 ## Introduktion
@@ -43,7 +37,6 @@ Nu när din miljö är redo och paketen har importerats, låt oss bryta ner varj
 ## Steg 1: Initiera ditt PDF-dokument
 
 Det första vi behöver göra är att skapa ett nytt PDF-dokument och lägga till en sida för innehållsförteckningen (TOC).
-
 
 ```csharp
 // Sökvägen till dokumentkatalogen.
@@ -157,11 +150,3 @@ Ja, du kan länka varje innehållsförteckning till ett specifikt avsnitt i doku
 
 ### Behöver jag en licens för Aspose.PDF?
 Ja, en giltig licens krävs för produktionsanvändning. Du kan få en tillfällig licens. [här](https://purchase.aspose.com/temporary-license/) för att testa funktionerna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

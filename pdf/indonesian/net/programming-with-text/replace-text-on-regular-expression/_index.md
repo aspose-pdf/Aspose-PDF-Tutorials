@@ -7,12 +7,6 @@
 "weight": 360
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengganti Teks pada Ekspresi Reguler di File PDF
 
 ## Perkenalan
@@ -147,11 +141,3 @@ Anda dapat mengubah ekspresi reguler agar tidak peka huruf besar/kecil dengan me
 
 ### Bisakah saya mengganti gambar dalam berkas PDF?
 Ya, Aspose.PDF untuk .NET juga mendukung penggantian dan manipulasi gambar dalam dokumen PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

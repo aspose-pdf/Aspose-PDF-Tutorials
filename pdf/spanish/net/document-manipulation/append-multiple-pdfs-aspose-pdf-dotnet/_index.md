@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo fusionar varios archivos PDF de forma eficiente con Aspose.PDF para .NET
 
 ## Introducción
@@ -172,11 +165,3 @@ En este tutorial, aprendió a combinar varios archivos PDF con Aspose.PDF para .
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con estos recursos a tu disposición, estás bien preparado para afrontar cualquier reto de fusión de PDF con Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

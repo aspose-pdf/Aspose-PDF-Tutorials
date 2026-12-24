@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat eltávolítása a PDF dokumentumból
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Igen, a táblázatok tartalmát a törlés előtt ellenőrizheti a hozzájuk tar
 
 ### Szükségem van fizetős licencre az Aspose.PDF for .NET használatához?  
 Az Aspose.PDF ingyenes próbaverziót kínál, de a teljes funkcionalitás eléréséhez meg kell vásárolnia egy [engedély](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

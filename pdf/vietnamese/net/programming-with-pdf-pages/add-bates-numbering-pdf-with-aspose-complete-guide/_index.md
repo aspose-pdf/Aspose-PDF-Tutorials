@@ -22,10 +22,6 @@ title: Thêm đánh số Bates vào PDF với Aspose – Hướng dẫn đầy �
 url: /vi/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bates numbering pdf với Aspose – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **add bates numbering pdf** các tệp nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất—các đội ngũ pháp lý, kiểm toán viên và bất kỳ ai xử lý các gói tài liệu lớn đều gặp khó khăn này thường xuyên. Tin tốt? Với Aspose.Pdf cho .NET, bạn có thể thực hiện chỉ trong vài dòng code, và bạn sẽ còn học cách **add new page pdf** các đối tượng, **apply bates number**, và **update bates numbering** sau này.
@@ -211,8 +207,3 @@ Bạn giờ đã có một công thức rõ ràng, từ đầu đến cuối đ�
 - Khám phá các tính năng tuân thủ PDF/A của Aspose nếu bạn cần tài liệu lưu trữ lâu dài.
 
 Hãy thử, điều chỉnh căn chỉnh, thử nghiệm với các văn bản dán khác nhau, và để thư viện thực hiện phần công việc nặng. Nếu gặp bất kỳ khó khăn nào, diễn đàn cộng đồng Aspose là nơi tuyệt vời để đặt câu hỏi—chúc bạn lập trình vui! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

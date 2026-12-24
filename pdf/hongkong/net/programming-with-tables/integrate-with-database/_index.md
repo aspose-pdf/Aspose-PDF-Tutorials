@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 與 PDF 文件中的資料庫集成
 
 ## 介紹
@@ -164,7 +158,6 @@ doc.Save(dataDir);
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## 結論
 
 就是這樣！您已經了解如何使用 Aspose.PDF for .NET 將資料庫中的資料無縫整合到 PDF 檔案中。透過遵循這些步驟，您可以建立不僅實用且具有視覺吸引力的動態文件。因此，下次您需要產生報告或任何需要結構化資料的文件時，請記住本教學。
@@ -185,11 +178,3 @@ Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDi
 
 ### PDF 中的資料格式可以自訂嗎？
 是的！ Aspose.PDF 為表格提供了各種自訂選項，包括儲存格格式、字體、顏色等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

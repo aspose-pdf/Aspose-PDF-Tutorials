@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Améliorer l'interactivité des PDF : ajout de liens JavaScript avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -168,12 +161,3 @@ Pour continuer à explorer les fonctionnalités d’Aspose.PDF, envisagez d’ex
 - [Informations sur l'essai gratuit](https://releases.aspose.com/pdf/net/)
 - [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Tablo Kırılımını Belirle
 
 ## giriiş
@@ -200,11 +194,3 @@ Mevcut alanı aşarsanız tablonuz sayfaya sığmaz ve düzgün bir şekilde bi�
 
 ### Aspose.PDF kütüphanesini nereden satın alabilirim?
 Kütüphaneyi şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

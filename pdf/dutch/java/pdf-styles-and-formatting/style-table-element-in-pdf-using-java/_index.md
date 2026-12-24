@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijltabel-element in PDF met behulp van Java
-
 
 ## Invoering
 
@@ -147,11 +140,3 @@ Ja, Aspose.PDF voor Java is compatibel met diverse Java Integrated Development E
 ### Waar kan ik meer documentatie vinden voor Aspose.PDF voor Java?
 
 Gedetailleerde documentatie en API-referenties voor Aspose.PDF voor Java vindt u op [Aspose.PDF voor Java-documentatie](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

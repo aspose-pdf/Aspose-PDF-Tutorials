@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et styliser des tableaux PDF avec Aspose.PDF pour Java
 
 ## Introduction
@@ -188,11 +183,3 @@ Les prochaines étapes pourraient consister à tester des éléments de document
    - Pensez à optimiser vos structures de données et à minimiser les opérations dans les boucles.
 3. **Existe-t-il un support pour les PDF multilingues ?**
    - Oui, Aspose.PDF prend en charge plusieurs langues ; assurez-vous que l'encodage du texte est correctement défini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

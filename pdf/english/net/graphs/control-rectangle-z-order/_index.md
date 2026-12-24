@@ -7,23 +7,11 @@ keywords: [Aspose.PDF, .NET PDF example, create PDF, add rectangles, Z-index, PD
 url: /net/graphs/control-rectangle-z-order/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create and Customize PDF with Rectangles
 
 This guide demonstrates how to create a PDF document using Aspose.PDF for .NET, incorporating colorful rectangles with different Z-indices to control their layering. Follow the step-by-step instructions to add shapes to your PDF and save the document, enhancing your application's PDF generation capabilities.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/graphs/control-rectangle-z-order" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installation Instructions
 1. Ensure you have .NET development environment set up (such as Visual Studio).
@@ -38,11 +26,3 @@ This guide demonstrates how to create a PDF document using Aspose.PDF for .NET, 
 ## For detailed documentation, visit:  
 - [Aspose.PDF for .NET Documentation](https://docs.aspose.com/pdf/net/)  
 - [API Reference for Aspose.PDF for .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

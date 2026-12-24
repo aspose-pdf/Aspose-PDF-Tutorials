@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riga della tabella di stile
 
 ## Introduzione
@@ -196,11 +190,3 @@ Assolutamente! Puoi recuperare dati da un database o da qualsiasi altra fonte e 
 
 ### Aspose.PDF per .NET è gratuito?  
 Aspose.PDF per .NET è un prodotto con licenza, ma puoi provarlo con un [prova gratuita](https://releases.aspose.com/) o ottenere un [licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

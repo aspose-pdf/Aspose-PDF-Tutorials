@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rotera PDF-sidor och hämta dimensioner med Aspose.PDF för .NET
 
 ### Introduktion
@@ -159,12 +152,3 @@ den här handledningen har du lärt dig hur du använder Aspose.PDF för .NET f�
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Utforska gärna dessa resurser för mer detaljerad information och stöd när du arbetar med Aspose.PDF i dina projekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

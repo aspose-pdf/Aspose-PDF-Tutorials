@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 가이드: Aspose.PDF .NET을 사용하여 XMP 메타데이터 설정
 
 ## 소개
@@ -159,11 +152,3 @@ Aspose.PDF의 기능을 프로젝트에 더욱 효과적으로 활용하려면 �
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/pdf/net/)
 
 다음 리소스를 탐색하여 Aspose.PDF에 대한 이해를 높이고 프로젝트에서 Aspose.PDF의 잠재력을 최대한 활용하세요. 추가 지원은 다음 링크를 참조하세요. [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

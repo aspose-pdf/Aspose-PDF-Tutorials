@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar licencia desde el objeto de flujo
 
 ## Introducción
@@ -128,11 +122,3 @@ Una licencia válida generalmente no depende de la versión, pero siempre es bue
 
 ### ¿Cómo puedo comprobar si la licencia se aplicó correctamente?  
 Generalmente, puede saber si la licencia se aplicó correctamente al verificar la ausencia de marcas de agua en sus documentos de salida. Además, `SetLicense` El método no genera una excepción si tiene éxito.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

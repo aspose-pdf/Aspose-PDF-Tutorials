@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить рисунок с градиентной заливкой
 
 ## Введение
@@ -139,11 +133,3 @@ Aspose.PDF для .NET — это мощная библиотека, котор�
 
 ### Что делать, если мне нужна помощь с использованием Aspose.PDF?
 Если у вас возникнут какие-либо проблемы, вы можете обратиться за помощью по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet PDF brožury pomocí Aspose.PDF .NET v C#: Podrobný návod
 
 ## Zavedení
@@ -182,11 +175,3 @@ Pro další čtení a zdroje:
 - **Fórum podpory**: [Komunita Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Díky tomuto tutoriálu jste nyní vybaveni k vytváření profesionálních brožur ve formátu PDF pomocí Aspose.PDF pro .NET ve vašich projektech v C#. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

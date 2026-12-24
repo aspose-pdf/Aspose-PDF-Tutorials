@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak detekovat zalomení stránek v tabulce v PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -228,11 +221,3 @@ Díky tomuto tutoriálu jste se naučili, jak detekovat zalomení stránek v tab
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Díky těmto dovednostem budete nyní připraveni zvládat složité úkoly generování PDF pomocí Aspose.PDF pro .NET. Užijte si tvorbu bezproblémových a profesionálních dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

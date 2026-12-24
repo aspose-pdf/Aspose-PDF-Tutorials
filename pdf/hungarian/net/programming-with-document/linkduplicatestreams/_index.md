@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikált streamek összekapcsolása
 
 ## Bevezetés
@@ -129,11 +123,3 @@ duplikált adatfolyamok azonos adatfolyamok egy PDF-fájlon belül. Összekapcso
 
 ### Hol találok további dokumentációt?
 Átfogó dokumentációt talál az Aspose.PDF for .NET oldalon. [itt](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

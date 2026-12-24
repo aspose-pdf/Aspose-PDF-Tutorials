@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ نص مخفي وقابل للبحث في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -188,11 +181,3 @@ foreach (TextFragment fragment in absorber.TextFragments)
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك مع Aspose.PDF لـ .NET واكتشف الإمكانات الكاملة لمعالجة ملفات PDF في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

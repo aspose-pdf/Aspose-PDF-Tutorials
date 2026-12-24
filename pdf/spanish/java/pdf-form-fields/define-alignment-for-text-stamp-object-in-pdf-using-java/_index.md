@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir la alineación del objeto de sello de texto en PDF usando Java
-
 
 ## Introducción
 
@@ -117,11 +110,3 @@ Puede cambiar la fuente y el color de un sello de texto configurando sus propied
 ### ¿Hay opciones de alineación avanzadas disponibles?
 
 Sí, Aspose.PDF para Java ofrece opciones de alineación avanzadas, como el centrado de sellos de texto tanto horizontal como verticalmente, la alineación con bordes específicos y más. Consulte la documentación para ver ejemplos detallados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

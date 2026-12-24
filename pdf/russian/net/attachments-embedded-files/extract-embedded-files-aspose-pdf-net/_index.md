@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как открыть и извлечь встроенные файлы из PDF-файла с помощью Aspose.PDF .NET
 
 ## Введение
@@ -182,12 +175,3 @@ A5: Да, он широко совместим, но всегда проверя
 - **Форум поддержки:** [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свое путешествие с Aspose.PDF для .NET уже сегодня и оптимизируйте процессы управления документами!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

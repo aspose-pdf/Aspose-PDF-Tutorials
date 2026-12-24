@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как аннотировать PDF-файлы в Java с помощью зачеркнутых аннотаций с помощью Aspose.PDF
 
 Раскройте весь потенциал манипуляции PDF с помощью Aspose.PDF для Java, научившись аннотировать и сохранять файлы PDF с помощью зачеркнутых аннотаций. Это всеобъемлющее руководство проведет вас через инициализацию документа, поиск фрагментов текста, создание аннотаций и сохранение вашего аннотированного документа.
@@ -193,11 +188,3 @@ Aspose.PDF для Java можно использовать в различных
 
 **2. Можно ли с помощью Aspose.PDF для Java добавлять в PDF-файлы примечания, отличные от зачеркивания?**
 Да, вы можете создавать различные аннотации, такие как выделение, подчеркивание и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

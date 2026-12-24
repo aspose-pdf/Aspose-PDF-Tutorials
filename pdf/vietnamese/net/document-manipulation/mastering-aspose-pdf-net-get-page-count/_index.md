@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Đếm Số Trang Trong PDF Sử Dụng Aspose.PDF Cho .NET
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Trong hướng dẫn này, bạn đã học cách đếm số trang trong tài l
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã được trang bị đầy đủ để xử lý các tác vụ đếm trang PDF một cách dễ dàng bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

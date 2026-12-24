@@ -24,10 +24,6 @@ title: Jak odczytać podpisy w PDF za pomocą C# – Przewodnik krok po kroku
 url: /pl/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać podpisy w PDF przy użyciu C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak odczytać podpisy**, które już znajdują się w pliku PDF? Być może tworzysz pulpit zgodności lub po prostu musisz zweryfikować podpisane kontrakty przed ich zapisaniem w bazie danych. Dobra wiadomość: wystarczy kilka linii C# i biblioteka Aspose.Pdf, aby wyciągnąć nazwy podpisów prosto z pliku — bez ręcznej inspekcji.
@@ -227,8 +223,3 @@ Omówiliśmy **jak odczytać podpisy** z PDF przy użyciu C#. Ładując dokument
 Gotowy na kolejny krok? Spróbuj połączyć to z `DigitalSignatureUtil` Aspose, aby wyciągnąć certyfikaty podpisujących, lub przekazać listę podpisów do pulpitu zgodności, który oznacza niepodpisane kontrakty. Możliwości są nieograniczone — pamiętaj tylko, aby **załadować dokument PDF C#**, **wymienić podpisy PDF** i **pobrać cyfrowe podpisy PDF**, kiedy potrzebujesz szybkiego audytu.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze pozostają bezpiecznie podpisane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

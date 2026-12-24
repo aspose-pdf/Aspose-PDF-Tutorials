@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak Gambar
 
 ## Perkenalan
@@ -142,11 +136,3 @@ Anda dapat menyimpan gambar yang diekstrak dalam berbagai format, termasuk JPEG,
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya untuk Aspose.PDF?  
 Anda dapat memeriksa [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk sumber daya dan contoh lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

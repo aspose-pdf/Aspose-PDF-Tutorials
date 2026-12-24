@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 열린 작업 제거
 
 ## 소개
@@ -132,11 +126,3 @@ Aspose는 무료 체험판을 제공합니다. 다운로드할 수 있습니다.
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 PDF 관련 문제에 대한 지원을 받으려면 Aspose 포럼을 방문하세요. [여기](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

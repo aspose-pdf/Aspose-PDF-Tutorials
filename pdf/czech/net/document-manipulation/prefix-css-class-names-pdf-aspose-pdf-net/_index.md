@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat prefixy k názvům tříd CSS v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -173,11 +166,3 @@ Jste připraveni to vyzkoušet? Ponořte se do svých projektů a uvidíte, jak 
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a rozšířili možnosti Aspose.PDF pro .NET ve svých projektech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

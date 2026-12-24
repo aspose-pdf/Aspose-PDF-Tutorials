@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET 마스터하기: PDF 표 및 셀에 LaTeX를 원활하게 통합하기
 ## 소개
 전문적이고 역동적인 PDF 문서를 만드는 것은 필수적이며, 특히 수학 표현식이나 과학 공식과 같은 복잡한 콘텐츠가 포함된 경우에는 더욱 그렇습니다. 이 튜토리얼에서는 강력한 Aspose.PDF for .NET 라이브러리를 사용하여 PDF에 LaTeX를 원활하게 통합하는 방법을 안내합니다. 이 가이드를 따라 표와 셀에 LaTeX 텍스트를 삽입하여 PDF 문서를 더욱 풍부하고 시각적으로 멋지게 만들어 보세요.
@@ -148,11 +141,3 @@ Aspose.PDF로 작업할 때 최적의 성능을 보장하려면:
    - 임베드하기 전에 콘텐츠를 최적화하고 리소스를 신중하게 관리하세요.
 4. **어떤 유형의 LaTeX 콘텐츠를 통합할 수 있나요?**
    - 수학적 표현과 과학적 표기법을 포함한 LaTeX 형식의 모든 텍스트입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

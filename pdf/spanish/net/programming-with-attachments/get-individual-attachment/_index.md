@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener archivo adjunto individual en archivo PDF
 
 ## Introducción
@@ -141,12 +135,3 @@ Puede encontrar documentación completa [aquí](https://reference.aspose.com/pdf
 
 ### ¿Cómo puedo obtener soporte para Aspose.PDF?
 Puede obtener soporte a través del foro de Aspose [aquí](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

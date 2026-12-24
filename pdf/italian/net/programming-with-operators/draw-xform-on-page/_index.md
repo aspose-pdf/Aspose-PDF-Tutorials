@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disegna XForm sulla pagina
 
 ## Introduzione
@@ -199,11 +193,3 @@ Sebbene Aspose.PDF offra una prova gratuita, richiede una licenza per l'utilizzo
 
 ### Dove posso trovare una documentazione più dettagliata?
 Puoi trovare la documentazione completa di Aspose.PDF [Qui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

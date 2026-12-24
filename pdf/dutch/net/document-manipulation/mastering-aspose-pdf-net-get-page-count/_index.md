@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina's tellen in een PDF met Aspose.PDF voor .NET
 
 ## Invoering
@@ -179,11 +172,3 @@ In deze tutorial heb je geleerd hoe je pagina's in een PDF-document kunt tellen 
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Met deze uitgebreide handleiding bent u nu goed toegerust om PDF-paginatellingen eenvoudig uit te voeren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

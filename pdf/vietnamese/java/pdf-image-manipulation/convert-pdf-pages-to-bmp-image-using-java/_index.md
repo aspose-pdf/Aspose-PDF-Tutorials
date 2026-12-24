@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi trang PDF sang hình ảnh BMP bằng Java
-
 
 ## Giới thiệu về Chuyển đổi trang PDF sang hình ảnh BMP bằng Java
 
@@ -110,11 +103,3 @@ Aspose.PDF for Java là một thư viện mạnh mẽ, nhưng bạn cần lưu �
 ### Tôi có thể tùy chỉnh cài đặt chuyển đổi hình ảnh BMP không?
 
 Có, bạn có thể tùy chỉnh nhiều cài đặt khác nhau, chẳng hạn như độ phân giải và chất lượng hình ảnh, khi chuyển đổi các trang PDF sang hình ảnh BMP bằng Aspose.PDF cho Java. Kiểm tra tài liệu để biết thêm chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

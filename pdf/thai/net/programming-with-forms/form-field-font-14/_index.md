@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฟอนต์ฟอร์มฟิลด์ 14
 
 ## การแนะนำ
 
 เมื่อทำงานกับเอกสาร PDF เป็นเรื่องปกติที่จะโต้ตอบกับฟิลด์ฟอร์ม เช่น กล่องข้อความ รายการแบบดร็อปดาวน์ หรือช่องกาเครื่องหมาย แต่จะเกิดอะไรขึ้นเมื่อคุณต้องเปลี่ยนลักษณะของฟิลด์ฟอร์มเหล่านี้ ตัวอย่างเช่น หากคุณต้องการอัปเดตแบบอักษรของกล่องข้อความในฟอร์ม PDF เพื่อให้สามารถอ่านได้ง่ายขึ้นหรือเพื่อให้ดูเป็นมืออาชีพมากขึ้น Aspose.PDF สำหรับ .NET จะทำให้ภารกิจนี้เป็นเรื่องง่าย 
-
 
 ## ข้อกำหนดเบื้องต้น
 
@@ -124,11 +117,3 @@ Console.WriteLine("\nForm field font setup successfully.\nFile saved at " + data
 
 ### ฉันจะตรวจสอบแบบอักษรปัจจุบันของฟิลด์ฟอร์มก่อนที่จะทำการเปลี่ยนแปลงได้อย่างไร
 คุณสามารถดึงข้อมูลการตั้งค่าแบบอักษรปัจจุบันได้โดยเข้าถึง `DefaultAppearance` คุณสมบัติของฟิลด์ฟอร์ม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

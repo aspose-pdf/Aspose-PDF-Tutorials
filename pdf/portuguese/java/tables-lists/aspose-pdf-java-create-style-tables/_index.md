@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criação e estilização de tabelas em um documento PDF usando Aspose.PDF para Java
 
 ## Introdução
@@ -212,11 +207,3 @@ R: Você pode personalizar bordas, preenchimento de células, alinhamento de tex
 
 **P5: Como lidar com grandes conjuntos de dados ao criar tabelas em PDFs com Aspose.PDF para Java?**
 R: Otimize o desempenho paginando dados, se necessário, e aproveitando técnicas eficientes de gerenciamento de memória.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

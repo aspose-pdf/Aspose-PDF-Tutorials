@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Remplacer du texte sur des pages PDF spécifiques avec Aspose.PDF pour Java : guide complet
 
 ## Introduction
@@ -201,11 +196,3 @@ Pourquoi ne pas l’essayer et voir comment vous pouvez rationaliser vos tâches
 - **Licence d'achat :** Sécurisez votre licence via [Page d'achat](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire :** Explorez les fonctionnalités avec un essai gratuit ou obtenez une licence temporaire sur [Essai gratuit d'Aspose](https://releases.aspose.com/pdf/java/) et [Licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Rejoignez la communauté ou demandez de l'aide sur le [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Mendapatkan PDF dengan Tanda Tangan Tersemat di C# – Panduan Lengkap
 url: /id/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Tanda Tangan Tersemat PDF di C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **get embedded signatures PDF** tanpa harus menggali dokumentasi yang sulit dipahami? Anda tidak sendirian. Baik Anda sedang membangun pemeriksa kepatuhan atau hanya perlu mengaudit kontrak yang ditandatangani, mengekstrak bidang tanda tangan tersembunyi itu adalah masalah umum.
@@ -320,8 +316,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 
 - [Cara Memverifikasi Tanda Tangan PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [Cara Menghapus Tanda Tangan Digital PDF Menggunakan Aspose.PDF .NET | Panduan Lengkap](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 PDF 서명 확인 – 디지털 서명 PDF 검증 완전 가이�
 url: /ko/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드
 
 .NET 애플리케이션에서 **PDF 서명을 검증**해야 하나요? PDF 서명을 검증하면 문서가 변조되지 않았으며 서명자의 신원이 신뢰할 수 있음을 확인할 수 있습니다. 인보이스 승인 워크플로우를 구축하든 법률 문서 포털을 만들든, 최종 사용자에게 전달되기 전에 **디지털 서명 PDF** 파일을 **검증**하고 싶을 것입니다.  
@@ -205,8 +201,3 @@ for (int i = 1; i <= totalSignatures; i++)
 다음 단계로 이 로직을 Web API에 통합해 프론트엔드에서 실시간 검증 상태를 표시하거나, 인증서 폐기 검사를 추가해 보안 레이어를 한층 강화해 보세요. 동일한 패턴을 배치 처리에도 적용할 수 있습니다—폴더에 있는 PDF들을 순회하면서 각각의 결과를 로그에 남기면 됩니다.
 
 인증서 체인 처리나 프로그래밍 방식으로 PDF 서명에 대한 질문이 있나요? 댓글을 남기거나 **웹 서비스에서 PDF 서명을 검증하는 방법**에 대한 관련 가이드를 확인해 보세요. 즐거운 코딩 되시고, PDF를 안전하게 지키세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

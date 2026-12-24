@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のリンクを抽出する
 
 ## 導入
@@ -151,11 +145,3 @@ Aspose.PDFは商用製品ですが、無料試用版をダウンロードでき�
 
 ### Aspose.PDF の一時ライセンスを取得するにはどうすればよいですか?
 臨時ライセンスが必要な場合は、こちらから申請できます。 [リンク](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Struktur Teks Gaya Dalam File PDF
 
 ## Perkenalan
@@ -151,11 +145,3 @@ Tentu saja! Pustaka ini menyediakan metode intuitif untuk memberi gaya pada teks
 
 ### Apakah ada lisensi sementara yang tersedia?
 Ya, Anda dapat meminta lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

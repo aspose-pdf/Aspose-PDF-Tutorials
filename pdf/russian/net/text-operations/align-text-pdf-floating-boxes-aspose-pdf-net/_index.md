@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер выравнивания текста в плавающих полях PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -199,12 +192,3 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 - **Поддерживать:** Для получения помощи посетите [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 С этим руководством вы будете хорошо подготовлены к реализации выравнивания текста в плавающих блоках с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

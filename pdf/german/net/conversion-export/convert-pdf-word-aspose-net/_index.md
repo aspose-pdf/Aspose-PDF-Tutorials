@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie PDF in Word mit Aspose.PDF .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -188,12 +181,3 @@ Um die Funktionen von Aspose.PDF noch weiter zu erforschen, sollten Sie tiefer i
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/pdf/net/)
 
 Begeben Sie sich voller Zuversicht auf die Reise der PDF-Bearbeitung, indem Sie die leistungsstarken Funktionen von Aspose.PDF für .NET nutzen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

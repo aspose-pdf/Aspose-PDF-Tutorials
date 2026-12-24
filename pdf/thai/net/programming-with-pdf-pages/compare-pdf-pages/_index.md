@@ -51,23 +51,11 @@ og_description: ดูว่ามีการเปลี่ยนแปลง�
 og_image_alt: คู่มือที่แสดงวิธีเปรียบเทียบหน้าของ PDF ข้าง‑ข้างและสร้างรายงาน diff ด้วย Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบหน้าของ PDF หน้า‑ต่อหน้า ด้วย Aspose.Pdf
 บทแนะนำนี้แสดงวิธีใช้ TextPdfComparer ของ Aspose.Pdf เพื่อทำการเปรียบเทียบหน้า‑ต่อหน้า ของเอกสาร PDF สองไฟล์ คุณจะได้เรียนรู้วิธีตรวจจับความแตกต่างในแต่ละหน้าและสร้างรายงาน diff‑PDF ที่ไฮไลท์การเปลี่ยนแปลง ตัวอย่างนี้จะอธิบายขั้นตอนการโหลด PDF แหล่งที่มา, รันการเปรียบเทียบ, และบันทึกรายงานที่ได้
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -105,12 +93,3 @@ A: ตัวอย่างนี้ตรวจสอบการมีไฟ�
 
 **Q: ฉันสามารถเปรียบเทียบ PDF ที่ป้องกันด้วยรหัสผ่านด้วยโค้ดนี้ได้หรือไม่?**  
 A: ได้, แต่คุณต้องโหลดแต่ละ Document ด้วยอ็อบเจกต์ LoadOptions ที่ระบุรหัสผ่าน (เช่น `new Document(path, new LoadOptions { Password = "pwd" })`) ก่อนเรียกใช้ตัวเปรียบเทียบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

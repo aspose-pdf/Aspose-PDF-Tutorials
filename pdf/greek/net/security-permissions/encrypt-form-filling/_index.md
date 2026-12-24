@@ -83,23 +83,11 @@ og_description: Ασφαλίστε το PDF σας ώστε οι χρήστες 
 og_image_alt: Στιγμιότυπο οθόνης που δείχνει τα βήματα για την κρυπτογράφηση ενός PDF και τον περιορισμό του στη συμπλήρωση φορμών χρησιμοποιώντας το Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση PDF μόνο για Συμπλήρωση Φορμών με AES‑256 χρησιμοποιώντας το Aspose.Pdf
 Αυτό το σεμινάριο δείχνει πώς να προστατεύσετε ένα υπάρχον PDF ώστε οι χρήστες να μπορούν μόνο να συμπληρώνουν τις φόρμες του. Περιγράφει το άνοιγμα του εγγράφου με το Aspose.Pdf for .NET, τον περιορισμό των δικαιωμάτων στη συμπλήρωση φορμών, την εφαρμογή κρυπτογράφησης AES‑256, τον ορισμό κωδικών προβολής και ιδιοκτήτη, και τελικά την αποθήκευση του ασφαλισμένου αρχείου.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -137,12 +125,3 @@ A: Ο κωδικός προβολής (`readPass`) απαιτείται για �
 
 **Q: Αν παραλείψω το όρισμα `permissionSet` ή περάσω `Permissions.None`, ποια δικαιώματα θα έχει το PDF μετά την κρυπτογράφηση;**  
 A: Η χρήση του `Permissions.None` (ή η παράλειψη του ορίσματος) δημιουργεί ένα PDF χωρίς ειδικούς περιορισμούς, πράγμα που σημαίνει ότι ο κωδικός προβολής εξακολουθεί να προστατεύει το αρχείο, αλλά οι χρήστες μπορούν να εκτελούν όλες τις τυπικές ενέργειες όπως εκτύπωση και αντιγραφή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /nl/java/conversion-export/convert-pdf-to-epub-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar EPUB converteren met Aspose.PDF voor Java: een ontwikkelaarsgids
 
 ## Inleiding
@@ -222,11 +218,3 @@ A: Zorg dat alle afhankelijkheden correct zijn toegevoegd en raadpleeg het [supp
 - [Aspose PDF Java Tutorial - EPUB naar PDF converteren](/pdf/java/conversion-export/convert-epub-pdf-aspose-java-step-guide/)
 - [PDF naar PNG converteren met Aspose.PDF voor Java – Een uitgebreide gids](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [PDF naar PPTX converteren met Aspose.PDF voor Java - Een volledige gids](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

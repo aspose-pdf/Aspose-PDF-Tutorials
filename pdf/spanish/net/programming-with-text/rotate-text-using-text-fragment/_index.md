@@ -7,12 +7,6 @@
 "weight": 390
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotar texto usando fragmentos de texto en archivos PDF
 
 ## Introducción
@@ -175,11 +169,3 @@ No, puedes agregar tantos fragmentos de texto como necesites. Solo asegúrate de
 
 ### ¿Puedo modificar fragmentos de texto después de agregarlos?
 Sí, una vez que se agrega un fragmento de texto, aún puedes actualizar sus propiedades o eliminarlo de la página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

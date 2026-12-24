@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή όλων των σχολίων από τη σελίδα
 
 ## Εισαγωγή
@@ -113,11 +107,3 @@ pdfDocument.Save(dataDir);
 
 ### Μπορώ να καταργήσω επιλεκτικά ορισμένους τύπους σχολιασμών;
 Ναι, το Aspose.PDF σάς επιτρέπει να φιλτράρετε και να καταργήσετε συγκεκριμένους τύπους σχολίων, εάν χρειάζεται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

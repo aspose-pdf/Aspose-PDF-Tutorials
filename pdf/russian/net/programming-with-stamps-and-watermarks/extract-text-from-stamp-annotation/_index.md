@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь текст из аннотации к марке
 
 ## Введение
@@ -128,11 +122,3 @@ Aspose.PDF для .NET предлагает широкий спектр функ
 
 ### Является ли Aspose.PDF для .NET бесплатным?  
 Aspose.PDF для .NET предлагает бесплатную пробную версию, но для доступа к полному набору функций вам необходимо приобрести лицензию. Вы также можете подать заявку на [временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

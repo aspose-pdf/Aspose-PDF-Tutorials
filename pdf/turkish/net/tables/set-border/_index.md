@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF kullanarak Çift Kenarlı Tablolu PDF Oluşturun
 
 Bu örnek, hücrelerin üst ve alt taraflarında çift kenarlık bulunan bir tablo içeren .NET için Aspose.PDF kullanarak bir PDF belgesinin nasıl oluşturulacağını gösterir. Bu özelliği uygulamalarınızda sorunsuz bir şekilde uygulamak için adım adım talimatları izleyin.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/tables/set-border" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum Talimatları
 Aspose.PDF for .NET'i kullanmaya başlamak için lütfen şu kurulum talimatlarını izleyin:
@@ -46,11 +34,3 @@ Aspose.PDF for .NET'i kullanmaya başlamak için lütfen şu kurulum talimatlar�
 ## Daha detaylı bilgi için:  
 [.NET için Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF for .NET API Referansı](https://reference.aspose.com/pdf/net/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

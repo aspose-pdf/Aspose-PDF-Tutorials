@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat veškerý text v souboru PDF
 
 ## Zavedení
@@ -148,11 +142,3 @@ Ano! Můžete začít s bezplatnou zkušební verzí [zde](https://releases.aspo
 
 ### Kde si mohu zakoupit Aspose.PDF?
 Můžeš si to koupit [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

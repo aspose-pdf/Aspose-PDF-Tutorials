@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar sello de fecha y hora en un archivo PDF
 
 ## Introducción
@@ -192,11 +186,3 @@ Puede utilizar cualquier IDE de C# o editor de texto, pero para ejecutar y depur
 
 ### ¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?
 Puede explorar más ejemplos y tutoriales en el [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

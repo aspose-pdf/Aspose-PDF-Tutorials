@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίων σε έγγραφα PDF
-
 
 ## Εισαγωγή στην Προσθήκη σχολίων σε έγγραφα PDF
 
@@ -91,11 +84,3 @@ page.getAnnotations().add(highlight);
 ### Πώς μπορώ να εξαγάγω σχόλια από ένα PDF μέσω προγραμματισμού;
 
 Μπορείτε να εξαγάγετε σχόλια από ένα έγγραφο PDF χρησιμοποιώντας το Aspose.PDF για Java, επανεξετάζοντας τις σχολιασμοί του εγγράφου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

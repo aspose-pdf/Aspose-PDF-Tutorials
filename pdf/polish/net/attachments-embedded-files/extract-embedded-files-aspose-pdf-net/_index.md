@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otwierać i wyodrębniać osadzone pliki z pliku PDF za pomocą Aspose.PDF .NET
 
 ## Wstęp
@@ -182,12 +175,3 @@ O5: Tak, jest ogólnie kompatybilny, ale zawsze należy sprawdzić kompatybilno�
 - **Forum wsparcia:** [Wsparcie Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z Aspose.PDF dla .NET już dziś i usprawnij procesy zarządzania dokumentami!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

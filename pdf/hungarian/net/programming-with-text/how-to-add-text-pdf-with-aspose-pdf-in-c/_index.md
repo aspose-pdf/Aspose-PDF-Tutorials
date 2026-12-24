@@ -59,10 +59,6 @@ title: Hogyan adhatunk szöveget a PDF-hez az Aspose.PDF használatával C#-ban
 url: /hu/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá szöveget PDF-hez az Aspose.PDF segítségével C#-ban
 
 Ha programozott módon szeretnél **szöveg hozzáadása PDF-hez** megvalósítani, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.PDF for .NET segítségével. Megtanulod, hogyan helyezd el a szöveget PDF-ben, hogyan illessz be szöveget PDF oldalra, és hogyan érj el egy adott PDF oldalt anélkül, hogy elhagynád az IDE-t.
@@ -202,7 +198,6 @@ Készen állsz a további felfedezésre? Próbálj meg képeket hozzáadni, alak
 
 ![how to add text PDF example](image.png)
 
-
 ## What Should You Learn Next?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -210,8 +205,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [How to Rotate Text in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Add, Edit, and Extract Text Using Aspose.PDF for .NET](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

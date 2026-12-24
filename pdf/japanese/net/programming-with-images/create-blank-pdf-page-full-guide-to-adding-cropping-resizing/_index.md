@@ -22,10 +22,6 @@ title: 空白PDFページの作成 – 画像の追加、トリミング、リ�
 url: /ja/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 空白の PDF ページの作成 – 完全 C# チュートリアル
 
 空白の PDF ページを **create blank PDF page** して、そこに画像を貼り付けたいと思ったことはありませんか？最初の手順が分からないと感じるのはあなただけではありません。実際のアプリケーション—例えば請求書、製品カタログ、または簡易レポートジェネレータ—では、PDF のキャンバスを新規に作成し、画像を配置し、必要に応じてトリミングし、最終的にサイズ調整する必要があります。
@@ -259,8 +255,3 @@ class CreatePdfWithCroppedImage
 何か別のやり方に興味がありますか？コメントで教えてください。会話を続けましょう。コーディングを楽しんで！
 
 ![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

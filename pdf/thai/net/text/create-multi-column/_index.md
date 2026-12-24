@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF หลายคอลัมน์โดยใช้ Aspose.PDF สำหรับ .NET  
 
 Aspose.PDF สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพสำหรับการสร้าง แก้ไข และจัดการเอกสาร PDF ด้วยโปรแกรม ในบทช่วยสอนนี้ เราจะสาธิตวิธีการสร้างเอกสาร PDF หลายคอลัมน์โดยใช้ Aspose.PDF สำหรับ .NET เราจะครอบคลุมการตั้งค่าระยะขอบ การเพิ่มข้อความที่จัดรูปแบบด้วย HTML การวาดเส้นแนวนอน และการจัดระเบียบเนื้อหาเป็นหลายคอลัมน์ ตัวอย่างนี้จะช่วยให้แน่ใจว่าเนื้อหาของคุณมีโครงสร้างที่เป็นมืออาชีพ ทำให้เหมาะสำหรับนิตยสาร บทความ หรือรายงาน  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/create-multi-column" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง  
 
@@ -49,11 +37,3 @@ using Aspose.Pdf.Text;
 ## สำหรับเอกสารรายละเอียด 
 [Aspose.PDF สำหรับเอกสาร .NET](https://docs.aspose.com/pdf/net/)  
 [เอกสารอ้างอิง API](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

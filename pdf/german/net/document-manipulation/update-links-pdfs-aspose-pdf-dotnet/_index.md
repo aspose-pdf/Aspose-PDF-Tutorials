@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie Links in PDF-Dateien mit Aspose.PDF für .NET
 
 ## Einführung
@@ -135,12 +128,3 @@ Um die Möglichkeiten weiter zu erkunden, können Sie auch mit anderen von Aspos
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dass dieses Tutorial Ihnen hilft, Links in Ihren PDF-Dokumenten mit Aspose.PDF für .NET effizient zu verwalten und zu aktualisieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

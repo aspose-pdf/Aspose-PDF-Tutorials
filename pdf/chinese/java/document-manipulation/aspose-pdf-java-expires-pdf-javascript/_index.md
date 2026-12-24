@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF Java 为 PDF 添加到期日期
 
 ## 介绍
@@ -130,11 +125,3 @@ doc.save(outputDir + "/JavaScript-Added.pdf");
 - **免费试用**：免费试用试用版功能 [这里](https://releases。aspose.com/pdf/java/).
 - **临时执照**：申请临时延长完整功能访问权限，请访问 [Aspose 的许可页面](https://purchase。aspose.com/temporary-license/).
 - **支持**：如需帮助，请访问 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

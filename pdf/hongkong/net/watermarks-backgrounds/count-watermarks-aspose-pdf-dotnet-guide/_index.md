@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 統計 PDF 中的浮水印：逐步指南
 
 ## 介紹
@@ -178,12 +171,3 @@ A5：訪問 [Aspose 文檔](https://reference.aspose.com/pdf/net/) 以取得詳�
 - **支援論壇：** https://forum.aspose.com/c/pdf/10
 
 立即在您的專案中實施此解決方案，並以前所未有的方式簡化您的文件管理流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PDF manipuláció: Mezők betöltése és kinyerése Aspose.PDF használatával Java-ban
 ## Bevezetés
 Könnyedén kezelheti a PDF dokumentumokat Java alkalmazásaiban bizonyos adatok kinyerésével, űrlapfeldolgozás automatizálásával vagy a tartalom strukturált módon történő elérésével. Ez az útmutató bemutatja, hogyan használhatja ki az Aspose.PDF for Java erejét, hogy ezek a feladatok zökkenőmentesen menjenek.
@@ -131,11 +126,3 @@ Készségeid további fejlesztéséhez fedezd fel az Aspose.PDF által kínált 
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 Az Aspose.PDF használatával jelentősen leegyszerűsítheted a PDF-manipulációs feladatokat a Java-alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

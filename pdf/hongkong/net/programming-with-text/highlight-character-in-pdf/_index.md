@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF檔案中的高亮字符
 
 ## 介紹
@@ -167,11 +161,3 @@ Aspose.PDF for .NET 是一個函式庫，允許在 .NET 應用程式中以程式
 
 ### 在哪裡可以找到更多文件？
 您可以參考 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/) 有關實施和功能的更多詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

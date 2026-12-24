@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oznaczona zawartość PDF
 
 ## Wstęp
@@ -136,11 +130,3 @@ Tak! Możesz zacząć od bezpłatnej wersji próbnej, odwiedzając stronę [Link
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 W przypadku pytań lub problemów dotyczących pomocy technicznej należy udać się do [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

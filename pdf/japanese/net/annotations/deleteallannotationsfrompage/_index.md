@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ページからすべての注釈を削除
 
 ## 導入
@@ -113,11 +107,3 @@ Aspose.PDF for .NETは、注釈管理以外にも多くの機能を備えた多�
 
 ### 特定の種類の注釈を選択的に削除できますか?
 はい、Aspose.PDF では、必要に応じて特定の注釈の種類をフィルター処理したり削除したりできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

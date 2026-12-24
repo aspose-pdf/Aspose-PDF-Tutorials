@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer et faire pivoter du texte dans des fichiers PDF avec Aspose.PDF .NET : un guide complet pour les développeurs
 
 ## Introduction
@@ -221,11 +214,3 @@ Dans ce tutoriel, vous avez appris à créer et manipuler du texte dans des PDF 
 - **Documentation**: Explorez la documentation complète de l'API sur [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Télécharger**: Obtenez la dernière version de la bibliothèque à partir de [Téléchargements d'Aspose](https://downloads.aspose.com/pdf/net).
 - **Forum d'assistance**:Rejoignez les discussions et posez des questions sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

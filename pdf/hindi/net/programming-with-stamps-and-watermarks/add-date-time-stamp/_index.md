@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में दिनांक समय स्टाम्प जोड़ें
 
 ## परिचय
@@ -192,11 +186,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### मैं Aspose.PDF के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?
 आप अधिक उदाहरण और ट्यूटोरियल देख सकते हैं [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

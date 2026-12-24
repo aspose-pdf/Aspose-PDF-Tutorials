@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление локальных ссылок в PDF-файлы с помощью Aspose.PDF для .NET: руководство разработчика
 
 ## Введение
@@ -185,12 +178,3 @@ Aspose.PDF совместим с .NET Framework 4.5 и более поздним
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить навыки работы с Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

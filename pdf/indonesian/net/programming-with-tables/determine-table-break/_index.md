@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Pemisahan Tabel dalam File PDF
 
 ## Perkenalan
@@ -200,11 +194,3 @@ Jika Anda melampaui ruang yang tersedia, tabel Anda tidak akan muat di halaman, 
 
 ### Di mana saya dapat membeli pustaka Aspose.PDF?
 Anda dapat membeli perpustakaan dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

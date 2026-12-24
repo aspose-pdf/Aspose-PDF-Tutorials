@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da PDF'nin Ürün ve Yapı Bilgilerini Alın
-
 
 ## Java'da PDF'nin Ürün ve Yapı Bilgilerini Alma Girişi
 
@@ -116,11 +109,3 @@ Java için Aspose.PDF güçlü bir kütüphanedir, ancak herhangi bir yazılım 
 ### Aspose.PDF for Java hem küçük hem de büyük PDF dosyaları için uygun mudur?
 
 Evet, Aspose.PDF for Java hem küçük hem de büyük PDF dosyalarını işlemek için uygundur. Çeşitli boyutlardaki PDF belgeleriyle çalışmak için verimli yöntemler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

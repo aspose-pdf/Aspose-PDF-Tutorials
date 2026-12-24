@@ -22,10 +22,6 @@ title: เพิ่มหมายเลขหน้า PDF ด้วย C# – 
 url: /th/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหมายเลขหน้า PDF ด้วย C# – การสอนโปรแกรมเต็มรูปแบบ
 
 เคยต้อง **เพิ่มหมายเลขหน้า PDF** ไฟล์แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่าจะใส่หมายเลข, ส่วนท้าย, หรือแม้แต่ตัวระบุแบบ Bates‑style ลงบนทุกหน้าของ PDF อย่างไร  
@@ -218,8 +214,3 @@ using (var pdfDocument = new Document(sourcePdfPath))
 ต่อไปคุณอาจอยากสำรวจสถานการณ์ขั้นสูง—เช่นดึงข้อความส่วนท้ายจากฐานข้อมูล, ใช้ฟอนต์ต่างกันตามส่วน, หรือสร้าง PDF ดัชนีแยกที่แสดงรายการหมายเลข Bates ทั้งหมด การขยายเหล่านี้ทั้งหมดสร้างบนแนวคิดหลักเดียวกันที่เราแสดงไว้ ทำให้คุณพร้อมขยายโซลูชันตามความต้องการที่เพิ่มขึ้น  
 
 ลองทำดู, ปรับสไตล์ตามใจ, แล้วบอกเราผ่านคอมเมนต์ว่าเป็นอย่างไร ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

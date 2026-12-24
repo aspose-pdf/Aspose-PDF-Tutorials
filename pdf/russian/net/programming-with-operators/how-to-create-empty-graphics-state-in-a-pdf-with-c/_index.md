@@ -34,10 +34,6 @@ title: Как создать пустое графическое состоян�
 url: /ru/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать пустое графическое состояние в PDF с помощью C#
 
 Если вам нужно **создать пустое графическое состояние** в PDF, это руководство покажет, как сделать это с помощью C# и Aspose.Pdf. Вы увидите полностью готовый, исполняемый пример, который добавляет новую запись в словарь ExtGState страницы, не затрагивая существующее содержимое.
@@ -242,8 +238,3 @@ class Program
 - [Как создать пунктирные линии в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Как удалить графику из PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Создание и заполнение прямоугольников в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

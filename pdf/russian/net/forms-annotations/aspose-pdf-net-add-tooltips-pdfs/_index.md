@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить всплывающие подсказки в текст PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -186,11 +179,3 @@ document.Save(outputFile);
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Начните интегрировать эти функции в свои PDF-приложения и улучшите пользовательский интерфейс с помощью Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

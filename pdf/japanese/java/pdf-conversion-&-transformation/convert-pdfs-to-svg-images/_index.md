@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFをSVG画像に変換する
-
 
 ## Aspose.PDF for Java を使用して PDF を SVG 画像に変換する方法の紹介
 
@@ -129,11 +122,3 @@ SVG出力をカスタマイズするには、 `SvgSaveOptions`利用可能なオ
 ### Aspose.PDF for Java はバッチ PDF 処理に適していますか?
 
 はい、Aspose.PDF for Java はバッチ PDF 処理タスクに適しており、複数のドキュメントを効率的に処理できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

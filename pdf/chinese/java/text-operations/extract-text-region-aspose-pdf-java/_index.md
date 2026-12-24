@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 从 PDF 的特定区域提取文本
 
 在当今的数字时代，高效地从文档中提取特定信息对于各种业务流程和自动化任务至关重要。开发人员面临的一个常见挑战是使用 Java 从 PDF 文档中的指定区域精确提取文本。本指南将帮助您使用 Aspose.PDF for Java 实现此功能——这是一个旨在无缝处理复杂 PDF 操作的强大库。
@@ -161,11 +156,3 @@ System.out.println(extractedText);
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
 
 通过将 Aspose.PDF for Java 集成到您的应用程序中，您可以解锁强大的功能，从而简化文档处理任务。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

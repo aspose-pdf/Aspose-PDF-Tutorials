@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir archivos PDF a libros electrónicos EPUB
-
 
 ## Introducción a la conversión de PDF a libros electrónicos EPUB
 
@@ -111,11 +104,3 @@ Sí, puedes convertir por lotes varios archivos PDF a EPUB iterando a través de
 ### ¿Hay soporte técnico disponible para Aspose.PDF para Java?
 
 Sí, Aspose ofrece un excelente soporte técnico. Puede contactar con su equipo de soporte si tiene algún problema o pregunta sobre la biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

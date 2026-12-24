@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dopasuj zawartość strony do pliku PDF
 
 ## Wstęp
@@ -135,11 +129,3 @@ Można tworzyć, edytować, konwertować i zabezpieczać dokumenty PDF, a to tyl
 
 ### Jak mogę poprosić o wsparcie dla Aspose.PDF?
 Możesz uzyskać dostęp do forum wsparcia [Tutaj](https://forum.aspose.com/c/pdf/10) aby uzyskać pomoc w razie jakichkolwiek pytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo PDF có gắn thẻ với Aspose.PDF .NET: Nâng cao khả năng truy cập và điều hướng
 
 Trong bối cảnh kỹ thuật số ngày nay, việc đảm bảo khả năng truy cập tài liệu là rất quan trọng. Cho dù bạn là nhà phát triển hay người quản lý nội dung, việc tạo PDF được gắn thẻ là rất quan trọng để làm cho tài liệu có thể điều hướng và đọc được bằng trình đọc màn hình, do đó thúc đẩy tính bao hàm. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.PDF .NET để tạo và định cấu hình nội dung PDF được gắn thẻ một cách hiệu quả.
@@ -173,11 +166,3 @@ A: Sử dụng các biện pháp quản lý bộ nhớ hiệu quả và giữ c�
 - **Hỗ trợ và Diễn đàn:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Chúc bạn lập trình vui vẻ và đừng quên đưa khả năng truy cập lên hàng đầu trong các dự án số của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

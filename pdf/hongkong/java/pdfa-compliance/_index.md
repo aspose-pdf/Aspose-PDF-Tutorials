@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java 的 PDF/A 合規教學
 
 透過我們全面的 Aspose.PDF 教學如何使用 Java 建立符合 PDF/A 標準的檔案品質 PDF 文件。這些詳細的指南示範如何建立符合 PDF/A-1b、PDF/A-2b 和 PDF/A-3b 的文件、如何根據合規標準驗證現有 PDF、如何將標準 PDF 轉換為檔案格式以及如何解決常見的合規性問題。每個教學課程都提供了適用於檔案文件場景的 Java 程式碼範例，幫助您建立可產生符合國際標準的長期保存文件的應用程式。
@@ -32,11 +27,3 @@
 - [下載 Aspose.PDF for Java](https://releases.aspose.com/pdf/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

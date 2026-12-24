@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových listů do PDF tabulek pomocí Aspose.PDF pro .NET
 
 dnešním světě založeném na datech je převod excelových listů do přístupnějšího a přenosnějšího formátu, jako je PDF, klíčový pro bezproblémové sdílení informací napříč platformami a zařízeními. Tato komplexní příručka vás provede exportem dat z excelových listů do tabulky PDF pomocí Aspose.PDF pro .NET – výkonné knihovny, která zjednodušuje vytváření a manipulaci s dokumenty v prostředí .NET.
@@ -190,12 +183,3 @@ Dodržováním tohoto návodu jste se naučili, jak exportovat data z listu apli
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Využitím těchto zdrojů a znalostí z tohoto tutoriálu budete dobře vybaveni k integraci převodu z Excelu do PDF do vašich .NET aplikací. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

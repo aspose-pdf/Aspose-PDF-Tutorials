@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF dokumentum létrehozása táblázattal a DataTable-ből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -193,12 +186,3 @@ Most már láthatta, hogyan használhatja ki az Aspose.PDF for .NET erejét dina
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)
 - [Aspose.PDF letöltése](https://products.aspose.com/pdf/net)
 - [NuGet csomag az Aspose.PDF-hez](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: PDF képek optimalizálása – PDF fájlméret csökkentése C#‑val
 url: /hu/net/performance-optimization/optimize-pdf-images-reduce-pdf-file-size-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF képek optimalizálása – PDF fájlméret csökkentése C#-val  
 
 Volt már szükséged **PDF képek optimalizálására**, de a dokumentumaid még mindig óriásiak? A PDF képek optimalizálása megabájtokat vág le egy fájlból, miközben megőrzi a várt vizuális minőséget. Ebben az útmutatóban egy egyszerű módszert ismerhetsz meg a **PDF fájlméret csökkentésére**, **optimalizált PDF mentésére**, és még a sok fejlesztő által feltett „**hogyan lehet PDF képeket tömöríteni**” kérdésre is választ kapsz.
@@ -212,8 +208,3 @@ Készen állsz a következő lépésre? Próbáld meg kombinálni ezt a megköze
 Próbáld ki, finomítsd a beállításokat, és figyeld, ahogy a PDF-jeid minőségromlás nélkül zsugorodnak. Boldog kódolást!  
 
 ![Képernyőfotó, amely a PDF képek optimalizálása előtti és utáni fájlméreteket mutatja](/images/optimize-pdf-images-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

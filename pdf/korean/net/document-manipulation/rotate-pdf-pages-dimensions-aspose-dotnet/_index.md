@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 페이지 회전 및 치수 검색
 
 ### 소개
@@ -159,12 +152,3 @@ PDF로 작업할 때 성능을 최적화하려면 다음 사항을 고려하세�
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF를 사용하여 프로젝트를 진행하는 동안 자세한 정보와 지원을 얻으려면 이러한 리소스를 자유롭게 탐색해 보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

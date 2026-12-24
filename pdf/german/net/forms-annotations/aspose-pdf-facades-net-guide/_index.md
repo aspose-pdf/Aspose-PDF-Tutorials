@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbessern Sie PDF-Felder mit Aspose.PDF-Fassaden in .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -202,11 +195,3 @@ Aspose bietet eine [Support-Forum](https://forum.aspose.com/c/pdf/10) Hier könn
 - **Kauflizenz:** Kaufen Sie eine Lizenz für den vollständigen Funktionszugriff [Hier](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen [Hier](https://releases.aspose.com/pdf/net/)
 - **Temporäre Lizenz:** Erhalten Sie eine erweiterte Testlizenz [Hier](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

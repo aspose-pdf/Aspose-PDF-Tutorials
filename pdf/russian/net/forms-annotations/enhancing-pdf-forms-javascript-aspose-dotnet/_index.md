@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Улучшение PDF-форм с помощью JavaScript с помощью Aspose.PDF для .NET
 ## Введение
 Хотите добавить интерактивности в ваши формы PDF с такими функциями, как проверка ввода или пользовательское форматирование? Многие разработчики сталкиваются с трудностями при реализации динамического поведения в полях форм PDF. Это руководство поможет вам настроить действия JavaScript в полях форм PDF с помощью мощной библиотеки Aspose.PDF для .NET, что сделает ваши документы более интерактивными и удобными для пользователя.
@@ -153,11 +146,3 @@ doc.Save(outputPath + "/Restricted_out.pdf");
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Поддержка форума Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

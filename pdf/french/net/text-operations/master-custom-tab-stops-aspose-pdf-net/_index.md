@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tabulations personnalisées dans les PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -190,12 +183,3 @@ Les prochaines étapes pourraient inclure l’exploration d’autres fonctionnal
 - **Essai gratuit :** [Commencez votre essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forums Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

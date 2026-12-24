@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF A1 létrehozása Aspose PDF-mel
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Abszolút! Az Aspose egy [ingyenes próba](https://releases.aspose.com/) és egy
 
 ### Milyen előnyei vannak a PDF/A-1 használatának?  
 A PDF/A-1 formátum biztosítja a dokumentumok integritását, széles körben elfogadott archiváláshoz, és biztosítja, hogy a dokumentumok a jövőben is hozzáférhetőek maradjanak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

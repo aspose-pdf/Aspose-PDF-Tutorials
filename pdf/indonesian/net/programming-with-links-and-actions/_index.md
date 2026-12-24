@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Tautan dan Tindakan
 
 Halaman tutorial "Pemrograman dengan Tautan dan Tindakan" di Aspose.PDF untuk .NET menawarkan sumber daya yang berharga bagi para pengembang yang ingin menguasai pembuatan dan pengelolaan tautan dan tindakan dalam dokumen PDF. Tutorial mendalam ini menyediakan contoh kode dan penjelasan langkah demi langkah untuk membantu Anda menambahkan hyperlink, tindakan formulir, dan lainnya ke dokumen PDF Anda. Baik Anda seorang pemula atau pengguna berpengalaman, tutorial ini akan memandu Anda melalui penggunaan fitur tautan dan tindakan yang efektif dari Aspose.PDF untuk .NET, yang memungkinkan Anda membuat dokumen PDF yang interaktif dan dinamis.
@@ -30,11 +24,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Tentukan Halaman Saat Melihat](./specify-page-when-viewing/) | Pelajari cara menentukan halaman yang akan dilihat dalam PDF menggunakan Aspose.PDF untuk .NET. Tingkatkan navigasi pengguna dengan panduan sederhana ini. Bahasa Indonesia:  
 | [Perbarui Tautan Dalam File PDF](./update-links/) Pelajari cara memperbarui warna teks tautan dalam file PDF menggunakan Aspose.PDF untuk .NET. Panduan langkah demi langkah ini memandu Anda melalui setiap detail dengan contoh yang mudah diikuti. Bahasa Indonesia:  
 | [Perbarui Warna Teks Tautan Dalam File PDF](./update-link-text-color/) | Perbarui tautan dalam file PDF Anda dengan mudah menggunakan Aspose.PDF for .NET dengan panduan langkah demi langkah yang komprehensif ini. Sederhanakan pengeditan PDF Anda. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

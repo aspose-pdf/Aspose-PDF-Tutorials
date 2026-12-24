@@ -7,12 +7,6 @@ weight: 270
 url: /net/programming-with-forms/set-java-script/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Java Script
 
 ## Introduction
@@ -147,11 +141,3 @@ You can access support through their [forum](https://forum.aspose.com/c/pdf/10) 
 
 ### Is there a way to test Aspose.PDF without purchasing?  
 Yes! Aspose provides a [free trial](https://releases.aspose.com/) to test the library’s features before committing to a purchase.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة علامات ترقيم الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 في عصرنا الرقمي، تُعدّ إدارة المستندات الفعّالة أمرًا بالغ الأهمية للشركات. تُحسّن إضافة أرقام الصفحات إلى ملفات PDF سهولة القراءة والتنظيم. سيوضح لك هذا الدليل كيفية إضافة ختم رقم الصفحة بسلاسة إلى مستندات PDF باستخدام Aspose.PDF لـ .NET.
@@ -161,11 +154,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PageNumberStamp_out.pdf");
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتطبيق وتخصيص علامات ترقيم الصفحات في مستندات PDF باستخدام Aspose.PDF لـ .NET. استكشف المزيد للاستفادة من ميزات معالجة المستندات الفعّالة مع Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

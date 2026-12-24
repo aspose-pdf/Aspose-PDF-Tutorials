@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak dan Daftar Gambar dari PDF Menggunakan Aspose.PDF untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -167,11 +162,3 @@ A5: Aspose.PDF dirancang agar dapat bekerja dengan lancar dengan kerangka kerja 
 - **Mendukung**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda dengan Aspose.PDF hari ini, dan kendalikan tugas pemrosesan PDF Anda di Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

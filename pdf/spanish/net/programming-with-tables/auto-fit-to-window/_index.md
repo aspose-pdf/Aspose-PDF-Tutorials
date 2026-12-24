@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustar automáticamente a la ventana
 
 ## Introducción
@@ -166,11 +160,3 @@ Puede personalizar aún más los estilos de tabla y celda mediante propiedades c
 
 ### ¿Es posible exportar esta tabla a otros formatos que no sean PDF?  
 ¡Por supuesto! Aspose.PDF admite la exportación a varios formatos, como HTML, DOCX y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

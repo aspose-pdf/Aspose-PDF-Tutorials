@@ -23,10 +23,6 @@ title: Skapa taggad PDF i C# – Lägg till rubrik och tillgänglig text
 url: /sv/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa taggad PDF i C# – Lägg till rubrik & tillgänglig text
 
 Har du någonsin behövt **create tagged PDF**-filer men varit osäker på var du ska börja? I den här handledningen går vi igenom de exakta stegen för att lägga till rubrik i PDF, ange tillgänglig text och till och med lägga till en ny sida i PDF – allt med Aspose.Pdf för .NET.  
@@ -189,8 +185,3 @@ Alla dessa bygger på den grund du nu har för **create tagged pdf**‑filer som
 ### TL;DR
 
 Du vet nu hur man **create tagged pdf** med Aspose.Pdf, **add heading to pdf**, **set accessible text**, och **add page to pdf** när det behövs. Det kompletta, körbara exemplet ovan är redo att läggas in i vilket .NET‑projekt som helst. Experimentera med olika rubriknivåer, typsnitt och ytterligare taggar – ditt nästa tillgängliga PDF är bara några rader bort. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

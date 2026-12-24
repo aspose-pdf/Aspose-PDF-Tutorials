@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác thực tài liệu PDF để tuân thủ PDF/A-1b bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Khi làm việc với khối lượng lớn tài liệu, hãy cân nhắc nhữn
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ khả năng xác thực PDF với Aspose.PDF cho Java và nâng cao độ tin cậy của tài liệu kỹ thuật số của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

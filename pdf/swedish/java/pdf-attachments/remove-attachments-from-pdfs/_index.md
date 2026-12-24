@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort bilagor från PDF-filer
-
 
 ## Introduktion till att ta bort bilagor från PDF-filer
 
@@ -94,11 +87,3 @@ Ja, Aspose.PDF är tillgängligt för flera programmeringsspråk, vilket gör de
 ### Hur kan jag få mer hjälp med Aspose.PDF för Java?
 
 Du kan besöka Aspose.PDF för Java-dokumentationen på [här](https://reference.aspose.com/pdf/java/) för detaljerad information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

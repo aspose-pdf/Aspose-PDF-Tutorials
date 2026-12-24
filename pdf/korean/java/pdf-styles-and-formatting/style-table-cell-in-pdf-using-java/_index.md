@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF의 테이블 셀 스타일 지정
-
 
 ## 소개
 
@@ -106,11 +99,3 @@ Java용 Aspose.PDF 설치는 간단합니다. Aspose 웹사이트에서 라이�
 ### Java용 Aspose.PDF 튜토리얼과 리소스는 어디에서 더 찾을 수 있나요?
 
 포괄적인 튜토리얼과 설명서를 보려면 Java 설명서의 Aspose.PDF를 방문하세요. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

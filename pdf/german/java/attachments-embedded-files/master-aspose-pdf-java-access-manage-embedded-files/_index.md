@@ -71,11 +71,6 @@ url: /de/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man Anhänge mit Aspose PDF für Java extrahiert
 
 ## Einleitung
@@ -269,12 +264,3 @@ A: Besuchen Sie das [Support‑Forum von Aspose](https://forum.aspose.com/c/pdf/
 - [Wie man PDF‑eingebettete Anhänge mit Aspose.PDF für Java erstellt – ein Entwickler‑Leitfaden](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Wie man PDF‑Anhänge effizient mit Aspose.PDF für Java entfernt](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Eingebettete Dateien aus einem PDF‑Portfolio mit Aspose.PDF Java extrahieren](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

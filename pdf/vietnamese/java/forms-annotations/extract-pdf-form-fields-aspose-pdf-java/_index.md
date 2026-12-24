@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất các trường biểu mẫu PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -147,11 +142,3 @@ Sẵn sàng thử thách nhiều hơn với Aspose.PDF? Hãy tiếp tục và th
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

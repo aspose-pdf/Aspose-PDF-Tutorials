@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép a láblécben
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Segítséget kérhetsz a [Aspose támogatási fórum](https://forum.aspose.com/c
 
 ### Automatizálhatom ezt a folyamatot több PDF fájl esetében?
 Igen! Több fájlon keresztül is végigmehetsz, és mindegyikre ugyanazt a folyamatot alkalmazhatod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umieszczanie obrazów
 
 ## Wstęp
@@ -128,11 +122,3 @@ Tak, możesz to zrobić, ale przed wyodrębnieniem obrazów musisz odblokować p
 
 ### Czy Aspose.PDF dla .NET działa na wszystkich platformach .NET?  
 Tak, obsługuje .NET Framework, .NET Core i .NET 5 oraz nowsze wersje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

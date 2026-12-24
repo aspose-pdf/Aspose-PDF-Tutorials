@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotera text med hjälp av textfragment och stycke
 
 ## Introduktion
@@ -191,11 +185,3 @@ Du kan rotera text genom att ställa in `Rotation` egendom tillhörande en `Text
 ### Var kan jag hitta stöd för Aspose.PDF?
 
 För support eller frågor kan du besöka [Aspose Supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

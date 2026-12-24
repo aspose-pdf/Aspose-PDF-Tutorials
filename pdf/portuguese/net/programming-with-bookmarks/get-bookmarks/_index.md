@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter favoritos em arquivo PDF
 
 ## Introdução
@@ -114,11 +108,3 @@ Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com
 
 ### É possível comprar o Aspose.PDF?
 Sim, você pode comprar o Aspose.PDF no site deles [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

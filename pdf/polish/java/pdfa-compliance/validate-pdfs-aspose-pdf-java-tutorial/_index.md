@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak sprawdzić zgodność dokumentów PDF ze standardem PDF/A-1b przy użyciu Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -156,11 +151,3 @@ Aby jeszcze lepiej poznać funkcje Aspose.PDF, rozważ eksperymentowanie z możl
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij przygodę z doskonaleniem walidacji plików PDF dzięki Aspose.PDF for Java i zwiększ niezawodność swoich dokumentów cyfrowych już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

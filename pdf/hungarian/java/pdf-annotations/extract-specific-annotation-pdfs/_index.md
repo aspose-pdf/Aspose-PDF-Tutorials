@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ekből származó konkrét jegyzetek kinyerése
-
 
 ## Bevezetés
 
@@ -120,11 +113,3 @@ Igen, az Aspose.PDF for Java hatékonyan kezeli mind a kis, mind a nagy PDF doku
 ### Testreszabhatom a kimeneti formátumot annotációk kinyerésekor?
 
 Igen, a kimeneti formátumot testreszabhatja az annotációk kinyerésekor az igényei szerint. Az Aspose.PDF for Java rugalmasságot kínál a kinyert annotációs adatok feldolgozásában és formázásában.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

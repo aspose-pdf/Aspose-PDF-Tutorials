@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient PDF Annotation Manipulation in .NET with Aspose.PDF Library
 
 ## Introduction
@@ -188,12 +181,3 @@ Throughout this tutorial, we explored how to manipulate PDF annotations using As
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial Download](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

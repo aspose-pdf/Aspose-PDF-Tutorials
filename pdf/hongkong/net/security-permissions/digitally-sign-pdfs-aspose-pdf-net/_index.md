@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 對 PDF 進行數位簽章並新增時間戳
 
 ## 介紹
@@ -169,11 +162,3 @@ PFX（個人資訊交換）檔案包含您的私鑰和憑證。從認證機構�
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**： [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

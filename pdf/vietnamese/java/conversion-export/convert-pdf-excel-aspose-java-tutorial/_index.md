@@ -58,11 +58,6 @@ url: /vi/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PDF sang Excel bằng Java với Aspose.PDF – Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -184,12 +179,3 @@ A: Aspose.PDF for Java hoạt động với JDK 8 đến 17 và hoàn toà
 - [Cách chuyển đổi PDF sang XML bằng Aspose.PDF cho Java: Hướng dẫn từng bước](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Xuất dữ liệu PDF sang FDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
 - [Chuyển đổi PDF sang PNG bằng Aspose.PDF cho Java – Hướng dẫn toàn diện](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

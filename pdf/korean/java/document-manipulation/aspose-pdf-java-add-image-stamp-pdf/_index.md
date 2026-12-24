@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF 조작 마스터하기: Aspose.PDF Java를 사용하여 이미지 스탬프 추가
 
 ## 소개
@@ -195,11 +190,3 @@ Aspose.PDF로 작업할 때:
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/pdf/java/)
 
 다음 자료를 탐색하여 Aspose.PDF에 대한 이해를 높이고 잠재력을 최대한 활용하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

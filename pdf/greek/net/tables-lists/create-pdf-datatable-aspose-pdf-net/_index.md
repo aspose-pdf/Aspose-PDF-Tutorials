@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα έγγραφο PDF με έναν πίνακα από το DataTable χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -193,12 +186,3 @@ void CreatePdfWithTable(DataTable dataTable)
 - [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Λήψη Aspose.PDF](https://products.aspose.com/pdf/net)
 - [Πακέτο NuGet για το Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

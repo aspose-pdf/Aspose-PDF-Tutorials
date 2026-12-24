@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar salto de página en un archivo PDF
 
 ## Introducción
@@ -160,11 +154,3 @@ Sí, Aspose.PDF le permite agregar marcas de agua de texto e imágenes.
 
 ### ¿Es posible gestionar diseños de PDF de forma dinámica?  
 Sí, Aspose.PDF proporciona varias herramientas para administrar dinámicamente el diseño, incluido el manejo de saltos de página, márgenes y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

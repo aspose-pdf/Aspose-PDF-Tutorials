@@ -7,18 +7,11 @@ weight: 110
 url: /net/programming-with-forms/form-field-font-14/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form Field Font 14
 
 ## Introduction
 
 When working with PDF documents, it’s common to interact with form fields like text boxes, dropdowns, or checkboxes. But what happens when you need to change the appearance of those form fields? For instance, what if you want to update the font of a text box in a PDF form to improve readability or give it a professional look? Aspose.PDF for .NET makes this task a breeze. 
-
 
 ## Prerequisites
 
@@ -124,11 +117,3 @@ Yes, you can apply font styles like bold or italic by modifying the font propert
 
 ### How do I check the current font of a form field before making changes?
 You can retrieve the current font settings by accessing the `DefaultAppearance` property of the form field.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

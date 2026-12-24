@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 自訂 PDF 顯示設定：綜合指南
 
 ## 介紹
@@ -180,11 +173,3 @@ document.pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/SetDocumentWindow_out.pdf");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 請隨意嘗試這些設定並探索它們如何增強您的 PDF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

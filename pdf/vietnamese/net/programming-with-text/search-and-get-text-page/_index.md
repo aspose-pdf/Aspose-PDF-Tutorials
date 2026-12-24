@@ -7,12 +7,6 @@
 "weight": 430
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm kiếm và lấy trang văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -141,11 +135,3 @@ Có, Aspose.PDF cho phép bạn trích xuất hình ảnh ngoài văn bản. Ki�
 
 ### Tôi phải làm sao nếu cần thêm trợ giúp hoặc hỗ trợ?  
 Bạn luôn có thể nhận được sự giúp đỡ từ [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

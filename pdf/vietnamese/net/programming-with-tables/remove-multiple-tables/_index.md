@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa nhiều bảng trong tài liệu PDF
 
 ## Giới thiệu
@@ -136,11 +130,3 @@ Có, bạn có thể sử dụng Aspose.PDF với chức năng hạn chế hoặ
 
 ### Làm thế nào để cài đặt Aspose.PDF cho .NET?
 Bạn có thể cài đặt Aspose.PDF qua NuGet trong Visual Studio hoặc tải xuống từ [Trang phát hành Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

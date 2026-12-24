@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aprimore formulários PDF com JavaScript usando Aspose.PDF para .NET
 ## Introdução
 Deseja adicionar interatividade aos seus formulários PDF com recursos como validação de entrada ou formatação personalizada? Muitos desenvolvedores enfrentam desafios ao implementar comportamentos dinâmicos em campos de formulários PDF. Este guia ajudará você a definir ações JavaScript em campos de formulários PDF usando a poderosa biblioteca Aspose.PDF para .NET, tornando seus documentos mais interativos e fáceis de usar.
@@ -153,11 +146,3 @@ Experimente implementar essas técnicas em seus projetos para ver como elas pode
 - **Teste grátis**: [Teste grátis do Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Obter licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

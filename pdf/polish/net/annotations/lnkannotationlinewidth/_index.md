@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerokość linii adnotacji lnk
 
 ## Wstęp
@@ -156,11 +150,3 @@ Oczywiście! Możesz dodać tyle adnotacji atramentowych, ile chcesz, do jednej 
 
 ### Jak usunąć adnotację atramentową z pliku PDF?  
 Możesz usunąć adnotację za pomocą `doc.Pages[1].Annotations.Delete(a1)` metoda, gdzie `a1` jest obiektem adnotacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

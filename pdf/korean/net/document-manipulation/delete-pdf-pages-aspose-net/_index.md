@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 페이지를 삭제하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -145,11 +138,3 @@ PDF에서 특정 페이지를 삭제하면 다음과 같은 경우에 유용할 
 - **무료 체험**: 테스트 목적으로 평가판으로 시작하세요. [이 링크](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: 비용 없이 연장 액세스를 신청하세요 [여기](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10) 도움을 받고 지식을 공유하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

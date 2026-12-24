@@ -54,10 +54,6 @@ title: Valider la signature PDF en C# – guide complet d'Aspose.Pdf
 url: /fr/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Valider la signature PDF en C# – guide complet Aspose.Pdf
 
 Si vous devez **valider la signature PDF** dans une application .NET, ce tutoriel vous montre exactement comment le faire. Vous apprendrez à **vérifier la signature numérique PDF** en utilisant Aspose.Pdf, à choisir l'algorithme de hachage correct, et à **vérifier la validité de la signature PDF** pour une ou plusieurs signatures.
@@ -257,9 +253,3 @@ En maîtrisant ces extensions, vous transformerez un simple script de validation
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

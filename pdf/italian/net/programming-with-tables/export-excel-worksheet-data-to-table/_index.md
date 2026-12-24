@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta i dati del foglio di lavoro Excel in una tabella
 
 ## Introduzione
@@ -201,11 +195,3 @@ Sì, Aspose.Cells è progettato per gestire in modo efficiente file Excel di gra
 
 ### Come posso aggiungere altre pagine al PDF?
 Puoi usare `pdfDocument.Pages.Add()` per aggiungere tutte le pagine di cui hai bisogno.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

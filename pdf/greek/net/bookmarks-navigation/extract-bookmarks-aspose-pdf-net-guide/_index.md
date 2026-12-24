@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξαγάγετε σελιδοδείκτες από ένα PDF χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -174,11 +167,3 @@ namespace AsposePdfBookmarkExtractor
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις ή αναφέρετε προβλήματα](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε σήμερα το ταξίδι σας για να τελειοποιήσετε την εξαγωγή σελιδοδεικτών PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

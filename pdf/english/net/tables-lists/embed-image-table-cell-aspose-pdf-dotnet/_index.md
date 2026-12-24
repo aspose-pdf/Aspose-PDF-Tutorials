@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Embed an Image in a Table Cell Using Aspose.PDF for .NET: A Practical Guide
 
 ## Introduction
@@ -204,11 +197,3 @@ A5: Absolutely! Customize border styles and thickness using the `BorderInfo` cla
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to master PDF manipulation with Aspose.PDF and take your applications to the next level!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

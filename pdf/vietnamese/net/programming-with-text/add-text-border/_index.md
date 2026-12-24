@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đường viền văn bản vào tệp PDF
 
 ## Giới thiệu
@@ -161,11 +155,3 @@ Chắc chắn rồi! Bạn có thể nhận được sự hỗ trợ bằng các
 
 ### Nếu tôi cần giấy phép tạm thời thì sao?
 Aspose cung cấp một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) Tùy chọn dành cho các nhà phát triển cần đánh giá thư viện trong thời gian giới hạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

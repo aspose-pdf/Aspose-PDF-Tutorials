@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir le nombre de pages dans un fichier PDF
 
 ## Introduction
@@ -119,11 +113,3 @@ Oui, Aspose.PDF propose plusieurs techniques d'optimisation telles que la compre
 
 ### Ai-je besoin d’une licence pour utiliser Aspose.PDF pour .NET ?  
 Vous pouvez l'essayer avec un [essai gratuit](https://releases.aspose.com/), mais pour bénéficier de toutes les fonctionnalités, vous aurez besoin d'une licence. Vous pouvez également obtenir une [permis temporaire](https://purchase.aspose.com/temporary-license/) à des fins d'évaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

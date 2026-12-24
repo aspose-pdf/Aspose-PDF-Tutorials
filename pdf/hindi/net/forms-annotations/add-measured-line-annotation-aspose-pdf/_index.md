@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ PDF में मापित रेखा एनोटेशन कैसे जोड़ें
 
 ## परिचय
@@ -195,11 +188,3 @@ Aspose.PDF के साथ काम करते समय, इष्टतम
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 हमें उम्मीद है कि यह ट्यूटोरियल PDF में मापी गई लाइन एनोटेशन जोड़ने के आपके प्रयास में मददगार रहा होगा। अपने दस्तावेज़ों के लिए और भी अधिक क्षमता को अनलॉक करने के लिए Aspose.PDF .NET की विभिन्न विशेषताओं के साथ प्रयोग करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

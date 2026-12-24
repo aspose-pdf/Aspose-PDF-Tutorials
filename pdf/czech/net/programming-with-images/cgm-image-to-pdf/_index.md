@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM snímek do PDF
 
 ## Zavedení
@@ -134,11 +128,3 @@ Můžete si prohlédnout kompletní dokumentaci [zde](https://reference.aspose.c
 
 ### Je k dispozici zkušební verze pro Aspose.PDF?  
 Ano, můžete použít bezplatnou zkušební verzi k vyzkoušení všech funkcí Aspose.PDF pro .NET. Stáhněte si ji. [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

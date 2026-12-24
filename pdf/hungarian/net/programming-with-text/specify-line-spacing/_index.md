@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorköz megadása PDF fájlban
 
 ## Bevezetés
@@ -154,11 +148,3 @@ Igen, a teljes funkcionalitáshoz licencre lesz szükséged, amelyet beszerezhet
 
 ### Hogyan tudom beállítani a sorközt több bekezdéshez?  
 Jelentkezhet `TextFormattingOptions` mindegyikhez `TextFragment` vagy `TextParagraph` több sor vagy bekezdés térközének szabályozására.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

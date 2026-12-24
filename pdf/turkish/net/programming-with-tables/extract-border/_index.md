@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Kenarlığı Çıkar
 
 ## giriiş
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Artık temelleri ele aldığımıza göre, kodun her bir bölümünü ayrıntılı olarak açıklayacağımız adım adım kılavuza geçelim.
-
 
 ## Adım 1: PDF Belgesini Yükleme
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - Matris grafiklerin nasıl dönüştürüleceğini tanımlar; PDF ve .NET'in farklı koordinat sistemleri olduğundan bir ters matrise ihtiyacımız vardır.
 
 ## Adım 3: PDF İçeriklerinin İşlenmesi
-
 
 PDF dosyası bir dizi çizim komutundan oluşur ve sınır bilgilerini belirlemek ve çıkarmak için bu komutların her birini işlememiz gerekir.
 
@@ -172,11 +164,3 @@ PDF'nizde görünür kenarlıklar yoksa, grafik çıkarma işlemi herhangi bir s
 
 ### Çıktıyı PNG dışındaki formatlarda kaydedebilir miyim?  
 Evet, sadece şunu değiştirin: `ImageFormat.Png` desteklenen başka bir biçime örneğin `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

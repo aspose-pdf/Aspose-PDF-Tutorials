@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer toutes les pièces jointes du fichier PDF
 
 ## Introduction
@@ -128,11 +122,3 @@ Vous pouvez trouver une documentation complète sur Aspose.PDF pour .NET [ici](h
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez demander de l'aide à la communauté Aspose sur leur [forum d'assistance](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

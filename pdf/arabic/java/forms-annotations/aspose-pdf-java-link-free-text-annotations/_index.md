@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة روابط وتعليقات نصية مجانية إلى ملف PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -200,11 +195,3 @@ document.save(outputDir);
 ## موارد
 - **التوثيق:** [مرجع Aspose.PDF لـ Java](https://reference.aspose.com/pdf/java/)
 - **تحميل:** [أحدث الإصدارات](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

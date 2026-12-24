@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 列印與渲染教學課程
 
 使用我們為 .NET 開發人員提供的 Aspose.PDF 教學課程學習如何建立可列印的 PDF 文件並實現渲染功能。這些全面的指南示範如何控制列印參數、將 PDF 頁面呈現為各種格式、實現分頁和佈局功能以及以程式設計方式建立列印優化的文件。每個教程都包含適用於常見列印場景的 C# 程式碼範例，可協助您建立具有專業輸出功能的應用程序，用於數位和實體文件分發。
@@ -56,8 +50,6 @@
 ### [如何在 C# 中將 PDF 渲染為 PNG：逐步指南](./how-to-render-pdf-as-png-in-c-step-by-step-guide/)
 了解如何使用 C# 透過 Aspose.PDF for .NET 將 PDF 渲染為 PNG 圖像，並提供完整程式碼範例。
 
-
-
 ## 其他資源
 
 - [Aspose.PDF 用於網頁文檔](https://docs.aspose.com/pdf/net/)
@@ -65,11 +57,3 @@
 - [下載 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

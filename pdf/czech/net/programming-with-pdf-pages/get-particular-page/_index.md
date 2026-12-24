@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat konkrétní stránku
 
 ## Zavedení
@@ -142,11 +136,3 @@ Ano, můžete. Aspose.PDF vám umožňuje převádět stránky PDF do různých 
 
 ### Existuje nějaký limit pro počet stránek, které mohu extrahovat?  
 Ne, počet stránek, které můžete extrahovat nebo s nimiž můžete pracovat, není nijak omezen, pokud to vaše licence podporuje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

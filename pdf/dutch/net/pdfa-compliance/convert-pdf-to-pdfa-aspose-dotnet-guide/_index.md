@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF naar PDF/A converteren met Aspose.PDF .NET: een stapsgewijze handleiding voor naleving
 
 ## Invoering
@@ -201,11 +194,3 @@ Klaar om het uit te proberen? Ga naar de [Aspose-documentatie](https://reference
 
 **5. Waar kan ik meer informatie vinden over de omgang met verschillende PDF/A-standaarden?**
    - Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide handleidingen over diverse normen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 C# 创建带 Bates 编号的 PDF 文档 – 完整指南
 url: /zh/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建带 Bates 编号的 PDF 文档
 
 是否曾经需要在 C# 中 **创建 PDF 文档**，并且想知道如何在不抓狂的情况下添加 Bates 编号？你并非唯一遇到此问题的人——律所、法院，甚至一些企业合规团队每天都面临同样的难题。好消息是？只需几行 Aspose.Pdf 代码，你就可以快速生成一个全新的 PDF，添加空白页，并在一次流畅的操作中盖上正确的 Bates 编号。
@@ -173,8 +169,3 @@ class Program
 - 使用 `pdfDocument.Encrypt(...)` 添加安全性（密码保护）。
 
 欢迎随意实验、尝试不同方案，并在评论中提问。祝编码愉快，愿你的 PDF 始终完美盖章！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

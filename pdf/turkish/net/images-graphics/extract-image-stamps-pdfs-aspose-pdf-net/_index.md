@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eğitim: Aspose.PDF .NET Kullanarak PDF'lerden Görüntü Damgalarını Çıkarma
 
 ## giriiş
@@ -180,11 +173,3 @@ Aspose.PDF'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini in
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu tekniklere hakim olarak, PDF işleme yeteneklerinizi geliştirebilir ve Aspose.PDF for .NET kullanarak belge iş akışlarınızı kolaylaştırabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF mezők szerkesztése az Aspose.PDF segítségével Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Részletesebb információkért és további segítségért:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel a tudással és a rendelkezésre álló forrásokkal felkészült leszel arra, hogy PDF-manipulációs feladatokat végezz Java-alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

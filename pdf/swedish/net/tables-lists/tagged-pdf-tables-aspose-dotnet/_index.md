@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa taggade PDF-tabeller med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## Slutsats
 Genom att följa den här guiden har du lärt dig hur du skapar taggade PDF-tabeller med Aspose.PDF för .NET. Dessa tekniker säkerställer att dina dokument är tillgängliga och strukturerade på ett effektivt sätt. Fortsätt utforska Aspose.PDF-funktioner för att förbättra dina dokumentbehandlingsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

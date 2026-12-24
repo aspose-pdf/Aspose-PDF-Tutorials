@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta del timbro di pagina PDF nel file PDF tramite Java
-
 
 ## Introduzione all'aggiunta di timbri di pagina PDF nel file PDF tramite Java
 
@@ -128,11 +121,3 @@ Aspose.PDF per Java è una libreria commerciale, ma è possibile valutarla con u
 ### Dove posso trovare ulteriore documentazione ed esempi?
 
 È possibile trovare documentazione completa ed esempi nella pagina di documentazione di Aspose.PDF per Java: [Qui](https://reference.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

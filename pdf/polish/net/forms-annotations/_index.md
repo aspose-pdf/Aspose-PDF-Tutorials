@@ -5,20 +5,12 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące formularzy PDF i adnotacji dla Aspose.PDF .NET
 
 Opanuj interaktywne funkcje PDF dzięki naszym kompleksowym samouczkom dotyczącym formularzy i adnotacji Aspose.PDF dla programistów .NET. Te praktyczne przewodniki pokazują, jak tworzyć i wypełniać formularze PDF, wdrażać funkcje AcroForms i XFA, dodawać i zarządzać adnotacjami, komentarzami i elementami znaczników. Każdy samouczek zawiera szczegółowe przykłady kodu C# do tworzenia interaktywnych dokumentów PDF, które obsługują wprowadzanie danych przez użytkownika, współpracę i dynamiczną prezentację treści.
 
 ## Dostępne samouczki
 
-
-{{< tutorial-card link="./exclude-annotations/" title="Porównanie PDF side‑by‑side z wykluczeniem adnotacji przy użyciu Aspose.Pdf for .NET" imgSrc="./exclude-annotations/images/thumb.png" >}}
 ### [Dodawanie pól formularzy do plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./add-pdf-form-fields-aspose-pdf-dotnet/)
 Dowiedz się, jak dodawać tekst, pola wyboru, pola kombi, pola listy i pola wielowierszowe do plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i wskazówki dotyczące integracji.
 
@@ -36,7 +28,6 @@ Samouczek dotyczący kodu dla Aspose.PDF Net
 
 ### [Dodawanie pól tekstowych do formularzy PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik](./add-textfields-pdf-aspose-dotnet-guide/)
 Dowiedz się, jak dynamicznie dodawać pola tekstowe do istniejących formularzy PDF za pomocą Aspose.PDF dla platformy .NET. Dzięki temu zarządzanie dokumentami stanie się łatwiejsze i dokładniejsze.
-
 
 ### [Zautomatyzuj wypełnianie formularzy PDF danymi XML za pomocą Aspose.PDF dla .NET](./import-xml-data-pdf-forms-aspose-pdf-net/)
 Dowiedz się, jak zautomatyzować wypełnianie formularzy PDF za pomocą danych Aspose.PDF i XML. Skorzystaj z tego przewodnika, aby uzyskać skuteczną implementację, wskazówki dotyczące wydajności i praktyczne zastosowania.
@@ -64,7 +55,6 @@ Dowiedz się, jak tworzyć dynamiczne pliki PDF z tabelami i przyciskami radiowy
 
 ### [Utwórz pole kombi PDF przy użyciu Aspose.PDF dla .NET: Podręcznik programisty](./create-pdf-combobox-aspose-pdf-net/)
 Dowiedz się, jak tworzyć interaktywne dokumenty PDF z polami ComboBox przy użyciu Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i rozwiązywanie problemów.
-
 
 ### [Tworzenie interaktywnych plików PDF za pomocą Aspose.PDF .NET: wdrażanie akcji najechania kursorem w celu zwiększenia zaangażowania](./interactive-pdfs-aspose-pdf-net-hover-actions/)
 Dowiedz się, jak tworzyć interaktywne pliki PDF za pomocą Aspose.PDF dla .NET, dodając akcje najechania kursorem myszy. Zwiększ zaangażowanie użytkowników i zrozumienie dokumentów, takich jak raporty, formularze i instrukcje.
@@ -234,7 +224,6 @@ Dowiedz się, jak skutecznie ładować, uzyskiwać dostęp i manipulować adnota
 ### [Opanuj manipulację polami PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik dla programistów](./aspose-pdf-net-mastering-field-manipulation-guide/)
 Naucz się automatyzować odczytywanie, dodawanie, modyfikowanie i usuwanie pól w plikach PDF za pomocą Aspose.PDF dla .NET. Idealne dla programistów, którzy chcą usprawnić przepływy pracy nad dokumentami.
 
-
 ### [Opanuj manipulację formularzem PDF w .NET z tekstem arabskim przy użyciu Aspose.PDF](./aspose-pdf-net-arabic-text-manipulation/)
 Dowiedz się, jak efektywnie ładować i modyfikować formularze PDF zawierające tekst arabski przy użyciu Aspose.PDF dla platformy .NET. Usprawnij obsługę dokumentów wielojęzycznych bez wysiłku.
 
@@ -284,11 +273,3 @@ Dowiedz się, jak programowo aktualizować adnotacje PDF za pomocą Aspose.PDF d
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

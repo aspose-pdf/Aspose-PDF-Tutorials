@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń konkretną zakładkę w pliku PDF
 
 ## Wstęp
@@ -115,11 +109,3 @@ Możesz iterować przez `Outlines` aby znaleźć tytuł zakładki, którą chces
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 Możesz uzyskać pomoc odwiedzając stronę [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

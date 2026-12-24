@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hapus Tindakan dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -178,11 +171,3 @@ Dalam tutorial ini, kami menjajaki cara menghapus tindakan membuka dokumen secar
 - **Uji Coba Gratis**Mulai menguji fungsionalitas dengan uji coba gratis yang tersedia [Di Sini](https://releases.aspose.com/pdf/net/).
 - **Lisensi Sementara**:Untuk akses penuh tanpa batasan, ajukan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Jika Anda memerlukan bantuan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

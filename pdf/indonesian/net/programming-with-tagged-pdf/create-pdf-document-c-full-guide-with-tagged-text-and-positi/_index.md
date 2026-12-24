@@ -30,10 +30,6 @@ title: Buat Dokumen PDF C# – Panduan Lengkap dengan Teks Berlabel dan Penempat
 url: /id/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen PDF C# – Panduan Lengkap dengan Teks Ber‑tag dan Penempatan
 
 Apakah Anda pernah bertanya‑tanya bagaimana cara **create PDF document C#** yang tidak hanya tampak bagus tetapi juga memiliki struktur yang tepat untuk aksesibilitas? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus menambahkan halaman kosong pdf, menyematkan konten ber‑tag, dan menempatkan teks secara tepat—semua dalam satu langkah.
@@ -180,8 +176,3 @@ Selamat coding!
 
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

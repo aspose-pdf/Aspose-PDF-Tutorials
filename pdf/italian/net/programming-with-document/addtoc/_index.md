@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi indice al file PDF
 
 ## Introduzione
@@ -161,11 +155,3 @@ Sì, puoi utilizzare i collegamenti ipertestuali per collegare le voci dell'indi
 
 ### Aspose.PDF supporta indice multilivello?  
 Sì, Aspose.PDF supporta indice multilivello per documenti complessi con sottosezioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: เปิด PDF ที่ลงนาม – วิธีอ่านล
 url: /th/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิด PDF ที่ลงนาม – คู่มือเต็มสำหรับการอ่านลายเซ็นดิจิทัล
 
 เคยต้องการเปิดไฟล์ **PDF ที่ลงนาม** และสงสัยว่ามีลายเซ็นอยู่จริงหรือไม่? คุณไม่ได้เป็นคนเดียว ในกระบวนการทำงานขององค์กรหลายแห่ง—เช่น สัญญา, ใบแจ้งหนี้, หรือรายงานการปฏิบัติตาม—การรู้ว่า *ถ้า* PDF มีลายเซ็นดิจิทัลเป็นสิ่งสำคัญเท่ากับข้อมูลภายในมัน โชคดีที่ด้วยไม่กี่บรรทัดของ C# และไลบรารี Aspose.Pdf คุณสามารถ **check PDF for signatures**, **read PDF signatures**, และแม้กระทั่ง **get PDF signatures** ได้โดยไม่ต้องออกจากโค้ดของคุณ
@@ -209,8 +205,3 @@ foreach (var name in signatureNames)
 อย่าลังเลที่จะทดลอง, ปรับโค้ดให้เข้ากับกระบวนการทำงานของคุณ, และแบ่งปันปัญหาที่พบ ขอให้สนุกกับการเขียนโค้ด, และขอให้ PDF ของคุณปลอดภัยด้วยลายเซ็นเสมอ!  
 
 ![ตัวอย่างการเปิด PDF ที่ลงนาม](open-signed-pdf.png "เปิด PDF ที่ลงนาม")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

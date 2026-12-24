@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod PDF dokumentů do HTML pomocí Aspose.PDF .NET: Ukládání obrázků jako externích PNG souborů
 
 ## Zavedení
@@ -170,12 +163,3 @@ Dalšími kroky jsou experimentování s různými konfiguracemi nebo integrace 
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu budete připraveni efektivně převádět PDF soubory do HTML s externími obrázky pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

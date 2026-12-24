@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo reemplazar tablas en archivos PDF con Aspose.PDF .NET: una guía completa
 
 ## Introducción
@@ -207,11 +200,3 @@ Como siguiente paso, considere explorar funciones más avanzadas de Aspose.PDF, 
 
 4. **¿Qué debo hacer si mi documento es demasiado grande para procesarlo de manera eficiente?**
    - Considere dividir el documento u optimizar su código procesando solo las páginas necesarias.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

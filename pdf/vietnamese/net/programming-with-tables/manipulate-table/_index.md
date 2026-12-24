@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác bảng trong tệp PDF
 
 ## Giới thiệu
@@ -150,11 +144,3 @@ Aspose.PDF không miễn phí, nhưng bạn có thể dùng thử với [giấy 
 
 ### Làm thế nào để cài đặt Aspose.PDF cho .NET?  
 Bạn có thể dễ dàng cài đặt Aspose.PDF thông qua NuGet Package Manager trong Visual Studio hoặc tải xuống từ [Trang tải xuống PDF Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

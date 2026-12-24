@@ -22,10 +22,6 @@ title: Apri documento PDF C# – Converti in PDF/X‑4 per la stampa
 url: /it/net/document-conversion/open-pdf-document-c-convert-to-pdf-x-4-for-printing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apri documento PDF C# – Converti in PDF/X‑4 per la stampa
 
 Ti è mai capitato di **open PDF document C#** e poi inviarlo a una tipografia senza preoccuparti di incompatibilità di spazio colore o font mancanti? Non sei l'unico. In molte pipeline di produzione il primo passo è semplicemente caricare il PDF sorgente, ma la vera magia avviene quando **convert PDF for printing** in un formato pronto per la stampa come PDF/X‑4.  
@@ -182,8 +178,3 @@ Abbiamo appena dimostrato un modo conciso e pronto per la produzione per **open 
 Il passo successivo è provare ad automatizzare una conversione su tutta una cartella o sperimentare con altre varianti PDF/X. Le competenze che hai acquisito qui—**how to convert PDF to PDFX‑4** e perché PDF/X‑4 è importante—ti saranno utili ogni volta che avrai bisogno di PDF pronti per la stampa in .NET.
 
 Buon coding, e che le tue stampe siano sempre perfette!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

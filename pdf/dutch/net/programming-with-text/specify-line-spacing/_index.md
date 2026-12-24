@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regelafstand in PDF-bestand specificeren
 
 ## Invoering
@@ -154,11 +148,3 @@ Ja, voor volledige functionaliteit heb je een licentie nodig, die je kunt verkri
 
 ### Hoe stel ik de regelafstand in voor meerdere alinea's?  
 U kunt zich aanmelden `TextFormattingOptions` aan elk `TextFragment` of `TextParagraph` om de afstand tussen meerdere regels of alinea's te bepalen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

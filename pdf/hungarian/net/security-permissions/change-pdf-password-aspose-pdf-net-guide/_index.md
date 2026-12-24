@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF jelszavak módosítása az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az átfogó útmutatóval most már felkészült vagy a PDF-jelszó módosításának kezelésére az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

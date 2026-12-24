@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 中设置表格行样式
-
 
 ## Aspose.PDF for Java简介
 
@@ -134,11 +127,3 @@ Aspose.PDF for Java 是一个 Java 库，使开发人员能够在 Java 应用程
 ### 在哪里可以找到更多有关 Aspose.PDF for Java 的资源？
 
 如需全面的文档和其他资源，请访问 [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

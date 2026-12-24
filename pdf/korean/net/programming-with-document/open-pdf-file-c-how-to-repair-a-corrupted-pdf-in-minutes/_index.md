@@ -21,10 +21,6 @@ title: C#에서 PDF 파일 열기 – 손상된 PDF를 몇 분 안에 복구하�
 url: /ko/net/programming-with-document/open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일 열기 C# – 손상된 PDF 복구
 
 PDF 파일을 **open PDF file C#** 하려다 문서가 손상된 것을 발견한 적이 있나요? 앱이 예외를 던지고, 사용자는 깨진 다운로드 화면을 보며, 파일을 복구할 수 있을지 고민하게 됩니다. 좋은 소식은 대부분의 PDF 손상은 메모리에서 복구가 가능하며, 몇 줄의 C# 코드만으로 깨진 파일을 깨끗하고 열 수 있는 PDF로 만들 수 있다는 것입니다.
@@ -209,8 +205,3 @@ A: Yes. `IFormFile` 을 받아 `using` 블록 안에서 복구 로직을 실행�
 다음 단계는 이 스니펫을 폴더 감시 백그라운드 서비스에 통합하거나, 수천 개의 PDF를 야간에 일괄 처리하도록 확장해 보는 것입니다. 손상된 이미지 스트림에서 텍스트를 복구하기 위해 OCR을 추가하거나, 로컬 라이브러리로 복구가 어려운 경우를 대비해 클라우드 PDF 복구 API를 활용해 보는 것도 좋습니다.
 
 행복한 코딩 되세요, 그리고 여러분의 PDF가 언제나 건강하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

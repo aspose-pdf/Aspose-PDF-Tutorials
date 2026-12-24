@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 从.NET文件中加载Aspose.PDF许可证：综合指南
 
 ## 介绍
@@ -154,11 +147,3 @@ public static void Run()
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 本指南旨在帮助您掌握使用 Aspose.PDF 有效管理 .NET 应用程序中许可证所需的知识和技能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

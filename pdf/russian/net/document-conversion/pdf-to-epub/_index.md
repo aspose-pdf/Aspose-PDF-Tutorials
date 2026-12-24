@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF в EPUB
 
 ## Введение
@@ -119,11 +113,3 @@ Aspose.PDF предлагает бесплатную пробную версию
 
 ### Могу ли я использовать Aspose.PDF для других форматов?
 Конечно! Aspose.PDF поддерживает различные форматы, включая DOCX, HTML и другие. Подробности смотрите в документации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

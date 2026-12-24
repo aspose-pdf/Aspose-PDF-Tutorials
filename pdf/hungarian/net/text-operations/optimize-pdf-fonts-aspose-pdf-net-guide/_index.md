@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó oktatóanyag: PDF betűtípusok optimalizálása az Aspose.PDF .NET segítségével
 ## Bevezetés
 PDF-ekben lévő betűtípusok kezelése kulcsfontosságú a fájlméret csökkentése és a hatékonyság javítása érdekében. Ez az útmutató az Aspose.PDF .NET használatára összpontosít, amellyel eltávolíthatja a felesleges betűtípusokat, és professzionális betűtípussal, például Arial Bolddal helyettesítheti azokat.
@@ -139,11 +132,3 @@ Az útmutató követésével megtanultad, hogyan optimalizálhatod a PDF fájlok
 - [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

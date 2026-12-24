@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la ricerca di testo PDF e i collegamenti ipertestuali con Aspose.PDF per .NET
 
 ## Introduzione
@@ -180,11 +173,3 @@ Hai imparato le basi della ricerca di testo e dell'aggiunta di collegamenti iper
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Fai oggi stesso il passo successivo nel tuo percorso di gestione dei PDF implementando queste potenti funzionalità con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

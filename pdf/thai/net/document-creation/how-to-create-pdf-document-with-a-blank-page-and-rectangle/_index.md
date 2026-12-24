@@ -51,10 +51,6 @@ title: วิธีสร้างเอกสาร PDF พร้อมหน�
 url: /th/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างเอกสาร PDF ด้วยหน้าว่างและสี่เหลี่ยม
 
 หากคุณต้องการ **create PDF document** ด้วยโปรแกรม, คู่มือนี้จะแสดงวิธีแก้ไขแบบครบถ้วนใน C#. คุณจะได้เรียนรู้วิธีเพิ่มหน้าว่าง, วาดสี่เหลี่ยมบนหน้านั้น, และสุดท้ายบันทึกไฟล์ PDF. ตัวอย่างใช้ไลบรารี Aspose.PDF ซึ่งทำงานกับ .NET 6+ และ .NET Framework 4.5+.
@@ -246,9 +242,3 @@ class Program
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

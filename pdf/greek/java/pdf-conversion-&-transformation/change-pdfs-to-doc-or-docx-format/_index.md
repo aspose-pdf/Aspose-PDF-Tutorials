@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή PDF σε μορφή DOC ή DOCX
-
 
 ## 1. Εισαγωγή
 
@@ -87,11 +80,3 @@ pdfDocument.save("output.docx", SaveFormat.DocX);
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε την τεκμηρίωση για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

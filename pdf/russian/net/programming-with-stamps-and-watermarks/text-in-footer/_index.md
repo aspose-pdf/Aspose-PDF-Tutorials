@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Текст в нижнем колонтитуле PDF-файла
 
 ## Введение
 
 Хотите добавить пользовательский текст в нижний колонтитул PDF-файла с помощью Aspose.PDF для .NET? Вы в правильном месте! Если вы хотите включить номера страниц, даты или любой другой пользовательский текст, это руководство проведет вас через весь процесс. С Aspose.PDF, надежной библиотекой для работы с PDF, добавление нижнего колонтитула невероятно просто. В этой статье мы рассмотрим пошаговый процесс добавления текста в нижний колонтитул каждой страницы вашего PDF-файла. Это быстро, просто и идеально подходит для тех, кто хочет автоматизировать настройки PDF в своих приложениях .NET.
-
 
 ## Предпосылки
 
@@ -143,11 +136,3 @@ Console.WriteLine("\nText in footer added successfully.\nFile saved at " + dataD
 
 ### Как удалить существующий нижний колонтитул из PDF-файла?  
 Вы можете очистить существующие штампы, используя `Page.DeleteStampById` метод или с помощью `RemoveStamp` удалить все штампы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga tom sida i PDF-fil
 
 ## Introduktion
@@ -127,7 +121,6 @@ När skriptet körs bör du se det här meddelandet i konsolen.
 
 Och det var allt! Du har lagt till en tom sida i ditt PDF-dokument med Aspose.PDF för .NET. Oavsett om du automatiserar dokument, lägger till avgränsare eller helt enkelt ändrar PDF-filer i farten, erbjuder Aspose.PDF ett enkelt och effektivt sätt att göra det.
 
-
 ## Vanliga frågor
 
 ### Kan jag infoga flera sidor samtidigt?
@@ -144,11 +137,3 @@ Ja, Aspose.PDF stöder både .NET Framework och .NET Core.
 
 ### Hur testar jag koden utan begränsningar?
 Du kan begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för en fullt fungerande version av Aspose.PDF för teständamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

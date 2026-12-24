@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлекать фрагменты текста PDF с помощью Aspose.PDF для Java: подробное руководство
 
 ## Введение
@@ -219,11 +214,3 @@ public class AsposePdfSetup {
    - Доступна бесплатная пробная версия, но для использования всех функций рассмотрите возможность приобретения лицензии или получения временной лицензии.
 5. **Где я могу найти дополнительные ресурсы и поддержку для Aspose.PDF?**
    - Посетите официальный сайт [Документация Aspose](https://docs.aspose.com/pdf/java/) и форумы сообщества для получения дополнительной информации и помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

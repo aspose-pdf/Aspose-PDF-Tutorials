@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Gambar dari Tanda Tangan PDF Menggunakan Aspose.PDF Java: Panduan Lengkap
 
 Mengotomatiskan ekstraksi gambar dari bidang tanda tangan dalam dokumen PDF menggunakan Java dapat meningkatkan efisiensi alur kerja secara signifikan untuk mengelola kontrak, dokumen hukum, atau formulir apa pun yang menyertakan tanda tangan elektronik. Panduan lengkap ini akan memandu Anda memanfaatkan pustaka Aspose.PDF di Java untuk mengekstrak gambar tertanam ini secara efisien.
@@ -169,11 +164,3 @@ Langkah selanjutnya dapat mencakup mengintegrasikan fungsionalitas ini ke dalam 
 - [Versi Uji Coba Gratis](https://releases.aspose.com/pdf/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Komunitas Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Como Redigir PDF em C# com Aspose PDF – Guia Completo
 url: /pt/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Redigir PDF em C# com Aspose PDF – Guia Completo
 
 Já se perguntou **como redigir PDF** arquivos sem esforço? Talvez você tenha recebido um contrato que esconde um logotipo confidencial, ou um relatório que ainda mostra uma imagem de espaço reservado que você precisa apagar. Nesses momentos, você desejará uma maneira confiável e programática de remover esse conteúdo — sem precisar de truques manuais do Acrobat.  
@@ -239,8 +235,3 @@ Se você está pronto para avançar, considere explorar:
 - **Embedding a watermark** após a redação para sinalizar “sanitizado”.
 
 Experimente, ajuste a lógica de nome de imagem para seus próprios arquivos,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentummegnyitási művelet eltávolítása PDF fájlból Java használatával
-
 
 ## Bevezetés a dokumentummegnyitási művelet eltávolításához PDF fájlból Java használatával
 
@@ -115,11 +108,3 @@ Nem, vannak más könyvtárak és eszközök a PDF-ekkel való munkához Java-ba
 ### Hol találok további információt az Aspose.PDF for Java-ról?
 
 Az Aspose.PDF for Java fájl átfogó dokumentációját és példáit itt találja: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

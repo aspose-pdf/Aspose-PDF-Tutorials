@@ -21,10 +21,6 @@ title: 使用 Aspose 为 PDF 添加 Bates 编号 – 完整指南
 url: /zh/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 添加 Bates 编号 PDF – 完整指南
 
 是否曾经需要**添加 Bates 编号 PDF**文件，却不知从何入手？您并非唯一面临此难题的人——法律团队、审计员以及处理大量文档的任何人经常会碰到这个障碍。好消息是？使用 Aspose.Pdf for .NET，您只需几行代码即可实现，并且还能学习如何**添加新页面 PDF**对象、**应用 Bates 编号**以及随后**更新 Bates 编号**。
@@ -201,8 +197,3 @@ class Program
 - 如果需要归档文档，可探索 Aspose 的 PDF/A 合规功能。
 
 动手试一试，微调对齐方式，尝试不同的印章文本，让库来完成繁重工作。如果遇到任何问题，Aspose 社区论坛是提问的好去处——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

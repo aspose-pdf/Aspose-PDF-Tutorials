@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте номера страниц при добавлении оглавления
 
 ## Введение
@@ -144,11 +138,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Где можно купить Aspose.PDF для .NET?
 Вы можете приобрести Aspose.PDF для .NET [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

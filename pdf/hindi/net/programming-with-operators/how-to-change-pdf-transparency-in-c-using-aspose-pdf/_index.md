@@ -36,10 +36,6 @@ title: C# में Aspose.Pdf का उपयोग करके PDF की �
 url: /hi/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Pdf का उपयोग करके PDF पारदर्शिता कैसे बदलें
 
 यदि आपको .NET प्रोजेक्ट में **PDF पारदर्शिता बदलनी** है, तो यह गाइड आपको Aspose.Pdf के साथ इसे कैसे करें, बिल्कुल दिखाएगा। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो PDF अपारदर्शिता (opacity) को संशोधित करता है, ब्लेंड मोड सेट करता है, और पेज के ग्राफ़िक्स स्टेट डिक्शनरी को अपडेट करता है।
@@ -156,15 +152,8 @@ using (var document = new Document(inputPath))
 
 नीचे वह संपूर्ण प्रोग्राम है जिसे आप नई Console App प्रोजेक्ट में कॉपी‑पेस्ट कर सकते हैं। इसमें सभी आवश्यक `using` निर्देश, त्रुटि संभालना, और टिप्पणियाँ शामिल हैं।
 
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण, चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
 - [Aspose.PDF के साथ PDF अपारदर्शिता बदलें – पूर्ण C# गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

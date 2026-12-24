@@ -24,10 +24,6 @@ title: PDF Belgesi Yükleme C# – İmzaları Okuma ve Listeleme İçin Tam Kıl
 url: /tr/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Belgesi Yükleme C# – Dijital İmzaları Okuma ve Listeleme
 
 Hiç **PDF belge yükleme C#** yapıp kimin imzaladığını görmek zorunda kaldınız mı? Belki sözleşmeleri denetliyorsunuz ya da imzası olmayan dosyaları engelleyen bir iş akışı oluşturuyorsunuz. Durum ne olursa olsun, sorun aynı: elinizde bir PDF var, **PDF imzalarını okumak** istiyorsunuz ve yarım yamalak bir ayrıştırıcı yazmak istemiyorsunuz.
@@ -259,8 +255,3 @@ Deneyin, çıktı formatını özelleştirin ya da kodu daha büyük bir belge�
 ![load pdf document c# console output gösteren imza adları ekran görüntüsü](image-placeholder.png "load pdf document c# console output")
 
 *Görsel alt metni: load pdf document c# console output imza adlarını listeleyen ekran görüntüsü*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

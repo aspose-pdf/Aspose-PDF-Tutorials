@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sắp xếp lại nội dung bằng cách sử dụng thay thế văn bản
 
 ## Giới thiệu
@@ -138,11 +132,3 @@ Aspose.PDF cũng cung cấp nhiều phương pháp khác nhau để chỉnh sử
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.PDF?
 Bạn có thể tìm thấy sự trợ giúp trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

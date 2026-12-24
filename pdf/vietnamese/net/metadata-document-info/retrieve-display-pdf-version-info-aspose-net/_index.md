@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lấy và hiển thị thông tin phiên bản PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -163,12 +156,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải ph
 - [Diễn đàn hỗ trợ và cộng đồng](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để quản lý thông tin phiên bản trong các ứng dụng .NET của mình bằng Aspose.PDF. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

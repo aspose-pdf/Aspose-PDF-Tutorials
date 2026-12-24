@@ -66,11 +66,6 @@ url: /zh/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF 将 PDF 转换为 HTML（Java）：排除特定字体
 
 ## 介绍
@@ -271,17 +266,8 @@ pdfDocument.save(outputDir + "/ExcludeFontResourcesWithAdditionalOptions.html", 
 **测试环境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.PDF for Java 将 PDF 转换为带嵌入资源的 HTML](/pdf/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-java/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为多页 HTML：完整指南](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [使用 Aspose.PDF for Java 将 PDF 转换为 JPEG：分步指南](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

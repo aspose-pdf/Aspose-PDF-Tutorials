@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání různých záhlaví do souboru PDF
 
 ## Zavedení
@@ -149,11 +143,3 @@ Můžete použít `VerticalAlignment.Center` proto se ujistěte, že je dokonale
 
 ### Kde najdu více informací o Aspose.PDF?  
 Můžete se podívat na [dokumentace](https://reference.aspose.com/pdf/net/) pro podrobné návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

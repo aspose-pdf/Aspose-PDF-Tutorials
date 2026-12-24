@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den XML'e
 
 ## giriiş
@@ -88,11 +82,3 @@ Evet, Aspose.PDF ayrıca XML dosyalarının tekrar PDF formatına dönüştürü
 
 ### Aspose.PDF için nasıl destek alabilirim?
 Aspose forumunu ziyaret ederek destek alabilirsiniz [Burada](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Table Styling in Tagged PDFs with Aspose.PDF for .NET: A Comprehensive Guide
 ## Introduction
 Creating visually appealing and accessible PDF documents is essential, especially when dealing with complex data like tables. Crafting styled tables that are both aesthetically pleasing and compliant with accessibility standards can be challenging. This tutorial guides you through creating styled table cells in tagged PDFs using Aspose.PDF for .NET—a powerful tool designed to make this task straightforward and efficient.
@@ -194,11 +187,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Conclusion
 This guide provided a comprehensive approach to styling tables in tagged PDFs using Aspose.PDF for .NET. By following these steps, you can enhance the aesthetics and accessibility of your PDF documents, ensuring compliance with industry standards like PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

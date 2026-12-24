@@ -52,10 +52,6 @@ title: How to Validate PDF Signatures with a Certificate Authority using GroupDo
 url: /net/programming-with-security-and-signatures/how-to-validate-pdf-signatures-with-a-certificate-authority/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to validate PDF signatures with a Certificate Authority in C#
 
 If you need to **how to validate pdf** files that contain digital signatures, this tutorial gives you a complete, ready‑to‑run solution. Whether you are building a document‑workflow service or a compliance checker, you’ll learn how to verify PDF signature, validate PDF signature against a trusted CA, and handle the result in a clean C# program.
@@ -254,9 +250,4 @@ Feel free to experiment with different CAs, custom trust stores, or alternative 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Verify PDF Signature in C# – Complete Guide]({{< relref "/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to Verify PDF Signature in C# – Complete Guide](../how-to-verify-pdf-signature-in-c-complete-guide/)

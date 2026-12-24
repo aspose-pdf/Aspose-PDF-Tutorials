@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 掌握 .NET PDF 操作：載入和刪除表格
 
 在當今數位時代，高效管理 PDF 文件對於企業和個人來說都至關重要。無論您處理發票、報告或合同，PDF 都是資料管理的主要內容。但是，如果沒有合適的工具，從 PDF 中提取或刪除表格等特定元素可能會很困難。本教學將指導您使用 Aspose.PDF for .NET 載入現有 PDF 文件、識別和刪除表格以及無縫保存修改後的文件。
@@ -223,11 +216,3 @@ A5：免費試用版可能對功能或文件大小有限制。考慮獲取臨時
 - **支持：** [Aspose PDF 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循這些指南，您將能夠使用 Aspose.PDF for .NET 自信且有效率地處理複雜的 PDF 操作任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

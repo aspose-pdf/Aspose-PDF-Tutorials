@@ -25,10 +25,6 @@ title: Tutorial di conversione del formato PDF – Converti PDF in PDF/X‑4 con
 url: /it/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial di conversione del formato pdf – Converti PDF in PDF/X‑4 con Aspose in C#
 
 Hai mai avuto bisogno di un **tutorial di conversione del formato pdf** perché il tuo cliente richiedeva un file PDF/X‑4 per la conformità pronta per la stampa? Non sei solo. Molti sviluppatori si trovano di fronte a questo ostacolo quando un PDF normale non è sufficiente per i flussi di lavoro di pre‑press. La buona notizia? Con Aspose.Pdf puoi trasformare qualsiasi PDF in un file PDF/X‑4 con poche righe di codice C#. In questa guida vedremo come caricare un documento PDF, configurare le opzioni di conversione, eseguire la conversione e infine salvare il risultato—senza strumenti esterni.
@@ -174,8 +170,3 @@ In questo **tutorial di conversione del formato pdf** abbiamo illustrato ogni pa
 Provalo, modifica le impostazioni di `error‑action` e integra la logica nella tua pipeline di elaborazione dei documenti. Se incontri casi particolari o hai domande su altri standard PDF, sentiti libero di lasciare un commento o consultare la documentazione ufficiale di Aspose per approfondimenti.
 
 Buon coding, e che i tuoi PDF siano sempre pronti per la stampa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

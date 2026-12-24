@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將表格新增至 PDF
 ## 介紹
 您是否正在努力使用 .NET 將表格插入 PDF 文件？本綜合指南將引導您使用 Aspose.PDF for .NET 輕鬆地將表格新增至 PDF 檔案的流程。無論您是自動產生報告的開發人員還是需要增強文件演示，本教學課程都會提供必要的所有工具和見解。
@@ -192,12 +185,3 @@ namespace AsposePdfFeatures
    - 是的，您可以使用 `BorderInfo` 類別以進行更多自訂。
 3. **是否可以將表格新增至多個頁面？**
    - 絕對地！您可以遍歷多個頁面並根據需要新增表格。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

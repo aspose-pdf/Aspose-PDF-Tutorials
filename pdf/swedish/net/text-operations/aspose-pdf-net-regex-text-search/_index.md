@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-textsökningar med reguljära uttryck med Aspose.PDF .NET
 
 **Introduktion**
@@ -185,11 +178,3 @@ Nästa steg kan inkludera att utforska mer avancerade funktioner i Aspose.PDF el
 - **Stöd:** [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Den här omfattande guiden bör ge dig kunskapen för att integrera regex-baserade textsökningar i dina PDF-bearbetningsuppgifter med Aspose.PDF för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

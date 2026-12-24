@@ -43,10 +43,6 @@ title: Cách Thêm Đánh Dấu Nước vào PDF – Thêm Văn Bản Overlay PD
 url: /vi/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Watermark PDF – Thêm Lớp Văn Bản Lên PDF với Aspose
 
 Bạn đã bao giờ tự hỏi **cách thêm watermark PDF** mà không cần tìm một trình chỉnh sửa nặng? Bạn không phải là người duy nhất. Trong nhiều dự án—như tạo báo cáo tự động hoặc xử lý hàng loạt hoá đơn—một watermark tinh tế hoặc một lớp văn bản tùy chỉnh có thể tạo nên sự khác biệt giữa một sản phẩm chuyên nghiệp và một đống trang lộn xộn.
@@ -284,8 +280,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

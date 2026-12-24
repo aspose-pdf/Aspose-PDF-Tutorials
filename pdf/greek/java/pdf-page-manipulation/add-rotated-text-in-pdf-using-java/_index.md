@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη περιστρεφόμενου κειμένου σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -122,11 +115,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. Υπάρχουν άλλες βιβλιοθήκες για εργασία με PDF σε Java;
    Ναι, αρκετές βιβλιοθήκες, όπως το iText και το PDFBox, είναι διαθέσιμες για χειρισμό PDF σε Java. Κάθε βιβλιοθήκη έχει τα μοναδικά της χαρακτηριστικά και δυνατότητες, οπότε επιλέξτε αυτήν που ταιριάζει καλύτερα στις ανάγκες του έργου σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

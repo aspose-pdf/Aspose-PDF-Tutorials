@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracting Pages with Aspose.PDF in .NET
 
 ## Introduction
@@ -159,12 +152,3 @@ For further exploration and support:
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to streamline document workflows with Aspose.PDF for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

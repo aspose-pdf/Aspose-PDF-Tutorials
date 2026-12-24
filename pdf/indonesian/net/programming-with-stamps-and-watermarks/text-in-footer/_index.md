@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teks Di Footer File PDF
 
 ## Perkenalan
 
 Apakah Anda ingin menambahkan teks khusus di bagian bawah berkas PDF menggunakan Aspose.PDF untuk .NET? Anda berada di tempat yang tepat! Apakah Anda ingin menyertakan nomor halaman, tanggal, atau teks khusus lainnya, tutorial ini akan memandu Anda melalui seluruh proses. Dengan Aspose.PDF, pustaka manipulasi PDF yang tangguh, menambahkan bagian bawah sangatlah mudah. Dalam artikel ini, kita akan membahas proses langkah demi langkah untuk menambahkan teks ke bagian bawah setiap halaman dalam berkas PDF Anda. Proses ini cepat, sederhana, dan sempurna bagi mereka yang ingin mengotomatiskan kustomisasi PDF dalam aplikasi .NET mereka.
-
 
 ## Prasyarat
 
@@ -143,11 +136,3 @@ Tentu saja! Anda dapat menentukan nomor halaman tempat Anda ingin meletakkan foo
 
 ### Bagaimana cara menghapus footer yang ada dari PDF?  
 Anda dapat menghapus prangko yang ada menggunakan `Page.DeleteStampById` metode atau dengan menggunakan `RemoveStamp` untuk menghapus semua perangko.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

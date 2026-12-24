@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีแก้ไข PDF ด้วย Aspose.PDF สำหรับ .NET: การเพิ่มข้อความที่จัดรูปแบบทำได้ง่าย
 
 ## การแนะนำ
@@ -179,11 +172,3 @@ A5: ใช่ รองรับการพัฒนาข้ามแพลต
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/pdf/10)
 
 ใช้พลังของ Aspose.PDF สำหรับ .NET และเปลี่ยนแปลงวิธีการจัดการ PDF ในโครงการของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

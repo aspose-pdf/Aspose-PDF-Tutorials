@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Hur man skapar ett PDF-häfte med Aspose.PDF .NET: Bemästra sidlayout
 
 ## Introduktion
@@ -185,11 +178,3 @@ För att utforska Aspose.PDFs möjligheter ytterligare, överväg att dyka in i 
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Lycka till med kodningen, och vi hoppas att den här guiden hjälper dig att effektivisera din process för att skapa PDF-häfte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

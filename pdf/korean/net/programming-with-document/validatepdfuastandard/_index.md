@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA 표준 검증
 
 ## 소개
@@ -103,7 +97,6 @@ else
 
 오늘날 디지털 중심 환경에서 PDF의 접근성을 검증하는 것은 매우 중요합니다. PDF가 PDF/UA 표준을 충족하도록 보장하면 장애가 있는 사용자를 포함한 모든 사람이 콘텐츠에 접근할 수 있습니다. Aspose.PDF for .NET을 사용하면 이 과정이 간단하고 효율적이어서 문서를 빠르게 검증할 수 있습니다.
 
-
 ## 자주 묻는 질문
 
 ### PDF/UA란 무엇이고, 왜 중요한가요?  
@@ -120,11 +113,3 @@ PDF/UA는 Universal Accessibility의 약자로, 장애가 있는 사용자도 PD
 
 ### 검증 결과의 출력 형식은 무엇입니까?  
 검증 결과는 XML 파일로 저장되며, 이 파일은 PDF/UA 표준에 대한 준수 문제에 대한 자세한 정보를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

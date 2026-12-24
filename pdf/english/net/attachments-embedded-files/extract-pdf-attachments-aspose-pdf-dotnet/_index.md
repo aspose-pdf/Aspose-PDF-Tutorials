@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract PDF Attachments Using Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -194,11 +187,3 @@ Aspose.PDF supports various integrations, including cloud services like AWS Lamb
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you should be well-equipped to handle PDF attachments using Aspose.PDF for .NET efficiently. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

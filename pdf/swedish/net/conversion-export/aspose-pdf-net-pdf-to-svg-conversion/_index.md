@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera PDF till SVG med Aspose.PDF för .NET: En omfattande handledning
 
 ## Introduktion
@@ -155,12 +148,3 @@ Utforska sedan fler funktioner i Aspose.PDF eller försök att konvertera olika 
 - [Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Nu när du har alla resurser och kunskaper kan du börja konvertera dina PDF-filer till SVG med förtroende!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

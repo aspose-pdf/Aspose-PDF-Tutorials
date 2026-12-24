@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้าง PDF พร้อมแท็กหลายภาษาด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -212,11 +205,3 @@ document.Save(outputDirectory + "/MultilingualParagraphs.pdf");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มใช้งานคุณลักษณะเหล่านี้ตั้งแต่วันนี้เพื่อปรับปรุงเวิร์กโฟลว์เอกสารของคุณด้วย Aspose.PDF สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

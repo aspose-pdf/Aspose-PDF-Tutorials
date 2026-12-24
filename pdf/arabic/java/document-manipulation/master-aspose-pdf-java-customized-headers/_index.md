@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخصيص رأس ملف PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -191,11 +186,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - **نسخة تجريبية مجانية**:جرب Aspose.PDF من خلال النسخة التجريبية المجانية المتوفرة على موقعهم الإلكتروني.
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت لفتح جميع الميزات أثناء التطوير.
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/) للحصول على الدعم والمساعدة المجتمعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

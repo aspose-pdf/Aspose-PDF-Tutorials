@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Dolu Dikdörtgen Nesnesi Oluşturma
-
 
 ## Java kullanarak PDF'de Dolu Dikdörtgen Nesnesi Oluşturmaya Giriş
 
@@ -113,11 +106,3 @@ Java için Aspose.PDF ticari bir kütüphanedir ve projelerinizde kullanmak içi
 ### Java için Aspose.PDF'i kullanarak daha fazla örneği nerede bulabilirim?
 
 Aspose.PDF'nin Java için nasıl kullanılacağına dair daha fazla örnek ve ayrıntılı belgeleri Aspose web sitesinde bulabilirsiniz. [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

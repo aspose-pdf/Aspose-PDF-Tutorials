@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 표준 Type 1 글꼴 삽입
 
 ## 소개
@@ -133,11 +127,3 @@ PDF 문서에 글꼴을 포함하는 것은 다양한 플랫폼에서 시각적 
 
 ###5. 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 Aspose 제품에 대한 지원은 다음에서 찾을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

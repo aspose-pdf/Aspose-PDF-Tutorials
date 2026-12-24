@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere suggerimenti al testo PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -186,11 +179,3 @@ Prova a implementare queste tecniche nei tuoi progetti e scopri come trasformano
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Inizia a integrare queste funzionalità nelle tue applicazioni PDF e migliora l'esperienza utente con Aspose.PDF per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

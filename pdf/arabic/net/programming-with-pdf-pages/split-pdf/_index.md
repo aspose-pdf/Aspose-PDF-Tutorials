@@ -49,23 +49,11 @@ og_description: برنامج تعليمي سريع لتقسيم PDF عند ال�
 og_image_alt: دليل يوضح كيفية تقسيم PDF بعد الصفحة العاشرة باستخدام Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم PDF بعد الصفحة العاشرة باستخدام Aspose.Pdf
 يمكن أن يؤدي تقسيم PDF إلى مستندات منفصلة إلى تبسيط التوزيع والمعالجة. يوجهك هذا البرنامج التعليمي لاستخدام Aspose.Pdf for .NET لتقسيم PDF مباشرةً بعد الصفحة العاشرة، مما ينتج ملفين مميزين. اتبع الشيفرة خطوة بخطوة لاستخراج الصفحات العشر الأولى والصفحات المتبقية ببضع أسطر فقط من C#.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/split-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -103,12 +91,3 @@ A: نعم، تقوم Aspose.Pdf بالحفاظ على جميع الكائنات 
 
 **Q: كيف يجب أن أسمي ملفات الإخراج للجزءين الناتجين عن التقسيم؟**  
 A: بعد استدعاء `Split`، ستحصل على كائنين من نوع `PdfDocument`؛ يجب عليك استدعاء `Save(\"FirstPart.pdf\")` على الأول و`Save(\"SecondPart.pdf\")` على الثاني، مع توفير أسماء ملفات مميزة بنفسك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

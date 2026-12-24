@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekstrak Font dari PDF Menggunakan Aspose.PDF untuk .NET
 
 Mengekstrak font dari dokumen PDF sangat penting untuk tugas-tugas seperti menganalisis konsistensi dokumen, menyiapkan file untuk pelestarian digital, atau menjelajahi tipografi dalam dokumen Anda. Panduan lengkap ini akan memandu Anda menggunakan Aspose.PDF untuk .NET guna mengekstrak semua font dari PDF secara efisien.
@@ -147,11 +140,3 @@ Mengekstrak font dari PDF menggunakan Aspose.PDF untuk .NET merupakan kemampuan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tutorial ini menyediakan panduan lengkap untuk mengekstrak font dari PDF menggunakan Aspose.PDF untuk .NET, memastikan integrasi fungsi ini dengan lancar ke dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

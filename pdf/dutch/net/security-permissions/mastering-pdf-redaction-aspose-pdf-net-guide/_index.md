@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-redactie onder de knie krijgen met Aspose.PDF .NET: een uitgebreide handleiding voor veilig documentbeheer
 
 In het digitale tijdperk is het veilig omgaan met gevoelige informatie van het grootste belang, vooral bij PDF-documenten met vertrouwelijke gegevens. Als u ooit de uitdaging hebt gehad om specifieke delen van een PDF te redigeren zonder de structuur of opmaak te wijzigen, dan is deze handleiding iets voor u. Door Aspose.PDF .NET te gebruiken, kunt u efficiënt redactiefuncties implementeren die ervoor zorgen dat uw documenten veilig en compliant blijven.
@@ -185,11 +178,3 @@ Volgende stappen kunnen bestaan uit het automatiseren van redactieprocessen in g
 - [Gratis proeftoegang](https://releases.aspose.com/pdf/net/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

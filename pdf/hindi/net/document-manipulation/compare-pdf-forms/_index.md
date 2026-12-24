@@ -77,23 +77,11 @@ og_description: दो PDF फ़ॉर्म फ़ाइलों की स�
 og_image_alt: Aspose.Pdf for .NET का उपयोग करके PDF फ़ॉर्म की तुलना और JSON डिफ़ रिपोर्ट तथा साइड‑बाय‑साइड विज़ुअल डिफ़ बनाने का मार्गदर्शक।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET का उपयोग करके PDF फ़ॉर्म की तुलना करें और JSON एवं विज़ुअल डिफ़ उत्पन्न करें
 यह ट्यूटोरियल दर्शाता है कि Aspose.Pdf for .NET के साथ फ़ॉर्म फ़ील्ड वाले दो PDF दस्तावेज़ों की तुलना कैसे करें। यह प्रत्येक फ़ील्ड के मानों का स्वचालित रूप से मूल्यांकन करता है, किसी भी अंतर की विस्तृत JSON रिपोर्ट बनाता है, और साइड‑बाय‑साइड विज़ुअल डिफ़ PDF बनाता है जिससे आप एक नज़र में परिवर्तन देख सकें।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -131,12 +119,3 @@ A: सुनिश्चित करें कि फ़ाइलें सफ�
 
 **Q: क्या साइड‑बाय‑साइड डिफ़ PDF मूल फ़ॉर्म फ़ील्ड को संरक्षित रखेगा?**  
 A: `SideBySidePdfComparer.Compare` द्वारा उत्पन्न विज़ुअल डिफ़ एक नया दस्तावेज़ है जो अंतर को साइड‑बाय‑साइड दिखाता है और स्रोत PDFs के इंटरैक्टिव फ़ॉर्म फ़ील्ड को बरकरार नहीं रखता।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

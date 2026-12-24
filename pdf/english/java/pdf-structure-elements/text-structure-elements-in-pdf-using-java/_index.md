@@ -7,14 +7,7 @@ weight: 14
 url: /java/pdf-structure-elements/text-structure-elements-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text Structure Elements in PDF using Java
-
 
 ## Introduction to Text Structure Elements in PDF using Java
 
@@ -138,11 +131,3 @@ Absolutely! Aspose.PDF for Java is a powerful tool for generating invoices, repo
 ### Where can I find more documentation and resources for Aspose.PDF for Java?
 
 You can find comprehensive documentation and resources for Aspose.PDF for Java on the website: [here](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

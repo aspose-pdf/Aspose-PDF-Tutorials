@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisation des paramètres d'impression avec Aspose.PDF .NET pour une impression PDF améliorée
 
 Fatigué de régler manuellement les paramètres de votre imprimante à chaque impression d'un PDF ? Ce guide complet explique comment automatiser votre processus d'impression grâce à la puissante bibliothèque Aspose.PDF pour .NET. Apprenez à configurer facilement le redimensionnement et la rotation automatiques des pages, à spécifier les imprimantes et à optimiser le rendu des polices.
@@ -153,11 +146,3 @@ Prêt à prendre le contrôle de vos processus d'impression ? Approfondissez vo
 - Essai gratuit : [Essais d'Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - Licence temporaire : [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

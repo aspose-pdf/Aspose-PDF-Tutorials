@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε τη δημιουργία PDF με το Aspose.PDF Java: Προσθέστε σελίδες και γραφήματα χωρίς κόπο
 
 Η δημιουργία δυναμικών εγγράφων PDF είναι απαραίτητη σε εφαρμογές λογισμικού, από τη δημιουργία αναφορών έως τον σχεδιασμό διαδραστικών φορμών. Με το Aspose.PDF για Java, οι προγραμματιστές μπορούν να δημιουργούν και να προσαρμόζουν αποτελεσματικά αρχεία PDF μέσω προγραμματισμού. Αυτό το σεμινάριο θα σας καθοδηγήσει στη δημιουργία σελίδων και αντικειμένων γραφημάτων μέσα σε ένα έγγραφο PDF χρησιμοποιώντας τις ισχυρές δυνατότητες του Aspose.PDF Java.
@@ -179,11 +174,3 @@ doc.save(outputDir + "/Filled_Rect.pdf");
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/pdf/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ υποστήριξης](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

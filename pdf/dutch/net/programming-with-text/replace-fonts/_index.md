@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen vervangen in PDF-bestand
 
 ## Invoering
@@ -144,11 +138,3 @@ Ja, maar u moet eerst de PDF decoderen met behulp van de `Document.Decrypt` meth
 
 ### Hoe kan ik hulp krijgen als ik problemen ondervind?
 Je kunt de [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

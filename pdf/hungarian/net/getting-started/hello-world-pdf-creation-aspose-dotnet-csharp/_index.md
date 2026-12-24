@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hello World PDF létrehozása az Aspose.PDF for .NET segítségével: Gyors üzembe helyezési útmutató
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Gratulálunk! Elkészítetted első PDF dokumentumodat a "Hello World!" szövegg
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével jelentős lépést tettél a PDF-manipuláció elsajátítása felé .NET alkalmazásokban az Aspose.PDF segítségével. Kísérletezz és fedezd fel folyamatosan, hogy kiaknázd projektjeidben rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesezeichen in PDF-Datei aktualisieren
 
 ## Einführung
@@ -127,11 +121,3 @@ Um neue Lesezeichen hinzuzufügen, können Sie eine neue Instanz von `OutlineIte
 
 ### Benötige ich eine Lizenz, um Aspose.PDF für .NET zu verwenden?  
 Ja, Sie benötigen eine Lizenz für den produktiven Einsatz. Sie können jedoch eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) für Entwicklungszwecke oder verwenden Sie die [kostenlose Testversion](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

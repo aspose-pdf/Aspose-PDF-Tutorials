@@ -47,10 +47,6 @@ title: C#에서 서명 옵션 만들기 – 디지털 서명 완전 가이드
 url: /ko/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 서명 옵션 만들기 – 디지털 서명 전체 가이드
 
 C#에서 `SignatureOptions` 클래스를 사용해 디지털 서명 워크플로를 구성합니다. 이 튜토리얼에서는 디지털 서명을 적용하고, 사용자 정의 해시 함수를 구현하며, 문서에 서명하는 방법을 보여줍니다. .NET 애플리케이션에서 PDF, XML 또는 임의의 바이너리 페이로드에 서명해야 했던 경우, 아래 단계들을 그대로 따라 하면 바로 실행 가능한 솔루션을 얻을 수 있습니다.
@@ -303,8 +299,3 @@ Signature verified successfully.
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione delle pagine PDF
-
 
 Nell'ambito della manipolazione di documenti PDF, la capacità di controllare e ottimizzare le singole pagine è fondamentale. Con Aspose.PDF per Java, queste attività diventano semplici. I nostri tutorial ti guideranno attraverso le complessità della manipolazione delle pagine PDF, consentendoti di riorganizzare, estrarre e migliorare le pagine con facilità. Che tu debba unire più PDF, dividere un documento o aggiungere filigrane, le nostre istruzioni passo passo e gli esempi di codice sorgente ti aiuteranno a raggiungere i tuoi obiettivi di manipolazione delle pagine PDF in modo efficiente.
 
@@ -47,11 +40,3 @@ Scopri come manipolare il contenuto HTML in Java utilizzando il DOM (Document Ob
 Scopri come aggiungere stringhe HTML ai documenti PDF utilizzando la libreria Aspose.PDF per Java. Questa guida passo passo ti mostrerà il processo con esempi di codice sorgente.
 ### [Aggiungere testo ruotato in PDF utilizzando Java](./add-rotated-text-in-pdf-using-java/)
 Scopri come inserire testo ruotato in un documento PDF utilizzando Java. Segui questa guida dettagliata passo dopo passo con esempi di codice per migliorare i tuoi PDF con testo ruotato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

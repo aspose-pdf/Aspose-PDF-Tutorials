@@ -26,10 +26,6 @@ title: Hogyan olvassunk Word dokumentumot és nyerjünk ki egy adott oldalt a Wo
 url: /hu/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk Word dokumentumot és vonjunk ki egy adott oldalt a Wordből – Teljes C# útmutató  
 
 Gondolkodtál már azon, **hogyan olvassunk Word dokumentumot** programozottan, és csak a szükséges részt nyerjük ki? Lehet, hogy egy ügykezelő rendszert építesz, amelynek le kell kérnie egy Bates-számot a jogi beadvány 2. oldaláról. Ebben az esetben **ki kell vonni egy adott oldalt a Wordből** anélkül, hogy minden alkalommal betöltenéd az egész fájlt a memóriába.  
@@ -210,8 +206,3 @@ namespace WordPageExtractor
 
 * **Pro tipp:** Ha sok dokumentumot dolgozol fel kötegben, használd újra ugyanazt a `Annotation` licenc példányt, hogy elkerüld az ismétlődő licenc ellenőrzéseket.  
 * **Figyelj a:** Word fájlokra, amelyek rejtett szakaszokat tartalmaznak (pl. lábjegyzetek  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

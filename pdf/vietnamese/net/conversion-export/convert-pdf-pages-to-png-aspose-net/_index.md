@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi trang PDF sang PNG bằng Aspose.PDF .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -171,11 +164,3 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này ngay hô
 - **Ủng hộ**: [Diễn đàn hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn này được thiết kế để giúp hành trình của bạn với Aspose.PDF trở nên đơn giản và bổ ích. Hãy tham gia, khám phá và bắt đầu chuyển đổi ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

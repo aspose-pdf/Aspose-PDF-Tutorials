@@ -23,11 +23,6 @@ title: 'Důvěrná vodoznak PDF s Aspose: Přidat textové razítko na první st
 url: /cs/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Důvěrný vodoznak PDF – Jak přidat textový razítko na první stránku
 
 Už jste někdy potřebovali **confidential watermark PDF**, ale nebyli jste si jisti, jak přidat štítek jen na první stránku? Nejste sami – mnoho vývojářů se potýká s otázkou „Jak přidat důvěrný štítek, aniž by se narušilo rozložení?“
@@ -245,8 +240,3 @@ Nyní máte solidní, připravené pro produkci řešení, jak **add a confident
 * Integrovat kód do ASP.NET Core API, aby uživatelé mohli nahrávat PDF a okamžitě získat vodoznakované verze.
 
 Vyzkoušejte to, upravte rozměry a nechte techniku **add text stamp pdf** stát se základním nástrojem ve vaší sadě pro zabezpečení dokumentů. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

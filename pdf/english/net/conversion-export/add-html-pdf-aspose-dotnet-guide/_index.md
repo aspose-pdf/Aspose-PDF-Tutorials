@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add HTML Content to PDFs Using Aspose.PDF .NET: A Complete Guide
 
 ## Introduction
@@ -210,11 +203,3 @@ For further exploration and support, consider these resources:
 - **Support**: Engage with the community on [Aspose Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to creating dynamic PDFs and unlock new possibilities in document management and presentation. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltörés beszúrása PDF fájlba
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Természetesen! Oldaltöréseket beszúrhat új oldalak közvetlen hozzáadásá
 
 ### Lehetséges a PDF elrendezések dinamikus kezelése?  
 Igen, az Aspose.PDF különféle eszközöket biztosít az elrendezés dinamikus kezeléséhez, beleértve az oldaltörések, margók és egyebek kezelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Aspose.PDF for .NET ile PDF/X‑1 belgesi nasıl oluşturulur
 url: /tr/net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF for .NET ile PDF/X‑1 belgesi nasıl oluşturulur
 
 Programlı olarak **PDF/X‑1 belgesi oluşturmanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aşağıdaki adımları izleyerek **PDF'yi PDF/X‑1'e dönüştürebilir** ve ICC profilini kontrol edebilirsiniz; tüm bunlar sadece birkaç C# satırıyla yapılır. Ayrıca her adımın neden önemli olduğunu, yaygın sorunların nasıl ele alınacağını ve son dosyanın nasıl göründüğünü öğreneceksiniz. Aspose.PDF for .NET kütüphanesi dışındaki herhangi bir harici araca ihtiyaç yoktur.
@@ -198,8 +194,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.PDF for .NET Kullanarak PDF'leri PDF/X-4'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Aspose.PDF for .NET Kullanarak PDF Sayfalarını Görsellere Dönüştürme (Adım Adım Kılavuz)]( /pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

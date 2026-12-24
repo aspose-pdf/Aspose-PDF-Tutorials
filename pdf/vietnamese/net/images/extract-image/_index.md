@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất hình ảnh từ PDF trong C# bằng Aspose.PDF
  
 Trích xuất hình ảnh từ tài liệu PDF là yêu cầu chung cho nhiều ứng dụng, cho dù là để lưu trữ, xử lý hay chia sẻ. Với [Aspose.PDF cho .NET](https://docs.aspose.com/pdf/net/), bạn có thể dễ dàng trích xuất hình ảnh từ PDF và lưu chúng ở nhiều định dạng khác nhau như JPEG. Hướng dẫn này cung cấp hướng dẫn từng bước đơn giản để trích xuất hình ảnh từ PDF bằng C#. Bạn sẽ học cách mở PDF, lấy hình ảnh, lưu chúng và cập nhật tài liệu PDF gốc. Làm theo mã ví dụ để tích hợp liền mạch chức năng này vào các ứng dụng .NET của bạn.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/images/extract-image/" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt:  
 
 Để sử dụng Aspose.PDF cho .NET trong dự án C# của bạn, hãy làm theo các bước sau:  
@@ -46,11 +35,3 @@ Trích xuất hình ảnh từ tài liệu PDF là yêu cầu chung cho nhiều 
 
 ## Để biết thông tin tham khảo API chi tiết
 [Aspose.PDF cho Tài liệu API .NET](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

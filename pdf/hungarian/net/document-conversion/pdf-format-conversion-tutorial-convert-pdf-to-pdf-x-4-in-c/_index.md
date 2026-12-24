@@ -47,10 +47,6 @@ title: PDF formátum konvertálási útmutató – PDF konvertálása PDF/X-4-re
 url: /hu/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF formátum konverziós útmutató – PDF konvertálása PDF/X-4-re C#-ban
 
 Gondoltad már, hogyan **load PDF document C#** kódot használva a fájlt PDF/X‑4-re konvertálni nyomtatásra? Nem vagy egyedül. Sok gyártási folyamatban egy egyszerű PDF nem elegendő — az olyan megfelelőségi szabványok, mint a PDF/X‑4, nagyon specifikus struktúrát igényelnek. Ez a **pdf format conversion tutorial** pontosan megmutatja, hogyan vegyünk egy normál PDF-et, futtassuk le az Aspose.Pdf segítségével, és kapjunk egy tiszta PDF/X‑4 fájlt.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 
 - [Hogyan konvertáljunk PDF-et XML-re az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Hogyan követhetjük a PDF konverzió előrehaladását az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

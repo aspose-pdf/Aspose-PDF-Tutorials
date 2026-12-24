@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Könyvjelzők kinyerése PDF-ből az Aspose.PDF .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Készen állsz a mélyebb elmélyülésre? Alkalmazd ezt a megoldást még ma a 
 - **Támogatási fórum**: [Kérdések feltevése vagy problémák bejelentése](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a PDF könyvjelzők kinyerésének mesteri útját még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

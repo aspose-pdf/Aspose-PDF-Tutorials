@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari dan Dapatkan Gambar dalam File PDF
 
 ## Perkenalan
@@ -127,11 +121,3 @@ Tidak ada batasan yang pasti; semuanya tergantung pada berkas PDF itu sendiri.
 
 ### Bisakah saya menyimpan gambar yang diekstrak ke dalam disk?  
 Ya, Anda dapat menyimpan gambar ke disk menggunakan `XImage` objek dalam kode Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

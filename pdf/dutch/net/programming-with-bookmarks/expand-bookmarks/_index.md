@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bladwijzers in PDF-bestand uitbreiden
 
 ## Invoering
@@ -131,11 +125,3 @@ Absoluut! Je kunt ondersteuning krijgen van de Aspose-community. [hier](https://
 
 ### Hoe koop ik een licentie voor Aspose.PDF?
 U kunt een licentie voor Aspose.PDF kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

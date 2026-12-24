@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać stempel tekstowy do pliku PDF za pomocą Aspose.PDF dla języka Java
 
 ## Wstęp
@@ -182,11 +177,3 @@ Aby dowiedzieć się więcej o możliwościach pliku Aspose.PDF, odwiedź nastę
 - **Pobierać:** [Pobierz Aspose.PDF dla Java](https://releases.aspose.com/pdf/java/)
 - **Zakup:** [Kup licencję](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

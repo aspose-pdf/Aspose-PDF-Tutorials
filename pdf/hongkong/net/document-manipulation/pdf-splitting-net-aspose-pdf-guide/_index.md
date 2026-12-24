@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中進行 PDF 分割的綜合指南
 
 在數位時代，有效地管理文件對於企業和個人來說都至關重要。無論您處理的是大量報告還是分段數據，學習如何將 PDF 文件拆分成更小的部分都可以顯著提高工作效率。本指南將指導您使用 Aspose.PDF .NET 處理文件流程和分割 PDF 中的頁面。
@@ -148,11 +141,3 @@ using (FileStream inputStream = new FileStream(inputDataPath, FileMode.Open))
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 立即使用 Aspose.PDF for .NET 踏上成為 PDF 處理專家的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы структуры текста в PDF с использованием Java
-
 
 ## Введение в элементы структуры текста в PDF с использованием Java
 
@@ -138,11 +131,3 @@ Aspose.PDF для Java — это библиотека Java, которая по
 ### Где я могу найти дополнительную документацию и ресурсы по Aspose.PDF для Java?
 
 Подробную документацию и ресурсы по Aspose.PDF для Java можно найти на веб-сайте: [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

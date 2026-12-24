@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปภาพขนาดย่อในไฟล์ PDF
 
 ## การแนะนำ
@@ -153,11 +147,3 @@ Aspose.PDF เป็นผลิตภัณฑ์เชิงพาณิชย
 
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมได้ที่ไหน  
 คุณสามารถค้นหาทรัพยากรและการสนับสนุนชุมชนเพิ่มเติมได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

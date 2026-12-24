@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textseite in PDF-Datei ersetzen
 
 ## Einführung
@@ -145,11 +139,3 @@ Um Text zu entfernen, ersetzen Sie ihn einfach durch eine leere Zeichenfolge (`"
 
 ### Unterstützt die Aspose.PDF-Bibliothek das Ersetzen von Text in passwortgeschützten PDFs?
 Ja, aber Sie müssen die PDF-Datei durch Eingabe des Kennworts entsperren, bevor Sie den Text ersetzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

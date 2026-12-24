@@ -24,10 +24,6 @@ title: Jak odczytywać podpisy w pliku PDF – Kompletny przewodnik C#
 url: /pl/net/programming-with-security-and-signatures/how-to-read-signatures-in-a-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać podpisy w pliku PDF – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **odczytać podpisy** z pliku PDF, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — programiści często napotykają trudności, gdy próbują wyodrębnić informacje o podpisie cyfrowym w celu weryfikacji lub audytu. Dobrą wiadomością jest to, że kilka linijek C# pozwala pobrać każdą nazwę podpisu osadzonego w podpisanym dokumencie i zobaczysz dokładnie, jak to działa w czasie rzeczywistym.
@@ -232,8 +228,3 @@ Omówiliśmy **how to read signatures** z PDF‑a przy użyciu C#. Instalując A
 Gotowy na kolejny krok? Spróbuj wyodrębnić rzeczywiste bajty certyfikatu, osadzić imię podpisującego w UI lub przekazać wynik weryfikacji do zautomatyzowanego workflow. Ten sam wzorzec skaluje się — wystarczy zamienić wyjście konsoli na dowolny docelowy punkt w twojej aplikacji.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze pozostają bezpiecznie podpisane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

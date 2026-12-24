@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XFA-formulieren converteren naar AcroForms met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -158,12 +151,3 @@ A: Bezoek de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/) vo
 - **Steun:** [Aspose Community Forum](https://forum.aspose.com/c/pdf/10)
 
 Ga aan de slag om PDF-manipulatie onder de knie te krijgen met Aspose.PDF voor .NET en transformeer de manier waarop u formulierconversies in uw projecten uitvoert!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

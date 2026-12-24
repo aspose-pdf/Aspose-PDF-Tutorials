@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyszukaj segmenty tekstu Strona w pliku PDF
 
 ## Wstęp
@@ -42,7 +36,6 @@ using System;
 ```
 
 Mając już najważniejsze informacje na ten temat, możemy przejść od razu do przewodnika krok po kroku.
-
 
 ## Krok 1: Załaduj dokument PDF
 
@@ -161,11 +154,3 @@ Tak, gdy już znajdziesz `TextFragment`, możesz modyfikować jego właściwośc
 
 ### Czy ta metoda ma zastosowanie do zaszyfrowanych plików PDF?
 Tak, pod warunkiem, że odblokujesz plik PDF za pomocą prawidłowego hasła.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

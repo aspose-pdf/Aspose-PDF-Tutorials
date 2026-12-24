@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 内の最初のテキストを置換する方法
 
 ## 導入
@@ -172,12 +165,3 @@ A: 検索条件を確認し、Aspose.PDF の正しいバージョンを使用し
 - **サポートフォーラム**： [質問はこちら](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET を使用して PDF 操作を開始し、アプリケーションでのドキュメント処理を効率化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

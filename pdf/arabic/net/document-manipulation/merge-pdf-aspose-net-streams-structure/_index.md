@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج ملفات PDF باستخدام Aspose.PDF لـ .NET: تسلسل التدفق والحفاظ على البنية المنطقية
 
 ## مقدمة
@@ -190,11 +183,3 @@ fileInputStream2.Close();
 
 3. **ماذا يجب أن أفعل إذا واجهت أخطاء أثناء التجميع؟**
    - تأكد من عدم تلف ملفات الإدخال لديك وتأكد من تحديد جميع مسارات الملفات بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

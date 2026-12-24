@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ से कोई विशिष्ट छवि कैसे निकालें
 
 ## परिचय
@@ -169,11 +164,3 @@ A5: का उपयोग करें `decrypt` किसी भी संश�
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/pdf/10)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आगे बढ़ें और इसे अपनी परियोजनाओं में लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

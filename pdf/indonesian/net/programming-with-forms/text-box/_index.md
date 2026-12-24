@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kotak Teks
 
 ## Perkenalan
@@ -178,11 +172,3 @@ Anda dapat menambahkan kotak teks, kotak centang, tombol radio, menu dropdown, d
 
 ### Bagaimana cara memperoleh lisensi sementara untuk Aspose.PDF?
 Anda dapat meminta lisensi sementara dari [tautan ini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

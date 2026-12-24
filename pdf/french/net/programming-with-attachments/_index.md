@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec pièces jointes
 
 Les tutoriels Aspose.PDF pour .NET sur la programmation avec pièces jointes fournissent des instructions étape par étape pour utiliser les pièces jointes dans les documents PDF. Apprenez à ajouter, extraire et supprimer des pièces jointes, ainsi qu'à gérer leurs propriétés.
@@ -27,11 +21,3 @@ Ces tutoriels vous guideront à travers les différentes étapes pour manipuler 
 | [Obtenez toutes les pièces jointes dans un fichier PDF](./get-all-the-attachments/) | Apprenez à extraire toutes les pièces jointes d'un fichier PDF à l'aide d'Aspose.PDF pour .NET dans ce didacticiel étape par étape. |  
 | [Obtenir des informations sur les pièces jointes](./get-attachment-info/) | Apprenez à récupérer les informations des pièces jointes à partir de fichiers PDF à l'aide d'Aspose.PDF pour .NET dans ce didacticiel complet. |  
 | [Obtenir une pièce jointe individuelle dans un fichier PDF](./get-individual-attachment/) | Apprenez à extraire des pièces jointes individuelles de fichiers PDF à l'aide d'Aspose.PDF pour .NET dans ce didacticiel étape par étape. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

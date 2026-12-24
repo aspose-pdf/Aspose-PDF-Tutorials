@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF ile Etiketli PDF'ler Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -177,11 +170,3 @@ Denemeye hazır mısınız? Bugün öğrendiklerinizi uygulayın ve daha erişil
 - **Satın almak**: Tam erişim için lisans satın alın [Aspose Satın Alma Sitesi](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [bu bağlantı](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

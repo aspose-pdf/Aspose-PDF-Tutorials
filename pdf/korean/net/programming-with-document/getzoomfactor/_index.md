@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 확대/축소 비율 가져오기
 
 ## 소개
@@ -119,11 +113,3 @@ else
 
 ### Aspose.PDF를 웹 애플리케이션에서 사용할 수 있나요?
 물론입니다! Aspose.PDF는 데스크톱과 웹 애플리케이션 모두에서 사용할 수 있어 다양한 개발 요구에 유연하게 대응할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

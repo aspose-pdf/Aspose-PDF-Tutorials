@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中渲染可替换符号
 
 ## 介绍
@@ -185,11 +179,3 @@ Aspose.PDF 主要支持 .NET 语言，包括 C#、VB.NET 和 ASP.NET。
 
 ### 在哪里可以找到有关 Aspose.PDF 的更多文档？
 您可以找到有关 [Aspose 网站](https://reference。aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

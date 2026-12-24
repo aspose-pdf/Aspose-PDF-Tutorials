@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menggabungkan Beberapa PDF Secara Efisien Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -172,11 +165,3 @@ Siap untuk mengendalikan tugas penggabungan PDF Anda? Cobalah menerapkan solusi 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan sumber daya ini, Anda siap menghadapi tantangan penggabungan PDF menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

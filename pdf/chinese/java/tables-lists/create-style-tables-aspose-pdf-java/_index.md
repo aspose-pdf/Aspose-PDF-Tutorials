@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 创建和设置 PDF 表格样式：综合指南
 
 ## 介绍
@@ -214,11 +209,3 @@ A4：使用类似方法 `setColSpan()` 和 `setBackgroundColor()` 按照标题�
 **问题 5：我可以向我的 PDF 表格添加图像吗？**
 
 答案5：是的，您可以使用 Aspose.PDF 的 API 将图像插入表格单元格。有关添加图像的详细说明，请参阅其文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

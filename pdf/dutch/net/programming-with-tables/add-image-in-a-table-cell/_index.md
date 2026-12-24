@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen aan een tabelcel
 
 ## Invoering
@@ -212,11 +206,3 @@ Aspose.PDF biedt een gratis proefperiode waarmee u de functies kunt uitproberen.
 
 ### Waar kan ik ondersteuning vinden voor Aspose.PDF?  
 U kunt de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor hulp en probleemoplossing vanuit de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj numer strony w PDF za pomocą Java
-
 
 ## Wprowadzenie do dodawania stempla numeru strony w pliku PDF przy użyciu języka Java
 
@@ -111,11 +104,3 @@ Tak, Aspose.PDF dla Java umożliwia rozległą personalizację stempla numeru st
 ### Czy Aspose.PDF dla Java jest kompatybilny z różnymi wersjami PDF?
 
 Oczywiście! Aspose.PDF for Java obsługuje różne wersje PDF, zapewniając zgodność z szeroką gamą dokumentów, niezależnie od ich wersji PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

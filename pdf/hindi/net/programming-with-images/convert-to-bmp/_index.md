@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # BMP में परिवर्तित करें
 
 ## परिचय
@@ -47,7 +41,6 @@ using System;
 
 सबसे पहले हम अपने PDF दस्तावेज़ का पथ निर्धारित करेंगे। इससे बाकी प्रक्रिया मक्खन की तरह आसान हो जाएगी। हम आपकी फ़ाइल जिस निर्देशिका में स्थित है उसे संग्रहीत करने के लिए एक सरल चर का उपयोग करेंगे।
 
-
 ```csharp
 // दस्तावेज़ निर्देशिका का पथ.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 अब जबकि हमने अपना फ़ाइल पथ निर्धारित कर लिया है, तो आइए Aspose.PDF का उपयोग करके PDF दस्तावेज़ को मेमोरी में लोड करें `Document` ऑब्जेक्ट। यह ऑब्जेक्ट हमें पीडीएफ में हेरफेर करने और इसे एक छवि प्रारूप में परिवर्तित करने की अनुमति देगा।
 
-
 ```csharp
 // दस्तावेज़ खोलें
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Document pdfDocument = new Document(dataDir + "AddImage.pdf");
 ## चरण 3: पीडीएफ पृष्ठों के माध्यम से लूप करें
 
 PDF में कई पेज हो सकते हैं, है न? इसलिए, हमें हर पेज को लूप करके उन्हें अलग-अलग BMP इमेज में बदलना होगा। इस तरह, हमें हर पेज के लिए एक अलग इमेज मिलती है।
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 
 इसके बाद, प्रत्येक पेज के लिए, हमें एक बनाना होगा `FileStream` जो आउटपुट BMP फ़ाइल को संभालेगा। प्रत्येक छवि को पृष्ठ संख्या के आधार पर गतिशील रूप से नामित किया जाएगा।
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".
 
 PDF को BMP में बदलने से पहले, हमें आउटपुट इमेज का रिज़ॉल्यूशन निर्धारित करना होगा। हम इसे 300 DPI (डॉट्स प्रति इंच) पर सेट करेंगे, जो इमेज क्वालिटी और फ़ाइल साइज़ के बीच एक अच्छा संतुलन प्रदान करता है।
 
-
 ```csharp
 // रिज़ॉल्यूशन ऑब्जेक्ट बनाएँ
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ Resolution resolution = new Resolution(300);
 ## चरण 6: BMP डिवाइस बनाएं
 
 अब आता है जादू का हिस्सा! हम एक बनाते हैं `BmpDevice` ऑब्जेक्ट जो हमारे रिज़ॉल्यूशन को एक पैरामीटर के रूप में लेता है। यह डिवाइस पीडीएफ पेज को बीएमपी इमेज में बदलने के लिए जिम्मेदार है।
-
 
 ```csharp
 // निर्दिष्ट विशेषताओं के साथ BMP डिवाइस बनाएँ
@@ -123,7 +111,6 @@ The `BmpDevice` एक Aspose.PDF उपयोगिता है जो PDF प
 
 सब कुछ सेट हो जाने के बाद, अब पीडीएफ पृष्ठ को बीएमपी छवि में बदलने और इसे सहेजने का समय है। `FileStream`यह वह चरण है जहां सारी कार्रवाई होती है!
 
-
 ```csharp
 // किसी विशेष पृष्ठ को रूपांतरित करें और छवि को स्ट्रीम में सहेजें
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ The `Process` विधि वर्तमान पृष्ठ को पर�
 ## चरण 8: स्ट्रीम बंद करें
 
 BMP छवि सहेजे जाने के बाद, इसे बंद करना आवश्यक है `FileStream` यह सुनिश्चित करने के लिए कि सभी डेटा फ़ाइल में लिखे गए हैं और संसाधन ठीक से जारी किए गए हैं।
-
 
 ```csharp
 // स्ट्रीम बंद करें
@@ -163,11 +149,3 @@ imageStream.Close();
 
 ### मैं एन्क्रिप्टेड पीडीएफ को कैसे संभाल सकता हूं?
 Aspose.PDF एन्क्रिप्टेड PDF को तब तक खोल सकता है जब तक आप दस्तावेज़ लोड करते समय सही पासवर्ड प्रदान करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

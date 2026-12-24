@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration de la langue et du titre
 
 ## Introduction
@@ -164,7 +158,6 @@ Et voilà, votre création est finalisée et rangée ! C'est comme si vous ferm
 
 Créer des PDF balisés avec Aspose.PDF pour .NET ne se résume pas à du codage ; il s'agit de rendre vos documents accessibles et conviviaux pour tous les lecteurs. Vous avez appris à définir des titres, des langues et même à ajouter plusieurs paragraphes multilingues à votre PDF. Grâce à ces compétences, vous êtes sur la bonne voie pour produire du contenu numérique inclusif. 
 
-
 ## FAQ
 
 ### Qu'est-ce qu'un PDF balisé ?
@@ -181,11 +174,3 @@ Bien que vous puissiez l'essayer gratuitement, une licence est requise pour une 
 
 ### Où puis-je trouver plus d'informations sur Aspose.PDF ?
 Vous trouverez une documentation complète et un support pour Aspose.PDF [ici](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

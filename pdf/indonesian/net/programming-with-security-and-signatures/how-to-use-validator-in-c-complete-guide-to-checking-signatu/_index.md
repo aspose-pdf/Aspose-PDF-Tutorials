@@ -36,10 +36,6 @@ title: Cara Menggunakan Validator di C# – Panduan Lengkap Memeriksa Validitas 
 url: /id/net/programming-with-security-and-signatures/how-to-use-validator-in-c-complete-guide-to-checking-signatu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Validator di C# – Panduan Lengkap Memeriksa Validitas Tanda Tangan
 
 Pernah bertanya‑tanya **cara menggunakan validator** untuk memastikan tanda tangan digital pada dokumen Word masih dapat dipercaya? Anda tidak sendirian. Dalam banyak proyek yang sangat memperhatikan kepatuhan, tanda tangan yang rusak atau dipalsukan dapat menghentikan seluruh alur kerja. Kabar baiknya? Dengan beberapa baris kode C# Anda dapat memuat DOCX, mengarahkan `SignatureValidator` ke server CA, dan langsung mengetahui apakah tanda tangan tersebut lolos.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

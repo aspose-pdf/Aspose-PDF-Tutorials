@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 C# 和 Aspose.PDF for .NET 导入 PDF 表单数据：完整指南
 
 ## 介绍
@@ -156,11 +149,3 @@ form.Save(dataDir + "ImportDataFromPdf_out.pdf");
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 踏上 Aspose.PDF for .NET 之旅，并立即改变您在应用程序中处理 PDF 表单的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

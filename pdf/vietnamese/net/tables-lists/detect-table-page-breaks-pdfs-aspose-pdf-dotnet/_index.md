@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách phát hiện ngắt trang bảng trong PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -228,11 +221,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách phát hiện 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách trang bị cho mình những kỹ năng này, giờ đây bạn đã sẵn sàng giải quyết các tác vụ tạo PDF phức tạp bằng Aspose.PDF cho .NET. Hãy tận hưởng việc tạo ra các tài liệu liền mạch và chuyên nghiệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

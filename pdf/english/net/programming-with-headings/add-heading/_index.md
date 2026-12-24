@@ -70,23 +70,11 @@ og_description: Learn to create a PDF, set its language and title, then add a le
 og_image_alt: Guide showing how to add a heading, set language, and title in a PDF using Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Heading, Language, and Title to a PDF Using Aspose.PDF
 This tutorial walks you through creating a new PDF document with Aspose.PDF for .NET, assigning a default language and document title, and inserting a level‑1 heading. You’ll see how to work with the Document, ITaggedContent, StructureElement, and HeaderElement classes to produce a properly tagged PDF suitable for accessibility tools.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -127,12 +115,3 @@ A: `SetTitle` writes the supplied string to the PDF’s document metadata title 
 
 **Q: What happens if I omit `rootElement.AppendChild(header)`?**  
 A: The heading element will not be added to the logical structure tree, so it will not appear in the PDF output or be recognized as a heading for accessibility tools.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

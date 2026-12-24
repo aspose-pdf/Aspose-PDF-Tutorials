@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'yi XPS'e Nasıl Dönüştürebilirsiniz: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -143,11 +136,3 @@ A5: Ziyaret edin [Aspose.PDF .NET Referansı](https://reference.aspose.com/pdf/n
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose'un Yayın Sayfası](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans**: İsteği buradan yapın: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Tartışmalara katılın ve yardım alın [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके PDF में अदृश्य एनोटेशन बनाएं और प्रबंधित करें
 
 ## परिचय
@@ -178,11 +171,3 @@ Aspose.PDF के साथ काम करते समय इष्टतम 
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.PDF का उपयोग करके अपने PDF प्रोसेसिंग कार्यों में अदृश्य एनोटेशन को शामिल करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

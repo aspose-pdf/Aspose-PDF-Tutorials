@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Désintégrer les polices et optimiser les fichiers PDF
 
 ## Introduction
@@ -136,11 +130,3 @@ Vous pouvez désintégrer des polices, compresser des images, supprimer des obje
 
 ### Où puis-je acheter Aspose.PDF pour .NET ?
 Vous pouvez acheter une licence auprès du [Page d'achat Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

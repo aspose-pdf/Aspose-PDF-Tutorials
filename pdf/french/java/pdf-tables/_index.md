@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tableaux PDF
-
 
 Dans l'univers des documents PDF, les tableaux sont essentiels pour présenter efficacement les données. Avec Aspose.PDF pour Java, maîtriser l'art de travailler avec des tableaux PDF n'a jamais été aussi simple. Nos tutoriels complets vous guideront dans la création, la mise en forme et l'amélioration des tableaux de vos fichiers PDF, tout en exploitant la puissance de Java. Que vous soyez développeur et que vous cherchiez à améliorer vos compétences en génération de documents ou simplement à créer des tableaux PDF bien structurés, ces tutoriels vous fourniront les connaissances et les outils nécessaires pour atteindre vos objectifs.
 
@@ -37,11 +30,3 @@ Apprenez à masquer les bordures de cellules étendues dans un PDF à l'aide de 
 Apprenez à manipuler des tableaux PDF avec Java grâce à Aspose.PDF pour Java. Ce guide étape par étape couvre l'extraction et la modification de tableaux, entre autres, pour une gestion efficace des PDF.
 ### [Supprimer des tableaux d'un PDF existant à l'aide de Java](./remove-tables-from-existing-pdf-using-java/)
 Apprenez à supprimer facilement des tableaux de vos PDF avec Java grâce à Aspose.PDF pour Java. Guide étape par étape pour une suppression efficace des tableaux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

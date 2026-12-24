@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام الصور
-
 
 تُرشدك دروس Aspose.PDF لـ .NET "البرمجة بالصور" خلال خطوات معالجة الصور وإدارتها في مستندات PDF. تعلّم كيفية إدراج الصور واستخراجها وتغيير حجمها وتحريرها لإنشاء مستندات PDF غنية بصريًا. تُقدم هذه الدروس خطوة بخطوة أمثلة برمجية واضحة وشروحات مُفصّلة لمساعدتك على إتقان ميزات الصور في Aspose.PDF لـ .NET. حسّن مهاراتك في برمجة PDF من خلال هذه الدروس العملية، وأضفِ على مستنداتك صورًا جذابة وغنية بالمعلومات.
 
@@ -51,11 +44,3 @@
 | [تخزين الصورة في مجموعة XImage](./store-image-in-ximage-collection/) |تعرف على كيفية تخزين الصور في مجموعة XImage باستخدام Aspose.PDF لـ .NET في هذا الدليل الكامل خطوة بخطوة. |  
 | [إنشاء صفحة PDF فارغة – دليل كامل لإضافة الصور واقتصاصها وتغيير حجمها](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | تعلم كيفية إنشاء صفحة PDF فارغة وإضافة الصور إليها، واقتصاصها وتغيير حجمها باستخدام Aspose.PDF لـ .NET. |  
 | [اقتصاص الصورة في PDF باستخدام Aspose.PDF – دليل كامل](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) تعرّف على كيفية اقتصاص الصور داخل ملفات PDF باستخدام Aspose.PDF لـ .NET خطوة بخطوة مع أمثلة عملية.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till textanteckningar i ett PDF-dokument med Aspose.PDF för .NET
 
 ## Introduktion
@@ -175,11 +168,3 @@ A5: Ja, Aspose.PDF är lämplig för både personliga och kommersiella projekt. 
 - **Gratis provperiod:** Börja med en gratis provperiod för att testa funktionerna på [Sida med utgåvor](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens:** Skaffa en tillfällig licens för åtkomst till alla funktioner på [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Delta i diskussioner eller ställ frågor i [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

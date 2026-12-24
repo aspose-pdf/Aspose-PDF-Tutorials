@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác PDF chuyên nghiệp: Trích xuất siêu dữ liệu và xác thực mã hóa bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Bây giờ bạn đã thành thạo việc trích xuất siêu dữ liệu và x
 - **Dùng thử miễn phí:** Hãy thử các tính năng với bản dùng thử miễn phí có sẵn trên [Trang dùng thử miễn phí](https://releases.aspose.com/pdf/java/)
 
 Cảm thấy được trao quyền để khám phá và triển khai các giải pháp này vào dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

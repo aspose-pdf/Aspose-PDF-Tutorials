@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter un tampon et configurer les propriétés d'un document PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -182,11 +175,3 @@ Les prochaines étapes pourraient inclure l’exploration d’autres capacités 
 - **Essai gratuit**: Commencez par un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire**:Obtenir une licence temporaire pour évaluation auprès de [Licences temporaires Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**Besoin d'aide ? Consultez le forum d'assistance Aspose à l'adresse [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

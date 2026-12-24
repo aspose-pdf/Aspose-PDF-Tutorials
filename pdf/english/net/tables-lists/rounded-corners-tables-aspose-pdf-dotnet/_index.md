@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Rounded Corners in Tables Using Aspose.PDF for .NET: A Comprehensive Developer’s Guide
 
 ## Introduction
@@ -176,11 +169,3 @@ To continue exploring what Aspose.PDF has to offer, consider diving deeper into 
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start implementing these techniques to enhance your document processing workflows with Aspose.PDF for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

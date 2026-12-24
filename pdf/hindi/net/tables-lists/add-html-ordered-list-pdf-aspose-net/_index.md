@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक SEO-समृद्ध गाइड बनाएं: Aspose.PDF .NET का उपयोग करके PDF दस्तावेज़ में HTML क्रमबद्ध सूची जोड़ना
 
 ## परिचय
@@ -219,11 +212,3 @@ Aspose.PDF के साथ काम करते समय, इष्टतम
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप आत्मविश्वास से अपने PDF दस्तावेज़ों में HTML क्रमबद्ध सूचियाँ जोड़ सकते हैं और .NET के लिए Aspose.PDF की विशाल क्षमताओं का पता लगा सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

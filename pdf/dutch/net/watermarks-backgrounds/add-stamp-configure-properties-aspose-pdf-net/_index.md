@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een stempel toevoegen en documenteigenschappen configureren in PDF's met Aspose.PDF voor .NET
 
 ## Invoering
@@ -182,11 +175,3 @@ Volgende stappen kunnen zijn dat u andere mogelijkheden voor documentmanipulatie
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/pdf/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan voor evaluatie van [Aspose Tijdelijke Licenties](https://purchase.aspose.com/temporary-license/).
 - **Steun**Hulp nodig? Bezoek het Aspose-ondersteuningsforum op [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

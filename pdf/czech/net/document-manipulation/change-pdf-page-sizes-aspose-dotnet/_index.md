@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak změnit velikost stránek PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -178,12 +171,3 @@ Jste připraveni začít implementovat toto řešení ve svých projektech? Pono
 
 **5. Jak mám řešit problémy s licencováním při používání Aspose.PDF?**
 - Postupujte podle kroků k získání dočasné nebo plné licence od [Aspose](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

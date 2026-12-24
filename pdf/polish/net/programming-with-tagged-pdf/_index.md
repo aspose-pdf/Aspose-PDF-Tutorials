@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z tagowanym PDF-em
-
 
 Samouczki Aspose.PDF for .NET „Programming with Tagged PDFs” przeprowadzą Cię przez proces korzystania z tej biblioteki do manipulowania i generowania oznaczonych plików PDF. Dowiedz się, jak tworzyć struktury treści, zarządzać oznaczonymi elementami, sprawdzać zgodność PDF/UA i poprawiać dostępność dokumentów PDF. Te samouczki zapewniają dogłębne zrozumienie programowania z oznaczonymi plikami PDF i pomagają w pełni wykorzystać potencjał Aspose.PDF for .NET.
 
@@ -52,12 +45,5 @@ Samouczki Aspose.PDF for .NET „Programming with Tagged PDFs” przeprowadzą C
 | [Utwórz element Span w PDF za pomocą Aspose – Ładuj PDF i oznacz zawartość](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Dowiedz się, jak utworzyć element span w PDF, załadować dokument i oznaczyć jego zawartość przy użyciu Aspose.PDF dla .NET. |  
 | [Jak dodać tagi dostępności do PDF przy użyciu Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Dowiedz się, jak dodać tagi dostępności do pliku PDF przy użyciu Aspose.PDF, zapewniając zgodność z PDF/UA. |  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 | [Jak tagować PDF za pomocą Aspose – Kompletny przewodnik po tagach dostępności PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Dowiedz się, jak oznaczyć plik PDF przy użyciu Aspose, aby zapewnić pełną dostępność i zgodność ze standardem PDF/UA. |  
 | [Utwórz PDF z tagami w C# – Dodaj nagłówek i dostępny tekst](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Dowiedz się, jak w C# utworzyć PDF z tagami, dodać nagłówek oraz tekst dostępny, korzystając z Aspose.PDF dla .NET. |  

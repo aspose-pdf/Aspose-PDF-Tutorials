@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 為 PDF 新增線條對象
-
 
 ## 使用 Java 為 PDF 新增線條物件的簡介
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // 創建虛線
 ### 在哪裡可以找到有關 Aspose.PDF for Java 的更多資訊？
 
 您可以在文件頁面上找到 Aspose.PDF for Java 的全面文件和範例 [這裡](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahieren von PDF-Lesezeichen mit Aspose.PDF für .NET
 
 Willkommen zu einer umfassenden Anleitung zum Extrahieren von Lesezeichen aus PDF-Dokumenten mithilfe der Aspose.PDF-Bibliothek in C#. Dieses Tutorial eignet sich ideal für Entwickler, die die Dokumentverarbeitung ihrer Anwendung verbessern möchten, oder für alle, die an effizientem Dokumentenmanagement interessiert sind.
@@ -161,12 +154,3 @@ Entdecken Sie weitere Funktionen von Aspose.PDF, wie das Bearbeiten oder Hinzuf�
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Implementierung von Aspose.PDF für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

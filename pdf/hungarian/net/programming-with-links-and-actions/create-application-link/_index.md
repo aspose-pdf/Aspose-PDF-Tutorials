@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alkalmazáslink létrehozása PDF fájlban
 
 ## Bevezetés
@@ -159,11 +153,3 @@ Természetesen! Bármilyen támogatással kapcsolatos kérdés esetén látogass
 
 ### Hogyan szerezhetek ideiglenes engedélyt az Aspose-hoz?  
 Ideiglenes jogosítványt igényelhetsz [ez az oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

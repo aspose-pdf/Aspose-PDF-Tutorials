@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Migliora i moduli PDF con JavaScript utilizzando Aspose.PDF per .NET
 ## Introduzione
 Desideri aggiungere interattività ai tuoi moduli PDF con funzionalità come la convalida dell'input o la formattazione personalizzata? Molti sviluppatori incontrano difficoltà nell'implementare comportamenti dinamici nei campi dei moduli PDF. Questa guida ti aiuterà a impostare azioni JavaScript nei campi dei moduli PDF utilizzando la potente libreria Aspose.PDF per .NET, rendendo i tuoi documenti più interattivi e intuitivi.
@@ -153,11 +146,3 @@ Prova a implementare queste tecniche nei tuoi progetti per vedere come possono m
 - **Prova gratuita**: [Prova gratuita di Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

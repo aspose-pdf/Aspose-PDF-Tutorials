@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Kullanarak Java'da Üstü Çizili Açıklamalarla PDF'lere Açıklama Ekleme
 
 PDF dosyalarını üstü çizili açıklamalarla nasıl ek açıklama ekleyeceğinizi ve kaydedeceğinizi öğrenerek Aspose.PDF for Java kullanarak PDF düzenlemenin tüm potansiyelini açığa çıkarın. Bu kapsamlı kılavuz, bir belgeyi başlatma, metin parçalarını arama, açıklamalar oluşturma ve açıklama eklenmiş belgenizi kaydetme konusunda size yol gösterecektir.
@@ -193,11 +188,3 @@ Bunu bu eğitimde gösterildiği gibi Maven veya Gradle bağımlılıkları arac
 
 **2. Aspose.PDF for Java'yı kullanarak PDF'lere üstü çizili olmayan notlar ekleyebilir miyim?**
 Evet, vurgulamalar, alt çizgiler ve daha fazlası gibi çeşitli açıklamalar oluşturabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как встроить пользовательские шрифты в PDF-файлы с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -173,11 +166,3 @@ doc.Save(dataDir);
 - **Форум поддержки:** [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните встраивать шрифты в свои PDF-файлы уже сегодня и возьмите под контроль представление вашего документа!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 이미지 추가
-
 
 ## Java를 사용하여 PDF에 이미지 추가 소개
 
@@ -118,11 +111,3 @@ Java용 Aspose.PDF는 PNG, JPEG, GIF, BMP를 포함한 다양한 이미지 형�
 ### PDF 페이지의 특정 위치에 이미지를 추가할 수 있나요?
 
 네, 4단계에서 설명한 대로 위쪽과 왼쪽 여백을 설정하여 PDF 페이지 내에서 이미지의 정확한 위치를 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

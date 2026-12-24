@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak Kenar Vurgulamalı Görsel Olarak Çekici PDF Belgeleri Oluşturun
 ## giriiş
 Günümüzün dijital dünyasında, yapılandırılmış ve görsel olarak çekici belgeler oluşturmak etkili iletişim için olmazsa olmazdır. İster raporlar, ister faturalar veya sunumlar hazırlıyor olun, içeriğinizin öne çıkmasını sağlamak çok önemlidir. Aspose.PDF .NET kitaplığıyla, PDF'lerden paragrafları sorunsuz bir şekilde çıkarabilir ve bunları özel kenarlıklarla vurgulayabilir, belgelerinizi daha ilgi çekici ve profesyonel hale getirebilirsiniz. Bu eğitim, bu özelliği C# kullanarak uygulamanızda size rehberlik edecektir.
@@ -153,11 +146,3 @@ A5: Kesinlikle. Değiştirilmiş PDF'yi dışa aktarabilir veya web uygulamalar�
 - Metnin etrafına kenarlıklar çizin
 - PDF görünümünü özelleştirin
 - Verimli PDF düzenleme
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här delar du upp PDF-sidor med Aspose.PDF för .NET: En steg-för-steg-guide
 
 Välkommen till vår detaljerade handledning om hur du delar PDF-sidor med Aspose.PDF för .NET. Oavsett om du är utvecklare eller behöver effektiv dokumenthantering är det viktigt att bemästra PDF-hantering. Den här guiden ger tydliga instruktioner och bästa praxis för att använda Aspose.PDFs kraftfulla funktioner.
@@ -121,11 +114,3 @@ Den här guiden utrustar dig med verktygen för att effektivt dela PDF-sidor med
 - **Supportforum**: [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Nu när du har kunskapen om hur man delar PDF-sidor med Aspose.PDF kan du försöka implementera den här lösningen i ditt nästa projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

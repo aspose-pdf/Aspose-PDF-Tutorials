@@ -81,23 +81,11 @@ og_description: Proteja seu PDF para que os usuários possam apenas preencher fo
 og_image_alt: Captura de tela mostrando as etapas para criptografar um PDF e limitá‑lo ao preenchimento de formulários usando Aspose.Pdf para .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografar PDF apenas para preenchimento de formulários com AES‑256 usando Aspose.Pdf para .NET
 Este tutorial mostra como proteger um PDF existente para que os usuários possam apenas preencher seus formulários. Ele demonstra a abertura do documento com Aspose.Pdf para .NET, a restrição de permissões ao preenchimento de formulários, a aplicação da criptografia AES‑256, a definição de senhas de visualização e de proprietário e, por fim, a gravação do arquivo protegido.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -135,12 +123,3 @@ A: A senha de visualização (`readPass`) é necessária para abrir o PDF e apli
 
 **Q: Se eu omitir o argumento `permissionSet` ou passar `Permissions.None`, quais permissões o PDF terá após a criptografia?**  
 A: Passar `Permissions.None` (ou omitir o argumento) resulta em um PDF sem restrições especiais, ou seja, a senha de visualização ainda protege o arquivo, mas os usuários podem executar todas as ações padrão, como imprimir e copiar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε ένα τροποποιημένο PD
 url: /el/net/document-manipulation/how-to-save-modified-pdf-and-add-bates-numbering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε τροποποιημένο PDF και να προσθέσετε αρίθμηση Bates σε C#
 
 Αν χρειάζεστε να **save modified PDF** αρχεία μετά την εφαρμογή νομικής αρίθμησης Bates, η λύση είναι εδώ. Αυτό το tutorial σας καθοδηγεί στη φόρτωση ενός εγγράφου PDF σε C#, την προσθήκη αριθμών Bates, την εισαγωγή προσαρμοσμένου σχήματος και, τελικά, **saving the modified PDF** με το Aspose.PDF. Είτε προετοιμάζετε φακέλους υποθέσεων είτε αυτοματοποιείτε ροές εργασίας εγγράφων, θα λάβετε ένα πλήρες, εκτελέσιμο παράδειγμα.
@@ -249,8 +245,3 @@ namespace PdfProcessingDemo
 
 - [Πώς να προσθέσετε σχήμα σε PDF με Aspose.PDF σε C# – Οδηγός βήμα προς βήμα](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 - [Δημιουργία εγγράφου PDF με Aspose.PDF – Προσθήκη σελίδας, σχήματος & αποθήκευση](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

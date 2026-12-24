@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda licens från Stream-objekt
 
 ## Introduktion
@@ -128,11 +122,3 @@ En giltig licens är vanligtvis versionsoberoende, men det är alltid en bra id�
 
 ### Hur kan jag kontrollera om licensen har ansökts korrekt?  
 Du kan vanligtvis se om licensen tillämpades korrekt genom att kontrollera om det inte finns några vattenstämplar i dina utdatadokument. Dessutom `SetLicense` Metoden kastar inget undantag om den lyckas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

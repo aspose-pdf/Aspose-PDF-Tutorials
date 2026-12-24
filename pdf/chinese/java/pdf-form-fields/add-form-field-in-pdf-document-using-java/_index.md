@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PDF 文档中添加表单字段
-
 
 ## 介绍
 
@@ -217,11 +210,3 @@ outputStream.close();
 ### 我可以根据用户输入动态生成 PDF 表单吗？
 
 是的，您可以使用 Aspose.PDF for Java 根据用户输入动态生成 PDF 表单。根据用户输入或应用程序逻辑，您可以创建具有不同表单字段和布局的 PDF 文档。这种灵活性使您能够根据特定用户需求或场景生成定制的表单。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

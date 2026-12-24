@@ -58,11 +58,6 @@ url: /vi/java/attachments-embedded-files/extract-embedded-files-pdf-aspose-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Trích Xuất Tệp Đính Kèm Từ PDF Bằng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -190,8 +185,6 @@ A: Lọc các đối tượng `FileSpecification` theo loại MIME (`image/*`) t
 **Kiểm tra với:** Aspose.PDF for Java 25.3  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```java
 String fileName = fileSpecification.getName();
 String description = fileSpecification.getDescription();
@@ -203,10 +196,3 @@ String mimeType = fileSpecification.getMIMEType();
 - [Cách tạo tệp đính kèm PDF nhúng bằng Aspose.PDF cho Java - Hướng dẫn cho nhà phát triển](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Cách trích xuất tệp đính kèm từ PDF Portfolio bằng Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Làm chủ Aspose.PDF Java: Truy cập và quản lý tệp đính kèm trong PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

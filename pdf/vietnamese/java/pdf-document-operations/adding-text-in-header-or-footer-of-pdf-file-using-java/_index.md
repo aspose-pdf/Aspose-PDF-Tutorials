@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm văn bản vào Header hoặc Footer của tệp PDF bằng Java
-
 
 ## Giới thiệu về cách thêm văn bản vào Header hoặc Footer của tệp PDF bằng Java
 
@@ -94,11 +87,3 @@ Hoàn toàn đúng! Aspose.PDF cho Java cho phép bạn thêm nội dung động
 ### Tôi có thể tìm thêm thông tin và ví dụ về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể khám phá tài liệu Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/) để biết thông tin chi tiết và mẫu mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

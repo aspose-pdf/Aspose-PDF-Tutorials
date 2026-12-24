@@ -7,14 +7,7 @@ weight: 12
 url: /java/pdf-bookmarks/set-bookmark-start-pdf-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Bookmark to Start of PDF Page
-
 
 ## Introduction to Set Bookmark to Start of PDF Page
 
@@ -106,11 +99,3 @@ Aspose.PDF for Java is compatible with Java 1.6 or higher. Make sure your Java e
 ### Where can I find more Aspose.PDF for Java tutorials?
 
 You can find more Aspose.PDF for Java tutorials and documentation on the Aspose website. Additionally, you can explore the Aspose.PDF documentation to learn about its capabilities and usage in detail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja PDF do HTML z obsługą czcionek przy użyciu Aspose.PDF dla .NET
 ## Wstęp
 Konwersja dokumentów PDF do HTML przy jednoczesnym zachowaniu dokładnego renderowania czcionek to powszechne wyzwanie, z którym mierzą się deweloperzy. Ten samouczek zawiera kompleksowy przewodnik dotyczący korzystania z Aspose.PDF dla .NET w celu efektywnego zarządzania czcionkami podczas konwersji, zapewniając spójny styl i czytelność w wynikach HTML.
@@ -173,11 +166,3 @@ Kolejne kroki mogą obejmować eksplorację innych funkcji udostępnianych przez
 - **Forum wsparcia**: [Zadaj pytanie na forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zrób kolejny krok w procesie konwersji dokumentów, wdrażając te strategie i poznając więcej funkcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

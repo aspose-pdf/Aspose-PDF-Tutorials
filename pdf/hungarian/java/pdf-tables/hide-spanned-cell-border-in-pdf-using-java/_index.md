@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áthidaló cellahatár elrejtése PDF-ben Java használatával
-
 
 ## Bevezetés a PDF-ben található áthidaló cellahatár elrejtéséhez Java használatával
 
@@ -118,11 +111,3 @@ Igen, vannak más könyvtárak is, mint például az Apache PDFBox és az iText,
 ### Elrejthetek bizonyos cellák szegélyeit szelektíven?
 
 Természetesen! A szegély elrejtésének logikáját szelektíven alkalmazhatja a táblázat szerkezete és kialakítása alapján.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

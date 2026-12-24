@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 文件中新增分頁符
 
 ## 介紹
@@ -200,12 +193,3 @@ fileEditor.AddPageBreak(src, dest, new PdfFileEditor.PageBreak[] {
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過這份全面的指南，您就可以使用 Aspose.PDF for .NET 來增強您的 PDF 處理能力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

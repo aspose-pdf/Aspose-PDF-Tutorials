@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar un sello y configurar las propiedades del documento en archivos PDF con Aspose.PDF para .NET
 
 ## Introducción
@@ -182,11 +175,3 @@ Los próximos pasos podrían incluir la exploración de otras capacidades de man
 - **Prueba gratuita**:Empiece con una prueba gratuita en [Pruebas gratuitas de Aspose](https://releases.aspose.com/pdf/net/).
 - **Licencia temporal**:Obtener una licencia temporal para evaluación de [Licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**¿Necesitas ayuda? Visita el foro de soporte de Aspose en [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

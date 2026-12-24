@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa hình ảnh được liên kết với chú thích trong PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Trong hướng dẫn này, bạn đã học cách xóa hình ảnh được liê
 - [Tài liệu](https://reference.aspose.com/pdf/java/)
 - [Tải xuống Thư viện](https://releases.aspose.com/pdf/java/)
 - [Mua giấy phép](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

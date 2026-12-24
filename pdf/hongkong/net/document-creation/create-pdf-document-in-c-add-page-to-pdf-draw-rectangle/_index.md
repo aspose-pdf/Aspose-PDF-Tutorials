@@ -20,10 +20,6 @@ title: 於 C# 中建立 PDF 文件 – 新增頁面至 PDF 並繪製矩形
 url: /zh-hant/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 PDF 文件 – 新增頁面至 PDF 並繪製矩形
 
 有沒有曾經需要在 C# 中 **create pdf document**，卻不知從何開始？你並不孤單——大多數開發者在首次處理程式化 PDF 產生時都會卡在這裡。好消息是，使用 Aspose.Pdf 只需幾行程式碼，就能建立 PDF、add page to pdf、在上面放置 rectangle，然後 save pdf to file。
@@ -211,8 +207,3 @@ class Program
 我們已完整說明如何在 C# 使用 Aspose.Pdf **create pdf document**：初始化文件、**add page to pdf**、以 **how to add rectangle** 繪製矩形，最後 **save pdf to file**。完整範例可直接執行，上述技巧也能幫助你避免最常見的問題。
 
 快去試試看吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

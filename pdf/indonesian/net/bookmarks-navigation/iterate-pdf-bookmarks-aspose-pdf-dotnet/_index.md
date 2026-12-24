@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengulang Bookmark PDF Menggunakan Aspose.PDF untuk .NET
 
 Selamat datang di panduan lengkap tentang cara mengulang bookmark dalam dokumen PDF menggunakan Aspose.PDF untuk .NET. Tutorial ini akan membantu Anda memuat dan mengurai file PDF secara efektif, mengekstrak data bookmark, dan mengeksplorasi aplikasi praktis dari kemampuan ini.
@@ -180,12 +173,3 @@ A: Lakukan iterasi secara rekursif melalui penanda anak menggunakan metode serup
 - **Forum Dukungan**: [Dukungan Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Mulailah menerapkan teknik ini hari ini, dan buka potensi penuh dalam mengelola bookmark PDF di aplikasi .NET Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

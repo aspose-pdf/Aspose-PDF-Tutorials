@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otimizar o tamanho do arquivo em arquivo PDF
 
 ## Introdução
@@ -137,11 +131,3 @@ Você pode acessar a documentação [aqui](https://reference.aspose.com/pdf/net/
 
 ### Como obtenho suporte para o Aspose.PDF?
 Se precisar de ajuda, você pode visitar o fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

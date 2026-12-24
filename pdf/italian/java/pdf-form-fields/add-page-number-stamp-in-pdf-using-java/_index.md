@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi il timbro del numero di pagina in un PDF utilizzando Java
-
 
 ## Introduzione all'aggiunta del timbro del numero di pagina in PDF tramite Java
 
@@ -111,11 +104,3 @@ Sì, Aspose.PDF per Java consente un'ampia personalizzazione del timbro del nume
 ### Aspose.PDF per Java è compatibile con diverse versioni PDF?
 
 Assolutamente sì! Aspose.PDF per Java supporta diverse versioni di PDF, garantendo la compatibilità con un'ampia gamma di documenti, indipendentemente dalla loro versione PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

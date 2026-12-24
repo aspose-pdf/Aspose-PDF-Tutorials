@@ -23,13 +23,6 @@ title: PDF-document maken met meerdere tekstvak‑widgets – Stapsgewijze handl
 url: /nl/net/programming-with-forms/create-pdf-document-with-multiple-textbox-widgets-step-by-st/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-document maken met meerdere TextBox-widgets – Complete tutorial
 
 Heb je ooit een **create pdf document** nodig gehad dat een formulier bevat met meer dan één textbox-widget? Je bent niet de enige—ontwikkelaars vragen vaak: *“hoe voeg ik textbox pdf-velden toe die op twee plaatsen verschijnen?”* Het goede nieuws is dat Aspose.Pdf het kinderspel maakt. In deze gids lopen we door het maken van een PDF, het toevoegen van een lege pagina pdf, het bouwen van een formulierveld, en uiteindelijk laten we zien **how to add textbox pdf** widgets programmatisch.
@@ -211,8 +204,3 @@ Elk van deze bouwt voort op dezelfde basis die we hebben behandeld, dus je bent 
 ---
 
 *Happy coding!* Als je ergens tegenaan loopt, laat dan een reactie achter of verken de Aspose.Pdf‑documentatie voor diepere duiken. Onthoud, de beste manier om PDF‑generatie onder de knie te krijgen is te experimenteren—pas dus de coördinaten aan, voeg meer widgets toe, en zie je formulier tot leven komen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

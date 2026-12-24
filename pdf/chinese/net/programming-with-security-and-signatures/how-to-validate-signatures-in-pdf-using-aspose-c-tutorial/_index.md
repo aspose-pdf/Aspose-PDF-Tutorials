@@ -22,10 +22,6 @@ title: 如何使用 Aspose 验证 PDF 中的签名 – C# 教程
 url: /zh/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 PDF 中验证签名 – C# 教程
 
 是否曾经想过 **如何验证** 刚收到的 PDF 中的签名？也许文件声称已签名，但您需要确保签名未被篡改。在本指南中，我们将演示一个完整的、可直接运行的示例，**检查 PDF 数字签名** 状态，**验证 PDF 签名**，甚至展示如何使用 Aspose.PDF **验证 PDF 签名 C#** 代码。
@@ -221,8 +217,3 @@ dotnet run
 
 - **Signing PDFs yourself** – 请参阅我们的 “Add a Digital Signature to PDF using Aspose” 教程。  
 - **Checking PDF digital signature** with other libraries (e.g.,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

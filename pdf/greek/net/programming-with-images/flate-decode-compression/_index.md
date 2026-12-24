@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπίεση αποκωδικοποίησης επίπεδης
 
 ## Εισαγωγή
@@ -116,11 +110,3 @@ doc.Save(dataDir + "FlateDecodeCompression.pdf");
 
 ### Με τι είδους έγγραφα μπορώ να εργαστώ στο Aspose;  
 Το Aspose.PDF μπορεί να χειριστεί διάφορους τύπους εγγράφων PDF, όπως κείμενο, εικόνες και πιο σύνθετες διατάξεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Δημιουργία PDF Εγγράφου C# – Οδηγός βήμα‑
 url: /el/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου PDF C# – Πλήρης Οδηγός
 
 Ever needed to **create PDF document C#** for a reporting feature but weren’t sure where to start? You’re not alone. In many projects the first hurdle is getting a clean, blank page PDF and then drawing simple graphics like a rectangle.  
@@ -174,8 +170,3 @@ namespace PdfRectangleDemo
 ---
 
 *Καλή προγραμματιστική!* Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μη διστάσετε να αφήσετε ένα σχόλιο παρακάτω. Και θυμηθείτε — μόλις κυριαρχήσετε τα βασικά, η δημιουργία σύνθετων PDF γίνεται παιγνίδι.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

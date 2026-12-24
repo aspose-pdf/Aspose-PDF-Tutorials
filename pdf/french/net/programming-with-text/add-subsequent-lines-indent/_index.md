@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un retrait aux lignes suivantes dans le fichier PDF
 
 ## Introduction
@@ -150,11 +144,3 @@ Il n'y a pas de limite stricte, mais pour des raisons de lisibilité, il est rec
 
 ### Puis-je combiner cela avec d’autres options de formatage de texte ?  
 Oui ! Vous pouvez combiner les `SubsequentLinesIndent` propriété avec d'autres options de formatage de texte telles que la taille de la police, la couleur et l'alignement pour personnaliser encore plus votre texte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

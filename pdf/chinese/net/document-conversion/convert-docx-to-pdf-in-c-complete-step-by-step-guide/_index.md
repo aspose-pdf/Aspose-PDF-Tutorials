@@ -22,10 +22,6 @@ title: 在 C# 中将 docx 转换为 PDF – 完整的逐步指南
 url: /zh/net/document-conversion/convert-docx-to-pdf-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 docx 转换为 pdf – 完整分步指南
 
 是否曾经需要在 C# 应用中 **convert docx to pdf**，但不知从何入手？你并不孤单——大多数开发者在自动化报表或发票时都会遇到这个难题。好消息是，只需几行代码就可以加载 Word 文档，配置 PDF/X‑4 输出，并 **save document as pdf**，轻松完成。
@@ -220,8 +216,3 @@ class PdfConverter
 下一步？如果需要归档级别的 PDF，可将 `PdfFormat.PDF_X_4` 替换为 `PdfFormat.PDF_A_2b`，或者尝试添加水印、密码保护或自定义元数据。所有这些改动都基于我们刚才演示的核心模式。
 
 欢迎随意尝试，如有不清楚之处请留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

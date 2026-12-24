@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Bookmark dari Dokumen PDF
-
 
 ## Perkenalan
 
@@ -121,11 +114,3 @@ Ya, Aspose.PDF untuk Java mungkin memerlukan lisensi yang valid untuk kasus peng
 ### Di mana saya dapat mengakses dokumentasi dan dukungan lebih lanjut?
 
 Anda dapat menemukan dokumentasi dan dukungan komprehensif untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

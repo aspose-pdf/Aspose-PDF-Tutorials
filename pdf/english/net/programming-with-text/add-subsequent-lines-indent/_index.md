@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-text/add-subsequent-lines-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Subsequent Lines Indent In PDF File
 
 ## Introduction
@@ -150,11 +144,3 @@ There’s no hard limit, but for readability purposes, it’s recommended to kee
 
 ### Can I combine this with other text formatting options?  
 Yes! You can combine the `SubsequentLinesIndent` property with other text formatting options such as font size, color, and alignment to customize your text even further.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

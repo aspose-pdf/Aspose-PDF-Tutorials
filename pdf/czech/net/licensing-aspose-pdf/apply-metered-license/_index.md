@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace klíčů pro měření licencí v souboru PDF
 
 ## Zavedení
@@ -117,12 +111,3 @@ Pokud není měřená licence nastavena správně, vaše aplikace nemusí mít p
 
 ### Mohu v Aspose.PDF přepínat mezi různými typy licencí?  
 Ano, Aspose.PDF umožňuje přepínat mezi různými typy licencí (jako je běžná a měřená) konfigurací příslušných licenčních klíčů ve vaší aplikaci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

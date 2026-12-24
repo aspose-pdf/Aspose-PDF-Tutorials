@@ -34,10 +34,6 @@ title: تحقق من التوقيع الرقمي لملف PDF في C# – الت
 url: /ar/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-validate-pdf-signature/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من التوقيع الرقمي لملف PDF في C# – التحقق من صحة توقيع PDF
 
 إذا كنت بحاجة إلى **تحقق من التوقيع الرقمي لملف PDF** في تطبيق .NET، يوضح لك هذا الدليل كيفية **التحقق من صحة توقيع PDF** برمجياً باستخدام Aspose.PDF. سترى مثالًا كاملاً قابلًا للتنفيذ يقوم بتحميل ملف PDF موقّع، ويفحص كل توقيع، ويبلغ عما إذا تم تعديل أي توقيع.
@@ -233,8 +229,3 @@ Signature ID: 1, Compromised: False
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvářejte a spravujte neviditelné anotace v PDF pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -178,11 +171,3 @@ Zkuste tyto koncepty implementovat do svých projektů a uvidíte, jak mohou zle
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 S touto příručkou budete připraveni začlenit neviditelné anotace do svých úloh zpracování PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man öppnar och extraherar inbäddade filer från en PDF med hjälp av Aspose.PDF .NET
 
 ## Introduktion
@@ -182,12 +175,3 @@ A5: Ja, den är i stort sett kompatibel, men kontrollera alltid den specifika ve
 - **Supportforum:** [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa med Aspose.PDF för .NET idag och effektivisera dina dokumenthanteringsprocesser!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

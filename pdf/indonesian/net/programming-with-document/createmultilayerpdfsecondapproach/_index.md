@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat File PDF Multilayer Pendekatan Kedua
 
 ## Perkenalan
@@ -153,11 +147,3 @@ Ya, Anda dapat mengubah opacity dengan menyesuaikan `Alpha` komponen dari `Color
 
 ### Bagaimana cara memindahkan elemen ke posisi berbeda dalam PDF?  
 Anda dapat menyesuaikan `Left` Dan `Top` properti dari `FloatingBox` untuk memposisikan ulang elemen apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

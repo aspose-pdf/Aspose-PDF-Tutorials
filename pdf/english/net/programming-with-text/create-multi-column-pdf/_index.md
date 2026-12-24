@@ -7,12 +7,6 @@ weight: 110
 url: /net/programming-with-text/create-multi-column-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Multi Column Pdf
 
 ## Introduction
@@ -186,11 +180,3 @@ Yes, you can use HTML tags within `HtmlFragment` objects to style your text. Thi
 
 ### How can I add more pages with the same column layout?
 You can add additional pages using `doc.Pages.Add()` and repeat the process of adding columns and content for each page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

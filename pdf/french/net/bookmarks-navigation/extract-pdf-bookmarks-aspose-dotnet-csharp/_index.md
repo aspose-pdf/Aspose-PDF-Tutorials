@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraction de signets PDF avec Aspose.PDF pour .NET
 
 Bienvenue dans un guide complet sur l'extraction de signets de documents PDF à l'aide de la bibliothèque Aspose.PDF en C#. Ce tutoriel est idéal pour les développeurs souhaitant améliorer les capacités de gestion de documents de leur application ou pour toute personne intéressée par une gestion documentaire efficace.
@@ -161,12 +154,3 @@ Explorez d'autres fonctionnalités d'Aspose.PDF telles que l'édition ou l'ajout
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer votre implémentation d'Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

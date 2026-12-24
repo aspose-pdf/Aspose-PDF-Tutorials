@@ -62,10 +62,6 @@ title: Προσθήκη ορθογωνίου σε PDF με το Aspose.PDF – �
 url: /el/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Ορθογωνίου σε PDF με Aspose.PDF – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **add rectangle to PDF** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν παίζουν για πρώτη φορά με βιβλιοθήκες PDF. Τα καλά νέα είναι ότι το Aspose.PDF κάνει όλη τη διαδικασία εύκολη, και ενώ το κάνετε αυτό μπορείτε επίσης να **validate PDF signature** χωρίς να χρειαστείτε επιπλέον εργαλεία.
@@ -249,8 +245,3 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 - [Πώς να Προσθέσετε ένα Αντικείμενο Γραμμής σε PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Πώς να Προσθέσετε Σφραγίδες Σελίδας σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Πώς να Προσθέσετε Υποσέλιδο Σφραγίδας Κειμένου σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

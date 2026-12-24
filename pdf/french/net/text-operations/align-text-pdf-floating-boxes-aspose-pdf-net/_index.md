@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez l'alignement du texte dans les zones flottantes PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -199,12 +192,3 @@ Pour explorer davantage ce que propose Aspose.PDF, pensez à vous plonger dans s
 - **Soutien:** Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide, vous serez parfaitement équipé pour aligner du texte dans des zones flottantes avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

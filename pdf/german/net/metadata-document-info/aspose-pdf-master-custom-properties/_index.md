@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Eigenschaften in PDFs mit Aspose.PDF für .NET meistern
 
 ## Einführung
@@ -158,12 +151,3 @@ Gehen Sie noch tiefer in die Materie, indem Sie diese Techniken in Ihre bestehen
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie nun bestens gerüstet, um benutzerdefinierte PDF-Eigenschaften mit Aspose.PDF für .NET problemlos zu verwalten. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

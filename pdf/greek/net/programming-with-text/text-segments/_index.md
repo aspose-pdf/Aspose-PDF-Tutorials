@@ -7,12 +7,6 @@
 "weight": 540
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τμήματα κειμένου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -147,11 +141,3 @@ foreach (TextFragment textFragment in textFragments)
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.PDF;
 Μπορείτε να αγοράσετε μια άδεια [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 420
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cari dan Dapatkan Semua Teks
 
 ## Perkenalan
@@ -145,11 +139,3 @@ Aspose.PDF tidak mendukung OCR. Untuk PDF yang dipindai, Anda memerlukan alat OC
 
 ### Bagaimana cara menangani PDF yang terenkripsi?  
 Jika PDF Anda dilindungi kata sandi, Anda dapat membukanya menggunakan Aspose.PDF dengan memberikan kata sandi saat memuat dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة صور PDF
-
 
 في مجال معالجة مستندات PDF، تكتسب الصور أهمية بالغة. مع Aspose.PDF لجافا، يمكنك فتح آفاق واسعة من إمكانيات معالجة صور PDF. في سلسلة دروسنا التعليمية، سنرشدك إلى تفاصيل معالجة الصور داخل ملفات PDF باستخدام جافا. سواء كنت ترغب في استخراج الصور أو تحريرها أو استبدالها أو تحسينها، ستزودك هذه الدروس بالمعرفة والخبرة العملية اللازمة لتحقيق أهدافك بكفاءة.
 
@@ -49,11 +42,3 @@
 تعلّم كيفية استبدال الصور في ملفات PDF باستخدام جافا باستخدام Aspose.PDF لجافا. دليل خطوة بخطوة مع أمثلة برمجية لاستبدال الصور بسلاسة.
 ### [ضبط DPI أو PPI للصور في PDF باستخدام Java](./setting-dpi-or-ppi-of-images-in-pdf-using-java/)
 حسّن جودة صور PDF باتباع دليلنا المفصّل لضبط دقة DPI/PPI في PDF باستخدام Java. تعرّف على كيفية تحسين مستنداتك للطباعة والعرض الرقمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

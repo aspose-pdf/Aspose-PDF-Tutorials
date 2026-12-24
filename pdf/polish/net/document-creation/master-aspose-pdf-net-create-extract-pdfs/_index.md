@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.PDF dla .NET: Tworzenie i wyodrębnianie dokumentów PDF
 
 ## Wstęp
@@ -172,11 +165,3 @@ Gotowy, aby zacząć wdrażać te potężne funkcje? Zanurz się i zmień sposó
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
 Zanurz się w świecie edycji plików PDF dzięki Aspose.PDF dla platformy .NET i zwiększ możliwości obsługi dokumentów już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Célhivatkozás beállítása PDF fájlban
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Bővebb dokumentációt találhat [itt](https://reference.aspose.com/pdf/net/).
 
 ### Hogyan kaphatok támogatást az Aspose.PDF fájlhoz?
 Hozzáférhet a [támogatási fórum](https://forum.aspose.com/c/pdf/10) segítségért és kérdésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

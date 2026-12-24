@@ -73,10 +73,6 @@ title: Aggiungi trasparenza al PDF con Aspose.PDF – Guida completa C#
 url: /it/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere trasparenza a PDF con Aspose.PDF – Guida completa C#
 
 Ti sei mai chiesto come **aggiungere trasparenza a file PDF** senza utilizzare un editor grafico pesante? Non sei l'unico. Molti sviluppatori hanno bisogno di modificare i PDF al volo—pensa a filigrane, grafiche sovrapposte o sfumature sottili—e il modo più semplice è modificare direttamente le risorse PDF sottostanti.
@@ -254,14 +250,8 @@ Apri `output.pdf` in qualsiasi visualizzatore (Adobe Reader, Foxit, ecc.). Quals
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [Come aggiungere un timbro di testo a PDF usando Aspose.PDF .NET&#58; Guida completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Come aggiungere timbri di pagina in PDF usando Aspose.PDF per .NET&#58; Guida completa](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Come aggiungere un oggetto linea in PDF usando Aspose.PDF per .NET&#58; Guida passo‑passo](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-security-and-signatures/set-privileges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Privileges In PDF File
 
 ## Introduction
@@ -137,11 +131,3 @@ Aspose.PDF supports various algorithms, including AES-128, AES-256, and RC4 (bot
 
 ### Is there a trial version of Aspose.PDF?  
 Yes, you can get a free trial version from the [Aspose PDF Free Trial](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

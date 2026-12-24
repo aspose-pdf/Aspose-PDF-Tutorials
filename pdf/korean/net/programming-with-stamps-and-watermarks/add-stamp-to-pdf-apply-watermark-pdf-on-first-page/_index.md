@@ -22,10 +22,6 @@ title: PDF에 스탬프 추가 – 첫 페이지에 워터마크 적용
 url: /ko/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에 스탬프 추가 – 첫 페이지에 워터마크 적용
 
 PDF에 **스탬프를 추가**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 같은 페이지에 **워터마크 PDF를 적용**하고 싶거나, 검토자를 위해 빠르게 **PDF에 메모 추가**하고 싶을 수도 있습니다. 이 튜토리얼에서는 정확히 그 작업을 수행하는 완전한 실행 가능한 C# 예제를 단계별로 살펴보고, 각 라인 뒤에 있는 “왜”를 설명하여 어떤 상황에도 적용할 수 있도록 도와드립니다.
@@ -228,8 +224,3 @@ class PdfStampDemo
 코딩을 즐기세요, 그리고 여러분의 PDF가 언제나 필요한 대로 정확히 스탬프되길 바랍니다! 
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

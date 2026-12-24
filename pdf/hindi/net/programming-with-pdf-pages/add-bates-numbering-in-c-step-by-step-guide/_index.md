@@ -22,10 +22,6 @@ title: C# में बेट्स नंबरिंग जोड़ें –
 url: /hi/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Bates Numbering जोड़ें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **Bates नंबरिंग** को Word दस्तावेज़ में बिना सिरदर्द के कैसे जोड़ें? आप अकेले नहीं हैं। कई कानूनी या अनुपालन प्रोजेक्ट्स में, हर पृष्ठ को एक अनोखा पहचानकर्ता चाहिए, और इसे हाथ से करना एक दुःस्वप्न है।  
@@ -183,8 +179,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? इसको एक बैच प्रोसेसर के साथ जोड़ें जो फ़ोल्डर के सभी फ़ाइलों को लूप करे, या हेडर/फ़ूटर में **कस्टम पेज नंबर** के साथ अधिक पॉलिश्ड लुक बनाएं। चाहे जो भी हो, आपके पास किसी भी कानूनी‑टेक या अनुपालन ऑटोमेशन कार्य के लिए एक ठोस आधार है।
 
 कोई प्रश्न या शानदार उपयोग‑केस है? नीचे टिप्पणी करें, और खुश कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

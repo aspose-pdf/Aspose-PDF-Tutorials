@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 라디오 버튼을 선택하는 방법
 
 ## 소개
@@ -133,11 +126,3 @@ A5: 엄격한 제한은 없지만, 문서의 크기가 매우 크거나 필드 �
 - **무료 체험**: 무료 체험판을 통해 테스트해보세요 [여기](https://releases.aspose.com/pdf/net/).
 - **임시 면허**: 개발 목적의 요청 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼**: 토론에 참여하거나 도움을 요청하세요. [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

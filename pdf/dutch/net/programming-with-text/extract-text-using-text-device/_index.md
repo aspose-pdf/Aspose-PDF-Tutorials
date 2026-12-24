@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren met behulp van een tekstapparaat
 
 ## Invoering
@@ -149,11 +143,3 @@ Aspose.PDF biedt twee modi: Raw en Pure. De Raw-modus probeert de originele lay-
 
 ### Is Aspose.PDF voor .NET compatibel met .NET Core?
 Ja, Aspose.PDF voor .NET is volledig compatibel met .NET Core en .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

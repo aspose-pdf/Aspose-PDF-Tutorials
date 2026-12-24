@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Baris Berikutnya Indentasi Dalam File PDF
 
 ## Perkenalan
@@ -150,11 +144,3 @@ Tidak ada batasan yang pasti, tetapi demi tujuan keterbacaan, disarankan untuk m
 
 ### Bisakah saya menggabungkan ini dengan opsi pemformatan teks lainnya?  
 Ya! Anda dapat menggabungkan `SubsequentLinesIndent` properti dengan opsi pemformatan teks lainnya seperti ukuran font, warna, dan perataan untuk menyesuaikan teks Anda lebih jauh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

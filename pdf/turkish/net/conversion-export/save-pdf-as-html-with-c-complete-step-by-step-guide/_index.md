@@ -25,10 +25,6 @@ title: C# ile PDF'yi HTML olarak kaydet – Tam Adım Adım Rehber
 url: /tr/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi HTML olarak C# ile Kaydet – Tam Adım‑Adım Kılavuz
 
 PDF'yi HTML olarak **kaydetmek** isteyip de düzeni bozulmadan tutarken kaynak belgeyi de düzenlemenin nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler genellikle dönüştürmeden önce sayfalama düzeltmeleri, boş sayfalar ve dijital imzalarla uğraşırlar. Bu öğreticide tam olarak bunu yapan tek bir bütünsel iş akışını adım adım inceleyeceğiz ve yol boyunca **PDF'ye sayfa ekleme**, **boş PDF sayfası ekleme** ve **PKCS7 ayrık imza oluşturma** konularına da değineceğiz.
@@ -251,8 +247,3 @@ Bunları deneyin; böylece SEO‑dostu ve AI asistanları için alıntılamaya u
 ![PDF yüklendi, sayfalar eklendi, imza uygulandı ve ardından HTML çıktısı gösteren diyagram](/images/save-pdf-as-html-workflow.png "pdf'yi html olarak kaydet iş akışı")
 
 *Görsel alt metni:* **pdf'yi html olarak kaydet iş akışı diyagramı**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات PDF في .NET: دمج صفحات PDF مع MakeNUP باستخدام Aspose.PDF
 
 ## مقدمة
@@ -186,12 +179,3 @@ pdfEditor.MakeNUp(inputStream, outputStream, numberOfColumns, numberOfRows, page
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ في تنفيذ هذه التقنيات اليوم وخذ مهاراتك في معالجة ملفات PDF إلى المستوى التالي باستخدام Aspose.PDF لـ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

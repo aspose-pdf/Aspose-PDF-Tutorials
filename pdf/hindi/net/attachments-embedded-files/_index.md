@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET के लिए PDF अटैचमेंट और एम्बेडेड फ़ाइलें ट्यूटोरियल
 
 .NET डेवलपर्स के लिए हमारे विस्तृत Aspose.PDF ट्यूटोरियल के साथ PDF अटैचमेंट कार्यक्षमता में महारत हासिल करें। ये चरण-दर-चरण मार्गदर्शिकाएँ प्रदर्शित करती हैं कि फ़ाइल अटैचमेंट को कैसे जोड़ा, निकाला और प्रबंधित किया जाए, फ़ॉन्ट और छवियों जैसे संसाधनों को एम्बेड किया जाए, लिंक की गई सामग्री के साथ काम किया जाए और प्रोग्रामेटिक रूप से मिश्रित दस्तावेज़ बनाए जाएँ। प्रत्येक ट्यूटोरियल व्यावहारिक C# कोड उदाहरण प्रदान करता है जो दिखाता है कि विभिन्न स्रोतों से एम्बेडेड सामग्री वाले समृद्ध PDF दस्तावेज़ों को कैसे लागू किया जाए, पूरक सामग्रियों और संसाधनों के साथ अपने दस्तावेज़ों को कैसे बढ़ाया जाए।
@@ -57,11 +51,3 @@
 - [नेट के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm văn bản với màu đổ bóng trong tệp PDF
 
 ## Giới thiệu
@@ -124,7 +118,6 @@ PDF đã sửa đổi sẽ được lưu với tên `"text_out.pdf"` trong thư 
 
 Và bạn đã có nó! Chỉ với vài bước đơn giản, bạn đã áp dụng thành công hiệu ứng đổ bóng cho văn bản trong PDF bằng Aspose.PDF cho .NET. Tính năng này không chỉ giúp làm nổi bật văn bản cụ thể mà còn thêm nét chuyên nghiệp, trau chuốt cho tài liệu của bạn. Cho dù bạn đang tạo báo cáo hấp dẫn về mặt hình ảnh hay chỉ cần làm nổi bật một số phần nhất định trong văn bản, thì kỹ thuật này chính là một bước ngoặt.
 
-
 ## Câu hỏi thường gặp
 
 ### Tôi có thể áp dụng tô bóng cho nhiều đoạn văn bản cùng lúc không?
@@ -141,11 +134,3 @@ Bạn có thể sửa đổi các thuộc tính như kích thước phông chữ
 
 ### Tôi có thể thêm bóng vào văn bản mới thêm không?
 Có, bạn có thể thêm văn bản mới vào PDF và áp dụng bóng đổ bằng phương pháp tương tự như hướng dẫn này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

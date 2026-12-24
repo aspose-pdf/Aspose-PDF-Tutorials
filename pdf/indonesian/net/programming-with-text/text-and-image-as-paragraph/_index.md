@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teks Dan Gambar Sebagai Paragraf Dalam File PDF
 
 ## Perkenalan
@@ -172,11 +166,3 @@ Ya, Aspose.PDF memungkinkan Anda menambahkan hyperlink dalam fragmen teks. Perik
 
 ### Bisakah saya menyesuaikan font dan gaya teks?  
 Tentu saja! Anda dapat dengan mudah menyesuaikan font, warna, dan properti gaya lainnya pada fragmen teks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

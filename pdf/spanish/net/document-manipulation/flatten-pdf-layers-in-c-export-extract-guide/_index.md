@@ -51,10 +51,6 @@ title: Aplanar capas PDF en C# – Guía de exportación y extracción
 url: /es/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplanar capas PDF en C# – Guía de exportación y extracción
 
 ¿Alguna vez necesitaste **aplanar capas PDF** pero no sabías por dónde empezar? No estás solo. Ya sea que estés limpiando un archivo de diseño con múltiples capas o preparando un PDF para archivado, aprender **cómo aplanar capas** te ahorra muchos dolores de cabeza más adelante.
@@ -244,8 +240,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Agregar capas a un archivo PDF](/pdf/english/net/programming-with-document/addlayers/)
 - [Agregar capas de líneas coloreadas a PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [Cómo crear capas PDF con Aspose.PDF para Java – Guía paso a paso](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

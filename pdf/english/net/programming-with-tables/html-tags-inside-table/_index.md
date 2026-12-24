@@ -7,12 +7,6 @@ weight: 100
 url: /net/programming-with-tables/html-tags-inside-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Tags Inside Table In PDF File
 
 ## Introduction
@@ -159,11 +153,3 @@ If the content overflows the cell, the table will automatically adjust, but you 
 
 ### Can I add more than one table to a PDF document?  
 Yes, you can add multiple tables to a PDF document by simply repeating the steps for adding tables, each on a new page or section of the PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

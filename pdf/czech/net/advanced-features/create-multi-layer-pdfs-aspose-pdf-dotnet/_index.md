@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit vícevrstvý PDF soubor pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -170,11 +163,3 @@ Jste připraveni ponořit se hlouběji? Začněte experimentovat ještě dnes!
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce se zkušební verzí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/pdf/net/)
 - **Dočasná licence**Získejte dočasnou licenci od [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Navštivte [Fórum Aspose](https://forum.aspose.com/c/pdf/10) pro pomoc
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

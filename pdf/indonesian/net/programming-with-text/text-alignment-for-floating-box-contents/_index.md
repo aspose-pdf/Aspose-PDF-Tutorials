@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyelarasan Teks Untuk Konten Kotak Mengambang Dalam File PDF
 
 ## Perkenalan
@@ -140,11 +134,3 @@ Tentu saja! Anda dapat menambahkan berbagai jenis konten, termasuk gambar, ke ko
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF?  
 Dokumentasi terperinci dapat ditemukan [Di Sini](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

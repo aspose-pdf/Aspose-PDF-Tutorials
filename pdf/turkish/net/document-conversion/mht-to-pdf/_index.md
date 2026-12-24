@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT PDF'ye
 
 ## giriiş
@@ -114,11 +108,3 @@ Yardım için Aspose destek forumunu kontrol edin. Bunu bulabilirsiniz [Burada](
 
 ### Aspose.PDF'yi diğer dosya formatlarında kullanabilir miyim?
 Kesinlikle! Aspose.PDF, HTML, DOCX ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

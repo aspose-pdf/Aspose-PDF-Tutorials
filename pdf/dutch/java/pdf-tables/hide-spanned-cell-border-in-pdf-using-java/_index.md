@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verberg overspannen celrand in PDF met behulp van Java
-
 
 ## Inleiding tot het verbergen van overspannen celranden in PDF met behulp van Java
 
@@ -118,11 +111,3 @@ Ja, er zijn andere bibliotheken, zoals Apache PDFBox en iText, die u kunt gebrui
 ### Kan ik de randen van specifieke cellen selectief verbergen?
 
 Zeker! U kunt de logica voor het verbergen van randen selectief toepassen op basis van uw tabelstructuur en -ontwerp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

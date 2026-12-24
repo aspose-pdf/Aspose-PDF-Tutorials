@@ -22,10 +22,6 @@ title: 如何在 C# 中将 PDF 渲染为 PNG – 步骤指南
 url: /zh/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 PDF 渲染为 PNG – 步骤指南
 
 是否曾想过 **如何将 PDF** 页面渲染成清晰的 PNG 文件，而不必手动调用底层 GDI+？你并不孤单。在许多项目中——比如发票生成器、缩略图服务或自动文档预览——都需要把 PDF 转换为浏览器和移动端能够即时显示的图像。
@@ -239,8 +235,3 @@ namespace PdfToPngDemo
 ---
 
 ![how to render pdf example](image.png){alt="如何渲染 PDF 示例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

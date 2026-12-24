@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте PDF в HTML в .NET без сохранения изображений с помощью Aspose.PDF
 
 ## Введение
@@ -159,11 +152,3 @@ A: Изучите дополнительные `HtmlSaveOptions` свойств�
 - **Бесплатная пробная версия**: Начните с пробного периода [releases.aspose.com/pdf/net/](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: Запросите временную лицензию по адресу [purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: Присоединяйтесь к сообществу и задавайте вопросы на [forum.aspose.com/c/pdf/10](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

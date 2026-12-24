@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 掌握 PDF 擷取
 
 ## 介紹
@@ -238,11 +231,3 @@ Aspose.PDF的文字和影像擷取功能可應用於各種實際情境：
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 踏上使用 Aspose.PDF for .NET 高效處理 PDF 的旅程，將您的資料處理能力提升到一個新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

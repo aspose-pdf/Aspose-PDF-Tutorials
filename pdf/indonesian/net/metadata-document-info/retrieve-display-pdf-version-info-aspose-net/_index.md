@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengambil dan Menampilkan Informasi Versi PDF Menggunakan Aspose.PDF untuk .NET
 
 ## Perkenalan
@@ -163,12 +156,3 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam pr
 - [Forum Dukungan dan Komunitas](https://forum.aspose.com/c/pdf/10)
 
 Dengan panduan lengkap ini, Anda akan siap mengelola informasi versi di aplikasi .NET Anda menggunakan Aspose.PDF. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

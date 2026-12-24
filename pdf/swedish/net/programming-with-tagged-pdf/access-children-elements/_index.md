@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till underordnade element
 
 ## Introduktion
@@ -178,11 +172,3 @@ Ja, Aspose.PDF stöder .NET Core tillsammans med andra versioner av .NET Framewo
 
 ### Var kan jag hitta mer dokumentation om Aspose.PDF?
 Du kan hitta ytterligare dokumentation på [Aspose-dokumentationssida](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la firma e la verifica dei PDF con Aspose.PDF .NET: una guida completa
 
 ## Introduzione
@@ -224,11 +217,3 @@ A: Usa il `SignatureAppearance` proprietà per specificare un'immagine o un graf
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Padroneggiando queste tecniche, sarai pronto a implementare soluzioni di firma PDF sicure ed efficienti utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

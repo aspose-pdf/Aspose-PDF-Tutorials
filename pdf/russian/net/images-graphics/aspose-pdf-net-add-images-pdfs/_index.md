@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять изображения в PDF-файлы с помощью Aspose.PDF .NET: подробное руководство
 
 ## Введение
@@ -179,12 +172,3 @@ A5: Убедитесь, что пути к файлам верны, изобра
 - **Документация**: [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Скачать**: [Выпуски Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Форум**: Присоединяйтесь к форуму сообщества Aspose для поддержки и обсуждений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

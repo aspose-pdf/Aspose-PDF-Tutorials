@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.PDF Java：在 PDF 文件中新增和調整表格
 
 ## 介紹
@@ -195,11 +190,3 @@ doc.save(dataDir + "/ResultantFile.pdf");
 
 **Q：有沒有辦法在批次處理過程中自動產生表格？**
 答：是的，您可以使用 Aspose.PDF Java 函式庫編寫腳本並自動執行這些任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

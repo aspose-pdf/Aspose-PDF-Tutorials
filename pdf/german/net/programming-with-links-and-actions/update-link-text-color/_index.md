@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linktextfarbe in PDF-Datei aktualisieren
 
 ## Einführung
@@ -139,11 +133,3 @@ Ja, neben der Farbe können Sie verschiedene Eigenschaften wie Schriftgröße, S
 
 ### Wie kann ich die Änderungen rückgängig machen, wenn etwas schief geht?  
 Es empfiehlt sich immer, das geänderte Dokument als neue Datei zu speichern und das Original unverändert zu lassen. So können Sie bei Bedarf jederzeit zum Original zurückkehren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

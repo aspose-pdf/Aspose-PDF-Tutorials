@@ -36,10 +36,6 @@ title: Wie man einen OpenAI‑Client erstellt und PDFs mit KI zusammenfasst
 url: /de/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen OpenAI-Client erstellt und PDF mit KI zusammenfasst
 
 Wenn Sie einen **OpenAI-Client** in einem .NET-Projekt erstellen müssen, zeigt Ihnen diese Anleitung genau, wie Sie das tun und anschließend den Client verwenden, um **PDFs mit KI zusammenzufassen**. Sie erhalten ein prägnantes Zusammenfassungsdokument und eine Nur‑Text‑Version, die Sie überall einbetten können.
@@ -236,8 +232,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man den OpenAI‑API‑Client in C# mit Aspose.Pdf.AI initialisiert und PDFs mit KI zusammenfasst](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Wie man ein PDF mit Aspose.Pdf.AI in C# in eine Zusammenfassung konvertiert](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

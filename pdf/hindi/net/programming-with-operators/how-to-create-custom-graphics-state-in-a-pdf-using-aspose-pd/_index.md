@@ -38,10 +38,6 @@ title: Aspose.Pdf का उपयोग करके PDF में कस्ट
 url: /hi/net/programming-with-operators/how-to-create-custom-graphics-state-in-a-pdf-using-aspose-pd/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf का उपयोग करके PDF में कस्टम ग्राफ़िक्स स्टेट कैसे बनाएं
 
 यदि आपको PDF में **कस्टम ग्राफ़िक्स स्टेट** बनाना है, तो यह ट्यूटोरियल Aspose.Pdf for .NET के साथ पूरी प्रक्रिया दिखाता है। आप देखेंगे कि पेज के रिसोर्स डिक्शनरी को कैसे एडिट करें, ट्रांसपेरेंसी और ब्लेंड मोड पैरामीटर को परिभाषित करें, और अपडेटेड फ़ाइल को डिस्क पर कैसे लिखें।
@@ -207,8 +203,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
 - [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

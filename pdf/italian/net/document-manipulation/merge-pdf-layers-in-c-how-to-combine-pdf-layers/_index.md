@@ -44,10 +44,6 @@ title: Unire i livelli PDF in C# – Come combinare i livelli PDF
 url: /it/net/document-manipulation/merge-pdf-layers-in-c-how-to-combine-pdf-layers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unire i livelli PDF in C# – Come combinare i livelli PDF
 
 Hai mai avuto bisogno di **merge pdf layers** ma non sapevi da dove cominciare? Non sei l'unico—molti sviluppatori incontrano questo ostacolo quando cercano di sistemare un PDF a più livelli per la stampa o l'archiviazione. La buona notizia? Con poche righe di C# e Aspose.PDF puoi unire i livelli in un nuovo livello combinato in pochi secondi, e persino **access first pdf page** per verificare il risultato.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
 - [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
 - [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

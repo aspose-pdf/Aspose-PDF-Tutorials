@@ -25,16 +25,6 @@ title: Hogyan telepítsük az Aspose-t – PowerShell útmutató konkrét verzi�
 url: /hu/net/getting-started/how-to-install-aspose-powershell-guide-for-specific-versions/
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan telepítsük az aspose‑t – PowerShell lépés‑ről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan telepítsük az aspose‑t** egy friss Windows gépre? Nem vagy egyedül. Sok .NET projektben az Aspose.PDF NuGet csomag a leggyakrabban használt könyvtár a PDF‑kezeléshez, mégis a telepítési lépés néha kissé homályos lehet – különösen, ha egy adott verzióra van szükséged, vagy egy szigorúan szabályozott szerveren dolgozol.
@@ -215,8 +205,3 @@ Ezután érdemes lehet megvizsgálni a **install nuget package powershell** tém
 Jó kódolást, és legyenek a NuGet‑telepítéseid örökké hibamentesek! 
 
 ![hogyan telepítsük az aspose‑t PowerShell képernyőkép](https://example.com/images/install-aspose-powershell.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

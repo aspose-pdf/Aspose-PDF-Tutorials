@@ -49,10 +49,6 @@ title: Πώς να προσθέσετε σφραγίδα PDF – Πλήρης ο
 url: /el/net/programming-with-stamps-and-watermarks/how-to-add-stamp-pdf-complete-guide-with-auto-fit-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε σφραγίδα PDF – Πλήρης Οδηγός με Αυτόματη Προσαρμογή Κειμένου
 
 Το πώς να προσθέσετε σφραγίδα PDF είναι συχνή ερώτηση όποτε χρειάζεται να σχολιάσετε ένα έγγραφο χωρίς να ανοίξετε έναν επεξεργαστή GUI. Έχετε προσπαθήσει ποτέ να τοποθετήσετε μια μακριά ετικέτα σε μια σελίδα PDF και να δείτε ότι υπερβαίνει τα άκρα; Σε αυτό το tutorial θα λύσουμε αυτό το πρόβλημα χρησιμοποιώντας το **Aspose.PDF for .NET** και θα σας δείξουμε πώς να **προσαρμόζετε αυτόματα το μέγεθος της γραμματοσειράς**.
@@ -202,8 +198,3 @@ document.Pages[1].AddStamp(imgStamp);
 - [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
 - [Πώς να Προσθέσετε και να Ευθυγραμμίσετε Σφραγίδες Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

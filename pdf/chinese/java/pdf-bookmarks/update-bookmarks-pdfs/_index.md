@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 PDF 中的书签
-
 
 ## 介绍
 
@@ -116,11 +109,3 @@ pdfDocument.save("updated_example.pdf");
 ### 在哪里可以找到有关 Aspose.PDF for Java 的更多资源和文档？
 
 您可以在 Aspose 网站上找到有关 Aspose.PDF for Java 的综合文档、教程和其他资源： [这里](https://reference。aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF có gắn thẻ đa ngôn ngữ với Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -212,11 +205,3 @@ Tạo PDF gắn thẻ đa ngôn ngữ với Aspose.PDF cho .NET đảm bảo tà
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu triển khai các tính năng này ngay hôm nay để nâng cao quy trình làm việc với tài liệu của bạn với Aspose.PDF cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

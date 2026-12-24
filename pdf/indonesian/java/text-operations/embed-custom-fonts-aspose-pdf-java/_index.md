@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan Font Kustom dalam PDF Menggunakan Aspose.PDF untuk Java
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Untuk terus mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk mendalami f
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/pdf/java/)
 
 Untuk bantuan lebih lanjut, bergabunglah dengan komunitas di [Forum Aspose](https://forum.aspose.com/c/pdf/10)Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

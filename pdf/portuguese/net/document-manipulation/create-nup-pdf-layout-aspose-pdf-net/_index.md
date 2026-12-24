@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar um layout PDF de n páginas por folha usando Aspose.PDF .NET
 
 ## Introdução
@@ -162,11 +155,3 @@ Para aprofundar seu conhecimento sobre os recursos do Aspose.PDF, considere expl
 - **Apoiar**: Obtenha ajuda da comunidade no fórum Aspose [aqui](https://forum.aspose.com/c/pdf/10). 
 
 Comece a implementar seus layouts de PDF N-up hoje mesmo e simplifique seus processos de gerenciamento de documentos com o Aspose.PDF para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

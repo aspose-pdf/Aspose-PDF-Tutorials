@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni betűtípusok beágyazása PDF-ekbe az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet más funk
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/pdf/java/)
 
 További segítségért csatlakozz a közösséghez a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/pdf/10)Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Δυναμικής Φόρμας XFA σε Τυπική AcroForm σε PDF
-
 
 ## Εισαγωγή στη μετατροπή δυναμικής φόρμας XFA σε τυπική AcroForm σε μορφή PDF
 
@@ -94,11 +87,3 @@ pdfDocument.save(dataDir + "output.pdf");
 ### Πού μπορώ να κατεβάσω το Aspose.PDF για Java;
 
 Μπορείτε να κατεβάσετε τη βιβλιοθήκη Aspose.PDF για Java από [αυτός ο σύνδεσμος](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

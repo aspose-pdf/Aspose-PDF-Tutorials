@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thông tin hình ảnh trong tệp PDF
 
 ## Giới thiệu
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 Xin chúc mừng! Bạn vừa tạo ra một ví dụ thực tế về cách trích xuất thông tin hình ảnh từ tệp PDF bằng Aspose.PDF cho .NET. Khả năng này có thể cực kỳ hữu ích cho các nhà phát triển cần phân tích hoặc xử lý tài liệu PDF cho nhiều ứng dụng khác nhau, chẳng hạn như báo cáo, trích xuất dữ liệu hoặc thậm chí là trình xem PDF tùy chỉnh. 
 
-
 ## Câu hỏi thường gặp
 
 ### Thư viện Aspose.PDF là gì?
@@ -167,11 +160,3 @@ Có, bạn có thể sử dụng sản phẩm Aspose cho mục đích thương m
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose?
 Bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

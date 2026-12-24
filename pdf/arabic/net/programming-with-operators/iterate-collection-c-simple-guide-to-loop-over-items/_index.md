@@ -22,10 +22,6 @@ title: تكرار مجموعة C# – دليل بسيط للمرور عبر ال
 url: /ar/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Iterate Collection C# – How to Loop Over Items with a Foreach Loop Example
 
 هل احتجت يوماً إلى **iterate collection C#** لكن لم تكن متأكدًا أي بنية تمنحك أنظف كود؟ لست وحدك. في كثير من المشاريع ننتهي بكتابة حلقات `for` مطولة فقط لطباعة بعض السلاسل—مما يضيع الوقت ويقلل من قابلية القراءة. الخبر السار؟ حلقة `foreach` واحدة يمكنها استخراج كل اسم من كائن وعرض **display string list** في ثوانٍ.
@@ -220,8 +216,3 @@ System.Threading.Tasks.Parallel.ForEach(signatureNames, name =>
 - استخدام `IAsyncEnumerable<T>` للتيارات غير المتزامنة
 
 جرّب ذلك، وسترى مدى مرونة بنية `foreach`. لديك أسئلة حول الحالات الخاصة أو الأداء؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Mengambil Nama Tanda Tangan PDF dengan Aspose.PDF di C#
 url: /id/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil Nama Tanda Tangan PDF dengan Aspose.PDF di C#
 
 Pernah perlu **mengambil nama tanda tangan PDF** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian—banyak pengembang mengalami hal ini saat bekerja dengan PDF yang ditandatangani. Kabar baik? Dengan Aspose.PDF untuk .NET Anda dapat memuat dokumen PDF di C# dan mengambil setiap nama bidang tanda tangan hanya dalam beberapa baris kode.
@@ -249,8 +245,3 @@ Silakan bereksperimen, mengubah output konsol, atau mengintegrasikan logika ke d
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

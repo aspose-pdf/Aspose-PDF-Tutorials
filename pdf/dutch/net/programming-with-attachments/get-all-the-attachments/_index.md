@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontvang alle bijlagen in een PDF-bestand
 
 ## Invoering
@@ -160,11 +154,3 @@ Ja, u kunt een tijdelijke licentie voor Aspose.PDF verkrijgen [hier](https://pur
 
 ### Waar kan ik de documentatie vinden?
 De documentatie voor Aspose.PDF voor .NET is te vinden [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

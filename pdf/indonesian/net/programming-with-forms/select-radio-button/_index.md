@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pilih Tombol Radio Dalam Dokumen PDF
 
 ## Perkenalan
@@ -117,11 +111,3 @@ Ya, Anda dapat memeriksa tombol radio mana yang saat ini dipilih dengan membaca 
 
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.PDF untuk .NET?  
 Ya, Aspose.PDF memerlukan lisensi untuk fungsionalitas penuh. Anda dapat memperoleh lisensi [lisensi sementara](https://purchase.aspose.com/temporary-license/) atau menggunakan [uji coba gratis](https://releases.aspose.com/) untuk memulai.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

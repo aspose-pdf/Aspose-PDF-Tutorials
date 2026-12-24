@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.PDF .NET: تنفيذ ترخيص باستخدام FileStream
 
 ## مقدمة
@@ -188,11 +181,3 @@ public class LoadLicenseFromStreamObject
 - **يدعم**:التفاعل مع المجتمع في [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 باتباع هذا الدليل الشامل، ستكون على الطريق الصحيح لإتقان Aspose.PDF .NET والاستفادة من كامل ميزاته في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

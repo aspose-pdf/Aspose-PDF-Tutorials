@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.PDF .NET: Aplicación de una licencia medida y recuperación del recuento de páginas PDF
 
 ## Introducción
@@ -179,11 +172,3 @@ En este tutorial, explicamos cómo aplicar una licencia medida y recuperar el n�
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Este tutorial ofrece una guía completa para desarrolladores que buscan aprovechar las capacidades de Aspose.PDF en sus aplicaciones .NET. ¡Que disfruten programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

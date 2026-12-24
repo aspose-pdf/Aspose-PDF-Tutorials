@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać załączniki do plików PDF za pomocą Aspose.PDF .NET: Kompletny przewodnik dla programistów
 
 ## Wstęp
@@ -160,12 +153,3 @@ A: W przypadku dużych plików należy przesyłać dane strumieniowo zamiast ła
 - **Forum wsparcia i społeczności**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten przewodnik był pomocny. Zanurz się w Aspose.PDF .NET, zwiększ swoje możliwości obsługi PDF i usprawnij przepływy pracy nad dokumentami już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

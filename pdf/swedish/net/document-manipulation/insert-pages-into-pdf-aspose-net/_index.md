@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här infogar du sidor i en PDF med Aspose.PDF för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -159,11 +152,3 @@ Redo att testa det? Implementera den här lösningen i ditt projekt idag och eff
 - **Gratis provperiod**Testa funktionerna utan kostnad med hjälp av [länk till gratis provperiod](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Få tillgång till förlängda provperioder med en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner eller ställ frågor i [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

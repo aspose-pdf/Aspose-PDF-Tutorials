@@ -6,12 +6,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowanie z formularzami
 
 Samouczki Aspose.PDF for .NET „Programming with Forms” to niezbędne zasoby dla deweloperów, którzy chcą tworzyć i manipulować interaktywnymi formularzami PDF. Te samouczki zapewniają szczegółowe wprowadzenie do funkcjonalności tworzenia, edytowania i wypełniania formularzy PDF przy użyciu biblioteki Aspose.PDF dla .NET. Dowiesz się, jak tworzyć pola formularzy, dodawać przyciski, wykonywać walidacje i obliczenia oraz wyodrębniać dane z wypełnionych formularzy. Dzięki tym samouczkom będziesz w stanie opracować potężne aplikacje do manipulowania formularzami PDF w swoim projekcie .NET.
@@ -51,24 +45,9 @@ Te samouczki zawierają również szczegółowe przykłady kodu, jasne wyjaśnie
 | [Ustaw podpis przycisku radiowego](./set-radio-button-caption/) Dowiedz się, jak ustawić podpisy przycisków radiowych w plikach PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik krok po kroku przeprowadzi Cię przez ładowanie, modyfikowanie i zapisywanie formularzy PDF. |
 | [Pole tekstowe](./text-box/) | Dowiedz się, jak bez wysiłku dodawać pola tekstowe do plików PDF za pomocą Aspose.PDF dla .NET dzięki temu przewodnikowi krok po kroku. Ulepsz interakcję użytkownika. |
 
-
-
-
-
-
 | [Jak utworzyć PDF przy użyciu Aspose – Dodaj pole do kolekcji](./how-to-create-pdf-with-aspose-add-field-to-collection/) | Dowiedz się, jak dodać pole do kolekcji w dokumencie PDF przy użyciu Aspose.PDF dla .NET w tym przewodniku krok po kroku. |  
-
-
-
 
 | [Utwórz dokument PDF z wieloma widżetami pola tekstowego – przewodnik krok po kroku](./create-pdf-document-with-multiple-textbox-widgets-step-st/) | Dowiedz się, jak w C# przy użyciu Aspose.PDF dla .NET tworzyć dokument PDF zawierający wiele pól tekstowych, krok po kroku. |
 | [Utwórz wielostronicowy formularz w C# z Aspose.Pdf – przewodnik krok po kroku](./create-multi-page-form-in-c-with-aspose-pdf-step-by-step-gui/) | Dowiedz się, jak w C# stworzyć wielostronicowy formularz PDF przy użyciu Aspose.Pdf, krok po kroku. |
 | [Dodaj pole tekstowe do formularza PDF – Kompletny przewodnik C#](./add-text-box-to-pdf-form-complete-c-guide/) | Dowiedz się, jak dodać pole tekstowe do formularza PDF przy użyciu Aspose.PDF dla .NET w tym kompletnym przewodniku C#. |
 | [Importowanie FDF do PDF w C# – Kompletny przewodnik krok po kroku](./import-fdf-into-pdf-with-c-complete-step-by-step-guide/) | Dowiedz się, jak importować pliki FDF do dokumentów PDF przy użyciu Aspose.PDF dla .NET i języka C# w tym szczegółowym samouczku. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

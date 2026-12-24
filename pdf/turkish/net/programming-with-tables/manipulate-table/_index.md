@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Tabloyu Düzenle
 
 ## giriiş
@@ -150,11 +144,3 @@ Aspose.PDF ücretsiz değildir, ancak bunu bir [geçici lisans](https://purchase
 
 ### Aspose.PDF for .NET'i nasıl yüklerim?  
 Aspose.PDF'yi Visual Studio'daki NuGet Paket Yöneticisi aracılığıyla kolayca yükleyebilir veya şu adresten indirebilirsiniz: [Aspose PDF indirme sayfası](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till text i sidhuvudet eller sidfoten i en PDF-fil med Java
-
 
 ## Introduktion till att lägga till text i sidhuvudet eller sidfoten i en PDF-fil med Java
 
@@ -94,11 +87,3 @@ Absolut! Aspose.PDF för Java låter dig lägga till dynamiskt innehåll som sid
 ### Var kan jag hitta mer information och exempel för Aspose.PDF för Java?
 
 Du kan utforska dokumentationen Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/) för djupgående information och kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

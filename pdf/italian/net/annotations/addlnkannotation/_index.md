@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi annotazione link
 
 ## Introduzione
@@ -160,11 +154,3 @@ Puoi controllare il [documentazione](https://reference.aspose.com/pdf/net/) per 
 
 ### Cosa fare se ho bisogno di supporto?
 Se riscontri problemi, puoi chiedere aiuto su [forum di supporto](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

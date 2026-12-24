@@ -22,10 +22,6 @@ title: Vytvoření označeného PDF v C# – krok za krokem
 url: /cs/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření označeného PDF v C# – krok za krokem průvodce
 
 Pokud potřebujete rychle **create tagged PDF**, tento průvodce vám ukáže přesně jak. Máte potíže s adding a paragraph to PDF při zachování přístupnosti dokumentu? Provedeme vás každým řádkem kódu, vysvětlíme, proč je každá část důležitá, a nakonec vám poskytneme připravený příklad, který můžete vložit do svého projektu.
@@ -236,8 +232,3 @@ Nyní víte, jak **create tagged PDF** pomocí Aspose.Pdf for .NET, jak **add pa
 Jste připraveni na další krok? Zkuste zkombinovat tento přístup s tabulkami, obrázky nebo vlastními tagy nadpisů a vytvořte plně strukturovanou zprávu. Nebo prozkoumejte *PdfConverter* od Aspose, který automaticky převádí existující PDF na označené verze.
 
 Šťastné programování a ať jsou vaše PDF nejen krásná **and** přístupná!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

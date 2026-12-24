@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convertire PDF in PDF/A-3B utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -164,11 +157,3 @@ In questo tutorial, abbiamo spiegato come convertire i file PDF in formato PDF/A
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, sarai pronto per iniziare a convertire i tuoi file PDF in PDF/A-3B utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

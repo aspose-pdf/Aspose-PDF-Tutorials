@@ -22,10 +22,6 @@ title: Create Tagged PDF with Aspose.Pdf in C# – Add Heading & Accessible Text
 url: /net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Tagged PDF in C# – Add Heading & Accessible Text
 
 Ever needed to **create tagged PDF** files but weren’t sure where to start? In this tutorial we’ll walk through the exact steps to add heading to PDF, set accessible text, and even add a new page to PDF—all using Aspose.Pdf for .NET.  
@@ -117,7 +113,6 @@ heading.AdjustPosition(new PositionSettings
 });
 ```
 
-
 > **Common mistake:** Forgetting to set the position.
 
 ## Set Accessible Text for Paragraph
@@ -182,8 +177,3 @@ All of these build on the foundation you now have for **create tagged pdf** file
 ### TL;DR
 
 You now know how to **create tagged pdf** using Aspose.Pdf, **add heading to pdf**, **set accessible text**, and **add page to pdf** when needed. The complete, runnable example above is ready to drop into any .NET project. Experiment with different heading levels, fonts, and additional tags—your next accessible PDF is just a few lines away. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

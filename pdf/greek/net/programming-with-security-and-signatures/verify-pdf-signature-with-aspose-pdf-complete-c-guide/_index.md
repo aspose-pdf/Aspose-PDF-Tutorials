@@ -51,10 +51,6 @@ title: Επαλήθευση Υπογραφής PDF με Aspose.PDF – Πλήρ�
 url: /el/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση Υπογραφής PDF με το Aspose.PDF – Πλήρης Οδηγός C# 
 
 Έχετε χρειαστεί ποτέ να **επαληθεύσετε την υπογραφή pdf** σε μια σύμβαση αλλά δεν ήσασταν σίγουροι ποια κλήση API να χρησιμοποιήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να **επαληθεύσουν την ψηφιακή υπογραφή pdf** χωρίς ένα σαφές, ολοκληρωμένο παράδειγμα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική λύση που όχι μόνο **ελέγχει την εγκυρότητα της υπογραφής pdf** αλλά εξηγεί επίσης *γιατί* κάθε γραμμή είναι σημαντική. Στο τέλος θα γνωρίζετε ακριβώς **πώς να επαληθεύσετε την υπογραφή pdf** σε ένα πραγματικό έργο C#.
@@ -254,8 +250,3 @@ Signature2 – valid? True
 
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

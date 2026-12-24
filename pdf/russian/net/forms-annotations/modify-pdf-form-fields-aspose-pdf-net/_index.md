@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить поля формы PDF с помощью Aspose.PDF для .NET
 
 В современной цифровой среде эффективное изменение полей форм PDF имеет решающее значение в различных секторах. Автоматизация ввода данных или обновление шаблонов документов программным способом может сэкономить время и сократить количество ошибок. В этом комплексном руководстве рассматривается, как изменять поля форм PDF с помощью Aspose.PDF для .NET.
@@ -156,12 +149,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/UpdatedFillFormField.pdf");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/net/)
 
 Изучите эти ресурсы, чтобы углубить свое понимание манипуляций PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

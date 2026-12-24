@@ -24,10 +24,6 @@ title: Paginanummers toevoegen aan PDF met C# – Volledige stapsgewijze handlei
 url: /nl/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina nummers toevoegen pdf met C# – Complete Programmeertutorial
 
 Heb je ooit **pagina nummers toevoegen pdf** bestanden nodig gehad, maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars vragen constant hoe ze nummers, voetteksten of zelfs een Bates‑stijl identifier op elke pagina van een PDF kunnen stempelen.  
@@ -220,8 +216,3 @@ We hebben alles behandeld wat je nodig hebt om **pagina nummers toevoegen pdf** 
 Vervolgens kun je meer geavanceerde scenario’s verkennen—zoals de voettekst uit een database halen, verschillende lettertypen per sectie toepassen, of een aparte index‑PDF genereren die alle Bates‑nummers opsomt. Al deze uitbreidingen bouwen voort op dezelfde kernideeën die we hier hebben getoond, zodat je goed gepositioneerd bent om de oplossing uit te breiden naarmate je eisen groeien.  
 
 Probeer het, pas de styling aan, en laat in de reacties weten hoe het voor jou werkte. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

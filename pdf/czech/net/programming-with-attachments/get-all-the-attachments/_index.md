@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte všechny přílohy v souboru PDF
 
 ## Zavedení
@@ -160,11 +154,3 @@ Ano, můžete získat dočasnou licenci pro Aspose.PDF. [zde](https://purchase.a
 
 ### Kde najdu dokumentaci?
 Dokumentaci k souboru Aspose.PDF pro .NET naleznete [zde](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum beolvasása ablak
 
 # Bevezetés
 
 PDF-ekkel dolgozik, és jobban szeretné szabályozni, hogyan jelennek meg megnyitáskor? Akár a menüsor elrejtéséről, akár az ablak átméretezéséről van szó, hogy illeszkedjen az első oldalhoz, az Aspose.PDF for .NET minden olyan eszközt biztosít, amelyre szüksége van ahhoz, hogy testreszabhassa a PDF viselkedését a megtekintőben való megnyitáskor. Ebben az oktatóanyagban bemutatjuk, hogyan kérheti le és módosíthatja a dokumentumablak beállításait az Aspose.PDF for .NET-ben.
-
 
 # Előfeltételek
 
@@ -184,11 +177,3 @@ Természetesen elrejtheted a görgetősávokat a beállítással. `HideWindowUI`
 
 ### Középre tudom állítani a dokumentumablakot megnyitáskor?
 Igen, ezt a beállítással szabályozhatja. `CenterWindow` ingatlan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

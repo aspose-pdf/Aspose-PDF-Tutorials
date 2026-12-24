@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerden Beyaz Boşluk Nasıl Kırpılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -197,11 +190,3 @@ C: Aspose, bazı kısıtlamalarla birlikte tüm özellikleri içeren bir deneme 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Çözümü bugün uygulamaya çalışın ve Aspose.PDF for .NET ile sorunsuz PDF işleme deneyimini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

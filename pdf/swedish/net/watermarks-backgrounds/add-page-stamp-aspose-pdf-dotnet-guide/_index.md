@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här lägger du till sidstämplar i PDF-filer med Aspose.PDF för .NET: En komplett guide
 
 ## Introduktion
@@ -153,11 +146,3 @@ den här guiden har vi utforskat hur man lägger till sidstämplar med Aspose.PD
 - **Gratis provperiod**Börja experimentera med [Aspose Gratis Testperioder](https://releases.aspose.com/pdf/net/) 
 
 Vi hoppas att den här guiden hjälper dig att integrera sidstämpling i dina applikationer på ett smidigt sätt. Om du tyckte att den var användbar kan du dela den med andra som kan ha nytta av den!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

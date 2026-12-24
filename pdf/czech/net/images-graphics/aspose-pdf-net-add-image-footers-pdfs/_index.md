@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat zápatí obrázků do PDF pomocí Aspose.PDF .NET v C#
 
 ## Zavedení
@@ -171,12 +164,3 @@ Jste připraveni začít vylepšovat své PDF soubory? Vyzkoušejte to ještě d
 - **Fórum podpory**: [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento tutoriál pomohl. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

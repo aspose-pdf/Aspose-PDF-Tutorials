@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как оптимизировать PDF-документы путем связывания дублирующихся потоков с помощью Aspose.PDF .NET
 
 ## Введение
@@ -138,11 +131,3 @@ Console.WriteLine("\nLinked duplicate streams successfully.\nFile saved at " + d
 - [Бесплатная пробная версия](https://releases.aspose.com/pdf/net/)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

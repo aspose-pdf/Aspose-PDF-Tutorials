@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo PDF có gắn thẻ có thể truy cập được trong Java bằng Aspose.PDF
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ Các bước tiếp theo bao gồm thử nghiệm các tính năng nâng cao hơ
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu PDF Aspose](https://reference.aspose.com/pdf/java/)
 - **Tải về**: Truy cập phiên bản mới nhất qua [Aspose phát hành](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 310
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 대체 가능한 기호 렌더링
 
 ## 소개
@@ -185,11 +179,3 @@ Aspose.PDF는 주로 C#, VB.NET, ASP.NET을 포함한 .NET 언어를 지원합�
 
 ### Aspose.PDF에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서는 다음에서 찾을 수 있습니다. [Aspose 웹사이트](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till innehållsförteckning till en befintlig PDF i Java
-
 
 ## Introduktion
 den här steg-för-steg-guiden lär vi oss hur man lägger till en innehållsförteckning i en befintlig PDF i Java med hjälp av biblioteket Aspose.PDF för Java. Innehållsförteckningen är en användbar funktion i PDF-dokument som gör det möjligt för läsare att snabbt navigera genom dokumentet.
@@ -106,11 +99,3 @@ Ja, du kan ladda ner en testversion av Aspose.PDF för Java från [Aspose.Inköp
 Du hittar omfattande handledningar och dokumentation för Aspose.PDF för Java på webbplatsen [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 den här artikeln har vi utforskat hur man lägger till en innehållsförteckning i ett befintligt PDF-dokument med hjälp av biblioteket Aspose.PDF för Java. Den här funktionen kan avsevärt förbättra användbarheten hos dina PDF-dokument, så att läsarna enkelt kan navigera till specifika avsnitt eller kapitel. Dessutom har vi gått igenom hur man anpassar utseendet på innehållsförteckningen och genererar sidnummer. Aspose.PDF för Java erbjuder ett brett utbud av PDF-manipulationsfunktioner, vilket gör det till ett kraftfullt verktyg för att arbeta med PDF-filer i Java-applikationer. Om du behöver ytterligare hjälp eller vill utforska fler funktioner i Aspose.PDF för Java, se till att kolla in deras dokumentation och handledningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

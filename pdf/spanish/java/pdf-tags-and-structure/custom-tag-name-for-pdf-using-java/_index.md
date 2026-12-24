@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nombre de etiqueta personalizado para PDF mediante Java
-
 
 En esta guía paso a paso, le guiaremos en el proceso de configurar nombres de etiquetas personalizados para documentos PDF usando Java con Aspose.PDF para Java. Los nombres de etiquetas personalizados ayudan a mejorar la accesibilidad de sus documentos PDF, haciéndolos más fáciles de usar para personas con discapacidades.
 
@@ -111,11 +104,3 @@ Puede utilizar herramientas de prueba de accesibilidad y lectores de pantalla pa
 
 ### 5. ¿Existen prácticas recomendadas para elegir nombres de etiquetas personalizados?
 Elija nombres de etiquetas que describan con precisión el contenido y siga las pautas de accesibilidad para lograr coherencia y claridad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

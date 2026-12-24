@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak spočítat stránky v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -179,11 +172,3 @@ V tomto tutoriálu jste se naučili, jak počítat stránky v dokumentu PDF pomo
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S tímto komplexním průvodcem jste nyní dobře vybaveni k snadnému zvládání úloh počítání stránek v PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

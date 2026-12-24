@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie głównych oznaczonych plików PDF za pomocą Aspose.PDF .NET: Ulepszona dostępność i nawigacja
 
 W dzisiejszym cyfrowym krajobrazie zapewnienie dostępności dokumentów jest kluczowe. Niezależnie od tego, czy jesteś programistą, czy menedżerem treści, tworzenie oznaczonych plików PDF jest kluczowe dla uczynienia dokumentów nawigowalnymi i czytelnymi dla czytników ekranu, co sprzyja inkluzywności. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.PDF .NET w celu wydajnego tworzenia i konfigurowania oznaczonych treści PDF.
@@ -173,11 +166,3 @@ A: Aby uzyskać optymalną wydajność, należy stosować efektywne metody zarz�
 - **Wsparcie i fora:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Miłego kodowania i pamiętajcie, aby dostępność była priorytetem w waszych projektach cyfrowych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

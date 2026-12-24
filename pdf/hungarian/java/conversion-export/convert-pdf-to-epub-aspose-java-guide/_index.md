@@ -65,10 +65,6 @@ url: /hu/java/conversion-export/convert-pdf-to-epub-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása EPUB formátumba az Aspose.PDF for Java segítségével: fejlesztői útmutató
 
 ## Bevezetés
@@ -219,12 +215,3 @@ A: Győződjön meg róla, hogy minden függőség helyesen hozzá van adva, és
 - [Aspose PDF Java oktató - EPUB konvertálása PDF‑re](/pdf/java/conversion-export/convert-epub-pdf-aspose-java-step-guide/)
 - [PDF konvertálása PNG‑re az Aspose.PDF for Java használatával – Átfogó útmutató](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
 - [PDF konvertálása PPTX‑re az Aspose.PDF for Java használatával – Teljes útmutató](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มประสิทธิภาพเอกสาร PDF
 
 ## การแนะนำ
@@ -117,11 +111,3 @@ pdfDocument.Save(dataDir);
 
 ### ฉันสามารถกลับไปใช้การเพิ่มประสิทธิภาพได้หรือไม่
 ไม่ เมื่อ PDF ได้รับการเพิ่มประสิทธิภาพและบันทึกแล้ว การเปลี่ยนแปลงจะคงอยู่ถาวร คุณควรสำรองไฟล์ต้นฉบับไว้เสมอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

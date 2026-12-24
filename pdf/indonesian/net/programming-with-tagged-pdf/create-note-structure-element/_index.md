@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Elemen Struktur Catatan
 
 ## Perkenalan
@@ -162,11 +156,3 @@ Kepatuhan PDF/UA memastikan bahwa PDF dapat diakses oleh individu penyandang dis
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.PDF?
 Untuk dukungan, kunjungi [Forum Aspose](https://forum.aspose.com/c/pdf/10) tempat Anda dapat mengajukan pertanyaan dan berbagi pengalaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

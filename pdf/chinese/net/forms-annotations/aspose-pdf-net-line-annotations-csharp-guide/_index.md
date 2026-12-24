@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.PDF .NET 进行行注释：全面的 C# 指南
 
 还在为使用 C# 从 PDF 中提取和管理行注释属性而苦恼吗？深入了解 Aspose.PDF for .NET 的强大功能。本教程将指导您高效地读取行注释，并利用其属性，例如比例、单位标签、转换系数和分数分隔符。探索如何设置环境、实现功能、探索实际应用以及优化性能。
@@ -160,11 +153,3 @@ Aspose.PDF 支持多种功能，包括文档转换、编辑、合并等。
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/pdf/net/)
 - **临时执照**： [获得临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [加入 Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

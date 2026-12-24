@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-ek konvertálása XML formátumba
-
 
 ## Bevezetés a PDF-ek XML formátumba konvertálásához az Aspose.PDF for Java használatával
 
@@ -117,11 +110,3 @@ A PDF-ek XML-be konvertálása olyan előnyöket kínál, mint a strukturált ad
 ### Hol találok további forrásokat az Aspose.PDF for Java témában?
 
 Látogassa meg az Aspose.PDF fájlt a Java dokumentációért [itt](https://reference.aspose.com/pdf/java/) átfogó forrásokért, oktatóanyagokért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

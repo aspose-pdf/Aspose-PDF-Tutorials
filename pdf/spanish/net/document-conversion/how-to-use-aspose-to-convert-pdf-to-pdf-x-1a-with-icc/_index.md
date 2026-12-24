@@ -55,10 +55,6 @@ title: Cómo usar Aspose para convertir PDF a PDF/X‑1A con ICC
 url: /es/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-with-icc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Aspose para convertir PDF a PDF/X‑1A con ICC
 
 Si necesita **how to use Aspose** para una conversión de PDF confiable, esta guía le muestra exactamente cómo convertir un PDF normal en un archivo PDF/X‑1A mientras **specifying an ICC profile**. El enfoque funciona con la última versión de Aspose.Pdf para .NET y solo requiere unas pocas líneas de código.
@@ -143,8 +139,6 @@ El objeto **pdf conversion options** es donde indica a Aspose qué espacio de co
 
 Unir los tres pasos produce un programa autónomo que puede copiar y pegar en Visual Studio, Rider o cualquier editor .NET.
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
@@ -152,8 +146,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo establecer ICC en la conversión de PDF de Aspose – Guía completa](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
 - [Cómo convertir PDFs a PDF/A usando Aspose.PDF para Java : Guía paso a paso](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
 - [Cómo rastrear el progreso de la conversión de PDF con Aspose.PDF para .NET : Guía paso a paso](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des images au format PDF avec Aspose.PDF pour .NET : guide étape par étape
 
 ## Introduction
@@ -173,12 +166,3 @@ Dans ce tutoriel, nous avons détaillé les étapes nécessaires à la conversio
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/pdf/net/)
 
 En suivant ce guide, vous serez bien équipé pour intégrer la conversion d'images en PDF à vos projets avec Aspose.PDF pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

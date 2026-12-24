@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrytý textový blok v souboru PDF
 
 ## Zavedení
@@ -197,11 +191,3 @@ Rozhodně! Můžete získat bezplatnou zkušební verzi od [Stránka s vydáním
 
 ### Co když potřebuji pomoc s Aspose.PDF?  
 Neváhejte a vyhledejte podporu na [Fórum Aspose](https://forum.aspose.com/c/pdf/10) pro jakékoli dotazy nebo problémy, se kterými se můžete setkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

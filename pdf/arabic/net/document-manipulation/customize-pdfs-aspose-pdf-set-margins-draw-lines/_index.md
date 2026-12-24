@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تخصيص ملفات PDF باستخدام Aspose.PDF لـ .NET: تعيين هوامش الصفحات ورسم الخطوط
 
 ## مقدمة
@@ -175,11 +168,3 @@ pdfDocument.Save(outputFile);
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك لإتقان إنشاء ملفات PDF وتخصيصها باستخدام Aspose.PDF لـ .NET، واستفد من ميزاته القوية اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zone de liste déroulante
 
 ## Introduction
@@ -131,11 +125,3 @@ Oui, au lieu de créer un nouveau document, vous pouvez charger un PDF existant 
 
 ### Ai-je besoin d’une licence pour utiliser Aspose.PDF pour .NET ?
 Bien qu'Aspose.PDF pour .NET propose un essai gratuit, une licence valide est requise pour bénéficier de toutes les fonctionnalités. Vous pouvez obtenir une [permis temporaire](https://purchase.aspose.com/temporary-license/) pour tester toutes les fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

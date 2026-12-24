@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar linhas tracejadas em PDFs usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -170,11 +163,3 @@ Neste tutorial, você aprendeu a criar linhas tracejadas em PDFs usando o Aspose
 - **Fórum de suporte:** [Suporte para Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Sinta-se à vontade para explorar estes recursos para obter informações mais detalhadas e suporte enquanto continua trabalhando com o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

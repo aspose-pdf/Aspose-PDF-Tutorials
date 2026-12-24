@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Interactieve PDF-keuzerondjes maken met Aspose.PDF voor .NET
 ## Formulieren en aantekeningen
 ### Keuzerondjes maken en configureren in PDF's met Aspose.PDF voor .NET
@@ -200,11 +193,3 @@ In deze tutorial heb je geleerd hoe je PDF-documenten met keuzerondjes kunt lade
    - Ja, Aspose.PDF biedt gedetailleerde aanpassingsopties voor randen, formaten en lay-outs.
 4. **Zit er een limiet aan het aantal keuzerondjes dat ik kan toevoegen?**
    - Hoewel er praktische beperkingen bestaan afhankelijk van de documentgrootte en complexiteit, ondersteunt Aspose.PDF uitgebreide formulierconfiguraties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

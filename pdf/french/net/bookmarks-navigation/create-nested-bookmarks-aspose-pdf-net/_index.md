@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des signets imbriqués avec Aspose.PDF pour .NET : guide complet
 
 ## Introduction
@@ -196,11 +189,3 @@ Pour explorer davantage les capacités d'Aspose.PDF, pensez à plonger dans leur
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 N'hésitez pas à nous contacter sur le forum d'assistance pour toute question ou assistance. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

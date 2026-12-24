@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Struktur Inline
 
 ## Perkenalan
@@ -187,11 +181,3 @@ Dukungan dapat diakses melalui [Forum dukungan Aspose](https://forum.aspose.com/
 
 ### Bagaimana saya dapat membeli lisensi Aspose.PDF untuk .NET?
 Anda dapat membeli lisensi langsung dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

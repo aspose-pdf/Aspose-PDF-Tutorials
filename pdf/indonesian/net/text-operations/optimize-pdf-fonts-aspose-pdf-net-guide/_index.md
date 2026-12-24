@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Lengkap: Mengoptimalkan Font PDF dengan Aspose.PDF .NET
 ## Perkenalan
 Mengelola font dalam PDF sangat penting untuk mengurangi ukuran file dan meningkatkan efisiensi. Panduan ini berfokus pada penggunaan Aspose.PDF .NET untuk menghapus font yang tidak diperlukan, menggantinya dengan font profesional seperti Arial Bold.
@@ -139,11 +132,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengoptimalkan PDF men
 - [Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

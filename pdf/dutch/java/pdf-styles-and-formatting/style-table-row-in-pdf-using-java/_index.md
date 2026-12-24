@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stijltabelrij in PDF met behulp van Java
-
 
 ## Inleiding tot Aspose.PDF voor Java
 
@@ -134,11 +127,3 @@ Hoewel Aspose.PDF voor Java uitgebreide aanpassingsopties biedt voor tabelrijen,
 ### Waar kan ik meer bronnen vinden voor Aspose.PDF voor Java?
 
 Voor uitgebreide documentatie en aanvullende bronnen, bezoek [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

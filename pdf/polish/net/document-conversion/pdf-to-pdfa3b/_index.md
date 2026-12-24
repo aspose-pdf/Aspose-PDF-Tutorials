@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF do PDFA3b
 
 ## Wstęp
@@ -116,11 +110,3 @@ Dokumentacja jest dostępna pod adresem [Dokumentacja Aspose.PDF](https://refere
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.PDF?
 Jeśli napotkasz jakiekolwiek problemy lub będziesz mieć pytania, możesz skontaktować się ze społecznością, pisząc na adres: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

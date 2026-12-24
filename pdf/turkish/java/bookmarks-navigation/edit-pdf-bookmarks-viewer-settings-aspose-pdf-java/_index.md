@@ -56,11 +56,6 @@ url: /tr/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Tek Sayfa Görünümü PDF – Düzeni Değiştir ve Yer İmlerini Düzenle
 
 ## Giriş
@@ -251,10 +246,3 @@ C: Yapısal değişikliklerden sonra mevcut sayfa indekslerini kullanarak hedefl
 - [Aspose.PDF for Java Kullanarak PDF Görüntüleyici Tercihlerini Değiştirme: Kapsamlı Bir Rehber](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF Yer İmleri Oluşturma ve Gezintiyi Yönetme](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF Java için PDF Yer İmleri ve Gezinti Öğreticileri](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

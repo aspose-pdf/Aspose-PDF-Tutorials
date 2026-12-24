@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer fragmentos de texto de PDF con Aspose.PDF para Java: una guía completa
 
 ## Introducción
@@ -219,11 +214,3 @@ Siguiendo esta guía, ya podrá extraer e imprimir fragmentos de texto de archiv
    - Hay una prueba gratuita disponible, pero para obtener una funcionalidad completa, considere comprar una licencia u obtener una temporal.
 5. **¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.PDF?**
    - Visita la página oficial [Documentación de Aspose](https://docs.aspose.com/pdf/java/) y foros comunitarios para obtener más información y asistencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

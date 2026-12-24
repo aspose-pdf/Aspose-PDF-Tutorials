@@ -48,10 +48,6 @@ title: Come creare un documento PDF/X‑1 con Aspose.PDF per .NET
 url: /it/net/document-creation/how-to-create-pdf-x-1-document-with-aspose-pdf-for-net/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento PDF/X‑1 con Aspose.PDF per .NET
 
 Se devi **creare un documento PDF/X‑1** programmaticamente, questa guida ti mostra esattamente come farlo. Seguendo i passaggi qui sotto potrai **convertire PDF in PDF/X‑1** controllando il profilo ICC, il tutto con poche righe di codice C#.
@@ -199,8 +195,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come convertire PDF in PDF/X-4 usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Come convertire PDF in XML usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [Come convertire pagine PDF in immagini usando Aspose.PDF per .NET (Guida passo‑passo)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

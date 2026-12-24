@@ -22,10 +22,6 @@ title: เพิ่มหมายเลข Bates ให้ไฟล์ DOCX แ
 url: /th/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหมายเลข Bates ให้กับ DOCX และแปลงเป็น PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **add bates numbering** ให้กับเอกสารกฎหมายแต่ไม่แน่ใจว่าจะทำอัตโนมัติอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายบริษัทกระบวนการทำสแตมป์แต่ละหน้าด้วยมือเป็นการเสียเวลาจริง ๆ และความเสี่ยงของการพลาดหมายเลขอาจมีค่าใช้จ่ายสูง.  
@@ -225,8 +221,3 @@ namespace BatesNumberingDemo
 เราได้อธิบายโซลูชันครบวงจรสำหรับ **add bates numbering** ให้กับไฟล์ DOCX, **convert docx to pdf**, และ **save document as pdf** พร้อมหมายเลขหน้าที่กำหนดเองและต่อเนื่อง โค้ดสั้น, ขึ้นต่อกันน้อย, และวิธีการยืดหยุ่นพอสำหรับโครงการสำนักงานกฎหมายขนาดเล็กและระบบองค์กรขนาดใหญ่.  
 
 ลองใช้งาน ปรับเปลี่ยน prefix ทดลองรูปแบบตัวเลข แล้วคุณจะมีเครื่องมือที่แข็งแรงในกล่องเครื่องมือของนักพัฒนา หากเจอปัญหาหรือมีไอเดียสำหรับการอัตโนมัติเพิ่มเติม คอมเมนต์ด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

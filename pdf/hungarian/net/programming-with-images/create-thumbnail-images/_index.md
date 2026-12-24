@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Indexképek létrehozása PDF fájlban
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Igen, a nagyobb fájlok feldolgozása a felbontástól és az oldalak számátó
 
 ### Hol találok további forrásokat és támogatást?  
 További forrásokat és közösségi támogatást találhat a következő címen: [Aspose fórumok](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

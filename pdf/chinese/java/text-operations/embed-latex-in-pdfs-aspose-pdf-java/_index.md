@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 将 LaTeX 嵌入 PDF：全面的开发人员指南
 
 ## 介绍
@@ -196,11 +191,3 @@ doc.save("output/Script_out.pdf");
 - **免费试用：** 开始免费试用 [Aspose 免费试用](https://releases.aspose.com/pdf/java/)
 - **临时执照：** 申请临时执照 [这里](https://purchase.aspose.com/temporary-license/)
 - **支持：** 获得社区的帮助 [Aspose 论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

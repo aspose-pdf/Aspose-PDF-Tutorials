@@ -42,10 +42,6 @@ title: قص الصورة في ملف PDF باستخدام Aspose.PDF – دلي�
 url: /ar/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قص الصورة في PDF باستخدام Aspose.PDF – دليل كامل
 
 هل تساءلت يومًا كيف **تقص صورة في PDF** دون الحاجة إلى محرر رسومات؟ لست وحدك. في العديد من التقارير، الفواتير، أو الكتب الإلكترونية تحتاج فقط إلى جزء من صورة—ربما زاوية الشعار أو جزء من مخطط—وتريدها مباشرة داخل PDF.  
@@ -256,8 +252,3 @@ namespace CropImageInPdfDemo
 - [كيفية ضبط حجم الصورة في PDF باستخدام Aspose.PDF لـ .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [كيفية إضافة ختم صورة إلى PDF باستخدام Aspose.PDF لـ .NET&#58; دليل شامل](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [كيفية استخراج معلومات الصورة من ملفات PDF باستخدام Aspose.PDF لـ .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

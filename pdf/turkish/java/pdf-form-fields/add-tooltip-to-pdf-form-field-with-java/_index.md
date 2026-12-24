@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PDF Form Alanına İpucu Ekleme
-
 
 ## Java ile PDF Form Alanına İpucu Eklemeye Giriş
 
@@ -101,11 +94,3 @@ Araç ipuçları standart bir PDF özelliğidir ve Adobe Acrobat Reader ve popü
 ### PDF'deki form dışı öğelere araç ipuçları ekleyebilir miyim?
 
 Hayır, araç ipuçları genellikle PDF belgelerindeki form alanlarıyla ilişkilendirilir. Form dışı öğelere araç ipuçları eklemeniz gerekiyorsa, diğer PDF düzenleme tekniklerini keşfetmeniz gerekebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 從 PDF 頁面中刪除特定影像
 
 ## 介紹
@@ -169,11 +164,3 @@ A5：使用 `decrypt` 在進行任何修改之前，請使用您的密碼進行�
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/pdf/10)
 
 現在您已經掌握了這些知識，請繼續嘗試在您的專案中實現它！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,11 +42,6 @@ url: /th/java/advanced-features/validate-pdf-accessibility-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตรวจสอบ PDF ด้วย Aspose.PDF Java สำหรับการปฏิบัติตาม PDF/UA-1
 
 ## บทนำ
@@ -190,11 +185,3 @@ A: เยี่ยมชม [Aspose Support Forum](https://forum.aspose.com/c/pd
 - [สร้าง PDF ที่มีแท็กด้วย Java – คุณลักษณะขั้นสูงของ Aspose.PDF](/pdf/java/advanced-features/create-tagged-pdf-aspose-java/)
 - [วิธีทำแท็ก PDF ใน Java ด้วย Aspose.PDF: ปรับปรุงการเข้าถึงและโครงสร้าง](/pdf/java/advanced-features/java-pdf-tagging-aspose-pdf-enhancement/)
 - [วิธีตรวจสอบ PDF สำหรับการปฏิบัติตาม PDF/A-1b ด้วย Aspose.PDF for Java](/pdf/java/pdfa-compliance/validate-pdfs-aspose-pdf-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

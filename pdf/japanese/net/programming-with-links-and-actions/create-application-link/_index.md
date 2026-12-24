@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルにアプリケーションリンクを作成する
 
 ## 導入
@@ -159,11 +153,3 @@ Aspose.PDF for .NETは以下からダウンロードできます。 [このリ�
 
 ### Aspose の一時ライセンスを取得するにはどうすればよいですか?  
 臨時免許証は以下から取得できます。 [このページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

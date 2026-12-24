@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Datei digital anmelden
 
 ## Einführung
@@ -177,11 +171,3 @@ Ja! Sie können eine kostenlose Testversion herunterladen von [Aspose-Veröffent
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?
 Für Unterstützung besuchen Sie bitte die [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

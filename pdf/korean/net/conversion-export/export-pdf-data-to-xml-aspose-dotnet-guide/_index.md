@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 XML로 내보내기
 ## 소개
 PDF 양식 데이터를 XML 형식으로 변환하고 싶으신가요? 워크플로 자동화, 데이터베이스에 데이터 통합, 데이터 접근성 향상 등 어떤 목적이든 PDF 데이터를 XML로 내보내는 것은 매우 중요한 작업이 될 수 있습니다. 이 종합 가이드에서는 원활한 PDF 조작을 위해 특별히 개발된 강력한 라이브러리인 Aspose.PDF for .NET을 사용하여 이러한 작업을 수행하는 방법을 보여줍니다.
@@ -162,11 +155,3 @@ PDF 데이터를 XML로 변환하는 것은 다양한 시나리오에서 유용�
 - **무료 체험**: [Aspose를 사용해 보세요](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

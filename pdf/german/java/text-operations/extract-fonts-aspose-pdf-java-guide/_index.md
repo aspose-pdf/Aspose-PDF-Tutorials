@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren von Schriftarten aus PDF mit Aspose.PDF Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -138,11 +133,3 @@ A5: Ja, Aspose bietet ähnliche Funktionen unter anderem in .NET und C++.
 - **Kostenlose Testversion:** [Kostenlose Testversion von Aspose.PDF](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s anotacemi
 
 Komplexní kolekce tutoriálů ukazujících, jak pracovat s anotacemi v PDF dokumentech pomocí Aspose.PDF pro .NET. Nabízí širokou škálu úryvků kódu demonstrujících, jak vytvářet a manipulovat s různými typy anotací, jako je text, čára, kruh, obdélník, polygon, hypertextový odkaz a mnoho dalších. Každý příklad obsahuje kompletní kód C# spolu s podrobným vysvětlením funkčnosti kódu a očekávaného výstupu. Je to vynikající zdroj pro vývojáře .NET, kteří se chtějí naučit pracovat s anotacemi v PDF dokumentech pomocí Aspose.PDF.
@@ -35,11 +29,3 @@ Komplexní kolekce tutoriálů ukazujících, jak pracovat s anotacemi v PDF dok
 | [Nastavení formátování volného textu anotací](./setfreetextannotationformatting/) | Naučte se, jak nastavit formátování volných textových anotací v dokumentech PDF pomocí Aspose.PDF pro .NET s tímto podrobným návodem. |  
 | [Přeškrtnutá slova](./strikeoutwords/) | Naučte se, jak pomocí Aspose.PDF pro .NET přeškrtávat slova v PDF s tímto komplexním podrobným návodem. Zlepšete si své dovednosti v úpravě dokumentů. |  
 | [Aktualizace anotace PDF s volným textem](./updatefreetextannotation/) Naučte se, jak aktualizovat anotace s volným textem v dokumentech PDF pomocí Aspose.PDF pro .NET s tímto podrobným návodem. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

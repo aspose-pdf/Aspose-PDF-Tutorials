@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép a fejlécben
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Abszolút! A `ImageStamp` Az osztály számos formátumot támogat, például JP
 
 ### Hogyan tudok szöveget beszúrni a fejlécbe a kép mellé?
 Használhatod a `TextStamp` osztály együtt `ImageStamp` szöveg és képek beszúrásához a fejlécbe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# ile PDF'de Dikdörtgen Çizmek – Adım Adım Rehber
 url: /tr/net/images-graphics/how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile PDF'de Dikdörtgen Çizme – Adım Adım Kılavuz
 
 Ever wondered **how to draw rectangle** in a PDF without wrestling with low‑level PDF syntax? You're not the only one. Many developers hit a wall when they need to visualise a bounding box, a highlight area, or a simple decorative element inside a generated document. The good news? With Aspose.Pdf for .NET the process is a piece of cake.
@@ -223,8 +219,3 @@ We’ve covered **how to draw rectangle** in a PDF using Aspose.Pdf for C#. By c
 Next, you might explore **draw shape on pdf** beyond rectangles—think circles, polylines, or even custom SVG paths. Or dive into text rendering, image insertion, and PDF form manipulation to build full‑featured reports. The Aspose.Pdf library offers a rich API, and with the fundamentals covered here you’re ready to experiment.
 
 Happy coding, and may your PDFs always look exactly how you envision!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

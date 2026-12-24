@@ -37,11 +37,6 @@ url: /ko/java/advanced-features/create-tagged-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF를 사용한 PDF Java 태깅 방법 – 접근성 및 SEO
 
 ## 소개
@@ -270,17 +265,8 @@ A: `document.optimizeResources()`로 메모리 사용을 최적화하고 문서�
 **테스트 대상:** Aspose.PDF for Java 25.3  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PDF for Java를 사용하여 태그가 지정된 PDF 만들기 및 관리: 문서 접근성 향상](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용하여 PDF에 접근 가능한 태그 테이블 만들기](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [Aspose.PDF Java로 PDF/UA-1 준수 여부 확인 방법](/pdf/java/advanced-features/validate-pdf-accessibility-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

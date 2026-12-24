@@ -41,10 +41,6 @@ title: PDFに透かしを追加する方法 – Asposeでテキストオーバ�
 url: /ja/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFに透かしを追加する方法 – AsposeでテキストオーバーレイPDFを追加
 
 重いエディタを探さずに **PDFに透かしを追加する方法** を考えたことはありませんか？ あなただけではありません。多くのプロジェクト—たとえば自動レポート生成や請求書のバッチ処理—では、さりげない透かしやカスタムテキストオーバーレイが、プロフェッショナルな成果物と乱雑なページの山との違いを生み出します。
@@ -282,8 +278,3 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 - [Aspose.PDF for .NET を使用して PDF にテキストスタンプを追加・配置する方法 | 透かしと背景](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET を使用して PDF に回転画像透かしを追加する方法](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Aspose.PDF .NET を使用して PDF にテキストスタンプを追加する方法：包括的ガイド](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

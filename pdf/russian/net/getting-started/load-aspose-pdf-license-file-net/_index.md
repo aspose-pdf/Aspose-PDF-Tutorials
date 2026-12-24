@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Загрузка лицензии Aspose.PDF из файла в .NET: подробное руководство
 
 ## Введение
@@ -154,11 +147,3 @@ public static void Run()
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Цель этого руководства — снабдить вас знаниями и навыками, необходимыми для эффективного управления лицензиями в ваших приложениях .NET с помощью Aspose.PDF. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

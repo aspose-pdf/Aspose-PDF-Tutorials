@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra PDF-annoteringsmanipulation med Aspose.PDF .NET
 
 ## Introduktion
@@ -213,12 +206,3 @@ I den här guiden har vi gått igenom hur man använder Aspose.PDF för .NET fö
 För ytterligare information om Aspose.PDF-funktioner, se den officiella [Aspose.PDF-dokumentation](https://docs.aspose.com/pdf/net/).
 
 **Nyckelord:** Bemästra PDF-anteckningar med Aspose.PDF .NET, manipulera PDF-anteckningar, ladda och komma åt PDF-filer i .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

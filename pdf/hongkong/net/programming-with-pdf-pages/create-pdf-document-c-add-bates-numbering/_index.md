@@ -22,10 +22,6 @@ title: 使用 C# 建立 PDF 文件 – 加入 Bates 編號
 url: /zh-hant/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PDF 文件 C# – 加入 Bates 編號
 
 是否曾需要 **create PDF document C#**，然後為每一頁加上唯一的識別碼以供法律或歸檔用途？你並非唯一有此需求的人——律師事務所、法院，甚至大型企業都常問：「如何自動為 PDF 加入 Bates 編號？」好消息是，只要幾行程式碼，就能產生 PDF、在每頁灑上 Bates 編號，並在不開啟編輯器的情況下直接儲存結果。
@@ -185,8 +181,3 @@ class Program
 祝開發順利，願你的 PDF 永遠編號正確！
 
 ![PDF 檢視器顯示已套用 Bates 編號的 C# 建立 PDF 文件畫面](image-placeholder.png "使用 Bates 編號的 C# 建立 PDF 文件")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

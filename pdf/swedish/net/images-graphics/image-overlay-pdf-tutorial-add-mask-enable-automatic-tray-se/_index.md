@@ -79,10 +79,6 @@ title: PDF-handledning för bildöverlagring – lägg till mask och aktivera au
 url: /sv/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image overlay pdf tutorial – lägg till mask och aktivera automatisk fackval
 
 Har du någonsin funderat på hur man skapar en **image overlay pdf** utan att spendera timmar på att pilla med låg‑nivå PDF‑strömmar? Du är inte ensam. Oavsett om du förbereder tryckklara filer för en kommersiell tryckpress eller bara behöver dölja ett vattenmärke bakom en logotyp, är ett rent sätt att överlagra en bild en nödvändig färdighet.  
@@ -270,17 +266,10 @@ Ready for the next challenge? Try layering multiple masks, embedding QR codes, o
 
 Got more questions about Aspose.Pdf or PDF printing
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

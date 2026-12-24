@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить закладку в начале страницы PDF
-
 
 ## Введение в установку закладки в начале страницы PDF
 
@@ -106,11 +99,3 @@ Aspose.PDF для Java совместим с Java 1.6 или выше. Убед�
 ### Где я могу найти больше руководств по Aspose.PDF для Java?
 
 Вы можете найти больше учебных пособий и документации по Aspose.PDF для Java на веб-сайте Aspose. Кроме того, вы можете изучить документацию Aspose.PDF, чтобы узнать о его возможностях и использовании в деталях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

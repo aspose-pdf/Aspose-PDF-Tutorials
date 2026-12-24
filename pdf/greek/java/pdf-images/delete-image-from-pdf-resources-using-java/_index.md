@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή εικόνας από πόρους PDF χρησιμοποιώντας Java
-
 
 Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία διαγραφής εικόνων από ένα έγγραφο PDF χρησιμοποιώντας τη βιβλιοθήκη Aspose.PDF για Java. Το Aspose.PDF είναι ένα ισχυρό API Java που σας επιτρέπει να χειρίζεστε αρχεία PDF μέσω προγραμματισμού. Είτε χρειάζεται να προσθέσετε, να τροποποιήσετε είτε να αφαιρέσετε περιεχόμενο από ένα PDF, το Aspose.PDF παρέχει τα εργαλεία που χρειάζεστε.
 
@@ -128,11 +121,3 @@ public class DeleteImagesFromPDF {
 ### Είναι το Aspose.PDF για Java κατάλληλο για άλλες εργασίες χειρισμού PDF;
 
 Ναι, το Aspose.PDF για Java είναι μια ευέλικτη βιβλιοθήκη που μπορεί να χειριστεί διάφορες εργασίες χειρισμού PDF, όπως η προσθήκη κειμένου, εικόνων, σχολίων και άλλων. Είναι μια ολοκληρωμένη λύση για την εργασία με αρχεία PDF σε εφαρμογές Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

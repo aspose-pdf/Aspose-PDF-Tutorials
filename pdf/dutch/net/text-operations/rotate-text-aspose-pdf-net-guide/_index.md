@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst in PDF's roteren met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -190,11 +183,3 @@ A5: Veelvoorkomende problemen zijn verkeerde uitlijning of onverwachte rotaties.
 - **Steun**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u nu in staat om met vertrouwen en creativiteit tekst in uw PDF-documenten te roteren met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

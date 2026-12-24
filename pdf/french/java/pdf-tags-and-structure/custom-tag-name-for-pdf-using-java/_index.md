@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nom de balise personnalisé pour PDF à l'aide de Java
-
 
 Dans ce guide étape par étape, nous vous expliquerons comment définir des noms de balises personnalisés pour vos documents PDF en Java avec Aspose.PDF pour Java. Les noms de balises personnalisés améliorent l'accessibilité de vos documents PDF et les rendent plus conviviaux pour les personnes en situation de handicap.
 
@@ -111,11 +104,3 @@ Vous pouvez utiliser des outils de test d’accessibilité et des lecteurs d’�
 
 ### 5. Existe-t-il des bonnes pratiques pour choisir des noms de balises personnalisés ?
 Choisissez des noms de balises qui décrivent avec précision le contenu et suivez les directives d’accessibilité pour plus de cohérence et de clarté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

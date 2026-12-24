@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF füzet létrehozása Aspose.PDF .NET segítségével Streams használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Készen állsz saját PDF füzeteid létrehozására? Merülj el az alábbi forr
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el az Aspose.PDF for .NET elsajátításának útját, és fejlessze dokumentumkezelési megoldásait még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

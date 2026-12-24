@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Java Aspose.PDF untuk Kustomisasi Penampil PDF yang Lebih Baik
 ## Perkenalan
 Dalam lanskap digital saat ini, mengelola presentasi dokumen secara efisien sangat penting bagi bisnis dan individu. Baik Anda sedang mempersiapkan presentasi atau berbagi dokumen secara daring, memastikan PDF Anda menarik secara visual dan mudah digunakan dapat membuat perbedaan. Panduan ini membahas cara memanfaatkan kekuatan Java Aspose.PDF untuk menyesuaikan pengaturan penampil PDF Anda dengan mudah. Dari memusatkan jendela dokumen di layar hingga mengatur petunjuk membaca, tutorial ini akan membekali Anda dengan keterampilan praktis untuk menyempurnakan PDF Anda.
@@ -224,11 +219,3 @@ Aspose.PDF Java menawarkan berbagai fitur penyesuaian yang dapat diterapkan dala
 3. **Dokumen E-dagang**Menampilkan judul dokumen pada bilah judul untuk pengenalan yang lebih baik.
 
 Dengan mengikuti panduan ini, Anda dapat memanfaatkan Aspose.PDF Java untuk menciptakan pengalaman menonton PDF yang disesuaikan dengan kebutuhan spesifik Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

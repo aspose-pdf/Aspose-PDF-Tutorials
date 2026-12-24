@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umístění obrázků
 
 ## Zavedení
@@ -128,11 +122,3 @@ Ano, můžete, ale před extrakcí obrázků budete muset PDF odemknout pomocí 
 
 ### Funguje Aspose.PDF pro .NET na všech .NET frameworkech?  
 Ano, podporuje .NET Framework, .NET Core a .NET 5 a vyšší.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

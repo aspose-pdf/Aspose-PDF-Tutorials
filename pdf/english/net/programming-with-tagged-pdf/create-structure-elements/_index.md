@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-tagged-pdf/create-structure-elements/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Structure Elements
 
 ## Introduction
@@ -202,11 +196,3 @@ You can access detailed documentation [here](https://reference.aspose.com/pdf/ne
 
 ### Is there a free trial available?
 Absolutely! Check out the free trial [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

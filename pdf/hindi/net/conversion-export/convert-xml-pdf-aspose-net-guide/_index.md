@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # डेवलपर्स के लिए Aspose.PDF .NET का उपयोग करके XML को PDF में बदलने की व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -151,11 +144,3 @@ XML डेटा को PDF में परिवर्तित करने �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही .NET के लिए Aspose.PDF के साथ अपनी यात्रा शुरू करें और XML से PDF रूपांतरणों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

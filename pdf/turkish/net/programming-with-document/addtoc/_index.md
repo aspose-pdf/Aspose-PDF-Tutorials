@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına İçindekiler Ekle
 
 ## giriiş
@@ -161,11 +155,3 @@ Evet, İçindekiler girişlerini harici PDF'lere veya URL'lere bağlamak için k
 
 ### Aspose.PDF çok seviyeli İçindekiler tablosunu destekliyor mu?  
 Evet, Aspose.PDF alt bölümlere sahip karmaşık belgeler için çok seviyeli İçindekiler tablosunu destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

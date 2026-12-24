@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML'den PDFSet Görüntü Yoluna
 
 ## giriiş
@@ -140,11 +134,3 @@ Büyük XML dosyaları için, bellek kullanımını etkili bir şekilde yönetme
 
 ### Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?
 Aspose.PDF, Java da dahil olmak üzere birçok platform için mevcuttur, ancak .NET sürümü özellikle C# ve VB.NET için tasarlanmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Vytvořte PDF oznámení na celou stránku – Rychlý průvodce C#
 url: /cs/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF oznámení na celou stránku – Rychlý průvodce C#
 
 Potřebujete rychle **vytvořit PDF oznámení na celou stránku**? V tomto tutoriálu vás provedeme přidáním velkého textového překryvu na libovolnou stránku PDF pomocí C#.  
@@ -192,8 +188,3 @@ Nyní víte, **jak vytvořit PDF oznámení na celou stránku** pomocí C# a Asp
 Připraveni na další výzvu? Zkuste kombinovat tuto techniku s dynamickými daty – načtěte text oznámení z databáze, použijte různé barvy podle oddělení nebo generujte dávku razítkovaných PDF paralelně. Možnosti jsou neomezené a stejný vzor, který jste se právě naučili, vám dobře poslouží.
 
 Pokud se vám tento průvodce líbil, dejte palec nahoru, sdílejte ho s kolegy nebo zanechte komentář s vašimi vlastními variantami. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

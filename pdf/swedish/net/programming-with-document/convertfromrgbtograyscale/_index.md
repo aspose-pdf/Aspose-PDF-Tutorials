@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera från RGB till gråskala
 
 ## Introduktion
@@ -127,11 +121,3 @@ Aspose.PDF för .NET kräver en licens. Du kan få en [tillfällig licens](https
 ### Vilka är fördelarna med att konvertera PDF-filer till gråskala?
 
 Att konvertera PDF-filer till gråskala minskar bläckförbrukningen vid utskrift, sänker filstorleken och skapar ett professionellt, minimalistiskt utseende.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में पेज ब्रेक डालें
 
 ## परिचय
@@ -160,11 +154,3 @@ The `Save()` विधि दस्तावेज़ को निर्दि�
 
 ### क्या पीडीएफ लेआउट को गतिशील रूप से प्रबंधित करना संभव है?  
 हां, Aspose.PDF लेआउट को गतिशील रूप से प्रबंधित करने के लिए विभिन्न उपकरण प्रदान करता है, जिसमें पृष्ठ विराम, मार्जिन और बहुत कुछ शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come iterare i segnalibri PDF utilizzando Aspose.PDF per .NET
 
 Benvenuti a questa guida completa sull'iterazione dei segnalibri in un documento PDF utilizzando Aspose.PDF per .NET. Questo tutorial vi aiuterà a caricare e analizzare efficacemente i file PDF, estrarre i dati dei segnalibri ed esplorare le applicazioni pratiche di queste funzionalità.
@@ -180,12 +173,3 @@ A: Eseguire l'iterazione ricorsivamente attraverso i segnalibri figlio utilizzan
 - **Forum di supporto**: [Supporto PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia a implementare queste tecniche oggi stesso e scopri tutte le potenzialità della gestione dei segnalibri PDF nelle tue applicazioni .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

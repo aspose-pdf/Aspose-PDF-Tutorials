@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Kolom TextBox Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -168,12 +161,3 @@ Siap untuk mencobanya? Pelajari dokumentasi Aspose.PDF untuk fitur-fitur lanjuta
 - **Uji Coba Gratis dan Lisensi Sementara:** Mulailah dengan uji coba gratis atau minta lisensi sementara melalui [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/)
 
 Mulailah menguasai manipulasi PDF dengan Aspose.PDF untuk .NET hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

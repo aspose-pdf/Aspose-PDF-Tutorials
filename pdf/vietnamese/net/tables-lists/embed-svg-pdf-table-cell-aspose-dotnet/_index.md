@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhúng hình ảnh SVG vào ô bảng PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Tải tệp PDF bằng Aspose.PDF, chỉnh sửa theo nhu cầu bằng cách th�
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hướng dẫn toàn diện này nhằm mục đích cung cấp cho bạn kiến thức và công cụ cần thiết để cải thiện tệp PDF của bạn bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

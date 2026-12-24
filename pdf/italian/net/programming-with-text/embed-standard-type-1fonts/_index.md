@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorpora i font standard Type 1 nel file PDF
 
 ## Introduzione
@@ -133,11 +127,3 @@ Sì! Aspose.PDF supporta l'incorporamento di vari tipi di font oltre allo Standa
 
 ###5. Dove posso trovare supporto se riscontro problemi?
 Puoi trovare supporto per i prodotti Aspose sul loro [forum di supporto](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

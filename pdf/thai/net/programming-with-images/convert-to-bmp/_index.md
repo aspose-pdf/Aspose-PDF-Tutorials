@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเป็น BMP
 
 ## การแนะนำ
@@ -47,7 +41,6 @@ using System;
 
 สิ่งแรกที่เราจะทำคือกำหนดเส้นทางไปยังเอกสาร PDF ของเรา ซึ่งจะทำให้ขั้นตอนที่เหลือราบรื่นมาก เราจะใช้ตัวแปรง่ายๆ เพื่อจัดเก็บไดเร็กทอรีที่ไฟล์ของคุณอยู่
 
-
 ```csharp
 // เส้นทางไปยังไดเร็กทอรีเอกสาร
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 
 ตอนนี้เราได้กำหนดเส้นทางไฟล์แล้ว มาโหลดเอกสาร PDF ลงในหน่วยความจำโดยใช้ Aspose.PDF กัน `Document` วัตถุ วัตถุนี้จะช่วยให้เราจัดการ PDF และแปลงเป็นรูปแบบรูปภาพได้
 
-
 ```csharp
 // เปิดเอกสาร
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Document pdfDocument = new Document(dataDir + "AddImage.pdf");
 ## ขั้นตอนที่ 3: วนซ้ำหน้า PDF
 
 PDF สามารถมีหลายหน้าได้ใช่หรือไม่? ดังนั้น เราจึงต้องวนซ้ำแต่ละหน้าและแปลงเป็นไฟล์ภาพ BMP ทีละไฟล์ วิธีนี้จะทำให้ได้ไฟล์ภาพแยกกันสำหรับแต่ละหน้า
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
 
 ถัดไป สำหรับแต่ละหน้า เราต้องสร้าง `FileStream` ซึ่งจะจัดการไฟล์ BMP เอาต์พุต แต่ละภาพจะมีชื่อแบบไดนามิกตามหมายเลขหน้า
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".
 
 ก่อนที่จะแปลงไฟล์ PDF เป็น BMP เราจะต้องกำหนดความละเอียดของรูปภาพที่ส่งออก โดยจะตั้งค่าเป็น 300 DPI (จุดต่อนิ้ว) ซึ่งจะทำให้คุณภาพของรูปภาพและขนาดไฟล์สมดุลกัน
 
-
 ```csharp
 // สร้างวัตถุความละเอียด
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ Resolution resolution = new Resolution(300);
 ## ขั้นตอนที่ 6: สร้างอุปกรณ์ BMP
 
 ตอนนี้มาถึงส่วนที่มหัศจรรย์แล้ว! เราสร้าง `BmpDevice` วัตถุที่ใช้ความละเอียดของเราเป็นพารามิเตอร์ อุปกรณ์นี้ทำหน้าที่แปลงหน้า PDF เป็นภาพ BMP
-
 
 ```csharp
 // สร้างอุปกรณ์ BMP ที่มีคุณลักษณะที่ระบุ
@@ -123,7 +111,6 @@ BmpDevice bmpDevice = new BmpDevice(resolution);
 
 เมื่อตั้งค่าทุกอย่างเรียบร้อยแล้ว ก็ถึงเวลาแปลงหน้า PDF เป็นภาพ BMP และบันทึกลงใน `FileStream`ขั้นตอนนี้คือขั้นตอนที่ทุกการดำเนินการเกิดขึ้น!
 
-
 ```csharp
 // แปลงหน้าใดหน้าหนึ่งและบันทึกภาพลงในสตรีม
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
 ## ขั้นตอนที่ 8: ปิดสตรีม
 
 หลังจากบันทึกภาพ BMP แล้ว สิ่งสำคัญคือการปิด `FileStream` เพื่อให้แน่ใจว่าข้อมูลทั้งหมดถูกเขียนลงในไฟล์และทรัพยากรได้รับการปล่อยอย่างถูกต้อง
-
 
 ```csharp
 // ปิดลำธาร
@@ -163,11 +149,3 @@ imageStream.Close();
 
 ### ฉันจะจัดการไฟล์ PDF ที่เข้ารหัสได้อย่างไร
 Aspose.PDF สามารถเปิดไฟล์ PDF ที่เข้ารหัสได้ตราบใดที่คุณระบุรหัสผ่านที่ถูกต้องในขณะโหลดเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

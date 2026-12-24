@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildextraktion aus PDFs mit Aspose.PDF Java meistern
 
 ## Einführung
@@ -159,11 +154,3 @@ Bereit zum Ausprobieren? Setzen Sie diese Techniken in Ihrem nächsten Projekt e
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit dieser Anleitung sind Sie nun in der Lage, PDF-Bildextraktionsaufgaben mit Aspose.PDF für Java sicher zu erledigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

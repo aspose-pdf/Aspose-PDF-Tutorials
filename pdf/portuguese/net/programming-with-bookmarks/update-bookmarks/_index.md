@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar favoritos em arquivo PDF
 
 ## Introdução
@@ -127,11 +121,3 @@ Para adicionar novos favoritos, você pode criar uma nova instância de `Outline
 
 ### Preciso de uma licença para usar o Aspose.PDF para .NET?  
 Sim, você precisará de uma licença para uso em produção. No entanto, você pode obter uma [licença temporária](https://purchase.aspose.com/temporary-license/) para fins de desenvolvimento ou uso do [teste gratuito](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

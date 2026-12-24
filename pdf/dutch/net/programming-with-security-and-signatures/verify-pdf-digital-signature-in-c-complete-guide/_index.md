@@ -26,11 +26,6 @@ title: PDF Digitale Handtekening Verifiëren in C# – Complete Gids
 url: /nl/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Digitale Handtekening Verifiëren in C# – Complete Gids
 
 Heb je ooit **PDF digitale handtekening** moeten verifiëren maar wist je niet waar te beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze moeten bevestigen of een ondertekende PDF nog betrouwbaar is, vooral wanneer het document over meerdere systemen reist.  
@@ -274,8 +269,3 @@ Veel plezier met coderen, en moge al je PDF‑bestanden betrouwbaar blijven!
 ---
 
 ![Diagram van PDF digitale handtekening verificatie](verify-pdf-signature.png "PDF digitale handtekening verifiëren")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF का उपयोग करके PDF RGB को ग्रेस्केल में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -154,11 +149,3 @@ Aspose.PDF से संबंधित अधिक जानकारी औ�
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 इस गाइड का पालन करके, आप Aspose.PDF for Java का उपयोग करके अपने PDF को RGB से ग्रेस्केल में प्रभावी रूप से परिवर्तित कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

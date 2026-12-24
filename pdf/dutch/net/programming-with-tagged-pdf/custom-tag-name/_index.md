@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste tagnaam
 
 ## Invoering
@@ -223,11 +217,3 @@ Ja, u kunt contact opnemen voor ondersteuning via [het Aspose-forum](https://for
 
 ### Waar kan ik gedetailleerde Aspose.PDF-documentatie vinden?  
 De volledige documentatie is te vinden [hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

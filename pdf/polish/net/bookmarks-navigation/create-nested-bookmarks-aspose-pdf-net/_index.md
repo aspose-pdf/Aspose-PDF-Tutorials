@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć zagnieżdżone zakładki za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -196,11 +189,3 @@ Aby lepiej poznać możliwości Aspose.PDF, rozważ zapoznanie się z ich treśc
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jeśli masz więcej pytań lub potrzebujesz pomocy, skontaktuj się z nami na forum wsparcia. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

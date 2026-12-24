@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar a licença Aspose.PDF usando um fluxo em Java
 
 ## Introdução
@@ -185,11 +180,3 @@ Neste tutorial, você aprendeu a definir uma licença Aspose.PDF usando um fluxo
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
 
 Este tutorial tem como objetivo fornecer uma base sólida para trabalhar com Aspose.PDF para Java, garantindo que seus projetos sejam eficientes e fáceis de manter. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

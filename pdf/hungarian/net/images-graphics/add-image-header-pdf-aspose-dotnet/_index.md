@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képfejléc hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Átfogó, lépésről lépésre útmutató
 ## Bevezetés
 A PDF dokumentumok arculatának és formázásának megtervezése kihívást jelenthet, különösen akkor, ha minden oldalra képfejléceket, például céglogókat vagy címeket kell hozzáadni. Ez az útmutató végigvezeti Önt az Aspose.PDF for .NET használatán, hogy hatékonyan adhasson hozzá képfejlécet PDF-fájljaihoz.
@@ -122,11 +115,3 @@ V5: Ingyenes próbaverzió érhető el. Kereskedelmi célú felhasználáshoz é
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose.PDF-et ingyen](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

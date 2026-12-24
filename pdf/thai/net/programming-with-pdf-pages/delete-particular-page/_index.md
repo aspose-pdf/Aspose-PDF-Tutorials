@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบหน้าใดหน้าหนึ่งในไฟล์ PDF
 
 ## การแนะนำ
@@ -60,7 +54,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 ```
 
-
 เรากำลังใช้ `Document` คลาสจาก Aspose.PDF เพื่อเปิดไฟล์ PDF อย่าลืมแทนที่ `"DeleteParticularPage.pdf"` ด้วยชื่อไฟล์ PDF จริงของคุณ โค้ดนี้จะอ่าน PDF และเตรียมไฟล์ให้พร้อมสำหรับการแก้ไข
 
 ## ขั้นตอนที่ 3: ลบหน้าใดหน้าหนึ่ง
@@ -71,7 +64,6 @@ Document pdfDocument = new Document(dataDir + "DeleteParticularPage.pdf");
 // ลบหน้าใดหน้าหนึ่ง
 pdfDocument.Pages.Delete(2);
 ```
-
 
 ในบรรทัดนี้ `Delete` วิธีการถูกเรียกใช้งานบน `Pages` การรวบรวมของ `pdfDocument`. เราจะลบหน้าที่สองโดยการผ่าน `2` เป็นอาร์กิวเมนต์ คุณสามารถเปลี่ยนหมายเลขหน้าเป็นหมายเลขหน้าที่ต้องการได้ เพียงเท่านี้ หน้าก็หายไป!
 
@@ -85,7 +77,6 @@ dataDir = dataDir + "DeleteParticularPage_out.pdf";
 pdfDocument.Save(dataDir);
 ```
 
-
 ที่นี่เราจะบันทึก PDF ที่แก้ไขแล้วภายใต้ชื่อใหม่: `"DeleteParticularPage_out.pdf"`วิธีนี้จะช่วยให้คุณไม่เขียนทับไฟล์ PDF ต้นฉบับ แต่คุณสามารถเลือกชื่อหรือเส้นทางอื่นได้ตามต้องการ
 
 ## ขั้นตอนที่ 5: ยืนยันความสำเร็จ
@@ -95,7 +86,6 @@ pdfDocument.Save(dataDir);
 ```csharp
 System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at " + dataDir);
 ```
-
 
 บรรทัดนี้จะพิมพ์ข้อความยืนยันไปยังคอนโซล โดยจะแจ้งให้คุณทราบว่าได้ทำการลบเพจเรียบร้อยแล้ว พร้อมทั้งระบุตำแหน่งของไฟล์ PDF ที่บันทึกไว้ ถือเป็นการตบไหล่เล็กๆ น้อยๆ ที่ดีเลยทีเดียว!
 
@@ -121,11 +111,3 @@ System.Console.WriteLine("\nParticular page deleted successfully.\nFile saved at
 
 ### ฉันสามารถกู้คืนเพจที่ถูกลบไปได้ไหม?
 เมื่อลบหน้าและบันทึกไฟล์แล้ว คุณจะไม่สามารถกู้คืนได้ โปรดสำรองเอกสารต้นฉบับหากจำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

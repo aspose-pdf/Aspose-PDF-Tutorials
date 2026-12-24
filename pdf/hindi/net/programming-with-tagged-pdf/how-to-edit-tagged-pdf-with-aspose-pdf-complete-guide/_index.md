@@ -30,10 +30,6 @@ title: Aspose.Pdf के साथ टैग्ड PDF को कैसे स�
 url: /hi/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf के साथ टैग्ड PDF को कैसे एडिट करें – पूर्ण गाइड
 
 क्या आपने कभी **टैग्ड PDF** फ़ाइलों को संरचना तोड़े बिना एडिट करने के बारे में सोचा है? शायद आपको एक छिपा नोट डालना है, एक्सेसिबिलिटी टैग्स को समायोजित करना है, या केवल अनुपालन के लिए किसी टेक्स्ट को पुनः स्थित करना है। जो भी मामला हो, आप सही जगह पर हैं। इस ट्यूटोरियल में हम **Aspose.Pdf** का उपयोग करके एक व्यावहारिक उदाहरण के माध्यम से *टैग्ड PDF एडिटिंग* के मूल सिद्धांत दिखाएंगे, जबकि दस्तावेज़ की तार्किक प्रवाह को बरकरार रखेंगे।
@@ -217,8 +213,3 @@ class TaggedPdfEditor
 - [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
 - [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

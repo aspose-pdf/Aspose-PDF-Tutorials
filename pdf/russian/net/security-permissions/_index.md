@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по безопасности и разрешениям PDF для Aspose.PDF .NET
 
 Наши руководства по безопасности и разрешениям показывают, как защитить документы PDF с помощью Aspose.PDF для .NET. Эти пошаговые руководства научат вас, как реализовать защиту паролем, применять цифровые подписи, настраивать разрешения документов, редактировать конфиденциальный контент и программно управлять доступом к вашим файлам PDF. Каждое руководство включает полные примеры кода C# для распространенных сценариев безопасности, помогая вам создавать приложения, которые поддерживают конфиденциальность и целостность документов.
 
 ## Доступные обучающие материалы
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Зашифровать PDF, разрешив только заполнение форм, с помощью Aspose.Pdf for .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Зашифровать PDF только для заполнения форм с помощью AES‑256, используя Aspose.Pdf for .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Шифрование PDF без разрешения на печать с использованием Aspose.PDF for .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Изменение паролей PDF-файлов с помощью Aspose.PDF для .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Учебник по коду для Aspose.PDF Net
 
@@ -59,7 +47,6 @@
 ### [Как установить дату истечения срока действия PDF-файлов с помощью Aspose.PDF для .NET (учебник по C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Узнайте, как установить дату истечения срока действия PDF-файла с помощью Aspose.PDF для .NET в C#. В этом руководстве рассматривается установка, настройка и реализация с подробными примерами кода.
 
-
 ### [Мастер подписания и проверки PDF-файлов в .NET с помощью Aspose.PDF: подробное руководство](./master-pdf-signing-verification-net-aspose-pdf/)
 Узнайте, как реализовать безопасные цифровые подписи и проверку для PDF-файлов в .NET с помощью Aspose.PDF. Освойте подписывание, проверку и оптимизацию рабочих процессов с документами.
 
@@ -75,7 +62,6 @@
 ### [Проверка паролей PDF-файлов с помощью Aspose.PDF .NET: пошаговое руководство по безопасности и разрешениям](./verify-pdf-passwords-aspose-dot-net-guide/)
 Узнайте, как проверить пароли PDF с помощью Aspose.PDF для .NET в C#. Это всеобъемлющее руководство упрощает безопасность документов и контроль доступа.
 
-
 ## Дополнительные ресурсы
 
 - [Документация Aspose.PDF для сети](https://docs.aspose.com/pdf/net/)
@@ -83,11 +69,3 @@
 - [Загрузить Aspose.PDF для Net](https://releases.aspose.com/pdf/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

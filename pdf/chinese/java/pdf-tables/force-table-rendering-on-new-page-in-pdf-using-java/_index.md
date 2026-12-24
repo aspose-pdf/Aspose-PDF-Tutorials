@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 强制在 PDF 的新页面上渲染表格
-
 
 ## 使用 Java 在 PDF 中强制在新页面上渲染表格的简介
 
@@ -132,11 +125,3 @@ pdfDocument.save("output.pdf");
 ### 我可以在 PDF 文档的特定位置强制分页吗？
 
 是的，您可以通过操作 `IsInNewPage` 属性如本文所示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

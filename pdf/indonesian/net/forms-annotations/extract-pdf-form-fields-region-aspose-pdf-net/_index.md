@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Kolom Formulir PDF dari Wilayah Tertentu Menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -166,12 +159,3 @@ A5: Alternatifnya termasuk iTextSharp dan Pdfium. Namun, Aspose.PDF menawarkan f
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda dengan Aspose.PDF dan sederhanakan tugas pemrosesan PDF Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

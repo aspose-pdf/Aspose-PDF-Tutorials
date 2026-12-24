@@ -25,10 +25,6 @@ title: C# में Aspose PDF के साथ PDF को PDF/X‑4 में �
 url: /hi/net/document-conversion/how-to-convert-pdf-to-pdf-x-4-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose PDF के साथ PDF को PDF/X‑4 में कैसे बदलें
 
 क्या आपने कभी सोचा है **PDF को कैसे बदलें** फ़ाइलों को एक सख्त PDF/X‑4 मानक में बिना सिर दर्द के? आप अकेले नहीं हैं। कई डेवलपर्स को जब एक विश्वसनीय, प्रोग्रामेटिक तरीका चाहिए PDF/X‑4 अनुपालन लागू करने का—विशेषकर जब स्रोत PDFs विभिन्न अपस्ट्रीम सिस्टम्स से आते हैं—तो वे अटक जाते हैं।
@@ -185,8 +181,3 @@ A: एनोटेशन को PDF/X‑4 में “अनुमत” मा
 कोडिंग का आनंद लें, और आपके PDFs हमेशा अनुपालन में रहें!
 
 ![Aspose PDF का उपयोग करके C# में PDF रूपांतरण वर्कफ़्लो को दर्शाने वाला आरेख](https://example.com/convert-pdf-workflow.png "PDF रूपांतरण वर्कफ़्लो आरेख")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

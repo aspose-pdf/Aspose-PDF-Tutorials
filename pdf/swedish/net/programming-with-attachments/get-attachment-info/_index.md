@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta information om bilagor
 
 ## Introduktion
@@ -127,11 +121,3 @@ Du kan få stöd från Aspose communityforum [här](https://forum.aspose.com/c/p
 
 ### Vilka typer av filer kan jag bädda in i en PDF?
 Du kan bädda in olika filtyper, inklusive bilder, dokument och kalkylblad, så länge de stöds av PDF-formatet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa dấu trang khỏi tệp PDF
-
 
 ## Giới thiệu về Xóa Dấu trang khỏi Tệp PDF bằng Aspose.PDF cho Java
 
@@ -154,11 +147,3 @@ Aspose.PDF for Java là một thư viện thương mại và có thể yêu cầ
 ### Tôi có thể tìm thêm tài liệu và tài nguyên về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và nguồn tài nguyên toàn diện cho Aspose.PDF dành cho Java tại liên kết tài liệu Aspose: [Tài liệu Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

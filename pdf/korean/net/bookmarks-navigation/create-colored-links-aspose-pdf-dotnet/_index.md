@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 색상 링크를 만드는 방법
 
 ## 소개
@@ -180,11 +173,3 @@ Aspose.PDF의 더 많은 기능을 살펴보거나 다양한 구성을 실험하
 - **지원 포럼:** [Aspose PDF 커뮤니티 지원](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 따라 하면 PDF에 인터랙티브하고 시각적으로 매력적인 링크를 추가하여 더욱 멋진 결과물을 얻을 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

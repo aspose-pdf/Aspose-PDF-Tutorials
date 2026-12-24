@@ -7,12 +7,6 @@ weight: 60
 url: /net/programming-with-stamps-and-watermarks/counting-artifacts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Counting Artifacts In PDF File
 
 ## Introduction
@@ -122,11 +116,3 @@ You can check out Aspose's [documentation](https://reference.aspose.com/pdf/net/
 
 ### How do I purchase a license for Aspose.PDF?  
 You can purchase a license for Aspose.PDF from their [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange egenskaper för utskriftsdialogrutan
 
 ## Introduktion
@@ -128,11 +122,3 @@ Dubbelsidig utskrift avser utskrift på båda sidor av ett ark, vilket kan spara
 
 ### Var kan jag hitta stöd för Aspose.PDF?
 Du kan få tillgång till support via [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

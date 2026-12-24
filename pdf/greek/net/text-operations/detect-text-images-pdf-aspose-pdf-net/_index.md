@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εντοπίσετε κείμενο και εικόνες σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ else
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δοκιμαστική περίοδο 30 ημερών στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/pdf/net/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια για να παρατείνετε την περίοδο δοκιμών σας.
 - **Υποστήριξη**: Γίνετε μέλος της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10) για βοήθεια και συζητήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

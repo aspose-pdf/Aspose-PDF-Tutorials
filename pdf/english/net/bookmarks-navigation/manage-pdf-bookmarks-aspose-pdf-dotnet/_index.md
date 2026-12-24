@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manage PDF Bookmarks with Aspose.PDF for .NET
 
 ## Introduction
@@ -156,11 +149,3 @@ Ready to dive deeper into PDF management? Try implementing these solutions in yo
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you can effectively integrate PDF bookmark management into your .NET applications using Aspose.PDF. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

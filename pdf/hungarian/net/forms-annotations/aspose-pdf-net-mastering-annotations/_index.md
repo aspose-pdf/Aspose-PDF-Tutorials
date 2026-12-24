@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF jegyzetek kezelésének elsajátítása az Aspose.PDF .NET segítségével
 
 ## Bevezetés
@@ -213,12 +206,3 @@ Ebben az útmutatóban bemutattuk, hogyan használható az Aspose.PDF for .NET P
 Az Aspose.PDF funkcióinak további megismeréséhez lásd a hivatalos [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/).
 
 **Kulcsszavak:** PDF-jegyzetek elsajátítása Aspose.PDF .NET segítségével, PDF-jegyzetek kezelése, PDF-ek betöltése és elérése .NET-ben
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatelem stílusa PDF-ben Java használatával
-
 
 ## Bevezetés
 
@@ -147,11 +140,3 @@ Igen, az Aspose.PDF for Java kompatibilis számos Java integrált fejlesztői k�
 ### Hol találok további dokumentációt az Aspose.PDF for Java-hoz?
 
 Az Aspose.PDF for Java részletes dokumentációját és API-referenciáit itt találja: [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

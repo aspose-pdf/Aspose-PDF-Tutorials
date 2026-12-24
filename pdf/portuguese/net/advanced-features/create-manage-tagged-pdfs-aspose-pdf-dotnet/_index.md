@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie e gerencie PDFs marcados usando Aspose.PDF para .NET
 
 ## Introdução
@@ -189,11 +182,3 @@ Explore recursos mais avançados do Aspose.PDF, como adicionar imagens ou format
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 
 Experimente implementar essas soluções hoje mesmo para aumentar seus recursos de gerenciamento de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

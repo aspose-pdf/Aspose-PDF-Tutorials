@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση εικόνας σε υπάρχον αρχείο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στην αντικατάσταση εικόνας σε υπάρχον αρχείο PDF χρησιμοποιώντας Java
 
@@ -114,11 +107,3 @@ pdfDocument.save("path/to/your/output/modified.pdf");
 ### Πώς μπορώ να λάβω υποστήριξη ή περαιτέρω βοήθεια;
 
 Για πρόσθετη υποστήριξη και πόρους, μπορείτε να επισκεφθείτε την τεκμηρίωση για το Aspose.PDF για Java στη διεύθυνση [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

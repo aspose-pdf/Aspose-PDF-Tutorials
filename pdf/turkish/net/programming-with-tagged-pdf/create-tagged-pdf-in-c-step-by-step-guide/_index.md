@@ -22,10 +22,6 @@ title: C#'ta Etiketli PDF Oluşturma – Adım Adım Rehber
 url: /tr/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Etiketli PDF Oluşturma – Tam Kılavuz
 
 Ever needed to **create tagged PDF** in C# but weren’t sure where to start? You’re not alone; accessibility is a must these days, and a tagged PDF is the backbone of a compliant document. In this tutorial we’ll walk through a real‑world example that **adds image to PDF**, sets the figure’s position, and shows **how to tag PDF** using Aspose.Pdf. By the end you’ll have a fully‑tagged PDF you can ship to anyone.
@@ -274,8 +270,3 @@ Bir sonraki meydan okumaya hazır mısınız? `<Table>` etiketleriyle tablolar e
 Bir sorunla karşılaşırsanız veya burada ele alınmayan bir kullanım senaryonuz varsa, aşağıya yorum bırakın. Etiketlemeye iyi çalışmalar ve herkesin okuyabileceği PDF’ler oluşturmaktan keyif alın! 
 
 ![Figure etiketi ve görüntüsü olan bir PDF gösteren diyagram – etiketli pdf oluşturmayı açıklar](placeholder-image.png "etiketli pdf örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

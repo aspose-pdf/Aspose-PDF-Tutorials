@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen in PDF-bestand verkleinen
 
 ## Invoering
@@ -161,11 +155,3 @@ Aspose.PDF biedt een gratis proefversie aan, maar voor doorlopend gebruik moet u
 
 ### Waar kan ik verdere ondersteuning of documentatie vinden?  
 U kunt uitgebreide bronnen vinden op de [Aspose PDF-documentatiepagina](https://reference.aspose.com/pdf/net/) en stel vragen over de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

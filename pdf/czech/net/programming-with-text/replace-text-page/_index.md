@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit textovou stránku v souboru PDF
 
 ## Zavedení
@@ -145,11 +139,3 @@ Chcete-li text odstranit, jednoduše jej nahraďte prázdným řetězcem (`""`).
 
 ### Podporuje knihovna Aspose.PDF nahrazování textu v PDF souborech chráněných heslem?
 Ano, ale před provedením nahrazení textu je nutné PDF odemknout zadáním hesla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

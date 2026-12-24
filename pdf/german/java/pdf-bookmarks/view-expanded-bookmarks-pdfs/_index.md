@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Lesezeichen in PDFs anzeigen
-
 
 ## Einführung
 
@@ -90,11 +83,3 @@ Ja, Aspose.PDF für Java bietet Optionen zum Anpassen des Erscheinungsbilds und 
 ### Gibt es eine Testversion von Aspose.PDF für Java?
 
 Ja, Sie können eine kostenlose Testversion von Aspose.PDF für Java ausprobieren, bevor Sie eine Kaufentscheidung treffen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

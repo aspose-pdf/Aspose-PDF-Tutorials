@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.PDF를 사용하여 C#에서 XML을 PDF로 변환: 포괄적인 가이드
 
 ## 소개
@@ -178,12 +171,3 @@ doc.Save(dataDir + "XMLToPDF_out.pdf");
 - **무료 체험**: 무료 체험으로 시작하세요 [여기](https://releases.aspose.com/pdf/net/)
 - **임시 면허**: 신청하세요 [지금](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 대화에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

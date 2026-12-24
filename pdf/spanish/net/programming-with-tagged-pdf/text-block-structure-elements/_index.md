@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementos de la estructura del bloque de texto
 
 ## Introducción
@@ -162,11 +156,3 @@ Puedes probarlo gratis usando un [licencia temporal](https://purchase.aspose.com
 
 ### ¿Cómo puedo mejorar aún más la accesibilidad de mi PDF?
 Puede mejorar la accesibilidad agregando etiquetas más detalladas, texto alternativo para imágenes y utilizando elementos de estructura semántica para brindar una experiencia más rica para las tecnologías de asistencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

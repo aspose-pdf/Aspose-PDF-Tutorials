@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać liczbę stron pliku PDF za pomocą Aspose.PDF Java: kompleksowy przewodnik krok po kroku
 
 ## Wstęp
@@ -157,11 +152,3 @@ W tym przewodniku dowiedziałeś się, jak pobierać liczbę stron z dokumentów
 - **Wsparcie:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Zanurz się w świecie przetwarzania plików PDF z Aspose.PDF for Java i zmień sposób, w jaki obsługujesz zadania związane z dokumentami w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

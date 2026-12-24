@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # N-Up PDF fájlok létrehozása Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -192,12 +185,3 @@ A4: Természetesen, robusztus funkciói hatékonyan kezelik a nagyméretű műve
 - **Támogatási fórum:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.PDF for .NET ismereteit és bővítsd a képességeidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

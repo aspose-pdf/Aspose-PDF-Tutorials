@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Περικοπή σελίδας PDF και μετατροπή της σε εικόνα με το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -175,11 +168,3 @@ ms.Close();
 - **Φόρουμ υποστήριξης:** [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να αξιοποιήσετε αποτελεσματικά το Aspose.PDF για να βελτιώσετε τις εργασίες επεξεργασίας εγγράφων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tooltip zum PDF-Formularfeld mit Java hinzufügen
-
 
 ## Einführung zum Hinzufügen von Tooltips zu PDF-Formularfeldern mit Java
 
@@ -101,11 +94,3 @@ Tooltips sind eine Standardfunktion von PDF und werden von den meisten modernen 
 ### Kann ich Tooltips zu Nicht-Formularelementen in einer PDF-Datei hinzufügen?
 
 Nein, Tooltips sind in der Regel Formularfeldern in PDF-Dokumenten zugeordnet. Wenn Sie Tooltips zu Nicht-Formularelementen hinzufügen möchten, müssen Sie möglicherweise andere PDF-Bearbeitungstechniken ausprobieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion dynamique de XFA en Acro
 
 ## Introduction
@@ -115,11 +109,3 @@ Vous trouverez une documentation complète [ici](https://reference.aspose.com/pd
 
 ### Que faire si je rencontre des problèmes ?
 Vous pouvez demander du soutien à la communauté Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Formulir PDF Interaktif dengan Mudah Menggunakan Aspose.PDF Java
 
 ## Perkenalan
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Periksa ulang tabel dan koordinat sel jika opsi tidak ditampilkan dengan benar.
 
 Panduan ini menyediakan berbagai alat yang dibutuhkan untuk membuat formulir PDF interaktif menggunakan Aspose.PDF untuk Java. Bereksperimenlah dengan berbagai jenis bidang dan konfigurasi untuk menyesuaikan dokumen Anda dengan persyaratan tertentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

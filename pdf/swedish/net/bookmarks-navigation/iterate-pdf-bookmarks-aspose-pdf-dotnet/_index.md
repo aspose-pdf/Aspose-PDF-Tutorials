@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man itererar PDF-bokmärken med Aspose.PDF för .NET
 
 Välkommen till den här omfattande guiden om hur du itererar genom bokmärken i ett PDF-dokument med Aspose.PDF för .NET. Den här handledningen hjälper dig att effektivt ladda och analysera PDF-filer, extrahera bokmärkesdata och utforska praktiska tillämpningar av dessa funktioner.
@@ -180,12 +173,3 @@ A: Iterera rekursivt igenom underordnade bokmärken med en metod som liknar den 
 - **Supportforum**: [Aspose PDF-stöd](https://forum.aspose.com/c/pdf/10)
 
 Börja implementera dessa tekniker idag och lås upp den fulla potentialen av att hantera PDF-bokmärken i dina .NET-applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.PDF를 사용하여 PDF에서 텍스트 세그먼트 추출: 단계별 가이드
 
 ## 소개
@@ -201,11 +196,3 @@ PDF에서 텍스트 세그먼트를 추출하는 것이 유익한 실제 사용 
 
 5. **PDF 처리 애플리케이션의 성능을 어떻게 향상시킬 수 있나요?**  
    메모리 사용을 최적화하고, 일괄 처리로 처리하며, 해당되는 경우 비동기 작업을 고려합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

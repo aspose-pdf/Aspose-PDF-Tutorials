@@ -75,23 +75,11 @@ og_description: Få en tydlig JSON‑rapport och en sida‑vid‑sida visuell di
 og_image_alt: Guide som visar hur du jämför PDF‑formulär och producerar en JSON‑diff‑rapport samt en sida‑vid‑sida visuell diff med Aspose.Pdf för .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför PDF‑formulär och generera JSON‑ och visuell diff med Aspose.Pdf för .NET
 Den här handledningen visar hur du jämför två PDF‑dokument som innehåller formulärfält med Aspose.Pdf för .NET. Den utvärderar automatiskt värdena för varje fält, producerar en detaljerad JSON‑rapport över eventuella skillnader och skapar en sida‑vid‑sida visuell diff‑PDF så att du kan se förändringarna på ett ögonblick.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/compare-pdf-forms" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -129,12 +117,3 @@ A: Se till att filerna har lästs in korrekt (kontrollen `File.Exists`) och att 
 
 **Q: Kommer sida‑vid‑sida diff‑PDF‑filen att bevara de ursprungliga formulärfälten?**  
 A: Den visuella diff som genereras av `SideBySidePdfComparer.Compare` är ett nytt dokument som visar skillnader sida‑vid‑sida och behåller inte interaktiva formulärfält från käll‑PDF‑filerna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

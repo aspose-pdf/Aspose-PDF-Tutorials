@@ -7,12 +7,6 @@ weight: 130
 url: /net/programming-with-images/fast-shrink-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fast Shrink Images
 
 ## Introduction
@@ -188,11 +182,3 @@ Yes! Adding it through NuGet makes integration a breeze, and the documentation p
 
 ### How can I get support if I face issues?
 For any queries or issues, head to the [Aspose PDF forum for support](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

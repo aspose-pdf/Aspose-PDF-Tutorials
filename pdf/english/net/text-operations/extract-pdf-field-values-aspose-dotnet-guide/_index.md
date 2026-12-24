@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract PDF Field Values with Aspose.PDF for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -183,11 +176,3 @@ Ready to start? Head over to the [Aspose Documentation](https://reference.aspose
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering PDF manipulation with Aspose.PDF for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

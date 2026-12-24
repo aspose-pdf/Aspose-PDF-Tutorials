@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF fejléc testreszabásának elsajátítása Aspose.PDF for Java segítségével
 
 ## Bevezetés
@@ -191,11 +186,3 @@ Most már elsajátítottad a fejlécek PDF-dokumentumaidhoz való hozzáadásán
 - **Ingyenes próbaverzió**Próbáld ki az Aspose.PDF-et egy ingyenes próbaverzióval, amely elérhető a weboldalukon.
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes licencet az összes funkció feloldásához a fejlesztés során.
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/) közösségi támogatásért és segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

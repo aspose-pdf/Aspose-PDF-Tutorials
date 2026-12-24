@@ -24,10 +24,6 @@ title: Como ler documento Word e extrair página específica do Word – Guia C#
 url: /pt/net/programming-with-document/how-to-read-word-document-and-extract-specific-page-from-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler um Documento Word e Extrair uma Página Específica do Word – Tutorial Completo em C#
 
 Já se perguntou **como ler um documento Word** programaticamente e extrair apenas a parte que você precisa? Talvez você esteja construindo um sistema de gerenciamento de casos que precise capturar um número Bates da página 2 de um relatório jurídico. Nesse cenário, você precisará **extrair página específica do Word** sem carregar o arquivo inteiro na memória a cada vez.
@@ -210,8 +206,3 @@ namespace WordPageExtractor
 
 * **Dica de pro:** Se você estiver processando muitos documentos em lote, reutilize uma única instância de licença `Annotation` para evitar verificações de licença repetidas.  
 * **Fique atento a:** arquivos Word que contenham seções ocultas (ex.: notas de rodapé
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsikan File PDF
 
 ## Perkenalan
@@ -120,11 +114,3 @@ Saat mengenkripsi, Anda dapat menentukan tingkat izin yang mengizinkan atau memb
 
 ### Di mana saya dapat menemukan bantuan atau dukungan lebih lanjut?
 Untuk pertanyaan atau dukungan apa pun, jangan ragu untuk mengunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

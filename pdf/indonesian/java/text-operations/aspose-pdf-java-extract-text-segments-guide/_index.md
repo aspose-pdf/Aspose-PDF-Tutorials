@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Segmen Teks dari PDF Menggunakan Aspose.PDF untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -201,11 +196,3 @@ Coba terapkan solusi ini di salah satu proyek Anda! Jika Anda memiliki pertanyaa
 
 5. **Bagaimana saya dapat meningkatkan kinerja aplikasi pemrosesan PDF saya?**  
    Optimalkan penggunaan memori, proses secara batch, dan pertimbangkan operasi asinkron jika berlaku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

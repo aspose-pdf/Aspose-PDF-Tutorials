@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhúng liên kết ứng dụng vào PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ Việc nhúng liên kết ứng dụng giúp tăng cường tương tác và kh�
 - **Tài liệu**: Khám phá hướng dẫn và tài liệu tham khảo API tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).
 - **Tải về**: Nhận Aspose.PDF từ [Aspose phát hành](https://releases.aspose.com/pdf/net/).
 - **Mua & Dùng thử miễn phí**: Truy cập đầy đủ các tính năng thông qua bản dùng thử miễn phí hoặc mua tại [Mua Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

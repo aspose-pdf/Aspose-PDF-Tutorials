@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt ngày hết hạn trong tệp PDF
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Nếu bạn có bất kỳ câu hỏi hoặc cần hỗ trợ, bạn có thể t
 
 ### Tôi có thể nhận được giấy phép tạm thời cho Aspose.PDF không?
 Có, bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF yang Ditandatangani di C# – Panduan Langkah demi Langkah
 url: /id/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Ditandatangani di C# – Panduan Langkah‑per‑Langkah
 
 Pernah perlu **membuat file PDF yang ditandatangani** dari aplikasi .NET? Anda bukan satu‑satunya—perusahaan terus‑menerus meminta PDF yang tidak dapat diubah untuk kontrak, faktur, atau laporan regulasi. Kabar baiknya, dengan Aspose.Pdf Anda dapat melakukannya dalam beberapa baris kode, dan Anda akan mendapatkan tanda tangan yang sah secara hukum yang dapat diverifikasi di semua penampil PDF.
@@ -226,8 +222,3 @@ Selanjutnya, pertimbangkan untuk mengeksplorasi **cara menandatangani PDF dengan
 Cobalah—tandatangani kontrak percobaan, verifikasi di Adobe Acrobat, lalu integrasikan kode ke alur kerja Anda sendiri. Jika menemukan kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi Aspose untuk contoh tambahan.
 
 Selamat coding, semoga PDF Anda tetap tidak dapat diubah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

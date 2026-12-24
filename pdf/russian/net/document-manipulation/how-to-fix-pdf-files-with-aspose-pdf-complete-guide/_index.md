@@ -29,10 +29,6 @@ title: Как исправить PDF‑файлы с помощью Aspose.Pdf �
 url: /ru/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить PDF‑файлы с помощью Aspose.Pdf – Полное руководство
 
 Как исправить PDF‑файлы, которые отказываются открываться, может стать настоящей головной болью, особенно когда документ критически важен. К счастью, с Aspose.Pdf для .NET вы можете открыть повреждённый PDF, отремонтировать повреждённый PDF и получить чистую копию без усилий. В этом руководстве мы пошагово пройдём процесс **how to fix PDF**, от загрузки повреждённого файла до сохранения отремонтированной версии, которую примет любой PDF‑просмотрщик.
@@ -277,8 +273,3 @@ namespace PdfRepairFullDemo
 - [Как исправить PDF‑файлы – Полное руководство C# с Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Как объединять PDF‑файлы с помощью Aspose.PDF for .NET&#58; конкатенация потоков и сохранение логической структуры](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Как добавлять PDF‑файлы с помощью Aspose.PDF for .NET&#58; полное руководство](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /th/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf accessibility – สร้าง PDF ที่มีแท็กด้วย Aspose.PDF for Java
 
 ## บทนำ
@@ -271,10 +267,3 @@ A: ใช่. ไลบรารีนี้ทำงานร่วมกับ
 - [สร้างและจัดการ PDF ที่มีแท็กโดยใช้ Aspose.PDF for Java: ปรับปรุงการเข้าถึงในเอกสารของคุณ](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [สร้าง PDF ที่เข้าถึงได้พร้อมรูปภาพโดยใช้ Aspose.PDF for Java: คู่มือครบถ้วนสำหรับการสร้าง PDF ที่มีแท็ก](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [สร้างตารางที่มีแท็กและเข้าถึงได้ใน PDF โดยใช้ Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

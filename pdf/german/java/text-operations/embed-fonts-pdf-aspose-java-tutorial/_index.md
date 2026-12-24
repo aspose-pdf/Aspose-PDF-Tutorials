@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Schriftarten in PDF-Dateien mit Aspose.PDF für Java ein: Eine umfassende Anleitung
 
 ## Einführung
@@ -178,11 +173,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.PDF für Java Schriftar
 - **Unterstützung**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um alle Herausforderungen zu meistern und die umfangreichen Möglichkeiten von Aspose.PDF für Java zu erkunden. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

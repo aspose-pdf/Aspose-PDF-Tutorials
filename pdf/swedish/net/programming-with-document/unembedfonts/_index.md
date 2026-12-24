@@ -7,12 +7,6 @@
 "weight": 370
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avbädda teckensnitt och optimera PDF-filer
 
 ## Introduktion
@@ -136,11 +130,3 @@ Du kan avbädda teckensnitt, komprimera bilder, ta bort oanvända objekt och mer
 
 ### Var kan jag köpa Aspose.PDF för .NET?
 Du kan köpa en licens från [Aspose köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

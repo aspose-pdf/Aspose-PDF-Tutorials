@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Подробное руководство: Оптимизация размера PDF-файла с помощью Aspose.PDF .NET для более быстрого обмена и эффективности хранения
 
 ## Введение
@@ -174,11 +167,3 @@ optimizationOptions.ImageCompressionOptions.ImageQuality = 10;      // Уста�
 - **Бесплатная пробная версия**: [Начните работу с бесплатной пробной версией Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

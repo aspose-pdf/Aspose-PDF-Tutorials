@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 만료일 설정
 
 ## 소개
@@ -142,11 +136,3 @@ Aspose.PDF는 다음에서 구매하실 수 있습니다. [구매 페이지](htt
 
 ### Aspose.PDF에 대한 임시 라이선스를 받을 수 있나요?
 네, 임시 면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

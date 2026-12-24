@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 将 PDF 书签导出为 XML：分步指南
 
 ## 介绍
@@ -175,11 +168,3 @@ bookmarkEditor.Save(dataDir + "ExportToXML_out.pdf");
 - [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您现在应该能够使用 Aspose.PDF for .NET 高效地将 PDF 书签导出为 XML。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

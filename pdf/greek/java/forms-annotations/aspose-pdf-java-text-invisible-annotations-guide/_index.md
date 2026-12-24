@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη κειμένου και αόρατων σχολίων σε PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/Invisible_Annotation.pdf");
 - **Φόρουμ υποστήριξης:** [Φόρουμ υποστήριξης PDF του Aspose](https://forum.aspose.com/c/pdf/10)
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να βελτιώσετε τις εφαρμογές Java που χρησιμοποιείτε με προηγμένες δυνατότητες σχολιασμού PDF χρησιμοποιώντας το Aspose.PDF. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание доступных структурированных тегированных PDF-файлов с помощью Aspose.PDF для .NET
 
 В современном цифровом ландшафте обеспечение доступности документов имеет решающее значение. Это руководство проведет вас через создание структурированных тегированных PDF-документов с использованием Aspose.PDF для .NET, что повышает доступность и читаемость ваших PDF-файлов.
@@ -230,11 +223,3 @@ document.Save(Path.Combine(dataDir, "NestedDivisionsInArticles.pdf"));
 
 **В3: Могу ли я использовать Aspose.PDF бесплатно?**
 Да, вы можете начать с временной лицензии, чтобы оценить ее возможности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

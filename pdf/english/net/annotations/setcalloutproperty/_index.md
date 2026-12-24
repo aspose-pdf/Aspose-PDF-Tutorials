@@ -7,12 +7,6 @@ weight: 130
 url: /net/annotations/setcalloutproperty/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Callout Property In PDF File
 
 ## Introduction
@@ -160,11 +154,3 @@ Yes, Aspose.PDF supports various annotation types, including highlights, stamps,
 ### Is the rich text content limited to HTML?
 
 The `RichText` property supports a subset of HTML, allowing you to include styled text and basic formatting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

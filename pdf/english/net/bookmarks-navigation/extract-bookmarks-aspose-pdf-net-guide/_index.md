@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Bookmarks from a PDF using Aspose.PDF .NET: A Developer's Guide
 
 ## Introduction
@@ -179,11 +172,3 @@ Ready to dive deeper? Implement this solution in your projects today!
 - **Support Forum**: [Ask questions or report issues](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to mastering PDF bookmark extraction today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,23 +58,11 @@ og_description: 逐步指南：对齐页面尺寸并突出显示 PDF 之间的�
 og_image_alt: 指南展示如何使用 Aspose.PDF for .NET 同步页面尺寸并比较两个 PDF。
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF for .NET 比较页面尺寸不同的 PDF
 在本教程中，您将学习如何比较页面尺寸不匹配的两个 PDF 文档。我们首先同步首页面的尺寸，然后设置 GraphicalPdfComparer 检测变化，最后生成可视化突出显示差异的 PDF。即使源文件尺寸不统一，此方法也能帮助您准确发现内容差异。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -112,12 +100,3 @@ A: 复制 `PageInfo` 会转移 MediaBox、CropBox 和旋转信息，使页面具
 
 **Q: 我能将检测精度提升到默认 200 dpi 以上吗？**  
 A: 可以，您可以在 `GraphicalPdfComparer` 上设置更高的 `Resolution`（例如 `new Resolution(300)`）；这会提供更细致的像素比较，但会导致处理速度变慢和内存占用增大。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

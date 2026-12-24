@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come misurare la larghezza della stringa in Aspose.PDF per .NET: una guida all'utilizzo di font e TextState
 
 ## Introduzione
@@ -199,11 +192,3 @@ R5: Aspose.PDF supporta un'ampia gamma di versioni di .NET, incluse sia le versi
 - **Supporto**: [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.PDF per .NET e rivoluziona il modo in cui gestisci il testo nei PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

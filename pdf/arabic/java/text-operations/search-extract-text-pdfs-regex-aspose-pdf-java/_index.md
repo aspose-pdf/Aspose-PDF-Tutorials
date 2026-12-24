@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية البحث عن النص واستخراجه باستخدام التعبيرات العادية مع Aspose.PDF لـ Java
 
 ## مقدمة
@@ -174,11 +169,3 @@ for (com.aspose.pdf.TextFragment textFragment : textFragmentCollection) {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10)
 
 جرب Aspose.PDF لـ Java اليوم وقم بتبسيط مهام معالجة PDF الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

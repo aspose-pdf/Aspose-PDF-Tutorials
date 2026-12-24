@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как распечатать определенные страницы из PDF-файла с помощью Aspose.PDF для .NET в C#
 
 ## Введение
@@ -179,12 +172,3 @@ namespace PdfPrintingExample
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить возможности печати PDF-файлов с помощью Aspose.PDF для .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

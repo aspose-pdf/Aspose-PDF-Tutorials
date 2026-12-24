@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sửa đổi các trường biểu mẫu PDF bằng Aspose.PDF cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ A5: Các [tài liệu chính thức](https://reference.aspose.com/pdf/net/) cung
 - **Ủng hộ**: https://forum.aspose.com/c/pdf/10
 
 Bây giờ bạn đã có kiến thức để sửa đổi các trường biểu mẫu PDF bằng Aspose.PDF cho .NET, hãy bắt đầu thử nghiệm và xem cách nó có thể hợp lý hóa các tác vụ xử lý tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

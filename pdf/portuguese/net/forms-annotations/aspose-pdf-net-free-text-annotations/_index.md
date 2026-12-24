@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Anotações em PDF com Aspose.PDF .NET: Adicionando Texto Livre aos Seus Documentos
 
 ## Introdução
@@ -184,11 +177,3 @@ Explore outros recursos oferecidos pelo Aspose.PDF, como adicionar diferentes ti
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará no caminho certo para aprimorar documentos PDF com anotações de texto livres usando o Aspose.PDF para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

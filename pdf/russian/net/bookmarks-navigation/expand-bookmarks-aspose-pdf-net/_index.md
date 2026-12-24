@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как развернуть все закладки в PDF-файлах с помощью Aspose.PDF для .NET
 
 Эффективное управление документами имеет решающее значение в сегодняшнем цифровом ландшафте, особенно при работе с файлами PDF, содержащими несколько закладок. Это руководство проведет вас через использование Aspose.PDF для .NET, чтобы легко развернуть все закладки, экономя время и оптимизируя рабочий процесс.
@@ -150,11 +143,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/BookmarksPageView_out.pdf");
 - [Бесплатная пробная версия](https://releases.aspose.com/pdf/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

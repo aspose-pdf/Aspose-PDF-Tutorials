@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come disabilitare la compressione dei file in Aspose.PDF per .NET: una guida passo passo
 
 ## Introduzione
@@ -183,11 +176,3 @@ La limitazione principale potrebbe essere l'aumento delle dimensioni del file; p
 - **Prova gratuita**: [Prove gratuite di Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **Richiesta di licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Comunità di supporto PDF di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

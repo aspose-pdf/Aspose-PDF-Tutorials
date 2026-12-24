@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa hành động mở tài liệu khỏi tệp PDF bằng Java
-
 
 ## Giới thiệu về Xóa hành động mở tài liệu khỏi tệp PDF bằng Java
 
@@ -115,11 +108,3 @@ Không, có những thư viện và công cụ khác có sẵn để làm việc
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện về Aspose.PDF cho Java tại [đây](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

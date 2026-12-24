@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmazione con PDF taggati
-
 
 tutorial "Programmazione con PDF con tag" di Aspose.PDF per .NET ti guideranno nell'utilizzo di questa libreria per manipolare e generare PDF con tag. Scopri come creare strutture di contenuto, gestire elementi con tag, convalidare la conformità PDF/UA e migliorare l'accessibilità dei documenti PDF. Questi tutorial offrono una comprensione approfondita della programmazione con PDF con tag e ti aiutano a sfruttare al meglio la potenza di Aspose.PDF per .NET.
 
@@ -52,12 +45,5 @@ tutorial "Programmazione con PDF con tag" di Aspose.PDF per .NET ti guideranno n
 | [Crea elemento Span PDF con Aspose – Carica PDF e tagga il contenuto](./create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/) | Impara a creare un elemento Span in un PDF, caricare un PDF esistente con Aspose e aggiungere tag al contenuto per migliorare l'accessibilità. |
 | [Come aggiungere tag di accessibilità a PDF usando Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Scopri come aggiungere tag di accessibilità a un PDF con Aspose.PDF per .NET passo passo. |  
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 | [Come Taggare PDF con Aspose – Guida Completa ai Tag di Accessibilità PDF](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Scopri come aggiungere tag di accessibilità ai PDF usando Aspose.PDF per .NET in questa guida completa passo passo. |  
 | [Crea PDF taggato in C# – Aggiungi intestazione e testo accessibile](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Scopri come creare un PDF taggato in C# aggiungendo intestazioni e testo accessibile con Aspose.PDF per .NET. |

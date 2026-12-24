@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia l'allineamento del testo nelle caselle mobili PDF con Aspose.PDF per .NET
 
 ## Introduzione
@@ -199,12 +192,3 @@ Per esplorare ulteriormente ciò che offre Aspose.PDF, prendi in considerazione 
 - **Supporto:** Per assistenza, visita il [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida, sarai pronto a implementare l'allineamento del testo all'interno di caselle mobili utilizzando Aspose.PDF per .NET. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

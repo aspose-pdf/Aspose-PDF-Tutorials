@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldal tulajdonságainak lekérése az Aspose.PDF for .NET használatával (lépésről lépésre útmutató)
 
 ## Bevezetés
@@ -207,12 +200,3 @@ Készen állsz a tanultak alkalmazására? Merülj el mélyebben a felfedezésse
 - **Támogatási fórum**: [Kérdések feltevése a fórumon](https://forum.aspose.com/c/pdf/10)
 
 Ezekkel az eszközökkel és tudással felkészült leszel arra, hogy hatékonyan kezeld a PDF oldalak tulajdonságait az Aspose.PDF for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

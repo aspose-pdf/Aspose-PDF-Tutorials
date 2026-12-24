@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取PDF文件中的邊框
 
 ## 介紹
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 現在我們已經了解了基礎知識，讓我們進入逐步指南，我們將分解程式碼的每個部分以詳細解釋它。
-
 
 ## 步驟 1：載入 PDF 文檔
 
@@ -77,7 +70,6 @@ System.Drawing.Color strokeColor = System.Drawing.Color.FromArgb(0, 0, 0);
 - 矩陣定義圖形如何轉換；我們需要一個逆矩陣，因為 PDF 和 .NET 有不同的座標系。
 
 ## 步驟3：處理PDF內容
-
 
 PDF檔案是一系列的繪圖指令，我們需要處理每個指令來辨識和提取邊框資訊。
 
@@ -172,11 +164,3 @@ bitmap.Save(dataDir, ImageFormat.Png);
 
 ### 我可以將輸出儲存為 PNG 以外的格式嗎？  
 是的，只需更改 `ImageFormat.Png` 轉換為另一種受支援的格式，例如 `ImageFormat。Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

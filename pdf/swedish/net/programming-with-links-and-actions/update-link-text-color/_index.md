@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera länktextfärg i PDF-fil
 
 ## Introduktion
@@ -139,11 +133,3 @@ Ja, förutom färg kan du ändra olika egenskaper som teckenstorlek, stil eller 
 
 ### Hur kan jag återställa ändringarna om något går fel?  
 Det är alltid en bra idé att spara det ändrade dokumentet som en ny fil och lämna originalet oförändrat. På så sätt kan du alltid återgå till originalet om det behövs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

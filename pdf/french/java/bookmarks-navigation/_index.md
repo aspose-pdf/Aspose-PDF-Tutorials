@@ -53,11 +53,6 @@ url: /fr/java/bookmarks-navigation/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des signets PDF en Java avec Aspose.PDF
 
 Ajouter des signets PDF de manière programmatique vous permet de transformer un document statique en une ressource interactive et facile à parcourir. Dans ce guide, vous apprendrez **comment ajouter des signets PDF** en utilisant Aspose.PDF pour Java, créer une table des matières (TOC), modifier les préférences du visualiseur et enregistrer le fichier mis à jour — le tout sans édition manuelle ni outils tiers.
@@ -183,12 +178,3 @@ R : Une licence unique couvre toutes les applications sur la même machine, ma
 - [Comment mettre à jour les signets PDF en utilisant l'API Aspose.PDF pour Java : guide étape par étape](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [Créer une table des matières (TOC) dans les PDF avec Aspose.PDF pour Java : guide du développeur](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
 - [Récupérer les signets PDF Java avec Aspose.PDF – guide complet](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

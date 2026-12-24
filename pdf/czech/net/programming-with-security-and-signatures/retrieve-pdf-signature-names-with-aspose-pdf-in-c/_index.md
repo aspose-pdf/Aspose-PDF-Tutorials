@@ -52,10 +52,6 @@ title: Získání názvů podpisů PDF pomocí Aspose.PDF v C#
 url: /cs/net/programming-with-security-and-signatures/retrieve-pdf-signature-names-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání názvů podpisů PDF pomocí Aspose.PDF v C#
 
 Už jste někdy potřebovali **retrieve PDF signature names**, ale nebyli jste si jisti, kterou API volání použít? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku při práci s podepsanými PDF soubory. Dobrá zpráva? S Aspose.PDF pro .NET můžete načíst PDF dokument v C# a získat název každého pole podpisu během několika řádků.
@@ -250,8 +246,3 @@ Klidně experimentujte, upravujte výstup konzole nebo integrujte logiku do webo
 - [Extrahovat informace o digitálním podpisu z PDF pomocí Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extrahovat informace o digitálním podpisu z PDF Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [Extrahovat informace o digitálním podpisu z PDF Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

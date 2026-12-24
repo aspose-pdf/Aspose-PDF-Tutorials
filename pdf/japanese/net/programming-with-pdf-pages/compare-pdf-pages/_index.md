@@ -48,23 +48,11 @@ og_description: ページ単位の高速 Diff により、2 つの PDF の変更
 og_image_alt: Aspose.Pdf for .NET を使用して PDF ページを並べて比較し、diff レポートを作成する方法を示すガイド
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET を使用して PDF ページをページ単位で比較する
 このチュートリアルでは、Aspose.Pdf の TextPdfComparer を使用して 2 つの PDF ドキュメントをページ単位で比較する方法を示します。各ページの差分を検出し、変更箇所をハイライトした diff‑report PDF を生成する方法を学びます。サンプルでは、ソース PDF の読み込み、比較の実行、結果レポートの保存までの手順を順に解説します。
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -102,12 +90,3 @@ A: サンプルはカレントワーキングディレクトリを基準にフ�
 
 **Q: このコードでパスワード保護された PDF を比較できますか？**  
 A: はい、可能ですが、比較器を呼び出す前に、パスワードを含む LoadOptions オブジェクトを使用して各 Document をロードする必要があります（例: `new Document(path, new LoadOptions { Password = \"pwd\" })`）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

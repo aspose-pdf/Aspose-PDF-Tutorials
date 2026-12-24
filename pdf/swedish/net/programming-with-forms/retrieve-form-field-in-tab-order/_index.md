@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta formulärfält i tabbordning
 
 ## Introduktion
@@ -148,11 +142,3 @@ Om du inte anger tabbordningen explicit kommer fälten att följa standardordnin
 
 ### Är det möjligt att programmatiskt lägga till nya formulärfält?  
 Ja, Aspose.PDF låter dig skapa och lägga till nya formulärfält programmatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

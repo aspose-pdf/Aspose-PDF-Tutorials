@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pulsanti di scelta orizzontali e verticali
 
 ## Introduzione
@@ -141,11 +135,3 @@ Assolutamente sì! Aspose.PDF supporta vari elementi dei moduli, inclusi campi d
 
 ### Dove posso acquistare Aspose.PDF per .NET?
 Puoi acquistare Aspose.PDF per .NET da [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

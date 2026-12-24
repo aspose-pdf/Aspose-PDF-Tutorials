@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bijlagen toevoegen aan PDF-bestanden met Aspose.PDF voor .NET in C#
 
 In de digitale wereld is efficiënt documentbeheer essentieel voor zowel persoonlijk als professioneel gebruik. Ontwikkelaars ondervinden vaak uitdagingen bij het toevoegen van bijlagen aan PDF-bestanden zonder gebruik te maken van software van derden zoals Adobe Acrobat. Deze tutorial laat zien hoe u programmatisch bijlagen aan een PDF-bestand kunt toevoegen met behulp van de Aspose.PDF voor .NET-bibliotheek in C#, waardoor uw documentbeheerproces wordt gestroomlijnd.
@@ -160,12 +153,3 @@ De volgende stappen zijn het experimenteren met andere documentmanipulaties en h
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Deze gids dient als een uitgebreid startpunt voor iedereen die zijn PDF-beheermogelijkheden wil verbeteren met Aspose.PDF in .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

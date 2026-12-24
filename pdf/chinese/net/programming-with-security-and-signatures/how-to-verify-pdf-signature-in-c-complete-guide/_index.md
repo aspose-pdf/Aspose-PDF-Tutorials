@@ -20,10 +20,6 @@ title: How to Verify PDF Signature in C# – Complete Guide
 url: /zh/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中验证 PDF 签名 – 完整指南
 
 有没有想过在 .NET 项目中**如何验证 pdf 签名**而不抓狂？你并不是唯一的。 在许多受监管的行业中，已签名的 PDF 是最终裁决，因此确认签名仍然可信不仅是锦上添花——而是必须。  
@@ -237,8 +233,3 @@ dotnet run
 准备好下一步了吗？尝试将此检查集成到 ASP.NET Core API 中，使上传的 PDF 自动审查，或与文档管理系统配合，对受损文件进行标记以供审查。你也可以探索针对自定义 PKI 的 **如何验证 pdf 数字签名**，这对拥有内部证书机构的企业是自然的扩展。
 
 随意尝试，添加日志，甚至围绕控制台输出构建 UI。基础知识已经在你的工具箱中，未来无限可能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 뿌리 구조
 
 ## 소개
@@ -165,11 +159,3 @@ Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 만드는 것은 
 
 5. Aspose.PDF는 모든 버전의 .NET과 호환됩니까?  
    네, Aspose.PDF for .NET은 .NET Core 및 .NET Framework와 호환됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,11 +24,6 @@ title: Aláírt PDF létrehozása C#‑ban – Lépésről lépésre útmutató
 url: /hu/net/programming-with-security-and-signatures/create-signed-pdf-in-c-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírt PDF létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Volt már szükséged **aláírt PDF** fájlok létrehozására egy .NET alkalmazásból? Nem vagy egyedül — a vállalatok folyamatosan kérnek manipulációálló PDF‑eket szerződésekhez, számlákhoz vagy szabályozási jelentésekhez. A jó hír, hogy az Aspose.Pdf‑vel néhány sor kóddal megteheted, és egy jogilag kötelező érvényű aláírást kapsz, amely bármely PDF‑megjelenítőben ellenőrizhető.
@@ -227,8 +222,3 @@ Ezután érdemes megismerned a **PDF aláírás időbélyegző hatóságokkal** 
 Próbáld ki — aláírj egy teszt szerződést, ellenőrizd az Adobe Acrobat‑ban, majd integráld a kódot a saját munkafolyamatodba. Ha bármilyen problémába ütközöl, írj egy megjegyzést lent, vagy nézd meg az Aspose hivatalos dokumentációját további példákért.
 
 Boldog kódolást, és maradjanak a PDF‑jeid manipulációállóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

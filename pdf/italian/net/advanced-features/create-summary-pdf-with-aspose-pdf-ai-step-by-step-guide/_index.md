@@ -47,10 +47,6 @@ title: Crea PDF di riepilogo con Aspose.Pdf.AI – guida passo‑passo
 url: /it/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF di riepilogo con Aspose.Pdf.AI – guida passo‑passo
 
 Se hai bisogno di **creare PDF di riepilogo** da un documento esistente, Aspose.Pdf.AI lo rende semplice. Questo tutorial ti mostra come **riassumere PDF con AI**, recuperare il riepilogo in testo semplice e salvare il risultato come un nuovo file PDF.
@@ -273,8 +269,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 
 - [Come creare un client OpenAI e generare un riepilogo PDF in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
 - [Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET: Definir margens de PDF e personalizar cabeçalhos/rodapés
 
 ## Introdução
@@ -271,11 +264,3 @@ public class AddCustomTable {
 
 ### Conclusão
 Este guia detalha a configuração de margens de página, a adição de cabeçalhos/rodapés e a personalização de tabelas em PDFs usando o Aspose.PDF para .NET. Seguindo essas etapas, você pode aprimorar os layouts dos documentos e a apresentação do conteúdo do seu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

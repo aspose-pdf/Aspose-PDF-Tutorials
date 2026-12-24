@@ -5,12 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-afbeeldingen en grafische tutorials met Aspose.PDF voor .NET
 
 Ontdek hoe u PDF-documenten kunt verbeteren met visuele elementen met behulp van onze uitgebreide Aspose.PDF .NET-tutorials. Deze stapsgewijze handleidingen leren u hoe u afbeeldingen invoegt, extraheert en bewerkt, vectorafbeeldingen maakt en wijzigt, transparantie en effecten implementeert en met kleurruimten werkt. Elke tutorial biedt praktische C#-codevoorbeelden voor veelvoorkomende grafische bewerkingen, zodat u visueel aantrekkelijke PDF-documenten kunt maken die tekst en grafische elementen effectief combineren.
@@ -58,11 +52,9 @@ Leer hoe u transparantie-effecten op PDF‑pagina's toepast met Aspose PDF voor 
 ### [Transparantie toevoegen aan PDF met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 Leer hoe u transparantie-effecten op PDF‑pagina's toepast met Aspose.PDF voor .NET in C#.
 
-
 ### [Hoe een vorm aan een PDF toe te voegen met Aspose.PDF in C# – Stapsgewijze handleiding](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Leer hoe u met Aspose.PDF voor .NET vormen toevoegt aan PDF‑documenten met C#, inclusief codevoorbeelden en tips voor positionering.
 
-
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
 
@@ -105,7 +97,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
@@ -120,7 +111,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
-
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -170,10 +160,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 ### [Hoe u de afbeeldingsgrootte in een PDF instelt met Aspose.PDF voor .NET](./set-image-size-pdf-aspose-dotnet/)
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
-
-
-
-
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
 
@@ -216,7 +202,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
@@ -231,7 +216,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
-
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -281,10 +265,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 ### [Hoe u de afbeeldingsgrootte in een PDF instelt met Aspose.PDF voor .NET](./set-image-size-pdf-aspose-dotnet/)
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
-
-
-
-
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
 
@@ -327,7 +307,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
@@ -342,7 +321,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
-
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -392,10 +370,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 ### [Hoe u de afbeeldingsgrootte in een PDF instelt met Aspose.PDF voor .NET](./set-image-size-pdf-aspose-dotnet/)
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
-
-
-
-
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
 
@@ -438,7 +412,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
@@ -453,7 +426,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
-
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -503,10 +475,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 ### [Hoe u de afbeeldingsgrootte in een PDF instelt met Aspose.PDF voor .NET](./set-image-size-pdf-aspose-dotnet/)
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
-
-
-
-
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
 
@@ -549,7 +517,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
@@ -564,7 +531,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
-
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -614,10 +580,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 ### [Hoe u de afbeeldingsgrootte in een PDF instelt met Aspose.PDF voor .NET](./set-image-size-pdf-aspose-dotnet/)
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
-
-
-
-
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
 
@@ -660,7 +622,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
@@ -675,7 +636,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
-
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -725,10 +685,6 @@ Leer hoe u afbeeldingen in PDF-documenten efficiënt kunt vervangen met Aspose.P
 ### [Hoe u de afbeeldingsgrootte in een PDF instelt met Aspose.PDF voor .NET](./set-image-size-pdf-aspose-dotnet/)
 Leer hoe u de afbeeldingsgroottes in PDF's kunt aanpassen met Aspose.PDF voor .NET, ideaal voor het maken van professionele documenten en presentaties.
 
-
-
-
-
 ### [Efficiënte PDF-afbeeldingsidentificatie met Aspose.PDF voor .NET](./master-image-identification-aspose-pdf-net/)
 Leer hoe u grijswaarden- en RGB-afbeeldingen in PDF's kunt identificeren met Aspose.PDF voor .NET. Deze tutorial behandelt installatie, beeldextractie en prestatietips.
 
@@ -771,7 +727,6 @@ Leer hoe u afbeeldingsheaders toevoegt aan uw PDF-documenten met Aspose.PDF voor
 ### [Een afbeeldingstempel toevoegen aan PDF-headers met Aspose.PDF voor .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Leer hoe u met Aspose.PDF voor .NET afbeeldingsstempels aan uw PDF-headers kunt toevoegen. Zo versterkt u uw merkidentiteit en professionaliteit.
 
-
 ### [Een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET: een uitgebreide handleiding](./add-image-stamp-pdf-aspose-dotnet/)
 Leer hoe u beeldstempels, zoals logo's of watermerken, aan uw PDF's toevoegt met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, implementatie en praktische toepassingen.
 
@@ -786,7 +741,6 @@ Leer hoe u toegankelijke, getagde PDF's met ingesloten afbeeldingen maakt met As
 
 ### [Transparante rechthoeken maken in PDF's met Aspose.PDF voor .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Leer hoe u uw PDF-documenten kunt verbeteren door rechthoeken met alfatransparantie te maken met Aspose.PDF voor .NET. Volg deze stapsgewijze handleiding.
-
 
 ### [Afbeeldingen uit PDF-bestanden verwijderen met Aspose.PDF voor .NET - Complete handleiding](./delete-images-aspose-pdf-net/)
 Leer hoe u efficiënt afbeeldingen uit PDF-bestanden verwijdert met Aspose.PDF voor .NET. Deze handleiding behandelt de installatie, codevoorbeelden en aanbevolen procedures.
@@ -839,7 +793,6 @@ Leer hoe u met Aspose.PDF aangepaste ExtGState‑instellingen toevoegt aan PDF's
 ### [Grafische status toevoegen aan PDF met Aspose.PDF in C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Leer hoe u de graphics state van een PDF kunt beheren met Aspose.PDF in C#.
 
-
 ## Aanvullende bronnen
 
 - [Aspose.PDF voor Netdocumentatie](https://docs.aspose.com/pdf/net/)
@@ -847,11 +800,3 @@ Leer hoe u de graphics state van een PDF kunt beheren met Aspose.PDF in C#.
 - [Download Aspose.PDF voor Net](https://releases.aspose.com/pdf/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 250
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selecionar botão de opção no documento PDF
 
 ## Introdução
@@ -117,11 +111,3 @@ Sim, você pode verificar qual botão de opção está selecionado no momento le
 
 ### Preciso de uma licença para usar o Aspose.PDF para .NET?  
 Sim, o Aspose.PDF requer uma licença para funcionalidade completa. Você pode obter uma [licença temporária](https://purchase.aspose.com/temporary-license/) ou usar um [teste gratuito](https://releases.aspose.com/) para começar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

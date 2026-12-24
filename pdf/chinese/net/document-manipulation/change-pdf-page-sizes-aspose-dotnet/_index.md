@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 更改 PDF 页面大小
 
 ## 介绍
@@ -178,12 +171,3 @@ Console.WriteLine($"New Page Size: {size}");
 
 **5. 使用 Aspose.PDF 时如何处理许可问题？**
 - 按照步骤获取临时或完整许可证 [Aspose](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

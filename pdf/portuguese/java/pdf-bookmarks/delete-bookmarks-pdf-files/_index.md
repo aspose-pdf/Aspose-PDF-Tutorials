@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir marcadores de arquivos PDF
-
 
 ## Introdução à exclusão de favoritos de arquivos PDF usando Aspose.PDF para Java
 
@@ -154,11 +147,3 @@ Aspose.PDF para Java é uma biblioteca comercial e pode exigir uma licença para
 ### Onde posso encontrar mais documentação e recursos do Aspose.PDF para Java?
 
 Você pode encontrar documentação e recursos abrangentes para Aspose.PDF para Java no link de documentação do Aspose: [Aspose.PDF para documentação Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

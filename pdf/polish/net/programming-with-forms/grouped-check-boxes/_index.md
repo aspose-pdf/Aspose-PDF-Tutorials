@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zgrupowane pola wyboru w dokumencie PDF
 
 ## Wstęp
@@ -166,11 +160,3 @@ Tak, możesz modyfikować właściwości, takie jak styl obramowania, szerokoś�
 
 ### Czy można używać obrazków jako przycisków radiowych?
 Tak, Aspose.PDF pozwala na używanie niestandardowych obrazów jako przycisków radiowych poprzez ustawienie `Appearance` właściwość każdej opcji przycisku radiowego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

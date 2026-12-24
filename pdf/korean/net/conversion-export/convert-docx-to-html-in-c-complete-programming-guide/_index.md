@@ -48,10 +48,6 @@ title: C#에서 docx를 HTML로 변환하기 – 완전 프로그래밍 가이�
 url: /ko/net/conversion-export/convert-docx-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 docx를 html로 변환하기 – 완전 프로그래밍 가이드
 
 머리를 쥐어뜯지 않고 **convert docx to html** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 웹 미리보기 기능을 구축하든, 레거시 콘텐츠를 마이그레이션하든, 혹은 브라우저에서 Word 문서를 빠르게 표시해야 하든, DOCX 파일을 HTML로 변환하는 것은 흔한 장애물입니다.
@@ -238,8 +234,3 @@ A: 출력 인코딩이 UTF‑8인지 확인하세요(Aspose.Words의 기본값).
 - [Aspose.PDF를 사용한 C#에서 HTML을 PDF로 변환하기: 완전 가이드](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
 - [Aspose.PDF for .NET을 사용한 PDF를 HTML로 변환하기: 스트림 출력 가이드](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [Aspose.PDF를 사용한 .NET에서 사용자 지정 이미지 경로로 PDF를 HTML로 변환하기](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

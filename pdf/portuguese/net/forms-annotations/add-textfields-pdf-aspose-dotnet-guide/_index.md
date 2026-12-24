@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar campos de texto a formulários PDF usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -171,11 +164,3 @@ Os próximos passos podem incluir a exploração de recursos adicionais do Aspos
 - **Teste grátis**: [Experimente o Aspose.PDF gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

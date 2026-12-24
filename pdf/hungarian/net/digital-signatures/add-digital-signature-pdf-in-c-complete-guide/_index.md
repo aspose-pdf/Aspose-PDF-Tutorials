@@ -24,10 +24,6 @@ title: Digitális aláírás hozzáadása PDF-hez C#-ban – Teljes útmutató
 url: /hu/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírás hozzáadása PDF-hez C#‑ban – Teljes útmutató
 
 Valaha szükséged volt már **digitális aláírás PDF-hez** egy .NET projektben, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanabba a falba ütközik, amikor először próbál egy PDF-et tanúsítvánnyal aláírni. A jó hír? Elég egyszerű, ha megvannak a megfelelő elemek, és néhány kódsorral **PDF aláírása tanúsítvánnyal** meg tudod valósítani.
@@ -204,8 +200,3 @@ Most már tudod, hogyan **adj digitális aláírást PDF-hez** C#‑ban egy PFX 
 Készen állsz a következő lépésre? Próbáld meg PDF-ek aláírását egy web‑API‑ban, ahol a felhasználók feltölthetnek egy dokumentumot és azonnal megkaphatják az aláírt példányt, vagy fedezd fel az időbélyegző‑szolgáltatásokat, hogy megbízható időforrást ágyazz be az aláírásaidba. Mindkét téma természetesen kibővíti a **PDF aláírása tanúsítvánnyal** és a **PKCS7 leválasztott aláírás létrehozása** koncepciókat, amelyeket itt bemutattunk.
 
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

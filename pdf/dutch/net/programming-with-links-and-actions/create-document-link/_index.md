@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentkoppeling maken
 
 ## Invoering
@@ -160,11 +154,3 @@ U kunt contact opnemen via de [Aspose Ondersteuningsforum](https://forum.aspose.
 
 ### Hoe verkrijg ik een tijdelijk rijbewijs?
 U kunt een tijdelijke licentie verkrijgen via de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

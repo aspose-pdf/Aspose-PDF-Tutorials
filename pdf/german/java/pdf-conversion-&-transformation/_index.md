@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Konvertierung und -Transformation
-
 
 ## Einführung in Aspose.PDF für Java
 
@@ -75,11 +68,3 @@ Erfahren Sie, wie Sie die PDF-Interaktivität mit JavaScript mithilfe von Aspose
 Erfahren Sie, wie Sie mit Aspose.PDF für Java Ebenen zu einer PDF-Datei hinzufügen. Diese Schritt-für-Schritt-Anleitung enthält Quellcode und erklärt die einfache PDF-Bearbeitung.
 ### [Inhaltsverzeichnis zu einer vorhandenen PDF-Datei in Java hinzufügen](./add-table-of-contents-to-existing-pdf-in-java/)
 Erfahren Sie, wie Sie mit Aspose.PDF für Java ein Inhaltsverzeichnis zu einer PDF-Datei hinzufügen. Optimieren Sie die Dokumentnavigation mit dieser Schritt-für-Schritt-Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

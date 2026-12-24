@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 페이지 색상 결정
 
 ## 소개
@@ -132,11 +126,3 @@ C#에 대한 기본 지식과 .NET에 대한 지식만 있으면 충분합니다
 
 ### 막히면 어디에서 도움을 받을 수 있나요?
 Aspose 지원 포럼을 사용할 수 있습니다. [여기](https://forum.aspose.com/c/pdf/10) 어려움에 직면했을 때 도움을 드리겠습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

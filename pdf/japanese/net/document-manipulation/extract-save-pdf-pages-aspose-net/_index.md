@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して特定の PDF ページを抽出して保存する方法
 
 ## 導入
@@ -157,11 +150,3 @@ Aspose.PDF for .NET を使用して特定のPDFページを抽出して保存す
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 これらのリソースを活用して、Aspose.PDF for .NET に関する知識と能力を広げ、あらゆる PDF の課題に対処できる準備を整えましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

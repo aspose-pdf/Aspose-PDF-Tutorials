@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestämma förloppet för PDF-filen
 
 ## Introduktion
@@ -109,7 +103,6 @@ Console.ReadLine();
 
 Grattis! Du har just lärt dig hur du avgör hur en PDF-konvertering fortskrider med Aspose.PDF för .NET. Genom att följa dessa enkla steg kan du effektivt integrera PDF-manipuleringsfunktioner i dina applikationer. Kom ihåg att det här biblioteket erbjuder en mängd olika funktioner utöver bara konverteringsförloppet, så tveka inte att utforska dess omfattande dokumentation. [här](https://reference.aspose.com/pdf/net/).
 
-
 ## Vanliga frågor
 
 ### Vad är Aspose.PDF för .NET?  
@@ -126,11 +119,3 @@ Absolut! Du kan hitta community-stöd på Aspose-forumet. [här](https://forum.a
 
 ### Hur får jag en tillfällig licens för Aspose.PDF?  
 För att begära en tillfällig licens för utvärdering kan du följa den här länken: [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить ширину таблицы в PDF-файле
 
 ## Введение
@@ -140,11 +134,3 @@ Aspose.PDF для .NET — мощная библиотека, предназна
 
 ### Каковы системные требования для Aspose.PDF?  
 Вам нужна среда разработки, совместимая с .NET. Конкретные требования можно найти на [Страница документации Aspose](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

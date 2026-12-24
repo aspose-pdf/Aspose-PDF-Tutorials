@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat vytváření barevných odkazů v PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -180,11 +173,3 @@ Prozkoumejte další funkce Aspose.PDF nebo experimentujte s různými konfigura
 - **Fórum podpory:** [Podpora komunity Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu můžete vylepšit své PDF soubory interaktivními a vizuálně atraktivními odkazy. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

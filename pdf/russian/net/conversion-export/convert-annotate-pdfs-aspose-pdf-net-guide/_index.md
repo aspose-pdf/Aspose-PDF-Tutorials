@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте и аннотируйте PDF-файлы с помощью Aspose.PDF для .NET: подробное руководство
 
 Эффективное управление цифровыми документами сегодня необходимо для предприятий и частных лиц. Преобразование файлов PDF в изображения или выделение текста повышает видимость и удобство использования документа. В этом руководстве показано, как использовать **Aspose.PDF для .NET** для этих задач.
@@ -187,11 +180,3 @@ using (MemoryStream ms = new MemoryStream())
 ## Раздел часто задаваемых вопросов
 1. **Могу ли я преобразовать все страницы PDF-файла в изображения?**
    Да, пройдитесь по каждой странице и примените процесс конвертации для извлечения изображений с каждой страницы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

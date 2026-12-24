@@ -60,10 +60,6 @@ title: Как тегировать PDF с помощью Aspose.Pdf – Полн
 url: /ru/net/programming-with-tagged-pdf/how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить теги в PDF с помощью Aspose.Pdf – Полное руководство по программированию
 
 Когда‑то задумывались **как добавить теги в PDF**, чтобы программы чтения с экрана могли воспринимать его как нативный документ? Вы не одиноки. Доступность уже не просто «приятное дополнение» — это обязательное требование для современных приложений, а самый быстрый способ достичь её — **программно добавить теги в PDF**. В этом руководстве мы пройдём все шаги по **созданию доступных PDF**‑файлов и **сохранению доступного PDF** с помощью мощной библиотеки Aspose.Pdf для .NET.
@@ -270,8 +266,3 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 - [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
 - [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
 - [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

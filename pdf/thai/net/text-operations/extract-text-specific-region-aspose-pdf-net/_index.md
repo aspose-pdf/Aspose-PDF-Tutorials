@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกข้อความจากพื้นที่เฉพาะในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ .NET
 
 การแยกข้อความจากพื้นที่ที่กำหนดในไฟล์ PDF อาจมีความซับซ้อน แต่มีความสำคัญสำหรับงานต่างๆ เช่น การแยกข้อมูลและการวิเคราะห์เนื้อหา บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.PDF สำหรับ .NET เพื่อแยกข้อความจากพื้นที่เฉพาะบนหน้า
@@ -149,12 +142,3 @@ A: ใช่ คุณสามารถใช้เวอร์ชันทด�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna uspořádání obsahu pomocí nahrazování textu
 
 ## Zavedení
@@ -138,11 +132,3 @@ Aspose.PDF také nabízí různé metody pro manipulaci s obrázky.
 
 ### Jak získám podporu pro Aspose.PDF?
 Pomoc najdete na jejich [fórum podpory](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

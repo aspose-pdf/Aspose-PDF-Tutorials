@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar texto com sombreamento de gradiente no Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -156,11 +149,3 @@ A: Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10) para a
 - **Licença Temporária**: Solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/)
 
 Embarque hoje mesmo em sua jornada para dominar a manipulação de PDF no .NET e descubra infinitas possibilidades com o Aspose.PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

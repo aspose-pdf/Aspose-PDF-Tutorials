@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء ملفات PDF المُعلَّمة والتحقق من صحتها من أجل إمكانية الوصول إليها باستخدام Aspose.PDF لـ .NET
 
 إنشاء مستندات PDF سهلة الوصول أمرٌ أساسي لتوافق قارئ الشاشة، بما يتوافق مع معايير إمكانية الوصول مثل PDF/UA. سيساعدك هذا الدليل على استخدام Aspose.PDF لـ .NET لإنشاء ملفات PDF مُعلَّمة والتحقق من توافقها، مما يُحسّن إمكانية الوصول إلى المستندات.
@@ -180,11 +173,3 @@ Ensuring tagged PDFs comply with PDF/UA standards is vital for accessibility.
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 استمتع بملفات PDF التي يمكن الوصول إليها واجعل المحتوى الخاص بك مفهومًا عالميًا باستخدام Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

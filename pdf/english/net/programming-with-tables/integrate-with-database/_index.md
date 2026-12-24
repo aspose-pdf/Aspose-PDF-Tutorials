@@ -7,12 +7,6 @@ weight: 120
 url: /net/programming-with-tables/integrate-with-database/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrate With Database In PDF File
 
 ## Introduction
@@ -164,7 +158,6 @@ To wrap up our process, it’s always nice to have a confirmation message that t
 Console.WriteLine("\nDatabase integrated successfully.\nFile saved at " + dataDir);
 ```
 
-
 ## Conclusion
 
 And there you have it! You’ve learned how to integrate data from a database seamlessly into a PDF file using Aspose.PDF for .NET. By following these steps, you can create dynamic documents that are not only functional but also visually appealing. So, the next time you need to generate reports or any document that requires structured data, remember this tutorial.
@@ -185,11 +178,3 @@ A temporary license allows you to use the software with all features unlocked fo
 
 ### Is the data format customizable in the PDF?
 Yes! Aspose.PDF provides various customization options for tables, including cell formatting, fonts, colors, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

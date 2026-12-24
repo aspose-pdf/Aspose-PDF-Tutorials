@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo tài liệu PDF có bảng bằng Aspose.PDF cho Java
 
 Việc tạo các tài liệu PDF chuyên nghiệp và có cấu trúc tốt là rất quan trọng trong môi trường kỹ thuật số ngày nay, nơi mà tài liệu và chia sẻ thông tin là chìa khóa. Với Aspose.PDF for Java, bạn có thể tạo PDF hiệu quả bao gồm các bảng được sắp xếp gọn gàng. Hướng dẫn toàn diện này hướng dẫn bạn thiết lập môi trường và tạo tài liệu PDF bằng Java.
@@ -193,11 +188,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Với các tài nguyên này và hướng dẫn ở trên, bạn đã được trang bị đầy đủ để bắt đầu tạo tài liệu PDF động bằng Aspose.PDF cho Java. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

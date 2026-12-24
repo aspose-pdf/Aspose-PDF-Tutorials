@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat PDF Bertag yang Dapat Diakses dengan Aspose.PDF untuk Java: Panduan Langkah demi Langkah
 
 Membuat dokumen PDF yang mudah diakses sangat penting untuk memastikan bahwa setiap orang, termasuk pengguna dengan disabilitas, dapat mengakses konten Anda secara efektif. Tutorial ini akan memandu Anda melalui proses pembuatan dokumen PDF yang diberi tag menggunakan Aspose.PDF untuk Java. Dengan mengikuti langkah-langkah ini, Anda akan mempelajari cara meningkatkan aksesibilitas dan memperbaiki struktur file PDF Anda.
@@ -179,11 +174,3 @@ Jelajahi lebih jauh dengan mengintegrasikan elemen yang lebih kompleks seperti d
 - [Forum Dukungan](https://forum.aspose.com/c/pdf/10)
 
 Mulailah membuat PDF yang mudah diakses hari ini dan tingkatkan jangkauan dokumen Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

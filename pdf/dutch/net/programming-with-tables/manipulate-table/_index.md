@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel manipuleren in PDF-bestand
 
 ## Invoering
@@ -150,11 +144,3 @@ Aspose.PDF is niet gratis, maar je kunt het proberen met een [tijdelijke licenti
 
 ### Hoe installeer ik Aspose.PDF voor .NET?  
 U kunt Aspose.PDF eenvoudig installeren via NuGet Package Manager in Visual Studio of downloaden van de [Aspose PDF-downloadpagina](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

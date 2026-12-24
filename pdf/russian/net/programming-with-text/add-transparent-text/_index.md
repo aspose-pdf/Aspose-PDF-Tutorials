@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить прозрачный текст в PDF-файл
 
 ## Введение
@@ -163,11 +157,3 @@ doc.Save(dataDir);
 
 ### Можно ли добавить несколько прозрачных текстовых фрагментов?  
 Конечно! Вы можете создать и добавить несколько `TextFragment` экземпляры с разным уровнем прозрачности и текстовым содержимым.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,23 +79,11 @@ og_description: Lihat cara melewatkan area yang dipilih dalam perbandingan PDF b
 og_image_alt: Panduan yang menunjukkan perbandingan PDF berdampingan dengan wilayah persegi panjang yang dikecualikan menggunakan Aspose.Pdf untuk .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan PDF sambil Mengabaikan Area Spesifik menggunakan Aspose.Pdf untuk .NET
 Tutorial ini menunjukkan cara membandingkan dua dokumen PDF berdampingan dengan Aspose.Pdf untuk .NET sambil mengecualikan wilayah persegi panjang yang ditentukan dari analisis. Dengan mendefinisikan area yang dikecualikan di setiap file, PDF diff yang dihasilkan menyoroti hanya perubahan yang penting, sehingga lebih mudah fokus pada perbedaan yang relevan.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/document-manipulation/exclude-areas" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: Aspose.Pdf secara diam-diam mengabaikan persegi panjang yang berada sepenuhny
 
 **Q: Bagaimana saya dapat mengecualikan wilayah yang sama pada setiap halaman PDF?**  
 A: Array `ExcludeAreas` berlaku per halaman, jadi Anda perlu menambahkan `Rectangle` yang sama ke koleksi setiap halaman (misalnya, loop melalui `pdf.Pages` dan tetapkan array) sebelum memanggil `SideBySidePdfComparer.Compare`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

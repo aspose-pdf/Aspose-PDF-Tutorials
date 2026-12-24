@@ -46,10 +46,6 @@ title: Wie man Bates‑Nummerierung in PDF mit Aspose hinzufügt – Schritt‑f
 url: /de/net/programming-with-stamps-and-watermarks/how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bates‑Nummerierung in PDF mit Aspose hinzufügt – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Bates‑Nummerierung** zu einem juristischen Dokument hinzufügt, ohne stundenlang in einer GUI zu verbringen? Sie sind nicht allein. In vielen Kanzleien, Regierungsbehörden und sogar großen Unternehmen ist das Stempeln jeder Seite mit einer eindeutigen Kennung eine tägliche Aufgabe – doch eine einzige Zeile C# kann das zu einem Kinderspiel machen.
@@ -268,14 +264,8 @@ Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn, hinterlassen Sie einen
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET&#58; Ein vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Wie man Seitenzahl‑Stempel in PDFs mit Aspose.PDF für .NET hinzufügt | Wasserzeichen & Hintergründe](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
 - [Wie man Seitenzahlen in PDFs anpasst und hinzufügt mit Aspose.PDF für .NET | Dokumenten‑Manipulations‑Leitfaden](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

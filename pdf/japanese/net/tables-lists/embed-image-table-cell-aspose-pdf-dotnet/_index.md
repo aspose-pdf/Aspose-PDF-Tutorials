@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して表のセルに画像を埋め込む方法: 実践ガイド
 
 ## 導入
@@ -199,11 +192,3 @@ A5: もちろんです！枠線のスタイルと太さをカスタマイズす�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF を使用して PDF 操作をマスターし、アプリケーションを次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

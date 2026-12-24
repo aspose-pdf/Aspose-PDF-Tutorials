@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm HTML bằng DOM và ghi đè nội dung trong Java
-
 
 ## Giới thiệu
 
@@ -105,12 +98,3 @@ Trong hướng dẫn này, chúng ta đã học cách thêm nội dung HTML vào
 
 ### 5. Có thư viện Java nào khác để làm việc với PDF không?
    Trong khi Aspose.PDF for Java là một lựa chọn mạnh mẽ, bạn có thể khám phá các thư viện thay thế như iText và PDFBox để làm việc với PDF trong Java. Mỗi thư viện có các tính năng và khả năng riêng, vì vậy hãy chọn thư viện phù hợp nhất với nhu cầu của dự án bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

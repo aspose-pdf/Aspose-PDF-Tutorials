@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-sida till TIFF
 
 ## Introduktion
@@ -142,11 +136,3 @@ Ja, genom att justera sidintervallet och TIFF-inställningarna kan du generera e
 
 ### Hur kan jag hoppa över tomma sidor under konvertering?
 Ställ in `SkipBlankPages` egendom i `TiffSettings` till `true` för att automatiskt utelämna tomma sidor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

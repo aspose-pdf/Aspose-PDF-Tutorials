@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle im PDF-Dokument rendern
 
 ## Einführung
@@ -181,11 +175,3 @@ Ja, die Testversion kann gewisse Einschränkungen aufweisen, z. B. das Hinzufüg
 
 ### Wo finde ich weitere Informationen zu den Funktionen von Aspose.PDF?  
 Sie können die umfassende Dokumentation erkunden, die verfügbar ist [Hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

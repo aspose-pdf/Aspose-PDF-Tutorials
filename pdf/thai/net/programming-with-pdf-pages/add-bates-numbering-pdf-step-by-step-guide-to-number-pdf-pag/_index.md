@@ -23,10 +23,6 @@ title: เพิ่มหมายเลขบาเทสใน PDF – คู�
 url: /th/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Bates Numbering PDF – คำแนะนำเต็ม C#
 
 เคยต้องการ **add bates numbering pdf** ไฟล์แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—ทีมกฎหมาย, ผู้ตรวจสอบ, และผู้จัดเก็บเอกสารต่างก็เผชิญกับปัญหาเดียวกัน ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และไลบรารี Aspose.Pdf คุณสามารถ **number pdf pages** ได้โดยอัตโนมัติ และคุณยังได้รับความยืดหยุ่นในการ **add sequential pdf numbers** ด้วยคำนำหน้า, คำต่อท้าย, และตำแหน่งที่กำหนดเอง
@@ -235,8 +231,3 @@ A: Absolutely. The same code works in .NET Core, .NET 5+, and .NET Framewo
 อย่าลังเลทดลอง, แบ่งปันผลลัพธ์, หรือถามคำถามในคอมเมนต์ ขอให้เขียนโค้ดสนุกและ PDF ของคุณถูกจัดทำดัชนีอย่างสมบูรณ์!
 
 ![ภาพหน้าจอของหน้า PDF ที่มีหมายเลข Bates อยู่มุมล่าง‑ขวา](https://example.com/images/bates-numbered.png "ตัวอย่าง add bates numbering pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

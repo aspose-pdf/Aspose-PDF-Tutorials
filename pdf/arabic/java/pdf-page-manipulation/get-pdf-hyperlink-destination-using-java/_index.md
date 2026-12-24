@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على وجهة ارتباط تشعبي لملف PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -93,11 +86,3 @@ Aspose.PDF for Java هي مكتبة تجارية، ولكن يمكنك استك�
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.PDF لـJava؟
 
 يمكنك العثور على وثائق مفصلة لـ Aspose.PDF لـ Java على [هنا](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

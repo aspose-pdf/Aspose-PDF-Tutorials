@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用したPDFのカスタムタグ名
-
 
 このステップバイステップガイドでは、Aspose.PDF for Javaを使用してJavaでPDFドキュメントにカスタムタグ名を設定する手順を詳しく説明します。カスタムタグ名はPDFドキュメントのアクセシビリティを向上させ、障がいのある方にとってより使いやすいものにするのに役立ちます。
 
@@ -111,11 +104,3 @@ Aspose.PDF for Java で、より高度な機能を試したり、PDF をさら�
 
 ### 5. カスタム タグ名を選択するためのベスト プラクティスはありますか?
 コンテンツを正確に説明するタグ名を選択し、一貫性と明確さを保つためにアクセシビリティ ガイドラインに従います。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

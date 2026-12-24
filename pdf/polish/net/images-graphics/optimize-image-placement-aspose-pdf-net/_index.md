@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie optymalizacji rozmieszczenia obrazów za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -185,12 +178,3 @@ Eksploruj dalej, integrując funkcjonalności Aspose.PDF z większymi projektami
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Rozpocznij swoją podróż, aby zoptymalizować rozmieszczenie obrazów w plikach PDF z pewnością siebie, korzystając z Aspose.PDF dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

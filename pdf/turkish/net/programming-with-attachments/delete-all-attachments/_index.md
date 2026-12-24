@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasındaki Tüm Ekleri Sil
 
 ## giriiş
@@ -128,11 +122,3 @@ Aspose.PDF ücretsiz deneme sunuyor ancak tam işlevsellik için bir lisans sat�
 
 ### Sorun yaşarsam nasıl destek alabilirim?
 Aspose topluluğundan yardım isteyebilirsiniz [destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

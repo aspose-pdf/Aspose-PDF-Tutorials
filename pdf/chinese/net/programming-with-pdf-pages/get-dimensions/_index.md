@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 PDF 页面尺寸
 
 ## 介绍
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 现在，页面尺寸将根据新的方向进行更新。这就像在手机上旋转照片一样——宽度突然变成了高度，反之亦然。
 
-
 ## 结论
 
 恭喜！您已成功学习了如何使用 Aspose.PDF for .NET 获取和修改 PDF 页面尺寸。现在，您应该能够加载 PDF、检查其页面尺寸，甚至根据需要旋转页面。
@@ -127,11 +120,3 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 ### 在哪里可以找到有关 Aspose.PDF for .NET 的更多信息？
 您可以访问 [文档在这里](https://reference.aspose.com/pdf/net/) 了解更多详细信息和高级用例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

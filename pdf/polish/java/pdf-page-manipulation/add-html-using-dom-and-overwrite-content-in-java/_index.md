@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj HTML za pomocą DOM i nadpisz zawartość w Javie
-
 
 ## Wstęp
 
@@ -105,12 +98,3 @@ tym samouczku nauczyliśmy się, jak dodawać zawartość HTML do dokumentu PDF 
 
 ### 5. Czy istnieją inne biblioteki Java do pracy z plikami PDF?
    Podczas gdy Aspose.PDF dla Javy jest solidnym wyborem, możesz zbadać alternatywne biblioteki, takie jak iText i PDFBox, do pracy z plikami PDF w Javie. Każda biblioteka ma swoje unikalne funkcje i możliwości, więc wybierz tę, która najlepiej odpowiada potrzebom Twojego projektu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

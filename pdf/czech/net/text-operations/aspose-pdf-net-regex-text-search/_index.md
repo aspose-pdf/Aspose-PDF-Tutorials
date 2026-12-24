@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vyhledávání textu v PDF pomocí regulárních výrazů v Aspose.PDF .NET
 
 **Zavedení**
@@ -185,11 +178,3 @@ Dalšími kroky by mohlo být prozkoumání pokročilejších funkcí Aspose.PDF
 - **Podpora:** [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Tato komplexní příručka by vám měla poskytnout znalosti pro integraci textového vyhledávání založeného na regulárních výrazech do vašich úloh zpracování PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

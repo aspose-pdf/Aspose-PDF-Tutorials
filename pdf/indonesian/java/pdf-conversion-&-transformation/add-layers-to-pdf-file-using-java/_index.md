@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Lapisan ke File PDF menggunakan Java
 
 Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara menambahkan lapisan ke berkas PDF menggunakan Java dengan pustaka Aspose.PDF untuk Java. Lapisan, yang juga dikenal sebagai grup konten opsional (OCG), memungkinkan Anda mengatur konten dalam dokumen PDF dan mengontrol visibilitasnya. Ini dapat sangat berguna saat Anda ingin membuat PDF interaktif atau memberikan tampilan berbeda dari dokumen yang sama.
@@ -116,13 +110,4 @@ Anda dapat menerapkan properti yang berbeda ke setiap lapisan dengan mengakses p
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh untuk Aspose.PDF untuk Java?
 Anda dapat menemukan dokumentasi lengkap dan contoh kode untuk Aspose.PDF untuk Java di situs web Aspose: [Dokumentasi Aspose.PDF untuk Java](https://reference.aspose.com/pdf/java/).
 
-
 Dalam panduan lengkap ini, kami telah membahas proses penambahan lapisan ke berkas PDF menggunakan Java dengan Aspose.PDF untuk Java. Anda telah mempelajari cara menyiapkan lingkungan pengembangan, mengintegrasikan pustaka, membuat dokumen PDF, menambahkan lapisan, mengaturnya, dan menyimpan PDF yang dimodifikasi. Kami harap tutorial ini informatif dan bermanfaat untuk kebutuhan manipulasi PDF Anda. Jika Anda memiliki pertanyaan lebih lanjut, silakan lihat Tanya Jawab Umum atau kunjungi dokumentasi Aspose.PDF untuk Java untuk keterangan lebih rinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

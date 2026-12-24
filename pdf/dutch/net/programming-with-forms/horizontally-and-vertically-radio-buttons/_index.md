@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Horizontaal en verticaal keuzerondjes
 
 ## Invoering
@@ -141,11 +135,3 @@ Absoluut! Aspose.PDF ondersteunt verschillende formulierelementen, waaronder tek
 
 ### Waar kan ik Aspose.PDF voor .NET kopen?
 U kunt Aspose.PDF voor .NET kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

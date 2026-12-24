@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF의 북마크 제목 및 스타일을 업데이트하는 방법
 ## 소개
 북마크를 사용자 지정하여 PDF 문서의 시각적인 매력을 향상하세요. Aspose.PDF for .NET을 사용하면 북마크 제목을 업데이트하고 기울임꼴 및 굵게와 같은 스타일을 손쉽게 적용할 수 있습니다. 이 튜토리얼에서는 Aspose.PDF를 사용하여 PDF 북마크를 효율적으로 업데이트하는 방법을 안내합니다.
@@ -141,11 +134,3 @@ A5: 파일 작업 중 발생하는 오류를 우아하게 관리하기 위해 �
 - **무료 체험:** [Aspose.PDF 무료 평가판](https://releases.aspose.com/pdf/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose PDF 포럼에 가입하세요](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

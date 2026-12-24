@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren von Text aus Stempelanmerkungen in PDFs mit Aspose.PDF Java
 
 ## Einführung
@@ -169,11 +164,3 @@ Bereit loszulegen? Tauchen Sie ein in die [Aspose.PDF-Dokumentation](https://ref
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Viel Spaß beim Programmieren und erkunden Sie die Welt der PDF-Bearbeitung mit Aspose.PDF für Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

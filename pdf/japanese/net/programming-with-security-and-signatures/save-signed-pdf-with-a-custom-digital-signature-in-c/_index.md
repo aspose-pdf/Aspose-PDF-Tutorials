@@ -32,10 +32,6 @@ title: C#でカスタムデジタル署名を使用して署名済みPDFを保�
 url: /ja/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム デジタル署名で PDF を保存する（C#）
 
 プログラムで **署名済み PDF** ファイルを保存する必要がある場合、本ガイドでは完全なソリューションを示します。Aspose.PDF を使用してデジタル署名 PDF を追加し、独自のプライベートキー ロジックを組み込み、最終的なドキュメントをディスクに書き込む方法を学びます。
@@ -209,8 +205,3 @@ PDF を保護する準備はできましたか？コードを実装し、プレ�
 - [How to Verify Signature in PDF using C# – Complete Aspose Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Validate Digital Signature PDF in C# – Complete Aspose-Pdf Guide](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

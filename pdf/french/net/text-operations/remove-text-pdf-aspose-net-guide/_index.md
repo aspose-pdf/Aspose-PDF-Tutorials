@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet pour supprimer tout le texte des fichiers PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -178,11 +171,3 @@ A5 : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) p
 - **Acheter une licence :** Sécurisez votre licence [ici](https://purchase.aspose.com/buy)
 - **Essai gratuit et licences temporaires :** Disponible chez [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/) et [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** Besoin d'aide ? Contactez-nous via le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

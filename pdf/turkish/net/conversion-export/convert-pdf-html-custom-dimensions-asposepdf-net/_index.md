@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET kullanarak PDF Sayfa Boyutları Nasıl Ayarlanır ve HTML'ye Nasıl Dönüştürülür
 
 ## giriiş
@@ -205,11 +198,3 @@ Bir sonraki adım olarak Aspose.PDF'nin sunduğu ek özellikleri keşfedin veya 
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemeyle özellikleri test edin veya geçici bir lisans talep edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Bu eğitim, projelerinizde Aspose.PDF for .NET'i etkili bir şekilde kullanmanız için gereken bilgi ve araçları sağlamayı amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

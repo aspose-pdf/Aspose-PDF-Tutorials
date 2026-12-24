@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-Stile und -Formatierung
-
 
 PDF-Stile und -Formatierung sind wesentliche Aspekte für die Erstellung optisch ansprechender und professioneller PDF-Dokumente. In dieser Tutorial-Reihe vertiefen wir uns eingehend mit diesen Themen und nutzen dabei die Leistungsfähigkeit von Aspose.PDF für Java. Egal, ob Sie Entwickler sind und Ihre PDF-Bearbeitungsfähigkeiten verbessern möchten, oder Designer, der die Dokumentästhetik optimieren möchte – diese Tutorials sind Ihr Einstieg in die Beherrschung von PDF-Stilen und -Formatierung mit Java.
 
@@ -45,11 +38,3 @@ Lernen Sie, Tabellen in PDF-Dokumenten mit Java und Aspose.PDF zu formatieren. E
 Erfahren Sie, wie Sie PDF-Tabellenzeilen in Java mit Aspose.PDF für Java formatieren. Passen Sie Farben an, fügen Sie Rahmen hinzu und vieles mehr in dieser umfassenden Anleitung.
 ### [Textstruktur in PDF mit Java formatieren](./style-text-structure-in-pdf-using-java/)
 Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie Textstrukturen in PDFs mit Java formatieren. Passen Sie Schriftarten, Farben, Hyperlinks und mehr für professionell wirkende Dokumente an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

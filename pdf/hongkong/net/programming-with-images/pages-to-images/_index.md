@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 頁面轉圖像
 
 ## 介紹
@@ -164,11 +158,3 @@ System.Console.WriteLine("PDF pages are converted to individual images successfu
 
 ### 在哪裡可以找到對 Aspose.PDF 的支援？
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10) 以獲得有關任何問題或疑問的協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

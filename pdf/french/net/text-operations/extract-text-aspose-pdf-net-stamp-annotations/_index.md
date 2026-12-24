@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraire du texte des annotations de tampons à l'aide d'Aspose.PDF .NET : Guide complet pour les développeurs C#
 
 ## Introduction
@@ -153,11 +146,3 @@ Découvrez d'autres fonctionnalités d'Aspose.PDF, comme le filigrane ou le remp
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

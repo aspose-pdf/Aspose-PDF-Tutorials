@@ -6,12 +6,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmazione con titoli
 
 tutorial di Aspose.PDF per .NET ti guideranno passo dopo passo nella programmazione con le intestazioni nei tuoi documenti PDF. Scopri come aggiungere, formattare e manipolare le intestazioni per migliorare la struttura dei tuoi file PDF.
@@ -20,16 +14,6 @@ Esplora le funzionalità di Aspose.PDF per .NET con tutorial dedicati. Impara a 
 
 ## Tutorial
 
-{{< tutorial-card link="./add-heading/" title="Aggiungi Intestazione, Lingua e Titolo a un PDF usando Aspose.PDF per .NET" imgSrc="./add-heading/images/thumb.png" >}}
-
 | Titolo | Descrizione |
 | --- | --- | 
 | [Applica stile numero nel file PDF](./apply-number-style/) | Scopri come applicare diversi stili di numeri (numeri romani, alfabetici) alle intestazioni di un PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata.   
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

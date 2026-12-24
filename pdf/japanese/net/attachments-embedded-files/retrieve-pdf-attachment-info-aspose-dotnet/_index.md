@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF 添付ファイル情報を取得する方法
 
 ## 導入
@@ -161,11 +154,3 @@ if (fileSpecification.Params != null)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 このガイドを読めば、Aspose.PDF for .NET を使って PDF 添付ファイルを効果的に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

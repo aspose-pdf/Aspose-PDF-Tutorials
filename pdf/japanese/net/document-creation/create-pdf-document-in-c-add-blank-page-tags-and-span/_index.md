@@ -22,10 +22,6 @@ title: C#でPDF文書を作成 – 空白ページ、タグ、スパンを追加
 url: /ja/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF ドキュメントを作成 – 空白ページ、タグ、スパンの追加
 
 C# で **create pdf document** が必要だったことはありますか、でもどこから始めればいいか分からなかったことはありませんか？  
@@ -208,8 +204,3 @@ namespace PdfDemo
 ---
 
 *コーディングを楽しんでください！問題が発生したら、下にコメントを残してください。トラブルシューティングをお手伝いします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

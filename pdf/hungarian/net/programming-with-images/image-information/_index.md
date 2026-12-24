@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képinformációk a PDF fájlban
 
 ## Bevezetés
@@ -150,7 +144,6 @@ Itt ellenőrizzük, hogy az operátor felelős-e a kép rajzolásáért. Ha igen
 
 Gratulálunk! Most létrehozott egy működő példát arra, hogyan lehet képinformációkat kinyerni egy PDF-fájlból az Aspose.PDF for .NET segítségével. Ez a képesség hihetetlenül hasznos lehet azoknak a fejlesztőknek, akiknek PDF-dokumentumokat kell elemezniük vagy manipulálniuk különféle alkalmazásokhoz, például jelentéskészítéshez, adatkinyeréshez vagy akár egyéni PDF-megjelenítőkhöz. 
 
-
 ## GYIK
 
 ### Mi az Aspose.PDF könyvtár?
@@ -167,11 +160,3 @@ Igen, az Aspose termékeket kereskedelmi célra is használhatja. A licencelés�
 
 ### Hogyan kaphatok támogatást az Aspose-hoz?
 Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

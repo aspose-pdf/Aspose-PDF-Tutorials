@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中實現帶有螢幕註解的互動式 PDF
 ## 介紹
 透過螢幕註釋嵌入視訊或音訊等多媒體內容，將靜態 PDF 文件轉變為動態體驗。本綜合教學將指導您如何使用強大的 Aspose.PDF 庫在 .NET 中實現螢幕註解。
@@ -143,11 +136,3 @@ using (Stream source = data.Contents)
 - [免費試用](https://releases.aspose.com/pdf/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

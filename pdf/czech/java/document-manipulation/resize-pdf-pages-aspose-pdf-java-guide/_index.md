@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Změna velikosti stránek PDF pomocí Aspose.PDF Java: Průvodce vývojáře k automatizované správě rozvržení
 
 ## Zavedení
@@ -196,11 +191,3 @@ A2: Můžete si zvolit změnu velikosti všech stránek nebo konkrétních strá
 
 **Q3: Jak mám řešit výjimky během zpracování PDF?**
 A3: Používejte bloky try-catch kolem kódu, abyste elegantně zpracovali případné chyby a poskytli informativní zprávy pro řešení problémů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: AsposeでPDFからフォントを削除する – ステップバイス�
 url: /ja/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからフォントを削除 – 完全な C# チュートリアル
 
 文書サイズが肥大化したり、適切なライセンスがないために **PDFからフォントを削除** したことはありませんか？ あなただけではありません。多くのエンタープライズパイプラインでは、フォントが埋め込まれたままになると PDF のペイロードが不要に大きくなり、フォントを除去するだけで数メガバイトの削減が可能です。
@@ -278,8 +274,3 @@ foreach (Page page in pdfDocument.Pages)
 Aspose.Pdf for .NET を使って **PDFからフォントを削除** する、簡潔で本番環境でも使える手順を解説しました。ドキュメントをロードし、ページリソースにアクセスし、`DictionaryEditor` で安全に編集し、最終的に保存するだけで不要なフォントデータを数秒で除去できます。同じパターンで **PDF リソースの編集**、**PDF フォントの削除**、さらには **埋め込みフォントの除去** を文書コレクション全体に適用できます。
 
 サンプルファイルで試し、ループ処理で全ページ対応に拡張すれば、サイズ削減が即座に実感できるはずです。エッジケースやフォント置換に関する質問があればコメントでどうぞ—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

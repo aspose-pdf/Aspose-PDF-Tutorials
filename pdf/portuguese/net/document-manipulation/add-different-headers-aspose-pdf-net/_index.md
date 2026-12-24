@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar cabeçalhos diferentes em PDF usando Aspose.PDF para .NET: um guia passo a passo
 
 ## Introdução
@@ -168,12 +161,3 @@ Agora você aprendeu a adicionar diferentes cabeçalhos em PDFs usando o Aspose.
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/pdf/10)
 
 Seguindo este guia, você estará bem equipado para adicionar diferentes cabeçalhos aos seus documentos PDF usando o Aspose.PDF para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,11 +46,6 @@ url: /th/java/digital-signatures/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีลงนาม pdf ด้วย Aspose.PDF for Java ลายเซ็นดิจิทัล
 
 ในคู่มือนี้คุณจะได้เรียนรู้ **วิธีลงนาม pdf** ไฟล์โดยอัตโนมัติด้วย Aspose.PDF for Java ไม่ว่าคุณจะต้องการปกป้องสัญญา ใบแจ้งหนี้ หรือเอกสารลับใด ๆ ลายเซ็นดิจิทัลจะรับประกันความถูกต้องและความสมบูรณ์ของข้อมูล บทแนะนำด้านล่างจะพาคุณผ่านขั้นตอนการสร้างลายเซ็น การปรับแต่งลักษณะ การตรวจสอบลายเซ็น การเพิ่ม timestamp และการตรวจสอบความถูกต้องของ PDF ที่ลงนาม—ทั้งหมดพร้อมตัวอย่างโค้ด Java ที่ชัดเจน
@@ -150,12 +145,3 @@ A: ใช่, ไลบรารีสามารถฝังข้อมูล
 - [สร้างและลงนาม PDF ด้วย Aspose.PDF for Java: คู่มือครบวงจรสำหรับลายเซ็นดิจิทัลใน Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [วิธีการสร้างลายเซ็นดิจิทัล PDF แบบกำหนดเองด้วย Aspose.PDF for Java](/pdf/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/)
 - [ซ่อนตำแหน่งลายเซ็นใน PDF ด้วย Java และ Aspose.PDF](/pdf/java/digital-signatures/suppress-signature-location-pdf-java-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

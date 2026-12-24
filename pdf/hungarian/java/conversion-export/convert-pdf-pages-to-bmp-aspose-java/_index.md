@@ -67,11 +67,6 @@ url: /hu/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PDF-et BMP-be az Aspose.PDF for Java segítségével: Teljes útmutató
 
 ## Bevezetés
@@ -296,11 +291,3 @@ A: Látogasd meg a hivatalos Aspose dokumentációt a [Aspose Dokumentáció](ht
 - [Hogyan vágjunk le PDF oldalakat és konvertáljuk képekké az Aspose.PDF for Java használatával](/pdf/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/)
 - [Specifikus oldalak kinyerése PDF‑ből az Aspose.PDF for Java segítségével: Átfogó útmutató](/pdf/java/document-manipulation/extract-specific-page-aspose-pdf-java/)
 - [PDF konvertálás és exportálás oktatóanyagok Aspose.PDF Java-val](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

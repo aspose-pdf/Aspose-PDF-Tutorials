@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σελίδα PDF σε TIFF
 
 ## Εισαγωγή
@@ -142,11 +136,3 @@ System.Console.WriteLine("PDF one page converted to TIFF successfully!");
 
 ### Πώς μπορώ να παραλείψω κενές σελίδες κατά τη μετατροπή;
 Ορίστε το `SkipBlankPages` ιδιοκτησία στο `TiffSettings` να `true` για αυτόματη παράλειψη κενών σελίδων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

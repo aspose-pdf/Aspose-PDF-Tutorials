@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MHT से PDF में
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### क्या मैं अन्य फ़ाइल स्वरूपों के लिए Aspose.PDF का उपयोग कर सकता हूँ?
 बिल्कुल! Aspose.PDF HTML, DOCX, और अन्य सहित विभिन्न प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

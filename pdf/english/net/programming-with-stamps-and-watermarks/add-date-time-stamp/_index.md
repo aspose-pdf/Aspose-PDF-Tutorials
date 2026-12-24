@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-stamps-and-watermarks/add-date-time-stamp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Date Time Stamp In PDF File
 
 ## Introduction
@@ -192,11 +186,3 @@ You can use any C# IDE or text editor, but for running and debugging your projec
 
 ### Where can I find more examples of using Aspose.PDF?
 You can explore more examples and tutorials in the [Aspose.PDF documentation](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

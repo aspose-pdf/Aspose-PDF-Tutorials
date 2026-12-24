@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF avec du texte balisé en Java
-
 
 ## Introduction à la création de PDF avec du texte balisé en Java
 
@@ -95,11 +88,3 @@ Aspose.PDF pour Java est une bibliothèque commerciale, mais une version d'essai
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.PDF pour Java ?
 
 Vous pouvez trouver une documentation complète et des références pour Aspose.PDF pour Java sur le site d'Aspose [ici](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการคัดลอกฟิลด์ข้อความ PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -167,11 +160,3 @@ using (var formEditor = new FormEditor())
 - **ทดลองใช้งานฟรี**:ทดสอบคุณลักษณะ Aspose.PDF ด้วยการทดลองใช้ฟรีที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/pdf/net/).
 - **ใบอนุญาตชั่วคราว**:สมัครขอใบอนุญาตชั่วคราวเพื่อสำรวจขีดความสามารถเต็มรูปแบบ
 - **สนับสนุน**:เข้าร่วมการสนทนาได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10) เพื่อขอความช่วยเหลือและเคล็ดลับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

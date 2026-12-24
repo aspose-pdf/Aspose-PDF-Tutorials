@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản bằng thiết bị Text
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Aspose.PDF cung cấp hai chế độ: Raw và Pure. Chế độ Raw cố gắng
 
 ### Aspose.PDF cho .NET có tương thích với .NET Core không?
 Có, Aspose.PDF cho .NET hoàn toàn tương thích với .NET Core và .NET Framework.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

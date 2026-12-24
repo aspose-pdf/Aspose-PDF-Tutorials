@@ -47,10 +47,6 @@ title: Tạo các tùy chọn chữ ký trong C# – hướng dẫn đầy đủ
 url: /vi/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tùy chọn chữ ký trong C# – hướng dẫn đầy đủ về ký số
 
 Tạo tùy chọn chữ ký trong C# để cấu hình quy trình ký số. Hướng dẫn này cho thấy cách áp dụng chữ ký số, triển khai hàm băm tùy chỉnh, và ký một tài liệu bằng lớp `SignatureOptions`. Nếu bạn từng cần ký một tệp PDF, XML, hoặc bất kỳ tải trọng nhị phân nào từ ứng dụng .NET, các bước dưới đây sẽ cung cấp cho bạn một giải pháp sẵn sàng chạy.
@@ -303,8 +299,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách thay đổi ngôn ngữ chữ ký PDF với Aspose.PDF cho .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Hướng dẫn chữ ký số Aspose Pdf Net](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Hướng dẫn chữ ký số Aspose Pdf Net](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

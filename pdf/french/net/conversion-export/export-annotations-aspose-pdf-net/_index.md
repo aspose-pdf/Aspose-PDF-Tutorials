@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment exporter des annotations PDF avec Aspose.PDF .NET
 
 **Exportez efficacement les annotations PDF avec Aspose.PDF .NET**
@@ -163,12 +156,3 @@ Assurer `SetLicense` est appelé avant les opérations et vérifie le chemin d'a
 - **Licence d'achat**: [Acheter maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Obtenez votre essai gratuit](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF có viền văn bản bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 
 Tạo tài liệu PDF chuyên nghiệp và tùy chỉnh là điều cần thiết trong phát triển phần mềm. Hướng dẫn này hướng dẫn bạn cách tạo tài liệu PDF từ đầu bằng cách sử dụng **Aspose.PDF cho .NET**tập trung vào việc thêm văn bản có đường viền vào các trang PDF của bạn.
@@ -178,11 +171,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai các giải ph�
 - **Dùng thử miễn phí:** [Hãy thử Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

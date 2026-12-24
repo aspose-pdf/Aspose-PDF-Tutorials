@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 从 PDF 中提取文本：开发人员指南
 
 在当今的数字时代，对于希望实现数据处理或内容分析自动化的开发人员来说，从 PDF 文档中提取文本是一项至关重要的任务。本教程将指导您如何使用 Aspose.PDF for Java 实现此目标，并为您提供一个强大且便捷的解决方案。
@@ -158,11 +153,3 @@ A5. 是的，Apache PDFBox 和 iText 等库是流行的替代方案，但在功�
 - **下载**： [Aspose.PDF 发布](https://releases.aspose.com/pdf/)
 - **执照**： [获取许可证](https://purchase.aspose.com/buy)
 - **社区论坛**： [参与讨论](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

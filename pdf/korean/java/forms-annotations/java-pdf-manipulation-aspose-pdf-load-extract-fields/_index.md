@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PDF 조작: Java용 Aspose.PDF를 사용하여 필드 로드 및 추출
 ## 소개
 특정 데이터 추출, 양식 처리 자동화, 구조화된 콘텐츠 접근 등을 통해 Java 애플리케이션 내에서 PDF 문서를 손쉽게 관리하세요. 이 가이드에서는 Aspose.PDF for Java의 강력한 기능을 활용하여 이러한 작업을 원활하게 수행하는 방법을 보여줍니다.
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 Aspose.PDF를 활용하면 Java 애플리케이션에서 PDF 조작 작업을 크게 간소화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

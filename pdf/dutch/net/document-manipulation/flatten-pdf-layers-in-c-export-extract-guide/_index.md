@@ -51,10 +51,6 @@ title: PDF-lagen platmaken in C# – Export‑ en extractiegids
 url: /nl/net/document-manipulation/flatten-pdf-layers-in-c-export-extract-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF‑lagen flatten in C# – Export‑ en extractiegids
 
 Heb je ooit **PDF‑lagen moeten flattenen** maar wist je niet waar te beginnen? Je bent niet de enige. Of je nu een meerlagig ontwerpbestand opruimt of een PDF voorbereidt voor archivering, leren **hoe je lagen flatten** bespaart je later veel hoofdpijn.
@@ -239,17 +235,10 @@ Klaar voor de volgende uitdaging? Probeer watermerken toe te voegen aan elke ge�
 
 Als je ergens vastloopt
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
 - [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
 - [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

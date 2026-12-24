@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET kullanarak PDF'den Yer İşaretleri Nasıl Çıkarılır: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -174,11 +167,3 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bugün projelerinize uyg
 - **Destek Forumu**: [Soru sorun veya sorunları bildirin](https://forum.aspose.com/c/pdf/10)
 
 PDF yer imi çıkarma konusunda ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

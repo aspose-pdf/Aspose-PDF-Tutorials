@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть расширенную границу ячейки в PDF с помощью Java
-
 
 ## Введение в скрытие границ ячеек в PDF с помощью Java
 
@@ -118,11 +111,3 @@ Aspose.PDF для Java — это коммерческая библиотека,
 ### Можно ли выборочно скрыть границы определенных ячеек?
 
 Конечно! Вы можете применять логику скрытия границ выборочно, основываясь на структуре и дизайне вашей таблицы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

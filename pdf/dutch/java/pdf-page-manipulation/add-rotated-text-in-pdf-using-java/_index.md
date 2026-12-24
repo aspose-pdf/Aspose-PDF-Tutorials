@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gedraaide tekst toevoegen aan PDF met behulp van Java
-
 
 ## Invoering
 
@@ -122,11 +115,3 @@ Verbeter uw PDF-documenten door eenvoudig gedraaide tekst toe te voegen dankzij 
 
 ### 5. Zijn er andere bibliotheken voor het werken met PDF's in Java?
    Ja, er zijn verschillende bibliotheken beschikbaar voor PDF-bewerking in Java, zoals iText en PDFBox. Elke bibliotheek heeft zijn eigen unieke kenmerken en mogelijkheden, dus kies de bibliotheek die het beste bij uw project past.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

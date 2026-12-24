@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ta effektivt bort flera tabeller från PDF-filer med Aspose.PDF för .NET
 
 ## Introduktion
@@ -177,11 +170,3 @@ Redo att ta nästa steg? Utforska andra funktioner i Aspose.PDF, som att lägga 
 - **Gratis provperiod**Börja med den kostnadsfria provperioden som finns tillgänglig på [Aspose-utgåvor](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Hämta det från [Asposes sida om tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

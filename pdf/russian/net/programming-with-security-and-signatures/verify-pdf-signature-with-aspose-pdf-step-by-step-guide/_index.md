@@ -21,10 +21,6 @@ title: Проверка подписи PDF с помощью Aspose.Pdf – п�
 url: /ru/net/programming-with-security-and-signatures/verify-pdf-signature-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка подписи PDF – Полный учебник по программированию
 
 Когда‑нибудь вам нужно было **проверить подпись PDF**, но вы не были уверены, какой вызов API действительно сообщает, доверена ли подпись? Вы не одиноки. Во многих корпоративных процессах подписанный PDF является завершающим шагом, и повреждённая подпись может остановить весь процесс.  
@@ -256,8 +252,3 @@ Signature1: Valid
 Обладая этими знаниями, вы можете внедрять проверку подписи в автоматизированные документооборотные процессы, конвейеры соответствия или любое C#‑приложение, которому необходимо доверять PDF‑файлам. Далее вы можете изучить **how to validate signature timestamps**, интегрировать сервис PKI или заменить Aspose на открыто‑исходный вариант, если лицензирование вызывает вопросы.
 
 Есть вопросы о крайних случаях или хотите увидеть, как **validate digital pdf signature** в веб‑API? Оставьте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF táblázatok létrehozása és testreszabása az Aspose.PDF for Java segítségével
 
 mai digitális környezetben a dokumentumok hatékony strukturálása kulcsfontosságú a vállalkozások és a fejlesztők számára. Akár jelentéseket készít, akár automatizálja a dokumentumok létrehozását, a táblázatok jelentősen javíthatják a PDF-ek olvashatóságát és professzionalizmusát. Ez az oktatóanyag végigvezeti Önt az Aspose.PDF for Java használatán, amellyel könnyedén létrehozhat és testreszabhat táblázatokat PDF-dokumentumokban.
@@ -206,11 +201,3 @@ Miért ne próbálnád ki? Bővítsd PDF-fájljaidat még ma testreszabott tábl
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)
 - [Aspose PDF Java GitHub adattárhoz](https://github.com/aspose-pdf/Aspose.Pdf-for-Java)
 - [Maven Központi Adattár - Aspose.PDF Java-hoz](https://search.maven.org/artifact/com.aspose/aspose-pdf)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

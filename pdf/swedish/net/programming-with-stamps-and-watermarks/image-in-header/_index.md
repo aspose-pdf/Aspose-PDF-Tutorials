@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild i sidhuvud
 
 ## Introduktion
@@ -153,11 +147,3 @@ Absolut! Den `ImageStamp` Klassen stöder olika format som JPG, PNG och BMP.
 
 ### Hur lägger jag in text tillsammans med bilden i rubriken?
 Du kan använda `TextStamp` klass i samband med `ImageStamp` att infoga både text och bilder i rubriken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

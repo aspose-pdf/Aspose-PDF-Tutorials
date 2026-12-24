@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Teks yang Diputar dalam PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -122,11 +115,3 @@ Tingkatkan dokumen PDF Anda dengan menggabungkan teks yang diputar dengan mudah,
 
 ### 5. Apakah ada pustaka lain untuk bekerja dengan PDF di Java?
    Ya, beberapa pustaka, seperti iText dan PDFBox, tersedia untuk manipulasi PDF di Java. Setiap pustaka memiliki fitur dan kemampuan uniknya sendiri, jadi pilihlah yang paling sesuai dengan kebutuhan proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

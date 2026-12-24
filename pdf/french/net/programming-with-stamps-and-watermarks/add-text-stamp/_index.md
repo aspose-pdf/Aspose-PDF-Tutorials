@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tampon de texte dans un fichier PDF
 
 ## Introduction
@@ -165,11 +159,3 @@ Vous pouvez demander un permis temporaire en visitant le [lien d'achat](https://
 
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?
 Le support pour Aspose.PDF est disponible sur leur [forum d'assistance](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere testo ai documenti PDF con Aspose.PDF per .NET
 
 Aspose.PDF per .NET è una potente API di elaborazione PDF che consente agli sviluppatori di creare, modificare e convertire documenti PDF senza dipendenze da Adobe Acrobat. Questo esempio illustra come aggiungere testo formattato a un documento PDF esistente con posizionamento preciso, font personalizzati e proprietà del colore. La libreria Aspose.PDF offre funzionalità complete per la manipolazione del testo nei documenti PDF con interfacce di programmazione semplici e intuitive.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Istruzioni per l'installazione
 
@@ -46,11 +34,3 @@ PM> Install-Package Aspose.PDF
 ## Risorse aggiuntive
 - [Documentazione di Aspose.PDF per .NET](https://docs.aspose.com/pdf/net/)
 - [Riferimento API Aspose.PDF per .NET](https://reference.aspose.com/pdf/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

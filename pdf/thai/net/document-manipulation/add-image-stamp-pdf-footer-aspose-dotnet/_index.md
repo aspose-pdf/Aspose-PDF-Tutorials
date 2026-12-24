@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มตราประทับรูปภาพลงในส่วนท้ายของ PDF โดยใช้ Aspose.PDF .NET
 
 ## การแนะนำ
@@ -170,12 +163,3 @@ pdfDocument.Save(outputPath);
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มต้นการเดินทางเพื่อปรับปรุงเอกสาร PDF ของคุณด้วย Aspose.PDF สำหรับ .NET และใช้ประโยชน์จากคุณลักษณะอันทรงพลังของมันวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dolt textblock i PDF-fil
 
 ## Introduktion
@@ -197,11 +191,3 @@ Absolut! Du kan få en gratis provperiod från [Aspose-utgåvorsida](https://rel
 
 ### Vad händer om jag behöver hjälp med Aspose.PDF?  
 Sök gärna stöd på [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för eventuella frågor eller problem du kan stöta på.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

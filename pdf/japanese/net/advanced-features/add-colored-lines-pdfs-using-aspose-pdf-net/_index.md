@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET を使用して PDF に色付きの線レイヤーを追加する: 包括的なガイド
 
 ## 導入
@@ -197,11 +190,3 @@ Aspose.PDF for .NET を使用して、PDF に赤、緑、青の線レイヤー�
 - 「PDFドキュメントの強化」
 - 「PDFに線を追加する」
 - 「PDF 視覚化テクニック」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

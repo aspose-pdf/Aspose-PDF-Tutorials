@@ -24,10 +24,6 @@ title: Создание PDF‑уведомления на всю страниц�
 url: /ru/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑уведомления на всю страницу – Быстрое руководство по C#
 
 Нужно **быстро создать PDF‑уведомление на всю страницу**? В этом руководстве мы покажем, как добавить большой текстовый наложение на любую страницу PDF с помощью C#.  
@@ -192,8 +188,3 @@ class Program
 Готовы к следующему вызову? Попробуйте сочетать эту технику с динамическими данными — получайте текст уведомления из базы, задавайте разные цвета для отделов или генерируйте пакет штампованных PDF параллельно. Возможности безграничны, а шаблон, который вы только что освоили, будет вам полезен.
 
 Если это руководство оказалось полезным, поставьте лайк, поделитесь им с коллегами или оставьте комментарий со своими вариантами. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

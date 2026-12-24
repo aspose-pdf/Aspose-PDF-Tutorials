@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में चाइल्ड बुकमार्क जोड़ें
 
 ## परिचय
@@ -158,12 +152,3 @@ Aspose.PDF निःशुल्क परीक्षण प्रदान क
 
 ### यदि मुझे कोई समस्या आए तो क्या होगा?
 यदि आपको कोई समस्या आती है, तो आप सहायता ले सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

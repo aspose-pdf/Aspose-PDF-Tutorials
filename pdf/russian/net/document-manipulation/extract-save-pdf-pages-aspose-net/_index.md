@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь и сохранить определенные страницы PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -157,11 +150,3 @@ newDocument.Save(dataDir);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Погрузитесь в эти ресурсы, чтобы расширить свои знания и возможности с Aspose.PDF для .NET, гарантируя, что вы хорошо подготовлены к решению любой задачи PDF. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

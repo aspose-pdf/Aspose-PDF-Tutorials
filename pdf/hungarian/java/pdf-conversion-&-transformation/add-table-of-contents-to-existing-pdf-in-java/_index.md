@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék hozzáadása egy meglévő PDF-hez Java-ban
-
 
 ## Bevezetés
 Ebben a lépésről lépésre bemutató útmutatóban megtanuljuk, hogyan adhatunk hozzá tartalomjegyzéket egy meglévő PDF-hez Java nyelven az Aspose.PDF for Java könyvtár használatával. A tartalomjegyzék egy hasznos funkció a PDF dokumentumokban, amely lehetővé teszi az olvasók számára, hogy gyorsan navigáljanak a dokumentumban.
@@ -106,11 +99,3 @@ Igen, letöltheti az Aspose.PDF próbaverzióját Java-hoz innen: [Aspose.Purcha
 Az Aspose.PDF for Java fájlhoz átfogó oktatóanyagokat és dokumentációt talál a következő weboldalon: [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/).
 
 Ebben a cikkben azt vizsgáltuk meg, hogyan adhatunk hozzá tartalomjegyzéket egy meglévő PDF dokumentumhoz az Aspose.PDF for Java könyvtár segítségével. Ez a funkció jelentősen javíthatja a PDF dokumentumok használhatóságát, lehetővé téve az olvasók számára, hogy könnyen navigáljanak az adott szakaszok vagy fejezetek között. Ezenkívül azt is tárgyaltuk, hogyan szabható testre a tartalomjegyzék megjelenése és hogyan generálhatók oldalszámok. Az Aspose.PDF for Java számos PDF-manipulációs lehetőséget kínál, így hatékony eszköz a PDF-ekkel való munkához Java alkalmazásokban. Ha további segítségre van szüksége, vagy szeretné felfedezni az Aspose.PDF for Java további funkcióit, tekintse meg a dokumentációt és az oktatóanyagokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

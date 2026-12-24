@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea PDF strutturati e accessibili con tag utilizzando Aspose.PDF per .NET
 
 Nell'attuale panorama digitale, garantire l'accessibilità dei documenti è fondamentale. Questo tutorial vi guiderà nella creazione di documenti PDF strutturati con tag utilizzando Aspose.PDF per .NET, che migliora l'accessibilità e la leggibilità dei vostri PDF.
@@ -230,11 +223,3 @@ Un PDF taggato organizza i contenuti in modo gerarchico, migliorando l'accessibi
 
 **D3: Posso usare Aspose.PDF gratuitamente?**
 Sì, puoi iniziare con una licenza temporanea per valutarne le funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

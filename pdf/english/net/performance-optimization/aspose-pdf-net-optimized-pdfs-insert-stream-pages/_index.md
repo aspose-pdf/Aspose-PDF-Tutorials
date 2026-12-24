@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient PDF Management in .NET using Aspose.PDF
 ## Performance Optimization
 **Current SEO URL:** aspose-pdf-net-optimized-pdfs-insert-stream-pages
@@ -184,11 +177,3 @@ A5: Use `using` statements to ensure streams are closed and resources released p
 - **Free Trial:** [Try Aspose.PDF Free](https://releases.aspose.com/pdf/net/)
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

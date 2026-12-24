@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eszköztipp hozzáadása PDF űrlapmezőhöz Java használatával
-
 
 ## Bevezetés az eszköztipp PDF űrlapmezőhöz való hozzáadásába Java használatával
 
@@ -101,11 +94,3 @@ Az eszköztippek a PDF-fájlok szabványos funkciói, és a legtöbb modern PDF-
 ### Hozzáadhatok eszköztippeket nem űrlapelemekhez egy PDF-ben?
 
 Nem, az eszköztippek jellemzően űrlapmezőkhöz kapcsolódnak a PDF dokumentumokban. Ha nem űrlapelemekhez kell eszköztippeket hozzáadnia, érdemes lehet más PDF-szerkesztési technikákat is megvizsgálnia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

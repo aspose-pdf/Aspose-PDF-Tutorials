@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar PDF
 
 ## Invoering
@@ -181,11 +175,3 @@ Ja, u kunt instellingen, zoals resolutie en compressie, configureren om de kwali
 
 ### Waar kan ik verdere ondersteuning krijgen?
 Als u specifieke vragen heeft, kunt u gerust hun ondersteuningsforum raadplegen [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

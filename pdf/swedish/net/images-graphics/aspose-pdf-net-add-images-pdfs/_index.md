@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till bilder i PDF-filer med Aspose.PDF .NET: En omfattande guide
 
 ## Introduktion
@@ -179,12 +172,3 @@ A5: Se till att dina sökvägar är korrekta, att bilderna har format som stöds
 - **Dokumentation**: [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
 - **Ladda ner**: [Aspose.PDF-utgåvor](https://releases.aspose.com/pdf/net/)
 - **Forum**Gå med i Asposes communityforum för stöd och diskussioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

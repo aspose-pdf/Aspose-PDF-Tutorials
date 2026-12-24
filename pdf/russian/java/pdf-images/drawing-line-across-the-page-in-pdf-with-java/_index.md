@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рисование линии поперек страницы в PDF с помощью Java
-
 
 ## Введение в рисование линий поперек страницы в формате PDF с помощью Java
 
@@ -137,11 +130,3 @@ line.getGraphInfo().getDashArray().add(2f);
 ### Где я могу найти больше примеров и документации по Aspose.PDF для Java?
 
 Подробную документацию и дополнительные примеры можно найти на странице документации Aspose.PDF для Java: [здесь](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

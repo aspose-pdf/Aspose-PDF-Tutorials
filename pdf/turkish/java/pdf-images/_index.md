@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Görüntüleri
-
 
 PDF belgeleri dünyasında, görseller genellikle bilgileri etkili bir şekilde iletmenin ayrılmaz bir parçasıdır. Eğitim serimizde, Java için Aspose.PDF kullanarak PDF görüntü işleme sanatını ortaya çıkaracağız. İster görüntü işleme becerilerinizi geliştirmeyi hedefleyen bir geliştirici olun, ister sadece görsel olarak çekici PDF'ler oluşturmak isteyin, bu eğitimler Java tabanlı PDF'lerde görsellerle çalışma sanatında ustalaşmanız için rehberiniz olacak.
 
@@ -47,11 +40,3 @@ Java'da Aspose.PDF for Java kullanarak PDF'lerden görüntü özelliklerini nas�
 Java kullanarak Aspose.PDF for Java ile bir PDF dosyasından görüntüleri nasıl çıkaracağınızı öğrenin. Kaynak kodlu adım adım kılavuz. PDF görüntü çıkarmayı şimdi açın.
 ### [Java kullanarak PDF Dosyasına Gömülü Resimlerin Adını Alın](./get-name-of-images-embedded-in-pdf-file-using-java/)
 Java ve Java için Aspose.PDF kullanarak PDF dosyalarından gömülü resim adlarını nasıl çıkaracağınızı öğrenin. Verimli PDF veri çıkarma için kaynak kodlu adım adım kılavuz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

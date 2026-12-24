@@ -47,10 +47,6 @@ title: Jak vytvořit prázdný PDF slovník a upravit PDF zdroje pomocí Aspose.
 url: /cs/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit prázdný PDF slovník a upravit PDF zdroje pomocí Aspose.PDF v C#
 
 Pokud potřebujete **vytvořit prázdný PDF slovník** a následně **upravit PDF zdroje** v aplikaci C#, tento průvodce vám ukáže přesné kroky. Uvidíte kompletní, spustitelný příklad, který přidá vlastní grafický stav na první stránku existujícího PDF.
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Vytvořit vlastní grafický stav v PDF pomocí Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [Jak vytvořit prázdný grafický stav v PDF s C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak Büyük CGM Görüntülerini PDF'ye Nasıl Dönüştürebilirsiniz
 
 ### giriiş
@@ -143,11 +136,3 @@ Daha sonra, Aspose.PDF'nin ek özelliklerini keşfetmeyi veya gelişmiş belge y
 - **Destek**: Aspose destek forumunda tartışmalara katılın veya soru sorun [Burada](https://forum.aspose.com/c/pdf/10).
 
 Bu kapsamlı kılavuzu takip ederek artık büyük CGM görüntülerini Aspose.PDF .NET kullanarak PDF'lere dönüştürebilir ve belge işleme yeteneklerinizi geliştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

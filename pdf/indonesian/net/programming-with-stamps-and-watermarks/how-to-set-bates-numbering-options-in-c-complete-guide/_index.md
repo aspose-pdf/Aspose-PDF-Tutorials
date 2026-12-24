@@ -53,10 +53,6 @@ title: Cara mengatur opsi penomoran Bates di C# – panduan lengkap
 url: /id/net/programming-with-stamps-and-watermarks/how-to-set-bates-numbering-options-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur opsi penomoran Bates di C# – panduan lengkap
 
 Jika Anda membutuhkan **cara mengatur opsi penomoran bates** di C#, panduan ini akan memandu Anda melalui langkah‑langkah yang tepat. Anda akan belajar cara mengonfigurasi nomor mulai, menambahkan awalan, dan menerapkan penomoran saat mengonversi dokumen Word ke PDF menggunakan GroupDocs API.
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Tambahkan Penomoran Bates PDF di C# – Panduan Lengkap](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
 - [Cara Menambahkan dan Menyesuaikan Nomor Halaman di PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Cara Menambahkan Footer Stempel Teks di PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah‑per‑Langkah](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

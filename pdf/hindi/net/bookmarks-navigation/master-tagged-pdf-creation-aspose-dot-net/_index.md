@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ मास्टर टैग की गई PDF रचना: पहुँच और नेविगेशन को बेहतर बनाएँ
 
 आज के डिजिटल परिदृश्य में, दस्तावेज़ की पहुँच सुनिश्चित करना महत्वपूर्ण है। चाहे आप डेवलपर हों या कंटेंट मैनेजर, टैग किए गए PDF बनाना दस्तावेज़ों को स्क्रीन रीडर द्वारा नेविगेट करने योग्य और पढ़ने योग्य बनाने के लिए महत्वपूर्ण है, इस प्रकार समावेशिता को बढ़ावा देता है। यह ट्यूटोरियल आपको टैग की गई PDF सामग्री को कुशलतापूर्वक बनाने और कॉन्फ़िगर करने के लिए Aspose.PDF .NET का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -173,11 +166,3 @@ Aspose.PDF की विस्तृत जानकारी प्राप्
 - **समर्थन और मंच:** [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/10)
 
 कोडिंग का आनंद लें, और याद रखें कि अपनी डिजिटल परियोजनाओं में सुलभता को सर्वोपरि रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

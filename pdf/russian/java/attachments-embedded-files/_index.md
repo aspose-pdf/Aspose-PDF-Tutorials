@@ -66,11 +66,6 @@ url: /ru/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь вложенные файлы PDF с помощью Aspose.PDF для Java
 
 В этом полном руководстве вы узнаете **как извлечь pdf** файлы, вложенные в документ PDF с помощью Aspose.PDF для Java. Независимо от того, нужны ли вам дополнительные отчёты, пользовательские шрифты или любые другие ресурсы, мы пройдём каждый шаг с понятными, разговорными объяснениями, чтобы вы могли автоматизировать извлечение, встраивать новые файлы и добавлять PDF‑вложения в стиле Java.
@@ -169,12 +164,3 @@ PDF‑портфолио — это контейнеры, способные
 - [Как создать вложенные вложения PDF с помощью Aspose.PDF for Java — Руководство разработчика](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Учебник Aspose PDF Java: Доступ и управление вложенными файлами в PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Извлечение вложенных файлов PDF из PDF‑портфолио с Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

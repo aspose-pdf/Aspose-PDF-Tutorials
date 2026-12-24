@@ -57,11 +57,6 @@ url: /id/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Tautan JavaScript Interaktif dalam PDF Menggunakan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -236,12 +231,3 @@ Siap melangkah lebih jauh? Integrasikan PDF interaktif ini ke portal web, otomat
 - [Menguasai Integrasi JavaScript dalam PDF dengan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/java/forms-annotations/master-javascript-integration-aspose-pdf-java/)
 - [Membuat Formulir PDF Interaktif dengan Aspose.PDF Java: Panduan Komprehensif](/pdf/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Cara Membuat Bookmark PDF dan Mengelola Navigasi Menggunakan Aspose.PDF untuk Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

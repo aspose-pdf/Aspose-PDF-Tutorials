@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'de Yapı Elemanı Ağacı Oluşturun
 
 Bu eğitimde, Java için Aspose.PDF kullanarak bir PDF belgesinde Yapı Elemanı Ağacı oluşturma sürecini adım adım anlatacağız. Yapı Elemanı Ağaçları, özellikle ekran okuyucularına güvenen görme engelli kullanıcılar için PDF belgelerini erişilebilir ve iyi yapılandırılmış hale getirmek için olmazsa olmazdır. Bunu başarmanız için size adım adım talimatlar ve Java kaynak kodu sağlayacağız.
@@ -105,11 +99,3 @@ Evet, Java için Aspose.PDF, mevcut PDF belgelerini erişilebilir kılmak için 
 ### Erişilebilir PDF belgeleri oluşturmak için en iyi uygulamalar nelerdir?
 
 En iyi uygulamalardan bazıları; görsellere alternatif metin eklemek, uygun başlık yapısı kullanmak, açıklayıcı bağlantılar sağlamak ve içerik için mantıksal bir okuma sırası sağlamak şeklinde sıralanabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

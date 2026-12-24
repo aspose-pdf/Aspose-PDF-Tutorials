@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Dấu Số Trang vào PDF bằng Java
-
 
 ## Giới thiệu về cách thêm dấu số trang vào PDF bằng Java
 
@@ -111,11 +104,3 @@ Có, Aspose.PDF for Java cho phép tùy chỉnh rộng rãi con dấu số trang
 ### Aspose.PDF cho Java có tương thích với các phiên bản PDF khác nhau không?
 
 Chắc chắn rồi! Aspose.PDF for Java hỗ trợ nhiều phiên bản PDF khác nhau, đảm bảo khả năng tương thích với nhiều loại tài liệu, bất kể phiên bản PDF của chúng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

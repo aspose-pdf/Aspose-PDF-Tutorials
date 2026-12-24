@@ -22,10 +22,6 @@ title: Tạo PDF có thẻ trong C# – Hướng dẫn toàn diện Aspose PDF
 url: /vi/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thẻ trong C# – Hướng dẫn đầy đủ Aspose PDF
 
 Bạn đã bao giờ cần **tạo PDF có thẻ** nhưng không biết bắt đầu từ đâu? Trong nhiều trường hợp tuân thủ—như PDF/UA hoặc Section 508—bạn sẽ phải **gắn thẻ PDF** để các trình đọc màn hình có thể điều hướng nội dung.  
@@ -196,8 +192,3 @@ Bây giờ bạn đã biết cách **tạo PDF có thẻ** với Aspose.PDF, **c
 Bước tiếp theo? Hãy thử thay thế span bằng thẻ `/P` (đoạn văn), thử nghiệm với văn bản đa ngôn ngữ, hoặc tạo mục lục cũng tuân theo cây thẻ. Bạn càng chơi nhiều với API **create tagged pdf**, tài liệu của bạn càng trở nên truy cập được—không tốn chi phí thêm, chỉ cần vài dòng code.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

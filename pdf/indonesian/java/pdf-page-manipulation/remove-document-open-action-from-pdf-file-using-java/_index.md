@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Tindakan Pembukaan Dokumen dari File PDF menggunakan Java
-
 
 ## Pengantar untuk Menghapus Tindakan Pembukaan Dokumen dari File PDF menggunakan Java
 
@@ -115,11 +108,3 @@ Tidak, ada pustaka dan alat lain yang tersedia untuk bekerja dengan PDF di Java.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

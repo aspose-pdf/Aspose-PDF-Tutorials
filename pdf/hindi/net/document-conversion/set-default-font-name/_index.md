@@ -7,12 +7,6 @@
 "weight": 270
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डिफ़ॉल्ट फ़ॉन्ट नाम सेट करें
 
 ## परिचय
@@ -141,11 +135,3 @@ pdfDocument.Dispose();
 
 ### क्या मैं पीडीएफ को पीएनजी के अलावा अन्य छवि प्रारूपों में भी प्रस्तुत कर सकता हूं?
 हां, Aspose.PDF विभिन्न छवि प्रारूपों जैसे JPEG, BMP, और TIFF में रेंडरिंग का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

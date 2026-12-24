@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u diagonale lijnen over een PDF-pagina tekent met Aspose.PDF voor Java
 
 ## Invoering
@@ -176,11 +171,3 @@ Je hebt geleerd hoe je Aspose.PDF voor Java kunt gebruiken om PDF-documenten te 
 - **Download**: Download de nieuwste versie van [Aspose Release Center](https://releases.aspose.com/pdf/java/).
 - **Aankoop & Proefperiode**: Bezoek [Aspose Aankoop](https://purchase.aspose.com/buy) voor licenties en proeven.
 - **Steun**Neem deel aan discussies of zoek hulp op [Aspose Forums](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

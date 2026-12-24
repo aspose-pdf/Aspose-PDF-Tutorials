@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire la bordure dans un fichier PDF
 
 ## Introduction
@@ -42,7 +36,6 @@ using Aspose.Pdf.Annotations;
 ```
 
 Maintenant que nous avons couvert les bases, passons au guide étape par étape où nous décomposerons chaque partie du code pour l'expliquer en détail.
-
 
 ## Étape 1 : Chargement du document PDF
 
@@ -77,7 +70,6 @@ Voici une ventilation :
 - La matrice définit comment les graphiques seront transformés ; nous avons besoin d'une matrice d'inversion car PDF et .NET ont des systèmes de coordonnées différents.
 
 ## Étape 3 : Traitement du contenu du PDF
-
 
 Le fichier PDF est une série de commandes de dessin, et nous devons traiter chacune de ces commandes pour identifier et extraire les informations de bordure.
 
@@ -172,11 +164,3 @@ Si votre PDF ne contient aucune bordure visible, l'extraction des graphiques ris
 
 ### Puis-je enregistrer la sortie dans des formats autres que PNG ?  
 Oui, changez simplement le `ImageFormat.Png` vers un autre format pris en charge tel que `ImageFormat.Jpeg`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

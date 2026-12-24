@@ -22,10 +22,6 @@ title: C#でPDFデジタル署名を検証する – 完全ガイド
 url: /ja/net/programming-with-security-and-signatures/verify-pdf-digital-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDFデジタル署名を検証する – 完全ガイド
 
 PDFデジタル署名を**検証**する必要があったが、どこから始めればよいか分からなかったことはありませんか？ あなたは一人ではありません。署名されたPDFが依然として信頼できるかどうかを確認しなければならない場面で、多くの開発者が壁にぶつかります。特に文書が複数のシステムをまたいで移動する場合はなおさらです。  
@@ -267,8 +263,3 @@ Log.Information("Signature {Name} status: {Status}", sigName, compromised ? "Com
 ---
 
 ![PDFデジタル署名検証図](verify-pdf-signature.png "PDFデジタル署名の検証")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

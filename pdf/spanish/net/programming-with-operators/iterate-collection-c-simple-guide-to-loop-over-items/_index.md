@@ -23,10 +23,6 @@ title: Iterar colección C# – Guía simple para recorrer elementos
 url: /es/net/programming-with-operators/iterate-collection-c-simple-guide-to-loop-over-items/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recorrer colección C# – Cómo iterar elementos con un ejemplo de bucle foreach
 
 ¿Alguna vez necesitaste **iterar colección C#** pero no estabas seguro de qué constructo te brinda el código más limpio? No estás solo. En muchos proyectos terminamos escribiendo bucles `for` verbosos solo para imprimir unas cuantas cadenas, perdiendo tiempo y legibilidad. ¿La buena noticia? Un solo bucle `foreach` puede extraer cada nombre de un objeto y **mostrar lista de cadenas** en segundos.
@@ -219,8 +215,3 @@ A partir de aquí podrías explorar:
 - Usar `IAsyncEnumerable<T>` para flujos asíncronos
 
 Pruébalos y verás lo versátil que es realmente el constructo `foreach`. ¿Tienes preguntas sobre casos límite o rendimiento? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

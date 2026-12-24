@@ -36,10 +36,6 @@ title: C# में Aspose.PDF का उपयोग करके ग्रा�
 url: /hi/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF का उपयोग करके C# में graphics state pdf कैसे जोड़ें
 
 यदि आपको अपारदर्शिता या ब्लेंड मोड को नियंत्रित करने के लिए **add graphics state pdf** करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल बताता है कैसे। Aspose.PDF के साथ आप किसी पृष्ठ की रिसोर्स डिक्शनरी को संपादित कर सकते हैं और कुछ ही कोड लाइनों में एक कस्टम ग्राफ़िक्स स्टेट इंजेक्ट कर सकते हैं।
@@ -200,8 +196,3 @@ pdfDocument.Save(outputPath);
 - [Aspose.Pdf के साथ PDF में स्टैम्प कैसे जोड़ें – चरण‑बद्ध गाइड](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में इमेज कैसे जोड़ें – चरण‑बद्ध गाइड](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Aspose.PDF .NET का उपयोग करके PDFs से ग्राफ़िक्स कैसे हटाएँ – पूर्ण गाइड](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

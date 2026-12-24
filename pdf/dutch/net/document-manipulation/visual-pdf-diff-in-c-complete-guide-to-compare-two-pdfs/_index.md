@@ -51,10 +51,6 @@ title: Visuele PDF-diff in C# – Complete gids voor het vergelijken van twee PD
 url: /nl/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visuele PDF-diff in C# – Complete gids om twee PDF's te vergelijken
 
 Heb je je ooit afgevraagd hoe je een **visual pdf diff** kunt genereren zonder elk bestand handmatig te openen? Je bent niet de enige—ontwikkelaars hebben voortdurend een betrouwbare manier nodig om lay-outwijzigingen, tekstaanpassingen of grafische updates tussen PDF‑versies te detecteren.  
@@ -249,8 +245,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [How to Highlight Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET: Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

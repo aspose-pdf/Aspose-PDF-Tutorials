@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi mật khẩu trong tệp PDF
 
 ## Giới thiệu
@@ -129,11 +123,3 @@ Bạn có thể sử dụng vòng lặp để xử lý nhiều tệp PDF nếu c
 
 ### Tôi có thể tìm thêm thông tin về Aspose.PDF ở đâu?
 Để biết tài liệu chi tiết, hãy truy cập [Aspose.Tham khảo](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

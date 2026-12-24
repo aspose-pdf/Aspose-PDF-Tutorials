@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić rozmiar zawartości PDF w Javie za pomocą Aspose.PDF: przewodnik krok po kroku
 
 ## Wstęp
@@ -209,11 +204,3 @@ A5: Regularnie sprawdzaj repozytoria Maven lub Gradle i odpowiednio aktualizuj k
 - **Zakup:** [Kup produkty Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose PDF](https://releases.aspose.com/pdf/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

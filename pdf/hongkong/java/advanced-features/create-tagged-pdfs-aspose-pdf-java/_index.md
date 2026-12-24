@@ -54,10 +54,6 @@ url: /zh-hant/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf 可及性 – 使用 Aspose.PDF for Java 建立標記 PDF
 
 ## 介紹
@@ -271,10 +267,3 @@ A: 可以。此函式庫能與 Spring、Apache POI、PDFBox 等框架良好整�
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件可及性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 以圖像建立可及性 PDF：標記 PDF 建立完整指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 建立可及性標記表格於 PDF](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

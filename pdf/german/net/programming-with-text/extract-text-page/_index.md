@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textseite in PDF-Datei extrahieren
 
 ## Einführung
@@ -140,11 +134,3 @@ Absolut! Sie können die Funktionen mit einer kostenlosen Testversion testen. [H
 
 ### Wo finde ich technischen Support für Aspose.PDF?
 Sie können Hilfe und Unterstützung suchen [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAFields invullen
 
 ## Invoering
@@ -131,11 +125,3 @@ U kunt eenvoudig door meerdere PDF's in uw code heen loopen en dezelfde logica t
 
 ### Kan ik de veldwaarden dynamisch aanpassen?
 Ja, u kunt veldwaarden programmatisch instellen op basis van gebruikersinvoer, database-records of andere dynamische bronnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

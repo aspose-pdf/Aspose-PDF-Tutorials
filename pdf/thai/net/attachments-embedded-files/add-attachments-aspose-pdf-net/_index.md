@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มไฟล์แนบในไฟล์ PDF โดยใช้ Aspose.PDF .NET: คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -160,12 +153,3 @@ A: สตรีมข้อมูลแทนการโหลดไฟล์�
 - **การสนับสนุนและฟอรั่มชุมชน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/pdf/10)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ เจาะลึก Aspose.PDF .NET ปรับปรุงความสามารถในการจัดการ PDF ของคุณ และปรับปรุงเวิร์กโฟลว์เอกสารของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Melacak Kemajuan Konversi PDF dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -173,11 +166,3 @@ A: Pastikan Anda `CustomProgressHandler` disiapkan dengan benar dan jenis perist
 - **Mendukung**:Untuk pertanyaan dan bantuan, kunjungi [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Sekarang setelah Anda memiliki semua informasi yang dibutuhkan, integrasikan pelacakan kemajuan Aspose.PDF ke dalam proyek Anda untuk meningkatkan kemampuan pemrosesan dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

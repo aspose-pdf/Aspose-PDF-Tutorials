@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie podkreślonego tekstu w pliku PDF za pomocą Aspose.PDF dla platformy .NET
 
 Aspose.PDF dla .NET to potężna biblioteka przetwarzania PDF, która umożliwia programistom tworzenie, modyfikowanie i manipulowanie dokumentami PDF bez konieczności korzystania z programu Adobe Acrobat. Ten przykład pokazuje, jak utworzyć nowy dokument PDF i dodać tekst z podkreśleniem za pomocą klas TextBuilder i TextFragment. Kod tworzy prosty plik PDF z wiadomością testową sformatowaną czcionką Arial ze stylem podkreślenia, umieszczając go w określonych współrzędnych na stronie.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1: Zainstaluj Aspose.PDF dla .NET
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [Aspose.PDF dla dokumentacji .NET](https://docs.aspose.com/pdf/net/)
 - [Aspose.PDF dla .NET API Reference](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

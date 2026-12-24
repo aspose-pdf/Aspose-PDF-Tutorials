@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie tekstu i niewidocznych adnotacji w plikach PDF za pomocą Aspose.PDF dla Java
 
 ## Wstęp
@@ -170,11 +165,3 @@ O: Tak, Aspose.PDF obsługuje różne interaktywne typy treści w adnotacjach wy
 - **Forum wsparcia:** [Forum wsparcia Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony, aby ulepszyć swoje aplikacje Java o zaawansowane możliwości adnotacji PDF przy użyciu Aspose.PDF. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

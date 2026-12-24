@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 將 XFDF 資料匯入 PDF：綜合指南
 
 ## 介紹
@@ -225,12 +218,3 @@ A5: 訪問官方 [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/) 
 - **下載 Aspose.PDF**：從取得最新版本 [Aspose PDF 發布](https://releases.aspose.com/pdf/net/)
 - **購買許可證**：在以下地點完成購買 [購買 Aspose 產品](https://purchase.aspose.com/buy)
 - **社群論壇**：參與討論 [Aspose PDF 論壇](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

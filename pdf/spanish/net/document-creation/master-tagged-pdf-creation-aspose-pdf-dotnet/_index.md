@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la creación de PDF etiquetados con Aspose.PDF para .NET
 
 ## Introducción
@@ -189,11 +182,3 @@ Para optimizar el rendimiento al trabajar con Aspose.PDF:
 - **Optimizar el tamaño de las imágenes**: Utilice imágenes de tamaño adecuado para reducir los tiempos de carga y el tamaño de los archivos.
 ## Conclusión
 Crear PDF etiquetados con Aspose.PDF para .NET es sencillo con la guía adecuada. Al configurar las propiedades del documento, añadir enlaces e incrustar imágenes, puede crear documentos accesibles y optimizados para SEO. Continúe explorando las capacidades de Aspose.PDF consultando su completa documentación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

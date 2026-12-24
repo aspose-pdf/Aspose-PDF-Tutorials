@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF'deki Elemana Yapı Elemanı Ekleme
-
 
 ## Java kullanarak PDF'de Elemana Yapı Elemanı Eklemeye Giriş
 
@@ -125,11 +118,3 @@ Evet, Java'da Apache PDFBox ve iText gibi PDF düzenleme yetenekleri sağlayan b
 ### Java için Aspose.PDF hakkında daha fazla dokümanı nerede bulabilirim?
 
 Java için Aspose.PDF belgelerine şu adresten erişebilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

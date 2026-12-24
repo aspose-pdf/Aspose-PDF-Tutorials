@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 다른 PDF 문서에 대한 링크 만들기
-
 
 ## Java를 사용하여 다른 PDF 문서에 대한 링크를 만드는 방법 소개
 
@@ -106,11 +99,3 @@ Java용 Aspose.PDF는 웹사이트에서 다운로드할 수 있습니다. [여�
 ### 링크 모양을 추가로 사용자 지정할 수 있나요?
 
 물론입니다! Aspose.PDF for Java는 색상, 스타일 등 링크 모양을 사용자 정의할 수 있는 다양한 옵션을 제공합니다. 고급 사용자 정의 방법은 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

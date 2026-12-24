@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как повернуть текст в PDF-файлах с помощью Aspose.PDF для .NET: пошаговое руководство
 
 ## Введение
@@ -190,11 +183,3 @@ A5: К распространенным проблемам относятся н
 - **Поддерживать**: [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы теперь готовы поворачивать текст в ваших PDF-документах с помощью Aspose.PDF для .NET с уверенностью и креативностью. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

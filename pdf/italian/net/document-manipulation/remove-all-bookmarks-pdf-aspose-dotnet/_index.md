@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rimuovere tutti i segnalibri da un documento PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -162,11 +155,3 @@ R: Assolutamente! L'API è progettata per integrarsi perfettamente nei tuoi prog
 - **Prova gratuita:** [Inizia con la prova gratuita](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum PDF di Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

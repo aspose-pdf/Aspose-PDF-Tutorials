@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET ile Etiketli PDF'lerde Erişilebilir Tablolar Oluşturma
 
 **giriiş**
@@ -223,12 +216,3 @@ Artık Aspose.PDF for .NET kullanarak etiketli PDF'lerde biçimlendirilmiş tabl
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://docs.aspose.com/pdf/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

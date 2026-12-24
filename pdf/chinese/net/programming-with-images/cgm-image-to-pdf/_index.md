@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM图像转PDF
 
 ## 介绍
@@ -134,11 +128,3 @@ Aspose.PDF for .NET 是一个强大的库，允许开发人员使用 .NET 框架
 
 ### Aspose.PDF 有试用版吗？  
 是的，您可以使用免费试用版来测试 Aspose.PDF for .NET 的所有功能。立即下载 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

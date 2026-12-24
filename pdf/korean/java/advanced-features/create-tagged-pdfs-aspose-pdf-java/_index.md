@@ -56,10 +56,6 @@ url: /ko/java/advanced-features/create-tagged-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java pdf accessibility – Aspose.PDF for Java를 사용하여 태그가 지정된 PDF 만들기
 
 ## 소개
@@ -273,11 +269,3 @@ A: 예. 이 라이브러리는 Spring, Apache POI, PDFBox와 같은 프레임워
 - [Aspose.PDF for Java를 사용하여 태그가 지정된 PDF 만들기 및 관리: 문서 접근성 향상](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용한 이미지 포함 접근성 PDF 만들기: 태그가 지정된 PDF 생성 완전 가이드](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java를 사용하여 PDF에서 접근성 태그가 지정된 표 만들기](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में जावास्क्रिप्ट जोड़ें या हटाएं
 
 ## परिचय
@@ -148,11 +142,3 @@ Console.WriteLine("Javascript added/removed successfully.");
 
 ### क्या जावास्क्रिप्ट हटाने से पीडीएफ की शेष सामग्री प्रभावित होती है?
 नहीं, जावास्क्रिप्ट हटाने से केवल स्क्रिप्ट पर असर पड़ता है। पीडीएफ की सामग्री अपरिवर्तित रहती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

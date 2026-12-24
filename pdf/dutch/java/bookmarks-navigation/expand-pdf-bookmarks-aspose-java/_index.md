@@ -45,11 +45,6 @@ url: /nl/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe bladwijzers in PDF uit te breiden met Aspose.PDF voor Java
 
 Als je ooit een enorme PDF hebt geopend en handmatig door het overzichtspaneel moest klikken, weet je hoe frustrerend dat kan zijn. In deze **Aspose PDF Java tutorial** laten we je **automatisch bladwijzers uitbreiden** zodat lezers de volledige inhoudsopgave zien zodra het bestand wordt geopend. Je leert een PDF te laden, de paginamodus van de viewer in te stellen, elk overzichtselement uit te breiden en het resultaat op te slaan — allemaal met slechts een paar regels Java‑code.
@@ -198,12 +193,3 @@ A5: Absoluut. Verkrijg een licentie via de [Aspose Purchase page](https://purcha
 - [Hoe PDF‑bladwijzers te maken en navigatie te beheren met Aspose.PDF voor Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Hoe PDF‑bladwijzers bij te werken met Aspose.PDF voor Java: Een stapsgewijze gids](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
 - [PDF‑bladwijzers ophalen in Java met Aspose.PDF – Volledige gids](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

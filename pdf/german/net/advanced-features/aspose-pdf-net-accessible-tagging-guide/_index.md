@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbessern der PDF-Zugänglichkeit mit Aspose.PDF .NET
 
 In der digitalen Welt ist die Erstellung barrierefreier Dokumente unerlässlich. Ob Sie an offiziellen Berichten oder Lehrmaterialien arbeiten – ohne geeignete Tools kann die Sicherstellung der Barrierefreiheit Ihrer PDFs komplex sein. Diese Anleitung erklärt, wie Sie mit Aspose.PDF .NET PDF-Dokumente effektiv für Barrierefreiheit kennzeichnen. In diesen Schritten lernen Sie, Dokumenttitel und -sprachen festzulegen, logische Strukturen zu erstellen und vieles mehr.
@@ -177,11 +170,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF .NET die Barrieref
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Durch die Integration dieser Techniken in Ihren Arbeitsablauf stellen Sie sicher, dass Ihre PDFs nicht nur den Zugänglichkeitsstandards entsprechen, sondern auch allen ein besseres Benutzererlebnis bieten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและแก้ไข PDF ด้วย Aspose.PDF สำหรับ Java
 การสร้าง แก้ไข และปรับปรุงเอกสาร PDF ด้วยโปรแกรมอาจเป็นเรื่องท้าทายเนื่องจากโครงสร้างที่ซับซ้อน ด้วย Aspose.PDF สำหรับ Java นักพัฒนาสามารถจัดการงานเหล่านี้ได้อย่างมีประสิทธิภาพโดยใช้ตัวอย่างโค้ดที่มีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและบันทึกเอกสาร PDF ใหม่ การเพิ่มหน้า และการแทรกภาพพื้นหลัง
 
@@ -184,11 +179,3 @@ Aspose.PDF ช่วยให้คุณสร้าง PDF ใหม่ด้�
 - **ซื้อ**:รับใบอนุญาตเพื่อเข้าถึงคุณสมบัติเต็มรูปแบบได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:ลองใช้ Aspose.PDF ด้วยการทดลองใช้ฟรีจาก [ที่นี่](https://releases.aspose.com/pdf/java/)
 - **ใบอนุญาตชั่วคราว**: ขอได้ทาง [ลิงค์นี้](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,23 +68,11 @@ og_description: Học cách tạo PDF, đặt ngôn ngữ và tiêu đề cho n�
 og_image_alt: Hướng dẫn cách thêm heading, đặt language và title trong PDF bằng Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Heading, Language và Title vào PDF bằng Aspose.PDF
 Hướng dẫn này sẽ dẫn bạn qua quá trình tạo một tài liệu PDF mới với Aspose.PDF for .NET, gán ngôn ngữ mặc định và tiêu đề tài liệu, và chèn một tiêu đề cấp‑1. Bạn sẽ thấy cách làm việc với các lớp Document, ITaggedContent, StructureElement và HeaderElement để tạo ra một PDF có thẻ đúng chuẩn, phù hợp với các công cụ hỗ trợ truy cập.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: `SetTitle` ghi chuỗi được cung cấp vào trường tiêu đề của s
 
 **Q: Điều gì sẽ xảy ra nếu tôi bỏ qua `rootElement.AppendChild(header)`?**  
 A: Phần tử tiêu đề sẽ không được thêm vào cây cấu trúc logic, vì vậy nó sẽ không xuất hiện trong PDF đầu ra và cũng không được nhận dạng là tiêu đề cho các công cụ hỗ trợ truy cập.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

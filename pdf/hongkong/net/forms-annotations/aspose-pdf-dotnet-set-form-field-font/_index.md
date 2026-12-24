@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.PDF .NET：輕鬆設定 PDF 表單欄位的字體
 
 ## 介紹
@@ -145,11 +138,3 @@ A5：雖然 Aspose.PDF 很強大，但處理限制取決於系統資源。批次
 - **免費試用**：免費試用 Aspose.PDF [Aspose 免費試用](https://releases.aspose.com/pdf/net/)
 - **臨時執照**：開始使用臨時許可證 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入社群討論 [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

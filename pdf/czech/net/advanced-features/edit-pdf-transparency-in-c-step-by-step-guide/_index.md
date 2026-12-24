@@ -19,10 +19,6 @@ title: Úprava průhlednosti PDF v C# – krok za krokem průvodce
 url: /cs/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Upravit průhlednost PDF – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **upravit průhlednost PDF**, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na problém, když se snaží učinit části PDF poloprůhlednými, aniž by přepisovali celý soubor. Dobrá zpráva? S Aspose.Pdf můžete přímo ve slovníku zdrojů upravit neprůhlednost a režimy míchání a poté **uložit upravený PDF** soubor během několika řádků kódu.
@@ -174,8 +170,3 @@ Nyní, když už víte, jak **upravit průhlednost PDF** a **uložit upravený P
 Tyto témata přirozeně rozšiřují základní techniku a udržují váš PDF workflow efektivní.
 
 *Šťastné kódování! Pokud narazíte na potíže, neváhejte zanechat komentář níže nebo se podívejte do referenční dokumentace Aspose.Pdf API pro podrobnější informace.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

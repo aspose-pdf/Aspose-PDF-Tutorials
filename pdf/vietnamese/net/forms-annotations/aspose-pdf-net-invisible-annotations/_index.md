@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo và quản lý chú thích ẩn trong PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -178,11 +171,3 @@ Hãy thử áp dụng những khái niệm này vào dự án của bạn để 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị để kết hợp các chú thích vô hình vào các tác vụ xử lý PDF của mình bằng Aspose.PDF cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

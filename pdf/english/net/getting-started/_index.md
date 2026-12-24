@@ -5,12 +5,6 @@ weight: 1
 url: "/net/getting-started/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF Getting Started Tutorials for .NET Developers
 
 Begin your journey with these essential Aspose.PDF tutorials that walk you through installation, licensing configuration, and creating your first PDF documents in .NET. Our beginner-friendly guides demonstrate how to set up your development environment, initialize the Aspose.PDF library, and perform fundamental PDF operations. Follow these tutorials to quickly master the basics and prepare for more advanced PDF manipulation tasks in your .NET applications.
@@ -46,11 +40,3 @@ Step-by-step guide to installing Aspose.PDF NuGet packages using PowerShell comm
 - [Download Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

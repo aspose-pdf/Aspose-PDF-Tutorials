@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatelem létrehozása
 
 ## Bevezetés
@@ -192,11 +186,3 @@ A PDF/UA-megfelelőség biztosítja, hogy a dokumentum hozzáférhető legyen a 
 
 ### Hogyan tesztelhetem a PDF/UA megfelelőséget az Aspose.PDF-ben?
 Használhatod a `Validate` módszer annak ellenőrzésére, hogy a dokumentum megfelel-e a PDF/UA szabványoknak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,11 +56,6 @@ url: /zh-hant/java/advanced-features/create-accessible-pdfs-tagged-content-java-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何標記 PDF：使用 Aspose.PDF 在 Java 中建立可存取的 PDF
 
 建立 **accessible PDF** 文件對於確保所有使用者（包括依賴輔助技術的使用者）都能閱讀和互動您的內容至關重要。在本教學中，您將學習 **how to tag PDF** 檔案的邏輯結構、產生樣式化表格、設定文件語言，並加入替代文字，使螢幕閱讀器正確解讀 PDF。
@@ -288,17 +283,8 @@ A: 當正確設定標記、語言與替代文字時，PDF 符合 PDF/UA，應可
 **測試環境：** Aspose.PDF for Java 25.3  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.PDF for Java 以影像建立可存取 PDF：完整的標記 PDF 建立指南](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立可存取的標記表格](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
 - [使用 Aspose.PDF for Java 建立與管理標記 PDF：提升文件的可存取性](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

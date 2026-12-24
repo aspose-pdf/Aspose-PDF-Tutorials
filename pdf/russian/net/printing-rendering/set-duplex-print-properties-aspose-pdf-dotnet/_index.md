@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить свойства двусторонней печати в PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -174,11 +167,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - **Поддерживать:** [Форум Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь к освоению манипуляций с PDF-файлами с помощью Aspose.PDF для .NET и расширьте свои возможности по обработке документов уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

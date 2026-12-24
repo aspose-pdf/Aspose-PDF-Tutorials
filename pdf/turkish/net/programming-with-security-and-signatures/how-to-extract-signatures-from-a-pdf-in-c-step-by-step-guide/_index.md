@@ -36,10 +36,6 @@ title: C#'ta bir PDF'den imzaları nasıl çıkarılır – adım adım rehber
 url: /tr/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den C# ile imzaları nasıl çıkarılır – adım adım rehber
 
 Eğer C# içinde bir PDF dosyasından **how to extract signatures** ihtiyacınız varsa, bu öğretici yazmanız gereken tam kodu gösterir. **load pdf document c#**, her dijital imzayı almayı ve **print signature names**'i konsola yazdırmayı öğreneceksiniz.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.PDF ile .NET'te Dijital İmzaları Nasıl Uygularsınız: Kapsamlı Rehber](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [Aspose.PDF .NET'de Ustalık: PDF Dosyalarında Dijital İmzaları Nasıl Doğrularsınız](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Aspose.PDF .NET Kullanarak PDF Dijital İmzalarını Nasıl Kaldırırsınız | Tam Rehber](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

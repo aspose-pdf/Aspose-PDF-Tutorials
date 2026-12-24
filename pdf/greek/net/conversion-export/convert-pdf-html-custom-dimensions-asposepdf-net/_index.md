@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε διαστάσεις σελίδας PDF και να μετατρέψετε σε HTML χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -205,11 +198,3 @@ exportDoc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedWithBorders_out.html", htmlOption
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια χρήσης στη διεύθυνση [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 
 Αυτό το σεμινάριο στοχεύει να σας παρέχει τις γνώσεις και τα εργαλεία που χρειάζεστε για να αξιοποιήσετε αποτελεσματικά το Aspose.PDF για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

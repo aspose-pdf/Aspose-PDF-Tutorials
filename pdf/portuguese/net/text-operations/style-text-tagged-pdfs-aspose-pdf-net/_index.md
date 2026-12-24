@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estilizando texto em PDFs marcados com Aspose.PDF para .NET
 
 ## Introdução
@@ -163,11 +156,3 @@ Incentivamos você a experimentar a solução discutida hoje em seus projetos e 
 - **Comprar**: Compre uma licença através de [Portal de Compras Aspose](https://purchase.aspose.com/buy)
 - **Teste grátis**: Comece com um teste gratuito via [Testes gratuitos do Aspose](https://releases.aspose.com/pdf/net/)
 - **Licença Temporária**: Obtenha uma licença temporária em [Licenças Temporárias Aspose](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

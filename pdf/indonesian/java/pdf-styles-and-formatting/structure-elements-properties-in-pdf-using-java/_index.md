@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Elemen Struktur dalam PDF menggunakan Java
-
 
 ## Pengenalan Elemen Struktur PDF
 
@@ -119,11 +112,3 @@ Ya, Anda dapat mengoptimalkan kode pemrosesan PDF dengan menggunakan struktur da
 ### Apakah Aspose.PDF cocok untuk proyek komersial?
 
 Ya, Aspose.PDF adalah pustaka hebat yang cocok untuk proyek pribadi dan komersial, menawarkan fitur luas untuk manipulasi PDF di Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

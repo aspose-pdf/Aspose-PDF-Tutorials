@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar om PDF-säkerhet och behörigheter för Aspose.PDF Java
 
 Våra handledningar om säkerhet och behörigheter visar hur du skyddar PDF-dokument med Aspose.PDF för Java. Dessa steg-för-steg-guider lär dig hur du implementerar lösenordsskydd, tillämpar digitala signaturer, konfigurerar dokumentbehörigheter, redigerar känsligt innehåll och programmatiskt kontrollerar åtkomst till dina PDF-filer. Varje handledning innehåller kompletta Java-kodexempel för vanliga säkerhetsscenarier, vilket hjälper dig att bygga applikationer som upprätthåller dokumentkonfidentialitet och integritet.
@@ -44,11 +39,3 @@ En kodhandledning för Aspose.PDF Java
 - [Ladda ner Aspose.PDF för Java](https://releases.aspose.com/pdf/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

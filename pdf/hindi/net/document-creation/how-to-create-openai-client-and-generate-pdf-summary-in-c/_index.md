@@ -38,10 +38,6 @@ title: C# में OpenAI क्लाइंट कैसे बनाएं �
 url: /hi/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OpenAI क्लाइंट बनाना और PDF सारांश उत्पन्न करना
 
 यदि आपको दस्तावेज़‑प्रसंस्करण कार्यों के लिए **create OpenAI client** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, एंड‑टू‑एंड समाधान दिखाता है। आप देखेंगे कि कैसे PDF फ़ाइल को एक संक्षिप्त सारांश में बदलें, सारांश को प्लेन टेक्स्ट और नई PDF दोनों रूपों में प्राप्त करें, और अंत में उस PDF सारांश को डिस्क पर सहेजें।
@@ -202,8 +198,3 @@ class Program
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

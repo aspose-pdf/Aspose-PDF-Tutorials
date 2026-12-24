@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF'lere Dönen Resim Filigranı Nasıl Eklenir
 
 ## giriiş
@@ -175,12 +168,3 @@ Anlayışınızı derinleştirmek için şu kaynaklara başvurun:
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzla, Aspose.PDF for .NET kullanarak PDF'lerinize dönen resim filigranları uygulamak için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

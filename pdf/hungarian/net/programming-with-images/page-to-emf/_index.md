@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal EMF-be
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Az Aspose.PDF több nyelvet is támogat, beleértve a C#-t, a Java-t, a Python-t
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Közösségi támogatást találhatsz rajtuk [támogatási fórum](https://forum.aspose.com/c/pdf/10), ahol kérdéseket tehet fel és beszélgethet más felhasználókkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

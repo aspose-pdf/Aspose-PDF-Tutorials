@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegbélyegzők hozzáadása és igazítása PDF fájlokban az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Fájlok szekvenciális feldolgozása és felhasználása `using` utasítások az
 - [Támogatási fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdj szövegbélyegzőket hozzáadni és igazítást végezni a PDF-dokumentumaidban az Aspose.PDF for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

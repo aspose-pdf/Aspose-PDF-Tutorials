@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till bildstämpel i PDF-fil med Java
-
 
 ## Introduktion till att lägga till bildstämpel i PDF-fil med Java
 
@@ -97,11 +90,3 @@ Aspose.PDF för Java stöder olika bildformat som PNG, JPEG, GIF och BMP för st
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.PDF för Java?
 
 Du hittar omfattande dokumentation och exempel på webbplatsen Aspose.PDF för Java på [här](https://reference.aspose.com/pdf/java/.)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

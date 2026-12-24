@@ -73,11 +73,6 @@ url: /zh/java/conversion-export/save-document-as-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 保存 PDF 文档（Java）
 
 ## 介绍
@@ -230,17 +225,8 @@ A: 添加上文展示的 Maven 或 Gradle 依赖，导入 `com.aspose.pdf.*`，�
 **测试环境：** Aspose.PDF 25.3 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.PDF for Java 创建专业 PDF：完整指南](/pdf/java/document-creation/create-professional-pdfs-aspose-pdf-java/)
 - [使用 Aspose.PDF 将 PDF 转换为 JPEG（Java）：完整指南](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-guide/)
 - [如何使用 Aspose.PDF for Java 为 PDF 添加页码：完整指南](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

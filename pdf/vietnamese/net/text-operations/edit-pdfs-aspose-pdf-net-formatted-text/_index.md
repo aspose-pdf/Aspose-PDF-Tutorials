@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chỉnh sửa PDF bằng Aspose.PDF cho .NET: Thêm văn bản có định dạng dễ dàng
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ A5: Có, nó hỗ trợ phát triển đa nền tảng với .NET Core và các 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tận dụng sức mạnh của Aspose.PDF cho .NET và thay đổi cách bạn xử lý tệp PDF trong các dự án của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

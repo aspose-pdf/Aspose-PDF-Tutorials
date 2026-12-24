@@ -77,10 +77,6 @@ url: /tr/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.PDF etiketleme rehberi kullanarak erişilebilir PDF nasıl oluşturulur
 
 ## Giriş
@@ -306,10 +302,3 @@ Artık Aspose.PDF kullanarak **Java’da erişilebilir PDF oluşturma** projeler
 - [Aspose.PDF for Java Kullanarak Etiketli PDF'ler Oluşturun ve Yönetin: Belgelerinizde Erişilebilirliği Artırın](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak Görsellerle Erişilebilir PDF'ler Oluşturun: Etiketli PDF Oluşturma İçin Tam Kılavuz](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF'lerde Erişilebilir Etiketli Tablolar Oluşturun](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: إنشاء مستند PDF بلغة C# – دليل خطوة بخطوة ل
 url: /ar/net/document-creation/create-pdf-document-c-step-by-step-guide-to-add-a-blank-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF C# – دليل شامل
 
 هل احتجت يوماً إلى **create PDF document C#** لميزة تقارير ولكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في كثير من المشاريع العائق الأول هو الحصول على PDF صفحة فارغة نظيفة ثم رسم رسومات بسيطة مثل المستطيل.
@@ -171,8 +167,3 @@ namespace PdfRectangleDemo
 ---
 
 *برمجة سعيدة!* إذا واجهت أي صعوبات، لا تتردد بترك تعليق أدناه. وتذكر—بمجرد إتقان الأساسيات، يصبح إنشاء PDFs معقدة أمرًا سهلًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

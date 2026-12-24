@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta koordinater för PDF-formulärfält
 
 ## Introduktion
@@ -153,11 +147,3 @@ Aspose.PDF är kompatibel med .NET Framework och .NET Core-applikationer. För s
 
 ### Var kan jag få support för Aspose.PDF?
 Du kan hitta stöd och ställa frågor i Aspose [supportforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

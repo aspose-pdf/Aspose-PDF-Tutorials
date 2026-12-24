@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo acceder y modificar propiedades de PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -260,11 +255,3 @@ Comprender y manipular las propiedades de PDF puede resultar sumamente útil en 
 Esta guía le ha guiado a través del proceso de acceso y modificación de propiedades PDF con Aspose.PDF para Java. Al aprovechar estas funciones, puede mejorar la interacción de sus aplicaciones con archivos PDF, ofreciendo una experiencia más personalizada a los usuarios.
 
 Para explorar más a fondo, considere sumergirse en la extensa documentación de Aspose.PDF y explorar características adicionales que podrían beneficiar sus proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

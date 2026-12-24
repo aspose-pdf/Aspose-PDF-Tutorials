@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь определенные страницы из PDF-файла с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -186,11 +179,3 @@ Aspose.PDF можно интегрировать с:
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Надеемся, это руководство оказалось для вас полезным. Приятного кодирования и изучения мощных функций Aspose.PDF для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

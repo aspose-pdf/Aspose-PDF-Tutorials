@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldal tájolása a kép méretei szerint
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Támogatást találhatsz a [Aspose fórum](https://forum.aspose.com/c/pdf/10).
 
 ### Milyen típusú fájlokat konvertálhatok PDF-be az Aspose segítségével?
 Az Aspose.PDF számos fájlformátumot támogat, beleértve a képeket, Word-dokumentumokat, Excel-táblázatokat és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

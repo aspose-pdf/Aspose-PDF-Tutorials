@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java का उपयोग करके PDF में टेक्स्ट निष्कर्षण में निपुणता प्राप्त करना
 
 आज के डिजिटल युग में, PDF फ़ाइलों को कुशलतापूर्वक संभालना व्यवसायों और व्यक्तियों दोनों के लिए महत्वपूर्ण है। चाहे आप एक डेवलपर हों जो दस्तावेज़ प्रसंस्करण को स्वचालित करना चाहते हैं या PDF से विशिष्ट जानकारी निकालने की आवश्यकता है, सही टूल का उपयोग करके सभी अंतर हो सकते हैं। यह ट्यूटोरियल PDF दस्तावेज़ों से टेक्स्ट खोजने और निकालने के लिए Java के लिए Aspose.PDF का लाभ उठाने पर केंद्रित है - एक ऐसा कार्य जो कई वर्कफ़्लो में आवश्यक है।
@@ -145,11 +140,3 @@ Aspose.PDF के साथ काम करते समय:
 - **दस्तावेज़ीकरण:** विस्तृत गाइड का अन्वेषण करें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/pdf/java/).
 - **डाउनलोड करना:** Aspose.PDF के साथ आरंभ करें [यहाँ](https://releases.aspose.com/pdf/java/).
 - **खरीदना:** निर्बाध पहुंच के लिए लाइसेंस खरीदने पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

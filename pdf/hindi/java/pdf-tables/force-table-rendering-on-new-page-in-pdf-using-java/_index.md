@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में नए पृष्ठ पर तालिका रेंडरिंग को बाध्य करें
-
 
 ## जावा का उपयोग करके पीडीएफ में नए पृष्ठ पर तालिका रेंडरिंग को बलपूर्वक प्रस्तुत करने का परिचय
 
@@ -132,11 +125,3 @@ pdfDocument.save("output.pdf");
 ### क्या मैं पीडीएफ दस्तावेज़ में विशिष्ट बिंदुओं पर पृष्ठ विराम लागू कर सकता हूँ?
 
 हां, आप पीडीएफ दस्तावेज़ में विशिष्ट बिंदुओं पर पृष्ठ विराम को बाध्य कर सकते हैं। `IsInNewPage` संपत्ति जैसा कि इस लेख में दर्शाया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

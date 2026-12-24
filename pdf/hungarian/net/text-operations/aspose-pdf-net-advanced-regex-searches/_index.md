@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Speciális regex keresések PDF-ekben az Aspose.PDF .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -206,11 +199,3 @@ Tudj meg többet az Aspose.PDF-ről és fejleszd a képességeidet:
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Ideiglenes jogosítvány beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

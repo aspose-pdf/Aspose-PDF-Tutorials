@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 在 PDF 中添加页码标记
 
 在当今的数字时代，有效的文档管理对企业至关重要。在 PDF 中添加页码可以增强文档的可读性和条理性。本指南将向您展示如何使用 Aspose.PDF for .NET 无缝地为 PDF 文档添加页码。
@@ -161,11 +154,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/PageNumberStamp_out.pdf");
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 按照本指南操作，您将能够使用 Aspose.PDF for .NET 在 PDF 文档中实现和自定义页码标记。进一步探索 Aspose.PDF，解锁更多强大的文档处理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

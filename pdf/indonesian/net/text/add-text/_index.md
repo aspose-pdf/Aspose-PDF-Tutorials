@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Teks ke Dokumen PDF dengan Aspose.PDF untuk .NET
 
 Aspose.PDF untuk .NET adalah API pemrosesan PDF yang canggih yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi dokumen PDF tanpa dependensi Adobe Acrobat. Contoh ini menunjukkan cara menambahkan teks bergaya ke dokumen PDF yang sudah ada dengan posisi yang tepat, font khusus, dan properti warna. Pustaka Aspose.PDF menyediakan fungsionalitas yang komprehensif untuk manipulasi teks dalam dokumen PDF dengan antarmuka pemrograman yang sederhana dan intuitif.
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/text/add-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 
@@ -46,11 +34,3 @@ PM> Install-Package Aspose.PDF
 ## Sumber Daya Tambahan
 - [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)
 - [Referensi API Aspose.PDF untuk .NET](https://reference.aspose.com/pdf/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

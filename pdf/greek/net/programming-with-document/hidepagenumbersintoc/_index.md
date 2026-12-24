@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη αριθμών σελίδων στον πίνακα περιεχομένων
 
 ## Εισαγωγή
@@ -43,7 +37,6 @@ using Aspose.Pdf.Text;
 ## Βήμα 1: Αρχικοποίηση του εγγράφου PDF
 
 Το πρώτο πράγμα που πρέπει να κάνουμε είναι να δημιουργήσουμε ένα νέο έγγραφο PDF και να προσθέσουμε μια σελίδα για τον Πίνακα Περιεχομένων (TOC).
-
 
 ```csharp
 // Η διαδρομή προς τον κατάλογο εγγράφων.
@@ -157,11 +150,3 @@ doc.Save(outFile);
 
 ### Χρειάζομαι άδεια χρήσης για το Aspose.PDF;
 Ναι, απαιτείται έγκυρη άδεια για χρήση στην παραγωγή. Μπορείτε να λάβετε μια προσωρινή άδεια. [εδώ](https://purchase.aspose.com/temporary-license/) για να δοκιμάσετε τα χαρακτηριστικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

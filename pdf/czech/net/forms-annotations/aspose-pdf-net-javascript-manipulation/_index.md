@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vylepšení PDF souborů pomocí JavaScriptu s využitím Aspose.PDF .NET
 
 ## Zavedení
@@ -172,11 +165,3 @@ Tato příručka vás provede výkonnými možnostmi Aspose.PDF pro .NET, od na�
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Vydejte se na cestu úpravy PDF s Aspose.PDF pro .NET ještě dnes a odemkněte nové možnosti ve správě dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

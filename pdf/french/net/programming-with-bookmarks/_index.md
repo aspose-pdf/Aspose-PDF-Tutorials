@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmation avec des signets
 
 Les tutoriels Aspose.PDF pour .NET sur la programmation avec les signets vous guident pas à pas pour manipuler et gérer les signets dans vos documents PDF. Apprenez à créer, modifier et supprimer des signets pour faciliter la navigation et l'organisation de vos fichiers PDF.
@@ -32,11 +26,3 @@ De plus, ces tutoriels vous expliquent comment personnaliser les propriétés de
 | [Hériter du zoom dans un fichier PDF](./inherit-zoom/) | Découvrez comment hériter du zoom dans les fichiers PDF avec Aspose.PDF pour .NET grâce à ce guide étape par étape. Améliorez votre expérience de visualisation PDF. |  
 | [Mettre à jour les signets dans le fichier PDF](./update-bookmarks/) | Découvrez comment mettre à jour les signets d'un fichier PDF avec Aspose.PDF pour .NET grâce à ce guide. Idéal pour les développeurs souhaitant modifier efficacement les signets PDF. |  
 | [Mettre à jour les signets enfants dans le fichier PDF](./update-child-bookmarks/) Découvrez comment mettre à jour les signets enfants dans les fichiers PDF avec Aspose.PDF pour .NET grâce à ce guide étape par étape. Améliorez votre navigation PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

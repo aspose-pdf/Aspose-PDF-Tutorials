@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verimli PDF Düzenleri için Aspose.PDF .NET'in MakeNUp Yönteminde Ustalaşma
 
 ## giriiş
@@ -151,11 +144,3 @@ Bu bilgiyi alın ve PDF iş akışlarınızı bugün dönüştürmeye başlayın
 - **Satın almak:** Tam özellik erişimi için bir lisans edinin [Aspose'un satın alma sitesi](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Özellikleri değerlendirmek için ücretsiz denemeye başlamak için şu adresi ziyaret edin: [indirme sayfası](https://releases.aspose.com/pdf/net/).
 - **Geçici Lisans:** Bu yolla geçici bir lisans edinin [bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

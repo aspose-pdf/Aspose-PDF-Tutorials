@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.PDF .NET: Använda en uppmätt licens och hämta PDF-sidräkningar
 
 ## Introduktion
@@ -179,11 +172,3 @@ Redo att implementera dessa lösningar? Börja experimentera och se hur du kan e
 - [Aspose Supportforum](https://forum.aspose.com/c/pdf/10)
 
 Den här handledningen syftar till att ge en omfattande guide för utvecklare som vill utnyttja Aspose.PDFs funktioner i sina .NET-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

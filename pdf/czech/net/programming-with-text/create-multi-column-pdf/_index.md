@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit vícesloupcový PDF
 
 ## Zavedení
@@ -186,11 +180,3 @@ Ano, můžete použít HTML tagy uvnitř `HtmlFragment` objekty pro úpravu text
 
 ### Jak mohu přidat další stránky se stejným rozvržením sloupců?
 Další stránky můžete přidat pomocí `doc.Pages.Add()` a opakujte proces přidávání sloupců a obsahu pro každou stránku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

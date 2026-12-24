@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assine digitalmente com carimbo de data/hora em arquivo PDF
 
 ## Introdução
@@ -149,11 +143,3 @@ Você receberá uma exceção se a senha estiver errada, então certifique-se de
 
 ### Posso tornar a assinatura invisível?  
 Sim, você pode passar `false` para o `Sign` parâmetro de visibilidade do método para tornar a assinatura invisível.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

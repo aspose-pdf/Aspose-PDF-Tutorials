@@ -23,10 +23,6 @@ title: Zkontrolujte PDF na podpisy – Jak vypsat podpisy v C# pomocí Aspose.PD
 url: /cs/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte PDF na podpisy – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **zkontrolovat PDF na podpisy**, ale nebyli jste si jisti, který API‑volání je skutečně odhalí? Nejste v tom sami. Mnoho vývojářů narazí na problém, když dorazí smlouva nebo zpráva s neznámým digitálním podpisem a potřebují ověřit jeho přítomnost programově.  
@@ -270,8 +266,3 @@ Další kroky mohou zahrnovat:
 - Kombinace této logiky s renderováním PDF pro zvýraznění podepsaných polí v UI.  
 
 Vyzkoušejte to, upravte kód podle svého scénáře a nechte podpisy mluvit za sebe. Šťastné programování!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

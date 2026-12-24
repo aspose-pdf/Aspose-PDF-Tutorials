@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájltömörítés letiltása PDF fájlban
 
 ## Bevezetés
@@ -130,11 +124,3 @@ Igen, az Aspose ingyenes próbaverziót kínál, amellyel kiértékelheted a kö
 
 ### Hogyan kaphatok támogatást az Aspose.PDF fájlhoz?
 Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

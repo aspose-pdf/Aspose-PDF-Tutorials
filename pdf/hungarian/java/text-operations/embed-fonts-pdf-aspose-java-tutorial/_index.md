@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípusok beágyazása PDF fájlokba az Aspose.PDF for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan ágyazhat be betűtípusokat PD
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ezekkel az anyagokkal felkészült leszel bármilyen kihívás leküzdésére, és felfedezheted az Aspose.PDF for Java hatalmas lehetőségeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

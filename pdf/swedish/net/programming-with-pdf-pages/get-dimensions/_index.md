@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta PDF-siddimensioner
 
 ## Introduktion
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 Nu kommer sidans dimensioner att uppdateras baserat på den nya orienteringen. Det är som att rotera ett foto på din telefon – plötsligt blir bredden höjden och vice versa.
 
-
 ## Slutsats
 
 Grattis! Du har nu lärt dig hur man hämtar och ändrar måtten på en PDF-sida med Aspose.PDF för .NET. Nu borde du kunna ladda en PDF, kontrollera dess sidmått och till och med rotera sidan om det behövs.
@@ -127,11 +120,3 @@ Sidmått ändrar bara storleken på arbetsytan, inte innehållet. Däremot kan s
 
 ### Var kan jag hitta mer information om Aspose.PDF för .NET?
 Du kan besöka [dokumentation här](https://reference.aspose.com/pdf/net/) för mer detaljerad information och avancerade användningsfall.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

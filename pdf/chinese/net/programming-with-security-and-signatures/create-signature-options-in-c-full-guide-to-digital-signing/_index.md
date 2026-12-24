@@ -45,10 +45,6 @@ title: 在 C# 中创建签名选项 – 数字签名完整指南
 url: /zh/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建签名选项 – 数字签名完整指南
 
 在 C# 中创建签名选项以配置数字签名工作流。本教程展示如何应用数字签名、实现自定义哈希函数以及使用 `SignatureOptions` 类对文档进行签名。如果您曾需要在 .NET 应用程序中对 PDF、XML 或任何二进制负载进行签名，下面的步骤将为您提供一个可直接运行的解决方案。
@@ -323,8 +319,3 @@ Signature verified successfully.
 - [如何使用 Aspose.PDF for .NET 更改 PDF 签名语言](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Aspose Pdf .NET 数字签名教程（德语）](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Aspose Pdf .NET 数字签名教程（法语）](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

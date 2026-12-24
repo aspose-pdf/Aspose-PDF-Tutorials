@@ -7,12 +7,6 @@ weight: 160
 url: /net/programming-with-images/image-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image Information In PDF File
 
 ## Introduction
@@ -150,7 +144,6 @@ Here, we check if the operator is responsible for drawing an image. If it is, we
 
 Congratulations! You've just created a working example of how to extract image information from a PDF file using Aspose.PDF for .NET. This capability can be incredibly useful for developers who need to analyze or manipulate PDF documents for various applications, such as reporting, data extraction, or even custom PDF viewers. 
 
-
 ## FAQ's
 
 ### What is the Aspose.PDF library?
@@ -167,11 +160,3 @@ Yes, you can use Aspose products commercially. For licensing, visit the [purchas
 
 ### How do I get support for Aspose?
 You can access the support forum [here](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

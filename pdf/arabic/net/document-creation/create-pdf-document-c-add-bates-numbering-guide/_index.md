@@ -22,10 +22,6 @@ title: إنشاء مستند PDF بلغة C# – دليل إضافة ترقيم 
 url: /ar/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستند PDF باستخدام C# – دليل إضافة ترقيم Bates
 
 هل تساءلت يومًا كيف **إنشاء مستند PDF C#** يحمل معرفًا فريدًا على كل صفحة؟ هذه مشكلة شائعة عندما تحتاج إلى تتبع الملفات القانونية، أو ملفات المحكمة، أو أي مجموعة من ملفات PDF يجب أن تكون قابلة للبحث عبر رقم. الخبر السار؟ مع Aspose.PDF يمكنك إضافة أرقام Bates ببضع أسطر من الشيفرة—دون الحاجة إلى تعديل يدوي.
@@ -205,8 +201,3 @@ var pdfDocument = new Document("protected.pdf", new LoadOptions { Password = "my
 استخدم هذه الأساسيات وجرب: جرّب بادئات مختلفة لأقسام مختلفة، ربط الترميزات عبر ملفات متعددة، أو دمج رموز QR بجانب أرقام Bates لزيادة التتبع. السماء هي الحد عندما تكون لديك سير عمل أساسي مضبوط.
 
 إذا وجدت هذا الدليل مفيدًا، شاركه، اترك تعليقًا، أو استكشف أدلّتنا الأخرى حول معالجة PDF باستخدام C#. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

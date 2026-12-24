@@ -24,10 +24,6 @@ title: Προσθήκη αρίθμησης Bates σε PDF με C# – Πλήρη
 url: /el/net/programming-with-stamps-and-watermarks/add-bates-numbering-to-pdfs-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Bates Numbering σε PDF με C# – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **προσθέσετε bates numbering** σε ένα PDF αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—νομικές ομάδες, ελεγκτές και όποιος διαχειρίζεται μεγάλα σύνολα εγγράφων αντιμετωπίζουν αυτό το πρόβλημα τακτικά. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε αυτόματα να σφραγίσετε κάθε σελίδα με ένα προσαρμοσμένο αναγνωριστικό, και θα μάθετε επίσης **πώς να προσθέσετε προσαρμοσμένους αριθμούς σελίδων** κατά τη διάρκεια.
@@ -217,8 +213,3 @@ We’ve just covered how to **add bates numbering** to a PDF using C#. By config
 Next steps? Try combining this with a batch processor that walks through a folder of PDFs, or experiment with different prefixes for each case type. You might also explore merging multiple PDFs after numbering them—useful for building comprehensive case bundles.
 
 Got questions about edge cases, or want to see how to embed the numbers in the footer instead of the header? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

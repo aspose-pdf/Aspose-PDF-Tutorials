@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tất cả văn bản trong tệp PDF
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Có! Bạn có thể bắt đầu với bản dùng thử miễn phí có sẵn 
 
 ### Tôi có thể mua Aspose.PDF ở đâu?
 Bạn có thể mua nó [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

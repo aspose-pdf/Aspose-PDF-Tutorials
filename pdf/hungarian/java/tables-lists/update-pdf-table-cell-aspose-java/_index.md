@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan frissítsünk egy táblázatcellát PDF-ekben az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ A5: Az Aspose.PDF robusztus funkciókat, könnyű kezelhetőséget és kiváló 
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/pdf/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

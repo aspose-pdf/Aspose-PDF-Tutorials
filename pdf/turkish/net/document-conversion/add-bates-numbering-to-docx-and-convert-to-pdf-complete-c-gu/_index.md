@@ -23,10 +23,6 @@ title: DOCX'e Bates Numarası Ekleyin ve PDF'ye Dönüştürün – Tam C# Rehbe
 url: /tr/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DOCX'e Bates Numaralandırması Ekle ve PDF'ye Dönüştür – Tam C# Kılavuzu
 
 Bir hukuk dosyasına **add bates numbering** eklemeniz gerektiğinde ama bunu nasıl otomatikleştireceğinizi bilemediğiniz oldu mu? Tek başınıza değilsiniz. Birçok firmada her sayfayı damgalama işlemi gerçek bir zaman kaybıdır ve atlanan bir numaranın riski maliyetli olabilir.  
@@ -226,8 +222,3 @@ Bu konuların her biri aynı temel kavramlar üzerine kuruludur—belgeyi yükle
 Bir DOCX dosyasına **add bates numbering**, **convert docx to pdf** ve **save document as pdf** işlemlerini özel, sıralı sayfa numaralarıyla gerçekleştiren tam, uçtan uca bir çözümü adım adım inceledik. Kod kısa, bağımlılıklar minimal ve yaklaşım hem küçük hukuk bürosu projeleri hem de büyük ölçekli kurumsal hatlar için yeterince esnek.
 
 Deneyin, ön eki ayarlayın, sayı formatlarıyla oynayın ve geliştirici araç kutunuzda sağlam bir araç elde edin. Eğer tuhaflıklarla karşılaşırsanız ya da daha fazla otomasyon fikriniz varsa, aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

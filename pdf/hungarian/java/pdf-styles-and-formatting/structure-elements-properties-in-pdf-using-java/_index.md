@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerkezeti elemek tulajdonságai PDF-ben Java használatával
-
 
 ## Bevezetés a PDF szerkezeti elemeibe
 
@@ -119,11 +112,3 @@ Igen, optimalizálhatja PDF-feldolgozási kódját hatékony adatszerkezetek, gy
 ### Alkalmas az Aspose.PDF kereskedelmi projektekhez?
 
 Igen, az Aspose.PDF egy hatékony könyvtár, amely alkalmas mind személyes, mind kereskedelmi projektekhez, és kiterjedt funkciókat kínál a PDF-ek Java-ban történő kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

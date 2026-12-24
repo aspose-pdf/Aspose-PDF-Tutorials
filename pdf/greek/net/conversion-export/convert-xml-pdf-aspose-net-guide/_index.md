@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός για τη μετατροπή XML σε PDF χρησιμοποιώντας το Aspose.PDF .NET για προγραμματιστές
 
 ## Εισαγωγή
@@ -151,11 +144,3 @@ src.Close();
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.PDF για .NET σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε τις μετατροπές από XML σε PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

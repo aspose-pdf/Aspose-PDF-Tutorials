@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PDF 操作：使用 Aspose.PDF for Java 載入和提取字段
 ## 介紹
 透過擷取特定資料、自動化表單處理或以結構化方式存取內容，輕鬆管理 Java 應用程式中的 PDF 文件。本指南將向您展示如何利用 Aspose.PDF for Java 的強大功能，使這些任務無縫完成。
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/pdf/10)
 透過利用 Aspose.PDF，您可以顯著簡化 Java 應用程式中的 PDF 操作任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να τροποποιήσετε σελιδοδείκτες PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ bookmarkEditor.Save(outputDir + "UpdateBookmark_out.pdf");
 - **Φόρουμ υποστήριξης:** [Γίνετε μέλος της κοινότητας](https://forum.aspose.com/c/pdf/10)
 
 Με αυτά τα εργαλεία και τις γνώσεις, είστε άρτια εξοπλισμένοι για να διαχειρίζεστε τα PDF σας πιο αποτελεσματικά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

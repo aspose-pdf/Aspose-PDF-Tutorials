@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare segnalibri annidati utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -196,11 +189,3 @@ Per esplorare ulteriormente le capacità di Aspose.PDF, prendi in considerazione
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Per ulteriori domande o assistenza, non esitate a contattarci sul forum di supporto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

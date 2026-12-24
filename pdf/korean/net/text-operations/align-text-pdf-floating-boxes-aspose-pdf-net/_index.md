@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 플로팅 박스의 마스터 텍스트 정렬
 
 ## 소개
@@ -199,12 +192,3 @@ Aspose.PDF가 제공하는 기능을 더 자세히 알아보려면 다음을 살
 - **지원하다:** 도움이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 통해 Aspose.PDF for .NET을 사용하여 떠 있는 상자 안에 텍스트 정렬을 구현하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi PDF yang Ditandai di Java dengan Aspose.PDF
 
 ## Perkenalan
@@ -191,11 +186,3 @@ Siap untuk memulai? Terapkan teknik-teknik ini dalam proyek Anda berikutnya dan 
 - [Unduh Versi Terbaru](https://releases.aspose.com/pdf/java/)
 - [Beli Langganan](https://purchase.aspose.com/buy)
 - [Informasi Uji Coba Gratis](https://releases.aspose.com/pdf/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الكائنات الرسومية في ملف PDF
 
 ## مقدمة
@@ -159,11 +153,3 @@ doc.Save(dataDir + "No_Graphics_out.pdf");
 ### كيف يمكنني التواصل مع الدعم لـ Aspose.PDF؟
 
 للحصول على الدعم الفني، قم بزيارة [منتدى دعم Aspose.PDF](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة من الفريق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

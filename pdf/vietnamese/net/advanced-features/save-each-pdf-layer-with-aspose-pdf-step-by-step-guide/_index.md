@@ -20,10 +20,6 @@ title: Lưu từng lớp PDF bằng Aspose.Pdf – Hướng dẫn chi tiết t�
 url: /vi/net/advanced-features/save-each-pdf-layer-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Mỗi Lớp PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **lưu mỗi lớp PDF** từ một tài liệu đa lớp nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi một PDF chứa các lớp thiết kế (như bản vẽ CAD hoặc kế hoạch kiến trúc) và họ cần xuất mỗi lớp ra một tệp riêng. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế cho phép bạn **lưu mỗi lớp PDF** chỉ với vài dòng mã C#, đồng thời chỉ ra cách **tách PDF theo lớp** và trả lời câu hỏi thường gặp **cách trích xuất lớp PDF**.
@@ -278,8 +274,3 @@ Hiểu **cách trích xuất lớp PDF** cho phép bạn xây dựng các pipeli
 Chúng ta đã bao quát mọi thứ bạn cần để **lưu mỗi lớp PDF** bằng Aspose.Pdf, trình bày cách sạch để **tách PDF theo lớp**, và trả lời câu hỏi thường gặp **cách trích xuất lớp PDF** trong môi trường C# thực tế. Mẫu mã hoàn chỉnh đã sẵn sàng để sao chép‑dán, và các giải thích cung cấp “tại sao” cho mỗi dòng – giúp bạn tùy chỉnh giải pháp cho tài liệu đa trang, quy tắc đặt tên tùy chỉnh, hoặc thậm chí tích hợp vào một pipeline xử lý tài liệu lớn hơn.
 
 Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp việc trích xuất lớp này với tính năng trích xuất văn bản của Aspose.Pdf để tự động tạo báo cáo riêng cho mỗi lớp, hoặc khám phá API **Aspose.Pdf** để hợp nhất các PDF mới tạo lại thành một kho lưu trữ duy nhất. Các khả năng là vô hạn, và bây giờ bạn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

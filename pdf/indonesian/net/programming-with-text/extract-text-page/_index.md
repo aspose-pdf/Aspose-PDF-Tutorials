@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Halaman Teks Dalam File PDF
 
 ## Perkenalan
@@ -140,11 +134,3 @@ Tentu saja! Anda dapat mencoba fitur-fiturnya dengan uji coba gratis yang tersed
 
 ### Di mana saya dapat menemukan dukungan teknis untuk Aspose.PDF?
 Anda dapat mencari bantuan dan dukungan [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

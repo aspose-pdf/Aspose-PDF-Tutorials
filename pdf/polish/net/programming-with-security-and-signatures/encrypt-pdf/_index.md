@@ -71,23 +71,11 @@ og_description: Zabezpiecz swój PDF, dodając zarówno hasło użytkownika, jak
 og_image_alt: Poradnik pokazujący, jak zaszyfrować PDF przy użyciu haseł użytkownika i właściciela z algorytmem AES‑256 w Aspose.PDF dla .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szyfrowanie PDF przy użyciu haseł użytkownika i właściciela w Aspose.PDF dla .NET
 Ten samouczek prowadzi Cię krok po kroku przez wczytywanie istniejącego pliku PDF za pomocą Aspose.PDF, nakładanie ograniczeń uprawnień oraz zabezpieczanie dokumentu poprzez szyfrowanie go zarówno hasłem użytkownika (klienta), jak i właściciela (administratora) przy użyciu algorytmu AES‑256, a następnie zapisanie zabezpieczonego pliku.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-security-and-signatures/encrypt-pdf" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -125,12 +113,3 @@ A: Hasło użytkownika (`clientPwd`) jest wymagane do otwarcia PDF i egzekwuje o
 
 **Q: Co się stanie, jeśli ustawiam ten sam ciąg znaków zarówno dla hasła klienta, jak i administratora?**  
 A: PDF nadal będzie zaszyfrowany, ale rozróżnienie między uprawnieniami użytkownika a właściciela zniknie; każdy, kto zna jedyne hasło, uzyska pełny dostęp, co praktycznie unieważnia ustawienia uprawnień.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

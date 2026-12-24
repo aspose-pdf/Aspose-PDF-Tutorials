@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java için PDF/A Uyumluluk Eğitimleri
 
 Java'da PDF/A uyumluluğu için kapsamlı Aspose.PDF eğitimlerimizle arşiv kalitesinde PDF belgeleri oluşturmayı öğrenin. Bu ayrıntılı kılavuzlar PDF/A-1b, PDF/A-2b ve PDF/A-3b uyumlu belgelerin nasıl oluşturulacağını, mevcut PDF'lerin uyumluluk standartlarına göre nasıl doğrulanacağını, standart PDF'lerin arşiv formatına nasıl dönüştürüleceğini ve yaygın uyumluluk sorunlarının nasıl giderileceğini gösterir. Her eğitim, uluslararası standartları karşılayan uzun vadeli koruma belgeleri üreten uygulamalar oluşturmanıza yardımcı olarak arşiv belge senaryoları için çalışan Java kodu örnekleri sağlar.
@@ -32,11 +27,3 @@ Aspose.PDF for Java kullanarak PDF belgelerini PDF/A-1b standardına göre nası
 - [Java için Aspose.PDF'yi indirin](https://releases.aspose.com/pdf/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 PDF 中添加印章 – 在首页应用水印
 url: /zh/net/programming-with-stamps-and-watermarks/add-stamp-to-pdf-apply-watermark-pdf-on-first-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向 PDF 添加印章 – 在首页应用水印 PDF
 
 是否曾经需要**add stamp to PDF**但不知从何入手？也许您还想在同一页**apply watermark PDF**，或者为审阅者快速**add note to PDF**。在本教程中，我们将逐步演示一个完整的、可直接运行的 C# 示例，并解释每行代码背后的“原因”，以便您能够将其应用到任何场景。
@@ -227,8 +223,3 @@ class PdfStampDemo
 祝编码愉快，愿您的 PDF 总能以您需要的方式精准加印章！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

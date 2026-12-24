@@ -63,11 +63,6 @@ url: /ko/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF에 북마크 추가하는 방법
 
 ## 소개
@@ -246,16 +241,8 @@ A: 저장 후任意의 뷰어에서 PDF를 열어 북마크 패널을 확인하�
 **테스트 환경:** Aspose.PDF for Java v25.3  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PDF for Java를 사용하여 PDF 북마크 생성 및 탐색 관리 방법](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Aspose.PDF for Java를 사용하여 PDF 북마크를 XML로 내보내기: 종합 가이드](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [PDF 목차 생성 Java – Aspose.PDF 북마크 및 탐색](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

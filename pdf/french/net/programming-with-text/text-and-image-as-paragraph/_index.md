@@ -7,12 +7,6 @@
 "weight": 530
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texte et image sous forme de paragraphe dans un fichier PDF
 
 ## Introduction
@@ -172,11 +166,3 @@ Oui, Aspose.PDF vous permet d'ajouter des hyperliens dans des fragments de texte
 
 ### Puis-je personnaliser la police et le style du texte ?  
 Absolument ! Vous pouvez facilement personnaliser les polices, les couleurs et autres caractéristiques de style des fragments de texte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

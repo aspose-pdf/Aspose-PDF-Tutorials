@@ -44,23 +44,11 @@ og_description: Nhanh chóng lật ngược trang thứ ba của PDF của bạn
 og_image_alt: Hướng dẫn hiển thị mã xoay trang thứ ba của PDF 180 độ bằng cách sử dụng Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay một trang PDF duy nhất 180 độ với Aspose.PDF
 Trong hướng dẫn này, bạn sẽ học cách xoay trang thứ ba của tài liệu PDF 180 độ bằng cách sử dụng Aspose.PDF for .NET. Ví dụ sẽ hướng dẫn tải một PDF, chọn trang 3, áp dụng việc xoay và lưu tệp đã cập nhật. Cách tiếp cận này cho phép bạn lật một trang cụ thể mà không thay đổi hướng của các trang còn lại.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -98,12 +86,3 @@ A: Việc xoay chỉ được áp dụng cho `PdfDocument` trong bộ nhớ; b�
 
 **Q: Điều gì xảy ra với các chú thích hoặc trường biểu mẫu sau khi trang được xoay?**  
 A: SDK tự động tính lại vị trí của các chú thích và trường biểu mẫu để chúng vẫn được căn chỉnh chính xác với hướng mới.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

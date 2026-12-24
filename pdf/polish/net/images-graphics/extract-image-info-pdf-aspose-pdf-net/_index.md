@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić informacje o obrazie z plików PDF za pomocą Aspose.PDF dla .NET
 
 ## Wstęp
@@ -163,13 +156,3 @@ Jeśli obraz nie ma nazwy, nie zostanie uwzględniony `doc.Pages[1].Resources.Im
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki i odniesienia do API można znaleźć na stronie [Aspose.PDF dla dokumentacji .NET](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

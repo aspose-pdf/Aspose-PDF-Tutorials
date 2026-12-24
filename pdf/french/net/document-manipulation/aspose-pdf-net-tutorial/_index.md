@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation de PDF dans .NET avec Aspose.PDF
 
 ## Introduction
@@ -226,12 +219,3 @@ Aspose.PDF offre un large éventail de fonctionnalités allant au-delà de la ma
 - Mise en œuvre de mesures de sécurité telles que le cryptage et les signatures numériques
 
 En maîtrisant Aspose.PDF pour .NET, vous pouvez améliorer considérablement vos flux de traitement de documents.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

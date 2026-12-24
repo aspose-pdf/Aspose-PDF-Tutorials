@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание PDF-документов с таблицами с помощью Aspose.PDF для Java
 
 Создание профессиональных и хорошо структурированных PDF-документов имеет решающее значение в современной цифровой среде, где документация и обмен информацией являются ключевыми. С Aspose.PDF для Java вы можете эффективно создавать PDF-файлы, включающие аккуратно организованные таблицы. Это всеобъемлющее руководство проведет вас через настройку вашей среды и создание PDF-документа с использованием Java.
@@ -193,11 +188,3 @@ for (int i = 1; i <= 120; i++) {
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 С этими ресурсами и руководством выше вы хорошо подготовлены к созданию динамических PDF-документов с помощью Aspose.PDF для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

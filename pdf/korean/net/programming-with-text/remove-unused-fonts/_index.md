@@ -7,12 +7,6 @@
 "weight": 300
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 사용하지 않는 글꼴 제거
 
 ## 소개
@@ -151,11 +145,3 @@ catch (Exception ex)
 
 ### 사용하지 않는 글꼴을 제거하는 다른 방법이 있나요?
 이런 목적에는 Aspose.PDF for .NET이 매우 효율적이지만, 다른 라이브러리나 도구도 비슷한 기능을 제공할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มบรรทัดถัดไปในไฟล์ PDF
 
 ## การแนะนำ
@@ -150,11 +144,3 @@ document.Save(dataDir + "SubsequentIndent_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 
 ### ฉันสามารถรวมสิ่งนี้กับตัวเลือกการจัดรูปแบบข้อความอื่นได้หรือไม่  
 ใช่! คุณสามารถรวม `SubsequentLinesIndent` คุณสมบัติพร้อมตัวเลือกการจัดรูปแบบข้อความอื่น ๆ เช่น ขนาดแบบอักษร สี และการจัดตำแหน่ง เพื่อปรับแต่งข้อความของคุณเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

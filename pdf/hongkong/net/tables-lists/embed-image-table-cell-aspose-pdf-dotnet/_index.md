@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Pdf for .NET 在表格單元格中嵌入圖像：實用指南
 
 ## 介紹
@@ -199,11 +192,3 @@ A5：當然！使用自訂邊框樣式和厚度 `BorderInfo` 班級。
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 踏上使用 Aspose.PDF 掌握 PDF 操作的旅程，將您的應用程式提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

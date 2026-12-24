@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment vérifier et gérer les mots de passe PDF avec Aspose.PDF pour Java
 
 Vos processus métier gèrent-ils des documents PDF sécurisés ou doivent-ils automatiser les contrôles d'accès ? Ce guide complet vous explique comment utiliser Aspose.PDF pour Java pour déterminer si un PDF est protégé par mot de passe, récupérer les informations de sécurité et identifier le mot de passe correct dans un tableau.
@@ -174,11 +169,3 @@ Pour les prochaines étapes, envisagez d'intégrer ces fonctionnalités à des s
 - [Essai gratuit](https://releases.aspose.com/pdf/java/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF에 선 객체 추가
-
 
 ## Java를 사용하여 PDF에 선 객체 추가 소개
 
@@ -128,11 +121,3 @@ line.setDashArray(new float[] { 3, 2 }); // 점선을 생성합니다
 ### Java용 Aspose.PDF에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 Aspose.PDF for Java에 대한 포괄적인 설명서와 예제는 설명서 페이지에서 찾을 수 있습니다. [여기](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

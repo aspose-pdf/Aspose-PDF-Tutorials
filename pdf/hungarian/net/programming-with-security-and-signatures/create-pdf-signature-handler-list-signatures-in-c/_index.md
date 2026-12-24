@@ -22,10 +22,6 @@ title: PDF-aláírás kezelő létrehozása – Aláírások listázása C#‑ba
 url: /hu/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláíráskezelő létrehozása – Aláírások listázása C#-ban
 
 Valaha szükséged volt **create pdf signature handler** egy aláírt dokumentumhoz, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok vállalati munkafolyamatban – gondolj a számla jóváhagyásra vagy a jogi szerződésekre – elengedhetetlen, hogy ki tudjuk nyerni minden digitális aláírást egy PDF-ből. A jó hír? Az Aspose.Pdf segítségével könnyedén létrehozhatsz egy kezelőt, felsorolhatod minden aláírás nevét, sőt ellenőrizheted az aláírót is, mindezt néhány sorban.
@@ -220,8 +216,3 @@ A következőket érdemes felfedezni:
 Próbáld ki ezeket, és hamarosan egy teljeskörű PDF aláírási eszköztárad lesz a kezedben. Van kérdésed vagy furcsa PDF szélhelyzetbe ütközöl? Hagyj egy megjegyzést alább – jó kódolást!  
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

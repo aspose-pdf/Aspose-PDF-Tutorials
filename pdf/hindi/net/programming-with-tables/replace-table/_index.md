@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ दस्तावेज़ में तालिका बदलें
 
 ## परिचय
@@ -164,11 +158,3 @@ pdfDocument.Save(dataDir + "TableReplaced_out.pdf");
 
 ### मैं अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूँ?  
 आप खरीदारी करने से पहले उत्पाद का मूल्यांकन करने के लिए अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

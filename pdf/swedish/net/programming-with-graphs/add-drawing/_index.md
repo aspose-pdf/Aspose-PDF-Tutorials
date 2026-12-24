@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till ritning i PDF-fil
 
 ## Introduktion
@@ -180,11 +174,3 @@ Dokumentation finns tillgänglig på [Aspose dokumentationswebbplats](https://re
 ### Hur får jag stöd för Aspose.PDF för .NET?
 
 För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

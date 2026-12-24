@@ -25,10 +25,6 @@ title: Αποθήκευση PDF ως HTML με C# – Πλήρης Οδηγός 
 url: /el/net/conversion-export/save-pdf-as-html-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PDF ως HTML με C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **αποθηκεύσετε PDF ως HTML** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε το layout αμετάβλητο ενώ ταυτόχρονα τροποποιείτε το αρχικό έγγραφο; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν προβλήματα σελιδοποίησης, κενές σελίδες και ψηφιακές υπογραφές πριν από τη μετατροπή. Σε αυτό το tutorial θα περάσουμε από μια ενιαία, συνεκτική ροή εργασίας που κάνει ακριβώς αυτό, και θα ενσωματώσουμε πώς να **εισάγετε σελίδα σε PDF**, **προσθέσετε κενή σελίδα PDF** και **δημιουργήσετε αποσπασματική υπογραφή PKCS7** κατά τη διάρκεια.
@@ -251,8 +247,3 @@ namespace PdfToHtmlDemo
 ![Διάγραμμα που δείχνει το PDF φορτωμένο, τις σελίδες που εισήχθησαν, την υπογραφή που εφαρμόστηκε και το τελικό HTML](/images/save-pdf-as-html-workflow.png "ροή εργασίας αποθήκευσης pdf ως html")
 
 *Κείμενο alt εικόνας:* **διάγραμμα ροής αποθήκευσης pdf ως html**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

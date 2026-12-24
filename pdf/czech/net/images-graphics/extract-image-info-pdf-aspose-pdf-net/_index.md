@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat obrazové informace z PDF souborů pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -163,13 +156,3 @@ Pokud je obrázek nepojmenovaný, nebude zahrnut do `doc.Pages[1].Resources.Imag
 
 ## Zdroje
 - **Dokumentace**Komplexní průvodce a reference API naleznete na adrese [Dokumentace k souboru Aspose.PDF pro .NET](https://docs.aspose.com/pdf/net/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

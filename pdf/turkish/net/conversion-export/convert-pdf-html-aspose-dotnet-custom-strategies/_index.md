@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kapsamlı Kılavuz: Aspose.PDF .NET'i Özel Stratejilerle Kullanarak PDF'yi HTML'ye Dönüştürme
 
 ## giriiş
@@ -229,11 +222,3 @@ Daha ileri götürmeye hazır mısınız? Bu çözümü projelerinize uygulamaya
    - Sorun giderme ipuçları ve destek için Aspose.PDF belgelerini inceleyin.
 5. **Dönüştürülen HTML'yi kaydetmeden önce önizlemenin bir yolu var mı?**
    - Doğrudan önizleme mevcut olmasa da, ara sonuçları kaydedebilir ve doğrulama amacıyla bir web tarayıcısında görüntüleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

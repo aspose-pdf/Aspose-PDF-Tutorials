@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen aan PDF met Java
-
 
 ## Inleiding tot het toevoegen van afbeeldingen aan PDF met behulp van Java
 
@@ -118,11 +111,3 @@ Aspose.PDF voor Java ondersteunt een breed scala aan afbeeldingsformaten, waaron
 ### Kan ik afbeeldingen toevoegen aan specifieke locaties op de PDF-pagina?
 
 Ja, u kunt de exacte positie van de afbeelding op de PDF-pagina opgeven door de boven- en linkermarges in te stellen, zoals uitgelegd in stap 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

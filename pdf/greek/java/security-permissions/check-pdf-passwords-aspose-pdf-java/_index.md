@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ελέγξετε και να διαχειριστείτε κωδικούς πρόσβασης PDF χρησιμοποιώντας το Aspose.PDF για Java
 
 Έχετε να κάνετε με ασφαλή έγγραφα PDF στις επιχειρηματικές σας διαδικασίες ή χρειάζεστε να αυτοματοποιήσετε τους ελέγχους πρόσβασης; Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να χρησιμοποιήσετε το Aspose.PDF για Java για να διαπιστώσετε εάν ένα PDF προστατεύεται με κωδικό πρόσβασης, να ανακτήσετε λεπτομέρειες ασφαλείας και να εντοπίσετε τον σωστό κωδικό πρόσβασης από έναν πίνακα.
@@ -174,11 +169,3 @@ import com.aspose.pdf.exceptions.InvalidPasswordException;
 - [Δωρεάν δοκιμή](https://releases.aspose.com/pdf/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép cseréje a PDF fájlban
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Győződjön meg arról, hogy a PDF nincs jelszóval védve vagy titkosítva. El
 
 ### Használhatom az Aspose.PDF-et más nyelvekkel?
 Az Aspose.PDF elsősorban .NET-hez készült, de más programozási nyelvekhez is elérhetők verziók, például Java vagy Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

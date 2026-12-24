@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstraksi Konten PDF yang Ditandai menggunakan Java
-
 
 PDF yang diberi tag disusun sedemikian rupa sehingga mudah diakses oleh penyandang disabilitas dan juga membantu ekstraksi konten secara otomatis. Dalam panduan langkah demi langkah ini, kami akan membahas cara mengekstrak konten dari PDF yang diberi tag menggunakan Java dan pustaka Aspose.PDF untuk Java. Kami akan memberikan contoh kode sumber agar prosesnya jelas dan mudah diakses.
 
@@ -93,7 +86,6 @@ Kompilasi proyek Java Anda dan jalankan. Konten yang diberi tag yang diekstrak d
 
 Mengekstrak konten dari PDF yang diberi tag menggunakan Java dan Aspose.PDF untuk Java sangat penting untuk berbagai aplikasi, termasuk kepatuhan aksesibilitas dan analisis data. Dengan mengikuti panduan langkah demi langkah ini dan memanfaatkan kode sumber yang disediakan, Anda dapat dengan mudah menggabungkan ekstraksi konten PDF yang diberi tag ke dalam aplikasi Java Anda.
 
-
 ## Tanya Jawab Umum
 
 ### Apa itu PDF yang diberi tag?
@@ -110,11 +102,3 @@ Mengekstrak konten dari PDF yang diberi tag menggunakan Java dan Aspose.PDF untu
 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.PDF untuk Java?
    Lihat dokumentasi API di [https://reference.aspose.com/pdf/java/](https://reference.aspose.com/pdf/java/) untuk informasi dan contoh terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

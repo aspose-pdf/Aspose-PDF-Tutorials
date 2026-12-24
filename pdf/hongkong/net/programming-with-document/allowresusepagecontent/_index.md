@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 允許重複使用頁面內容
 
 ## 介紹
@@ -117,11 +111,3 @@ Aspose.PDF for .NET 是一個功能強大的程式庫，可讓開發人員在 .N
 
 ### 在哪裡可以找到對 Aspose.PDF 的支援？
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

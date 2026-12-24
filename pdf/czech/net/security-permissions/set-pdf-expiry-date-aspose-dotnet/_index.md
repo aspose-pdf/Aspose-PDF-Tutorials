@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit datum platnosti PDF souborů pomocí Aspose.PDF pro .NET (tutoriál v C#)
 
 ## Zavedení
@@ -196,12 +189,3 @@ Jste připraveni to vyzkoušet? Začněte s implementací tohoto řešení ješt
 - **Fórum podpory:** [Fórum podpory PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento tutoriál pomohl. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 40
 url: /net/programming-with-stamps-and-watermarks/add-pdf-page-stamp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add PDF Page Stamp In PDF File
 
 ## Introduction
@@ -158,11 +152,3 @@ Yes, you can create as many `PdfPageStamp` objects as you need and apply them to
 
 ### Where can I find more samples or documentation?  
 You can check out the [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/) for more details and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

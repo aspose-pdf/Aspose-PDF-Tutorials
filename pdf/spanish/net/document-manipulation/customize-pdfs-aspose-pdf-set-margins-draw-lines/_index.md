@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo personalizar archivos PDF con Aspose.PDF para .NET: establecer márgenes de página y dibujar líneas
 
 ## Introducción
@@ -175,11 +168,3 @@ La creación de archivos PDF con márgenes de página personalizados y líneas d
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 ¡Embárquese en su viaje para dominar la creación y personalización de PDF con Aspose.PDF para .NET y aproveche sus sólidas funciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

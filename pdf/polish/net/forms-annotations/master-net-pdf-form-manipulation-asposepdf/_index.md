@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj manipulację formularzami PDF w .NET za pomocą Aspose.PDF: Kompletny przewodnik
 
 ## Wstęp
@@ -193,11 +186,3 @@ Poznałeś już, jak manipulować formularzami PDF za pomocą Aspose.PDF dla .NE
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraindo Imagem
 
 ## Introdução
@@ -142,11 +136,3 @@ Você pode salvar imagens extraídas em vários formatos, incluindo JPEG, PNG, B
 
 ### Onde posso encontrar mais recursos para Aspose.PDF?  
 Você pode verificar o [Documentação Aspose.PDF](https://reference.aspose.com/pdf/net/) para mais recursos e exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

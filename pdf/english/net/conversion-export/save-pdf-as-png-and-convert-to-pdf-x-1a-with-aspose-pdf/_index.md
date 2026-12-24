@@ -22,10 +22,6 @@ title: Save PDF as PNG and Convert to PDF/X‑1a with Aspose PDF
 url: /net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PDF as PNG and Convert to PDF/X‑1a with Aspose PDF
 
 Ever wondered how to **save PDF as PNG** without pulling your hair out? You're not the only one—developers constantly ask for a quick way to rasterize a page while still keeping the original PDF intact. In this guide we’ll walk through exactly that, plus we’ll show you how to **export PDF to HTML**, slap a **watermark stamp PDF**, and even **convert PDFX‑1a** for a robust **ASP.NET PDF conversion** pipeline.
@@ -240,8 +236,3 @@ When you integrate this code into an ASP.NET Core controller, remember to:
 
 1. **Stream the result** instead of writing to disk—use `MemoryStream` and return `FileResult`.
 2. **Dispose** `Document` and device objects with `using
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

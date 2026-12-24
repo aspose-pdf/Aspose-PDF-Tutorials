@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et manipuler des fichiers PDF avec Aspose.PDF pour .NET : un guide complet
 
 ## Introduction
@@ -189,11 +182,3 @@ Vous avez maintenant découvert comment créer des documents PDF avec des foncti
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Télécharger Aspose.PDF pour .NET](https://www.nuget.org/packages/Aspose.Pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

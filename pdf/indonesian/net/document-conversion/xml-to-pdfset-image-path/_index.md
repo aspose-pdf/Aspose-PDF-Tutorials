@@ -7,12 +7,6 @@
 "weight": 340
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML Ke PDFTetapkan Jalur Gambar
 
 ## Perkenalan
@@ -140,11 +134,3 @@ Untuk file XML besar, pertimbangkan untuk memecahnya menjadi beberapa bagian yan
 
 ### Bisakah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?
 Aspose.PDF tersedia untuk berbagai platform, termasuk Java, tetapi versi .NET dirancang khusus untuk C# dan VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

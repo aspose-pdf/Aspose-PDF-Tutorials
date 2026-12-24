@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξαγάγετε και να αποθηκεύσετε συγκεκριμένες σελίδες PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -157,11 +150,3 @@ newDocument.Save(dataDir);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Βυθιστείτε σε αυτούς τους πόρους για να διευρύνετε τις γνώσεις και τις δυνατότητές σας με το Aspose.PDF για .NET, διασφαλίζοντας ότι είστε άρτια εξοπλισμένοι για να αντιμετωπίσετε οποιαδήποτε πρόκληση PDF. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

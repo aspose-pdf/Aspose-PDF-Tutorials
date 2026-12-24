@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildstempel in PDF-Datei hinzufügen
 
 ## Einführung
@@ -141,11 +135,3 @@ Sie können die `Rotate` Eigentum der `ImageStamp` Objekt, um das Bild im gewün
 
 ### Wo finde ich weitere Dokumentation zu Aspose.PDF?  
 Sie können die vollständige API-Referenz und Dokumentation erkunden [Hier](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

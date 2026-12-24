@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και Επεξεργασία PDF με το Aspose.PDF για .NET: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -223,11 +216,3 @@ public class AddingHeaderAndDataRowToTable
 1. **Οικονομική Αναφορά**Δημιουργήστε λεπτομερείς οικονομικές αναφορές χρησιμοποιώντας ένθετους πίνακες και επαναλαμβανόμενες στήλες σε PDF.
 2. **Αυτοματοποιημένη Δημιουργία Τιμολογίων**Δημιουργήστε σύνθετα τιμολόγια με δυναμικές καταχωρίσεις δεδομένων και διατάξεις πινάκων.
 3. **Δυναμική δημιουργία αναφοράς**Σχεδιάστε και δημιουργήστε προσαρμοσμένες αναφορές που απαιτούν περιεχόμενο διαχειριζόμενο μέσω προγραμματισμού σε έγγραφα PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

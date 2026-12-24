@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mendeteksi Teks dan Gambar dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -183,11 +176,3 @@ Aspose.PDF mendukung konversi ke berbagai format seperti DOCX, HTML, dan lainnya
 - **Uji Coba Gratis**:Mulailah dengan uji coba 30 hari di [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/net/).
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara untuk memperpanjang periode pengujian Anda.
 - **Mendukung**: Bergabunglah dengan komunitas di [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk bantuan dan diskusi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

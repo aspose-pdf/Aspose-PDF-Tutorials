@@ -25,10 +25,6 @@ title: Weryfikacja podpisu PDF i dodawanie numeracji Bates – Kompletny przewod
 url: /pl/net/digital-signatures/verify-pdf-signature-and-add-bates-numbering-complete-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź podpis PDF i dodaj numerację Bates – Kompletny przewodnik C#  
 
 Czy kiedykolwiek potrzebowałeś **zweryfikować podpis PDF** przed wysłaniem umowy, ale nie byłeś pewien, którego wywołania API użyć? Nie jesteś sam — wielu programistów napotyka ten problem przy obsłudze prawnie wiążących dokumentów PDF. W tym samouczku przeprowadzimy Cię krok po kroku, jak **zweryfikować podpis PDF** przy użyciu Aspose.Pdf, a następnie pokażemy **jak dodać numerację Bates**, aby Twoje pliki były gotowe do audytu.  
@@ -218,8 +214,3 @@ Teraz wiesz, **jak zweryfikować podpis PDF** przy użyciu Aspose.Pdf, rozumiesz
 Następnie możesz zbadać **jak zweryfikować podpis** względem zaufanego magazynu certyfikatów lub poeksperymentować z własnymi stylami **add bates numbering**, takimi jak znaki ukośne czy prefiksy per‑sekcja. Oba tematy opierają się na fundamentach, które właśnie opanowałeś, i uczynią Twój potok przetwarzania dokumentów jeszcze bardziej solidnym.
 
 Miłego kodowania i pamiętaj — sprawdzanie podpisów i numerowanie stron to bułka z masłem, gdy masz odpowiedni kod! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn đường viền ô xen kẽ trong PDF bằng Java
-
 
 ## Giới thiệu về Ẩn đường viền ô xen kẽ trong PDF bằng Java
 
@@ -118,11 +111,3 @@ Có, còn có các thư viện khác như Apache PDFBox và iText mà bạn có 
 ### Tôi có thể ẩn đường viền một cách chọn lọc cho các ô cụ thể không?
 
 Chắc chắn rồi! Bạn có thể áp dụng logic ẩn đường viền một cách có chọn lọc dựa trên cấu trúc và thiết kế bảng của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

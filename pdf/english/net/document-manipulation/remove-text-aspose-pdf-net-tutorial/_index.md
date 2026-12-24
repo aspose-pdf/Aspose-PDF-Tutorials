@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove All Text from PDFs Using Aspose.PDF .NET
 
 In today's digital age, managing and manipulating PDF documents efficiently is crucial for both businesses and individuals. Whether you're aiming to protect sensitive information or simply remove unnecessary text content, learning how to eliminate all text from a PDF file using Aspose.PDF .NET can be incredibly beneficial. This step-by-step tutorial will guide you through the process, ensuring your documents are precisely tailored to meet your needs.
@@ -188,11 +181,3 @@ A5: Common challenges include increased memory usage and longer processing times
 - **Free Trial**: [Try Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

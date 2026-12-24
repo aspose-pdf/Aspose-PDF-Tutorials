@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 평면화하는 방법: 개발자 가이드
 
 ## 소개
@@ -152,11 +145,3 @@ Aspose.PDF for .NET을 사용하여 PDF 양식 필드를 평면화하는 방법�
 - **지원하다:** [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 리소스를 탐색하여 Aspose.PDF for .NET에 대한 이해를 심화하고 구현을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

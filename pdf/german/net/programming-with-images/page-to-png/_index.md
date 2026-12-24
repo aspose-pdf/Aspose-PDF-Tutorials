@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seite in PNG
 
 ## Einführung
@@ -143,11 +137,3 @@ Ja! Sie können eine temporäre Lizenz erhalten [Hier](https://purchase.aspose.c
 
 ### Wie behebe ich Probleme bei der Verwendung von Aspose.PDF?  
 Für Support können Sie das Aspose-Forum besuchen [Hier](https://forum.aspose.com/c/pdf/10), wo Community-Mitglieder und Entwickler Probleme und Lösungen diskutieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة رسم بلون شفاف في PDF باستخدام Java
-
 
 ## مقدمة
 
@@ -111,11 +104,3 @@ public class AddDrawingToPDF {
 ### أين يمكنني العثور على مزيد من المعلومات والوثائق الخاصة بـ Aspose.PDF لـ Java؟
 
 يمكنك الرجوع إلى Aspose.PDF للحصول على وثائق Java على [هنا](https://reference.aspose.com/pdf/java/) للحصول على معلومات شاملة حول استخدام واجهة برمجة التطبيقات (API)، بما في ذلك أمثلة التعليمات البرمجية التفصيلية والأدلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

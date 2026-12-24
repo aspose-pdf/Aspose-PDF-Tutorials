@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set PDF Page Dimensions and Convert to HTML using Aspose.PDF .NET
 
 ## Introduction
@@ -212,11 +205,3 @@ As a next step, explore additional features offered by Aspose.PDF or integrate t
 - **Free Trial & Temporary License**: Test features with a free trial or request a temporary license at [Temporary License Page](https://purchase.aspose.com/temporary-license/)
 
 This tutorial aims to provide you with the knowledge and tools needed to leverage Aspose.PDF for .NET effectively in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

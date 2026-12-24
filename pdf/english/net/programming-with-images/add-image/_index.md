@@ -7,12 +7,6 @@ weight: 10
 url: /net/programming-with-images/add-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image In PDF File
 
 ## Introduction
@@ -181,11 +175,3 @@ Yes, you can dynamically load and insert images by providing the file path or us
 
 ### Does Aspose.PDF allow adding images in bulk to multiple pages?  
 Yes, you can loop through the pages in a document and add images to multiple pages using the same approach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

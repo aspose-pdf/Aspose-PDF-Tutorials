@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forza il rendering della tabella su una nuova pagina in un PDF utilizzando Java
-
 
 ## Introduzione al rendering forzato della tabella su una nuova pagina in un PDF utilizzando Java
 
@@ -132,11 +125,3 @@ Sì, Aspose.PDF per Java è adatto alla generazione di PDF su larga scala e offr
 ### Posso forzare le interruzioni di pagina in punti specifici del documento PDF?
 
 Sì, puoi forzare le interruzioni di pagina in punti specifici del documento PDF manipolando il `IsInNewPage` proprietà come dimostrato in questo articolo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

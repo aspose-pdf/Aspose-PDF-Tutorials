@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek cseréje PDF-ben az Aspose.PDF .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -145,11 +138,3 @@ Készen állsz a következő szintre emelni? Próbáld ki ezeket a technikákat 
 - **Ingyenes próbaverzió:** [Kezdje itt](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Szerezd meg itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Kérdések feltevése](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

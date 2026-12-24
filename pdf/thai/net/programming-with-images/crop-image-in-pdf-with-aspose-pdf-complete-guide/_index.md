@@ -41,10 +41,6 @@ title: การตัดรูปภาพใน PDF ด้วย Aspose.PDF �
 url: /th/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ครอบตัดรูปภาพใน PDF ด้วย Aspose.PDF – คู่มือเต็ม
 
 เคยสงสัยไหมว่าจะแก้ **crop image in PDF** อย่างไรโดยไม่ต้องเปิดโปรแกรมแก้ไขกราฟิก? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในรายงานหลาย ๆ ฉบับ ใบแจ้งหนี้ หรือ e‑book คุณอาจต้องการเพียงส่วนหนึ่งของรูปภาพ—อาจเป็นมุมโลโก้หรือส่วนของแผนภูมิ—and you want it straight inside the PDF.  
@@ -255,8 +251,3 @@ namespace CropImageInPdfDemo
 - [วิธีตั้งขนาดรูปภาพใน PDF ด้วย Aspose.PDF for .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [วิธีเพิ่มสแตมป์รูปภาพลงใน PDF ด้วย Aspose.PDF for .NET&#58; คู่มือฉบับสมบูรณ์](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [วิธีดึงข้อมูลรูปภาพจาก PDF ด้วย Aspose.PDF for .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

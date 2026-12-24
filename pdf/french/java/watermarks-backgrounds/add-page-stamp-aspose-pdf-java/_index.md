@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter un tampon de page aux fichiers PDF avec Aspose.PDF pour Java
 
 ## Ajoutez facilement des tampons de page à vos documents PDF
@@ -177,11 +172,3 @@ Pour plus de lectures et d'outils, reportez-vous à :
 - Essai gratuit : [Commencez ici](https://releases.aspose.com/pdf/java/)
 - Licence temporaire : [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - Forum d'assistance : [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

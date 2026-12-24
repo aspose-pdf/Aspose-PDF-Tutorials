@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استبدال النص في ملفات PDF باستخدام Aspose.PDF .NET: دليل المطور
 
 ## مقدمة
@@ -171,11 +164,3 @@ pdfDocument.Save(outputPath);
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بالتجربة المجانية أو قم بالتقدم بطلب للحصول على ترخيص مؤقت [هنا](https://releases.aspose.com/pdf/net/) أو [هنا](https://purchase.aspose.com/temporary-license/)
 
 نأمل أن يكون هذا الدليل مفيدًا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

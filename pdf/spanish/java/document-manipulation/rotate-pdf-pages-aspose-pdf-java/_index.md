@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Girar páginas PDF en horizontal con Aspose.PDF para Java: una guía completa
 
 ## Introducción
@@ -158,11 +153,3 @@ R: Sí, aunque hay una prueba gratuita disponible, el acceso completo requiere l
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Esperamos que esta guía le haya sido útil para comenzar a usar Aspose.PDF para Java. Si tiene alguna pregunta, no dude en contactarnos a través de los canales de soporte mencionados anteriormente. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

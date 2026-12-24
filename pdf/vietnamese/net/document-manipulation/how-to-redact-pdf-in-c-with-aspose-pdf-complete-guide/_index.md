@@ -25,10 +25,6 @@ title: Cách xóa thông tin nhạy cảm trong PDF bằng C# với Aspose PDF �
 url: /vi/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xóa Nội Dung PDF trong C# với Aspose PDF – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xóa nội dung PDF** mà không phải lo lắng chưa? Có thể bạn vừa nhận được một hợp đồng ẩn logo bí mật, hoặc một báo cáo vẫn còn hình ảnh placeholder cần xóa. Trong những lúc đó, bạn sẽ muốn một cách tiếp cận lập trình đáng tin cậy để loại bỏ nội dung—không cần đến các thủ thuật thủ công của Acrobat.  
@@ -244,8 +240,3 @@ Nếu bạn muốn tiến xa hơn, hãy khám phá:
 - **Embedding a watermark** sau khi xóa để đánh dấu “đã làm sạch”.
 
 Hãy thử ngay, điều chỉnh logic tên hình ảnh cho các file của bạn,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

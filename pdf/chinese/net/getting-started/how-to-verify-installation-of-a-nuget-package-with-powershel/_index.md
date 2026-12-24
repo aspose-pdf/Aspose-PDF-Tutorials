@@ -20,10 +20,6 @@ title: 如何使用 PowerShell 验证 NuGet 包的安装
 url: /zh/net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 PowerShell 验证 NuGet 包的安装
 
 如何在 PowerShell 中验证 NuGet 包的安装是 Windows 管理员的常见任务。如果你曾经想知道包是否真的已经落地到系统中，本指南将手把手教你如何验证安装——无需猜测。  
@@ -181,8 +177,3 @@ catch {
 接下来可以尝试将 `Aspose.PDF` 换成其他库，实验 `-Scope CurrentUser`，或为新工作站批量安装多个包。如果遇到奇怪的问题，请回顾上面的故障排除技巧——尤其是提供程序和 ExecutionPolicy 的检查。
 
 祝你脚本编写愉快，愿你的安装始终可验证！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

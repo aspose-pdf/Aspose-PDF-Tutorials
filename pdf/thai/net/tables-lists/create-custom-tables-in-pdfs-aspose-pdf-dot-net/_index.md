@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างตารางแบบกำหนดเองใน PDF โดยใช้ Aspose.PDF .NET
 ## การแนะนำ
 การสร้างเอกสาร PDF ที่ดูเป็นมืออาชีพด้วยโปรแกรมถือเป็นสิ่งสำคัญในโลกดิจิทัลในปัจจุบัน ไม่ว่าจะสร้างรายงาน ใบแจ้งหนี้ หรือเอกสารใดๆ ที่ต้องการการนำเสนอข้อมูลที่มีโครงสร้าง การมีเครื่องมือที่เหมาะสมจะสร้างความแตกต่างได้มาก **Aspose.PDF สำหรับ .NET** ช่วยให้การสร้างและการจัดการ PDF ง่ายดาย
@@ -136,11 +129,3 @@ Aspose.PDF สำหรับ .NET มีความยืดหยุ่นแ
 - **ซื้อ:** [ซื้อ Aspose.PDF](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

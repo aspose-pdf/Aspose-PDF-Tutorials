@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Platta ut formulär i PDF-dokument
 
 ## Introduktion
@@ -122,11 +116,3 @@ Du hittar omfattande dokumentation om Aspose.PDF för .NET [här](https://refere
 
 ### Vad händer om jag stöter på problem?
 Om du stöter på några problem är du välkommen att kontakta supporten på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

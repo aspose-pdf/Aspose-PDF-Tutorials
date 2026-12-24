@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj zakładki w pliku PDF
 
 ## Wstęp
@@ -127,11 +121,3 @@ Aby dodać nowe zakładki, możesz utworzyć nową instancję `OutlineItemCollec
 
 ### Czy potrzebuję licencji, aby używać Aspose.PDF na platformie .NET?  
 Tak, będziesz potrzebować licencji do użytku produkcyjnego. Możesz jednak uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) w celach rozwojowych lub użyj [bezpłatny okres próbny](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

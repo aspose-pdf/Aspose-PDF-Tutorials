@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Use Aspose.PDF .NET to Add Attachments and Convert PDFs to PDF/A
 
 ## Introduction
@@ -189,11 +182,3 @@ For further information, refer to these resources:
 - [Support Forums](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you should be well-equipped to handle PDF attachments and conversions using the Aspose.PDF for .NET library. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

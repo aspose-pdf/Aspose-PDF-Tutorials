@@ -21,10 +21,6 @@ title: 如何使用 Aspose 验证 PDF 中的签名 – 指南
 url: /zh/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 验证 PDF 中的签名 – 指南
 
 有没有想过 **如何验证 PDF 中的签名** 而不抓狂？你并不孤单。许多开发者在 .NET 应用中需要 *check pdf signature validity* 时会遇到障碍，尤其是签名依赖于证书颁发机构 (CA) 和 OCSP 响应时。
@@ -231,8 +227,3 @@ Yes。验证完成后，调用 `pdfSignature.GetSignatureInfo("Sig1")`。返回�
 准备好下一步了吗？尝试将 OCSP URL 替换为自己的 CA，实验多个签名，或将验证逻辑集成到 ASP.NET API 中，以实时验证用户上传的 PDF。这里学到的概念——*digital signature verification pdf*、*check pdf signature validity*、以及 *how to validate signature*——可在众多 .NET 项目中迁移使用，帮助你一次又一次地提升安全性。
 
 还有其他问题吗？留下评论吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

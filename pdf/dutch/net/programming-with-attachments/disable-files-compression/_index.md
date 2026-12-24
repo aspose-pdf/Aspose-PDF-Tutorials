@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestandscompressie in PDF-bestand uitschakelen
 
 ## Invoering
@@ -130,11 +124,3 @@ Uitgebreide documentatie vindt u op de [Aspose-website](https://reference.aspose
 
 ### Hoe krijg ik ondersteuning voor Aspose.PDF?
 U kunt ondersteuning krijgen door de [Aspose-forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

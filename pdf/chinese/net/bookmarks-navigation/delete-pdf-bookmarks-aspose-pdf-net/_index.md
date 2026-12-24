@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 删除 PDF 书签：综合指南
 
 ## 介绍
@@ -187,12 +180,3 @@ namespace YourNamespace
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 踏上您的 PDF 管理之旅，并以前所未有的方式简化您的文档工作流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

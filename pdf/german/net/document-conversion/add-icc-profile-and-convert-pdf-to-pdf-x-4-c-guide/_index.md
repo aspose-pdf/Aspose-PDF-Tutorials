@@ -21,10 +21,6 @@ title: ICC-Profil hinzufügen und PDF in PDF/X‑4 konvertieren – C#‑Leitfad
 url: /de/net/document-conversion/add-icc-profile-and-convert-pdf-to-pdf-x-4-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ICC‑Profil hinzufügen und PDF in PDF/X‑4 konvertieren – C#‑Leitfaden
 
 Haben Sie sich jemals gefragt, wie man ein **ICC‑Profil** zu einer PDF hinzufügt, während man sie in eine PDF/X‑4‑Datei umwandelt? Sie sind nicht allein – viele Entwickler stoßen genau auf dieses Problem, wenn ihre druckfertigen PDFs den richtigen Farbraum benötigen. Die gute Nachricht ist, dass Sie mit wenigen Zeilen C# sowohl **ICC‑Profil hinzufügen** als auch **PDF in PDF/X‑4 konvertieren** in einem einzigen Vorgang erledigen können.
@@ -189,8 +185,3 @@ Jetzt können Sie zuverlässig **wie man pdfx4 konvertiert** für druckfertige W
 Haben Sie weitere Fragen zu Farbmanagement, PDF/X‑4‑Validierung oder Stapelkonvertierung? Hinterlassen Sie einen Kommentar unten, und happy coding! 
 
 ![ICC‑Profil zu PDF/X‑4‑Konvertierung hinzufügen](image.png "Beispiel für ICC‑Profil hinzufügen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

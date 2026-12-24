@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 檔案中的安全許可證
 
 ## 介紹
@@ -68,7 +62,6 @@ using (Stream zip = new SecureLicense().GetType().Assembly.GetManifestResourceSt
 }
 ```
 
-
 - Stream zip：此行初始化一個流來讀取程式集中嵌入的授權檔案。
 - ZipFile zf：在這裡，我們建立一個新的實例 `ZipFile` 讀取 zip 檔案的內容。
 - MemoryStream ms：此記憶體流將保存提取的授權檔案。
@@ -121,11 +114,3 @@ Aspose 提供免費試用版，您可以在購買許可證之前使用它來評�
 
 ### 如果我的許可證出現問題，我該怎麼辦？
 如果您遇到任何問題，可以向 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

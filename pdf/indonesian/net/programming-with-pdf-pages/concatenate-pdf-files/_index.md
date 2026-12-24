@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gabungkan File PDF
 
 ## Perkenalan
@@ -117,7 +111,6 @@ Umpan balik penting dalam aplikasi apa pun. Pesan ini mengonfirmasi bahwa proses
 
 Selamat! Anda baru saja mempelajari cara menggabungkan file PDF menggunakan Aspose.PDF untuk .NET! Pustaka canggih ini membuat tugas seperti menggabungkan dokumen menjadi mudah dan efisien. Baik Anda sedang menyederhanakan alur kerja atau menyiapkan dokumen untuk dibagikan, mengetahui cara memanipulasi PDF secara terprogram pasti akan sangat berguna.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Apa itu Aspose.PDF untuk .NET?  
@@ -134,11 +127,3 @@ Tentu saja! Anda bisa mendapatkan dukungan dari [Forum Aspose](https://forum.asp
 
 ### Bisakah saya mendapatkan lisensi sementara untuk Aspose.PDF?  
 Ya, Aspose menawarkan lisensi sementara yang dapat Anda minta [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

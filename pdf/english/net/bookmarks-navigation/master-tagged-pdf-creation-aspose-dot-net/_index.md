@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Tagged PDF Creation with Aspose.PDF .NET: Enhance Accessibility and Navigation
 
 In today's digital landscape, ensuring document accessibility is vital. Whether you're a developer or content manager, creating tagged PDFs is crucial for making documents navigable and readable by screen readers, thus fostering inclusivity. This tutorial will guide you through using Aspose.PDF .NET to create and configure tagged PDF content efficiently.
@@ -178,11 +171,3 @@ A: Utilize efficient memory management practices and keep document structures si
 - **Support and Forums:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Happy coding, and remember to keep accessibility at the forefront of your digital projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: HEIC에서 PDF 이미지 생성 – 완전 C# 가이드
 url: /ko/net/document-creation/create-pdf-image-from-heic-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HEIC에서 PDF 이미지 만들기 – 완전 C# 가이드
 
 HEIC 파일에서 **PDF 이미지 만들기**가 머리카락을 뽑을 정도로 어려운 일이라고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 모바일‑우선 앱에서 카메라가 HEIC를 내보내지만, 레거시 시스템은 여전히 옛날 방식의 PDF를 필요로 합니다. 이 튜토리얼에서는 **HEIC를 PDF로 변환**하고, 이미지를 새 PDF 페이지에 추가하며, 마지막으로 Aspose.Pdf를 사용해 **이미지에서 PDF 생성**하는 방법을 정확히 보여드립니다.
@@ -285,8 +281,3 @@ namespace HeicToPdfDemo
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

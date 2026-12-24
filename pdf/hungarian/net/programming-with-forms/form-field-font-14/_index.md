@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Űrlapmező betűtípusa 14
 
 ## Bevezetés
 
 PDF dokumentumokkal való munka során gyakori, hogy űrlapmezőket, például szövegdobozokat, legördülő menüket vagy jelölőnégyzeteket kell használni. De mi történik, ha módosítani kell ezeknek az űrlapmezőknek a megjelenését? Mi van például, ha frissíteni szeretné egy PDF űrlap szövegdobozának betűtípusát az olvashatóság javítása vagy a professzionális megjelenés érdekében? Az Aspose.PDF for .NET ezt a feladatot gyerekjátékká teszi. 
-
 
 ## Előfeltételek
 
@@ -124,11 +117,3 @@ Igen, alkalmazhat betűstílusokat, például félkövért vagy dőltet a betűt
 
 ### Hogyan ellenőrizhetem egy űrlapmező aktuális betűtípusát a módosítások elvégzése előtt?
 Az aktuális betűtípus-beállításokat a következőképpen kérheti le: `DefaultAppearance` az űrlapmező tulajdonsága.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

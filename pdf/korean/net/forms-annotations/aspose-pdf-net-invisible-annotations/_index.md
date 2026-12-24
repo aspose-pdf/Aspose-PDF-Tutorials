@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF에서 보이지 않는 주석 만들기 및 관리
 
 ## 소개
@@ -178,11 +171,3 @@ Aspose.PDF로 작업할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 가이드를 통해 Aspose.PDF for .NET을 사용하여 PDF 처리 작업에 보이지 않는 주석을 추가하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

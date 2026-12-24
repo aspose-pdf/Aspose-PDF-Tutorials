@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie Zeilenanmerkungen mit Aspose.PDF für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -204,11 +197,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET Zeilenanmerkungen erstel
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/pdf/10)
 
 Wenn Sie dieser umfassenden Anleitung folgen, sollten Sie gut gerüstet sein, um Zeilenanmerkungen mit Aspose.PDF für .NET in Ihren Projekten zu implementieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

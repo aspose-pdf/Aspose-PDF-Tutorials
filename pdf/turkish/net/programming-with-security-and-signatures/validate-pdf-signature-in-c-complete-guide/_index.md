@@ -25,10 +25,6 @@ title: C#'de PDF İmzasını Doğrulama – Tam Rehber
 url: /tr/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta PDF İmzasını Doğrulama – Tam Kılavuz
 
 Hiç **PDF imzasını doğrulama** ihtiyacı duydunuz ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok kurumsal uygulamada bir PDF’nin gerçekten güvenilir bir kaynaktan geldiğini kanıtlamamız gerekir ve bunun en basit yolu C# üzerinden bir Sertifika Yetkilisi (CA) çağırmaktır.  
@@ -256,8 +252,3 @@ C# içinde **PDF imzasını doğrulama** sürecini baştan sona tamamladık; hem
 Denemekten çekinmeyin—yer tutucu CA URL’sini gerçek uç noktanızla değiştirin, birden fazla imza içeren PDF’lerle çalışın veya bu mantığı, yüklemeleri anlık doğrulayan bir web API’siyle birleştirin. Ufkunuz geniş, ve şimdi üzerine inşa edebileceğiniz sağlam, atıf yapılabilir bir temeliniz var.
 
 İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

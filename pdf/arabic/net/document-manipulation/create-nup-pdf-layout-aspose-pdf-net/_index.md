@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء تخطيط PDF متعدد الصفحات باستخدام Aspose.PDF .NET
 
 ## مقدمة
@@ -162,11 +155,3 @@ pdfEditor.MakeNUp(
 - **يدعم**:احصل على المساعدة من المجتمع في منتدى Aspose [هنا](https://forum.aspose.com/c/pdf/10). 
 
 ابدأ بتنفيذ تخطيطات PDF N-up الخاصة بك اليوم وقم بتبسيط عمليات إدارة المستندات الخاصة بك باستخدام Aspose.PDF لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

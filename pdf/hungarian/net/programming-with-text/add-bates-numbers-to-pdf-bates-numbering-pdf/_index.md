@@ -24,10 +24,6 @@ title: Bates-számok hozzáadása PDF-hez – Bates számozás PDF
 url: /hu/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bates-számok hozzáadása PDF-hez – Teljes útmutató
 
 Valaha szükséged volt **add bates numbers** egy PDF-hez, de nem tudtad, hol kezdjed? Nem vagy egyedül – jogi csapatok, auditorok és bárki, aki hatalmas dokumentumkészletekkel dolgozik, naponta ezzel a problémával szembesül. A jó hír? Az Aspose.Pdf for .NET segítségével néhány sor kóddal szórhatod rá ezeket a számokat minden oldalra.
@@ -182,8 +178,3 @@ Most már van egy szilárd, vég‑től‑végig útmutatód arról, hogyan **ad
 Mi a következő? Próbáld megcserélni a `BottomCenter` elhelyezést egy fejléc stílusra, kísérletezz dinamikus előtagokkal (pl. ügyazonosítók adatbázisból), vagy kombináld ezt az Aspose szöveg‑kivonási funkcióival, hogy kereshető indexet generálj az újonnan számozott dokumentumaidhoz. A lehetőségek végtelenek, és most egy erőteljes eszközt szereztél a dokumentumkezeléshez.
 
 Boldog kódolást, és legyenek a PDF-jeid mindig tökéletesen számozottak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

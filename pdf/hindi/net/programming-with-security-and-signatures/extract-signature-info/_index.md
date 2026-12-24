@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हस्ताक्षर जानकारी निकालें
 
 ## परिचय
@@ -148,11 +142,3 @@ Aspose.PDF for .NET का उपयोग करके PDF दस्ताव�
 
 ### मैं निकाले गए प्रमाण पत्र का विवरण कैसे देख सकता हूँ?
 एक बार प्रमाणपत्र को सहेज लिया जाए तो `.cer` फ़ाइल को आप किसी भी प्रमाणपत्र व्यूअर का उपयोग करके खोल सकते हैं या आगे के निरीक्षण के लिए इसे सिस्टम प्रमाणपत्र स्टोर में आयात कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 控制 PDF 檔案中矩形的 Z 軸順序
 
 ## 介紹
@@ -147,11 +141,3 @@ Z-order 是指視覺元素的堆疊順序。具有較高 Z 順序的元素出現
 
 ### 我可以取得 Aspose.PDF 的臨時授權嗎？
 絕對地！您可以申請臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

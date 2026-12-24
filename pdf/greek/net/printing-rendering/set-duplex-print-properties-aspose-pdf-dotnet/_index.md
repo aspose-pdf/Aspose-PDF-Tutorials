@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε τις ιδιότητες εκτύπωσης διπλής όψης σε PDF χρησιμοποιώντας το Aspose.PDF για .NET
 
 ## Εισαγωγή
@@ -174,11 +167,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - **Υποστήριξη:** [Φόρουμ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τους χειρισμούς PDF με το Aspose.PDF για .NET και βελτιώστε τις δυνατότητες χειρισμού εγγράφων σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

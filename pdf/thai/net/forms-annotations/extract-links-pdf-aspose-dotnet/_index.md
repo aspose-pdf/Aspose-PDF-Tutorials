@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการโหลดและทำซ้ำผ่านเอกสาร PDF และแยกลิงก์โดยใช้ Aspose.PDF สำหรับ .NET
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการและดึงข้อมูลจากไฟล์ PDF อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณทีละขั้นตอนเกี่ยวกับวิธีการโหลดเอกสาร PDF ทำซ้ำในแต่ละหน้า และดึงคำอธิบายประกอบไฮเปอร์ลิงก์โดยใช้ Aspose.PDF สำหรับ .NET
@@ -170,12 +163,3 @@ A: ประมวลผลหน้าแต่ละหน้าและป�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 เมื่อปฏิบัติตามคู่มือนี้ คุณก็จะมีทักษะในการจัดการเอกสาร PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

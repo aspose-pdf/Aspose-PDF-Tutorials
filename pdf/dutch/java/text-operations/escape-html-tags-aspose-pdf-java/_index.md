@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe HTML-tags en speciale tekens te escapen met Aspose.PDF voor Java
 
 ## Invoering
@@ -149,11 +144,3 @@ Om uw vaardigheden met Aspose.PDF voor Java te verbeteren, kunt u aanvullende fu
 - **Aankoop of gratis proefperiode**:Lees meer over het verkrijgen van een licentie via [Aspose Aankoop](https://purchase.aspose.com/buy) en begin met een [Gratis proefperiode](https://releases.aspose.com/pdf/java/).
 
 Als u vragen heeft, kunt u contact opnemen via de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

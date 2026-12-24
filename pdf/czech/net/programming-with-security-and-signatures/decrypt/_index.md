@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dešifrovat PDF soubor
 
 ## Zavedení
@@ -140,11 +134,3 @@ Ano, podporuje různé formáty jako DOC, XML a obrázky kromě PDF.
 
 ### Kde můžu získat pomoc, když ji budu potřebovat?
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10) pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

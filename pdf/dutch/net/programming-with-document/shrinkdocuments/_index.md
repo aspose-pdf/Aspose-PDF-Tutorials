@@ -7,12 +7,6 @@
 "weight": 350
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-documenten verkleinen
 
 ## Invoering
@@ -29,7 +23,6 @@ Voordat we ingaan op de details, controleren we eerst of u over alles beschikt w
 4. Voorbeeld-PDF: Je hebt ook een voorbeeld-PDF-bestand nodig om mee te werken. In deze tutorial gebruiken we "ShrinkDocument.pdf".
 
 Zodra je dit allemaal hebt, ben je klaar om te beginnen met coderen!
-
 
 ## Pakketten importeren
 
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 De `"YOUR DOCUMENT DIRECTORY"` is slechts een tijdelijke aanduiding. Vervang het door het daadwerkelijke pad waar uw PDF-document is opgeslagen.
 
 Door het bestandspad op te geven, zorgt u ervoor dat het programma weet waar het document staat dat u wilt verkleinen. Zonder dit pad weet het programma niet welk bestand geoptimaliseerd moet worden.
-
 
 ## Stap 2: Open het PDF-document
 
@@ -124,11 +116,3 @@ Absoluut! Je kunt door een map met PDF's bladeren en de optimalisatiemethode op 
 
 ### Is er een manier om PDF-bestanden nog verder te verkleinen als deze methode de bestandsgrootte niet voldoende verkleint?
 Ja, u kunt de bestandsgrootte verder verkleinen door afbeeldingen te comprimeren, de resolutie te verlagen of onnodige metagegevens te verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

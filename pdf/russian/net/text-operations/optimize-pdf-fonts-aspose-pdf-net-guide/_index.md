@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Подробное руководство: Оптимизация шрифтов PDF с помощью Aspose.PDF .NET
 ## Введение
 Управление шрифтами в PDF-файлах имеет решающее значение для уменьшения размера файла и повышения эффективности. В этом руководстве основное внимание уделяется использованию Aspose.PDF .NET для удаления ненужных шрифтов и их замене профессиональным шрифтом, например Arial Bold.
@@ -139,11 +132,3 @@ doc.Save(outputDir);
 - [Бесплатная пробная версия](https://releases.aspose.com/pdf/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

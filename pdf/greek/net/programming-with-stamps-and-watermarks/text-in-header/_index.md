@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κείμενο στην κεφαλίδα ενός αρχείου PDF
 
 ## Εισαγωγή
@@ -150,11 +144,3 @@ Console.WriteLine("\nText in header added successfully.\nFile saved at " + dataD
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και οδηγίες;
 Ο [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/) έχει πολλά παραδείγματα και οδηγίες που θα σας βοηθήσουν να εμβαθύνετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

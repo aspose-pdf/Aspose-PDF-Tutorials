@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-formuliervelden aanpassen met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -168,11 +161,3 @@ Probeer deze technieken eens uit in uw volgende project en ontdek hoe ze de kwal
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Ontdek deze bronnen om uw kennis te verdiepen en uw mogelijkheden met Aspose.PDF voor .NET uit te breiden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

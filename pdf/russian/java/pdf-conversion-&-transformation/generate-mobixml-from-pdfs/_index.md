@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация MobiXML из PDF-файлов
-
 
 ## Введение
 
@@ -80,11 +73,3 @@ MobiXML имеет определенные ограничения по срав
 ### Где я могу найти дополнительную документацию и ресурсы по Aspose.PDF для Java?
 
 Подробную документацию и ресурсы по Aspose.PDF для Java можно найти на сайте [Aspose.PDF для справочных материалов API Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

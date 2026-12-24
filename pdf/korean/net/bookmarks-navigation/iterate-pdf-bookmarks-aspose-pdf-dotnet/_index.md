@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 북마크를 반복하는 방법
 
 Aspose.PDF for .NET을 사용하여 PDF 문서의 북마크를 반복 처리하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 이 튜토리얼은 PDF 파일을 효과적으로 로드하고 파싱하고, 북마크 데이터를 추출하고, 이러한 기능의 실제 활용 방법을 살펴보는 데 도움이 됩니다.
@@ -180,12 +173,3 @@ A: 네, Aspose.PDF를 사용하면 북마크 제목, 스타일 및 색상을 업
 - **지원 포럼**: [Aspose PDF 지원](https://forum.aspose.com/c/pdf/10)
 
 오늘부터 이러한 기술을 구현하여 .NET 애플리케이션에서 PDF 북마크를 관리하는 모든 잠재력을 활용해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

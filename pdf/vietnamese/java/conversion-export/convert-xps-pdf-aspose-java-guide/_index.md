@@ -49,11 +49,6 @@ url: /vi/java/conversion-export/convert-xps-pdf-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phụ Thuộc Aspose PDF Gradle – Chuyển Đổi XPS sang PDF (Java)
 
 ## Giới thiệu
@@ -226,11 +221,3 @@ public class ConvertXPS2PDF {
 - [Cách Cài Đặt Giấy Phép Aspose.PDF Bằng Stream trong Java: Hướng Dẫn Toàn Diện](/pdf/java/getting-started/aspose-pdf-license-setup-java-stream/)
 - [Cách Chuyển Đổi PCL sang PDF Sử Dụng Aspose.PDF cho Java - Hướng Dẫn Từng Bước](/pdf/java/conversion-export/convert-pcl-to-pdf-aspose-java/)
 - [Cách Chuyển Đổi XSL-FO sang PDF Sử Dụng Aspose.PDF cho Java: Hướng Dẫn Từng Bước](/pdf/java/conversion-export/convert-xslfo-to-pdf-aspose-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

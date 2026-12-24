@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmazione con immagini
-
 
 tutorial "Programmazione con immagini" di Aspose.PDF per .NET ti guideranno passo dopo passo nella manipolazione e gestione delle immagini nei tuoi documenti PDF. Scopri come inserire, estrarre, ridimensionare e modificare le immagini per creare documenti PDF visivamente accattivanti. Questi tutorial passo passo forniscono esempi di codice chiari e spiegazioni approfondite per aiutarti a padroneggiare le funzionalità di Aspose.PDF per .NET relative alle immagini. Migliora le tue competenze di programmazione PDF con questi tutorial pratici e arricchisci i tuoi documenti con immagini accattivanti e informative.
 
@@ -51,11 +44,3 @@ tutorial "Programmazione con immagini" di Aspose.PDF per .NET ti guideranno pass
 | [Riduci le immagini nel file PDF](./shrink-images/) | Riduci facilmente le immagini nei file PDF utilizzando Aspose.PDF per .NET con questa guida dettagliata, assicurando file di dimensioni ridotte senza compromettere la qualità. |  
 | [Memorizza l'immagine nella raccolta XImage](./store-image-in-ximage-collection/) | Scopri come memorizzare le immagini nella raccolta XImage utilizzando Aspose.PDF per .NET in questa guida completa passo dopo passo.  
 | [Ritaglia immagine in PDF con Aspose.PDF – Guida completa](./crop-image-in-pdf-with-aspose-pdf-complete-guide/) | Scopri come ritagliare immagini nei PDF usando Aspose.PDF per .NET con esempi passo passo e consigli pratici. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

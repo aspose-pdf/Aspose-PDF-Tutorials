@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de anexos em PDF e arquivos incorporados para Aspose.PDF .NET
 
 Domine a funcionalidade de anexos em PDF com nossos tutoriais detalhados do Aspose.PDF para desenvolvedores .NET. Estes guias passo a passo demonstram como adicionar, extrair e gerenciar anexos de arquivos, incorporar recursos como fontes e imagens, trabalhar com conteúdo vinculado e criar documentos compostos programaticamente. Cada tutorial fornece exemplos práticos de código C# que mostram como implementar documentos PDF complexos com conteúdo incorporado de várias fontes, aprimorando seus documentos com materiais e recursos complementares.
@@ -57,11 +51,3 @@ Aprenda a extrair e gerenciar facilmente informações de arquivos incorporados 
 - [Baixe Aspose.PDF para a rede](https://releases.aspose.com/pdf/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

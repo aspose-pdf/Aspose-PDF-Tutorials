@@ -19,10 +19,6 @@ title: 使用 Aspose.PDF 更改 PDF 透明度 – 完整 C# 指南
 url: /zh-hant/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 變更 PDF 不透明度 – 實用 C# 教學
 
 曾經需要 **變更 PDF 不透明度**，卻不確定該使用哪個 API 呼叫嗎？你並不孤單；PDF 規範將圖形狀態的微調隱藏在少數幾個字典中，絕大多數開發者從未接觸過。  
@@ -199,8 +195,3 @@ extGStateDict.Add(uniqueKey, customGraphicsState);
 接下來，你可以探索更進階的圖形狀態調整，例如 **設定描邊不透明度**、**調整線寬**，甚至 **套用軟遮罩影像**。所有這些都只需要在字典中加入幾個鍵值，得益於 PDF 規範的彈性與 Aspose .NET API 的便利。
 
 若有其他使用情境——例如需要 **編輯 PDF 資源** 以加入浮水印或改變顏色——流程仍然相同：定位或建立相應的字典、加入你的鍵/值對，然後儲存。祝程式開發順利，盡情玩轉 PDF 外觀吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

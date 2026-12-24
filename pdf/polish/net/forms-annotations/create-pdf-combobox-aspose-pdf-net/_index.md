@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć pole kombi PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -167,11 +160,3 @@ Gotowy, aby przenieść swoje umiejętności na wyższy poziom? Zanurz się gł�
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatną wersję próbną, aby przetestować możliwości Aspose.PDF
 - **Licencja tymczasowa**:Uzyskaj rozszerzony dostęp bez ograniczeń
 - **Wsparcie**:Uzyskaj pomoc i omów problemy na forum społeczności
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

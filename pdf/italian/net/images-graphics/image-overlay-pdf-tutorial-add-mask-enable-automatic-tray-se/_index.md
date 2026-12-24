@@ -81,10 +81,6 @@ title: Tutorial PDF di sovrapposizione di immagini – aggiungi maschera e abili
 url: /it/net/images-graphics/image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial overlay immagine pdf – aggiungi maschera e abilita selezione automatica vassoio
 
 Ti sei mai chiesto come creare un **image overlay pdf** senza passare ore a smanettare con i flussi PDF a basso livello? Non sei l’unico. Che tu stia preparando file pronti per la stampa per una tipografia commerciale o abbia solo bisogno di nascondere una filigrana dietro un logo, un modo pulito per sovrapporre un’immagine è una competenza indispensabile.  
@@ -272,17 +268,10 @@ Pronto per la prossima sfida? Prova a sovrapporre più maschere, incorporare QR 
 
 Hai altre domande su Aspose.Pdf o sulla stampa PDF?
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
 - [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

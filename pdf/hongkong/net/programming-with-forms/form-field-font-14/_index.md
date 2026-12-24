@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表單欄位字型 14
 
 ## 介紹
 
 處理 PDF 文件時，通常會與文字方塊、下拉式選單或複選框等表單欄位進行互動。但是當您需要更改這些表單欄位的外觀時會發生什麼？例如，如果您想更新 PDF 表單中文字方塊的字體以提高可讀性或使其看起來更專業，該怎麼辦？ Aspose.PDF for .NET 讓這項任務變得輕而易舉。 
-
 
 ## 先決條件
 
@@ -124,11 +117,3 @@ Console.WriteLine("\nForm field font setup successfully.\nFile saved at " + data
 
 ### 如何在進行變更之前檢查表單欄位的目前字型？
 您可以透過訪問 `DefaultAppearance` 表單欄位的屬性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

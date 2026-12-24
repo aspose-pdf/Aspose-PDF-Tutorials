@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF का उपयोग करके .NET में PDF पृष्ठों को छवियों में परिवर्तित करना
 
 **शीर्षक:** Aspose.PDF .NET के साथ PDF को छवियों में रूपांतरित करने में महारत हासिल करें: आसानी से डिफ़ॉल्ट फ़ॉन्ट सेट करें
@@ -177,11 +170,3 @@ pngDevice.Process(pdfDocument.Pages[1], imageStream);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10)
 
 आज ही इन चरणों को लागू करने का प्रयास करें और .NET के लिए Aspose.PDF के साथ अपने दस्तावेज़ प्रसंस्करण कौशल को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

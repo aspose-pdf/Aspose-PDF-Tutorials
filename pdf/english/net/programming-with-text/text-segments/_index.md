@@ -7,12 +7,6 @@ weight: 540
 url: /net/programming-with-text/text-segments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text Segments In PDF File
 
 ## Introduction
@@ -147,11 +141,3 @@ You can reach out to the Aspose support community [here](https://forum.aspose.co
 
 ### How do I purchase a license for Aspose.PDF?
 You can buy a license [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

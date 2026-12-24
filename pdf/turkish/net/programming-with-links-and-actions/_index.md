@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantılar ve Eylemlerle Programlama
 
 Aspose.PDF for .NET'teki "Bağlantılar ve Eylemlerle Programlama" öğretici sayfası, PDF belgelerinde bağlantı ve eylem oluşturma ve yönetme konusunda ustalaşmak isteyen geliştiriciler için değerli bir kaynak sunar. Bu derinlemesine öğreticiler, PDF belgelerinize köprüler, form eylemleri ve daha fazlasını eklemenize yardımcı olmak için kod örnekleri ve adım adım açıklamalar sağlar. İster yeni başlayan ister deneyimli bir kullanıcı olun, bu öğreticiler sizi Aspose.PDF for .NET'in bağlantı ve eylem özelliklerinin etkili kullanımında yönlendirerek etkileşimli ve dinamik PDF belgeleri oluşturmanıza olanak tanır.
@@ -30,11 +24,3 @@ Aspose.PDF for .NET'teki "Bağlantılar ve Eylemlerle Programlama" öğretici sa
 | [Görüntülerken Sayfayı Belirle](./specify-page-when-viewing/) | .NET için Aspose.PDF'yi kullanarak bir PDF'de görüntülenecek sayfayı nasıl belirleyeceğinizi öğrenin. Bu basit kılavuzla kullanıcı gezinmesini geliştirin. |  
 | [PDF Dosyasındaki Bağlantıları Güncelle](./update-links/) .NET için Aspose.PDF'yi kullanarak bir PDF dosyasındaki bağlantı metni renginin nasıl güncelleneceğini öğrenin. Bu adım adım kılavuz, kolay takip edilebilir örneklerle her ayrıntıda size yol gösterir. |  
 | [PDF Dosyasında Bağlantı Metni Rengini Güncelle](./update-link-text-color/) | Bu kapsamlı adım adım kılavuzla Aspose.PDF for .NET'i kullanarak PDF doslarınızdaki bağlantıları zahmetsizce güncelleyin. PDF düzenlemenizi basitleştirin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

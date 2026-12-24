@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java में महारत हासिल करना: PDF दस्तावेज़ों में तालिकाओं को जोड़ना और समायोजित करना
 
 ## परिचय
@@ -195,11 +190,3 @@ doc.save(dataDir + "/ResultantFile.pdf");
 
 **प्रश्न: क्या बैच प्रक्रियाओं में तालिका निर्माण को स्वचालित करने का कोई तरीका है?**
 उत्तर: हां, आप Aspose.PDF जावा लाइब्रेरी का उपयोग करके इन कार्यों को स्क्रिप्ट और स्वचालित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

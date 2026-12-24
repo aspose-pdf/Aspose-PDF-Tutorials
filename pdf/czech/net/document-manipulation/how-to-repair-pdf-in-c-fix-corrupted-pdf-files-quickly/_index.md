@@ -24,13 +24,6 @@ title: Jak opravit PDF v C# – Rychle opravit poškozené PDF soubory
 url: /cs/net/document-manipulation/how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit PDF v C# – Rychle opravit poškozené PDF soubory
 
 Už jste se někdy zamýšleli, **jak opravit PDF** soubory, které se odmítají otevřít? Nejste jediní, kdo narazí na tento problém — poškozené PDF se objevují častěji, než si myslíte, zejména když soubory putují po sítích nebo jsou upravovány více nástroji. Dobrá zpráva? Několik řádků C# kódu vám umožní **opravit poškozené PDF** dokumenty, aniž byste opustili své IDE.
@@ -206,8 +199,3 @@ newDoc.Save("cleaned.pdf");
 Probrali jsme **jak opravit pdf** soubory v C# od okamžiku, kdy *load pdf c#* načtete, až po okamžik, kdy máte čistý, zobrazitelný dokument. Využitím metody `Repair()` z Aspose.Pdf můžete **opravit poškozený pdf**, obnovit počty stránek a připravit podklad pro spolehlivé **převody poškozeného pdf**. Kompletní příklad výše je připraven k vložení do libovolného .NET projektu a tipy na hesla, velké soubory a náhradní strategie činí řešení robustním pro reálné scénáře.
 
 Jste připraveni na další výzvu? Zkuste extrahovat text z opraveného PDF, nebo automatizovat dávkový proces, který prohledá složku a opraví každý
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

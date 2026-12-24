@@ -25,10 +25,6 @@ title: Cara Menambahkan Stempel ke PDF dengan Aspose.Pdf – Panduan Langkah dem
 url: /id/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Stempel ke PDF dengan Aspose.Pdf – Panduan Langkah‑per‑Langkah
 
 **Cara menambahkan stempel** ke PDF adalah kebutuhan umum ketika Anda ingin memberi merek, mengesahkan, atau sekadar memberi anotasi pada dokumen. Pernah bertanya‑tanya cara termudah menempatkan stempel PDF tanpa berurusan dengan grafis tingkat‑rendah? Dalam tutorial ini kami akan membahas solusi lengkap yang siap dijalankan yang tidak hanya menunjukkan **cara menambahkan stempel** tetapi juga menjelaskan *mengapa* setiap baris penting.
@@ -211,8 +207,3 @@ Anda kini tahu **cara menambahkan stempel** ke PDF menggunakan Aspose.Pdf, cara 
 Siap untuk langkah selanjutnya? Coba menstempel setiap halaman dalam loop, bereksperimen dengan font berbeda, atau menggabungkan stempel gambar dan teks untuk membuat segel yang tampak profesional. Tidak ada batasnya, dan dengan Aspose.Pdf Anda memiliki mesin yang dapat diandalkan di balik layar.
 
 Jika Anda mengalami kendala, tinggalkan komentar atau periksa dokumentasi Aspose.Pdf untuk opsi kustomisasi yang lebih mendalam. Selamat menstempel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

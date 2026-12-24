@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí přizpůsobení záhlaví PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -191,11 +186,3 @@ Nyní jste zvládli umění přidávání záhlaví do PDF dokumentů pomocí As
 - **Bezplatná zkušební verze**Vyzkoušejte Aspose.PDF s bezplatnou zkušební verzí dostupnou na jejich webových stránkách.
 - **Dočasná licence**Získejte dočasnou licenci pro odemknutí všech funkcí během vývoje.
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum Aspose PDF](https://forum.aspose.com/c/pdf/) za podporu a pomoc komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

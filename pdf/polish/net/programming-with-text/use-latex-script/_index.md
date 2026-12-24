@@ -7,12 +7,6 @@
 "weight": 550
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj skryptu Latex w pliku PDF
 
 ## Wstęp
@@ -175,11 +169,3 @@ Tak, aby w pełni z niego korzystać, potrzebujesz aktywnej licencji. Możesz je
 
 ### Czy mogę edytować skrypty LaTeX po dodaniu ich do pliku PDF?
 Po dodaniu skryptu LaTeX i zapisaniu go w pliku PDF należy zmodyfikować kod źródłowy i ponownie wygenerować dokument, aby wprowadzić zmiany.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

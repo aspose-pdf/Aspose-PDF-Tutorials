@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penataan Tabel dalam PDF yang Ditandai dengan Aspose.PDF untuk .NET: Panduan Lengkap
 ## Perkenalan
 Membuat dokumen PDF yang menarik secara visual dan mudah diakses sangatlah penting, terutama saat menangani data yang rumit seperti tabel. Membuat tabel bergaya yang menarik secara estetika dan sesuai dengan standar aksesibilitas dapat menjadi tantangan. Tutorial ini memandu Anda dalam membuat sel tabel bergaya dalam PDF yang diberi tag menggunakan Aspose.PDF for .NET—alat canggih yang dirancang untuk membuat tugas ini mudah dan efisien.
@@ -189,11 +182,3 @@ Console.WriteLine($"PDF/UA compliance: {isPdfUaCompliance}");
 
 ## Kesimpulan
 Panduan ini menyediakan pendekatan komprehensif untuk menata tabel dalam PDF yang diberi tag menggunakan Aspose.PDF untuk .NET. Dengan mengikuti langkah-langkah ini, Anda dapat meningkatkan estetika dan aksesibilitas dokumen PDF Anda, memastikan kepatuhan terhadap standar industri seperti PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

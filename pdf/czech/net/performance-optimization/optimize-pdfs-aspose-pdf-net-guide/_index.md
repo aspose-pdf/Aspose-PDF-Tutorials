@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak optimalizovat PDF dokumenty pro web pomocí Aspose.PDF .NET: Komplexní tutoriál
 
 ## Zavedení
@@ -125,12 +118,3 @@ Optimalizace PDF souborů pomocí Aspose.PDF pro .NET je přímočarý proces, k
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a zlepšili své dovednosti v optimalizaci PDF pomocí Aspose.PDF pro .NET. Přejeme vám příjemnou optimalizaci!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

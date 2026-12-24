@@ -32,10 +32,6 @@ title: OpenAI 클라이언트를 초기화하고 AI로 PDF 요약하는 방법
 url: /ko/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OpenAI 클라이언트를 초기화하고 AI로 PDF 요약하기
 
 .NET 프로젝트에서 **OpenAI 클라이언트를 초기화**하고 **AI로 PDF를 요약**해야 할 때, 이 가이드는 완전하고 실행 가능한 솔루션을 제공합니다. 클라이언트 설정, 요약 코파일럿 생성, PDF에서 간결한 요약 추출, 마지막으로 **요약을 PDF로 변환**하는 방법을 명확한 코드와 설명과 함께 배울 수 있습니다.
@@ -208,8 +204,3 @@ Summary saved to Summary_out.pdf
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

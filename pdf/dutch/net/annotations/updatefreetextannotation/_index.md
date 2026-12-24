@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gratis tekst PDF-annotatie bijwerken
 
 ## Invoering
@@ -123,11 +117,3 @@ U kunt Aspose.PDF kopen door de website te bezoeken [aankooppagina](https://purc
 
 ### Wat moet ik doen als ik problemen ondervind?
 Als u problemen ondervindt, kunt u hulp zoeken op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

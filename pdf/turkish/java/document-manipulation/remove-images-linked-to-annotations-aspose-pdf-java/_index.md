@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java Kullanarak PDF'lerdeki Açıklamalara Bağlı Görüntüler Nasıl Kaldırılır
 
 ## giriiş
@@ -183,11 +178,3 @@ Aspose.PDF'nin yeteneklerini keşfetmeye devam etmek için, açıklama oluşturm
 - [Belgeleme](https://reference.aspose.com/pdf/java/)
 - [Kütüphaneyi İndir](https://releases.aspose.com/pdf/java/)
 - [Lisans Satın Al](https://www.aspose.com/purchase-pdf.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obróć strony PDF do orientacji poziomej za pomocą Aspose.PDF dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -158,11 +153,3 @@ A: Tak, chociaż dostępna jest bezpłatna wersja próbna, pełny dostęp wymaga
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mamy nadzieję, że ten przewodnik był pomocny w rozpoczęciu pracy z Aspose.PDF dla Java. Jeśli masz jakieś pytania, skontaktuj się z nami za pośrednictwem kanałów wsparcia wymienionych powyżej. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

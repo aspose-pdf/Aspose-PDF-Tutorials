@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận thông tin đính kèm
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Bạn có thể nhận được sự hỗ trợ từ diễn đàn cộng đồng
 
 ### Tôi có thể nhúng những loại tập tin nào vào PDF?
 Bạn có thể nhúng nhiều loại tệp khác nhau, bao gồm hình ảnh, tài liệu và bảng tính, miễn là chúng được định dạng PDF hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

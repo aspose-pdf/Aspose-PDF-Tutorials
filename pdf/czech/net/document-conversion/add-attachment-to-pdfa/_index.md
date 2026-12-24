@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat přílohu k PDFA
 
 ## Zavedení
@@ -131,11 +125,3 @@ Soulad PDF souboru se standardy PDF/A můžete ověřit pomocí různých nástr
 
 ### Je možné odstranit přílohu z PDF dokumentu?  
 Ano, přílohu z PDF dokumentu můžete odstranit pomocí Aspose.PDF přístupem k `EmbeddedFiles` shromažďování a odstraňování specifických `FileSpecification`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XFAFields ausfüllen
 
 ## Einführung
@@ -131,11 +125,3 @@ Sie können in Ihrem Code problemlos mehrere PDFs durchlaufen und dieselbe Logik
 
 ### Kann ich die Feldwerte dynamisch anpassen?
 Ja, Sie können Feldwerte programmgesteuert basierend auf Benutzereingaben, Datenbankeinträgen oder anderen dynamischen Quellen festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

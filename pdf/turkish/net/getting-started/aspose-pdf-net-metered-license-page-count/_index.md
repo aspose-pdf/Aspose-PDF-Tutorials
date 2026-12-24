@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET'te Ustalaşma: Ölçülü Lisans Uygulama ve PDF Sayfa Sayılarını Alma
 
 ## giriiş
@@ -179,11 +172,3 @@ Bu çözümleri uygulamaya hazır mısınız? Denemeye başlayın ve belge yöne
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitim, .NET uygulamalarında Aspose.PDF'nin yeteneklerinden yararlanmak isteyen geliştiriciler için kapsamlı bir rehber sağlamayı amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

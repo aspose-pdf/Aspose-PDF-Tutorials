@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat odstavce v souboru PDF
 
 ## Zavedení
@@ -149,11 +143,3 @@ Pomoc můžete vyhledat na fóru podpory Aspose. [zde](https://forum.aspose.com/
 
 ### Je k dispozici bezplatná zkušební verze pro Aspose.PDF?
 Ano, bezplatnou zkušební verzi si můžete stáhnout z webových stránek Aspose. [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

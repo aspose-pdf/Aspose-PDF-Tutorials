@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi PDF sang PDF/A bằng Aspose.PDF .NET: Hướng dẫn từng bước để tuân thủ
 
 ## Giới thiệu
@@ -201,11 +194,3 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose](https://reference.
 
 **5. Tôi có thể tìm thêm thông tin về cách xử lý các tiêu chuẩn PDF/A khác nhau ở đâu?**
    - Ghé thăm [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để có hướng dẫn toàn diện về nhiều tiêu chuẩn khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree archivos PDF profesionales con texto e imágenes usando Aspose.PDF para .NET
 
 ## Introducción
@@ -201,11 +194,3 @@ En este tutorial, aprendiste a usar Aspose.PDF para .NET para crear documentos P
 - "Crear archivos PDF .NET"
 - Imágenes de texto de Aspose.PDF
 - Generación de documentos con Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

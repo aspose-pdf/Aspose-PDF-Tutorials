@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer mehrschichtigen PDF-Datei, zweiter Ansatz
 
 ## Einführung
@@ -153,11 +147,3 @@ Ja, Sie können die Deckkraft ändern, indem Sie die `Alpha` Bestandteil der `Co
 
 ### Wie kann ich Elemente an andere Positionen im PDF verschieben?  
 Sie können die `Left` Und `Top` Eigenschaften der `FloatingBox` um ein beliebiges Element neu zu positionieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

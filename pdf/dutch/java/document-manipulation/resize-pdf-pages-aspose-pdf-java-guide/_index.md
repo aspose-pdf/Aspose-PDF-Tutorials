@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-pagina's verkleinen met Aspose.PDF Java: een handleiding voor ontwikkelaars voor geautomatiseerd lay-outbeheer
 
 ## Invoering
@@ -196,11 +191,3 @@ A2: U kunt ervoor kiezen om het formaat van alle pagina's of van specifieke pagi
 
 **V3: Hoe ga ik om met uitzonderingen tijdens de PDF-verwerking?**
 A3: Gebruik try-catch-blokken in uw code om op een elegante manier mogelijke fouten af te handelen en informatieve berichten te bieden voor probleemoplossing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

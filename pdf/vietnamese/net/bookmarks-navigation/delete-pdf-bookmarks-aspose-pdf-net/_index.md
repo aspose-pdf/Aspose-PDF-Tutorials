@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa Dấu trang PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -187,12 +180,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế chưa? Hãy thử áp
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Bắt đầu hành trình quản lý PDF của bạn với Aspose.PDF cho .NET và hợp lý hóa quy trình làm việc với tài liệu của bạn hơn bao giờ hết!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

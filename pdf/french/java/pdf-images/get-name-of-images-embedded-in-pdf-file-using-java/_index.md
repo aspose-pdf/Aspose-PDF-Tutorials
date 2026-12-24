@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir le nom des images intégrées dans un fichier PDF à l'aide de Java
 
 ## Introduction
@@ -106,11 +100,3 @@ Si vous rencontrez des problèmes ou avez des questions sur l'utilisation d'Aspo
 ### L'utilisation d'Aspose.PDF pour Java est-elle gratuite ?
 
 Aspose.PDF pour Java est une bibliothèque commerciale disponible en version d'essai gratuite. Vous pouvez explorer ses fonctionnalités pendant cette période et envisager d'acheter une licence pour une utilisation continue.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

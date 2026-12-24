@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij obrazy z pliku PDF za pomocą Java
-
 
 W tym przewodniku krok po kroku pokażemy, jak wyodrębnić obrazy z pliku PDF za pomocą Javy i biblioteki Aspose.PDF for Java. Wyodrębnianie obrazów z plików PDF może być cennym zadaniem w różnych aplikacjach, od analizy treści po manipulację obrazami. Pod koniec tego samouczka będziesz w stanie wydajnie wyodrębniać obrazy z plików PDF za pomocą Javy.
 
@@ -88,11 +81,3 @@ Aspose.PDF for Java obsługuje różne formaty PDF i jest kompatybilny z szerok�
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji?
 
 Obszerną dokumentację, samouczki i przykłady dotyczące Aspose.PDF dla języka Java można znaleźć na stronie internetowej: [Aspose.PDF dla dokumentacji Java](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

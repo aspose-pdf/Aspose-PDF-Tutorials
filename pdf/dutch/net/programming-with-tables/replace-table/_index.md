@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel vervangen in PDF-document
 
 ## Invoering
@@ -164,11 +158,3 @@ U kunt ondersteuning krijgen via het Aspose-forum [hier](https://forum.aspose.co
 
 ### Hoe verkrijg ik een tijdelijk rijbewijs?  
 kunt een tijdelijke licentie aanvragen om het product te evalueren voordat u een aankoop doet [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

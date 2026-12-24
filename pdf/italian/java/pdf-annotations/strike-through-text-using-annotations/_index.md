@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barrare il testo utilizzando le annotazioni
-
 
 ## Introduzione alla barratura del testo mediante annotazioni
 
@@ -103,11 +96,3 @@ Sì, Aspose.PDF per Java supporta vari tipi di annotazioni, tra cui testo, evide
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.PDF per Java?
 
 Per una documentazione completa e ulteriori risorse, visita la pagina della documentazione di Aspose.PDF per Java: [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

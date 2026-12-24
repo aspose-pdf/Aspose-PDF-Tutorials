@@ -22,10 +22,6 @@ title: Skapa PDF-dokument i C# – Lägg till tom sida, taggar och span
 url: /sv/net/document-creation/create-pdf-document-in-c-add-blank-page-tags-and-span/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF-dokument i C# – Lägg till tom sida, taggar och span
 
 Har du någonsin behövt **create pdf document** i C# men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på samma hinder när de första gången försöker generera PDF-filer programatiskt. Den goda nyheten är att med Aspose.Pdf kan du skapa en PDF på några rader, **add blank page**, strö in några taggar och till och med **how to create span**-element för finjusterad tillgänglighet.
@@ -206,8 +202,3 @@ Var och en av dessa ämnen bygger på grunden vi just lagt, så du kommer att fi
 ---
 
 *Lycklig kodning! Om du stöter på problem, lämna en kommentar nedan så hjälper jag dig att felsöka.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

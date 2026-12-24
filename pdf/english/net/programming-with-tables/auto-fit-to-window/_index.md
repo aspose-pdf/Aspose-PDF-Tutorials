@@ -7,12 +7,6 @@ weight: 50
 url: /net/programming-with-tables/auto-fit-to-window/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Fit To Window
 
 ## Introduction
@@ -166,11 +160,3 @@ You can customize the table and cell styles further by using properties such as 
 
 ### Is it possible to export this table to formats other than PDF?  
 Absolutely! Aspose.PDF supports exporting to various formats like HTML, DOCX, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

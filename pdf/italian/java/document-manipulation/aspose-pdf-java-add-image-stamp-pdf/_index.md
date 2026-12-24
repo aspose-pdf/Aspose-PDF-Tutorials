@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione dei PDF: aggiungere un timbro immagine con Aspose.PDF Java
 
 ## Introduzione
@@ -195,11 +190,3 @@ Pronti a provarlo? Applicate queste tecniche ai vostri progetti e migliorate le 
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/pdf/java/)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare appieno il potenziale di Aspose.PDF. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

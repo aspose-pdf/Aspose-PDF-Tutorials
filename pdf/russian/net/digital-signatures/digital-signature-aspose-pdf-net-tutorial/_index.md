@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Цифровые подписи в PDF-файлах с Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -169,11 +162,3 @@ using Aspose.Pdf.Forms;
 - **Поддерживать**: [Форум поддержки Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и усовершенствовать свои приложения с помощью цифровых подписей с помощью Aspose.PDF для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

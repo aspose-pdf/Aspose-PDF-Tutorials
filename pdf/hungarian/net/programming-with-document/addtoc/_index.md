@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomjegyzék hozzáadása PDF fájlhoz
 
 ## Bevezetés
@@ -161,11 +155,3 @@ Igen, használhat hiperhivatkozásokat a tartalomjegyzék-bejegyzések külső P
 
 ### Az Aspose.PDF támogatja a többszintű tartalomjegyzékeket?  
 Igen, az Aspose.PDF támogatja a többszintű tartalomjegyzékeket az összetett, alfejezeteket tartalmazó dokumentumokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

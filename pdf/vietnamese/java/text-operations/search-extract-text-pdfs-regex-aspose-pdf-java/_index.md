@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tìm kiếm và trích xuất văn bản bằng biểu thức chính quy với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Mặc dù Aspose.PDF rất mạnh mẽ, nhưng một số bố cục phức tạ
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10)
 
 Hãy thử nghiệm Aspose.PDF cho Java ngay hôm nay và đơn giản hóa các tác vụ xử lý PDF của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF'lerde Özel Tablolar Nasıl Oluşturulur
 ## giriiş
 Günümüzün dijital dünyasında, profesyonel görünümlü PDF belgelerini programatik olarak oluşturmak esastır. Raporlar, faturalar veya yapılandırılmış veri sunumu gerektiren herhangi bir belge oluşturmak olsun, doğru araçlara sahip olmak her şeyi değiştirir. **.NET için Aspose.PDF** PDF oluşturmayı ve düzenlemeyi kolaylıkla basitleştirir.
@@ -136,11 +129,3 @@ Aspose'u kontrol edin [destek forumu](https://forum.aspose.com/c/pdf/10) Çözü
 - **Satın almak:** [Aspose.PDF'yi satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/pdf/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

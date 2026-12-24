@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst a zobrazit informace o verzi PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -163,12 +156,3 @@ Jste připraveni udělat další krok? Zkuste toto řešení implementovat ve sv
 - [Fórum podpory a komunity](https://forum.aspose.com/c/pdf/10)
 
 S touto komplexní příručkou budete dobře vybaveni pro správu informací o verzích vašich .NET aplikací pomocí souboru Aspose.PDF. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

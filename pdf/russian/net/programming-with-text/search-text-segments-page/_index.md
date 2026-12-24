@@ -7,12 +7,6 @@
 "weight": 470
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск текстовых сегментов на странице в файле PDF
 
 ## Введение
@@ -42,7 +36,6 @@ using System;
 ```
 
 Определившись с основами, давайте перейдем к пошаговому руководству.
-
 
 ## Шаг 1: Загрузите PDF-документ
 
@@ -161,11 +154,3 @@ Foreground Color : System.Drawing.Color [Black]
 
 ### Применим ли этот метод к зашифрованным PDF-файлам?
 Да, если вы разблокируете PDF-файл, используя правильный пароль.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

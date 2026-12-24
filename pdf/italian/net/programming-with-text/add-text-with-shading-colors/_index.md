@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi testo con colori di ombreggiatura nel file PDF
 
 ## Introduzione
@@ -124,7 +118,6 @@ Il PDF modificato verrà salvato con il nome `"text_out.pdf"` nella directory sp
 
 Ed ecco fatto! In pochi semplici passaggi, hai applicato con successo l'ombreggiatura al testo di un PDF utilizzando Aspose.PDF per .NET. Questa funzionalità non solo aiuta a evidenziare testo specifico, ma aggiunge anche un tocco raffinato e professionale ai tuoi documenti. Che tu stia creando report visivamente accattivanti o semplicemente voglia far risaltare alcune parti del testo, questa tecnica è rivoluzionaria.
 
-
 ## Domande frequenti
 
 ### Posso applicare l'ombreggiatura a più frammenti di testo contemporaneamente?
@@ -141,11 +134,3 @@ Puoi provare questa funzionalità utilizzando un [prova gratuita](https://releas
 
 ### Posso aggiungere ombreggiature al testo appena aggiunto?
 Sì, puoi aggiungere nuovo testo a un PDF e applicare ombreggiature utilizzando lo stesso metodo illustrato in questa guida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

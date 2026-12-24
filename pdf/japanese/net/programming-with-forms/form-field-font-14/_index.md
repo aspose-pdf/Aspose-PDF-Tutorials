@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォームフィールドフォント 14
 
 ## 導入
 
 PDFドキュメントを扱う際、テキストボックス、ドロップダウン、チェックボックスなどのフォームフィールドを操作することはよくあります。しかし、これらのフォームフィールドの外観を変更する必要がある場合はどうすればよいでしょうか？例えば、PDFフォーム内のテキストボックスのフォントを更新して読みやすさを向上させたり、プロフェッショナルな外観にしたりしたい場合はどうすればよいでしょうか？Aspose.PDF for .NETを使えば、この作業は簡単に行えます。 
-
 
 ## 前提条件
 
@@ -124,11 +117,3 @@ Aspose.PDF for .NET を使えば、PDF ドキュメント内のフォームフ�
 
 ### 変更を加える前にフォーム フィールドの現在のフォントを確認するにはどうすればよいですか?
 現在のフォント設定を取得するには、 `DefaultAppearance` フォーム フィールドのプロパティ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

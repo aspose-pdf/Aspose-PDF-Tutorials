@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export anotací PDF do XFDF pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -169,11 +164,3 @@ Tento tutoriál se zabýval exportem anotací PDF pomocí **Aspose.PDF pro Javu*
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

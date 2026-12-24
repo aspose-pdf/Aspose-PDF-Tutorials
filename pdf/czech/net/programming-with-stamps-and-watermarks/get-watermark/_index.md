@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte vodoznak ze souboru PDF
 
 ## Zavedení
@@ -121,11 +115,3 @@ Rozhodně! Smyčka iteruje všemi artefakty na stránce, takže pokud existuje v
 
 ### Je Aspose.PDF kompatibilní s .NET Core?
 Ano, Aspose.PDF je kompatibilní s .NET Framework i .NET Core, takže je všestranný pro různé typy projektů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

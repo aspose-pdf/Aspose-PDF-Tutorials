@@ -21,10 +21,6 @@ title: إضافة علامة مائية إلى PDF في C# – دليل كامل
 url: /ar/net/programming-with-stamps-and-watermarks/add-watermark-pdf-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة علامة مائية إلى PDF في C# – دليل كامل باستخدام Aspose
 
 هل احتجت يومًا إلى **إضافة علامة مائية إلى PDF** لتقرير أو عقد أو فاتورة لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع يظهر هذا المتطلب مباشرة بعد إنشاء ملف PDF، وأسرع طريقة لتحقيق ذلك في C# هي باستخدام `TextStamp` من Aspose.Pdf.  
@@ -260,8 +256,3 @@ Document pdfDocument = new Document(sourcePath, loadOptions);
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذه التقنية مع **add text stamp pdf** على فواتير تُنشأ ديناميكيًا، أو استكشف **load pdf document c#** لدمج عدة ملفات PDF قبل وضع العلامة. الاحتمالات لا حصر لها، ومع الأساسيات التي غطيناها ستشعر بالثقة في معالجة أي مهمة متعلقة بـ PDF في .NET.
 
 هل لديك أسئلة أو اكتشفت اختصارًا ذكيًا؟ اترك تعليقًا أدناه – أحب أن أسمع كيف يطوّر المطورون هذه المقاطع. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

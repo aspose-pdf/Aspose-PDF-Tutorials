@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерство работы с PDF-файлами с помощью Aspose.PDF .NET: руководство по загрузке, поиску и аннотированию
 ## Введение
 Пытаетесь эффективно управлять PDF-файлами? Нужно ли вам загружать файлы, искать определенный текст или применять аннотации, такие как зачеркивание, Aspose.PDF for .NET предоставляет мощные решения. Это руководство охватывает три основные функции: загрузка PDF-документа, поиск текста в нем и применение зачеркивания. Эти возможности обеспечивают эффективную обработку документов.
@@ -160,11 +153,3 @@ document.Save(outputDir);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Начните использовать весь потенциал Aspose.PDF .NET в своих приложениях уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

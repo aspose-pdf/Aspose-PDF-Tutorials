@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání razítka s číslem stránky do PDF pomocí Javy
-
 
 ## Úvod do přidání razítka s číslem stránky v PDF pomocí Javy
 
@@ -111,11 +104,3 @@ Ano, Aspose.PDF pro Javu umožňuje rozsáhlé přizpůsobení razítka s čísl
 ### Je Aspose.PDF pro Javu kompatibilní s různými verzemi PDF?
 
 Rozhodně! Aspose.PDF pro Javu podporuje různé verze PDF, což zajišťuje kompatibilitu s širokou škálou dokumentů bez ohledu na jejich verzi PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

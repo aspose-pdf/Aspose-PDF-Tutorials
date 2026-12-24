@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa siêu dữ liệu cụ thể khỏi PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -132,11 +127,3 @@ Trong hướng dẫn này, bạn đã học cách xóa siêu dữ liệu cụ th
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí có sẵn tại [trang phát hành](https://releases.aspose.com/pdf/java/).
 - **Giấy phép tạm thời:** Yêu cầu một để thử nghiệm mở rộng thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ:** Đối với bất kỳ thắc mắc nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

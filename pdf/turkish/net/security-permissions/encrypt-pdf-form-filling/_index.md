@@ -70,23 +70,11 @@ og_description: PDF'nizi AES‑256 ile güvence altına alın ve kullanıcılar�
 og_image_alt: Aspose.Pdf for .NET kodunun bir PDF'yi şifreleyip yalnızca form doldurmaya kısıtladığını gösteren ekran görüntüsü
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET kullanarak PDF'yi yalnızca form doldurmaya izin verecek şekilde şifreleyin
 Bu öğreticide, Aspose.Pdf for .NET ile mevcut bir PDF'nin nasıl açılacağını, AES‑256 şifrelemesinin nasıl uygulanacağını, görüntüleyici ve sahibi şifrelerinin nasıl ayarlanacağını ve belgenin izinlerinin alıcıların yalnızca form alanlarını doldurabilecek şekilde nasıl kısıtlanacağını öğreneceksiniz. İçeriği korurken kullanıcıların etkileşimli formları doldurmasına izin vermeniz gerektiğinde bu yaklaşım faydalıdır. Kod her adımı gösterir ve dağıtıma hazır güvenli PDF'yi kaydeder.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -124,12 +112,3 @@ A: Evet. İlk argüman sınırlı hakları veren kullanıcı (görüntüleyici) 
 
 **Q: Kaynak PDF zaten şifre korumalıysa ne olur?**  
 A: Aspose.Pdf, zaten şifrelenmiş bir dosyayı açmaya çalıştığında bir istisna fırlatır; önce mevcut şifresiyle açmalı, korumayı kaldırmalı veya değiştirmeli ve ardından yeni şifreleme ayarlarını uygulamalısınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

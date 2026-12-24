@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'extraction de texte PDF dans .NET avec Aspose.PDF
 
 **Exploitez la puissance d'Aspose.PDF pour .NET : extrayez et recherchez efficacement du texte à partir de documents PDF**
@@ -163,12 +156,3 @@ R : Oui, la bibliothèque comprend des fonctionnalités permettant d’extraire 
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/pdf/net/)
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/pdf/10)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

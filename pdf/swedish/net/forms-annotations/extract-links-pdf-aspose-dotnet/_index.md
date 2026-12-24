@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar och itererar genom ett PDF-dokument och extraherar länkar med Aspose.PDF för .NET
 
 I dagens digitala tidsålder är det viktigt för både företag och utvecklare att effektivt hantera och extrahera information från PDF-filer. Den här omfattande handledningen guidar dig steg för steg om hur du laddar ett PDF-dokument, itererar genom dess sidor och extraherar hyperlänkanteckningar med Aspose.PDF för .NET.
@@ -170,12 +163,3 @@ A: Använd try-catch-block runt din kod och logga felinformation för felsöknin
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden har du utrustat dig med kunskaperna för att hantera PDF-dokument effektivt med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestäm sidans färg
 
 ## Introduktion
@@ -132,11 +126,3 @@ Grundläggande kunskaper i C# och förtrogenhet med .NET är tillräckligt. Bibl
 
 ### Var kan jag hitta hjälp om jag kör fast?
 Du kan använda Aspose supportforum [här](https://forum.aspose.com/c/pdf/10) för hjälp med eventuella utmaningar du kan stöta på.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

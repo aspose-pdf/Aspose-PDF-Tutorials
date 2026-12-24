@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bokmärken
-
 
 Inom PDF-dokumenthantering är bokmärken en ovärderlig funktion för att förbättra navigering och användarupplevelse. Med Aspose.PDF för Java kommer våra handledningar att guida dig genom konsten att skapa interaktiva PDF-bokmärken som gör dina dokument inte bara informativa utan också mycket tillgängliga. I dessa handledningar får du praktisk erfarenhet av att skapa bokmärken, definiera deras hierarki och länka dem till specifikt innehåll i dina PDF-filer.
 
@@ -40,11 +33,3 @@ Lär dig hur du visar utökade bokmärken i PDF-filer med Aspose.PDF för Java. 
 Lär dig hur du effektivt hämtar PDF-bokmärken med Aspose.PDF för Java i den här omfattande guiden.
 ### [Uppdatera bokmärken i PDF-filer](./update-bookmarks-pdfs/)
 Lär dig hur du uppdaterar PDF-bokmärken effektivt med Aspose.PDF för Java. Vår steg-för-steg-guide förenklar processen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

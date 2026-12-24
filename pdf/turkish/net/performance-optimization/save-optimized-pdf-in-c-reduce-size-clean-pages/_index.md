@@ -24,14 +24,6 @@ title: C#'ta Optimize Edilmiş PDF Kaydet – Boyutu Azalt ve Sayfaları Temizle
 url: /tr/net/performance-optimization/save-optimized-pdf-in-c-reduce-size-clean-pages/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimize PDF Kaydet – Tam C# Öğreticisi
 
 Saatlerce ayarları ince ayarlamaya çalışmadan **optimize edilmiş PDF'yi kaydetmenin** nasıl olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, oluşturulan PDF birkaç megabayta şiştiğinde ya da kalan kaynaklar dosyayı şişirdiğinde bir duvara çarpar. İyi haber? Birkaç satır kodla bir PDF sayfasını temizleyebilir, dosyayı küçültebilir ve hafif, üretim‑hazır bir belge elde edebilirsiniz.
@@ -218,8 +210,3 @@ Bu adımları izleyerek tutarlı bir şekilde **PDF boyutunu optimize eder**, **
 **Sonraki adımlar** arasında tüm klasörleri toplu işleme, optimizasyonu bir ASP.NET API'ye entegre etme veya sıkıştırmadan sonra parola koruması denemek yer alabilir. Bu konular, tartıştığımız kavramları doğal olarak genişletir—deney yapmaktan ve bulgularınızı paylaşmaktan çekinmeyin.
 
 Sorularınız mı var ya da küçülmeyi reddeden zor bir PDF mi var? Aşağıya yorum bırakın, birlikte sorun giderelim. Mutlu kodlamalar ve daha hafif PDF'lerin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat a podmnožit písma do PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -178,12 +171,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně spravovat fonty v
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Jste připraveni transformovat své dovednosti ve správě PDF? Začněte s implementací těchto technik ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF oldalméretek frissítése Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a projektjeidben, é
 - **Támogatási fórum:** [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Ez az útmutató alapos alapot nyújt az Aspose.PDF fájllal való Java nyelvű munkához. További információkért tekintse meg a forrásokat, és bővítse képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

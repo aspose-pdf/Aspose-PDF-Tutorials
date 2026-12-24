@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar todos los archivos adjuntos en un archivo PDF
 
 ## Introducción
@@ -128,11 +122,3 @@ Puede encontrar documentación completa en Aspose.PDF para .NET [aquí](https://
 
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?
 Puede buscar ayuda en la comunidad de Aspose en su [foro de soporte](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

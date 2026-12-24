@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 依照 PDF/UA 標準驗證 PDF
 
 ## 介紹
@@ -179,12 +172,3 @@ PDF/UA 標準定義了使 PDF 文件可供所有人存取的要求，特別是�
 - **臨時執照：** 透過以下方式申請臨時執照 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 本教學提供了使用 .NET 中的 Aspose.PDF 驗證 PDF 是否符合無障礙標準所需的一切。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

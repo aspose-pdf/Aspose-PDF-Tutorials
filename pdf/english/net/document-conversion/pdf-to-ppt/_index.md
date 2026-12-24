@@ -7,12 +7,6 @@ weight: 170
 url: /net/document-conversion/pdf-to-ppt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF To PPT
 
 ## Introduction
@@ -115,11 +109,3 @@ Yes, you can customize the `PptxSaveOptions` to adjust various settings for the 
 
 ### Where can I find more documentation?
 You can find comprehensive documentation on Aspose.PDF for .NET [here](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

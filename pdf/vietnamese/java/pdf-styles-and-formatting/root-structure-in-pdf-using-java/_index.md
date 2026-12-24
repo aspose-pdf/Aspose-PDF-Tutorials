@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu trúc gốc trong PDF sử dụng Java
-
 
 ## Giới thiệu
 
@@ -102,11 +95,3 @@ Bạn có thể trích xuất văn bản từ tài liệu PDF bằng cách lặp
 ### Tôi có thể chuyển đổi tài liệu PDF sang các định dạng khác như Word hoặc Excel bằng Aspose.PDF cho Java không?
 
 Có, Aspose.PDF for Java hỗ trợ chuyển đổi tài liệu PDF sang nhiều định dạng khác nhau, bao gồm Word và Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

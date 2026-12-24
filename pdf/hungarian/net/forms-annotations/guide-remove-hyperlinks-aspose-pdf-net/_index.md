@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Útmutató a hiperhivatkozások eltávolításához PDF-ekből az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -202,11 +195,3 @@ V5: Mentés előtt ellenőrizze, hogy a megjegyzések megfelelően vannak-e azon
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély:** [Ideiglenes beszerzés](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Kérdések feltevése](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

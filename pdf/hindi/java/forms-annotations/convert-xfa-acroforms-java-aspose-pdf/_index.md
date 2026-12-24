@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF के साथ जावा में XFA को एक्रोफॉर्म्स में बदलें
 ## परिचय
 XML फॉर्म आर्किटेक्चर (XFA) का उपयोग करके PDF फॉर्म बनाने में परेशानी हो रही है जो आपकी ज़रूरतों के हिसाब से सही नहीं है? उन्हें अधिक सार्वभौमिक रूप से संगत एक्रोफॉर्म में परिवर्तित करने से आपके वर्कफ़्लो को सुव्यवस्थित किया जा सकता है। यह व्यापक गाइड आपको दिखाएगा कि Aspose.PDF का उपयोग करके जावा में XFA फॉर्म को मानक एक्रोफॉर्म में कैसे बदला जाए।
@@ -111,11 +106,3 @@ XFA फॉर्म को कैसे और क्यों परिवर�
 - **खरीदना**: [Aspose लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: [Aspose के साथ आरंभ करें](https://releases.aspose.com/pdf/java/), [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

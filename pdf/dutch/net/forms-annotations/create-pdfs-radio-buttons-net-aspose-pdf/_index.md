@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF's met keuzerondjes maken in .NET met Aspose.PDF
 
 ## Invoering
@@ -227,11 +220,3 @@ Klaar om deze kennis in de praktijk te brengen? Probeer vandaag nog je eigen int
 - **Steun**: [Aspose Forum voor Ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, bent u goed voorbereid om interactieve keuzerondjes in uw PDF's te integreren met Aspose.PDF in .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

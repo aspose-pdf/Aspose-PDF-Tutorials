@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь ссылки в PDF-файл
 
 ## Введение
@@ -151,11 +145,3 @@ Aspose.PDF — коммерческий продукт, но вы можете �
 
 ### Как получить временную лицензию на Aspose.PDF?
 Если вам нужна временная лицензия, вы можете запросить ее здесь [связь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

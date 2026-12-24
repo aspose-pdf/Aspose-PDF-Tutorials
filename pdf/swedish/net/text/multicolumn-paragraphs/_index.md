@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flerkolumnsstycken i PDF med Aspose.PDF
 
 Aspose.PDF för .NET tillhandahåller ett kraftfullt API för att arbeta med PDF-dokument, inklusive att extrahera och modifiera stycken med flera kolumner. Det här exemplet visar hur man laddar en PDF, extraherar stycken och aktiverar formatering av stycken med flera kolumner för att observera ändringarna. Med Aspose.PDF kan du effektivt manipulera styckestrukturer i PDF-filer, vilket gör dokumentformatering och innehållsutvinning sömlös.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/multicolumn-paragraphs" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:  
 För att använda Aspose.PDF för .NET i ditt projekt, följ dessa steg:  
 
@@ -30,7 +19,6 @@ För att använda Aspose.PDF för .NET i ditt projekt, följ dessa steg:
    ```powershell
    Install-Package Aspose.PDF
    ```  
-
 
 2. Ansök om licens (valfritt men rekommenderas):  
    - Köp en licens från [Aspose-köp](https://purchase.aspose.com/buy) eller få en [tillfällig licens](https://purchase.aspose.com/temporary-license/).  
@@ -42,11 +30,3 @@ För att använda Aspose.PDF för .NET i ditt projekt, följ dessa steg:
 ## Resurser
 [Aspose.PDF-dokumentation](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF för .NET](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

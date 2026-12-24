@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET का उपयोग करके आसानी से गतिशील PDF बनाएँ: HTML सामग्री जोड़ना
 
 आज के डिजिटल युग में, गतिशील और आकर्षक PDF दस्तावेज़ बनाना उन व्यवसायों के लिए आवश्यक है जो अपने दर्शकों को प्रभावी ढंग से आकर्षित करना चाहते हैं। चाहे आप रिपोर्ट, चालान या मार्केटिंग सामग्री बना रहे हों, अपने PDF में समृद्ध HTML सामग्री को शामिल करने से उपयोगकर्ता अनुभव में उल्लेखनीय वृद्धि हो सकती है। यह ट्यूटोरियल आपको अपने PDF दस्तावेज़ों में HTML अंशों को सहजता से जोड़ने के लिए Aspose.PDF .NET का उपयोग करने के बारे में मार्गदर्शन करेगा, जिससे कार्यक्षमता और सौंदर्य दोनों में वृद्धि होगी।
@@ -181,11 +174,3 @@ The `Save` विधि आपके अंतिम पीडीएफ को �
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 अब जब आपके पास उपकरण और ज्ञान है, तो आज ही .NET के लिए Aspose.PDF के साथ प्रयोग क्यों न शुरू करें?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

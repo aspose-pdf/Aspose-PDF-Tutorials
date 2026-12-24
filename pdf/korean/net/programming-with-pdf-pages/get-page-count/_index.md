@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 페이지 수 가져오기
 
 ## 소개
@@ -119,11 +113,3 @@ Aspose.PDF for .NET을 사용하여 PDF 문서의 페이지 수를 구하는 방
 
 ### Aspose.PDF for .NET을 사용하려면 라이선스가 필요합니까?  
 이것을 시도해 볼 수 있습니다 [무료 체험](https://releases.aspose.com/)하지만 모든 기능을 사용하려면 라이선스가 필요합니다. 또한 [임시 면허](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

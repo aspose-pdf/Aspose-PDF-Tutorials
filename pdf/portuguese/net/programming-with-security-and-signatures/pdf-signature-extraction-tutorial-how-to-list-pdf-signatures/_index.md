@@ -25,10 +25,6 @@ title: Tutorial de extração de assinatura PDF – Como listar assinaturas PDF 
 url: /pt/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial de extração de assinatura PDF – Listar assinaturas PDF com Aspose.PDF
 
 Já precisou de um **pdf signature extraction tutorial** porque um cliente lhe enviou um contrato assinado e você não tinha certeza de quais campos foram usados? Você não está sozinho. Em muitos projetos, a primeira coisa que os desenvolvedores perguntam é: “Como posso listar assinaturas PDF e verificá‑las sem abrir o arquivo?”
@@ -222,8 +218,3 @@ Agora que você pode enumerar assinaturas, talvez queira avançar para verificar
 Sinta‑se à vontade para experimentar — troque a saída do console por um payload JSON se estiver construindo um serviço web, ou integre o código em uma Azure Function para processamento sob demanda. As possibilidades são tão amplas quanto a própria especificação PDF.
 
 Tem mais perguntas sobre assinaturas digitais, manipulação de PDFs ou outros recursos da Aspose? Deixe um comentário abaixo ou confira nosso próximo tutorial sobre **validating PDF signatures in .NET**. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

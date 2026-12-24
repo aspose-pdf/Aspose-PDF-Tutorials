@@ -51,10 +51,6 @@ title: Come creare un documento PDF con una pagina vuota e un rettangolo
 url: /it/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un documento PDF con una pagina vuota e un rettangolo
 
 Se hai bisogno di **creare un documento PDF** programmaticamente, questa guida mostra una soluzione completa in C#. Imparerai come aggiungere una pagina vuota, disegnare un rettangolo su quella pagina e infine salvare il file PDF. L'esempio utilizza la libreria Aspose.PDF, che funziona con .NET 6+ e .NET Framework 4.5+.
@@ -239,9 +235,3 @@ Successivamente, esplora argomenti correlati come **aggiungere testo**, **incorp
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

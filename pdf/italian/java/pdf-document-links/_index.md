@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collegamenti ai documenti PDF
-
 
 Nel mondo dei documenti PDF, i link sono essenziali per la navigazione e l'interattività. Con Aspose.PDF per Java, padroneggiare i link nei documenti PDF non è mai stato così facile. I nostri tutorial ti guideranno attraverso il processo di creazione di collegamenti ipertestuali, segnalibri ed elementi interattivi all'interno dei tuoi PDF, il tutto utilizzando Java. Che tu sia uno sviluppatore esperto o un principiante, questi tutorial ti aiuteranno a migliorare i tuoi documenti PDF con link cliccabili e a offrire un'esperienza utente coinvolgente.
 
@@ -37,11 +30,3 @@ Sfrutta il potenziale dei collegamenti ai documenti PDF in Java con i tutorial d
 Scopri come aggiungere collegamenti ipertestuali ai file PDF utilizzando Java con istruzioni dettagliate e codice sorgente. Arricchisci i tuoi documenti PDF con l'interattività.
 ### [Creare un collegamento a un altro documento PDF utilizzando Java](./create-a-link-to-another-pdf-document-using-java/)
 Scopri come creare facilmente collegamenti a documenti PDF in Java con Aspose.PDF per Java. Guida passo passo per l'interattività dei PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

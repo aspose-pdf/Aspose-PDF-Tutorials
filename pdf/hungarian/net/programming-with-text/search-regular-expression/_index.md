@@ -7,12 +7,6 @@
 "weight": 440
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reguláris kifejezés keresése PDF fájlban
 
 ## Bevezetés
@@ -154,11 +148,3 @@ Igen, az Aspose.PDF lehetővé teszi a szöveg kiemelését vagy akár lecserél
 
 ### Hogyan kezeljem a hibákat, ha a minta nem található?
 Ha nem található egyezés, a `TextFragmentCollection` üres lesz. Ezt a forgatókönyvet egy egyszerű ellenőrzéssel kezelheti, mielőtt végignézné az eredményeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

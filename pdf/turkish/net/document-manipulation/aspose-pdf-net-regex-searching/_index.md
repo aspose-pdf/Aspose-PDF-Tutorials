@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET ile PDF Düzenlemede Ustalaşma: Belgelerinizde Yükleme ve Regex Arama
 
 ## giriiş
@@ -169,11 +162,3 @@ Artık Aspose.PDF for .NET kullanarak PDF belgelerini yükleme ve arama konusund
 - [Ücretsiz Deneme Lisansı](https://releases.aspose.com/pdf/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

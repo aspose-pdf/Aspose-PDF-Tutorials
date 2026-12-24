@@ -48,11 +48,6 @@ url: /vi/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách ký PDF bằng chữ ký số tùy chỉnh sử dụng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -199,17 +194,8 @@ A: Aspose.PDF cho Java hoạt động với Java 8, 11 và 17.
 **Kiểm tra với:** Aspose.PDF cho Java 25.3  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo và ký PDF với Aspose.PDF cho Java: Hướng dẫn toàn diện về Chữ ký số trong Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)
 - [Thành thạo Chữ ký số trong PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)
 - [Các hướng dẫn Chữ ký số PDF cho Aspose.PDF Java](/pdf/java/digital-signatures/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

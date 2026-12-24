@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Balises HTML à l'intérieur du tableau dans un fichier PDF
 
 ## Introduction
@@ -159,11 +153,3 @@ Si le contenu dépasse la cellule, le tableau s'ajustera automatiquement, mais v
 
 ### Puis-je ajouter plusieurs tableaux à un document PDF ?  
 Oui, vous pouvez ajouter plusieurs tableaux à un document PDF en répétant simplement les étapes d’ajout de tableaux, chacun sur une nouvelle page ou section du PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

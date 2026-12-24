@@ -79,23 +79,11 @@ og_description: Step‑by‑step guide to align page sizes and highlight differe
 og_image_alt: Guide showing how to sync page sizes and compare two PDFs with Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compare PDFs with Different Page Sizes Using Aspose.PDF
 In this tutorial you'll learn how to compare two PDF documents that have mismatched page dimensions. We'll first synchronize the size of the first pages, then set up a GraphicalPdfComparer to detect changes, and finally generate a PDF that visually highlights the differences. This approach lets you accurately spot content variations even when the source files aren't uniformly sized.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdfs" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -133,12 +121,3 @@ A: Copying `PageInfo` transfers the MediaBox, CropBox and rotation, so the pages
 
 **Q: Can I increase the detection accuracy beyond the default 200 dpi resolution?**  
 A: Yes, you can set a higher `Resolution` (e.g., `new Resolution(300)`) on the `GraphicalPdfComparer`; this yields finer pixel comparison at the cost of slower processing and larger memory usage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

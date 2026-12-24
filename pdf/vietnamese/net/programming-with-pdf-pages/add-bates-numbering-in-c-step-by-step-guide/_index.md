@@ -22,10 +22,6 @@ title: Thêm đánh số Bates trong C# – Hướng dẫn từng bước
 url: /vi/net/programming-with-pdf-pages/add-bates-numbering-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bates Numbering trong C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **add bates numbering** vào một tài liệu Word mà không phải rối bời không? Bạn không phải là người duy nhất. Trong nhiều dự án pháp lý hoặc tuân thủ, mỗi trang cần một định danh duy nhất, và làm việc này bằng tay là một cơn ác mộng.  
@@ -183,8 +179,3 @@ Bây giờ bạn đã biết **how to add bates numbering** vào một tệp Wor
 Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp với một bộ xử lý batch lặp qua một thư mục các tệp, hoặc khám phá **add custom page numbers** trong header/footer để có giao diện tinh tế hơn. Dù sao, bạn đã có nền tảng vững chắc cho bất kỳ nhiệm vụ tự động hoá legal‑tech hoặc compliance nào.
 
 Có câu hỏi hoặc một trường hợp sử dụng thú vị? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

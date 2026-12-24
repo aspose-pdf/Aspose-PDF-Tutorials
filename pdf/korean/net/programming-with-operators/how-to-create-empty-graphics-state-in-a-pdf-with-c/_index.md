@@ -33,10 +33,6 @@ title: C#를 사용하여 PDF에서 빈 그래픽 상태를 만드는 방법
 url: /ko/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 PDF에서 빈 그래픽 상태 만들기
 
 PDF에서 **빈 그래픽 상태 만들기**가 필요하다면, 이 가이드는 C#와 Aspose.Pdf를 사용하여 정확히 수행하는 방법을 보여줍니다. 기존 콘텐츠에 영향을 주지 않고 페이지의 ExtGState 사전에 새 항목을 추가하는 완전한 실행 가능한 예제를 확인할 수 있습니다.
@@ -241,8 +237,3 @@ PDF 해킹을 즐기시고, 동적 투명도 변경이나 사용자 정의 블�
 - [Aspose.PDF for .NET을 사용하여 PDF에서 점선 만들기&#58; 단계별 가이드](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [Aspose.PDF .NET을 사용하여 PDF에서 그래픽 제거하기&#58; 완전 가이드](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [Aspose.PDF for .NET을 사용하여 PDF에서 사각형 만들기 및 채우기&#58; 단계별 가이드](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

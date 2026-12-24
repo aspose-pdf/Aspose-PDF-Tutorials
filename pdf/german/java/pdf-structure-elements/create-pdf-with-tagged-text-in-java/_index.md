@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie PDF mit getaggtem Text in Java
-
 
 ## Einführung zum Erstellen von PDFs mit getaggtem Text in Java
 
@@ -95,11 +88,3 @@ Aspose.PDF für Java ist eine kommerzielle Bibliothek, bietet aber eine Testvers
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.PDF für Java?
 
 Ausführliche Dokumentation und Referenzen zu Aspose.PDF für Java finden Sie auf der Website von Aspose [Hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

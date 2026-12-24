@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Resize PDF Page Contents with Aspose.PDF for .NET
 
 Welcome to this comprehensive guide on resizing the contents of a PDF page using Aspose.PDF for .NET. Whether you're looking to streamline your document workflows or simply make your PDFs look more professional, understanding how to adjust content margins is key. In this tutorial, we'll walk through the process step-by-step, ensuring you gain both clarity and confidence in implementing these changes.
@@ -189,11 +182,3 @@ Next steps could include exploring other features of Aspose.PDF or integrating t
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Thank you for following this guide on resizing PDF contents with Aspose.PDF for .NET. If you have any questions or need further assistance, feel free to reach out through the support forum. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

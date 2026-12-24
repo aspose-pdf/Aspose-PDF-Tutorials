@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie głównych oznaczonych plików PDF za pomocą Aspose.PDF dla platformy .NET
 
 ## Wstęp
@@ -189,11 +182,3 @@ Aby zoptymalizować wydajność podczas pracy z Aspose.PDF:
 - **Optymalizacja rozmiarów obrazów**:Używaj obrazów o odpowiednich rozmiarach, aby skrócić czas ładowania i zmniejszyć rozmiar plików.
 ## Wniosek
 Tworzenie oznaczonych plików PDF przy użyciu Aspose.PDF dla .NET jest proste z odpowiednim przewodnictwem. Ustawiając właściwości dokumentu, dodając łącza i osadzając obrazy, możesz tworzyć dostępne dokumenty przyjazne dla SEO. Kontynuuj eksplorację możliwości Aspose.PDF, zagłębiając się w jego kompleksową dokumentację.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

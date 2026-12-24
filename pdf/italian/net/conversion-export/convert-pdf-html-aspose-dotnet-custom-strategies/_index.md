@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida completa: convertire PDF in HTML utilizzando Aspose.PDF .NET con strategie personalizzate
 
 ## Introduzione
@@ -229,11 +222,3 @@ Pronti a spingervi oltre? Provate a implementare questa soluzione nei vostri pro
    - Consultare la documentazione di Aspose.PDF per suggerimenti sulla risoluzione dei problemi e i forum della community per ottenere supporto.
 5. **Esiste un modo per visualizzare in anteprima il codice HTML convertito prima di salvarlo?**
    - Sebbene l'anteprima diretta non sia disponibile, è possibile salvare i risultati provvisori e visualizzarli in un browser Web per la convalida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

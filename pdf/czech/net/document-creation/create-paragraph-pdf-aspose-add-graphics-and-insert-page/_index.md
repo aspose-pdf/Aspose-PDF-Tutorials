@@ -35,10 +35,6 @@ title: 'Vytvořit PDF odstavce s Aspose: přidat grafiku a vložit stránku'
 url: /cs/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření odstavce PDF aspose: přidání grafiky a vložení stránky
 
 Pokud potřebujete **vytvořit odstavec PDF aspose** při práci s existujícími PDF, tento návod vám přesně ukáže, jak na to. Uvidíte, jak přidat grafiku do PDF, přidat odstavec na stránku PDF a přistupovat ke konkrétní stránce PDF pomocí několika řádků C#.
@@ -178,8 +174,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit PDF dokument s Aspose.PDF – Přidat stránku, tvar a uložit](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Jak vytvořit PDF v C# – Přidat stránku, nakreslit obdélník a uložit](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

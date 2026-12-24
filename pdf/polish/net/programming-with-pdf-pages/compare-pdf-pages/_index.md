@@ -64,23 +64,11 @@ og_description: Zobacz dokładnie, co zmieniło się między dwoma plikami PDF, 
 og_image_alt: Poradnik pokazujący, jak porównać strony PDF obok siebie i wygenerować raport różnic przy użyciu Aspose.Pdf for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porównuj strony PDF stronę po stronie przy użyciu Aspose.Pdf
 Ten samouczek pokazuje, jak używać TextPdfComparer firmy Aspose.Pdf do przeprowadzenia porównania stron dwóch dokumentów PDF. Dowiesz się, jak wykrywać różnice na każdej stronie i generować raport różnic w formacie PDF, który podkreśla te zmiany. Przykład prowadzi przez wczytywanie źródłowych plików PDF, uruchamianie porównania i zapisywanie wygenerowanego raportu.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -118,12 +106,3 @@ A: Przykład sprawdza istnienie plików względem bieżącego katalogu roboczego
 
 **Q: Czy mogę porównywać PDF‑y zabezpieczone hasłem przy użyciu tego kodu?**  
 A: Tak, ale musisz wczytać każdy Document przy użyciu obiektu LoadOptions, który zawiera hasło (np. `new Document(path, new LoadOptions { Password = "pwd" })`) przed wywołaniem porównywarki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

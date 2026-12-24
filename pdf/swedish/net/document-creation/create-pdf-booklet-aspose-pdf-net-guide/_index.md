@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa ett PDF-häfte med Aspose.PDF .NET med hjälp av strömmar: En steg-för-steg-guide
 
 ## Introduktion
@@ -170,11 +163,3 @@ Redo att börja skapa dina egna PDF-häften? Dyk ner i resurserna nedan och bör
 - **Stöd**: [Aspose PDF-forum](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din resa mot att bemästra Aspose.PDF för .NET och förbättra dina dokumenthanteringslösningar idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

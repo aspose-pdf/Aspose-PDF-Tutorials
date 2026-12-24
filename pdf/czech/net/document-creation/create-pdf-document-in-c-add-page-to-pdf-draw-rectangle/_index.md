@@ -23,10 +23,6 @@ title: Vytvořte PDF dokument v C# – Přidejte stránku do PDF a nakreslete ob
 url: /cs/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF dokumentu v C# – Přidání stránky do PDF a vykreslení obdélníku
 
 Už jste někdy potřebovali **vytvořit PDF dokument** v C#, ale nebyli jste si jisti, kde začít? Nejste v tom sami – většina vývojářů narazí na tuto překážku, když poprvé řeší programové generování PDF. Dobrou zprávou je, že s Aspose.Pdf můžete během několika řádků vytvořit PDF, přidat stránku do PDF, umístit na ni obdélník a poté **uložit PDF do souboru**.
@@ -214,8 +210,3 @@ Pokud vás zajímá pokročilejší stylování – jako jsou gradienty, rotace 
 Probrali jsme vše, co potřebujete k **vytvoření PDF dokumentu** v C# pomocí Aspose.Pdf: inicializaci dokumentu, **přidání stránky do PDF**, kreslení obdélníku pomocí **jak přidat obdélník** a nakonec **uložení PDF do souboru**. Kompletní příklad funguje ihned po spuštění a výše uvedené tipy by vás měly ochránit před nejčastějšími problémy.
 
 Give it
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

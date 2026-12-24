@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rimuovere azioni dai PDF utilizzando Aspose.PDF per .NET: una guida completa
 
 ## Introduzione
@@ -178,11 +171,3 @@ In questo tutorial, abbiamo esplorato come rimuovere efficacemente le azioni di 
 - **Prova gratuita**Inizia a testare le funzionalità con una prova gratuita disponibile [Qui](https://releases.aspose.com/pdf/net/).
 - **Licenza temporanea**: Per un accesso completo senza limitazioni, richiedi una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Se hai bisogno di assistenza, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

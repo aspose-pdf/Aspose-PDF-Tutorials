@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay thế bảng trong tệp PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -207,11 +200,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 
 4. **Tôi phải làm gì nếu tài liệu của tôi quá lớn để xử lý hiệu quả?**
    - Hãy cân nhắc việc chia nhỏ tài liệu hoặc tối ưu hóa mã bằng cách chỉ xử lý những trang cần thiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

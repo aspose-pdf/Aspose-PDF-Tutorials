@@ -66,11 +66,6 @@ url: /nl/java/bookmarks-navigation/manage-pdf-bookmarks-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak PDF-structuur en beheer bladwijzers met Aspose.PDF voor Java
 
 ## Introductie
@@ -279,12 +274,3 @@ Voel je vrij om [deze oplossing te proberen](https://releases.aspose.com/pdf/jav
 - [PDF-bladwijzers en navigatietutorials voor Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
 - [Aspose PDF Java Tutorial: How to Control PDF Open Actions – Advanced Guide](/pdf/java/advanced-features/mastering-pdf-open-actions-aspose-pdf-java/)
 - [Create Interactive PDF - Add JavaScript Links Using Aspose.PDF for Java](/pdf/java/bookmarks-navigation/aspose-pdf-java-javascript-links-pdfs/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

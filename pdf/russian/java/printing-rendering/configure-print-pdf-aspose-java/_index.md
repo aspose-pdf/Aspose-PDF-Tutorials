@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить и распечатать PDF-файлы с помощью Aspose.PDF для Java: полное руководство
 ## Введение
 Эффективное управление PDF-файлами имеет решающее значение для компаний, зависящих от документации. Возникают проблемы с печатью или настройкой PDF-документов? Это руководство поможет вам справиться с этими задачами с помощью Aspose.PDF для Java — библиотеки, которая упрощает создание и управление PDF-файлами в среде Java.
@@ -138,11 +133,3 @@ Aspose.PDF для Java можно использовать в различных
 - **Бесплатная пробная версия**: Попробуйте функции с [бесплатная пробная версия](https://releases.aspose.com/pdf/java/).
 - **Временная лицензия**: Получите временную лицензию для полного доступа по адресу [эта ссылка](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям или задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

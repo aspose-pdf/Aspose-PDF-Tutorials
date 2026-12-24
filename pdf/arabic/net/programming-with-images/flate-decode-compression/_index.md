@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضغط فك التشفير المسطح
 
 ## مقدمة
@@ -116,11 +110,3 @@ Flate Decode Compression هي طريقة تستخدم لضغط بيانات ال
 
 ### ما هي أنواع المستندات التي يمكنني العمل عليها في Aspose؟  
 يمكن لبرنامج Aspose.PDF التعامل مع أنواع مختلفة من مستندات PDF، بما في ذلك النصوص والصور والتخطيطات الأكثر تعقيدًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

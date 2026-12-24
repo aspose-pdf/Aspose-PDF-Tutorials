@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podepisujte pomocí čipové karty s použitím pole pro podpis
 
 ## Zavedení
@@ -197,11 +191,3 @@ Můžete použít `PdfFileSignature` třída v Aspose.PDF pro ověření podpis�
 
 ### Kde najdu další dokumentaci k Aspose.PDF?
 Můžete zkontrolovat [Dokumentace Aspose.PDF](https://reference.aspose.com/pdf/net/) pro více podrobností a příkladů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

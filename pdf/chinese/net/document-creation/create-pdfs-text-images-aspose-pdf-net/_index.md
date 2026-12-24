@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 创建包含文本和图像的专业 PDF
 
 ## 介绍
@@ -201,11 +194,3 @@ Install-Package Aspose.PDF
 - “使用 .NET 创建 PDF”
 - “Aspose.PDF文本图像”
 - “使用 Aspose 生成文档”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

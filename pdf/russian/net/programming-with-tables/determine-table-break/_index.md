@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить разрыв таблицы в файле PDF
 
 ## Введение
@@ -200,11 +194,3 @@ Aspose.PDF для .NET — это надежная библиотека, кот�
 
 ### Где можно купить библиотеку Aspose.PDF?
 Вы можете приобрести библиотеку у [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

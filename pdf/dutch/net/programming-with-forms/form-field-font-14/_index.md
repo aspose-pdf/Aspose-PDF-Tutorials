@@ -7,18 +7,11 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulierveldlettertype 14
 
 ## Invoering
 
 Bij het werken met PDF-documenten is het gebruikelijk om te werken met formuliervelden zoals tekstvakken, keuzelijsten of selectievakjes. Maar wat gebeurt er als u de weergave van die formuliervelden wilt wijzigen? Wilt u bijvoorbeeld het lettertype van een tekstvak in een PDF-formulier bijwerken om de leesbaarheid te verbeteren of het een professionele uitstraling te geven? Aspose.PDF voor .NET maakt deze taak een fluitje van een cent. 
-
 
 ## Vereisten
 
@@ -124,11 +117,3 @@ Ja, u kunt lettertypes zoals vet of cursief toepassen door de eigenschappen van 
 
 ### Hoe controleer ik het huidige lettertype van een formulierveld voordat ik wijzigingen aanbreng?
 U kunt de huidige lettertype-instellingen ophalen door naar de `DefaultAppearance` Eigenschap van het formulierveld.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

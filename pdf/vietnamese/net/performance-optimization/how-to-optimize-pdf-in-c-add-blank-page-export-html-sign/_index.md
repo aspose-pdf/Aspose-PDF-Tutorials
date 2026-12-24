@@ -22,10 +22,6 @@ title: 'Cách tối ưu PDF trong C#: Thêm trang trắng, Xuất HTML, Ký'
 url: /vi/net/performance-optimization/how-to-optimize-pdf-in-c-add-blank-page-export-html-sign/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tối ưu PDF trong C# – Thêm trang trắng, Xuất HTML, Ký
 
 Bạn đã bao giờ tự hỏi **cách tối ưu PDF** trong một dự án .NET mà không làm giảm chất lượng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần giảm kích thước các PDF nặng, chèn một trang bổ sung, hoặc đặt một chữ ký số lên trên—đồng thời vẫn có thể cung cấp phiên bản HTML cho trình duyệt.  
@@ -201,8 +197,3 @@ class Program
         var signature = new PdfFileSignature(pdfDocument);
         var pkcs7 = new PKCS7Detached("YOUR_DIRECTORY/mycert.pfx", "pwd", DigestHashAlgorithm.Sha3_256
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

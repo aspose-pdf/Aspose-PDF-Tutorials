@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스타일 테이블 셀
 
 ## 소개
@@ -190,11 +184,3 @@ Aspose.PDF for .NET을 사용하면 PDF의 표 스타일을 강력하면서도 �
 
 ### .NET용 Aspose.PDF를 어떻게 다운로드하나요?  
 여기에서 다운로드할 수 있습니다. [릴리스 페이지](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

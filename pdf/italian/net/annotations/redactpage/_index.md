@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redigi pagina
 
 ## Introduzione
@@ -155,11 +149,3 @@ Sì, Aspose.PDF può essere utilizzato per scopi commerciali, ma è necessario a
 
 ### Dove posso trovare supporto per i problemi relativi ad Aspose.PDF?
 Puoi trovare supporto e porre domande nel forum di supporto di Aspose all'indirizzo [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

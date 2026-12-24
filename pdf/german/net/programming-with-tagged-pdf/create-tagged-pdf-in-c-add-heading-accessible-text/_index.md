@@ -24,10 +24,6 @@ title: Erstelle ein getaggtes PDF in C# – Überschrift und barrierefreien Text
 url: /de/net/programming-with-tagged-pdf/create-tagged-pdf-in-c-add-heading-accessible-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tagged PDF in C# erstellen – Überschrift & barrierefreien Text hinzufügen
 
 Haben Sie jemals **tagged PDF**‑Dateien erstellen müssen, waren sich aber nicht sicher, wo Sie anfangen sollen? In diesem Tutorial führen wir Sie Schritt für Schritt durch das Hinzufügen einer Überschrift zu PDF, das Festlegen von barrierefreiem Text und sogar das Hinzufügen einer neuen Seite zu PDF – alles mit Aspose.Pdf für .NET.  
@@ -192,8 +188,3 @@ All das baut auf dem Fundament auf, das Sie jetzt für **create tagged pdf**‑D
 ### TL;DR
 
 Sie wissen jetzt, wie man **tagged pdf** mit Aspose.Pdf **erstellt**, **Überschrift zu pdf hinzufügt**, **barrierefreien Text setzt** und bei Bedarf **Seite zu pdf hinzufügt**. Das komplette, ausführbare Beispiel oben kann in jedes .NET‑Projekt übernommen werden. Experimentieren Sie mit verschiedenen Überschriftenebenen, Schriftarten und zusätzlichen Tags – Ihr nächstes barrierefreies PDF ist nur ein paar Zeilen entfernt. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

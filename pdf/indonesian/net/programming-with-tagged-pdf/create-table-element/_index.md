@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Elemen Tabel
 
 ## Perkenalan
@@ -192,11 +186,3 @@ Kepatuhan PDF/UA memastikan bahwa dokumen tersebut dapat diakses oleh pengguna p
 
 ### Bagaimana cara menguji kepatuhan PDF/UA di Aspose.PDF?
 Anda dapat menggunakan `Validate` metode untuk memeriksa apakah dokumen mematuhi standar PDF/UA.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

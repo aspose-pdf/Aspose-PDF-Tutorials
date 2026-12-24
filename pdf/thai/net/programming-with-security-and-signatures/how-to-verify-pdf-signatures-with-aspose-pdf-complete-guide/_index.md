@@ -22,10 +22,6 @@ title: วิธีตรวจสอบลายเซ็น PDF ด้วย A
 url: /th/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจสอบลายเซ็น PDF ด้วย Aspose.PDF – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีตรวจสอบลายเซ็น PDF** อย่างอัตโนมัติหรือไม่? บางทีคุณอาจกำลังสร้าง workflow การอนุมัติเอกสารและต้องการมั่นใจว่า PDF ที่คุณได้รับไม่ได้ถูกแก้ไข ในบทแนะนำนี้ เราจะพาคุณผ่านขั้นตอนที่จำเป็นเพื่อ **ตรวจสอบลายเซ็นดิจิทัลของ PDF** ด้วย Aspose.PDF สำหรับ .NET และยังอธิบายรายละเอียดของ **digital signature verification pdf** ที่คุณอาจเจอ
@@ -249,8 +245,3 @@ Press any key to exit...
 เราได้ครอบคลุม **วิธีตรวจสอบลายเซ็น PDF** ตั้งแต่การโหลดไฟล์จนถึงการตีความข้อผิดพลาดการตรวจสอบอย่างครบวงจรด้วย Aspose.PDF ตอนนี้คุณมีรูปแบบที่พร้อมใช้งานในระดับ production สำหรับ **digital signature verification pdf** สามารถ **check PDF signature validity** ได้อย่างมั่นใจและจัดการกับกรณีขอบที่พบบ่อย
 
 ลองใช้กับเอกสารที่คุณเซ็นเอง ทดลองเปลี่ยนอัลกอริทึมแฮชต่าง ๆ แล้วคุณจะคุ้นเคยกับการทำงานอัตโนมัติของ **validate PDF digital signature** ทั่วทั้ง workflow ของคุณ ขอให้สนุกกับการเขียนโค้ด! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

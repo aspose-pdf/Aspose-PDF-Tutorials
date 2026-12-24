@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用字體替換將 PDF 轉換為 HTML
-
 
 在本逐步指南中，我們將探討如何使用 Aspose.PDF for Java 將 PDF 文件轉換為帶有字體替換的 HTML。當處理使用 HTML 中不易獲得的字體的 PDF 文件時，字體替換是一項至關重要的功能。在本教學結束時，您將能夠執行無縫轉換，同時保持文件的完整性。
 
@@ -120,11 +113,3 @@ Aspose.PDF for Java 自動偵測 PDF 文件中不適用於 HTML 渲染的字型�
 ### Aspose.PDF for Java 適合大規模 PDF 到 HTML 的轉換？
 
 是的，Aspose.PDF for Java 非常適合小規模和大規模的 PDF 到 HTML 轉換。其強大的性能和自訂選項使其成為各種項目的可靠選擇。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

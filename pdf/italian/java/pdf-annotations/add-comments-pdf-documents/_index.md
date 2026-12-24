@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere commenti ai documenti PDF
-
 
 ## Introduzione all'aggiunta di commenti ai documenti PDF
 
@@ -91,11 +84,3 @@ Il numero di commenti che è possibile aggiungere a un documento PDF dipende da 
 ### Come posso estrarre i commenti da un PDF tramite programmazione?
 
 È possibile estrarre commenti da un documento PDF utilizzando Aspose.PDF per Java scorrendo le annotazioni del documento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

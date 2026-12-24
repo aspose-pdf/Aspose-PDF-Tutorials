@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การกำหนดค่าเอกสารและการเรนเดอร์ตารางด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -225,11 +218,3 @@ Aspose.PDF สามารถบูรณาการเข้ากับระ
    - เข้ากันได้กับ .NET Framework 2.0 และรุ่นใหม่กว่า รวมถึงโปรเจ็กต์ .NET Core และ .NET Standard
 5. **กรณีการใช้งานทั่วไปของ Aspose.PDF ในสภาพแวดล้อมขององค์กรมีอะไรบ้าง**
    - การสร้างเอกสารอัตโนมัติ การบูรณาการการประมวลผล PDF ในแอปพลิเคชันธุรกิจ และเพิ่มความสามารถในการรายงาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

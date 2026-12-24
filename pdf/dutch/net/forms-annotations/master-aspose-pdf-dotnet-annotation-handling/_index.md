@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënte PDF-annotatieverwerking met Aspose.PDF .NET
 
 ## Invoering
@@ -169,12 +162,3 @@ A5: Controleer of het bestandspad correct is en controleer op uitzonderingen die
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Deze uitgebreide handleiding helpt je op weg met Aspose.PDF voor .NET en ontgrendelt de kracht van PDF-annotatieverwerking. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận cửa sổ tài liệu
 
 # Giới thiệu
 
 Bạn đang làm việc với PDF và muốn kiểm soát nhiều hơn cách chúng xuất hiện khi mở? Cho dù đó là ẩn thanh menu hay thay đổi kích thước cửa sổ để vừa với trang đầu tiên, Aspose.PDF cho .NET cung cấp cho bạn tất cả các công cụ bạn cần để tùy chỉnh cách PDF hoạt động khi mở trong trình xem. Trong hướng dẫn này, chúng tôi sẽ phân tích cách truy xuất và thao tác cài đặt cửa sổ tài liệu trong Aspose.PDF cho .NET.
-
 
 # Điều kiện tiên quyết
 
@@ -184,11 +177,3 @@ Hoàn toàn có thể ẩn thanh cuộn bằng cách thiết lập `HideWindowUI
 
 ### Tôi có thể căn giữa cửa sổ tài liệu khi mở không?
 Có, bạn có thể kiểm soát điều này bằng cách thiết lập `CenterWindow` tài sản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

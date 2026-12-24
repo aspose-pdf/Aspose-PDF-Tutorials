@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí extrakce obrázků z PDF souborů pomocí Aspose.PDF v Javě
 
 ## Zavedení
@@ -159,11 +154,3 @@ Jste připraveni to vyzkoušet? Implementujte tyto techniky ve svém dalším pr
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu jste nyní vybaveni k tomu, abyste s jistotou zvládli úlohy extrakce obrázků PDF pomocí Aspose.PDF pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

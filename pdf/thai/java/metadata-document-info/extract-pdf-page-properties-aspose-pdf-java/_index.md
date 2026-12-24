@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกคุณสมบัติของหน้า PDF ด้วย Aspose.PDF สำหรับ Java
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ Aspose.PDF สำหรับ Java เป็นไลบรารีที่ช
 - **ฟอรั่มการสนับสนุน:** [รองรับ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 เริ่มนำโซลูชั่นนี้ไปใช้งานในโครงการ Java ของคุณและใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.PDF เพื่อการจัดการเอกสารที่ได้รับการปรับปรุง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

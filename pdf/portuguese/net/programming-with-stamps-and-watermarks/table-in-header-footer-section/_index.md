@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabela na seção Cabeçalho e Rodapé
 
 ## Introdução
@@ -257,11 +251,3 @@ Você pode buscar suporte através do [Fórum Aspose](https://forum.aspose.com/c
 
 ### Posso criar tabelas em outras seções do PDF?
 Com certeza! Você também pode criar tabelas nas seções de rodapé e corpo; basta seguir passos semelhantes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

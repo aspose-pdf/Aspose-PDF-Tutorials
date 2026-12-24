@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα και αριθμός σελίδας στην ενότητα κεφαλίδας και υποσέλιδου
 
 ## Εισαγωγή
@@ -165,11 +159,3 @@ doc.Save(dataDir + "ImageAndPageNumberInHeaderFooter_out.pdf");
 
 ### Είναι διαθέσιμη η τεχνική υποστήριξη;
 Ναι, η Aspose παρέχει εξειδικευμένη υποστήριξη μέσω του φόρουμ της. Μπορείτε να επικοινωνήσετε για βοήθεια. [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملفات PDF مُعلَّمة وسهلة الوصول في Java باستخدام Aspose.PDF
 
 ## مقدمة
@@ -188,11 +183,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/StructureElementsPdfDocument.pdf");
 ## موارد
 - **التوثيق**:استكشف الأدلة التفصيلية في [وثائق Aspose PDF](https://reference.aspose.com/pdf/java/)
 - **تحميل**:الوصول إلى أحدث الإصدارات عبر [إصدارات Aspose](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

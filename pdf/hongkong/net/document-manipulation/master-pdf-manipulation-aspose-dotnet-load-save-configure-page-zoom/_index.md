@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF操作變得簡單：Aspose.PDF .NET指南
 
 在數位時代，處理 PDF 文件對於從學術出版到法律文件等各個行業都至關重要。使用 Aspose.PDF for .NET，您可以輕鬆載入、儲存和調整文件的顯示設定。本教學將指導您使用 Aspose.PDF for .NET 載入和儲存 PDF、提取頁面尺寸以及配置頁面縮放。
@@ -163,12 +156,3 @@ ppe.PageSize = new PageSize((float)rect.Height, (float)rect.Width);
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/pdf/10)
 
 踏上 Aspose.PDF for .NET 之旅，並改變您在應用程式中處理 PDF 的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importovat anotace XFDF do PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -178,11 +171,3 @@ Jste připraveni uvést své nové dovednosti do praxe? Vyzkoušejte implementac
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na [Stránka ke stažení](https://releases.aspose.com/pdf/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro prodloužené testování na adrese [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora**V případě jakýchkoli dotazů nebo problémů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

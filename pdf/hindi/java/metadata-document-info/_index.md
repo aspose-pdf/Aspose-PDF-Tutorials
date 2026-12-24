@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java के लिए PDF मेटाडेटा और दस्तावेज़ जानकारी ट्यूटोरियल
 
 हमारे मेटाडेटा और दस्तावेज़ जानकारी ट्यूटोरियल आपको दिखाते हैं कि जावा में Aspose.PDF का उपयोग करके PDF दस्तावेज़ गुणों को कैसे प्रबंधित किया जाए। ये व्यावहारिक मार्गदर्शिकाएँ मानक दस्तावेज़ मेटाडेटा तक पहुँचने और उसे संशोधित करने, कस्टम मेटाडेटा फ़ील्ड बनाने, XMP मेटाडेटा को लागू करने और दस्तावेज़ जानकारी शब्दकोशों के साथ काम करने के बारे में बताती हैं। प्रत्येक ट्यूटोरियल में PDF मानकों के अनुपालन में मेटाडेटा में हेरफेर करने के लिए विस्तृत जावा कोड उदाहरण शामिल हैं, जो आपको उचित दस्तावेज़ विशेषता और वर्गीकरण बनाए रखने वाले एप्लिकेशन बनाने में मदद करते हैं।
@@ -53,11 +48,3 @@ Java के लिए Aspose.PDF का उपयोग करके PDF मे�
 - [Java के लिए Aspose.PDF डाउनलोड करें](https://releases.aspose.com/pdf/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

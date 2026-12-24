@@ -23,10 +23,6 @@ title: Verifica PDF per firme – Come elencare le firme in C# con Aspose.PDF
 url: /it/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifica PDF per firme – Guida completa C#
 
 Ti è mai capitato di **verificare PDF per firme** ma non eri sicuro di quale chiamata API rivelasse effettivamente le firme? Non sei solo. Molti sviluppatori si trovano in difficoltà quando un contratto o un rapporto arriva con una firma digitale sconosciuta e hanno bisogno di verificare la sua presenza programmaticamente.  
@@ -274,8 +270,3 @@ I prossimi passi potrebbero includere:
 - Combinare questa logica con il rendering PDF per evidenziare i campi firmati in una UI.
 
 Provalo, adatta il codice al tuo scenario e lascia che le firme parlino da sole. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

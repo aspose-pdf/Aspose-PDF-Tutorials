@@ -56,11 +56,6 @@ url: /el/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προβολή μίας σελίδας PDF σε Java – Αλλαγή διάταξης & επεξεργασία σελιδοδεικτών
 
 ## Εισαγωγή
@@ -249,10 +244,3 @@ pdfDocument.save(outputDir);
 - [Πώς να Αλλάξετε τις Προτιμήσεις Προβολέα PDF Χρησιμοποιώντας το Aspose.PDF για Java: Ένας Πλήρης Οδηγός](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [Πώς να Δημιουργήσετε Σελιδοδείκτες PDF και να Διαχειριστείτε την Πλοήγηση Χρησιμοποιώντας το Aspose.PDF για Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Σελιδοδείκτες PDF και Μαθήματα Πλοήγησης για Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

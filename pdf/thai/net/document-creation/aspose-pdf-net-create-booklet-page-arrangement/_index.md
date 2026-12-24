@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ชื่อเรื่อง: วิธีการสร้าง PDF Booklet โดยใช้ Aspose.PDF .NET: การเรียนรู้การจัดเรียงหน้า
 
 ## การแนะนำ
@@ -185,11 +178,3 @@ pdfEditor.MakeBooklet(
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
 
 สนุกกับการเขียนโค้ด และเราหวังว่าคู่มือนี้จะช่วยให้กระบวนการสร้างหนังสือ PDF ของคุณราบรื่นขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

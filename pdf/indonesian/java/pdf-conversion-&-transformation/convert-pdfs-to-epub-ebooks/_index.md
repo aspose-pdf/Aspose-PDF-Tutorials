@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi PDF ke eBook EPUB
-
 
 ## Pengantar Konversi PDF ke eBook EPUB
 
@@ -111,11 +104,3 @@ Ya, Anda dapat mengonversi beberapa PDF ke EPUB secara batch dengan mengulangi f
 ### Apakah dukungan teknis tersedia untuk Aspose.PDF untuk Java?
 
 Ya, Aspose menyediakan dukungan teknis yang sangat baik. Anda dapat menghubungi tim dukungan mereka jika Anda mengalami masalah atau memiliki pertanyaan tentang pustaka tersebut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF till PNG-teckensnittstips
 
 ## Introduktion
@@ -134,11 +128,3 @@ Ja! Du kan få en gratis provperiod [här](https://releases.aspose.com/).
 
 ### Var kan jag få support för Aspose.PDF?
 Du kan hitta stöd och diskussioner i gemenskapen [här](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

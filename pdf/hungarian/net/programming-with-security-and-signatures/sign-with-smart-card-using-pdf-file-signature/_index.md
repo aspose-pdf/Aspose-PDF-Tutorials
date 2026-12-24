@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aláírás intelligens kártyával PDF fájl aláírásával
 
 ## Bevezetés
@@ -174,11 +168,3 @@ Digitális tanúsítványt beszerezhet egy megbízható hitelesítésszolgáltat
 
 ### Van elérhető próbaverzió az Aspose.PDF-ből?
 Igen, letölthet egy ingyenes próbaverziót a következő címről: [Aspose weboldal](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

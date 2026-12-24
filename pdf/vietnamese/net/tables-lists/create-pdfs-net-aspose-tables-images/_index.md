@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PDF trong .NET bằng Aspose: Thêm bảng và hình ảnh dễ dàng
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý hiệu quả các luồng công việc tài liệu là rất quan trọng trong mọi ngành. Cho dù tạo báo cáo, hóa đơn hay bản trình bày, việc tạo PDF chuyên nghiệp với nội dung nhúng như bảng và hình ảnh thường là điều cần thiết. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.PDF cho .NET để dễ dàng tạo PDF động.
@@ -206,11 +199,3 @@ Khi sử dụng Aspose.PDF, hãy cân nhắc những mẹo sau để tối ưu h
 
 ## Phần kết luận
 Tạo PDF có bảng và hình ảnh bằng Aspose.PDF cho .NET rất đơn giản khi bạn hiểu những điều cơ bản. Bằng cách làm theo hướng dẫn này, bạn có thể tạo hiệu quả các tài liệu trông chuyên nghiệp phù hợp với nhu cầu của mình. Khám phá thêm các tính năng của Aspose.PDF để nâng cao khả năng xử lý tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

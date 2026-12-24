@@ -42,10 +42,6 @@ url: /el/java/advanced-features/aspose-pdf-java-tagged-pdfs-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose PDF Maven για την επισήμανση PDF με Aspose.PDF for Java
 
 ## Εισαγωγή
@@ -185,10 +181,3 @@ A: Ελέγξτε την επίσημη τεκμηρίωση Aspose.PDF for Java
 - [Δημιουργία και Διαχείριση Επισήμαντων PDF με Aspose.PDF for Java : Βελτιώστε την Προσβασιμότητα στα Έγγραφά σας](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων PDF με Εικόνες χρησιμοποιώντας Aspose.PDF for Java : Ολοκληρωμένος Οδηγός για Δημιουργία Επισήμαντων PDF](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Δημιουργία Προσβάσιμων Επισήμαντων Πινάκων σε PDF με Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表格行内容的文本对齐
 
 ## 介绍
@@ -144,11 +138,3 @@ Aspose.PDF 提供免费试用，但长期使用需要许可证。您可以购买
 
 ### 我可以在哪里获得 Aspose.PDF 的支持？
 如有任何疑问或问题，您可以联系 Aspose 社区支持 [这里](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

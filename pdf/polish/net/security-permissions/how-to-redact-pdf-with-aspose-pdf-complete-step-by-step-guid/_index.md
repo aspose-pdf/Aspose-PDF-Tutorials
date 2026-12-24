@@ -31,10 +31,6 @@ title: Jak redagować PDF za pomocą Aspose.Pdf – Kompletny przewodnik krok po
 url: /pl/net/security-permissions/how-to-redact-pdf-with-aspose-pdf-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak redagować PDF za pomocą Aspose.Pdf – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak redagować PDF** bez większego wysiłku? Czy to usuwanie danych osobowych z umowy, czy wymazywanie poufnych tabel przed udostępnieniem, potrzeba usuwania wrażliwych danych z PDF jest codzienną rzeczywistością dla wielu programistów.  
@@ -239,8 +235,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak usunąć adnotacje PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
 - [Jak usunąć określone metadane z PDF przy użyciu Aspose.PDF dla Java: Kompletny przewodnik](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
 - [Jak usunąć wszystkie załączniki z PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

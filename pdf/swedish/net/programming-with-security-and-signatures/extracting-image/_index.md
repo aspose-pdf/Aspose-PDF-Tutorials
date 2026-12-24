@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraherar bild
 
 ## Introduktion
@@ -142,11 +136,3 @@ Du kan spara extraherade bilder i olika format, inklusive JPEG, PNG, BMP, etc., 
 
 ### Var kan jag hitta fler resurser för Aspose.PDF?  
 Du kan kontrollera [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/) för ytterligare resurser och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

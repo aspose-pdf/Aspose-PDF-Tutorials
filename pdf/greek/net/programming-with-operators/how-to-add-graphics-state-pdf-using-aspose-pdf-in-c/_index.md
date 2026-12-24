@@ -36,10 +36,6 @@ title: Πώς να προσθέσετε κατάσταση γραφικών PDF 
 url: /el/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε graphics state pdf χρησιμοποιώντας το Aspose.PDF σε C#
 
 Αν χρειάζεστε **add graphics state pdf** για να ελέγξετε τη διαφάνεια ή τη λειτουργία ανάμειξης, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Με το Aspose.PDF μπορείτε να επεξεργαστείτε το λεξικό πόρων μιας σελίδας και να ενσωματώσετε μια προσαρμοσμένη κατάσταση γραφικών με λίγες μόνο γραμμές κώδικα.
@@ -204,8 +200,3 @@ pdfDocument.Save(outputPath);
 - [Πώς να προσθέσετε σφραγίδα σε PDF με Aspose.Pdf – Οδηγός βήμα‑βήμα](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
 - [Πώς να προσθέσετε εικόνες σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
 - [Πώς να αφαιρέσετε γραφικά από PDF χρησιμοποιώντας Aspose.PDF .NET: Πλήρης οδηγός](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

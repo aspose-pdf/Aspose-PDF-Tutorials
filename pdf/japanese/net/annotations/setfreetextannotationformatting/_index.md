@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキスト注釈の書式を自由に設定
 
 ## 導入
@@ -155,11 +149,3 @@ Asposeフォーラムにアクセスしてサポートを受けることがで�
 
 ### Aspose.PDF for .NET はどこで購入できますか?
 Aspose.PDFのライセンスを購入することができます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ارتباط تشعبي في ملف PDF
 
 ## مقدمة
@@ -159,11 +153,3 @@ document.Save(dataDir);
 
 ### أين يمكنني العثور على المزيد من دروس Aspose.PDF؟  
 يمكنك العثور على المزيد من الدروس التعليمية في [التوثيق](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

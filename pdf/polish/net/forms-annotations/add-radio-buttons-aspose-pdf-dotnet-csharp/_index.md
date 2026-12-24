@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać przyciski radiowe do plików PDF za pomocą Aspose.PDF dla .NET (przewodnik C#)
 
 ## Wstęp
@@ -187,11 +180,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to w prawdziwym projekcie i zobacz, j
 - **Wsparcie**: [Aspose Forum - Sekcja PDF](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania implementacji przycisków radiowych w plikach PDF za pomocą Aspose.PDF dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

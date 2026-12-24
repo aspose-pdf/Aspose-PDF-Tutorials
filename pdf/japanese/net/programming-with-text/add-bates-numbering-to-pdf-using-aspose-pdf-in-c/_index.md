@@ -31,10 +31,6 @@ title: C#でAspose.PDFを使用してPDFにベーツ番号を付ける
 url: /ja/net/programming-with-text/add-bates-numbering-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.PDF を使用して PDF に Bates 番号を追加する
 
 PDF ファイルに **Bates 番号** を追加する必要がある場合、このガイドでは完全で実行可能なソリューションを示します。**PDF ドキュメントの読み込み**、Bates 番号オプションの設定、そして番号付きファイルを書き戻す方法を、すべて Aspose.PDF for .NET を使用して確認できます。
@@ -211,8 +207,3 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 - [PDF ドキュメント作成 C# – Bates 番号の追加](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
 - [PDF に Bates 番号を追加 – PDF ページに番号付けするステップバイステップガイド](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

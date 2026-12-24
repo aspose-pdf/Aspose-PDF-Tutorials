@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření stromu strukturních prvků v PDF pomocí Javy
 
 tomto tutoriálu vás provedeme procesem vytvoření stromu strukturních prvků v dokumentu PDF pomocí Aspose.PDF pro Javu. Stromy strukturních prvků jsou nezbytné pro to, aby byly dokumenty PDF přístupné a dobře strukturované, zejména pro zrakově postižené uživatele, kteří se spoléhají na čtečky obrazovky. Poskytneme vám podrobné pokyny a zdrojový kód Javy, jak toho dosáhnout.
@@ -105,11 +99,3 @@ Ano, Aspose.PDF pro Javu poskytuje funkce pro programově označování existuj�
 ### Jaké jsou některé osvědčené postupy pro vytváření přístupných PDF dokumentů?
 
 Mezi osvědčené postupy patří přidávání alternativního textu k obrázkům, používání správné struktury nadpisů, poskytování popisných odkazů a zajištění logického pořadí čtení obsahu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

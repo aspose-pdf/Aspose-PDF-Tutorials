@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πεδίου φόρμας σε έγγραφο PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή
 
@@ -217,11 +210,3 @@ outputStream.close();
 ### Μπορώ να δημιουργήσω δυναμικά φόρμες PDF με βάση την εισαγωγή δεδομένων από τον χρήστη;
 
 Ναι, μπορείτε να δημιουργήσετε δυναμικά φόρμες PDF με βάση τα δεδομένα εισόδου του χρήστη χρησιμοποιώντας το Aspose.PDF για Java. Ανάλογα με τα δεδομένα εισόδου του χρήστη ή τη λογική της εφαρμογής, μπορείτε να δημιουργήσετε έγγραφα PDF με ποικίλα πεδία και διατάξεις φόρμας. Αυτή η ευελιξία καθιστά δυνατή τη δημιουργία προσαρμοσμένων φορμών προσαρμοσμένων στις συγκεκριμένες ανάγκες ή σενάρια των χρηστών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,11 +52,6 @@ url: /it/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converti la pagina PDF in immagine e ritaglia con Aspose.PDF Java
 
 Se hai bisogno di **convertire una pagina PDF in immagine** mentre ritagli una regione specifica, sei nel posto giusto. Questa guida ti mostra come ritagliare un rettangolo da una pagina PDF e poi renderizzare quella regione come immagine BMP ad alta risoluzione usando Aspose.PDF per Java. Alla fine, avrai uno snippet riutilizzabile che si adatta a qualsiasi pipeline di elaborazione documenti.
@@ -225,17 +220,8 @@ Seguendo questa guida, ora disponi di una solida base per la conversione **pdf p
 **Testato con:** Aspose.PDF for Java 25.3  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Estrai immagine della pagina PDF in BMP con Aspose.PDF per Java](/pdf/java/conversion-export/convert-pdf-pages-to-bmp-aspose-java/)
 - [Converti PDF in HTML in Java con immagini PNG incorporate usando Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
 - [Converti PDF in PNG usando Aspose.PDF per Java – Guida completa](/pdf/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

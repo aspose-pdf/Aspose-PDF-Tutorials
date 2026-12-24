@@ -52,11 +52,6 @@ url: /ko/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF 북마크 Java 가져오기 방법 Aspose.PDF for Java와 함께
 
 ## 소개
@@ -228,8 +223,3 @@ PDF 북마크를 추출하고 조작하는 것은 다양한 시나리오에 적�
 - [Aspose.PDF for Java를 사용한 PDF 메타데이터 추출 및 저장 마스터](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)  
 - [Aspose.PDF for Java를 사용한 PDF 북마크 생성 및 탐색 관리 방법](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)  
 - [Aspose.PDF for Java를 사용한 PDF에 북마크 가져오기](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

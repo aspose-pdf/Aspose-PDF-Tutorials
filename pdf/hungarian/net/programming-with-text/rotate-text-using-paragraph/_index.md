@@ -7,12 +7,6 @@
 "weight": 380
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg elforgatása bekezdés használatával PDF fájlban
 
 ## Bevezetés
@@ -180,11 +174,3 @@ Természetesen! Kapcsolatba léphetsz a [Aspose támogatás](https://forum.aspos
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.PDF-hez?
 Ideiglenes engedélyt vásárolhat a következő címen: [Aspose weboldala](https://purchase.aspose.com/temporary-license/) hogy kipróbálhassa a könyvtár összes funkcióját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

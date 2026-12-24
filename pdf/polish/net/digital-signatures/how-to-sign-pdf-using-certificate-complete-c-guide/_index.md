@@ -41,10 +41,6 @@ title: Jak podpisać PDF przy użyciu certyfikatu – Kompletny przewodnik C#
 url: /pl/net/digital-signatures/how-to-sign-pdf-using-certificate-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak podpisać PDF przy użyciu certyfikatu – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak podpisać pdf przy użyciu certyfikatu** bez walki z niejasnymi narzędziami wiersza poleceń? Nie jesteś jedyny. Wielu programistów musi osadzić wiarygodny podpis cyfrowy w PDF — myśl o kontraktach, fakturach lub raportach zgodności — i chcą mieć czysty, programowy sposób, aby to zrobić.  
@@ -248,7 +244,6 @@ Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kod
 
 ![jak podpisać pdf przy użyciu certyfikatu](/images/how-to-sign-pdf-using-certificate.png "jak podpisać pdf przy użyciu certyfikatu")
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -256,8 +251,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak cyfrowo podpisać PDF przy użyciu Aspose.PDF dla .NET&#58; Kompletny przewodnik](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
 - [Jak cyfrowo podpisać PDF z znacznikami czasu przy użyciu Aspose.PDF .NET | Przewodnik po bezpieczeństwie i uprawnieniach](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
 - [Cyfrowe podpisywanie PDF z własnym wyglądem przy użyciu Aspose.PDF dla .NET&#58; Przewodnik krok po kroku](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

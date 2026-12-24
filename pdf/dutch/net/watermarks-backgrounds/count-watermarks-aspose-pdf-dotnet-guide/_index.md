@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Watermerken tellen in PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -178,12 +171,3 @@ A5: Bezoek de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor 
 - **Ondersteuningsforums:** https://forum.aspose.com/c/pdf/10
 
 Implementeer deze oplossing vandaag nog in uw projecten en stroomlijn uw documentbeheerproces als nooit tevoren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

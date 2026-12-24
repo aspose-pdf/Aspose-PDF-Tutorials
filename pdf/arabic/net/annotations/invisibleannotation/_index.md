@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعليقات التوضيحية غير المرئية في ملف PDF
 
 ## مقدمة
@@ -124,11 +118,3 @@ Console.WriteLine("\nAnnotation invisible successfully.\nFile saved at " + dataD
 
 ### ماذا لو كانت وثيقة PDF الخاصة بي تحتوي على صفحات متعددة؟  
 يمكنك تحديد رقم الصفحة عند إنشاء التعليق التوضيحي عن طريق تغيير `doc.Pages[1]` إلى فهرس الصفحة المطلوبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

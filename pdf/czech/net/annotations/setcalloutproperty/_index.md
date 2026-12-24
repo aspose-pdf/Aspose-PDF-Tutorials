@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastnosti popisku v souboru PDF
 
 ## Zavedení
@@ -160,11 +154,3 @@ Ano, Aspose.PDF podporuje různé typy anotací, včetně zvýraznění, razíte
 ### Je obsah formátovaného textu omezen na HTML?
 
 Ten/Ta/To `RichText` Vlastnost podporuje podmnožinu HTML, což umožňuje zahrnout stylizovaný text a základní formátování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

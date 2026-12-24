@@ -22,10 +22,6 @@ title: วิธีสร้าง PDF ด้วย Aspose – เพิ่ม�
 url: /th/net/programming-with-forms/how-to-create-pdf-with-aspose-add-field-to-collection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PDF ด้วย Aspose – เพิ่มฟิลด์ลงในคอลเลกชัน
 
 เคยสงสัยไหมว่า **how to create PDF** อย่างอัตโนมัติและต้องการฟิลด์ฟอร์มที่ปรากฏบนหลายหน้า? คุณไม่ได้เป็นคนเดียว ในแอปธุรกิจหลาย ๆ แห่งเราต้องสร้างใบแจ้งหนี้, สัญญา หรือรายงานที่ให้ผู้ใช้กรอกข้อมูลเดียวกันบนหลายหน้า ข่าวดีคือ Aspose.PDF ทำให้เรื่องนี้ง่ายดายเหมือนเค้ก.
@@ -212,8 +208,3 @@ Aspose.PDF รองรับรูปแบบเอาต์พุตหลา
 ## ความคิดสุดท้าย
 
 คุณตอนนี้มีตัวอย่างครบวงจรของ **how to create PDF** ด้วย Aspose, วิธี **add field to collection**, วิธี **add widget**, และวิธี **save PDF**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

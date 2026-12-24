@@ -45,10 +45,6 @@ title: İki PDF Belgesini Karşılaştır – Tam C# Rehberi
 url: /tr/net/advanced-features/compare-two-pdf-documents-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İki PDF Belgesini Karşılaştırma – Tam C# Kılavuzu
 
 Sayfaları elle çevirerek **iki PDF belgesini karşılaştırmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Sözleşmeleri denetliyor, tasarım revizyonlarını kontrol ediyor ya da sadece iki raporun eşleştiğinden emin oluyorsanız, güvenilir bir yan‑yana PDF karşılaştırması saatler kazandırabilir.
@@ -261,8 +257,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.PDF for .NET Kullanarak Çok Katmanlı PDF'ler Nasıl Oluşturulur: Kapsamlı Bir Rehber](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
 - [Aspose.PDF for .NET Kullanarak Birden Çok PDF Dosyası Nasıl Ekleilir: Adım Adım Kılavuz](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
 - [Aspose.PDF for .NET Kullanarak PDF Şifreleri Nasıl Değiştirilir: Belgelerinizi Kolayca Güvenceye Alın](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

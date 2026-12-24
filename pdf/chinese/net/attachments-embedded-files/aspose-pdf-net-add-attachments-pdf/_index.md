@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 向 PDF 文件添加附件
 
 ## 介绍
@@ -167,11 +160,3 @@ contentEditor.Save("YOUR_OUTPUT_DIRECTORY\\AddAttachment_out.pdf");
 - **支持**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 探索这些资源以加深您的理解并在您的应用程序中充分利用 Aspose.PDF for .NET 的潜力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

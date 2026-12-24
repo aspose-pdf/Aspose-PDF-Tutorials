@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xoay trang PDF và lấy kích thước bằng Aspose.PDF cho .NET
 
 ### Giới thiệu
@@ -159,12 +152,3 @@ Trong hướng dẫn này, bạn đã học cách tận dụng Aspose.PDF cho .N
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm thông tin chi tiết và được hỗ trợ khi bạn làm việc với Aspose.PDF trong các dự án của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

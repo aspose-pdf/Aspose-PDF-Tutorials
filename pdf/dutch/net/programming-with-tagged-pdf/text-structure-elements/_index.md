@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekststructuurelementen in PDF-bestand
 
 ## Invoering
@@ -165,11 +159,3 @@ Door gebruik te maken van getagde inhoud verbetert u effectief de toegankelijkhe
 
 ### Kan ik met Aspose PDF's in andere programmeertalen maken?  
 Ja, Aspose biedt bibliotheken voor verschillende programmeertalen, waaronder Java, Python en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

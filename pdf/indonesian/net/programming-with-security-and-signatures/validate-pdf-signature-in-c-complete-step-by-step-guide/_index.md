@@ -31,10 +31,6 @@ title: Validasi Tanda Tangan PDF di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Tanda Tangan PDF di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **memvalidasi tanda tangan PDF** dalam aplikasi .NET tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat membangun alur kerja dokumen yang memerlukan kepercayaan. Kabar baiknya, dengan beberapa baris kode Anda dapat **memverifikasi tanda tangan digital PDF**, memeriksa integritasnya, dan bahkan mengambil data pencabutan dari server OCSP.
@@ -230,8 +226,3 @@ Silakan sesuaikan endpoint OCSP, sambungkan penyimpanan sertifikat Anda sendiri,
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

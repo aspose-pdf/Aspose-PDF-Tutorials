@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert PDF to Binarized TIFF Using Aspose.PDF .NET
 
 ## Introduction
@@ -211,12 +204,3 @@ By following this tutorial, you have learned how to convert a PDF into a binariz
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Try implementing this solution in your projects to streamline document processing and analysis. If you encounter any issues, feel free to reach out through the Aspose support forums.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /pl/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić załączniki przy użyciu Aspose PDF for Java
 
 ## Wprowadzenie
@@ -267,12 +262,3 @@ A: Odwiedź [forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10) lub zapoz
 - [Jak tworzyć osadzone załączniki PDF przy użyciu Aspose.PDF for Java – przewodnik dewelopera](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Jak skutecznie usuwać załączniki PDF przy użyciu Aspose.PDF for Java](/pdf/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/)
 - [Wyodrębnianie osadzonych plików PDF z portfolio PDF przy użyciu Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

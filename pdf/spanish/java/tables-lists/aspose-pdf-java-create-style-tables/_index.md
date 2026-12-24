@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación y aplicación de estilos de tablas en un documento PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -212,11 +207,3 @@ A: Puede personalizar los bordes, el relleno de celdas, la alineación del texto
 
 **P5: ¿Cómo manejo conjuntos de datos grandes al crear tablas en archivos PDF con Aspose.PDF para Java?**
 A: Optimice el rendimiento paginando datos si es necesario y aprovechando técnicas de gestión de memoria eficientes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

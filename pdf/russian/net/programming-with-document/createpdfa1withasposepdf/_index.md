@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать PDF A1 с помощью Aspose Pdf
 
 ## Введение
@@ -134,11 +128,3 @@ PDF/A-1 — это стандартизированный формат, пред
 
 ### Каковы преимущества использования PDF/A-1?  
 Формат PDF/A-1 обеспечивает целостность документов, широко применяется для архивирования и гарантирует, что ваши документы останутся доступными в будущем.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

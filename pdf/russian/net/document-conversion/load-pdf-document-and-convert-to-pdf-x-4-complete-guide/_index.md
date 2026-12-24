@@ -58,10 +58,6 @@ title: Загрузка PDF‑документа и конвертация в PD
 url: /ru/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка PDF‑документа и конвертация в PDF/X‑4 – Полное руководство
 
 Когда‑нибудь нужно было **загрузить PDF‑документ** в приложении .NET и не знали, как привести его к соответствию PDF/X‑4? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, пытаясь соответствовать стандартам печати. В этом руководстве мы подробно покажем, **как конвертировать pdfx4**, предоставив код для **сохранения конвертированного pdf** в конце процесса.
@@ -221,8 +217,3 @@ Conversion complete! File saved to YOUR_DIRECTORY\converted-pdfx4.pdf
 
 - [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET: Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step‑By‑Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

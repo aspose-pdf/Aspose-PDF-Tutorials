@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس تعليمية حول الجداول والقوائم بتنسيق PDF لـ Aspose.PDF .NET
 
 تعلّم كيفية إنشاء مستندات PDF منظمة جيدًا من خلال دروسنا التعليمية Aspose.PDF .NET للجداول والقوائم. توضح هذه الأدلة التفصيلية كيفية إنشاء الجداول وتنسيقها، وتطبيق القوائم والمحتوى النقطي، واستخراج البيانات الجدولية، وإدارة أنماط الجداول برمجيًا. يتضمن كل درس أمثلة عملية لأكواد C# توضح كيفية إنشاء مستندات PDF احترافية بتنسيق متناسق ومحتوى منظم، مما يُحسّن سهولة قراءة البيانات وعرضها.
 
 ## البرامج التعليمية المتاحة
 
-
-{{< tutorial-card link="./style-table-cells/" title="تخصيص خلفية خلايا الجدول والحدود والمسافة الداخلية في ملفات PDF باستخدام Aspose.Pdf for .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [إضافة قائمة HTML مرتبة إلى PDF باستخدام Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 برنامج تعليمي لبرمجة Aspose.PDF Net
 
@@ -98,11 +90,3 @@
 - [تنزيل Aspose.PDF للشبكة](https://releases.aspose.com/pdf/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

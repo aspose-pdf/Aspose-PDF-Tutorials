@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và cấu hình chú thích Polyline trong PDF bằng Aspose.PDF .NET
 
 Việc tạo và cấu hình chú thích polyline theo chương trình có thể cải thiện đáng kể chức năng của tài liệu PDF. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.PDF cho .NET, một thư viện mạnh mẽ cho phép các nhà phát triển thao tác các tệp PDF một cách liền mạch.
@@ -172,12 +165,3 @@ A5: Aspose.PDF hỗ trợ nhiều tích hợp khác nhau, bao gồm các dịch 
 - **Ủng hộ:** [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bằng cách tận dụng Aspose.PDF cho .NET, bạn có thể sắp xếp hợp lý các tác vụ xử lý tài liệu và tạo ra các tệp PDF năng động, nhiều thông tin hơn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

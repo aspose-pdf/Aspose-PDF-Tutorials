@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF in EPUB
 
 ## Introduzione
@@ -119,11 +113,3 @@ Consulta il forum di supporto di Aspose per suggerimenti e soluzioni alla risolu
 
 ### Posso usare Aspose.PDF per altri formati?
 Assolutamente sì! Aspose.PDF supporta vari formati, tra cui DOCX, HTML e altri. Consulta la documentazione per i dettagli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

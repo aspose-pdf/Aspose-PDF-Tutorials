@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pages en images
 
 ## Introduction
@@ -164,11 +158,3 @@ Oui, vous pouvez obtenir un essai gratuit à partir de [ici](https://releases.as
 
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide en cas de problème ou de question.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

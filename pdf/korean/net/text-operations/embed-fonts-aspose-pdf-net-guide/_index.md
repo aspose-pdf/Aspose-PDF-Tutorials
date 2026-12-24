@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에 글꼴을 포함하는 방법: 포괄적인 튜토리얼
 
 ## 소개
@@ -177,11 +170,3 @@ doc.Save(outputDir);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 사용하여 PDF에 글꼴 임베드를 구현하면 문서의 안정성과 표현 품질을 크게 향상시킬 수 있습니다. 위의 자료를 통해 이 강력한 라이브러리에 대해 더 자세히 알아보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 PDF 서명 검증 – 단계별 가이드
 url: /ko/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 서명 검증 – 완전 프로그래밍 튜토리얼
 
 PDF 파일에서 **PDF 서명을 검증**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 당신만 그런 것이 아닙니다—대부분의 개발자들이 PDF 파일에서 *서명을 검증하는 방법*을 처음 시도할 때 같은 장벽에 부딪힙니다. 좋은 소식은 Aspose.Pdf 코드를 몇 줄만 사용하면 디지털 서명을 검증하고, 모든 서명 필드를 나열하며, 문서가 신뢰할 수 있는지 판단할 수 있다는 것입니다.
@@ -239,8 +235,3 @@ class PdfSignatureVerifier
 다음 단계로는 **디지털 서명 검증**을 더 깊이 파고들어 서명자 상세 정보 추출, 타임스탬프 확인, PKI 서비스와의 연동 등을 시도해 보세요. **PDF 로드 C#**을 활용해 텍스트 추출이나 문서 병합 같은 다른 작업이 궁금하다면 다른 Aspose.Pdf 튜토리얼을 확인해 보시기 바랍니다.
 
 행복한 코딩 되세요, 그리고 모든 PDF가 신뢰할 수 있기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

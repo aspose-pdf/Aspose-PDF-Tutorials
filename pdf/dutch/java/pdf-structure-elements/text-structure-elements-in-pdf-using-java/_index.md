@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekststructuurelementen in PDF met behulp van Java
-
 
 ## Inleiding tot tekststructuurelementen in PDF met behulp van Java
 
@@ -138,11 +131,3 @@ Absoluut! Aspose.PDF voor Java is een krachtige tool voor het genereren van fact
 ### Waar kan ik meer documentatie en bronnen vinden voor Aspose.PDF voor Java?
 
 Uitgebreide documentatie en bronnen voor Aspose.PDF voor Java vindt u op de website: [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

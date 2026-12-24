@@ -53,10 +53,6 @@ title: Pobieranie podpisów PDF w C# – Kompletny przewodnik programistyczny
 url: /pl/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie podpisów PDF w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **pobrać podpisy PDF** z podpisanego dokumentu bez wyrywania sobie włosów? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz pulpit zgodności, czy po prostu musisz audytować zestaw PDF‑ów, umiejętność **odczytywania cyfrowych podpisów pdf** jest przydatna dla każdego programisty .NET.
@@ -308,8 +304,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Sprawdź podpisy PDF w C# – Jak odczytać podpisane pliki PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Mistrzostwo w Aspose.PDF .NET&#58; Jak weryfikować cyfrowe podpisy w plikach PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Jak usunąć cyfrowe podpisy PDF przy użyciu Aspose.PDF .NET | Kompletny przewodnik](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

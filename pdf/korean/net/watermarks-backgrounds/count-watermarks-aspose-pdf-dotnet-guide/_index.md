@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF의 워터마크 개수 계산: 단계별 가이드
 
 ## 소개
@@ -178,12 +171,3 @@ A5: 방문하세요 [Aspose 문서](https://reference.aspose.com/pdf/net/) 자�
 - **지원 포럼:** https://forum.aspose.com/c/pdf/10
 
 오늘 귀하의 프로젝트에 이 솔루션을 구현하여 그 어느 때보다 문서 관리 프로세스를 간소화해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

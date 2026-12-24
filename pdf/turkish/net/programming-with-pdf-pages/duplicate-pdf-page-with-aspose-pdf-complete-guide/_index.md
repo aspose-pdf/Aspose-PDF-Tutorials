@@ -46,10 +46,6 @@ title: Aspose.Pdf ile PDF Sayfasını Kopyala – Tam Kılavuz
 url: /tr/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf ile PDF Sayfasını Çoğaltma – Tam Kılavuz
 
 Bir belgede **duplicate pdf page** yapmanız gerektiğinde ama hangi API çağrısının işe yarayacağını bilemediğiniz oldu mu? Tek başınıza değilsiniz—geliştiriciler sürekli olarak sayfaları kopyalama, taşıma veya ekleme işlemlerinin mevcut sayfalama bozulmadan nasıl yapılacağını soruyor. Bu öğreticide, bir sayfayı nasıl çoğaltacağınızı, pdf içine sayfa ekleyeceğinizi, boş sayfa pdf ekleyeceğinizi, pdf sayfalarını yeniden sıralayacağınızı ve sonunda **save modified pdf**'yi diske kaydedeceğinizi gösteren uygulamalı bir örnek üzerinden ilerleyeceğiz.
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.PDF .NET ile PDF'e Boş Sayfa Ekleme&#58; Kapsamlı Kılavuz](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
 - [Aspose.PDF for .NET Kullanarak PDF'in Sonuna Boş Sayfa Ekleme&#58; Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Aspose.PDF for .NET ile PDF'e Sayfa Sonları Ekleme&#58; Tam Kılavuz](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

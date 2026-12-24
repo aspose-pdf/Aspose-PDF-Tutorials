@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat obrazové razítko do souboru PDF
 
 ## Zavedení
@@ -141,11 +135,3 @@ Můžete nastavit `Rotate` majetek `ImageStamp` objekt pro otočení obrázku do
 
 ### Kde najdu další dokumentaci k Aspose.PDF?  
 Můžete si prohlédnout kompletní referenční příručku a dokumentaci k API [zde](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

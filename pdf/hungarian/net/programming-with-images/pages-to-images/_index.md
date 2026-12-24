@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalakból képek
 
 ## Bevezetés
@@ -164,11 +158,3 @@ Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases
 
 ### Hol találok támogatást az Aspose.PDF-hez?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10) segítségért bármilyen problémával vagy kérdéssel kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

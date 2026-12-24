@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFに子ブックマークを追加する
-
 
 ## PDFに子ブックマークを追加する方法の紹介
 
@@ -199,11 +192,3 @@ Aspose.PDF for Javaはウェブサイトからダウンロードできます。 
 ### Aspose.PDF for Java は商用プロジェクトに適していますか?
 
 はい、Aspose.PDF for Java は個人プロジェクトと商用プロジェクトの両方に適しており、PDF の操作と生成のための幅広い機能を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

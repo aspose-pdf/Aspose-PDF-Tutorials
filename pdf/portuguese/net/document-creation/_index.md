@@ -5,21 +5,12 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de criação de documentos PDF com Aspose.PDF para .NET
 
 Nossos tutoriais de criação de documentos oferecem orientações abrangentes para a geração de arquivos PDF programaticamente em .NET. Siga estes guias passo a passo para aprender a criar documentos PDF do zero, usar modelos, converter de outros formatos e implementar propriedades em nível de documento. Estes tutoriais práticos incluem exemplos de código completos para diversos cenários de criação de documentos, ajudando você a desenvolver recursos robustos de geração de PDF em seus aplicativos .NET.
 
 ## Tutoriais disponíveis
 
-
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="Criar Documento PDF/X‑3 com Três Páginas Usando Aspose.Pdf para .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
 ### [Crie livretos em PDF usando Aspose.PDF para .NET: um guia passo a passo](./aspose-pdf-net-create-booklets-tutorial/)
 Aprenda a criar livretos em PDF profissionais com o Aspose.PDF para .NET. Este tutorial aborda configuração, implementação e aplicações práticas.
 ### [Crie PDFs a partir de XML e XSLT usando Aspose.PDF .NET: um guia passo a passo](./aspose-pdf-net-xml-xslt-to-pdfs-guide/)
@@ -86,12 +77,10 @@ Aprenda a adicionar numeração Bates a documentos PDF usando Aspose.PDF para .N
 ### [Crie documento PDF – adicione página em branco, desenhe retângulo e salve](./create-pdf-document-add-blank-page-draw-rectangle-save/)
 Aprenda a criar um documento PDF, inserir uma página em branco, desenhar um retângulo e salvar o arquivo usando Aspose.PDF para .NET.
 
-
 ### [Criar documento PDF com Aspose.PDF – Guia completo em C#](./create-pdf-document-with-aspose-pdf-full-c-guide/)
 Aprenda passo a passo como criar um documento PDF usando Aspose.PDF em C#, com exemplos completos de código.
 ### [Criar documento PDF em C# – Adicionar página ao PDF e desenhar retângulo](./create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/)
 Aprenda a criar um documento PDF, adicionar páginas e desenhar retângulos usando Aspose.PDF para .NET em C#.
-
 
 ### [Criar documento PDF em C# – Guia completo para geração em memória](./create-pdf-document-in-c-full-guide-to-in-memory-generation/)
 Aprenda a gerar PDFs totalmente em memória usando Aspose.PDF para .NET em C#, sem criar arquivos temporários.
@@ -125,11 +114,3 @@ Aprenda a integrar o cliente OpenAI e gerar um resumo em PDF usando Aspose.PDF p
 - [Baixe Aspose.PDF para a rede](https://releases.aspose.com/pdf/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

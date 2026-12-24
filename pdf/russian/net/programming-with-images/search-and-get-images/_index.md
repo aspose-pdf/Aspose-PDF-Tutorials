@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск и получение изображений в PDF-файле
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.PDF для .NET — платная библиотека, но вы мож
 
 ### Могу ли я сохранить извлеченные изображения на диск?  
 Да, вы можете сохранить изображения на диск с помощью `XImage` объект в вашем коде.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

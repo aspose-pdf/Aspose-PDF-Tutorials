@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschappen van structuurelementen in PDF-bestand
 
 ## Invoering
@@ -172,11 +166,3 @@ Ja! U kunt uw vragen stellen op de [Aspose-ondersteuningsforum](https://forum.as
 
 ### Hoe kan ik meer leren over werken met Aspose.PDF?
 Bekijk de [documentatie](https://reference.aspose.com/pdf/net/) voor uitgebreide begeleiding en extra functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

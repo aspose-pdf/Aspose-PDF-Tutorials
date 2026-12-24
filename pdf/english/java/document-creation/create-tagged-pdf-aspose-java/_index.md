@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creating Accessible Tagged PDFs in Java Using Aspose.PDF
 
 ## Introduction
@@ -193,11 +188,3 @@ Next steps include experimenting with more advanced features of Aspose.PDF or in
 ## Resources
 - **Documentation**: Explore detailed guides at [Aspose PDF Documentation](https://reference.aspose.com/pdf/java/)
 - **Download**: Access the latest versions via [Aspose Releases](https://releases.aspos)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

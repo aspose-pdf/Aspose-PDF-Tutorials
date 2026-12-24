@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين خصائص الطباعة المزدوجة في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -174,11 +167,3 @@ using (PdfContentEditor editor = new PdfContentEditor())
 - **يدعم:** [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 ابدأ رحلتك نحو إتقان التعامل مع ملفات PDF باستخدام Aspose.PDF لـ .NET وقم بتحسين قدراتك في التعامل مع المستندات اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 280
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in bildtext för radioknapp
 
 ## Introduktion
@@ -156,11 +150,3 @@ Aspose.PDF stöder olika versioner av .NET. Se till att du kontrollerar kompatib
 
 ### Kan jag manipulera andra formulärfält på liknande sätt?
 Ja, liknande tekniker kan tillämpas på andra typer av formulärfält i PDF-dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PDF 파일에 포함된 이미지 이름 가져오기
 
 ## 소개
@@ -106,11 +100,3 @@ Java용 Aspose.PDF를 사용하는 데 문제가 발생하거나 궁금한 점�
 ### Aspose.PDF for Java는 무료로 사용할 수 있나요?
 
 Aspose.PDF for Java는 무료 평가판을 제공하는 상용 라이브러리입니다. 평가판 기간 동안 기능을 체험해 보시고, 계속 사용하려면 라이선스 구매를 고려해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

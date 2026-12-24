@@ -47,10 +47,6 @@ title: كيفية إنشاء قاموس PDF فارغ وتعديل موارد PDF
 url: /ar/net/programming-with-document/how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء قاموس PDF فارغ وتعديل موارد PDF باستخدام Aspose.PDF في C#
 
 إذا كنت بحاجة إلى **إنشاء قاموس PDF فارغ** ثم **تعديل موارد PDF** في تطبيق C#، فإن هذا الدليل يوضح لك الخطوات الدقيقة. سترى مثالًا كاملاً قابلاً للتنفيذ يضيف حالة رسومية مخصصة إلى الصفحة الأولى من ملف PDF موجود.
@@ -275,8 +271,3 @@ PDF updated successfully.
 
 - [إنشاء حالة رسومية مخصصة في PDF باستخدام Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
 - [كيفية إنشاء حالة رسومية فارغة في PDF باستخدام C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

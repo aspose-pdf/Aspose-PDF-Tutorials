@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrograman dengan Dokumen
 
 Sumber daya ini mencakup tutorial tentang pemrograman dengan fitur dokumen pada pustaka Aspose.PDF for .NET. Ini adalah panduan terperinci yang menjelaskan cara membuat dan memanipulasi dokumen PDF secara terprogram menggunakan pustaka Aspose.PDF for .NET. Tutorial tersebut mencakup berbagai topik, termasuk menambahkan teks, gambar, tabel, dan grafik ke dokumen PDF, bekerja dengan bookmark, tautan, dan anotasi, menambahkan keamanan dan tanda tangan digital ke dokumen, serta mengoptimalkan ukuran dan kualitas dokumen PDF. Tutorial tersebut merupakan sumber daya yang sangat berharga bagi pengembang yang ingin bekerja dengan dokumen PDF secara terprogram menggunakan pustaka Aspose.PDF for .NET.
@@ -63,11 +57,3 @@ Bahasa Indonesia: --- | --- Bahasa Indonesia:
 | [Cara Memperbaiki File PDF – Panduan Langkah demi Langkah Menggunakan Aspose.Pdf](./how-to-repair-pdf-files-step-by-step-guide-using-aspose-pdf/) | Pelajari cara memperbaiki file PDF yang rusak dengan Aspose.Pdf melalui panduan langkah demi langkah yang mudah diikuti. Bahasa Indonesia:  |
 | [Buka File PDF C# – Cara Memperbaiki PDF Rusak dalam Hitungan Menit](./open-pdf-file-c-how-to-repair-a-corrupted-pdf-in-minutes/) | Pelajari cara membuka file PDF dan memperbaiki PDF yang rusak dalam hitungan menit menggunakan Aspose.PDF untuk .NET dengan C#. |  
 | [Cara membuat kamus PDF kosong dan mengedit sumber daya PDF dengan Aspose.PDF di C#](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Pelajari cara membuat kamus PDF kosong dan mengedit sumber daya PDF menggunakan Aspose.PDF dengan C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

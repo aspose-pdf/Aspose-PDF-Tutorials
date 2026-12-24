@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイルの拡大を継承
 
 ## 導入
@@ -139,11 +133,3 @@ Aspose.PDF for .NETのライセンスを購入できます [ここ](https://purc
 
 ### サポートが必要な場合はどうすればいいですか?
 サポートが必要な場合は、Aspose サポートフォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

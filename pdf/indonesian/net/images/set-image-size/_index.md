@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Memodifikasi PDF dengan Gambar Menggunakan Aspose.PDF
 
 Aspose.PDF untuk .NET adalah pustaka canggih yang memungkinkan pengembang membuat, mengedit, dan memanipulasi dokumen PDF secara terprogram. Dalam contoh ini, Anda akan mempelajari cara membuat dokumen PDF, menambahkan gambar, menyesuaikan ukurannya, dan memodifikasi properti halaman menggunakan C#. Kode tersebut menunjukkan cara menginisialisasi dokumen PDF, memasukkan gambar, mengatur dimensi halaman, dan menyimpan file akhir. Baik Anda bekerja dengan laporan, faktur, atau konten dinamis, tutorial ini menyediakan cara yang sederhana namun efektif untuk mengelola gambar dalam PDF menggunakan Aspose.PDF untuk .NET.  
 
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/set-image-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi:  
 
@@ -41,11 +29,3 @@ using Aspose.Pdf;
 ## Untuk keterangan lebih lanjut, kunjungi:  
 [Dokumentasi Aspose.PDF untuk .NET](https://docs.aspose.com/pdf/net/)  
 [Referensi API Aspose.PDF](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

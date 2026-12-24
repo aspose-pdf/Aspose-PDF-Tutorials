@@ -30,10 +30,6 @@ title: Aspose.Pdf ile PDF Dosyalarını Nasıl Düzeltirsiniz – Tam Rehber
 url: /tr/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyalarını Aspose.Pdf ile Nasıl Düzeltiriz – Tam Kılavuz
 
 Açılmayan PDF dosyalarını düzeltmek gerçek bir baş ağrısı olabilir, özellikle belge kritik öneme sahipse. Neyse ki, Aspose.Pdf for .NET ile bozuk PDF'yi açabilir, bozuk PDF'yi onarabilir ve zahmetsizce temiz bir kopya elde edebilirsiniz. Bu öğreticide **PDF nasıl düzeltilir** adım adım, bozuk dosyanın yüklenmesinden herhangi bir PDF okuyucusunun kabul edeceği onarılmış bir sürümün kaydedilmesine kadar ilerleyeceğiz.
@@ -199,8 +195,6 @@ Bu senaryoların farkında olmak, ileride hayalet hatalarla uğraşmanızı önl
 
 Aşağıda tartıştığımız tüm en iyi uygulamaları içeren tam program yer almaktadır. Yeni bir konsol projesine kopyalayıp yapıştırın ve çalıştırın – konsolda başarı ya da başarısızlık mesajı göreceksiniz.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -208,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [PDF Dosyalarını Onarma – Aspose.Pdf ile Tam C# Kılavuzu](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Aspose.PDF for .NET ile PDF Dosyalarını Birleştirme: Akış Birleştirme ve Mantıksal Yapı Koruma](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Aspose.PDF for .NET ile PDF Dosyalarını Ekleme: Kapsamlı Bir Kılavuz](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracting Text from PDF Columns using Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -209,12 +202,3 @@ What's next? Explore more features in the [Aspose documentation](https://referen
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Start leveraging the full potential of Aspose.PDF for .NET today, and transform how you handle PDF data in your applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

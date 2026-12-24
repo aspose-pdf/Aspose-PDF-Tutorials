@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Konten HTML ke PDF Menggunakan Aspose.PDF .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -205,11 +198,3 @@ Untuk eksplorasi dan dukungan lebih lanjut, pertimbangkan sumber daya berikut:
 - **Mendukung**:Berinteraksi dengan komunitas di [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Mulailah perjalanan Anda untuk membuat PDF yang dinamis dan temukan kemungkinan baru dalam manajemen dan presentasi dokumen. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

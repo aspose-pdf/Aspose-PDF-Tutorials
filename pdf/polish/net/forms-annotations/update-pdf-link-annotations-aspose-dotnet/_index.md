@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizować adnotacje linków PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -156,12 +149,3 @@ A: Do typowych problemów zalicza się nieprawidłowe indeksowanie stron/adnotac
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/pdf/10)
 
 Postępując zgodnie z tym kompleksowym przewodnikiem, powinieneś być dobrze wyposażony do obsługi adnotacji linków w plikach PDF przy użyciu Aspose.PDF dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

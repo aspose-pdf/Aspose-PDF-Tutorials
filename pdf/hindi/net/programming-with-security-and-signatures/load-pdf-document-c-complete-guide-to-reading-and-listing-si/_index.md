@@ -24,15 +24,6 @@ title: C# में PDF दस्तावेज़ लोड करना – �
 url: /hi/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF दस्तावेज़ लोड करें C# – डिजिटल हस्ताक्षरों को पढ़ने और सूचीबद्ध करने का तरीका
 
 क्या आपको कभी **load PDF document C#** करने की ज़रूरत पड़ी है सिर्फ यह देखने के लिए कि किसने इसे साइन किया है? शायद आप अनुबंधों का ऑडिट कर रहे हैं या ऐसा वर्कफ़्लो बना रहे हैं जो अनसाइन फ़ाइलों को ब्लॉक करता है। जो भी मामला हो, समस्या वही है: आपके पास एक PDF है, आप **read PDF signatures** चाहते हैं, और आप आधा‑तैयार पार्सर नहीं लिखना चाहते।
@@ -262,8 +253,3 @@ class Program
 ![load pdf document c# कंसोल आउटपुट जिसमें हस्ताक्षर नामों की सूची दिख रही है](image-placeholder.png "load pdf document c# कंसोल आउटपुट")
 
 *छवि वैकल्पिक पाठ: load pdf document c# कंसोल आउटपुट जिसमें हस्ताक्षर नामों की सूची प्रदर्शित है*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

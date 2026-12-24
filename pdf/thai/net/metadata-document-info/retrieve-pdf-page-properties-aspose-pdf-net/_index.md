@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการดึงคุณสมบัติหน้า PDF โดยใช้ Aspose.PDF สำหรับ .NET (คู่มือทีละขั้นตอน)
 
 ## การแนะนำ
@@ -207,12 +200,3 @@ pageEditor.BindPdf(dataDir + "/input.pdf");
 - **ฟอรั่มสนับสนุน**- [ถามคำถามในฟอรั่ม](https://forum.aspose.com/c/pdf/10)
 
 ด้วยเครื่องมือและความรู้เหล่านี้ คุณจะพร้อมสำหรับการจัดการคุณสมบัติของหน้า PDF อย่างมีประสิทธิภาพโดยใช้ Aspose.PDF สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

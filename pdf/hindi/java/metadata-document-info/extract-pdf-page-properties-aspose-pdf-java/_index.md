@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF पृष्ठ गुण निकालें
 
 ## परिचय
@@ -170,11 +165,3 @@ Aspose.PDF का उपयोग शुरू करने के लिए, �
 - **सहयता मंच:** [Aspose PDF समर्थन](https://forum.aspose.com/c/pdf/10)
 
 अपने जावा प्रोजेक्ट्स में इस समाधान को लागू करना शुरू करें और उन्नत दस्तावेज़ प्रबंधन के लिए Aspose.PDF की पूरी क्षमता का उपयोग करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

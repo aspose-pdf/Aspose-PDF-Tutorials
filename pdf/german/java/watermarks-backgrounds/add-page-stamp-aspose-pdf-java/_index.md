@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie PDFs mit Aspose.PDF für Java einen Seitenstempel hinzu
 
 ## Fügen Sie Ihren PDF-Dokumenten ganz einfach Seitenstempel hinzu
@@ -177,11 +172,3 @@ Weitere Informationen und Tools finden Sie unter:
 - Kostenlose Testversion: [Hier beginnen](https://releases.aspose.com/pdf/java/)
 - Temporäre Lizenz: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - Support-Forum: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@ url: /net/programming-with-tagged-pdf/
 description: Check out Aspose.PDF for .NET's Programming with Tagged PDF tutorials to master tagged PDF manipulation and generation.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programming with Tagged PDF
 
 Aspose.PDF for .NET's "Programming with Tagged PDFs" tutorials walk you through using this library to manipulate and generate tagged PDFs. Learn how to create content structures, manage tagged elements, validate PDF/UA compliance, and improve accessibility of PDF documents. These tutorials give you an in-depth understanding of programming with tagged PDFs and help you get the most out of the power of Aspose.PDF for .NET.
@@ -53,10 +47,3 @@ Aspose.PDF for .NET's "Programming with Tagged PDFs" tutorials walk you through 
 | [Create Tagged PDF in C# – Add Heading & Accessible Text](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Learn how to create a tagged PDF in C# with headings and accessible text using Aspose.PDF for .NET. |  
 | [Create Tagged PDF in C# – Step‑by‑Step Guide](./create-tagged-pdf-in-c-step-by-step-guide/) | Learn how to create a tagged PDF using C# and Aspose.PDF for .NET in this detailed step‑by‑step guide. |  
 | [How to add accessibility tags to PDF using Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Learn how to add accessibility tags to PDFs using Aspose.PDF for .NET in this step‑by‑step guide. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

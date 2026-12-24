@@ -33,10 +33,6 @@ title: 如何使用 Aspose.PDF 在 C# 中为 PDF 添加透明度
 url: /zh/net/images-graphics/how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.PDF 为 PDF 添加透明度
 
 如果您需要 **为 PDF 文件添加透明度**，本指南将展示使用 Aspose.PDF for .NET 的完整端到端解决方案。您将学习如何 **编辑 PDF 资源**、创建自定义图形状态，以及 **保存修改后的 PDF**，全部在 C# 项目中完成。
@@ -190,8 +186,6 @@ PDF 页面在 *资源字典* 中存储图形对象（字体、图像、ExtGState
 
 ## 完整可运行示例
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -199,8 +193,3 @@ PDF 页面在 *资源字典* 中存储图形对象（字体、图像、ExtGState
 - [Add transparency to PDF with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
 - [How to Add Page Stamps in PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [How to Add Images to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

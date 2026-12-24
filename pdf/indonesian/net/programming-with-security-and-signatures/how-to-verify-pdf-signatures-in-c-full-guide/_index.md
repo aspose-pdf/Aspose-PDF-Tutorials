@@ -25,10 +25,6 @@ title: Cara Memverifikasi Tanda Tangan PDF di C# – Panduan Lengkap
 url: /id/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memverifikasi Tanda Tangan PDF di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **how to verify pdf** tanda tangan tanpa membuat kepala Anda berantakan? Anda tidak sendirian—banyak pengembang menemui kebuntuan ketika mereka perlu memastikan apakah segel digital PDF masih dapat dipercaya. Kabar baiknya, dengan beberapa baris kode C# dan pustaka yang tepat, Anda dapat **validate pdf signature** data, **verify digital signature pdf** file, dan bahkan **read pdf signatures** untuk keperluan audit.  
@@ -220,8 +216,3 @@ Kami telah membawa Anda dari pertanyaan *“how to verify pdf”* ke potongan ko
 Cobalah, sesuaikan pencatatan agar sesuai dengan kebutuhan audit Anda, dan kemudian lanjutkan ke tugas terkait seperti **validate pdf signature** timestamp atau mengekspos pemeriksaan melalui endpoint REST. Seperti biasa, tetap perbarui pustaka Anda, dan selamat coding!
 
 ![Diagram yang menunjukkan alur verifikasi](/images/verify-pdf.png){alt="how to verify pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer metadatos XMP en un archivo PDF
 
 ## Introducción
@@ -109,7 +103,6 @@ Esta línea imprimirá un mensaje en la consola informándole que los metadatos 
 
 ¡Y listo! En unos sencillos pasos, hemos aprendido a configurar metadatos XMP en un archivo PDF con Aspose.PDF para .NET. Es una excelente manera de añadir información adicional a tus archivos PDF, ya sea la fecha de creación, una propiedad personalizada o cualquier otro metadato importante para tu documento.
 
-
 ## Preguntas frecuentes
 
 ### ¿Qué son los metadatos XMP en un archivo PDF?  
@@ -126,11 +119,3 @@ Si la ruta del archivo es incorrecta, el programa generará un error indicando q
 
 ### ¿Puedo modificar los metadatos de un PDF cifrado?  
 Si el PDF está cifrado, primero deberá descifrarlo antes de modificar los metadatos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

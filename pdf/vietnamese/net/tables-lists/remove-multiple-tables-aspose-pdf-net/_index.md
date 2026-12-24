@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa nhiều bảng khỏi PDF hiệu quả bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -177,11 +170,3 @@ Sẵn sàng thực hiện bước tiếp theo? Khám phá các tính năng khác
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí có sẵn tại [Aspose phát hành](https://releases.aspose.com/pdf/net/).
 - **Giấy phép tạm thời**: Lấy nó từ [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

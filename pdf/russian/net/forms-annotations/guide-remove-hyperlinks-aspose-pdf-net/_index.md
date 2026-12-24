@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Руководство по удалению гиперссылок из PDF-файлов с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -202,11 +195,3 @@ A5: Перед сохранением дважды проверьте, что а
 - **Бесплатная пробная версия:** [Начать](https://releases.aspose.com/pdf/net/)
 - **Временная лицензия:** [Получить временно](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Задавайте вопросы](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

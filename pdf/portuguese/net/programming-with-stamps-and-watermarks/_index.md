@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programação com carimbos e marcas d'água
-
 
 Os tutoriais "Programação com Carimbos e Marcas D'água" do Aspose.PDF para .NET mostram como adicionar carimbos e marcas d'água aos seus documentos PDF. Você aprenderá a personalizar carimbos, aplicar marcas d'água de texto e gráficos e gerenciar sua posição e aparência. Esses tutoriais ajudarão você a adicionar uma camada de segurança e identificação aos seus arquivos PDF de forma fácil e eficaz.
 
@@ -49,10 +42,3 @@ Os tutoriais "Programação com Carimbos e Marcas D'água" do Aspose.PDF para .N
 | [Como adicionar Bates – Guia passo a passo para PDFs](./how-to-add-bates-step-by-step-guide-for-pdfs/) | Aprenda a adicionar números de Bates a arquivos PDF usando o Aspose.PDF para .NET com este guia passo a passo. |
 | [Alterar Opacidade de PDF com Aspose.PDF – Guia Completo em C#](./change-pdf-opacity-with-aspose-pdf-complete-c-guide/) | Aprenda a alterar a opacidade de páginas PDF usando Aspose.PDF para .NET com este guia completo em C#. |
 | [Marca d'água confidencial em PDF com Aspose: Adicionar um Carimbo de Texto à Primeira Página](./confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/) | Aprenda a adicionar uma marca d'água confidencial de texto na primeira página de um PDF usando Aspose.PDF para .NET. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

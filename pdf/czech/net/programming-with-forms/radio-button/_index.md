@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přepínač
 
 ## Zavedení
@@ -148,11 +142,3 @@ Rozhodně! Aspose.PDF podporuje různá pole formuláře, včetně textových po
 
 ### Kde si mohu koupit Aspose.PDF pro .NET?
 Můžete si zakoupit licenci pro Aspose.PDF [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

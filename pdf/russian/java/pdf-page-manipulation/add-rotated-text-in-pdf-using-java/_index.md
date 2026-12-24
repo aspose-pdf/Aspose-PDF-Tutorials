@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить повернутый текст в PDF с помощью Java
-
 
 ## Введение
 
@@ -122,11 +115,3 @@ pdfDocument.save("output.pdf");
 
 ### 5. Существуют ли другие библиотеки для работы с PDF-файлами в Java?
    Да, несколько библиотек, таких как iText и PDFBox, доступны для работы с PDF в Java. Каждая библиотека имеет свои уникальные функции и возможности, поэтому выберите ту, которая лучше всего подходит для нужд вашего проекта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

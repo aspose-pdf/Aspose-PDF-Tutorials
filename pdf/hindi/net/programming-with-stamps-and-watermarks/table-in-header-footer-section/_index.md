@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # शीर्षलेखपादलेखअनुभाग में तालिका
 
 ## परिचय
@@ -257,11 +251,3 @@ pdfDocument.Save(dataDir + "TableInHeaderFooterSection_out.pdf");
 
 ### क्या मैं पीडीएफ के अन्य अनुभागों में तालिकाएं बना सकता हूं?
 बिल्कुल! आप फ़ूटर और बॉडी सेक्शन में भी टेबल बना सकते हैं; बस समान चरणों का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

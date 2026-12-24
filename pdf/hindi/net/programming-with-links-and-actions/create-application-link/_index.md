@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में आवेदन लिंक बनाएं
 
 ## परिचय
@@ -159,11 +153,3 @@ Console.WriteLine("\nApplication link created successfully.\nFile saved at " + d
 
 ### मैं Aspose के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूँ?  
 आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं [यह पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

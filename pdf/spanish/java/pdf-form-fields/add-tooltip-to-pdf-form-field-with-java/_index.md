@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar información sobre herramientas a un campo de formulario PDF con Java
-
 
 ## Introducción a cómo agregar información sobre herramientas a un campo de formulario PDF con Java
 
@@ -101,11 +94,3 @@ La información sobre herramientas es una función estándar de PDF y es compati
 ### ¿Puedo agregar información sobre herramientas a elementos que no sean formularios en un PDF?
 
 No, las descripciones emergentes suelen estar asociadas a campos de formulario en documentos PDF. Si necesita agregar descripciones emergentes a elementos que no son formularios, quizá deba explorar otras técnicas de edición de PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

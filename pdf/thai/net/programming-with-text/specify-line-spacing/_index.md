@@ -7,12 +7,6 @@
 "weight": 510
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุระยะห่างระหว่างบรรทัดในไฟล์ PDF
 
 ## การแนะนำ
@@ -154,11 +148,3 @@ doc.Save(dataDir);
 
 ### ฉันจะตั้งค่าระยะห่างระหว่างบรรทัดสำหรับหลายย่อหน้าได้อย่างไร  
 คุณสามารถสมัครได้ `TextFormattingOptions` ให้กับแต่ละ `TextFragment` หรือ `TextParagraph` เพื่อควบคุมระยะห่างระหว่างบรรทัดหรือย่อหน้าหลาย ๆ อัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

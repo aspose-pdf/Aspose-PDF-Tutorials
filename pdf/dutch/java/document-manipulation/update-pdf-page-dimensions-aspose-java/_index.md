@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-pagina-afmetingen bijwerken met Aspose.PDF voor Java
 
 ## Invoering
@@ -180,11 +175,3 @@ Klaar om het uit te proberen? Implementeer deze stappen in uw projecten en zie d
 - **Ondersteuningsforum:** [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Deze handleiding biedt een grondige basis voor het werken met Aspose.PDF in Java. Raadpleeg de bronnen voor meer informatie en breid uw mogelijkheden uit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

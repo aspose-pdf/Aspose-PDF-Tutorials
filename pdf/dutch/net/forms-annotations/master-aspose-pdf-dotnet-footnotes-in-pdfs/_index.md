@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET onder de knie krijgen voor het toevoegen en aanpassen van voetnoten in PDF's
 
 Het maken van dynamische en informatieve PDF-documenten vereist vaak extra context of referenties die voetnoten kunnen bieden. Of het nu gaat om het citeren van bronnen, het geven van uitleg of het toevoegen van aanvullende gegevens, voetnoten zijn essentiële elementen voor gedetailleerde documentatie. Deze tutorial begeleidt u door het proces van het gebruik van voetnoten. **Aspose.PDF voor .NET** om eenvoudig voetnoten aan uw PDF's toe te voegen en aan te passen.
@@ -232,11 +225,3 @@ Overweeg om aanvullende functies te verkennen, zoals het toevoegen van hyperlink
 ### Aanvullende bronnen
 - [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/)
 - [Aspose Community Forum](https://forum.aspose.com/c/pdf/9) voor ondersteuning en discussies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

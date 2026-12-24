@@ -7,14 +7,7 @@ weight: 11
 url: /java/pdf-images/controlling-z-order-of-rectangle-in-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlling Z-Order of Rectangle in PDF with Java
-
 
 ## Introduction
 
@@ -111,11 +104,3 @@ Yes, Aspose.PDF for Java is versatile and can be used for both basic PDF tasks a
 ### Where can I find more examples and documentation for Aspose.PDF for Java?
 
 You can explore detailed documentation and more code examples on the [Aspose.PDF for Java documentation](https://reference.aspose.com/pdf/java/) page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Chuyển đổi PDF sang 2.0 – Hướng dẫn đầy đủ ASP.NET vớ
 url: /vi/net/document-conversion/convert-pdf-to-2-0-full-asp-net-guide-with-error-logging/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi PDF sang 2.0 – Hướng Dẫn ASP.NET Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách chuyển đổi file PDF** sang tiêu chuẩn PDF 2.0 mới nhất mà không mất chất lượng chưa? Nếu bạn đang làm việc với tài liệu trong một ứng dụng ASP.NET, câu trả lời ngay tại đây. Trong hướng dẫn này, chúng ta sẽ đi qua quy trình chuyển đổi PDF sang 2.0, sau đó nâng cấp lên chuẩn PDF/A‑4, ghi lại mọi lỗi chuyển đổi trong một file XML, và cuối cùng **lưu tài liệu PDF** vào đĩa—tất cả đều bằng Aspose.Pdf.
@@ -252,14 +248,8 @@ Chúc bạn lập trình vui vẻ, và đừng ngại để lại bình luận n
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert PDF to XML Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
 - [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
 - [How to Convert PDF to TIFF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

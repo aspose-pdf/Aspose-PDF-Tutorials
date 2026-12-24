@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF หลายคอลัมน์
 
 ## การแนะนำ
@@ -186,11 +180,3 @@ Console.WriteLine("\nMulti-column PDF file created successfully.\nFile saved at 
 
 ### ฉันจะเพิ่มหน้าเพิ่มเติมด้วยเค้าโครงคอลัมน์แบบเดียวกันได้อย่างไร
 คุณสามารถเพิ่มหน้าเพิ่มเติมได้โดยใช้ `doc.Pages.Add()` และทำซ้ำขั้นตอนการเพิ่มคอลัมน์และเนื้อหาสำหรับแต่ละหน้า
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

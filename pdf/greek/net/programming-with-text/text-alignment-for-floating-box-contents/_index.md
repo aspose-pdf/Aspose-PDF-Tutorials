@@ -7,12 +7,6 @@
 "weight": 520
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοίχιση κειμένου για περιεχόμενα αιωρούμενου πλαισίου σε αρχείο PDF
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ doc.Save(dataDir + "FloatingBox_alignment_review_out.pdf");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.PDF;  
 Λεπτομερής τεκμηρίωση μπορεί να βρεθεί [εδώ](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επισήμανση χαρακτήρα σε αρχείο PDF
 
 ## Εισαγωγή
@@ -167,11 +161,3 @@ catch (Exception ex)
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Μπορείτε να ανατρέξετε στο [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/net/) για πιο λεπτομερείς πληροφορίες σχετικά με την υλοποίηση και τα χαρακτηριστικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um cabeçalho de imagem a PDFs usando Aspose.PDF para .NET: um guia passo a passo abrangente
 ## Introdução
 Criar uma marca e formatar documentos PDF pode ser desafiador, especialmente quando você precisa adicionar cabeçalhos de imagem, como logotipos de empresas ou títulos, em todas as páginas. Este guia mostrará como usar o Aspose.PDF para .NET para adicionar um cabeçalho de imagem aos seus PDFs de forma eficiente.
@@ -122,11 +115,3 @@ R5: Um teste gratuito está disponível. Considere adquirir uma licença para us
 - **Teste gratuito:** [Experimente o Aspose.PDF gratuitamente](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fóruns Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

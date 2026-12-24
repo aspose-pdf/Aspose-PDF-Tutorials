@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmieren mit Lesezeichen
 
 Die Tutorials von Aspose.PDF für .NET zur Programmierung mit Lesezeichen führen Sie durch die Schritte zum Bearbeiten und Verwalten von Lesezeichen in Ihren PDF-Dokumenten. Erfahren Sie, wie Sie Lesezeichen erstellen, bearbeiten und löschen, um die Navigation und Organisation Ihrer PDF-Dateien zu vereinfachen.
@@ -32,11 +26,3 @@ Darüber hinaus zeigen Ihnen diese Tutorials, wie Sie Lesezeicheneigenschaften w
 | [Zoom in PDF-Datei übernehmen](./inherit-zoom/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.PDF für .NET den Zoom in PDF-Dateien übernehmen. Verbessern Sie Ihr PDF-Anzeigeerlebnis. |  
 | [Lesezeichen in PDF-Datei aktualisieren](./update-bookmarks/) | Erfahren Sie in dieser Anleitung, wie Sie Lesezeichen in einer PDF-Datei mit Aspose.PDF für .NET aktualisieren. Ideal für Entwickler, die PDF-Lesezeichen effektiv ändern möchten. |  
 | [Untergeordnete Lesezeichen in PDF-Datei aktualisieren](./update-child-bookmarks/) Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie untergeordnete Lesezeichen in PDF-Dateien mit Aspose.PDF für .NET aktualisieren. Verbessern Sie Ihre PDF-Navigation. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

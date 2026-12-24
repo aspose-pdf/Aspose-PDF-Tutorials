@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Callout-Eigenschaft in PDF-Datei festlegen
 
 ## Einführung
@@ -160,11 +154,3 @@ Ja, Aspose.PDF unterstützt verschiedene Anmerkungstypen, darunter Hervorhebunge
 ### Ist der Rich-Text-Inhalt auf HTML beschränkt?
 
 Der `RichText` Die Eigenschaft unterstützt eine Teilmenge von HTML und ermöglicht Ihnen die Einbindung formatierten Textes und grundlegender Formatierungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

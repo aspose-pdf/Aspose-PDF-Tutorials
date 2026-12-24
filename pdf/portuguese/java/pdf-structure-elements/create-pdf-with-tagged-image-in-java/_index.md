@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie PDF com imagem marcada em Java
-
 
 ## Introdução à criação de PDF com imagem marcada em Java usando Aspose.PDF para Java
 
@@ -103,11 +96,3 @@ Sim, existem várias outras bibliotecas para trabalhar com PDFs em Java, como Ap
 ### Onde posso encontrar mais documentação do Aspose.PDF para Java?
 
 Você pode encontrar documentação abrangente para Aspose.PDF para Java no [Site de documentação do Aspose](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

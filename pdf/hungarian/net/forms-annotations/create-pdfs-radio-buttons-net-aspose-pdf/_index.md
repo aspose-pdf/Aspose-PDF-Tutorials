@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF fájlok létrehozása rádiógombokkal .NET-ben az Aspose.PDF használatával
 
 ## Bevezetés
@@ -227,11 +220,3 @@ Készen állsz arra, hogy ezt a tudást a gyakorlatban is alkalmazd? Próbáld k
 - **Támogatás**: [Aspose Fórum Támogatásért](https://forum.aspose.com/c/pdf/10)
 
 Az útmutató követésével felkészült leszel arra, hogy interaktív választógombokat integrálj a PDF-fájljaidba az Aspose.PDF használatával .NET-ben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

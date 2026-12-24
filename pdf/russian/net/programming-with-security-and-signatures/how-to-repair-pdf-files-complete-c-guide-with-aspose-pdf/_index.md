@@ -23,10 +23,6 @@ title: Как восстановить PDF‑файлы – Полное рук�
 url: /ru/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить PDF‑файлы – Полное руководство на C# с Aspose.Pdf
 
 Когда‑нибудь задавались вопросом **как исправить pdf** файлы, которые отказываются открываться или бросают ошибки аннотаций? Вы не одиноки — разработчики постоянно сталкиваются с повреждёнными PDF при автоматизации конвейеров документооборота. В этом руководстве мы пройдём практическое решение, которое не только восстанавливает PDF, но и извлекает цифровые подписи, конвертирует документ в PDF/X‑4, выводит список всех подписей и, наконец, **сохраняет обработанный pdf** файл, готовый к использованию в продакшене.
@@ -243,8 +239,3 @@ Processed PDF saved to: YOUR_DIRECTORY/final_output.pdf
 Есть вопросы о работе с PDF, лицензировании или обработке крайних случаев? Оставляйте комментарий ниже или открывайте новую тему на форумах Aspose. Приятного кодинга, и пусть ваши PDF всегда остаются здоровыми! 
 
 ![пример исправления pdf](/images/repair-pdf.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

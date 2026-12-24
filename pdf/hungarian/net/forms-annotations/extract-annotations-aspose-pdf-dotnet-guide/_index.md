@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk kinyerési megjegyzéseket az Aspose.PDF for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -163,11 +156,3 @@ Következő lépésként érdemes lehet az Aspose.PDF egyéb funkcióit is felfe
 - **Ingyenes próbaverzió**Próbálja ki a könyvtárat ingyenes próbaidőszakkal a következő címen: [Aspose kiadások](https://releases.aspose.com/pdf/net/)
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes jogosítványt a következőtől: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**További segítségért látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

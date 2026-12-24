@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa záložek PDF pomocí Aspose.PDF pro .NET
 
 ## Zavedení
@@ -151,11 +144,3 @@ Jste připraveni ponořit se hlouběji do správy PDF? Zkuste implementovat tato
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu můžete efektivně integrovat správu záložek PDF do vašich .NET aplikací pomocí Aspose.PDF. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

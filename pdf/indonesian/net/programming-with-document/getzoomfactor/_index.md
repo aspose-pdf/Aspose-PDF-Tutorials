@@ -7,12 +7,6 @@
 "weight": 210
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Faktor Zoom Dalam File PDF
 
 ## Perkenalan
@@ -119,11 +113,3 @@ Anda bisa mendapatkan dukungan dengan mengunjungi [Forum dukungan Aspose](https:
 
 ### Dapatkah saya menggunakan Aspose.PDF di aplikasi web?
 Tentu saja! Aspose.PDF dapat digunakan di aplikasi desktop dan web, sehingga serbaguna untuk berbagai kebutuhan pengembangan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

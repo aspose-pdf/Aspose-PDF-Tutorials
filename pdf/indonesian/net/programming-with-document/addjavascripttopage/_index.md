@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Java Script ke File PDF
 
 ## Perkenalan
@@ -135,11 +129,3 @@ Sebagian besar tindakan JavaScript akan berfungsi di penampil PDF yang mendukung
 
 ### Bisakah saya memicu tindakan JavaScript berdasarkan masukan pengguna dalam PDF?
 Ya, Anda dapat mengikat JavaScript ke kolom formulir untuk memicu tindakan berdasarkan masukan pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

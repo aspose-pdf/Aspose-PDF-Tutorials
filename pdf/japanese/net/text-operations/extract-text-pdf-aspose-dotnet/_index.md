@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET で PDF からテキストを抽出する
 
 デジタル時代において、PDF文書からテキストを抽出することは、金融、出版、法務サービスなどの業界で広く求められています。請求書、レポート、原稿など、どのような書類を扱う場合でも、このチュートリアルではAspose.PDF for .NETを使用して効率的にテキストを抽出する方法を説明します。
@@ -145,11 +138,3 @@ Aspose.PDF for .NETを使ってPDFページからテキストを抽出する方�
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/pdf/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างตาราง PDF ที่มีแท็กด้วย Aspose.PDF สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -202,11 +195,3 @@ tableElement.Summary = "This table provides an overview of data across four colu
 
 ## บทสรุป
 หากทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีสร้างตาราง PDF แบบมีแท็กโดยใช้ Aspose.PDF สำหรับ .NET เทคนิคเหล่านี้จะช่วยให้เอกสารของคุณเข้าถึงได้และมีโครงสร้างที่ดี ศึกษาคุณลักษณะของ Aspose.PDF ต่อไปเพื่อปรับปรุงความสามารถในการประมวลผลเอกสารของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

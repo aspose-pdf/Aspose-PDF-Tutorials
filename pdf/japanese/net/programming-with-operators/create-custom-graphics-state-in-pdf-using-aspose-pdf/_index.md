@@ -33,10 +33,6 @@ title: Aspose.Pdf を使用して PDF にカスタム グラフィックス ス�
 url: /ja/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf を使用して PDF でカスタム グラフィックス ステートを作成する
 
 PDF で **カスタム グラフィックス ステートを作成** する必要がある場合、このガイドでは Aspose.Pdf for .NET を使用して正確に行う方法を示します。チュートリアルの最後までに、**PDF リソースを編集** し、新しいグラフィックスステート辞書を注入し、C# プロジェクトから離れることなく **透明度 PDF を追加** できるようになります。
@@ -195,16 +191,9 @@ Aspose.Pdf は `DictionaryEditor` ヘルパーを提供し、リソース辞書�
 
 ## 完全な動作例
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Aspose.PDF .NET を使用して PDF にカスタムテーブルを作成する方法](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Aspose Pdf Net でカスタム PDF スタンプを作成する](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

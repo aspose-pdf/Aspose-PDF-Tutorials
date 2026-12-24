@@ -23,10 +23,6 @@ title: Utwórz dokument PDF – dodaj pustą stronę, narysuj prostokąt i zapis
 url: /pl/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz dokument PDF – dodaj pustą stronę, narysuj prostokąt i zapisz
 
 Kiedykolwiek potrzebowałeś **create PDF document** w C# i nie wiedziałeś, od czego zacząć? Nie jesteś jedyny — wielu programistów napotyka ten sam problem, gdy po raz pierwszy automatyzują generowanie raportów. Dobre wieści są takie, że dzięki Aspose.PDF możesz w kilku linijkach utworzyć PDF, dodać pustą stronę, narysować kształt prostokąta PDF i ostatecznie zapisać plik PDF.
@@ -209,8 +205,3 @@ Właśnie pokazaliśmy, jak **create PDF document**, **add blank page**, **draw 
 Od tego momentu możesz eksplorować dodawanie tekstu, obrazów lub nawet tabel do tej samej strony — każdy z nich podąża za tym samym schematem „create → add → verify → draw → save”. Eksperymentuj z różnymi kolorami, grubościami linii lub orientacjami stron, aby PDF był naprawdę Twój.
 
 Jeśli napotkasz jakiekolwiek problemy, sprawdź dwukrotnie, czy pakiet NuGet Aspose.PDF odpowiada Twojemu docelowemu frameworkowi oraz upewnij się, że folder wyjściowy istnieje przed wywołaniem `Save`. Szczęśliwego budowania PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

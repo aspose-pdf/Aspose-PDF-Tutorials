@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el egy adott képet egy PDF oldalról az Aspose.PDF for Java használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ A5: Használja a `decrypt` módszert a jelszavával, mielőtt bármilyen módos�
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/pdf/10)
 
 Most, hogy felvértezve ezzel a tudással, próbáld meg alkalmazni a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

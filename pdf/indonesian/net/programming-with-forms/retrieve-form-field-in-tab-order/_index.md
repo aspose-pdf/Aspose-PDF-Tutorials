@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Bidang Formulir Dalam Urutan Tab
 
 ## Perkenalan
@@ -148,11 +142,3 @@ Jika Anda tidak mengatur urutan tab secara eksplisit, bidang akan mengikuti urut
 
 ### Apakah mungkin untuk menambahkan kolom formulir baru secara terprogram?  
 Ya, Aspose.PDF memungkinkan Anda membuat dan menambahkan bidang formulir baru secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

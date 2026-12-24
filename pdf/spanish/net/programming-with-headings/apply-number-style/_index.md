@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar estilo de número en un archivo PDF
 
 ## Introducción
@@ -177,11 +171,3 @@ Sí, puedes restablecer la numeración ajustando el `StartNumber` propiedad para
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.PDF?  
 Puede obtener una licencia temporal en [aquí](https://purchase.aspose.com/temporary-license/) para probar Aspose.PDF sin restricciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

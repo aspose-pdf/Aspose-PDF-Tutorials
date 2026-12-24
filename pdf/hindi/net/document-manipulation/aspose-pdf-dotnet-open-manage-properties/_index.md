@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF प्रबंधन में निपुणता: .NET के लिए Aspose.PDF के साथ दस्तावेज़ गुण खोलें और प्रबंधित करें
 
 ## परिचय
@@ -166,11 +159,3 @@ license.SetLicense("Aspose.PDF.lic");
 - **मुफ्त परीक्षण**: Aspose.PDF को आज़माएं [मुफ्त परीक्षण](https://releases.aspose.com/pdf/net/).
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय में शामिल हों और [Aspose Forum] पर सहायता लें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

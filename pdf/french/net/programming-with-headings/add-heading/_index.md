@@ -79,23 +79,11 @@ og_description: Apprenez à créer un PDF, définir sa langue et son titre, puis
 og_image_alt: Guide montrant comment ajouter un en-tête, définir la langue et le titre dans un PDF avec Aspose.PDF for .NET
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un en-tête, une langue et un titre à un PDF avec Aspose.PDF
 Ce tutoriel vous guide dans la création d'un nouveau document PDF avec Aspose.PDF for .NET, l'attribution d'une langue par défaut et d'un titre de document, ainsi que l'insertion d'un en-tête de niveau 1. Vous verrez comment travailler avec les classes Document, ITaggedContent, StructureElement et HeaderElement pour produire un PDF correctement balisé, adapté aux outils d'accessibilité.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-headings/add-heading" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -136,12 +124,3 @@ A: `SetTitle` écrit la chaîne fournie dans le champ de métadonnées titre du 
 
 **Q: Que se passe-t-il si j'omets `rootElement.AppendChild(header)` ?**  
 A: L'élément d'en-tête ne sera pas ajouté à l'arbre de structure logique, il n'apparaîtra donc pas dans le PDF généré et ne sera pas reconnu comme un titre par les outils d'accessibilité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

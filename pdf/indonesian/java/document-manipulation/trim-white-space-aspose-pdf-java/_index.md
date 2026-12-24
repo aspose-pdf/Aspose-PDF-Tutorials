@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pangkas Ruang Kosong di Sekitar Halaman PDF dengan Aspose.PDF untuk Java
 ## Perkenalan
 Ruang kosong yang berlebihan dalam dokumen PDF dapat menyebabkan penggunaan ruang yang tidak efisien, terutama saat mencetak atau menampilkannya secara digital. **Aspose.PDF untuk Java**, Anda dapat dengan mudah memangkas margin yang tidak diperlukan ini untuk meningkatkan profesionalisme dan kekompakan dokumen Anda.
@@ -114,11 +109,3 @@ Memotong spasi kosong di sekitar halaman dalam dokumen PDF menggunakan Aspose.PD
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk menjelajahi fitur-fitur di [Uji Coba Gratis Aspose](https://releases.aspose.com/pdf/java/)
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara melalui [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**:Dapatkan bantuan dari komunitas Aspose di [Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

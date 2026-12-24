@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용하여 PDF 양식에 목록 항목 추가: 완전한 가이드
 ## 소개
 디지털 시대에는 동적 목록 옵션을 추가하여 PDF 양식을 개선하는 것이 문서 워크플로 자동화, 설문 조사 양식 업데이트 또는 상호작용성 향상에 필수적입니다. 이 가이드에서는 Aspose.PDF for .NET을 사용하여 기존 PDF 양식에 목록 항목을 추가하는 방법을 설명합니다.
@@ -138,11 +131,3 @@ Aspose.PDF for .NET을 사용하여 목록 항목을 추가하여 PDF 양식을 
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/pdf/10)
 Aspose.PDF for .NET에 대한 이해를 높이고 역량을 확장할 수 있는 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

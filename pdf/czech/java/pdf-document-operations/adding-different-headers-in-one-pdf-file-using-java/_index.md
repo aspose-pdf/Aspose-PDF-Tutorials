@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání různých záhlaví do jednoho PDF souboru pomocí Javy
-
 
 ## Úvod do přidávání různých záhlaví do jednoho PDF souboru pomocí Javy
 
@@ -118,11 +111,3 @@ Ano, Aspose.PDF pro Javu vyžaduje platnou licenci pro použití v produkčním 
 ### Kde najdu další příklady a dokumentaci k Aspose.PDF pro Javu?
 
 Komplexní dokumentaci a příklady si můžete prohlédnout na adrese [Aspose.PDF pro reference Java API](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

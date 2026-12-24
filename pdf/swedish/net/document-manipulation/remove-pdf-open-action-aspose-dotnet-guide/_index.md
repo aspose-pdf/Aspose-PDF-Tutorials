@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort PDF-öppningsåtgärder med Aspose.PDF för .NET: En komplett guide
 
 ## Introduktion
@@ -168,12 +161,3 @@ iTextSharp eller PDFsharp kan övervägas, men de kan sakna några av de avancer
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Genom att följa den här guiden kan du tryggt manipulera PDF-filer för att möta dina specifika behov med Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

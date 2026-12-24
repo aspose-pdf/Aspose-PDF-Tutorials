@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verschieben von PDF-Formularfeldern in .NET mit Aspose.PDF: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -189,12 +182,3 @@ Für weitere Informationen und Unterstützung:
 - [Aspose Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Mit diesen Fähigkeiten sind Sie bestens gerüstet, PDF-Bearbeitungsaufgaben problemlos zu bewältigen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

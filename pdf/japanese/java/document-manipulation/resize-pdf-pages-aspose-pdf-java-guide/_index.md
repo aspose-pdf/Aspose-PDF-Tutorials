@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java を使用して PDF ページのサイズ変更: 自動レイアウト管理の開発者ガイド
 
 ## 導入
@@ -196,11 +191,3 @@ A2: 呼び出し時にページ番号を指定して、すべてのページま�
 
 **Q3: PDF 処理中に例外を処理するにはどうすればよいですか?**
 A3: コードの周囲に try-catch ブロックを使用して、潜在的なエラーを適切に処理し、トラブルシューティングに役立つ情報メッセージを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

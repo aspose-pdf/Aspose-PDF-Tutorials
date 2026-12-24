@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF बुकमार्क को कैसे संशोधित करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -188,11 +181,3 @@ Aspose.PDF के उपयोग को अनुकूलित करना �
 - **सहयता मंच:** [समुदाय में शामिल हों](https://forum.aspose.com/c/pdf/10)
 
 इन उपकरणों और ज्ञान के साथ, आप अपने PDF को अधिक प्रभावी ढंग से प्रबंधित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

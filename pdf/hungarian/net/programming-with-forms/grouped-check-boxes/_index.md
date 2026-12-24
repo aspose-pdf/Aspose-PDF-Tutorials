@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportosított jelölőnégyzetek PDF dokumentumban
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Igen, a jelölőnégyzetek hozzáadása után módosíthatja a tulajdonságokat,
 
 ### Lehet képeket rádiógombként használni?
 Igen, az Aspose.PDF lehetővé teszi egyéni képek választógombként való használatát a következő beállítással: `Appearance` az egyes rádiógomb-opciók tulajdonsága.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

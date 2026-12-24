@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用印章和浮水印進行編程
-
 
 Aspose.PDF 的「使用圖章和浮水印進行程式設計」.NET 教學課程將引導您完成在 PDF 文件中新增圖章和浮水印的步驟。您將學習如何自訂印章、應用文字和圖形浮水印以及管理它們的位置和外觀。這些教學將幫助您以簡單有效的方式為 PDF 檔案添加一層安全性和識別性。
 
@@ -58,11 +51,3 @@ Aspose.PDF 的「使用圖章和浮水印進行程式設計」.NET 教學課程�
 | [如何使用 Aspose 為 PDF 添加浮水印 – 添加文字覆蓋 PDF](./how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/) |透過本教學了解如何使用 Aspose.PDF for .NET 在 PDF 中加入文字浮水印，提升文件的可視化與安全性。 |  
 | [如何在 PDF 中使用 Aspose 添加 Bates 編號 – 步驟指南](./how-to-add-bates-numbering-in-pdf-with-aspose-step-by-step-g/) |透過本分步指南了解如何使用 Aspose.PDF for .NET 在 PDF 文件中添加 Bates 編號，以提升文件的追蹤與管理。 |
 | [在 C# 中設定 Bates 編號選項 – 完整指南](./how-to-set-bates-numbering-options-in-c-complete-guide/) |本完整指南說明如何在 C# 中設定 Bates 編號的各項選項，以提升文件追蹤與管理。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

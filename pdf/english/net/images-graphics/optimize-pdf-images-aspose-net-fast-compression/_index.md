@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fast Image Shrinking in PDFs with Aspose.PDF .NET: A Comprehensive Guide
 ## Introduction
 Are you struggling with bloated PDF files that take forever to load or consume too much storage space? This guide introduces the power of Aspose.PDF for .NET, a library designed to streamline your PDF management by efficiently shrinking image sizes. With fast compression techniques, you'll reduce file sizes significantly while maintaining high-quality images.
@@ -125,11 +118,3 @@ Next, explore more advanced features of the Aspose.PDF library to further enhanc
 - **Purchase**: Buy a license for full access [here](https://purchase.aspose.com/buy).
 - **Free Trial**: Start with a temporary license [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join discussions and get help in the [Aspose Forum](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

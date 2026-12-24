@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد انقطاع السطر في ملف PDF
 
 ## مقدمة
@@ -108,11 +102,3 @@ Aspose.PDF هي مكتبة قوية لإنشاء ومعالجة وتحويل م�
 
 ### هل يمكنني تجربة Aspose.PDF قبل الشراء؟
 بالتأكيد! يمكنك طلب [نسخة تجريبية مجانية](https://releases.aspose.com/) لاختبار ميزات المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

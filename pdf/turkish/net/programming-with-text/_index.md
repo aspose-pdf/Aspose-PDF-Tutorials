@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metinle Programlama
 
 Aspose.PDF'nin .NET için "Metinle Programlama" eğitimleri, PDF belgelerinizdeki metinle çalışmak için kapsamlı bir dizi talimat sunar. Metin eklemeyi, yazı tipleri ve stillerle biçimlendirmeyi, mevcut içeriği düzenlemeyi ve metinsel bilgileri çıkarmayı öğreneceksiniz. Eğitimler ayrıca hizalamaları yönetme, metin tabloları ve anahtar kelime araştırması gibi gelişmiş konuları da kapsar. Bu adım adım kaynaklar, Aspose.PDF for .NET ile metni düzenlemenin tüm yönlerinde ustalaşmanıza yardımcı olacaktır.
@@ -79,10 +73,3 @@ Aspose.PDF'nin .NET için "Metinle Programlama" eğitimleri, PDF belgelerinizdek
 | [C# ile Aspose.PDF kullanarak PDF'ye Metin Ekleme](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | Aspose.PDF for .NET kullanarak C# ile PDF dosyalarına metin eklemeyi adım adım öğrenin. |
 | [C# ile OpenAI istemcisi oluşturma ve PDF özeti oluşturma](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | C# kullanarak OpenAI istemcisi oluşturup PDF özetini nasıl oluşturacağınızı öğrenin. |
 | [OpenAI istemcisi oluşturma ve AI ile PDF özetleme](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | C# kullanarak OpenAI istemcisi oluşturup PDF özetini AI ile otomatik oluşturmayı öğrenin. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

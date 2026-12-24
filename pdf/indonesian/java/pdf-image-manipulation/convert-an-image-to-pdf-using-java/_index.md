@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke PDF menggunakan Java
-
 
 ## Perkenalan
 
@@ -99,11 +92,3 @@ Aspose.PDF untuk Java tidak memberlakukan batasan ketat pada ukuran gambar yang 
 ### Bisakah saya melindungi dokumen PDF yang dihasilkan dengan kata sandi?
 
 Ya, Anda dapat menambahkan proteksi kata sandi ke dokumen PDF yang dihasilkan menggunakan Aspose.PDF untuk Java. Lihat dokumentasi pustaka untuk panduan tentang cara menambahkan fitur keamanan ke dokumen PDF Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

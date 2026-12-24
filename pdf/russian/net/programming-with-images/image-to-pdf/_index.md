@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изображение в PDF
 
 ## Введение
@@ -181,11 +175,3 @@ Aspose.PDF поддерживает различные форматы изобр
 
 ### Где я могу получить дополнительную поддержку?
 Если у вас есть какие-либо конкретные вопросы, не стесняйтесь посетить их форум поддержки. [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 문서를 이용한 프로그래밍
 
 이 리소스에는 Aspose.PDF for .NET 라이브러리의 문서 프로그래밍 기능에 대한 튜토리얼이 포함되어 있습니다. Aspose.PDF for .NET 라이브러리를 사용하여 PDF 문서를 프로그래밍 방식으로 생성하고 조작하는 방법을 자세히 설명하는 가이드입니다. 이 튜토리얼은 PDF 문서에 텍스트, 이미지, 표, 그래프 추가, 책갈피, 링크, 주석 사용, 문서에 보안 및 디지털 서명 추가, PDF 문서 크기 및 품질 최적화 등 다양한 주제를 다룹니다. Aspose.PDF for .NET 라이브러리를 사용하여 PDF 문서를 프로그래밍 방식으로 작업하려는 개발자에게 이 튜토리얼은 매우 귀중한 자료입니다.
@@ -63,11 +57,3 @@
 | [Word 문서를 읽고 특정 페이지를 추출하는 방법 – C# 가이드](./how-to-read-word-document-and-extract-specific-page-from-wor/) | Aspose.Words for .NET을 사용하여 Word 문서에서 원하는 페이지를 추출하는 방법을 단계별로 안내합니다. |
 | [Aspose.PDF를 사용하여 C#에서 빈 PDF 사전 만들기](./how-to-create-empty-pdf-dictionary-with-aspose-pdf-in-c/) | Aspose.PDF for .NET을 사용해 C#에서 빈 PDF 사전을 생성하는 방법을 단계별로 안내합니다. |  
 | [Aspose.PDF를 사용하여 빈 PDF 사전 만들기 및 PDF 리소스 편집하기 (C#)](./how-to-create-empty-pdf-dictionary-and-edit-pdf-resources-wi/) | Aspose.PDF를 사용해 빈 PDF 사전을 만들고 PDF 리소스를 편집하는 방법을 단계별로 안내합니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

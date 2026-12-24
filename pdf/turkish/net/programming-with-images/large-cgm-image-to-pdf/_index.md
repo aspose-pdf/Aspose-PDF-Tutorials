@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Büyük CGM Görüntüsünü PDF'ye Dönüştür
 
 ## giriiş
@@ -122,11 +116,3 @@ The [destek forumu](https://forum.aspose.com/c/pdf/10) yardım için harika bir 
 
 ### Aspose.PDF için geçici bir lisans var mı?
 Evet, bir tane alabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) tüm özellik setini değerlendirmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

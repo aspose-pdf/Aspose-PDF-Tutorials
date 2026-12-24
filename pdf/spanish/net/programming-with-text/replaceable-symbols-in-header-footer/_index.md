@@ -7,12 +7,6 @@
 "weight": 320
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Símbolos reemplazables en el encabezado y pie de página
 
 ## Introducción
@@ -213,11 +207,3 @@ Sí, Aspose.PDF le permite especificar diferentes encabezados y pies de página 
 
 ### ¿Cómo ajusto las posiciones del encabezado y pie de página?  
 Puede ajustar los márgenes y las propiedades de alineación para controlar la posición de sus encabezados y pies de página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

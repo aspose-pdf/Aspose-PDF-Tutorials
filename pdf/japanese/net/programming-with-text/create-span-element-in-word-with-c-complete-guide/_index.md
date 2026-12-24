@@ -41,10 +41,6 @@ title: C#でWordにスパン要素を作成する – 完全ガイド
 url: /ja/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Word にスパン要素を作成する – 完全ガイド
 
 Ever needed to **create span element** inside a Word document but weren’t sure where to begin? You’re not alone—many developers hit this snag when they first explore programmatic Word manipulation. In this guide we’ll walk through **how to add span**, position it precisely, and even attach a custom tag, all with clean C# code.
@@ -213,8 +209,3 @@ class Program
 - [Java を使用して PDF に構造要素を追加する](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [Aspose.PDF for Java を使用して PDF にテキストを追加する方法：包括的ガイド](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [Aspose.PDF for Java を使用して PDF にテキストスタンプを追加する方法](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

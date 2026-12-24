@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aprimore campos PDF com Aspose.PDF Facades no .NET: um guia passo a passo
 
 ## Introdução
@@ -202,11 +195,3 @@ A Aspose oferece uma [fórum de suporte](https://forum.aspose.com/c/pdf/10) onde
 - **Licença de compra:** Compre uma licença para acesso a todos os recursos [aqui](https://purchase.aspose.com/buy)
 - **Teste gratuito:** Comece com um teste gratuito para testar os recursos [aqui](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** Obtenha uma licença de teste estendida [aqui](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

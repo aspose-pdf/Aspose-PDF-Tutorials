@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # نقل حقول نموذج PDF في .NET باستخدام Aspose.PDF: دليل خطوة بخطوة
 
 ## مقدمة
@@ -189,12 +182,3 @@ formEditor.Save(outputDir + "/MoveFormField_out.pdf");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 بإتقان هذه المهارات، ستكون جاهزًا للتعامل مع مهام معالجة ملفات PDF بسهولة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

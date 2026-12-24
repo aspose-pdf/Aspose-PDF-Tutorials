@@ -66,11 +66,6 @@ url: /es/java/attachments-embedded-files/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos PDF incrustados con Aspose.PDF para Java
 
 En este tutorial integral aprenderás **cómo extraer pdf** archivos que están incrustados dentro de un documento PDF usando Aspose.PDF para Java. Ya sea que necesites obtener informes suplementarios, fuentes personalizadas o cualquier otro recurso, recorreremos cada paso con explicaciones claras y conversacionales para que puedas automatizar la extracción, incrustar nuevos archivos y agregar adjuntos PDF al estilo java.
@@ -169,12 +164,3 @@ Los portafolios PDF son contenedores que pueden albergar múltiples PDFs y otros
 - [Cómo crear adjuntos PDF incrustados con Aspose.PDF para Java - Guía del desarrollador](/pdf/java/attachments-embedded-files/add-attachments-pdf-aspose-pdf-java/)
 - [Tutorial de Aspose PDF Java: Accede y gestiona archivos incrustados en PDFs](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Extraer archivos incrustados pdf de un portafolio PDF con Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

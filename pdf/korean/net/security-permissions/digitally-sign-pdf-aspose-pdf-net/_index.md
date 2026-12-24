@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 문서에 디지털 서명하는 방법
 
 ## 소개
@@ -188,11 +181,3 @@ PDF 처리 능력을 한 단계 끌어올릴 준비가 되셨나요? 지금 바�
    - 네, 일괄 처리 기술을 사용하여 여러 PDF 파일에 서명 프로세스를 반복적으로 적용할 수 있습니다.
 3. **서명 검증 중에 다양한 유형의 액세스 권한을 어떻게 처리합니까?**
    - 사용 `DocMDPAccessPermissions` 서명된 문서를 검증할 때 다양한 권한 수준을 지정하고 확인합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

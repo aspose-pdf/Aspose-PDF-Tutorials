@@ -31,10 +31,6 @@ title: Asposeで段落PDFを作成：グラフィックを追加しページを�
 url: /ja/net/document-creation/create-paragraph-pdf-aspose-add-graphics-and-insert-page/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 段落 PDF aspose を作成: グラフィックの追加とページへの挿入
 
 既存の PDF を扱う際に **段落 PDF aspose を作成** したい場合は、このガイドが手順を示します。グラフィック PDF の追加、PDF ページへの段落の追加、特定の PDF ページへのアクセスを、C# の数行で実現できます。
@@ -174,8 +170,3 @@ Aspose のページは 0 ベースなので、2 ページ目はインデック�
 - [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
 - [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

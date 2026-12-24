@@ -54,23 +54,11 @@ og_description: AES‑256으로 PDF를 보호하고 사용자는 양식만 작�
 og_image_alt: PDF를 암호화하고 양식 입력만 제한하는 Aspose.Pdf for .NET 코드가 표시된 스크린샷
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET을 사용하여 양식 입력만 허용하도록 PDF 암호화
 이 튜토리얼에서는 Aspose.Pdf for .NET을 사용하여 기존 PDF를 열고, AES‑256 암호화를 적용하며, 보기와 소유자 비밀번호를 설정하고, 문서 권한을 제한하여 수신자가 양식 필드만 입력할 수 있도록 하는 방법을 배웁니다. 이 방법은 콘텐츠를 보호하면서도 사용자가 인터랙티브 양식을 작성하도록 허용해야 할 때 유용합니다. 코드는 각 단계를 차례대로 진행하고 배포 준비가 된 보안 PDF를 저장합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -108,12 +96,3 @@ A: 예. 첫 번째 인자는 제한된 권한을 부여하는 사용자(보기) 
 
 **Q: 소스 PDF가 이미 비밀번호로 보호되어 있다면 어떻게 되나요?**  
 A: Aspose.Pdf는 이미 암호화된 파일을 열려고 할 때 예외를 발생시킵니다; 먼저 기존 비밀번호로 파일을 열어 보호를 제거하거나 수정한 뒤, 새로운 암호화 설정을 적용해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CGM 轉 PDF 文件
 
 ## 介紹
@@ -109,11 +103,3 @@ CGM 代表電腦圖形元文件，一種用於儲存 2D 向量圖形的文件格
 
 ### 如何購買 Aspose.PDF 的授權？
 您可以從 [Aspose購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

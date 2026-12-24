@@ -23,10 +23,6 @@ title: Lettertype uit PDF verwijderen met Aspose – Stapsgewijze handleiding
 url: /nl/net/document-manipulation/remove-font-from-pdf-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder lettertype uit PDF – Complete C# Tutorial
 
 Heb je ooit **lettertype uit PDF** bestanden moeten verwijderen omdat ze je documentgrootte opblazen of omdat je simpelweg niet de juiste licentie hebt? Je bent niet de enige. In veel enterprise‑pipelines groeit de PDF‑payload onnodig wanneer lettertypen ingebed blijven, en het verwijderen ervan kan enkele megabytes van het eindbestand wegnemen.
@@ -253,8 +249,3 @@ In die gevallen, overweeg **compressie** van de lettertypen in plaats van ze te 
 We hebben zojuist een beknopte, productie‑klare manier doorlopen om **lettertype uit PDF** te **verwijderen** met Aspose.Pdf voor .NET. Door het document te laden, de paginabronnen te benaderen, een `DictionaryEditor` te gebruiken, en uiteindelijk het resultaat op te slaan, kun je ongewenste lettertype‑data in enkele seconden verwijderen. Hetzelfde patroon stelt je in staat om **PDF‑resources te bewerken**, **PDF‑lettertypen te verwijderen**, en zelfs **ingebedde lettertypen te verwijderen** over een volledige documentcollectie.
 
 Probeer het op een voorbeeldbestand, pas de lus aan om alle pagina's te dekken, en je zult directe verkleiningen zien zonder de leesbare tekst op te offeren. Heb je vragen over randgevallen of heb je hulp nodig bij lettertype‑substitutie? Laat een reactie achter—veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

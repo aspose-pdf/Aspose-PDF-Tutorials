@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Указать страницу при просмотре
 
 ## Введение
@@ -174,11 +168,3 @@ Aspose.PDF для .NET — это библиотека, которая позв�
 
 ### Существует ли бесплатная пробная версия Aspose.PDF для .NET?
 Да! Вы можете загрузить бесплатную пробную версию Aspose.PDF [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

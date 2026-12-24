@@ -37,10 +37,6 @@ title: Cách tạo client OpenAI và tạo bản tóm tắt PDF bằng C#
 url: /vi/net/document-creation/how-to-create-openai-client-and-generate-pdf-summary-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo client OpenAI và tạo bản tóm tắt PDF bằng C#
 
 Nếu bạn cần **tạo client OpenAI** cho các tác vụ xử lý tài liệu, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, từ đầu đến cuối. Bạn sẽ thấy cách chuyển đổi một tệp PDF thành bản tóm tắt ngắn gọn, lấy bản tóm tắt dưới dạng văn bản thuần và dưới dạng PDF mới, và cuối cùng lưu PDF tóm tắt đó vào đĩa.
@@ -195,16 +191,9 @@ Chạy chương trình sẽ in bản tóm tắt dạng văn bản thuần ra con
 - **Pro tip:** Cache đối tượng `OpenAIClient` trong suốt vòng đời ứng dụng nếu bạn đang tóm tắt nhiều tài liệu. Điều này giảm tải kết nối.  
 - **Cẩn thận với:** Sử dụng temperature trên 0.7 có thể tạo ra chi tiết "hallucinated", điều này là
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

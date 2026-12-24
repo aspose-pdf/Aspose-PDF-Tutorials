@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar un marcador específico en un archivo PDF
 
 ## Introducción
@@ -115,11 +109,3 @@ Puedes iterar a través de `Outlines` colección para encontrar el título del m
 
 ### ¿Dónde puedo obtener soporte para Aspose.PDF?
 Puede obtener ayuda visitando el [Foro de Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

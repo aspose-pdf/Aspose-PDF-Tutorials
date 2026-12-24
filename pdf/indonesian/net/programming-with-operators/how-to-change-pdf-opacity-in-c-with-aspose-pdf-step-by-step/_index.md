@@ -66,10 +66,6 @@ title: Cara mengubah opasitas PDF di C# dengan Aspose.Pdf – panduan langkah de
 url: /id/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah opacity PDF di C# dengan Aspose.Pdf – panduan langkah‑demi‑langkah
 
 Jika Anda perlu **cara mengubah opacity PDF** untuk elemen tertentu, tutorial ini menampilkan solusi lengkap yang dapat dijalankan. Anda akan melihat cara mengedit kamus ExtGState, mengatur opacity untuk stroke dan fill, serta memilih mode blend—semua dengan beberapa baris kode C# yang jelas.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 
 - [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [How to change PDF transparency in C# using Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

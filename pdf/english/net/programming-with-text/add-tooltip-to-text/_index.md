@@ -7,12 +7,6 @@ weight: 90
 url: /net/programming-with-text/add-tooltip-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Tooltip To Text In PDF File
 
 ## Introduction
@@ -185,11 +179,3 @@ Absolutely! Aspose.PDF allows adding various interactive elements like hyperlink
 
 ### Where can I find further documentation on Aspose.PDF?
 You can check out the documentation [here](https://reference.aspose.com/pdf/net/) for more in-depth guidance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

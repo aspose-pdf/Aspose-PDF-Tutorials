@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le lien de destination dans le fichier PDF
 
 ## Introduction
@@ -134,11 +128,3 @@ Vous pouvez trouver une documentation plus complète [ici](https://reference.asp
 
 ### Comment obtenir de l'aide pour Aspose.PDF ?
 Vous pouvez accéder au [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour obtenir de l'aide et des renseignements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

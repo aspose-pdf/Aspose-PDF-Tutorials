@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 高效地从 PDF 中删除特定页面
 
 ## 介绍
@@ -170,12 +163,3 @@ class PdfPageDeleter {
 - **支持论坛**： [Aspose PDF 论坛](https://forum.aspose.com/c/pdf/10)
 
 有了这些资源，您就能在项目中使用 Aspose.PDF for .NET 了。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

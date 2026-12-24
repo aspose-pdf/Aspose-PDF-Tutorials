@@ -22,12 +22,6 @@ title: تحميل مستند PDF C# – دليل كامل لقراءة وتعد�
 url: /ar/net/programming-with-security-and-signatures/load-pdf-document-c-complete-guide-to-reading-and-listing-si/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل مستند PDF C# – كيفية قراءة جميع التوقيعات الرقمية وإدراجها
 
 هل احتجت يومًا إلى **load PDF document C#** فقط لمعرفة من قام بالتوقيع؟ ربما تقوم بتدقيق العقود أو بناء سير عمل يمنع الملفات غير الموقعة. مهما كان السبب، النقطة المؤلمة هي نفسها: لديك ملف PDF، تريد **read PDF signatures**، ولا ترغب في كتابة محلل نصف مكتمل.
@@ -239,8 +233,3 @@ class Program
 ![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
 
 *نص بديل للصورة: مخرجات وحدة التحكم تُظهر أسماء التوقيعات – مثال تحميل مستند PDF C#*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: إضافة الشفافية إلى PDF باستخدام Aspose PDF في C
 url: /ar/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة شفافية إلى PDF باستخدام Aspose PDF في C# – دليل كامل
 
 هل تساءلت يومًا **كيف تضيف شفافية إلى ملفات PDF** دون الحاجة للغوص في صsyntax منخفض المستوى للـ PDF؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة سريعة لجعل الأشكال أو النص شبه شفاف—مثل العلامات المائية، الرسومات المتراكبة، أو تلميحات واجهة المستخدم الخفيفة داخل المستند.  
@@ -241,8 +237,3 @@ class AddTransparencyDemo
 
 ### هل يعمل هذا مع عارضات PDF القديمة؟
 معظم العارضات الحديثة (Adobe Reader, Foxit, Chrome) تدعم مفاتيح الشفافية الأساسية `ca`/`CA`. قد تتجاهب العارضات القديمة جدًا هذه المفاتيح وتعرض الشكل بملء كامل غير شفاف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

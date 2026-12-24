@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF Kullanarak .NET'te Ekran Açıklamalı Etkileşimli PDF'ler
 ## giriiş
 Ekran açıklamaları aracılığıyla video veya ses gibi multimedya içerikleri yerleştirerek statik PDF belgelerinizi dinamik deneyimlere dönüştürün. Bu kapsamlı eğitim, güçlü Aspose.PDF kitaplığını kullanarak .NET'te ekran açıklamalarını nasıl uygulayacağınız konusunda size rehberlik edecektir.
@@ -143,11 +136,3 @@ Dosya yollarının doğru ve erişilebilir olduğundan emin olun. Performans, g�
 - [Ücretsiz Deneme](https://releases.aspose.com/pdf/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

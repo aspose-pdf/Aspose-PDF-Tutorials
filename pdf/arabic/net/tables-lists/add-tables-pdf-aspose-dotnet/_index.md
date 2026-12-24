@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة جداول إلى ملفات PDF باستخدام Aspose.PDF لـ .NET
 ## مقدمة
 هل تواجه صعوبة في إدراج الجداول في مستندات PDF باستخدام .NET؟ سيرشدك هذا الدليل الشامل خلال عملية إضافة الجداول إلى ملفات PDF بسهولة باستخدام Aspose.PDF لـ .NET. سواء كنت مطورًا تُؤتمت إنشاء التقارير أو تحتاج إلى تحسين عرض المستندات، يوفر لك هذا البرنامج التعليمي جميع الأدوات والأفكار اللازمة.
@@ -192,12 +185,3 @@ namespace AsposePdfFeatures
    - نعم، يمكنك تعديل أنماط الحدود والعرض والألوان باستخدام `BorderInfo` فئة لمزيد من التخصيص.
 3. **هل من الممكن إضافة الجداول إلى صفحات متعددة؟**
    - بالتأكيد! يمكنك تكرار ذلك على عدة صفحات وإضافة جداول حسب الحاجة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

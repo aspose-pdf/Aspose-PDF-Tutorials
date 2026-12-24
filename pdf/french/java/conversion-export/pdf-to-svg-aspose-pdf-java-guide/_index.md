@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide de conversion PDF en SVG avec Aspose.PDF pour Java
 
 À l'ère du numérique, convertir efficacement des documents vers différents formats est crucial pour les développeurs et les entreprises. Ce tutoriel vous guide dans la transformation de fichiers PDF en graphiques vectoriels évolutifs (SVG) grâce à **Aspose.PDF pour Java**, améliorant à la fois les performances et l'évolutivité de vos applications.
@@ -133,11 +128,3 @@ Découvrez davantage de fonctionnalités offertes par Aspose.PDF, telles que l'e
 - **Essai gratuit :** [Commencez par un essai gratuit](https://releases.aspose.com/pdf/java/)
 - **Licence temporaire :** [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Prise en charge d'Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

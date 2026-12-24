@@ -20,10 +20,6 @@ title: C#でPDFの署名を読み取る方法 – ステップバイステップ
 url: /ja/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFの署名をC#で読む方法 – 完全ガイド
 
 PDFファイルにすでに埋め込まれている**署名の読み取り方法**を考えたことはありますか？コンプライアンスダッシュボードを構築しているかもしれませんし、データベースに取り込む前に署名済み契約書を監査する必要があるだけかもしれません。良いニュースは、数行のC#コードとAspose.Pdfライブラリを使えば、ファイルから直接署名名を取得でき、手動での検査は不要です。
@@ -223,8 +219,3 @@ C# を使って PDF から **署名の読み取り方法** を解説しました
 次のステップに進みますか？Aspose の `DigitalSignatureUtil` と組み合わせて署名者証明書を抽出したり、署名リストをコンプライアンスダッシュボードに流し込んで未署名契約書をフラグ付けしたりしてみてください。可能性は無限です—**load PDF document C#**、**list PDF signatures**、**get digital signatures PDF** を覚えておけば、素早く監査が行えます。
 
 Happy coding, and may your PDFs always stay securely signed!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

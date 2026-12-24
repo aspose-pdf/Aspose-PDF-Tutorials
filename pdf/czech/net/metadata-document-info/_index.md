@@ -5,12 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukové programy pro metadata PDF a informace o dokumentech pro Aspose.PDF .NET
 
 Naše tutoriály o metadatech a informacích o dokumentech vám ukážou, jak spravovat vlastnosti dokumentů PDF pomocí Aspose.PDF v .NET. Tyto praktické průvodce vás provedou přístupem k standardním metadatům dokumentů a jejich úpravou, vytvářením vlastních polí metadat, implementací metadat XMP a prací se slovníky informací o dokumentech. Každý tutoriál obsahuje podrobné příklady kódu C# pro manipulaci s metadaty v souladu se standardy PDF, což vám pomůže vytvářet aplikace, které zachovávají správnou atribuci a klasifikaci dokumentů.
@@ -66,11 +60,3 @@ Naučte se, jak efektivně nastavit metadata, jako je autor, název a klíčová
 - [Stáhnout Aspose.PDF pro Net](https://releases.aspose.com/pdf/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

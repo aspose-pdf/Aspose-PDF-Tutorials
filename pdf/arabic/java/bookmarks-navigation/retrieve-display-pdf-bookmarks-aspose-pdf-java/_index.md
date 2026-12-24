@@ -53,11 +53,6 @@ url: /ar/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرجاع إشارات PDF في Java باستخدام Aspose.PDF for Java
 
 ## مقدمة
@@ -229,8 +224,3 @@ System.out.println("Color: " + color);
 - [إتقان استخراج وحفظ البيانات الوصفية لملف PDF باستخدام Aspose.PDF for Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)  
 - [كيفية إنشاء إشارات PDF وإدارة التنقل باستخدام Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)  
 - [كيفية استيراد إشارات إلى ملفات PDF باستخدام Aspose.PDF for Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

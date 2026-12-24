@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 取代 PDF 中的表單：綜合指南
 
 ## 介紹
@@ -207,11 +200,3 @@ Install-Package Aspose.PDF
 
 4. **如果我的文件太大而無法有效處理，我該怎麼辦？**
    - 考慮拆分文檔或透過僅處理必要的頁面來優化程式碼。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

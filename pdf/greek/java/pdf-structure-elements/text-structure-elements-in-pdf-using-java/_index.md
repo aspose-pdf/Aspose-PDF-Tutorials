@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία Δομής Κειμένου σε PDF χρησιμοποιώντας Java
-
 
 ## Εισαγωγή στα στοιχεία δομής κειμένου σε PDF χρησιμοποιώντας Java
 
@@ -138,11 +131,3 @@ table.setColumnWidths("100 100");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και πόρους για το Aspose.PDF για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.PDF για Java στον ιστότοπο: [εδώ](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

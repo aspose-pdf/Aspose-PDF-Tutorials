@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en HTML-ordnad lista till en PDF med Aspose.PDF för Java
 ## Introduktion
 Att skapa dynamiska och visuellt tilltalande PDF-dokument är viktigt i dagens digitala landskap. Den här handledningen guidar dig genom processen att lägga till en HTML-ordnad lista i ett nytt PDF-dokument med Aspose.PDF för Java, vilket förbättrar ditt dokumentationsarbetsflöde.
@@ -111,11 +106,3 @@ Försök att implementera den här lösningen i ditt nästa projekt! Utforska ol
 - **Köpa**: [Köp Aspose-licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Prova Aspose gratis](https://releases.aspose.com/pdf/java/)
 - **Tillfällig licens**: [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

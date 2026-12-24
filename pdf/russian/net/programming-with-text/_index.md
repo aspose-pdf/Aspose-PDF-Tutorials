@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программирование с использованием текста
 
 Учебники Aspose.PDF "Программирование с текстом" для .NET предлагают полный набор инструкций по работе с текстом в ваших PDF-документах. Вы узнаете, как добавлять текст, форматировать его с помощью шрифтов и стилей, редактировать существующий контент и извлекать текстовую информацию. Учебники также охватывают такие сложные темы, как управление выравниванием, текстовые таблицы и исследование ключевых слов. Эти пошаговые ресурсы помогут вам освоить все аспекты работы с текстом с помощью Aspose.PDF для .NET.
@@ -78,11 +72,3 @@
 | [Добавить нумерацию Бейтса в PDF с помощью Aspose.PDF на C#](./add-bates-numbering-to-pdf-using-aspose-pdf-in-c/) | Узнайте, как добавить нумерацию Бейтса в PDF с помощью Aspose.PDF на C#. |
 | [Как создать клиент OpenAI и сгенерировать резюме PDF в C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | Узнайте, как использовать OpenAI API для создания резюме PDF-файла с помощью C#. |
 | [Как создать клиент OpenAI и суммировать PDF с помощью ИИ](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | Узнайте, как создать клиент OpenAI и автоматически генерировать резюме PDF-файлов с помощью искусственного интеллекта в Aspose.PDF для .NET. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

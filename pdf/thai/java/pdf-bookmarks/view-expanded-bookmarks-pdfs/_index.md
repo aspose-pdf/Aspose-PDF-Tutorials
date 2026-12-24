@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดูบุ๊กมาร์กขยายใน PDF
-
 
 ## การแนะนำ
 
@@ -90,11 +83,3 @@ pdfDocument.save("output.pdf");
 ### มี Aspose.PDF เวอร์ชันทดลองใช้สำหรับ Java หรือไม่
 
 ใช่ คุณสามารถทดลองใช้ Aspose.PDF สำหรับ Java เวอร์ชันทดลองใช้ฟรีได้ก่อนตัดสินใจซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

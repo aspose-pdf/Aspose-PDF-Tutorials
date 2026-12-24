@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ختم نصي في ملف PDF
 
 ## مقدمة
@@ -165,11 +159,3 @@ Console.WriteLine("\nText stamp added successfully.\nFile saved at " + dataDir);
 
 ### أين يمكنني العثور على الدعم لـ Aspose.PDF؟
 يتوفر الدعم لـ Aspose.PDF على [منتدى الدعم](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

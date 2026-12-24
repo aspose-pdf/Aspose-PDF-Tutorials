@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een PDF met tabellen met Aspose.PDF
 
 Met Aspose.PDF voor .NET kunnen ontwikkelaars programmatisch PDF-documenten genereren met uitgebreide functies zoals het maken van tabellen, pagina-opmaak en meer. In deze tutorial leert u hoe u een PDF met tabellen maakt, marges instelt en meerdere tabellen op verschillende pagina's invoegt. Of u nu gestructureerde rapporten, facturen of datatabellen nodig hebt, deze handleiding helpt u efficiënt aan de slag te gaan.  
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/tables/render-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies:  
 Om Aspose.PDF voor .NET te gebruiken, volgt u deze stappen:  
 
@@ -41,11 +30,3 @@ Om Aspose.PDF voor .NET te gebruiken, volgt u deze stappen:
 ## Voor meer informatie:  
 [Aspose.PDF voor .NET-documentatie](https://docs.aspose.com/pdf/net/)  
 [Aspose.PDF voor .NET API-referentie](https://reference.aspose.com/pdf/net/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

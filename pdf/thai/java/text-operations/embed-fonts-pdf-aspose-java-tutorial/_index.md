@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีฝังฟอนต์ในไฟล์ PDF โดยใช้ Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ doc.save(outputDir + "/FormFontEmbedded_output.pdf");
 - **สนับสนุน**- [ฟอรั่ม PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมรับมือกับความท้าทายต่างๆ และสำรวจความสามารถอันมากมายของ Aspose.PDF สำหรับ Java สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 將 XFDF 註解匯入 PDF
 
 ## 介紹
@@ -178,11 +171,3 @@ public class ImportAnnotationsFromXFDF
 - **免費試用**：免費試用以下功能 [下載頁面](https://releases。aspose.com/pdf/net/).
 - **臨時執照**：取得臨時許可證，以便延長測試時間 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援**：如有任何疑問或問題，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

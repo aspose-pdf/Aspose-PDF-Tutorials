@@ -19,10 +19,6 @@ title: Edit Transparansi PDF di C# – Panduan Langkah demi Langkah
 url: /id/net/advanced-features/edit-pdf-transparency-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Transparansi PDF – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **mengedit transparansi PDF** tetapi tidak yakin harus mulai dari mana? Anda bukan satu‑satunya—banyak pengembang menemui kebuntuan saat mencoba membuat bagian‑bagian PDF menjadi semi‑transparent tanpa menulis ulang seluruh file. Kabar baiknya? Dengan Aspose.Pdf Anda dapat menyesuaikan opacity dan blend mode langsung di kamus sumber daya, lalu **menyimpan PDF yang telah dimodifikasi** hanya dengan beberapa baris kode.
@@ -178,8 +174,3 @@ Topik‑topik ini memperluas teknik inti dan membuat alur kerja PDF Anda lebih e
 ---
 
 *Selamat coding! Jika mengalami kendala, silakan tinggalkan komentar di bawah atau lihat referensi API Aspose.Pdf untuk penjelasan lebih mendalam.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

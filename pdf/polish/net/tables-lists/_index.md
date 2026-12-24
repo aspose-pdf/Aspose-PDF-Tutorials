@@ -5,20 +5,12 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące tabel i list PDF dla Aspose.PDF .NET
 
 Dowiedz się, jak tworzyć dobrze ustrukturyzowane dokumenty PDF dzięki naszym samouczkom Aspose.PDF .NET dla tabel i list. Te szczegółowe przewodniki pokazują, jak tworzyć i formatować tabele, wdrażać listy i treści punktowane, wyodrębniać dane tabelaryczne i programowo zarządzać stylami tabel. Każdy samouczek zawiera działające przykłady kodu C#, które pokazują, jak tworzyć profesjonalne dokumenty PDF ze spójnym formatowaniem i ustrukturyzowaną treścią, która zwiększa czytelność i prezentację danych.
 
 ## Dostępne samouczki
 
-
-{{< tutorial-card link="./style-table-cells/" title="Dostosuj tło, obramowania i wypełnienie komórek tabeli w PDF‑ach za pomocą Aspose.Pdf dla .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
 ### [Dodaj uporządkowaną listę HTML do pliku PDF za pomocą Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 Samouczek dotyczący kodu dla Aspose.PDF Net
 
@@ -98,11 +90,3 @@ Samouczek dotyczący kodu dla Aspose.PDF Net
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

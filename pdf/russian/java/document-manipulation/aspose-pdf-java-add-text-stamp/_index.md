@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить текстовый штамп в PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -182,11 +177,3 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TextStamp_All_Pages_output.pdf");
 - **Скачать:** [Получить Aspose.PDF для Java](https://releases.aspose.com/pdf/java/)
 - **Покупка:** [Купить лицензию](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начните с бесплатной пробной версии](https://releases.aspose.com/pdf/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

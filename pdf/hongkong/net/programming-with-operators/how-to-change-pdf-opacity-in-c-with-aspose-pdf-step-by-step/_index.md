@@ -62,10 +62,6 @@ title: 如何在 C# 中使用 Aspose.Pdf 更改 PDF 透明度 – 逐步指南
 url: /zh-hant/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspose-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 使用 Aspose.Pdf 調整 PDF 不透明度 – 步驟說明指南
 
 如果您需要 **how to change PDF opacity**（調整 PDF 不透明度）於特定元素，本教學提供完整、可執行的解決方案。您將看到如何編輯 ExtGState 字典、設定筆畫與填充的不透明度，並選擇混合模式——全部只需幾行清晰的 C# 程式碼。
@@ -245,8 +241,3 @@ var fillOpacity = ((CosPdfNumber)gs["ca"]).Value; // Should be 0.5
 
 - [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
 - [How to change PDF transparency in C# using Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

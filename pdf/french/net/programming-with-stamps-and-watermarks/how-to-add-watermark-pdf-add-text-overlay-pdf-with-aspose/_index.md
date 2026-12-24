@@ -44,10 +44,6 @@ title: Comment ajouter un filigrane à un PDF – Ajouter une superposition de t
 url: /fr/net/programming-with-stamps-and-watermarks/how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un filigrane PDF – Ajouter une superposition de texte PDF avec Aspose
 
 Vous vous êtes déjà demandé **comment ajouter un filigrane PDF** sans devoir chercher un éditeur lourd ? Vous n'êtes pas le seul. Dans de nombreux projets—pensez à la génération automatisée de rapports ou au traitement par lots de factures—un filigrane discret ou une superposition de texte personnalisée peut faire la différence entre un livrable professionnel et un amas désordonné de pages.
@@ -267,8 +263,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment ajouter et aligner des tampons texte dans les PDF avec Aspose.PDF for .NET \| Filigranes & arrière‑plans](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
 - [Comment ajouter un filigrane image rotatif aux PDF avec Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
 - [Comment ajouter un tampon texte à un PDF avec Aspose.PDF .NET : Guide complet](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

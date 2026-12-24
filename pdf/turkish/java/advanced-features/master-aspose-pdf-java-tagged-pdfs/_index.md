@@ -46,10 +46,6 @@ url: /tr/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspise.PDF for Java ile Etiketli PDF Nasıl Oluşturulur
 
 Bu öğreticide Aspose.PDF for Java kullanarak **etiketli PDF** dosyalarının nasıl oluşturulacağını öğreneceksiniz. Etiketleme, ekran okuyucularının yorumlayabileceği mantıksal bir yapı ekler; bu sayede PDF/UA uyumluluğunu karşılayabilir, PDF dilini ayarlayabilir ve tam erişilebilir bir belge için başlıklar ve paragraflar gömebilirsiniz. Süreci adım adım inceleyelim.
@@ -215,10 +211,3 @@ Büyük PDF'lerle (500 MB'a kadar) çalışırken:
 - [Aspose.PDF for Java Kullanarak Etiketli PDF'ler Oluşturma ve Yönetme: Belgelerinizde Erişilebilirliği Artırın](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 - [Aspose.PDF for Java ile Görseller İçeren Erişilebilir PDF'ler Oluşturma: Etiketli PDF Oluşturma İçin Tam Kılavuz](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
 - [Aspose.PDF for Java Kullanarak PDF'lerde Erişilebilir Etiketli Tablolar Oluşturma](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

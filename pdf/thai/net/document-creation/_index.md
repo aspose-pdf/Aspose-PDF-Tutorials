@@ -5,20 +5,11 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการสร้างเอกสาร PDF ด้วย Aspose.PDF สำหรับ .NET
 
 บทช่วยสอนการสร้างเอกสารของเรามีคำแนะนำที่ครอบคลุมสำหรับการสร้างไฟล์ PDF ด้วยโปรแกรมใน .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนเหล่านี้เพื่อเรียนรู้วิธีการสร้างเอกสาร PDF ตั้งแต่ต้น ใช้เทมเพลต แปลงจากรูปแบบอื่น และนำคุณสมบัติระดับเอกสารไปใช้ บทช่วยสอนในทางปฏิบัติเหล่านี้ประกอบด้วยตัวอย่างโค้ดที่สมบูรณ์สำหรับสถานการณ์การสร้างเอกสารต่างๆ ช่วยให้คุณสร้างความสามารถในการสร้าง PDF ที่แข็งแกร่งในแอปพลิเคชัน .NET ของคุณได้
 
 ## บทช่วยสอนที่พร้อมใช้งาน
-
-{{< tutorial-card link="./create-pdf-x-3-document/" title="สร้างเอกสาร PDF/X‑3 ที่มีสามหน้าโดยใช้ Aspose.Pdf for .NET" imgSrc="./create-pdf-x-3-document/images/thumb.png" >}}
-{{< tutorial-card link="./how-to-create-openai-client-and-generate-pdf-summary-in-c/" title="วิธีสร้างไคลเอนต์ OpenAI และสร้างสรุป PDF ด้วย C#" imgSrc="./how-to-create-openai-client-and-generate-pdf-summary-in-c/images/thumb.png" >}}
 
 ### [สร้างหนังสือ PDF โดยใช้ Aspose.PDF สำหรับ .NET: คำแนะนำทีละขั้นตอน](./aspose-pdf-net-create-booklets-tutorial/)
 เรียนรู้วิธีสร้างหนังสือ PDF แบบมืออาชีพด้วย Aspose.PDF สำหรับ .NET บทช่วยสอนนี้ครอบคลุมถึงการตั้งค่า การใช้งาน และแอปพลิเคชันจริง
@@ -73,7 +64,6 @@
 
 ### [หลักการสร้าง PDF ที่แท็กด้วย Aspose.PDF สำหรับ .NET: คู่มือครอบคลุมเกี่ยวกับการเข้าถึงและ SEO](./master-tagged-pdf-creation-aspose-pdf-dotnet/)
 เรียนรู้วิธีสร้าง PDF ที่แท็กไว้อย่างเข้าถึงได้และมีโครงสร้างที่ดีโดยใช้ Aspose.PDF สำหรับ .NET คู่มือนี้ครอบคลุมถึงการตั้งค่าคุณสมบัติของเอกสาร การเพิ่มลิงก์ และการฝังรูปภาพ
-
 
 ### [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า รูปร่างและบันทึก](./create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 เรียนรู้วิธีเพิ่มหน้า รูปร่างและบันทึกไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET
@@ -135,11 +125,3 @@
 - [ดาวน์โหลด Aspose.PDF สำหรับ Net](https://releases.aspose.com/pdf/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Tạo tài liệu PDF C# – Hướng dẫn đầy đủ với văn bản
 url: /vi/net/programming-with-tagged-pdf/create-pdf-document-c-full-guide-with-tagged-text-and-positi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tài liệu PDF C# – Hướng dẫn đầy đủ với Văn bản Đánh dấu và Định vị
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create PDF document C#** mà không chỉ đẹp mắt mà còn có cấu trúc phù hợp cho khả năng truy cập? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần thêm một trang trống pdf, nhúng nội dung được đánh dấu, và định vị chính xác văn bản — tất cả trong một lần.
@@ -183,8 +179,3 @@ Chúc lập trình vui vẻ!
 
 - [Tạo Tài liệu PDF với Aspose.PDF – Thêm Trang, Hình dạng & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Tạo PDF Đánh dấu với Aspose.PDF cho .NET&#58; Hướng dẫn đầy đủ để Nâng cao Khả năng Truy cập và Cấu trúc Tài liệu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

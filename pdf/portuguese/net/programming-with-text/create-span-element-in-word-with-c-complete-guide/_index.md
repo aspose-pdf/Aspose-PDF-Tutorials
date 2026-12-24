@@ -45,10 +45,6 @@ title: Criar elemento Span no Word com C# – Guia completo
 url: /pt/net/programming-with-text/create-span-element-in-word-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Elemento Span no Word com C# – Guia Completo
 
 Já precisou **criar um elemento span** dentro de um documento Word, mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores encontram esse obstáculo ao explorar a manipulação programática do Word pela primeira vez. Neste guia, vamos percorrer **como adicionar um span**, posicioná‑lo com precisão e até anexar uma tag personalizada, tudo com código C# limpo.
@@ -213,8 +209,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Add Structure Element into Element in PDF using Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
 - [How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
 - [How to Add Text Stamps to PDFs Using Aspose.PDF for Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

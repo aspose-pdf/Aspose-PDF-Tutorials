@@ -40,12 +40,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF Java – إضافة تعليقات توضيحية باستخدام Aspose.PDF
 
 إذا كنت تبحث عن **إضافة تعليقات توضيحية إلى ملفات PDF** برمجيًا، فقد وصلت إلى المكان الصحيح. في هذا الدليل سنستعرض لماذا Aspose.PDF for Java هو الخيار الأفضل لمعالجة PDF، وسنوضح لك كيفية البدء بسرعة، ونشير إلى الدروس المتعمقة التي تغطي كل شيء من إنشاء ملفات PDF إلى تطبيق التوقيعات الرقمية.
@@ -222,17 +216,8 @@ weight: 10
 ### [تحسين الأداء](./performance-optimization/)
 دروس خطوة بخطوة لتحسين استهلاك الذاكرة، تحسين سرعة المعالجة، ومعالجة ملفات PDF الكبيرة مع Aspose.PDF for Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [PDF Document Manipulation Tutorials for Aspose.PDF Java](/pdf/java/document-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

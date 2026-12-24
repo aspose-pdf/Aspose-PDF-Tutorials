@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 Aspose PDF 对 PDF 进行脱敏处理 – 完整�
 url: /zh/net/document-manipulation/how-to-redact-pdf-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose PDF 在 C# 中编辑 PDF – 完整指南
 
 有没有想过 **如何编辑 PDF** 文件而不费吹灰之力？也许你收到的合同里隐藏了一个机密徽标，或者报告中仍然显示着需要擦除的占位图像。此时，你会希望有一种可靠的、可编程的方式来删除这些内容——无需手动使用 Acrobat 的向导。
@@ -240,8 +236,3 @@ foreach (Page page in pdfDocument.Pages)
 - 在编辑后 **嵌入水印**，标记为 “已清理”。
 
 动手试一试，根据自己的文件调整图像名称逻辑吧，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

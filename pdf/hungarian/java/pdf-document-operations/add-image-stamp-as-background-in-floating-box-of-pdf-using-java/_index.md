@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képbélyegző hozzáadása háttérként PDF lebegő dobozában Java használatával
-
 
 ## Bevezetés a képbélyegzőkbe
 
@@ -114,11 +107,3 @@ Természetesen! A képbélyegzők mellé szövegbélyegzőket is hozzáadhat, ho
 ### Hol találok további példákat és dokumentációt az Aspose.PDF for Java-hoz?
 
 Átfogó dokumentációt és példákat az Aspose.PDF for Java dokumentációs oldalán talál: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

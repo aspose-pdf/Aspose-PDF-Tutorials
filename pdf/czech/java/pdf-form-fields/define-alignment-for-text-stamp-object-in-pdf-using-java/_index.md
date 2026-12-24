@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definování zarovnání pro objekt textového razítka v PDF pomocí Javy
-
 
 ## Zavedení
 
@@ -117,11 +110,3 @@ Písmo a barvu textového razítka můžete změnit konfigurací vlastností jeh
 ### Jsou k dispozici nějaké pokročilé možnosti zarovnání?
 
 Ano, Aspose.PDF pro Javu nabízí pokročilé možnosti zarovnání, včetně centrování textových razítek vodorovně i svisle, zarovnání k určitým okrajům a další. Prohlédněte si dokumentaci s podrobnými příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

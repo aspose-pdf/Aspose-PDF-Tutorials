@@ -25,10 +25,6 @@ title: Crea una pagina PDF vuota – Guida completa per aggiungere, ritagliare e
 url: /it/net/programming-with-images/create-blank-pdf-page-full-guide-to-adding-cropping-resizing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una Pagina PDF Vuota – Tutorial Completo C#
 
 Ti è mai capitato di **creare una pagina PDF vuota** e poi aggiungere un’immagine, senza sapere da dove cominciare? Non sei il solo. In molte applicazioni reali—pensiamo a fatture, cataloghi di prodotti o generatori rapidi di report—ti troverai a dover avere una tela PDF fresca, inserire un’immagine, magari ritagliarla, e infine regolarne le dimensioni.  
@@ -263,8 +259,3 @@ Come passo successivo, potresti esplorare l’aggiunta di annotazioni di testo, 
 Hai qualche variante di cui sei curioso? Lascia un commento e continuiamo la conversazione. Buon coding!  
 
 ![Crea una pagina PDF vuota con immagine ritagliata usando C#](https://example.com/placeholder-image.png "Crea una pagina PDF vuota con immagine ritagliata usando C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

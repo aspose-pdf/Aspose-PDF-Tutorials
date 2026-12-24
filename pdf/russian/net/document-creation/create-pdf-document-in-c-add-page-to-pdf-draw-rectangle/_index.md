@@ -23,10 +23,6 @@ title: Создание PDF‑документа на C# – добавлени�
 url: /ru/net/document-creation/create-pdf-document-in-c-add-page-to-pdf-draw-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF‑документа в C# – Добавление страницы в PDF и рисование прямоугольника
 
 Когда‑то вам нужно **создать pdf‑документ** в C#, но вы не знаете, с чего начать? Вы не одиноки — большинство разработчиков сталкиваются с этой проблемой, когда впервые берутся за программную генерацию PDF. Хорошая новость: с Aspose.Pdf вы можете за несколько строк кода создать PDF, добавить страницу в pdf, нарисовать прямоугольник и сохранить pdf в файл.
@@ -214,8 +210,3 @@ class Program
 Мы рассмотрели всё, что нужно для **создания pdf‑документа** в C# с помощью Aspose.Pdf: инициализацию документа, **добавление страницы в pdf**, рисование прямоугольника через **как добавить прямоугольник** и, наконец, **сохранение pdf в файл**. Полный пример работает «из коробки», а приведённые советы помогут избежать самых распространённых проблем.
 
 Попробуйте
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

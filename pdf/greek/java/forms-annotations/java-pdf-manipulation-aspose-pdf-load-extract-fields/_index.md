@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Χειρισμός PDF σε Java: Φόρτωση και εξαγωγή πεδίων χρησιμοποιώντας το Aspose.PDF για Java
 ## Εισαγωγή
 Διαχειριστείτε εύκολα έγγραφα PDF στις εφαρμογές Java σας, εξάγοντας συγκεκριμένα δεδομένα, αυτοματοποιώντας την επεξεργασία φορμών ή αποκτώντας πρόσβαση σε περιεχόμενο με δομημένο τρόπο. Αυτός ο οδηγός θα σας δείξει πώς να αξιοποιήσετε τη δύναμη του Aspose.PDF για Java, καθιστώντας αυτές τις εργασίες απρόσκοπτες.
@@ -131,11 +126,3 @@ Field[] fields = form.getFieldsInRect(rectangle);
 - [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 Αξιοποιώντας το Aspose.PDF, μπορείτε να απλοποιήσετε σημαντικά τις εργασίες χειρισμού PDF στις εφαρμογές Java που χρησιμοποιείτε. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

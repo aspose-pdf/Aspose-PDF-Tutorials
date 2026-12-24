@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как конвертировать файлы CGM в PDF с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -181,12 +174,3 @@ doc.Save(outputDir + "TECHDRAW_out.pdf");
 - **Форум поддержки**: [Поддержка сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Мы надеемся, что это руководство поможет вам эффективно использовать возможности Aspose.PDF. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

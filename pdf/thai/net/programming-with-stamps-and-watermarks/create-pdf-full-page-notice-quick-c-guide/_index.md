@@ -22,10 +22,6 @@ title: สร้างประกาศเต็มหน้า PDF – คู�
 url: /th/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการแจ้งเตือนเต็มหน้า PDF – คู่มือสั้น C#
 
 ต้องการ **สร้างการแจ้งเตือนเต็มหน้า PDF** อย่างรวดเร็วหรือไม่? ในบทแนะนำนี้เราจะพาคุณผ่านการเพิ่มข้อความโอเวอร์เลย์ขนาดใหญ่ลงบนหน้า PDF ใด ๆ ด้วย C#  
@@ -190,8 +186,3 @@ class Program
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองผสานเทคนิคนี้กับข้อมูลแบบไดนามิก—ดึงข้อความแจ้งเตือนจากฐานข้อมูล, ใช้สีต่าง ๆ ตามแผนก, หรือสร้างชุด PDF ที่มีตราเป็นจำนวนมากพร้อมกัน ความเป็นไปได้ไม่มีที่สิ้นสุด และรูปแบบที่คุณเพิ่งเรียนรู้จะช่วยคุณได้ในทุกกรณี
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมกดไลค์, แชร์ให้ทีมงาน, หรือแสดงความคิดเห็นพร้อมตัวอย่างของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -82,11 +82,6 @@ url: /pl/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksport zakładek PDF do XML przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -268,17 +263,8 @@ A: API natywnie eksportuje do XML; jednak możesz przekształcić wygenerowany X
 **Tested With:** Aspose.PDF 24.11 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Samouczek Aspose PDF Java – Rozszerz zakładki PDF przy użyciu Aspose.PDF](/pdf/java/bookmarks-navigation/expand-pdf-bookmarks-aspose-java/)
 - [Pobierz zakładki PDF w Javie przy użyciu Aspose.PDF – Pełny przewodnik](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Jak zaktualizować zakładki PDF przy użyciu Aspose.PDF dla Javy: Przewodnik krok po kroku](/pdf/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestimmte Seite abrufen
 
 ## Einführung
@@ -142,11 +136,3 @@ Ja, das können Sie. Mit Aspose.PDF können Sie PDF-Seiten in verschiedene Bildf
 
 ### Gibt es eine Begrenzung für die Anzahl der Seiten, die ich extrahieren kann?  
 Nein, es gibt keine Begrenzung für die Anzahl der Seiten, die Sie extrahieren oder mit denen Sie arbeiten können, solange Ihre Lizenz dies unterstützt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

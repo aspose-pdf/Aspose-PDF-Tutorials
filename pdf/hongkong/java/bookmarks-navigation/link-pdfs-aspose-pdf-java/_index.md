@@ -57,11 +57,6 @@ url: /zh-hant/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 為 PDF 添加連結 – 快速指南
 
 在當今的數位環境中，**adding link to PDF** 檔案的程式化操作對於建立可引導讀者瀏覽相關資源的互動文件至關重要。本 **aspose pdf tutorial java** 將完整示範如何嵌入可開啟另一個 PDF 的超連結，並提供設定步驟、程式流程與最佳實踐建議。無論您是製作法律簡報、研究報告，或是 e‑learning 模組，以下步驟都能協助您提供流暢的導覽體驗。
@@ -209,12 +204,3 @@ A: 保持函式庫為最新版本，盡可能重複使用 `Document` 物件，�
 - [Aspose PDF Java Tutorial - Extract Hyperlinks from a PDF](/pdf/java/bookmarks-navigation/extract-hyperlinks-pdf-aspose-java/)
 - [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [How to Add Page Numbers to PDFs Using Aspose.PDF for Java: A Complete Guide](/pdf/java/document-manipulation/add-page-numbers-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

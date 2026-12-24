@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ersätter du den första förekomsten av text i en PDF med Aspose.PDF för .NET
 
 ## Introduktion
@@ -172,12 +165,3 @@ A: Granska sökkriterierna, se till att du använder rätt version av Aspose.PDF
 - **Supportforum**: [Ställ frågor här](https://forum.aspose.com/c/pdf/10)
 
 Ge dig ut på din PDF-behandlingsresa med Aspose.PDF för .NET och effektivisera dokumenthanteringen i dina applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

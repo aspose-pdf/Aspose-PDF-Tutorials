@@ -6,12 +6,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البرمجة باستخدام النص
 
 تقدم دروس Aspose.PDF التعليمية "البرمجة باستخدام النصوص" لـ .NET مجموعة شاملة من التعليمات للتعامل مع النصوص في مستندات PDF. ستتعلم كيفية إضافة نص، وتنسيقه باستخدام الخطوط والأنماط، وتعديل المحتوى الحالي، واستخراج المعلومات النصية. كما تغطي الدروس مواضيع متقدمة مثل إدارة المحاذاة، وجداول النصوص، والبحث عن الكلمات المفتاحية. ستساعدك هذه الموارد المفصلة خطوة بخطوة على إتقان جميع جوانب التعامل مع النصوص باستخدام Aspose.PDF لـ .NET.
@@ -78,11 +72,3 @@
 | [كيفية إضافة نص إلى PDF باستخدام Aspose.PDF في C#](./how-to-add-text-pdf-with-aspose-pdf-in-c/) | تعلم كيفية إضافة نص إلى ملفات PDF باستخدام Aspose.PDF في C# خطوة بخطوة. |
 | [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF باستخدام C#](./how-to-create-openai-client-and-generate-a-pdf-summary-in-c/) | تعلم كيفية إنشاء عميل OpenAI وتوليد ملخص لمستند PDF باستخدام C# خطوة بخطوة. |
 | [كيفية إنشاء عميل OpenAI وتلخيص PDF باستخدام الذكاء الاصطناعي](./how-to-create-openai-client-and-summarize-pdf-with-ai/) | تعلم كيفية إنشاء عميل OpenAI وتلخيص ملف PDF باستخدام الذكاء الاصطناعي في C#. دليل خطوة بخطوة. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

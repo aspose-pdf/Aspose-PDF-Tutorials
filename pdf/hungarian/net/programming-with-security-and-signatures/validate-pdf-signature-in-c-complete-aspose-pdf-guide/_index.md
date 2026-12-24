@@ -54,10 +54,6 @@ title: PDF-aláírás ellenőrzése C#‑ban – teljes Aspose.Pdf útmutató
 url: /hu/net/programming-with-security-and-signatures/validate-pdf-signature-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláírás ellenőrzése C#-ban – teljes Aspose.Pdf útmutató
 
 Ha **PDF aláírást** kell **ellenőrizned** egy .NET alkalmazásban, ez a tutorial pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **ellenőrizd a PDF digitális aláírást** az Aspose.Pdf használatával, hogyan válaszd ki a megfelelő hash algoritmust, és hogyan **ellenőrizd a PDF aláírás érvényességét** egy vagy több aláírás esetén.
@@ -255,9 +251,3 @@ Ezeknek a kiegészítőknek a elsajátításával egy egyszerű ellenőrző szkr
 ## Mit érdemes legközelebb tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

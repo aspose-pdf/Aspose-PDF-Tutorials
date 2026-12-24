@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitaal ondertekenen met tijdstempel in PDF-bestand
 
 ## Invoering
@@ -149,11 +143,3 @@ Als het wachtwoord onjuist is, ontvangt u een uitzondering. Zorg er dus voor dat
 
 ### Kan ik de handtekening onzichtbaar maken?  
 Ja, je mag passeren `false` naar de `Sign` zichtbaarheidsparameter van de methode om de handtekening onzichtbaar te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come convalidare i documenti PDF per la conformità PDF/A-1b utilizzando Aspose.PDF per Java
 
 ## Introduzione
@@ -156,11 +151,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.PDF, si consiglia di sper
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Intraprendi il tuo viaggio per padroneggiare la convalida PDF con Aspose.PDF per Java e migliora subito l'affidabilità dei tuoi documenti digitali!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

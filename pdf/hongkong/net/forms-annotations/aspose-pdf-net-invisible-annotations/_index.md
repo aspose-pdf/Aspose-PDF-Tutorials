@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF .NET 建立和管理 PDF 中的隱形註釋
 
 ## 介紹
@@ -178,11 +171,3 @@ doc.Save(dataDir);
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 透過本指南，您可以使用 Aspose.PDF for .NET 將不可見註解合併到您的 PDF 處理任務中。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

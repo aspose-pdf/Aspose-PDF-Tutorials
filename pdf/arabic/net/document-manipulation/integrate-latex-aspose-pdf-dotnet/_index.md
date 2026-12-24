@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.PDF .NET: دمج LaTeX بسلاسة في جداول وخلايا PDF
 ## مقدمة
 إنشاء مستندات PDF احترافية وديناميكية أمرٌ ضروري، خاصةً عندما يتعلق الأمر بمحتوى معقد كالتعابير الرياضية والصيغ العلمية. سيرشدك هذا الدليل إلى كيفية دمج LaTeX بسلاسة في ملفات PDF باستخدام مكتبة Aspose.PDF القوية لـ .NET. باتباع هذا الدليل، ستتمكن من تحسين مستندات PDF الخاصة بك من خلال دمج نص LaTeX في الجداول والخلايا، مما يجعلها أكثر إفادة وجاذبية بصريًا.
@@ -148,11 +141,3 @@ document.Save("YOUR_DOCUMENT_DIRECTORY/LatextScriptInPdf_withTable_out.pdf");
    - قم بتحسين المحتوى قبل تضمينه وإدارة الموارد بعناية.
 4. **ما هي أنواع محتوى LaTeX التي يمكن دمجها؟**
    - أي نص بتنسيق LaTeX، بما في ذلك التعبيرات الرياضية والرموز العلمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

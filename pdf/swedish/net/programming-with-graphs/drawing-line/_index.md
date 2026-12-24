@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ritningslinje
 
 ## Introduktion
@@ -155,11 +149,3 @@ Ja, du kan lägga till text genom att skapa `TextFragment` föremål och placera
 
 ### Vad händer om jag vill lägga till rader i en befintlig PDF istället för att skapa en ny?
 Du kan ladda en befintlig PDF med hjälp av `Document` och använd sedan liknande metoder för att lägga till rader på befintliga sidor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

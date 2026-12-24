@@ -5,20 +5,11 @@ weight: 6
 url: "/net/tables-lists/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Tables and Lists Tutorials for Aspose.PDF .NET
 
 Learn how to create well-structured PDF documents with our Aspose.PDF .NET tutorials for tables and lists. These detailed guides demonstrate how to create and format tables, implement lists and bulleted content, extract tabular data, and manage table styles programmatically. Each tutorial includes working C# code examples that show how to create professional PDF documents with consistent formatting and structured content that enhances data readability and presentation.
 
 ## Available Tutorials
-
-{{< tutorial-card link="./style-table-cells/" title="Customize Table Cell Background, Borders, and Padding in PDFs with Aspose.Pdf for .NET" imgSrc="./style-table-cells/images/thumb.png" >}}
-
 
 ### [Add HTML Ordered List to PDF with Aspose.PDF .NET](./add-html-ordered-list-pdf-aspose-net/)
 A code tutorial for Aspose.PDF Net
@@ -99,11 +90,3 @@ A code tutorial for Aspose.PDF Net
 - [Download Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

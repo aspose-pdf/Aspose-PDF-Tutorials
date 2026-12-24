@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد بيانات XFDF إلى ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل
 
 ## مقدمة
@@ -225,12 +218,3 @@ form.Save(outputPdfPath);
 - **تنزيل Aspose.PDF**:احصل على أحدث إصدار من [إصدارات Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **شراء الترخيص**:أكمل عملية الشراء الخاصة بك على [شراء منتجات Aspose](https://purchase.aspose.com/buy)
 - **منتدى المجتمع**:انضم إلى المناقشات في [منتدى Aspose PDF](https://forum.aspose.com/c/pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

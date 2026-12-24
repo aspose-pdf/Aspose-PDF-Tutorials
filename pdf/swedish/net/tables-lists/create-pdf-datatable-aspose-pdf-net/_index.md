@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar ett PDF-dokument med en tabell från DataTable med hjälp av Aspose.PDF för .NET
 
 ## Introduktion
@@ -193,12 +186,3 @@ Nu har du sett hur du kan utnyttja kraften i Aspose.PDF för .NET för att skapa
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/net/)
 - [Ladda ner Aspose.PDF](https://products.aspose.com/pdf/net)
 - [NuGet-paket för Aspose.PDF](https://www.nuget.org/packages/Aspose.Pdf/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Dokumen PDF Menggunakan Konten Halaman yang Dapat Digunakan Kembali dari Aspose.PDF .NET
 
 ## Perkenalan
@@ -191,11 +184,3 @@ Siap menghadapi tantangan berikutnya? Cobalah mengoptimalkan PDF hari ini dan li
 - **Uji Coba Gratis**: [Dapatkan Lisensi Uji Coba Gratis](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

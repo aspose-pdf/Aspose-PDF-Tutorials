@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορίστε τον σωστό κωδικό πρόσβασης σε αρχείο PDF
 
 ## Εισαγωγή
@@ -145,11 +139,3 @@ for (int passwordcount = 0; passwordcount < passwords.Length; passwordcount++)
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.PDF;
 Για ερωτήσεις και υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

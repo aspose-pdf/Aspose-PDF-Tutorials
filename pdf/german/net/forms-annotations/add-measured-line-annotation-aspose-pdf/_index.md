@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF .NET einer PDF-Datei eine Maßlinienanmerkung hinzu
 
 ## Einführung
@@ -195,11 +188,3 @@ Entdecken Sie weitere von Aspose.PDF .NET angebotene Funktionen, wie z. B. Texta
 - [Support-Forum](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dieses Tutorial hat Ihnen beim Hinzufügen von Maßlinienanmerkungen zu PDFs geholfen. Experimentieren Sie mit den verschiedenen Funktionen von Aspose.PDF .NET, um noch mehr Potenzial für Ihre Dokumente freizusetzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

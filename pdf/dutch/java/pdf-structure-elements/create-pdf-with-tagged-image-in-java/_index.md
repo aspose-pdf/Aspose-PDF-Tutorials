@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF met getagde afbeelding maken in Java
-
 
 ## Inleiding tot het maken van PDF met getagde afbeeldingen in Java met Aspose.PDF voor Java
 
@@ -103,11 +96,3 @@ Ja, er zijn verschillende andere bibliotheken voor het werken met PDF's in Java,
 ### Waar kan ik meer documentatie vinden voor Aspose.PDF voor Java?
 
 Uitgebreide documentatie voor Aspose.PDF voor Java vindt u op de [Aspose documentatie website](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

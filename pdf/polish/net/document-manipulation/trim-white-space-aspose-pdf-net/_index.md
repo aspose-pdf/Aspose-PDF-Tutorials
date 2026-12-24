@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak przyciąć odstępy w plikach PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -197,11 +190,3 @@ A: Aspose oferuje wersję próbną zawierającą wszystkie funkcje, ale z pewnym
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Wypróbuj nasze rozwiązanie już dziś i przekonaj się, jak usprawnione jest przetwarzanie plików PDF dzięki Aspose.PDF dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

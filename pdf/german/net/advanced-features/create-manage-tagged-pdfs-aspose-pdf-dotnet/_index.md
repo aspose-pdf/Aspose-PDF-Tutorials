@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Verwalten getaggter PDFs mit Aspose.PDF für .NET
 
 ## Einführung
@@ -189,11 +182,3 @@ Entdecken Sie erweiterte Funktionen von Aspose.PDF, wie das Hinzufügen von Bild
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 
 Versuchen Sie noch heute, diese Lösungen zu implementieren, um Ihre Dokumentenverwaltungsfunktionen zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

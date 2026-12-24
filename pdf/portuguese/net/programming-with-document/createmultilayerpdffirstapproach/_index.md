@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um arquivo PDF multicamadas - Primeira abordagem
 
 ## Introdução
@@ -160,11 +154,3 @@ Você pode usar formatos de imagem populares, como PNG, JPEG, BMP e GIF.
 
 ### Existe uma maneira de visualizar o PDF antes de salvar?  
 Aspose.PDF em si não fornece um recurso de visualização, mas você pode abrir o arquivo salvo em qualquer visualizador de PDF para verificar o resultado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

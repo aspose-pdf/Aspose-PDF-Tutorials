@@ -34,10 +34,6 @@ title: Jak ověřit PDF podpisy a detekovat manipulaci v C#
 url: /cs/net/programming-with-security-and-signatures/how-to-verify-pdf-signatures-and-detect-tampering-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ověřit PDF podpisy a detekovat manipulaci v C#
 
 Pokud potřebujete **how to verify pdf** soubory programově, tento průvodce vám ukáže spolehlivý způsob, jak ověřit PDF podpis a zkontrolovat PDF na změny pomocí knihovny Aspose.Pdf. Na konci tutoriálu budete schopni zjistit, zda byl dokument po podpisu změněn.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Jak extrahovat informace o PDF podpisu pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Kontrola PDF na podpisy – Jak vypsat podpisy v C# s Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: PDFの埋め込みフォントを削除する方法 – ステップバ�
 url: /ja/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 埋め込みフォントの削除方法 – 完全 C# チュートリアル
 
 サイズがどんどん大きくなる **PDF 埋め込みフォントの削除方法** を考えたことはありませんか？ あなただけではありません。多くのプロジェクト—たとえば自動レポートジェネレータやバッチ処理パイプライン—では、隠れたフォントストリームが理由もなくメガバイト単位で増えることがあります。良いニュースは、C# と Aspose.Pdf の数行でこれらのフォントをきれいに除去でき、結果としてより軽量で携帯性の高いドキュメントになることです。
@@ -228,8 +224,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Aspose.PDF for .NET を使用して PDF のフォントを埋め込み解除する&#58; ファイルサイズを削減しパフォーマンスを向上させる](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Aspose.PDF for .NET を使用して PDF にフォントを埋め込み・サブセット化する方法 - 包括的ガイド](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Aspose.PDF .NET を使用して PDF からすべての添付ファイルを削除する方法&#58; 包括的ガイド](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez la gestion des signets PDF avec Aspose.PDF .NET : Importer et exporter des signets XML
 
 Dans le monde de la gestion de documents numériques, organiser et accéder efficacement au contenu est essentiel à la productivité. Que vous soyez un développeur automatisant des systèmes ou un professionnel ayant besoin d'accéder rapidement aux sections de vos documents, la gestion des signets dans les fichiers PDF peut considérablement améliorer votre efficacité. Ce guide complet vous explique comment importer et exporter des signets avec Aspose.PDF pour .NET, pour une gestion fluide des signets avec XML.
@@ -183,11 +176,3 @@ Prêt à améliorer vos documents numériques ? Essayez ces solutions dès aujo
 - [Forum d'assistance](https://forum.aspose.com/c/pdf/10)
 
 Grâce à ce guide, vous êtes désormais équipé pour gérer les signets PDF comme un pro. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi vùng trang sang DOM
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn có thể tìm thấy các hướng dẫn và ví dụ toàn diện trong 
 
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?  
 Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10), nơi bạn có thể đặt câu hỏi và chia sẻ hiểu biết với những người dùng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

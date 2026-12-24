@@ -25,10 +25,6 @@ title: Créer un PDF à partir de JPG en C# – Guide complet avec recadrage et 
 url: /fr/net/document-conversion/create-pdf-from-jpg-in-c-full-guide-with-cropping-and-new-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir de JPG en C# – Guide complet avec recadrage et nouvelles pages
 
 Vous avez déjà eu besoin de **créer un PDF à partir de JPG** mais vous ne saviez pas comment ne conserver que la partie réellement souhaitée ? Vous n'êtes pas seul. Dans de nombreuses applications — pensez aux factures, aux reçus ou aux livres photo — les développeurs doivent transformer une image en PDF tout en éliminant les bords indésirables.  
@@ -257,8 +253,3 @@ Essayez‑le : modifiez la logique de recadrage, expérimentez avec des pages 
 - **Fusionner plusieurs PDF** en utilisant `pdfDocument.Pages.AddRange(otherDoc.Pages);`.  
 
 Chacun de ces sujets s’appuie sur les fondamentaux que vous venez de maîtriser, vous êtes donc bien placé pour les explorer
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

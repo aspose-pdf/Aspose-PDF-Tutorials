@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere interruzioni di pagina ai documenti PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -200,12 +193,3 @@ Per un approfondimento, ti consigliamo di analizzare più in dettaglio l'intera 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Con questa guida completa, sei pronto a migliorare le tue capacità di gestione dei PDF utilizzando Aspose.PDF per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare il metodo MakeNUp di Aspose.PDF .NET per layout PDF efficienti
 
 ## Introduzione
@@ -151,11 +144,3 @@ Fai tesoro di queste conoscenze e inizia subito a trasformare i tuoi flussi di l
 - **Acquistare:** Acquisisci una licenza per l'accesso completo alle funzionalità su [Sito di acquisto di Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita:** Inizia con una prova gratuita per valutare le funzionalità visitando il [pagina di download](https://releases.aspose.com/pdf/net/).
 - **Licenza temporanea:** Ottieni una licenza temporanea tramite questo [collegamento](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

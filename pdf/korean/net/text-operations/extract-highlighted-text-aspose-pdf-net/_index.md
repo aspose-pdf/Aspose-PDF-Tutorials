@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF에서 강조 표시된 텍스트를 추출하는 방법
 
 ## 소개
@@ -203,11 +196,3 @@ A: 네, 다양한 PDF 사양을 지원합니다. 필요한 경우 이전 형식�
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/pdf/10)
 
 오늘부터 이러한 기능 구현을 시작하고 Aspose.PDF for .NET으로 PDF 조작의 모든 기능을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

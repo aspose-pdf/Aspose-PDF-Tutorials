@@ -36,10 +36,6 @@ title: Hoe maak je een OpenAI-client en vat PDF samen met AI
 url: /nl/net/programming-with-text/how-to-create-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een OpenAI-client en vat PDF samen met AI
 
 Als je een **OpenAI-client** moet maken in een .NET-project, laat deze gids je precies zien hoe je dat doet en vervolgens de client gebruikt om **PDF samen te vatten met AI**. Je krijgt een beknopt samenvattingsdocument en een platte‑tekstversie die je overal kunt insluiten.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe OpenAI API-client te initialiseren in C# met Aspose.Pdf.AI en PDF samen te vatten met AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
 - [Hoe PDF te converteren naar samenvatting met Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java를 사용하여 PDF 페이지에 대각선을 그리는 방법
 
 ## 소개
@@ -176,11 +171,3 @@ Aspose.PDF for Java를 사용하여 전체 페이지에 대각선이 있는 PDF 
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스 센터](https://releases.aspose.com/pdf/java/).
 - **구매 및 체험**: 방문하다 [Aspose 구매](https://purchase.aspose.com/buy) 라이센스와 시험을 위해.
 - **지원하다**토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

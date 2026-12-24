@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Format Anotasi Teks Bebas
 
 ## Perkenalan
@@ -155,11 +149,3 @@ Tentu saja! Anda dapat menyesuaikan font, ukuran, warna, dan properti anotasi la
 
 ### Di mana saya dapat membeli Aspose.PDF untuk .NET?
 Anda dapat membeli lisensi untuk Aspose.PDF [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

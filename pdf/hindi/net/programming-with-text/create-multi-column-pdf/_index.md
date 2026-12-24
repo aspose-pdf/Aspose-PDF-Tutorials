@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मल्टी कॉलम पीडीएफ बनाएं
 
 ## परिचय
@@ -186,11 +180,3 @@ Console.WriteLine("\nMulti-column PDF file created successfully.\nFile saved at 
 
 ### मैं समान कॉलम लेआउट वाले अधिक पृष्ठ कैसे जोड़ सकता हूँ?
 आप इसका उपयोग करके अतिरिक्त पृष्ठ जोड़ सकते हैं `doc.Pages.Add()` और प्रत्येक पृष्ठ के लिए कॉलम और सामग्री जोड़ने की प्रक्रिया को दोहराएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

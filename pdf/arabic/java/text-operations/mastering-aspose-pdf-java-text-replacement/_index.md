@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استبدال نص PDF باستخدام Aspose.PDF لـ Java
 
 ## مقدمة
@@ -228,11 +223,3 @@ pdfDocument.save(dataDir + "/testHeading_out.pdf");
 ## خاتمة
 
 يُمكّنك إتقان استبدال النصوص باستخدام Aspose.PDF لجافا من أتمتة تحديثات المستندات، مما يضمن الدقة ويوفر الوقت. سواءً كنت تعمل على الفواتير أو التقارير أو المحتوى متعدد اللغات، يوفر لك هذا الدليل الأدوات اللازمة لتحسين سير عمل إدارة ملفات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

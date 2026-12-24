@@ -6,14 +6,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s obrázky
-
 
 Výukové programy „Programování s obrázky“ v Aspose.PDF pro .NET vás provedou kroky manipulace a správy obrázků ve vašich PDF dokumentech. Naučte se, jak vkládat, extrahovat, měnit velikost a upravovat obrázky a vytvářet tak vizuálně bohaté PDF dokumenty. Tyto podrobné návody poskytují jasné příklady kódu a podrobná vysvětlení, která vám pomohou zvládnout funkce Aspose.PDF pro .NET související s obrázky. Zlepšete si své dovednosti programování PDF pomocí těchto praktických návodů a obohaťte své dokumenty o atraktivní a informativní obrázky.
 
@@ -51,11 +44,3 @@ Výukové programy „Programování s obrázky“ v Aspose.PDF pro .NET vás pr
 | [Zmenšit obrázky v souboru PDF](./shrink-images/) | Snadno zmenšete obrázky v PDF souborech pomocí Aspose.PDF pro .NET s tímto podrobným návodem, čímž zajistíte menší velikost souborů při zachování kvality. |  
 | [Uložení obrázku do kolekce XImage](./store-image-in-ximage-collection/) | Naučte se, jak ukládat obrázky do kolekce XImage pomocí Aspose.PDF pro .NET v tomto kompletním podrobném návodu. |  
 | [Vytvořit prázdnou stránku PDF – Kompletní průvodce přidáváním, ořezáváním a změnou velikosti obrázků](./create-blank-pdf-page-full-guide-to-adding-cropping-resizing/) | Naučte se, jak vytvořit prázdnou stránku PDF a přidávat, ořezávat a měnit velikost obrázků pomocí Aspose.PDF pro .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

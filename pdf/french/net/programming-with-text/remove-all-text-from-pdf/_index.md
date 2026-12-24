@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer tout le texte du PDF
 
 ## Introduction
@@ -136,11 +130,3 @@ Oui, vous pouvez manipuler des images dans un PDF de la même manière que du te
 
 ### Comment obtenir une licence temporaire pour Aspose.PDF ?
 Vous pouvez acquérir une licence temporaire sur le site Web d'Aspose en suivant ce lien : [Licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

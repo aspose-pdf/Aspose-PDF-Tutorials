@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงบุ๊คมาร์กจากเอกสาร PDF
-
 
 ## การแนะนำ
 
@@ -121,11 +114,3 @@ Aspose.PDF สำหรับ Java มีตัวเลือกมากมา
 ### ฉันสามารถเข้าถึงเอกสารและการสนับสนุนเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบและการสนับสนุนที่ครอบคลุมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ [ที่นี่](https://reference-aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

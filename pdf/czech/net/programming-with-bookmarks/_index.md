@@ -6,12 +6,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování se záložkami
 
 Výukové programy Aspose.PDF pro .NET o programování se záložkami vás provedou kroky pro manipulaci a správu záložek v dokumentech PDF. Naučte se, jak vytvářet, upravovat a mazat záložky, abyste si usnadnili navigaci a organizaci souborů PDF.
@@ -32,11 +26,3 @@ Tyto návody vám navíc ukážou, jak si přizpůsobit vlastnosti záložek, ja
 | [Zdědit přiblížení PDF souboru](./inherit-zoom/) | Naučte se, jak pomocí Aspose.PDF pro .NET zdědit přiblížení v souborech PDF s tímto podrobným návodem. Vylepšete si zážitek ze prohlížení PDF. |  
 | [Aktualizovat záložky v souboru PDF](./update-bookmarks/) | Naučte se v tomto průvodci, jak aktualizovat záložky v souboru PDF pomocí Aspose.PDF pro .NET. Ideální pro vývojáře, kteří chtějí efektivně upravovat záložky v PDF. |  
 | [Aktualizovat podřízené záložky v souboru PDF](./update-child-bookmarks/) Naučte se, jak aktualizovat podřízené záložky v souborech PDF pomocí Aspose.PDF pro .NET s tímto podrobným návodem. Vylepšete si navigaci v PDF. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

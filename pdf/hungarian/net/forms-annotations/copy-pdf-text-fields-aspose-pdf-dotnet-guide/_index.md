@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF szövegmezők másolása az Aspose.PDF for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -167,11 +160,3 @@ Automatizálja PDF-munkafolyamatait ezen technikák alkalmazásával projektjeib
 - **Ingyenes próbaverzió**Tesztelje az Aspose.PDF funkcióit egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/pdf/net/).
 - **Ideiglenes engedély**: Igényeljen ideiglenes licencet a teljes funkcionalitás felfedezéséhez.
 - **Támogatás**Csatlakozz a beszélgetéshez a következőn: [Aspose Fórum](https://forum.aspose.com/c/pdf/10) segítségért és tippekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

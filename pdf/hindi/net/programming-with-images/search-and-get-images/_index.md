@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में छवियां खोजें और प्राप्त करें
 
 ## परिचय
@@ -127,11 +121,3 @@ Console.Out.WriteLine("image vertical resolution:" + imagePlacement.Resolution.Y
 
 ### क्या मैं निकाली गई छवियों को डिस्क पर सहेज सकता हूँ?  
 हां, आप छवियों को डिस्क पर सहेज सकते हैं `XImage` अपने कोड में ऑब्जेक्ट जोड़ें.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

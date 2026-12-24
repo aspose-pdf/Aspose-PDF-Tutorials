@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление подчеркнутого текста в PDF с помощью Aspose.PDF для .NET
 
 Aspose.PDF для .NET — это мощная библиотека обработки PDF, которая позволяет разработчикам создавать, изменять и манипулировать PDF-документами без необходимости использования Adobe Acrobat. В этом примере показано, как создать новый PDF-документ и добавить текст с подчеркиванием с помощью классов TextBuilder и TextFragment. Код создает простой PDF-файл с тестовым сообщением, отформатированным шрифтом Arial с подчеркиванием, размещая его в определенных координатах на странице.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/text/add-underline-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1: Установите Aspose.PDF для .NET
@@ -57,11 +46,3 @@ using Aspose.Pdf.Text;
 
 - [Документация Aspose.PDF для .NET](https://docs.aspose.com/pdf/net/)
 - [Справочник по API Aspose.PDF для .NET](https://reference.aspose.com/pdf/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

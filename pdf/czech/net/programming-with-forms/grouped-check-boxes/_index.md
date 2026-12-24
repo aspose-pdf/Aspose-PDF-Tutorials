@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seskupená zaškrtávací políčka v dokumentu PDF
 
 ## Zavedení
@@ -166,11 +160,3 @@ Ano, po přidání zaškrtávacích políček můžete upravit vlastnosti, jako 
 
 ### Je možné použít obrázky jako přepínače?
 Ano, Aspose.PDF umožňuje používat vlastní obrázky jako přepínače nastavením `Appearance` vlastnost každé možnosti přepínače.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

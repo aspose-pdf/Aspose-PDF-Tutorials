@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herhalende kolom toevoegen in PDF-document
 
 ## Invoering
@@ -185,11 +179,3 @@ Ja, Aspose.PDF voor .NET ondersteunt het toevoegen van verschillende soorten inh
 
 ### Kan ik de tabelindeling verder aanpassen?
 Absoluut! Aspose.PDF biedt uitgebreide functies voor het aanpassen van tabelstijlen, waaronder randen, opvulling, uitlijning en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

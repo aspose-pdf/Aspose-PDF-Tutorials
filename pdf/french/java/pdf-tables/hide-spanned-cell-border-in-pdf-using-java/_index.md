@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer la bordure des cellules étendues dans un PDF à l'aide de Java
-
 
 ## Introduction au masquage des bordures de cellules étendues dans un PDF à l'aide de Java
 
@@ -118,11 +111,3 @@ Oui, il existe d’autres bibliothèques comme Apache PDFBox et iText que vous p
 ### Puis-je masquer les bordures de manière sélective pour des cellules spécifiques ?
 
 Bien sûr ! Vous pouvez appliquer la logique de masquage des bordures de manière sélective, en fonction de la structure et de la conception de votre tableau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une info-bulle au texte d'un fichier PDF
 
 ## Introduction
@@ -185,11 +179,3 @@ Absolument ! Aspose.PDF permet d'ajouter divers éléments interactifs comme de
 
 ### Où puis-je trouver plus de documentation sur Aspose.PDF ?
 Vous pouvez consulter la documentation [ici](https://reference.aspose.com/pdf/net/) pour des conseils plus approfondis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 330
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML para PDF
 
 ## Introdução
@@ -141,11 +135,3 @@ Sim, o Aspose.PDF suporta a conversão de vários formatos, como HTML, imagens e
 
 ### Como lidar com arquivos XML grandes?
 Para arquivos XML grandes, você pode usar os recursos eficientes de gerenciamento de memória do Aspose.PDF e processar o XML em segmentos para evitar problemas de desempenho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

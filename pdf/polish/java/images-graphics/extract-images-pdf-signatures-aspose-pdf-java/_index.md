@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij obrazy z podpisów PDF za pomocą Aspose.PDF Java: kompleksowy przewodnik
 
 Automatyzacja ekstrakcji obrazów z pól podpisów w dokumentach PDF przy użyciu Javy może znacznie zwiększyć wydajność przepływu pracy w zarządzaniu umowami, dokumentami prawnymi lub dowolnym formularzem zawierającym podpisy elektroniczne. Ten kompleksowy przewodnik przeprowadzi Cię przez wykorzystanie biblioteki Aspose.PDF w Javie w celu wydajnej ekstrakcji tych osadzonych obrazów.
@@ -169,11 +164,3 @@ Kolejne kroki mogą obejmować integrację tych funkcjonalności z większymi sy
 - [Bezpłatna wersja próbna](https://releases.aspose.com/pdf/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum społeczności Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

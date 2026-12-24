@@ -61,10 +61,6 @@ title: Lägg till rektangel i PDF med Aspose.PDF – Komplett programmeringsguid
 url: /sv/net/images-graphics/add-rectangle-to-pdf-with-aspose-pdf-complete-programming-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till rektangel i PDF med Aspose.PDF – Komplett programmeringsguide
 
 Har du någonsin behövt **add rectangle to PDF** men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på samma problem när de först börjar arbeta med PDF‑bibliotek. Den goda nyheten är att Aspose.PDF gör hela processen enkel, och samtidigt kan du även **validate PDF signature** utan att behöva extra verktyg.
@@ -248,8 +244,3 @@ Prova dessa idéer, justera rektangelkoordinaterna, eller byt den svarta ramen m
 - [Hur man lägger till ett linjeobjekt i PDF med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
 - [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
 - [Hur man lägger till en textstämpfot i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

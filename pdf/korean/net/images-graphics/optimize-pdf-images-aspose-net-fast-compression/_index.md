@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET을 사용한 PDF 이미지의 빠른 축소: 포괄적인 가이드
 ## 소개
 로딩 시간이 너무 오래 걸리거나 저장 공간을 너무 많이 차지하는 PDF 파일로 어려움을 겪고 계신가요? 이 가이드에서는 이미지 크기를 효율적으로 줄여 PDF 관리를 간소화하는 라이브러리인 Aspose.PDF for .NET의 강력한 기능을 소개합니다. 빠른 압축 기술을 사용하면 고품질 이미지를 유지하면서 파일 크기를 크게 줄일 수 있습니다.
@@ -120,11 +113,3 @@ PDF를 최적화할 때 원활한 성능을 보장하려면 다음 사항을 고
 - **구입**: 전체 액세스를 위해 라이센스를 구매하세요 [여기](https://purchase.aspose.com/buy).
 - **무료 체험**: 임시면허로 시작하세요 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하고 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

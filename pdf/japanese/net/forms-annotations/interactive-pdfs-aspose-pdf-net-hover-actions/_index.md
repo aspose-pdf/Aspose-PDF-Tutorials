@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET でインタラクティブな PDF を作成する: エンゲージメントを高めるホバーアクションの実装
 
 ## 導入
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **PDF にインタラクティブ機能を追加するときによくある問題は何ですか?**
    - よくある問題としては、要素の位置が間違っている、プロパティの設定ミスでアクションがトリガーされない、などがあります。すべての座標と設定がドキュメントレイアウトと一致していることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Créer un gestionnaire de signatures PDF – Lister les signatures en C#
 url: /fr/net/programming-with-security-and-signatures/create-pdf-signature-handler-list-signatures-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un gestionnaire de signature PDF – Lister les signatures en C#
 
 Vous avez déjà eu besoin de **create pdf signature handler** pour un document signé mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Dans de nombreux flux de travail d'entreprise — pensez à l'approbation de factures ou aux contrats juridiques — pouvoir extraire chaque signature numérique d'un PDF est une exigence quotidienne. Bonne nouvelle ? Avec Aspose.Pdf, vous pouvez créer un gestionnaire, énumérer chaque nom de signature, et même vérifier le signataire, le tout en quelques lignes.
@@ -220,8 +216,3 @@ Ensuite, vous pourriez explorer :
 Essayez-les, et vous disposerez bientôt d’une boîte à outils complète de signature PDF à portée de main. Vous avez des questions ou rencontrez un cas particulier de PDF ? Laissez un commentaire ci‑dessous — bon codage !
 
 ![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

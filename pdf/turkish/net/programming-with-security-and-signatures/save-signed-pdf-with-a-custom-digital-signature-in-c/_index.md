@@ -32,10 +32,6 @@ title: C#'ta özel bir dijital imza ile imzalı PDF'yi kaydedin
 url: /tr/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta özel bir dijital imza ile imzalı PDF kaydetme
 
 Programlı olarak **imzalı PDF kaydet** dosyalarını kaydetmeniz gerekiyorsa, bu kılavuz size eksiksiz bir çözüm gösterir. Aspose.PDF kullanarak bir dijital imza PDF'si eklemeyi, kendi özel‑anahtar mantığınızı enjekte etmeyi ve son belgeyi diske yazmayı öğreneceksiniz.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [C# kullanarak PDF'de İmzayı Doğrulama – Tam Aspose Kılavuzu](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Aspose.PDF .NET ile PDF İmza Bilgilerini Çıkarma – Adım Adım Kılavuz](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [C#'ta Dijital İmza PDF'sini Doğrulama – Tam Aspose-Pdf Kılavuzu](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

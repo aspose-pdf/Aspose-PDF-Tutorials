@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Dosyasından Belge Açma Eylemini Kaldırın
-
 
 ## Java kullanarak PDF Dosyasından Belge Açma Eylemini Kaldırma Girişi
 
@@ -115,11 +108,3 @@ Hayır, Java'da PDF'lerle çalışmak için başka kütüphaneler ve araçlar da
 ### Java için Aspose.PDF hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Java için Aspose.PDF'e ilişkin kapsamlı belgeleri ve örnekleri şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

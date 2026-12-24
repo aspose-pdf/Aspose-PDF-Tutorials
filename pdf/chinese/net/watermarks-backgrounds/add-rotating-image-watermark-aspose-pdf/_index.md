@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 为 PDF 添加旋转图像水印
 
 ## 介绍
@@ -175,12 +168,3 @@ stamper.Close();
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/pdf/10)
 
 有了本指南，您就可以使用 Aspose.PDF for .NET 在 PDF 中实现旋转图像水印了。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

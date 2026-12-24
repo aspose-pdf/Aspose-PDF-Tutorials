@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # CGM-bestanden naar PDF converteren met Aspose.PDF voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -132,12 +125,3 @@ Klaar om te beginnen met converteren? Implementeer deze stappen vandaag nog in u
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Deze handleiding geeft je de kennis om CGM-bestanden efficiënt naar PDF te converteren met Aspose.PDF voor .NET, wat je documentbeheermogelijkheden verbetert. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

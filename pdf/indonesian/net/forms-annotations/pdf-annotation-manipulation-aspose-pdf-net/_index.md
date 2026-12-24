@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulasi Anotasi PDF yang Efisien di .NET dengan Pustaka Aspose.PDF
 
 ## Perkenalan
@@ -194,12 +187,3 @@ Sepanjang tutorial ini, kami mengeksplorasi cara memanipulasi anotasi PDF menggu
 - [Unduh Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/pdf/net/downloads) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre i segnalibri da un PDF utilizzando Aspose.PDF .NET: guida per sviluppatori
 
 ## Introduzione
@@ -174,11 +167,3 @@ Pronti ad approfondire? Implementate questa soluzione nei vostri progetti oggi s
 - **Forum di supporto**: [Fai domande o segnala problemi](https://forum.aspose.com/c/pdf/10)
 
 Inizia oggi stesso il tuo viaggio per padroneggiare l'estrazione dei segnalibri PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

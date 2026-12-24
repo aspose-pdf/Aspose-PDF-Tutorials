@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 带有选项的单选按钮
 
 ## 介绍
@@ -208,11 +202,3 @@ Aspose.PDF for .NET 是一个库，使开发人员能够以编程方式创建和
 
 ### 我可以在哪里获得 Aspose.PDF 的支持？
 如需支持，您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 寻求专家和社区成员的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

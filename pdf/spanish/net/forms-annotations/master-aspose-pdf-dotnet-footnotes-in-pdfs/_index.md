@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar Aspose.PDF .NET para agregar y personalizar notas al pie en archivos PDF
 
 La creación de documentos PDF dinámicos e informativos a menudo requiere contexto o referencias adicionales que las notas al pie pueden proporcionar. Ya sea para citar fuentes, proporcionar explicaciones o añadir datos complementarios, las notas al pie son elementos esenciales para una documentación detallada. Este tutorial le guiará en el proceso de uso. **Aspose.PDF para .NET** para agregar y personalizar notas al pie en sus archivos PDF con facilidad.
@@ -232,11 +225,3 @@ Considere explorar otras funciones como agregar hipervínculos o cifrar archivos
 ### Recursos adicionales
 - [Documentación de Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Foro de la comunidad de Aspose](https://forum.aspose.com/c/pdf/9) Para apoyo y discusiones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

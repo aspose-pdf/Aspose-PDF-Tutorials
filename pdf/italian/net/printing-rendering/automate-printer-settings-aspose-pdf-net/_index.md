@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automazione delle impostazioni della stampante con Aspose.PDF .NET per la stampa PDF avanzata
 
 Stanco di dover regolare manualmente le impostazioni della stampante ogni volta che stampi un PDF? Questa guida completa mostra come automatizzare il processo di stampa utilizzando la potente libreria Aspose.PDF per .NET. Scopri come configurare senza sforzo il ridimensionamento automatico, la rotazione automatica delle pagine, specificare le stampanti e ottimizzare il rendering dei font.
@@ -153,11 +146,3 @@ Pronti a prendere il controllo dei vostri processi di stampa? Approfondite la co
 - Prova gratuita: [Versioni di prova di Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - Licenza temporanea: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

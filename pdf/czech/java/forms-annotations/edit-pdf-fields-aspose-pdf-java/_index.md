@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava polí PDF pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -153,11 +148,3 @@ Pro podrobnější informace a další pomoc:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 S těmito znalostmi a poskytnutými zdroji jste dobře vybaveni k řešení úloh manipulace s PDF ve vašich aplikacích v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

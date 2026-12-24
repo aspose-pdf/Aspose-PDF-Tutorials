@@ -72,10 +72,6 @@ url: /hu/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a PDF könyvjelző oldalát az Aspose.PDF for Java segítségével: lépésről‑lépésre útmutató
 
 ## Bevezetés
@@ -280,10 +276,3 @@ Készen áll a kipróbálásra? Töltse le a könyvtárat az alábbi linkekről,
 - [Hogyan hozzunk létre PDF könyvjelzőket és kezeljük a navigációt az Aspose.PDF for Java segítségével](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [PDF könyvjelzők lekérése Java‑val az Aspose.PDF‑vel – Teljes útmutató](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [PDF könyvjelzők exportálása XML‑be az Aspose.PDF for Java segítségével: Átfogó útmutató](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

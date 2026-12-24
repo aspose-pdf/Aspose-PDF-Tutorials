@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące bezpieczeństwa i uprawnień plików PDF dla Aspose.PDF .NET
 
 Nasze samouczki dotyczące bezpieczeństwa i uprawnień pokazują, jak chronić dokumenty PDF za pomocą Aspose.PDF dla .NET. Te przewodniki krok po kroku uczą, jak wdrożyć ochronę hasłem, stosować podpisy cyfrowe, konfigurować uprawnienia dokumentów, redagować poufne treści i programowo kontrolować dostęp do plików PDF. Każdy samouczek zawiera kompletne przykłady kodu C# dla typowych scenariuszy bezpieczeństwa, pomagając w tworzeniu aplikacji, które zachowują poufność i integralność dokumentów.
 
 ## Dostępne samouczki
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="Zaszyfruj PDF, aby zezwalał wyłącznie na wypełnianie formularzy, używając Aspose.Pdf dla .NET" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="Zaszyfruj PDF wyłącznie do wypełniania formularzy przy użyciu AES‑256 z Aspose.Pdf dla .NET" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="Szyfruj PDF bez uprawnienia do drukowania przy użyciu Aspose.PDF dla .NET" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [Zmiana haseł PDF za pomocą Aspose.PDF dla .NET](./change-pdf-password-aspose-pdf-net-guide/)
 Samouczek dotyczący kodu dla Aspose.PDF Net
 
@@ -59,7 +47,6 @@ Dowiedz się, jak ustawić i zarządzać uprawnieniami PDF za pomocą Aspose.PDF
 ### [Jak ustawić datę wygaśnięcia plików PDF za pomocą Aspose.PDF dla .NET (samouczek C#)](./set-pdf-expiry-date-aspose-dotnet/)
 Dowiedz się, jak ustawić datę wygaśnięcia pliku PDF za pomocą Aspose.PDF dla .NET w języku C#. Ten samouczek obejmuje instalację, konfigurację i implementację ze szczegółowymi przykładami kodu.
 
-
 ### [Poznaj podpisywanie i weryfikację plików PDF w .NET przy użyciu Aspose.PDF: kompleksowy przewodnik](./master-pdf-signing-verification-net-aspose-pdf/)
 Dowiedz się, jak wdrożyć bezpieczne podpisy cyfrowe i weryfikację plików PDF w .NET za pomocą Aspose.PDF. Opanuj podpisywanie, weryfikowanie i optymalizowanie przepływów pracy dokumentów.
 
@@ -82,11 +69,3 @@ Dowiedz się, jak weryfikować hasła PDF za pomocą Aspose.PDF dla .NET w C#. T
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

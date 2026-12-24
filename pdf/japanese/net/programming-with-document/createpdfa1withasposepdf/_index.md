@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose PdfでA1サイズのPDFを作成
 
 ## 導入
@@ -134,11 +128,3 @@ Aspose.PDF for .NETは以下からダウンロードできます。 [Aspose リ�
 
 ### PDF/A-1 を使用する利点は何ですか?  
 PDF/A-1 はドキュメントの整合性を保証し、アーカイブに広く受け入れられており、将来もドキュメントにアクセス可能になります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Memperbaiki PDF di C# – Perbaiki File PDF Rusak dengan Cepat
 url: /id/net/document-manipulation/how-to-repair-pdf-in-c-fix-corrupted-pdf-files-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memperbaiki PDF di C# – Memperbaiki File PDF Rusak dengan Cepat
 
 Pernah bertanya‑tanya **cara memperbaiki PDF** yang tidak dapat dibuka? Anda bukan satu‑satunya yang mengalami hal ini—PDF yang rusak muncul lebih sering daripada yang Anda kira, terutama ketika file berpindah jaringan atau diedit oleh banyak alat. Kabar baiknya? Dengan beberapa baris kode C# Anda dapat **memperbaiki PDF yang rusak** tanpa meninggalkan IDE Anda.
@@ -204,8 +200,3 @@ J: Ia menawarkan trial penuh fungsi dengan watermark. Untuk penggunaan produksi 
 Kami telah membahas **cara memperbaiki pdf** di C# mulai dari *load pdf c#* hingga Anda memiliki dokumen bersih yang dapat dilihat. Dengan memanfaatkan metode `Repair()` dari Aspose.Pdf Anda dapat **memperbaiki pdf rusak**, mengembalikan jumlah halaman, dan bahkan menyiapkan operasi **mengonversi pdf rusak** yang andal. Contoh lengkap di atas siap dimasukkan ke proyek .NET apa pun, dan tips tentang kata sandi, file besar, serta strategi cadangan membuat solusi ini tangguh untuk skenario dunia nyata.
 
 Siap untuk tantangan berikutnya? Coba ekstrak teks dari PDF yang telah diperbaiki, atau otomatisasi proses batch yang memindai folder dan memperbaiki setiap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

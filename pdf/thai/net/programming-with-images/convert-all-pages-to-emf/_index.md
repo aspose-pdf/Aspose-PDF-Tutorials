@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงหน้าทั้งหมดเป็น EMF
 
 ## การแนะนำ
@@ -158,11 +152,3 @@ EMF (Enhanced Metafile) เป็นรูปแบบภาพแบบเว�
 
 ### ฉันสามารถแปลงไฟล์ PDF ที่ป้องกันด้วยรหัสผ่านเป็น EMF ได้หรือไม่
 ใช่ แต่คุณต้องปลดล็อค PDF ก่อนโดยใส่รหัสผ่านเมื่อโหลดเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

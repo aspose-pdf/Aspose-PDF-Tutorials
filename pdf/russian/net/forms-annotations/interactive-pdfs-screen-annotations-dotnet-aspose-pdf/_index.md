@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Интерактивные PDF-файлы с экранными аннотациями в .NET с использованием Aspose.PDF
 ## Введение
 Преобразуйте ваши статические PDF-документы в динамические впечатления, встраивая мультимедийный контент, такой как видео или аудио, с помощью экранных аннотаций. Это всеобъемлющее руководство покажет вам, как реализовать экранные аннотации в .NET с помощью мощной библиотеки Aspose.PDF.
@@ -143,11 +136,3 @@ using (Stream source = data.Contents)
 - [Бесплатная пробная версия](https://releases.aspose.com/pdf/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

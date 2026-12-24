@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere timbri di pagina nei PDF utilizzando Aspose.PDF per .NET
 
 Nell'attuale panorama digitale, la modifica programmatica dei documenti PDF è essenziale per aziende e sviluppatori. L'aggiunta di filigrane, loghi o timbri garantisce la coerenza tra i documenti. Questo tutorial vi guiderà nell'aggiunta di timbri di pagina utilizzando Aspose.PDF per .NET, una solida libreria per la manipolazione dei PDF.
@@ -154,11 +147,3 @@ Esplora le funzionalità aggiuntive di Aspose.PDF per .NET, come l'unione di PDF
 - **Prova gratuita**: [Prove gratuite di Aspose](https://releases.aspose.com/pdf/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

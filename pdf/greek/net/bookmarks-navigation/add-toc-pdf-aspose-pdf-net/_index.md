@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό PDF: Πώς να προσθέσετε έναν πίνακα περιεχομένων χρησιμοποιώντας το Aspose.PDF .NET
 
 ## Εισαγωγή
@@ -169,12 +162,3 @@ doc.Save(outputFilePath);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λύσεις σήμερα και ανεβάστε τη διαχείριση εγγράφων σας στο επόμενο επίπεδο!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

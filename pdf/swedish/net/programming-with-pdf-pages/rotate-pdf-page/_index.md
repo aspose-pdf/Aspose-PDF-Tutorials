@@ -45,23 +45,11 @@ og_description: Vänd snabbt den tredje sidan i din PDF upp och ner med några f
 og_image_alt: Guide som visar kod som roterar den tredje sidan i en PDF 180 grader med Aspose.PDF for .NET.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotera en enskild PDF-sida 180 grader med Aspose.PDF
 I den här handledningen kommer du att lära dig hur du roterar den tredje sidan i ett PDF-dokument med 180 grader med hjälp av Aspose.PDF for .NET. Exemplet går igenom hur du laddar en PDF, väljer sida 3, applicerar rotationen och sparar den uppdaterade filen. Detta tillvägagångssätt låter dig vända en specifik sida utan att ändra orienteringen på de återstående sidorna.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/rotate-pdf-page" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -99,12 +87,3 @@ A: Rotationen appliceras endast på den in‑minnes `PdfDocument`; du måste anr
 
 **Q: Vad händer med annotationer eller formulärfält efter att sidan har roterats?**  
 A: SDK:n beräknar automatiskt om positionerna för annotationer och formulärfält så att de förblir korrekt justerade efter den nya orienteringen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

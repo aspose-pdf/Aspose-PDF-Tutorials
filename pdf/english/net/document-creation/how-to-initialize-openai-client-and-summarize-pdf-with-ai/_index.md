@@ -33,10 +33,6 @@ title: How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summariz
 url: /net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to initialize OpenAI client and summarize PDF with AI
 
 If you need to **initialize OpenAI client** in a .NET project and **summarize PDF with AI**, this guide gives you a complete, runnable solution. You’ll learn how to set up the client, create a summary copilot, extract a concise summary from a PDF, and finally **convert summary to PDF**—all with clear code and explanations.
@@ -209,8 +205,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
 - [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

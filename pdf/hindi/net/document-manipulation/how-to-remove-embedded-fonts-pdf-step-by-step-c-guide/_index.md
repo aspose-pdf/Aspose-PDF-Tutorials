@@ -47,10 +47,6 @@ title: PDF में एम्बेडेड फ़ॉन्ट्स को �
 url: /hi/net/document-manipulation/how-to-remove-embedded-fonts-pdf-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में एम्बेडेड फ़ॉन्ट्स को हटाने का तरीका – पूर्ण C# ट्यूटोरियल
 
 क्या आप कभी सोचते थे कि **how to remove embedded fonts PDF** फ़ाइलें जो आकार में लगातार बढ़ती रहती हैं, उन्हें कैसे हटाया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे स्वचालित रिपोर्ट जेनरेटर या बैच‑प्रोसेसिंग पाइपलाइन—वे छिपे हुए फ़ॉन्ट स्ट्रीम्स बिना कारण मेगाबाइट्स जोड़ सकते हैं। अच्छी खबर? कुछ ही C# और Aspose.Pdf लाइनों के साथ आप उन फ़ॉन्ट्स को साफ़‑सुथरे ढंग से हटा सकते हैं, और परिणाम एक हल्का, अधिक पोर्टेबल दस्तावेज़ होता है।
@@ -232,8 +228,3 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 - [Aspose.PDF for .NET का उपयोग करके PDFs में फ़ॉन्ट्स को अनएम्बेड करें: फ़ाइल आकार घटाएँ और प्रदर्शन सुधारें](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में फ़ॉन्ट्स को एम्बेड और सबसेट करने का तरीका - एक व्यापक गाइड](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
 - [Aspose.PDF .NET का उपयोग करके PDF से सभी अटैचमेंट्स हटाने का तरीका: एक व्यापक गाइड](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

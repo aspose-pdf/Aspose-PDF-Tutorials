@@ -53,11 +53,6 @@ url: /pl/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać zakładki PDF w Javie przy użyciu Aspose.PDF dla Javy
 
 ## Wprowadzenie
@@ -228,9 +223,3 @@ A: Użyj `outlineItem.setTitle("New Title")`, a następnie wywołaj `document.sa
 - [Mistrzowskie wyodrębnianie i zapisywanie metadanych PDF przy użyciu Aspose.PDF for Java](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)
 - [Jak tworzyć zakładki PDF i zarządzać nawigacją przy użyciu Aspose.PDF for Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Jak importować zakładki do PDF przy użyciu Aspose.PDF for Java](/pdf/java/bookmarks-navigation/import-xml-bookmarks-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}

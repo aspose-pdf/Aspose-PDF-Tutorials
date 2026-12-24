@@ -7,12 +7,6 @@
 "weight": 290
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cuadro de texto
 
 ## Introducción
@@ -178,11 +172,3 @@ Puede agregar cuadros de texto, casillas de verificación, botones de opción, m
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.PDF?
 Puede solicitar una licencia temporal a [este enlace](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

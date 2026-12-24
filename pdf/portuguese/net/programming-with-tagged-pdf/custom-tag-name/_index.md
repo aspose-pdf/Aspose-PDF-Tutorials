@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nome da tag personalizada
 
 ## Introdução
@@ -223,11 +217,3 @@ Sim, você pode entrar em contato para obter suporte via [o fórum Aspose](https
 
 ### Onde posso encontrar documentação detalhada do Aspose.PDF?  
 A documentação completa pode ser encontrada [aqui](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

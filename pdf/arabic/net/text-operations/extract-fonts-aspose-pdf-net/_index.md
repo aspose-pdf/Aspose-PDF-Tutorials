@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخراج الخطوط من ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 يُعد استخراج الخطوط من مستندات PDF أمرًا بالغ الأهمية لمهام مثل تحليل تناسق المستندات، أو إعداد الملفات للحفظ الرقمي، أو استكشاف أسلوب الطباعة في مستنداتك. سيرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.PDF لـ .NET لاستخراج جميع الخطوط من ملفات PDF بكفاءة.
@@ -147,11 +140,3 @@ foreach (Aspose.Pdf.Text.Font font in fonts)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 يوفر هذا البرنامج التعليمي دليلاً شاملاً لاستخراج الخطوط من ملفات PDF باستخدام Aspose.PDF لـ .NET، مما يضمن التكامل السلس لهذه الوظيفة في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

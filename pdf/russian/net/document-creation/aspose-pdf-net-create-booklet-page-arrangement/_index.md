@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Название: Как создать PDF-буклет с помощью Aspose.PDF .NET: Освоение компоновки страниц
 
 ## Введение
@@ -185,11 +178,3 @@ pdfEditor.MakeBooklet(
 - [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10)
 
 Удачного вам кодирования, и мы надеемся, что это руководство поможет вам оптимизировать процесс создания PDF-буклетов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào PDF bằng Java
-
 
 ## Giới thiệu về Thêm hình ảnh vào PDF bằng Java
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java hỗ trợ nhiều định dạng hình ảnh, bao gồm PNG
 ### Tôi có thể thêm hình ảnh vào những vị trí cụ thể trên trang PDF không?
 
 Có, bạn có thể chỉ định vị trí chính xác của hình ảnh trong trang PDF bằng cách đặt lề trên và lề trái, như minh họa ở Bước 4.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

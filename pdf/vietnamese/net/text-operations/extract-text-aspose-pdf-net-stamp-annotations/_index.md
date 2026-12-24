@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Trích xuất văn bản từ chú thích tem bằng Aspose.PDF .NET: Hướng dẫn toàn diện cho nhà phát triển C#
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Khám phá thêm nhiều tính năng của Aspose.PDF, chẳng hạn như thêm 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
 
 Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

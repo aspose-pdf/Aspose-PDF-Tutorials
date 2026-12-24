@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lebar Garis Anotasi lnk
 
 ## Perkenalan
@@ -156,11 +150,3 @@ Tentu saja! Anda dapat menambahkan anotasi tinta sebanyak yang Anda suka ke satu
 
 ### Bagaimana cara menghapus anotasi tinta dari PDF?  
 Anda dapat menghapus anotasi menggunakan `doc.Pages[1].Annotations.Delete(a1)` metode, dimana `a1` adalah objek anotasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

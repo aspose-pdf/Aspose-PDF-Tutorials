@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment mesurer la largeur d'une chaîne dans Aspose.PDF pour .NET : Guide d'utilisation des polices et de TextState
 
 ## Introduction
@@ -199,11 +192,3 @@ A5 : Aspose.PDF prend en charge une large gamme de versions de .NET, anciennes 
 - **Soutien**: [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.PDF pour .NET et révolutionnez la façon dont vous gérez le texte dans les PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

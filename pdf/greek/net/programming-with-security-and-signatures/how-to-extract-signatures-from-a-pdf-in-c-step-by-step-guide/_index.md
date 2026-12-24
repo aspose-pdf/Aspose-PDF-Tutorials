@@ -36,10 +36,6 @@ title: Πώς να εξάγετε υπογραφές από ένα PDF σε C# �
 url: /el/net/programming-with-security-and-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε υπογραφές από ένα PDF σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να εξάγετε υπογραφές** από ένα αρχείο PDF σε C#, αυτό το tutorial δείχνει τον ακριβή κώδικα που πρέπει να γράψετε. Θα μάθετε πώς να **φορτώνετε έγγραφο pdf c#**, να ανακτάτε κάθε ψηφιακή υπογραφή και να **εκτυπώνετε τα ονόματα των υπογραφών** στην κονσόλα.
@@ -247,8 +243,3 @@ class Program
 - [Πώς να Εφαρμόσετε Ψηφιακές Υπογραφές σε .NET με Aspose.PDF: Ένας Πλήρης Οδηγός](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
 - [Κατακτώντας το Aspose.PDF .NET: Πώς να Επαληθεύσετε Ψηφιακές Υπογραφές σε Αρχεία PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [Πώς να Αφαιρέσετε Ψηφιακές Υπογραφές PDF Χρησιμοποιώντας Aspose.PDF .NET | Πλήρης Οδηγός](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

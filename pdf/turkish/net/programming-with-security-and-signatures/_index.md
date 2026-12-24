@@ -6,12 +6,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Güvenlik ve İmzalarla Programlama
 
 Güvenlik ve İmzalarla Programlama öğreticisi, PDF belgeleri için güvenlik ve imza özelliklerini size anlatır. PDF dosyalarınızı parolalarla nasıl koruyacağınızı, dijital imzalar nasıl ekleyeceğinizi ve imzalanmış belgelerin bütünlüğünü nasıl doğrulayacağınızı öğreneceksiniz.
@@ -19,9 +13,6 @@ Güvenlik ve İmzalarla Programlama öğreticisi, PDF belgeleri için güvenlik 
 Eğitim, PDF dosyalarınızın gizliliğini ve gerçekliğini sağlamak için yöntemler ve teknikler hakkında ayrıntılı bir genel bakış sunar. Dijital sertifikaları nasıl yöneteceğinizi, güvenlik izinleri nasıl ekleyeceğinizi, güvenlik politikalarını nasıl uygulayacağınızı ve daha fazlasını öğreneceksiniz. Bu eğitimleri kullanarak PDF belgelerinizi güvenilir ve profesyonel bir şekilde güvence altına alabileceksiniz.
 
 ## Eğitimler
-
-{{< tutorial-card link="./encrypt-pdf/" title="Aspose.PDF for .NET kullanarak Kullanıcı ve Sahibi Parolalarıyla PDF Şifreleme" imgSrc="./encrypt-pdf/images/thumb.png" >}}
-
 
 | Başlık | Açıklama |
 | --- | --- | 
@@ -82,10 +73,3 @@ Eğitim, PDF dosyalarınızın gizliliğini ve gerçekliğini sağlamak için y�
 | [PDF Doğrulama – Dijital İmzalar için Tam C# Kılavuzu](./how-to-verify-pdf-complete-c-guide-for-digital-signatures/) | Aspose.PDF for .NET kullanarak PDF'leri dijital imzalarla doğrulama sürecini adım adım öğrenin. |  
 | [C# ile PDF İmzasını Doğrulama – Tam Programlama Rehberi](./verify-pdf-signature-in-c-complete-programming-guide/) | Aspose.PDF for .NET ile C# kullanarak PDF imzalarını nasıl doğrulayacağınızı öğrenin. Adım adım tam rehber. |
 | [C#'ta PDF imzasını doğrulama – tam Aspose.Pdf rehberi](./validate-pdf-signature-in-c-complete-aspose-pdf-guide/) | Aspose.PDF for .NET kullanarak C# ile PDF imzasını tam olarak doğrulama rehberi. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

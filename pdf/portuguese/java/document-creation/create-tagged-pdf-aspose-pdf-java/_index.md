@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie PDFs com tags acessíveis com Aspose.PDF para Java: guia passo a passo
 
 Criar documentos PDF acessíveis é essencial para garantir que todos, incluindo usuários com deficiência, possam acessar seu conteúdo de forma eficaz. Este tutorial guiará você pelo processo de criação de um documento PDF com tags usando o Aspose.PDF para Java. Seguindo esses passos, você aprenderá como aprimorar a acessibilidade e a estrutura dos seus arquivos PDF.
@@ -179,11 +174,3 @@ Explore mais integrando elementos mais complexos, como listas ou tabelas, aos se
 - [Fórum de Suporte](https://forum.aspose.com/c/pdf/10)
 
 Comece a criar PDFs acessíveis hoje mesmo e aumente o alcance dos seus documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

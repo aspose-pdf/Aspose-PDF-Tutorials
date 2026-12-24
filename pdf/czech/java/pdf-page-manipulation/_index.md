@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace se stránkami PDF
-
 
 V oblasti manipulace s PDF dokumenty je schopnost ovládat a optimalizovat jednotlivé stránky klíčová. S Aspose.PDF pro Javu se tyto úkoly stávají snadnou záležitostí. Naše tutoriály vás provedou složitostmi manipulace se stránkami PDF a umožní vám snadno měnit uspořádání, extrahovat a vylepšovat stránky. Ať už potřebujete sloučit více PDF souborů, rozdělit dokument nebo přidat vodoznaky, naše podrobné pokyny a příklady zdrojového kódu vám pomohou efektivně dosáhnout vašich cílů v oblasti manipulace se stránkami PDF.
 
@@ -47,11 +40,3 @@ Naučte se, jak manipulovat s HTML obsahem v Javě pomocí DOM (Document Object 
 Naučte se, jak přidávat HTML řetězce do PDF dokumentů pomocí knihovny Aspose.PDF pro Javu. Tato podrobná příručka vám ukáže postup s příklady zdrojového kódu.
 ### [Přidání otočeného textu do PDF pomocí Javy](./add-rotated-text-in-pdf-using-java/)
 Naučte se, jak vložit otočený text do dokumentu PDF pomocí Javy. Postupujte podle tohoto podrobného návodu krok za krokem s příklady kódu a vylepšete své PDF soubory otočeným textem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

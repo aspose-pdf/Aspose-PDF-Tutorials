@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF 在 .NET 中實現高效率的 PDF 管理
 ## 效能最佳化
 **目前 SEO URL：** aspose-pdf-net-optimized-pdfs-插入串流頁面
@@ -179,11 +172,3 @@ A5：使用 `using` 語句來確保流被關閉並且資源被及時釋放。
 - **免費試用：** [免費試用 Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

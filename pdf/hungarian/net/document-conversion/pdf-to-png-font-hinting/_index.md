@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF PNG-ből betűtípus-tipp
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Igen! Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.com/).
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Támogatást és közösségi beszélgetéseket találhatsz [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

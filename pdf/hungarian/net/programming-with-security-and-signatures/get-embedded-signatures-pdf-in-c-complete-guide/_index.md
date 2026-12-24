@@ -57,10 +57,6 @@ title: Beágyazott aláírások PDF-ben C#-ban – Teljes útmutató
 url: /hu/net/programming-with-security-and-signatures/get-embedded-signatures-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott aláírások PDF-je C#-ban – Teljes útmutató
 
 Gondoltad már, hogyan **kaphatod meg a beágyazott aláírások PDF-jét** anélkül, hogy elmélyednél a homályos dokumentációban? Nem vagy egyedül. Akár megfelelőségi ellenőrzőt építesz, akár csak aláírt szerződéseket kell auditálnod, a rejtett aláírásmezők kinyerése gyakori fájdalompont.
@@ -329,8 +325,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
 - [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

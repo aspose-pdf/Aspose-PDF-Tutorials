@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 自动填充 XML 数据 PDF 表单
 
 ## 介绍
@@ -159,11 +152,3 @@ using Aspose.Pdf.Facades;
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
 
 使用 Aspose.PDF for .NET 将 XML 数据导入 PDF 表单非常简单，并且可以显著提高工作效率。立即开始体验吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

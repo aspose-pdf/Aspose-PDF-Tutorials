@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFファイル内のすべてのテキストを抽出
 
 ## 導入
@@ -147,11 +141,3 @@ Aspose.PDFはテキスト抽出に重点を置いています。PDFに画像が�
 
 ### 抽出したテキストはどのような形式で保存できますか?
 テキストは以下のような様々な形式で保存できます。 `.txt`、 `.docx`、またはデータベースに直接入力することもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET Kullanarak PDF Form Alanları Nasıl Taşınır: Adım Adım Kılavuz
 
 ## giriiş
@@ -159,12 +152,3 @@ Becerilerinizi daha da geliştirmek için Aspose.PDF tarafından sunulan özelli
 - **Destek Forumu**: [Aspose PDF Forum](https://forum.aspose.com/c/pdf/10)
 
 Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak uygulamalarınızı dinamik PDF düzenlemeyle geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

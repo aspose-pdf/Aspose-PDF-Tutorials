@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกคุณสมบัติของภาพจาก PDF ใน Java
-
 
 Aspose.PDF สำหรับ Java เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสามารถทำงานกับเอกสาร PDF ในแอปพลิเคชัน Java ได้ ในคู่มือทีละขั้นตอนนี้ เราจะสำรวจวิธีการแยกคุณสมบัติของรูปภาพจากเอกสาร PDF โดยใช้ Aspose.PDF สำหรับ Java เราจะให้ตัวอย่างโค้ดต้นฉบับแก่คุณเพื่อให้เข้าใจกระบวนการนี้ได้ง่ายยิ่งขึ้น
 
@@ -111,12 +104,3 @@ pdfDocument.save("updated.pdf");
 ### ฉันสามารถหาเอกสารและตัวอย่างเพิ่มเติมสำหรับ Aspose.PDF สำหรับ Java ได้ที่ไหน
 
 คุณสามารถเข้าถึงเอกสารและตัวอย่างที่ครอบคลุมได้จากเว็บไซต์เอกสาร API ของ Aspose.PDF สำหรับ Java: [https://reference.aspose.com/pdf/java/](https://reference-aspose.com/pdf/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

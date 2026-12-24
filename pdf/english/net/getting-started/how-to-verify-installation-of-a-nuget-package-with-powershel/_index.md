@@ -23,10 +23,6 @@ title: How to Verify Installation of a NuGet Package with PowerShell
 url: /net/getting-started/how-to-verify-installation-of-a-nuget-package-with-powershel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Verify Installation of a NuGet Package with PowerShell
 
 How to verify installation of a NuGet package in PowerShell is a common task for Windows admins. If you’ve ever wondered whether the package really landed on your system, this guide shows you exactly how to verify installation—no guesswork required.  
@@ -184,8 +180,3 @@ You now know **how to verify installation** of any NuGet package using PowerShel
 What’s next? Try swapping `Aspose.PDF` for another library, experiment with `-Scope CurrentUser`, or script a bulk‑install of multiple packages for a new workstation. And if you run into quirks, remember the troubleshooting tips above—especially the provider and execution‑policy checks.
 
 Happy scripting, and may your installations always be verifiable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

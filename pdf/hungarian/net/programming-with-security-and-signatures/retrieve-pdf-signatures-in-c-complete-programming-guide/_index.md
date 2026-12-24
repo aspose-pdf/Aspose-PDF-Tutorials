@@ -53,10 +53,6 @@ title: PDF-aláírások lekérése C#‑ban – Teljes programozási útmutató
 url: /hu/net/programming-with-security-and-signatures/retrieve-pdf-signatures-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF aláírások lekérése C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **lehet PDF aláírásokat lekérni** egy aláírt dokumentumból anélkül, hogy a hajadhoz nyúlnál? Nem vagy egyedül. Akár egy megfelelőségi irányítópultot építesz, akár csak egy PDF köteg auditálására van szükséged, a **pdf digitális aláírások olvasása** hasznos képesség minden .NET fejlesztő számára.
@@ -308,8 +304,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [PDF aláírások ellenőrzése C#‑ban – Hogyan olvassuk az aláírt PDF fájlokat](/pdf/english/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/)
 - [Az Aspose.PDF .NET mesterfogása: Digitális aláírások ellenőrzése PDF fájlokban](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
 - [PDF digitális aláírások eltávolítása Aspose.PDF .NET használatával | Teljes útmutató](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

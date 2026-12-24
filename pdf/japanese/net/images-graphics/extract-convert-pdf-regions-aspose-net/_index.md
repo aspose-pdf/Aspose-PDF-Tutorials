@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF 操作をマスターする: Aspose.PDF .NET を使用して特定の PDF ページ領域を抽出し、画像に変換する
 
 ## 導入
@@ -204,11 +197,3 @@ PDF 処理スキルを次のレベルに引き上げる準備はできていま�
 - [サポートフォーラム](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF .NET のパワーを活用して、PDF 処理機能を向上させ、ドキュメント処理ワークフローを合理化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

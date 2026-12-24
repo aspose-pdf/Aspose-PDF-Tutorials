@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.PDF Kullanarak PDF'lerden XMP Meta Verileri Nasıl Çıkarılır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -159,11 +152,3 @@ C5: Evet, Aspose.PDF ASP.NET uygulamalarıyla uyumludur ve web tabanlı projeler
 - **Destek Forumu**: [Aspose PDF Desteği](https://forum.aspose.com/c/pdf/10)
 
 Bu eğitimin Aspose.PDF kullanarak XMP meta verileriyle nasıl çalışılacağını anlamanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

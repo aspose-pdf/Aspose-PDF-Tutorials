@@ -22,10 +22,6 @@ title: إنشاء إشعار كامل الصفحة بصيغة PDF – دليل C
 url: /ar/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء إشعار PDF بصفحة كاملة – دليل سريع C#
 
 هل تحتاج إلى **إنشاء إشعار PDF بصفحة كاملة** بسرعة؟ في هذا الدرس سنرشدك إلى إضافة تغطية نصية كبيرة إلى أي صفحة PDF باستخدام C#.  
@@ -190,8 +186,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب دمج هذه التقنية مع بيانات ديناميكية—اسحب نص الإشعار من قاعدة بيانات، طبّق ألوانًا مختلفة حسب القسم، أو أنشئ دفعة من ملفات PDF المطبوعة بشكل متوازي. الاحتمالات لا حصر لها، والنمط نفسه الذي تعلمته سيخدمك جيدًا.
 
 إذا وجدت هذا الدليل مفيدًا، اضغط إعجابًا، شاركه مع زملائك، أو اترك تعليقًا بتعديلاتك الخاصة. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

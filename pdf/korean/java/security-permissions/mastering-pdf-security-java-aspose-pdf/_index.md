@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 PDF 보안 마스터하기: Aspose.PDF를 사용하여 문서 권한 조작
 
 ## 소개
@@ -213,11 +208,3 @@ Aspose.PDF를 사용할 때 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이 종합 가이드는 Aspose.PDF for Java를 사용하여 PDF 문서를 관리하고 보호하는 방법을 알려드립니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

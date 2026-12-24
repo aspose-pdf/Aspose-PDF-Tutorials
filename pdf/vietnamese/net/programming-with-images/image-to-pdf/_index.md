@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình ảnh sang PDF
 
 ## Giới thiệu
@@ -181,11 +175,3 @@ Có, bạn có thể cấu hình các thiết lập như độ phân giải và 
 
 ### Tôi có thể nhận được hỗ trợ thêm ở đâu?
 Nếu bạn có bất kỳ thắc mắc cụ thể nào, hãy thoải mái kiểm tra diễn đàn hỗ trợ của họ [đây](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

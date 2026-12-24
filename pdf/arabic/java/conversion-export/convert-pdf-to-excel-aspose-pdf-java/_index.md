@@ -68,10 +68,6 @@ url: /ar/java/conversion-export/convert-pdf-to-excel-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PDF كـ XLSX في Java باستخدام Aspose.PDF
 
 ## مقدمة
@@ -263,10 +259,3 @@ doc.save(outputDir + "/output.xlsx", options);
 - [كيفية تحويل PDFs إلى XML باستخدام Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [تحويل PDF إلى PPTX باستخدام Aspose.PDF for Java - دليل كامل](/pdf/java/conversion-export/aspose-pdf-java-convert-pdfs-to-pptx/)
 - [تحويل PDF إلى JPEG باستخدام Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

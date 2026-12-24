@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về bảng và danh sách PDF cho Aspose.PDF Java
 
 Tìm hiểu cách tạo tài liệu PDF có cấu trúc tốt với hướng dẫn Java Aspose.PDF của chúng tôi dành cho bảng và danh sách. Những hướng dẫn chi tiết này trình bày cách tạo và định dạng bảng, triển khai danh sách và nội dung có dấu đầu dòng, trích xuất dữ liệu dạng bảng và quản lý kiểu bảng theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho thấy cách tạo tài liệu PDF chuyên nghiệp với định dạng nhất quán và nội dung có cấu trúc giúp tăng khả năng đọc và trình bày dữ liệu.
@@ -53,11 +48,3 @@ Tìm hiểu cách thêm và điều chỉnh bảng trong tài liệu PDF một c
 - [Tải xuống Aspose.PDF cho Java](https://releases.aspose.com/pdf/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

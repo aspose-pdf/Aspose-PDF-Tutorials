@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo liên kết PDF tương tác trong .NET bằng Aspose.PDF
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Bước tiếp theo, hãy cân nhắc tìm hiểu sâu hơn về các tính năn
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/pdf/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

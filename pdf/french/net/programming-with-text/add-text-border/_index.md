@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une bordure de texte dans un fichier PDF
 
 ## Introduction
@@ -161,11 +155,3 @@ Absolument ! Vous pouvez obtenir de l'aide en visitant le [Forum d'assistance As
 
 ### Que faire si j’ai besoin d’un permis temporaire ?
 Aspose fournit un [permis temporaire](https://purchase.aspose.com/temporary-license/) option pour les développeurs qui ont besoin d'évaluer la bibliothèque pendant une durée limitée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

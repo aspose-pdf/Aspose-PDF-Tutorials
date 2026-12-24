@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.PDF के साथ PDF हेडर अनुकूलन में महारत हासिल करें
 
 ## परिचय
@@ -191,11 +186,3 @@ implementation 'com.aspose:aspose-pdf:25.3'
 - **मुफ्त परीक्षण**: उनकी वेबसाइट पर उपलब्ध निःशुल्क परीक्षण के साथ Aspose.PDF को आज़माएं।
 - **अस्थायी लाइसेंस**: विकास के दौरान सभी सुविधाओं को अनलॉक करने के लिए एक अस्थायी लाइसेंस प्राप्त करें।
 - **सहायता**किसी भी प्रश्न के लिए, यहां जाएं [Aspose PDF फ़ोरम](https://forum.aspose.com/c/pdf/) सामुदायिक समर्थन और सहायता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte přístupné tagované PDF soubory s Aspose.PDF pro Javu: Podrobný návod
 
 Vytváření přístupných PDF dokumentů je nezbytné pro zajištění efektivního přístupu k vašemu obsahu pro všechny, včetně uživatelů s postižením. Tento tutoriál vás provede procesem vytváření tagovaných PDF dokumentů pomocí Aspose.PDF pro Javu. Dodržováním těchto kroků se naučíte, jak zlepšit přístupnost a strukturu vašich PDF souborů.
@@ -179,11 +174,3 @@ Prozkoumejte dále integrací složitějších prvků, jako jsou seznamy nebo ta
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Začněte vytvářet přístupné PDF soubory ještě dnes a zvyšte dosah svých dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

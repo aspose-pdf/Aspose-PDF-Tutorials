@@ -49,10 +49,6 @@ title: Crie opções de assinatura em C# – guia completo de assinatura digital
 url: /pt/net/programming-with-security-and-signatures/create-signature-options-in-c-full-guide-to-digital-signing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar opções de assinatura em C# – guia completo para assinatura digital
 
 Crie opções de assinatura em C# para configurar um fluxo de trabalho de assinatura digital. Este tutorial mostra como aplicar assinatura digital, implementar uma função de hash personalizada e assinar um documento usando a classe `SignatureOptions`. Se você já precisou assinar um PDF, XML ou qualquer carga binária a partir de uma aplicação .NET, os passos abaixo fornecem uma solução pronta‑para‑uso.
@@ -305,8 +301,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

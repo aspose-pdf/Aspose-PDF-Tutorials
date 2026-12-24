@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.PDF .NET ein Inhaltsverzeichnis mit Seitenzahlen in PDFs hinzu
 
 ## Einführung
@@ -167,12 +160,3 @@ Ja, Aspose.PDF für .NET funktioniert gut in Webumgebungen wie ASP.NET und ermö
 - **Support-Forum**: [Treten Sie der Aspose-Community bei](https://forum.aspose.com/c/pdf/10)
 
 Wir hoffen, dass dieser Leitfaden Ihnen dabei geholfen hat, Ihre PDF-Dokumentenverwaltung zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

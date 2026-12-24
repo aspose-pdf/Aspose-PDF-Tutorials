@@ -44,10 +44,6 @@ title: 使用 Aspose.PDF 添加空白页 PDF – 完整指南
 url: /zh/net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 添加空白页 PDF – 完整指南
 
 是否曾经需要在运行时 **add blank page PDF** 文件，但不确定使用哪个 API 调用才能实现？你并不是唯一的——开发者在自动化报告或发票时经常需要插入页面、复制章节以及重新排列内容。好消息是？使用 Aspose.PDF for .NET，你可以用几行代码处理所有这些。
@@ -180,8 +176,3 @@ pdf.Pages.Add(blank);
 - [使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页的步骤指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [使用 Aspose.PDF for .NET 在 PDF 中添加分页符：完整指南](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [使用 Aspose.PDF for .NET 添加和自定义 PDF 页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

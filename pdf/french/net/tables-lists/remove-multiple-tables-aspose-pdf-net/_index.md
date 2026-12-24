@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Supprimez efficacement plusieurs tableaux de vos PDF avec Aspose.PDF pour .NET
 
 ## Introduction
@@ -177,11 +170,3 @@ Prêt à passer à l'étape suivante ? Découvrez les autres fonctionnalités d
 - **Essai gratuit**: Commencez avec l'essai gratuit disponible sur [Sorties d'Aspose](https://releases.aspose.com/pdf/net/).
 - **Licence temporaire**:Obtenez-le auprès de [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions ou demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

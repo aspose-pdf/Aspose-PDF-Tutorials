@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Választható választógomb
 
 ## Bevezetés
@@ -208,11 +202,3 @@ Igen, az Aspose.PDF funkcióit letöltheti a következőből: [ingyenes próbave
 
 ### Hol kaphatok támogatást az Aspose.PDF-hez?
 Támogatásért látogassa meg a következőt: [Aspose támogatói fórum](https://forum.aspose.com/c/pdf/10) szakértők és a közösség tagjainak segítségét kérni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

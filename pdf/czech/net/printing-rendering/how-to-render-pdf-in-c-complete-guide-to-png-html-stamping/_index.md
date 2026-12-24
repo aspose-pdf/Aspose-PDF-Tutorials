@@ -24,10 +24,6 @@ title: Jak renderovat PDF v C# – Kompletní průvodce PNG, HTML a razítkován
 url: /cs/net/printing-rendering/how-to-render-pdf-in-c-complete-guide-to-png-html-stamping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak renderovat PDF v C# – Kompletní průvodce PNG, HTML a Vodoznakem
 
 Už jste se někdy zamysleli **jak renderovat PDF** v .NET aplikaci, aniž byste ztratili jediný glyf? Možná jste vyzkoušeli rychlý `PdfRenderer` a viděli chybějící znaky, nebo potřebujete ostrý PNG pro miniaturu, ale výstup vypadá zubatě. Podle mé zkušenosti je správná kombinace možností renderování a správy fontů rozdílem mezi poškozeným náhledem a pixel‑perfektním obrázkem.
@@ -261,8 +257,3 @@ A: Mírně, protože Aspose prochází každý fontový stream. Tento kompromis 
 A: Rozhodně. Stačí iterovat přes `sourcePdf.Pages` a volat `pngDevice.Process(page, $"page{page.Number}.png")`. Nezapomeňte uvolnit každou `Document`, pokud je otevíráte samostatně.
 
 **Q: Co když
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

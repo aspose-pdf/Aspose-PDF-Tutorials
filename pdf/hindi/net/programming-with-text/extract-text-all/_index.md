@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी पाठ को PDF फ़ाइल में निकालें
 
 ## परिचय
@@ -147,11 +141,3 @@ Aspose.PDF टेक्स्ट निष्कर्षण पर केंद
 
 ### निकाले गए पाठ को मैं किस प्रारूप में सहेज सकता हूँ?
 आप पाठ को विभिन्न प्रारूपों में सहेज सकते हैं जैसे `.txt`, `.docx`, या सीधे डेटाबेस में भी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

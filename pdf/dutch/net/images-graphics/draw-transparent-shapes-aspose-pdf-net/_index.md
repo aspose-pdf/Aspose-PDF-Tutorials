@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Transparante vormen tekenen in PDF's met Aspose.PDF .NET
 
 ## Invoering
@@ -226,11 +219,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u transparante vormen op PDF-pa
 - [Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Door deze bronnen te verkennen, kunt u uw kennis verdiepen en uw mogelijkheden met Aspose.PDF voor .NET uitbreiden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

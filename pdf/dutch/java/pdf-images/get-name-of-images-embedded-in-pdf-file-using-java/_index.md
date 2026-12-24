@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Naam van in PDF-bestand ingebedde afbeeldingen ophalen met Java
 
 ## Invoering
@@ -106,11 +100,3 @@ Als u problemen ondervindt of vragen hebt over het gebruik van Aspose.PDF voor J
 ### Is Aspose.PDF voor Java gratis te gebruiken?
 
 Aspose.PDF voor Java is een commerciële bibliotheek met een gratis proefversie. U kunt de functies ervan tijdens de proefperiode verkennen en overwegen een licentie aan te schaffen voor voortgezet gebruik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

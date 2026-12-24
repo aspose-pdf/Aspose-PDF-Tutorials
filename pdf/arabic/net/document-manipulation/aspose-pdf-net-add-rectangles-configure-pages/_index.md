@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة المستطيلات وتكوين الصفحات باستخدام Aspose.PDF .NET
 
 ## إتقان التعامل مع ملفات PDF: دليل خطوة بخطوة
@@ -208,12 +201,3 @@ doc.Save(outputFilePath);
 - [توثيق Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [مرجع Aspose.PDF لـ API .NET](https://apireference.aspose.com/pdf/net) 
 - [معلومات ترخيص Aspose.PDF](https://purchase.aspose.com/buy-pdf)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

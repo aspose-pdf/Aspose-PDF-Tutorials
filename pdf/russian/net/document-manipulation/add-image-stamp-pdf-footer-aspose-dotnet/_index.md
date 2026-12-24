@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить штамп изображения в нижний колонтитул PDF-файла с помощью Aspose.PDF .NET
 
 ## Введение
@@ -170,12 +163,3 @@ pdfDocument.Save(outputPath);
 - **Форум поддержки:** [Поддержка сообщества Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните свой путь по улучшению ваших PDF-документов с помощью Aspose.PDF для .NET и воспользуйтесь его мощными функциями уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

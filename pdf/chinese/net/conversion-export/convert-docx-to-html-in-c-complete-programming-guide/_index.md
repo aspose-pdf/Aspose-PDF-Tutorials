@@ -48,10 +48,6 @@ title: 在 C# 中将 docx 转换为 HTML – 完整编程指南
 url: /zh/net/conversion-export/convert-docx-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 docx 转换为 html – 完整编程指南
 
 有没有想过如何在不抓狂的情况下**convert docx to html**？你并不是唯一有此困惑的人。无论你是在构建网页预览功能、迁移旧有内容，还是仅仅需要一种快速在浏览器中显示 Word 文档的方式，将 DOCX 文件转换为 HTML 都是一个常见的难题。
@@ -238,8 +234,3 @@ A: 确保输出编码为 UTF‑8（Aspose.Words 的默认设置）。如果出�
 - [使用 Aspose.PDF 将 HTML 转换为 PDF（C#）：完整指南](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
 - [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：流输出指南](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
 - [使用 Aspose.PDF 将 PDF 转换为 HTML（自定义图像路径）](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

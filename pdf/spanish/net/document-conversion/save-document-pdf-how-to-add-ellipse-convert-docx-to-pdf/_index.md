@@ -23,10 +23,6 @@ title: Guardar documento PDF – Cómo agregar una elipse y convertir DOCX a PDF
 url: /es/net/document-conversion/save-document-pdf-how-to-add-ellipse-convert-docx-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar documento PDF – Cómo agregar una elipse y convertir DOCX a PDF
 
 ¿Alguna vez necesitaste **save document pdf** después de modificar un archivo de Word, pero no estabas seguro de cómo colocar una forma en el PDF final? No estás solo. En muchos proyectos – facturas, contratos o maquetas de diseño – tienes que **convert docx to pdf** *y* dibujar un gráfico en el archivo resultante.  
@@ -196,8 +192,3 @@ Comenzamos con el problema: **save document pdf** después de agregar un gráfic
 Siéntete libre de ajustar las coordenadas, cambiar la elipse por otra forma, o encadenar varias páginas juntas. El cielo es el límite cuando combinas **convert docx to pdf** con dibujo programático.
 
 ¿Tienes preguntas? Deja un comentario, o revisa la documentación oficial de la biblioteca para una personalización más profunda. ¡Feliz codificación y disfruta de tus PDFs recién estilizados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

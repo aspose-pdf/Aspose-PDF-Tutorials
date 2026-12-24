@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u stippellijnen in PDF's maakt met Aspose.PDF voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -170,11 +163,3 @@ In deze tutorial heb je geleerd hoe je stippellijnen in PDF's kunt maken met Asp
 - **Ondersteuningsforum:** [Aspose PDF-ondersteuning](https://forum.aspose.com/c/pdf/10)
 
 Bekijk deze bronnen gerust voor meer gedetailleerde informatie en ondersteuning terwijl u verder werkt met Aspose.PDF voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,11 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst in voettekst van PDF-bestand
 
 ## Invoering
 
 Wilt u aangepaste tekst toevoegen aan de voettekst van een PDF-bestand met Aspose.PDF voor .NET? Dan bent u hier aan het juiste adres! Of u nu paginanummers, datums of andere aangepaste tekst wilt toevoegen, deze tutorial leidt u door het hele proces. Met Aspose.PDF, een robuuste bibliotheek voor PDF-bewerking, is het toevoegen van een voettekst ongelooflijk eenvoudig. In dit artikel bekijken we het stapsgewijze proces om tekst toe te voegen aan de voettekst van elke pagina in uw PDF-bestand. Het is snel, eenvoudig en perfect voor iedereen die PDF-aanpassingen in hun .NET-applicaties wil automatiseren.
-
 
 ## Vereisten
 
@@ -143,11 +136,3 @@ Absoluut! U kunt de paginanummers specificeren waar u de voettekst wilt hebben d
 
 ### Hoe kan ik een bestaande voettekst uit een PDF verwijderen?  
 U kunt bestaande postzegels wissen met behulp van de `Page.DeleteStampById` methode of door gebruik te maken van `RemoveStamp` om alle postzegels te verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

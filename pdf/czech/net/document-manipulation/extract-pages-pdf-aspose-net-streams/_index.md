@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak extrahovat stránky z PDF pomocí streamů v .NET s Aspose.PDF
 
 ## Zavedení
@@ -157,12 +150,3 @@ Prozkoumejte další funkce Aspose.PDF, jako je slučování PDF souborů nebo p
 - **Fórum podpory**: [Podpora PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Doufáme, že vám tento návod pomohl. Pokud máte jakékoli dotazy nebo potřebujete další pomoc, neváhejte se na nás obrátit prostřednictvím fóra podpory. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

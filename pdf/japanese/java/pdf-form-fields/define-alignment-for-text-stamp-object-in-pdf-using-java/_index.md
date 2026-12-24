@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPDF内のテキストスタンプオブジェクトの配置を定義する
-
 
 ## 導入
 
@@ -117,11 +110,3 @@ Aspose.PDF for Java をインストールするには、次の手順に従いま
 ### 高度な配置オプションはありますか?
 
 はい、Aspose.PDF for Java は、テキストスタンプを水平方向と垂直方向の両方で中央揃えしたり、特定の端に揃えたりするなど、高度な配置オプションを提供しています。詳細な例については、ドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

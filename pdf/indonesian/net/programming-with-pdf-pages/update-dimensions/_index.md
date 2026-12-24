@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Dimensi Halaman PDF
 
 ## Perkenalan
@@ -162,11 +156,3 @@ Anda dapat menemukan dokumentasi lengkap di Aspose.PDF [Di Sini](https://referen
 
 ### Apakah ada forum dukungan untuk pengguna Aspose.PDF?
 Ya, Aspose memiliki forum dukungan khusus yang dapat Anda akses [Di Sini](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

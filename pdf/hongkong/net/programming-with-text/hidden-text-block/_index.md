@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF檔案中的隱藏文字區塊
 
 ## 介紹
@@ -197,11 +191,3 @@ Aspose.PDF for .NET 是一個強大的程式庫，可讓開發人員在 .NET 應
 
 ### 如果我需要 Aspose.PDF 的幫助怎麼辦？  
 歡迎隨時尋求支持 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 對於您可能遇到的任何問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

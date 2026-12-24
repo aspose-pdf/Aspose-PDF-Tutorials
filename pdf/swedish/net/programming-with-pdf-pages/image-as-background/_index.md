@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in bild som sidbakgrund i PDF-fil
 
 ## Introduktion
@@ -126,11 +120,3 @@ Ta helt enkelt bort BackgroundArtifact från sidans Artefakt-samling om du inte 
 
 ### Kan jag lägga till text eller annat innehåll ovanpå bakgrunden?
 Ja, bakgrundsbilden ligger kvar längst bak, vilket gör att du kan lägga till text, tabeller eller andra element ovanpå den, precis som lager i Photoshop.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

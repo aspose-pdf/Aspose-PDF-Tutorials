@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF oldal konvertálása EMF képpé az Aspose.PDF for .NET használatával
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan konvertálhatsz egy PDF oldalt 
 - **Támogatás**: [Aspose PDF Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdje el a megoldás bevezetését még ma, és egyszerűsítse dokumentumfeldolgozási munkafolyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Προσθήκη αρίθμησης Bates σε DOCX και μετατρο
 url: /el/net/document-conversion/add-bates-numbering-to-docx-and-convert-to-pdf-complete-c-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Bates Numbering σε DOCX και Μετατροπή σε PDF – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **προσθέσετε bates numbering** σε ένα νομικό σημείωμα αλλά δεν ήσασταν σίγουροι πώς να το αυτοματοποιήσετε; Δεν είστε οι μόνοι. Σε πολλές εταιρείες η χειροκίνητη διαδικασία σφράγισης κάθε σελίδας είναι πραγματική σπατάλη χρόνου, και ο κίνδυνος να λείπει ένας αριθμός μπορεί να είναι δαπανηρός.  
@@ -213,8 +209,3 @@ namespace BatesNumberingDemo
 Διασχίσαμε μια πλήρη, ολοκληρωμένη λύση για **add bates numbering** σε αρχείο DOCX, **convert docx to pdf**, και **save document as pdf** με προσαρμοσμένους, διαδοχικούς αριθμούς σελίδας. Ο κώδικας είναι σύντομος, οι εξαρτήσεις ελάχιστες, και η προσέγγιση αρκετά ευέλικτη για μικρά έργα δικηγορικών γραφείων και μεγάλης κλίμακας εταιρικές γραμμές παραγωγής.
 
 Δοκιμάστε το, προσαρμόστε το πρόθεμα, πειραματιστείτε με μορφές αριθμών, και θα έχετε ένα ισχυρό εργαλείο στο κουτί εργαλείων σας. Αν αντιμετωπίσετε ιδιομορφίες ή έχετε ιδέες για περαιτέρω αυτοματοποίηση, αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

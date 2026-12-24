@@ -39,10 +39,6 @@ title: Aspose.PDFでPDFの画像をトリミングする – 完全ガイド
 url: /ja/net/programming-with-images/crop-image-in-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF を使用した PDF の画像トリミング – 完全ガイド
 
 グラフィックエディタを起動せずに **PDF の画像をトリミング** したいと思ったことはありませんか？ あなただけではありません。レポートや請求書、電子書籍などで、画像の一部—たとえばロゴの隅やチャートの一部—だけが必要で、PDF 内に直接配置したいことがあります。  
@@ -249,8 +245,3 @@ Aspose.PDF for C# を使用した **PDF の画像トリミング** の全プロ�
 - [Aspose.PDF for .NET を使用して PDF の画像サイズを設定する方法](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する方法：包括的ガイド](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET を使用して PDF から画像情報を抽出する方法](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

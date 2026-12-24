@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعطيل ضغط الملفات في Aspose.PDF لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -183,11 +176,3 @@ Console.WriteLine("\nFile compression disabled successfully.\nFile saved at " + 
 - **نسخة تجريبية مجانية**: [تجارب مجانية لبرنامج Aspose PDF](https://releases.aspose.com/pdf/net/)
 - **طلب ترخيص مؤقت**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع دعم Aspose PDF](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

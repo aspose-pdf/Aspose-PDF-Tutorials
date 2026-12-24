@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden aan PDF-documenten toevoegen
-
 
 ## Inleiding tot Aspose.PDF voor Java
 
@@ -102,11 +95,3 @@ Ja, Aspose.PDF voor Java is compatibel met diverse Java-versies. Raadpleeg de do
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.PDF voor Java?
 
 Uitgebreide documentatie en aanvullende bronnen voor Aspose.PDF voor Java vindt u op [hier](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

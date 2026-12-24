@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Pohon Elemen Struktur dalam PDF menggunakan Java
 
 Dalam tutorial ini, kami akan memandu Anda melalui proses pembuatan Pohon Elemen Struktur dalam dokumen PDF menggunakan Aspose.PDF untuk Java. Pohon Elemen Struktur sangat penting untuk membuat dokumen PDF mudah diakses dan terstruktur dengan baik, khususnya bagi pengguna dengan gangguan penglihatan yang mengandalkan pembaca layar. Kami akan memberikan petunjuk langkah demi langkah dan kode sumber Java untuk mencapainya.
@@ -105,11 +99,3 @@ Ya, Aspose.PDF untuk Java menyediakan fitur untuk menandai dokumen PDF yang ada 
 ### Apa saja praktik terbaik untuk membuat dokumen PDF yang mudah diakses?
 
 Beberapa praktik terbaik meliputi menambahkan teks alternatif ke gambar, menggunakan struktur judul yang tepat, menyediakan tautan deskriptif, dan memastikan urutan membaca konten yang logis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

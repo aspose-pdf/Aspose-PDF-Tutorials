@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 SEO 최적화된 태그가 지정된 PDF 만들기: 종합 가이드
 
 오늘날 디지털 환경에서 접근성이 뛰어나고 체계적인 문서를 만드는 것은 매우 중요하며, 특히 PDF 파일을 다룰 때 더욱 그렇습니다. 이 종합 가이드는 Aspose.PDF for .NET을 사용하여 태그가 지정된 PDF를 만드는 과정을 안내하며, 접근성을 중점적으로 다룹니다. 이를 통해 문서의 SEO 잠재력을 높이고 다양한 플랫폼에서 사용성을 향상시킬 수 있습니다.
@@ -199,11 +192,3 @@ document.Save("PDFwithTaggedText.pdf");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/pdf/10)
 
 이러한 리소스를 활용하면 Aspose.PDF for .NET을 사용하여 접근성 높은 PDF 문서를 만드는 데 대한 이해도를 높이고 기술을 더욱 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

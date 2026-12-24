@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveges oldal kivonása PDF fájlból
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Természetesen! Ingyenes próbaverzióval kipróbálhatja a funkcióikat. [itt](
 
 ### Hol találok technikai támogatást az Aspose.PDF-hez?
 Kérhetsz segítséget és támogatást [itt](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

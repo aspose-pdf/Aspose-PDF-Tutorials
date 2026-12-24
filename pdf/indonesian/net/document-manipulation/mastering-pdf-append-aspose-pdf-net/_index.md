@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan PDF Menggunakan Aspose.PDF di .NET
 
 ## Perkenalan
@@ -158,11 +151,3 @@ Periksa detail pesan kesalahan untuk mencari petunjuk tentang apa yang salah—m
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dengan mengikuti panduan lengkap ini, Anda sekarang akan memiliki pengetahuan dan keterampilan yang dibutuhkan untuk menambahkan file PDF secara efektif menggunakan Aspose.PDF untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

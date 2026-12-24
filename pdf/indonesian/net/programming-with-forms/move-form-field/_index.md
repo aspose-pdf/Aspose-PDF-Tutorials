@@ -7,12 +7,6 @@
 "weight": 200
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pindahkan Bidang Formulir
 
 ## Perkenalan
@@ -122,11 +116,3 @@ Ya, Aspose.PDF memerlukan lisensi untuk penggunaan produksi, tetapi Anda bisa me
 
 ### Bisakah saya memindahkan beberapa kolom formulir sekaligus?
 Ya, dengan mengakses setiap bidang formulir dan memodifikasinya `Rect` properti, Anda dapat memindahkan beberapa bidang secara bersamaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

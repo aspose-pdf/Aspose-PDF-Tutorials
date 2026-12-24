@@ -5,24 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące manipulacji dokumentami PDF dla Aspose.PDF .NET
 
 Opanuj manipulację dokumentami PDF dzięki naszym szczegółowym samouczkom Aspose.PDF .NET. Te przewodniki krok po kroku pokazują, jak pracować ze strukturą dokumentu, modyfikować istniejące pliki PDF, dzielić i scalać dokumenty, dodawać i usuwać strony oraz programowo organizować zawartość PDF. Każdy samouczek zawiera działające przykłady kodu C#, uwagi dotyczące implementacji i najlepsze praktyki, które pomogą Ci tworzyć aplikacje, które skutecznie manipulują dokumentami PDF za pomocą czystego, łatwego w utrzymaniu kodu.
 
 ## Dostępne samouczki
-
-
-{{< tutorial-card link="./compare-pdfs/" title="Porównaj pliki PDF i wygeneruj podświetlony dokument diff przy użyciu Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Porównaj formularze PDF i wygeneruj JSON oraz wizualne różnice przy użyciu Aspose.Pdf dla .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Porównywanie plików PDF z pomijaniem określonych obszarów przy użyciu Aspose.Pdf for .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Dodawanie znaczników daty i godziny do plików PDF za pomocą Aspose.PDF dla .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Dowiedz się, jak skutecznie dodawać znaczniki daty i godziny lub adnotacje do dokumentów PDF za pomocą Aspose.PDF dla .NET. Ulepsz zarządzanie dokumentami dzięki tym prostym krokom.
@@ -44,7 +31,6 @@ Dowiedz się, jak dodawać podziały stron w dokumentach PDF za pomocą Aspose.P
 
 ### [Dodawanie prostokątów i konfiguracja stron PDF za pomocą Aspose.PDF .NET: kompleksowy przewodnik](./aspose-pdf-net-add-rectangles-configure-pages/)
 Opanuj dodawanie prostokątów i konfigurowanie stron w plikach PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym przewodnikiem, aby skutecznie poznać techniki manipulacji dokumentami.
-
 
 ### [Aspose.PDF .NET: Ustaw marginesy PDF i dostosuj nagłówki/stopki](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Opanuj sztukę ustawiania marginesów stron i dostosowywania nagłówków/stopek w plikach PDF za pomocą Aspose.PDF dla .NET. Postępuj zgodnie z tym szczegółowym przewodnikiem, aby zwiększyć spójność układu dokumentu.
@@ -220,7 +206,6 @@ Dowiedz się, jak programowo aktualizować łącza w plikach PDF za pomocą Aspo
 ### [Jak zaktualizować kolor tekstu łącza PDF za pomocą Aspose.PDF .NET: kompletny przewodnik](./update-pdf-link-text-color-aspose-net/)
 Dowiedz się, jak łatwo zmienić kolor tekstu linków w plikach PDF za pomocą Aspose.PDF dla .NET. Ten kompleksowy przewodnik obejmuje wskazówki dotyczące instalacji, implementacji i optymalizacji.
 
-
 ### [Jak zapisać zmodyfikowany PDF i dodać numerację Bates w C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Dowiedz się, jak zapisać zmodyfikowany plik PDF i dodać numerację Bates przy użyciu Aspose.PDF w C#.
 
@@ -281,7 +266,6 @@ Dowiedz się, jak tworzyć dynamiczne nagłówki PDF zawierające tabele i obraz
 ### [Opanowanie łączenia plików PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./mastering-pdf-concatenation-aspose-net-guide/)
 Dowiedz się, jak bezproblemowo łączyć wiele plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, łączenie i obsługę uszkodzonych plików.
 
-
 ### [Opanowanie manipulacji plikami PDF: kompleksowy przewodnik po korzystaniu z Aspose.PDF dla .NET](./aspose-pdf-net-manipulation-guide/)
 Dowiedz się, jak skutecznie manipulować plikami PDF za pomocą Aspose.PDF dla .NET. Od konfiguracji po zaawansowane funkcje, ten przewodnik obejmuje wszystko, czego potrzebujesz do automatyzacji dokumentów.
 
@@ -302,7 +286,6 @@ Opanuj manipulację PDF za pomocą Aspose.PDF dla .NET. Dowiedz się, jak ładow
 
 ### [Zastąp pierwsze wystąpienie tekstu w pliku PDF za pomocą Aspose.PDF dla .NET — kompleksowy przewodnik](./replace-first-text-occurrence-aspose-pdf-net/)
 Dowiedz się, jak zastąpić pierwsze wystąpienie tekstu w pliku PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i praktyczne zastosowania.
-
 
 ### [Zmiana rozmiaru zawartości pliku PDF za pomocą Aspose.PDF dla .NET](./resize-pdf-contents-aspose-pdf-dotnet/)
 Samouczek dotyczący kodu dla Aspose.PDF Net
@@ -332,7 +315,6 @@ Dowiedz się, jak łączyć warstwy w plikach PDF przy użyciu Aspose.PDF dla .N
 ### [Jak naprawić pliki PDF za pomocą Aspose.Pdf – Kompletny przewodnik](./how-to-fix-pdf-files-with-aspose-pdf-complete-guide/)
 Dowiedz się, jak naprawić uszkodzone pliki PDF przy użyciu Aspose.Pdf w .NET, krok po kroku, z przykładami kodu.
 
-
 ### [Wizualne porównanie PDF w C# – Kompletny przewodnik porównania dwóch plików PDF](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
 Dowiedz się, jak wizualnie porównać dwa pliki PDF w C# przy użyciu Aspose.PDF, krok po kroku.
 
@@ -360,11 +342,3 @@ Dowiedz się, jak usunąć osadzone czcionki z plików PDF przy użyciu Aspose.P
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

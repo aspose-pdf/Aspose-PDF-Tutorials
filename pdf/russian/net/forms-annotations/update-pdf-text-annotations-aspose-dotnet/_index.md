@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обновить свободные текстовые аннотации в PDF-файлах с помощью Aspose.PDF для .NET
 
 ## Введение
@@ -179,12 +172,3 @@ Console.WriteLine($"Number of Annotations on First Page: {firstPage.Annotations.
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/pdf/net/)
 
 Для получения дополнительной помощи присоединяйтесь к [Форум поддержки Aspose](https://forum.aspose.com/c/pdf/10). Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

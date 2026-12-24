@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met getagde PDF
-
 
 De tutorials "Programmeren met getagde PDF's" van Aspose.PDF voor .NET begeleiden u bij het gebruik van deze bibliotheek om getagde PDF's te bewerken en te genereren. Leer hoe u contentstructuren creëert, getagde elementen beheert, PDF/UA-compliance valideert en de toegankelijkheid van PDF-documenten verbetert. Deze tutorials geven u een diepgaand inzicht in programmeren met getagde PDF's en helpen u de kracht van Aspose.PDF voor .NET optimaal te benutten.
 
@@ -52,12 +45,5 @@ De tutorials "Programmeren met getagde PDF's" van Aspose.PDF voor .NET begeleide
 | [Hoe PDF taggen met Aspose.Pdf – Complete programmeergids](./how-to-tag-pdf-with-aspose-pdf-complete-programming-guide/) | Leer stap voor stap hoe u PDF's tagt met Aspose.Pdf in C#, inclusief volledige codevoorbeelden en best practices. |
 | [Hoe toegankelijkheidstags aan PDF toevoegen met Aspose.PDF](./how-to-add-accessibility-tags-to-pdf-using-aspose-pdf/) | Leer hoe u toegankelijkheidstags toevoegt aan een PDF met Aspose.PDF voor .NET. |
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 | [Hoe PDF taggen met Aspose – Complete gids voor PDF-toegankelijkheidstags](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Leer hoe u PDF's tagt met Aspose voor volledige toegankelijkheid en naleving van PDF/UA-standaarden. |  
 | [Maak getagde PDF in C# – Voeg koptekst en toegankelijke tekst toe](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Leer hoe u een getagde PDF maakt in C# met een koptekst en toegankelijke tekst met Aspose.PDF voor .NET. |  

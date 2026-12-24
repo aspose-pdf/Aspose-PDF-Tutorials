@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrázek a číslo stránky v sekci záhlaví a zápatí
 
 ## Zavedení
@@ -165,11 +159,3 @@ Ano, text a formát zápatí si můžete snadno přizpůsobit podle svých potř
 
 ### Je k dispozici technická podpora?
 Ano, Aspose poskytuje specializovanou podporu prostřednictvím svého fóra. Můžete se na ně obrátit s žádostí o pomoc. [zde](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

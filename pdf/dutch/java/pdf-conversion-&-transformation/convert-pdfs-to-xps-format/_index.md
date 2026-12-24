@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF's converteren naar XPS-formaat
-
 
 ## Inleiding tot het converteren van PDF's naar XPS-formaat
 
@@ -112,11 +105,3 @@ Ja, u kunt de XPS-conversie-uitvoer aanpassen om aspecten zoals beeldkwaliteit, 
 ### Zijn er beperkingen bij het converteren van PDF naar XPS?
 
 De beperkingen kunnen variëren afhankelijk van uw licentie en de complexiteit van het PDF-document. Raadpleeg de documentatie en licentiegegevens voor specifieke informatie over beperkingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

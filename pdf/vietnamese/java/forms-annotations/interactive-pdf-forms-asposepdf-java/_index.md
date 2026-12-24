@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu mẫu PDF tương tác dễ dàng bằng Aspose.PDF Java
 
 ## Giới thiệu
@@ -267,11 +262,3 @@ doc.save(outputDir + "/RadioButtonTableSample.pdf");
 - Kiểm tra lại tọa độ của bảng và ô nếu tùy chọn không hiển thị chính xác.
 
 Hướng dẫn này cung cấp cho bạn các công cụ cần thiết để tạo biểu mẫu PDF tương tác bằng Aspose.PDF cho Java. Thử nghiệm với các loại trường và cấu hình khác nhau để điều chỉnh tài liệu của bạn theo các yêu cầu cụ thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

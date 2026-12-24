@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como detectar texto e imagens em PDFs usando Aspose.PDF para .NET: um guia completo
 
 ## Introdução
@@ -183,11 +176,3 @@ O Aspose.PDF suporta conversão para vários formatos, como DOCX, HTML e outros.
 - **Teste grátis**: Comece com um teste de 30 dias em [Teste gratuito do Aspose](https://releases.aspose.com/pdf/net/).
 - **Licença Temporária**: Solicite uma licença temporária para estender seu período de testes.
 - **Apoiar**: Junte-se à comunidade no [Fórum Aspose](https://forum.aspose.com/c/pdf/10) para ajuda e discussões.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

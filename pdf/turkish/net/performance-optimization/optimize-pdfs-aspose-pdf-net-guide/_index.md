@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET Kullanarak PDF Belgelerini Web İçin Nasıl Optimize Edebilirsiniz: Kapsamlı Bir Eğitim
 
 ## giriiş
@@ -125,12 +118,3 @@ pdfDocument.Save(outputPath);
 - [Destek Forumu](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET kullanarak anlayışınızı derinleştirmek ve PDF optimizasyon becerilerinizi geliştirmek için bu kaynakları keşfedin. İyi optimizasyonlar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

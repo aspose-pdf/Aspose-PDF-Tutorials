@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.PDF for Java 將文字新增至 PDF：逐步指南
 
 ## 介紹
@@ -184,11 +179,3 @@ mender.close();
 - **下載：** [Aspose PDF 發布](https://releases.aspose.com/pdf/java/)
 - **購買：** [購買 Aspose 許可證](https://purchase.aspose.com/buy)
 - **免費試用：** [試試免費許可證](https://www.aspose.com/purchase/free-trial.aspx)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

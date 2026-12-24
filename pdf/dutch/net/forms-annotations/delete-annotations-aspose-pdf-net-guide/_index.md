@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-annotaties verwijderen met Aspose.PDF voor .NET: een complete handleiding
 
 ## Invoering
@@ -153,12 +146,3 @@ A5: Hoewel directe voorvertoning niet tot deze functie behoort, kunt u programma
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/pdf/10)
 
 Door deze handleiding te volgen, kunt u uw documentbeheerproces verbeteren en de kracht van Aspose.PDF voor .NET optimaal benutten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

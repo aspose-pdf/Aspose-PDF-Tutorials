@@ -6,12 +6,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmeren met links en acties
 
 De tutorialpagina 'Programmeren met koppelingen en acties' op Aspose.PDF voor .NET biedt een waardevolle bron voor ontwikkelaars die het maken en beheren van koppelingen en acties in PDF-documenten onder de knie willen krijgen. Deze diepgaande tutorials bieden codevoorbeelden en stapsgewijze uitleg om u te helpen hyperlinks, formulieracties en meer aan uw PDF-documenten toe te voegen. Of u nu een beginner of een ervaren gebruiker bent, deze tutorials begeleiden u door het effectieve gebruik van de koppelingen- en actiefuncties van Aspose.PDF voor .NET, zodat u interactieve en dynamische PDF-documenten kunt maken.
@@ -30,11 +24,3 @@ De tutorialpagina 'Programmeren met koppelingen en acties' op Aspose.PDF voor .N
 | [Geef pagina op bij bekijken](./specify-page-when-viewing/) | Leer hoe u een pagina kunt opgeven die u in een PDF wilt weergeven met Aspose.PDF voor .NET. Verbeter de gebruikersnavigatie met deze eenvoudige handleiding. |  
 | [Links in PDF-bestand bijwerken](./update-links/) Leer hoe u de kleur van de linktekst in een PDF-bestand kunt bijwerken met Aspose.PDF voor .NET. Deze stapsgewijze handleiding leidt u door elk detail met eenvoudig te volgen voorbeelden. |  
 | [Linktekstkleur in PDF-bestand bijwerken](./update-link-text-color/) | Werk moeiteloos koppelingen in uw PDF-bestanden bij met Aspose.PDF voor .NET met deze uitgebreide stapsgewijze handleiding. Vereenvoudig uw PDF-bewerking. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

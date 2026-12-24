@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat razítka s číslováním stránek do PDF pomocí Aspose.PDF pro .NET
 
 V dnešní digitální době je efektivní správa dokumentů pro firmy klíčová. Přidávání čísel stránek do PDF souborů zlepšuje čitelnost i organizaci. Tato příručka vám ukáže, jak bez problémů přidat razítko s číslem stránky do vašich PDF dokumentů pomocí Aspose.PDF pro .NET.
@@ -161,11 +154,3 @@ Chcete-li dále prozkoumat možnosti souboru Aspose.PDF, zvažte jeho rozsáhlou
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni k implementaci a úpravě razítek s čísly stránek ve vašich PDF dokumentech pomocí Aspose.PDF pro .NET. Prozkoumejte další možnosti a odemkněte si s Aspose.PDF ještě výkonnější funkce pro zpracování dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

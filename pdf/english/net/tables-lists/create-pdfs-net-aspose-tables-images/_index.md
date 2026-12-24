@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create PDFs in .NET Using Aspose: Add Tables and Images Easily
 
 In today's digital age, efficiently managing document workflows is crucial across industries. Whether generating reports, invoices, or presentations, creating professional-looking PDFs with embedded content like tables and images is often essential. This tutorial guides you through using Aspose.PDF for .NET to effortlessly create dynamic PDFs.
@@ -211,11 +204,3 @@ When using Aspose.PDF, consider these tips to optimize performance:
 
 ## Conclusion
 Creating PDFs with tables and images using Aspose.PDF for .NET is straightforward once you understand the basics. By following this guide, you can efficiently generate professional-looking documents tailored to your needs. Explore further features of Aspose.PDF to enhance your document processing capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

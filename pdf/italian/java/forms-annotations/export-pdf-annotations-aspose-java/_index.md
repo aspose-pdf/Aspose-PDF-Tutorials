@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Esportare annotazioni PDF in XFDF utilizzando Aspose.PDF per Java: una guida passo passo
 
 ## Introduzione
@@ -169,11 +164,3 @@ Questo tutorial ha spiegato come esportare annotazioni PDF utilizzando **Aspose.
 - [Versione di prova gratuita](https://releases.aspose.com/pdf/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

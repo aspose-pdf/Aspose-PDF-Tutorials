@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PDF dưới dạng bảng tính XLSX
-
 
 Aspose.PDF for Java là một API mạnh mẽ cho phép các nhà phát triển làm việc với các tài liệu PDF trong các ứng dụng Java. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng Aspose.PDF for Java để chuyển đổi PDF thành bảng tính XLSX. Việc chuyển đổi này có thể cực kỳ hữu ích khi bạn cần trích xuất dữ liệu dạng bảng từ các tệp PDF để phân tích hoặc thao tác thêm trong Excel. Chúng tôi sẽ hướng dẫn toàn bộ quy trình, từ thiết lập môi trường Java của bạn đến viết mã và lưu dữ liệu PDF vào tệp XLSX.
 
@@ -91,11 +84,3 @@ Có, bạn có thể tùy chỉnh giao diện và định dạng của tệp XLS
 ### Có bất kỳ hạn chế nào khi chuyển đổi PDF sang XLSX không?
 
 Độ chính xác của việc chuyển đổi có thể thay đổi tùy thuộc vào độ phức tạp và cấu trúc của tài liệu PDF. Điều cần thiết là phải xem lại tệp đã chuyển đổi và thực hiện bất kỳ điều chỉnh cần thiết nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

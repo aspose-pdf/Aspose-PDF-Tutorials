@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปลดล็อคและถอดรหัสไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +150,3 @@ fileSecurity.Save(dataDir + "DecryptFile_out.pdf");
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/pdf/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

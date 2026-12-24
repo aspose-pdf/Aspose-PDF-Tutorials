@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Délka pomlčky
 
 ## Zavedení
@@ -150,11 +144,3 @@ Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.
 
 ### Kde si mohu zakoupit licenci pro Aspose.PDF pro .NET?
 Můžete si zakoupit licenci [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

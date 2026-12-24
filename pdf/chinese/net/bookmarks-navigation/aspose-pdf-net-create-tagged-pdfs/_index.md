@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.PDF for .NET 创建可访问的带标签 PDF：掌握页眉和文本块
 ## 介绍
 在当今的数字世界中，创建可访问的文档至关重要。无论您是在开发教育材料、官方报告还是任何必须普遍访问的文档，带标签的 PDF 都起着至关重要的作用。本教程将指导您使用 Aspose.PDF for .NET 轻松创建这些可访问的 PDF 文档，重点介绍如何设置标题和语言、添加不同级别的页眉以及创建段落元素。
@@ -182,11 +175,3 @@ document.Save(outputPath);
 - [免费试用](https://releases.aspose.com/pdf/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

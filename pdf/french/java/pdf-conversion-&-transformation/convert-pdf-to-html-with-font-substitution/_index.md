@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un PDF en HTML avec substitution de police
-
 
 Dans ce guide étape par étape, nous allons découvrir comment convertir un document PDF en HTML avec substitution de polices à l'aide d'Aspose.PDF pour Java. La substitution de polices est une fonctionnalité essentielle pour les documents PDF utilisant des polices non disponibles en HTML. À la fin de ce tutoriel, vous serez capable d'effectuer des conversions fluides tout en préservant l'intégrité du document.
 
@@ -120,11 +113,3 @@ Bien que la substitution de police soit une fonctionnalité utile, elle peut ne 
 ### Aspose.PDF pour Java est-il adapté aux conversions PDF en HTML à grande échelle ?
 
 Oui, Aspose.PDF pour Java est parfaitement adapté aux conversions PDF vers HTML, à petite et grande échelle. Ses performances robustes et ses options de personnalisation en font un choix fiable pour divers projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

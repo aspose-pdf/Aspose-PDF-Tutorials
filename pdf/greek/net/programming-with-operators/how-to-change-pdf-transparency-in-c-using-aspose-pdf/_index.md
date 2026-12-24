@@ -37,10 +37,6 @@ title: Πώς να αλλάξετε τη διαφάνεια PDF σε C# χρησ
 url: /el/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αλλάξετε τη διαφάνεια PDF σε C# χρησιμοποιώντας το Aspose.Pdf
 
 Αν χρειάζεστε **αλλαγή διαφάνειας PDF** σε ένα έργο .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Pdf. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που τροποποιεί τη διαφάνεια PDF, ορίζει μια λειτουργία ανάμειξης και ενημερώνει το λεξικό κατάστασης γραφικών της σελίδας.
@@ -159,15 +155,8 @@ using (var document = new Document(inputPath))
 
 Παρακάτω βρίσκεται το ολοκληρωμένο πρόγραμμα που μπορείτε να αντιγράψετε‑επικολλήσετε σε ένα νέο έργο Console App. Περιλαμβάνει όλες τις απαραίτητες οδηγίες `using`, διαχείριση σφαλμάτων και σχόλια.
 
-
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Αλλαγή διαφάνειας PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

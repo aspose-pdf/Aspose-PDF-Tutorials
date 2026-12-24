@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Descriptografar arquivo PDF
 
 ## Introdução
@@ -140,11 +134,3 @@ Sim, ele suporta vários formatos como DOC, XML e imagens, além de PDFs.
 
 ### Onde posso obter ajuda se precisar?
 Você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

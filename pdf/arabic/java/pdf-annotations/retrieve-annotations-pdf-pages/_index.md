@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرجاع التعليقات التوضيحية من صفحات PDF
-
 
 ## مقدمة
 
@@ -90,11 +83,3 @@ for (com.aspose.pdf.Annotation annotation : page.getAnnotations()) {
 ### هل يمكنني أتمتة عملية استرجاع التعليقات التوضيحية باستخدام Aspose.PDF لـ Java؟
 
 نعم، يمكنك أتمتة عملية استرجاع التعليقات التوضيحية باستخدام Aspose.PDF لجافا. يمكنك إنشاء نصوص برمجية أو تطبيقات لاسترجاع التعليقات التوضيحية برمجيًا من مستندات PDF، مما يجعلها أداة قيّمة لسير عمل معالجة المستندات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

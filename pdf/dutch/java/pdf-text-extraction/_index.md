@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-tekst extractie
-
 
 In onze uitgebreide reeks tutorials duiken we diep in de wereld van PDF-tekstextractie met Aspose.PDF voor Java. Of je nu een ervaren ontwikkelaar bent of net begint met PDF-bewerking, deze tutorials geven je de kennis en broncode die je nodig hebt om efficiënt tekst uit PDF-documenten te extraheren. Met de krachtige Java-bibliotheek van Aspose.PDF tot je beschikking, ontdek je verschillende methoden, technieken en best practices voor tekstextractie, zodat je moeiteloos tekstinhoud uit PDF-bestanden kunt halen.
 
@@ -29,11 +22,3 @@ Onze tutorials richten zich niet alleen op tekstextractie, maar leggen ook de na
 ## PDF-tekstextractiehandleidingen
 ### [Gelabelde PDF-inhoudsextractie met behulp van Java](./tagged-pdf-content-extraction-using-java/)
 Ontgrendel de kracht van het extraheren van getagde PDF-inhoud in Java met Aspose.PDF voor Java. Deze stapsgewijze handleiding biedt broncodevoorbeelden voor naadloze toegang tot gestructureerde PDF-inhoud.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

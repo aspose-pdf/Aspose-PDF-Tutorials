@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie eine PDF-Broschüre mit Aspose.PDF .NET
 
 ## Einführung
@@ -152,12 +145,3 @@ Versuchen Sie gerne, das Gelernte in einem Projekt umzusetzen oder teilen Sie Ih
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und erhalten Sie Hilfe unter [Aspose Forum](https://forum.aspose.com/c/pdf/10). 
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, Ihre PDF-Dokumente mit Aspose.PDF .NET durch professionelle Broschürenformatierung zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

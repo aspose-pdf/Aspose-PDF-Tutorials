@@ -71,12 +71,6 @@ url: /sv/java/advanced-features/validate-pdf-ua-aspose-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man validerar PDF med Aspose PDF Java-licens – Steg‑för‑steg‑guide
 
 ## Introduktion
@@ -234,17 +228,8 @@ Påbörja din resa mot PDF‑tillgänglighet genom att utnyttja Aspose.PDF för 
 **Testad med:** Aspose.PDF for Java 25.3  
 **Författare:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa tillgängliga taggade PDF‑filer med Aspose.PDF för Java: Steg‑för‑steg‑guide](/pdf/java/document-creation/create-tagged-pdf-aspose-pdf-java/)
 - [Hur man exporterar PDF till XML med Aspose.PDF för Java: En komplett guide](/pdf/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/)
 - [Hur man konverterar PDF‑filer till XML med Aspose.PDF för Java: Steg‑för‑steg‑guide](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

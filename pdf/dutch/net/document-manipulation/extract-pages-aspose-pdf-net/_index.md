@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina's extraheren met Aspose.PDF in .NET
 
 ## Invoering
@@ -154,12 +147,3 @@ Voor verdere verkenning en ondersteuning:
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/pdf/10)
 
 Begin vandaag nog met het stroomlijnen van documentworkflows met Aspose.PDF voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 410
 url: /net/programming-with-text/rotate-text-using-text-paragraph-and-builder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotate Text Using Text Paragraph And Builder In PDF File
 
 ## Introduction
@@ -161,11 +155,3 @@ Yes, you can find support and post your queries on the [Aspose Forum](https://fo
 
 ### How do I get a temporary license for Aspose.PDF?
 You can obtain a temporary license for testing purposes from the [Temporary License page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

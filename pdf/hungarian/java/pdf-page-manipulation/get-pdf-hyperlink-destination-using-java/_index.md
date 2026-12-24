@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF hiperhivatkozás céljának lekérése Java használatával
-
 
 ## Bevezetés
 
@@ -93,11 +86,3 @@ hiperhivatkozásokat a PDF dokumentumban található hivatkozásjegyzetek és a 
 ### Hol találok további dokumentációt az Aspose.PDF for Java-ról?
 
 Az Aspose.PDF for Java részletes dokumentációját itt találja: [itt](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

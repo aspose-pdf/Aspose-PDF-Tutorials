@@ -7,12 +7,6 @@
 "weight": 220
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metnin Genişliğini Dinamik Olarak Alın
 
 ## giriiş
@@ -135,11 +129,3 @@ Kesinlikle! Bunu takip ederek Aspose.PDF'yi ücretsiz deneyebilirsiniz [bağlant
 
 ### Aspose.PDF ile ilgili olarak nereden yardım alabilirim?
 Destek ve yardım alabilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -85,10 +85,6 @@ url: /vi/java/conversion-export/convert-pdf-to-html-embedded-resources-aspose-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi PDF sang HTML với tài nguyên nhúng bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -256,11 +252,3 @@ A: Việc chuyển đổi biểu mẫu có hạn chế; bạn có thể cần tr
 - [Chuyển đổi PDF sang HTML đa trang bằng Aspose.PDF cho Java](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [Chuyển đổi PDF sang HTML: Ghi lại cảnh báo thay thế phông chữ bằng Aspose.PDF cho Java](/pdf/java/conversion-export/capture-font-substitution-warnings-pdf-html-conversion-asposepdf-java/)
 - [Cách chuyển đổi PDF sang HTML trong Java bằng Aspose.PDF: Loại trừ các phông chữ cụ thể](/pdf/java/conversion-export/pdf-to-html-conversion-java-exclude-fonts-aspose-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

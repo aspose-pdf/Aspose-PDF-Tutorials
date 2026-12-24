@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tem hình ảnh vào chân trang của PDF bằng Aspose.PDF .NET
 
 ## Giới thiệu
@@ -170,12 +163,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình cải thiện tài liệu PDF của bạn với Aspose.PDF cho .NET và tận dụng các tính năng mạnh mẽ của nó ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

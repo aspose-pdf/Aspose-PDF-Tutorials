@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tùy chỉnh tiêu đề PDF với Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Bây giờ bạn đã thành thạo nghệ thuật thêm tiêu đề vào tài l
 - **Dùng thử miễn phí**: Hãy dùng thử Aspose.PDF với bản dùng thử miễn phí có sẵn trên trang web của họ.
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để mở khóa tất cả các tính năng trong quá trình phát triển.
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập [Diễn đàn PDF Aspose](https://forum.aspose.com/c/pdf/) để được cộng đồng hỗ trợ và giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

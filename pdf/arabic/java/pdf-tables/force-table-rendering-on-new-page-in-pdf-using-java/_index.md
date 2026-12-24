@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فرض عرض الجدول على صفحة جديدة في PDF باستخدام Java
-
 
 ## مقدمة لفرض عرض الجدول على صفحة جديدة في PDF باستخدام Java
 
@@ -132,11 +125,3 @@ pdfDocument.save("output.pdf");
 ### هل يمكنني فرض فواصل الصفحات في نقاط محددة في مستند PDF؟
 
 نعم، يمكنك فرض فواصل الصفحات في نقاط محددة في مستند PDF من خلال التلاعب `IsInNewPage` الممتلكات كما هو موضح في هذه المقالة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

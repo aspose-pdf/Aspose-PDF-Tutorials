@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-paginamanipulatie
-
 
 Bij het bewerken van PDF-documenten is de mogelijkheid om individuele pagina's te beheren en te optimaliseren van cruciaal belang. Met Aspose.PDF voor Java worden deze taken een fluitje van een cent. Onze tutorials leiden u door de complexiteit van het bewerken van PDF-pagina's, zodat u pagina's eenvoudig kunt herschikken, extraheren en verbeteren. Of u nu meerdere PDF's wilt samenvoegen, een document wilt splitsen of watermerken wilt toevoegen, onze stapsgewijze instructies en broncodevoorbeelden stellen u in staat om uw doelen voor PDF-paginabewerking efficiënt te bereiken.
 
@@ -47,11 +40,3 @@ Leer hoe je HTML-inhoud in Java kunt bewerken met behulp van de DOM (Document Ob
 Leer hoe u HTML-strings toevoegt aan PDF-documenten met behulp van de Aspose.PDF voor Java-bibliotheek. Deze stapsgewijze handleiding laat u het proces zien met broncodevoorbeelden.
 ### [Gedraaide tekst toevoegen aan PDF met behulp van Java](./add-rotated-text-in-pdf-using-java/)
 Leer hoe je gedraaide tekst in een PDF-document kunt invoegen met behulp van Java. Volg deze gedetailleerde stapsgewijze handleiding met codevoorbeelden om je PDF's te verbeteren met gedraaide tekst.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

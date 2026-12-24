@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF के साथ PDF को SVG में बदलें: एक व्यापक ट्यूटोरियल
 
 ## परिचय
@@ -155,12 +148,3 @@ doc.Save("YOUR_OUTPUT_DIRECTORY/PDFToSVG_out.svg", saveOptions);
 - [सहयता मंच](https://forum.aspose.com/c/pdf/10)
 
 अब जब आपके पास सभी संसाधन और ज्ञान है, तो आत्मविश्वास के साथ अपने पीडीएफ को एसवीजी में परिवर्तित करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

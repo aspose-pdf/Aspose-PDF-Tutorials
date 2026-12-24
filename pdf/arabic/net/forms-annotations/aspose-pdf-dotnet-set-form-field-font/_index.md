@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.PDF .NET: تعيين الخط لحقول نموذج PDF بسهولة
 
 ## مقدمة
@@ -145,11 +138,3 @@ A4: قم بالمرور على كل حقل على حدة ثم قم بتطبيق 
 - **نسخة تجريبية مجانية**:جرب Aspose.PDF مع نسخة تجريبية مجانية من [تجارب مجانية لـ Aspose](https://releases.aspose.com/pdf/net/)
 - **رخصة مؤقتة**:ابدأ باستخدام ترخيص مؤقت في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى مناقشات المجتمع على [منتديات أسبوزي](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

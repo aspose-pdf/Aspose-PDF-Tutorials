@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและหมุนข้อความใน PDF โดยใช้ Aspose.PDF .NET: คู่มือครอบคลุมสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -221,11 +214,3 @@ using Aspose.Pdf;
 - **เอกสารประกอบ**:สำรวจเอกสาร API ที่ครอบคลุมได้ที่ [เอกสาร Aspose.PDF .NET](https://reference-aspose.com/pdf/net/).
 - **ดาวน์โหลด**:รับเวอร์ชันไลบรารี่ล่าสุดได้จาก [ดาวน์โหลด Aspose](https://downloads-aspose.com/pdf/net).
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาและถามคำถามใน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/pdf/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera dynamiskt XFA-formulär till standard AcroForm i PDF
-
 
 ## Introduktion till att konvertera dynamiskt XFA-formulär till standard AcroForm i PDF
 
@@ -94,11 +87,3 @@ Absolut! Du kan konvertera flera XFA-formulär i ett enda PDF-dokument med Aspos
 ### Var kan jag ladda ner Aspose.PDF för Java?
 
 Du kan ladda ner Aspose.PDF för Java-biblioteket från [den här länken](https://releases.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

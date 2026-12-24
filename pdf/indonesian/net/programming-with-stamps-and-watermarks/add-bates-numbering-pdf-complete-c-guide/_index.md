@@ -23,10 +23,6 @@ title: Menambahkan Penomoran Bates pada PDF – Panduan Lengkap C#
 url: /id/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Penomoran Bates PDF – Panduan Lengkap C#
 
 Pernahkah Anda perlu **menambahkan penomoran Bates PDF** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Tim hukum, auditor, dan siapa pun yang menangani kumpulan dokumen besar terus bertanya, “Bagaimana cara menambahkan nomor Bates tanpa merusak tata letak?” Kabar baiknya, dengan Aspose.Pdf untuk .NET Anda dapat menyisipkan nomor tersebut sebagai footer sederhana—tanpa perlu penyuntingan manual.
@@ -210,8 +206,3 @@ Kami baru saja mendemonstrasikan cara **menambahkan penomoran Bates PDF** menggu
 Siap untuk langkah selanjutnya? Cobalah menggabungkan teknik ini dengan ekstraksi teks OCR untuk menyematkan kata kunci yang dapat dicari bersama nomor Bates Anda, atau otomatisasi proses untuk seluruh folder menggunakan `Directory.GetFiles`. Kemungkinannya tak terbatas, dan fondasi yang kini Anda miliki akan membuat ekstensi tersebut menjadi mudah.
 
 Selamat coding, semoga PDF Anda selalu bernomor dengan sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

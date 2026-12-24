@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementy struktury ilustracji
 
 ## Wstęp
@@ -141,11 +135,3 @@ Tak, Aspose.PDF jest płatną biblioteką, ale możesz ją pobrać [licencja tym
 
 ### Czy można modyfikować element rysunku po utworzeniu pliku PDF?
 Po zapisaniu pliku PDF nie można go bezpośrednio modyfikować, ale można otworzyć dokument ponownie, wprowadzić zmiany i zapisać go ponownie za pomocą programu Aspose.PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

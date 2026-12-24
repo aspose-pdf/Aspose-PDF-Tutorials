@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ulepszanie plików PDF za pomocą adnotacji przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik
 ## Wstęp
 Ulepszanie dokumentów PDF za pomocą informacyjnych i wizualnie angażujących adnotacji może znacznie poprawić ich przejrzystość i użyteczność. Niezależnie od tego, czy podkreślasz kluczowe punkty, czy dostarczasz dodatkowy kontekst, adnotacje z objaśnieniami są skutecznym rozwiązaniem. W tym samouczku przeprowadzimy Cię przez proces używania Aspose.PDF dla .NET do tworzenia FreeTextAnnotations z objaśnieniami i importowania adnotacji XFDF.
@@ -161,12 +154,3 @@ tym samouczku przyjrzeliśmy się sposobowi dodawania adnotacji callout za pomoc
 ## Sekcja FAQ
 **P: Jaki jest główny cel korzystania z Aspose.PDF w środowisku .NET?**
 A: Umożliwia programistom programistyczne tworzenie, modyfikowanie i komentowanie plików PDF.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

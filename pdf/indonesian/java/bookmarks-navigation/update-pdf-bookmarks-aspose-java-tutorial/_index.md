@@ -71,10 +71,6 @@ url: /id/java/bookmarks-navigation/update-pdf-bookmarks-aspose-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur halaman bookmark PDF menggunakan Aspose.PDF untuk Java: panduan langkah demi langkah
 
 ## Pendahuluan
@@ -279,11 +275,3 @@ Siap mencobanya? Unduh perpustakaan dari tautan di bawah dan mulailah memperbaru
 - [Cara Membuat Bookmark PDF dan Mengelola Navigasi Menggunakan Aspose.PDF untuk Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [Mengambil Bookmark PDF Java dengan Aspose.PDF – Panduan Lengkap](/pdf/java/bookmarks-navigation/retrieve-display-pdf-bookmarks-aspose-pdf-java/)
 - [Ekspor Bookmark PDF ke XML Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

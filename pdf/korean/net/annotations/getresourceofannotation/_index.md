@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 주석 리소스 가져오기
 
 ## 소개
@@ -195,11 +189,3 @@ Aspose.PDF for .NET을 사용하여 주석 리소스를 가져오는 방법에 �
 
 ### Aspose.PDF를 직접 구매할 수 있나요?
 물론입니다! 제품을 구매하실 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

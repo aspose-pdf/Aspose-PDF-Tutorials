@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie przejrzystych plików PDF za pomocą Aspose.PDF dla Java: Kompletny przewodnik
 
 ## Wstęp
@@ -205,11 +200,3 @@ Nauczyłeś się, jak tworzyć pliki PDF z przezroczystymi elementami za pomocą
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na stronie [Strona bezpłatnej wersji próbnej](https://releases.aspose.com/pdf/java/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję, aby przetestować wszystkie funkcje tego [strona](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia**:Dołącz do dyskusji i poszukaj pomocy w [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

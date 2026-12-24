@@ -24,10 +24,6 @@ title: C# ile PDF'deki İmzaları Okuma – Adım Adım Rehber
 url: /tr/net/digital-signatures/how-to-read-signatures-in-pdf-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'de İmzaları C# ile Okuma – Tam Kılavuz
 
 PDF dosyasına zaten gömülmüş **imzaları nasıl okuyacağınızı** hiç merak ettiniz mi? Belki bir uyumluluk kontrol paneli oluşturuyorsunuz ya da imzalı sözleşmeleri veritabanınıza eklemeden önce denetlemeniz gerekiyor. İyi haber şu ki, birkaç satır C# ve Aspose.Pdf kütüphanesiyle imza adlarını dosyadan doğrudan çekebilirsiniz—manuel inceleme gerekmez.
@@ -227,8 +223,3 @@ C# kullanarak bir PDF'den **imzaları nasıl okuyacağınız**ı ele aldık. PDF
 Bir sonraki adıma hazır mısınız? Bu kodu Aspose’un `DigitalSignatureUtil` ile birleştirerek imzalayan sertifikalarını çıkarabilir ya da imza listesini imzasız sözleşmeleri işaretleyen bir uyumluluk kontrol paneline besleyebilirsiniz. Olanaklar sınırsız—sadece ihtiyacınız olduğunda **PDF belgesini C# ile yükleyin**, **PDF imzalarını listeleyin** ve **dijital imzalar PDF** alın, unutmayın.
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman güvenli bir şekilde imzalı kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

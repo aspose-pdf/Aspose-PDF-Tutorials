@@ -22,10 +22,6 @@ title: C#에서 PDF 만들기 – 페이지 추가, 사각형 그리기 및 저�
 url: /ko/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 만들기 – 완전한 프로그래밍 워크스루
 
 외부 도구 없이 C# 코드만으로 **PDF 파일을 만드는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 청구서, 보고서, 간단한 인증서 등 많은 프로젝트에서 즉석에서 PDF를 생성하고, 새 페이지를 추가하고, 도형을 그린 뒤 **PDF를 파일로 저장**해야 할 때가 있습니다.  
@@ -242,8 +238,3 @@ namespace PdfDemo
 직접 실행해 보고, 사각형 크기를 조정하고, 텍스트를 추가해 보세요. PDF가 살아나는 모습을 확인할 수 있을 겁니다. 문제가 발생하면 Aspose 포럼과 문서가 좋은 동반자가 되지만, 대부분의 일상 시나리오는 여기서 소개한 패턴만으로 충분히 해결됩니다.
 
 행복한 코딩 되시고, 여러분의 PDF가 언제나 기대한 대로 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

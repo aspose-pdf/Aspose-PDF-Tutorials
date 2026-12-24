@@ -56,11 +56,6 @@ url: /id/java/attachments-embedded-files/remove-attachments-pdf-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan PDF Tanpa Lampiran Secara Efisien Menggunakan Aspose.PDF untuk Java
 
 ## Pendahuluan
@@ -228,17 +223,8 @@ A: Ajukan pertanyaan atau laporan bug di [Aspose Support Forum](https://forum.as
 **Tested With:** Aspose.PDF for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Menguasai Aspose.PDF Java: Mengakses dan Mengelola File Tertanam dalam PDF](/pdf/java/attachments-embedded-files/master-aspose-pdf-java-access-manage-embedded-files/)
 - [Cara Mengekstrak File Tertanam dari PDF Portfolio Menggunakan Aspose.PDF Java](/pdf/java/attachments-embedded-files/extract-files-pdf-portfolio-aspose-java/)
 - [Optimalkan File PDF dengan Cepat menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/java/performance-optimization/master-aspose-pdf-java-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

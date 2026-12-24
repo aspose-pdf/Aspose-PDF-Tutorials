@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF Java-zelfstudie: PDF's openen, laden en effectief toegang krijgen tot XMP-metagegevens
 ## Invoering
 Heb je moeite met het efficiënt beheren van PDF-bestanden? Of het nu gaat om het extraheren van informatie of het wijzigen van metadata, het verwerken van PDF's kan een lastige taak zijn zonder de juiste tools. Maak kennis met Aspose.PDF voor Java: een robuuste bibliotheek die PDF-bewerking vereenvoudigt met zijn krachtige functies. In deze tutorial onderzoeken we hoe je PDF-documenten opent en laadt en toegang krijgt tot XMP-metadata met Aspose.PDF in Java.
@@ -136,11 +131,3 @@ In deze tutorial hebben we behandeld hoe je PDF's opent en laadt met Aspose.PDF 
 - [Gratis proefversie downloaden](https://releases.aspose.com/pdf/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

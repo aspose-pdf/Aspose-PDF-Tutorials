@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แท็กและโครงสร้าง PDF
 
 แท็กและโครงสร้าง PDF มีบทบาทสำคัญในการสร้างเอกสาร PDF ที่เข้าถึงได้และจัดระเบียบได้ดี ในชุดบทช่วยสอนนี้ เราจะสำรวจวิธีใช้ประโยชน์จาก Aspose.PDF สำหรับ Java เพื่อทำงานกับแท็กและองค์ประกอบโครงสร้าง PDF ได้อย่างมีประสิทธิภาพ บทช่วยสอนเหล่านี้ได้รับการปรับแต่งเพื่อช่วยให้นักพัฒนาทั้งมือใหม่และมีประสบการณ์เข้าใจถึงความสำคัญของการเข้าถึง PDF และวิธีการบรรลุผลสำเร็จอย่างราบรื่นโดยใช้ Java
@@ -42,11 +36,3 @@
 เรียนรู้วิธีตั้งชื่อแท็กแบบกำหนดเองสำหรับเอกสาร PDF โดยใช้ Java ด้วย Aspose.PDF สำหรับ Java
 ### [โครงสร้างองค์ประกอบภาพประกอบใน PDF โดยใช้ Java](./illustration-structure-elements-in-pdf-using-java/)
 เรียนรู้วิธีการสร้างภาพประกอบและโครงสร้างองค์ประกอบในไฟล์ PDF โดยใช้ Java ด้วย Aspose.PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

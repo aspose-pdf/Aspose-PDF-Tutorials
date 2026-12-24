@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مستندات PDF مع الجداول باستخدام Aspose.PDF لـ Java
 
 يُعد إنشاء مستندات PDF احترافية ومنظمة جيدًا أمرًا بالغ الأهمية في البيئة الرقمية الحالية، حيث يُعدّ التوثيق ومشاركة المعلومات أمرًا بالغ الأهمية. مع Aspose.PDF لجافا، يمكنك إنشاء ملفات PDF بكفاءة تتضمن جداول منظمة بدقة. يرشدك هذا الدليل الشامل خلال إعداد بيئتك وإنشاء مستند PDF باستخدام جافا.
@@ -193,11 +188,3 @@ for (int i = 1; i <= 120; i++) {
 - [منتدى الدعم](https://forum.aspose.com/c/pdf/10)
 
 بفضل هذه الموارد والدليل أعلاه، أنت جاهز تمامًا لبدء إنشاء مستندات PDF ديناميكية باستخدام Aspose.PDF لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

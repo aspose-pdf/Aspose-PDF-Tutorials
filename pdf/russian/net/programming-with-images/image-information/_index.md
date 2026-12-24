@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Информация об изображении в файле PDF
 
 ## Введение
@@ -150,7 +144,6 @@ else if (opDo != null)
 
 Поздравляем! Вы только что создали рабочий пример того, как извлечь информацию об изображении из файла PDF с помощью Aspose.PDF для .NET. Эта возможность может быть невероятно полезна разработчикам, которым нужно анализировать или обрабатывать документы PDF для различных приложений, таких как отчетность, извлечение данных или даже пользовательские просмотрщики PDF. 
 
-
 ## Часто задаваемые вопросы
 
 ### Что такое библиотека Aspose.PDF?
@@ -167,11 +160,3 @@ else if (opDo != null)
 
 ### Как получить поддержку по Aspose?
 Вы можете получить доступ к форуму поддержки [здесь](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

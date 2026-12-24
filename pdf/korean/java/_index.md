@@ -39,12 +39,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Java 만들기 – Aspose.PDF로 주석 추가
 
 프로그래밍 방식으로 PDF 파일에 **주석을 추가**하려는 경우, 올바른 곳에 오셨습니다. 이 가이드에서는 Aspose.PDF for Java가 PDF 조작에 왜 최고의 선택인지 살펴보고, 빠르게 시작하는 방법을 보여드리며, PDF 생성부터 디지털 서명 적용까지 모든 것을 다루는 심층 튜토리얼을 안내합니다.
@@ -262,16 +256,8 @@ Aspose.PDF for Java를 사용해 PDF 문서에 디지털 서명, 인증서 및 �
 ### [성능 최적화](./performance-optimization/)
 Aspose.PDF for Java를 사용해 메모리 사용량 최적화, 처리 속도 향상 및 대용량 PDF 파일을 다루는 단계별 튜토리얼.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.PDF for Java를 사용하여 PDF에 자유 텍스트 주석 추가하기: 종합 가이드](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
 - [Aspose.PDF for Java를 사용하여 PDF에 링크 및 자유 텍스트 주석 추가하기](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
 - [Aspose.PDF Java용 PDF 문서 조작 튜토리얼](/pdf/java/document-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

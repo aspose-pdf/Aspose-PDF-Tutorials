@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une zone de page particulière en image dans un PDF à l'aide de Java
-
 
 ## Introduction à la conversion d'une zone de page particulière en image dans un PDF à l'aide de Java
 
@@ -97,11 +90,3 @@ Aspose.PDF pour Java offre un large éventail de fonctionnalités, notamment la 
 ### Existe-t-il des exigences de licence pour utiliser Aspose.PDF pour Java ?
 
 Oui, Aspose.PDF pour Java est une bibliothèque commerciale et vous aurez besoin d'une licence valide pour l'utiliser dans des applications de production. Vous pouvez obtenir une licence sur le site web d'Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

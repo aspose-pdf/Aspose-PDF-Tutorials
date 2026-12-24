@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση πολλαπλών πινάκων σε έγγραφο PDF
 
 ## Εισαγωγή
@@ -136,11 +130,3 @@ pdfDocument.Save(dataDir + "Table2_out.pdf");
 
 ### Πώς μπορώ να εγκαταστήσω το Aspose.PDF για .NET;
 Μπορείτε να εγκαταστήσετε το Aspose.PDF μέσω του NuGet στο Visual Studio ή να το κατεβάσετε από το [Σελίδα κυκλοφοριών Aspose](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

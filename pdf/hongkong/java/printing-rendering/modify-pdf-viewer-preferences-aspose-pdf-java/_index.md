@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.PDF for Java 變更 PDF 檢視器首選項：綜合指南
 
 ## 介紹
@@ -176,11 +171,3 @@ contentEditor.save(outputDir + "/ChangePreference_output.pdf");
 - [支援論壇](https://forum.aspose.com/c/pdf/10)
 
 遵循本指南，您可以使用 Aspose.PDF for Java 修改 PDF 檢視器首選項。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

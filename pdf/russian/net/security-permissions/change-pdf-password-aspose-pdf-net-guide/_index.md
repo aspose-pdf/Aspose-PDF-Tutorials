@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить пароли PDF с помощью Aspose.PDF для .NET: подробное руководство
 
 ## Введение
@@ -187,11 +180,3 @@ Console.WriteLine("\nPDF file password changed successfully.\nFile saved at " + 
 - [Форум поддержки](https://forum.aspose.com/c/pdf/10)
 
 Благодаря этому всеобъемлющему руководству вы теперь готовы управлять изменением паролей PDF с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

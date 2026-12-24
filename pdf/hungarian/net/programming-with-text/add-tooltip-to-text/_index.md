@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eszköztipp hozzáadása szöveghez PDF fájlban
 
 ## Bevezetés
@@ -185,11 +179,3 @@ Abszolút! Az Aspose.PDF lehetővé teszi különféle interaktív elemek, péld
 
 ### Hol találok további dokumentációt az Aspose.PDF-ről?
 Megtekintheti a dokumentációt [itt](https://reference.aspose.com/pdf/net/) részletesebb útmutatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till verktygstips i fält
 
 ## Introduktion
@@ -119,11 +113,3 @@ Nej, varje formulärfält kan bara ha ett verktygstips. Om du behöver visa mer 
 
 ### Ökar verktygstips storleken på PDF-filen?  
 Tillägget av verktygstips har minimal inverkan på filstorleken, så du bör inte märka någon signifikant skillnad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

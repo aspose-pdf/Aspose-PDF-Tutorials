@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดการแบ่งตารางในไฟล์ PDF
 
 ## การแนะนำ
@@ -200,11 +194,3 @@ Aspose.PDF สำหรับ .NET เป็นไลบรารีที่แ
 
 ### ฉันสามารถซื้อไลบรารี Aspose.PDF ได้จากที่ไหน
 คุณสามารถซื้อห้องสมุดได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

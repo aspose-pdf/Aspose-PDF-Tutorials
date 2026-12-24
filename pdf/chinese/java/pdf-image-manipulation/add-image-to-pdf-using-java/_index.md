@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将图像添加到 PDF
-
 
 ## 使用 Java 将图像添加到 PDF 的简介
 
@@ -118,11 +111,3 @@ Aspose.PDF for Java 支持多种图像格式，包括 PNG、JPEG、GIF 和 BMP�
 ### 我可以将图像添加到 PDF 页面的特定位置吗？
 
 是的，您可以通过设置顶部和左边距来指定图像在 PDF 页面内的精确位置，如步骤 4 所示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

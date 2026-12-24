@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة نماذج XFA باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -176,11 +169,3 @@ doc.Save(outputPath);
 - **يدعم:** قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/pdf/10) للحصول على المساعدة.
 
 باتباع هذا الدليل، ستحصل على أساس متين لاستخدام Aspose.PDF لملء حقول XFA بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

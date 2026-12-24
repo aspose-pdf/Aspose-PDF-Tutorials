@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके PDF में वॉटरमार्क की गणना करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -178,12 +171,3 @@ A5: पर जाएँ [Aspose दस्तावेज़ीकरण](https:/
 - **सहायता फ़ोरम:** https://forum.aspose.com/c/pdf/10
 
 आज ही अपनी परियोजनाओं में इस समाधान को लागू करें और अपनी दस्तावेज़ प्रबंधन प्रक्रिया को पहले से कहीं अधिक सरल बनाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

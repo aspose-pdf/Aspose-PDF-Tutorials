@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering PDF Extraction with Aspose.PDF for .NET
 
 ## Introduction
@@ -238,11 +231,3 @@ You've now mastered extracting text and images from PDFs using Aspose.PDF for .N
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 Embark on your journey to efficiently handle PDFs with Aspose.PDF for .NET and take your data processing capabilities to the next level!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

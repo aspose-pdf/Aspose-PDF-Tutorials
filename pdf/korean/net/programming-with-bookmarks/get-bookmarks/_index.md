@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에 북마크 가져오기
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose 포럼에서 지원을 받고 질문할 수 있습니다. [여기](https:
 
 ### Aspose.PDF를 구매할 수 있나요?
 네, Aspose.PDF를 해당 웹사이트에서 구매하실 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

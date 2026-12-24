@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat PDF Bertag dengan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -177,11 +170,3 @@ Siap untuk mencobanya? Terapkan apa yang telah Anda pelajari hari ini dan mulail
 - **Pembelian**: Beli lisensi untuk akses penuh di [Situs Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [tautan ini](https://releases.aspose.com/pdf/net/)
 - **Lisensi Sementara**: Dapatkan lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

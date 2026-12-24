@@ -42,10 +42,6 @@ title: C#でAspose.PDFを使用してPDFに図形を追加する方法 – ス�
 url: /ja/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.PDF を使用して PDF に形状を追加する方法 – 完全チュートリアル
 
 低レベルのバイトストリームと格闘せずに **PDF に形状を追加する方法** を考えたことはありませんか？実際のアプリケーションでは、領域をハイライトしたり、条項に下線を引いたり、署名フィールドのために単にバウンディングボックスを描いたりする必要があります。良いニュースは、Aspose.PDF を使えばこれがとても簡単になることです。このガイドでは、C# で PDF ドキュメントを読み込み、矩形を描画し、結果を保存します—それ以上でもそれ以下でもありません。
@@ -262,8 +258,3 @@ Aspose.PDF を使用した C# での **PDF に形状を追加する方法** を�
 - [Aspose.PDF で PDF ドキュメントを作成 – ページ追加、形状追加、保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
 - [Aspose.PDF for .NET を使用して PDF にページ番号を追加・カスタマイズする方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
 - [Aspose.PDF for .NET を使用して PDF にハイパーリンクを追加する方法：包括的ガイド](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

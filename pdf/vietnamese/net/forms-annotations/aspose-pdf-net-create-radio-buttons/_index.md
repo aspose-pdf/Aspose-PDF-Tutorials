@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo nút radio PDF tương tác bằng Aspose.PDF cho .NET
 ## Biểu mẫu & Chú thích
 ### Cách tạo và cấu hình nút radio trong PDF bằng Aspose.PDF cho .NET
@@ -200,11 +193,3 @@ Trong hướng dẫn này, bạn đã học cách tải, cấu hình và lưu t�
    - Có, Aspose.PDF cho phép tùy chỉnh chi tiết về đường viền, kích thước và bố cục.
 4. **Có giới hạn số lượng trường nút radio mà tôi có thể thêm không?**
    - Mặc dù có những hạn chế thực tế dựa trên kích thước và độ phức tạp của tài liệu, Aspose.PDF vẫn hỗ trợ cấu hình biểu mẫu mở rộng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

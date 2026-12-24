@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पीडीएफ में छवियों की DPI या PPI सेट करना
-
 
 ## जावा का उपयोग करके पीडीएफ में छवियों की DPI या PPI सेट करने का परिचय
 
@@ -91,11 +84,3 @@ DPI/PPI सेट करने से यह सुनिश्चित हो�
 ### पीडीएफ छवियों के लिए कुछ अनुशंसित DPI/PPI मान क्या हैं?
 
 अनुशंसित DPI/PPI मान PDF के इच्छित उपयोग पर निर्भर करते हैं। वेब डिस्प्ले के लिए, 72 DPI अक्सर पर्याप्त होता है। उच्च-गुणवत्ता वाले प्रिंट के लिए, 300 DPI या उससे अधिक की अनुशंसा की जाती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

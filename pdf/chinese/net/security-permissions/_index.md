@@ -5,24 +5,12 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF .NET 的 PDF 安全性和权限教程
 
 我们的安全和权限教程演示了如何使用 Aspose.PDF for .NET 保护 PDF 文档。这些分步指南将教您如何设置密码保护、应用数字签名、配置文档权限、编辑敏感内容以及以编程方式控制 PDF 文件的访问权限。每个教程都包含常见安全场景的完整 C# 代码示例，帮助您构建能够维护文档机密性和完整性的应用程序。
 
 ## 可用教程
 
-
-{{< tutorial-card link="./encrypt-pdf-form-filling/" title="使用 Aspose.Pdf for .NET 加密 PDF，仅允许填写表单" imgSrc="./encrypt-pdf-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-form-filling/" title="使用 Aspose.Pdf for .NET 对 PDF 进行仅表单填写的 AES‑256 加密" imgSrc="./encrypt-form-filling/images/thumb.png" >}}
-
-{{< tutorial-card link="./encrypt-pdf-no-print/" title="使用 Aspose.PDF for .NET 对 PDF 进行加密并禁用打印权限" imgSrc="./encrypt-pdf-no-print/images/thumb.png" >}}
 ### [使用 Aspose.PDF for .NET 更改 PDF 密码](./change-pdf-password-aspose-pdf-net-guide/)
 Aspose.PDF Net 代码教程
 
@@ -59,7 +47,6 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF for .NET 设置 PDF 的到期日期（C# 教程）](./set-pdf-expiry-date-aspose-dotnet/)
 学习如何使用 C# 中的 Aspose.PDF for .NET 设置 PDF 的到期日期。本教程涵盖安装、配置和实现，并提供详细的代码示例。
 
-
 ### [使用 Aspose.PDF 掌握 .NET 中的 PDF 签名和验证：综合指南](./master-pdf-signing-verification-net-aspose-pdf/)
 了解如何使用 Aspose.PDF 在 .NET 中为 PDF 实现安全的数字签名和验证。掌握文档签名、验证和优化的工作流程。
 
@@ -82,11 +69,3 @@ Aspose.PDF Net 代码教程
 - [下载 Aspose.PDF for Net](https://releases.aspose.com/pdf/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

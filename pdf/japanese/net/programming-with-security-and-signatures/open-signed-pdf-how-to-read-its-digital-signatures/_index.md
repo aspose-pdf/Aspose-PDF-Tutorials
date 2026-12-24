@@ -20,10 +20,6 @@ title: 署名付きPDFを開く – デジタル署名の読み取り方法
 url: /ja/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 署名済み PDF を開く – デジタル署名の読み取り完全ガイド
 
 署名済み PDF ファイルを **開く** 必要があり、実際に署名が存在するかどうか気になったことはありませんか？ あなただけではありません。多くの企業ワークフロー—たとえば契約書、請求書、コンプライアンスレポート—では、PDF にデジタル署名が *あるかどうか* を知ることは、内部のデータと同じくらい重要です。幸い、C# の数行と Aspose.Pdf ライブラリを使えば、コードを離れることなく **check PDF for signatures**、**read PDF signatures**、さらには **get PDF signatures** が可能です。
@@ -209,8 +205,3 @@ foreach (var name in signatureNames)
 ぜひ実験し、コードを自分のワークフローに合わせて調整し、遭遇した落とし穴を共有してください。コーディングを楽しんで、PDF が常に安全に署名され続けますように！  
 
 ![署名済み PDF の例](open-signed-pdf.png "署名済み PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

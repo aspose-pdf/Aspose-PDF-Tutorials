@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create and Edit PDF Bookmarks with Aspose.PDF for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -189,11 +182,3 @@ A: Optimize file paths and handle memory efficiently with `using` statements to 
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to master PDF bookmark management with Aspose.PDF for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

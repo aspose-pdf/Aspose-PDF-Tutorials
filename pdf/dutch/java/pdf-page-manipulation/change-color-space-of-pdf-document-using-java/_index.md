@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De kleurruimte van een PDF-document wijzigen met Java
-
 
 ## Inleiding tot het wijzigen van de kleurruimte van een PDF-document met behulp van Java
 
@@ -122,11 +115,3 @@ Basiskennis van Java-programmeren is vereist om Aspose.PDF voor Java effectief t
 ### Kan ik meerdere PDF-documenten tegelijk converteren?
 
 Ja, u kunt de batchverwerking van meerdere PDF-documenten automatiseren met Aspose.PDF voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

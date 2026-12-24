@@ -7,12 +7,6 @@ weight: 80
 url: /net/programming-with-tagged-pdf/create-table-element/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Table Element
 
 ## Introduction
@@ -192,11 +186,3 @@ PDF/UA compliance ensures that the document is accessible to users with disabili
 
 ### How do I test PDF/UA compliance in Aspose.PDF?
 You can use the `Validate` method to check if the document complies with PDF/UA standards.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

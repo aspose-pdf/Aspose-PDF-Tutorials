@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen uit PDF-bestand verwijderen
 
 ## Invoering
@@ -117,11 +111,3 @@ U kunt de PDF visueel inspecteren door deze te openen in een PDF-viewer. U kunt 
 
 ### Kan ik het verwijderen van de afbeelding ongedaan maken?
 Nee, nadat een afbeelding is verwijderd en de PDF is opgeslagen, kunt u de actie niet meer ongedaan maken. Het is altijd aan te raden om een back-up van het originele PDF-bestand te bewaren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

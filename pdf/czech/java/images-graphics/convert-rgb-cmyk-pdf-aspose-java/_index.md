@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod barev RGB na CMYK v dokumentu PDF pomocí Aspose.PDF pro Javu
 
 ## Zavedení
@@ -206,11 +201,3 @@ A: Ověřte, zda jsou všechna nastavení barev převedena podle očekávání, 
 
 **Otázka: Existují nějaká omezení tohoto procesu konverze?**
 A: Některé nuance v barevném podání nemusí být dokonale zachovány kvůli rozdílům mezi barevnými modely. Pro dosažení nejlepších výsledků vyzkoušejte s vašimi konkrétními dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

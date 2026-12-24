@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ पेज आयाम प्राप्त करें
 
 ## परिचय
@@ -104,7 +98,6 @@ Console.WriteLine(page.GetPageRect(true).Width.ToString() + ":" + page.GetPageRe
 
 अब, पेज के आयाम नए ओरिएंटेशन के आधार पर अपडेट किए जाएँगे। यह आपके फ़ोन पर फ़ोटो को घुमाने जैसा है - अचानक, चौड़ाई ऊँचाई बन जाती है, और इसके विपरीत।
 
-
 ## निष्कर्ष
 
 बधाई हो! आपने सफलतापूर्वक सीख लिया है कि .NET के लिए Aspose.PDF का उपयोग करके PDF पृष्ठ के आयामों को कैसे प्राप्त और संशोधित किया जाए। अब तक, आपको PDF लोड करने, उसके पृष्ठ आयामों की जाँच करने और ज़रूरत पड़ने पर पृष्ठ को घुमाने में भी सक्षम होना चाहिए।
@@ -127,11 +120,3 @@ PDF में हेरफेर करना जटिल नहीं है�
 
 ### मैं .NET के लिए Aspose.PDF के बारे में अधिक जानकारी कहां पा सकता हूं?
 आप यहां जा सकते हैं [दस्तावेज़ यहाँ](https://reference.aspose.com/pdf/net/) अधिक विस्तृत जानकारी और उन्नत उपयोग मामलों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

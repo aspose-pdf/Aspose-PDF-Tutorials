@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มประสิทธิภาพ PDF โดยการบีบอัดรูปภาพใน Aspose.PDF
  
 การเพิ่มประสิทธิภาพไฟล์ PDF เป็นสิ่งสำคัญในการลดขนาดไฟล์ในขณะที่ยังคงรักษาคุณภาพของเอกสารไว้ ด้วย Aspose.PDF สำหรับ .NET คุณสามารถบีบอัดรูปภาพใน PDF ได้อย่างมีประสิทธิภาพโดยใช้ตัวเลือกการเพิ่มประสิทธิภาพในตัว คู่มือนี้สาธิตตัวอย่าง C# ง่ายๆ ที่โหลดไฟล์ PDF เปิดใช้งานการบีบอัดรูปภาพ ปรับการตั้งค่าคุณภาพ และบันทึกเอกสารที่เพิ่มประสิทธิภาพแล้ว หากทำตามขั้นตอนเหล่านี้ คุณจะมั่นใจได้ว่า PDF ของคุณจะมีน้ำหนักเบาและแชร์ได้ง่ายโดยไม่กระทบต่อความชัดเจน  
  
 ---
-
-{{< tutorial-widget sourcePath="pdf/net/images/shrink-image" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง:  
 ในการใช้ Aspose.PDF สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
@@ -54,11 +42,3 @@
 เอกสารอ้างอิง API: [Aspose.PDF สำหรับ .NET API](https://reference.aspose.com/pdf/net/)  
 ทดลองใช้งานฟรี: [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/)  
 ฟอรั่มการสนับสนุน: [การสนับสนุน Aspose](https://forum.aspose.com/c/pdf/10) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

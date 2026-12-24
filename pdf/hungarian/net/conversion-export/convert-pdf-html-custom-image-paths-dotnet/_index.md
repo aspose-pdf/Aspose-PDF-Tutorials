@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-ek HTML-be konvertálása egyéni képútvonalakkal .NET-ben
 
 ## PDF-fájlok interaktív HTML-lé alakítása az Aspose.PDF for .NET használatával
@@ -184,11 +177,3 @@ Az Aspose.PDF használatakor:
 
 ## Következtetés
 Ebben az oktatóanyagban megtanultad, hogyan konvertálhatsz PDF fájlokat HTML formátumba .NET-ben az Aspose.PDF segítségével, miközben testreszabhatod a képútvonalakat. Ez a funkció javítja a PDF-tartalom webes alkalmazásokba való integrációját azáltal, hogy hatékony erőforrás-kezelést és prezentációs minőséget biztosít.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

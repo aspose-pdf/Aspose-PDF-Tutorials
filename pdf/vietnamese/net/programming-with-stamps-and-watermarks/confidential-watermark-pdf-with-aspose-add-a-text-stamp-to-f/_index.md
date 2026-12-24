@@ -23,10 +23,6 @@ title: 'Đánh dấu bản PDF bảo mật bằng Aspose: Thêm dấu văn bản
 url: /vi/net/programming-with-stamps-and-watermarks/confidential-watermark-pdf-with-aspose-add-a-text-stamp-to-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Đánh Dấu Nước Bảo Mật – Cách Thêm Nhãn Văn Bản vào Trang Đầu Tiên
 
 Bạn đã bao giờ cần một **confidential watermark PDF** nhưng không chắc cách gắn nhãn chỉ vào trang đầu tiên? Bạn không đơn độc—nhiều nhà phát triển đều gặp khó khăn với “Làm sao để thêm nhãn bảo mật mà không làm rối bố cục?”  
@@ -244,8 +240,3 @@ Bạn giờ đã có một cách tiếp cận vững chắc, sẵn sàng cho mô
 * Tích hợp mã vào một API ASP.NET Core để người dùng có thể tải lên PDF và nhận phiên bản đã đánh dấu ngay lập tức.
 
 Hãy thử nghiệm, điều chỉnh kích thước, và để kỹ thuật **add text stamp pdf** trở thành công cụ không thể thiếu trong bộ công cụ bảo mật tài liệu của bạn. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

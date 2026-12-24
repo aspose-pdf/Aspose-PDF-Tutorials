@@ -21,10 +21,6 @@ title: เพิ่มหมายเลข Bates ใน PDF – คู่มื
 url: /th/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหมายเลข Bates ใน PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **add Bates numbering PDF** ไฟล์แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ทีมกฎหมาย ผู้ตรวจสอบ และผู้ที่ต้องจัดการกับชุดเอกสารขนาดใหญ่มักถามว่า “จะเพิ่มหมายเลข Bates อย่างไรโดยไม่ทำให้รูปแบบเสียหาย?” ข่าวดีคือด้วย Aspose.Pdf for .NET คุณสามารถแทรกหมายเลขเหล่านั้นเป็นส่วนท้ายง่าย ๆ — ไม่ต้องแก้ไขด้วยมือ
@@ -208,8 +204,3 @@ using var doc = new Document("secure.pdf", new LoadOptions { Password = "mySecre
 พร้อมก้าวต่อไปหรือยัง? ลองผสานเทคนิคนี้กับการสกัดข้อความ OCR เพื่อฝังคีย์เวิร์ดที่ค้นหาได้พร้อมหมายเลข Bates, หรืออัตโนมัติกระบวนการสำหรับโฟลเดอร์ทั้งหมดด้วย `Directory.GetFiles` ความเป็นไปได้ไม่มีที่สิ้นสุด และพื้นฐานที่คุณมีตอนนี้จะทำให้การขยายต่อไปเป็นเรื่องง่าย
 
 Happy coding, and may your PDFs always be perfectly numbered!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 활용한 PDF 텍스트 검색 및 하이퍼링크 마스터링
 
 ## 소개
@@ -180,11 +173,3 @@ Aspose.PDF for .NET을 사용하여 PDF에 텍스트를 검색하고 하이퍼�
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 오늘 Aspose.PDF for .NET의 강력한 기능을 구현하여 PDF 관리 여정의 다음 단계를 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

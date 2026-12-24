@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollera bildkvaliteten när du lägger till bildstämpel i PDF med Java
-
 
 ## Introduktion till att kontrollera bildkvaliteten när du lägger till bildstämpel i PDF med Java
 
@@ -102,11 +95,3 @@ Du kan integrera den här bildstämplingsprocessen i ditt Java-program genom att
 ### Var kan jag hitta mer dokumentation om Aspose.PDF för Java?
 
 Du kan se Aspose.PDF för Java-dokumentation [här](https://reference.aspose.com/pdf/java/) för detaljerad information om dess funktioner och användning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

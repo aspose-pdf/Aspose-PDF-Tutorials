@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm liên kết và chú thích văn bản tự do vào PDF bằng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ Nếu bạn đã sẵn sàng thử tự mình triển khai các giải pháp nà
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.PDF cho Java](https://reference.aspose.com/pdf/java/)
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/PDF/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

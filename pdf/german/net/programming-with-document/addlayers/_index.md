@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ebenen zur PDF-Datei hinzufügen
 
 ## Einführung
@@ -157,11 +151,3 @@ Ja, Sie können auf eine kostenlose Testversion zugreifen [Hier](https://release
 
 ### Wo finde ich Unterstützung für Aspose.PDF?
 Sie können im Aspose-Supportforum um Hilfe bitten [Hier](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

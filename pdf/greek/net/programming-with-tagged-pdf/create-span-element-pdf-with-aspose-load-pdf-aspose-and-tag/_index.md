@@ -53,10 +53,6 @@ title: Δημιουργία στοιχείου Span PDF με Aspose – Φόρτ
 url: /el/net/programming-with-tagged-pdf/create-span-element-pdf-with-aspose-load-pdf-aspose-and-tag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Span Element PDF με Aspose – Φόρτωση PDF Aspose και Ετικετοποίηση Περιεχομένου
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε span element pdf** προγραμματιστικά ενώ εργάζεστε με Aspose.Pdf; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να ετικετοποιήσουν τμήματα ενός υπάρχοντος εγγράφου για προσβασιμότητα ή προσαρμοσμένη επεξεργασία, και η συνήθης «αναζήτηση στα docs» μπορεί να γίνει κουραστική.
@@ -247,8 +243,3 @@ namespace AsposeSpanDemo
 - [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
 - [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
 - [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

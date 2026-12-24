@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládání strukturovaných PDF souborů s Aspose.PDF pro .NET: Průvodce vývojáře k přístupnosti a SEO
 
 ## Zavedení
@@ -188,11 +181,3 @@ Jste připraveni uvést své znalosti do praxe? Implementujte řešení ve svýc
 - [Bezplatná zkušební verze](https://releases.aspose.com/pdf/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

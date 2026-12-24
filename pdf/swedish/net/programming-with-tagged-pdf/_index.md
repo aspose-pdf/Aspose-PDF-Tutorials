@@ -6,12 +6,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmering med taggad PDF
 
 Aspose.PDF för .NET:s handledningar "Programmering med taggade PDF-filer" guidar dig genom hur du använder det här biblioteket för att manipulera och generera taggade PDF-filer. Lär dig hur du skapar innehållsstrukturer, hanterar taggade element, validerar PDF/UA-kompatibilitet och förbättrar tillgängligheten för PDF-dokument. Dessa handledningar ger dig en djupgående förståelse för programmering med taggade PDF-filer och hjälper dig att få ut det mesta av kraften i Aspose.PDF för .NET.
@@ -53,11 +47,3 @@ Aspose.PDF för .NET:s handledningar "Programmering med taggade PDF-filer" guida
 | [Skapa taggad PDF i C# – Steg‑för‑steg‑guide](./create-tagged-pdf-in-c-step-by-step-guide/) | Lär dig hur du skapar en taggad PDF i C# med en detaljerad steg‑för‑steg‑guide. |  
 | [Hur man taggar PDF med Aspose – Komplett guide till PDF-tillgänglighetstaggar](./how-to-tag-pdf-with-aspose-complete-guide-to-pdf-accessibili/) | Lär dig hur du taggar PDF-filer med Aspose för att förbättra tillgängligheten enligt PDF/UA-standarden. |  
 | [Skapa taggad PDF i C# – Lägg till rubrik och tillgänglig text](./create-tagged-pdf-in-c-add-heading-accessible-text/) | Lär dig hur du skapar en taggad PDF i C# med rubrik och tillgänglig text för förbättrad PDF/UA‑kompatibilitet. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

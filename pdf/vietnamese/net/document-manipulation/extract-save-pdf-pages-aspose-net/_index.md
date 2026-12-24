@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất và lưu các trang PDF cụ thể bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ Bằng cách hiểu những khía cạnh này, bạn có thể tự tin nâng ca
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Khám phá các tài nguyên này để mở rộng kiến thức và khả năng của bạn với Aspose.PDF cho .NET, đảm bảo bạn được trang bị tốt để giải quyết mọi thách thức về PDF. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

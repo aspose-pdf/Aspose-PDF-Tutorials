@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Draw Transparent Shapes in PDFs Using Aspose.PDF .NET
 
 ## Introduction
@@ -234,11 +227,3 @@ By following this tutorial, you've learned how to draw transparent shapes on PDF
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By exploring these resources, you can deepen your understanding and expand your capabilities with Aspose.PDF for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

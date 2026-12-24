@@ -29,10 +29,6 @@ title: Jak naprawić pliki PDF za pomocą Aspose.Pdf – Kompletny przewodnik
 url: /pl/net/document-manipulation/how-to-fix-pdf-files-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak naprawić pliki PDF przy użyciu Aspose.Pdf – Kompletny przewodnik
 
 Naprawa plików PDF, które odmawiają otwarcia, może być prawdziwą udręką, szczególnie gdy dokument jest krytyczny dla misji. Na szczęście, dzięki Aspose.Pdf dla .NET możesz otworzyć uszkodzony PDF, naprawić uszkodzony PDF i uzyskać czystą kopię bez wysiłku. W tym samouczku przeprowadzimy Cię krok po kroku przez **jak naprawić PDF**, od wczytania uszkodzonego pliku po zapisanie naprawionej wersji, którą zaakceptuje każdy czytnik PDF.
@@ -202,8 +198,6 @@ Jeśli walidator wypisze liczbę stron, udało Ci się **naprawić uszkodzony PD
 
 Poniżej znajduje się kompletny program, który zawiera wszystkie najlepsze praktyki omówione w tym przewodniku. Skopiuj‑wklej go do nowego projektu konsolowego i uruchom — zobaczysz komunikaty w konsoli wskazujące sukces lub niepowodzenie.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -211,8 +205,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak naprawić pliki PDF – Kompletny przewodnik C# z Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
 - [Jak scalać pliki PDF przy użyciu Aspose.PDF dla .NET: łączenie strumieni i zachowanie struktury logicznej](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
 - [Jak dołączać pliki PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

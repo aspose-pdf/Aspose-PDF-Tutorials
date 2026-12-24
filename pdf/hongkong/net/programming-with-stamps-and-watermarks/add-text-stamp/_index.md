@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 檔案中加入文字印章
 
 ## 介紹
@@ -165,11 +159,3 @@ Aspose.PDF 主要專注於 .NET，但也有 Java 和 Python 等其他語言的�
 
 ### 在哪裡可以找到對 Aspose.PDF 的支援？
 Aspose.PDF 支持 [支援論壇](https://forum。aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

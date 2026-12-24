@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمييز الحرف في ملف PDF
 
 ## مقدمة
@@ -167,11 +161,3 @@ Aspose.PDF for .NET هي مكتبة تسمح بإنشاء ومعالجة وتح�
 
 ### أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك الرجوع إلى [وثائق Aspose.PDF](https://reference.aspose.com/pdf/net/) لمزيد من المعلومات التفصيلية حول التنفيذ والميزات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

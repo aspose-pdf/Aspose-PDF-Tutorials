@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la manipolazione dei PDF con Aspose.PDF .NET: guida al caricamento, alla ricerca e all'annotazione
 ## Introduzione
 Hai difficoltà a gestire i PDF in modo efficace? Che tu debba caricare file, cercare testo specifico o applicare annotazioni come il barrato, Aspose.PDF per .NET offre soluzioni potenti. Questa guida illustra tre funzionalità essenziali: il caricamento di un documento PDF, la ricerca di testo al suo interno e l'applicazione di annotazioni barrate. Queste funzionalità consentono un'elaborazione efficiente dei documenti.
@@ -160,11 +153,3 @@ Padroneggiando le funzionalità di caricamento, ricerca e annotazione di Aspose.
 - [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia subito a sfruttare appieno il potenziale di Aspose.PDF .NET nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

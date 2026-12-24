@@ -6,14 +6,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προγραμματισμός με σφραγίδες και υδατογραφήματα
-
 
 Τα εκπαιδευτικά σεμινάρια "Προγραμματισμός με σφραγίδες και υδατογραφήματα" του Aspose.PDF για .NET σας καθοδηγούν στα βήματα για την προσθήκη σφραγίδων και υδατογραφημάτων στα έγγραφά σας PDF. Θα μάθετε πώς να προσαρμόζετε σφραγίδες, να εφαρμόζετε υδατογραφήματα κειμένου και γραφικών και να διαχειρίζεστε τη θέση και την εμφάνισή τους. Αυτά τα εκπαιδευτικά σεμινάρια θα σας βοηθήσουν να προσθέσετε ένα επίπεδο ασφάλειας και αναγνώρισης στα αρχεία PDF σας με εύκολο και αποτελεσματικό τρόπο.
 
@@ -56,11 +49,3 @@
 | [Πώς να προσθέσετε υδατογράφημα PDF – Προσθήκη κειμένου επικάλυψης PDF με το Aspose](./how-to-add-watermark-pdf-add-text-overlay-pdf-with-aspose/) | Μάθετε πώς να προσθέσετε υδατογράφημα κειμένου σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με βήμα-βήμα οδηγίες. |  
 | [Προσθήκη διαφάνειας σε PDF με Aspose.PDF – Πλήρης οδηγός C#](./add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/) | Μάθετε πώς να εφαρμόσετε διαφάνεια σε αρχεία PDF χρησιμοποιώντας το Aspose.PDF για .NET σε πλήρη οδηγό C#. |  
 | [Πώς να ορίσετε επιλογές αρίθμησης Bates σε C# – πλήρης οδηγός](./how-to-set-bates-numbering-options-in-c-complete-guide/) Μάθετε πώς να ρυθμίσετε τις επιλογές αρίθμησης Bates σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με C#. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

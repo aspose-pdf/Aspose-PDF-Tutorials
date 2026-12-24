@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastertextjustering i PDF-flytande rutor med Aspose.PDF för .NET
 
 ## Introduktion
@@ -199,12 +192,3 @@ För att utforska mer om vad Aspose.PDF erbjuder, överväg att dyka in i dess [
 - **Stöd:** För hjälp, besök [Aspose-forumet](https://forum.aspose.com/c/pdf/10)
 
 Med den här guiden är du väl rustad för att implementera textjustering i flytande rutor med hjälp av Aspose.PDF för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

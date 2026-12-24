@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cải thiện PDF bằng chú thích bằng cách sử dụng Aspose.PDF cho .NET: Hướng dẫn toàn diện
 ## Giới thiệu
 Việc cải thiện tài liệu PDF của bạn bằng các chú thích thông tin và hấp dẫn về mặt trực quan có thể cải thiện đáng kể tính rõ ràng và tiện ích của chúng. Cho dù bạn đang làm nổi bật các điểm chính hay cung cấp thêm ngữ cảnh, chú thích chú thích là một giải pháp hiệu quả. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn sử dụng Aspose.PDF cho .NET để tạo FreeTextAnnotations với các chú thích và nhập chú thích XFDF.
@@ -161,12 +154,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm chú thích c
 ## Phần Câu hỏi thường gặp
 **H: Mục đích chính của việc sử dụng Aspose.PDF cho .NET là gì?**
 A: Nó cho phép các nhà phát triển tạo, chỉnh sửa và chú thích các tệp PDF theo chương trình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

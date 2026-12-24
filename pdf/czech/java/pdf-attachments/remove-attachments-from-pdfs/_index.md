@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání příloh z PDF souborů
-
 
 ## Úvod k odstraňování příloh z PDF souborů
 
@@ -94,11 +87,3 @@ Ano, Aspose.PDF je k dispozici pro více programovacích jazyků, takže je vše
 ### Jak mohu získat další pomoc s Aspose.PDF pro Javu?
 
 Dokumentaci k Javě ve formátu Aspose.PDF si můžete prohlédnout na adrese [zde](https://reference.aspose.com/pdf/java/) pro podrobné informace a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

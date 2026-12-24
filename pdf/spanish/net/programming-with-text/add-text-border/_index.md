@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar borde de texto en un archivo PDF
 
 ## Introducción
@@ -161,11 +155,3 @@ Puede comprar Aspose.PDF para .NET directamente desde su [página de compra](htt
 
 ### ¿Qué pasa si necesito una licencia temporal?
 Aspose proporciona una [licencia temporal](https://purchase.aspose.com/temporary-license/) Opción para desarrolladores que necesitan evaluar la biblioteca por un tiempo limitado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

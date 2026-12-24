@@ -48,10 +48,6 @@ title: C#でのビジュアルPDF差分 – 2つのPDFを比較する完全ガ�
 url: /ja/net/document-manipulation/visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visual PDF Diff in C# – Complete Guide to Compare Two PDFs
 
 PDF を手動で開かずに **visual pdf diff** を生成したいと思ったことはありませんか？ あなたは一人ではありません。開発者は常に PDF バージョン間のレイアウト変更、テキストの微調整、グラフィックの更新を確実に検出できる方法を必要としています。  
@@ -246,8 +242,3 @@ class VisualPdfDiffDemo
 
 - [How to Highlight Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
 - [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET: Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

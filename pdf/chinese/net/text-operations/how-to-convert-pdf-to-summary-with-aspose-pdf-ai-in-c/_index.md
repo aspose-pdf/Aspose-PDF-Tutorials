@@ -32,10 +32,6 @@ title: 如何使用 Aspose.Pdf.AI 在 C# 中将 PDF 转换为摘要
 url: /zh/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Pdf.AI 在 C# 中将 PDF 转换为摘要
 
 如果您需要快速 **将 PDF 转换为摘要**，本指南提供了一个完整、可运行的解决方案。您将了解如何使用 Aspose.Pdf.AI SDK for .NET **对大型 PDF 文档进行摘要**、**将摘要保存为 PDF**，以及 **创建摘要 copilot**。
@@ -192,8 +188,3 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 - [如何使用 Aspose.PDF for .NET 将 MHT 文件转换为 PDF - 步骤指南](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
 - [如何使用 Aspose.PDF for .NET 将 CGM 文件转换为 PDF](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
 - [如何使用 Aspose.PDF for .NET 将 CGM 文件转换为 PDF：开发者指南](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat Dokumen PDF dengan Penomoran Bates di C# – Panduan Lengkap
 url: /id/net/programming-with-stamps-and-watermarks/create-pdf-document-with-bates-numbering-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Dokumen PDF dengan Penomoran Bates di C#
 
 Pernah perlu **membuat dokumen PDF** di C# dan bertanya‑tanya bagaimana menambahkan nomor Bates tanpa membuat rambut rontok? Anda tidak sendirian—firma hukum, pengadilan, dan bahkan beberapa tim kepatuhan korporat menghadapi teka‑teki ini setiap hari. Kabar baik? Dengan beberapa baris kode Aspose.Pdf Anda dapat membuat PDF baru, menambahkan halaman kosong, dan menempelkan nomor Bates yang tepat dalam satu alur yang mulus.
@@ -177,8 +173,3 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan:
 - Menambahkan keamanan (proteksi password) dengan `pdfDocument.Encrypt(...)`.
 
 Silakan bereksperimen, pecahkan masalah, dan ajukan pertanyaan di komentar. Selamat coding, semoga PDF Anda selalu tercapainya stempel yang sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

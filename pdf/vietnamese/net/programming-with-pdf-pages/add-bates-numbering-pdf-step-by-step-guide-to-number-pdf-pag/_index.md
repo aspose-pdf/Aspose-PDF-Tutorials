@@ -23,10 +23,6 @@ title: Thêm Số Bates vào PDF – Hướng Dẫn Từng Bước Đánh Số C
 url: /vi/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Số Bates vào PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **add bates numbering pdf** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—các nhóm pháp lý, kiểm toán và lưu trữ đều gặp vấn đề tương tự. Tin tốt là gì? Chỉ với vài dòng C# và thư viện Aspose.Pdf, bạn có thể **number pdf pages** một cách tự động, và thậm chí còn có khả năng **add sequential pdf numbers** với tiền tố, hậu tố và vị trí tùy chỉnh.
@@ -235,8 +231,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp cách tiếp cận n
 Hãy thoải mái thử nghiệm, chia sẻ kết quả, hoặc đặt câu hỏi trong phần bình luận. Chúc lập trình vui vẻ, và mong các PDF của bạn luôn được lập chỉ mục một cách hoàn hảo! 
 
 ![Ảnh chụp màn hình một trang PDF với số Bates ở góc dưới‑phải](https://example.com/images/bates-numbered.png "ví dụ thêm số bates vào pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

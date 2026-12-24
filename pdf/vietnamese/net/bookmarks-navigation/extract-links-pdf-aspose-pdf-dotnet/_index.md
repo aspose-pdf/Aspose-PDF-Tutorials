@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách trích xuất siêu liên kết từ PDF bằng Aspose.PDF cho .NET
 
 ## Giới thiệu
@@ -198,11 +191,3 @@ A5: Không có giới hạn cố hữu nào tồn tại. Tuy nhiên, hãy cân n
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Hãy bắt đầu hành trình làm chủ Aspose.PDF cho .NET và tận dụng tối đa các khả năng của nó trong việc quản lý và trích xuất nội dung từ PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

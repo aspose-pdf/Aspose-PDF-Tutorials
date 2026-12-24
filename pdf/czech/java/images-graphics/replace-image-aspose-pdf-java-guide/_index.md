@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nahradit obrázek v PDF pomocí Aspose.PDF pro Javu: Podrobný návod
 
 ## Zavedení
@@ -160,11 +155,3 @@ Naučili jste se, jak efektivně nahradit obrázek v PDF pomocí Aspose.PDF pro 
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/pdf/10)
 
 Dodržováním tohoto návodu budete vybaveni k bezproblémovému zpracování nahrazování obrázků v PDF. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: دليل تحويل تنسيق PDF – تحويل PDF إلى PDF/X‑4 ب
 url: /ar/net/document-conversion/pdf-format-conversion-tutorial-convert-pdf-to-pdf-x-4-with-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تحويل صيغ PDF – تحويل PDF إلى PDF/X‑4 باستخدام Aspose في C#
 
 هل احتجت يوماً إلى **دليل تحويل صيغ PDF** لأن عميلك طلب ملف PDF/X‑4 جاهز للطباعة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما لا يكون ملف PDF عادي كافياً لتدفقات عمل ما قبل الطباعة. الخبر السار؟ باستخدام Aspose.Pdf يمكنك تحويل أي PDF إلى ملف PDF/X‑4 ببضع أسطر من كود C#. في هذا الدليل سنستعرض تحميل مستند PDF، ضبط خيارات التحويل، تنفيذ التحويل، وأخيراً حفظ النتيجة—دون الحاجة إلى أدوات خارجية.
@@ -171,8 +167,3 @@ Console.WriteLine(isCompliant
 جرّبه، عدّل إعدادات `ConvertErrorAction`، ودمج المنطق في خط معالجة المستندات الخاص بك. إذا صادفت حالات خاصة أو كان لديك أسئلة حول معايير PDF أخرى، لا تتردد في ترك تعليق أو الاطلاع على الوثائق الرسمية لـ Aspose لمزيد من التفاصيل.
 
 Happy coding, and may your PDFs always be print‑ready!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

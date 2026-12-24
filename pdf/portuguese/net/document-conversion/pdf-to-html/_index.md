@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF para HTML
 
 ## Introdução
@@ -85,7 +79,6 @@ pdfDocument.Save(dataDir + "output_out.html", SaveFormat.Html);
 
 Aqui, `"output_out.html"` é o nome do arquivo HTML que será criado. Você pode alterá-lo para o que preferir.
 
-
 ## Conclusão
 
 pronto! Converter um PDF para HTML usando o Aspose.PDF para .NET é muito fácil. Com apenas algumas linhas de código, você pode transformar seus documentos em um formato amigável para a web. Isso pode ser particularmente útil para desenvolvedores web e gerentes de conteúdo que precisam exibir conteúdo em PDF em seus sites. Então, vá em frente e experimente!
@@ -106,11 +99,3 @@ Além de HTML, você pode converter PDF para vários formatos como DOCX, XLSX e 
 
 ### Onde posso encontrar suporte para o Aspose.PDF?
 Você pode encontrar suporte e fazer perguntas no fórum Aspose [aqui](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

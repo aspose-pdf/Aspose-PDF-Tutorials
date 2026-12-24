@@ -23,10 +23,6 @@ title: Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah
 url: /id/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Tutorial Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara menambahkan transparansi ke file PDF** tanpa harus berurusan dengan sintaks PDF tingkat rendah? Anda tidak sendirian. Banyak pengembang membutuhkan cara cepat untuk membuat bentuk atau teks semi‑transparan—seperti watermark, grafik overlay, atau petunjuk UI halus di dalam dokumen.  
@@ -243,8 +239,3 @@ Membuka `ExtGStateAdded.pdf` menampilkan persegi panjang biru di (100, 500) de
 
 ### Apakah ini bekerja dengan penampil PDF lama?
 Sebagian besar penampil modern (Adobe Reader, Foxit, Chrome) mendukung kunci opacity dasar `ca`/`CA`. Penampil yang sangat lama mungkin mengabaikannya dan menampilkan bentuk secara penuh opaque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

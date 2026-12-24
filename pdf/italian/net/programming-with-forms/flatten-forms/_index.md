@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appiattisci i moduli nel documento PDF
 
 ## Introduzione
@@ -122,11 +116,3 @@ Aspose.PDF offre una prova gratuita, ma per usufruire di tutte le funzionalità 
 
 ### Cosa succede se riscontro dei problemi?
 Se riscontri problemi, non esitare a contattare il supporto su [Forum di Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

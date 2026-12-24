@@ -92,10 +92,6 @@ url: /id/java/advanced-features/aspose-pdf-java-layer-rendering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PDF sebagai HTML dan render lapisan PDF dengan Aspose.PDF Java
 ## Fitur lanjutan
 
@@ -291,10 +287,3 @@ Mulailah menjelajahi kemampuan Aspose.PDF Java hari ini dan tingkatkan alur kerj
 - [Cara membuat lapisan pdf dengan Aspose.PDF untuk Java – Panduan Langkah demi Langkah](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)
 - [Konversi PDF ke HTML Multipage Menggunakan Aspose.PDF untuk Java: Panduan Lengkap](/pdf/java/conversion-export/convert-pdf-to-multipage-html-aspose-java/)
 - [pdf to html java – Konversi PDF ke HTML dengan Sumber Daya Tersemat Menggunakan Aspose.PDF untuk Java](/pdf/java/conversion-export/convert-pdf-to-html-aspose-java-embedded-resources/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

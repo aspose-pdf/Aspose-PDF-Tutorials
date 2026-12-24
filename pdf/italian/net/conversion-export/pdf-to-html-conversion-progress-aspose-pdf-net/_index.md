@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida completa: conversione da PDF a HTML con aggiornamenti in tempo reale utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -197,11 +190,3 @@ Seguendo questa guida, hai imparato a convertire documenti PDF in formato HTML u
 - [Forum di supporto](https://forum.aspose.com/c/pdf/10)
 
 Immergiti, inizia a sperimentare con Aspose.PDF per .NET e scopri nuove possibilità per i tuoi documenti PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

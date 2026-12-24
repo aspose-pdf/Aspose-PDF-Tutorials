@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasında Bağlantı Metni Rengini Güncelle
 
 ## giriiş
@@ -139,11 +133,3 @@ Evet, rengin yanı sıra yazı tipi boyutu, stili veya hatta hedef URL gibi çe�
 
 ### Bir şeyler ters giderse değişiklikleri nasıl geri alabilirim?  
 Değiştirilen belgeyi orijinalini değiştirmeden yeni bir dosya olarak kaydetmek her zaman iyi bir uygulamadır. Bu şekilde, gerektiğinde her zaman orijinaline geri dönebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

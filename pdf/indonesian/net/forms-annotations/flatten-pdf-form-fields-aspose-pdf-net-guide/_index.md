@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Meratakan Kolom Formulir PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -152,11 +145,3 @@ Tentu saja. Ia dapat bekerja bersama basis data dan aplikasi perusahaan untuk me
 - **Mendukung:** [Forum PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan meningkatkan implementasi Aspose.PDF untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

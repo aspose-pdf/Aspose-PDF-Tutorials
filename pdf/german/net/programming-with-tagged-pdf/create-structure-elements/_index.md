@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strukturelemente erstellen
 
 ## Einführung
@@ -202,11 +196,3 @@ Sie können auf die ausführliche Dokumentation zugreifen [Hier](https://referen
 
 ### Gibt es eine kostenlose Testversion?
 Absolut! Testen Sie jetzt kostenlos [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

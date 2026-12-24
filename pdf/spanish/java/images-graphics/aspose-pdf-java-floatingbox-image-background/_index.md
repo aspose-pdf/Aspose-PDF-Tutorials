@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir fondos de imagen en cuadros flotantes de PDF con Aspose.PDF para Java
 
 ## Introducción
@@ -154,11 +149,3 @@ Ya dominas la adición de una imagen como fondo en un FloatingBox PDF con Aspose
 - **Prueba gratuita**: [Pruebe Aspose.PDF gratis](https://releases.aspose.com/pdf/java/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη Διαχείριση Χαρτοφυλακίου PDF σε .NET με το Aspose.PDF
 
 ## Εισαγωγή
@@ -178,11 +171,3 @@ document.Save(outputPath);
 - **Δωρεάν δοκιμή:** Δοκιμάστε τις λειτουργίες μέσω μιας δωρεάν δοκιμαστικής περιόδου που διατίθεται στη διεύθυνση [Σελίδα Δωρεάν Έκδοσης του Aspose](https://releases.aspose.com/pdf/net/).
 - **Προσωρινή Άδεια:** Αποκτήστε άδεια αξιολόγησης από [Προσωρινές Άδειες Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Για ερωτήσεις και υποστήριξη, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

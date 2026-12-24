@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εισαγωγή σελίδων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Ένας ολοκληρωμένος οδηγός για απρόσκοπτη διαχείριση εγγράφων
 
 ## Εισαγωγή
@@ -161,12 +154,3 @@ pdfEditor.Insert(sourcePdf, 1, insertPdf, 2, 5, outputPdf);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε να εφαρμόζετε αυτήν την ισχυρή λειτουργία χειρισμού PDF σήμερα και ανεβάστε τη διαχείριση των εγγράφων σας στο επόμενο επίπεδο!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

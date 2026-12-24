@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalszám lekérése PDF fájlban
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Igen, az Aspose.PDF számos optimalizálási technikát kínál, például a ké
 
 ### Szükségem van licencre az Aspose.PDF for .NET használatához?  
 Kipróbálhatod egy [ingyenes próba](https://releases.aspose.com/), de a teljes funkcionalitáshoz licencre lesz szükséged. Szerezhetsz egyet is [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

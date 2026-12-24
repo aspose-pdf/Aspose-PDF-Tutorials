@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come incorporare font personalizzati nei PDF utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -173,11 +166,3 @@ Testa sempre i tuoi PDF su più visualizzatori per garantire una visualizzazione
 - **Forum di supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/pdf/10)
 
 Inizia subito a incorporare i font nei tuoi PDF e prendi il controllo della presentazione del tuo documento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

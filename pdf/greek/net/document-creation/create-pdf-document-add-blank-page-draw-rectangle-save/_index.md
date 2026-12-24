@@ -26,10 +26,6 @@ title: Δημιουργία εγγράφου PDF – Προσθήκη κενής
 url: /el/net/document-creation/create-pdf-document-add-blank-page-draw-rectangle-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Εγγράφου PDF – Προσθήκη Κενής Σελίδας, Σχεδίαση Ορθογωνίου & Αποθήκευση
 
 Έχετε χρειαστεί ποτέ να **create PDF document** σε C# και δεν ήσασταν σίγουροι από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν αυτοματοποιούν την παραγωγή αναφορών. Τα καλά νέα είναι ότι με το Aspose.PDF μπορείτε να δημιουργήσετε ένα PDF, να προσθέσετε μια κενή σελίδα, να σχεδιάσετε ένα σχήμα ορθογωνίου PDF και, τέλος, να αποθηκεύσετε το αρχείο PDF με λίγες μόνο γραμμές κώδικα.
@@ -212,8 +208,3 @@ byte[] pdfBytes = ms.ToArray(); // send this over HTTP
 Από εδώ μπορείτε να εξερευνήσετε την προσθήκη κειμένου, εικόνων ή ακόμη και πινάκων στην ίδια σελίδα—κάθε ένα ακολουθεί το ίδιο μοτίβο “create → add → verify → draw → save”. Πειραματιστείτε με διαφορετικά χρώματα, πάχη γραμμής ή προσανατολισμούς σελίδας για να κάνετε το PDF πραγματικά δικό σας.
 
 Αν αντιμετωπίσετε προβλήματα, ελέγξτε ξανά ότι το πακέτο NuGet Aspose.PDF ταιριάζει με το στόχο σας, και βεβαιωθείτε ότι ο φάκελος εξόδου υπάρχει πριν καλέσετε `Save`. Καλή δημιουργία PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

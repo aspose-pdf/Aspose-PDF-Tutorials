@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir une date d'expiration sur les fichiers PDF avec Aspose.PDF pour .NET (tutoriel C#)
 
 ## Introduction
@@ -196,12 +189,3 @@ Prêt à l'essayer ? Commencez à mettre en œuvre cette solution dès aujourd'
 - **Forum d'assistance :** [Forum d'assistance PDF Aspose](https://forum.aspose.com/c/pdf/10)
 
 Nous espérons que ce tutoriel vous a été utile. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

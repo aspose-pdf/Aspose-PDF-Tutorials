@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF képek DPI vagy PPI beállítása Java használatával
-
 
 ## Bevezetés a képek DPI-jének vagy PPI-jének beállításába PDF-ben Java használatával
 
@@ -91,11 +84,3 @@ Természetesen! Útmutatónkban Java kódpéldákat adtunk meg, hogy bemutassuk,
 ### Milyen DPI/PPI értékek ajánlottak PDF képekhez?
 
 Az ajánlott DPI/PPI értékek a PDF tervezett felhasználásától függenek. Webes megjelenítéshez a 72 DPI gyakran elegendő. Kiváló minőségű nyomtatáshoz 300 DPI vagy magasabb ajánlott.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

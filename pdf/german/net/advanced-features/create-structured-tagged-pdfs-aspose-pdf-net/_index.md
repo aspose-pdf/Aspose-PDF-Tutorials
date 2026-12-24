@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie barrierefreie, strukturierte und getaggte PDFs mit Aspose.PDF für .NET
 
 In der heutigen digitalen Landschaft ist die Zugänglichkeit von Dokumenten entscheidend. Dieses Tutorial führt Sie durch die Erstellung strukturierter, getaggter PDF-Dokumente mit Aspose.PDF für .NET und verbessert so die Zugänglichkeit und Lesbarkeit Ihrer PDFs.
@@ -230,11 +223,3 @@ Sie können es über die .NET-CLI, den Paket-Manager oder die NuGet-Paket-Manage
 
 **F3: Kann ich Aspose.PDF kostenlos nutzen?**
 Ja, Sie können mit einer temporären Lizenz beginnen, um die Funktionen zu testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

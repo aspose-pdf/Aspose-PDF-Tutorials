@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Dosyasına Sayfa Sonu Ekle
 
 ## giriiş
@@ -160,11 +154,3 @@ Kesinlikle! Yeni sayfaları doğrudan ekleyerek veya kullanarak sayfa sonları e
 
 ### PDF düzenlerini dinamik olarak yönetmek mümkün müdür?  
 Evet, Aspose.PDF sayfa sonlarını, kenar boşluklarını ve daha fazlasını yönetmek de dahil olmak üzere düzeni dinamik olarak yönetmek için çeşitli araçlar sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

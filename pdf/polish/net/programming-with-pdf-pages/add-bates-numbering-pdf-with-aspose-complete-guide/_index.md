@@ -24,10 +24,6 @@ title: Dodaj numerację Batesa w PDF przy użyciu Aspose – Kompletny przewodni
 url: /pl/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj numerację Bates w PDF przy użyciu Aspose – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **add bates numbering pdf** plików, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny — zespoły prawne, audytorzy i każdy, kto pracuje z dużymi paczkami dokumentów, regularnie napotykają ten problem. Dobre wieści? Z Aspose.Pdf dla .NET możesz to zrobić w kilku linijkach kodu, a także nauczysz się **add new page pdf** obiektów, **apply bates number** oraz **update bates numbering** później.
@@ -213,8 +209,3 @@ Masz teraz jasny, kompletny przepis na **add bates numbering pdf** przy użyciu 
 - Zbadaj funkcje zgodności PDF/A Aspose, jeśli potrzebujesz dokumentów archiwalnych.
 
 Spróbuj, dostosuj wyrównanie, eksperymentuj z różnymi tekstami pieczęci i pozwól bibliotece wykonać ciężką pracę. Jeśli napotkasz problemy, fora społeczności Aspose są świetnym miejscem, aby zapytać — powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

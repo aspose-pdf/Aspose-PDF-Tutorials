@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här identifierar du text och bilder i PDF-filer med Aspose.PDF för .NET: En omfattande guide
 
 ## Introduktion
@@ -183,11 +176,3 @@ Aspose.PDF stöder konvertering till olika format som DOCX, HTML och mer. Kontro
 - **Gratis provperiod**Börja med en 30-dagars provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/pdf/net/).
 - **Tillfällig licens**Ansök om en tillfällig licens för att förlänga din testperiod.
 - **Stöd**Gå med i gemenskapen på [Aspose-forumet](https://forum.aspose.com/c/pdf/10) för hjälp och diskussioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

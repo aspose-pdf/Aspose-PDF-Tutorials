@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání HTML pomocí DOM a přepsání obsahu v Javě
-
 
 ## Zavedení
 
@@ -105,12 +98,3 @@ tomto tutoriálu jsme se naučili, jak přidat HTML obsah do PDF dokumentu pomoc
 
 ### 5. Existují nějaké další knihovny Java pro práci s PDF soubory?
    Přestože je Aspose.PDF pro Javu robustní volbou, můžete prozkoumat alternativní knihovny, jako je iText a PDFBox, pro práci s PDF soubory v Javě. Každá knihovna má své jedinečné funkce a možnosti, proto si vyberte tu, která nejlépe vyhovuje potřebám vašeho projektu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

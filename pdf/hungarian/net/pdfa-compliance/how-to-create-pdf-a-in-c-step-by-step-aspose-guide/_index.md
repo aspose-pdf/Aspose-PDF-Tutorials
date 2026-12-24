@@ -25,10 +25,6 @@ title: PDF/A létrehozása C#‑ban – Lépésről lépésre Aspose útmutató
 url: /hu/net/pdfa-compliance/how-to-create-pdf-a-in-c-step-by-step-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre PDF/A-t C#-ban – Teljes Aspose útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre PDF/A-t** anélkül, hogy a hajadba fognál húzni? Nem vagy egyedül. Sok fejlesztő akad el, amikor archiválásra kész PDF/A‑4 fájlra van szüksége, de csak egy egyszerű PDF áll rendelkezésre. A jó hír? Az Aspose.Pdf segítségével néhány kódsorral átalakíthatod az egyszerű PDF-et egy szabványnak megfelelő PDF/A-vá.
@@ -232,8 +228,3 @@ using (var outputStream = new System.IO.MemoryStream())
 Ha webszolgáltatást építesz, fontold meg a memóriában történő konverzió API végpontként való kiadását, amely visszaadja a PDF/A bájt tömböt. Így **PDF-et PDF/A-ként menthetsz** menet közben, anélkül, hogy a fájlrendszert érintenéd.
 
 ### Jó kódolást!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

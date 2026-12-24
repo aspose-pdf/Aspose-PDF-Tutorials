@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Doğrulama ve Onaylama
-
 
 PDF belgeleri alanında, geçerliliklerini ve bütünlüklerini sağlamak en önemli unsurdur. Java için Aspose.PDF kullanarak PDF Doğrulama ve Doğrulama konusunda sunduğumuz eğitim serisi, PDF dosyalarının gerçekliğini doğrulama, değişiklikleri tespit etme ve endüstri standartlarına uyumu sağlama konusunda size uzmanlık kazandıracaktır. Bu eğitimler geliştiricilere, kalite güvence uzmanlarına ve PDF belgelerinin güvenilirliği konusunda endişe duyan herkese hitap etmektedir.
 
@@ -33,11 +26,3 @@ Eğitimlerimizin son bölümü belge bütünlüğü ve uyumluluğunu ele alıyor
 ## PDF Doğrulama ve Onaylama Eğitimleri
 ### [PDF'yi Java'da doğrula](./validate-pdf-in-java/)
 Aspose.PDF kullanarak Java'da PDF belgelerinin nasıl doğrulanacağını öğrenin; PDF dosyalarınızın bütünlüğünü ve uyumluluğunu sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF for .NET 連線 PDF 串流：完整指南
 
 ## 介紹
@@ -157,12 +150,3 @@ A5：探索 Aspose 的綜合庫，它支援各種文件格式，包括 Word 和 
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/pdf/10)
 
 透過遵循本指南，您現在應該有一個強大的解決方案，可以使用串流連接 PDF `Aspose.PDF for .NET`。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

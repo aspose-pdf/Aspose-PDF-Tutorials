@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Larghezza della linea di annotazione lnk
 
 ## Introduzione
@@ -156,11 +150,3 @@ Assolutamente! Puoi aggiungere tutte le annotazioni a penna che desideri a una s
 
 ### Come faccio a rimuovere un'annotazione a mano da un PDF?  
 È possibile rimuovere un'annotazione utilizzando `doc.Pages[1].Annotations.Delete(a1)` metodo, dove `a1` è il tuo oggetto di annotazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

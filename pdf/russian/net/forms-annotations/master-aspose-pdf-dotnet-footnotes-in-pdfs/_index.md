@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.PDF .NET для добавления и настройки сносок в PDF-файлах
 
 Создание динамичных и информативных PDF-документов часто требует дополнительного контекста или ссылок, которые могут предоставить сноски. Будь то цитирование источников, предоставление пояснений или добавление дополнительных данных, сноски являются важными элементами для подробной документации. Это руководство проведет вас через процесс использования **Aspose.PDF для .NET** для легкого добавления и настройки сносок в PDF-файлах.
@@ -232,11 +225,3 @@ public void CreateEndNotes()
 ### Дополнительные ресурсы
 - [Документация Aspose.PDF](https://docs.aspose.com/pdf/net/)
 - [Форум сообщества Aspose](https://forum.aspose.com/c/pdf/9) за поддержку и обсуждения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

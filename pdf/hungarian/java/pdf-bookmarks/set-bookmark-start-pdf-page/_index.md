@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvjelző beállítása a PDF oldal elejére
-
 
 ## Bevezetés a PDF-oldal elejére könyvjelzőként való beállításához
 
@@ -106,11 +99,3 @@ Az Aspose.PDF for Java kompatibilis a Java 1.6-os vagy újabb verziójával. Gy�
 ### Hol találok további Aspose.PDF Java-hoz készült oktatóanyagokat?
 
 További Aspose.PDF Java oktatóanyagokat és dokumentációt az Aspose weboldalán találsz. Ezenkívül az Aspose.PDF dokumentációjában részletesen megismerkedhetsz a fájl képességeivel és használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

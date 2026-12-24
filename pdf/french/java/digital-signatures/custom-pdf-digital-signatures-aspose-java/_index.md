@@ -50,11 +50,6 @@ url: /fr/java/digital-signatures/custom-pdf-digital-signatures-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment signer un PDF avec des signatures numériques personnalisées à l'aide d'Aspose.PDF pour Java
 
 ## Introduction
@@ -201,16 +196,8 @@ R : Aspose.PDF pour Java fonctionne avec Java 8, 11 et 17.
 **Testé avec :** Aspose.PDF pour Java 25.3  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer et signer des PDF avec Aspose.PDF pour Java : guide complet des signatures numériques en Java](/pdf/java/digital-signatures/create-sign-pdfs-aspose-pdf-java/)  
 - [Maîtriser les signatures numériques dans les PDF avec Aspose.PDF pour Java : guide complet](/pdf/java/digital-signatures/master-digital-signatures-pdf-java-guide/)  
 - [Tutoriels sur les signatures numériques PDF pour Aspose.PDF Java](/pdf/java/digital-signatures/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

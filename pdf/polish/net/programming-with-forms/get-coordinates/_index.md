@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz współrzędne pola formularza PDF
 
 ## Wstęp
@@ -153,11 +147,3 @@ Aspose.PDF jest zgodny z aplikacjami .NET Framework i .NET Core. Aby zapoznać s
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 Wsparcie i zadawanie pytań można znaleźć w Aspose [forum wsparcia](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

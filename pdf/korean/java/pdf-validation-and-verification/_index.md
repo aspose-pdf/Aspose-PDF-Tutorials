@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 검증 및 확인
-
 
 PDF 문서의 경우, 유효성과 무결성을 보장하는 것이 무엇보다 중요합니다. Aspose.PDF for Java를 활용한 PDF 검증 및 확인에 대한 튜토리얼 시리즈를 통해 PDF 파일의 진위 여부를 확인하고, 변경 사항을 감지하고, 업계 표준을 준수하는 데 필요한 전문 지식을 습득하실 수 있습니다. 이 튜토리얼은 개발자, 품질 보증 전문가, 그리고 PDF 문서의 신뢰성에 관심 있는 모든 분들을 위해 제작되었습니다.
 
@@ -33,11 +26,3 @@ PDF 문서의 경우, 유효성과 무결성을 보장하는 것이 무엇보다
 ## PDF 검증 및 확인 튜토리얼
 ### [Java에서 PDF 검증](./validate-pdf-in-java/)
 Aspose.PDF를 사용하여 Java에서 PDF 문서의 유효성을 검사하는 방법을 알아보고 PDF 파일의 무결성과 규정 준수를 보장하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

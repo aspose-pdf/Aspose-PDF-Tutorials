@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eliminar páginas PDF con Aspose.PDF y C# Streams: una guía completa
 Dominar Aspose.PDF para .NET le permite gestionar y manipular archivos PDF de forma eficiente. Esta guía le mostrará cómo eliminar páginas específicas mediante secuencias en C#. Tanto si busca reducir el tamaño de los archivos como optimizar sus documentos, este tutorial le ayudará.
 
@@ -156,11 +149,3 @@ Para continuar explorando las características de Aspose.PDF o buscar más ayuda
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/pdf/10)
 
 Emprende tu aventura en la manipulación de PDF con confianza, utilizando las robustas funciones de Aspose.PDF para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

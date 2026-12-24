@@ -22,10 +22,6 @@ title: 使用 Aspose.PDF 建立 PDF 文件 – 新增頁面、形狀及儲存
 url: /zh-hant/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.PDF 建立 PDF 文件 – 新增頁面、圖形與儲存
 
 是否曾在 C# 中**建立 PDF 文件**卻不知從何下手？你並非唯一的開發者——大家常問：「**如何在 PDF 中新增頁面並繪製圖形而不讓檔案變得龐大**？」好消息是，Aspose.PDF 讓整個流程如散步般輕鬆。
@@ -207,8 +203,3 @@ Shape exceeds page boundaries – adjust before saving.
 準備好進一步挑戰了嗎？試著把紅色矩形換成商標圖像、變換頁面方向，或自動產生目錄。Aspose.PDF API 功能豐富，足以處理發票、報表，甚至互動式表單——快把它們變成你的利器吧。
 
 如果在實作過程中遇到任何問題，歡迎在下方留言。祝開發順利，願你的 PDF 永遠保持在版面範圍內！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

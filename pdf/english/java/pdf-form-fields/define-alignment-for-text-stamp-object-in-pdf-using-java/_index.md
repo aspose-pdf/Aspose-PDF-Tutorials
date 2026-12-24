@@ -7,14 +7,7 @@ weight: 13
 url: /java/pdf-form-fields/define-alignment-for-text-stamp-object-in-pdf-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Define Alignment for Text Stamp Object in PDF using Java
-
 
 ## Introduction
 
@@ -117,11 +110,3 @@ You can change the font and color of a text stamp by configuring its text state 
 ### Are there any advanced alignment options available?
 
 Yes, Aspose.PDF for Java offers advanced alignment options, including centering text stamps both horizontally and vertically, aligning to specific edges, and more. Explore the documentation for detailed examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

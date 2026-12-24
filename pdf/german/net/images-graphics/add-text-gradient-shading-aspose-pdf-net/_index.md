@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Text mit Farbverlaufsschattierung in Aspose.PDF für .NET hinzufügen: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -156,11 +149,3 @@ A: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) f�
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Beherrschung der PDF-Bearbeitung in .NET und erschließen Sie sich mit Aspose.PDF endlose Möglichkeiten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

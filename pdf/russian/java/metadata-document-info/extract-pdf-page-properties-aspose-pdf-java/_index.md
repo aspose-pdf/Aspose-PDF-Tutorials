@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение свойств страницы PDF с помощью Aspose.PDF для Java
 
 ## Введение
@@ -170,11 +165,3 @@ Aspose.PDF для Java — это библиотека, которая позв�
 - **Форум поддержки:** [Поддержка Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Начните внедрять это решение в свои проекты Java и используйте весь потенциал Aspose.PDF для улучшенного управления документами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

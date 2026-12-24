@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET'te Ustalaşma: LaTeX'i PDF Tablolarına ve Hücrelerine Sorunsuz Bir Şekilde Entegre Etme
 ## giriiş
 Profesyonel ve dinamik PDF belgeleri oluşturmak, özellikle matematiksel ifadeler ve bilimsel formüller gibi karmaşık içerikler içerdiğinde önemlidir. Bu eğitim, güçlü Aspose.PDF for .NET kitaplığını kullanarak LaTeX'i PDF'lerinize sorunsuz bir şekilde nasıl entegre edeceğinizi gösterecektir. Bu kılavuzu izleyerek, tablolar ve hücrelere LaTeX metni ekleyerek PDF belgelerinizi geliştirecek, onları daha bilgilendirici ve görsel olarak çekici hale getireceksiniz.
@@ -148,11 +141,3 @@ Bu eğitim, PDF'leri LaTeX içeriğiyle geliştirmek için Aspose.PDF for .NET'i
    - İçeriği yerleştirmeden önce optimize edin ve kaynakları dikkatli bir şekilde yönetin.
 4. **Hangi tür LaTeX içerikleri entegre edilebilir?**
    - Matematiksel ifadeler ve bilimsel gösterimler de dahil olmak üzere LaTeX biçimli herhangi bir metin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

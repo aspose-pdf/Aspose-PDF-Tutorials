@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la gestión de marcadores PDF con Aspose.PDF .NET: Importe y exporte marcadores XML
 
 En el mundo de la gestión de documentos digitales, organizar y acceder al contenido de forma eficiente es clave para la productividad. Tanto si eres un desarrollador que automatiza sistemas como un profesional que necesita acceder rápidamente a las secciones de tus documentos, gestionar marcadores en archivos PDF puede mejorar significativamente la eficiencia. Esta guía completa te guiará en la importación y exportación de marcadores con Aspose.PDF para .NET, lo que permite una gestión fluida de marcadores con XML.
@@ -183,11 +176,3 @@ Con Aspose.PDF para .NET, puede administrar fácilmente los marcadores PDF, mejo
 - [Foro de soporte](https://forum.aspose.com/c/pdf/10)
 
 Con esta guía, ya estás preparado para manejar marcadores PDF como un profesional. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

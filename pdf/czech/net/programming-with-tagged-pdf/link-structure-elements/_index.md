@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky struktury odkazů
 
 ## Zavedení
@@ -208,11 +202,3 @@ Ano, textové styly můžete použít pomocí elementů span.
 
 ### Je možné vytvářet interní odkazy na dokumenty?  
 Rozhodně! Můžete odkazovat na konkrétní sekce v rámci stejného dokumentu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

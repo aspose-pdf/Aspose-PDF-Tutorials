@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak en valideer getagde PDF's voor toegankelijkheid met Aspose.PDF voor .NET
 
 Het creëren van toegankelijke PDF-documenten is essentieel voor de compatibiliteit van schermlezers en het voldoen aan toegankelijkheidsnormen zoals PDF/UA. Deze handleiding helpt u bij het gebruik van Aspose.PDF voor .NET om getagde PDF's te maken en hun naleving te valideren, waardoor de toegankelijkheid van documenten wordt verbeterd.
@@ -180,11 +173,3 @@ Ontdek de geavanceerde functies van Aspose.PDF of integreer deze functionaliteit
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/pdf/10)
 
 Omarm toegankelijke PDF's en maak uw content universeel begrijpelijk met Aspose.PDF voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

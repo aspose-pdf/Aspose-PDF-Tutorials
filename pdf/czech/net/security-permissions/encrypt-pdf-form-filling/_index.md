@@ -70,23 +70,11 @@ og_description: Zabezpečte své PDF pomocí AES‑256 a umožněte uživatelům
 og_image_alt: Snímek obrazovky ukazující kód Aspose.Pdf pro .NET, který zašifruje PDF a omezuje jej pouze na vyplňování formulářů
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zašifrujte PDF tak, aby bylo povoleno pouze vyplňování formulářů pomocí Aspose.Pdf pro .NET
 Cílem tohoto tutoriálu je naučit se, jak otevřít existující PDF pomocí Aspose.Pdf pro .NET, použít šifrování AES‑256, nastavit hesla pro prohlížeče a vlastníka a omezit oprávnění dokumentu tak, aby příjemci mohli pouze vyplňovat formulářová pole. Tento postup je užitečný, když potřebujete chránit obsah a zároveň umožnit uživatelům vyplňovat interaktivní formuláře. Kód krok za krokem provede každým krokem a uloží zabezpečené PDF připravené k distribuci.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -124,12 +112,3 @@ A: Ano. První argument je heslo uživatele (prohlížeče), které uděluje ome
 
 **Q: Co se stane, pokud je zdrojové PDF již chráněno heslem?**  
 A: Aspose.Pdf vyvolá výjimku při pokusu otevřít již zašifrovaný soubor; nejprve jej musíte otevřít pomocí existujícího hesla, odstranit nebo upravit ochranu a poté použít nová šifrovací nastavení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

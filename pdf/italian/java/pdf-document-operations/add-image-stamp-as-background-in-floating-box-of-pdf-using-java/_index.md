@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi timbro immagine come sfondo nella casella mobile del PDF utilizzando Java
-
 
 ## Introduzione ai timbri immagine
 
@@ -114,11 +107,3 @@ Certamente! Puoi aggiungere timbri di testo insieme ai timbri immagine per forni
 ### Dove posso trovare altri esempi e documentazione per Aspose.PDF per Java?
 
 È possibile trovare documentazione completa ed esempi nella pagina di documentazione di Aspose.PDF per Java: [Qui](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

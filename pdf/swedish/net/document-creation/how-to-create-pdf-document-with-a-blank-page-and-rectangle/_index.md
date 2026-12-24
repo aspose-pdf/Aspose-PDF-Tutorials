@@ -51,10 +51,6 @@ title: Hur man skapar PDF-dokument med en tom sida och en rektangel
 url: /sv/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-rectangle/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar PDF-dokument med en tom sida och rektangel
 
 Om du behöver **create PDF document** programatiskt, visar den här guiden en komplett lösning i C#. Du kommer att lära dig hur du lägger till en tom sida, ritar en rektangel på den sidan och slutligen sparar PDF-filen. Exemplet använder Aspose.PDF-biblioteket, som fungerar med .NET 6+ och .NET Framework 4.5+.
@@ -239,9 +235,3 @@ Nästa steg, utforska relaterade ämnen som **adding text**, **embedding images*
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

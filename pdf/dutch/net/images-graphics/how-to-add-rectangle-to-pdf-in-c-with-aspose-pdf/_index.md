@@ -33,10 +33,6 @@ title: Hoe een rechthoek toevoegen aan PDF in C# met Aspose.Pdf
 url: /nl/net/images-graphics/how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een rechthoek toe te voegen aan een PDF in C# met Aspose.Pdf
 
 Als je een **rechthoek aan PDF moet toevoegen** in een C#-applicatie, laat deze gids de exacte stappen zien. Je laadt een PDF-document, krijgt toegang tot de eerste pagina, maakt een rechthoekvorm en schrijft de wijzigingen terug naar de schijf. De oplossing werkt met Aspose.Pdf .NET 2024‑R2 en vereist geen externe tools.
@@ -211,9 +207,3 @@ Je weet nu hoe je **rechthoek aan PDF kunt toevoegen** in C# door een
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

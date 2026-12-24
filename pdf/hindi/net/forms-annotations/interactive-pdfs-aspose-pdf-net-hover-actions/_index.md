@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF .NET के साथ इंटरैक्टिव PDF बनाना: बेहतर सहभागिता के लिए होवर क्रियाओं को लागू करना
 
 ## परिचय
@@ -199,11 +192,3 @@ document.Save(@"YOUR_DOCUMENT_DIRECTORY\TextBlock_HideShow_MouseOverOut_out.pdf"
 
 3. **पीडीएफ में अन्तरक्रियाशीलता जोड़ते समय कुछ सामान्य समस्याएं क्या हैं?**
    - आम समस्याओं में तत्वों की गलत स्थिति या गलत कॉन्फ़िगर किए गए गुणों के कारण क्रियाएँ ट्रिगर न होना शामिल है। सुनिश्चित करें कि सभी निर्देशांक और सेटिंग्स आपके दस्तावेज़ लेआउट के विरुद्ध सत्यापित हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

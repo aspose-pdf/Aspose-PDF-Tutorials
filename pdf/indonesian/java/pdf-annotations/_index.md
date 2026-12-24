@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Catatan PDF
-
 
 Anotasi PDF menghidupkan dokumen statis, menjadikannya dinamis dan interaktif. Dalam rangkaian tutorial lengkap kami, yang didukung oleh Aspose.PDF untuk Java, Anda akan menemukan seni menambahkan anotasi ke berkas PDF Anda. Baik itu menyorot poin-poin penting, menambahkan komentar, atau menyematkan elemen multimedia, tutorial ini akan membekali Anda dengan keterampilan untuk melibatkan audiens melalui PDF yang diperkaya.
 
@@ -41,11 +34,3 @@ Pelajari cara mengekstrak anotasi tertentu dari PDF menggunakan Aspose.PDF untuk
 Temukan kekuatan menyunting konten sensitif dalam PDF dengan Aspose.PDF untuk Java.
 ### [Coret Teks Menggunakan Anotasi](./strike-through-text-using-annotations/)
 Pelajari cara menambahkan anotasi teks yang dicoret ke dokumen PDF menggunakan Aspose.PDF untuk Java. Ikuti panduan langkah demi langkah kami untuk manipulasi dokumen yang tepat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

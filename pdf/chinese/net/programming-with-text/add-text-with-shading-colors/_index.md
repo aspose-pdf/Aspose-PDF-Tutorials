@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 文件中添加带有底纹颜色的文本
 
 ## 介绍
@@ -124,7 +118,6 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 就这样！只需几个简单的步骤，您就成功地使用 Aspose.PDF for .NET 为 PDF 中的文本添加了底纹。此功能不仅有助于突出显示特定文本，还能为您的文档增添精致专业的质感。无论您是要创建视觉上引人注目的报告，还是仅仅需要突出文本的某些部分，这项技术都能带来颠覆性的改变。
 
-
 ## 常见问题解答
 
 ### 我可以一次对多个文本片段应用阴影吗？
@@ -141,11 +134,3 @@ pdfDocument.Save(dataDir + "text_out.pdf");
 
 ### 我可以为新添加的文本添加阴影吗？
 是的，您可以向 PDF 添加新文本并使用本指南中介绍的相同方法应用底纹。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

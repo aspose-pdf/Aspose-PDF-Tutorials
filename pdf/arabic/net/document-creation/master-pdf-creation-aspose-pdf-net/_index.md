@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء ملفات PDF ومعالجتها باستخدام Aspose.PDF لـ .NET: دليل شامل
 
 ## مقدمة
@@ -223,11 +216,3 @@ public class AddingHeaderAndDataRowToTable
 1. **التقارير المالية**:إنشاء تقارير مالية مفصلة باستخدام الجداول المتداخلة والأعمدة المتكررة في ملفات PDF.
 2. **إنشاء الفواتير تلقائيًا**:إنشاء فواتير معقدة مع إدخالات بيانات ديناميكية وتخطيطات جدول.
 3. **إنشاء تقرير ديناميكي**:تصميم وإنشاء تقارير مخصصة تتطلب محتوى مُدارًا برمجيًا داخل مستندات PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.PDF का उपयोग करके टेबल सेल में छवि कैसे एम्बेड करें: एक व्यावहारिक गाइड
 
 ## परिचय
@@ -199,11 +192,3 @@ A5: बिल्कुल! बॉर्डर स्टाइल और मो�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF के साथ PDF हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और अपने अनुप्रयोगों को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

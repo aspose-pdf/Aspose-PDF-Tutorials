@@ -62,10 +62,6 @@ title: PDF konvertálása PDF/X‑4‑re az Aspose.PDF‑vel – Teljes C# útmu
 url: /hu/net/document-conversion/convert-pdf-to-pdf-x-4-with-aspose-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása PDF/X-4-re az Aspose.PDF segítségével – Teljes C# útmutató
 
 Valaha szükséged volt **PDF konvertálásra PDF/X-4-re**, de nem tudtad, melyik API hívás teszi ezt? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor a nyomtatásra kész PDF szabványokkal foglalkozik.
@@ -256,8 +252,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk PDF-eket PDF/X-4-re az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
 - [Hogyan konvertáljunk PDF-et többoldalas TIFF-re az Aspose.PDF .NET használatával – Lépésről lépésre útmutató](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
 - [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET használatával (Lépésről lépésre útmutató)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi ke BMP
 
 ## Perkenalan
@@ -47,7 +41,6 @@ Ini adalah namespace penting untuk berinteraksi dengan dokumen PDF dan mengelola
 
 Hal pertama yang akan kita lakukan adalah menentukan jalur ke dokumen PDF kita. Ini akan membuat proses selanjutnya berjalan lancar. Kita akan menggunakan variabel sederhana untuk menyimpan direktori tempat file Anda berada.
 
-
 ```csharp
 // Jalur ke direktori dokumen.
 string dataDir = "YOUR DOCUMENT DIRECTORY";
@@ -59,7 +52,6 @@ Dengan mendefinisikan `dataDir`, kami memberi tahu program tempat menemukan berk
 
 Sekarang setelah kita menentukan jalur file kita, mari muat dokumen PDF ke dalam memori menggunakan Aspose.PDF `Document` objek. Objek ini akan memungkinkan kita untuk memanipulasi PDF dan mengubahnya menjadi format gambar.
 
-
 ```csharp
 // Buka dokumen
 Document pdfDocument = new Document(dataDir + "AddImage.pdf");
@@ -70,7 +62,6 @@ Di sini, kita memuat file bernama `AddImage.pdf` ke dalam sebuah contoh `Documen
 ## Langkah 3: Ulangi Melalui Halaman PDF
 
 PDF dapat memiliki beberapa halaman, bukan? Jadi, kita perlu mengulang setiap halaman dan mengonversinya satu per satu menjadi gambar BMP. Dengan cara ini, kita mendapatkan gambar terpisah untuk setiap halaman.
-
 
 ```csharp
 for (int pageCount = 1; pageCount <= pdfDocument.Pages.Count; pageCount++)
@@ -85,7 +76,6 @@ Kami menggunakan yang sederhana `for` loop yang berjalan melalui semua halaman d
 
 Selanjutnya, untuk setiap halaman, kita perlu membuat `FileStream` yang akan menangani berkas BMP keluaran. Setiap gambar akan diberi nama secara dinamis, berdasarkan nomor halaman.
 
-
 ```csharp
 using (FileStream imageStream = new FileStream("image" + pageCount + "_out" + ".bmp", FileMode.Create))
 {
@@ -99,7 +89,6 @@ Ini `using` pernyataan membuat file bernama `imageX_out.bmp` (Di mana `X` adalah
 
 Sebelum mengonversi PDF ke BMP, kita perlu menentukan resolusi gambar keluaran. Kita akan mengaturnya ke 300 DPI (Dots Per Inch), yang memberikan keseimbangan yang baik antara kualitas gambar dan ukuran berkas.
 
-
 ```csharp
 // Buat objek Resolusi
 Resolution resolution = new Resolution(300);
@@ -110,7 +99,6 @@ A `Resolution` objek menentukan DPI untuk gambar. DPI yang lebih tinggi berarti 
 ## Langkah 6: Buat Perangkat BMP
 
 Sekarang tibalah bagian ajaibnya! Kami menciptakan `BmpDevice` objek yang menggunakan resolusi kita sebagai parameter. Perangkat ini bertanggung jawab untuk mengubah halaman PDF menjadi gambar BMP.
-
 
 ```csharp
 // Buat perangkat BMP dengan atribut yang ditentukan
@@ -123,7 +111,6 @@ Itu `BmpDevice` adalah utilitas Aspose.PDF yang memproses halaman PDF dan mengub
 
 Setelah semuanya disiapkan, saatnya mengonversi halaman PDF menjadi gambar BMP dan menyimpannya ke `FileStream`Pada langkah ini semua aksi terjadi!
 
-
 ```csharp
 // Konversi halaman tertentu dan simpan gambar ke streaming
 bmpDevice.Process(pdfDocument.Pages[pageCount], imageStream);
@@ -134,7 +121,6 @@ Itu `Process` metode mengonversi halaman saat ini (`pdfDocument.Pages[pageCount]
 ## Langkah 8: Tutup Aliran
 
 Setelah gambar BMP disimpan, penting untuk menutupnya `FileStream` untuk memastikan bahwa semua data ditulis ke dalam berkas dan sumber daya dilepaskan dengan benar.
-
 
 ```csharp
 // Tutup aliran
@@ -163,11 +149,3 @@ Anda dapat menggunakan Aspose.PDF dengan beberapa batasan dalam versi gratisnya.
 
 ### Bagaimana saya dapat menangani PDF yang terenkripsi?
 Aspose.PDF dapat membuka PDF terenkripsi selama Anda memberikan kata sandi yang benar saat memuat dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

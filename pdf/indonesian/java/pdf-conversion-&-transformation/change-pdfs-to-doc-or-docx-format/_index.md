@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah PDF ke Format DOC atau DOCX
-
 
 ## 1. Pendahuluan
 
@@ -87,11 +80,3 @@ Ya, Aspose.PDF untuk Java mendukung berbagai format keluaran, termasuk DOCX, HTM
 ### Di mana saya dapat menemukan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi untuk Aspose.PDF untuk Java di [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

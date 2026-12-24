@@ -47,10 +47,6 @@ title: Aspose.PDF के साथ PDF में खाली पृष्ठ �
 url: /hi/net/programming-with-pdf-pages/add-blank-page-pdf-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.PDF के साथ खाली पेज PDF जोड़ें – पूर्ण गाइड
 
 क्या आपको कभी तुरंत **add blank page PDF** फ़ाइलें जोड़ने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा API कॉल काम करेगा? आप अकेले नहीं हैं—डेवलपर्स लगातार पेज इन्सर्ट करने, सेक्शन कॉपी करने, और कंटेंट को रीशफ़ल करने में व्यस्त रहते हैं जब वे रिपोर्ट या इनवॉइस को ऑटोमेट करते हैं। अच्छी खबर? Aspose.PDF for .NET के साथ आप यह सब कुछ कुछ ही लाइनों में कर सकते हैं।
@@ -185,8 +181,3 @@ pdf.Pages.Add(blank);
 - [Aspose.PDF for .NET का उपयोग करके PDF के अंत में एक खाली पेज कैसे जोड़ें | चरण-दर-चरण गाइड](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
 - [Aspose.PDF for .NET का उपयोग करके PDF में पेज ब्रेक कैसे जोड़ें: एक पूर्ण गाइड](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
 - [Aspose.PDF for .NET का उपयोग करके PDFs में पेज नंबर कैसे जोड़ें और कस्टमाइज़ करें | डॉक्यूमेंट मैनिपुलेशन गाइड](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

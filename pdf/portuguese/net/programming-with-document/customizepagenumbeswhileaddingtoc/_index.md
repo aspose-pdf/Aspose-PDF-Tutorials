@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalize os números das páginas ao adicionar o TOC
 
 ## Introdução
@@ -144,11 +138,3 @@ Sim, você pode solicitar uma licença temporária para Aspose.PDF [aqui](https:
 
 ### Onde posso comprar o Aspose.PDF para .NET?
 Você pode comprar Aspose.PDF para .NET [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

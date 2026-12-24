@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενσωματώσετε μια εικόνα σε ένα κελί πίνακα χρησιμοποιώντας το Aspose.PDF για .NET: Ένας πρακτικός οδηγός
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ A5: Απολύτως! Προσαρμόστε τα στυλ και το πάχο�
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον χειρισμό PDF με το Aspose.PDF και ανεβάστε τις εφαρμογές σας στο επόμενο επίπεδο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

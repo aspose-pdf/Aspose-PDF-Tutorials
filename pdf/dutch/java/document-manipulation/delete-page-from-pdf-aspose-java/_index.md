@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een pagina uit een PDF verwijderen met Aspose.PDF voor Java
 
 ## Invoering
@@ -148,11 +143,3 @@ Ontdek extra functies zoals het samenvoegen, splitsen of versleutelen van PDF-be
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Duik nog dieper in PDF-manipulatie met Aspose.PDF en verbeter uw toepassingen vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

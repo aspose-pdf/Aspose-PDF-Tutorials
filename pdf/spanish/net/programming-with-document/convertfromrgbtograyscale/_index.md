@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir de RGB a escala de grises
 
 ## Introducción
@@ -127,11 +121,3 @@ Aspose.PDF para .NET requiere una licencia. Puede obtener una [licencia temporal
 ### ¿Cuáles son las ventajas de convertir archivos PDF a escala de grises?
 
 La conversión de archivos PDF a escala de grises reduce el uso de tinta en la impresión, disminuye el tamaño del archivo y crea una apariencia profesional y minimalista.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

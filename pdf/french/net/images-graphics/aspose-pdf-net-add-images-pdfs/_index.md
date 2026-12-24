@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des images à un PDF avec Aspose.PDF .NET : guide complet
 
 ## Introduction
@@ -179,12 +172,3 @@ A5 : Assurez-vous que les chemins d'accès aux fichiers sont corrects, que les 
 - **Documentation**: [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Télécharger**: [Versions d'Aspose.PDF](https://releases.aspose.com/pdf/net/)
 - **Forum**:Rejoignez le forum de la communauté Aspose pour obtenir du soutien et des discussions.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

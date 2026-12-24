@@ -55,11 +55,6 @@ url: /th/java/bookmarks-navigation/edit-pdf-bookmarks-viewer-settings-aspose-pdf
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # มุมมองหน้าเดียวของ PDF ใน Java – เปลี่ยนเค้าโครงและแก้ไขบุ๊กมาร์ก
 
 ## บทนำ
@@ -250,10 +245,3 @@ A: Re‑calculate destinations using the current page indices after any structur
 - [วิธีการเปลี่ยนการตั้งค่าการแสดงผล PDF ด้วย Aspose.PDF สำหรับ Java: คู่มือฉบับสมบูรณ์](/pdf/java/printing-rendering/modify-pdf-viewer-preferences-aspose-pdf-java/)
 - [วิธีสร้างบุ๊กมาร์ก PDF และจัดการการนำทางด้วย Aspose.PDF สำหรับ Java](/pdf/java/bookmarks-navigation/create-manage-pdf-bookmarks-aspose-java/)
 - [บทแนะนำเกี่ยวกับบุ๊กมาร์ก PDF และการนำทางสำหรับ Aspose.PDF Java](/pdf/java/bookmarks-navigation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

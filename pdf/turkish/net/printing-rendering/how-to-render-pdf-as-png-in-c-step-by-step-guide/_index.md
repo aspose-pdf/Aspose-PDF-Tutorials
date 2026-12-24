@@ -25,10 +25,6 @@ title: C#'ta PDF'yi PNG olarak Render Etme – Adım Adım Kılavuz
 url: /tr/net/printing-rendering/how-to-render-pdf-as-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF'yi PNG Olarak Render Etme – Adım Adım Kılavuz
 
 PDF sayfalarını düşük seviyeli GDI+ çağrılarıyla uğraşmadan net PNG dosyalarına **nasıl render edeceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede—fatura oluşturucular, thumbnail servisleri veya otomatik belge ön izlemeleri gibi—PDF'yi tarayıcıların ve mobil uygulamaların anında görüntüleyebileceği bir resme dönüştürmeniz gerekir.
@@ -242,8 +238,3 @@ Sorularınız mı var ya da render edemediği bir PDF mi var? Aşağıya yorum b
 ---
 
 ![pdf nasıl render edilir örneği](image.png){alt="pdf nasıl render edilir örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

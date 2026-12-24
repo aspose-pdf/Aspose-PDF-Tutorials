@@ -7,12 +7,6 @@
 "weight": 260
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة العناصر غير المستخدمة في ملف PDF
 
 ## مقدمة
@@ -120,11 +114,3 @@ pdfDocument.Save(dataDir);
 
 ### هل يلزم الحصول على ترخيص لاستخدام Aspose.PDF لـ .NET؟
 نعم، يتطلب Aspose.PDF لـ .NET ترخيصًا لفتح جميع الميزات. يمكنك الحصول على ترخيص [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) أو شراء ترخيص كامل [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

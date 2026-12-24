@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng Trong Phần Đầu Trang Chân Trang
 
 ## Giới thiệu
@@ -257,11 +251,3 @@ Bạn có thể liên hệ để được hỗ trợ thông qua [Diễn đàn As
 
 ### Tôi có thể tạo bảng ở các phần khác của tệp PDF không?
 Hoàn toàn được! Bạn cũng có thể tạo bảng ở phần chân trang và phần thân bài; chỉ cần làm theo các bước tương tự.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

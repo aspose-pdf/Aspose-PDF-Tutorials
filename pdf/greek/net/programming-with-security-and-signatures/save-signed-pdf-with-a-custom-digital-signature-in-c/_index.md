@@ -34,10 +34,6 @@ title: Αποθήκευση υπογεγραμμένου PDF με προσαρμ
 url: /el/net/programming-with-security-and-signatures/save-signed-pdf-with-a-custom-digital-signature-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση υπογεγραμμένου PDF με προσαρμοσμένη ψηφιακή υπογραφή σε C#
 
 Αν χρειάζεστε να **αποθηκεύσετε υπογεγραμμένα PDF** αρχεία προγραμματιστικά, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση. Θα μάθετε πώς να προσθέσετε μια ψηφιακή υπογραφή PDF χρησιμοποιώντας το Aspose.PDF, να ενσωματώσετε τη δική σας λογική ιδιωτικού κλειδιού και να γράψετε το τελικό έγγραφο στο δίσκο.
@@ -211,8 +207,3 @@ class Program
 - [Πώς να επαληθεύσετε την υπογραφή σε PDF χρησιμοποιώντας C# – Πλήρης οδηγός Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
 - [Πώς να εξάγετε πληροφορίες υπογραφής PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [Επικύρωση ψηφιακής υπογραφής PDF σε C# – Πλήρης οδηγός Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie PDF-Anmerkungen mit Aspose.PDF für Java ab
 
 ## Einführung
@@ -159,11 +154,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für Java Anmerkun
 - **Kostenlose Testversion**: [Testen Sie Aspose PDF für Java](https://releases.aspose.com/pdf/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

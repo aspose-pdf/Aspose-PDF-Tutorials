@@ -6,12 +6,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programování s grafy
 
 Výukové programy Programování s grafy vás provedou různými kroky pro vytváření a manipulaci s grafikou ve vašich PDF souborech. Naučíte se kreslit čáry, obdélníky, vlastní tvary a také konfigurovat barvy a vzory výplní. Výukové programy vám navíc ukážou, jak ovládat pořadí objektů v ose Z, přizpůsobit délku čar a používat průhledné barvy. S těmito znalostmi budete schopni vytvářet vizuálně přitažlivé a interaktivní prezentace ve vašich PDF dokumentech pomocí Aspose.PDF pro .NET.
@@ -29,11 +23,3 @@ Programovací tutoriály s grafikou od Aspose.PDF pro .NET jsou určeny pro výv
 | [Vytvořit obdélník s alfa barvou](./create-rectangle-with-alpha-color/) | Naučte se, jak v PDF vytvářet průhledné obdélníky pomocí Aspose.PDF pro .NET v tomto podrobném návodu. Vylepšete své PDF soubory pomocí alfa barev bez námahy. |  
 | [Délka pomlčky](./dash-length/) Naučte se, jak přizpůsobit vzory čárkování v PDF pomocí Aspose.PDF pro .NET s naším podrobným návodem. Ideální pro přidání stylu do vašich dokumentů. |  
 | [Kreslení čáry](./drawing-line/) | Naučte se, jak kreslit čáry v dokumentu PDF pomocí Aspose.PDF pro .NET. Tato podrobná příručka popisuje nastavení dokumentu, přidání čar a uložení souboru. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

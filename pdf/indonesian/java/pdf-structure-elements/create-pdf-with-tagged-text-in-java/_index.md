@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF dengan Teks Bertag di Java
-
 
 ## Pengantar Membuat PDF dengan Teks yang Ditandai di Java
 
@@ -95,11 +88,3 @@ Aspose.PDF untuk Java adalah pustaka komersial, tetapi menawarkan versi uji coba
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.PDF untuk Java?
 
 Anda dapat menemukan dokumentasi dan referensi lengkap untuk Aspose.PDF untuk Java di situs Aspose [Di Sini](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

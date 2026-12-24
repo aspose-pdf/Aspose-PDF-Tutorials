@@ -60,23 +60,11 @@ og_description: एक तेज़ पृष्ठ‑दर‑पृष्ठ �
 og_image_alt: Aspose.Pdf for .NET का उपयोग करके PDF पृष्ठों को साइड‑बाय‑साइड तुलना करने और डिफ़ रिपोर्ट बनाने का मार्गदर्शक।
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Pdf for .NET के साथ PDF पृष्ठों की पृष्ठ‑दर‑पृष्ठ तुलना करें
 यह ट्यूटोरियल दिखाता है कि Aspose.Pdf के TextPdfComparer का उपयोग करके दो PDF दस्तावेज़ों की पृष्ठ‑दर‑पृष्ठ तुलना कैसे की जाए। आप सीखेंगे कि प्रत्येक पृष्ठ पर अंतर कैसे पता करें और एक डिफ़‑रिपोर्ट PDF कैसे बनाएं जो उन परिवर्तनों को हाइलाइट करे। उदाहरण में स्रोत PDFs को लोड करना, तुलना चलाना, और परिणामी रिपोर्ट को सहेजना शामिल है।
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/programming-with-pdf-pages/compare-pdf-pages" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -114,12 +102,3 @@ A: यह नमूना फ़ाइल की मौजूदगी को �
 
 **Q: क्या मैं इस कोड से पासवर्ड‑सुरक्षित PDFs की तुलना कर सकता हूँ?**  
 A: हां, लेकिन आपको प्रत्येक Document को LoadOptions ऑब्जेक्ट के साथ लोड करना होगा जिसमें पासवर्ड शामिल हो (उदा., `new Document(path, new LoadOptions { Password = "pwd" })`) और फिर comparer को कॉल करना होगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

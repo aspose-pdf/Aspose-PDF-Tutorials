@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rozdělení stránek PDF na jednotlivé soubory pomocí Aspose.PDF .NET
 
 ## Zavedení
@@ -199,12 +192,3 @@ Vyzkoušejte implementovat toto řešení ve svých projektech a uvidíte, jaký
 - [Fórum podpory Aspose](https://forum.aspose.com/c/pdf/10)
 
 Tato příručka si klade za cíl poskytnout vám znalosti pro efektivní práci s PDF soubory. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

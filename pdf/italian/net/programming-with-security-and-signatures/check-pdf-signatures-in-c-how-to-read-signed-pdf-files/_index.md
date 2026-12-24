@@ -19,10 +19,6 @@ title: Verifica le firme PDF in C# – Come leggere i file PDF firmati
 url: /it/net/programming-with-security-and-signatures/check-pdf-signatures-in-c-how-to-read-signed-pdf-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllare le firme PDF in C# – Come leggere i file PDF firmati
 
 Ti sei mai chiesto come **controllare le firme PDF** senza impazzire? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono verificare se un PDF contiene firme digitali e, in tal caso, come si chiamano quelle firme. La buona notizia? Con poche righe di C# e la libreria **Aspose.Pdf** puoi **leggere PDF firmati** in un attimo.
@@ -221,8 +217,3 @@ Prossimi passi che potresti esplorare:
 Sentiti libero di sperimentare—magari aggiungendo logging o incapsulando la logica in una classe di servizio riutilizzabile. Le possibilità sono ampie quanto i PDF che incontrerai.
 
 Se hai domande, incontri difficoltà, o vuoi semplicemente condividere come hai esteso questo snippet, lascia un commento qui sotto. Buon coding e goditi la tranquillità di sapere esattamente quali firme vivono all'interno dei tuoi PDF!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

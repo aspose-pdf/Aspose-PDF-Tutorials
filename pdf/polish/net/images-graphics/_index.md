@@ -5,19 +5,11 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki dotyczące obrazów i grafik w formacie PDF z Aspose.PDF dla platformy .NET
 
 Odkryj, jak wzbogacić dokumenty PDF o elementy wizualne, korzystając z naszych kompleksowych samouczków Aspose.PDF .NET. Te przewodniki krok po kroku nauczą Cię, jak wstawiać, wyodrębniać i manipulować obrazami, tworzyć i modyfikować grafikę wektorową, implementować przezroczystość i efekty oraz pracować z przestrzeniami kolorów. Każdy samouczek zawiera praktyczne przykłady kodu C# dla typowych operacji graficznych, pomagając Ci tworzyć bogate wizualnie dokumenty PDF, które skutecznie łączą tekst i elementy graficzne.
 
 ## Dostępne samouczki
-
-
 
 ### [Dodawanie stempli graficznych do plików PDF za pomocą Aspose.PDF dla .NET: przewodnik krok po kroku](./add-image-stamp-to-pdf-aspose-dotnet/)
 Dowiedz się, jak bezproblemowo dodawać stemple graficzne, takie jak logo, do każdej strony pliku PDF za pomocą Aspose.PDF dla .NET. Ulepsz swoje dokumenty dzięki profesjonalnemu brandingowi.
@@ -45,7 +37,6 @@ Dowiedz się, jak dodać prostokąt do pliku PDF przy użyciu Aspose.PDF w .NET.
 ### [Utwórz niestandardowe stemple PDF za pomocą Aspose.PDF w .NET](./create-custom-pdf-stamps-aspose-pdf-net/)
 Samouczek dotyczący kodu dla Aspose.PDF Net
 
-
 ### [Tworzenie plików PDF z wyróżnieniami obramowania przy użyciu Aspose.PDF .NET: kompleksowy przewodnik dla programistów](./create-pdf-borders-highlight-aspose-pdf-net/)
 Dowiedz się, jak tworzyć atrakcyjne wizualnie dokumenty PDF, wyodrębniając i wyróżniając akapity za pomocą Aspose.PDF .NET. Popraw czytelność dokumentu dzięki niestandardowym obramowaniom.
 
@@ -54,7 +45,6 @@ Samouczek dotyczący kodu dla Aspose.PDF Net
 
 ### [Jak dodać kształt do PDF przy użyciu Aspose.PDF w C# – przewodnik krok po kroku](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Dowiedz się, jak dodawać kształty do dokumentów PDF przy użyciu Aspose.PDF w C# w tym szczegółowym przewodniku krok po kroku.
-
 
 ### [Efektywna identyfikacja obrazów PDF z Aspose.PDF dla .NET](./master-image-identification-aspose-pdf-net/)
 Dowiedz się, jak identyfikować obrazy w skali szarości i RGB w plikach PDF za pomocą Aspose.PDF dla .NET. Ten samouczek obejmuje instalację, ekstrakcję obrazu i wskazówki dotyczące wydajności.
@@ -98,7 +88,6 @@ Dowiedz się, jak dodawać nagłówki obrazów do dokumentów PDF za pomocą Asp
 ### [Jak dodać stempel obrazkowy do nagłówków PDF za pomocą Aspose.PDF dla .NET](./add-image-stamp-pdf-header-aspose-pdf/)
 Dowiedz się, jak dodawać stemple graficzne do nagłówków plików PDF za pomocą Aspose.PDF dla platformy .NET, zwiększając w ten sposób rozpoznawalność marki i profesjonalizm.
 
-
 ### [Jak dodać stempel graficzny do pliku PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./add-image-stamp-pdf-aspose-dotnet/)
 Dowiedz się, jak dodawać stemple graficzne, takie jak logo lub znaki wodne, do plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania.
 
@@ -116,7 +105,6 @@ Dowiedz się, jak ulepszyć swoje dokumenty PDF, tworząc prostokąty z przezroc
 
 ### [Jak narysować prostokąt w plikach PDF przy użyciu C# – przewodnik krok po kroku](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Dowiedz się, jak narysować prostokąt w pliku PDF przy użyciu C# i Aspose.PDF .NET, krok po kroku, z przykładami kodu.
-
 
 ### [Jak usunąć obrazy z plików PDF za pomocą Aspose.PDF dla .NET - kompletny przewodnik](./delete-images-aspose-pdf-net/)
 Dowiedz się, jak skutecznie usuwać obrazy z plików PDF za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje konfigurację, przykłady kodu i najlepsze praktyki.
@@ -178,7 +166,6 @@ Dowiedz się, jak przekształcać złożone skrypty LaTeX w dokumenty PDF za pom
 ### [Ustawianie tła obrazu w plikach PDF za pomocą Aspose.PDF dla .NET: kompleksowy przewodnik](./aspose-pdf-net-set-image-backgrounds/)
 Dowiedz się, jak ulepszyć swoje dokumenty PDF, ustawiając tła obrazów za pomocą Aspose.PDF dla .NET. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i optymalizacji.
 
-
 ### [Dodaj przezroczystość do PDF przy użyciu Aspose PDF w C# – Przewodnik krok po kroku](./add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Dowiedz się, jak w C# dodać przezroczystość do plików PDF przy użyciu Aspose.PDF, krok po kroku.
 
@@ -188,11 +175,8 @@ Dowiedz się, jak dodać przezroczystość do plików PDF w C# przy użyciu Aspo
 ### [Jak ustawić przezroczystość w pliku PDF przy użyciu Aspose.Pdf w C#](./how-to-set-transparency-in-a-pdf-using-aspose-pdf-in-c/)
 Dowiedz się, jak w C# ustawić przezroczystość w pliku PDF przy użyciu Aspose.Pdf.
 
-
-
 ### [Samouczek nakładania obrazu w PDF – dodaj maskę i włącz automatyczny wybór tacki](./image-overlay-pdf-tutorial-add-mask-enable-automatic-tray-se/)
 Dowiedz się, jak nakładać obrazy na pliki PDF, dodawać maski i automatycznie wybierać tacki przy użyciu Aspose.PDF dla .NET.
-
 
 ### [Dodaj niestandardowy ExtGState do PDF przy użyciu Aspose.PDF – przewodnik krok po kroku](./add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
 Dowiedz się, jak dodać niestandardowy ExtGState do plików PDF przy użyciu Aspose.PDF, krok po kroku.
@@ -206,11 +190,3 @@ Dowiedz się, jak dodać stan graficzny do pliku PDF przy użyciu Aspose.PDF w C
 - [Pobierz Aspose.PDF dla Net](https://releases.aspose.com/pdf/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 附件
-
 
 PDF 附件是增強 PDF 文件內容和互動性的寶貴功能。在我們的系列教學中，由 Aspose.PDF for Java 提供支持，我們將引導您輕鬆完成管理 PDF 附件的過程。無論您想在 PDF 中添加文件、圖像或其他數據，還是從現有文件中提取附件，這些教程都將為您提供高效完成這些操作的技能。
 
@@ -35,11 +28,3 @@ PDF 附件是增強 PDF 文件內容和互動性的寶貴功能。在我們的�
 了解如何使用 Aspose.PDF 在 Java 中檢索 PDF 附件。帶有管理 PDF 文件附件的程式碼範例的逐步指南。
 ### [列出 PDF 文件中的所有附件](./list-all-attachments-pdf-documents/)
 了解如何使用 Aspose.PDF for Java 列出 PDF 中的附件。輕鬆擷取 PDF 附件的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

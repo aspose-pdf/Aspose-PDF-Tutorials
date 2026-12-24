@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Streams를 사용하여 Aspose.PDF .NET으로 PDF 소책자 만들기: 단계별 가이드
 
 ## 소개
@@ -170,11 +163,3 @@ PDF 소책자를 직접 만들어 볼 준비가 되셨나요? 아래 자료를 �
 - **지원하다**: [Aspose PDF 포럼](https://forum.aspose.com/c/pdf/10)
 
 Aspose.PDF for .NET을 완벽하게 활용하는 여정을 시작하고 오늘부터 문서 관리 솔루션을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

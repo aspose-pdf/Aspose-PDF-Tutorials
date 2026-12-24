@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ फाइल में लक्ष्य लिंक सेट करें
 
 ## परिचय
@@ -164,11 +158,3 @@ catch (Exception ex)
 
 ### मैं Aspose.PDF के लिए और अधिक उदाहरण या समर्थन कहां पा सकता हूं?
 आप यहाँ पर विस्तृत दस्तावेज़ीकरण और सामुदायिक समर्थन पा सकते हैं। [Aspose PDF दस्तावेज़न पृष्ठ](https://reference.aspose.com/pdf/net/) और यह [सहयता मंच](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

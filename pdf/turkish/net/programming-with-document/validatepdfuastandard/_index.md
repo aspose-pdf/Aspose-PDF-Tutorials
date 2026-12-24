@@ -7,12 +7,6 @@
 "weight": 400
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF UA Standardını doğrulayın
 
 ## giriiş
@@ -103,7 +97,6 @@ Bu, PDF'nin standarda uygun olup olmadığını bildiren bir mesajı konsola yaz
 
 PDF'leri erişilebilirlik açısından doğrulamak, günümüzün dijital öncelikli ortamında hayati önem taşır. PDF'lerinizin PDF/UA standardını karşıladığından emin olarak, içeriğinizi engelli bireyler de dahil olmak üzere herkes için erişilebilir hale getirirsiniz. .NET için Aspose.PDF'yi kullanarak, süreç basit ve verimlidir ve belgelerinizi hızla doğrulamanıza olanak tanır.
 
-
 ## SSS
 
 ### PDF/UA nedir ve neden önemlidir?  
@@ -120,11 +113,3 @@ Kesinlikle! Aspose.PDF, PDF/A ve PDF/X dahil olmak üzere çeşitli standartlar 
 
 ### Doğrulama sonuçlarının çıktı biçimi nedir?  
 Doğrulama sonuçları, PDF/UA standardıyla ilgili herhangi bir uyumluluk sorunu hakkında ayrıntılı bilgi sağlayan bir XML dosyasına kaydedilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

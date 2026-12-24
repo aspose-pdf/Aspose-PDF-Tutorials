@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Watermerk uit PDF-bestand halen
 
 ## Invoering
@@ -121,11 +115,3 @@ Absoluut! De lus doorloopt alle artefacten op de pagina, dus als er meerdere wat
 
 ### Is Aspose.PDF compatibel met .NET Core?
 Ja, Aspose.PDF is compatibel met zowel .NET Framework als .NET Core, waardoor het veelzijdig is voor verschillende projecttypen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

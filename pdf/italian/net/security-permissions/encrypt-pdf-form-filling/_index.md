@@ -76,23 +76,11 @@ og_description: Proteggi il tuo PDF con AES‑256 e consenti agli utenti di comp
 og_image_alt: Screenshot che mostra il codice Aspose.Pdf per .NET che crittografa un PDF e lo limita alla sola compilazione dei moduli
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crittografa PDF per consentire solo la compilazione dei moduli usando Aspose.Pdf per .NET
 In questo tutorial imparerai come aprire un PDF esistente con Aspose.Pdf per .NET, applicare la crittografia AES‑256, impostare le password di visualizzazione e proprietario e limitare le autorizzazioni del documento in modo che i destinatari possano solo compilare i campi del modulo. Questo approccio è utile quando è necessario proteggere il contenuto mantenendo la possibilità per gli utenti di completare i moduli interattivi. Il codice guida attraverso ogni passaggio e salva il PDF protetto pronto per la distribuzione.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -130,12 +118,3 @@ A: Sì. Il primo argomento è la password utente (visualizzatore) che concede i 
 
 **Q: Cosa succede se il PDF di origine è già protetto da password?**  
 A: Aspose.Pdf genererà un'eccezione tentando di aprire un file già crittografato; devi prima aprirlo con la sua password esistente, rimuovere o modificare la protezione, e poi applicare le nuove impostazioni di crittografia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

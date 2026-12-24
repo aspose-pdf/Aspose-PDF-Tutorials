@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पीडीएफ से अनुलग्नक हटाएं
-
 
 ## पीडीएफ से अनुलग्नक हटाने का परिचय
 
@@ -94,11 +87,3 @@ Aspose.PDF for Java एक व्यावसायिक लाइब्रे�
 ### मैं Java के लिए Aspose.PDF के बारे में अधिक सहायता कैसे प्राप्त कर सकता हूं?
 
 आप जावा दस्तावेज़ के लिए Aspose.PDF पर जा सकते हैं [यहाँ](https://reference.aspose.com/pdf/java/) विस्तृत जानकारी और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

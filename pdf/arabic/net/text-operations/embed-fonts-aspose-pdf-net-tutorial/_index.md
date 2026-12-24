@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تضمين الخطوط المخصصة في ملفات PDF باستخدام Aspose.PDF لـ .NET
 
 ## مقدمة
@@ -173,11 +166,3 @@ doc.Save(dataDir);
 - **منتدى الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/pdf/10)
 
 ابدأ بتضمين الخطوط في ملفات PDF الخاصة بك اليوم وتحكم في عرض مستندك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

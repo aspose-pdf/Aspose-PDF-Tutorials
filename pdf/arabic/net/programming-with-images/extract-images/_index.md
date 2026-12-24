@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصور من ملف PDF
 
 ## مقدمة
@@ -135,11 +129,3 @@ pdfDocument.Save(dataDir);
 
 ### كيف يمكنني تثبيت Aspose.PDF لـ .NET؟
 يمكنك تنزيله من [صفحة Aspose.PDF لـ .NET](https://releases.aspose.com/pdf/net/) أو قم بتثبيته باستخدام NuGet في Visual Studio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

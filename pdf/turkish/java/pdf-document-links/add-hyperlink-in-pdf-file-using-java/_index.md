@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PDF Dosyasına Köprü Ekleme
-
 
 ## Java kullanarak PDF Dosyasına Köprü Eklemeye Giriş
 
@@ -107,11 +100,3 @@ Evet, Java'da PDF düzenleme için kullanılabilen iText ve PDFBox gibi başka k
 ### PDF'deki köprü metinlerinin görünümünü nasıl özelleştirebilirim?
 
 Köprü metinlerinin görünümünü özelleştirmek için renk, kenarlık stili ve vurgulama gibi çeşitli özelliklerini ayarlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 첨부 파일을 사용한 프로그래밍
 
 첨부 파일 프로그래밍에 대한 Aspose.PDF for .NET 튜토리얼은 PDF 문서의 첨부 파일 작업에 대한 단계별 지침을 제공합니다. 첨부 파일을 추가, 추출, 삭제하고 속성을 관리하는 방법을 알아보세요.
@@ -27,11 +21,3 @@
 | [모든 첨부 파일을 PDF 파일로 받기](./get-all-the-attachments/) | 이 단계별 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 파일에서 모든 첨부 파일을 추출하는 방법을 알아봅니다. |  
 | [첨부 파일 정보 가져오기](./get-attachment-info/) | 이 포괄적인 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 파일에서 첨부 파일 정보를 검색하는 방법을 알아봅니다. |  
 | [PDF 파일로 개별 첨부 파일 가져오기](./get-individual-attachment/) | 이 단계별 튜토리얼에서는 Aspose.PDF for .NET을 사용하여 PDF 파일에서 개별 첨부 파일을 추출하는 방법을 알아봅니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

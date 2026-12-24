@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση διαστάσεων σελίδας PDF
 
 ## Εισαγωγή
@@ -162,11 +156,3 @@ System.Console.WriteLine("\nPage dimensions updated successfully.\nFile saved at
 
 ### Υπάρχει κάποιο φόρουμ υποστήριξης για χρήστες του Aspose.PDF;
 Ναι, η Aspose διαθέτει ένα ειδικό φόρουμ υποστήριξης στο οποίο μπορείτε να έχετε πρόσβαση [εδώ](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

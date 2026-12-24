@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man signerar PDF-filer digitalt med tidsstämplar med Aspose.PDF .NET
 
 ## Introduktion
@@ -169,11 +162,3 @@ Se till att din tidsstämpelservers URL är korrekt och tillgänglig. Kontroller
 - **Gratis provperiod**: [Aspose Gratis Provperiod](https://releases.aspose.com/pdf/net/)
 - **Tillfällig licens**: [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/pdf/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

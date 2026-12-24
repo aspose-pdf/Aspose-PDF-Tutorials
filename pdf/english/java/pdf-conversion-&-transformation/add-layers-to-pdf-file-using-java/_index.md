@@ -7,12 +7,6 @@ weight: 33
 url: /java/pdf-conversion-transformation/add-layers-to-pdf-file-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Layers to a PDF File using Java
 
 In this step-by-step guide, we will explore how to add layers to a PDF file using Java with the Aspose.PDF for Java library. Layers, also known as optional content groups (OCGs), allow you to organize content within a PDF document and control its visibility. This can be particularly useful when you want to create interactive PDFs or provide different views of the same document.
@@ -116,13 +110,4 @@ You can apply different properties to individual layers by accessing their respe
 ### Where can I find more documentation and examples for Aspose.PDF for Java?
 You can find comprehensive documentation and code examples for Aspose.PDF for Java on the Aspose website: [Aspose.PDF for Java Documentation](https://reference.aspose.com/pdf/java/).
 
-
 In this comprehensive guide, we've covered the process of adding layers to a PDF file using Java with Aspose.PDF for Java. You've learned how to set up your development environment, integrate the library, create a PDF document, add layers, organize them, and save the modified PDF. We hope this tutorial has been informative and helpful for your PDF manipulation needs. If you have any further questions, please refer to the FAQs or visit the Aspose.PDF for Java documentation for more details.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

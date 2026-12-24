@@ -62,11 +62,6 @@ url: /ru/java/conversion-export/convert-pdf-pages-to-png-aspose-pdf-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # pdf to png java – Преобразование страниц PDF в PNG‑изображения с помощью Aspose.PDF для Java
 
 ## Введение
@@ -253,17 +248,8 @@ A: Absolutely. Replace `PngDevice` with `BmpDevice` or `TiffDevice` and adjust t
 **Тестировано с:** Aspose.PDF 25.3 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как обрезать страницы PDF и конвертировать их в изображения с помощью Aspose.PDF для Java](/pdf/java/conversion-export/aspose-pdf-java-crop-convert-pdfs-to-images/)
 - [Конвертация PDF в JPEG с помощью Aspose.PDF для Java – пошаговое руководство](/pdf/java/conversion-export/convert-pdf-to-jpeg-aspose-java-tutorial/)
 - [Конвертация PDF в HTML в Java с встроенными PNG‑изображениями с помощью Aspose.PDF](/pdf/java/conversion-export/convert-pdf-to-html-with-png-images-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Halaman Kosong Dalam File PDF
 
 ## Perkenalan
@@ -127,7 +121,6 @@ Setelah skrip dijalankan, Anda akan melihat pesan ini di konsol.
 
 Selesai! Anda telah berhasil menambahkan halaman kosong ke dokumen PDF Anda menggunakan Aspose.PDF untuk .NET. Baik Anda mengotomatiskan dokumen, menambahkan pemisah, atau sekadar memodifikasi PDF dengan cepat, Aspose.PDF menyediakan cara yang sederhana dan efisien untuk melakukannya.
 
-
 ## Pertanyaan yang Sering Diajukan
 
 ### Bisakah saya menyisipkan beberapa halaman sekaligus?
@@ -144,11 +137,3 @@ Ya, Aspose.PDF mendukung .NET Framework dan .NET Core.
 
 ### Bagaimana cara menguji kode tanpa batasan?
 Anda dapat meminta [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk versi Aspose.PDF yang berfungsi penuh untuk tujuan pengujian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

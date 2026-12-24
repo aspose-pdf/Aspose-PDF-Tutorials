@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak mevcut PDF dosyasındaki görüntüyü değiştirme
-
 
 ## Java kullanarak Mevcut PDF Dosyasındaki Görüntüyü Değiştirmeye Giriş
 
@@ -114,11 +107,3 @@ Aspose.PDF for Java, JPEG, PNG, GIF ve daha fazlası dahil olmak üzere çok çe
 ### Destek veya daha fazla yardıma nasıl ulaşabilirim?
 
 Ek destek ve kaynaklar için Java için Aspose.PDF belgelerini şu adreste ziyaret edebilirsiniz: [Burada](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

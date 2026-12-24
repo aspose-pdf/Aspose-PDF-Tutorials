@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PDF إلى DOC
 
 ## مقدمة
@@ -100,11 +94,3 @@ Aspose.PDF هي مكتبة قوية للعمل مع مستندات PDF في تط
 
 ### كيف أحصل على ترخيص مؤقت لـ Aspose.PDF؟
 يمكنك طلب ترخيص مؤقت من خلال [رابط الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

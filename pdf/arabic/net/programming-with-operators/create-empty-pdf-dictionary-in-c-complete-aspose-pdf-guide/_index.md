@@ -36,10 +36,6 @@ title: إنشاء قاموس PDF فارغ في C# – دليل Aspose.Pdf الك
 url: /ar/net/programming-with-operators/create-empty-pdf-dictionary-in-c-complete-aspose-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قاموس PDF فارغ في C# – دليل Aspose.Pdf الكامل
 
 هل تساءلت يومًا كيف **create empty PDF dictionary** عند تعديل حالة رسومات PDF؟ لست وحدك — يواجه العديد من المطورين هذه المشكلة عند محاولة ضبط الشفافية أو أوضاع الدمج برمجيًا. في هذا الدرس سنستعرض حلاً عمليًا باستخدام Aspose.Pdf لـ C#، موضحين بالضبط كيفية إدخال حالة رسومات جديدة في قاموس *ExtGState* لملف PDF موجود.
@@ -254,8 +250,3 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 - [كيفية إنشاء خطوط متقطعة في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [إنشاء وتعبئة المستطيلات في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

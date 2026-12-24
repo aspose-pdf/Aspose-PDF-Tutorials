@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Текст в заголовке PDF-файла
 
 ## Введение
@@ -150,11 +144,3 @@ Aspose предлагает бесплатную пробную версию, н
 
 ### Где я могу найти больше примеров и руководств?
 The [Документация Aspose.PDF](https://reference.aspose.com/pdf/net/) содержит множество примеров и руководств, которые помогут вам погрузиться глубже!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

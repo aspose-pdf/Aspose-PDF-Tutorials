@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat PDF dalam .NET Menggunakan Aspose: Tambahkan Tabel dan Gambar dengan Mudah
 
 Di era digital saat ini, mengelola alur kerja dokumen secara efisien sangat penting di berbagai industri. Baik untuk membuat laporan, faktur, atau presentasi, membuat PDF yang tampak profesional dengan konten tertanam seperti tabel dan gambar sering kali penting. Tutorial ini memandu Anda menggunakan Aspose.PDF for .NET untuk membuat PDF dinamis dengan mudah.
@@ -206,11 +199,3 @@ Saat menggunakan Aspose.PDF, pertimbangkan kiat berikut untuk mengoptimalkan kin
 
 ## Kesimpulan
 Membuat PDF dengan tabel dan gambar menggunakan Aspose.PDF untuk .NET mudah dilakukan setelah Anda memahami dasar-dasarnya. Dengan mengikuti panduan ini, Anda dapat secara efisien menghasilkan dokumen yang tampak profesional sesuai dengan kebutuhan Anda. Jelajahi fitur Aspose.PDF lebih lanjut untuk meningkatkan kemampuan pemrosesan dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

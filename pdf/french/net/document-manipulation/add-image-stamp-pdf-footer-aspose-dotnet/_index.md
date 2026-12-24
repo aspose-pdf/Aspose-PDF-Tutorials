@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter un tampon d'image au pied de page d'un PDF avec Aspose.PDF .NET
 
 ## Introduction
@@ -170,12 +163,3 @@ Nous vous encourageons à essayer d’implémenter cette solution dans vos proje
 - **Forum d'assistance :** [Assistance communautaire Aspose PDF](https://forum.aspose.com/c/pdf/10)
 
 Lancez-vous dans votre voyage pour améliorer vos documents PDF avec Aspose.PDF pour .NET et profitez dès aujourd'hui de ses puissantes fonctionnalités !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

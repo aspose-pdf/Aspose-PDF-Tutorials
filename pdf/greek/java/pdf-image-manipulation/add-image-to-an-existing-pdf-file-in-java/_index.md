@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας σε υπάρχον αρχείο PDF σε Java
-
 
 ## Εισαγωγή στην Προσθήκη Εικόνας σε Ένα Υπάρχον Αρχείο PDF σε Java
 
@@ -130,11 +123,3 @@ pdfDocument.save("output.pdf");
 ### Μπορώ να περιστρέψω την εικόνα που προστέθηκε;
 
 Ναι, μπορείτε να χρησιμοποιήσετε το `setRotate` μέθοδος για να περιστρέψετε την εικόνα όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

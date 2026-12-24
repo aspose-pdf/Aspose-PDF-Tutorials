@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή από RGB σε κλίμακα του γκρι
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ document.Save(dataDir + "Test-gray_out.pdf");
 ### Ποια είναι τα πλεονεκτήματα της μετατροπής PDF σε κλίμακα του γκρι;
 
 Η μετατροπή PDF σε κλίμακα του γκρι μειώνει την κατανάλωση μελανιού κατά την εκτύπωση, μειώνει το μέγεθος του αρχείου και δημιουργεί μια επαγγελματική, μινιμαλιστική εμφάνιση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

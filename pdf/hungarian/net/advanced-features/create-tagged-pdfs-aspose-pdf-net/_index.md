@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -194,12 +187,3 @@ Készen áll arra, hogy akadálymentesebb PDF-eket készítsen? Vezesse be a meg
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10)
 
 Kezdjen el könnyebben hozzáférhető, strukturált PDF dokumentumokat készíteni az Aspose.PDF segítségével még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

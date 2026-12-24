@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-bestand valideren
 
 ## Invoering
@@ -142,11 +136,3 @@ Bekijk het uitvoerlogbestand (`ua-20.xml`) voor specifieke problemen en werk ver
 
 ### Kan ik een proefversie van Aspose.PDF krijgen?  
 Ja! U kunt een gratis proefversie downloaden van de [Aspose releases pagina](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

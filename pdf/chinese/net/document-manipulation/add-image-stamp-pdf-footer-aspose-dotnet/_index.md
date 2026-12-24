@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.PDF .NET 在 PDF 页脚添加图像印章
 
 ## 介绍
@@ -170,12 +163,3 @@ pdfDocument.Save(outputPath);
 - **支持论坛：** [Aspose PDF 社区支持](https://forum.aspose.com/c/pdf/10)
 
 踏上使用 Aspose.PDF for .NET 增强您的 PDF 文档的旅程，并立即利用其强大的功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

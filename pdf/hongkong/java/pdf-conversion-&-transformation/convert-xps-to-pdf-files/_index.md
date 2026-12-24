@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 XPS 轉換為 PDF 文件
-
 
 ## Aspose.PDF for Java簡介
 
@@ -82,11 +75,3 @@ Aspose.PDF for Java 提供了各種自訂轉換過程的選項。您可以控制
 ### Aspose.PDF for Java 適合大規模文件處理嗎？
 
 是的，Aspose.PDF for Java 旨在有效處理大規模文件。對於需要大量 PDF 相關操作的應用程式來說，它是一個強大的選擇。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

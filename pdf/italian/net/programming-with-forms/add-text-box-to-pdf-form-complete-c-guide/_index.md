@@ -64,10 +64,6 @@ title: Aggiungi casella di testo al modulo PDF – Guida completa C#
 url: /it/net/programming-with-forms/add-text-box-to-pdf-form-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi casella di testo al modulo PDF – Guida completa C#
 
 Hai mai avuto bisogno di **add text box to PDF form** ma non eri sicuro di quali chiamate API usare? Non sei l'unico. Che tu stia creando un raccoglitore di feedback, un portale per la firma di contratti, o un semplice campo commento, una casella di testo compilabile è la soluzione ideale. In questa guida percorreremo i passaggi esatti per **create fillable PDF textbox** e risponderemo anche alla domanda comune **how to add comment field PDF** usando Aspose.PDF for .NET.
@@ -267,8 +263,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
 - [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
 - [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

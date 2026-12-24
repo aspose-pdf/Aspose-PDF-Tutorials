@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tích hợp hình ảnh trong PDF: Hướng dẫn từng bước sử dụng Aspose.PDF cho Java
 
 ## Giới thiệu
@@ -212,11 +207,3 @@ Hướng dẫn này khám phá cách thêm hình ảnh vào tài liệu PDF hi�
 
 4. **Làm thế nào để xử lý các trường hợp ngoại lệ khi làm việc với Aspose.PDF?**
    - Sử dụng khối try-catch để quản lý IOException hoặc các ngoại lệ khác có thể phát sinh trong quá trình xử lý tệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

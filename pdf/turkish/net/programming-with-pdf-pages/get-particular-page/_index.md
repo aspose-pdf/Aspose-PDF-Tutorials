@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belirli Sayfayı Al
 
 ## giriiş
@@ -142,11 +136,3 @@ Evet yapabilirsiniz. Aspose.PDF, PDF sayfalarını çeşitli resim formatlarına
 
 ### Çıkarabileceğim sayfa sayısında bir sınır var mı?  
 Hayır, lisansınız desteklediği sürece çıkarabileceğiniz veya üzerinde çalışabileceğiniz sayfa sayısında bir sınırlama yoktur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

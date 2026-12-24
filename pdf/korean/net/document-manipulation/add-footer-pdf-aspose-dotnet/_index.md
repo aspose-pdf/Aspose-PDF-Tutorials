@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.PDF for .NET을 사용하여 PDF 문서의 각 페이지에 바닥글을 추가하는 방법
 
 ## 소개
@@ -187,11 +180,3 @@ A: 물론입니다. Aspose.PDF는 다양한 시스템과 통합되어 더욱 향
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/pdf/10)
 
 다음 자료를 살펴보고 Aspose.PDF for .NET에 대한 이해를 높이고 활용도를 높여 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

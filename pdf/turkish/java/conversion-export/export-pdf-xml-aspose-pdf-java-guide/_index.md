@@ -73,11 +73,6 @@ url: /tr/java/conversion-export/export-pdf-xml-aspose-pdf-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.PDF for Java Kullanarak PDF'yi XML'e Dışa Aktarma: Tam Kılavuz
 
 ## Giriş
@@ -281,11 +276,3 @@ Artık Aspose.PDF for Java kullanarak PDF'yi XML'e dışa aktarmak için eksiksi
 - [Aspose.PDF for Java Kullanarak PDF'leri XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
 - [Aspose.PDF for Java Kullanarak PDF Yer İmlerini XML'e Dışa Aktarma: Kapsamlı Kılavuz](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)
 - [Aspose.PDF Java ile PDF Dönüştürme ve Dışa Aktarma Eğitimleri](/pdf/java/conversion-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

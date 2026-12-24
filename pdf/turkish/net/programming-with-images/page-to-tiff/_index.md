@@ -7,12 +7,6 @@
 "weight": 230
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Sayfasını TIFF'e Dönüştür
 
 ## giriiş
@@ -142,11 +136,3 @@ Evet, sayfa aralığı ve TIFF ayarlarını düzenleyerek PDF'in tamamından ço
 
 ### Dönüştürme sırasında boş sayfaları nasıl atlayabilirim?
 Ayarla `SkipBlankPages` mülk `TiffSettings` ile `true` boş sayfaları otomatik olarak atlamak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

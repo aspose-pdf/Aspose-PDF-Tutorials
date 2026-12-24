@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stryk över text med hjälp av anteckningar
-
 
 ## Introduktion till att stryka över text med hjälp av anteckningar
 
@@ -103,11 +96,3 @@ Ja, Aspose.PDF för Java stöder olika typer av anteckningar, inklusive text, ma
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.PDF för Java?
 
 För omfattande dokumentation och ytterligare resurser, besök dokumentationssidan Aspose.PDF för Java: [här](https://reference.aspose.com/pdf/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

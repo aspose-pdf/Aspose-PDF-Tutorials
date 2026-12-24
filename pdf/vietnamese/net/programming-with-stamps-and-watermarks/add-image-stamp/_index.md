@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh đóng dấu vào tệp PDF
 
 ## Giới thiệu
@@ -141,11 +135,3 @@ Bạn có thể thiết lập `Rotate` tài sản của `ImageStamp` đối tư�
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.PDF ở đâu?  
 Bạn có thể khám phá tài liệu tham khảo và API đầy đủ [đây](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

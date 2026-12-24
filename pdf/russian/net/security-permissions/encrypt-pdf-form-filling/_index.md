@@ -72,23 +72,11 @@ og_description: Защитите ваш PDF с помощью AES‑256 и по�
 og_image_alt: Скриншот, показывающий код Aspose.Pdf for .NET, который шифрует PDF и ограничивает его только заполнением форм
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Зашифровать PDF, разрешив только заполнение форм, с помощью Aspose.Pdf
 В этом учебном материале вы узнаете, как открыть существующий PDF с помощью Aspose.Pdf for .NET, применить шифрование AES‑256, задать пароли просмотра и владельца и ограничить разрешения документа так, чтобы получатели могли только заполнять поля форм. Такой подход полезен, когда необходимо защитить содержимое, но при этом позволить пользователям заполнять интерактивные формы. Код пошагово демонстрирует каждый этап и сохраняет защищённый PDF, готовый к распространению.
 
 ---
 
-{{< tutorial-widget sourcePath="pdf/net/security-permissions/encrypt-pdf-form-filling" >}}
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Download Aspose.Pdf for .NET:
    Get the latest version from the [Aspose Downloads page](https://releases.aspose.com/pdf/net/).
@@ -126,12 +114,3 @@ A: Да. Первый аргумент — пароль пользователя
 
 **Q: Что происходит, если исходный PDF уже защищён паролем?**  
 A: Aspose.Pdf выбросит исключение при попытке открыть уже зашифрованный файл; сначала необходимо открыть его с использованием существующего пароля, удалить или изменить защиту, а затем применить новые настройки шифрования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Embed Application Links in PDFs with Aspose.PDF for .NET
 
 ## Introduction
@@ -162,11 +155,3 @@ For more detailed guidance or assistance, visit [Aspose's Support Forum](https:/
 - **Documentation**: Explore guides and API references at [Aspose.PDF Documentation](https://reference.aspose.com/pdf/net/).
 - **Download**: Get Aspose.PDF from [Aspose Releases](https://releases.aspose.com/pdf/net/).
 - **Purchase & Free Trial**: Access full features via a free trial or purchase at [Aspose Purchase](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 240
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить изображение в PDF-файле
 
 ## Введение
@@ -146,11 +140,3 @@ Aspose предлагает бесплатную пробную версию, н
 
 ### Могу ли я использовать Aspose.PDF с другими языками?
 Aspose.PDF в первую очередь предназначен для .NET, но существуют версии и для других языков программирования, таких как Java или Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

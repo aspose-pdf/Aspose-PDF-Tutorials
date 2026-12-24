@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraction de texte à partir d'annotations de tampon dans des fichiers PDF à l'aide d'Aspose.PDF Java
 
 ## Introduction
@@ -169,11 +164,3 @@ Prêt à commencer ? Plongez dans le [Documentation Aspose.PDF](https://referenc
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10)
 
 Bon codage et explorez le monde de la manipulation PDF avec Aspose.PDF pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

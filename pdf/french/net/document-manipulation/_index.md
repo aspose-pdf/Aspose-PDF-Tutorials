@@ -5,23 +5,11 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels de manipulation de documents PDF pour Aspose.PDF .NET
 
 Maîtrisez la manipulation de documents PDF grâce à nos tutoriels détaillés Aspose.PDF .NET. Ces guides pas à pas expliquent comment gérer la structure des documents, modifier des PDF existants, fractionner et fusionner des documents, ajouter et supprimer des pages, et organiser votre contenu PDF par programmation. Chaque tutoriel comprend des exemples de code C# fonctionnels, des notes d'implémentation et des bonnes pratiques pour vous aider à créer des applications manipulant efficacement des documents PDF avec un code propre et maintenable.
 
 ## Tutoriels disponibles
-
-{{< tutorial-card link="./compare-pdfs/" title="Comparer des PDF et générer un document de différence mis en évidence à l'aide d'Aspose.PDF for .NET" imgSrc="./compare-pdfs/images/thumb.png" >}}
-
-{{< tutorial-card link="./compare-pdf-forms/" title="Comparer les formulaires PDF et générer un diff JSON et visuel avec Aspose.Pdf for .NET" imgSrc="./compare-pdf-forms/images/thumb.png" >}}
-
-{{< tutorial-card link="./exclude-areas/" title="Comparer des PDF tout en ignorant des zones spécifiques avec Aspose.Pdf for .NET" imgSrc="./exclude-areas/images/thumb.png" >}}
 
 ### [Ajouter des horodatages aux fichiers PDF à l'aide d'Aspose.PDF pour .NET](./aspose-pdf-net-date-time-stamps-annotations/)
 Découvrez comment ajouter efficacement des horodatages et des annotations à vos documents PDF avec Aspose.PDF pour .NET. Améliorez la gestion de vos documents grâce à ces étapes faciles à suivre.
@@ -43,7 +31,6 @@ Découvrez comment ajouter des sauts de page dans vos documents PDF avec Aspose.
 
 ### [Ajouter des rectangles et configurer des pages PDF avec Aspose.PDF .NET : un guide complet](./aspose-pdf-net-add-rectangles-configure-pages/)
 Maîtrisez l'ajout de rectangles et la configuration de pages dans vos PDF avec Aspose.PDF pour .NET. Suivez ce guide pour apprendre efficacement les techniques de manipulation de documents.
-
 
 ### [Aspose.PDF .NET : définir les marges PDF et personnaliser les en-têtes et pieds de page](./aspose-pdf-net-master-pdfs-margins-headers-footers/)
 Maîtrisez l'art de définir les marges et de personnaliser les en-têtes et pieds de page de vos PDF avec Aspose.PDF pour .NET. Suivez ce guide détaillé pour améliorer la cohérence de la mise en page de vos documents.
@@ -101,7 +88,6 @@ Découvrez comment extraire efficacement des pages spécifiques de PDF dans vos 
 
 ### [Extraire des pages spécifiques d'un PDF avec Aspose.PDF pour .NET](./extract-pdf-pages-aspose-dotnet/)
 Un tutoriel de code pour Aspose.PDF Net
-
 
 ### [Comment enregistrer un PDF modifié et ajouter une numérotation Bates en C#](./how-to-save-modified-pdf-and-add-bates-numbering-in-c/)
 Apprenez à enregistrer un PDF modifié et à y ajouter une numérotation Bates en C# avec Aspose.PDF pour .NET.
@@ -280,7 +266,6 @@ Apprenez à créer des en-têtes PDF dynamiques avec des tableaux et des images 
 ### [Maîtriser la concaténation PDF avec Aspose.PDF pour .NET : un guide complet](./mastering-pdf-concatenation-aspose-net-guide/)
 Découvrez comment concaténer facilement plusieurs fichiers PDF avec Aspose.PDF pour .NET. Ce guide couvre la configuration, la concaténation et la gestion des fichiers corrompus.
 
-
 ### [Maîtriser la manipulation PDF : Guide complet d'utilisation d'Aspose.PDF pour .NET](./aspose-pdf-net-manipulation-guide/)
 Apprenez à manipuler efficacement vos PDF avec Aspose.PDF pour .NET. De la configuration aux fonctionnalités avancées, ce guide couvre tout ce dont vous avez besoin pour automatiser vos documents.
 
@@ -342,9 +327,7 @@ Découvrez comment supprimer les polices d’un PDF à l’aide d’Aspose.PDF p
 ### [Aplatir les calques PDF en C# – Guide d'exportation et d'extraction](./flatten-pdf-layers-in-c-export-extract-guide/)
 Apprenez à aplatir les couches d'un PDF, puis à l'exporter et extraire son contenu avec Aspose.PDF pour .NET en C#.
 
-
 ### [Différence visuelle de PDF en C# – Guide complet pour comparer deux PDF](./visual-pdf-diff-in-c-complete-guide-to-compare-two-pdfs/)
-
 
 ## Ressources supplémentaires
 
@@ -353,11 +336,3 @@ Apprenez à aplatir les couches d'un PDF, puis à l'exporter et extraire son con
 - [Télécharger Aspose.PDF pour Internet](https://releases.aspose.com/pdf/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

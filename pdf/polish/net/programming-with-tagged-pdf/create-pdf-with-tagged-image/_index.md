@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz plik PDF z tagowanym obrazem
 
 ## Wstęp
@@ -156,11 +150,3 @@ Tak! Możesz uzyskać dostęp do bezpłatnej wersji próbnej [Tutaj](https://rel
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.PDF?
 Możesz uzyskać pomoc odwiedzając stronę [Fora Aspose](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

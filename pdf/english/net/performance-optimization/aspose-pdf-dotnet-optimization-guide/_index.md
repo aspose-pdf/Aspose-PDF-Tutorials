@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comprehensive Guide to PDF Optimization in .NET using Aspose.PDF
 
 ## Introduction
@@ -220,12 +213,3 @@ Explore more advanced features like form filling, text extraction, or encryption
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
 By following this guide, you'll be well-equipped to optimize your PDFs efficiently using Aspose.PDF for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

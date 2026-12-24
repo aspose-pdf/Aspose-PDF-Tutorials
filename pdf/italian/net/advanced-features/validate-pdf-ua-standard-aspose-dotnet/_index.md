@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come convalidare i PDF rispetto allo standard PDF/UA utilizzando Aspose.PDF per .NET
 
 ## Introduzione
@@ -179,12 +172,3 @@ Certamente, la libreria può essere integrata senza problemi con le applicazioni
 - **Licenza temporanea:** Richiedi una licenza temporanea tramite [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 
 Questo tutorial fornisce tutto il necessario per iniziare a convalidare i PDF secondo gli standard di accessibilità utilizzando Aspose.PDF in .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

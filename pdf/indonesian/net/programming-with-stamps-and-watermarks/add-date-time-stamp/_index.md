@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Cap Tanggal Waktu Dalam File PDF
 
 ## Perkenalan
@@ -192,11 +186,3 @@ Anda dapat menggunakan IDE C# atau editor teks apa pun, tetapi untuk menjalankan
 
 ### Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?
 Anda dapat menjelajahi lebih banyak contoh dan tutorial di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

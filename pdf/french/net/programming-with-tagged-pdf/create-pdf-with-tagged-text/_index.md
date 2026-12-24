@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF avec du texte balisé
 
 ## Introduction
@@ -181,11 +175,3 @@ Oui, Aspose.PDF est conçu pour fonctionner sur différentes plates-formes .NET,
 
 ### Où puis-je trouver de l'aide pour Aspose.PDF ?  
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) pour toute question ou problème que vous rencontrez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

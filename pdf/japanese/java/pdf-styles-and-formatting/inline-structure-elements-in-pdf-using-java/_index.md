@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用したPDFのインライン構造要素
-
 
 ## Javaを使用したPDFのインライン構造要素の紹介
 
@@ -220,11 +213,3 @@ Aspose.PDF for Javaをインストールするには、AsposeのWebサイトに�
 ### PDF にハイパーリンクを作成するにはどうすればいいですか?
 
 PDFにハイパーリンクを作成するには、Aspose.PDF for Javaを使用して `LinkAnnotation` 目的のテキストまたは要素に関連付けます。ハイパーリンクのターゲットURLまたはアクションを指定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

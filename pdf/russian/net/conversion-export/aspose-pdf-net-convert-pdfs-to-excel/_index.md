@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Расширенное преобразование PDF в Excel с помощью Aspose.PDF .NET
 ## Введение
 Вы испытываете трудности с ручным извлечением данных из PDF-файлов в Excel? Это руководство покажет вам, как оптимизировать этот процесс с помощью Aspose.PDF для .NET, преобразуя сложные PDF-документы в редактируемые файлы Excel без усилий. Используя мощные функции Aspose.PDF, вы можете сэкономить время и повысить производительность в своих задачах по управлению данными.
@@ -172,11 +165,3 @@ A5: Проверьте пути к файлам, убедитесь, что ус
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/pdf/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и возможности с Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: C# と Aspose.PDF で PDF 署名を検証する完全ガイド
 url: /ja/net/programming-with-security-and-signatures/verify-pdf-signature-in-c-with-aspose-pdf-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose.PDF を使用した PDF 署名の検証 – 完全ガイド
 
 .NET アプリケーションで **PDF 署名を検証** する必要がある場合、このガイドでは Aspose.PDF を使った簡潔な方法をご紹介します。**デジタル署名 PDF の検証**、**PDF 署名の一覧取得**、そして数行のコードで改ざんされた署名を検出する方法を学べます。
@@ -255,8 +251,3 @@ Signature compromised
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

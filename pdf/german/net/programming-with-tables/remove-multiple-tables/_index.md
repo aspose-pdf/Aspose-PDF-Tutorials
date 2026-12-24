@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrere Tabellen im PDF-Dokument entfernen
 
 ## Einführung
@@ -136,11 +130,3 @@ Ja, Sie können Aspose.PDF mit eingeschränkter Funktionalität verwenden oder e
 
 ### Wie installiere ich Aspose.PDF für .NET?
 Sie können Aspose.PDF über NuGet in Visual Studio installieren oder von der [Aspose-Veröffentlichungsseite](https://releases.aspose.com/pdf/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

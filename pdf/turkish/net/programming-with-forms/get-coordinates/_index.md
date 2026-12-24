@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Form Alan Koordinatlarını Alın
 
 ## giriiş
@@ -153,11 +147,3 @@ Aspose.PDF, .NET Framework ve .NET Core uygulamalarıyla uyumludur. Belirli gere
 
 ### Aspose.PDF için desteği nereden alabilirim?
 Aspose'da destek bulabilir ve soru sorabilirsiniz [destek forumu](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

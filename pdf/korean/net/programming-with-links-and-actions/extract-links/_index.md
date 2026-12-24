@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 파일에서 링크 추출
 
 ## 소개
@@ -151,11 +145,3 @@ Aspose.PDF는 상용 제품이지만 무료 평가판을 다운로드할 수 있
 
 ### Aspose.PDF에 대한 임시 라이선스를 어떻게 받을 수 있나요?
 임시 면허가 필요한 경우 이를 통해 신청할 수 있습니다. [링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj arkusze kalkulacyjne programu Excel na tabele PDF za pomocą Aspose.PDF dla platformy .NET
 
 dzisiejszym świecie napędzanym danymi konwersja arkuszy kalkulacyjnych programu Excel do bardziej dostępnego i przenośnego formatu, takiego jak PDF, ma kluczowe znaczenie dla bezproblemowego udostępniania informacji na różnych platformach i urządzeniach. Ten kompleksowy przewodnik przeprowadzi Cię przez proces eksportowania danych arkusza kalkulacyjnego programu Excel do tabeli PDF przy użyciu Aspose.PDF dla .NET — potężnej biblioteki, która upraszcza tworzenie i manipulowanie dokumentami w środowisku .NET.
@@ -190,12 +183,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak eksportować dan
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/pdf/10)
 
 Wykorzystując te zasoby i wiedzę z tego samouczka, jesteś dobrze wyposażony, aby zintegrować konwersję Excel-do-PDF z aplikacjami .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

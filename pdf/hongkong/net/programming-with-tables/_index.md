@@ -6,12 +6,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用表格進行編程
 
 使用表格進行程式設計教學將引導您了解在 Aspose.PDF 中使用表格的基本概念和技術。這些教學將幫助您了解如何建立和自訂表格、新增儲存格、設定樣式和格式化資料。您還將學習如何合併和分割儲存格、新增列和行標題以及對表格資料套用計算。清晰的程式碼範例和逐步的解釋將幫助您快速掌握 Aspose.PDF for .NET 中的表格操作。
@@ -42,11 +36,3 @@
 | [PDF文件中的圓角表格](./rounded-corner-table/) |透過本逐步指南了解如何使用 Aspose.PDF for .NET 在 PDF 文件中建立漂亮的圓角表格。 |  
 | [將 PDF 中的邊框設定為表格](./set-border/) |透過我們的逐步指南了解如何使用 Aspose.PDF for .NET 在 PDF 表中設定邊框。輕鬆增強文件的外觀。 |  
 | [表格行內容的文字對齊](./text-alignment-for-table-row-content/) |了解如何使用 Aspose.PDF for .NET 對齊表格行中的文字。透過程式碼範例逐步指導如何建立專業的 PDF 文件。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

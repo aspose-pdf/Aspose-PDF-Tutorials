@@ -22,10 +22,6 @@ title: บันทึก PDF เป็น PNG และแปลงเป็น
 url: /th/net/conversion-export/save-pdf-as-png-and-convert-to-pdf-x-1a-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PDF เป็น PNG และแปลงเป็น PDF/X‑1a ด้วย Aspose PDF
 
 เคยสงสัยไหมว่าจะแปลง **save PDF as PNG** อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามหาวิธีที่รวดเร็วในการทำ rasterize หน้าโดยยังคงรักษา PDF ดั้งเดิมไว้ครบถ้วน ในคู่มือนี้เราจะอธิบายขั้นตอนนั้นอย่างละเอียด พร้อมแสดงวิธี **export PDF to HTML**, ใส่ **watermark stamp PDF**, และแม้กระทั่ง **convert PDFX‑1a** เพื่อสร้าง **ASP.NET PDF conversion** pipeline ที่แข็งแรง
@@ -240,8 +236,3 @@ class Program
 
 1. **Stream the result** แทนการเขียนลงดิสก์—ใช้ `MemoryStream` และคืนค่า `FileResult`.
 2. **Dispose** `Document` และอ็อบเจ็กต์ของอุปกรณ์ด้วย `using
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

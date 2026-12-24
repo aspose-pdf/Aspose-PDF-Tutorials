@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь абзацы из PDF-файла
 
 ## Введение
@@ -149,11 +143,3 @@ Aspose.PDF совместим с несколькими версиями, вкл
 
 ### Существует ли бесплатная пробная версия Aspose.PDF?
 Да, вы можете загрузить бесплатную пробную версию с сайта Aspose. [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

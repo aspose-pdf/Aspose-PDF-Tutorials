@@ -24,10 +24,6 @@ title: Cara Memverifikasi PDF – Panduan Lengkap C# untuk Tanda Tangan Digital
 url: /id/net/programming-with-security-and-signatures/how-to-verify-pdf-complete-c-guide-for-digital-signatures/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memverifikasi PDF – Panduan Lengkap C# untuk Tanda Tangan Digital
 
 Pernah bertanya-tanya **bagaimana cara memverifikasi PDF** yang datang dari mitra atau klien? Mungkin Anda menerima sebuah kontrak dan perlu memastikan tanda tangan digital yang tersemat masih dapat dipercaya. **Itu adalah masalah umum** bagi siapa saja yang menangani PDF yang ditandatangani dalam alur kerja otomatis.
@@ -253,8 +249,3 @@ Kami telah membahas **cara memverifikasi PDF** secara menyeluruh menggunakan C#.
 Jika Anda menemukan panduan ini berguna, beri bintang di GitHub, bagikan kepada rekan tim, atau tinggalkan komentar di bawah dengan tips Anda sendiri. Selamat coding, dan semoga PDF Anda tetap dapat dipercaya!  
 
 ![how to verify pdf example](/images/verify-pdf.png "how to verify pdf example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

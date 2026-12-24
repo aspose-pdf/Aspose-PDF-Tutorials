@@ -46,10 +46,6 @@ title: Crea un dizionario PDF vuoto in C# con Aspose.Pdf
 url: /it/net/programming-with-operators/create-empty-pdf-dictionary-in-c-with-aspose-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un dizionario PDF vuoto in C# con Aspose.Pdf
 
 Se hai bisogno di **creare oggetti dizionario PDF vuoti** mentre lavori con file PDF, questa guida ti mostra esattamente come farlo in C# usando la libreria Aspose.Pdf. Che tu stia costruendo uno stato grafico personalizzato, aggiungendo una nuova risorsa o preparando un modello per uso futuro, i passaggi seguenti ti forniscono una soluzione completa e pronta all'uso.
@@ -267,8 +263,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Create Dashed Lines in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
 - [How to Remove Graphics from PDFs Using Aspose.PDF .NET&#58; A Complete Guide](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
 - [How to Create Multi-Layer PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

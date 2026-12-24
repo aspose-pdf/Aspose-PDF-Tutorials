@@ -21,10 +21,6 @@ title: 使用 Aspose.Pdf 压缩 PDF – 快速指南
 url: /zh/net/performance-optimization/how-to-compress-pdf-with-aspose-pdf-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Pdf 压缩 PDF – 快速指南
 
 有没有想过在不把 PDF 文件弄得模糊不清的情况下 **how to compress pdf**？你并不孤单。大多数开发者在需要 **reduce pdf file size** 以用于电子邮件附件、网页上传或存储限制时都会碰壁，同时又担心图像质量会下降。  
@@ -193,8 +189,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试将此优化器与批处理脚本结合，以处理整个文件夹，或尝试可选的 `OptimizationOptions` 来挤出最后的几千字节。无论您是在开发桌面工具、Web API 还是服务器端批处理任务，这些原则都适用。
 
 对 PDF 处理、Aspose.Pdf 的细节或 .NET 文件 I/O 有更多疑问吗？在下方留言，让我们继续讨论。祝压缩愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

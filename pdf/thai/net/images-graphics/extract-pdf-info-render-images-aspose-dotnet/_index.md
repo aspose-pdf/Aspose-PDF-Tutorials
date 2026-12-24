@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกข้อมูลหน้า PDF และเรนเดอร์รูปภาพโดยใช้ Aspose.PDF สำหรับ .NET
 
 ## การแนะนำ
@@ -243,12 +236,3 @@ A: ใช่ คุณสามารถระบุช่วงหน้าเ�
 
 **ถาม: Aspose.PDF รองรับรูปแบบภาพใดบ้างสำหรับ .NET?**
 A: รองรับรูปแบบทั่วไป เช่น PNG, JPEG, BMP และ TIFF โปรดดูรายการทั้งหมดได้จากเอกสารอย่างเป็นทางการ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

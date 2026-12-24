@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить радиокнопки в PDF-файлы с помощью Aspose.PDF для .NET (руководство по C#)
 
 ## Введение
@@ -187,11 +180,3 @@ pdfDocument.Save(dataDir);
 - **Поддерживать**: [Форум Aspose - Раздел PDF](https://forum.aspose.com/c/pdf/10)
 
 Следуя этому руководству, вы уже на пути к освоению реализации переключателей в PDF-файлах с помощью Aspose.PDF для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

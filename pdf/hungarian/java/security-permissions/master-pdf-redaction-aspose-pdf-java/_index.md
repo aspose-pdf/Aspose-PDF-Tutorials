@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF szerkesztés elsajátítása Aspose.PDF segítségével Java nyelven
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Készen állsz a kezdésre? Merülj el további forrásokban, és próbáld meg 
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/pdf/java/)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd a PDF-kihagyás megértését és az Aspose.PDF for Java hatékony képességeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

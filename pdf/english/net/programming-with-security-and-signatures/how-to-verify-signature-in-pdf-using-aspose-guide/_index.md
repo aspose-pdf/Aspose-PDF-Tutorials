@@ -23,10 +23,6 @@ title: Verify a PDF Signature with Aspose.Pdf for .NET – Step‑by‑Step Guid
 url: /net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verify a PDF Signature with Aspose.Pdf for .NET – Step‑by‑Step Guide
 
 Ever wondered **how to verify signature** on a PDF without pulling your hair out? You're not alone. Many developers hit a wall when they need to *check pdf signature validity* in a .NET app, especially when the signature relies on a Certificate Authority (CA) and OCSP responses.
@@ -265,8 +261,3 @@ Ready for the next step? Try swapping the OCSP URL with your own CA, experiment 
 For more on signing PDFs with Aspose, see [Sign PDF using Aspose](/net/programming-with-security-and-signatures/sign-pdf-using-aspose/).
 
 Got more questions? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

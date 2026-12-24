@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter et rechercher du texte caché dans un fichier PDF
 
 ## Introduction
@@ -167,11 +161,3 @@ Vous pouvez accéder à la documentation [ici](https://reference.aspose.com/pdf/
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?  
 Pour obtenir de l'aide, vous pouvez visiter les forums Aspose [ici](https://forum.aspose.com/c/pdf/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

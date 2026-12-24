@@ -58,10 +58,6 @@ title: Cách thêm văn bản vào PDF bằng Aspose.PDF trong C#
 url: /vi/net/programming-with-text/how-to-add-text-pdf-with-aspose-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm văn bản PDF với Aspose.PDF trong C#
 
 Nếu bạn cần **cách thêm văn bản PDF** một cách lập trình, hướng dẫn này sẽ cho bạn thấy chính xác cách thực hiện với Aspose.PDF cho .NET. Bạn sẽ học cách định vị văn bản trong PDF, chèn văn bản vào trang PDF, và truy cập trang PDF cụ thể mà không rời khỏi IDE của mình.
@@ -199,7 +195,6 @@ Sẵn sàng khám phá thêm? Hãy thử thêm hình ảnh, vẽ hình dạng, h
 
 ![ví dụ cách thêm văn bản PDF](image.png)
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -207,8 +202,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Thêm Dấu Văn Bản vào PDF bằng Aspose.PDF .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
 - [Cách Xoay Văn Bản trong PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
 - [Thêm, Chỉnh sửa và Trích xuất Văn Bản bằng Aspose.PDF cho .NET](/pdf/english/net/programming-with-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

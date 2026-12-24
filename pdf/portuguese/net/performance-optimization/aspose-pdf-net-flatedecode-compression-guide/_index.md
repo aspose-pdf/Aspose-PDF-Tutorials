@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize PDFs com Aspose.PDF .NET: Dominando as técnicas de compactação FlateDecode
 
 ## Introdução
@@ -173,11 +166,3 @@ Para mais exploração e suporte, visite os seguintes recursos:
 - **Teste gratuito:** [Comece seu teste gratuito](https://releases.aspose.com/pdf/net/)
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum da Comunidade Aspose](https://forum.aspose.com/c/pdf/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

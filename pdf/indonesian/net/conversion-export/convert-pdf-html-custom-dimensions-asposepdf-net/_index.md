@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Dimensi Halaman PDF dan Mengonversi ke HTML menggunakan Aspose.PDF .NET
 
 ## Perkenalan
@@ -205,11 +198,3 @@ Sebagai langkah berikutnya, jelajahi fitur tambahan yang ditawarkan oleh Aspose.
 - **Uji Coba Gratis & Lisensi Sementara**: Uji fitur dengan uji coba gratis atau minta lisensi sementara di [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Tutorial ini bertujuan untuk memberi Anda pengetahuan dan alat yang dibutuhkan untuk memanfaatkan Aspose.PDF for .NET secara efektif dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

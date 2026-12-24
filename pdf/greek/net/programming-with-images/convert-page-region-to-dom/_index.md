@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή περιοχής σελίδας σε DOM
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ Console.WriteLine("\nPage region converted to DOM successfully.\nFile saved at "
 
 ### Πώς μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα;  
 Μπορείτε να έχετε πρόσβαση στην υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/pdf/10), όπου μπορείτε να κάνετε ερωτήσεις και να μοιραστείτε πληροφορίες με άλλους χρήστες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
