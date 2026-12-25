@@ -172,23 +172,7 @@ pdfDocument.save(outputDir + "resultant.html", saveOptions);
 ```
 *說明:* 轉換於此完成，產生一個引用您定義資料夾中圖像的 HTML 檔案。
 
-## 常見問與答
-
-**Q: 我該如何在系統上安裝 Aspose.PDF？**  
-A: 如前所述使用 Maven 或 Gradle，確保相依性已加入專案檔案，且在任何 API 使用前載入有效授權。
-
-**Q: 我可以一次轉換多個 PDF 嗎？**  
-A: 可以，遍歷 PDF 檔案集合，對每個檔案套用相同的轉換邏輯，並重複使用相同的 `HtmlSaveOptions` 實例。
-
-**Q: 若指定的圖像資料夾不存在會發生什麼？**  
-A: Aspose.PDF 會嘗試建立該資料夾，但您應確認寫入權限以避免失敗。
-
-**Q: 我該如何在轉換過程中處理大型 PDF 檔案？**  
-A: 考慮將 PDF 分割為較小的區段，增加 JVM 堆積大小，或透過 `HtmlSaveOptions` 啟用圖像壓縮。
-
-**Q: 此功能在所有版本的 Aspose.PDF Java 中皆可用嗎？**  
-A: `setSpecialFolderForAllImages` 選項自 25.3 版起支援；較早版本可能需要其他做法。
-
+## 如何排除 PDF 轉換為 HTML 時的常見問題？
 如果在轉換過程中遇到問題，請先檢查檔案路徑、授權載入與權限。一份簡明的故障排除指南可協助您快速解決常見錯誤，保持工作流程順暢。
 
 > **Direct answer (66 words):** 若出現 “File Not Found”，請驗證 `dataDir` 與檔名路徑。對於授權相關錯誤，確保在任何 Aspose 呼叫之前載入授權檔。權限錯誤需要對輸出目錄具有寫入權限。對於大型 PDF，調整 JVM 堆積大小，並使用 `HtmlSaveOptions.setCompressImages(true)` 以降低記憶體壓力。
@@ -222,6 +206,23 @@ A: `setSpecialFolderForAllImages` 選項自 25.3 版起支援；較早版本可�
 ### 後續步驟
 - 嘗試其他 `HtmlSaveOptions` 設定，例如 CSS 嵌入或字型處理。  
 - 探索 Aspose.PDF 的 PDF‑to‑DOCX 或 PDF‑to‑EPUB 功能，以擴展文件工作流程。
+
+## 常見問與答
+
+**Q: 我該如何在系統上安裝 Aspose.PDF？**  
+A: 如前所述使用 Maven 或 Gradle，確保相依性已加入專案檔案，且在任何 API 使用前載入有效授權。
+
+**Q: 我可以一次轉換多個 PDF 嗎？**  
+A: 可以，遍歷 PDF 檔案集合，對每個檔案套用相同的轉換邏輯，並重複使用相同的 `HtmlSaveOptions` 實例。
+
+**Q: 若指定的圖像資料夾不存在會發生什麼？**  
+A: Aspose.PDF 會嘗試建立該資料夾，但您應確認寫入權限以避免失敗。
+
+**Q: 我該如何在轉換過程中處理大型 PDF 檔案？**  
+A: 考慮將 PDF 分割為較小的區段，增加 JVM 堆積大小，或透過 `HtmlSaveOptions` 啟用圖像壓縮。
+
+**Q: 此功能在所有版本的 Aspose.PDF Java 中皆可用嗎？**  
+A: `setSpecialFolderForAllImages` 選項自 25.3 版起支援；較早版本可能需要其他做法。
 
 ## 資源
 - [Aspose.PDF Java Documentation](https://reference.aspose.com/pdf/java/)
