@@ -113,16 +113,22 @@ Khi làm việc với PDF, đặc biệt là các tài liệu lớn hoặc nhi�
 Bây giờ bạn đã có kiến thức để tạo tài liệu PDF có bảng tùy chỉnh và cấu hình văn bản bằng Aspose.PDF cho .NET. Thư viện mạnh mẽ này mở ra cánh cửa cho nhiều khả năng tự động hóa tài liệu trong ứng dụng của bạn.
 Để khám phá thêm những gì Aspose.PDF có thể làm, hãy xem [tài liệu](https://reference.aspose.com/pdf/net/) và cân nhắc tích hợp nó vào các dự án phức tạp hơn.
 ## Phần Câu hỏi thường gặp
-**1. Tôi có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ lập trình khác không?**
+
+**1. Tôi có thể sử dụng Aspose.PDF cho .NET với các ngôn ngữ lập trình khác không?**  
 Trong khi Aspose.PDF chủ yếu nhắm vào các ứng dụng .NET, các thư viện tương tự cũng có sẵn cho Java, Python và C++ với chức năng tương đương.
-**2. Làm thế nào để xử lý các chuỗi văn bản lớn trong một ô?**
+
+**2. Làm thế nào để xử lý các chuỗi văn bản lớn trong một ô?**  
 Bạn có thể quản lý các văn bản lớn bằng cách bao quanh chúng trong ô hoặc chia chúng thành nhiều ô.
-**3. Cách tốt nhất để tùy chỉnh đường viền bảng là gì?**
+
+**3. Cách tốt nhất để tùy chỉnh đường viền bảng là gì?**  
 Sử dụng `BorderInfo` các đối tượng để xác định kiểu dáng và độ dày cụ thể cho cả ô riêng lẻ và toàn bộ bảng.
-**4. Có giới hạn số hàng hoặc cột tôi có thể thêm không?**
+
+**4. Có giới hạn số hàng hoặc cột tôi có thể thêm không?**  
 Không có giới hạn cứng, nhưng hiệu suất có thể giảm xuống với các bảng cực lớn do hạn chế về bộ nhớ.
-**5. Làm thế nào để khắc phục những sự cố thường gặp?**
+
+**5. Làm thế nào để khắc phục những sự cố thường gặp?**  
 Kiểm tra Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để tìm giải pháp và tham gia vào cộng đồng của họ nếu bạn gặp phải vấn đề.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/pdf/net/)

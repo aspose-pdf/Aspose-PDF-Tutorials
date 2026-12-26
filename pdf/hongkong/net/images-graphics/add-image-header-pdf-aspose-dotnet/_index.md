@@ -98,16 +98,22 @@ fileStamp.Close();
 透過遵循本指南，您已經學習如何使用 Aspose.PDF for .NET 在 PDF 的每一頁中新增圖像標題。此功能對於品牌化和一致地組織您的文件非常有用。為了進一步探索，請考慮深入了解 Aspose.PDF 提供的其他功能，例如加浮水印或合併 PDF。
 準備好開始實施了嗎？立即下載該庫並嘗試為您的 PDF 添加自訂標題！
 ## 常見問題部分
-**問題1：如何安裝 Aspose.PDF for .NET？**
-A1：透過 NuGet 套件管理器安裝 `Install-Package Aspose.PDF` 或透過 .NET CLI。
-**問題 2：除了標誌之外，我還可以添加其他圖像作為標題嗎？**
-A2：是的，可以使用任何圖像。確保其尺寸和位置合適。
-**問題 3：Aspose.PDF 支援哪些檔案格式的頁首影像？**
-A3：支援JPEG、PNG等常見影像格式。
-**問題4：如果標題沒有顯示，我該如何排除故障？**
-A4：檢查您的圖片路徑，確保資源被正確釋放。
-**Q5：使用 Aspose.PDF 有任何許可要求嗎？**
-A5：可以免費試用。考慮購買商業用途許可證。
+
+**如何安裝 Aspose.PDF for .NET？**  
+A: 透過 NuGet 套件管理器安裝 `Install-Package Aspose.PDF` 或透過 .NET CLI。
+
+**除了標誌之外，我還可以添加其他圖像作為標題嗎？**  
+A: 是的，可以使用任何圖像。確保其尺寸和位置合適。
+
+**Aspose.PDF 支援哪些檔案格式的頁首影像？**  
+A: 支援JPEG、PNG等常見影像格式。
+
+**如果標題沒有顯示，我該如何排除故障？**  
+A: 檢查您的圖片路徑，確保資源被正確釋放。
+
+**使用 Aspose.PDF 有任何許可要求嗎？**  
+A: 可以免費試用。考慮購買商業用途許可證。
+
 ## 資源
 - **文件:** [Aspose.PDF .NET文檔](https://reference.aspose.com/pdf/net/)
 - **下載：** [Aspose.PDF 發布](https://releases.aspose.com/pdf/net/)

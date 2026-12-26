@@ -129,12 +129,16 @@ Khi làm việc với Aspose.PDF cho .NET:
 ## Phần kết luận
 Trong suốt hướng dẫn này, bạn đã học cách tạo tài liệu PDF bằng Aspose.PDF cho .NET và tùy chỉnh chúng bằng các bảng và nút radio. Các tính năng này cung cấp các công cụ mạnh mẽ để nâng cao chức năng của ứng dụng. Tiếp tục khám phá thư viện Aspose.PDF bằng cách xem [tài liệu](https://reference.aspose.com/pdf/net/) và thử nghiệm các tính năng tiên tiến hơn.
 ## Phần Câu hỏi thường gặp
-**H: Tôi phải xử lý vấn đề cấp phép như thế nào?**
+
+**H: Tôi phải xử lý vấn đề cấp phép như thế nào?**  
 A: Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời từ trang web của Aspose để khám phá đầy đủ chức năng.
-**H: Tôi có thể tùy chỉnh thêm giao diện của bảng không?**
+
+**H: Tôi có thể tùy chỉnh thêm giao diện của bảng không?**  
 A: Có, bạn có thể sửa đổi đường viền ô, màu sắc và kiểu văn bản cho phù hợp với nhu cầu của mình.
-**H: Tôi phải làm sao nếu gặp lỗi khi lưu tệp PDF?**
+
+**H: Tôi phải làm sao nếu gặp lỗi khi lưu tệp PDF?**  
 A: Đảm bảo đường dẫn tệp chính xác và kiểm tra các vấn đề về quyền trong thư mục đầu ra.
+
 ## Tài nguyên
 - **Tài liệu**: [Tham khảo Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/pdf/net/)

@@ -175,12 +175,16 @@ doc.save(outputDir, htmlOptions);
 
 **Q: How do I install Aspose.PDF for Java?**  
 A: Add the Maven or Gradle dependency shown in the Installation Instructions, then run your build tool to download the library.  
+
 **Q: Can I convert encrypted PDFs?**  
 A: The `LoadOptions` class lets you specify a password and other loading options for encrypted PDFs. Use `new Document("secure.pdf", new LoadOptions("password"))` and then save as HTML.  
+
 **Q: What other formats can Aspose.PDF export to?**  
 A: Besides HTML, it supports DOCX, XPS, TIFF, PNG, JPEG, SVG, and over 30 additional formats.  
+
 **Q: How can I customize the generated HTML’s CSS?**  
 A: Use `HtmlSaveOptions.setCssClassNamePrefix("myPrefix_")` or provide a custom `IHtmlPageWriter` implementation.  
+
 **Q: Is a license required for large‑scale conversions?**  
 A: A permanent license removes evaluation limits, enables multi‑threaded processing, and provides priority support.  
 

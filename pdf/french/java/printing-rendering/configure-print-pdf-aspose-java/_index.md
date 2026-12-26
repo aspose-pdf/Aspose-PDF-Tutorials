@@ -116,16 +116,22 @@ Vous savez maintenant comment configurer et imprimer un PDF avec Aspose.PDF pour
 ### Prochaines étapes
 Explorez davantage de fonctionnalités d'Aspose.PDF en plongeant dans le [documentation officielle](https://reference.aspose.com/pdf/java/). Envisagez d’intégrer cette fonctionnalité à d’autres composants de votre projet pour automatiser et rationaliser davantage les processus.
 ## Section FAQ
-**1. Puis-je imprimer plusieurs fichiers PDF à la fois ?**
+
+**1. Puis-je imprimer plusieurs fichiers PDF à la fois ?**  
 Oui, vous pouvez parcourir une collection de fichiers et appliquer la même `PdfViewer` configuration pour le traitement par lots.
-**2. Que faire si mon document ne s’imprime pas correctement ?**
+
+**2. Que faire si mon document ne s’imprime pas correctement ?**  
 Assurez-vous que tous les paramètres de configuration tels que le redimensionnement automatique et la rotation automatique sont définis en fonction de vos besoins.
-**3. Comment gérer différents formats de papier ?**
+
+**3. Comment gérer différents formats de papier ?**  
 Modifier `PageFormat` configurations dans votre configuration PrinterJob pour s'adapter à différentes dimensions de papier.
-**4. Aspose.PDF pour Java est-il adapté aux applications d'entreprise ?**
+
+**4. Aspose.PDF pour Java est-il adapté aux applications d'entreprise ?**  
 Absolument, il est suffisamment robuste pour être utilisé dans des environnements d’entreprise à grande échelle avec les optimisations appropriées.
-**5. Où puis-je trouver d'autres exemples d'utilisation d'Aspose.PDF ?**
+
+**5. Où puis-je trouver d'autres exemples d'utilisation d'Aspose.PDF ?**  
 Vérifier [Dépôt GitHub d'Aspose](https://github.com/aspose-pdf/Java) pour des exemples de code et des cas d'utilisation supplémentaires.
+
 ## Ressources
 - **Documentation**: Explorez toutes les fonctionnalités sur [Documentation Aspose](https://reference.aspose.com/pdf/java/).
 - **Télécharger**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/pdf/java/).

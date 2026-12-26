@@ -130,16 +130,22 @@ Sie beherrschen nun die Kunst, Text in PDF-Dateien mit Aspose.PDF für .NET zu e
 - Integrieren Sie diese Funktionalität in Ihre bestehenden Projekte, um sofortige Verbesserungen zu sehen.
 Bereit es auszuprobieren? Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für weitere Details und Unterstützung. Viel Spaß beim Programmieren!
 ## FAQ-Bereich
-**1. Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**
+
+**1. Wie verarbeite ich große PDF-Dateien mit Aspose.PDF?**  
 Sorgen Sie für eine ausreichende Speicherzuweisung und ziehen Sie gegebenenfalls eine Verarbeitung in Blöcken in Betracht.
-**2. Kann Aspose.PDF Text in mehreren Dokumenten gleichzeitig ersetzen?**
+
+**2. Kann Aspose.PDF Text in mehreren Dokumenten gleichzeitig ersetzen?**  
 Ja, durchläuft ein Verzeichnis von PDFs und wendet die `ReplaceText` Methode programmgesteuert auf jede Datei anwenden.
-**3. Gibt es eine Begrenzung dafür, wie viel Text in einem Vorgang ersetzt werden kann?**
+
+**3. Gibt es eine Begrenzung dafür, wie viel Text in einem Vorgang ersetzt werden kann?**  
 Es gibt keine explizite Begrenzung, aber die Leistung kann je nach Dokumentgröße und Systemkapazität variieren.
-**4. Was ist, wenn ich Text mit intakter Formatierung ersetzen muss?**
+
+**4. Was ist, wenn ich Text mit intakter Formatierung ersetzen muss?**  
 Aspose.PDF behält beim Ersetzen die vorhandene Formatierung bei und stellt sicher, dass die Integrität des Dokuments unverändert bleibt.
-**5. Wie behebe ich Fehler bei Textersetzungsaufgaben?**
+
+**5. Wie behebe ich Fehler bei Textersetzungsaufgaben?**  
 Konsultieren Sie Aspose's [Support-Forum](https://forum.aspose.com/c/pdf/10) zur Orientierung und überprüfen Sie Ihre Codelogik und Dateipfade gründlich.
+
 ## Ressourcen
 - **Dokumentation:** Entdecken Sie weitere Funktionen von Aspose.PDF unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/).
 - **Herunterladen:** Greifen Sie auf die neuesten Veröffentlichungen zu auf der [Aspose PDF-Releases-Seite](https://releases.aspose.com/pdf/net/).

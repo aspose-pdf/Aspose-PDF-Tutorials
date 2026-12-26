@@ -130,16 +130,22 @@ Most már elsajátítottad a PDF fájlokban lévő szövegek cseréjének művé
 - Integrálja ezt a funkciót meglévő projektjeibe az azonnali fejlesztések érdekében.
 Készen állsz kipróbálni? Látogass el a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) további részletekért és támogatásért. Jó kódolást!
 ## GYIK szekció
-**1. Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
+
+**1. Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
 Biztosítson megfelelő memória-elosztást, és ha alkalmazható, fontolja meg a darabokban történő feldolgozást.
-**2. Az Aspose.PDF képes egyszerre több dokumentumban lévő szöveget helyettesíteni?**
+
+**2. Az Aspose.PDF képes egyszerre több dokumentumban lévő szöveget helyettesíteni?**  
 Igen, végigmegyek egy PDF-könyvtáron, és alkalmazom a `ReplaceText` metódust minden fájlhoz programozottan.
-**3. Van-e korlátozás arra vonatkozóan, hogy mennyi szöveg cserélhető ki egy művelettel?**
+
+**3. Van-e korlátozás arra vonatkozóan, hogy mennyi szöveg cserélhető ki egy művelettel?**  
 Nincs explicit korlát, de a teljesítmény a dokumentum méretétől és a rendszer képességeitől függően változhat.
-**4. Mi van, ha a formázást épen hagyva kell lecserélnem a szöveget?**
+
+**4. Mi van, ha a formázást épen hagyva kell lecserélnem a szöveget?**  
 Az Aspose.PDF megőrzi a meglévő formázást a cserék során, biztosítva, hogy a dokumentum integritása változatlan maradjon.
-**5. Hogyan háríthatom el a szövegcsere-feladatok hibáit?**
+
+**5. Hogyan háríthatom el a szövegcsere-feladatok hibáit?**  
 Konzultáljon Aspose-szal [támogatási fórum](https://forum.aspose.com/c/pdf/10) útmutatásért, és alaposan ellenőrizd a kódod logikáját és a fájlelérési utakat.
+
 ## Erőforrás
 - **Dokumentáció:** Fedezze fel az Aspose.PDF további funkcióit a következő címen: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).
 - **Letöltés:** Hozzáférés a legújabb kiadásokhoz a következő oldalon: [Aspose PDF kiadások oldal](https://releases.aspose.com/pdf/net/).

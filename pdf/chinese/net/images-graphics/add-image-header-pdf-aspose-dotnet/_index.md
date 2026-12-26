@@ -98,16 +98,22 @@ fileStamp.Close();
 通过本指南，您学习了如何使用 Aspose.PDF for .NET 为 PDF 的每一页添加图像页眉。此功能对于品牌化和统一组织文档至关重要。如需进一步探索，您可以考虑深入了解 Aspose.PDF 提供的其他功能，例如添加水印或合并 PDF。
 准备好开始实施了吗？立即下载库，尝试为您的 PDF 添加自定义页眉！
 ## 常见问题解答部分
-**问题1：如何安装 Aspose.PDF for .NET？**
-A1：通过 NuGet 包管理器安装 `Install-Package Aspose.PDF` 或通过 .NET CLI。
-**问题 2：除了徽标之外，我还可以添加其他图像作为标题吗？**
-A2：是的，任何图片都可以。请确保图片大小和位置合适。
-**问题 3：Aspose.PDF 支持哪些文件格式的页眉图像？**
-A3：支持JPEG、PNG等常见图像格式。
-**问题4：如果标题没有显示，我该如何排除故障？**
-A4：检查您的图片路径，确保资源被正确释放。
-**Q5：使用 Aspose.PDF 有任何许可要求吗？**
-A5：目前提供免费试用。如需商业使用，请考虑购买许可证。
+
+**如何安装 Aspose.PDF for .NET？**  
+A: 通过 NuGet 包管理器安装 `Install-Package Aspose.PDF` 或通过 .NET CLI。
+
+**除了徽标之外，我还可以添加其他图像作为标题吗？**  
+A: 是的，任何图片都可以。请确保图片大小和位置合适。
+
+**Aspose.PDF 支持哪些文件格式的页眉图像？**  
+A: 支持JPEG、PNG等常见图像格式。
+
+**如果标题没有显示，我该如何排除故障？**  
+A: 检查您的图片路径，确保资源被正确释放。
+
+**使用 Aspose.PDF 有任何许可要求吗？**  
+A: 目前提供免费试用。如需商业使用，请考虑购买许可证。
+
 ## 资源
 - **文档：** [Aspose.PDF .NET文档](https://reference.aspose.com/pdf/net/)
 - **下载：** [Aspose.PDF 发布](https://releases.aspose.com/pdf/net/)

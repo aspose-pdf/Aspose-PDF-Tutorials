@@ -144,16 +144,21 @@ Anda telah menguasai cara mengonversi PDF standar ke berbagai format PDF/A mengg
 Siap untuk menerapkan? Terjunlah dan mulailah berkonversi hari ini!
 
 ## Bagian FAQ
-**Q1: Apa keuntungan menggunakan format PDF/A?**
-A: Format PDF/A memastikan penyimpanan jangka panjang, aksesibilitas, dan kepatuhan terhadap standar internasional untuk pengarsipan digital.
-**Q2: Bagaimana cara menangani kesalahan selama konversi?**
-A: Gunakan `ConvertErrorAction.Delete` untuk mengelola kesalahan konversi dengan baik tanpa menghentikan proses Anda.
-**Q3: Dapatkah Aspose.PDF mengonversi dokumen bervolume besar secara efisien?**
-A: Ya, tetapi pertimbangkan untuk mengoptimalkan manajemen sumber daya dan mungkin menggunakan pemrosesan asinkron untuk operasi massal.
-**Q4: Apa perbedaan antara format PDF/A-1b, PDF/A-2a, dan PDF/A-3a?**
-A: Setiap format menawarkan tingkat dukungan yang berbeda untuk transparansi, penyematan multimedia, dan sumber daya eksternal.
-**Q5: Bagaimana cara melampirkan file ke PDF menggunakan Aspose.PDF?**
-A: Memanfaatkan `FileSpecification` kelas untuk melampirkan file seperti XML selama proses pembuatan dokumen.
+
+**Q1: Apa keuntungan menggunakan format PDF/A?**  
+A1: Format PDF/A memastikan penyimpanan jangka panjang, aksesibilitas, dan kepatuhan terhadap standar internasional untuk pengarsipan digital.
+
+**Q2: Bagaimana cara menangani kesalahan selama konversi?**  
+A2: Gunakan `ConvertErrorAction.Delete` untuk mengelola kesalahan konversi dengan baik tanpa menghentikan proses Anda.
+
+**Q3: Dapatkah Aspose.PDF mengonversi dokumen bervolume besar secara efisien?**  
+A3: Ya, tetapi pertimbangkan untuk mengoptimalkan manajemen sumber daya dan mungkin menggunakan pemrosesan asinkron untuk operasi massal.
+
+**Q4: Apa perbedaan antara format PDF/A-1b, PDF/A-2a, dan PDF/A-3a?**  
+A4: Setiap format menawarkan tingkat dukungan yang berbeda untuk transparansi, penyematan multimedia, dan sumber daya eksternal.
+
+**Q5: Bagaimana cara melampirkan file ke PDF menggunakan Aspose.PDF?**  
+A5: Memanfaatkan `FileSpecification` kelas untuk melampirkan file seperti XML selama proses pembuatan dokumen.
 
 ## Sumber daya
 - **Dokumentasi**: Jelajahi detail lebih lanjut di [Referensi Java Aspose PDF](https://reference.aspose.com/pdf/java/).

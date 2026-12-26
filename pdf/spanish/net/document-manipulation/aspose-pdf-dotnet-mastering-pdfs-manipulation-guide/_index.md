@@ -134,16 +134,22 @@ Al trabajar con Aspose.PDF, tenga en cuenta estos consejos:
 ## Conclusión
 Al dominar las funciones de carga, búsqueda y anotación de Aspose.PDF .NET, podrá optimizar sus flujos de trabajo de gestión documental. Implemente estas funciones en sus proyectos hoy mismo para una manipulación fluida de PDF. Para obtener técnicas más avanzadas, explore... [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/).
 ## Sección de preguntas frecuentes
-**1. ¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**
-   - Instale Aspose.PDF usando NuGet e inicialícelo en su proyecto.
-**2. ¿Puedo buscar varias cadenas de texto simultáneamente?**
-   - Sí, crea múltiples `TextFragmentAbsorber` instancias para cada cadena.
-**3. ¿Es posible aplicar diferentes anotaciones además de los tachados?**
-   - ¡Por supuesto! Aspose.PDF admite varios tipos de anotaciones, como resaltados y subrayados.
-**4. ¿Qué debo hacer si mi documento PDF no se carga correctamente?**
-   - Verifique la ruta del archivo, asegúrese de que su entorno tenga permisos de lectura y verifique si hay archivos dañados.
-**5. ¿Cómo puedo optimizar el rendimiento al procesar archivos PDF grandes?**
-   - Procese en fragmentos, utilice programación asincrónica y administre la memoria eliminando los objetos de forma adecuada.
+
+**1. ¿Cómo puedo empezar a utilizar Aspose.PDF para .NET?**  
+Instale Aspose.PDF usando NuGet e inicialícelo en su proyecto.
+
+**2. ¿Puedo buscar varias cadenas de texto simultáneamente?**  
+Sí, crea múltiples `TextFragmentAbsorber` instancias para cada cadena.
+
+**3. ¿Es posible aplicar diferentes anotaciones además de los tachados?**  
+¡Por supuesto! Aspose.PDF admite varios tipos de anotaciones, como resaltados y subrayados.
+
+**4. ¿Qué debo hacer si mi documento PDF no se carga correctamente?**  
+Verifique la ruta del archivo, asegúrese de que su entorno tenga permisos de lectura y verifique si hay archivos dañados.
+
+**5. ¿Cómo puedo optimizar el rendimiento al procesar archivos PDF grandes?**  
+Procese en fragmentos, utilice programación asincrónica y administre la memoria eliminando los objetos de forma adecuada.
+
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Descargar Aspose.PDF](https://releases.aspose.com/pdf/net/)

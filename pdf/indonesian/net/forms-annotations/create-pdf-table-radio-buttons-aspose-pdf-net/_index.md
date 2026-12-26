@@ -129,12 +129,16 @@ Saat bekerja dengan Aspose.PDF untuk .NET:
 ## Kesimpulan
 Sepanjang panduan ini, Anda telah mempelajari cara membuat dokumen PDF menggunakan Aspose.PDF untuk .NET dan menyesuaikannya dengan tabel dan tombol radio. Fitur-fitur ini menyediakan alat yang hebat untuk meningkatkan fungsionalitas aplikasi Anda. Terus jelajahi pustaka Aspose.PDF dengan memeriksa [dokumentasi](https://reference.aspose.com/pdf/net/) dan bereksperimen dengan fitur yang lebih canggih.
 ## Bagian FAQ
-**T: Bagaimana cara menangani masalah perizinan?**
+
+**T: Bagaimana cara menangani masalah perizinan?**  
 A: Mulailah dengan uji coba gratis atau minta lisensi sementara dari situs web Aspose untuk menjelajahi fungsionalitas penuh.
-**T: Bisakah saya menyesuaikan tampilan tabel lebih lanjut?**
+
+**T: Bisakah saya menyesuaikan tampilan tabel lebih lanjut?**  
 A: Ya, Anda dapat mengubah batas sel, warna, dan gaya teks sesuai kebutuhan Anda.
-**T: Bagaimana jika saya mengalami kesalahan saat menyimpan PDF?**
+
+**T: Bagaimana jika saya mengalami kesalahan saat menyimpan PDF?**  
 A: Pastikan jalur berkas sudah benar dan periksa masalah izin di direktori keluaran.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/pdf/net/)

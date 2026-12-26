@@ -129,12 +129,16 @@ Al trabajar con Aspose.PDF para .NET:
 ## Conclusión
 lo largo de esta guía, ha aprendido a crear documentos PDF con Aspose.PDF para .NET y a personalizarlos con tablas y botones de opción. Estas funciones proporcionan herramientas potentes para mejorar la funcionalidad de sus aplicaciones. Continúe explorando la biblioteca Aspose.PDF consultando su... [documentación](https://reference.aspose.com/pdf/net/) y experimentar con funciones más avanzadas.
 ## Sección de preguntas frecuentes
-**P: ¿Cómo puedo gestionar las cuestiones de licencia?**
-R: Comience con una prueba gratuita o solicite una licencia temporal en el sitio web de Aspose para explorar la funcionalidad completa.
-**P: ¿Puedo personalizar aún más la apariencia de las tablas?**
-R: Sí, puede modificar los bordes de las celdas, los colores y los estilos de texto para adaptarlos a sus necesidades.
-**P: ¿Qué pasa si encuentro un error al guardar archivos PDF?**
-A: Asegúrese de que las rutas de los archivos sean correctas y verifique si hay problemas de permisos en el directorio de salida.
+
+**P: ¿Cómo puedo gestionar las cuestiones de licencia?**  
+Comience con una prueba gratuita o solicite una licencia temporal en el sitio web de Aspose para explorar la funcionalidad completa.
+
+**P: ¿Puedo personalizar aún más la apariencia de las tablas?**  
+Sí, puede modificar los bordes de las celdas, los colores y los estilos de texto para adaptarlos a sus necesidades.
+
+**P: ¿Qué pasa si encuentro un error al guardar archivos PDF?**  
+Asegúrese de que las rutas de los archivos sean correctas y verifique si hay problemas de permisos en el directorio de salida.
+
 ## Recursos
 - **Documentación**: [Referencia de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Descargar**: [Últimos lanzamientos](https://releases.aspose.com/pdf/net/)

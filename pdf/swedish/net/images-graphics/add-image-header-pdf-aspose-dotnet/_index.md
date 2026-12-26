@@ -98,16 +98,22 @@ När du arbetar med Aspose.PDF, tänk på dessa tips:
 Genom att följa den här guiden har du lärt dig hur du lägger till en bildrubrik på varje sida i en PDF med hjälp av Aspose.PDF för .NET. Den här funktionen är ovärderlig för att skapa varumärke och organisera dina dokument på ett konsekvent sätt. För ytterligare information kan du utforska andra funktioner som erbjuds av Aspose.PDF, såsom vattenmärkning eller sammanfogning av PDF-filer.
 Redo att börja implementera? Ladda ner biblioteket idag och experimentera med att lägga till anpassade rubriker i dina PDF-filer!
 ## FAQ-sektion
-**F1: Hur installerar jag Aspose.PDF för .NET?**
+
+**F1: Hur installerar jag Aspose.PDF för .NET?**  
 A1: Installera via NuGet-pakethanteraren med `Install-Package Aspose.PDF` eller via .NET CLI.
-**F2: Kan jag lägga till andra bilder än logotyper som rubriker?**
+
+**F2: Kan jag lägga till andra bilder än logotyper som rubriker?**  
 A2: Ja, vilken bild som helst kan användas. Se till att den har rätt storlek och placering.
-**F3: Vilka filformat stöder Aspose.PDF för bilder i rubriker?**
+
+**F3: Vilka filformat stöder Aspose.PDF för bilder i rubriker?**  
 A3: Vanliga bildformat som JPEG och PNG stöds.
-**F4: Hur felsöker jag om rubriken inte visas?**
+
+**F4: Hur felsöker jag om rubriken inte visas?**  
 A4: Kontrollera din avbildningssökväg och se till att resurserna frigörs korrekt.
-**F5: Finns det några licenskrav för att använda Aspose.PDF?**
+
+**F5: Finns det några licenskrav för att använda Aspose.PDF?**  
 A5: En gratis provperiod är tillgänglig. Överväg att köpa en licens för kommersiellt bruk.
+
 ## Resurser
 - **Dokumentation:** [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)
 - **Ladda ner:** [Aspose.PDF-utgåvor](https://releases.aspose.com/pdf/net/)

@@ -118,16 +118,22 @@ When working with PDFs, especially large documents or numerous tables, performan
 You now have the knowledge to create PDF documents featuring custom tables and text configurations using Aspose.PDF for .NET. This powerful library opens doors to numerous document automation possibilities in your applications.
 To further explore what Aspose.PDF can do, check out their [documentation](https://reference.aspose.com/pdf/net/) and consider integrating it into more complex projects.
 ## FAQ Section
-**1. Can I use Aspose.PDF for .NET with other programming languages?**
+
+**1. Can I use Aspose.PDF for .NET with other programming languages?**  
 While Aspose.PDF primarily targets .NET applications, similar libraries are available for Java, Python, and C++ that offer comparable functionality.
-**2. How do I handle large text strings in a cell?**
+
+**2. How do I handle large text strings in a cell?**  
 You can manage large texts by either wrapping them within the cell or splitting them across multiple cells.
-**3. What is the best way to customize table borders?**
+
+**3. What is the best way to customize table borders?**  
 Use `BorderInfo` objects to define specific styles and thickness for both individual cells and entire tables.
-**4. Is there a limit on the number of rows or columns I can add?**
+
+**4. Is there a limit on the number of rows or columns I can add?**  
 There are no hard limits, but performance may degrade with extremely large tables due to memory constraints.
-**5. How do I troubleshoot common issues?**
+
+**5. How do I troubleshoot common issues?**  
 Check Aspose’s [support forum](https://forum.aspose.com/c/pdf/10) for solutions and engage with their community if you encounter problems.
+
 ## Resources
 - **Documentation:** [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
 - **Download:** [Latest Releases](https://releases.aspose.com/pdf/net/)

@@ -129,12 +129,16 @@ Az Aspose.PDF for .NET használatakor:
 ## Következtetés
 Ebből az útmutatóból megismerkedhetett azzal, hogyan hozhat létre PDF dokumentumokat az Aspose.PDF for .NET segítségével, és hogyan szabhatja testre őket táblázatokkal és választógombokkal. Ezek a funkciók hatékony eszközöket biztosítanak az alkalmazásai funkcionalitásának bővítéséhez. Folytassa az Aspose.PDF könyvtár felfedezését a következő linkek megtekintésével: [dokumentáció](https://reference.aspose.com/pdf/net/) és kísérletezik a fejlettebb funkciókkal.
 ## GYIK szekció
-**K: Hogyan kezelhetem a licencelési problémákat?**
-V: Kezdje egy ingyenes próbaverzióval, vagy kérjen ideiglenes licencet az Aspose weboldaláról a teljes funkcionalitás megismeréséhez.
-**K: Testreszabhatom a táblázatok megjelenését?**
-V: Igen, a cellaszegélyeket, a színeket és a szövegstílusokat igényei szerint módosíthatja.
-**K: Mi van, ha hibát tapasztalok PDF-ek mentése közben?**
-A: Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze az engedélyezési problémákat a kimeneti könyvtárban.
+
+**K: Hogyan kezelhetem a licencelési problémákat?**  
+Kezdje egy ingyenes próbaverzióval, vagy kérjen ideiglenes licencet az Aspose weboldaláról a teljes funkcionalitás megismeréséhez.
+
+**K: Testreszabhatom a táblázatok megjelenését?**  
+Igen, a cellaszegélyeket, a színeket és a szövegstílusokat igényei szerint módosíthatja.
+
+**K: Mi van, ha hibát tapasztalok PDF-ek mentése közben?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és ellenőrizze az engedélyezési problémákat a kimeneti könyvtárban.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/pdf/net/)

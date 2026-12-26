@@ -254,30 +254,35 @@ Al trabajar con PDFs grandes:
 
 ## Preguntas frecuentes
 
-**Q: How can I verify that my PDF is truly accessible?**  
-A: Use Adobe Acrobat’s Accessibility Checker or open the file with a screen reader (NVDA, JAWS) to confirm proper navigation and alt text.  
-**P: ¿Cómo puedo verificar que mi PDF es realmente accesible?**  
-R: Utilice el Comprobador de accesibilidad de Adobe Acrobat o abra el archivo con un lector de pantalla (NVDA, JAWS) para confirmar una navegación adecuada y texto alternativo.
+**How can I verify that my PDF is truly accessible?**  
+Use Adobe Acrobat’s Accessibility Checker or open the file with a screen reader (NVDA, JAWS) to confirm proper navigation and alt text.  
 
-**Q: Does Aspose.PDF support other languages besides English?**  
-A: Yes. Set the language code via `taggedContent.setLanguage("fr-FR")` for French, `es-ES` for Spanish, etc.  
-**P: ¿Aspose.PDF admite otros idiomas además del inglés?**  
-R: Sí. Establezca el código de idioma mediante `taggedContent.setLanguage("fr-FR")` para francés, `es-ES` para español, etc.
+**¿Cómo puedo verificar que mi PDF es realmente accesible?**  
+Utilice el Comprobador de accesibilidad de Adobe Acrobat o abra el archivo con un lector de pantalla (NVDA, JAWS) para confirmar una navegación adecuada y texto alternativo.
 
-**Q: Can I add images with alt text to a tagged PDF?**  
-A: Absolutely. Use the `Image` class and set its `AlternativeText` property to describe the visual content. `Image` is used to embed raster graphics into a PDF document.  
-**P: ¿Puedo añadir imágenes con texto alternativo a un PDF etiquetado?**  
-R: Por supuesto. Utilice la clase `Image` y establezca su propiedad `AlternativeText` para describir el contenido visual. `Image` se usa para incrustar gráficos raster en un documento PDF.
+**Does Aspose.PDF support other languages besides English?**  
+Yes. Set the language code via `taggedContent.setLanguage("fr-FR")` for French, `es-ES` for Spanish, etc.  
 
-**Q: Is there a limit to the number of rows I can generate in a PDF table?**  
-A: No hard limit, but very large tables increase memory consumption; consider pagination or splitting the document.  
-**P: ¿Hay un límite en el número de filas que puedo generar en una tabla PDF?**  
-R: No hay un límite estricto, pero las tablas muy grandes aumentan el consumo de memoria; considere paginación o dividir el documento.
+**¿Aspose.PDF admite otros idiomas además del inglés?**  
+Sí. Establezca el código de idioma mediante `taggedContent.setLanguage("fr-FR")` para francés, `es-ES` para español, etc.
 
-**Q: Will the generated PDF work on all screen readers?**  
-A: When tags, language, and alternative text are correctly set, the PDF complies with PDF/UA and should be readable by most major screen readers.  
-**P: ¿El PDF generado funcionará en todos los lectores de pantalla?**  
-R: Cuando las etiquetas, el idioma y el texto alternativo están configurados correctamente, el PDF cumple con PDF/UA y debería ser legible por la mayoría de los lectores de pantalla principales.
+**Can I add images with alt text to a tagged PDF?**  
+Absolutely. Use the `Image` class and set its `AlternativeText` property to describe the visual content. `Image` is used to embed raster graphics into a PDF document.  
+
+**¿Puedo añadir imágenes con texto alternativo a un PDF etiquetado?**  
+Por supuesto. Utilice la clase `Image` y establezca su propiedad `AlternativeText` para describir el contenido visual. `Image` se usa para incrustar gráficos raster en un documento PDF.
+
+**Is there a limit to the number of rows I can generate in a PDF table?**  
+No hard limit, but very large tables increase memory consumption; consider pagination or splitting the document.  
+
+**¿Hay un límite en el número de filas que puedo generar en una tabla PDF?**  
+No hay un límite estricto, pero las tablas muy grandes aumentan el consumo de memoria; considere paginación o dividir el documento.
+
+**Will the generated PDF work on all screen readers?**  
+When tags, language, and alternative text are correctly set, the PDF complies with PDF/UA and should be readable by most major screen readers.  
+
+**¿El PDF generado funcionará en todos los lectores de pantalla?**  
+Cuando las etiquetas, el idioma y el texto alternativo están configurados correctamente, el PDF cumple con PDF/UA y debería ser legible por la mayoría de los lectores de pantalla principales.
 
 ## Conclusión
 Ahora dispone de una guía completa, paso a paso, para **cómo etiquetar PDF** con Aspose.PDF para Java, generar tablas con estilo y garantizar plena accesibilidad para usuarios de lectores de pantalla. Al incorporar la accesibilidad directamente en su canal de generación de PDFs, entrega contenido inclusivo a toda su audiencia.

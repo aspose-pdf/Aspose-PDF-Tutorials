@@ -144,16 +144,21 @@ Você domina a conversão de PDFs padrão em diversos formatos PDF/A usando o As
 Pronto para implementar? Comece a converter hoje mesmo!
 
 ## Seção de perguntas frequentes
-**P1: Quais são os benefícios de usar formatos PDF/A?**
-R: Os formatos PDF/A garantem preservação de longo prazo, acessibilidade e conformidade com os padrões internacionais de arquivamento digital.
-**P2: Como lidar com erros durante a conversão?**
-A: Usar `ConvertErrorAction.Delete` para gerenciar erros de conversão com elegância, sem interromper seu processo.
-**Q3: O Aspose.PDF pode converter grandes volumes de documentos com eficiência?**
-R: Sim, mas considere otimizar o gerenciamento de recursos e possivelmente usar processamento assíncrono para operações em massa.
-**P4: Quais são as diferenças entre os formatos PDF/A-1b, PDF/A-2a e PDF/A-3a?**
-R: Cada formato oferece diferentes níveis de suporte para transparência, incorporação de multimídia e recursos externos.
-**P5: Como anexar arquivos a um PDF usando o Aspose.PDF?**
-A: Utilize o `FileSpecification` classe para anexar arquivos como XMLs durante o processo de criação do documento.
+
+**Quais são os benefícios de usar formatos PDF/A?**  
+Os formatos PDF/A garantem preservação de longo prazo, acessibilidade e conformidade com os padrões internacionais de arquivamento digital.
+
+**Como lidar com erros durante a conversão?**  
+Usar `ConvertErrorAction.Delete` para gerenciar erros de conversão com elegância, sem interromper seu processo.
+
+**O Aspose.PDF pode converter grandes volumes de documentos com eficiência?**  
+Sim, mas considere otimizar o gerenciamento de recursos e possivelmente usar processamento assíncrono para operações em massa.
+
+**Quais são as diferenças entre os formatos PDF/A-1b, PDF/A-2a e PDF/A-3a?**  
+Cada formato oferece diferentes níveis de suporte para transparência, incorporação de multimídia e recursos externos.
+
+**Como anexar arquivos a um PDF usando o Aspose.PDF?**  
+Utilize o `FileSpecification` classe para anexar arquivos como XMLs durante o processo de criação do documento.
 
 ## Recursos
 - **Documentação**: Explore mais detalhes em [Referência Java do Aspose PDF](https://reference.aspose.com/pdf/java/).

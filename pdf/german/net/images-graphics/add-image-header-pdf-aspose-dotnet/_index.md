@@ -98,16 +98,22 @@ Beachten Sie beim Arbeiten mit Aspose.PDF die folgenden Tipps:
 In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für .NET jeder PDF-Seite eine Bildüberschrift hinzufügen. Diese Funktion ist von unschätzbarem Wert für das Branding und die einheitliche Organisation Ihrer Dokumente. Für weitere Informationen können Sie sich auch mit anderen Funktionen von Aspose.PDF befassen, z. B. mit Wasserzeichen oder dem Zusammenführen von PDFs.
 Bereit für die Implementierung? Laden Sie die Bibliothek noch heute herunter und experimentieren Sie mit dem Hinzufügen benutzerdefinierter Kopfzeilen zu Ihren PDFs!
 ## FAQ-Bereich
-**F1: Wie installiere ich Aspose.PDF für .NET?**
+
+**F1: Wie installiere ich Aspose.PDF für .NET?**  
 A1: Installieren Sie über den NuGet-Paketmanager mit `Install-Package Aspose.PDF` oder über die .NET-CLI.
-**F2: Kann ich als Überschriften andere Bilder als Logos hinzufügen?**
+
+**F2: Kann ich als Überschriften andere Bilder als Logos hinzufügen?**  
 A2: Ja, jedes Bild kann verwendet werden. Achten Sie auf die richtige Größe und Positionierung.
-**F3: Welche Dateiformate unterstützt Aspose.PDF für Bilder in Kopfzeilen?**
+
+**F3: Welche Dateiformate unterstützt Aspose.PDF für Bilder in Kopfzeilen?**  
 A3: Gängige Bildformate wie JPEG und PNG werden unterstützt.
-**F4: Wie behebe ich das Problem, wenn die Kopfzeile nicht angezeigt wird?**
+
+**F4: Wie behebe ich das Problem, wenn die Kopfzeile nicht angezeigt wird?**  
 A4: Überprüfen Sie Ihren Bildpfad und stellen Sie sicher, dass die Ressourcen ordnungsgemäß freigegeben werden.
-**F5: Gibt es Lizenzanforderungen für die Verwendung von Aspose.PDF?**
+
+**F5: Gibt es Lizenzanforderungen für die Verwendung von Aspose.PDF?**  
 A5: Eine kostenlose Testversion ist verfügbar. Für die kommerzielle Nutzung können Sie den Kauf einer Lizenz in Erwägung ziehen.
+
 ## Ressourcen
 - **Dokumentation:** [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)
 - **Herunterladen:** [Aspose.PDF-Versionen](https://releases.aspose.com/pdf/net/)

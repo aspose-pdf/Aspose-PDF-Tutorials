@@ -98,16 +98,22 @@ Al trabajar con Aspose.PDF, tenga en cuenta estos consejos:
 Siguiendo esta guía, ha aprendido a añadir un encabezado de imagen a cada página de un PDF con Aspose.PDF para .NET. Esta función es fundamental para la personalización de marca y la organización de sus documentos. Para más información, le recomendamos explorar otras funciones de Aspose.PDF, como la creación de marcas de agua o la fusión de archivos PDF.
 ¿Listo para empezar a implementar? ¡Descarga la biblioteca hoy mismo y experimenta añadiendo encabezados personalizados a tus PDF!
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo instalo Aspose.PDF para .NET?**
+
+**P1: ¿Cómo instalo Aspose.PDF para .NET?**  
 A1: Instalar a través del Administrador de paquetes NuGet usando `Install-Package Aspose.PDF` o a través de la CLI .NET.
-**P2: ¿Puedo agregar otras imágenes además de logotipos como encabezados?**
+
+**P2: ¿Puedo agregar otras imágenes además de logotipos como encabezados?**  
 A2: Sí, se puede usar cualquier imagen. Asegúrese de que tenga el tamaño y la posición adecuados.
-**P3: ¿Qué formatos de archivos admite Aspose.PDF para las imágenes en los encabezados?**
+
+**P3: ¿Qué formatos de archivos admite Aspose.PDF para las imágenes en los encabezados?**  
 A3: Se admiten formatos de imagen comunes como JPEG y PNG.
-**P4: ¿Cómo puedo solucionar el problema si el encabezado no aparece?**
+
+**P4: ¿Cómo puedo solucionar el problema si el encabezado no aparece?**  
 A4: Verifique la ruta de su imagen y asegúrese de que los recursos se liberen correctamente.
-**P5: ¿Existen requisitos de licencia para utilizar Aspose.PDF?**
+
+**P5: ¿Existen requisitos de licencia para utilizar Aspose.PDF?**  
 A5: Hay una prueba gratuita disponible. Considere adquirir una licencia para uso comercial.
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Descargar:** [Lanzamientos de Aspose.PDF](https://releases.aspose.com/pdf/net/)

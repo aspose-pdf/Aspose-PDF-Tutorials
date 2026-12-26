@@ -144,16 +144,21 @@ Elsajátítottad a szabványos PDF-ek különféle PDF/A formátumokba konvertá
 Készen áll a megvalósításra? Csapjon bele, és kezdje el a konverziót még ma!
 
 ## GYIK szekció
-**1. kérdés: Milyen előnyei vannak a PDF/A formátumok használatának?**
-A: A PDF/A formátumok biztosítják a hosszú távú megőrzést, a hozzáférhetőséget és a digitális archiválásra vonatkozó nemzetközi szabványoknak való megfelelést.
-**2. kérdés: Hogyan kezeljem a konvertálás során fellépő hibákat?**
-V: Használat `ConvertErrorAction.Delete` hogy a konverziós hibákat szabályosan kezelje a folyamat leállítása nélkül.
-**3. kérdés: Az Aspose.PDF hatékonyan tud nagy mennyiségű dokumentumot konvertálni?**
-V: Igen, de érdemes lehet optimalizálni az erőforrás-kezelést, és esetleg aszinkron feldolgozást használni a tömeges műveletekhez.
-**4. kérdés: Mi a különbség a PDF/A-1b, PDF/A-2a és PDF/A-3a formátumok között?**
-V: Minden formátum eltérő szintű támogatást kínál az átlátszóság, a multimédia-beágyazás és a külső erőforrások tekintetében.
-**5. kérdés: Hogyan csatolhatok fájlokat PDF-hez az Aspose.PDF használatával?**
-A: Használja a `FileSpecification` osztály fájlok, például XML-ek csatolására a dokumentum létrehozása során.
+
+**1. kérdés: Milyen előnyei vannak a PDF/A formátumok használatának?**  
+A PDF/A formátumok biztosítják a hosszú távú megőrzést, a hozzáférhetőséget és a digitális archiválásra vonatkozó nemzetközi szabványoknak való megfelelést.
+
+**2. kérdés: Hogyan kezeljem a konvertálás során fellépő hibákat?**  
+Használat `ConvertErrorAction.Delete` hogy a konverziós hibákat szabályosan kezelje a folyamat leállítása nélkül.
+
+**3. kérdés: Az Aspose.PDF hatékonyan tud nagy mennyiségű dokumentumot konvertálni?**  
+Igen, de érdemes lehet optimalizálni az erőforrás-kezelést, és esetleg aszinkron feldolgozást használni a tömeges műveletekhez.
+
+**4. kérdés: Mi a különbség a PDF/A-1b, PDF/A-2a és PDF/A-3a formátumok között?**  
+Minden formátum eltérő szintű támogatást kínál az átlátszóság, a multimédia-beágyazás és a külső erőforrások tekintetében.
+
+**5. kérdés: Hogyan csatolhatok fájlokat PDF-hez az Aspose.PDF használatával?**  
+Használja a `FileSpecification` osztály fájlok, például XML-ek csatolására a dokumentum létrehozása során.
 
 ## Erőforrás
 - **Dokumentáció**További részletekért látogasson el a következő oldalra: [Aspose PDF Java referencia](https://reference.aspose.com/pdf/java/).

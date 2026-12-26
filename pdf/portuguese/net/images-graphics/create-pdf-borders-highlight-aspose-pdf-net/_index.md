@@ -130,16 +130,22 @@ Ao lidar com documentos grandes, é importante otimizar o desempenho:
 Seguindo este guia, você aprendeu a extrair e destacar parágrafos em documentos PDF usando o Aspose.PDF .NET. Essa técnica pode melhorar significativamente o apelo visual e a legibilidade dos seus documentos. Para explorar mais a fundo, considere explorar outros recursos avançados oferecidos pelo Aspose.PDF, como extração de texto ou conversão de documentos.
 Os próximos passos incluem experimentar diferentes opções de estilo para bordas ou integrar esse recurso a um fluxo de trabalho de aplicativo maior.
 ## Seção de perguntas frequentes
-**P1: Posso extrair parágrafos de várias páginas?**
-A1: Sim, itere sobre o `doc.Pages` coleção e aplique a mesma lógica a cada página.
-**P2: Como posso alterar as cores das bordas dinamicamente?**
-A2: Modifique os valores RGB no `SetRGBColorStroke` chamada de método conforme necessário.
-**Q3: Existe uma maneira de automatizar esse processo para documentos em lote?**
-R3: Sim, implemente um loop que processe vários arquivos PDF dentro de um diretório.
-**Q4: O que acontece se eu encontrar erros durante o processamento?**
-R4: Certifique-se de que os caminhos dos arquivos estejam corretos e verifique a documentação de tratamento de exceções do Aspose.PDF para tipos de erros específicos.
-**Q5: Este método pode ser integrado com outros sistemas?**
-R5: Com certeza. Você pode exportar o PDF modificado ou integrá-lo a aplicativos web, ferramentas de relatórios ou sistemas de gerenciamento de documentos.
+
+**Posso extrair parágrafos de várias páginas?**  
+Sim, itere sobre o `doc.Pages` coleção e aplique a mesma lógica a cada página.
+
+**Como posso alterar as cores das bordas dinamicamente?**  
+Modifique os valores RGB no `SetRGBColorStroke` chamada de método conforme necessário.
+
+**Existe uma maneira de automatizar esse processo para documentos em lote?**  
+Sim, implemente um loop que processe vários arquivos PDF dentro de um diretório.
+
+**O que acontece se eu encontrar erros durante o processamento?**  
+Certifique-se de que os caminhos dos arquivos estejam corretos e verifique a documentação de tratamento de exceções do Aspose.PDF para tipos de erros específicos.
+
+**Este método pode ser integrado com outros sistemas?**  
+Com certeza. Você pode exportar o PDF modificado ou integrá-lo a aplicativos web, ferramentas de relatórios ou sistemas de gerenciamento de documentos.
+
 ## Palavras-chave
 - Aspose.PDF .NET
 - Destacar parágrafos em PDF

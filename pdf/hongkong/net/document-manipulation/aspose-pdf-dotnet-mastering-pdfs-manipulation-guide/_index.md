@@ -134,16 +134,22 @@ document.Save(outputDir);
 ## 結論
 透過掌握 Aspose.PDF .NET 的載入、搜尋和註解功能，您可以增強文件管理工作流程。立即在您的專案中實現這些功能，實現無縫的 PDF 操作。如需了解更多高級技術，請探索 [Aspose.PDF文檔](https://reference。aspose.com/pdf/net/).
 ## 常見問題部分
-**1. 如何開始使用 Aspose.PDF for .NET？**
-   - 使用 NuGet 安裝 Aspose.PDF 並在您的專案中初始化它。
-**2. 我可以同時搜尋多個文字字串嗎？**
-   - 是的，創建多個 `TextFragmentAbsorber` 每個字串的實例。
-**3. 除了刪除線以外，還可以套用不同的註解嗎？**
-   - 絕對地！ Aspose.PDF 支援各種註解類型，如高亮和底線。
-**4. 如果我的 PDF 文件無法正確加載，我該怎麼辦？**
-   - 驗證檔案路徑，確保您的環境具有讀取權限，並檢查是否有任何損壞的檔案。
-**5. 處理大型 PDF 時如何優化效能？**
-   - 分塊處理，利用非同步編程，並透過適當處理物件來管理記憶體。
+
+**1. 如何開始使用 Aspose.PDF for .NET？**  
+使用 NuGet 安裝 Aspose.PDF 並在您的專案中初始化它。
+
+**2. 我可以同時搜尋多個文字字串嗎？**  
+是的，創建多個 `TextFragmentAbsorber` 每個字串的實例。
+
+**3. 除了刪除線以外，還可以套用不同的註解嗎？**  
+絕對地！ Aspose.PDF 支援各種註解類型，如高亮和底線。
+
+**4. 如果我的 PDF 文件無法正確加載，我該怎麼辦？**  
+驗證檔案路徑，確保您的環境具有讀取權限，並檢查是否有任何損壞的檔案。
+
+**5. 處理大型 PDF 時如何優化效能？**  
+分塊處理，利用非同步編程，並透過適當處理物件來管理記憶體。
+
 ## 資源
 - [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)
 - [下載 Aspose.PDF](https://releases.aspose.com/pdf/net/)

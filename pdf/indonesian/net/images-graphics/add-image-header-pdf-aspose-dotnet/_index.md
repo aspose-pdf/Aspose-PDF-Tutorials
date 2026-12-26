@@ -98,16 +98,22 @@ Saat bekerja dengan Aspose.PDF, pertimbangkan tips berikut:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menambahkan header gambar ke setiap halaman PDF menggunakan Aspose.PDF untuk .NET. Fitur ini sangat berharga untuk memberi merek dan mengatur dokumen Anda secara konsisten. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fungsi lain yang ditawarkan oleh Aspose.PDF seperti pemberian tanda air atau penggabungan PDF.
 Siap untuk mulai menerapkan? Unduh pustaka hari ini dan bereksperimen dengan menambahkan tajuk khusus ke PDF Anda!
 ## Bagian FAQ
-**Q1: Bagaimana cara menginstal Aspose.PDF untuk .NET?**
+
+**Q1: Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
 A1: Instal melalui NuGet Package Manager menggunakan `Install-Package Aspose.PDF` atau melalui .NET CLI.
-**Q2: Dapatkah saya menambahkan gambar selain logo sebagai header?**
+
+**Q2: Dapatkah saya menambahkan gambar selain logo sebagai header?**  
 A2: Ya, gambar apa pun dapat digunakan. Pastikan ukuran dan posisinya tepat.
-**Q3: Format file apa yang didukung Aspose.PDF untuk gambar dalam header?**
+
+**Q3: Format file apa yang didukung Aspose.PDF untuk gambar dalam header?**  
 A3: Format gambar umum seperti JPEG dan PNG didukung.
-**Q4: Bagaimana cara memecahkan masalah jika header tidak muncul?**
+
+**Q4: Bagaimana cara memecahkan masalah jika header tidak muncul?**  
 A4: Periksa jalur gambar Anda dan pastikan sumber daya dirilis dengan benar.
-**Q5: Apakah ada persyaratan lisensi untuk menggunakan Aspose.PDF?**
+
+**Q5: Apakah ada persyaratan lisensi untuk menggunakan Aspose.PDF?**  
 A5: Tersedia uji coba gratis. Pertimbangkan untuk membeli lisensi untuk penggunaan komersial.
+
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Unduh:** [Rilis Aspose.PDF](https://releases.aspose.com/pdf/net/)

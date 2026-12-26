@@ -129,12 +129,16 @@ Bei der Arbeit mit Aspose.PDF für .NET:
 ## Abschluss
 In diesem Handbuch haben Sie gelernt, wie Sie PDF-Dokumente mit Aspose.PDF für .NET erstellen und mit Tabellen und Optionsfeldern anpassen. Diese Funktionen bieten leistungsstarke Tools zur Erweiterung der Funktionalität Ihrer Anwendungen. Entdecken Sie die Aspose.PDF-Bibliothek weiter, indem Sie sich die [Dokumentation](https://reference.aspose.com/pdf/net/) und mit erweiterten Funktionen experimentieren.
 ## FAQ-Bereich
-**F: Wie gehe ich mit Lizenzierungsproblemen um?**
+
+**F: Wie gehe ich mit Lizenzierungsproblemen um?**  
 A: Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz von der Aspose-Website an, um alle Funktionen zu testen.
-**F: Kann ich das Erscheinungsbild von Tabellen weiter anpassen?**
+
+**F: Kann ich das Erscheinungsbild von Tabellen weiter anpassen?**  
 A: Ja, Sie können Zellränder, Farben und Textstile Ihren Anforderungen entsprechend ändern.
-**F: Was passiert, wenn beim Speichern von PDFs ein Fehler auftritt?**
+
+**F: Was passiert, wenn beim Speichern von PDFs ein Fehler auftritt?**  
 A: Stellen Sie sicher, dass die Dateipfade korrekt sind, und prüfen Sie, ob es im Ausgabeverzeichnis Berechtigungsprobleme gibt.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET-Referenz](https://reference.aspose.com/pdf/net/)
 - **Herunterladen**: [Neuerscheinungen](https://releases.aspose.com/pdf/net/)

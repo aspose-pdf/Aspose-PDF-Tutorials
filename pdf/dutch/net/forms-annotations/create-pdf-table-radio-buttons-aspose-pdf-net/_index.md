@@ -129,12 +129,16 @@ Bij het werken met Aspose.PDF voor .NET:
 ## Conclusie
 In deze handleiding hebt u geleerd hoe u PDF-documenten kunt maken met Aspose.PDF voor .NET en deze kunt aanpassen met tabellen en keuzerondjes. Deze functies bieden krachtige tools om de functionaliteit van uw applicaties te verbeteren. Ga verder met het verkennen van de Aspose.PDF-bibliotheek door hun [documentatie](https://reference.aspose.com/pdf/net/) en experimenteren met meer geavanceerde functies.
 ## FAQ-sectie
-**V: Hoe ga ik om met licentieproblemen?**
+
+**V: Hoe ga ik om met licentieproblemen?**  
 A: Begin met een gratis proefperiode of vraag een tijdelijke licentie aan via de website van Aspose om de volledige functionaliteit te ontdekken.
-**V: Kan ik het uiterlijk van tabellen verder aanpassen?**
+
+**V: Kan ik het uiterlijk van tabellen verder aanpassen?**  
 A: Ja, u kunt de celranden, kleuren en tekststijlen naar wens aanpassen.
-**V: Wat moet ik doen als er een fout optreedt bij het opslaan van PDF's?**
+
+**V: Wat moet ik doen als er een fout optreedt bij het opslaan van PDF's?**  
 A: Zorg ervoor dat de bestandspaden correct zijn en controleer op machtigingsproblemen in de uitvoermap.
+
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-referentie](https://reference.aspose.com/pdf/net/)
 - **Download**: [Nieuwste releases](https://releases.aspose.com/pdf/net/)

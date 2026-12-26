@@ -120,16 +120,21 @@ Bu öğreticiyi takip ederek, .NET için Aspose.PDF'yi kullanarak PDF'lerden bel
 Bir sonraki adımı atmaya hazır mısınız? Daha derinlere dalın ve keşfedin [Aspose.PDF belgeleri](https://reference.aspose.com/pdf/net/) Daha ileri konular için!
 
 ## SSS Bölümü
-**1. Uygulamamın büyük PDF dosyalarını verimli bir şekilde işleyebildiğinden nasıl emin olabilirim?**
-   - Belleği verimli kullanan uygulamaları hayata geçirin ve belleğe yalnızca gerekli sayfaları yükleyin.
-**2. Aspose.PDF for .NET kullanarak birden fazla sayfayı aynı anda silebilir miyim?**
-   - Evet, sayfa numaralarının bir listesini dolaşın ve arayın `Delete()` Her birinin üzerinde.
-**3. PDF dosya yolu yanlışsa ne yapmalıyım?**
-   - Çalışma zamanı hatalarından kaçınmak için yollarınızı doğrulayın ve istisnaları işleyin.
-**4. Aspose.PDF'yi veritabanları veya web servisleri gibi diğer sistemlerle nasıl entegre edebilirim?**
-   - Etkileşim için kütüphanenin güçlü dışa aktarma ve içe aktarma işlevlerini kullanın.
-**5. Aspose.PDF kullanarak gelişmiş PDF düzenlemelerine ilişkin örnekleri nerede bulabilirim?**
-   - Bizimkine göz atın [Aspose.PDF GitHub deposu](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) Ayrıntılı kod örnekleri için.
+
+**1. Uygulamamın büyük PDF dosyalarını verimli bir şekilde işleyebildiğinden nasıl emin olabilirim?**  
+Belleği verimli kullanan uygulamaları hayata geçirin ve belleğe yalnızca gerekli sayfaları yükleyin.
+
+**2. Aspose.PDF for .NET kullanarak birden fazla sayfayı aynı anda silebilir miyim?**  
+Evet, sayfa numaralarının bir listesini dolaşın ve arayın `Delete()` Her birinin üzerinde.
+
+**3. PDF dosya yolu yanlışsa ne yapmalıyım?**  
+Çalışma zamanı hatalarından kaçınmak için yollarınızı doğrulayın ve istisnaları işleyin.
+
+**4. Aspose.PDF'yi veritabanları veya web servisleri gibi diğer sistemlerle nasıl entegre edebilirim?**  
+Etkileşim için kütüphanenin güçlü dışa aktarma ve içe aktarma işlevlerini kullanın.
+
+**5. Aspose.PDF kullanarak gelişmiş PDF düzenlemelerine ilişkin örnekleri nerede bulabilirim?**  
+Bizimkine göz atın [Aspose.PDF GitHub deposu](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) Ayrıntılı kod örnekleri için.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -98,16 +98,22 @@ Khi làm việc với Aspose.PDF, hãy cân nhắc những mẹo sau:
 Bằng cách làm theo hướng dẫn này, bạn đã biết cách thêm tiêu đề hình ảnh vào mỗi trang PDF bằng Aspose.PDF cho .NET. Tính năng này vô cùng hữu ích cho việc xây dựng thương hiệu và sắp xếp tài liệu của bạn một cách nhất quán. Để khám phá thêm, hãy cân nhắc tìm hiểu các chức năng khác do Aspose.PDF cung cấp như thêm hình mờ hoặc hợp nhất PDF.
 Bạn đã sẵn sàng để bắt đầu triển khai chưa? Hãy tải xuống thư viện ngay hôm nay và thử nghiệm thêm tiêu đề tùy chỉnh vào tệp PDF của bạn!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-A1: Cài đặt thông qua NuGet Package Manager bằng cách sử dụng `Install-Package Aspose.PDF` hoặc thông qua .NET CLI.
-**Câu hỏi 2: Tôi có thể thêm hình ảnh khác ngoài logo làm tiêu đề không?**
-A2: Có, có thể sử dụng bất kỳ hình ảnh nào. Đảm bảo hình ảnh có kích thước và vị trí phù hợp.
-**Câu hỏi 3: Aspose.PDF hỗ trợ những định dạng tệp nào cho hình ảnh trong tiêu đề?**
-A3: Các định dạng hình ảnh phổ biến như JPEG và PNG đều được hỗ trợ.
-**Câu hỏi 4: Tôi phải khắc phục sự cố như thế nào nếu tiêu đề không hiển thị?**
-A4: Kiểm tra đường dẫn hình ảnh và đảm bảo tài nguyên được giải phóng đúng cách.
-**Câu hỏi 5: Có yêu cầu cấp phép nào khi sử dụng Aspose.PDF không?**
-A5: Có bản dùng thử miễn phí. Hãy cân nhắc mua giấy phép để sử dụng thương mại.
+
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+A: Cài đặt thông qua NuGet Package Manager bằng cách sử dụng `Install-Package Aspose.PDF` hoặc thông qua .NET CLI.
+
+**Câu hỏi 2: Tôi có thể thêm hình ảnh khác ngoài logo làm tiêu đề không?**  
+A: Có, có thể sử dụng bất kỳ hình ảnh nào. Đảm bảo hình ảnh có kích thước và vị trí phù hợp.
+
+**Câu hỏi 3: Aspose.PDF hỗ trợ những định dạng tệp nào cho hình ảnh trong tiêu đề?**  
+A: Các định dạng hình ảnh phổ biến như JPEG và PNG đều được hỗ trợ.
+
+**Câu hỏi 4: Tôi phải khắc phục sự cố như thế nào nếu tiêu đề không hiển thị?**  
+A: Kiểm tra đường dẫn hình ảnh và đảm bảo tài nguyên được giải phóng đúng cách.
+
+**Câu hỏi 5: Có yêu cầu cấp phép nào khi sử dụng Aspose.PDF không?**  
+A: Có bản dùng thử miễn phí. Hãy cân nhắc mua giấy phép để sử dụng thương mại.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Tải xuống:** [Bản phát hành Aspose.PDF](https://releases.aspose.com/pdf/net/)

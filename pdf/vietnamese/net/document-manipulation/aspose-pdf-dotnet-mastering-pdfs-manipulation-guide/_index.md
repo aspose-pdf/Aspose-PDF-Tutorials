@@ -134,16 +134,22 @@ Khi làm việc với Aspose.PDF, hãy cân nhắc những mẹo sau:
 ## Phần kết luận
 Bằng cách thành thạo các chức năng tải, tìm kiếm và chú thích của Aspose.PDF .NET, bạn có thể nâng cao quy trình quản lý tài liệu của mình. Triển khai các tính năng này trong các dự án của bạn ngay hôm nay để thao tác PDF liền mạch. Để biết các kỹ thuật nâng cao hơn, hãy khám phá [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/).
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**
-   - Cài đặt Aspose.PDF bằng NuGet và khởi tạo nó trong dự án của bạn.
-**2. Tôi có thể tìm kiếm nhiều chuỗi văn bản cùng lúc không?**
-   - Có, tạo nhiều `TextFragmentAbsorber` trường hợp cho mỗi chuỗi.
-**3. Có thể áp dụng các chú thích khác ngoài việc gạch bỏ không?**
-   - Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều kiểu chú thích khác nhau như tô sáng và gạch chân.
-**4. Tôi phải làm gì nếu tài liệu PDF của tôi không tải được đúng cách?**
-   - Xác minh đường dẫn tệp, đảm bảo môi trường của bạn có quyền đọc và kiểm tra xem có tệp nào bị hỏng không.
-**5. Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**
-   - Xử lý theo từng phần, sử dụng lập trình không đồng bộ và quản lý bộ nhớ bằng cách sắp xếp các đối tượng một cách thích hợp.
+
+**1. Làm thế nào để bắt đầu sử dụng Aspose.PDF cho .NET?**  
+Cài đặt Aspose.PDF bằng NuGet và khởi tạo nó trong dự án của bạn.
+
+**2. Tôi có thể tìm kiếm nhiều chuỗi văn bản cùng lúc không?**  
+Có, tạo nhiều `TextFragmentAbsorber` trường hợp cho mỗi chuỗi.
+
+**3. Có thể áp dụng các chú thích khác ngoài việc gạch bỏ không?**  
+Chắc chắn rồi! Aspose.PDF hỗ trợ nhiều kiểu chú thích khác nhau như tô sáng và gạch chân.
+
+**4. Tôi phải làm gì nếu tài liệu PDF của tôi không tải được đúng cách?**  
+Xác minh đường dẫn tệp, đảm bảo môi trường của bạn có quyền đọc và kiểm tra xem có tệp nào bị hỏng không.
+
+**5. Làm thế nào để tối ưu hóa hiệu suất khi xử lý các tệp PDF lớn?**  
+Xử lý theo từng phần, sử dụng lập trình không đồng bộ và quản lý bộ nhớ bằng cách sắp xếp các đối tượng một cách thích hợp.
+
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Tải xuống Aspose.PDF](https://releases.aspose.com/pdf/net/)

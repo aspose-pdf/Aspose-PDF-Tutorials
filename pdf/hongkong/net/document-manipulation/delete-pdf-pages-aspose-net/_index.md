@@ -120,16 +120,21 @@ using Aspose.Pdf;
 準備好進行下一步了嗎？深入了解我們的 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/) 了解更多高級主題！
 
 ## 常見問題部分
-**1.如何確保我的應用程式能夠有效地處理大型 PDF 檔案？**
-   - 實施記憶體高效實踐並僅將必要的頁面載入到記憶體中。
-**2. 我可以使用 Aspose.PDF for .NET 一次刪除多個頁面嗎？**
-   - 是的，循環遍歷頁碼列表並調用 `Delete()` 每一個。
-**3.PDF檔案路徑不正確怎麼辦？**
-   - 驗證您的路徑並處理異常以避免運行時錯誤。
-**4. 如何將 Aspose.PDF 與其他系統（如資料庫或 Web 服務）整合？**
-   - 使用庫的強大的匯出和導入功能進行互動。
-**5. 在哪裡可以找到使用 Aspose.PDF 進行進階 PDF 操作的範例？**
-   - 查看我們的 [Aspose.PDF GitHub 倉庫](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 以取得詳細的程式碼範例。
+
+**1.如何確保我的應用程式能夠有效地處理大型 PDF 檔案？**  
+實施記憶體高效實踐並僅將必要的頁面載入到記憶體中。
+
+**2. 我可以使用 Aspose.PDF for .NET 一次刪除多個頁面嗎？**  
+是的，循環遍歷頁碼列表並調用 `Delete()` 每一個。
+
+**3.PDF檔案路徑不正確怎麼辦？**  
+驗證您的路徑並處理異常以避免運行時錯誤。
+
+**4. 如何將 Aspose.PDF 與其他系統（如資料庫或 Web 服務）整合？**  
+使用庫的強大的匯出和導入功能進行互動。
+
+**5. 在哪裡可以找到使用 Aspose.PDF 進行進階 PDF 操作的範例？**  
+查看我們的 [Aspose.PDF GitHub 倉庫](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) 以取得詳細的程式碼範例。
 
 ## 資源
 - **文件**：探索綜合指南 [Aspose.PDF文檔](https://reference.aspose.com/pdf/net/)

@@ -113,16 +113,22 @@ Lorsque vous travaillez avec des PDF, en particulier des documents volumineux ou
 Vous disposez désormais des connaissances nécessaires pour créer des documents PDF avec des tableaux et des configurations de texte personnalisés grâce à Aspose.PDF pour .NET. Cette puissante bibliothèque ouvre de nombreuses possibilités d'automatisation de documents dans vos applications.
 Pour explorer davantage ce que Aspose.PDF peut faire, consultez leur [documentation](https://reference.aspose.com/pdf/net/) et envisager de l’intégrer dans des projets plus complexes.
 ## Section FAQ
-**1. Puis-je utiliser Aspose.PDF pour .NET avec d’autres langages de programmation ?**
+
+**1. Puis-je utiliser Aspose.PDF pour .NET avec d’autres langages de programmation ?**  
 Bien qu'Aspose.PDF cible principalement les applications .NET, des bibliothèques similaires sont disponibles pour Java, Python et C++ qui offrent des fonctionnalités comparables.
-**2. Comment gérer de grandes chaînes de texte dans une cellule ?**
+
+**2. Comment gérer de grandes chaînes de texte dans une cellule ?**  
 Vous pouvez gérer des textes volumineux en les enveloppant dans la cellule ou en les divisant sur plusieurs cellules.
-**3. Quelle est la meilleure façon de personnaliser les bordures d’un tableau ?**
+
+**3. Quelle est la meilleure façon de personnaliser les bordures d’un tableau ?**  
 Utiliser `BorderInfo` objets pour définir des styles et des épaisseurs spécifiques pour les cellules individuelles et les tableaux entiers.
-**4. Y a-t-il une limite au nombre de lignes ou de colonnes que je peux ajouter ?**
+
+**4. Y a-t-il une limite au nombre de lignes ou de colonnes que je peux ajouter ?**  
 Il n'y a pas de limites strictes, mais les performances peuvent se dégrader avec des tables extrêmement volumineuses en raison de contraintes de mémoire.
-**5. Comment résoudre les problèmes courants ?**
+
+**5. Comment résoudre les problèmes courants ?**  
 Vérifiez Aspose [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour trouver des solutions et interagir avec leur communauté si vous rencontrez des problèmes.
+
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Télécharger:** [Dernières sorties](https://releases.aspose.com/pdf/net/)

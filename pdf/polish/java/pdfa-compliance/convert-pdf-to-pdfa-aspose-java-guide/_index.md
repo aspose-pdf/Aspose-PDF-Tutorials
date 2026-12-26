@@ -144,16 +144,21 @@ Opanowałeś konwersję standardowych plików PDF do różnych formatów PDF/A p
 Gotowy do wdrożenia? Zanurz się i zacznij konwertować już dziś!
 
 ## Sekcja FAQ
-**P1: Jakie są korzyści ze stosowania formatów PDF/A?**
-A: Formaty PDF/A zapewniają długoterminowe przechowywanie, dostępność i zgodność z międzynarodowymi standardami archiwizacji cyfrowej.
-**P2: Jak poradzić sobie z błędami podczas konwersji?**
-A: Użyj `ConvertErrorAction.Delete` aby sprawnie zarządzać błędami konwersji, nie zatrzymując procesu.
-**P3: Czy Aspose.PDF pozwala na efektywną konwersję dużych ilości dokumentów?**
-O: Tak, ale należy rozważyć optymalizację zarządzania zasobami i ewentualne wykorzystanie przetwarzania asynchronicznego w przypadku operacji zbiorczych.
-**P4: Jakie są różnice pomiędzy formatami PDF/A-1b, PDF/A-2a i PDF/A-3a?**
-A: Każdy format oferuje różne poziomy obsługi przezroczystości, osadzania multimediów i zasobów zewnętrznych.
-**P5: Jak dołączać pliki do pliku PDF za pomocą Aspose.PDF?**
-A: Wykorzystaj `FileSpecification` Klasa umożliwiająca dołączanie plików, takich jak XML, podczas procesu tworzenia dokumentu.
+
+**P1: Jakie są korzyści ze stosowania formatów PDF/A?**  
+Formaty PDF/A zapewniają długoterminowe przechowywanie, dostępność i zgodność z międzynarodowymi standardami archiwizacji cyfrowej.
+
+**P2: Jak poradzić sobie z błędami podczas konwersji?**  
+Użyj `ConvertErrorAction.Delete` aby sprawnie zarządzać błędami konwersji, nie zatrzymując procesu.
+
+**P3: Czy Aspose.PDF pozwala na efektywną konwersję dużych ilości dokumentów?**  
+Tak, ale należy rozważyć optymalizację zarządzania zasobami i ewentualne wykorzystanie przetwarzania asynchronicznego w przypadku operacji zbiorczych.
+
+**P4: Jakie są różnice pomiędzy formatami PDF/A-1b, PDF/A-2a i PDF/A-3a?**  
+Każdy format oferuje różne poziomy obsługi przezroczystości, osadzania multimediów i zasobów zewnętrznych.
+
+**P5: Jak dołączać pliki do pliku PDF za pomocą Aspose.PDF?**  
+Wykorzystaj `FileSpecification` Klasa umożliwiająca dołączanie plików, takich jak XML, podczas procesu tworzenia dokumentu.
 
 ## Zasoby
 - **Dokumentacja**:Więcej szczegółów znajdziesz na [Aspose PDF Java Reference](https://reference.aspose.com/pdf/java/).

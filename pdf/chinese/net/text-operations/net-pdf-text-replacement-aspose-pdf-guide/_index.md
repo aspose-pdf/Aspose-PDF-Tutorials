@@ -130,16 +130,22 @@ pdfContentEditor.Save(dataDir + "ReplaceText_out.pdf");
 - 将此功能集成到您现有的项目中即可看到立竿见影的改进。
 准备好尝试一下了吗？前往 [Aspose 文档](https://reference.aspose.com/pdf/net/) 了解更多详情及支持。祝您编程愉快！
 ## 常见问题解答部分
-**1. 如何使用 Aspose.PDF 处理大型 PDF 文件？**
+
+**1. 如何使用 Aspose.PDF 处理大型 PDF 文件？**  
 确保分配足够的内存，并在适用的情况下考虑分块处理。
-**2. Aspose.PDF 可以同时替换多个文档中的文本吗？**
+
+**2. Aspose.PDF 可以同时替换多个文档中的文本吗？**  
 是的，循环遍历 PDF 目录并应用 `ReplaceText` 方法以编程方式添加到每个文件。
-**3. 一次操作中可替换的文本数量是否有限制？**
+
+**3. 一次操作中可替换的文本数量是否有限制？**  
 没有明确的限制，但性能可能因文档大小和系统功能而异。
-**4. 如果我需要替换格式不变的文本怎么办？**
+
+**4. 如果我需要替换格式不变的文本怎么办？**  
 Aspose.PDF 在替换期间保留现有格式，确保文档的完整性保持不变。
-**5. 如何解决文本替换任务中的错误？**
+
+**5. 如何解决文本替换任务中的错误？**  
 咨询 Aspose [支持论坛](https://forum.aspose.com/c/pdf/10) 以获得指导并彻底检查您的代码逻辑和文件路径。
+
 ## 资源
 - **文档：** 探索 Aspose.PDF 的更多功能 [Aspose 文档](https://reference。aspose.com/pdf/net/).
 - **下载：** 访问最新版本 [Aspose PDF 发布页面](https://releases。aspose.com/pdf/net/).

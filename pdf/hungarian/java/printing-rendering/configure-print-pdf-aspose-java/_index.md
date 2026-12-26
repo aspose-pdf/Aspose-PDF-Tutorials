@@ -116,16 +116,22 @@ Most már megtanultad, hogyan konfigurálhatsz és nyomtathatsz PDF-et az Aspose
 ### Következő lépések
 Fedezze fel az Aspose.PDF további funkcióit a következővel: [hivatalos dokumentáció](https://reference.aspose.com/pdf/java/)Fontolja meg ennek a funkciónak az integrálását a projekt más komponenseivel a folyamatok további automatizálása és egyszerűsítése érdekében.
 ## GYIK szekció
-**1. Kinyomtathatok több PDF fájlt egyszerre?**
+
+**1. Kinyomtathatok több PDF fájlt egyszerre?**  
 Igen, végigmehetsz fájlok egy gyűjteményén, és ugyanazokat az elemeket alkalmazhatod. `PdfViewer` kötegelt feldolgozás beállítása.
-**2. Mi a teendő, ha a dokumentumom nem nyomtatható ki megfelelően?**
+
+**2. Mi a teendő, ha a dokumentumom nem nyomtatható ki megfelelően?**  
 Győződjön meg arról, hogy minden konfigurációs beállítás, például az automatikus átméretezés és az automatikus forgatás az igényeinek megfelelően van beállítva.
-**3. Hogyan kezeljem a különböző papírméreteket?**
+
+**3. Hogyan kezeljem a különböző papírméreteket?**  
 Módosítás `PageFormat` konfigurációkat a PrinterJob beállításokban a különböző papírméretek kezeléséhez.
-**4. Alkalmas-e az Aspose.PDF for Java vállalati alkalmazásokhoz?**
+
+**4. Alkalmas-e az Aspose.PDF for Java vállalati alkalmazásokhoz?**  
 Abszolút, elég robusztus ahhoz, hogy a megfelelő optimalizálásokkal nagyvállalati környezetekben is használható legyen.
-**5. Hol találok további példákat az Aspose.PDF használatára?**
+
+**5. Hol találok további példákat az Aspose.PDF használatára?**  
 Fizetés [Az Aspose GitHub adattára](https://github.com/aspose-pdf/Java) további kódpéldákért és használati esetekért.
+
 ## Erőforrás
 - **Dokumentáció**Fedezze fel a teljes funkcióválasztékot itt: [Aspose dokumentáció](https://reference.aspose.com/pdf/java/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/pdf/java/).

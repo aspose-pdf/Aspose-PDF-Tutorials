@@ -116,16 +116,22 @@ Aspose.PDF for Java 可用於各種場景，例如：
 ### 後續步驟
 探索 Aspose.PDF 的更多功能 [官方文檔](https://reference.aspose.com/pdf/java/)。考慮將此功能與專案中的其他元件集成，以進一步自動化和簡化流程。
 ## 常見問題部分
-**1. 我可以一次列印多個 PDF 檔案嗎？**
+
+**1. 我可以一次列印多個 PDF 檔案嗎？**  
 是的，您可以循環遍歷文件集合併應用相同的 `PdfViewer` 批次設定。
-**2. 如果我的文件列印不正確怎麼辦？**
+
+**2. 如果我的文件列印不正確怎麼辦？**  
 確保所有配置設定（如自動調整大小和自動旋轉）均根據您的需求進行設定。
-**3. 如何處理不同尺寸的紙張？**
+
+**3. 如何處理不同尺寸的紙張？**  
 調整 `PageFormat` 您的 PrinterJob 設定中的配置可適應各種紙張尺寸。
-**4. Aspose.PDF for Java 適合企業應用程式嗎？**
+
+**4. Aspose.PDF for Java 適合企業應用程式嗎？**  
 當然，經過正確的最佳化，它足夠強大，可以在大型企業環境中使用。
-**5. 在哪裡可以找到更多使用 Aspose.PDF 的範例？**
+
+**5. 在哪裡可以找到更多使用 Aspose.PDF 的範例？**  
 查看 [Aspose 的 GitHub 儲存庫](https://github.com/aspose-pdf/Java) 獲得更多程式碼範例和用例。
+
 ## 資源
 - **文件**：探索全部功能 [Aspose 文檔](https://reference。aspose.com/pdf/java/).
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/pdf/java/).

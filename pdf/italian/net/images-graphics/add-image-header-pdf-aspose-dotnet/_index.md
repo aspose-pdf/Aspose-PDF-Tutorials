@@ -98,16 +98,22 @@ Quando lavori con Aspose.PDF, tieni a mente questi suggerimenti:
 Seguendo questa guida, hai imparato come aggiungere un'immagine di intestazione a ogni pagina di un PDF utilizzando Aspose.PDF per .NET. Questa funzionalità è preziosa per il branding e l'organizzazione coerente dei tuoi documenti. Per ulteriori approfondimenti, ti consigliamo di approfondire altre funzionalità offerte da Aspose.PDF, come la filigrana o l'unione di PDF.
 Pronti a iniziare l'implementazione? Scaricate la libreria oggi stesso e sperimentate l'aggiunta di intestazioni personalizzate ai vostri PDF!
 ## Sezione FAQ
-**D1: Come faccio a installare Aspose.PDF per .NET?**
-A1: Installa tramite NuGet Package Manager utilizzando `Install-Package Aspose.PDF` oppure tramite la CLI .NET.
-**D2: Posso aggiungere immagini diverse dai loghi come intestazioni?**
-R2: Sì, è possibile utilizzare qualsiasi immagine. Assicuratevi che sia delle dimensioni e del posizionamento corretti.
-**D3: Quali formati di file supporta Aspose.PDF per le immagini nelle intestazioni?**
-A3: Sono supportati i formati immagine più comuni, come JPEG e PNG.
-**D4: Come posso risolvere il problema se l'intestazione non viene visualizzata?**
-A4: Controlla il percorso dell'immagine e assicurati che le risorse vengano rilasciate correttamente.
-**D5: Esistono requisiti di licenza per l'utilizzo di Aspose.PDF?**
-A5: È disponibile una prova gratuita. Si consiglia di acquistare una licenza per uso commerciale.
+
+**D1: Come faccio a installare Aspose.PDF per .NET?**  
+Installa tramite NuGet Package Manager utilizzando `Install-Package Aspose.PDF` oppure tramite la CLI .NET.
+
+**D2: Posso aggiungere immagini diverse dai loghi come intestazioni?**  
+Sì, è possibile utilizzare qualsiasi immagine. Assicuratevi che sia delle dimensioni e del posizionamento corretti.
+
+**D3: Quali formati di file supporta Aspose.PDF per le immagini nelle intestazioni?**  
+Sono supportati i formati immagine più comuni, come JPEG e PNG.
+
+**D4: Come posso risolvere il problema se l'intestazione non viene visualizzata?**  
+Controlla il percorso dell'immagine e assicurati che le risorse vengano rilasciate correttamente.
+
+**D5: Esistono requisiti di licenza per l'utilizzo di Aspose.PDF?**  
+È disponibile una prova gratuita. Si consiglia di acquistare una licenza per uso commerciale.
+
 ## Risorse
 - **Documentazione:** [Documentazione Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Scaricamento:** [Versioni di Aspose.PDF](https://releases.aspose.com/pdf/net/)

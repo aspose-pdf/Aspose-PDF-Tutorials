@@ -130,16 +130,22 @@ Anda kini telah menguasai seni mengganti teks dalam file PDF menggunakan Aspose.
 - Integrasikan fungsi ini ke dalam proyek Anda yang sudah ada untuk melihat peningkatan langsung.
 Siap untuk mencobanya? Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk detail dan dukungan lebih lanjut. Selamat membuat kode!
 ## Bagian FAQ
-**1. Bagaimana cara menangani file PDF besar dengan Aspose.PDF?**
+
+**1. Bagaimana cara menangani file PDF besar dengan Aspose.PDF?**  
 Pastikan alokasi memori memadai dan pertimbangkan pemrosesan dalam potongan jika berlaku.
-**2. Bisakah Aspose.PDF mengganti teks di beberapa dokumen secara bersamaan?**
+
+**2. Bisakah Aspose.PDF mengganti teks di beberapa dokumen secara bersamaan?**  
 Ya, lakukan loop melalui direktori PDF dan terapkan `ReplaceText` metode untuk setiap berkas secara terprogram.
-**3. Apakah ada batasan berapa banyak teks yang dapat diganti dalam satu operasi?**
+
+**3. Apakah ada batasan berapa banyak teks yang dapat diganti dalam satu operasi?**  
 Tidak ada batasan yang jelas, tetapi kinerjanya dapat bervariasi berdasarkan ukuran dokumen dan kemampuan sistem.
-**4. Bagaimana jika saya perlu mengganti teks dengan format yang utuh?**
+
+**4. Bagaimana jika saya perlu mengganti teks dengan format yang utuh?**  
 Aspose.PDF mempertahankan format yang ada selama penggantian, memastikan integritas dokumen tetap tidak berubah.
-**5. Bagaimana cara memecahkan masalah kesalahan dalam tugas penggantian teks?**
+
+**5. Bagaimana cara memecahkan masalah kesalahan dalam tugas penggantian teks?**  
 Konsultasikan dengan Aspose [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk panduan dan memeriksa logika kode dan jalur file Anda secara menyeluruh.
+
 ## Sumber daya
 - **Dokumentasi:** Jelajahi lebih lanjut kemampuan Aspose.PDF di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/).
 - **Unduh:** Akses rilis terbaru di [Halaman Rilis PDF Aspose](https://releases.aspose.com/pdf/net/).

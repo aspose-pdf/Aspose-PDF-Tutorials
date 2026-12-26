@@ -134,16 +134,22 @@ Podczas pracy z plikiem Aspose.PDF należy wziąć pod uwagę następujące wska
 ## Wniosek
 Opanowując funkcje ładowania, wyszukiwania i adnotacji Aspose.PDF .NET, możesz udoskonalić swoje przepływy pracy zarządzania dokumentami. Wdróż te funkcje w swoich projektach już dziś, aby zapewnić bezproblemową manipulację plikami PDF. Aby poznać bardziej zaawansowane techniki, zapoznaj się z [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/).
 ## Sekcja FAQ
-**1. Jak rozpocząć pracę z Aspose.PDF dla .NET?**
-   - Zainstaluj Aspose.PDF za pomocą NuGet i zainicjuj go w swoim projekcie.
-**2. Czy mogę wyszukiwać w wielu ciągach tekstowych jednocześnie?**
-   - Tak, utwórz wiele `TextFragmentAbsorber` wystąpień dla każdego ciągu.
-**3. Czy można stosować inne adnotacje oprócz przekreśleń?**
-   - Oczywiście! Aspose.PDF obsługuje różne typy adnotacji, takie jak wyróżnienia i podkreślenia.
-**4. Co zrobić, jeśli mój dokument PDF nie ładuje się prawidłowo?**
-   - Sprawdź ścieżkę pliku, upewnij się, że środowisko ma uprawnienia odczytu i sprawdź, czy wszystkie pliki nie są uszkodzone.
-**5. Jak mogę zoptymalizować wydajność podczas przetwarzania dużych plików PDF?**
-   - Przetwarzaj w blokach, wykorzystuj programowanie asynchroniczne i zarządzaj pamięcią poprzez odpowiednie usuwanie obiektów.
+
+**1. Jak rozpocząć pracę z Aspose.PDF dla .NET?**  
+Zainstaluj Aspose.PDF za pomocą NuGet i zainicjuj go w swoim projekcie.
+
+**2. Czy mogę wyszukiwać w wielu ciągach tekstowych jednocześnie?**  
+Tak, utwórz wiele `TextFragmentAbsorber` wystąpień dla każdego ciągu.
+
+**3. Czy można stosować inne adnotacje oprócz przekreśleń?**  
+Oczywiście! Aspose.PDF obsługuje różne typy adnotacji, takie jak wyróżnienia i podkreślenia.
+
+**4. Co zrobić, jeśli mój dokument PDF nie ładuje się prawidłowo?**  
+Sprawdź ścieżkę pliku, upewnij się, że środowisko ma uprawnienia odczytu i sprawdź, czy wszystkie pliki nie są uszkodzone.
+
+**5. Jak mogę zoptymalizować wydajność podczas przetwarzania dużych plików PDF?**  
+Przetwarzaj w blokach, wykorzystuj programowanie asynchroniczne i zarządzaj pamięcią poprzez odpowiednie usuwanie obiektów.
+
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Pobierz Aspose.PDF](https://releases.aspose.com/pdf/net/)

@@ -116,16 +116,22 @@ Bây giờ bạn đã học cách cấu hình và in PDF bằng Aspose.PDF cho J
 ### Các bước tiếp theo
 Khám phá thêm nhiều tính năng của Aspose.PDF bằng cách tìm hiểu sâu hơn [tài liệu chính thức](https://reference.aspose.com/pdf/java/). Hãy cân nhắc tích hợp chức năng này với các thành phần khác trong dự án của bạn để tự động hóa và hợp lý hóa quy trình hơn nữa.
 ## Phần Câu hỏi thường gặp
-**1. Tôi có thể in nhiều tệp PDF cùng một lúc không?**
+
+**1. Tôi có thể in nhiều tệp PDF cùng một lúc không?**  
 Có, bạn có thể lặp qua một tập hợp các tệp và áp dụng cùng một `PdfViewer` thiết lập để xử lý hàng loạt.
-**2. Nếu tài liệu của tôi không in đúng cách thì sao?**
+
+**2. Nếu tài liệu của tôi không in đúng cách thì sao?**  
 Đảm bảo rằng tất cả các thiết lập cấu hình như tự động thay đổi kích thước và tự động xoay đều được thiết lập theo nhu cầu của bạn.
-**3. Tôi phải xử lý các kích cỡ giấy khác nhau như thế nào?**
+
+**3. Tôi phải xử lý các kích cỡ giấy khác nhau như thế nào?**  
 Biến đổi `PageFormat` cấu hình trong thiết lập PrinterJob của bạn để phù hợp với nhiều kích thước giấy khác nhau.
-**4. Aspose.PDF cho Java có phù hợp với các ứng dụng doanh nghiệp không?**
+
+**4. Aspose.PDF cho Java có phù hợp với các ứng dụng doanh nghiệp không?**  
 Chắc chắn rồi, nó đủ mạnh mẽ để sử dụng trong môi trường doanh nghiệp quy mô lớn với các tối ưu hóa phù hợp.
-**5. Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**
+
+**5. Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**  
 Kiểm tra [Kho lưu trữ GitHub của Aspose](https://github.com/aspose-pdf/Java) để có thêm các mẫu mã và trường hợp sử dụng.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá đầy đủ các khả năng tại [Tài liệu Aspose](https://reference.aspose.com/pdf/java/).
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/pdf/java/).

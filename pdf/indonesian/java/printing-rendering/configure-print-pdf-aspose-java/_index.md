@@ -116,16 +116,22 @@ Anda kini telah mempelajari cara mengonfigurasi dan mencetak PDF menggunakan Asp
 ### Langkah Berikutnya
 Jelajahi lebih banyak fitur Aspose.PDF dengan menyelami [dokumentasi resmi](https://reference.aspose.com/pdf/java/)Pertimbangkan untuk mengintegrasikan fungsionalitas ini dengan komponen lain dalam proyek Anda untuk lebih mengotomatiskan dan menyederhanakan proses.
 ## Bagian FAQ
-**1. Bisakah saya mencetak beberapa file PDF sekaligus?**
+
+**1. Bisakah saya mencetak beberapa file PDF sekaligus?**  
 Ya, Anda dapat mengulang koleksi file dan menerapkan hal yang sama `PdfViewer` pengaturan untuk pemrosesan batch.
-**2. Bagaimana jika dokumen saya tidak tercetak dengan benar?**
+
+**2. Bagaimana jika dokumen saya tidak tercetak dengan benar?**  
 Pastikan semua pengaturan konfigurasi seperti ubah ukuran otomatis dan putar otomatis ditetapkan sesuai kebutuhan Anda.
-**3. Bagaimana cara menangani ukuran kertas yang berbeda?**
+
+**3. Bagaimana cara menangani ukuran kertas yang berbeda?**  
 Memodifikasi `PageFormat` konfigurasi dalam pengaturan PrinterJob Anda untuk mengakomodasi berbagai dimensi kertas.
-**4. Apakah Aspose.PDF untuk Java cocok untuk aplikasi perusahaan?**
+
+**4. Apakah Aspose.PDF untuk Java cocok untuk aplikasi perusahaan?**  
 Tentu saja, cukup tangguh untuk digunakan dalam lingkungan perusahaan berskala besar dengan pengoptimalan yang tepat.
-**5. Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**
+
+**5. Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**  
 Memeriksa [Repositori GitHub Aspose](https://github.com/aspose-pdf/Java) untuk contoh kode tambahan dan kasus penggunaan.
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi kemampuan penuh di [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/).
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/pdf/java/).

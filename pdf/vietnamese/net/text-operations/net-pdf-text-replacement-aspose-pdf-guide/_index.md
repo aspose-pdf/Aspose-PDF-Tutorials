@@ -130,16 +130,22 @@ Bây giờ bạn đã thành thạo nghệ thuật thay thế văn bản trong t
 - Tích hợp chức năng này vào các dự án hiện tại của bạn để thấy được sự cải thiện ngay lập tức.
 Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để biết thêm chi tiết và hỗ trợ. Chúc bạn viết mã vui vẻ!
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**
+
+**1. Làm thế nào để xử lý các tệp PDF lớn bằng Aspose.PDF?**  
 Đảm bảo phân bổ bộ nhớ đầy đủ và cân nhắc xử lý theo từng phần nếu có thể.
-**2. Aspose.PDF có thể thay thế văn bản trên nhiều tài liệu cùng lúc không?**
+
+**2. Aspose.PDF có thể thay thế văn bản trên nhiều tài liệu cùng lúc không?**  
 Có, lặp qua một thư mục PDF và áp dụng `ReplaceText` phương pháp lập trình cho từng tập tin.
-**3. Có giới hạn về số lượng văn bản có thể thay thế trong một thao tác không?**
+
+**3. Có giới hạn về số lượng văn bản có thể thay thế trong một thao tác không?**  
 Không có giới hạn rõ ràng, nhưng hiệu suất có thể thay đổi tùy theo kích thước tài liệu và khả năng của hệ thống.
-**4. Tôi phải làm sao nếu cần thay thế văn bản với định dạng nguyên vẹn?**
+
+**4. Tôi phải làm sao nếu cần thay thế văn bản với định dạng nguyên vẹn?**  
 Aspose.PDF giữ nguyên định dạng hiện có trong quá trình thay thế, đảm bảo tính toàn vẹn của tài liệu không thay đổi.
-**5. Làm thế nào để khắc phục lỗi trong tác vụ thay thế văn bản?**
+
+**5. Làm thế nào để khắc phục lỗi trong tác vụ thay thế văn bản?**  
 Tham khảo Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/pdf/10) để được hướng dẫn và kiểm tra kỹ logic mã và đường dẫn tệp của bạn.
+
 ## Tài nguyên
 - **Tài liệu:** Khám phá thêm các khả năng của Aspose.PDF tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/).
 - **Tải xuống:** Truy cập các bản phát hành mới nhất trên [Trang phát hành PDF của Aspose](https://releases.aspose.com/pdf/net/).

@@ -120,16 +120,21 @@ Sau khi làm theo hướng dẫn này, bạn đã học cách xóa các trang c�
 Sẵn sàng thực hiện bước tiếp theo? Hãy khám phá sâu hơn bằng cách khám phá [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/) để biết thêm các chủ đề nâng cao!
 
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để đảm bảo ứng dụng của tôi xử lý các tệp PDF lớn một cách hiệu quả?**
-   - Áp dụng các biện pháp tiết kiệm bộ nhớ và chỉ tải những trang cần thiết vào bộ nhớ.
-**2. Tôi có thể xóa nhiều trang cùng lúc bằng Aspose.PDF cho .NET không?**
-   - Có, lặp qua danh sách các số trang và gọi `Delete()` trên mỗi cái.
-**3. Tôi phải làm gì nếu đường dẫn tệp PDF không đúng?**
-   - Xác thực đường dẫn của bạn và xử lý các ngoại lệ để tránh lỗi thời gian chạy.
-**4. Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác như cơ sở dữ liệu hoặc dịch vụ web?**
-   - Sử dụng chức năng xuất và nhập mạnh mẽ của thư viện để tương tác.
-**5. Tôi có thể tìm ví dụ về thao tác PDF nâng cao bằng Aspose.PDF ở đâu?**
-   - Hãy xem của chúng tôi [Kho lưu trữ GitHub Aspose.PDF](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) để biết mẫu mã chi tiết.
+
+**1. Làm thế nào để đảm bảo ứng dụng của tôi xử lý các tệp PDF lớn một cách hiệu quả?**  
+Áp dụng các biện pháp tiết kiệm bộ nhớ và chỉ tải những trang cần thiết vào bộ nhớ.
+
+**2. Tôi có thể xóa nhiều trang cùng lúc bằng Aspose.PDF cho .NET không?**  
+Có, lặp qua danh sách các số trang và gọi `Delete()` trên mỗi cái.
+
+**3. Tôi phải làm gì nếu đường dẫn tệp PDF không đúng?**  
+Xác thực đường dẫn của bạn và xử lý các ngoại lệ để tránh lỗi thời gian chạy.
+
+**4. Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác như cơ sở dữ liệu hoặc dịch vụ web?**  
+Sử dụng chức năng xuất và nhập mạnh mẽ của thư viện để tương tác.
+
+**5. Tôi có thể tìm ví dụ về thao tác PDF nâng cao bằng Aspose.PDF ở đâu?**  
+Hãy xem của chúng tôi [Kho lưu trữ GitHub Aspose.PDF](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) để biết mẫu mã chi tiết.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/net/)

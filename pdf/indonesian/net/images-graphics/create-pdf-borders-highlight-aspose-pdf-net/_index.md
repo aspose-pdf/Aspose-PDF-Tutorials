@@ -130,16 +130,22 @@ Saat menangani dokumen besar, penting untuk mengoptimalkan kinerja:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengekstrak dan menyorot paragraf dalam dokumen PDF menggunakan Aspose.PDF .NET. Teknik ini dapat meningkatkan daya tarik visual dan keterbacaan dokumen Anda secara signifikan. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur-fitur canggih lainnya yang ditawarkan oleh Aspose.PDF, seperti ekstraksi teks atau konversi dokumen.
 Langkah selanjutnya termasuk bereksperimen dengan berbagai pilihan gaya untuk batas atau mengintegrasikan fitur ini ke dalam alur kerja aplikasi yang lebih besar.
 ## Bagian FAQ
-**Q1: Dapatkah saya mengekstrak paragraf dari beberapa halaman?**
+
+**Q1: Dapatkah saya mengekstrak paragraf dari beberapa halaman?**  
 A1: Ya, ulangi lagi `doc.Pages` koleksi dan terapkan logika yang sama ke setiap halaman.
-**Q2: Bagaimana cara mengubah warna batas secara dinamis?**
+
+**Q2: Bagaimana cara mengubah warna batas secara dinamis?**  
 A2: Ubah nilai RGB di `SetRGBColorStroke` pemanggilan metode sesuai kebutuhan.
-**Q3: Apakah ada cara untuk mengotomatiskan proses ini untuk dokumen batch?**
+
+**Q3: Apakah ada cara untuk mengotomatiskan proses ini untuk dokumen batch?**  
 A3: Ya, terapkan loop yang memproses beberapa file PDF dalam satu direktori.
-**Q4: Bagaimana jika saya menemukan kesalahan selama pemrosesan?**
+
+**Q4: Bagaimana jika saya menemukan kesalahan selama pemrosesan?**  
 A4: Pastikan jalur file Anda benar dan periksa dokumentasi penanganan pengecualian Aspose.PDF untuk jenis kesalahan tertentu.
-**Q5: Bisakah metode ini diintegrasikan dengan sistem lain?**
+
+**Q5: Bisakah metode ini diintegrasikan dengan sistem lain?**  
 A5: Tentu saja. Anda dapat mengekspor PDF yang dimodifikasi atau mengintegrasikannya ke dalam aplikasi web, alat pelaporan, atau sistem manajemen dokumen.
+
 ## Kata Kunci
 - Aspose.PDF .NET
 - Sorot paragraf dalam PDF

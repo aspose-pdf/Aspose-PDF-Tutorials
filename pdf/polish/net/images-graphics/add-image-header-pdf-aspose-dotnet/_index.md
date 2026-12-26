@@ -98,16 +98,22 @@ Podczas pracy z plikiem Aspose.PDF należy wziąć pod uwagę następujące wska
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak dodać nagłówek obrazu do każdej strony pliku PDF za pomocą Aspose.PDF dla .NET. Ta funkcja jest nieoceniona dla brandingu i spójnej organizacji dokumentów. Aby uzyskać dalsze informacje, rozważ zanurzenie się w innych funkcjonalnościach oferowanych przez Aspose.PDF, takich jak znakowanie wodne lub scalanie plików PDF.
 Gotowy do rozpoczęcia wdrażania? Pobierz bibliotekę już dziś i eksperymentuj z dodawaniem niestandardowych nagłówków do plików PDF!
 ## Sekcja FAQ
-**P1: Jak zainstalować Aspose.PDF dla platformy .NET?**
+
+**P1: Jak zainstalować Aspose.PDF dla platformy .NET?**  
 A1: Zainstaluj za pomocą Menedżera pakietów NuGet przy użyciu `Install-Package Aspose.PDF` lub poprzez .NET CLI.
-**P2: Czy mogę dodać inne obrazy niż logo jako nagłówki?**
+
+**P2: Czy mogę dodać inne obrazy niż logo jako nagłówki?**  
 A2: Tak, można użyć dowolnego obrazu. Upewnij się, że ma odpowiedni rozmiar i jest odpowiednio pozycjonowany.
-**P3: Jakie formaty plików obsługuje Aspose.PDF w przypadku obrazów w nagłówkach?**
+
+**P3: Jakie formaty plików obsługuje Aspose.PDF w przypadku obrazów w nagłówkach?**  
 A3: Obsługiwane są popularne formaty obrazów, takie jak JPEG i PNG.
-**P4: Jak rozwiązać problem, jeśli nagłówek się nie wyświetla?**
+
+**P4: Jak rozwiązać problem, jeśli nagłówek się nie wyświetla?**  
 A4: Sprawdź ścieżkę do obrazu i upewnij się, że zasoby są prawidłowo zwalniane.
-**P5: Czy istnieją jakieś wymagania licencyjne dotyczące korzystania z Aspose.PDF?**
+
+**P5: Czy istnieją jakieś wymagania licencyjne dotyczące korzystania z Aspose.PDF?**  
 A5: Dostępna jest bezpłatna wersja próbna. Rozważ zakup licencji do użytku komercyjnego.
+
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)
 - **Pobierać:** [Wydania Aspose.PDF](https://releases.aspose.com/pdf/net/)

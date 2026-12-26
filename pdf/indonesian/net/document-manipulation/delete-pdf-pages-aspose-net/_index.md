@@ -120,16 +120,21 @@ Setelah mengikuti tutorial ini, Anda telah mempelajari cara menghapus halaman te
 Siap untuk melangkah ke tahap selanjutnya? Pelajari lebih dalam dengan menjelajahi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/) untuk topik yang lebih mendalam!
 
 ## Bagian FAQ
-**1. Bagaimana cara memastikan aplikasi saya menangani berkas PDF berukuran besar secara efisien?**
-   - Terapkan praktik hemat memori dan muat hanya halaman yang diperlukan ke dalam memori.
-**2. Dapatkah saya menghapus beberapa halaman sekaligus menggunakan Aspose.PDF untuk .NET?**
-   - Ya, ulangi daftar nomor halaman dan panggil `Delete()` pada masing-masingnya.
-**3. Apa yang harus saya lakukan jika jalur file PDF salah?**
-   - Validasi jalur Anda dan tangani pengecualian untuk menghindari kesalahan runtime.
-**4. Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain seperti basis data atau layanan web?**
-   - Gunakan fungsi ekspor dan impor perpustakaan yang tangguh untuk interaksi.
-**5. Di mana saya dapat menemukan contoh manipulasi PDF tingkat lanjut menggunakan Aspose.PDF?**
-   - Lihat kami [Repositori GitHub Aspose.PDF](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) untuk contoh kode terperinci.
+
+**1. Bagaimana cara memastikan aplikasi saya menangani berkas PDF berukuran besar secara efisien?**  
+Terapkan praktik hemat memori dan muat hanya halaman yang diperlukan ke dalam memori.
+
+**2. Dapatkah saya menghapus beberapa halaman sekaligus menggunakan Aspose.PDF untuk .NET?**  
+Ya, ulangi daftar nomor halaman dan panggil `Delete()` pada masing-masingnya.
+
+**3. Apa yang harus saya lakukan jika jalur file PDF salah?**  
+Validasi jalur Anda dan tangani pengecualian untuk menghindari kesalahan runtime.
+
+**4. Bagaimana cara mengintegrasikan Aspose.PDF dengan sistem lain seperti basis data atau layanan web?**  
+Gunakan fungsi ekspor dan impor perpustakaan yang tangguh untuk interaksi.
+
+**5. Di mana saya dapat menemukan contoh manipulasi PDF tingkat lanjut menggunakan Aspose.PDF?**  
+Lihat kami [Repositori GitHub Aspose.PDF](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) untuk contoh kode terperinci.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)

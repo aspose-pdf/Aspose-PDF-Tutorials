@@ -120,16 +120,21 @@ Ebből az oktatóanyagból megtanultad, hogyan törölhetsz bizonyos oldalakat P
 Készen állsz a következő lépésre? Merülj el mélyebben, és fedezd fel a… [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/) haladóbb témákhoz!
 
 ## GYIK szekció
-**1. Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy PDF-fájlokat?**
-   - Alkalmazzon memóriahatékony gyakorlatokat, és csak a szükséges oldalakat töltse be a memóriába.
-**2. Törölhetek egyszerre több oldalt az Aspose.PDF for .NET használatával?**
-   - Igen, ismételje meg az oldalszámok listáját, és hívja fel `Delete()` mindegyiken.
-**3. Mit tegyek, ha a PDF fájl elérési útja helytelen?**
-   - Érvényesítse az elérési utakat és kezelje a kivételeket a futásidejű hibák elkerülése érdekében.
-**4. Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel, például adatbázisokkal vagy webszolgáltatásokkal?**
-   - Használja a könyvtár robusztus exportálási és importálási funkcióit az interakcióhoz.
-**5. Hol találok példákat a PDF-szerkesztés haladó verzióira az Aspose.PDF használatával?**
-   - Nézze meg a mi [Aspose.PDF GitHub repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) részletes kódpéldákért.
+
+**1. Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy PDF-fájlokat?**  
+Alkalmazzon memóriahatékony gyakorlatokat, és csak a szükséges oldalakat töltse be a memóriába.
+
+**2. Törölhetek egyszerre több oldalt az Aspose.PDF for .NET használatával?**  
+Igen, ismételje meg az oldalszámok listáját, és hívja fel `Delete()` mindegyiken.
+
+**3. Mit tegyek, ha a PDF fájl elérési útja helytelen?**  
+Érvényesítse az elérési utakat és kezelje a kivételeket a futásidejű hibák elkerülése érdekében.
+
+**4. Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel, például adatbázisokkal vagy webszolgáltatásokkal?**  
+Használja a könyvtár robusztus exportálási és importálási funkcióit az interakcióhoz.
+
+**5. Hol találok példákat a PDF-szerkesztés haladó verzióira az Aspose.PDF használatával?**  
+Nézze meg a mi [Aspose.PDF GitHub repository](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) részletes kódpéldákért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -98,16 +98,22 @@ Ao trabalhar com Aspose.PDF, considere estas dicas:
 Seguindo este guia, você aprendeu a adicionar um cabeçalho de imagem a cada página de um PDF usando o Aspose.PDF para .NET. Esse recurso é essencial para personalizar e organizar seus documentos de forma consistente. Para explorar mais a fundo, considere explorar outras funcionalidades oferecidas pelo Aspose.PDF, como marca d'água ou mesclagem de PDFs.
 Pronto para começar a implementar? Baixe a biblioteca hoje mesmo e experimente adicionar cabeçalhos personalizados aos seus PDFs!
 ## Seção de perguntas frequentes
-**T1: Como instalo o Aspose.PDF para .NET?**
-A1: Instalar via Gerenciador de Pacotes NuGet usando `Install-Package Aspose.PDF` ou através do .NET CLI.
-**P2: Posso adicionar imagens além de logotipos como cabeçalhos?**
-R2: Sim, qualquer imagem pode ser usada. Certifique-se de que ela esteja no tamanho e no posicionamento adequados.
-**Q3: Quais formatos de arquivo o Aspose.PDF suporta para imagens em cabeçalhos?**
-R3: Formatos de imagem comuns como JPEG e PNG são suportados.
-**P4: Como faço para solucionar problemas se o cabeçalho não aparece?**
-A4: Verifique o caminho da sua imagem e garanta que os recursos sejam liberados corretamente.
-**P5: Há algum requisito de licenciamento para usar o Aspose.PDF?**
-R5: Um teste gratuito está disponível. Considere adquirir uma licença para uso comercial.
+
+**Como instalo o Aspose.PDF para .NET?**  
+Instalar via Gerenciador de Pacotes NuGet usando `Install-Package Aspose.PDF` ou através do .NET CLI.
+
+**Posso adicionar imagens além de logotipos como cabeçalhos?**  
+Sim, qualquer imagem pode ser usada. Certifique-se de que ela esteja no tamanho e no posicionamento adequados.
+
+**Quais formatos de arquivo o Aspose.PDF suporta para imagens em cabeçalhos?**  
+Formatos de imagem comuns como JPEG e PNG são suportados.
+
+**Como faço para solucionar problemas se o cabeçalho não aparece?**  
+Verifique o caminho da sua imagem e garanta que os recursos sejam liberados corretamente.
+
+**Há algum requisito de licenciamento para usar o Aspose.PDF?**  
+Um teste gratuito está disponível. Considere adquirir uma licença para uso comercial.
+
 ## Recursos
 - **Documentação:** [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Download:** [Lançamentos do Aspose.PDF](https://releases.aspose.com/pdf/net/)

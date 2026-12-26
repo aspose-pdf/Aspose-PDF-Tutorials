@@ -130,16 +130,22 @@ Du har nu bemästrat konsten att ersätta text i PDF-filer med hjälp av Aspose.
 - Integrera den här funktionen i dina befintliga projekt för att se omedelbara förbättringar.
 Redo att prova det? Gå till [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för mer information och support. Lycka till med kodningen!
 ## FAQ-sektion
-**1. Hur hanterar jag stora PDF-filer med Aspose.PDF?**
+
+**1. Hur hanterar jag stora PDF-filer med Aspose.PDF?**  
 Säkerställ tillräcklig minnesallokering och överväg bearbetning i block om tillämpligt.
-**2. Kan Aspose.PDF ersätta text i flera dokument samtidigt?**
+
+**2. Kan Aspose.PDF ersätta text i flera dokument samtidigt?**  
 Ja, gå igenom en katalog med PDF-filer och tillämpa `ReplaceText` metod till varje fil programmatiskt.
-**3. Finns det en gräns för hur mycket text som kan ersättas i en operation?**
+
+**3. Finns det en gräns för hur mycket text som kan ersättas i en operation?**  
 Det finns ingen uttrycklig gräns, men prestandan kan variera beroende på dokumentstorlek och systemkapacitet.
-**4. Vad händer om jag behöver ersätta text med intakt formatering?**
+
+**4. Vad händer om jag behöver ersätta text med intakt formatering?**  
 Aspose.PDF bevarar befintlig formatering under ersättningar, vilket säkerställer att dokumentets integritet förblir oförändrad.
-**5. Hur felsöker jag fel i textersättningsuppgifter?**
+
+**5. Hur felsöker jag fel i textersättningsuppgifter?**  
 Konsultera Asposes [supportforum](https://forum.aspose.com/c/pdf/10) för vägledning och kontrollera din kodlogik och filsökvägar noggrant.
+
 ## Resurser
 - **Dokumentation:** Utforska ytterligare funktioner i Aspose.PDF på [Aspose-dokumentation](https://reference.aspose.com/pdf/net/).
 - **Ladda ner:** Få tillgång till de senaste utgåvorna på [Aspose PDF-versionssida](https://releases.aspose.com/pdf/net/).

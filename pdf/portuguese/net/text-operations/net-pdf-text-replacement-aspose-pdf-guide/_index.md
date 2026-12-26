@@ -130,16 +130,22 @@ Agora você domina a arte de substituir texto em arquivos PDF usando o Aspose.PD
 - Integre esta funcionalidade aos seus projetos existentes para ver melhorias imediatas.
 Pronto para experimentar? Vá para o [Documentação Aspose](https://reference.aspose.com/pdf/net/) para mais detalhes e suporte. Boa programação!
 ## Seção de perguntas frequentes
-**1. Como lidar com arquivos PDF grandes com o Aspose.PDF?**
+
+**1. Como lidar com arquivos PDF grandes com o Aspose.PDF?**  
 Garanta alocação de memória adequada e considere o processamento em partes, se aplicável.
-**2. O Aspose.PDF pode substituir texto em vários documentos simultaneamente?**
+
+**2. O Aspose.PDF pode substituir texto em vários documentos simultaneamente?**  
 Sim, faça um loop em um diretório de PDFs e aplique o `ReplaceText` método para cada arquivo programaticamente.
-**3. Existe um limite para a quantidade de texto que pode ser substituída em uma operação?**
+
+**3. Existe um limite para a quantidade de texto que pode ser substituída em uma operação?**  
 Não há limite explícito, mas o desempenho pode variar de acordo com o tamanho do documento e os recursos do sistema.
-**4. E se eu precisar substituir o texto com a formatação intacta?**
+
+**4. E se eu precisar substituir o texto com a formatação intacta?**  
 O Aspose.PDF preserva a formatação existente durante as substituições, garantindo que a integridade do documento permaneça inalterada.
-**5. Como soluciono erros em tarefas de substituição de texto?**
+
+**5. Como soluciono erros em tarefas de substituição de texto?**  
 Consulte a Aspose's [fórum de suporte](https://forum.aspose.com/c/pdf/10) para orientação e verifique cuidadosamente a lógica do seu código e os caminhos dos arquivos.
+
 ## Recursos
 - **Documentação:** Explore outros recursos do Aspose.PDF em [Documentação Aspose](https://reference.aspose.com/pdf/net/).
 - **Download:** Acesse os últimos lançamentos no [Página de lançamentos do Aspose PDF](https://releases.aspose.com/pdf/net/).

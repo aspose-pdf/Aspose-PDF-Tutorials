@@ -98,16 +98,22 @@ Az Aspose.PDF használatakor vegye figyelembe a következő tippeket:
 Az útmutató követésével megtanultad, hogyan adhatsz hozzá képfejlécet egy PDF minden oldalához az Aspose.PDF for .NET segítségével. Ez a funkció felbecsülhetetlen értékű a dokumentumok egységes arculatának kialakításához és rendszerezéséhez. További információkért érdemes lehet megfontolni az Aspose.PDF által kínált egyéb funkciókat, például a vízjelezést vagy a PDF-ek egyesítését.
 Készen állsz a megvalósításra? Töltsd le még ma a könyvtárat, és kísérletezz egyéni fejlécek hozzáadásával PDF-jeidhez!
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-V1: Telepítés a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.PDF` vagy a .NET parancssori felületen keresztül.
-**2. kérdés: Hozzáadhatok logókon kívül más képeket is fejlécként?**
-A2: Igen, bármilyen kép használható. Győződjön meg róla, hogy megfelelő méretű és elhelyezkedésű.
-**3. kérdés: Milyen fájlformátumokat támogat az Aspose.PDF a fejlécekben található képek esetében?**
-A3: Az olyan elterjedt képformátumok, mint a JPEG és a PNG, támogatottak.
-**4. kérdés: Hogyan oldjam meg a problémát, ha a fejléc nem jelenik meg?**
-A4: Ellenőrizze a kép elérési útját, és győződjön meg arról, hogy az erőforrások megfelelően vannak felszabadítva.
-**5. kérdés: Vannak-e licenckövetelmények az Aspose.PDF használatához?**
-V5: Ingyenes próbaverzió érhető el. Kereskedelmi célú felhasználáshoz érdemes lehet licencet vásárolni.
+
+**1. kérdés: Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Telepítés a NuGet csomagkezelőn keresztül a következővel: `Install-Package Aspose.PDF` vagy a .NET parancssori felületen keresztül.
+
+**2. kérdés: Hozzáadhatok logókon kívül más képeket is fejlécként?**  
+Igen, bármilyen kép használható. Győződjön meg róla, hogy megfelelő méretű és elhelyezkedésű.
+
+**3. kérdés: Milyen fájlformátumokat támogat az Aspose.PDF a fejlécekben található képek esetében?**  
+Az olyan elterjedt képformátumok, mint a JPEG és a PNG, támogatottak.
+
+**4. kérdés: Hogyan oldjam meg a problémát, ha a fejléc nem jelenik meg?**  
+Ellenőrizze a kép elérési útját, és győződjön meg arról, hogy az erőforrások megfelelően vannak felszabadítva.
+
+**5. kérdés: Vannak-e licenckövetelmények az Aspose.PDF használatához?**  
+Ingyenes próbaverzió érhető el. Kereskedelmi célú felhasználáshoz érdemes lehet licencet vásárolni.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)
 - **Letöltés:** [Aspose.PDF kiadások](https://releases.aspose.com/pdf/net/)

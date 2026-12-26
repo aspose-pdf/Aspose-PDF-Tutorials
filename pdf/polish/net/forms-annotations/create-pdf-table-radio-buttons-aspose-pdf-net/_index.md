@@ -129,12 +129,16 @@ Podczas pracy z Aspose.PDF dla .NET:
 ## Wniosek
 tym przewodniku nauczysz się, jak tworzyć dokumenty PDF za pomocą Aspose.PDF dla .NET i dostosowywać je za pomocą tabel i przycisków radiowych. Funkcje te zapewniają potężne narzędzia do zwiększania funkcjonalności aplikacji. Kontynuuj eksplorację biblioteki Aspose.PDF, sprawdzając ich [dokumentacja](https://reference.aspose.com/pdf/net/) i eksperymentowanie z bardziej zaawansowanymi funkcjami.
 ## Sekcja FAQ
-**P: Jak rozwiązać problemy z licencją?**
-A: Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję na stronie internetowej Aspose, aby poznać pełną funkcjonalność.
-**P: Czy mogę dodatkowo dostosować wygląd tabel?**
-O: Tak, możesz modyfikować obramowania komórek, kolory i style tekstu według swoich potrzeb.
-**P: Co zrobić, jeśli podczas zapisywania plików PDF pojawi się błąd?**
-A: Upewnij się, że ścieżki do plików są poprawne i sprawdź, czy w katalogu wyjściowym nie występują problemy z uprawnieniami.
+
+**P: Jak rozwiązać problemy z licencją?**  
+Zacznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję na stronie internetowej Aspose, aby poznać pełną funkcjonalność.
+
+**P: Czy mogę dodatkowo dostosować wygląd tabel?**  
+Tak, możesz modyfikować obramowania komórek, kolory i style tekstu według swoich potrzeb.
+
+**P: Co zrobić, jeśli podczas zapisywania plików PDF pojawi się błąd?**  
+Upewnij się, że ścieżki do plików są poprawne i sprawdź, czy w katalogu wyjściowym nie występują problemy z uprawnieniami.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF .NET Referencja](https://reference.aspose.com/pdf/net/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/pdf/net/)

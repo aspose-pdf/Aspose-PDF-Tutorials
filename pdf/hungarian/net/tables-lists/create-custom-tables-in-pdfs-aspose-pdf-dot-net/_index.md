@@ -113,16 +113,22 @@ PDF-ekkel, különösen nagyméretű dokumentumokkal vagy számos táblázattal 
 Most már rendelkezik azzal a tudással, hogy egyéni táblázatokat és szövegkonfigurációkat tartalmazó PDF dokumentumokat hozzon létre az Aspose.PDF for .NET segítségével. Ez a hatékony könyvtár számos dokumentumautomatizálási lehetőséget nyit meg az alkalmazásaiban.
 Az Aspose.PDF további funkcióinak megismeréséhez tekintse meg a következőt: [dokumentáció](https://reference.aspose.com/pdf/net/) és fontolja meg annak integrálását összetettebb projektekbe.
 ## GYIK szekció
-**1. Használhatom az Aspose.PDF for .NET fájlt más programozási nyelvekkel?**
+
+**1. Használhatom az Aspose.PDF for .NET fájlt más programozási nyelvekkel?**  
 Míg az Aspose.PDF elsősorban .NET alkalmazásokat céloz meg, hasonló könyvtárak érhetők el Java, Python és C++ számára is, amelyek összehasonlítható funkciókat kínálnak.
-**2. Hogyan kezelhetem a hosszú szöveges karakterláncokat egy cellában?**
+
+**2. Hogyan kezelhetem a hosszú szöveges karakterláncokat egy cellában?**  
 Nagy szövegeket úgy kezelhet, hogy a cellán belül tördeli őket, vagy több cellára osztja fel őket.
-**3. Mi a legjobb módja a táblázat szegélyeinek testreszabásának?**
+
+**3. Mi a legjobb módja a táblázat szegélyeinek testreszabásának?**  
 Használat `BorderInfo` objektumok, amelyekkel meghatározott stílusokat és vastagságot definiálhat mind az egyes cellákhoz, mind a teljes táblázatokhoz.
-**4. Van-e korlátozás a hozzáadható sorok vagy oszlopok számára?**
+
+**4. Van-e korlátozás a hozzáadható sorok vagy oszlopok számára?**  
 Nincsenek szigorú korlátok, de a teljesítmény rendkívül nagy táblázatok esetén romolhat a memóriakorlátok miatt.
-**5. Hogyan oldhatom meg a gyakori problémákat?**
+
+**5. Hogyan oldhatom meg a gyakori problémákat?**  
 Nézd meg az Aspose-t [támogatási fórum](https://forum.aspose.com/c/pdf/10) megoldásokat keresnek, és kapcsolatba lépnek a közösségükkel, ha problémákba ütköznek.
+
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/pdf/net/)

@@ -144,16 +144,21 @@ Vous maîtrisez la conversion de PDF standard en différents formats PDF/A avec 
 Prêt à mettre en œuvre votre stratégie ? Lancez-vous et commencez à convertir dès aujourd'hui !
 
 ## Section FAQ
-**Q1 : Quels sont les avantages de l’utilisation des formats PDF/A ?**
-R : Les formats PDF/A garantissent la conservation à long terme, l’accessibilité et la conformité aux normes internationales d’archivage numérique.
-**Q2 : Comment gérer les erreurs lors de la conversion ?**
-A : Utiliser `ConvertErrorAction.Delete` pour gérer les erreurs de conversion avec élégance sans interrompre votre processus.
-**Q3 : Aspose.PDF peut-il convertir efficacement de grands volumes de documents ?**
-R : Oui, mais envisagez d’optimiser la gestion des ressources et éventuellement d’utiliser le traitement asynchrone pour les opérations en masse.
-**Q4 : Quelles sont les différences entre les formats PDF/A-1b, PDF/A-2a et PDF/A-3a ?**
-R : Chaque format offre différents niveaux de prise en charge de la transparence, de l’intégration multimédia et des ressources externes.
-**Q5 : Comment joindre des fichiers à un PDF à l’aide d’Aspose.PDF ?**
-A : Utilisez le `FileSpecification` classe pour joindre des fichiers tels que des XML pendant le processus de création de documents.
+
+**Q1: Quels sont les avantages de l’utilisation des formats PDF/A ?**  
+Les formats PDF/A garantissent la conservation à long terme, l’accessibilité et la conformité aux normes internationales d’archivage numérique.
+
+**Q2: Comment gérer les erreurs lors de la conversion ?**  
+Utiliser `ConvertErrorAction.Delete` pour gérer les erreurs de conversion avec élégance sans interrompre votre processus.
+
+**Q3: Aspose.PDF peut-il convertir efficacement de grands volumes de documents ?**  
+Oui, mais envisagez d’optimiser la gestion des ressources et éventuellement d’utiliser le traitement asynchrone pour les opérations en masse.
+
+**Q4: Quelles sont les différences entre les formats PDF/A-1b, PDF/A-2a et PDF/A-3a ?**  
+Chaque format offre différents niveaux de prise en charge de la transparence, de l’intégration multimédia et des ressources externes.
+
+**Q5: Comment joindre des fichiers à un PDF à l’aide d’Aspose.PDF ?**  
+Utilisez le `FileSpecification` classe pour joindre des fichiers tels que des XML pendant le processus de création de documents.
 
 ## Ressources
 - **Documentation**: Explorez plus de détails sur [Référence PDF Java Aspose](https://reference.aspose.com/pdf/java/).

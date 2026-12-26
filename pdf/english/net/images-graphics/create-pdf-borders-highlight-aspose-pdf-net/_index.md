@@ -137,16 +137,22 @@ When dealing with large documents, it's important to optimize performance:
 By following this guide, you've learned how to extract and highlight paragraphs in PDF documents using Aspose.PDF .NET. This technique can significantly enhance the visual appeal and readability of your documents. For further exploration, consider delving into other advanced features offered by Aspose.PDF, such as text extraction or document conversion.
 Next steps include experimenting with different styling options for borders or integrating this feature into a larger application workflow.
 ## FAQ Section
-**Q1: Can I extract paragraphs from multiple pages?**
+
+**Q1: Can I extract paragraphs from multiple pages?**  
 A1: Yes, iterate over the `doc.Pages` collection and apply the same logic to each page.
-**Q2: How do I change border colors dynamically?**
+
+**Q2: How do I change border colors dynamically?**  
 A2: Modify the RGB values in the `SetRGBColorStroke` method call as needed.
-**Q3: Is there a way to automate this process for batch documents?**
+
+**Q3: Is there a way to automate this process for batch documents?**  
 A3: Yes, implement a loop that processes multiple PDF files within a directory.
-**Q4: What if I encounter errors during processing?**
+
+**Q4: What if I encounter errors during processing?**  
 A4: Ensure your file paths are correct and check Aspose.PDF’s exception handling documentation for specific error types.
-**Q5: Can this method be integrated with other systems?**
+
+**Q5: Can this method be integrated with other systems?**  
 A5: Absolutely. You can export the modified PDF or integrate it into web applications, reporting tools, or document management systems.
+
 ## Keywords
 - Aspose.PDF .NET
 - Highlight paragraphs in PDF

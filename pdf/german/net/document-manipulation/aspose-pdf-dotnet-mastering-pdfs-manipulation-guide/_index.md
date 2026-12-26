@@ -134,16 +134,22 @@ Beachten Sie beim Arbeiten mit Aspose.PDF die folgenden Tipps:
 ## Abschluss
 Durch die Beherrschung der Lade-, Such- und Anmerkungsfunktionen von Aspose.PDF .NET können Sie Ihre Dokumentenverwaltungs-Workflows verbessern. Implementieren Sie diese Funktionen noch heute in Ihre Projekte für eine nahtlose PDF-Bearbeitung. Für fortgeschrittenere Techniken erkunden Sie die [Aspose.PDF-Dokumentation](https://reference.aspose.com/pdf/net/).
 ## FAQ-Bereich
-**1. Wie beginne ich mit Aspose.PDF für .NET?**
-   - Installieren Sie Aspose.PDF mit NuGet und initialisieren Sie es in Ihrem Projekt.
-**2. Kann ich nach mehreren Textzeichenfolgen gleichzeitig suchen?**
-   - Ja, mehrere erstellen `TextFragmentAbsorber` Instanzen für jede Zeichenfolge.
-**3. Ist es möglich, neben Durchstreichungen auch andere Anmerkungen anzubringen?**
-   - Absolut! Aspose.PDF unterstützt verschiedene Anmerkungstypen wie Hervorhebungen und Unterstreichungen.
-**4. Was soll ich tun, wenn mein PDF-Dokument nicht richtig geladen wird?**
-   - Überprüfen Sie den Dateipfad, stellen Sie sicher, dass Ihre Umgebung über Leseberechtigungen verfügt, und suchen Sie nach beschädigten Dateien.
-**5. Wie kann ich die Leistung bei der Verarbeitung großer PDFs optimieren?**
-   - Verarbeiten Sie in Blöcken, nutzen Sie asynchrone Programmierung und verwalten Sie den Speicher, indem Sie Objekte entsprechend entsorgen.
+
+**1. Wie beginne ich mit Aspose.PDF für .NET?**  
+Installieren Sie Aspose.PDF mit NuGet und initialisieren Sie es in Ihrem Projekt.
+
+**2. Kann ich nach mehreren Textzeichenfolgen gleichzeitig suchen?**  
+Ja, mehrere erstellen `TextFragmentAbsorber` Instanzen für jede Zeichenfolge.
+
+**3. Ist es möglich, neben Durchstreichungen auch andere Anmerkungen anzubringen?**  
+Absolut! Aspose.PDF unterstützt verschiedene Anmerkungstypen wie Hervorhebungen und Unterstreichungen.
+
+**4. Was soll ich tun, wenn mein PDF-Dokument nicht richtig geladen wird?**  
+Überprüfen Sie den Dateipfad, stellen Sie sicher, dass Ihre Umgebung über Leseberechtigungen verfügt, und suchen Sie nach beschädigten Dateien.
+
+**5. Wie kann ich die Leistung bei der Verarbeitung großer PDFs optimieren?**  
+Verarbeiten Sie in Blöcken, nutzen Sie asynchrone Programmierung und verwalten Sie den Speicher, indem Sie Objekte entsprechend entsorgen.
+
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/net/)
 - [Laden Sie Aspose.PDF herunter](https://releases.aspose.com/pdf/net/)

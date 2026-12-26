@@ -144,16 +144,21 @@ document.save("YOUR_OUTPUT_DIRECTORY/createPDFA3AndAttachXMLFile.pdf");
 準備好實施了嗎？立即開始轉換！
 
 ## 常見問題部分
-**問題 1：使用 PDF/A 格式有什麼好處？**
-答：PDF/A 格式可確保長期保存、可存取且符合數位存檔的國際標準。
-**Q2：如何處理轉換過程中的錯誤？**
-答：使用 `ConvertErrorAction.Delete` 優雅地管理轉換錯誤而無需停止您的進程。
-**Q3：Aspose.PDF 能否有效率地轉換大量文件？**
-答：是的，但請考慮最佳化資源管理，並可能使用非同步處理進行批次操作。
-**問題4：PDF/A-1b、PDF/A-2a、PDF/A-3a 格式有什麼差別？**
-答：每種格式對透明度、多媒體嵌入和外部資源提供不同程度的支援。
-**Q5：如何使用 Aspose.PDF 將文件附加到 PDF？**
-答：利用 `FileSpecification` 類別在文件建立過程中附加 XML 等文件。
+
+**使用 PDF/A 格式有什麼好處？**  
+答: PDF/A 格式可確保長期保存、可存取且符合數位存檔的國際標準。
+
+**如何處理轉換過程中的錯誤？**  
+答: 使用 `ConvertErrorAction.Delete` 優雅地管理轉換錯誤而無需停止您的進程。
+
+**Aspose.PDF 能否有效率地轉換大量文件？**  
+答: 是的，但請考慮最佳化資源管理，並可能使用非同步處理進行批次操作。
+
+**PDF/A-1b、PDF/A-2a、PDF/A-3a 格式有什麼差別？**  
+答: 每種格式對透明度、多媒體嵌入和外部資源提供不同程度的支援。
+
+**如何使用 Aspose.PDF 將文件附加到 PDF？**  
+答: 利用 `FileSpecification` 類別在文件建立過程中附加 XML 等文件。
 
 ## 資源
 - **文件**了解更多詳情 [Aspose PDF Java 參考](https://reference。aspose.com/pdf/java/).

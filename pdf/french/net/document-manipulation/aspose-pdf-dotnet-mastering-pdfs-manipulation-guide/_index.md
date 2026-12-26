@@ -134,16 +134,22 @@ Lorsque vous travaillez avec Aspose.PDF, tenez compte de ces conseils :
 ## Conclusion
 En maîtrisant les fonctionnalités de chargement, de recherche et d'annotation d'Aspose.PDF .NET, vous pouvez optimiser vos flux de travail de gestion documentaire. Implémentez ces fonctionnalités dès aujourd'hui dans vos projets pour une manipulation fluide des PDF. Pour des techniques plus avancées, explorez le [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/).
 ## Section FAQ
-**1. Comment démarrer avec Aspose.PDF pour .NET ?**
-   - Installez Aspose.PDF à l’aide de NuGet et initialisez-le dans votre projet.
-**2. Puis-je rechercher plusieurs chaînes de texte simultanément ?**
-   - Oui, créez-en plusieurs `TextFragmentAbsorber` instances pour chaque chaîne.
-**3. Est-il possible d'appliquer des annotations différentes en plus des barrés ?**
-   - Absolument ! Aspose.PDF prend en charge différents types d'annotations, comme le surlignage et le soulignement.
-**4. Que dois-je faire si mon document PDF ne se charge pas correctement ?**
-   - Vérifiez le chemin du fichier, assurez-vous que votre environnement dispose des autorisations de lecture et recherchez les fichiers corrompus.
-**5. Comment puis-je optimiser les performances lors du traitement de fichiers PDF volumineux ?**
-   - Traitez par morceaux, utilisez la programmation asynchrone et gérez la mémoire en supprimant les objets de manière appropriée.
+
+**1. Comment démarrer avec Aspose.PDF pour .NET ?**  
+Installez Aspose.PDF à l’aide de NuGet et initialisez-le dans votre projet.
+
+**2. Puis-je rechercher plusieurs chaînes de texte simultanément ?**  
+Oui, créez-en plusieurs `TextFragmentAbsorber` instances pour chaque chaîne.
+
+**3. Est-il possible d'appliquer des annotations différentes en plus des barrés ?**  
+Absolument ! Aspose.PDF prend en charge différents types d'annotations, comme le surlignage et le soulignement.
+
+**4. Que dois-je faire si mon document PDF ne se charge pas correctement ?**  
+Vérifiez le chemin du fichier, assurez-vous que votre environnement dispose des autorisations de lecture et recherchez les fichiers corrompus.
+
+**5. Comment puis-je optimiser les performances lors du traitement de fichiers PDF volumineux ?**  
+Traitez par morceaux, utilisez la programmation asynchrone et gérez la mémoire en supprimant les objets de manière appropriée.
+
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Télécharger Aspose.PDF](https://releases.aspose.com/pdf/net/)

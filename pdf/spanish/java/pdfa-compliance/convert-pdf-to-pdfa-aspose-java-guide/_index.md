@@ -144,16 +144,21 @@ Ya domina la conversión de archivos PDF estándar a diversos formatos PDF/A con
 ¿Listo para implementar? ¡Anímate y empieza a convertir hoy mismo!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cuáles son los beneficios de utilizar formatos PDF/A?**
-R: Los formatos PDF/A garantizan la conservación a largo plazo, la accesibilidad y el cumplimiento de los estándares internacionales para el archivo digital.
-**P2: ¿Cómo manejo los errores durante la conversión?**
-A: Uso `ConvertErrorAction.Delete` para gestionar errores de conversión con elegancia sin detener el proceso.
-**P3: ¿Puede Aspose.PDF convertir grandes volúmenes de documentos de manera eficiente?**
-R: Sí, pero considere optimizar la gestión de recursos y posiblemente utilizar el procesamiento asincrónico para operaciones masivas.
-**P4: ¿Cuáles son las diferencias entre los formatos PDF/A-1b, PDF/A-2a y PDF/A-3a?**
-R: Cada formato ofrece diferentes niveles de soporte para transparencia, incrustación multimedia y recursos externos.
-**Q5: ¿Cómo puedo adjuntar archivos a un PDF usando Aspose.PDF?**
-A: Utilice el `FileSpecification` Clase para adjuntar archivos como XML durante el proceso de creación de documentos.
+
+**¿Cuáles son los beneficios de utilizar formatos PDF/A?**  
+Los formatos PDF/A garantizan la conservación a largo plazo, la accesibilidad y el cumplimiento de los estándares internacionales para el archivo digital.
+
+**¿Cómo manejo los errores durante la conversión?**  
+Uso `ConvertErrorAction.Delete` para gestionar errores de conversión con elegancia sin detener el proceso.
+
+**¿Puede Aspose.PDF convertir grandes volúmenes de documentos de manera eficiente?**  
+Sí, pero considere optimizar la gestión de recursos y posiblemente utilizar el procesamiento asincrónico para operaciones masivas.
+
+**¿Cuáles son las diferencias entre los formatos PDF/A-1b, PDF/A-2a y PDF/A-3a?**  
+Cada formato ofrece diferentes niveles de soporte para transparencia, incrustación multimedia y recursos externos.
+
+**¿Cómo puedo adjuntar archivos a un PDF usando Aspose.PDF?**  
+Utilice el `FileSpecification` Clase para adjuntar archivos como XML durante el proceso de creación de documentos.
 
 ## Recursos
 - **Documentación**:Explora más detalles en [Referencia de Java de Aspose PDF](https://reference.aspose.com/pdf/java/).

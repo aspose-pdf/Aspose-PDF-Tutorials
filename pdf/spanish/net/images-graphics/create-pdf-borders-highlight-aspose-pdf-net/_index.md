@@ -130,16 +130,22 @@ Al trabajar con documentos grandes, es importante optimizar el rendimiento:
 Siguiendo esta guía, ha aprendido a extraer y resaltar párrafos en documentos PDF con Aspose.PDF .NET. Esta técnica puede mejorar significativamente el aspecto visual y la legibilidad de sus documentos. Para más información, considere explorar otras funciones avanzadas que ofrece Aspose.PDF, como la extracción de texto o la conversión de documentos.
 Los próximos pasos incluyen experimentar con diferentes opciones de estilo para los bordes o integrar esta función en un flujo de trabajo de aplicación más amplio.
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo extraer párrafos de varias páginas?**
-A1: Sí, iterar sobre el `doc.Pages` colección y aplicar la misma lógica a cada página.
-**P2: ¿Cómo puedo cambiar los colores del borde de forma dinámica?**
-A2: Modificar los valores RGB en el `SetRGBColorStroke` Llamada al método según sea necesario.
-**P3: ¿Hay alguna manera de automatizar este proceso para documentos por lotes?**
-A3: Sí, implemente un bucle que procese múltiples archivos PDF dentro de un directorio.
-**P4: ¿Qué pasa si encuentro errores durante el procesamiento?**
-A4: Asegúrese de que las rutas de sus archivos sean correctas y consulte la documentación de manejo de excepciones de Aspose.PDF para conocer los tipos de errores específicos.
-**Q5: ¿Puede este método integrarse con otros sistemas?**
-A5: Por supuesto. Puedes exportar el PDF modificado o integrarlo en aplicaciones web, herramientas de informes o sistemas de gestión documental.
+
+**¿Puedo extraer párrafos de varias páginas?**  
+A: Sí, iterar sobre el `doc.Pages` colección y aplicar la misma lógica a cada página.
+
+**¿Cómo puedo cambiar los colores del borde de forma dinámica?**  
+A: Modificar los valores RGB en el `SetRGBColorStroke` Llamada al método según sea necesario.
+
+**¿Hay alguna manera de automatizar este proceso para documentos por lotes?**  
+A: Sí, implemente un bucle que procese múltiples archivos PDF dentro de un directorio.
+
+**¿Qué pasa si encuentro errores durante el procesamiento?**  
+A: Asegúrese de que las rutas de sus archivos sean correctas y consulte la documentación de manejo de excepciones de Aspose.PDF para conocer los tipos de errores específicos.
+
+**¿Puede este método integrarse con otros sistemas?**  
+A: Por supuesto. Puedes exportar el PDF modificado o integrarlo en aplicaciones web, herramientas de informes o sistemas de gestión documental.
+
 ## Palabras clave
 - Aspose.PDF .NET
 - Resaltar párrafos en PDF

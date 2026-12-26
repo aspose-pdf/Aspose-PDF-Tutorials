@@ -134,16 +134,22 @@ Saat bekerja dengan Aspose.PDF, pertimbangkan tips berikut:
 ## Kesimpulan
 Dengan menguasai fungsi pemuatan, pencarian, dan anotasi Aspose.PDF .NET, Anda dapat meningkatkan alur kerja manajemen dokumen Anda. Terapkan fitur-fitur ini dalam proyek Anda hari ini untuk manipulasi PDF yang lancar. Untuk teknik yang lebih canggih, jelajahi [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/).
 ## Bagian FAQ
-**1. Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**
-   - Instal Aspose.PDF menggunakan NuGet dan inisialisasi dalam proyek Anda.
-**2. Dapatkah saya mencari beberapa teks sekaligus?**
-   - Ya, buat beberapa `TextFragmentAbsorber` contoh untuk setiap string.
-**3. Apakah mungkin untuk menerapkan anotasi yang berbeda selain coretan?**
-   - Tentu saja! Aspose.PDF mendukung berbagai jenis anotasi seperti sorotan dan garis bawah.
-**4. Apa yang harus saya lakukan jika dokumen PDF saya tidak dimuat dengan benar?**
-   - Verifikasi jalur berkas, pastikan lingkungan Anda memiliki izin baca, dan periksa apakah ada berkas yang rusak.
-**5. Bagaimana cara mengoptimalkan kinerja saat memproses PDF berukuran besar?**
-   - Proses dalam potongan-potongan, manfaatkan pemrograman asinkron, dan kelola memori dengan membuang objek secara tepat.
+
+**1. Bagaimana cara memulai dengan Aspose.PDF untuk .NET?**  
+Instal Aspose.PDF menggunakan NuGet dan inisialisasi dalam proyek Anda.
+
+**2. Dapatkah saya mencari beberapa teks sekaligus?**  
+Ya, buat beberapa `TextFragmentAbsorber` contoh untuk setiap string.
+
+**3. Apakah mungkin untuk menerapkan anotasi yang berbeda selain coretan?**  
+Tentu saja! Aspose.PDF mendukung berbagai jenis anotasi seperti sorotan dan garis bawah.
+
+**4. Apa yang harus saya lakukan jika dokumen PDF saya tidak dimuat dengan benar?**  
+Verifikasi jalur berkas, pastikan lingkungan Anda memiliki izin baca, dan periksa apakah ada berkas yang rusak.
+
+**5. Bagaimana cara mengoptimalkan kinerja saat memproses PDF berukuran besar?**  
+Proses dalam potongan-potongan, manfaatkan pemrograman asinkron, dan kelola memori dengan membuang objek secara tepat.
+
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - [Unduh Aspose.PDF](https://releases.aspose.com/pdf/net/)

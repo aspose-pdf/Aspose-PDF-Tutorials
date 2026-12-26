@@ -98,16 +98,22 @@ Lorsque vous travaillez avec Aspose.PDF, tenez compte de ces conseils :
 En suivant ce guide, vous avez appris à ajouter un en-tête d'image à chaque page d'un PDF avec Aspose.PDF pour .NET. Cette fonctionnalité est précieuse pour valoriser et organiser vos documents de manière cohérente. Pour approfondir votre recherche, n'hésitez pas à explorer d'autres fonctionnalités offertes par Aspose.PDF, comme le filigrane ou la fusion de PDF.
 Prêt à commencer la mise en œuvre ? Téléchargez la bibliothèque dès aujourd'hui et testez l'ajout d'en-têtes personnalisés à vos PDF !
 ## Section FAQ
-**Q1 : Comment installer Aspose.PDF pour .NET ?**
-A1 : Installer via le gestionnaire de packages NuGet en utilisant `Install-Package Aspose.PDF` ou via la CLI .NET.
-**Q2 : Puis-je ajouter des images autres que des logos comme en-têtes ?**
-A2 : Oui, n'importe quelle image peut être utilisée. Assurez-vous qu'elle est correctement dimensionnée et positionnée.
-**Q3 : Quels formats de fichiers Aspose.PDF prend-il en charge pour les images dans les en-têtes ?**
-A3 : Les formats d’image courants tels que JPEG et PNG sont pris en charge.
-**Q4 : Comment résoudre le problème si l’en-tête ne s’affiche pas ?**
-A4 : Vérifiez le chemin de votre image et assurez-vous que les ressources sont libérées correctement.
-**Q5 : Existe-t-il des exigences de licence pour utiliser Aspose.PDF ?**
-A5 : Un essai gratuit est disponible. Envisagez l'achat d'une licence pour une utilisation commerciale.
+
+**Q1: Comment installer Aspose.PDF pour .NET ?**  
+A1: Installer via le gestionnaire de packages NuGet en utilisant `Install-Package Aspose.PDF` ou via la CLI .NET.
+
+**Q2: Puis-je ajouter des images autres que des logos comme en-têtes ?**  
+A2: Oui, n'importe quelle image peut être utilisée. Assurez-vous qu'elle est correctement dimensionnée et positionnée.
+
+**Q3: Quels formats de fichiers Aspose.PDF prend-il en charge pour les images dans les en-têtes ?**  
+A3: Les formats d’image courants tels que JPEG et PNG sont pris en charge.
+
+**Q4: Comment résoudre le problème si l’en-tête ne s’affiche pas ?**  
+A4: Vérifiez le chemin de votre image et assurez-vous que les ressources sont libérées correctement.
+
+**Q5: Existe-t-il des exigences de licence pour utiliser Aspose.PDF ?**  
+A5: Un essai gratuit est disponible. Envisagez l'achat d'une licence pour une utilisation commerciale.
+
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)
 - **Télécharger:** [Versions d'Aspose.PDF](https://releases.aspose.com/pdf/net/)

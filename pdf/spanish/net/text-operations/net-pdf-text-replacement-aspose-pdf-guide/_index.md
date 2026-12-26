@@ -130,16 +130,22 @@ Ya domina el arte de reemplazar texto en archivos PDF con Aspose.PDF para .NET. 
 - Integre esta funcionalidad en sus proyectos existentes para ver mejoras inmediatas.
 ¿Listo para probarlo? Visita [Documentación de Aspose](https://reference.aspose.com/pdf/net/) Para más detalles y soporte. ¡Que disfrutes programando!
 ## Sección de preguntas frecuentes
-**1. ¿Cómo manejo archivos PDF grandes con Aspose.PDF?**
+
+**1. ¿Cómo manejo archivos PDF grandes con Aspose.PDF?**  
 Asegúrese de asignar memoria adecuada y considere procesar en fragmentos si corresponde.
-**2. ¿Puede Aspose.PDF reemplazar texto en varios documentos simultáneamente?**
+
+**2. ¿Puede Aspose.PDF reemplazar texto en varios documentos simultáneamente?**  
 Sí, recorra un directorio de archivos PDF y aplique la `ReplaceText` método a cada archivo programáticamente.
-**3. ¿Existe un límite en la cantidad de texto que se puede reemplazar en una operación?**
+
+**3. ¿Existe un límite en la cantidad de texto que se puede reemplazar en una operación?**  
 No hay un límite explícito, pero el rendimiento puede variar según el tamaño del documento y las capacidades del sistema.
-**4. ¿Qué pasa si necesito reemplazar texto con el formato intacto?**
+
+**4. ¿Qué pasa si necesito reemplazar texto con el formato intacto?**  
 Aspose.PDF conserva el formato existente durante los reemplazos, lo que garantiza que la integridad del documento permanezca inalterada.
-**5. ¿Cómo puedo solucionar errores en las tareas de reemplazo de texto?**
+
+**5. ¿Cómo puedo solucionar errores en las tareas de reemplazo de texto?**  
 Consultar Aspose's [foro de soporte](https://forum.aspose.com/c/pdf/10) para obtener orientación y verificar la lógica de su código y las rutas de archivos a fondo.
+
 ## Recursos
 - **Documentación:** Explore más capacidades de Aspose.PDF en [Documentación de Aspose](https://reference.aspose.com/pdf/net/).
 - **Descargar:** Accede a los últimos lanzamientos en [Página de lanzamientos de PDF de Aspose](https://releases.aspose.com/pdf/net/).

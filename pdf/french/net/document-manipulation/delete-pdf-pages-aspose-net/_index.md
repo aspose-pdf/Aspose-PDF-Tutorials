@@ -120,16 +120,21 @@ Après ce tutoriel, vous avez appris à supprimer des pages spécifiques de PDF 
 Prêt à franchir une nouvelle étape ? Explorez nos [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/) pour des sujets plus avancés !
 
 ## Section FAQ
-**1. Comment puis-je garantir que mon application gère efficacement les fichiers PDF volumineux ?**
-   - Mettez en œuvre des pratiques efficaces en termes de mémoire et chargez uniquement les pages nécessaires en mémoire.
-**2. Puis-je supprimer plusieurs pages à la fois en utilisant Aspose.PDF pour .NET ?**
-   - Oui, parcourez une liste de numéros de page et appelez `Delete()` sur chacun.
-**3. Que dois-je faire si le chemin du fichier PDF est incorrect ?**
-   - Validez vos chemins et gérez les exceptions pour éviter les erreurs d’exécution.
-**4. Comment puis-je intégrer Aspose.PDF avec d’autres systèmes tels que des bases de données ou des services Web ?**
-   - Utilisez les fonctionnalités d'exportation et d'importation robustes de la bibliothèque pour l'interaction.
-**5. Où puis-je trouver des exemples de manipulations PDF avancées à l'aide d'Aspose.PDF ?**
-   - Découvrez notre [Dépôt GitHub Aspose.PDF](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) pour des exemples de code détaillés.
+
+**1. Comment puis-je garantir que mon application gère efficacement les fichiers PDF volumineux ?**  
+Mettez en œuvre des pratiques efficaces en termes de mémoire et chargez uniquement les pages nécessaires en mémoire.
+
+**2. Puis-je supprimer plusieurs pages à la fois en utilisant Aspose.PDF pour .NET ?**  
+Oui, parcourez une liste de numéros de page et appelez `Delete()` sur chacun.
+
+**3. Que dois-je faire si le chemin du fichier PDF est incorrect ?**  
+Validez vos chemins et gérez les exceptions pour éviter les erreurs d’exécution.
+
+**4. Comment puis-je intégrer Aspose.PDF avec d’autres systèmes tels que des bases de données ou des services Web ?**  
+Utilisez les fonctionnalités d'exportation et d'importation robustes de la bibliothèque pour l'interaction.
+
+**5. Où puis-je trouver des exemples de manipulations PDF avancées à l'aide d'Aspose.PDF ?**  
+Découvrez notre [Dépôt GitHub Aspose.PDF](https://github.com/aspose-pdf/Aspose.PDF-for-.NET) pour des exemples de code détaillés.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose.PDF](https://reference.aspose.com/pdf/net/)

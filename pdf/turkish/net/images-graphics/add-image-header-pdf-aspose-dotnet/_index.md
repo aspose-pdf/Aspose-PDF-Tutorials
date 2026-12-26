@@ -98,16 +98,22 @@ Aspose.PDF ile çalışırken şu ipuçlarını göz önünde bulundurun:
 Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak bir PDF'nin her sayfasına bir resim başlığı eklemeyi öğrendiniz. Bu özellik, belgelerinizi tutarlı bir şekilde markalamak ve düzenlemek için paha biçilmezdir. Daha fazla araştırma için filigran ekleme veya PDF'leri birleştirme gibi Aspose.PDF tarafından sunulan diğer işlevlere dalmayı düşünün.
 Uygulamaya başlamaya hazır mısınız? Kütüphaneyi bugün indirin ve PDF'lerinize özel başlıklar eklemeyi deneyin!
 ## SSS Bölümü
-**S1: Aspose.PDF for .NET'i nasıl yüklerim?**
-A1: NuGet Paket Yöneticisi aracılığıyla yükleyin `Install-Package Aspose.PDF` veya .NET CLI aracılığıyla.
-**S2: Logolar dışında başka görselleri de başlık olarak ekleyebilir miyim?**
-A2: Evet, herhangi bir resim kullanılabilir. Uygun boyutta ve konumda olduğundan emin olun.
-**S3: Aspose.PDF başlıklardaki resimler için hangi dosya formatlarını destekler?**
-C3: JPEG ve PNG gibi yaygın resim formatları desteklenmektedir.
-**S4: Başlık görünmüyorsa sorunu nasıl giderebilirim?**
-C4: Görüntü yolunuzu kontrol edin ve kaynakların düzgün bir şekilde serbest bırakıldığından emin olun.
-**S5: Aspose.PDF'i kullanmak için herhangi bir lisanslama gereksinimi var mı?**
-A5: Ücretsiz deneme mevcuttur. Ticari kullanım için bir lisans satın almayı düşünün.
+
+**S1: Aspose.PDF for .NET'i nasıl yüklerim?**  
+NuGet Paket Yöneticisi aracılığıyla yükleyin `Install-Package Aspose.PDF` veya .NET CLI aracılığıyla.
+
+**S2: Logolar dışında başka görselleri de başlık olarak ekleyebilir miyim?**  
+Evet, herhangi bir resim kullanılabilir. Uygun boyutta ve konumda olduğundan emin olun.
+
+**S3: Aspose.PDF başlıklardaki resimler için hangi dosya formatlarını destekler?**  
+JPEG ve PNG gibi yaygın resim formatları desteklenmektedir.
+
+**S4: Başlık görünmüyorsa sorunu nasıl giderebilirim?**  
+Görüntü yolunuzu kontrol edin ve kaynakların düzgün bir şekilde serbest bırakıldığından emin olun.
+
+**S5: Aspose.PDF'i kullanmak için herhangi bir lisanslama gereksinimi var mı?**  
+Ücretsiz deneme mevcuttur. Ticari kullanım için bir lisans satın almayı düşünün.
+
 ## Kaynaklar
 - **Belgeler:** [Aspose.PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)
 - **İndirmek:** [Aspose.PDF Sürümleri](https://releases.aspose.com/pdf/net/)

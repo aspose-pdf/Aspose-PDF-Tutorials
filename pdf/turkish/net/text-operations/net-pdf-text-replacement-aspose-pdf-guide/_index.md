@@ -130,16 +130,22 @@ Artık Aspose.PDF for .NET kullanarak PDF dosyalarındaki metni değiştirme san
 - Anında iyileştirmeler görmek için bu işlevselliği mevcut projelerinize entegre edin.
 Denemeye hazır mısınız? Şuraya gidin: [Aspose belgeleri](https://reference.aspose.com/pdf/net/) daha fazla ayrıntı ve destek için. İyi kodlamalar!
 ## SSS Bölümü
-**1. Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**
+
+**1. Aspose.PDF ile büyük PDF dosyalarını nasıl işlerim?**  
 Yeterli bellek ayırmayı sağlayın ve mümkünse parçalar halinde işlemeyi göz önünde bulundurun.
-**2. Aspose.PDF birden fazla belgedeki metni aynı anda değiştirebilir mi?**
+
+**2. Aspose.PDF birden fazla belgedeki metni aynı anda değiştirebilir mi?**  
 Evet, PDF'lerden oluşan bir dizinde dolaşın ve şunu uygulayın: `ReplaceText` her dosyaya programlı olarak bir yöntem.
-**3. Tek bir işlemde değiştirilebilecek metin miktarında bir sınır var mıdır?**
+
+**3. Tek bir işlemde değiştirilebilecek metin miktarında bir sınır var mıdır?**  
 Açık bir sınır yoktur, ancak performans belge boyutuna ve sistem yeteneklerine bağlı olarak değişebilir.
-**4. Biçimlendirmesi bozulmamış metni değiştirmem gerekirse ne olur?**
+
+**4. Biçimlendirmesi bozulmamış metni değiştirmem gerekirse ne olur?**  
 Aspose.PDF, değiştirmeler sırasında mevcut biçimlendirmeyi koruyarak belgenin bütünlüğünün değişmeden kalmasını sağlar.
-**5. Metin değiştirme görevlerindeki hataları nasıl giderebilirim?**
+
+**5. Metin değiştirme görevlerindeki hataları nasıl giderebilirim?**  
 Aspose'a danışın [destek forumu](https://forum.aspose.com/c/pdf/10) rehberlik için ve kod mantığınızı ve dosya yollarınızı dikkatlice kontrol edin.
+
 ## Kaynaklar
 - **Belgeler:** Aspose.PDF'nin diğer yeteneklerini keşfedin [Aspose Belgeleri](https://reference.aspose.com/pdf/net/).
 - **İndirmek:** En son sürümlere erişin [Aspose PDF Bültenleri sayfası](https://releases.aspose.com/pdf/net/).

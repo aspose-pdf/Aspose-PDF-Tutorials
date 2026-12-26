@@ -144,16 +144,21 @@ Aspose.PDF for Java kullanarak standart PDF'leri çeşitli PDF/A formatlarına d
 Uygulamaya hazır mısınız? Hemen başlayın ve dönüştürmeye bugün başlayın!
 
 ## SSS Bölümü
-**S1: PDF/A formatını kullanmanın faydaları nelerdir?**
-A: PDF/A formatları dijital arşivlemede uzun vadeli korumayı, erişilebilirliği ve uluslararası standartlara uyumu garanti eder.
-**S2: Dönüştürme sırasında oluşan hataları nasıl çözerim?**
-A: Kullanım `ConvertErrorAction.Delete` Sürecinizi durdurmadan dönüştürme hatalarını zarif bir şekilde yönetmek için.
-**S3: Aspose.PDF büyük hacimli belgeleri verimli bir şekilde dönüştürebilir mi?**
-C: Evet, ancak kaynak yönetimini optimize etmeyi ve toplu işlemler için eşzamansız işlemeyi kullanmayı düşünün.
-**S4: PDF/A-1b, PDF/A-2a ve PDF/A-3a formatları arasındaki farklar nelerdir?**
-A: Her format şeffaflık, multimedya yerleştirme ve harici kaynaklar için farklı düzeylerde destek sunar.
-**S5: Aspose.PDF kullanarak PDF'e nasıl dosya eklerim?**
-A: Şunu kullanın: `FileSpecification` Belge oluşturma işlemi sırasında XML gibi dosyaları eklemek için kullanılan sınıf.
+
+**S1: PDF/A formatını kullanmanın faydaları nelerdir?**  
+PDF/A formatları dijital arşivlemede uzun vadeli korumayı, erişilebilirliği ve uluslararası standartlara uyumu garanti eder.
+
+**S2: Dönüştürme sırasında oluşan hataları nasıl çözerim?**  
+Kullanım `ConvertErrorAction.Delete` Sürecinizi durdurmadan dönüştürme hatalarını zarif bir şekilde yönetmek için.
+
+**S3: Aspose.PDF büyük hacimli belgeleri verimli bir şekilde dönüştürebilir mi?**  
+Evet, ancak kaynak yönetimini optimize etmeyi ve toplu işlemler için eşzamansız işlemeyi kullanmayı düşünün.
+
+**S4: PDF/A-1b, PDF/A-2a ve PDF/A-3a formatları arasındaki farklar nelerdir?**  
+Her format şeffaflık, multimedya yerleştirme ve harici kaynaklar için farklı düzeylerde destek sunar.
+
+**S5: Aspose.PDF kullanarak PDF'e nasıl dosya eklerim?**  
+Şunu kullanın: `FileSpecification` Belge oluşturma işlemi sırasında XML gibi dosyaları eklemek için kullanılan sınıf.
 
 ## Kaynaklar
 - **Belgeleme**: Daha fazla ayrıntıyı şu adreste keşfedin: [Aspose PDF Java Referansı](https://reference.aspose.com/pdf/java/).

@@ -130,16 +130,22 @@ Nagy dokumentumok kezelésekor fontos a teljesítmény optimalizálása:
 Az útmutató követésével megtanultad, hogyan kinyerhetsz és emelhetsz ki bekezdéseket PDF dokumentumokban az Aspose.PDF .NET segítségével. Ez a technika jelentősen javíthatja a dokumentumok vizuális megjelenését és olvashatóságát. További információkért érdemes lehet megismerkedni az Aspose.PDF által kínált egyéb haladó funkciókkal, például a szövegkinyeréssel vagy a dokumentumkonvertálással.
 A következő lépések közé tartozik a szegélyek különböző stílusbeállításainak kipróbálása, vagy a funkció integrálása egy nagyobb alkalmazás-munkafolyamatba.
 ## GYIK szekció
-**1. kérdés: Több oldalról is ki tudok emelni bekezdéseket?**
-V1: Igen, ismételje meg a következőt: `doc.Pages` gyűjtemény, és ugyanazt a logikát alkalmazza minden oldalra.
-**2. kérdés: Hogyan változtathatom meg dinamikusan a szegély színeit?**
-A2: Módosítsa az RGB értékeket a `SetRGBColorStroke` metódushívás szükség szerint.
-**3. kérdés: Van mód automatizálni ezt a folyamatot kötegelt dokumentumok esetén?**
-V3: Igen, implementáljon egy ciklust, amely több PDF-fájlt dolgoz fel egy könyvtáron belül.
-**4. kérdés: Mi van, ha hibákba ütközöm a feldolgozás során?**
+
+**1. kérdés: Több oldalról is ki tudok emelni bekezdéseket?**  
+Igen, ismételje meg a következőt: `doc.Pages` gyűjtemény, és ugyanazt a logikát alkalmazza minden oldalra.
+
+**2. kérdés: Hogyan változtathatom meg dinamikusan a szegély színeit?**  
+Módosítsa az RGB értékeket a `SetRGBColorStroke` metódushívás szükség szerint.
+
+**3. kérdés: Van mód automatizálni ezt a folyamatot kötegelt dokumentumok esetén?**  
+Igen, implementáljon egy ciklust, amely több PDF-fájlt dolgoz fel egy könyvtáron belül.
+
+**4. kérdés: Mi van, ha hibákba ütközöm a feldolgozás során?**  
 4. válasz: Győződjön meg arról, hogy a fájlelérési utak helyesek, és az Aspose.PDF kivételkezelési dokumentációjában találja a konkrét hibatípusokat.
-**K5: Integrálható ez a módszer más rendszerekkel?**
-V5: Természetesen. A módosított PDF-et exportálhatja, vagy integrálhatja webes alkalmazásokba, jelentéskészítő eszközökbe vagy dokumentumkezelő rendszerekbe.
+
+**Integrálható ez a módszer más rendszerekkel?**  
+Természetesen. A módosított PDF-et exportálhatja, vagy integrálhatja webes alkalmazásokba, jelentéskészítő eszközökbe vagy dokumentumkezelő rendszerekbe.
+
 ## Kulcsszavak
 - Aspose.PDF .NET
 - Jelölje ki a bekezdéseket PDF-ben

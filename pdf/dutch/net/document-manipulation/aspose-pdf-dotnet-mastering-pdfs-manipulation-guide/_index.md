@@ -134,16 +134,22 @@ Houd bij het werken met Aspose.PDF rekening met de volgende tips:
 ## Conclusie
 Door de laad-, zoek- en annotatiefuncties van Aspose.PDF .NET onder de knie te krijgen, kunt u uw documentbeheerworkflows verbeteren. Implementeer deze functies vandaag nog in uw projecten voor naadloze PDF-bewerking. Voor meer geavanceerde technieken, verken de [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/).
 ## FAQ-sectie
-**1. Hoe ga ik aan de slag met Aspose.PDF voor .NET?**
-   - Installeer Aspose.PDF via NuGet en initialiseer het in uw project.
-**2. Kan ik tegelijkertijd naar meerdere tekstreeksen zoeken?**
-   - Ja, maak meerdere `TextFragmentAbsorber` instanties voor elke string.
-**3. Is het mogelijk om naast doorhalen ook andere annotaties toe te passen?**
-   - Absoluut! Aspose.PDF ondersteunt verschillende annotatietypen, zoals markeringen en onderstrepingen.
-**4. Wat moet ik doen als mijn PDF-document niet goed wordt geladen?**
-   - Controleer het bestandspad, zorg dat uw omgeving leesrechten heeft en controleer op beschadigde bestanden.
-**5. Hoe kan ik de prestaties optimaliseren bij het verwerken van grote PDF's?**
-   - Verwerk in delen, maak gebruik van asynchrone programmering en beheer het geheugen door objecten op de juiste manier te verwijderen.
+
+**1. Hoe ga ik aan de slag met Aspose.PDF voor .NET?**  
+Installeer Aspose.PDF via NuGet en initialiseer het in uw project.
+
+**2. Kan ik tegelijkertijd naar meerdere tekstreeksen zoeken?**  
+Ja, maak meerdere `TextFragmentAbsorber` instanties voor elke string.
+
+**3. Is het mogelijk om naast doorhalen ook andere annotaties toe te passen?**  
+Absoluut! Aspose.PDF ondersteunt verschillende annotatietypen, zoals markeringen en onderstrepingen.
+
+**4. Wat moet ik doen als mijn PDF-document niet goed wordt geladen?**  
+Controleer het bestandspad, zorg dat uw omgeving leesrechten heeft en controleer op beschadigde bestanden.
+
+**5. Hoe kan ik de prestaties optimaliseren bij het verwerken van grote PDF's?**  
+Verwerk in delen, maak gebruik van asynchrone programmering en beheer het geheugen door objecten op de juiste manier te verwijderen.
+
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/net/)
 - [Download Aspose.PDF](https://releases.aspose.com/pdf/net/)

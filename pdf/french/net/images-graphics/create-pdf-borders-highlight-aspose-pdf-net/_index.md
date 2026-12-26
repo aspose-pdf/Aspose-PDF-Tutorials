@@ -130,16 +130,22 @@ Lors du traitement de documents volumineux, il est important d'optimiser les per
 En suivant ce guide, vous avez appris à extraire et surligner des paragraphes dans des documents PDF avec Aspose.PDF .NET. Cette technique peut améliorer considérablement l'attrait visuel et la lisibilité de vos documents. Pour approfondir vos connaissances, n'hésitez pas à explorer d'autres fonctionnalités avancées d'Aspose.PDF, telles que l'extraction de texte ou la conversion de documents.
 Les prochaines étapes incluent l’expérimentation de différentes options de style pour les bordures ou l’intégration de cette fonctionnalité dans un flux de travail d’application plus large.
 ## Section FAQ
-**Q1 : Puis-je extraire des paragraphes de plusieurs pages ?**
-A1 : Oui, itérer sur le `doc.Pages` collection et appliquer la même logique à chaque page.
-**Q2 : Comment modifier les couleurs des bordures de manière dynamique ?**
-A2 : Modifier les valeurs RVB dans le `SetRGBColorStroke` appel de méthode selon les besoins.
-**Q3 : Existe-t-il un moyen d’automatiser ce processus pour les documents par lots ?**
-A3 : Oui, implémentez une boucle qui traite plusieurs fichiers PDF dans un répertoire.
-**Q4 : Que se passe-t-il si je rencontre des erreurs lors du traitement ?**
-A4 : Assurez-vous que vos chemins de fichiers sont corrects et consultez la documentation de gestion des exceptions d'Aspose.PDF pour les types d'erreurs spécifiques.
-**Q5 : Cette méthode peut-elle être intégrée à d’autres systèmes ?**
-A5 : Absolument. Vous pouvez exporter le PDF modifié ou l'intégrer dans des applications web, des outils de reporting ou des systèmes de gestion de documents.
+
+**Q1: Puis-je extraire des paragraphes de plusieurs pages ?**  
+A1: Oui, itérer sur le `doc.Pages` collection et appliquer la même logique à chaque page.
+
+**Q2: Comment modifier les couleurs des bordures de manière dynamique ?**  
+A2: Modifier les valeurs RVB dans le `SetRGBColorStroke` appel de méthode selon les besoins.
+
+**Q3: Existe-t-il un moyen d’automatiser ce processus pour les documents par lots ?**  
+A3: Oui, implémentez une boucle qui traite plusieurs fichiers PDF dans un répertoire.
+
+**Q4: Que se passe-t-il si je rencontre des erreurs lors du traitement ?**  
+A4: Assurez-vous que vos chemins de fichiers sont corrects et consultez la documentation de gestion des exceptions d'Aspose.PDF pour les types d'erreurs spécifiques.
+
+**Q5: Cette méthode peut-elle être intégrée à d’autres systèmes ?**  
+A5: Absolument. Vous pouvez exporter le PDF modifié ou l'intégrer dans des applications web, des outils de reporting ou des systèmes de gestion de documents.
+
 ## Mots-clés
 - Aspose.PDF .NET
 - Surligner les paragraphes dans un PDF

@@ -129,12 +129,16 @@ Aspose.PDF for .NET ile çalışırken:
 ## Çözüm
 Bu kılavuz boyunca, .NET için Aspose.PDF kullanarak PDF belgelerinin nasıl oluşturulacağını ve tablolar ve radyo düğmeleriyle nasıl özelleştirileceğini öğrendiniz. Bu özellikler, uygulamalarınızın işlevselliğini geliştirmek için güçlü araçlar sağlar. Aspose.PDF kitaplığını keşfetmeye devam etmek için şu adrese göz atın: [belgeleme](https://reference.aspose.com/pdf/net/) ve daha gelişmiş özelliklerle denemeler yapıyoruz.
 ## SSS Bölümü
-**S: Lisanslama sorunlarını nasıl çözebilirim?**
-A: Ücretsiz denemeyle başlayın veya Aspose'un web sitesinden geçici bir lisans talep ederek tüm işlevleri keşfedin.
-**S: Tabloların görünümünü daha fazla özelleştirebilir miyim?**
-C: Evet, hücre kenarlıklarını, renkleri ve metin stillerini ihtiyaçlarınıza uyacak şekilde değiştirebilirsiniz.
-**S: PDF'leri kaydederken bir hatayla karşılaşırsam ne olur?**
-A: Dosya yollarının doğru olduğundan emin olun ve çıktı dizininde izin sorunları olup olmadığını kontrol edin.
+
+**S: Lisanslama sorunlarını nasıl çözebilirim?**  
+Ücretsiz denemeyle başlayın veya Aspose'un web sitesinden geçici bir lisans talep ederek tüm işlevleri keşfedin.
+
+**S: Tabloların görünümünü daha fazla özelleştirebilir miyim?**  
+Evet, hücre kenarlıklarını, renkleri ve metin stillerini ihtiyaçlarınıza uyacak şekilde değiştirebilirsiniz.
+
+**S: PDF'leri kaydederken bir hatayla karşılaşırsam ne olur?**  
+Dosya yollarının doğru olduğundan emin olun ve çıktı dizininde izin sorunları olup olmadığını kontrol edin.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET Referansı](https://reference.aspose.com/pdf/net/)
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/pdf/net/)

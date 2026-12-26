@@ -113,16 +113,22 @@ Saat bekerja dengan PDF, terutama dokumen besar atau banyak tabel, kinerja dapat
 Kini Anda memiliki pengetahuan untuk membuat dokumen PDF yang menampilkan tabel kustom dan konfigurasi teks menggunakan Aspose.PDF untuk .NET. Pustaka canggih ini membuka pintu bagi berbagai kemungkinan otomatisasi dokumen dalam aplikasi Anda.
 Untuk lebih jauh mengeksplorasi apa yang dapat dilakukan Aspose.PDF, lihat [dokumentasi](https://reference.aspose.com/pdf/net/) dan mempertimbangkan untuk mengintegrasikannya ke dalam proyek yang lebih kompleks.
 ## Bagian FAQ
-**1. Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan bahasa pemrograman lain?**
+
+**1. Dapatkah saya menggunakan Aspose.PDF untuk .NET dengan bahasa pemrograman lain?**  
 Sementara Aspose.PDF terutama menargetkan aplikasi .NET, pustaka serupa tersedia untuk Java, Python, dan C++ yang menawarkan fungsionalitas yang sebanding.
-**2. Bagaimana cara menangani string teks besar dalam sebuah sel?**
+
+**2. Bagaimana cara menangani string teks besar dalam sebuah sel?**  
 Anda dapat mengelola teks besar dengan membungkusnya dalam sel atau membaginya ke beberapa sel.
-**3. Apa cara terbaik untuk menyesuaikan batas tabel?**
+
+**3. Apa cara terbaik untuk menyesuaikan batas tabel?**  
 Menggunakan `BorderInfo` objek untuk menentukan gaya dan ketebalan tertentu untuk sel individual dan keseluruhan tabel.
-**4. Apakah ada batasan jumlah baris atau kolom yang dapat saya tambahkan?**
+
+**4. Apakah ada batasan jumlah baris atau kolom yang dapat saya tambahkan?**  
 Tidak ada batasan yang ketat, tetapi kinerja dapat menurun jika tabelnya sangat besar karena keterbatasan memori.
-**5. Bagaimana cara memecahkan masalah umum?**
+
+**5. Bagaimana cara memecahkan masalah umum?**  
 Periksa Aspose [forum dukungan](https://forum.aspose.com/c/pdf/10) untuk mendapatkan solusi dan berinteraksi dengan komunitas mereka jika Anda menghadapi masalah.
+
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Unduh:** [Rilis Terbaru](https://releases.aspose.com/pdf/net/)

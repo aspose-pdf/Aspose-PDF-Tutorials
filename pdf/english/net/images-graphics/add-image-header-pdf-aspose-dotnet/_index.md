@@ -103,16 +103,22 @@ When working with Aspose.PDF, consider these tips:
 By following this guide, you've learned how to add an image header to each page of a PDF using Aspose.PDF for .NET. This feature is invaluable for branding and organizing your documents consistently. For further exploration, consider diving into other functionalities offered by Aspose.PDF such as watermarking or merging PDFs.
 Ready to start implementing? Download the library today and experiment with adding custom headers to your PDFs!
 ## FAQ Section
-**Q1: How do I install Aspose.PDF for .NET?**
+
+**Q1: How do I install Aspose.PDF for .NET?**  
 A1: Install via NuGet Package Manager using `Install-Package Aspose.PDF` or through the .NET CLI.
-**Q2: Can I add images other than logos as headers?**
+
+**Q2: Can I add images other than logos as headers?**  
 A2: Yes, any image can be used. Ensure it's appropriately sized and positioned.
-**Q3: What file formats does Aspose.PDF support for images in headers?**
+
+**Q3: What file formats does Aspose.PDF support for images in headers?**  
 A3: Common image formats like JPEG and PNG are supported.
-**Q4: How do I troubleshoot if the header doesn't show up?**
+
+**Q4: How do I troubleshoot if the header doesn't show up?**  
 A4: Check your image path and ensure resources are released properly.
-**Q5: Are there any licensing requirements for using Aspose.PDF?**
+
+**Q5: Are there any licensing requirements for using Aspose.PDF?**  
 A5: A free trial is available. Consider purchasing a license for commercial use.
+
 ## Resources
 - **Documentation:** [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)
 - **Download:** [Aspose.PDF Releases](https://releases.aspose.com/pdf/net/)

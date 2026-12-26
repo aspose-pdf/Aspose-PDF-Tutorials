@@ -98,16 +98,22 @@ Houd bij het werken met Aspose.PDF rekening met de volgende tips:
 Door deze handleiding te volgen, hebt u geleerd hoe u een afbeelding als koptekst aan elke pagina van een PDF kunt toevoegen met Aspose.PDF voor .NET. Deze functie is van onschatbare waarde voor het consistent inrichten en brandmerken van uw documenten. Voor verdere verdieping kunt u ook de andere functies van Aspose.PDF bekijken, zoals watermerken of het samenvoegen van PDF's.
 Klaar om te beginnen met implementeren? Download de bibliotheek vandaag nog en experimenteer met het toevoegen van aangepaste kopteksten aan je PDF's!
 ## FAQ-sectie
-**V1: Hoe installeer ik Aspose.PDF voor .NET?**
+
+**V1: Hoe installeer ik Aspose.PDF voor .NET?**  
 A1: Installeer via NuGet Package Manager met behulp van `Install-Package Aspose.PDF` of via de .NET CLI.
-**V2: Kan ik andere afbeeldingen dan logo's als headers toevoegen?**
+
+**V2: Kan ik andere afbeeldingen dan logo's als headers toevoegen?**  
 A2: Ja, elke afbeelding kan worden gebruikt. Zorg ervoor dat de afbeelding de juiste grootte en positie heeft.
-**V3: Welke bestandsindelingen ondersteunt Aspose.PDF voor afbeeldingen in headers?**
+
+**V3: Welke bestandsindelingen ondersteunt Aspose.PDF voor afbeeldingen in headers?**  
 A3: Veelvoorkomende afbeeldingformaten zoals JPEG en PNG worden ondersteund.
-**V4: Hoe los ik het probleem op als de header niet wordt weergegeven?**
+
+**V4: Hoe los ik het probleem op als de header niet wordt weergegeven?**  
 A4: Controleer het afbeeldingspad en zorg dat de bronnen correct worden vrijgegeven.
-**V5: Zijn er licentievereisten voor het gebruik van Aspose.PDF?**
+
+**V5: Zijn er licentievereisten voor het gebruik van Aspose.PDF?**  
 A5: Er is een gratis proefversie beschikbaar. Overweeg een licentie aan te schaffen voor commercieel gebruik.
+
 ## Bronnen
 - **Documentatie:** [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)
 - **Downloaden:** [Aspose.PDF-releases](https://releases.aspose.com/pdf/net/)

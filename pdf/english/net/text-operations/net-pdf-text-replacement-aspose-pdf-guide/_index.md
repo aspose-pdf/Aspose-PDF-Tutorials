@@ -134,12 +134,16 @@ You've now mastered the art of replacing text in PDF files using Aspose.PDF for 
 - Integrate this functionality into your existing projects to see immediate improvements.
 Ready to try it out? Head over to the [Aspose documentation](https://reference.aspose.com/pdf/net/) for further details and support. Happy coding!
 ## FAQ Section
-**1. How do I handle large PDF files with Aspose.PDF?**
+
+**1. How do I handle large PDF files with Aspose.PDF?**  
 Ensure adequate memory allocation and consider processing in chunks if applicable.
-**2. Can Aspose.PDF replace text across multiple documents simultaneously?**
+
+**2. Can Aspose.PDF replace text across multiple documents simultaneously?**  
 Yes, loop through a directory of PDFs and apply the `ReplaceText` method to each file programmatically.
-**3. How do I troubleshoot errors in text replacement tasks?**
+
+**3. How do I troubleshoot errors in text replacement tasks?**  
 Consult Aspose's [support forum](https://forum.aspose.com/c/pdf/10) for guidance and check your code logic and file paths thoroughly.
+
 ## Resources
 - **Documentation:** Explore further capabilities of Aspose.PDF at [Aspose Documentation](https://reference.aspose.com/pdf/net/).
 - **Download:** Access the latest releases on the [Aspose PDF Releases page](https://releases.aspose.com/pdf/net/).

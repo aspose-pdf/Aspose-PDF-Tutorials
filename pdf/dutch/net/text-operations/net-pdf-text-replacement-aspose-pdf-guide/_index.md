@@ -130,16 +130,22 @@ beheerst nu de kunst van het vervangen van tekst in PDF-bestanden met Aspose.PDF
 - Integreer deze functionaliteit in uw bestaande projecten en zie direct verbeteringen.
 Klaar om het uit te proberen? Ga naar de [Aspose-documentatie](https://reference.aspose.com/pdf/net/) Voor meer informatie en ondersteuning. Veel plezier met coderen!
 ## FAQ-sectie
-**1. Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**
+
+**1. Hoe verwerk ik grote PDF-bestanden met Aspose.PDF?**  
 Zorg voor voldoende geheugentoewijzing en overweeg, indien van toepassing, om de verwerking in delen uit te voeren.
-**2. Kan Aspose.PDF tekst in meerdere documenten tegelijkertijd vervangen?**
+
+**2. Kan Aspose.PDF tekst in meerdere documenten tegelijkertijd vervangen?**  
 Ja, loop door een map met PDF's en pas de `ReplaceText` methode programmatisch aan elk bestand toe te voegen.
-**3. Is er een limiet aan hoeveel tekst er in één bewerking kan worden vervangen?**
+
+**3. Is er een limiet aan hoeveel tekst er in één bewerking kan worden vervangen?**  
 Er is geen expliciete limiet, maar de prestaties kunnen variëren afhankelijk van de documentgrootte en de systeemmogelijkheden.
-**4. Wat moet ik doen als ik tekst moet vervangen met de opmaak intact?**
+
+**4. Wat moet ik doen als ik tekst moet vervangen met de opmaak intact?**  
 Aspose.PDF behoudt de bestaande opmaak bij vervangingen, waardoor de integriteit van het document onveranderd blijft.
-**5. Hoe los ik fouten op bij taken voor het vervangen van tekst?**
+
+**5. Hoe los ik fouten op bij taken voor het vervangen van tekst?**  
 Raadpleeg Aspose's [ondersteuningsforum](https://forum.aspose.com/c/pdf/10) voor begeleiding en controleer grondig de logica van uw code en de bestandspaden.
+
 ## Bronnen
 - **Documentatie:** Ontdek de verdere mogelijkheden van Aspose.PDF op [Aspose-documentatie](https://reference.aspose.com/pdf/net/).
 - **Downloaden:** Krijg toegang tot de nieuwste releases op de [Aspose PDF Releases-pagina](https://releases.aspose.com/pdf/net/).

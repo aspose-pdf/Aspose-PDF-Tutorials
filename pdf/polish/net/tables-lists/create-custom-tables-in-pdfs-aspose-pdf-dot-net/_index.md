@@ -113,16 +113,22 @@ Podczas pracy z plikami PDF, zwłaszcza dużymi dokumentami lub wieloma tabelami
 Teraz masz wiedzę, aby tworzyć dokumenty PDF zawierające niestandardowe tabele i konfiguracje tekstu przy użyciu Aspose.PDF dla .NET. Ta potężna biblioteka otwiera drzwi do licznych możliwości automatyzacji dokumentów w Twoich aplikacjach.
 Aby dowiedzieć się więcej o możliwościach Aspose.PDF, zapoznaj się z ich [dokumentacja](https://reference.aspose.com/pdf/net/) i rozważyć włączenie go do bardziej złożonych projektów.
 ## Sekcja FAQ
-**1. Czy mogę używać Aspose.PDF dla .NET z innymi językami programowania?**
+
+**1. Czy mogę używać Aspose.PDF dla .NET z innymi językami programowania?**  
 Chociaż Aspose.PDF jest przeznaczony głównie dla aplikacji .NET, podobne biblioteki są dostępne dla języków Java, Python i C++ i oferują porównywalną funkcjonalność.
-**2. Jak radzić sobie z dużymi ciągami tekstowymi w komórce?**
+
+**2. Jak radzić sobie z dużymi ciągami tekstowymi w komórce?**  
 Dużymi tekstami można zarządzać, umieszczając je w komórce lub dzieląc na wiele komórek.
-**3. Jaki jest najlepszy sposób na dostosowanie obramowań tabeli?**
+
+**3. Jaki jest najlepszy sposób na dostosowanie obramowań tabeli?**  
 Używać `BorderInfo` obiekty umożliwiające zdefiniowanie konkretnych stylów i grubości zarówno dla poszczególnych komórek, jak i całych tabel.
-**4. Czy istnieje ograniczenie liczby wierszy i kolumn, które mogę dodać?**
+
+**4. Czy istnieje ograniczenie liczby wierszy i kolumn, które mogę dodać?**  
 Nie ma sztywnych ograniczeń, ale wydajność może się pogorszyć w przypadku bardzo dużych tabel ze względu na ograniczenia pamięci.
-**5. Jak rozwiązywać typowe problemy?**
+
+**5. Jak rozwiązywać typowe problemy?**  
 Sprawdź Aspose [forum wsparcia](https://forum.aspose.com/c/pdf/10) w celu znalezienia rozwiązań i zaangażowania się w działania społeczności w przypadku napotkania problemów.
+
 ## Zasoby
 - **Dokumentacja:** [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/pdf/net/)

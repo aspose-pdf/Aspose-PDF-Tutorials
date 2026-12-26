@@ -129,12 +129,16 @@ När du arbetar med Aspose.PDF för .NET:
 ## Slutsats
 den här guiden har du lärt dig hur du skapar PDF-dokument med Aspose.PDF för .NET och anpassar dem med tabeller och alternativknappar. Dessa funktioner ger kraftfulla verktyg för att förbättra dina programs funktionalitet. Fortsätt utforska Aspose.PDF-biblioteket genom att kolla in deras [dokumentation](https://reference.aspose.com/pdf/net/) och experimenterar med mer avancerade funktioner.
 ## FAQ-sektion
-**F: Hur hanterar jag licensproblem?**
+
+**F: Hur hanterar jag licensproblem?**  
 A: Börja med en gratis provperiod eller begär en tillfällig licens från Asposes webbplats för att utforska alla funktioner.
-**F: Kan jag anpassa utseendet på tabeller ytterligare?**
+
+**F: Kan jag anpassa utseendet på tabeller ytterligare?**  
 A: Ja, du kan ändra cellkantlinjer, färger och textstilar efter dina behov.
-**F: Vad händer om jag stöter på ett fel när jag sparar PDF-filer?**
+
+**F: Vad händer om jag stöter på ett fel när jag sparar PDF-filer?**  
 A: Kontrollera att filsökvägarna är korrekta och kontrollera om det finns behörighetsproblem i utdatakatalogen.
+
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-referens](https://reference.aspose.com/pdf/net/)
 - **Ladda ner**: [Senaste utgåvorna](https://releases.aspose.com/pdf/net/)

@@ -144,15 +144,20 @@ Bạn đã thành thạo việc chuyển đổi PDF chuẩn sang nhiều định
 Sẵn sàng triển khai? Hãy tham gia và bắt đầu chuyển đổi ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Lợi ích của việc sử dụng định dạng PDF/A là gì?**
+
+**Câu hỏi 1: Lợi ích của việc sử dụng định dạng PDF/A là gì?**  
 A: Định dạng PDF/A đảm bảo khả năng bảo quản lâu dài, khả năng truy cập và tuân thủ các tiêu chuẩn quốc tế về lưu trữ kỹ thuật số.
-**Câu hỏi 2: Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**
+
+**Câu hỏi 2: Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?**  
 A: Sử dụng `ConvertErrorAction.Delete` để quản lý lỗi chuyển đổi một cách hợp lý mà không làm gián đoạn quy trình của bạn.
-**Câu hỏi 3: Aspose.PDF có thể chuyển đổi khối lượng lớn tài liệu một cách hiệu quả không?**
+
+**Câu hỏi 3: Aspose.PDF có thể chuyển đổi khối lượng lớn tài liệu một cách hiệu quả không?**  
 A: Có, nhưng hãy cân nhắc việc tối ưu hóa quản lý tài nguyên và có thể sử dụng xử lý không đồng bộ cho các hoạt động hàng loạt.
-**Câu hỏi 4: Sự khác biệt giữa các định dạng PDF/A-1b, PDF/A-2a và PDF/A-3a là gì?**
+
+**Câu hỏi 4: Sự khác biệt giữa các định dạng PDF/A-1b, PDF/A-2a và PDF/A-3a là gì?**  
 A: Mỗi định dạng cung cấp các mức hỗ trợ khác nhau về tính minh bạch, nhúng đa phương tiện và tài nguyên bên ngoài.
-**Câu hỏi 5: Làm thế nào để đính kèm tệp vào PDF bằng Aspose.PDF?**
+
+**Câu hỏi 5: Làm thế nào để đính kèm tệp vào PDF bằng Aspose.PDF?**  
 A: Sử dụng `FileSpecification` lớp để đính kèm các tệp như XML trong quá trình tạo tài liệu.
 
 ## Tài nguyên

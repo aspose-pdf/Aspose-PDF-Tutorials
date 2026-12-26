@@ -113,16 +113,22 @@ Al trabajar con archivos PDF, especialmente con documentos grandes o con muchas 
 Ahora cuenta con los conocimientos necesarios para crear documentos PDF con tablas personalizadas y configuraciones de texto utilizando Aspose.PDF para .NET. Esta potente biblioteca abre las puertas a numerosas posibilidades de automatización de documentos en sus aplicaciones.
 Para explorar más a fondo lo que Aspose.PDF puede hacer, consulte su [documentación](https://reference.aspose.com/pdf/net/) y considerar integrarlo en proyectos más complejos.
 ## Sección de preguntas frecuentes
-**1. ¿Puedo utilizar Aspose.PDF para .NET con otros lenguajes de programación?**
+
+**1. ¿Puedo utilizar Aspose.PDF para .NET con otros lenguajes de programación?**  
 Si bien Aspose.PDF apunta principalmente a aplicaciones .NET, hay bibliotecas similares disponibles para Java, Python y C++ que ofrecen una funcionalidad comparable.
-**2. ¿Cómo manejo cadenas de texto grandes en una celda?**
+
+**2. ¿Cómo manejo cadenas de texto grandes en una celda?**  
 Puede administrar textos grandes envolviéndolos dentro de la celda o dividiéndolos en varias celdas.
-**3. ¿Cuál es la mejor manera de personalizar los bordes de la tabla?**
+
+**3. ¿Cuál es la mejor manera de personalizar los bordes de la tabla?**  
 Usar `BorderInfo` objetos para definir estilos y grosores específicos tanto para celdas individuales como para tablas enteras.
-**4. ¿Existe un límite en la cantidad de filas o columnas que puedo agregar?**
+
+**4. ¿Existe un límite en la cantidad de filas o columnas que puedo agregar?**  
 No hay límites estrictos, pero el rendimiento puede degradarse con tablas extremadamente grandes debido a restricciones de memoria.
-**5. ¿Cómo puedo solucionar problemas comunes?**
+
+**5. ¿Cómo puedo solucionar problemas comunes?**  
 Consulta Aspose [foro de soporte](https://forum.aspose.com/c/pdf/10) para encontrar soluciones e interactuar con su comunidad si encuentra problemas.
+
 ## Recursos
 - **Documentación:** [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)
 - **Descargar:** [Últimos lanzamientos](https://releases.aspose.com/pdf/net/)

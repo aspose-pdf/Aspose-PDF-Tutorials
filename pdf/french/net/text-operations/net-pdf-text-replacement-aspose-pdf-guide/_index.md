@@ -130,16 +130,22 @@ Vous maîtrisez désormais l'art du remplacement de texte dans les fichiers PDF 
 - Intégrez cette fonctionnalité à vos projets existants pour constater des améliorations immédiates.
 Prêt à l'essayer ? Rendez-vous sur [Documentation Aspose](https://reference.aspose.com/pdf/net/) Pour plus de détails et d'assistance, n'hésitez pas à nous contacter. Bon codage !
 ## Section FAQ
-**1. Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
+
+**1. Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**  
 Assurez-vous d'une allocation de mémoire adéquate et envisagez un traitement par blocs si applicable.
-**2. Aspose.PDF peut-il remplacer du texte dans plusieurs documents simultanément ?**
+
+**2. Aspose.PDF peut-il remplacer du texte dans plusieurs documents simultanément ?**  
 Oui, parcourez un répertoire de fichiers PDF et appliquez le `ReplaceText` méthode à chaque fichier par programmation.
-**3. Existe-t-il une limite à la quantité de texte pouvant être remplacée en une seule opération ?**
+
+**3. Existe-t-il une limite à la quantité de texte pouvant être remplacée en une seule opération ?**  
 Il n'y a pas de limite explicite, mais les performances peuvent varier en fonction de la taille du document et des capacités du système.
-**4. Que faire si je dois remplacer du texte avec une mise en forme intacte ?**
+
+**4. Que faire si je dois remplacer du texte avec une mise en forme intacte ?**  
 Aspose.PDF préserve la mise en forme existante lors des remplacements, garantissant ainsi que l'intégrité du document reste inchangée.
-**5. Comment résoudre les erreurs dans les tâches de remplacement de texte ?**
+
+**5. Comment résoudre les erreurs dans les tâches de remplacement de texte ?**  
 Consultez Aspose [forum d'assistance](https://forum.aspose.com/c/pdf/10) pour obtenir des conseils et vérifier soigneusement la logique de votre code et les chemins de fichiers.
+
 ## Ressources
 - **Documentation:** Découvrez d'autres fonctionnalités d'Aspose.PDF sur [Documentation Aspose](https://reference.aspose.com/pdf/net/).
 - **Télécharger:** Accédez aux dernières sorties sur le [Page des versions PDF d'Aspose](https://releases.aspose.com/pdf/net/).

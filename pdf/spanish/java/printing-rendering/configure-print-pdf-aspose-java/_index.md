@@ -116,16 +116,22 @@ Ya aprendió a configurar e imprimir un PDF con Aspose.PDF para Java. Esta habil
 ### Próximos pasos
 Explore más funciones de Aspose.PDF sumergiéndose en el [documentación oficial](https://reference.aspose.com/pdf/java/)Considere integrar esta funcionalidad con otros componentes de su proyecto para automatizar y agilizar aún más los procesos.
 ## Sección de preguntas frecuentes
-**1. ¿Puedo imprimir varios archivos PDF a la vez?**
+
+**1. ¿Puedo imprimir varios archivos PDF a la vez?**  
 Sí, puedes recorrer una colección de archivos y aplicar el mismo `PdfViewer` Configuración para el procesamiento por lotes.
-**2. ¿Qué pasa si mi documento no se imprime correctamente?**
+
+**2. ¿Qué pasa si mi documento no se imprime correctamente?**  
 Asegúrese de que todos los ajustes de configuración, como el cambio de tamaño automático y la rotación automática, estén configurados según sus necesidades.
-**3. ¿Cómo manejo diferentes tamaños de papel?**
+
+**3. ¿Cómo manejo diferentes tamaños de papel?**  
 Modificar `PageFormat` configuraciones en su configuración de PrinterJob para adaptarse a distintas dimensiones de papel.
-**4. ¿Aspose.PDF para Java es adecuado para aplicaciones empresariales?**
+
+**4. ¿Aspose.PDF para Java es adecuado para aplicaciones empresariales?**  
 Por supuesto, es lo suficientemente robusto para ser utilizado en entornos empresariales de gran escala con las optimizaciones adecuadas.
-**5. ¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?**
+
+**5. ¿Dónde puedo encontrar más ejemplos del uso de Aspose.PDF?**  
 Verificar [Repositorio de GitHub de Aspose](https://github.com/aspose-pdf/Java) para ejemplos de código adicionales y casos de uso.
+
 ## Recursos
 - **Documentación**:Explore todas las capacidades en [Documentación de Aspose](https://reference.aspose.com/pdf/java/).
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/pdf/java/).

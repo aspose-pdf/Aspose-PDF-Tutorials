@@ -130,16 +130,22 @@ Khi xử lý các tài liệu lớn, điều quan trọng là phải tối ưu h
 Bằng cách làm theo hướng dẫn này, bạn đã học cách trích xuất và làm nổi bật các đoạn văn trong tài liệu PDF bằng Aspose.PDF .NET. Kỹ thuật này có thể cải thiện đáng kể tính hấp dẫn trực quan và khả năng đọc của tài liệu của bạn. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao khác do Aspose.PDF cung cấp, chẳng hạn như trích xuất văn bản hoặc chuyển đổi tài liệu.
 Các bước tiếp theo bao gồm thử nghiệm các tùy chọn kiểu dáng khác nhau cho đường viền hoặc tích hợp tính năng này vào quy trình làm việc của ứng dụng lớn hơn.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể trích xuất đoạn văn từ nhiều trang không?**
-A1: Có, lặp lại `doc.Pages` bộ sưu tập và áp dụng cùng một logic cho mỗi trang.
-**Câu hỏi 2: Làm thế nào để thay đổi màu đường viền một cách linh hoạt?**
-A2: Sửa đổi các giá trị RGB trong `SetRGBColorStroke` gọi phương thức khi cần thiết.
-**Câu hỏi 3: Có cách nào để tự động hóa quy trình này cho các tài liệu hàng loạt không?**
-A3: Có, triển khai vòng lặp xử lý nhiều tệp PDF trong một thư mục.
-**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi trong quá trình xử lý?**
-A4: Đảm bảo đường dẫn tệp của bạn chính xác và kiểm tra tài liệu xử lý ngoại lệ của Aspose.PDF để biết các loại lỗi cụ thể.
-**Câu hỏi 5: Phương pháp này có thể tích hợp với các hệ thống khác không?**
-A5: Hoàn toàn được. Bạn có thể xuất PDF đã chỉnh sửa hoặc tích hợp vào các ứng dụng web, công cụ báo cáo hoặc hệ thống quản lý tài liệu.
+
+**Câu hỏi 1: Tôi có thể trích xuất đoạn văn từ nhiều trang không?**  
+A: Có, lặp lại `doc.Pages` bộ sưu tập và áp dụng cùng một logic cho mỗi trang.
+
+**Câu hỏi 2: Làm thế nào để thay đổi màu đường viền một cách linh hoạt?**  
+A: Sửa đổi các giá trị RGB trong `SetRGBColorStroke` gọi phương thức khi cần thiết.
+
+**Câu hỏi 3: Có cách nào để tự động hóa quy trình này cho các tài liệu hàng loạt không?**  
+A: Có, triển khai vòng lặp xử lý nhiều tệp PDF trong một thư mục.
+
+**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi trong quá trình xử lý?**  
+A: Đảm bảo đường dẫn tệp của bạn chính xác và kiểm tra tài liệu xử lý ngoại lệ của Aspose.PDF để biết các loại lỗi cụ thể.
+
+**Câu hỏi 5: Phương pháp này có thể tích hợp với các hệ thống khác không?**  
+A: Hoàn toàn được. Bạn có thể xuất PDF đã chỉnh sửa hoặc tích hợp vào các ứng dụng web, công cụ báo cáo hoặc hệ thống quản lý tài liệu.
+
 ## Từ khóa
 - Aspose.PDF .NET
 - Đánh dấu các đoạn văn trong PDF
