@@ -117,7 +117,7 @@ R : Oui, vous pouvez configurer chaque page individuellement en utilisant `XYZEx
 R : Aspose.PDF ouvrira par défaut le document sans appliquer de paramètres personnalisés.
 
 **Q3 : Existe-t-il une limite au facteur de zoom que je peux définir ?**
-: Le facteur de zoom doit être compris entre 0 et 1, représentant des pourcentages de 0 % à 100 %.
+Le facteur de zoom doit être compris entre 0 et 1, représentant des pourcentages de 0 % à 100 %.
 
 **Q4 : Comment le réglage d’un facteur de zoom affecte-t-il l’impression ?**
 R : Les facteurs de zoom n’ont pas d’impact direct sur les paramètres d’impression ; ils modifient uniquement les conditions de visualisation.

@@ -128,7 +128,7 @@ Prêt à passer à l'étape suivante ? Expérimentez les fonctionnalités suppl
 ## Section FAQ
 
 **Q : Puis-je convertir plusieurs formulaires XFA à la fois ?**
-: Oui, parcourez une collection de fichiers en utilisant un code similaire pour le traitement par lots.
+Oui, parcourez une collection de fichiers en utilisant un code similaire pour le traitement par lots.
 
 **Q : Que se passe-t-il si mon fichier d’entrée n’est pas reconnu comme un formulaire XFA ?**
 R : Vérifiez la structure du PDF avec une visionneuse PDF prenant en charge XFA pour vous assurer qu'elle est correctement définie.

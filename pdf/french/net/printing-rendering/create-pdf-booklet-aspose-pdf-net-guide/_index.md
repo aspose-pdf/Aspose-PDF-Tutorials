@@ -144,7 +144,7 @@ Envisagez de plonger plus profondément dans [Documentation Aspose.PDF](https://
 ## Section FAQ
 
 **Q1 : Qu'est-ce qu'Aspose.PDF pour .NET ?**
-: C'est une bibliothèque qui fournit des outils complets pour créer, manipuler et convertir des fichiers PDF dans des applications .NET.
+C'est une bibliothèque qui fournit des outils complets pour créer, manipuler et convertir des fichiers PDF dans des applications .NET.
 
 **Q2 : Comment gérer les fichiers PDF volumineux avec Aspose.PDF ?**
 A : Utilisez des méthodes économes en mémoire et envisagez un traitement asynchrone pour gérer efficacement les documents plus volumineux.

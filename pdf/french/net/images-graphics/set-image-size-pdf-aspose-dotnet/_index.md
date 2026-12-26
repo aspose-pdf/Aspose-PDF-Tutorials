@@ -143,7 +143,7 @@ R : Bien qu'il n'y ait pas de limite stricte, tenez compte des impacts sur les p
 R : Utilisez les blocs try-catch pour gérer les exceptions et vous assurer que vous disposez de chemins de fichiers et d’autorisations valides.
 
 **Q : Aspose.PDF peut-il s’intégrer à d’autres bibliothèques de traitement de documents ?**
-: Oui, il peut fonctionner avec des bibliothèques comme OpenXML ou iText pour des solutions complètes de gestion de documents.
+Oui, il peut fonctionner avec des bibliothèques comme OpenXML ou iText pour des solutions complètes de gestion de documents.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

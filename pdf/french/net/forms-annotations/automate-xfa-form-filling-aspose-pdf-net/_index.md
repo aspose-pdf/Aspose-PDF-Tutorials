@@ -154,7 +154,7 @@ A : Utilisez des techniques de gestion de la mémoire et envisagez le traitement
 R : Vérifiez la sensibilité à la casse et l’orthographe de vos noms de champs dans le formulaire XFA.
 
 **Q : Aspose.PDF est-il compatible avec toutes les versions de .NET ?**
-: Oui, il prend en charge plusieurs versions ; vérifiez la compatibilité sur leur [page de documentation](https://reference.aspose.com/pdf/net/).
+Oui, il prend en charge plusieurs versions ; vérifiez la compatibilité sur leur [page de documentation](https://reference.aspose.com/pdf/net/).
 
 **Q : Où puis-je trouver plus de ressources pour en savoir plus sur Aspose.PDF ?**
 A : Visitez le [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour des guides et des exemples complets.

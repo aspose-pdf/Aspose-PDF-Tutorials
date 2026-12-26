@@ -163,7 +163,7 @@ R : Oui, vous pouvez spécifier différents rectangles sur différentes pages à
 R : Les signatures numériques créées avec Aspose.PDF sont hautement sécurisées et conformes aux normes de l’industrie en matière d’intégrité et d’authenticité des documents.
 
 **Q : Est-il possible de supprimer une signature numérique ajoutée par Aspose.PDF ?**
-: Bien que vous ne puissiez pas « supprimer » directement une signature, la bibliothèque autorise des modifications qui pourraient invalider les signatures précédentes.
+Bien que vous ne puissiez pas « supprimer » directement une signature, la bibliothèque autorise des modifications qui pourraient invalider les signatures précédentes.
 
 **Q : Que dois-je faire si mon fichier PDF n’est pas signé correctement ?**
 R : Vérifiez vos identifiants PFX et assurez-vous que tous les chemins d'accès aux fichiers sont corrects. Si le problème persiste, consultez les forums d'assistance Aspose pour obtenir de l'aide.

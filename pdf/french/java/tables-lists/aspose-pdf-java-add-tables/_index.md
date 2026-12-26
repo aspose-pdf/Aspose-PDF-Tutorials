@@ -180,7 +180,7 @@ Essayez d’implémenter ces solutions dans vos projets et explorez les fonction
 A : Optimisez l’utilisation de la mémoire en traitant les documents par morceaux et en libérant rapidement les ressources.
 
 **Q : Puis-je personnaliser davantage les styles de tableau ?**
-: Oui, Aspose.PDF permet une personnalisation étendue des bordures, des couleurs et du remplissage des cellules.
+Oui, Aspose.PDF permet une personnalisation étendue des bordures, des couleurs et du remplissage des cellules.
 
 **Q : Que se passe-t-il si le tableau ne tient pas sur une seule page ?**
 R : Assurez-vous que les paramètres de votre document autorisent les tableaux de plusieurs pages ou ajustez la largeur des colonnes en conséquence.

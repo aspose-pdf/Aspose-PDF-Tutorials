@@ -156,7 +156,7 @@ R : Les PDF balisés améliorent l’accessibilité, rendant les documents lisib
 R : Aspose.PDF vous permet d'améliorer les PDF existants avec des éléments de structure logique, même si une certaine structuration manuelle peut être nécessaire.
 
 **Q : Comment gérer efficacement les documents volumineux dans Aspose.PDF ?**
-: Utilisez des pratiques efficaces de gestion de la mémoire et conservez des structures de documents simples pour des performances optimales.
+Utilisez des pratiques efficaces de gestion de la mémoire et conservez des structures de documents simples pour des performances optimales.
 
 ## Ressources
 - **Documentation:** [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

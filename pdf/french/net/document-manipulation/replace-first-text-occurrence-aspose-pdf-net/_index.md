@@ -153,7 +153,7 @@ R : Aspose fournit des bibliothèques pour Java, C++ et bien d'autres. Consulte
 R : Compatible avec .NET Framework 4.0+ ou .NET Core/5+/6+. Assurez-vous de la compatibilité avec votre environnement de développement.
 
 **Q : Comment résoudre les problèmes courants liés au remplacement de texte ?**
-: Vérifiez les critères de recherche, assurez-vous que vous utilisez la bonne version d'Aspose.PDF et consultez leurs forums d'assistance pour obtenir des conseils.
+Vérifiez les critères de recherche, assurez-vous que vous utilisez la bonne version d'Aspose.PDF et consultez leurs forums d'assistance pour obtenir des conseils.
 
 ## Ressources
 

@@ -159,7 +159,7 @@ Envisagez d’explorer des fonctionnalités supplémentaires d’Aspose.PDF, tel
 ## Section FAQ
 
 **Q1 : Quelle est la taille maximale d’un tampon de texte dans Aspose.PDF ?**
-: Il n'y a pas de limite prédéfinie ; assurez-vous que votre texte s'adapte aux dimensions de la page pour éviter tout rognage.
+Il n'y a pas de limite prédéfinie ; assurez-vous que votre texte s'adapte aux dimensions de la page pour éviter tout rognage.
 
 **Q2 : Puis-je modifier le style de police de mon tampon texte ?**
 Le `FormattedText` la classe permet la personnalisation des polices et des styles avant de créer le `TextStamp`.

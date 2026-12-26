@@ -159,7 +159,7 @@ A : Utilisez des blocs try-catch pour gérer efficacement les erreurs potentiel
 R : Les problèmes peuvent inclure des fichiers corrompus ou des formats non pris en charge. Assurez-vous que les fichiers sont propres et compatibles.
 
 **Q : Existe-t-il une limite au nombre d’images pouvant être compressées en une seule fois ?**
-: Il n’y a pas de limite explicite, mais envisagez de traiter les documents volumineux par lots pour plus d’efficacité.
+Il n’y a pas de limite explicite, mais envisagez de traiter les documents volumineux par lots pour plus d’efficacité.
 
 ## Ressources
 Pour une exploration plus approfondie :

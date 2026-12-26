@@ -137,7 +137,7 @@ Pour explorer davantage les capacités d'Aspose.PDF, envisagez d'expérimenter d
 A : Utiliser `TextSearchOptions` avec un vrai paramètre lors de la création de votre `TextFragmentAbsorber`.
 
 **Q : Puis-je surligner du texte dans des fichiers PDF sans dessiner de rectangles ?**
-: Oui, explorez les fonctionnalités d'annotation d'Aspose.PDF pour des méthodes de surbrillance alternatives.
+Oui, explorez les fonctionnalités d'annotation d'Aspose.PDF pour des méthodes de surbrillance alternatives.
 
 **Q : Que se passe-t-il si mes sections en surbrillance se chevauchent ?**
 A : Ajustez l’expression régulière ou post-traitez les coordonnées pour éviter les chevauchements.

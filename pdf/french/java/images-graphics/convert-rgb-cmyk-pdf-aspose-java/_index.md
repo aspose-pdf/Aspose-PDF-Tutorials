@@ -197,7 +197,7 @@ A : Implémentez des blocs try-catch pour gérer les exceptions et garantir une
 R : Oui, vous pouvez créer un script ou une application qui parcourt plusieurs fichiers PDF et effectue la conversion automatiquement.
 
 **Q : Que se passe-t-il si mon document contient des espaces colorimétriques mixtes ?**
-: Vérifiez que tous les paramètres de couleur sont convertis comme prévu, en vous concentrant sur les conversions RVB en CMJN.
+Vérifiez que tous les paramètres de couleur sont convertis comme prévu, en vous concentrant sur les conversions RVB en CMJN.
 
 **Q : Y a-t-il des limites à ce processus de conversion ?**
 R : Certaines nuances de couleurs peuvent ne pas être parfaitement préservées en raison des différences entre les modèles colorimétriques. Pour un résultat optimal, effectuez des tests sur vos documents.

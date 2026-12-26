@@ -160,7 +160,7 @@ R : Il s’agit d’une bibliothèque complète permettant de gérer les fichier
 A : Utilisez le gestionnaire de packages NuGet ou la commande CLI `dotnet add package Aspose.PDF`.
 
 **Q : Puis-je créer des signets imbriqués avec cette bibliothèque ?**
-: Oui, vous pouvez créer des signets parents et enfants pour structurer efficacement votre PDF.
+Oui, vous pouvez créer des signets parents et enfants pour structurer efficacement votre PDF.
 
 **Q : Quels sont les cas d’utilisation de la modification des signets PDF ?**
 R : La modification des signets est utile dans les documents académiques, techniques, commerciaux ou juridiques pour une meilleure navigation.

@@ -163,7 +163,7 @@ Vous savez maintenant comment ajouter du texte à un PDF existant avec Aspose.PD
 R : Assurez-vous que votre fichier de licence est correctement placé et chargé dans le code. Consultez [Documentation de licence Aspose](https://docs.aspose.com/pdf/java/licensing/).
 
 **Q2 : Puis-je ajouter des images à côté du texte à l’aide d’Aspose.PDF pour Java ?**
-: Oui, Aspose.PDF prend en charge l’ajout d’images ; reportez-vous à leur documentation sur la manipulation d’images.
+Oui, Aspose.PDF prend en charge l’ajout d’images ; reportez-vous à leur documentation sur la manipulation d’images.
 
 **Q3 : Que dois-je faire si le fichier PDF est trop volumineux et que mon application plante ?**
 A : Optimisez votre code pour l’utilisation de la mémoire ou traitez le document par morceaux.

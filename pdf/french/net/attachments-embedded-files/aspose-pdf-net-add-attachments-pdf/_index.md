@@ -146,7 +146,7 @@ R : Tout type de fichier pris en charge par votre système peut généralement �
 R : Vous devez fournir le mot de passe correct lors de la liaison du document à l'aide de `BindPdf`.
 
 **Q4 : Existe-t-il des limites quant à la taille des pièces jointes ?**
-: Bien qu'Aspose.PDF n'impose pas de limites strictes, soyez attentif à la taille globale du document et aux contraintes de mémoire système.
+Bien qu'Aspose.PDF n'impose pas de limites strictes, soyez attentif à la taille globale du document et aux contraintes de mémoire système.
 
 **Q5 : Comment supprimer un fichier joint d'un PDF ?**
 A : Utilisez le `RemoveAttachments` méthode pour détacher les fichiers précédemment ajoutés via `AddDocumentAttachment`.

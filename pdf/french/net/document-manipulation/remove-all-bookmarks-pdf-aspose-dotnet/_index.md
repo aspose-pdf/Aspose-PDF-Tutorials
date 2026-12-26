@@ -137,7 +137,7 @@ Prêt à vous lancer ? Essayez dès aujourd'hui d'implémenter cette solution d
 R : Installez via l’interface de ligne de commande .NET, le gestionnaire de packages ou l’interface utilisateur NuGet comme décrit précédemment.
 
 **Q : Puis-je supprimer les signets des fichiers PDF protégés par mot de passe ?**
-: Oui, mais vous devrez fournir les informations d’identification nécessaires lors du chargement du document.
+Oui, mais vous devrez fournir les informations d’identification nécessaires lors du chargement du document.
 
 **Q : Que faire si mon PDF n’a pas de signets ?**
 A : Le `DeleteBookmarks` la méthode est sûre ; elle ne fera tout simplement rien si aucun signet n'est présent.

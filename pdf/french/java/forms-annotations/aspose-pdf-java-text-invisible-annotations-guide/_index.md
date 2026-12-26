@@ -142,7 +142,7 @@ Dans ce tutoriel, vous avez appris à ajouter des annotations textuelles visible
 
 ## Section FAQ
 **Q : Quelle est la version minimale de Java requise pour utiliser Aspose.PDF ?**
-: Java 8 ou supérieur est recommandé pour garantir la compatibilité et l'efficacité des performances.
+Java 8 ou supérieur est recommandé pour garantir la compatibilité et l'efficacité des performances.
 
 **Q : Puis-je utiliser Aspose.PDF gratuitement ?**
 R : Oui, commencez par un essai gratuit. Pour un accès complet, achetez une licence ou obtenez-en une temporaire.

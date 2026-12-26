@@ -140,7 +140,7 @@ Prêt à faire passer votre gestion documentaire au niveau supérieur ? Essayez
 ## Section FAQ
 
 **Q1: Puis-je convertir plusieurs fichiers TeX à la fois avec Aspose.PDF ?**  
-: Oui, vous pouvez parcourir un répertoire de fichiers TeX et appliquer le processus de conversion en masse à l’aide de boucles.
+Oui, vous pouvez parcourir un répertoire de fichiers TeX et appliquer le processus de conversion en masse à l’aide de boucles.
 
 **Q2: Que se passe-t-il si mon fichier TeX contient des packages LaTeX personnalisés ?**  
 Assurez-vous que tous les packages requis sont installés sur votre système. Certaines configurations peuvent nécessiter une configuration supplémentaire. `TeXLoadOptions`.

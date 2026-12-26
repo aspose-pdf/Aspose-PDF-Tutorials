@@ -147,7 +147,7 @@ R : Oui, configurer `SaveAsTIFF` paramètres de méthode pour gérer plusieurs p
 A : Envisagez de traiter le document en morceaux plus petits et d’optimiser l’utilisation des ressources.
 
 **Q : Que se passe-t-il si mon PDF contient des images avec des profils de couleurs différents ?**
-: Assurez-vous que vos paramètres TIFF prennent en compte ces variations pour maintenir la fidélité de l’image.
+Assurez-vous que vos paramètres TIFF prennent en compte ces variations pour maintenir la fidélité de l’image.
 
 **Q : Puis-je automatiser ce processus pour une conversion en masse ?**
 R : Oui, intégrez le code dans un script ou une application qui traite plusieurs fichiers en séquence.
