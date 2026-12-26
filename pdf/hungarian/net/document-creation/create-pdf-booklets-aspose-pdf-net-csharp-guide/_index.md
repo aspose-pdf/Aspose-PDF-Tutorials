@@ -149,20 +149,20 @@ Ez az útmutató végigvezetett egy PDF füzet létrehozásán az Aspose.PDF for
 
 ## GYIK szekció
 
-**1. kérdés: Mi a PDF füzetek létrehozásának elsődleges felhasználási esete?**
-- A: A füzetek ideálisak információk, például rendezvényprogramok vagy jelentések tömör bemutatására.
+**1. kérdés: Mi a PDF füzetek létrehozásának elsődleges felhasználási esete?**  
+A füzetek ideálisak információk, például rendezvényprogramok vagy jelentések tömör bemutatására.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**
-- A: Optimalizálás darabokban történő feldolgozással és fájlfolyamok hatékony kezelésével.
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Optimalizálás darabokban történő feldolgozással és fájlfolyamok hatékony kezelésével.
 
-**3. kérdés: Testreszabhatom az oldal elrendezését a bal/jobb oldali beállításokon túl?**
-- V: Igen, fedezd fel a `PdfFileEditor` osztály további testreszabási lehetőségekért.
+**3. kérdés: Testreszabhatom az oldal elrendezését a bal/jobb oldali beállításokon túl?**  
+Igen, fedezd fel a `PdfFileEditor` osztály további testreszabási lehetőségekért.
 
-**4. kérdés: Mit tegyek, ha korlátozásba ütközöm az Aspose.PDF fájlban?**
-- A: Ellenőrizze a licencbeállításait, vagy kérjen támogatást az Aspose fórumokon.
+**4. kérdés: Mit tegyek, ha korlátozásba ütközöm az Aspose.PDF fájlban?**  
+Ellenőrizze a licencbeállításait, vagy kérjen támogatást az Aspose fórumokon.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**
-- A: Használja az API-jait adatbázisokhoz, webszolgáltatásokhoz és egyebekhez való csatlakozáshoz az automatizált dokumentum-munkafolyamatok érdekében.
+**5. kérdés: Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**  
+Használja az API-jait adatbázisokhoz, webszolgáltatásokhoz és egyebekhez való csatlakozáshoz az automatizált dokumentum-munkafolyamatok érdekében.
 
 ## Erőforrás
 

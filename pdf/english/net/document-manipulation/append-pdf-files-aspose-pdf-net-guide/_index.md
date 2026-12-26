@@ -122,20 +122,21 @@ In this guide, you've learned how to set up your environment with Aspose.PDF for
 Ready to try implementing this solution in your projects? Head over to [Aspose Documentation](https://reference.aspose.com/pdf/net/) for more insights and support from the community on [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ Section
-**1. Can I append PDF files without using Aspose.PDF?**
-- Yes, but it requires more complex code to handle file structures manually.
 
-**2. How do I handle large PDF files efficiently with Aspose.PDF?**
-- Consider processing in chunks and optimizing memory usage by disposing of unused objects promptly.
+**1. Can I append PDF files without using Aspose.PDF?**  
+Yes, but it requires more complex code to handle file structures manually.
 
-**3. What is the licensing cost for Aspose.PDF?**
-- Licensing options vary; check [Aspose's purchase page](https://purchase.aspose.com/buy) for details.
+**2. How do I handle large PDF files efficiently with Aspose.PDF?**  
+Consider processing in chunks and optimizing memory usage by disposing of unused objects promptly.
 
-**4. Is there a limit to how many PDFs I can append at once?**
-- Aspose.PDF handles multiple files efficiently, but performance may depend on system resources.
+**3. What is the licensing cost for Aspose.PDF?**  
+Licensing options vary; check [Aspose's purchase page](https://purchase.aspose.com/buy) for details.
 
-**5. Can Aspose.PDF edit other document types besides PDF?**
-- Yes, it supports various formats like DOCX and XLSX; explore the documentation for more details.
+**4. Is there a limit to how many PDFs I can append at once?**  
+Aspose.PDF handles multiple files efficiently, but performance may depend on system resources.
+
+**5. Can Aspose.PDF edit other document types besides PDF?**  
+Yes, it supports various formats like DOCX and XLSX; explore the documentation for more details.
 
 ## Resources
 - **Documentation:** [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

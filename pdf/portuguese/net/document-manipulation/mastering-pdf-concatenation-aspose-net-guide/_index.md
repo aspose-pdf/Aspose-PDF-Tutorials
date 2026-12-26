@@ -156,20 +156,20 @@ Caso tenha alguma dúvida ou precise de mais assistência, sinta-se à vontade p
 
 ## Seção de perguntas frequentes
 
-**T1: O que é Aspose.PDF para .NET?**
-- R: É uma biblioteca robusta para criar e manipular arquivos PDF em aplicativos .NET.
+**O que é Aspose.PDF para .NET?**  
+É uma biblioteca robusta para criar e manipular arquivos PDF em aplicativos .NET.
 
-**P2: Posso concatenar mais de dois PDFs de uma vez?**
-- R: Sim, o `Concatenate` O método suporta a fusão de vários documentos PDF em um arquivo.
+**Posso concatenar mais de dois PDFs de uma vez?**  
+Sim, o `Concatenate` O método suporta a fusão de vários documentos PDF em um arquivo.
 
-**P3: Como lidar com PDFs corrompidos durante a concatenação?**
-- A: Usar `PdfFileEditor.ConcatenateCorruptedFileAction` para especificar como você deseja lidar com arquivos corrompidos: ignore-os ou aborte o processo.
+**Como lidar com PDFs corrompidos durante a concatenação?**  
+Usar `PdfFileEditor.ConcatenateCorruptedFileAction` para especificar como você deseja lidar com arquivos corrompidos: ignore-os ou aborte o processo.
 
-**P4: Há alguma limitação quanto ao tamanho dos PDFs que posso concatenar?**
-- R: Embora o Aspose.PDF lide com documentos grandes com eficiência, o desempenho pode variar dependendo dos recursos do sistema. É recomendável testar com base no seu caso de uso específico.
+**Há alguma limitação quanto ao tamanho dos PDFs que posso concatenar?**  
+Embora o Aspose.PDF lide com documentos grandes com eficiência, o desempenho pode variar dependendo dos recursos do sistema. É recomendável testar com base no seu caso de uso específico.
 
-**P5: Posso usar o Aspose.PDF para fins comerciais?**
-- R: Sim, mas você precisa comprar uma licença para uso de longo prazo além do período de teste.
+**Posso usar o Aspose.PDF para fins comerciais?**  
+Sim, mas você precisa comprar uma licença para uso de longo prazo além do período de teste.
 
 ## Recursos
 Explore estes recursos para saber mais sobre o Aspose.PDF:

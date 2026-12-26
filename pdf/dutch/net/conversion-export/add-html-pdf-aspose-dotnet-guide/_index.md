@@ -173,20 +173,21 @@ Door deze technieken onder de knie te krijgen, kunt u PDF-documenten van profess
 Klaar om je vaardigheden verder te ontwikkelen? Probeer de extra functies van Aspose.PDF of integreer deze functionaliteit in grotere projecten.
 
 ## FAQ-sectie
-**V1: Kan ik met Aspose.PDF CSS-stijlen toevoegen aan mijn HTML-inhoud in PDF's?**
-- Ja, u kunt inline CSS in uw HTML-fragmenten opnemen voor styling.
 
-**V2: Is het mogelijk om hele webpagina's naar PDF's te converteren met Aspose.PDF?**
-- Hoewel directe conversie van pagina naar PDF niet standaard wordt ondersteund, kunt u indien nodig afzonderlijke elementen extraheren en insluiten.
+**V1: Kan ik met Aspose.PDF CSS-stijlen toevoegen aan mijn HTML-inhoud in PDF's?**  
+Ja, u kunt inline CSS in uw HTML-fragmenten opnemen voor styling.
 
-**V3: Hoe ga ik om met grote documenten met veel HTML-fragmenten?**
-- Overweeg om de verwerking in delen uit te voeren of de fragmentcomplexiteit te optimaliseren voor betere prestaties.
+**V2: Is het mogelijk om hele webpagina's naar PDF's te converteren met Aspose.PDF?**  
+Hoewel directe conversie van pagina naar PDF niet standaard wordt ondersteund, kunt u indien nodig afzonderlijke elementen extraheren en insluiten.
 
-**V4: Wat moet ik doen als mijn HTML-inhoud niet correct wordt weergegeven in de PDF?**
-- Controleer of uw HTML-code compatibel is en zorg dat deze correct is opgemaakt.
+**V3: Hoe ga ik om met grote documenten met veel HTML-fragmenten?**  
+Overweeg om de verwerking in delen uit te voeren of de fragmentcomplexiteit te optimaliseren voor betere prestaties.
 
-**V5: Kan Aspose.PDF in een cloudomgeving worden gebruikt?**
-- Ja, u kunt de cloud-API van Aspose gebruiken om PDF's op afstand te verwerken.
+**V4: Wat moet ik doen als mijn HTML-inhoud niet correct wordt weergegeven in de PDF?**  
+Controleer of uw HTML-code compatibel is en zorg dat deze correct is opgemaakt.
+
+**V5: Kan Aspose.PDF in een cloudomgeving worden gebruikt?**  
+Ja, u kunt de cloud-API van Aspose gebruiken om PDF's op afstand te verwerken.
 
 ## Bronnen
 Voor verdere verkenning en ondersteuning kunt u de volgende bronnen raadplegen:

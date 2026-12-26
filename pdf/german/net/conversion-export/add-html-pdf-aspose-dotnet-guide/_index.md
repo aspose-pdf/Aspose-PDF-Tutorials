@@ -173,20 +173,21 @@ Mit diesen Techniken erstellen Sie professionelle PDF-Dokumente mit komplexen HT
 Bereit, Ihre Fähigkeiten zu erweitern? Entdecken Sie zusätzliche Funktionen von Aspose.PDF oder integrieren Sie diese Funktionalität in größere Projekte.
 
 ## FAQ-Bereich
-**F1: Kann ich mit Aspose.PDF CSS-Stile zu meinem HTML-Inhalt in PDFs hinzufügen?**
-- Ja, Sie können Inline-CSS zur Formatierung in Ihre HTML-Fragmente einfügen.
 
-**F2: Ist es möglich, mit Aspose.PDF ganze Webseiten in PDFs zu konvertieren?**
-- Obwohl die direkte Konvertierung von Seiten in PDF nicht nativ unterstützt wird, können Sie einzelne Elemente nach Bedarf extrahieren und einbetten.
+**F1: Kann ich mit Aspose.PDF CSS-Stile zu meinem HTML-Inhalt in PDFs hinzufügen?**  
+Ja, Sie können Inline-CSS zur Formatierung in Ihre HTML-Fragmente einfügen.
 
-**F3: Wie gehe ich mit großen Dokumenten mit zahlreichen HTML-Fragmenten um?**
-- Erwägen Sie die Verarbeitung in Blöcken oder die Optimierung der Fragmentkomplexität für eine bessere Leistung.
+**F2: Ist es möglich, mit Aspose.PDF ganze Webseiten in PDFs zu konvertieren?**  
+Obwohl die direkte Konvertierung von Seiten in PDF nicht nativ unterstützt wird, können Sie einzelne Elemente nach Bedarf extrahieren und einbetten.
 
-**F4: Was soll ich tun, wenn mein HTML-Inhalt im PDF nicht richtig wiedergegeben wird?**
-- Überprüfen Sie Ihr HTML auf Kompatibilität und stellen Sie sicher, dass es richtig formatiert ist.
+**F3: Wie gehe ich mit großen Dokumenten mit zahlreichen HTML-Fragmenten um?**  
+Erwägen Sie die Verarbeitung in Blöcken oder die Optimierung der Fragmentkomplexität für eine bessere Leistung.
 
-**F5: Kann Aspose.PDF in einer Cloud-Umgebung verwendet werden?**
-- Ja, Sie können die Cloud-API von Aspose nutzen, um PDFs remote zu verarbeiten.
+**F4: Was soll ich tun, wenn mein HTML-Inhalt im PDF nicht richtig wiedergegeben wird?**  
+Überprüfen Sie Ihr HTML auf Kompatibilität und stellen Sie sicher, dass es richtig formatiert ist.
+
+**F5: Kann Aspose.PDF in einer Cloud-Umgebung verwendet werden?**  
+Ja, Sie können die Cloud-API von Aspose nutzen, um PDFs remote zu verarbeiten.
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung ziehen Sie diese Ressourcen in Betracht:

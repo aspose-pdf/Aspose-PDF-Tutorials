@@ -158,20 +158,20 @@ Aby kontynuować eksplorację możliwości Aspose.PDF, rozważ zagłębienie si�
 
 ## Sekcja FAQ
 
-**P1: Jak radzić sobie z wieloma stronami?**
-- Rozszerz logikę tego samouczka poprzez iterację po wszystkich stronach za pomocą pętli.
+**P1: Jak radzić sobie z wieloma stronami?**  
+Rozszerz logikę tego samouczka poprzez iterację po wszystkich stronach za pomocą pętli.
 
-**P2: Czy Aspose.PDF może przetwarzać zaszyfrowane pliki PDF?**
-- Tak, ale najpierw będziesz musiał je odszyfrować lub podać niezbędne hasła podczas ładowania.
+**P2: Czy Aspose.PDF może przetwarzać zaszyfrowane pliki PDF?**  
+Tak, ale najpierw będziesz musiał je odszyfrować lub podać niezbędne hasła podczas ładowania.
 
-**P3: Co się stanie, jeśli napotkam `NullPointerException`?**
-- Upewnij się, że ścieżka dokumentu jest poprawna i plik istnieje. Sprawdź dwukrotnie inicjalizacje obiektów.
+**P3: Co się stanie, jeśli napotkam `NullPointerException`?**  
+Upewnij się, że ścieżka dokumentu jest poprawna i plik istnieje. Sprawdź dwukrotnie inicjalizacje obiektów.
 
-**P4: Jak rozwiązywać problemy z wydajnością?**
-- Zoptymalizuj wykorzystanie pamięci, usuwając obiekty po użyciu, szczególnie w przypadku obszernych dokumentów.
+**P4: Jak rozwiązywać problemy z wydajnością?**  
+Zoptymalizuj wykorzystanie pamięci, usuwając obiekty po użyciu, szczególnie w przypadku obszernych dokumentów.
 
-**P5: Gdzie mogę znaleźć więcej przykładów i pomoc?**
-- Odwiedź oficjalną dokumentację i fora Aspose, aby uzyskać szczegółowe przewodniki i wsparcie społeczności.
+**P5: Gdzie mogę znaleźć więcej przykładów i pomoc?**  
+Odwiedź oficjalną dokumentację i fora Aspose, aby uzyskać szczegółowe przewodniki i wsparcie społeczności.
 
 ## Zasoby
 

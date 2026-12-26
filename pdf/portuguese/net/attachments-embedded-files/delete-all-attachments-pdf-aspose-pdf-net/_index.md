@@ -132,20 +132,20 @@ Os próximos passos podem envolver explorar outros recursos do Aspose.PDF, como 
 
 ## Seção de perguntas frequentes
 
-**1. Como instalo o Aspose.PDF para .NET?**
-- Você pode usar o .NET CLI, o Package Manager Console ou a NuGet UI para adicionar Aspose.PDF ao seu projeto.
+**1. Como instalo o Aspose.PDF para .NET?**  
+Você pode usar o .NET CLI, o Package Manager Console ou a NuGet UI para adicionar Aspose.PDF ao seu projeto.
 
-**2. O que é uma licença temporária e por que eu preciso dela?**
-- Uma licença temporária permite que você teste todos os recursos do Aspose.PDF sem limitações de avaliação por um tempo limitado.
+**2. O que é uma licença temporária e por que eu preciso dela?**  
+Uma licença temporária permite que você teste todos os recursos do Aspose.PDF sem limitações de avaliação por um tempo limitado.
 
-**3. Posso excluir anexos específicos em vez de todos?**
-- Sim, usando métodos disponíveis no `EmbeddedFiles` coleção, você pode segmentar arquivos específicos por nome ou ID.
+**3. Posso excluir anexos específicos em vez de todos?**  
+Sim, usando métodos disponíveis no `EmbeddedFiles` coleção, você pode segmentar arquivos específicos por nome ou ID.
 
-**4. O que devo fazer se meu aplicativo travar ao carregar PDFs grandes?**
-- Certifique-se de que seu sistema tenha memória adequada e considere processar documentos grandes em partes ou otimizar o uso de recursos conforme descrito.
+**4. O que devo fazer se meu aplicativo travar ao carregar PDFs grandes?**  
+Certifique-se de que seu sistema tenha memória adequada e considere processar documentos grandes em partes ou otimizar o uso de recursos conforme descrito.
 
-**5. Como o Aspose.PDF lida com recursos de segurança como criptografia?**
-- O Aspose.PDF suporta criptografia, descriptografia e outros recursos de segurança para garantir a segurança dos documentos durante a manipulação.
+**5. Como o Aspose.PDF lida com recursos de segurança como criptografia?**  
+O Aspose.PDF suporta criptografia, descriptografia e outros recursos de segurança para garantir a segurança dos documentos durante a manipulação.
 
 ## Recursos
 

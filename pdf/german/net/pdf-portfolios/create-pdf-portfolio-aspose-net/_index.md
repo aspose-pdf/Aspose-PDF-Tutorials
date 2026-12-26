@@ -137,20 +137,21 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.PDF für .NET ein viel
 Um die Möglichkeiten von Aspose.PDF weiter zu erkunden, experimentieren Sie mit zusätzlichen Funktionen wie Metadatenverwaltung oder Verschlüsselung. Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren!
 
 ## FAQ-Bereich
-**F1: Welche Dateiformate kann ich in ein PDF-Portfolio aufnehmen?**
-- Sie können verschiedene Dokumenttypen hinzufügen, darunter Excel-Tabellen, Word-Dokumente, Bilder und mehr.
 
-**F2: Gibt es eine Begrenzung für die Anzahl der Dateien in einem PDF-Portfolio?**
-- Es gibt keine strikte Begrenzung, aber die Performance kann bei sehr großen Portfolios variieren.
+**F1: Welche Dateiformate kann ich in ein PDF-Portfolio aufnehmen?**  
+Sie können verschiedene Dokumenttypen hinzufügen, darunter Excel-Tabellen, Word-Dokumente, Bilder und mehr.
 
-**F3: Wie handhabe ich die Lizenzierung für Aspose.PDF?**
-- Sie können mit einer kostenlosen Testversion beginnen oder eine Lizenz für den vollständigen Zugriff erwerben.
+**F2: Gibt es eine Begrenzung für die Anzahl der Dateien in einem PDF-Portfolio?**  
+Es gibt keine strikte Begrenzung, aber die Performance kann bei sehr großen Portfolios variieren.
 
-**F4: Kann ich meinem PDF-Portfolio einen Passwortschutz hinzufügen?**
-- Ja, Aspose.PDF unterstützt das Hinzufügen von Passwörtern und das Verschlüsseln von Dateien.
+**F3: Wie handhabe ich die Lizenzierung für Aspose.PDF?**  
+Sie können mit einer kostenlosen Testversion beginnen oder eine Lizenz für den vollständigen Zugriff erwerben.
 
-**F5: Was sind bewährte Methoden für die Verwaltung großer Portfolios?**
-- Optimieren Sie die Dateigrößen vor der Einbindung und verwalten Sie die Speicherressourcen während der Verarbeitung effizient.
+**F4: Kann ich meinem PDF-Portfolio einen Passwortschutz hinzufügen?**  
+Ja, Aspose.PDF unterstützt das Hinzufügen von Passwörtern und das Verschlüsseln von Dateien.
+
+**F5: Was sind bewährte Methoden für die Verwaltung großer Portfolios?**  
+Optimieren Sie die Dateigrößen vor der Einbindung und verwalten Sie die Speicherressourcen während der Verarbeitung effizient.
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

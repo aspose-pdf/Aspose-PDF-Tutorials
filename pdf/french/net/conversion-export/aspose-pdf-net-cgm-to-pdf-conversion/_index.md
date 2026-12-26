@@ -148,20 +148,20 @@ Pour des informations plus détaillées et une assistance, reportez-vous aux res
 
 ## Section FAQ
 
-**Q1 : Qu'est-ce qu'un fichier CGM ?**
-- Un métafichier graphique informatique (CGM) est un format de fichier graphique utilisé pour stocker des images vectorielles 2D.
+**Q1: Qu'est-ce qu'un fichier CGM ?**  
+Un métafichier graphique informatique (CGM) est un format de fichier graphique utilisé pour stocker des images vectorielles 2D.
 
-**Q2 : Comment gérer efficacement les fichiers CGM volumineux ?**
-- Utilisez les options de chargement d'Aspose.PDF et envisagez de traiter en morceaux plus petits ou d'utiliser des méthodes asynchrones pour gérer les performances.
+**Q2: Comment gérer efficacement les fichiers CGM volumineux ?**  
+Utilisez les options de chargement d'Aspose.PDF et envisagez de traiter en morceaux plus petits ou d'utiliser des méthodes asynchrones pour gérer les performances.
 
-**Q3 : Puis-je convertir d'autres formats graphiques avec Aspose.PDF ?**
-- Oui, Aspose.PDF prend en charge différents formats de fichiers. Consultez la documentation pour plus de détails.
+**Q3: Puis-je convertir d'autres formats graphiques avec Aspose.PDF ?**  
+Oui, Aspose.PDF prend en charge différents formats de fichiers. Consultez la documentation pour plus de détails.
 
-**Q4 : Que dois-je faire si ma licence ne fonctionne pas ?**
-- Assurez-vous que le chemin et la référence de votre fichier de licence sont corrects. Vérifiez les éventuelles restrictions ou expirations de votre licence actuelle.
+**Q4: Que dois-je faire si ma licence ne fonctionne pas ?**  
+Assurez-vous que le chemin et la référence de votre fichier de licence sont corrects. Vérifiez les éventuelles restrictions ou expirations de votre licence actuelle.
 
-**Q5 : Existe-t-il des limites au nombre de documents que je peux convertir au cours d'une session ?**
-- Aspose.PDF n'impose pas de limites strictes, mais les performances peuvent varier en fonction des ressources système et de la complexité du document.
+**Q5: Existe-t-il des limites au nombre de documents que je peux convertir au cours d'une session ?**  
+Aspose.PDF n'impose pas de limites strictes, mais les performances peuvent varier en fonction des ressources système et de la complexité du document.
 
 ## Ressources
 

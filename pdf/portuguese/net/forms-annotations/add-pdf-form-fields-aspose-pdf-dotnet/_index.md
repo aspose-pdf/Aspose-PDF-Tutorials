@@ -182,14 +182,14 @@ Este guia oferece uma abordagem abrangente para adicionar vários campos de form
 
 ## Seção de perguntas frequentes
 
-**P1: Posso usar o Aspose.PDF para .NET em um aplicativo comercial?**
-- Sim, é adequado para aplicações comerciais. Considere adquirir uma licença para acesso completo aos recursos.
+**Posso usar o Aspose.PDF para .NET em um aplicativo comercial?**  
+Sim, é adequado para aplicações comerciais. Considere adquirir uma licença para acesso completo aos recursos.
 
-**P2: Como posso personalizar a aparência dos campos do formulário?**
-- Personalize propriedades de campo, como tamanho e cor da fonte, usando métodos adicionais disponíveis na biblioteca.
+**Como posso personalizar a aparência dos campos do formulário?**  
+Personalize propriedades de campo, como tamanho e cor da fonte, usando métodos adicionais disponíveis na biblioteca.
 
-**P3: Qual é o número máximo de campos que podem ser adicionados a um PDF?**
-- O limite prático depende da estrutura do seu documento e de considerações de desempenho, mas o Aspose.PDF lida com eficiência com vários campos.
+**Qual é o número máximo de campos que podem ser adicionados a um PDF?**  
+O limite prático depende da estrutura do seu documento e de considerações de desempenho, mas o Aspose.PDF lida com eficiência com vários campos.
 
-**T4: Posso adicionar campos de formulário programaticamente sem modificar o conteúdo existente?**
-- Sim, você pode adicionar campos de formulário sem alterar o conteúdo existente.
+**Posso adicionar campos de formulário programaticamente sem modificar o conteúdo existente?**  
+Sim, você pode adicionar campos de formulário sem alterar o conteúdo existente.

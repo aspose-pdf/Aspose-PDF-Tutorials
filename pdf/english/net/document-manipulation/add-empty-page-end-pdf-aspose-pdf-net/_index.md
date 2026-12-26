@@ -107,16 +107,22 @@ You've successfully learned how to add an empty page at the end of a PDF documen
 As you become more familiar with Aspose.PDF, consider exploring additional functionalities like merging documents or extracting text. Your journey into the world of programmatically handling PDFs has only just begun!
 Ready to put what you've learned into practice? Start experimenting with Aspose.PDF in your projects today and unlock new possibilities for managing document workflows.
 ## FAQ Section
-**Q1: Can I add multiple empty pages at once using Aspose.PDF?**
-- Yes, by calling the `Pages.Add()` method multiple times before saving the document.
-**Q2: Does adding an empty page affect PDF metadata?**
-- No, it only modifies the page count and layout without altering existing metadata.
-**Q3: How do I handle exceptions when saving a PDF file?**
-- Wrap your save operation in a try-catch block to handle any potential `IOException` or other related exceptions.
-**Q4: Can Aspose.PDF be used for both .NET Framework and .NET Core applications?**
-- Yes, it is compatible with multiple versions of .NET, including .NET Core and Framework.
-**Q5: What are the system requirements for using Aspose.PDF?**
-- Ensure you have a compatible version of .NET installed. The library supports various platforms like Windows, Linux, and macOS.
+
+**Q1: Can I add multiple empty pages at once using Aspose.PDF?**  
+Yes, by calling the `Pages.Add()` method multiple times before saving the document.
+
+**Q2: Does adding an empty page affect PDF metadata?**  
+No, it only modifies the page count and layout without altering existing metadata.
+
+**Q3: How do I handle exceptions when saving a PDF file?**  
+Wrap your save operation in a try-catch block to handle any potential `IOException` or other related exceptions.
+
+**Q4: Can Aspose.PDF be used for both .NET Framework and .NET Core applications?**  
+Yes, it is compatible with multiple versions of .NET, including .NET Core and Framework.
+
+**Q5: What are the system requirements for using Aspose.PDF?**  
+Ensure you have a compatible version of .NET installed. The library supports various platforms like Windows, Linux, and macOS.
+
 ## Resources
 For further exploration and support:
 - **Documentation:** [Aspose PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

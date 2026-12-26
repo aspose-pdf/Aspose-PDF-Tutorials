@@ -164,20 +164,20 @@ Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze op
 
 ## FAQ-sectie
 
-**V1: Kan ik meerdere vervaldatums instellen voor één PDF-bestand?**
-- A1: Nee, de huidige implementatie ondersteunt één vervaldatum per document. Voor complexere scenario's is aangepaste logica nodig.
+**V1: Kan ik meerdere vervaldatums instellen voor één PDF-bestand?**  
+Nee, de huidige implementatie ondersteunt één vervaldatum per document. Voor complexere scenario's is aangepaste logica nodig.
 
-**V2: Hoe wijzig ik het vervalbericht in de waarschuwing?**
-- A2: Wijzig de JavaScript-string binnen `JavascriptAction` om het waarschuwingsbericht aan te passen.
+**V2: Hoe wijzig ik het vervalbericht in de waarschuwing?**  
+Wijzig de JavaScript-string binnen `JavascriptAction` om het waarschuwingsbericht aan te passen.
 
-**V3: Is het mogelijk om een vervaldatum in te stellen op basis van de tijdzone van een gebruiker?**
-- A3: Ja, maar u moet de logica van JavaScript aanpassen om rekening te houden met tijdzoneverschillen.
+**V3: Is het mogelijk om een vervaldatum in te stellen op basis van de tijdzone van een gebruiker?**  
+Ja, maar u moet de logica van JavaScript aanpassen om rekening te houden met tijdzoneverschillen.
 
-**V4: Kan ik Aspose.PDF voor .NET gebruiken in niet-.NET-omgevingen?**
-- A4: Nee, Aspose.PDF is specifiek ontworpen voor .NET-applicaties. Vergelijkbare functies zijn echter beschikbaar in andere Aspose-bibliotheken zoals Java of C++.
+**V4: Kan ik Aspose.PDF voor .NET gebruiken in niet-.NET-omgevingen?**  
+Nee, Aspose.PDF is specifiek ontworpen voor .NET-applicaties. Vergelijkbare functies zijn echter beschikbaar in andere Aspose-bibliotheken zoals Java of C++.
 
-**V5: Wat als de PDF-viewer geen JavaScript ondersteunt?**
-- A5: De vervaldatum werkt mogelijk niet zoals verwacht. Zorg ervoor dat gebruikers compatibele PDF-viewers hebben geïnstalleerd.
+**V5: Wat als de PDF-viewer geen JavaScript ondersteunt?**  
+De vervaldatum werkt mogelijk niet zoals verwacht. Zorg ervoor dat gebruikers compatibele PDF-viewers hebben geïnstalleerd.
 
 ## Bronnen
 

@@ -117,20 +117,21 @@ Dalam panduan ini, Anda telah mempelajari cara menyiapkan lingkungan Anda dengan
 Siap mencoba menerapkan solusi ini di proyek Anda? Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) untuk mendapatkan lebih banyak wawasan dan dukungan dari komunitas di [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Bagian FAQ
-**1. Dapatkah saya menambahkan file PDF tanpa menggunakan Aspose.PDF?**
-- Ya, tetapi dibutuhkan kode yang lebih rumit untuk menangani struktur berkas secara manual.
 
-**2. Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**
-- Pertimbangkan pemrosesan dalam potongan-potongan dan optimalkan penggunaan memori dengan segera membuang objek yang tidak digunakan.
+**1. Dapatkah saya menambahkan file PDF tanpa menggunakan Aspose.PDF?**  
+Ya, tetapi dibutuhkan kode yang lebih rumit untuk menangani struktur berkas secara manual.
 
-**3. Berapa biaya lisensi untuk Aspose.PDF?**
-- Pilihan lisensi bervariasi; periksa [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk rinciannya.
+**2. Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**  
+Pertimbangkan pemrosesan dalam potongan-potongan dan optimalkan penggunaan memori dengan segera membuang objek yang tidak digunakan.
 
-**4. Apakah ada batasan berapa banyak PDF yang dapat saya tambahkan sekaligus?**
-- Aspose.PDF menangani banyak berkas secara efisien, tetapi kinerjanya mungkin bergantung pada sumber daya sistem.
+**3. Berapa biaya lisensi untuk Aspose.PDF?**  
+Pilihan lisensi bervariasi; periksa [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk rinciannya.
 
-**5. Bisakah Aspose.PDF mengedit tipe dokumen lain selain PDF?**
-- Ya, ini mendukung berbagai format seperti DOCX dan XLSX; jelajahi dokumentasi untuk detail lebih lanjut.
+**4. Apakah ada batasan berapa banyak PDF yang dapat saya tambahkan sekaligus?**  
+Aspose.PDF menangani banyak berkas secara efisien, tetapi kinerjanya mungkin bergantung pada sumber daya sistem.
+
+**5. Bisakah Aspose.PDF mengedit tipe dokumen lain selain PDF?**  
+Ya, ini mendukung berbagai format seperti DOCX dan XLSX; jelajahi dokumentasi untuk detail lebih lanjut.
 
 ## Sumber daya
 - **Dokumentasi:** [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -143,20 +143,21 @@ Bạn đã học cách thêm hình mờ xoay vào các trang cụ thể của PD
 Để khám phá thêm các khả năng của Aspose.PDF, hãy cân nhắc thử nghiệm các tính năng bổ sung như hình mờ văn bản hoặc tài liệu nhiều trang.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể thêm hình mờ vào tất cả các trang không?**
-- Vâng, thiết lập `aStamp.Pages` vào một mảng chứa tất cả số trang mà bạn muốn thêm hình mờ.
 
-**Câu hỏi 2: Làm thế nào để xoay hình mờ theo một góc khác?**
-- Thay đổi `aStamp.Rotation` theo mức độ mong muốn của bạn (ví dụ: 45 để có hiệu ứng đường chéo).
+**Câu hỏi 1: Tôi có thể thêm hình mờ vào tất cả các trang không?**  
+Vâng, thiết lập `aStamp.Pages` vào một mảng chứa tất cả số trang mà bạn muốn thêm hình mờ.
 
-**Câu hỏi 3: Tôi có thể sử dụng phương pháp này trong ứng dụng .NET Core không?**
-- Hoàn toàn có thể, Aspose.PDF hỗ trợ cả môi trường .NET Framework và .NET Core.
+**Câu hỏi 2: Làm thế nào để xoay hình mờ theo một góc khác?**  
+Thay đổi `aStamp.Rotation` theo mức độ mong muốn của bạn (ví dụ: 45 để có hiệu ứng đường chéo).
 
-**Câu hỏi 4: Định dạng tệp nào được hỗ trợ làm hình mờ?**
-- JPEG, PNG, BMP, GIF, TIFF và các định dạng khác. Đảm bảo định dạng hình ảnh tương thích với trường hợp sử dụng của bạn.
+**Câu hỏi 3: Tôi có thể sử dụng phương pháp này trong ứng dụng .NET Core không?**  
+Hoàn toàn có thể, Aspose.PDF hỗ trợ cả môi trường .NET Framework và .NET Core.
 
-**Câu hỏi 5: Tôi phải giải quyết vấn đề cấp phép như thế nào?**
-- Nộp đơn xin giấy phép tạm thời hoặc mua giấy phép từ Aspose để xóa bỏ giới hạn dùng thử.
+**Câu hỏi 4: Định dạng tệp nào được hỗ trợ làm hình mờ?**  
+JPEG, PNG, BMP, GIF, TIFF và các định dạng khác. Đảm bảo định dạng hình ảnh tương thích với trường hợp sử dụng của bạn.
+
+**Câu hỏi 5: Tôi phải giải quyết vấn đề cấp phép như thế nào?**  
+Nộp đơn xin giấy phép tạm thời hoặc mua giấy phép từ Aspose để xóa bỏ giới hạn dùng thử.
 
 ## Tài nguyên
 Để hiểu sâu hơn, hãy tham khảo các tài nguyên sau:

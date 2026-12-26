@@ -149,20 +149,20 @@ Prêt à développer vos compétences ? Essayez d'implémenter ces solutions da
 
 ## Section FAQ
 
-**Q1 : Qu'est-ce que PDF/A et pourquoi devrais-je l'utiliser ?**
-- **UN**PDF/A est une version normalisée ISO du PDF, spécialisée dans la conservation numérique. Elle garantit la reproduction fiable des documents à l'avenir.
+**Q1: Qu'est-ce que PDF/A et pourquoi devrais-je l'utiliser ?**  
+**UN**PDF/A est une version normalisée ISO du PDF, spécialisée dans la conservation numérique. Elle garantit la reproduction fiable des documents à l'avenir.
 
-**Q2 : Puis-je ajouter plusieurs pièces jointes à un seul document PDF à l’aide d’Aspose.PDF ?**
-- **UN**:Oui, vous pouvez ajouter plusieurs pièces jointes en créant plusieurs `FileSpecification` objets et les ajouter séquentiellement.
+**Q2: Puis-je ajouter plusieurs pièces jointes à un seul document PDF à l’aide d’Aspose.PDF ?**  
+**UN**:Oui, vous pouvez ajouter plusieurs pièces jointes en créant plusieurs `FileSpecification` objets et les ajouter séquentiellement.
 
-**Q3 : Que dois-je faire si la conversion en PDF/A échoue ?**
-- **UN**: Vérifiez le fichier journal spécifié pendant le processus de conversion pour obtenir des messages d'erreur détaillés qui peuvent aider à diagnostiquer les problèmes.
+**Q3: Que dois-je faire si la conversion en PDF/A échoue ?**  
+**UN**: Vérifiez le fichier journal spécifié pendant le processus de conversion pour obtenir des messages d'erreur détaillés qui peuvent aider à diagnostiquer les problèmes.
 
-**Q4 : Aspose.PDF .NET est-il adapté au traitement de documents à grande échelle ?**
-- **UN**:Oui, il est conçu pour gérer efficacement les traitements par lots intensifs. Cependant, il est conseillé d'envisager des techniques d'optimisation des performances pour les scénarios à volume élevé.
+**Q4: Aspose.PDF .NET est-il adapté au traitement de documents à grande échelle ?**  
+**UN**:Oui, il est conçu pour gérer efficacement les traitements par lots intensifs. Cependant, il est conseillé d'envisager des techniques d'optimisation des performances pour les scénarios à volume élevé.
 
-**Q5 : Comment gérer les licences avec Aspose.PDF .NET ?**
-- **UN**: Obtenez un fichier de licence sur le site Web d'Aspose et appliquez-le dans votre application à l'aide du `License` cours fourni par Aspose.PDF.
+**Q5: Comment gérer les licences avec Aspose.PDF .NET ?**  
+**UN**: Obtenez un fichier de licence sur le site Web d'Aspose et appliquez-le dans votre application à l'aide du `License` cours fourni par Aspose.PDF.
 
 ## Ressources
 

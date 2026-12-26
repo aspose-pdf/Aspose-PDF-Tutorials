@@ -122,20 +122,21 @@ Ya aprendió a extraer páginas específicas de un PDF con Aspose.PDF para .NET.
 Como próximos pasos, considere explorar otras funciones de Aspose.PDF o integrar esta funcionalidad en proyectos más grandes. ¿Por qué no intenta implementarla en una de sus aplicaciones actuales?
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo puedo gestionar extracciones de PDF de varias páginas de manera eficiente?**
-- Utilice el procesamiento por lotes para extraer varias páginas de una sola vez.
 
-**P2: ¿Puedo usar Aspose.PDF con .NET Core?**
-- Sí, Aspose.PDF es compatible con proyectos .NET Core.
+**P1: ¿Cómo puedo gestionar extracciones de PDF de varias páginas de manera eficiente?**  
+Utilice el procesamiento por lotes para extraer varias páginas de una sola vez.
 
-**P3: ¿Cuáles son algunos errores comunes al extraer páginas y cómo se pueden resolver?**
-- Los problemas comunes incluyen rutas de archivo incorrectas o permisos insuficientes. Revise su configuración para solucionarlos.
+**P2: ¿Puedo usar Aspose.PDF con .NET Core?**  
+Sí, Aspose.PDF es compatible con proyectos .NET Core.
 
-**P4: ¿Es posible extraer páginas no contiguas?**
-- Sí, especifique los números de página exactos en la matriz que desea extraer.
+**P3: ¿Cuáles son algunos errores comunes al extraer páginas y cómo se pueden resolver?**  
+Los problemas comunes incluyen rutas de archivo incorrectas o permisos insuficientes. Revise su configuración para solucionarlos.
 
-**P5: ¿Cómo puedo garantizar que mi aplicación siga respondiendo durante operaciones con archivos PDF de gran tamaño?**
-- Implemente el procesamiento asincrónico o utilice tareas en segundo plano para operaciones pesadas.
+**P4: ¿Es posible extraer páginas no contiguas?**  
+Sí, especifique los números de página exactos en la matriz que desea extraer.
+
+**P5: ¿Cómo puedo garantizar que mi aplicación siga respondiendo durante operaciones con archivos PDF de gran tamaño?**  
+Implemente el procesamiento asincrónico o utilice tareas en segundo plano para operaciones pesadas.
 
 ## Recursos
 Para mayor exploración y soporte:

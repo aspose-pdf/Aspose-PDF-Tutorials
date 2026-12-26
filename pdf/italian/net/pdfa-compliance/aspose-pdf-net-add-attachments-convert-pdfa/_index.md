@@ -149,20 +149,20 @@ Pronti a mettere a frutto le vostre competenze? Provate a implementare queste so
 
 ## Sezione FAQ
 
-**D1: Che cosa è il PDF/A e perché dovrei utilizzarlo?**
-- **UN**: Il PDF/A è una versione del PDF standardizzata ISO, specifica per la conservazione digitale. Garantisce che i documenti possano essere riprodotti in modo affidabile in futuro.
+**D1: Che cosa è il PDF/A e perché dovrei utilizzarlo?**  
+**UN**: Il PDF/A è una versione del PDF standardizzata ISO, specifica per la conservazione digitale. Garantisce che i documenti possano essere riprodotti in modo affidabile in futuro.
 
-**D2: Posso aggiungere più allegati a un singolo documento PDF utilizzando Aspose.PDF?**
-- **UN**: Sì, puoi aggiungere più allegati creando più `FileSpecification` oggetti e aggiungendoli in sequenza.
+**D2: Posso aggiungere più allegati a un singolo documento PDF utilizzando Aspose.PDF?**  
+**UN**: Sì, puoi aggiungere più allegati creando più `FileSpecification` oggetti e aggiungendoli in sequenza.
 
-**D3: Cosa devo fare se la conversione in PDF/A fallisce?**
-- **UN**: Controllare il file di registro specificato durante il processo di conversione per messaggi di errore dettagliati che possono aiutare a diagnosticare i problemi.
+**D3: Cosa devo fare se la conversione in PDF/A fallisce?**  
+**UN**: Controllare il file di registro specificato durante il processo di conversione per messaggi di errore dettagliati che possono aiutare a diagnosticare i problemi.
 
-**D4: Aspose.PDF .NET è adatto all'elaborazione di documenti su larga scala?**
-- **UN**Sì, è progettato per gestire in modo efficiente l'elaborazione batch estesa. Tuttavia, è consigliabile valutare tecniche di ottimizzazione delle prestazioni in scenari ad alto volume.
+**D4: Aspose.PDF .NET è adatto all'elaborazione di documenti su larga scala?**  
+**UN**Sì, è progettato per gestire in modo efficiente l'elaborazione batch estesa. Tuttavia, è consigliabile valutare tecniche di ottimizzazione delle prestazioni in scenari ad alto volume.
 
-**D5: Come posso gestire le licenze con Aspose.PDF .NET?**
-- **UN**: Ottieni un file di licenza dal sito Web di Aspose e applicalo all'interno della tua applicazione utilizzando `License` classe fornita da Aspose.PDF.
+**D5: Come posso gestire le licenze con Aspose.PDF .NET?**  
+**UN**: Ottieni un file di licenza dal sito Web di Aspose e applicalo all'interno della tua applicazione utilizzando `License` classe fornita da Aspose.PDF.
 
 ## Risorse
 

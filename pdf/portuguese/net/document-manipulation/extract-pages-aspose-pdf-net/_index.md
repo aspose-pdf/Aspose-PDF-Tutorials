@@ -122,20 +122,21 @@ Agora você aprendeu a extrair páginas específicas de um PDF usando o Aspose.P
 Como próximos passos, considere explorar outros recursos do Aspose.PDF ou integrar essa funcionalidade a projetos maiores. Por que não tentar implementá-la em um de seus aplicativos atuais?
 
 ## Seção de perguntas frequentes
-**T1: Como lidar com extrações de PDF de várias páginas de forma eficiente?**
-- Use o processamento em lote para extrair várias páginas de uma só vez.
 
-**P2: Posso usar o Aspose.PDF com o .NET Core?**
-- Sim, o Aspose.PDF é compatível com projetos .NET Core.
+**Como lidar com extrações de PDF de várias páginas de forma eficiente?**  
+Use o processamento em lote para extrair várias páginas de uma só vez.
 
-**Q3: Quais são alguns erros comuns ao extrair páginas e como eles podem ser resolvidos?**
-- Problemas comuns incluem caminhos de arquivo incorretos ou permissões insuficientes. Verifique sua configuração para resolvê-los.
+**Posso usar o Aspose.PDF com o .NET Core?**  
+Sim, o Aspose.PDF é compatível com projetos .NET Core.
 
-**Q4: É possível extrair páginas não contíguas?**
-- Sim, especifique os números exatos das páginas na matriz que você deseja extrair.
+**Quais são alguns erros comuns ao extrair páginas e como eles podem ser resolvidos?**  
+Problemas comuns incluem caminhos de arquivo incorretos ou permissões insuficientes. Verifique sua configuração para resolvê-los.
 
-**P5: Como posso garantir que meu aplicativo permaneça responsivo durante grandes operações de PDF?**
-- Implemente processamento assíncrono ou use tarefas em segundo plano para operações pesadas.
+**É possível extrair páginas não contíguas?**  
+Sim, especifique os números exatos das páginas na matriz que você deseja extrair.
+
+**Como posso garantir que meu aplicativo permaneça responsivo durante grandes operações de PDF?**  
+Implemente processamento assíncrono ou use tarefas em segundo plano para operações pesadas.
 
 ## Recursos
 Para mais exploração e suporte:

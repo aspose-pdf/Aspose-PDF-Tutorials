@@ -187,14 +187,14 @@ This guide provided a comprehensive approach to adding various form fields using
 
 ## FAQ Section
 
-**Q1: Can I use Aspose.PDF for .NET in a commercial application?**
-- Yes, it is suitable for commercial applications. Consider purchasing a license for full feature access.
+**Q1: Can I use Aspose.PDF for .NET in a commercial application?**  
+Yes, it is suitable for commercial applications. Consider purchasing a license for full feature access.
 
-**Q2: How do I customize the appearance of form fields?**
-- Customize field properties such as font size and color using additional methods available in the library.
+**Q2: How do I customize the appearance of form fields?**  
+Customize field properties such as font size and color using additional methods available in the library.
 
-**Q3: What is the maximum number of fields that can be added to a PDF?**
-- The practical limit depends on your document’s structure and performance considerations, but Aspose.PDF efficiently handles multiple fields.
+**Q3: What is the maximum number of fields that can be added to a PDF?**  
+The practical limit depends on your document’s structure and performance considerations, but Aspose.PDF efficiently handles multiple fields.
 
-**Q4: Can I add form fields programmatically without modifying existing content?**
-- Yes, you can add form fields without altering the existing content.
+**Q4: Can I add form fields programmatically without modifying existing content?**  
+Yes, you can add form fields without altering the existing content.

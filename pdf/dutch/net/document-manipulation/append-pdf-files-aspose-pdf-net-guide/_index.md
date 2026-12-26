@@ -117,20 +117,21 @@ In deze handleiding hebt u geleerd hoe u uw omgeving instelt met Aspose.PDF voor
 Klaar om deze oplossing in uw projecten te implementeren? Ga naar [Aspose-documentatie](https://reference.aspose.com/pdf/net/) voor meer inzichten en ondersteuning van de community op [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-sectie
-**1. Kan ik PDF-bestanden toevoegen zonder Aspose.PDF te gebruiken?**
-- Ja, maar het handmatig verwerken van bestandsstructuren vereist complexere code.
 
-**2. Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**
-- Overweeg om de verwerking in delen uit te voeren en optimaliseer het geheugengebruik door ongebruikte objecten zo snel mogelijk te verwijderen.
+**1. Kan ik PDF-bestanden toevoegen zonder Aspose.PDF te gebruiken?**  
+Ja, maar het handmatig verwerken van bestandsstructuren vereist complexere code.
 
-**3. Wat zijn de licentiekosten voor Aspose.PDF?**
-- Licentieopties variëren; controleer [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor details.
+**2. Hoe verwerk ik grote PDF-bestanden efficiënt met Aspose.PDF?**  
+Overweeg om de verwerking in delen uit te voeren en optimaliseer het geheugengebruik door ongebruikte objecten zo snel mogelijk te verwijderen.
 
-**4. Is er een limiet aan het aantal PDF's dat ik tegelijk kan toevoegen?**
-- Aspose.PDF kan meerdere bestanden efficiënt verwerken, maar de prestaties zijn mogelijk afhankelijk van de systeembronnen.
+**3. Wat zijn de licentiekosten voor Aspose.PDF?**  
+Licentieopties variëren; controleer [De aankooppagina van Aspose](https://purchase.aspose.com/buy) voor details.
 
-**5. Kan Aspose.PDF andere documenttypen dan PDF bewerken?**
-- Ja, diverse formaten worden ondersteund, zoals DOCX en XLSX. Raadpleeg de documentatie voor meer informatie.
+**4. Is er een limiet aan het aantal PDF's dat ik tegelijk kan toevoegen?**  
+Aspose.PDF kan meerdere bestanden efficiënt verwerken, maar de prestaties zijn mogelijk afhankelijk van de systeembronnen.
+
+**5. Kan Aspose.PDF andere documenttypen dan PDF bewerken?**  
+Ja, diverse formaten worden ondersteund, zoals DOCX en XLSX. Raadpleeg de documentatie voor meer informatie.
 
 ## Bronnen
 - **Documentatie:** [Aspose PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

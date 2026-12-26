@@ -156,20 +156,20 @@ Redo att ta nästa steg? Försök att implementera detta i ett verkligt projekt 
 
 ## FAQ-sektion
 
-**F1: Hur hanterar jag flera sidor med formulärfält?**
-- Skapa `RadioButtonField` instanser för varje sida efter behov.
+**F1: Hur hanterar jag flera sidor med formulärfält?**  
+Skapa `RadioButtonField` instanser för varje sida efter behov.
 
-**F2: Kan jag utforma mina radioknappar i PDF-filen?**
-- Ja, anpassa utseendet med hjälp av egenskaper som kantlinjer och färger.
+**F2: Kan jag utforma mina radioknappar i PDF-filen?**  
+Ja, anpassa utseendet med hjälp av egenskaper som kantlinjer och färger.
 
-**F3: Är Aspose.PDF kompatibelt med andra .NET-ramverk?**
-- Den stöder olika versioner; kontrollera kompatibilitetsinformationen för detaljer.
+**F3: Är Aspose.PDF kompatibelt med andra .NET-ramverk?**  
+Den stöder olika versioner; kontrollera kompatibilitetsinformationen för detaljer.
 
-**F4: Vad händer om jag stöter på fel när jag sparar ett dokument?**
-- Se till att filsökvägarna är korrekta och att katalogen finns.
+**F4: Vad händer om jag stöter på fel när jag sparar ett dokument?**  
+Se till att filsökvägarna är korrekta och att katalogen finns.
 
-**F5: Hur får jag support för komplexa problem?**
-- Använd Asposes supportforum eller kontakta deras kundtjänst.
+**F5: Hur får jag support för komplexa problem?**  
+Använd Asposes supportforum eller kontakta deras kundtjänst.
 
 ## Resurser
 - **Dokumentation**: [Aspose.PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

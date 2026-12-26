@@ -137,20 +137,21 @@ Siguiendo esta guía, ha aprendido a crear un portafolio PDF versátil con Aspos
 Para explorar más a fondo las capacidades de Aspose.PDF, considere experimentar con funciones adicionales como la gestión de metadatos o el cifrado. ¡Le animamos a implementar esta solución en sus proyectos!
 
 ## Sección de preguntas frecuentes
-**P1: ¿Qué formatos de archivos puedo incluir en un portafolio PDF?**
-- Puede agregar varios tipos de documentos, incluidas hojas de cálculo de Excel, documentos de Word, imágenes y más.
 
-**P2: ¿Existe un límite en la cantidad de archivos en un portafolio PDF?**
-- No existe un límite estricto, pero el rendimiento puede variar con carteras muy grandes.
+**P1: ¿Qué formatos de archivos puedo incluir en un portafolio PDF?**  
+Puede agregar varios tipos de documentos, incluidas hojas de cálculo de Excel, documentos de Word, imágenes y más.
 
-**P3: ¿Cómo gestiono la licencia de Aspose.PDF?**
-- Puede comenzar con una prueba gratuita o comprar una licencia para tener acceso completo.
+**P2: ¿Existe un límite en la cantidad de archivos en un portafolio PDF?**  
+No existe un límite estricto, pero el rendimiento puede variar con carteras muy grandes.
 
-**P4: ¿Puedo agregar protección con contraseña a mi portafolio PDF?**
-- Sí, Aspose.PDF admite agregar contraseñas y cifrar archivos.
+**P3: ¿Cómo gestiono la licencia de Aspose.PDF?**  
+Puede comenzar con una prueba gratuita o comprar una licencia para tener acceso completo.
 
-**P5: ¿Cuáles son algunas de las mejores prácticas a la hora de gestionar carteras grandes?**
-- Optimice el tamaño de los archivos antes de su inclusión y administre los recursos de memoria de manera eficiente durante el procesamiento.
+**P4: ¿Puedo agregar protección con contraseña a mi portafolio PDF?**  
+Sí, Aspose.PDF admite agregar contraseñas y cifrar archivos.
+
+**P5: ¿Cuáles son algunas de las mejores prácticas a la hora de gestionar carteras grandes?**  
+Optimice el tamaño de los archivos antes de su inclusión y administre los recursos de memoria de manera eficiente durante el procesamiento.
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/pdf/net/)

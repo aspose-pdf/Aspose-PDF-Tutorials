@@ -164,20 +164,21 @@ Aangepaste headers in PDF's kunnen in verschillende sectoren worden toegepast:
 Je beheerst nu de kunst van het toevoegen van kopteksten aan je PDF-documenten met Aspose.PDF voor Java. Met deze technieken kun je de presentatie van je documenten verbeteren, de leesbaarheid verbeteren en ze een professionele uitstraling geven. Ontdek verder de andere functies van Aspose.PDF om je PDF-verwerkingsmogelijkheden verder te verbeteren.
 
 ## FAQ-sectie
-**V1: Hoe installeer ik Aspose.PDF op mijn systeem?**
-- A1: Volg de installatie-instructies voor Maven of Gradle zoals beschreven in deze handleiding.
 
-**V2: Kan ik lettertypes aanpassen aan andere stijlen dan hier worden getoond?**
-- A2: Ja, u kunt alle TrueType-lettertypen gebruiken die op uw systeem beschikbaar zijn met `FontRepository`.
+**V1: Hoe installeer ik Aspose.PDF op mijn systeem?**  
+Volg de installatie-instructies voor Maven of Gradle zoals beschreven in deze handleiding.
 
-**V3: Wat als mijn headers de inhoud van de pagina overlappen?**
-- A3: Pas de uitlijning en schaalfactoren aan om ervoor te zorgen dat de kopteksten goed binnen de lay-out van uw document passen.
+**V2: Kan ik lettertypes aanpassen aan andere stijlen dan hier worden getoond?**  
+Ja, u kunt alle TrueType-lettertypen gebruiken die op uw systeem beschikbaar zijn met `FontRepository`.
 
-**V4: Is het mogelijk om tekst in andere richtingen te draaien?**
-- A4: Absoluut, gebruik verschillende hoekwaarden in `setRotateAngle()` voor verschillende rotatie-effecten.
+**V3: Wat als mijn headers de inhoud van de pagina overlappen?**  
+Pas de uitlijning en schaalfactoren aan om ervoor te zorgen dat de kopteksten goed binnen de lay-out van uw document passen.
 
-**V5: Hoe kan ik fouten tijdens de PDF-verwerking verwerken?**
-- A5: Implementeer try-catch-blokken in uw code om uitzonderingen en logproblemen op een soepele manier te beheren, indien nodig.
+**V4: Is het mogelijk om tekst in andere richtingen te draaien?**  
+Absoluut, gebruik verschillende hoekwaarden in `setRotateAngle()` voor verschillende rotatie-effecten.
+
+**V5: Hoe kan ik fouten tijdens de PDF-verwerking verwerken?**  
+Implementeer try-catch-blokken in uw code om uitzonderingen en logproblemen op een soepele manier te beheren, indien nodig.
 
 ## Bronnen
 - **Documentatie**: Ontdekken [Aspose.PDF Java-documentatie](https://reference.aspose.com/pdf/java/) voor meer gedetailleerde informatie.

@@ -149,20 +149,20 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 
 ## Bagian FAQ
 
-**Q1: Apa itu PDF/A, dan mengapa saya harus menggunakannya?**
-- **A**: PDF/A adalah versi PDF berstandar ISO yang dikhususkan untuk pelestarian digital. Versi ini memastikan bahwa dokumen dapat direproduksi dengan andal di masa mendatang.
+**Q1: Apa itu PDF/A, dan mengapa saya harus menggunakannya?**  
+**A**: PDF/A adalah versi PDF berstandar ISO yang dikhususkan untuk pelestarian digital. Versi ini memastikan bahwa dokumen dapat direproduksi dengan andal di masa mendatang.
 
-**Q2: Dapatkah saya menambahkan beberapa lampiran ke satu dokumen PDF menggunakan Aspose.PDF?**
-- **A**:Ya, Anda dapat menambahkan beberapa lampiran dengan membuat beberapa `FileSpecification` objek dan menambahkannya secara berurutan.
+**Q2: Dapatkah saya menambahkan beberapa lampiran ke satu dokumen PDF menggunakan Aspose.PDF?**  
+**A**:Ya, Anda dapat menambahkan beberapa lampiran dengan membuat beberapa `FileSpecification` objek dan menambahkannya secara berurutan.
 
-**Q3: Apa yang harus saya lakukan jika konversi ke PDF/A gagal?**
-- **A**Periksa berkas log yang ditentukan selama proses konversi untuk mengetahui pesan kesalahan terperinci yang dapat membantu mendiagnosis masalah.
+**Q3: Apa yang harus saya lakukan jika konversi ke PDF/A gagal?**  
+**A**Periksa berkas log yang ditentukan selama proses konversi untuk mengetahui pesan kesalahan terperinci yang dapat membantu mendiagnosis masalah.
 
-**Q4: Apakah Aspose.PDF .NET cocok untuk pemrosesan dokumen berskala besar?**
-- **A**: Ya, ia dirancang untuk menangani pemrosesan batch yang ekstensif secara efisien. Namun, pertimbangkan teknik pengoptimalan kinerja dalam skenario volume tinggi.
+**Q4: Apakah Aspose.PDF .NET cocok untuk pemrosesan dokumen berskala besar?**  
+**A**: Ya, ia dirancang untuk menangani pemrosesan batch yang ekstensif secara efisien. Namun, pertimbangkan teknik pengoptimalan kinerja dalam skenario volume tinggi.
 
-**Q5: Bagaimana cara mengelola lisensi dengan Aspose.PDF .NET?**
-- **A**: Dapatkan file lisensi dari situs web Aspose dan terapkan dalam aplikasi Anda menggunakan `License` kelas disediakan oleh Aspose.PDF.
+**Q5: Bagaimana cara mengelola lisensi dengan Aspose.PDF .NET?**  
+**A**: Dapatkan file lisensi dari situs web Aspose dan terapkan dalam aplikasi Anda menggunakan `License` kelas disediakan oleh Aspose.PDF.
 
 ## Sumber daya
 

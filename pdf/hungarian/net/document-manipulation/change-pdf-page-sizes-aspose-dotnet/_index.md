@@ -157,17 +157,17 @@ Készen állsz arra, hogy elkezdd bevezetni ezt a megoldást a projektjeidben? M
 
 ## GYIK szekció
 
-**1. Mi az Aspose.PDF?**
-- Az Aspose.PDF egy átfogó .NET könyvtár, amelyet PDF fájlok létrehozására, szerkesztésére és kezelésére terveztek.
+**1. Mi az Aspose.PDF?**  
+Az Aspose.PDF egy átfogó .NET könyvtár, amelyet PDF fájlok létrehozására, szerkesztésére és kezelésére terveztek.
 
-**2. Hogyan tudom hatékonyan módosítani az oldalméreteket nagyméretű dokumentumokban?**
-- Oldalak kötegelt feldolgozása a memóriahasználat hatékony kezelése érdekében.
+**2. Hogyan tudom hatékonyan módosítani az oldalméreteket nagyméretű dokumentumokban?**  
+Oldalak kötegelt feldolgozása a memóriahasználat hatékony kezelése érdekében.
 
-**3. Alkalmazhatok különböző méreteket egyszerre több oldalra?**
-- Igen, adja meg az összes kívánt oldalindexet a `ProcessPages`.
+**3. Alkalmazhatok különböző méreteket egyszerre több oldalra?**  
+Igen, adja meg az összes kívánt oldalindexet a `ProcessPages`.
 
-**4. Vannak-e korlátozások az egyszerre módosítható oldalak számára vonatkozóan?**
-- Bár az Aspose.PDF fájl robusztus, a teljesítménye rendkívül nagy fájlok esetén változhat. Teszteld és szükség szerint állítsd be.
+**4. Vannak-e korlátozások az egyszerre módosítható oldalak számára vonatkozóan?**  
+Bár az Aspose.PDF fájl robusztus, a teljesítménye rendkívül nagy fájlok esetén változhat. Teszteld és szükség szerint állítsd be.
 
-**5. Hogyan kezeljem a licencelési problémákat az Aspose.PDF használatakor?**
-- Kövesse a lépéseket egy ideiglenes vagy teljes licenc megszerzéséhez [Aspose](https://purchase.aspose.com/temporary-license/).
+**5. Hogyan kezeljem a licencelési problémákat az Aspose.PDF használatakor?**  
+Kövesse a lépéseket egy ideiglenes vagy teljes licenc megszerzéséhez [Aspose](https://purchase.aspose.com/temporary-license/).

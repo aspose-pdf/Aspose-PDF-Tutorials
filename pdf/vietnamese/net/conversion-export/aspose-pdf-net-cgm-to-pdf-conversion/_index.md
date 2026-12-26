@@ -148,20 +148,20 @@ Xin chúc mừng vì đã thành thạo quy trình tải và chuyển đổi t�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tệp CGM là gì?**
-- Siêu tệp đồ họa máy tính (CGM) là định dạng tệp đồ họa được sử dụng để lưu trữ hình ảnh vector 2D.
+**Câu hỏi 1: Tệp CGM là gì?**  
+Siêu tệp đồ họa máy tính (CGM) là định dạng tệp đồ họa được sử dụng để lưu trữ hình ảnh vector 2D.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp CGM lớn một cách hiệu quả?**
-- Sử dụng tùy chọn tải của Aspose.PDF và cân nhắc xử lý thành nhiều phần nhỏ hơn hoặc sử dụng phương pháp không đồng bộ để quản lý hiệu suất.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp CGM lớn một cách hiệu quả?**  
+Sử dụng tùy chọn tải của Aspose.PDF và cân nhắc xử lý thành nhiều phần nhỏ hơn hoặc sử dụng phương pháp không đồng bộ để quản lý hiệu suất.
 
-**Câu hỏi 3: Tôi có thể chuyển đổi các định dạng đồ họa khác bằng Aspose.PDF không?**
-- Có, Aspose.PDF hỗ trợ nhiều định dạng tệp khác nhau. Tham khảo tài liệu để biết thêm chi tiết.
+**Câu hỏi 3: Tôi có thể chuyển đổi các định dạng đồ họa khác bằng Aspose.PDF không?**  
+Có, Aspose.PDF hỗ trợ nhiều định dạng tệp khác nhau. Tham khảo tài liệu để biết thêm chi tiết.
 
-**Câu hỏi 4: Tôi phải làm gì nếu giấy phép lái xe của tôi không hoạt động?**
-- Đảm bảo đường dẫn tệp giấy phép và tham chiếu của bạn là chính xác. Kiểm tra xem có bất kỳ hạn chế hoặc ngày hết hạn nào trên giấy phép hiện tại của bạn không.
+**Câu hỏi 4: Tôi phải làm gì nếu giấy phép lái xe của tôi không hoạt động?**  
+Đảm bảo đường dẫn tệp giấy phép và tham chiếu của bạn là chính xác. Kiểm tra xem có bất kỳ hạn chế hoặc ngày hết hạn nào trên giấy phép hiện tại của bạn không.
 
-**Câu hỏi 5: Có giới hạn số lượng tài liệu tôi có thể chuyển đổi trong một phiên không?**
-- Aspose.PDF không áp đặt giới hạn cứng, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tài liệu.
+**Câu hỏi 5: Có giới hạn số lượng tài liệu tôi có thể chuyển đổi trong một phiên không?**  
+Aspose.PDF không áp đặt giới hạn cứng, nhưng hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống và độ phức tạp của tài liệu.
 
 ## Tài nguyên
 

@@ -173,20 +173,21 @@ Beachten Sie beim Arbeiten mit Aspose.PDF für Java Folgendes:
 Das Erstellen getaggter PDFs mit Aspose.PDF für Java ist eine leistungsstarke Methode, um die Barrierefreiheit Ihrer digitalen Dokumente zu gewährleisten. In dieser Anleitung haben Sie gelernt, wie Sie Ihre Umgebung einrichten, strukturierte Inhalte erstellen und Dokumenteigenschaften effektiv verwalten. Entdecken Sie weitere Funktionen von Aspose.PDF, um Ihre Anwendungen weiter zu verbessern.
 
 ## FAQ-Bereich
-**F1: Was sind die Hauptvorteile der Verwendung getaggter PDFs?**
-- Mit Tags versehene PDFs verbessern die Zugänglichkeit, indem sie eine Struktur für unterstützende Technologien bereitstellen.
 
-**F2: Kann ich ID-Werte in Notizelementen anpassen?**
-- Ja, Sie können beim Erstellen von Notizelementen zur besseren Organisation bestimmte IDs zuweisen.
+**F1: Was sind die Hauptvorteile der Verwendung getaggter PDFs?**  
+Mit Tags versehene PDFs verbessern die Zugänglichkeit, indem sie eine Struktur für unterstützende Technologien bereitstellen.
 
-**F3: Wie richte ich Aspose.PDF ein, wenn ich ein anderes Build-Tool verwende?**
-- Weitere Informationen finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/pdf/java/) für Anleitungen zu verschiedenen Werkzeugen.
+**F2: Kann ich ID-Werte in Notizelementen anpassen?**  
+Ja, Sie können beim Erstellen von Notizelementen zur besseren Organisation bestimmte IDs zuweisen.
 
-**F4: Gibt es eine Begrenzung für die Anzahl der Tags, die einem PDF-Dokument hinzugefügt werden können?**
-- Obwohl es keine strikte Begrenzung gibt, sollten Sie beim Hinzufügen zahlreicher Elemente die Leistung berücksichtigen.
+**F3: Wie richte ich Aspose.PDF ein, wenn ich ein anderes Build-Tool verwende?**  
+Weitere Informationen finden Sie im [Aspose-Dokumentation](https://reference.aspose.com/pdf/java/) für Anleitungen zu verschiedenen Werkzeugen.
 
-**F5: Kann ich Aspose.PDF für kommerzielle Anwendungen verwenden?**
-- Ja, nach dem Erwerb einer Lizenz können Sie Aspose.PDF in Ihre kommerziellen Projekte integrieren.
+**F4: Gibt es eine Begrenzung für die Anzahl der Tags, die einem PDF-Dokument hinzugefügt werden können?**  
+Obwohl es keine strikte Begrenzung gibt, sollten Sie beim Hinzufügen zahlreicher Elemente die Leistung berücksichtigen.
+
+**F5: Kann ich Aspose.PDF für kommerzielle Anwendungen verwenden?**  
+Ja, nach dem Erwerb einer Lizenz können Sie Aspose.PDF in Ihre kommerziellen Projekte integrieren.
 
 ## Ressourcen
 - [Aspose.PDF Dokumentation](https://reference.aspose.com/pdf/java/)

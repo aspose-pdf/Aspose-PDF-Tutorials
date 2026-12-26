@@ -139,20 +139,20 @@ Sind Sie bereit, Ihr Dokumentenmanagement auf die nächste Stufe zu heben? Probi
 
 ## FAQ-Bereich
 
-**F1: Kann ich mit Aspose.PDF mehrere TeX-Dateien gleichzeitig konvertieren?**
-- A: Ja, Sie können ein Verzeichnis mit TeX-Dateien durchlaufen und den Konvertierungsprozess mithilfe von Schleifen in großen Mengen anwenden.
+**F1: Kann ich mit Aspose.PDF mehrere TeX-Dateien gleichzeitig konvertieren?**  
+Ja, Sie können ein Verzeichnis mit TeX-Dateien durchlaufen und den Konvertierungsprozess mithilfe von Schleifen in großen Mengen anwenden.
 
-**F2: Was ist, wenn meine TeX-Datei benutzerdefinierte LaTeX-Pakete enthält?**
-- A: Stellen Sie sicher, dass alle erforderlichen Pakete auf Ihrem System installiert sind. Einige Konfigurationen erfordern möglicherweise zusätzliche Einstellungen innerhalb `TeXLoadOptions`.
+**F2: Was ist, wenn meine TeX-Datei benutzerdefinierte LaTeX-Pakete enthält?**  
+Stellen Sie sicher, dass alle erforderlichen Pakete auf Ihrem System installiert sind. Einige Konfigurationen erfordern möglicherweise zusätzliche Einstellungen innerhalb `TeXLoadOptions`.
 
-**F3: Wie kann ich große PDF-Ausgaben effizient verarbeiten?**
-- A: Nutzen Sie Speicherverwaltungstechniken in .NET, wie z. B. das Entsorgen von Objekten und die ordnungsgemäße Handhabung von Streams.
+**F3: Wie kann ich große PDF-Ausgaben effizient verarbeiten?**  
+Nutzen Sie Speicherverwaltungstechniken in .NET, wie z. B. das Entsorgen von Objekten und die ordnungsgemäße Handhabung von Streams.
 
-**F4: Gibt es Unterstützung für verschiedene TeX-Dateiversionen?**
-- A: Aspose.PDF unterstützt eine Vielzahl von TeX-Formaten. Informationen zu spezifischen Versionen finden Sie in der Dokumentation.
+**F4: Gibt es Unterstützung für verschiedene TeX-Dateiversionen?**  
+Aspose.PDF unterstützt eine Vielzahl von TeX-Formaten. Informationen zu spezifischen Versionen finden Sie in der Dokumentation.
 
-**F5: Was soll ich tun, wenn meine Konvertierung fehlschlägt?**
-- A: Überprüfen Sie die Fehlermeldungen in Ihrem Ausnahmebehandlungsblock, um Probleme wie falsche Pfade oder nicht unterstützte Funktionen zu diagnostizieren.
+**F5: Was soll ich tun, wenn meine Konvertierung fehlschlägt?**  
+Überprüfen Sie die Fehlermeldungen in Ihrem Ausnahmebehandlungsblock, um Probleme wie falsche Pfade oder nicht unterstützte Funktionen zu diagnostizieren.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

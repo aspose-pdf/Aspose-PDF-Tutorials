@@ -156,20 +156,20 @@ Als u vragen hebt of verdere hulp nodig hebt, kunt u contact met ons opnemen via
 
 ## FAQ-sectie
 
-**V1: Wat is Aspose.PDF voor .NET?**
-- A: Het is een robuuste bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
+**V1: Wat is Aspose.PDF voor .NET?**  
+Het is een robuuste bibliotheek voor het maken en bewerken van PDF-bestanden in .NET-toepassingen.
 
-**V2: Kan ik meer dan twee PDF's tegelijk samenvoegen?**
-- A: Ja, de `Concatenate` Deze methode ondersteunt het samenvoegen van meerdere PDF-documenten tot één bestand.
+**V2: Kan ik meer dan twee PDF's tegelijk samenvoegen?**  
+Ja, de `Concatenate` Deze methode ondersteunt het samenvoegen van meerdere PDF-documenten tot één bestand.
 
-**V3: Hoe ga ik om met beschadigde PDF's tijdens het samenvoegen?**
-- A: Gebruik `PdfFileEditor.ConcatenateCorruptedFileAction` om aan te geven hoe u wilt omgaan met beschadigde bestanden: ze negeren of het proces afbreken.
+**V3: Hoe ga ik om met beschadigde PDF's tijdens het samenvoegen?**  
+Gebruik `PdfFileEditor.ConcatenateCorruptedFileAction` om aan te geven hoe u wilt omgaan met beschadigde bestanden: ze negeren of het proces afbreken.
 
-**V4: Zijn er beperkingen aan de grootte van de PDF-bestanden die ik kan samenvoegen?**
-- A: Hoewel Aspose.PDF grote documenten efficiënt verwerkt, kunnen de prestaties variëren afhankelijk van de systeembronnen. Het is raadzaam om dit te testen met uw specifieke gebruiksscenario.
+**V4: Zijn er beperkingen aan de grootte van de PDF-bestanden die ik kan samenvoegen?**  
+Hoewel Aspose.PDF grote documenten efficiënt verwerkt, kunnen de prestaties variëren afhankelijk van de systeembronnen. Het is raadzaam om dit te testen met uw specifieke gebruiksscenario.
 
-**V5: Kan ik Aspose.PDF voor commerciële doeleinden gebruiken?**
-- A: Ja, maar voor langdurig gebruik na de proefperiode moet u een licentie aanschaffen.
+**V5: Kan ik Aspose.PDF voor commerciële doeleinden gebruiken?**  
+Ja, maar voor langdurig gebruik na de proefperiode moet u een licentie aanschaffen.
 
 ## Bronnen
 Ontdek deze bronnen voor meer informatie over Aspose.PDF:

@@ -174,20 +174,20 @@ Siguiendo esta guía, ha aprendido a añadir sellos de texto a archivos PDF con 
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo puedo agregar un sello de texto a varias páginas?**
-- Establezca el `Pages` propiedad de la `Stamp` objeto a una matriz que contiene todos los números de página deseados.
+**1. ¿Cómo puedo agregar un sello de texto a varias páginas?**  
+Establezca el `Pages` propiedad de la `Stamp` objeto a una matriz que contiene todos los números de página deseados.
 
-**2. ¿Puedo cambiar el tamaño de fuente de mi sello de texto?**
-- Sí, ajuste el último parámetro en el `FormattedText` constructor para modificar el tamaño de la fuente.
+**2. ¿Puedo cambiar el tamaño de fuente de mi sello de texto?**  
+Sí, ajuste el último parámetro en el `FormattedText` constructor para modificar el tamaño de la fuente.
 
-**3. ¿Qué pasa si mi sello de texto no aparece correctamente?**
-- Compruebe si hay problemas con las coordenadas de posicionamiento o la configuración de visibilidad como `IsBackground`.
+**3. ¿Qué pasa si mi sello de texto no aparece correctamente?**  
+Compruebe si hay problemas con las coordenadas de posicionamiento o la configuración de visibilidad como `IsBackground`.
 
-**4. ¿Cómo puedo garantizar que mi PDF sellado mantenga una alta calidad?**
-- Utilice imágenes de alta resolución y fuentes claras en sus sellos para preservar la calidad del documento.
+**4. ¿Cómo puedo garantizar que mi PDF sellado mantenga una alta calidad?**  
+Utilice imágenes de alta resolución y fuentes claras en sus sellos para preservar la calidad del documento.
 
-**5. ¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar el PDF?**
-- Aspose.PDF no admite vistas previas directas, pero puede guardar pasos intermedios para revisarlos.
+**5. ¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar el PDF?**  
+Aspose.PDF no admite vistas previas directas, pero puede guardar pasos intermedios para revisarlos.
 
 ## Recursos
 

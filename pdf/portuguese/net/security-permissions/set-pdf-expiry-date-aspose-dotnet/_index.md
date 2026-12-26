@@ -164,20 +164,20 @@ Pronto para experimentar? Comece a implementar esta solução hoje mesmo!
 
 ## Seção de perguntas frequentes
 
-**P1: Posso definir várias datas de validade em um único PDF?**
-- R1: Não, a implementação atual suporta uma data de validade por documento. Você precisaria de uma lógica personalizada para cenários mais complexos.
+**Posso definir várias datas de validade em um único PDF?**  
+Não, a implementação atual suporta uma data de validade por documento. Você precisaria de uma lógica personalizada para cenários mais complexos.
 
-**P2: Como altero a mensagem de expiração no alerta?**
-- A2: Modifique a string JavaScript dentro `JavascriptAction` para personalizar a mensagem de alerta.
+**Como altero a mensagem de expiração no alerta?**  
+Modifique a string JavaScript dentro `JavascriptAction` para personalizar a mensagem de alerta.
 
-**P3: É possível definir uma data de expiração com base no fuso horário do usuário?**
-- R3: Sim, mas você precisará ajustar a lógica do JavaScript para considerar diferenças de fuso horário.
+**É possível definir uma data de expiração com base no fuso horário do usuário?**  
+Sim, mas você precisará ajustar a lógica do JavaScript para considerar diferenças de fuso horário.
 
-**T4: Posso usar o Aspose.PDF para .NET em ambientes não .NET?**
-- R4: Não, o Aspose.PDF foi projetado especificamente para aplicativos .NET. No entanto, recursos semelhantes estão disponíveis em outras bibliotecas do Aspose, como Java ou C++.
+**Posso usar o Aspose.PDF para .NET em ambientes não .NET?**  
+Não, o Aspose.PDF foi projetado especificamente para aplicativos .NET. No entanto, recursos semelhantes estão disponíveis em outras bibliotecas do Aspose, como Java ou C++.
 
-**P5: E se o visualizador de PDF não for compatível com JavaScript?**
-- R5: O recurso de expiração pode não funcionar como esperado. Certifique-se de que os usuários tenham visualizadores de PDF compatíveis instalados.
+**E se o visualizador de PDF não for compatível com JavaScript?**  
+O recurso de expiração pode não funcionar como esperado. Certifique-se de que os usuários tenham visualizadores de PDF compatíveis instalados.
 
 ## Recursos
 

@@ -134,20 +134,20 @@ Bir sonraki adım olarak, PDF oluşturma veya düzenleme gibi Aspose.PDF'nin di�
 
 ## SSS Bölümü
 
-**S1: Aspose.PDF kullanarak hangi tür açıklamaları çıkarabilirim?**
-- Metin, vurgulamalar, alt çizgiler vb. gibi çeşitli açıklamaları, türünü belirterek çıkarabilirsiniz. `ExtractAnnotations` yöntem.
+**S1: Aspose.PDF kullanarak hangi tür açıklamaları çıkarabilirim?**  
+Metin, vurgulamalar, alt çizgiler vb. gibi çeşitli açıklamaları, türünü belirterek çıkarabilirsiniz. `ExtractAnnotations` yöntem.
 
-**S2: Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-- Verimli bellek yönetimi kullanın ve mümkünse dosyaları parçalar halinde işleyin.
+**S2: Büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Verimli bellek yönetimi kullanın ve mümkünse dosyaları parçalar halinde işleyin.
 
-**S3: Aspose.PDF herhangi bir .NET sürümüyle çalışır mı?**
-- Evet, ancak her zaman kendi framework sürümünüzle uyumluluğunu kontrol edin.
+**S3: Aspose.PDF herhangi bir .NET sürümüyle çalışır mı?**  
+Evet, ancak her zaman kendi framework sürümünüzle uyumluluğunu kontrol edin.
 
-**S4: Geçici ve tam ehliyet arasındaki fark nedir?**
-- Geçici lisans, özellikleri sınırlama olmaksızın denemenize olanak tanırken, tam lisans tüm değerlendirme kısıtlamalarını kalıcı olarak kaldırır.
+**S4: Geçici ve tam ehliyet arasındaki fark nedir?**  
+Geçici lisans, özellikleri sınırlama olmaksızın denemenize olanak tanırken, tam lisans tüm değerlendirme kısıtlamalarını kalıcı olarak kaldırır.
 
-**S5: Aspose.PDF'deki sorunları nasıl giderebilirim?**
-- Kontrol et [Aspose forumları](https://forum.aspose.com/c/pdf/10) Ortak çözümler için lütfen destek ekibiyle iletişime geçin.
+**S5: Aspose.PDF'deki sorunları nasıl giderebilirim?**  
+Kontrol et [Aspose forumları](https://forum.aspose.com/c/pdf/10) Ortak çözümler için lütfen destek ekibiyle iletişime geçin.
 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API referanslarını şu adreste inceleyin: [Aspose Belgeleri](https://reference.aspose.com/pdf/net/)

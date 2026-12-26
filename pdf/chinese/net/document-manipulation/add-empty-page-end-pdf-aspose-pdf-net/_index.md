@@ -102,16 +102,22 @@ doc.Save(dataDir);
 随着您对 Aspose.PDF 的熟悉，不妨考虑探索其他功能，例如合并文档或提取文本。您以编程方式处理 PDF 的旅程才刚刚开始！
 准备好将所学知识付诸实践了吗？立即开始在您的项目中试用 Aspose.PDF，开启管理文档工作流程的新可能。
 ## 常见问题解答部分
-**问题 1：我可以使用 Aspose.PDF 一次添加多个空白页面吗？**
-- 是的，通过致电 `Pages.Add()` 方法多次后再保存文档。
-**Q2：添加空白页会影响 PDF 元数据吗？**
-- 不，它只会修改页数和布局，而不会改变现有的元数据。
-**Q3：保存PDF文件时出现异常如何处理？**
-- 将保存操作包装在 try-catch 块中，以处理任何潜在的 `IOException` 或其他相关例外情况。
-**Q4：Aspose.PDF 可以同时用于 .NET Framework 和 .NET Core 应用程序吗？**
-- 是的，它兼容多个版本的.NET，包括.NET Core 和 Framework。
-**Q5：使用 Aspose.PDF 的系统要求是什么？**
-- 确保安装了兼容版本的 .NET。该库支持 Windows、Linux 和 macOS 等多种平台。
+
+**我可以使用 Aspose.PDF 一次添加多个空白页面吗？**  
+是的，通过致电 `Pages.Add()` 方法多次后再保存文档。
+
+**添加空白页会影响 PDF 元数据吗？**  
+不，它只会修改页数和布局，而不会改变现有的元数据。
+
+**保存PDF文件时出现异常如何处理？**  
+将保存操作包装在 try-catch 块中，以处理任何潜在的 `IOException` 或其他相关例外情况。
+
+**Aspose.PDF 可以同时用于 .NET Framework 和 .NET Core 应用程序吗？**  
+是的，它兼容多个版本的.NET，包括.NET Core 和 Framework。
+
+**使用 Aspose.PDF 的系统要求是什么？**  
+确保安装了兼容版本的 .NET。该库支持 Windows、Linux 和 macOS 等多种平台。
+
 ## 资源
 如需进一步探索和支持：
 - **文档：** [Aspose PDF .NET 文档](https://reference.aspose.com/pdf/net/)

@@ -132,20 +132,20 @@ Los próximos pasos podrían incluir explorar otras funciones de Aspose.PDF, com
 
 ## Sección de preguntas frecuentes
 
-**1. ¿Cómo instalo Aspose.PDF para .NET?**
-- Puede utilizar la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet para agregar Aspose.PDF a su proyecto.
+**1. ¿Cómo instalo Aspose.PDF para .NET?**  
+Puede utilizar la CLI de .NET, la consola del administrador de paquetes o la interfaz de usuario de NuGet para agregar Aspose.PDF a su proyecto.
 
-**2. ¿Qué es una licencia temporal y por qué la necesitaría?**
-- Una licencia temporal le permite probar todas las funciones de Aspose.PDF sin limitaciones de evaluación por un tiempo limitado.
+**2. ¿Qué es una licencia temporal y por qué la necesitaría?**  
+Una licencia temporal le permite probar todas las funciones de Aspose.PDF sin limitaciones de evaluación por un tiempo limitado.
 
-**3. ¿Puedo eliminar archivos adjuntos específicos en lugar de todos?**
-- Sí, utilizando los métodos disponibles en el `EmbeddedFiles` Colección, puede seleccionar archivos específicos por nombre o ID.
+**3. ¿Puedo eliminar archivos adjuntos específicos en lugar de todos?**  
+Sí, utilizando los métodos disponibles en el `EmbeddedFiles` Colección, puede seleccionar archivos específicos por nombre o ID.
 
-**4. ¿Qué debo hacer si mi aplicación falla al cargar archivos PDF grandes?**
-- Asegúrese de que su sistema tenga suficiente memoria y considere procesar documentos grandes en fragmentos u optimizar el uso de recursos como se describe.
+**4. ¿Qué debo hacer si mi aplicación falla al cargar archivos PDF grandes?**  
+Asegúrese de que su sistema tenga suficiente memoria y considere procesar documentos grandes en fragmentos u optimizar el uso de recursos como se describe.
 
-**5. ¿Cómo gestiona Aspose.PDF las funciones de seguridad como el cifrado?**
-- Aspose.PDF admite cifrado, descifrado y otras funciones de seguridad para garantizar la seguridad del documento durante la manipulación.
+**5. ¿Cómo gestiona Aspose.PDF las funciones de seguridad como el cifrado?**  
+Aspose.PDF admite cifrado, descifrado y otras funciones de seguridad para garantizar la seguridad del documento durante la manipulación.
 
 ## Recursos
 

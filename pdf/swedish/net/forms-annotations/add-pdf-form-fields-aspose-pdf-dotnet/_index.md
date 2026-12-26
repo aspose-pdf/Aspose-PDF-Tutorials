@@ -182,14 +182,14 @@ Den här guiden gav en omfattande metod för att lägga till olika formulärfäl
 
 ## FAQ-sektion
 
-**F1: Kan jag använda Aspose.PDF för .NET i ett kommersiellt program?**
-- Ja, det är lämpligt för kommersiella tillämpningar. Överväg att köpa en licens för åtkomst till alla funktioner.
+**F1: Kan jag använda Aspose.PDF för .NET i ett kommersiellt program?**  
+Ja, det är lämpligt för kommersiella tillämpningar. Överväg att köpa en licens för åtkomst till alla funktioner.
 
-**F2: Hur anpassar jag utseendet på formulärfält?**
-- Anpassa fältegenskaper som teckenstorlek och färg med hjälp av ytterligare metoder som finns tillgängliga i biblioteket.
+**F2: Hur anpassar jag utseendet på formulärfält?**  
+Anpassa fältegenskaper som teckenstorlek och färg med hjälp av ytterligare metoder som finns tillgängliga i biblioteket.
 
-**F3: Vilket är det maximala antalet fält som kan läggas till i en PDF?**
-- Den praktiska gränsen beror på dokumentets struktur och prestandaaspekter, men Aspose.PDF hanterar flera fält effektivt.
+**F3: Vilket är det maximala antalet fält som kan läggas till i en PDF?**  
+Den praktiska gränsen beror på dokumentets struktur och prestandaaspekter, men Aspose.PDF hanterar flera fält effektivt.
 
-**F4: Kan jag lägga till formulärfält programmatiskt utan att ändra befintligt innehåll?**
-- Ja, du kan lägga till formulärfält utan att ändra befintligt innehåll.
+**F4: Kan jag lägga till formulärfält programmatiskt utan att ändra befintligt innehåll?**  
+Ja, du kan lägga till formulärfält utan att ändra befintligt innehåll.

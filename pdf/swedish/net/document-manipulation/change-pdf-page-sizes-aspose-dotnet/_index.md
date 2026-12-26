@@ -157,17 +157,17 @@ Redo att börja implementera den här lösningen i dina projekt? Dyk ner i [Aspo
 
 ## FAQ-sektion
 
-**1. Vad är Aspose.PDF?**
-- Aspose.PDF är ett omfattande .NET-bibliotek utformat för att skapa, redigera och hantera PDF-filer.
+**1. Vad är Aspose.PDF?**  
+Aspose.PDF är ett omfattande .NET-bibliotek utformat för att skapa, redigera och hantera PDF-filer.
 
-**2. Hur ändrar jag sidstorlekar i stora dokument effektivt?**
-- Bearbeta sidor i omgångar för att hantera minnesanvändningen effektivt.
+**2. Hur ändrar jag sidstorlekar i stora dokument effektivt?**  
+Bearbeta sidor i omgångar för att hantera minnesanvändningen effektivt.
 
-**3. Kan jag använda olika storlekar på flera sidor samtidigt?**
-- Ja, ange alla önskade sidindex i `ProcessPages`.
+**3. Kan jag använda olika storlekar på flera sidor samtidigt?**  
+Ja, ange alla önskade sidindex i `ProcessPages`.
 
-**4. Finns det begränsningar för hur många sidor jag kan ändra samtidigt?**
-- Även om Aspose.PDF är robust kan prestandan variera med extremt stora filer. Testa och justera efter behov.
+**4. Finns det begränsningar för hur många sidor jag kan ändra samtidigt?**  
+Även om Aspose.PDF är robust kan prestandan variera med extremt stora filer. Testa och justera efter behov.
 
-**5. Hur hanterar jag licensproblem när jag använder Aspose.PDF?**
-- Följ stegen för att få en tillfällig eller fullständig licens från [Aspose](https://purchase.aspose.com/temporary-license/).
+**5. Hur hanterar jag licensproblem när jag använder Aspose.PDF?**  
+Följ stegen för att få en tillfällig eller fullständig licens från [Aspose](https://purchase.aspose.com/temporary-license/).

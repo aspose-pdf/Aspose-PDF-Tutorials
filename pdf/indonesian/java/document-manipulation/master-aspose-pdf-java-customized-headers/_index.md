@@ -164,20 +164,21 @@ Header yang disesuaikan dalam PDF dapat diterapkan di berbagai industri:
 Anda kini telah menguasai seni menambahkan tajuk ke dokumen PDF Anda menggunakan Aspose.PDF untuk Java. Dengan teknik ini, Anda dapat menyempurnakan presentasi dokumen, meningkatkan keterbacaan, dan menambahkan sentuhan profesional. Terus jelajahi fitur-fitur Aspose.PDF lainnya untuk lebih meningkatkan kemampuan penanganan PDF Anda.
 
 ## Bagian FAQ
-**Q1: Bagaimana cara menginstal Aspose.PDF di sistem saya?**
-- A1: Ikuti petunjuk pengaturan untuk Maven atau Gradle seperti yang diuraikan dalam panduan ini.
 
-**Q2: Dapatkah saya menyesuaikan gaya font di luar yang ditampilkan di sini?**
-- A2: Ya, Anda dapat menggunakan font TrueType apa pun yang tersedia di sistem Anda dengan `FontRepository`.
+**Q1: Bagaimana cara menginstal Aspose.PDF di sistem saya?**  
+Ikuti petunjuk pengaturan untuk Maven atau Gradle seperti yang diuraikan dalam panduan ini.
 
-**Q3: Bagaimana jika header saya tumpang tindih dengan konten di halaman?**
-- A3: Sesuaikan faktor penyelarasan dan skala untuk memastikan tajuk sesuai dengan tata letak dokumen Anda.
+**Q2: Dapatkah saya menyesuaikan gaya font di luar yang ditampilkan di sini?**  
+Ya, Anda dapat menggunakan font TrueType apa pun yang tersedia di sistem Anda dengan `FontRepository`.
 
-**Q4: Apakah mungkin untuk memutar teks ke arah lain?**
-- A4: Tentu saja, gunakan nilai sudut yang berbeda di `setRotateAngle()` untuk berbagai efek rotasi.
+**Q3: Bagaimana jika header saya tumpang tindih dengan konten di halaman?**  
+Sesuaikan faktor penyelarasan dan skala untuk memastikan tajuk sesuai dengan tata letak dokumen Anda.
 
-**Q5: Bagaimana saya dapat menangani kesalahan selama pemrosesan PDF?**
-- A5: Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dan mencatat masalah dengan baik sesuai kebutuhan.
+**Q4: Apakah mungkin untuk memutar teks ke arah lain?**  
+Tentu saja, gunakan nilai sudut yang berbeda di `setRotateAngle()` untuk berbagai efek rotasi.
+
+**Q5: Bagaimana saya dapat menangani kesalahan selama pemrosesan PDF?**  
+Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dan mencatat masalah dengan baik sesuai kebutuhan.
 
 ## Sumber daya
 - **Dokumentasi**: Mengeksplorasi [Dokumentasi Java Aspose.PDF](https://reference.aspose.com/pdf/java/) untuk informasi lebih rinci.

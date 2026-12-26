@@ -157,17 +157,17 @@ Sẵn sàng bắt đầu triển khai giải pháp này trong các dự án củ
 
 ## Phần Câu hỏi thường gặp
 
-**1. Aspose.PDF là gì?**
-- Aspose.PDF là một thư viện .NET toàn diện được thiết kế để tạo, chỉnh sửa và quản lý các tệp PDF.
+**1. Aspose.PDF là gì?**  
+Aspose.PDF là một thư viện .NET toàn diện được thiết kế để tạo, chỉnh sửa và quản lý các tệp PDF.
 
-**2. Làm thế nào để thay đổi kích thước trang trong các tài liệu lớn một cách hiệu quả?**
-- Xử lý các trang theo từng đợt để quản lý hiệu quả việc sử dụng bộ nhớ.
+**2. Làm thế nào để thay đổi kích thước trang trong các tài liệu lớn một cách hiệu quả?**  
+Xử lý các trang theo từng đợt để quản lý hiệu quả việc sử dụng bộ nhớ.
 
-**3. Tôi có thể áp dụng nhiều kích thước khác nhau cho nhiều trang cùng lúc không?**
-- Có, chỉ định tất cả các chỉ mục trang mong muốn trong `ProcessPages`.
+**3. Tôi có thể áp dụng nhiều kích thước khác nhau cho nhiều trang cùng lúc không?**  
+Có, chỉ định tất cả các chỉ mục trang mong muốn trong `ProcessPages`.
 
-**4. Có giới hạn nào về số trang tôi có thể sửa đổi cùng một lúc không?**
-- Mặc dù Aspose.PDF mạnh mẽ, hiệu suất có thể thay đổi với các tệp cực lớn. Hãy kiểm tra và điều chỉnh khi cần thiết.
+**4. Có giới hạn nào về số trang tôi có thể sửa đổi cùng một lúc không?**  
+Mặc dù Aspose.PDF mạnh mẽ, hiệu suất có thể thay đổi với các tệp cực lớn. Hãy kiểm tra và điều chỉnh khi cần thiết.
 
-**5. Tôi phải xử lý các vấn đề cấp phép khi sử dụng Aspose.PDF như thế nào?**
-- Thực hiện theo các bước để có được giấy phép tạm thời hoặc đầy đủ từ [Đặt ra](https://purchase.aspose.com/temporary-license/).
+**5. Tôi phải xử lý các vấn đề cấp phép khi sử dụng Aspose.PDF như thế nào?**  
+Thực hiện theo các bước để có được giấy phép tạm thời hoặc đầy đủ từ [Đặt ra](https://purchase.aspose.com/temporary-license/).

@@ -158,20 +158,20 @@ Om de mogelijkheden van Aspose.PDF verder te verkennen, kunt u zich verdiepen in
 
 ## FAQ-sectie
 
-**V1: Hoe ga ik om met meerdere pagina's?**
-- Breid de logica in deze tutorial uit door met behulp van een lus door alle pagina's te itereren.
+**Hoe ga ik om met meerdere pagina's?**  
+Breid de logica in deze tutorial uit door met behulp van een lus door alle pagina's te itereren.
 
-**V2: Kan Aspose.PDF versleutelde PDF's verwerken?**
-- Ja, maar u moet ze eerst ontsleutelen of de benodigde wachtwoorden invoeren tijdens het laden.
+**Kan Aspose.PDF versleutelde PDF's verwerken?**  
+Ja, maar u moet ze eerst ontsleutelen of de benodigde wachtwoorden invoeren tijdens het laden.
 
-**V3: Wat als ik een `NullPointerException`?**
-- Controleer of het documentpad correct is en het bestand bestaat. Controleer de objectinitialisaties nogmaals.
+**Wat als ik een `NullPointerException`?**  
+Controleer of het documentpad correct is en het bestand bestaat. Controleer de objectinitialisaties nogmaals.
 
-**Vraag 4: Hoe los ik prestatieproblemen op?**
-- Optimaliseer het geheugengebruik door objecten na gebruik weg te gooien, vooral grote documenten.
+**Hoe los ik prestatieproblemen op?**  
+Optimaliseer het geheugengebruik door objecten na gebruik weg te gooien, vooral grote documenten.
 
-**V5: Waar kan ik meer voorbeelden of ondersteuning vinden?**
-- Bezoek de officiële documentatie en forums van Aspose voor gedetailleerde handleidingen en communityondersteuning.
+**Waar kan ik meer voorbeelden of ondersteuning vinden?**  
+Bezoek de officiële documentatie en forums van Aspose voor gedetailleerde handleidingen en communityondersteuning.
 
 ## Bronnen
 

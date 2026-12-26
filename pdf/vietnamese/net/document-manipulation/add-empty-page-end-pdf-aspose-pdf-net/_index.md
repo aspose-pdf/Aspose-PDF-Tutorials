@@ -102,16 +102,22 @@ Bạn đã học thành công cách thêm một trang trống vào cuối tài l
 Khi bạn đã quen thuộc hơn với Aspose.PDF, hãy cân nhắc khám phá các chức năng bổ sung như hợp nhất tài liệu hoặc trích xuất văn bản. Hành trình của bạn vào thế giới xử lý PDF theo chương trình chỉ mới bắt đầu!
 Sẵn sàng áp dụng những gì đã học vào thực tế? Hãy bắt đầu thử nghiệm Aspose.PDF trong các dự án của bạn ngay hôm nay và mở ra những khả năng mới để quản lý quy trình làm việc của tài liệu.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể thêm nhiều trang trống cùng lúc bằng Aspose.PDF không?**
-- Vâng, bằng cách gọi `Pages.Add()` phương pháp này nhiều lần trước khi lưu tài liệu.
-**Câu hỏi 2: Việc thêm một trang trống có ảnh hưởng đến siêu dữ liệu PDF không?**
-- Không, nó chỉ sửa đổi số trang và bố cục mà không thay đổi siêu dữ liệu hiện có.
-**Câu hỏi 3: Tôi phải xử lý những trường hợp ngoại lệ khi lưu tệp PDF như thế nào?**
-- Gói hoạt động lưu của bạn trong một khối try-catch để xử lý bất kỳ khả năng nào `IOException` hoặc các trường hợp ngoại lệ liên quan khác.
-**Câu hỏi 4: Aspose.PDF có thể được sử dụng cho cả ứng dụng .NET Framework và .NET Core không?**
-- Có, nó tương thích với nhiều phiên bản .NET, bao gồm .NET Core và Framework.
-**Câu hỏi 5: Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**
-- Đảm bảo bạn đã cài đặt phiên bản .NET tương thích. Thư viện hỗ trợ nhiều nền tảng khác nhau như Windows, Linux và macOS.
+
+**Câu hỏi 1: Tôi có thể thêm nhiều trang trống cùng lúc bằng Aspose.PDF không?**  
+Vâng, bằng cách gọi `Pages.Add()` phương pháp này nhiều lần trước khi lưu tài liệu.
+
+**Câu hỏi 2: Việc thêm một trang trống có ảnh hưởng đến siêu dữ liệu PDF không?**  
+Không, nó chỉ sửa đổi số trang và bố cục mà không thay đổi siêu dữ liệu hiện có.
+
+**Câu hỏi 3: Tôi phải xử lý những trường hợp ngoại lệ khi lưu tệp PDF như thế nào?**  
+Gói hoạt động lưu của bạn trong một khối try-catch để xử lý bất kỳ khả năng nào `IOException` hoặc các trường hợp ngoại lệ liên quan khác.
+
+**Câu hỏi 4: Aspose.PDF có thể được sử dụng cho cả ứng dụng .NET Framework và .NET Core không?**  
+Có, nó tương thích với nhiều phiên bản .NET, bao gồm .NET Core và Framework.
+
+**Câu hỏi 5: Yêu cầu hệ thống để sử dụng Aspose.PDF là gì?**  
+Đảm bảo bạn đã cài đặt phiên bản .NET tương thích. Thư viện hỗ trợ nhiều nền tảng khác nhau như Windows, Linux và macOS.
+
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:
 - **Tài liệu:** [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/)

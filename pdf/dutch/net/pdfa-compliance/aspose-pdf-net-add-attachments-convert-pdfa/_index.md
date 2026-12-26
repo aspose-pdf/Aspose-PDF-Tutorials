@@ -149,20 +149,20 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossingen eens in
 
 ## FAQ-sectie
 
-**V1: Wat is PDF/A en waarom zou ik het gebruiken?**
-- **A**PDF/A is een ISO-gestandaardiseerde versie van PDF, speciaal ontworpen voor digitale bewaring. Het zorgt ervoor dat documenten in de toekomst betrouwbaar kunnen worden gereproduceerd.
+**V1: Wat is PDF/A en waarom zou ik het gebruiken?**  
+**A**PDF/A is een ISO-gestandaardiseerde versie van PDF, speciaal ontworpen voor digitale bewaring. Het zorgt ervoor dat documenten in de toekomst betrouwbaar kunnen worden gereproduceerd.
 
-**V2: Kan ik meerdere bijlagen aan één PDF-document toevoegen met Aspose.PDF?**
-- **A**: Ja, u kunt meerdere bijlagen toevoegen door meerdere bijlagen te maken. `FileSpecification` objecten en voeg ze sequentieel toe.
+**V2: Kan ik meerdere bijlagen aan één PDF-document toevoegen met Aspose.PDF?**  
+**A**: Ja, u kunt meerdere bijlagen toevoegen door meerdere bijlagen te maken. `FileSpecification` objecten en voeg ze sequentieel toe.
 
-**V3: Wat moet ik doen als de conversie naar PDF/A mislukt?**
-- **A**: Controleer het logbestand dat is opgegeven tijdens het conversieproces voor gedetailleerde foutmeldingen die kunnen helpen bij het diagnosticeren van problemen.
+**V3: Wat moet ik doen als de conversie naar PDF/A mislukt?**  
+**A**: Controleer het logbestand dat is opgegeven tijdens het conversieproces voor gedetailleerde foutmeldingen die kunnen helpen bij het diagnosticeren van problemen.
 
-**V4: Is Aspose.PDF .NET geschikt voor grootschalige documentverwerking?**
-- **A**: Ja, het is ontworpen om uitgebreide batchverwerking efficiënt af te handelen. Overweeg echter wel prestatieoptimalisatietechnieken in scenario's met een hoog volume.
+**V4: Is Aspose.PDF .NET geschikt voor grootschalige documentverwerking?**  
+**A**: Ja, het is ontworpen om uitgebreide batchverwerking efficiënt af te handelen. Overweeg echter wel prestatieoptimalisatietechnieken in scenario's met een hoog volume.
 
-**V5: Hoe beheer ik licenties met Aspose.PDF .NET?**
-- **A**: Haal een licentiebestand op van de Aspose-website en pas het toe in uw toepassing met behulp van de `License` les verzorgd door Aspose.PDF.
+**V5: Hoe beheer ik licenties met Aspose.PDF .NET?**  
+**A**: Haal een licentiebestand op van de Aspose-website en pas het toe in uw toepassing met behulp van de `License` les verzorgd door Aspose.PDF.
 
 ## Bronnen
 

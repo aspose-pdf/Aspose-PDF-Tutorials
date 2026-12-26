@@ -164,20 +164,20 @@ Gotowy, aby to wypróbować? Zacznij wdrażać to rozwiązanie już dziś!
 
 ## Sekcja FAQ
 
-**P1: Czy mogę ustawić wiele dat wygaśnięcia w jednym pliku PDF?**
-- A1: Nie, obecna implementacja obsługuje jedną datę wygaśnięcia na dokument. Potrzebna byłaby niestandardowa logika dla bardziej złożonych scenariuszy.
+**P1: Czy mogę ustawić wiele dat wygaśnięcia w jednym pliku PDF?**  
+Nie, obecna implementacja obsługuje jedną datę wygaśnięcia na dokument. Potrzebna byłaby niestandardowa logika dla bardziej złożonych scenariuszy.
 
-**P2: Jak zmienić komunikat o wygaśnięciu w alercie?**
-- A2: Modyfikuj ciąg JavaScript w `JavascriptAction` aby dostosować komunikat alertu.
+**P2: Jak zmienić komunikat o wygaśnięciu w alercie?**  
+Modyfikuj ciąg JavaScript w `JavascriptAction` aby dostosować komunikat alertu.
 
-**P3: Czy można ustawić datę wygaśnięcia na podstawie strefy czasowej użytkownika?**
-- A3: Tak, ale konieczne będzie dostosowanie logiki JavaScript, aby uwzględnić różnice stref czasowych.
+**P3: Czy można ustawić datę wygaśnięcia na podstawie strefy czasowej użytkownika?**  
+Tak, ale konieczne będzie dostosowanie logiki JavaScript, aby uwzględnić różnice stref czasowych.
 
-**P4: Czy mogę używać Aspose.PDF dla .NET w środowiskach innych niż .NET?**
-- A4: Nie, Aspose.PDF jest specjalnie zaprojektowany dla aplikacji .NET. Jednak podobne funkcje są dostępne w innych bibliotekach Aspose, takich jak Java lub C++.
+**P4: Czy mogę używać Aspose.PDF dla .NET w środowiskach innych niż .NET?**  
+Nie, Aspose.PDF jest specjalnie zaprojektowany dla aplikacji .NET. Jednak podobne funkcje są dostępne w innych bibliotekach Aspose, takich jak Java lub C++.
 
-**P5: Co zrobić, jeśli przeglądarka PDF nie obsługuje JavaScript?**
-- A5: Funkcja wygasania może nie działać zgodnie z oczekiwaniami. Upewnij się, że użytkownicy mają zainstalowane zgodne przeglądarki PDF.
+**P5: Co zrobić, jeśli przeglądarka PDF nie obsługuje JavaScript?**  
+Funkcja wygasania może nie działać zgodnie z oczekiwaniami. Upewnij się, że użytkownicy mają zainstalowane zgodne przeglądarki PDF.
 
 ## Zasoby
 

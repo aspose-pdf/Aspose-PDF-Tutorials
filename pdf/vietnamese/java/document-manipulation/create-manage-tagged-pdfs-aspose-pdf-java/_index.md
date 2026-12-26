@@ -173,20 +173,21 @@ Khi làm việc với Aspose.PDF cho Java, hãy cân nhắc những điều sau:
 Tạo PDF có gắn thẻ bằng Aspose.PDF for Java là một cách mạnh mẽ để đảm bảo khả năng truy cập trong các tài liệu kỹ thuật số của bạn. Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập môi trường, tạo nội dung có cấu trúc và quản lý các thuộc tính tài liệu hiệu quả. Tiếp tục khám phá các tính năng khác của Aspose.PDF để nâng cao hơn nữa các ứng dụng của bạn.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Những lợi ích chính của việc sử dụng tệp PDF có gắn thẻ là gì?**
-- Các tệp PDF được gắn thẻ cải thiện khả năng truy cập bằng cách cung cấp cấu trúc cho các công nghệ hỗ trợ.
 
-**Câu hỏi 2: Tôi có thể tùy chỉnh giá trị ID trong phần ghi chú không?**
-- Có, bạn có thể chỉ định ID cụ thể khi tạo các thành phần ghi chú để sắp xếp tốt hơn.
+**Câu hỏi 1: Những lợi ích chính của việc sử dụng tệp PDF có gắn thẻ là gì?**  
+Các tệp PDF được gắn thẻ cải thiện khả năng truy cập bằng cách cung cấp cấu trúc cho các công nghệ hỗ trợ.
 
-**Câu hỏi 3: Làm thế nào để thiết lập Aspose.PDF nếu tôi đang sử dụng một công cụ xây dựng khác?**
-- Tham khảo [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để biết hướng dẫn về nhiều công cụ khác nhau.
+**Câu hỏi 2: Tôi có thể tùy chỉnh giá trị ID trong phần ghi chú không?**  
+Có, bạn có thể chỉ định ID cụ thể khi tạo các thành phần ghi chú để sắp xếp tốt hơn.
 
-**Câu hỏi 4: Có giới hạn số lượng thẻ có thể thêm vào tài liệu PDF không?**
-- Mặc dù không có giới hạn nghiêm ngặt, hãy lưu ý đến hiệu suất khi thêm nhiều phần tử.
+**Câu hỏi 3: Làm thế nào để thiết lập Aspose.PDF nếu tôi đang sử dụng một công cụ xây dựng khác?**  
+Tham khảo [Tài liệu Aspose](https://reference.aspose.com/pdf/java/) để biết hướng dẫn về nhiều công cụ khác nhau.
 
-**Câu hỏi 5: Tôi có thể sử dụng Aspose.PDF cho các ứng dụng thương mại không?**
-- Có, sau khi mua giấy phép, bạn có thể tích hợp Aspose.PDF vào các dự án thương mại của mình.
+**Câu hỏi 4: Có giới hạn số lượng thẻ có thể thêm vào tài liệu PDF không?**  
+Mặc dù không có giới hạn nghiêm ngặt, hãy lưu ý đến hiệu suất khi thêm nhiều phần tử.
+
+**Câu hỏi 5: Tôi có thể sử dụng Aspose.PDF cho các ứng dụng thương mại không?**  
+Có, sau khi mua giấy phép, bạn có thể tích hợp Aspose.PDF vào các dự án thương mại của mình.
 
 ## Tài nguyên
 - [Tài liệu Aspose.PDF](https://reference.aspose.com/pdf/java/)

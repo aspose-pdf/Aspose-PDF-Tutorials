@@ -164,20 +164,20 @@ Prêt à l'essayer ? Commencez à mettre en œuvre cette solution dès aujourd'
 
 ## Section FAQ
 
-**Q1 : Puis-je définir plusieurs dates d’expiration sur un seul PDF ?**
-- R1 : Non, l'implémentation actuelle prend en charge une date d'expiration par document. Une logique personnalisée serait nécessaire pour les scénarios plus complexes.
+**Q1: Puis-je définir plusieurs dates d’expiration sur un seul PDF ?**  
+Non, l'implémentation actuelle prend en charge une date d'expiration par document. Une logique personnalisée serait nécessaire pour les scénarios plus complexes.
 
-**Q2 : Comment puis-je modifier le message d'expiration dans l'alerte ?**
-- A2 : Modifier la chaîne JavaScript dans `JavascriptAction` pour personnaliser le message d'alerte.
+**Q2: Comment puis-je modifier le message d'expiration dans l'alerte ?**  
+Modifier la chaîne JavaScript dans `JavascriptAction` pour personnaliser le message d'alerte.
 
-**Q3 : Est-il possible de définir une date d'expiration en fonction du fuseau horaire d'un utilisateur ?**
-- A3 : Oui, mais vous devrez ajuster la logique JavaScript pour prendre en compte les différences de fuseau horaire.
+**Q3: Est-il possible de définir une date d'expiration en fonction du fuseau horaire d'un utilisateur ?**  
+Oui, mais vous devrez ajuster la logique JavaScript pour prendre en compte les différences de fuseau horaire.
 
-**Q4 : Puis-je utiliser Aspose.PDF pour .NET dans des environnements non .NET ?**
-- A4 : Non, Aspose.PDF est spécialement conçu pour les applications .NET. Cependant, des fonctionnalités similaires sont disponibles dans d'autres bibliothèques Aspose, comme Java ou C++.
+**Q4: Puis-je utiliser Aspose.PDF pour .NET dans des environnements non .NET ?**  
+Non, Aspose.PDF est spécialement conçu pour les applications .NET. Cependant, des fonctionnalités similaires sont disponibles dans d'autres bibliothèques Aspose, comme Java ou C++.
 
-**Q5 : Que faire si la visionneuse PDF ne prend pas en charge JavaScript ?**
-- A5 : La fonctionnalité d'expiration peut ne pas fonctionner comme prévu. Assurez-vous que les utilisateurs disposent de visionneuses PDF compatibles.
+**Q5: Que faire si la visionneuse PDF ne prend pas en charge JavaScript ?**  
+La fonctionnalité d'expiration peut ne pas fonctionner comme prévu. Assurez-vous que les utilisateurs disposent de visionneuses PDF compatibles.
 
 ## Ressources
 

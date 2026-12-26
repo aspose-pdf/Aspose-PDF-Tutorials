@@ -164,20 +164,21 @@ PDF'lerdeki özelleştirilmiş başlıklar çeşitli sektörlerde uygulanabilir:
 Artık Aspose.PDF for Java kullanarak PDF belgelerinize başlık ekleme sanatında ustalaştınız. Bu tekniklerle belge sunumunu iyileştirebilir, okunabilirliği iyileştirebilir ve profesyonel bir dokunuş ekleyebilirsiniz. PDF işleme yeteneklerinizi daha da yükseltmek için Aspose.PDF'nin diğer özelliklerini keşfetmeye devam edin.
 
 ## SSS Bölümü
-**S1: Aspose.PDF'yi sistemime nasıl kurarım?**
-- C1: Bu kılavuzda özetlenen Maven veya Gradle kurulum talimatlarını izleyin.
 
-**S2: Burada gösterilenlerin ötesinde yazı tiplerini özelleştirebilir miyim?**
-- A2: Evet, sisteminizde bulunan tüm TrueType yazı tiplerini kullanabilirsiniz. `FontRepository`.
+**S1: Aspose.PDF'yi sistemime nasıl kurarım?**  
+Bu kılavuzda özetlenen Maven veya Gradle kurulum talimatlarını izleyin.
 
-**S3: Başlıklarım sayfadaki içerikle çakışırsa ne olur?**
-- C3: Başlıkların belge düzeninize iyi uymasını sağlamak için hizalama ve ölçekleme faktörlerini ayarlayın.
+**S2: Burada gösterilenlerin ötesinde yazı tiplerini özelleştirebilir miyim?**  
+Evet, sisteminizde bulunan tüm TrueType yazı tiplerini kullanabilirsiniz. `FontRepository`.
 
-**S4: Metni başka yönlere döndürmek mümkün müdür?**
-- A4: Kesinlikle, farklı açı değerleri kullanın. `setRotateAngle()` çeşitli döndürme efektleri için.
+**S3: Başlıklarım sayfadaki içerikle çakışırsa ne olur?**  
+Başlıkların belge düzeninize iyi uymasını sağlamak için hizalama ve ölçekleme faktörlerini ayarlayın.
 
-**S5: PDF işleme sırasında oluşan hataları nasıl çözebilirim?**
-- C5: Gerektiğinde istisnaları ve günlük sorunlarını zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
+**S4: Metni başka yönlere döndürmek mümkün müdür?**  
+Kesinlikle, farklı açı değerleri kullanın. `setRotateAngle()` çeşitli döndürme efektleri için.
+
+**S5: PDF işleme sırasında oluşan hataları nasıl çözebilirim?**  
+Gerektiğinde istisnaları ve günlük sorunlarını zarif bir şekilde yönetmek için kodunuzun etrafına try-catch blokları uygulayın.
 
 ## Kaynaklar
 - **Belgeleme**: Keşfetmek [Aspose.PDF Java Belgeleri](https://reference.aspose.com/pdf/java/) Daha detaylı bilgi için.

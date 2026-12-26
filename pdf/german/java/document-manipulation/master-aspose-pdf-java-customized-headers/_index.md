@@ -164,20 +164,21 @@ Benutzerdefinierte Kopfzeilen in PDFs können in verschiedenen Branchen angewend
 Sie beherrschen nun das Hinzufügen von Kopfzeilen zu Ihren PDF-Dokumenten mit Aspose.PDF für Java. Mit diesen Techniken können Sie die Präsentation Ihrer Dokumente verbessern, die Lesbarkeit optimieren und ihnen einen professionellen Touch verleihen. Entdecken Sie weitere Funktionen von Aspose.PDF, um Ihre PDF-Verarbeitung weiter zu verbessern.
 
 ## FAQ-Bereich
-**F1: Wie installiere ich Aspose.PDF auf meinem System?**
-- A1: Befolgen Sie die Einrichtungsanweisungen für Maven oder Gradle, wie in diesem Handbuch beschrieben.
 
-**F2: Kann ich Schriftarten über das hier Gezeigte hinaus anpassen?**
-- A2: Ja, Sie können alle auf Ihrem System verfügbaren TrueType-Schriftarten verwenden mit `FontRepository`.
+**F1: Wie installiere ich Aspose.PDF auf meinem System?**  
+Befolgen Sie die Einrichtungsanweisungen für Maven oder Gradle, wie in diesem Handbuch beschrieben.
 
-**F3: Was passiert, wenn meine Kopfzeilen den Inhalt der Seite überlappen?**
-- A3: Passen Sie die Ausrichtungs- und Skalierungsfaktoren an, um sicherzustellen, dass die Kopfzeilen gut in Ihr Dokumentlayout passen.
+**F2: Kann ich Schriftarten über das hier Gezeigte hinaus anpassen?**  
+Ja, Sie können alle auf Ihrem System verfügbaren TrueType-Schriftarten verwenden mit `FontRepository`.
 
-**F4: Ist es möglich, Text in andere Richtungen zu drehen?**
-- A4: Unbedingt, verwenden Sie unterschiedliche Winkelwerte in `setRotateAngle()` für verschiedene Rotationseffekte.
+**F3: Was passiert, wenn meine Kopfzeilen den Inhalt der Seite überlappen?**  
+Passen Sie die Ausrichtungs- und Skalierungsfaktoren an, um sicherzustellen, dass die Kopfzeilen gut in Ihr Dokumentlayout passen.
 
-**F5: Wie kann ich mit Fehlern bei der PDF-Verarbeitung umgehen?**
-- A5: Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen ordnungsgemäß zu verwalten und Probleme nach Bedarf zu protokollieren.
+**F4: Ist es möglich, Text in andere Richtungen zu drehen?**  
+Unbedingt, verwenden Sie unterschiedliche Winkelwerte in `setRotateAngle()` für verschiedene Rotationseffekte.
+
+**F5: Wie kann ich mit Fehlern bei der PDF-Verarbeitung umgehen?**  
+Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen ordnungsgemäß zu verwalten und Probleme nach Bedarf zu protokollieren.
 
 ## Ressourcen
 - **Dokumentation**: Erkunden [Aspose.PDF Java-Dokumentation](https://reference.aspose.com/pdf/java/) für ausführlichere Informationen.

@@ -132,20 +132,20 @@ Les prochaines étapes pourraient consister à explorer d'autres fonctionnalité
 
 ## Section FAQ
 
-**1. Comment installer Aspose.PDF pour .NET ?**
-- Vous pouvez utiliser l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet pour ajouter Aspose.PDF à votre projet.
+**1. Comment installer Aspose.PDF pour .NET ?**  
+Vous pouvez utiliser l’interface de ligne de commande .NET, la console du gestionnaire de packages ou l’interface utilisateur NuGet pour ajouter Aspose.PDF à votre projet.
 
-**2. Qu’est-ce qu’une licence temporaire et pourquoi en aurais-je besoin ?**
-- Une licence temporaire vous permet de tester toutes les fonctionnalités d'Aspose.PDF sans limitations d'évaluation pendant une durée limitée.
+**2. Qu’est-ce qu’une licence temporaire et pourquoi en aurais-je besoin ?**  
+Une licence temporaire vous permet de tester toutes les fonctionnalités d'Aspose.PDF sans limitations d'évaluation pendant une durée limitée.
 
-**3. Puis-je supprimer des pièces jointes spécifiques au lieu de toutes ?**
-- Oui, en utilisant les méthodes disponibles dans le `EmbeddedFiles` collection, vous pouvez cibler des fichiers spécifiques par nom ou par ID.
+**3. Puis-je supprimer des pièces jointes spécifiques au lieu de toutes ?**  
+Oui, en utilisant les méthodes disponibles dans le `EmbeddedFiles` collection, vous pouvez cibler des fichiers spécifiques par nom ou par ID.
 
-**4. Que dois-je faire si mon application plante lors du chargement de fichiers PDF volumineux ?**
-- Assurez-vous que votre système dispose de suffisamment de mémoire et envisagez de traiter les documents volumineux par morceaux ou d'optimiser l'utilisation des ressources comme décrit.
+**4. Que dois-je faire si mon application plante lors du chargement de fichiers PDF volumineux ?**  
+Assurez-vous que votre système dispose de suffisamment de mémoire et envisagez de traiter les documents volumineux par morceaux ou d'optimiser l'utilisation des ressources comme décrit.
 
-**5. Comment Aspose.PDF gère-t-il les fonctionnalités de sécurité telles que le cryptage ?**
-- Aspose.PDF prend en charge le cryptage, le décryptage et d'autres fonctionnalités de sécurité pour garantir la sécurité des documents lors de la manipulation.
+**5. Comment Aspose.PDF gère-t-il les fonctionnalités de sécurité telles que le cryptage ?**  
+Aspose.PDF prend en charge le cryptage, le décryptage et d'autres fonctionnalités de sécurité pour garantir la sécurité des documents lors de la manipulation.
 
 ## Ressources
 

@@ -137,20 +137,21 @@ Genom att följa den här guiden har du lärt dig hur du skapar en mångsidig PD
 För att utforska Aspose.PDFs möjligheter ytterligare, överväg att experimentera med ytterligare funktioner som metadatahantering eller kryptering. Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt!
 
 ## FAQ-sektion
-**F1: Vilka filformat kan jag inkludera i en PDF-portfölj?**
-- Du kan lägga till olika dokumenttyper, inklusive Excel-kalkylblad, Word-dokument, bilder och mer.
 
-**F2: Finns det en gräns för antalet filer i en PDF-portfölj?**
-- Det finns ingen strikt gräns, men resultatet kan variera med mycket stora portföljer.
+**F1: Vilka filformat kan jag inkludera i en PDF-portfölj?**  
+Du kan lägga till olika dokumenttyper, inklusive Excel-kalkylblad, Word-dokument, bilder och mer.
 
-**F3: Hur hanterar jag licensering för Aspose.PDF?**
-- Du kan börja med en gratis provperiod eller köpa en licens för fullständig åtkomst.
+**F2: Finns det en gräns för antalet filer i en PDF-portfölj?**  
+Det finns ingen strikt gräns, men resultatet kan variera med mycket stora portföljer.
 
-**F4: Kan jag lägga till lösenordsskydd till min PDF-portfölj?**
-- Ja, Aspose.PDF stöder lösenordsskydd och kryptering av filer.
+**F3: Hur hanterar jag licensering för Aspose.PDF?**  
+Du kan börja med en gratis provperiod eller köpa en licens för fullständig åtkomst.
 
-**F5: Vilka är några bästa metoder vid hantering av stora portföljer?**
-- Optimera filstorlekar före inkludering och hantera minnesresurser effektivt under bearbetning.
+**F4: Kan jag lägga till lösenordsskydd till min PDF-portfölj?**  
+Ja, Aspose.PDF stöder lösenordsskydd och kryptering av filer.
+
+**F5: Vilka är några bästa metoder vid hantering av stora portföljer?**  
+Optimera filstorlekar före inkludering och hantera minnesresurser effektivt under bearbetning.
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/pdf/net/)

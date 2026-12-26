@@ -156,20 +156,20 @@ Bereit für den nächsten Schritt? Setzen Sie dies in einem realen Projekt um un
 
 ## FAQ-Bereich
 
-**F1: Wie gehe ich mit mehreren Seiten mit Formularfeldern um?**
-- Erstellen `RadioButtonField` Instanzen für jede Seite nach Bedarf.
+**F1: Wie gehe ich mit mehreren Seiten mit Formularfeldern um?**  
+Erstellen `RadioButtonField` Instanzen für jede Seite nach Bedarf.
 
-**F2: Kann ich meine Optionsfelder im PDF formatieren?**
-- Ja, passen Sie das Erscheinungsbild mithilfe von Eigenschaften wie Rändern und Farben an.
+**F2: Kann ich meine Optionsfelder im PDF formatieren?**  
+Ja, passen Sie das Erscheinungsbild mithilfe von Eigenschaften wie Rändern und Farben an.
 
-**F3: Ist Aspose.PDF mit anderen .NET-Frameworks kompatibel?**
-- Es werden verschiedene Versionen unterstützt. Einzelheiten finden Sie in den Kompatibilitätshinweisen.
+**F3: Ist Aspose.PDF mit anderen .NET-Frameworks kompatibel?**  
+Es werden verschiedene Versionen unterstützt. Einzelheiten finden Sie in den Kompatibilitätshinweisen.
 
-**F4: Was passiert, wenn beim Speichern eines Dokuments Fehler auftreten?**
-- Stellen Sie sicher, dass die Dateipfade korrekt sind und das Verzeichnis vorhanden ist.
+**F4: Was passiert, wenn beim Speichern eines Dokuments Fehler auftreten?**  
+Stellen Sie sicher, dass die Dateipfade korrekt sind und das Verzeichnis vorhanden ist.
 
-**F5: Wie erhalte ich Unterstützung bei komplexen Problemen?**
-- Nutzen Sie die Support-Foren von Aspose oder wenden Sie sich an den Kundendienst.
+**F5: Wie erhalte ich Unterstützung bei komplexen Problemen?**  
+Nutzen Sie die Support-Foren von Aspose oder wenden Sie sich an den Kundendienst.
 
 ## Ressourcen
 - **Dokumentation**: [Aspose.PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

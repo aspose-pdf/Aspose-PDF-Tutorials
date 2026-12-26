@@ -180,20 +180,20 @@ Möchten Sie Ihre Dokumentenmanagement-Lösungen verbessern? Probieren Sie es au
 
 ## FAQ-Bereich
 
-**F1: Welchen Vorteil bietet die Anwendung einer Aspose.PDF-Lizenz?**
-- Eine lizenzierte Version entfernt Wasserzeichen und Einschränkungen und ermöglicht den vollständigen Funktionszugriff.
+**F1: Welchen Vorteil bietet die Anwendung einer Aspose.PDF-Lizenz?**  
+Eine lizenzierte Version entfernt Wasserzeichen und Einschränkungen und ermöglicht den vollständigen Funktionszugriff.
 
-**F2: Wie passe ich CSS während der Konvertierung von PDF in HTML an?**
-- Verwenden `HtmlSaveOptions` mit benutzerdefinierten Strategien zum Erstellen und Speichern von CSS-URLs.
+**F2: Wie passe ich CSS während der Konvertierung von PDF in HTML an?**  
+Verwenden `HtmlSaveOptions` mit benutzerdefinierten Strategien zum Erstellen und Speichern von CSS-URLs.
 
-**F3: Kann Aspose.PDF große Dokumente effizient verarbeiten?**
-- Ja, aber die Leistung kann durch eine effektive Verwaltung von Speicher und Ressourcen optimiert werden.
+**F3: Kann Aspose.PDF große Dokumente effizient verarbeiten?**  
+Ja, aber die Leistung kann durch eine effektive Verwaltung von Speicher und Ressourcen optimiert werden.
 
-**F4: Ist es möglich, Aspose.PDF in andere Softwaresysteme zu integrieren?**
-- Absolut. Aspose.PDF bietet API-Integrationen für eine nahtlose Konnektivität mit verschiedenen Plattformen.
+**F4: Ist es möglich, Aspose.PDF in andere Softwaresysteme zu integrieren?**  
+Absolut. Aspose.PDF bietet API-Integrationen für eine nahtlose Konnektivität mit verschiedenen Plattformen.
 
-**F5: Welcher Support steht mir zur Verfügung, wenn ich auf Probleme stoße?**
-- Greifen Sie für Unterstützung auf die Aspose-Foren, Dokumentationen oder Kundensupportkanäle zu.
+**F5: Welcher Support steht mir zur Verfügung, wenn ich auf Probleme stoße?**  
+Greifen Sie für Unterstützung auf die Aspose-Foren, Dokumentationen oder Kundensupportkanäle zu.
 
 ## Ressourcen
 

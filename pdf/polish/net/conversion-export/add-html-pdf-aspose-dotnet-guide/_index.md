@@ -173,20 +173,21 @@ Opanowując te techniki, możesz tworzyć profesjonalnej jakości dokumenty PDF,
 Gotowy, aby rozwinąć swoje umiejętności? Spróbuj odkryć dodatkowe funkcje Aspose.PDF lub zintegruj tę funkcjonalność z większymi projektami.
 
 ## Sekcja FAQ
-**P1: Czy za pomocą Aspose.PDF mogę dodawać style CSS do treści HTML w plikach PDF?**
-- Tak, możesz umieszczać kod CSS wewnątrz fragmentów kodu HTML w celu nadania im stylu.
 
-**P2: Czy można konwertować całe strony internetowe do plików PDF przy użyciu Aspose.PDF?**
-- Choć bezpośrednia konwersja stron do formatu PDF nie jest natywnie obsługiwana, można wyodrębnić i osadzić poszczególne elementy według potrzeb.
+**P1: Czy za pomocą Aspose.PDF mogę dodawać style CSS do treści HTML w plikach PDF?**  
+Tak, możesz umieszczać kod CSS wewnątrz fragmentów kodu HTML w celu nadania im stylu.
 
-**P3: Jak radzić sobie z dużymi dokumentami zawierającymi liczne fragmenty HTML?**
-- Rozważ przetwarzanie w blokach lub optymalizację złożoności fragmentów w celu uzyskania lepszej wydajności.
+**P2: Czy można konwertować całe strony internetowe do plików PDF przy użyciu Aspose.PDF?**  
+Choć bezpośrednia konwersja stron do formatu PDF nie jest natywnie obsługiwana, można wyodrębnić i osadzić poszczególne elementy według potrzeb.
 
-**P4: Co mam zrobić, jeśli moja zawartość HTML nie wyświetla się prawidłowo w pliku PDF?**
-- Sprawdź kompatybilność kodu HTML i upewnij się, że jest poprawnie sformatowany.
+**P3: Jak radzić sobie z dużymi dokumentami zawierającymi liczne fragmenty HTML?**  
+Rozważ przetwarzanie w blokach lub optymalizację złożoności fragmentów w celu uzyskania lepszej wydajności.
 
-**P5: Czy pliku Aspose.PDF można używać w środowisku chmurowym?**
-- Tak, możesz wykorzystać interfejs API w chmurze Aspose do zdalnego przetwarzania plików PDF.
+**P4: Co mam zrobić, jeśli moja zawartość HTML nie wyświetla się prawidłowo w pliku PDF?**  
+Sprawdź kompatybilność kodu HTML i upewnij się, że jest poprawnie sformatowany.
+
+**P5: Czy pliku Aspose.PDF można używać w środowisku chmurowym?**  
+Tak, możesz wykorzystać interfejs API w chmurze Aspose do zdalnego przetwarzania plików PDF.
 
 ## Zasoby
 Jeśli chcesz dowiedzieć się więcej i uzyskać wsparcie, zapoznaj się z poniższymi źródłami:

@@ -156,20 +156,20 @@ In caso di domande o per ulteriore assistenza, non esitate a contattarci tramite
 
 ## Sezione FAQ
 
-**D1: Che cos'è Aspose.PDF per .NET?**
-- R: È una libreria solida per creare e manipolare file PDF nelle applicazioni .NET.
+**D1: Che cos'è Aspose.PDF per .NET?**  
+È una libreria solida per creare e manipolare file PDF nelle applicazioni .NET.
 
-**D2: Posso concatenare più di due PDF contemporaneamente?**
-- A: Sì, il `Concatenate` Il metodo supporta l'unione di più documenti PDF in un unico file.
+**D2: Posso concatenare più di due PDF contemporaneamente?**  
+Sì, il `Concatenate` Il metodo supporta l'unione di più documenti PDF in un unico file.
 
-**D3: Come posso gestire i PDF danneggiati durante la concatenazione?**
-- A: Usa `PdfFileEditor.ConcatenateCorruptedFileAction` per specificare come si desidera gestire i file danneggiati: ignorarli o interrompere il processo.
+**D3: Come posso gestire i PDF danneggiati durante la concatenazione?**  
+Usa `PdfFileEditor.ConcatenateCorruptedFileAction` per specificare come si desidera gestire i file danneggiati: ignorarli o interrompere il processo.
 
-**D4: Esistono limitazioni alla dimensione dei PDF che posso concatenare?**
-- R: Sebbene Aspose.PDF gestisca documenti di grandi dimensioni in modo efficiente, le prestazioni possono variare in base alle risorse di sistema. Si consiglia di testare il prodotto in base al proprio caso d'uso specifico.
+**D4: Esistono limitazioni alla dimensione dei PDF che posso concatenare?**  
+Sebbene Aspose.PDF gestisca documenti di grandi dimensioni in modo efficiente, le prestazioni possono variare in base alle risorse di sistema. Si consiglia di testare il prodotto in base al proprio caso d'uso specifico.
 
-**D5: Posso utilizzare Aspose.PDF per scopi commerciali?**
-- R: Sì, ma è necessario acquistare una licenza per l'utilizzo a lungo termine oltre il periodo di prova.
+**D5: Posso utilizzare Aspose.PDF per scopi commerciali?**  
+Sì, ma è necessario acquistare una licenza per l'utilizzo a lungo termine oltre il periodo di prova.
 
 ## Risorse
 Esplora queste risorse per saperne di più su Aspose.PDF:

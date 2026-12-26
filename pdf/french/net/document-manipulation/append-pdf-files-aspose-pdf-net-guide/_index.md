@@ -117,20 +117,21 @@ Dans ce guide, vous avez appris à configurer votre environnement avec Aspose.PD
 Prêt à tester cette solution dans vos projets ? Rendez-vous sur [Documentation Aspose](https://reference.aspose.com/pdf/net/) pour plus d'informations et de soutien de la part de la communauté sur [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Section FAQ
-**1. Puis-je ajouter des fichiers PDF sans utiliser Aspose.PDF ?**
-- Oui, mais cela nécessite un code plus complexe pour gérer manuellement les structures de fichiers.
 
-**2. Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-- Envisagez de traiter par morceaux et d’optimiser l’utilisation de la mémoire en supprimant rapidement les objets inutilisés.
+**1. Puis-je ajouter des fichiers PDF sans utiliser Aspose.PDF ?**  
+Oui, mais cela nécessite un code plus complexe pour gérer manuellement les structures de fichiers.
 
-**3. Quel est le coût de la licence pour Aspose.PDF ?**
-- Les options de licence varient ; vérifiez [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus de détails.
+**2. Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Envisagez de traiter par morceaux et d’optimiser l’utilisation de la mémoire en supprimant rapidement les objets inutilisés.
 
-**4. Existe-t-il une limite au nombre de PDF que je peux ajouter à la fois ?**
-- Aspose.PDF gère efficacement plusieurs fichiers, mais les performances peuvent dépendre des ressources système.
+**3. Quel est le coût de la licence pour Aspose.PDF ?**  
+Les options de licence varient ; vérifiez [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus de détails.
 
-**5. Aspose.PDF peut-il éditer d'autres types de documents en plus du PDF ?**
-- Oui, il prend en charge divers formats tels que DOCX et XLSX ; explorez la documentation pour plus de détails.
+**4. Existe-t-il une limite au nombre de PDF que je peux ajouter à la fois ?**  
+Aspose.PDF gère efficacement plusieurs fichiers, mais les performances peuvent dépendre des ressources système.
+
+**5. Aspose.PDF peut-il éditer d'autres types de documents en plus du PDF ?**  
+Oui, il prend en charge divers formats tels que DOCX et XLSX ; explorez la documentation pour plus de détails.
 
 ## Ressources
 - **Documentation:** [Documentation PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/)

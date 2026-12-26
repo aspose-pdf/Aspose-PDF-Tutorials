@@ -156,20 +156,20 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai điều n
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để xử lý nhiều trang trường biểu mẫu?**
-- Tạo nên `RadioButtonField` các trường hợp cho mỗi trang khi cần thiết.
+**Câu hỏi 1: Làm thế nào để xử lý nhiều trang trường biểu mẫu?**  
+Tạo nên `RadioButtonField` các trường hợp cho mỗi trang khi cần thiết.
 
-**Câu hỏi 2: Tôi có thể định dạng các nút radio của mình trong PDF không?**
-- Có, tùy chỉnh giao diện bằng các thuộc tính như đường viền và màu sắc.
+**Câu hỏi 2: Tôi có thể định dạng các nút radio của mình trong PDF không?**  
+Có, tùy chỉnh giao diện bằng các thuộc tính như đường viền và màu sắc.
 
-**Câu hỏi 3: Aspose.PDF có tương thích với các nền tảng .NET khác không?**
-- Nó hỗ trợ nhiều phiên bản khác nhau; hãy kiểm tra ghi chú về khả năng tương thích để biết thông tin chi tiết.
+**Câu hỏi 3: Aspose.PDF có tương thích với các nền tảng .NET khác không?**  
+Nó hỗ trợ nhiều phiên bản khác nhau; hãy kiểm tra ghi chú về khả năng tương thích để biết thông tin chi tiết.
 
-**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi khi lưu tài liệu?**
-- Đảm bảo đường dẫn tệp chính xác và thư mục tồn tại.
+**Câu hỏi 4: Tôi phải làm gì nếu gặp lỗi khi lưu tài liệu?**  
+Đảm bảo đường dẫn tệp chính xác và thư mục tồn tại.
 
-**Câu hỏi 5: Làm thế nào để tôi nhận được hỗ trợ cho các vấn đề phức tạp?**
-- Sử dụng diễn đàn hỗ trợ của Aspose hoặc liên hệ với bộ phận dịch vụ khách hàng của họ.
+**Câu hỏi 5: Làm thế nào để tôi nhận được hỗ trợ cho các vấn đề phức tạp?**  
+Sử dụng diễn đàn hỗ trợ của Aspose hoặc liên hệ với bộ phận dịch vụ khách hàng của họ.
 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

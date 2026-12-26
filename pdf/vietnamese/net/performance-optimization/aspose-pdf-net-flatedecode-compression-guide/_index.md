@@ -143,20 +143,21 @@ Bây giờ bạn đã thành thạo nghệ thuật tối ưu hóa tệp PDF bằ
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai những tối ưu hóa này vào dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Nén FlateDecode là gì và tại sao nên sử dụng nó với PDF?**
-- Nén FlateDecode là phương pháp nén dữ liệu không mất dữ liệu được sử dụng để giảm kích thước hình ảnh trong tài liệu PDF mà không làm giảm chất lượng. Phương pháp này lý tưởng để tối ưu hóa kích thước tệp trong khi vẫn giữ nguyên độ trung thực của hình ảnh.
 
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.PDF trên macOS hoặc Linux không?**
-- Có, Aspose.PDF cho .NET có thể được sử dụng trên bất kỳ nền tảng nào hỗ trợ .NET Core, bao gồm macOS và Linux.
+**Câu hỏi 1: Nén FlateDecode là gì và tại sao nên sử dụng nó với PDF?**  
+Nén FlateDecode là phương pháp nén dữ liệu không mất dữ liệu được sử dụng để giảm kích thước hình ảnh trong tài liệu PDF mà không làm giảm chất lượng. Phương pháp này lý tưởng để tối ưu hóa kích thước tệp trong khi vẫn giữ nguyên độ trung thực của hình ảnh.
 
-**Câu hỏi 3: Làm thế nào để khắc phục lỗi tối ưu hóa PDF trong Aspose.PDF?**
-- Đảm bảo phiên bản Aspose.PDF của bạn là 18.12 trở lên. Kiểm tra đường dẫn tệp và quyền truy cập, đồng thời xem lại nhật ký để biết thông báo lỗi chi tiết.
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.PDF trên macOS hoặc Linux không?**  
+Có, Aspose.PDF cho .NET có thể được sử dụng trên bất kỳ nền tảng nào hỗ trợ .NET Core, bao gồm macOS và Linux.
 
-**Câu hỏi 4: Lợi ích của việc sử dụng nén FlateDecode so với các phương pháp khác là gì?**
-- FlateDecode cung cấp sự cân bằng tốt giữa tỷ lệ nén và chất lượng hình ảnh, phù hợp với hình ảnh có độ phân giải cao khi việc bảo toàn chất lượng là rất quan trọng.
+**Câu hỏi 3: Làm thế nào để khắc phục lỗi tối ưu hóa PDF trong Aspose.PDF?**  
+Đảm bảo phiên bản Aspose.PDF của bạn là 18.12 trở lên. Kiểm tra đường dẫn tệp và quyền truy cập, đồng thời xem lại nhật ký để biết thông báo lỗi chi tiết.
 
-**Câu hỏi 5: Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.PDF?**
-- Có, Aspose cung cấp [hỗ trợ toàn diện](https://forum.aspose.com/c/pdf/10) thông qua diễn đàn của họ, cung cấp hỗ trợ về nhiều chủ đề liên quan đến thao tác PDF.
+**Câu hỏi 4: Lợi ích của việc sử dụng nén FlateDecode so với các phương pháp khác là gì?**  
+FlateDecode cung cấp sự cân bằng tốt giữa tỷ lệ nén và chất lượng hình ảnh, phù hợp với hình ảnh có độ phân giải cao khi việc bảo toàn chất lượng là rất quan trọng.
+
+**Câu hỏi 5: Có hỗ trợ nào không nếu tôi gặp sự cố với Aspose.PDF?**  
+Có, Aspose cung cấp [hỗ trợ toàn diện](https://forum.aspose.com/c/pdf/10) thông qua diễn đàn của họ, cung cấp hỗ trợ về nhiều chủ đề liên quan đến thao tác PDF.
 
 ## Tài nguyên
 Để tìm hiểu thêm và hỗ trợ, hãy truy cập các tài nguyên sau:

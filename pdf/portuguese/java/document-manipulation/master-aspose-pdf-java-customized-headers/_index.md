@@ -164,20 +164,21 @@ Cabeçalhos personalizados em PDFs podem ser aplicados em vários setores:
 Agora você domina a arte de adicionar cabeçalhos aos seus documentos PDF usando o Aspose.PDF para Java. Com essas técnicas, você pode aprimorar a apresentação do documento, melhorar a legibilidade e adicionar um toque profissional. Continue explorando outros recursos do Aspose.PDF para aprimorar ainda mais suas capacidades de processamento de PDF.
 
 ## Seção de perguntas frequentes
-**P1: Como instalo o Aspose.PDF no meu sistema?**
-- R1: Siga as instruções de configuração do Maven ou Gradle, conforme descrito neste guia.
 
-**P2: Posso personalizar estilos de fonte além dos mostrados aqui?**
-- R2: Sim, você pode usar qualquer fonte TrueType disponível em seu sistema com `FontRepository`.
+**Como instalo o Aspose.PDF no meu sistema?**  
+Siga as instruções de configuração do Maven ou Gradle, conforme descrito neste guia.
 
-**P3: E se meus cabeçalhos sobrepuserem o conteúdo da página?**
-- A3: Ajuste os fatores de alinhamento e escala para garantir que os cabeçalhos se encaixem bem no layout do documento.
+**Posso personalizar estilos de fonte além dos mostrados aqui?**  
+Sim, você pode usar qualquer fonte TrueType disponível em seu sistema com `FontRepository`.
 
-**Q4: É possível girar o texto em outras direções?**
-- A4: Com certeza, use valores de ângulo diferentes em `setRotateAngle()` para vários efeitos de rotação.
+**E se meus cabeçalhos sobrepuserem o conteúdo da página?**  
+Ajuste os fatores de alinhamento e escala para garantir que os cabeçalhos se encaixem bem no layout do documento.
 
-**P5: Como posso lidar com erros durante o processamento de PDF?**
-- A5: Implemente blocos try-catch em seu código para gerenciar exceções e registrar problemas conforme necessário.
+**É possível girar o texto em outras direções?**  
+Com certeza, use valores de ângulo diferentes em `setRotateAngle()` para vários efeitos de rotação.
+
+**Como posso lidar com erros durante o processamento de PDF?**  
+Implemente blocos try-catch em seu código para gerenciar exceções e registrar problemas conforme necessário.
 
 ## Recursos
 - **Documentação**: Explorar [Documentação Java Aspose.PDF](https://reference.aspose.com/pdf/java/) para informações mais detalhadas.

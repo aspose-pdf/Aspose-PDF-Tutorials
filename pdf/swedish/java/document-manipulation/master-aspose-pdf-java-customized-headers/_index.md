@@ -164,20 +164,21 @@ Anpassade rubriker i PDF-filer kan tillämpas inom olika branscher:
 Du har nu bemästrat konsten att lägga till rubriker i dina PDF-dokument med Aspose.PDF för Java. Med dessa tekniker kan du förbättra dokumentpresentationen, förbättra läsbarheten och ge dem en professionell touch. Fortsätt utforska andra funktioner i Aspose.PDF för att ytterligare förbättra dina PDF-hanteringsmöjligheter.
 
 ## FAQ-sektion
-**F1: Hur installerar jag Aspose.PDF på mitt system?**
-- A1: Följ installationsanvisningarna för Maven eller Gradle enligt den här guiden.
 
-**F2: Kan jag anpassa teckensnitt utöver vad som visas här?**
-- A2: Ja, du kan använda alla TrueType-teckensnitt som finns tillgängliga på ditt system med `FontRepository`.
+**F1: Hur installerar jag Aspose.PDF på mitt system?**  
+Följ installationsanvisningarna för Maven eller Gradle enligt den här guiden.
 
-**F3: Vad händer om mina rubriker överlappar innehållet på sidan?**
-- A3: Justera justerings- och skalningsfaktorer för att säkerställa att rubrikerna passar bra i dokumentlayouten.
+**F2: Kan jag anpassa teckensnitt utöver vad som visas här?**  
+Ja, du kan använda alla TrueType-teckensnitt som finns tillgängliga på ditt system med `FontRepository`.
 
-**F4: Är det möjligt att rotera text i andra riktningar?**
-- A4: Absolut, använd olika vinkelvärden i `setRotateAngle()` för olika rotationseffekter.
+**F3: Vad händer om mina rubriker överlappar innehållet på sidan?**  
+Justera justerings- och skalningsfaktorer för att säkerställa att rubrikerna passar bra i dokumentlayouten.
 
-**F5: Hur kan jag hantera fel under PDF-bearbetning?**
-- A5: Implementera try-catch-block runt din kod för att smidigt hantera undantag och logga problem efter behov.
+**F4: Är det möjligt att rotera text i andra riktningar?**  
+Absolut, använd olika vinkelvärden i `setRotateAngle()` för olika rotationseffekter.
+
+**F5: Hur kan jag hantera fel under PDF-bearbetning?**  
+Implementera try-catch-block runt din kod för att smidigt hantera undantag och logga problem efter behov.
 
 ## Resurser
 - **Dokumentation**Utforska [Aspose.PDF Java-dokumentation](https://reference.aspose.com/pdf/java/) för mer detaljerad information.

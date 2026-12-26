@@ -178,20 +178,21 @@ When working with Aspose.PDF for Java, consider the following:
 Creating tagged PDFs with Aspose.PDF for Java is a powerful way to ensure accessibility in your digital documents. By following this guide, you’ve learned how to set up your environment, create structured content, and manage document properties effectively. Continue exploring other features of Aspose.PDF to further enhance your applications.
 
 ## FAQ Section
-**Q1: What are the primary advantages of using tagged PDFs?**
-- Tagged PDFs improve accessibility by providing structure for assistive technologies.
 
-**Q2: Can I customize ID values in note elements?**
-- Yes, you can assign specific IDs when creating note elements for better organization.
+**Q1: What are the primary advantages of using tagged PDFs?**  
+Tagged PDFs improve accessibility by providing structure for assistive technologies.
 
-**Q3: How do I set up Aspose.PDF if I'm using a different build tool?**
-- Refer to the [Aspose documentation](https://reference.aspose.com/pdf/java/) for instructions on various tools.
+**Q2: Can I customize ID values in note elements?**  
+Yes, you can assign specific IDs when creating note elements for better organization.
 
-**Q4: Is there a limit to how many tags can be added to a PDF document?**
-- While there is no strict limit, keep performance in mind when adding numerous elements.
+**Q3: How do I set up Aspose.PDF if I'm using a different build tool?**  
+Refer to the [Aspose documentation](https://reference.aspose.com/pdf/java/) for instructions on various tools.
 
-**Q5: Can I use Aspose.PDF for commercial applications?**
-- Yes, after purchasing a license, you can integrate Aspose.PDF into your commercial projects.
+**Q4: Is there a limit to how many tags can be added to a PDF document?**  
+While there is no strict limit, keep performance in mind when adding numerous elements.
+
+**Q5: Can I use Aspose.PDF for commercial applications?**  
+Yes, after purchasing a license, you can integrate Aspose.PDF into your commercial projects.
 
 ## Resources
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

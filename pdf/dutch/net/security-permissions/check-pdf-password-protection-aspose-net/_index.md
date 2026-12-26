@@ -139,20 +139,20 @@ Wij moedigen u aan om de hier besproken oplossing te implementeren en te kijken 
 
 ## FAQ-sectie
 
-**V1: Hoe controleer ik of een PDF met een wachtwoord is beveiligd met Aspose.PDF?**
-- Gebruik `PdfFileInfo` om toegang te krijgen tot de `IsEncrypted` Eigenschap die de encryptiestatus aangeeft.
+**Hoe controleer ik of een PDF met een wachtwoord is beveiligd met Aspose.PDF?**  
+Gebruik `PdfFileInfo` om toegang te krijgen tot de `IsEncrypted` Eigenschap die de encryptiestatus aangeeft.
 
-**Vraag 2: Wat zijn enkele veelvoorkomende problemen bij het instellen van Aspose.PDF voor .NET?**
-- Zorg ervoor dat u het pakket correct hebt geïnstalleerd en stel indien nodig uw licentie in. Controleer de bestandspaden en machtigingen als er fouten optreden.
+**Wat zijn enkele veelvoorkomende problemen bij het instellen van Aspose.PDF voor .NET?**  
+Zorg ervoor dat u het pakket correct hebt geïnstalleerd en stel indien nodig uw licentie in. Controleer de bestandspaden en machtigingen als er fouten optreden.
 
-**V3: Kan ik Aspose.PDF gebruiken met andere programmeertalen?**
-- Ja, Aspose biedt bibliotheken voor verschillende platforms, waaronder Java, C++ en andere.
+**Kan ik Aspose.PDF gebruiken met andere programmeertalen?**  
+Ja, Aspose biedt bibliotheken voor verschillende platforms, waaronder Java, C++ en andere.
 
-**V4: Hoe kan ik grote PDF-bestanden efficiënt verwerken met Aspose.PDF?**
-- Overweeg het gebruik van asynchrone bewerkingen en zorg voor een correcte toewijzing van bronnen om het geheugen effectief te beheren.
+**Hoe kan ik grote PDF-bestanden efficiënt verwerken met Aspose.PDF?**  
+Overweeg het gebruik van asynchrone bewerkingen en zorg voor een correcte toewijzing van bronnen om het geheugen effectief te beheren.
 
-**V5: Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**
-- De [Aspose-documentatie](https://reference.aspose.com/pdf/net/) is een uitstekende bron voor gedetailleerde handleidingen en codevoorbeelden.
+**Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.PDF?**  
+De [Aspose-documentatie](https://reference.aspose.com/pdf/net/) is een uitstekende bron voor gedetailleerde handleidingen en codevoorbeelden.
 
 ## Bronnen
 

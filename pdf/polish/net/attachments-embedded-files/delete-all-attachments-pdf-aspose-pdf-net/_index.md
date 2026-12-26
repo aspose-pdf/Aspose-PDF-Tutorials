@@ -132,20 +132,20 @@ Następne kroki mogą obejmować eksplorację innych funkcji Aspose.PDF, takich 
 
 ## Sekcja FAQ
 
-**1. Jak zainstalować Aspose.PDF dla .NET?**
-- Aby dodać Aspose.PDF do projektu, możesz użyć interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
+**1. Jak zainstalować Aspose.PDF dla .NET?**  
+Aby dodać Aspose.PDF do projektu, możesz użyć interfejsu wiersza poleceń .NET CLI, konsoli Menedżera pakietów lub interfejsu użytkownika NuGet.
 
-**2. Czym jest licencja tymczasowa i dlaczego jej potrzebuję?**
-- Tymczasowa licencja umożliwia przetestowanie wszystkich funkcji Aspose.PDF bez ograniczeń dotyczących wersji ewaluacyjnej przez ograniczony czas.
+**2. Czym jest licencja tymczasowa i dlaczego jej potrzebuję?**  
+Tymczasowa licencja umożliwia przetestowanie wszystkich funkcji Aspose.PDF bez ograniczeń dotyczących wersji ewaluacyjnej przez ograniczony czas.
 
-**3. Czy mogę usunąć konkretne załączniki zamiast wszystkich?**
-- Tak, korzystając z dostępnych w `EmbeddedFiles` kolekcji możesz wyszukiwać konkretne pliki według nazwy lub identyfikatora.
+**3. Czy mogę usunąć konkretne załączniki zamiast wszystkich?**  
+Tak, korzystając z dostępnych w `EmbeddedFiles` kolekcji możesz wyszukiwać konkretne pliki według nazwy lub identyfikatora.
 
-**4. Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas ładowania dużych plików PDF?**
-- Upewnij się, że Twój system ma odpowiednią ilość pamięci i rozważ przetwarzanie dużych dokumentów w częściach lub optymalizację wykorzystania zasobów zgodnie z opisanymi powyżej metodami.
+**4. Co powinienem zrobić, jeśli moja aplikacja ulegnie awarii podczas ładowania dużych plików PDF?**  
+Upewnij się, że Twój system ma odpowiednią ilość pamięci i rozważ przetwarzanie dużych dokumentów w częściach lub optymalizację wykorzystania zasobów zgodnie z opisanymi powyżej metodami.
 
-**5. W jaki sposób Aspose.PDF obsługuje funkcje bezpieczeństwa, takie jak szyfrowanie?**
-- Aspose.PDF obsługuje szyfrowanie, deszyfrowanie i inne funkcje bezpieczeństwa, aby zapewnić bezpieczeństwo dokumentu podczas edycji.
+**5. W jaki sposób Aspose.PDF obsługuje funkcje bezpieczeństwa, takie jak szyfrowanie?**  
+Aspose.PDF obsługuje szyfrowanie, deszyfrowanie i inne funkcje bezpieczeństwa, aby zapewnić bezpieczeństwo dokumentu podczas edycji.
 
 ## Zasoby
 

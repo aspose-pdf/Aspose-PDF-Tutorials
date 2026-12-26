@@ -173,20 +173,21 @@ Ezen technikák elsajátításával professzionális minőségű PDF dokumentumo
 Készen állsz, hogy továbbfejleszd a képességeidet? Próbáld ki az Aspose.PDF további funkcióit, vagy integráld ezt a funkciót nagyobb projektekbe.
 
 ## GYIK szekció
-**1. kérdés: Hozzáadhatok CSS stílusokat a PDF-fájlokban lévő HTML-tartalmamhoz az Aspose.PDF segítségével?**
-- Igen, beilleszthetsz beágyazott CSS-t a HTML-kódrészletekbe a stílusok kialakításához.
 
-**2. kérdés: Lehetséges teljes weboldalakat PDF formátumba konvertálni az Aspose.PDF segítségével?**
-- Bár a közvetlen oldalak PDF-be konvertálása nem támogatott natívan, szükség szerint kinyerheti és beágyazhatja az egyes elemeket.
+**1. kérdés: Hozzáadhatok CSS stílusokat a PDF-fájlokban lévő HTML-tartalmamhoz az Aspose.PDF segítségével?**  
+Igen, beilleszthetsz beágyazott CSS-t a HTML-kódrészletekbe a stílusok kialakításához.
 
-**3. kérdés: Hogyan kezelhetem a számos HTML-töredéket tartalmazó nagyméretű dokumentumokat?**
-- A jobb teljesítmény érdekében érdemes lehet darabokban feldolgozni, vagy optimalizálni a töredékek összetettségét.
+**2. kérdés: Lehetséges teljes weboldalakat PDF formátumba konvertálni az Aspose.PDF segítségével?**  
+Bár a közvetlen oldalak PDF-be konvertálása nem támogatott natívan, szükség szerint kinyerheti és beágyazhatja az egyes elemeket.
 
-**4. kérdés: Mit tegyek, ha a HTML-tartalmam nem jelenik meg helyesen a PDF-ben?**
-- Ellenőrizd a HTML-kód kompatibilitását, és győződj meg róla, hogy megfelelően formázott.
+**3. kérdés: Hogyan kezelhetem a számos HTML-töredéket tartalmazó nagyméretű dokumentumokat?**  
+A jobb teljesítmény érdekében érdemes lehet darabokban feldolgozni, vagy optimalizálni a töredékek összetettségét.
 
-**5. kérdés: Használható az Aspose.PDF felhőalapú környezetben?**
-- Igen, az Aspose felhőalapú API-ját használhatod PDF-ek távoli feldolgozásához.
+**4. kérdés: Mit tegyek, ha a HTML-tartalmam nem jelenik meg helyesen a PDF-ben?**  
+Ellenőrizd a HTML-kód kompatibilitását, és győződj meg róla, hogy megfelelően formázott.
+
+**5. kérdés: Használható az Aspose.PDF felhőalapú környezetben?**  
+Igen, az Aspose felhőalapú API-ját használhatod PDF-ek távoli feldolgozásához.
 
 ## Erőforrás
 További információkért és támogatásért vegye figyelembe ezeket a forrásokat:

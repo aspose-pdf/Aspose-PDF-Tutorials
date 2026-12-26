@@ -134,20 +134,20 @@ Im nächsten Schritt können Sie weitere Funktionen von Aspose.PDF erkunden, bei
 
 ## FAQ-Bereich
 
-**F1: Welche Arten von Anmerkungen kann ich mit Aspose.PDF extrahieren?**
-- Sie können verschiedene Anmerkungen wie Text, Hervorhebungen, Unterstreichungen usw. extrahieren, indem Sie den Typ in der `ExtractAnnotations` Verfahren.
+**F1: Welche Arten von Anmerkungen kann ich mit Aspose.PDF extrahieren?**  
+Sie können verschiedene Anmerkungen wie Text, Hervorhebungen, Unterstreichungen usw. extrahieren, indem Sie den Typ in der `ExtractAnnotations` Verfahren.
 
-**F2: Wie gehe ich effizient mit großen PDF-Dateien um?**
-- Verwenden Sie eine effiziente Speicherverwaltung und verarbeiten Sie Dateien nach Möglichkeit in Blöcken.
+**F2: Wie gehe ich effizient mit großen PDF-Dateien um?**  
+Verwenden Sie eine effiziente Speicherverwaltung und verarbeiten Sie Dateien nach Möglichkeit in Blöcken.
 
-**F3: Kann Aspose.PDF mit jeder .NET-Version funktionieren?**
-- Ja, aber überprüfen Sie immer die Kompatibilität mit Ihrer spezifischen Framework-Version.
+**F3: Kann Aspose.PDF mit jeder .NET-Version funktionieren?**  
+Ja, aber überprüfen Sie immer die Kompatibilität mit Ihrer spezifischen Framework-Version.
 
-**F4: Was ist der Unterschied zwischen einer temporären und einer Volllizenz?**
-- Mit einer temporären Lizenz können Sie Funktionen ohne Einschränkungen ausprobieren, während mit einer Volllizenz alle Evaluierungsbeschränkungen dauerhaft aufgehoben werden.
+**F4: Was ist der Unterschied zwischen einer temporären und einer Volllizenz?**  
+Mit einer temporären Lizenz können Sie Funktionen ohne Einschränkungen ausprobieren, während mit einer Volllizenz alle Evaluierungsbeschränkungen dauerhaft aufgehoben werden.
 
-**F5: Wie behebe ich Probleme in Aspose.PDF?**
-- Überprüfen Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für allgemeine Lösungen und wenden Sie sich bei Bedarf an den Support.
+**F5: Wie behebe ich Probleme in Aspose.PDF?**  
+Überprüfen Sie die [Aspose-Foren](https://forum.aspose.com/c/pdf/10) für allgemeine Lösungen und wenden Sie sich bei Bedarf an den Support.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/)

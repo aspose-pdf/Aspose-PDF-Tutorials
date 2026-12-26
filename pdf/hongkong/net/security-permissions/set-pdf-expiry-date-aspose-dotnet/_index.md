@@ -164,20 +164,20 @@ Console.WriteLine(\nPDF expiry date setup successfully.\nFile saved at " + dataD
 
 ## 常見問題部分
 
-**問題 1：我可以在單一 PDF 上設定多個到期日嗎？**
-- A1：不可以，目前的實施支持每份文件設定一個到期日。對於更複雜的場景，您需要自訂邏輯。
+**我可以在單一 PDF 上設定多個到期日嗎？**  
+不可以，目前的實施支持每份文件設定一個到期日。對於更複雜的場景，您需要自訂邏輯。
 
-**問題 2：如何更改警報中的到期資訊？**
-- A2：修改 JavaScript 字串 `JavascriptAction` 自訂警報訊息。
+**如何更改警報中的到期資訊？**  
+修改 JavaScript 字串 `JavascriptAction` 自訂警報訊息。
 
-**Q3：是否可以依照使用者的時區設定到期日？**
-- A3：是的，但您需要調整 JavaScript 邏輯以考慮時區差異。
+**是否可以依照使用者的時區設定到期日？**  
+是的，但您需要調整 JavaScript 邏輯以考慮時區差異。
 
-**問題4：我可以在非.NET環境中使用Aspose.PDF for .NET嗎？**
-- A4：不，Aspose.PDF 是專門為 .NET 應用程式設計的。但是，其他 Aspose 函式庫（如 Java 或 C++）中也提供類似的功能。
+**我可以在非.NET環境中使用Aspose.PDF for .NET嗎？**  
+不，Aspose.PDF 是專門為 .NET 應用程式設計的。但是，其他 Aspose 函式庫（如 Java 或 C++）中也提供類似的功能。
 
-**Q5：如果 PDF 檢視器不支援 JavaScript 怎麼辦？**
-- A5：到期功能可能無法如預期運作。確保使用者安裝了相容的 PDF 檢視器。
+**如果 PDF 檢視器不支援 JavaScript 怎麼辦？**  
+到期功能可能無法如預期運作。確保使用者安裝了相容的 PDF 檢視器。
 
 ## 資源
 

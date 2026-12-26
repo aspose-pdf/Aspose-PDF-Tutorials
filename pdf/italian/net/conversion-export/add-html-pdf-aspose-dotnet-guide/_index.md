@@ -173,20 +173,21 @@ Padroneggiando queste tecniche, è possibile creare documenti PDF di qualità pr
 Pronti a migliorare ulteriormente le vostre competenze? Provate a esplorare le funzionalità aggiuntive di Aspose.PDF o a integrare questa funzionalità in progetti più ampi.
 
 ## Sezione FAQ
-**D1: Posso aggiungere stili CSS al contenuto HTML nei PDF con Aspose.PDF?**
-- Sì, puoi includere CSS in linea nei tuoi frammenti HTML per lo stile.
 
-**D2: È possibile convertire intere pagine web in PDF utilizzando Aspose.PDF?**
-- Sebbene la conversione diretta da pagina a PDF non sia supportata in modo nativo, è possibile estrarre e incorporare singoli elementi in base alle proprie esigenze.
+**D1: Posso aggiungere stili CSS al contenuto HTML nei PDF con Aspose.PDF?**  
+Sì, puoi includere CSS in linea nei tuoi frammenti HTML per lo stile.
 
-**D3: Come posso gestire documenti di grandi dimensioni con numerosi frammenti HTML?**
-- Per ottenere prestazioni migliori, si consiglia di elaborare i frammenti oppure di ottimizzarne la complessità.
+**D2: È possibile convertire intere pagine web in PDF utilizzando Aspose.PDF?**  
+Sebbene la conversione diretta da pagina a PDF non sia supportata in modo nativo, è possibile estrarre e incorporare singoli elementi in base alle proprie esigenze.
 
-**D4: Cosa devo fare se il mio contenuto HTML non viene visualizzato correttamente nel PDF?**
-- Convalida il tuo codice HTML per verificarne la compatibilità e assicurati che sia formattato correttamente.
+**D3: Come posso gestire documenti di grandi dimensioni con numerosi frammenti HTML?**  
+Per ottenere prestazioni migliori, si consiglia di elaborare i frammenti oppure di ottimizzarne la complessità.
 
-**D5: Aspose.PDF può essere utilizzato in un ambiente cloud?**
-- Sì, puoi sfruttare l'API cloud di Aspose per elaborare i PDF in remoto.
+**D4: Cosa devo fare se il mio contenuto HTML non viene visualizzato correttamente nel PDF?**  
+Convalida il tuo codice HTML per verificarne la compatibilità e assicurati che sia formattato correttamente.
+
+**D5: Aspose.PDF può essere utilizzato in un ambiente cloud?**  
+Sì, puoi sfruttare l'API cloud di Aspose per elaborare i PDF in remoto.
 
 ## Risorse
 Per ulteriori approfondimenti e supporto, prendi in considerazione queste risorse:

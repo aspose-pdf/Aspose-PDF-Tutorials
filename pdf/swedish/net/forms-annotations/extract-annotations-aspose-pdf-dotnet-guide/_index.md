@@ -134,20 +134,20 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.PDF, såsom at
 
 ## FAQ-sektion
 
-**F1: Vilka typer av annoteringar kan jag extrahera med Aspose.PDF?**
-- Du kan extrahera olika anteckningar som text, markeringar, understrykningar etc. genom att ange typen i `ExtractAnnotations` metod.
+**F1: Vilka typer av annoteringar kan jag extrahera med Aspose.PDF?**  
+Du kan extrahera olika anteckningar som text, markeringar, understrykningar etc. genom att ange typen i `ExtractAnnotations` metod.
 
-**F2: Hur hanterar jag stora PDF-filer effektivt?**
-- Använd effektiv minneshantering och bearbeta filer i bitar om möjligt.
+**F2: Hur hanterar jag stora PDF-filer effektivt?**  
+Använd effektiv minneshantering och bearbeta filer i bitar om möjligt.
 
-**F3: Kan Aspose.PDF fungera med alla .NET-versioner?**
-- Ja, men kontrollera alltid kompatibiliteten med din specifika ramverksversion.
+**F3: Kan Aspose.PDF fungera med alla .NET-versioner?**  
+Ja, men kontrollera alltid kompatibiliteten med din specifika ramverksversion.
 
-**F4: Vad är skillnaden mellan ett tillfälligt och ett fullständigt körkort?**
-- En tillfällig licens låter dig testa funktioner utan begränsningar, medan en fullständig licens permanent tar bort alla utvärderingsbegränsningar.
+**F4: Vad är skillnaden mellan ett tillfälligt och ett fullständigt körkort?**  
+En tillfällig licens låter dig testa funktioner utan begränsningar, medan en fullständig licens permanent tar bort alla utvärderingsbegränsningar.
 
-**F5: Hur felsöker jag problem i Aspose.PDF?**
-- Kontrollera [Aspose-forum](https://forum.aspose.com/c/pdf/10) för vanliga lösningar och kontakta supporten vid behov.
+**F5: Hur felsöker jag problem i Aspose.PDF?**  
+Kontrollera [Aspose-forum](https://forum.aspose.com/c/pdf/10) för vanliga lösningar och kontakta supporten vid behov.
 
 ## Resurser
 - **Dokumentation**Utforska detaljerade API-referenser på [Aspose-dokumentation](https://reference.aspose.com/pdf/net/)

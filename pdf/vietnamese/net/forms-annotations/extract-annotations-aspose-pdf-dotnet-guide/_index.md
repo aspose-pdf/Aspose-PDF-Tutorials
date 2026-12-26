@@ -134,20 +134,20 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể trích xuất những loại chú thích nào bằng Aspose.PDF?**
-- Bạn có thể trích xuất nhiều chú thích khác nhau như văn bản, phần tô sáng, gạch chân, v.v. bằng cách chỉ định loại trong `ExtractAnnotations` phương pháp.
+**Câu hỏi 1: Tôi có thể trích xuất những loại chú thích nào bằng Aspose.PDF?**  
+Bạn có thể trích xuất nhiều chú thích khác nhau như văn bản, phần tô sáng, gạch chân, v.v. bằng cách chỉ định loại trong `ExtractAnnotations` phương pháp.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**
-- Sử dụng quản lý bộ nhớ hiệu quả và xử lý tệp thành từng phần nếu có thể.
+**Câu hỏi 2: Làm thế nào để xử lý các tập tin PDF lớn một cách hiệu quả?**  
+Sử dụng quản lý bộ nhớ hiệu quả và xử lý tệp thành từng phần nếu có thể.
 
-**Câu hỏi 3: Aspose.PDF có thể hoạt động với bất kỳ phiên bản .NET nào không?**
-- Có, nhưng hãy luôn kiểm tra tính tương thích với phiên bản khung cụ thể của bạn.
+**Câu hỏi 3: Aspose.PDF có thể hoạt động với bất kỳ phiên bản .NET nào không?**  
+Có, nhưng hãy luôn kiểm tra tính tương thích với phiên bản khung cụ thể của bạn.
 
-**Câu hỏi 4: Sự khác biệt giữa giấy phép tạm thời và giấy phép đầy đủ là gì?**
-- Giấy phép tạm thời cho phép bạn dùng thử các tính năng mà không có giới hạn, trong khi giấy phép đầy đủ sẽ xóa bỏ mọi hạn chế đánh giá vĩnh viễn.
+**Câu hỏi 4: Sự khác biệt giữa giấy phép tạm thời và giấy phép đầy đủ là gì?**  
+Giấy phép tạm thời cho phép bạn dùng thử các tính năng mà không có giới hạn, trong khi giấy phép đầy đủ sẽ xóa bỏ mọi hạn chế đánh giá vĩnh viễn.
 
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố trong Aspose.PDF?**
-- Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để biết các giải pháp phổ biến và liên hệ với bộ phận hỗ trợ nếu cần.
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố trong Aspose.PDF?**  
+Kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10) để biết các giải pháp phổ biến và liên hệ với bộ phận hỗ trợ nếu cần.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá các tham chiếu API chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/pdf/net/)

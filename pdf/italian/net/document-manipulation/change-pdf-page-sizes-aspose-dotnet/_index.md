@@ -157,17 +157,17 @@ Pronti a iniziare a implementare questa soluzione nei vostri progetti? Immergete
 
 ## Sezione FAQ
 
-**1. Che cos'è Aspose.PDF?**
-- Aspose.PDF è una libreria .NET completa progettata per creare, modificare e gestire file PDF.
+**1. Che cos'è Aspose.PDF?**  
+Aspose.PDF è una libreria .NET completa progettata per creare, modificare e gestire file PDF.
 
-**2. Come posso modificare in modo efficiente le dimensioni delle pagine nei documenti di grandi dimensioni?**
-- Elaborare le pagine in batch per gestire in modo efficace l'utilizzo della memoria.
+**2. Come posso modificare in modo efficiente le dimensioni delle pagine nei documenti di grandi dimensioni?**  
+Elaborare le pagine in batch per gestire in modo efficace l'utilizzo della memoria.
 
-**3. Posso applicare dimensioni diverse a più pagine contemporaneamente?**
-- Sì, specificare tutti gli indici di pagina desiderati in `ProcessPages`.
+**3. Posso applicare dimensioni diverse a più pagine contemporaneamente?**  
+Sì, specificare tutti gli indici di pagina desiderati in `ProcessPages`.
 
-**4. Ci sono limiti al numero di pagine che posso modificare contemporaneamente?**
-- Sebbene Aspose.PDF sia affidabile, le prestazioni possono variare con file di grandi dimensioni. Testare e apportare le modifiche necessarie.
+**4. Ci sono limiti al numero di pagine che posso modificare contemporaneamente?**  
+Sebbene Aspose.PDF sia affidabile, le prestazioni possono variare con file di grandi dimensioni. Testare e apportare le modifiche necessarie.
 
-**5. Come posso gestire i problemi di licenza quando utilizzo Aspose.PDF?**
-- Segui i passaggi per acquisire una licenza temporanea o completa da [Posare](https://purchase.aspose.com/temporary-license/).
+**5. Come posso gestire i problemi di licenza quando utilizzo Aspose.PDF?**  
+Segui i passaggi per acquisire una licenza temporanea o completa da [Posare](https://purchase.aspose.com/temporary-license/).

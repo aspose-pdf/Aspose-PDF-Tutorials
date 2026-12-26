@@ -102,16 +102,22 @@ Ha aprendido a agregar una página vacía al final de un documento PDF con Aspos
 A medida que se familiarice con Aspose.PDF, considere explorar funciones adicionales como la fusión de documentos o la extracción de texto. ¡Su aventura en el mundo de la gestión programática de PDF apenas comienza!
 ¿Listo para poner en práctica lo aprendido? Empieza a experimentar con Aspose.PDF en tus proyectos hoy mismo y descubre nuevas posibilidades para gestionar flujos de trabajo documentales.
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo agregar varias páginas vacías a la vez usando Aspose.PDF?**
-- Sí, llamando al `Pages.Add()` método varias veces antes de guardar el documento.
-**P2: ¿Agregar una página vacía afecta los metadatos del PDF?**
-- No, solo modifica el número de páginas y el diseño sin alterar los metadatos existentes.
-**P3: ¿Cómo manejo las excepciones al guardar un archivo PDF?**
-- Envuelva su operación de guardado en un bloque try-catch para manejar cualquier error potencial. `IOException` u otras excepciones relacionadas.
-**P4: ¿Se puede utilizar Aspose.PDF tanto para aplicaciones .NET Framework como .NET Core?**
-- Sí, es compatible con múltiples versiones de .NET, incluidas .NET Core y Framework.
-**Q5: ¿Cuáles son los requisitos del sistema para utilizar Aspose.PDF?**
-- Asegúrese de tener instalada una versión compatible de .NET. La biblioteca es compatible con diversas plataformas, como Windows, Linux y macOS.
+
+**¿Puedo agregar varias páginas vacías a la vez usando Aspose.PDF?**  
+Sí, llamando al `Pages.Add()` método varias veces antes de guardar el documento.
+
+**¿Agregar una página vacía afecta los metadatos del PDF?**  
+No, solo modifica el número de páginas y el diseño sin alterar los metadatos existentes.
+
+**¿Cómo manejo las excepciones al guardar un archivo PDF?**  
+Envuelva su operación de guardado en un bloque try-catch para manejar cualquier error potencial. `IOException` u otras excepciones relacionadas.
+
+**¿Se puede utilizar Aspose.PDF tanto para aplicaciones .NET Framework como .NET Core?**  
+Sí, es compatible con múltiples versiones de .NET, incluidas .NET Core y Framework.
+
+**¿Cuáles son los requisitos del sistema para utilizar Aspose.PDF?**  
+Asegúrese de tener instalada una versión compatible de .NET. La biblioteca es compatible con diversas plataformas, como Windows, Linux y macOS.
+
 ## Recursos
 Para mayor exploración y soporte:
 - **Documentación:** [Documentación de Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

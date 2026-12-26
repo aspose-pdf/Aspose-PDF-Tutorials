@@ -142,20 +142,21 @@ By following this guide, you’ve learned how to create a versatile PDF portfoli
 To further explore the capabilities of Aspose.PDF, consider experimenting with additional features such as metadata management or encryption. We encourage you to try implementing this solution in your projects!
 
 ## FAQ Section
-**Q1: What file formats can I include in a PDF portfolio?**
-- You can add various document types including Excel spreadsheets, Word documents, images, and more.
 
-**Q2: Is there a limit to the number of files in a PDF portfolio?**
-- There is no strict limit, but performance may vary with very large portfolios.
+**Q1: What file formats can I include in a PDF portfolio?**  
+You can add various document types including Excel spreadsheets, Word documents, images, and more.
 
-**Q3: How do I handle licensing for Aspose.PDF?**
-- You can start with a free trial or purchase a license for full access.
+**Q2: Is there a limit to the number of files in a PDF portfolio?**  
+There is no strict limit, but performance may vary with very large portfolios.
 
-**Q4: Can I add password protection to my PDF portfolio?**
-- Yes, Aspose.PDF supports adding passwords and encrypting files.
+**Q3: How do I handle licensing for Aspose.PDF?**  
+You can start with a free trial or purchase a license for full access.
 
-**Q5: What are some best practices when managing large portfolios?**
-- Optimize file sizes before inclusion and manage memory resources efficiently during processing.
+**Q4: Can I add password protection to my PDF portfolio?**  
+Yes, Aspose.PDF supports adding passwords and encrypting files.
+
+**Q5: What are some best practices when managing large portfolios?**  
+Optimize file sizes before inclusion and manage memory resources efficiently during processing.
 
 ## Resources
 - [Documentation](https://reference.aspose.com/pdf/net/)

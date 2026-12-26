@@ -157,17 +157,17 @@ Bu çözümü projelerinizde uygulamaya başlamaya hazır mısınız? [Aspose.PD
 
 ## SSS Bölümü
 
-**1. Aspose.PDF nedir?**
-- Aspose.PDF, PDF dosyalarını oluşturmak, düzenlemek ve yönetmek için tasarlanmış kapsamlı bir .NET kütüphanesidir.
+**1. Aspose.PDF nedir?**  
+Aspose.PDF, PDF dosyalarını oluşturmak, düzenlemek ve yönetmek için tasarlanmış kapsamlı bir .NET kütüphanesidir.
 
-**2. Büyük belgelerdeki sayfa boyutlarını etkili bir şekilde nasıl değiştirebilirim?**
-- Bellek kullanımını etkili bir şekilde yönetmek için sayfaları gruplar halinde işleyin.
+**2. Büyük belgelerdeki sayfa boyutlarını etkili bir şekilde nasıl değiştirebilirim?**  
+Bellek kullanımını etkili bir şekilde yönetmek için sayfaları gruplar halinde işleyin.
 
-**3. Birden fazla sayfaya aynı anda farklı boyutlar uygulayabilir miyim?**
-- Evet, istenen tüm sayfa dizinlerini belirtin `ProcessPages`.
+**3. Birden fazla sayfaya aynı anda farklı boyutlar uygulayabilir miyim?**  
+Evet, istenen tüm sayfa dizinlerini belirtin `ProcessPages`.
 
-**4. Aynı anda değiştirebileceğim sayfa sayısında bir sınırlama var mı?**
-- Aspose.PDF sağlam olsa da, performans aşırı büyük dosyalarda değişebilir. Gerektiğinde test edin ve ayarlayın.
+**4. Aynı anda değiştirebileceğim sayfa sayısında bir sınırlama var mı?**  
+Aspose.PDF sağlam olsa da, performans aşırı büyük dosyalarda değişebilir. Gerektiğinde test edin ve ayarlayın.
 
-**5. Aspose.PDF kullanırken lisanslama sorunlarını nasıl çözebilirim?**
-- Geçici veya tam lisans almak için adımları izleyin [Aspose](https://purchase.aspose.com/temporary-license/).
+**5. Aspose.PDF kullanırken lisanslama sorunlarını nasıl çözebilirim?**  
+Geçici veya tam lisans almak için adımları izleyin [Aspose](https://purchase.aspose.com/temporary-license/).

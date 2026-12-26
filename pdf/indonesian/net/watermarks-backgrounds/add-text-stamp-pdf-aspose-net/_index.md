@@ -174,20 +174,20 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menambahkan stempel te
 
 ## Bagian FAQ
 
-**1. Bagaimana cara menambahkan prangko teks ke beberapa halaman?**
-- Mengatur `Pages` milik `Stamp` objek ke array yang berisi semua nomor halaman yang diinginkan.
+**1. Bagaimana cara menambahkan prangko teks ke beberapa halaman?**  
+Mengatur `Pages` milik `Stamp` objek ke array yang berisi semua nomor halaman yang diinginkan.
 
-**2. Dapatkah saya mengubah ukuran font stempel teks saya?**
-- Ya, sesuaikan parameter terakhir di `FormattedText` konstruktor untuk mengubah ukuran font.
+**2. Dapatkah saya mengubah ukuran font stempel teks saya?**  
+Ya, sesuaikan parameter terakhir di `FormattedText` konstruktor untuk mengubah ukuran font.
 
-**3. Bagaimana jika stempel teks saya tidak muncul dengan benar?**
-- Periksa masalah dengan koordinat posisi atau pengaturan visibilitas seperti `IsBackground`.
+**3. Bagaimana jika stempel teks saya tidak muncul dengan benar?**  
+Periksa masalah dengan koordinat posisi atau pengaturan visibilitas seperti `IsBackground`.
 
-**4. Bagaimana cara memastikan PDF saya yang diberi stempel tetap berkualitas tinggi?**
-- Gunakan gambar beresolusi tinggi dan font yang jelas pada perangko Anda untuk menjaga kualitas dokumen.
+**4. Bagaimana cara memastikan PDF saya yang diberi stempel tetap berkualitas tinggi?**  
+Gunakan gambar beresolusi tinggi dan font yang jelas pada perangko Anda untuk menjaga kualitas dokumen.
 
-**5. Apakah ada cara untuk melihat perubahan sebelum menyimpan PDF?**
-- Aspose.PDF tidak mendukung pratinjau langsung, tetapi Anda dapat menyimpan langkah-langkah perantara untuk ditinjau.
+**5. Apakah ada cara untuk melihat perubahan sebelum menyimpan PDF?**  
+Aspose.PDF tidak mendukung pratinjau langsung, tetapi Anda dapat menyimpan langkah-langkah perantara untuk ditinjau.
 
 ## Sumber daya
 

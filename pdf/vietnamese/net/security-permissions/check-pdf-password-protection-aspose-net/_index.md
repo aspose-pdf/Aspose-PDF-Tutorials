@@ -139,20 +139,20 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp được thả
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Làm thế nào để kiểm tra xem tệp PDF có được bảo vệ bằng mật khẩu bằng Aspose.PDF không?**
-- Sử dụng `PdfFileInfo` để truy cập vào `IsEncrypted` thuộc tính cho biết trạng thái mã hóa.
+**Câu hỏi 1: Làm thế nào để kiểm tra xem tệp PDF có được bảo vệ bằng mật khẩu bằng Aspose.PDF không?**  
+Sử dụng `PdfFileInfo` để truy cập vào `IsEncrypted` thuộc tính cho biết trạng thái mã hóa.
 
-**Câu hỏi 2: Một số vấn đề thường gặp khi thiết lập Aspose.PDF cho .NET là gì?**
-- Đảm bảo bạn đã cài đặt đúng gói và thiết lập giấy phép nếu cần. Kiểm tra đường dẫn tệp và quyền nếu phát sinh lỗi.
+**Câu hỏi 2: Một số vấn đề thường gặp khi thiết lập Aspose.PDF cho .NET là gì?**  
+Đảm bảo bạn đã cài đặt đúng gói và thiết lập giấy phép nếu cần. Kiểm tra đường dẫn tệp và quyền nếu phát sinh lỗi.
 
-**Câu hỏi 3: Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**
-- Có, Aspose cung cấp thư viện cho nhiều nền tảng khác nhau bao gồm Java, C++ và các nền tảng khác.
+**Câu hỏi 3: Tôi có thể sử dụng Aspose.PDF với các ngôn ngữ lập trình khác không?**  
+Có, Aspose cung cấp thư viện cho nhiều nền tảng khác nhau bao gồm Java, C++ và các nền tảng khác.
 
-**Câu hỏi 4: Làm thế nào tôi có thể xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-- Hãy cân nhắc sử dụng các hoạt động không đồng bộ và đảm bảo phân bổ tài nguyên hợp lý để quản lý bộ nhớ hiệu quả.
+**Câu hỏi 4: Làm thế nào tôi có thể xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Hãy cân nhắc sử dụng các hoạt động không đồng bộ và đảm bảo phân bổ tài nguyên hợp lý để quản lý bộ nhớ hiệu quả.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**
-- Các [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) là nguồn tài nguyên tuyệt vời cung cấp hướng dẫn chi tiết và mẫu mã.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.PDF ở đâu?**  
+Các [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) là nguồn tài nguyên tuyệt vời cung cấp hướng dẫn chi tiết và mẫu mã.
 
 ## Tài nguyên
 

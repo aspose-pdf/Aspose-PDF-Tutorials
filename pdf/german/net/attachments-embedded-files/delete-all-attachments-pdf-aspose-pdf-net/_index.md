@@ -132,20 +132,20 @@ Im nächsten Schritt könnten Sie weitere Funktionen von Aspose.PDF erkunden, wi
 
 ## FAQ-Bereich
 
-**1. Wie installiere ich Aspose.PDF für .NET?**
-- Sie können die .NET-CLI, die Package Manager-Konsole oder die NuGet-Benutzeroberfläche verwenden, um Aspose.PDF zu Ihrem Projekt hinzuzufügen.
+**1. Wie installiere ich Aspose.PDF für .NET?**  
+Sie können die .NET-CLI, die Package Manager-Konsole oder die NuGet-Benutzeroberfläche verwenden, um Aspose.PDF zu Ihrem Projekt hinzuzufügen.
 
-**2. Was ist eine vorläufige Lizenz und warum brauche ich sie?**
-- Mit einer temporären Lizenz können Sie alle Funktionen von Aspose.PDF für eine begrenzte Zeit ohne Evaluierungsbeschränkungen testen.
+**2. Was ist eine vorläufige Lizenz und warum brauche ich sie?**  
+Mit einer temporären Lizenz können Sie alle Funktionen von Aspose.PDF für eine begrenzte Zeit ohne Evaluierungsbeschränkungen testen.
 
-**3. Kann ich bestimmte Anhänge statt aller löschen?**
-- Ja, mit den Methoden, die in der `EmbeddedFiles` Sammlung können Sie bestimmte Dateien nach Name oder ID ansprechen.
+**3. Kann ich bestimmte Anhänge statt aller löschen?**  
+Ja, mit den Methoden, die in der `EmbeddedFiles` Sammlung können Sie bestimmte Dateien nach Name oder ID ansprechen.
 
-**4. Was soll ich tun, wenn meine Anwendung beim Laden großer PDFs abstürzt?**
-- Stellen Sie sicher, dass Ihr System über ausreichend Arbeitsspeicher verfügt, und ziehen Sie in Erwägung, große Dokumente in Blöcken zu verarbeiten oder die Ressourcennutzung wie beschrieben zu optimieren.
+**4. Was soll ich tun, wenn meine Anwendung beim Laden großer PDFs abstürzt?**  
+Stellen Sie sicher, dass Ihr System über ausreichend Arbeitsspeicher verfügt, und ziehen Sie in Erwägung, große Dokumente in Blöcken zu verarbeiten oder die Ressourcennutzung wie beschrieben zu optimieren.
 
-**5. Wie geht Aspose.PDF mit Sicherheitsfunktionen wie Verschlüsselung um?**
-- Aspose.PDF unterstützt Verschlüsselung, Entschlüsselung und andere Sicherheitsfunktionen, um die Dokumentensicherheit während der Bearbeitung zu gewährleisten.
+**5. Wie geht Aspose.PDF mit Sicherheitsfunktionen wie Verschlüsselung um?**  
+Aspose.PDF unterstützt Verschlüsselung, Entschlüsselung und andere Sicherheitsfunktionen, um die Dokumentensicherheit während der Bearbeitung zu gewährleisten.
 
 ## Ressourcen
 

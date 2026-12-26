@@ -139,20 +139,20 @@ Belge yönetiminizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm�
 
 ## SSS Bölümü
 
-**S1: Aspose.PDF ile birden fazla TeX dosyasını aynı anda dönüştürebilir miyim?**
-- C: Evet, TeX dosyalarının bulunduğu bir dizinde yineleme yapabilir ve döngüleri kullanarak dönüştürme işlemini toplu olarak uygulayabilirsiniz.
+**S1: Aspose.PDF ile birden fazla TeX dosyasını aynı anda dönüştürebilir miyim?**  
+Evet, TeX dosyalarının bulunduğu bir dizinde yineleme yapabilir ve döngüleri kullanarak dönüştürme işlemini toplu olarak uygulayabilirsiniz.
 
-**S2: TeX dosyamda özel LaTeX paketleri varsa ne olur?**
-- A: Sisteminizde gerekli tüm paketlerin kurulu olduğundan emin olun. Bazı yapılandırmalar, ek kurulum gerektirebilir `TeXLoadOptions`.
+**S2: TeX dosyamda özel LaTeX paketleri varsa ne olur?**  
+Sisteminizde gerekli tüm paketlerin kurulu olduğundan emin olun. Bazı yapılandırmalar, ek kurulum gerektirebilir `TeXLoadOptions`.
 
-**S3: Büyük PDF çıktılarını verimli bir şekilde nasıl işleyebilirim?**
-- A: Nesneleri elden çıkarma ve akışları düzgün bir şekilde yönetme gibi .NET'teki bellek yönetimi tekniklerini kullanın.
+**S3: Büyük PDF çıktılarını verimli bir şekilde nasıl işleyebilirim?**  
+Nesneleri elden çıkarma ve akışları düzgün bir şekilde yönetme gibi .NET'teki bellek yönetimi tekniklerini kullanın.
 
-**S4: Farklı TeX dosya sürümleri için destek var mı?**
-- A: Aspose.PDF, çok çeşitli TeX formatlarını destekler. Herhangi bir özel sürüm hususu için belgeleri kontrol edin.
+**S4: Farklı TeX dosya sürümleri için destek var mı?**  
+Aspose.PDF, çok çeşitli TeX formatlarını destekler. Herhangi bir özel sürüm hususu için belgeleri kontrol edin.
 
-**S5: Dönüşümüm başarısız olursa ne yapmalıyım?**
-- A: Hatalı yollar veya desteklenmeyen özellikler gibi sorunları teşhis etmek için istisna işleme bloğunuzdaki hata mesajlarını inceleyin.
+**S5: Dönüşümüm başarısız olursa ne yapmalıyım?**  
+Hatalı yollar veya desteklenmeyen özellikler gibi sorunları teşhis etmek için istisna işleme bloğunuzdaki hata mesajlarını inceleyin.
 
 ## Kaynaklar
 - **Belgeleme**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

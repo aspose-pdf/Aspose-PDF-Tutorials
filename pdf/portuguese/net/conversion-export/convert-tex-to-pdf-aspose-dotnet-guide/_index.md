@@ -139,20 +139,20 @@ Pronto para levar sua gestão de documentos para o próximo nível? Experimente 
 
 ## Seção de perguntas frequentes
 
-**P1: Posso converter vários arquivos TeX de uma só vez com o Aspose.PDF?**
-- R: Sim, você pode iterar em um diretório de arquivos TeX e aplicar o processo de conversão em massa usando loops.
+**Posso converter vários arquivos TeX de uma só vez com o Aspose.PDF?**  
+Sim, você pode iterar em um diretório de arquivos TeX e aplicar o processo de conversão em massa usando loops.
 
-**P2: E se meu arquivo TeX tiver pacotes LaTeX personalizados?**
-- R: Certifique-se de que todos os pacotes necessários estejam instalados no seu sistema. Algumas configurações podem exigir configuração adicional. `TeXLoadOptions`.
+**E se meu arquivo TeX tiver pacotes LaTeX personalizados?**  
+Certifique-se de que todos os pacotes necessários estejam instalados no seu sistema. Algumas configurações podem exigir configuração adicional. `TeXLoadOptions`.
 
-**T3: Como posso lidar com grandes saídas em PDF de forma eficiente?**
-- R: Utilize técnicas de gerenciamento de memória no .NET, como descartar objetos e manipular fluxos corretamente.
+**Como posso lidar com grandes saídas em PDF de forma eficiente?**  
+Utilize técnicas de gerenciamento de memória no .NET, como descartar objetos e manipular fluxos corretamente.
 
-**P4: Há suporte para diferentes versões de arquivos TeX?**
-- R: O Aspose.PDF suporta uma ampla variedade de formatos TeX. Consulte a documentação para quaisquer considerações específicas sobre a versão.
+**Há suporte para diferentes versões de arquivos TeX?**  
+O Aspose.PDF suporta uma ampla variedade de formatos TeX. Consulte a documentação para quaisquer considerações específicas sobre a versão.
 
-**P5: O que devo fazer se minha conversão falhar?**
-- R: Revise as mensagens de erro no seu bloco de tratamento de exceções para diagnosticar problemas como caminhos incorretos ou recursos sem suporte.
+**O que devo fazer se minha conversão falhar?**  
+Revise as mensagens de erro no seu bloco de tratamento de exceções para diagnosticar problemas como caminhos incorretos ou recursos sem suporte.
 
 ## Recursos
 - **Documentação**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -132,20 +132,20 @@ Volgende stappen kunnen bestaan uit het verkennen van andere functies van Aspose
 
 ## FAQ-sectie
 
-**1. Hoe installeer ik Aspose.PDF voor .NET?**
-- U kunt de .NET CLI, Package Manager Console of NuGet UI gebruiken om Aspose.PDF aan uw project toe te voegen.
+**1. Hoe installeer ik Aspose.PDF voor .NET?**  
+U kunt de .NET CLI, Package Manager Console of NuGet UI gebruiken om Aspose.PDF aan uw project toe te voegen.
 
-**2. Wat is een tijdelijk rijbewijs en waarom heb ik het nodig?**
-- Met een tijdelijke licentie kunt u alle functies van Aspose.PDF gedurende een beperkte tijd testen zonder evaluatiebeperkingen.
+**2. Wat is een tijdelijk rijbewijs en waarom heb ik het nodig?**  
+Met een tijdelijke licentie kunt u alle functies van Aspose.PDF gedurende een beperkte tijd testen zonder evaluatiebeperkingen.
 
-**3. Kan ik ook specifieke bijlagen verwijderen in plaats van alle bijlagen?**
-- Ja, met behulp van methoden die beschikbaar zijn in de `EmbeddedFiles` verzameling, kunt u specifieke bestanden selecteren op basis van naam of ID.
+**3. Kan ik ook specifieke bijlagen verwijderen in plaats van alle bijlagen?**  
+Ja, met behulp van methoden die beschikbaar zijn in de `EmbeddedFiles` verzameling, kunt u specifieke bestanden selecteren op basis van naam of ID.
 
-**4. Wat moet ik doen als mijn applicatie crasht bij het laden van grote PDF-bestanden?**
-- Zorg ervoor dat uw systeem over voldoende geheugen beschikt en overweeg om grote documenten in delen te verwerken of het gebruik van bronnen te optimaliseren zoals hierboven beschreven.
+**4. Wat moet ik doen als mijn applicatie crasht bij het laden van grote PDF-bestanden?**  
+Zorg ervoor dat uw systeem over voldoende geheugen beschikt en overweeg om grote documenten in delen te verwerken of het gebruik van bronnen te optimaliseren zoals hierboven beschreven.
 
-**5. Hoe gaat Aspose.PDF om met beveiligingsfuncties zoals encryptie?**
-- Aspose.PDF ondersteunt encryptie, decryptie en andere beveiligingsfuncties om de veiligheid van documenten te garanderen tijdens manipulatie.
+**5. Hoe gaat Aspose.PDF om met beveiligingsfuncties zoals encryptie?**  
+Aspose.PDF ondersteunt encryptie, decryptie en andere beveiligingsfuncties om de veiligheid van documenten te garanderen tijdens manipulatie.
 
 ## Bronnen
 

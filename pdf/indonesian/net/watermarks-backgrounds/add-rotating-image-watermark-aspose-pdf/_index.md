@@ -143,20 +143,21 @@ Anda telah mempelajari cara menambahkan tanda air gambar berputar ke halaman ter
 Untuk lebih mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk bereksperimen dengan fitur tambahan seperti tanda air teks atau dokumen multi-halaman.
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menambahkan tanda air ke semua halaman?**
-- Ya, sudah diatur `aStamp.Pages` ke array yang berisi semua nomor halaman yang ingin Anda beri tanda air.
 
-**Q2: Bagaimana cara memutar tanda air pada sudut yang berbeda?**
-- Mengubah `aStamp.Rotation` sesuai tingkat yang Anda inginkan (misalnya, 45 untuk efek diagonal).
+**Q1: Dapatkah saya menambahkan tanda air ke semua halaman?**  
+Ya, sudah diatur `aStamp.Pages` ke array yang berisi semua nomor halaman yang ingin Anda beri tanda air.
 
-**Q3: Dapatkah saya menggunakan metode ini dalam aplikasi .NET Core?**
-- Tentu saja, Aspose.PDF mendukung lingkungan .NET Framework dan .NET Core.
+**Q2: Bagaimana cara memutar tanda air pada sudut yang berbeda?**  
+Mengubah `aStamp.Rotation` sesuai tingkat yang Anda inginkan (misalnya, 45 untuk efek diagonal).
 
-**Q4: Format file apa yang didukung sebagai tanda air?**
-- JPEG, PNG, BMP, GIF, TIFF, dan lainnya. Pastikan format gambar sesuai dengan kasus penggunaan Anda.
+**Q3: Dapatkah saya menggunakan metode ini dalam aplikasi .NET Core?**  
+Tentu saja, Aspose.PDF mendukung lingkungan .NET Framework dan .NET Core.
 
-**Q5: Bagaimana cara mengatasi masalah perizinan?**
-- Ajukan permohonan lisensi sementara atau beli satu dari Aspose untuk menghapus batasan uji coba.
+**Q4: Format file apa yang didukung sebagai tanda air?**  
+JPEG, PNG, BMP, GIF, TIFF, dan lainnya. Pastikan format gambar sesuai dengan kasus penggunaan Anda.
+
+**Q5: Bagaimana cara mengatasi masalah perizinan?**  
+Ajukan permohonan lisensi sementara atau beli satu dari Aspose untuk menghapus batasan uji coba.
 
 ## Sumber daya
 Untuk memperdalam pemahaman Anda, rujuk sumber daya berikut:

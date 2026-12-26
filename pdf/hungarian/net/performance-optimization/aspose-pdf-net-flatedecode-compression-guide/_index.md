@@ -143,20 +143,21 @@ Most már elsajátítottad a PDF-fájlok optimalizálásának művészetét a Fl
 Készen állsz kipróbálni? Kezdd el bevezetni ezeket az optimalizálásokat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi a FlateDecode tömörítés, és miért érdemes PDF-ekkel használni?**
-- A FlateDecode tömörítés egy veszteségmentes adattömörítési módszer, amelyet a PDF dokumentumokban található képek méretének csökkentésére használnak a minőség romlása nélkül. Ideális a fájlméretek optimalizálására a képminőség megőrzése mellett.
 
-**2. kérdés: Használhatom az Aspose.PDF-et macOS vagy Linux rendszeren?**
-- Igen, az Aspose.PDF for .NET bármilyen platformon használható, amely támogatja a .NET Core-t, beleértve a macOS-t és a Linuxot is.
+**1. kérdés: Mi a FlateDecode tömörítés, és miért érdemes PDF-ekkel használni?**  
+A FlateDecode tömörítés egy veszteségmentes adattömörítési módszer, amelyet a PDF dokumentumokban található képek méretének csökkentésére használnak a minőség romlása nélkül. Ideális a fájlméretek optimalizálására a képminőség megőrzése mellett.
 
-**3. kérdés: Hogyan oldhatom meg a PDF optimalizálásával kapcsolatos hibákat az Aspose.PDF-ben?**
-- Győződjön meg róla, hogy az Aspose.PDF verziója 18.12 vagy újabb. Ellenőrizze a fájlelérési utakat és a hozzáférési engedélyeket, és tekintse át a naplókat a részletes hibaüzenetekért.
+**2. kérdés: Használhatom az Aspose.PDF-et macOS vagy Linux rendszeren?**  
+Igen, az Aspose.PDF for .NET bármilyen platformon használható, amely támogatja a .NET Core-t, beleértve a macOS-t és a Linuxot is.
 
-**4. kérdés: Milyen előnyei vannak a FlateDecode tömörítés használatának más módszerekkel szemben?**
-- FlateDecode jó egyensúlyt kínál a tömörítési arány és a képminőség között, így alkalmas nagy felbontású képek készítésére, ahol a minőség megőrzése kulcsfontosságú.
+**3. kérdés: Hogyan oldhatom meg a PDF optimalizálásával kapcsolatos hibákat az Aspose.PDF-ben?**  
+Győződjön meg róla, hogy az Aspose.PDF verziója 18.12 vagy újabb. Ellenőrizze a fájlelérési utakat és a hozzáférési engedélyeket, és tekintse át a naplókat a részletes hibaüzenetekért.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.PDF fájllal?**
-- Igen, az Aspose biztosítja [átfogó támogatás](https://forum.aspose.com/c/pdf/10) fórumaikon keresztül, segítséget nyújtva a PDF-manipulációval kapcsolatos számos témában.
+**4. kérdés: Milyen előnyei vannak a FlateDecode tömörítés használatának más módszerekkel szemben?**  
+FlateDecode jó egyensúlyt kínál a tömörítési arány és a képminőség között, így alkalmas nagy felbontású képek készítésére, ahol a minőség megőrzése kulcsfontosságú.
+
+**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.PDF fájllal?**  
+Igen, az Aspose biztosítja [átfogó támogatás](https://forum.aspose.com/c/pdf/10) fórumaikon keresztül, segítséget nyújtva a PDF-manipulációval kapcsolatos számos témában.
 
 ## Erőforrás
 További információkért és támogatásért látogassa meg a következő forrásokat:

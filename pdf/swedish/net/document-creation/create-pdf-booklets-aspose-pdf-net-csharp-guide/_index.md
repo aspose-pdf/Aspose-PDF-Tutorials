@@ -149,20 +149,20 @@ Den här guiden har guidat dig genom hur du skapar ett PDF-häfte med Aspose.PDF
 
 ## FAQ-sektion
 
-**F1: Vad är det primära användningsfallet för att skapa PDF-häften?**
-- A: Häften är idealiska för att presentera information kompakt, till exempel evenemangsprogram eller rapporter.
+**F1: Vad är det primära användningsfallet för att skapa PDF-häften?**  
+Häften är idealiska för att presentera information kompakt, till exempel evenemangsprogram eller rapporter.
 
-**F2: Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**
-- A: Optimera genom att bearbeta i bitar och hantera filströmmar effektivt.
+**F2: Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**  
+Optimera genom att bearbeta i bitar och hantera filströmmar effektivt.
 
-**F3: Kan jag anpassa sidlayouten ytterligare än vänster/höger sidor?**
-- A: Ja, utforska `PdfFileEditor` klass för ytterligare anpassningsalternativ.
+**F3: Kan jag anpassa sidlayouten ytterligare än vänster/höger sidor?**  
+Ja, utforska `PdfFileEditor` klass för ytterligare anpassningsalternativ.
 
-**F4: Vad ska jag göra om jag stöter på en begränsning med Aspose.PDF?**
-- A: Verifiera din licenskonfiguration eller begär support från Aspose-forumen.
+**F4: Vad ska jag göra om jag stöter på en begränsning med Aspose.PDF?**  
+Verifiera din licenskonfiguration eller begär support från Aspose-forumen.
 
-**F5: Hur kan jag integrera Aspose.PDF med andra system?**
-- A: Använd dess API:er för att ansluta till databaser, webbtjänster och mer för automatiserade dokumentarbetsflöden.
+**F5: Hur kan jag integrera Aspose.PDF med andra system?**  
+Använd dess API:er för att ansluta till databaser, webbtjänster och mer för automatiserade dokumentarbetsflöden.
 
 ## Resurser
 

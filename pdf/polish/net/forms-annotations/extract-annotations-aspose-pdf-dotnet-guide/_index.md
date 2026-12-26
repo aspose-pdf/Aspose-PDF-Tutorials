@@ -134,20 +134,20 @@ Jako następny krok rozważ zbadanie innych funkcji Aspose.PDF, takich jak tworz
 
 ## Sekcja FAQ
 
-**P1: Jakie typy adnotacji mogę wyodrębnić za pomocą Aspose.PDF?**
-- Można wyodrębnić różne adnotacje, takie jak tekst, wyróżnienia, podkreślenia itp., określając ich typ w `ExtractAnnotations` metoda.
+**P1: Jakie typy adnotacji mogę wyodrębnić za pomocą Aspose.PDF?**  
+Można wyodrębnić różne adnotacje, takie jak tekst, wyróżnienia, podkreślenia itp., określając ich typ w `ExtractAnnotations` metoda.
 
-**P2: Jak wydajnie obsługiwać duże pliki PDF?**
-- Stosuj efektywne zarządzanie pamięcią i jeśli to możliwe, przetwarzaj pliki partiami.
+**P2: Jak wydajnie obsługiwać duże pliki PDF?**  
+Stosuj efektywne zarządzanie pamięcią i jeśli to możliwe, przetwarzaj pliki partiami.
 
-**P3: Czy Aspose.PDF działa z dowolną wersją .NET?**
-- Tak, ale zawsze sprawdź zgodność z konkretną wersją frameworka, której używasz.
+**P3: Czy Aspose.PDF działa z dowolną wersją .NET?**  
+Tak, ale zawsze sprawdź zgodność z konkretną wersją frameworka, której używasz.
 
-**P4: Jaka jest różnica między licencją tymczasową a pełną?**
-- Tymczasowa licencja umożliwia wypróbowanie funkcji bez ograniczeń, natomiast pełna licencja usuwa na stałe wszystkie ograniczenia dotyczące wersji próbnej.
+**P4: Jaka jest różnica między licencją tymczasową a pełną?**  
+Tymczasowa licencja umożliwia wypróbowanie funkcji bez ograniczeń, natomiast pełna licencja usuwa na stałe wszystkie ograniczenia dotyczące wersji próbnej.
 
-**P5: Jak rozwiązywać problemy w pliku Aspose.PDF?**
-- Sprawdź [Fora Aspose](https://forum.aspose.com/c/pdf/10) znajdziesz typowe rozwiązania i skontaktujesz się z pomocą techniczną, jeśli zajdzie taka potrzeba.
+**P5: Jak rozwiązywać problemy w pliku Aspose.PDF?**  
+Sprawdź [Fora Aspose](https://forum.aspose.com/c/pdf/10) znajdziesz typowe rozwiązania i skontaktujesz się z pomocą techniczną, jeśli zajdzie taka potrzeba.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe odniesienia do API na stronie [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/)

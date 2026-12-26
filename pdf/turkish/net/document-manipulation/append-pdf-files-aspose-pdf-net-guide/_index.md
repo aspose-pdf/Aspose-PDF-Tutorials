@@ -117,20 +117,21 @@ Bu kılavuzda, .NET için Aspose.PDF ile ortamınızı nasıl kuracağınızı, 
 Bu çözümü projelerinize uygulamaya hazır mısınız? Şuraya gidin: [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Topluluktan daha fazla bilgi ve destek için [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## SSS Bölümü
-**1. Aspose.PDF kullanmadan PDF dosyalarını ekleyebilir miyim?**
-- Evet, ancak dosya yapılarını manuel olarak işlemek daha karmaşık bir kod gerektirir.
 
-**2. Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-- İşlemeyi parçalar halinde yapmayı ve kullanılmayan nesnelerden derhal kurtularak bellek kullanımını optimize etmeyi düşünün.
+**1. Aspose.PDF kullanmadan PDF dosyalarını ekleyebilir miyim?**  
+Evet, ancak dosya yapılarını manuel olarak işlemek daha karmaşık bir kod gerektirir.
 
-**3. Aspose.PDF'nin lisanslama maliyeti nedir?**
-- Lisanslama seçenekleri çeşitlilik gösterir; kontrol edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
+**2. Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+İşlemeyi parçalar halinde yapmayı ve kullanılmayan nesnelerden derhal kurtularak bellek kullanımını optimize etmeyi düşünün.
 
-**4. Aynı anda ekleyebileceğim PDF sayısının bir sınırı var mı?**
-- Aspose.PDF birden fazla dosyayı verimli bir şekilde işler, ancak performans sistem kaynaklarına bağlı olabilir.
+**3. Aspose.PDF'nin lisanslama maliyeti nedir?**  
+Lisanslama seçenekleri çeşitlilik gösterir; kontrol edin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) Ayrıntılar için.
 
-**5. Aspose.PDF, PDF dışında başka belge türlerini de düzenleyebilir mi?**
-- Evet, DOCX ve XLSX gibi çeşitli formatları destekler; daha fazla ayrıntı için belgeleri inceleyin.
+**4. Aynı anda ekleyebileceğim PDF sayısının bir sınırı var mı?**  
+Aspose.PDF birden fazla dosyayı verimli bir şekilde işler, ancak performans sistem kaynaklarına bağlı olabilir.
+
+**5. Aspose.PDF, PDF dışında başka belge türlerini de düzenleyebilir mi?**  
+Evet, DOCX ve XLSX gibi çeşitli formatları destekler; daha fazla ayrıntı için belgeleri inceleyin.
 
 ## Kaynaklar
 - **Belgeler:** [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

@@ -149,20 +149,20 @@ Redo att utveckla dina kunskaper ytterligare? Försök att implementera dessa l�
 
 ## FAQ-sektion
 
-**F1: Vad är PDF/A, och varför ska jag använda det?**
-- **En**PDF/A är en ISO-standardiserad version av PDF specialiserad för digital bevaring. Den säkerställer att dokument kan reproduceras på ett tillförlitligt sätt i framtiden.
+**F1: Vad är PDF/A, och varför ska jag använda det?**  
+**En**PDF/A är en ISO-standardiserad version av PDF specialiserad för digital bevaring. Den säkerställer att dokument kan reproduceras på ett tillförlitligt sätt i framtiden.
 
-**F2: Kan jag lägga till flera bilagor till ett enda PDF-dokument med Aspose.PDF?**
-- **En**Ja, du kan lägga till flera bilagor genom att skapa flera `FileSpecification` objekt och lägga till dem i tur och ordning.
+**F2: Kan jag lägga till flera bilagor till ett enda PDF-dokument med Aspose.PDF?**  
+**En**Ja, du kan lägga till flera bilagor genom att skapa flera `FileSpecification` objekt och lägga till dem i tur och ordning.
 
-**F3: Vad ska jag göra om konverteringen till PDF/A misslyckas?**
-- **En**Kontrollera loggfilen som angavs under konverteringsprocessen för detaljerade felmeddelanden som kan hjälpa till att diagnostisera problem.
+**F3: Vad ska jag göra om konverteringen till PDF/A misslyckas?**  
+**En**Kontrollera loggfilen som angavs under konverteringsprocessen för detaljerade felmeddelanden som kan hjälpa till att diagnostisera problem.
 
-**F4: Är Aspose.PDF .NET lämpligt för storskalig dokumentbehandling?**
-- **En**Ja, den är utformad för att hantera omfattande batchbearbetning effektivt. Överväg dock prestandaoptimeringstekniker i scenarier med hög volym.
+**F4: Är Aspose.PDF .NET lämpligt för storskalig dokumentbehandling?**  
+**En**Ja, den är utformad för att hantera omfattande batchbearbetning effektivt. Överväg dock prestandaoptimeringstekniker i scenarier med hög volym.
 
-**F5: Hur hanterar jag licenser med Aspose.PDF .NET?**
-- **En**Hämta en licensfil från Asposes webbplats och använd den i din applikation med hjälp av `License` klassen tillhandahålls av Aspose.PDF.
+**F5: Hur hanterar jag licenser med Aspose.PDF .NET?**  
+**En**Hämta en licensfil från Asposes webbplats och använd den i din applikation med hjälp av `License` klassen tillhandahålls av Aspose.PDF.
 
 ## Resurser
 

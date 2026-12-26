@@ -148,20 +148,20 @@ Bardziej szczegółowe informacje i pomoc można znaleźć w zasobach podanych p
 
 ## Sekcja FAQ
 
-**P1: Czym jest plik CGM?**
-- Metaplik grafiki komputerowej (CGM) to format pliku graficznego używany do przechowywania dwuwymiarowych obrazów wektorowych.
+**P1: Czym jest plik CGM?**  
+Metaplik grafiki komputerowej (CGM) to format pliku graficznego używany do przechowywania dwuwymiarowych obrazów wektorowych.
 
-**P2: Jak wydajnie obsługiwać duże pliki CGM?**
-- Użyj opcji ładowania Aspose.PDF i rozważ przetwarzanie w mniejszych fragmentach lub użycie metod asynchronicznych w celu zarządzania wydajnością.
+**P2: Jak wydajnie obsługiwać duże pliki CGM?**  
+Użyj opcji ładowania Aspose.PDF i rozważ przetwarzanie w mniejszych fragmentach lub użycie metod asynchronicznych w celu zarządzania wydajnością.
 
-**P3: Czy mogę konwertować inne formaty graficzne za pomocą Aspose.PDF?**
-- Tak, Aspose.PDF obsługuje różne formaty plików. Więcej szczegółów znajdziesz w dokumentacji.
+**P3: Czy mogę konwertować inne formaty graficzne za pomocą Aspose.PDF?**  
+Tak, Aspose.PDF obsługuje różne formaty plików. Więcej szczegółów znajdziesz w dokumentacji.
 
-**P4: Co mam zrobić, jeśli moja licencja nie działa?**
-- Upewnij się, że ścieżka pliku licencji i odniesienie są poprawne. Sprawdź, czy Twoja obecna licencja nie ma żadnych ograniczeń lub wygaśnięć.
+**P4: Co mam zrobić, jeśli moja licencja nie działa?**  
+Upewnij się, że ścieżka pliku licencji i odniesienie są poprawne. Sprawdź, czy Twoja obecna licencja nie ma żadnych ograniczeń lub wygaśnięć.
 
-**P5: Czy istnieją ograniczenia co do liczby dokumentów, które mogę przekonwertować w jednej sesji?**
-- Aspose.PDF nie narzuca sztywnych ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności dokumentu.
+**P5: Czy istnieją ograniczenia co do liczby dokumentów, które mogę przekonwertować w jednej sesji?**  
+Aspose.PDF nie narzuca sztywnych ograniczeń, ale wydajność może się różnić w zależności od zasobów systemowych i złożoności dokumentu.
 
 ## Zasoby
 

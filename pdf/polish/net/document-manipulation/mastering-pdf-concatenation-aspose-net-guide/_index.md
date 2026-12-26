@@ -156,20 +156,20 @@ Jeśli masz jakiekolwiek pytania lub potrzebujesz dalszej pomocy, skontaktuj si�
 
 ## Sekcja FAQ
 
-**P1: Czym jest Aspose.PDF dla platformy .NET?**
-- A: To solidna biblioteka do tworzenia i edytowania plików PDF w aplikacjach .NET.
+**P1: Czym jest Aspose.PDF dla platformy .NET?**  
+To solidna biblioteka do tworzenia i edytowania plików PDF w aplikacjach .NET.
 
-**P2: Czy mogę połączyć więcej niż dwa pliki PDF jednocześnie?**
-- A: Tak, `Concatenate` Metoda ta umożliwia scalanie wielu dokumentów PDF w jeden plik.
+**P2: Czy mogę połączyć więcej niż dwa pliki PDF jednocześnie?**  
+Tak, `Concatenate` Metoda ta umożliwia scalanie wielu dokumentów PDF w jeden plik.
 
-**P3: Jak postępować w przypadku uszkodzonych plików PDF podczas łączenia?**
-- A: Użyj `PdfFileEditor.ConcatenateCorruptedFileAction` aby określić sposób postępowania z uszkodzonymi plikami — zignorować je lub przerwać proces.
+**P3: Jak postępować w przypadku uszkodzonych plików PDF podczas łączenia?**  
+Użyj `PdfFileEditor.ConcatenateCorruptedFileAction` aby określić sposób postępowania z uszkodzonymi plikami — zignorować je lub przerwać proces.
 
-**P4: Czy istnieją jakieś ograniczenia co do rozmiaru plików PDF, które mogę łączyć?**
-- A: Chociaż Aspose.PDF sprawnie obsługuje duże dokumenty, wydajność może się różnić w zależności od zasobów systemowych. Zaleca się przetestowanie w konkretnym przypadku użycia.
+**P4: Czy istnieją jakieś ograniczenia co do rozmiaru plików PDF, które mogę łączyć?**  
+Chociaż Aspose.PDF sprawnie obsługuje duże dokumenty, wydajność może się różnić w zależności od zasobów systemowych. Zaleca się przetestowanie w konkretnym przypadku użycia.
 
-**P5: Czy mogę używać pliku Aspose.PDF w celach komercyjnych?**
-- O: Tak, ale musisz kupić licencję, aby móc korzystać z usługi długoterminowo, po zakończeniu okresu próbnego.
+**P5: Czy mogę używać pliku Aspose.PDF w celach komercyjnych?**  
+Tak, ale musisz kupić licencję, aby móc korzystać z usługi długoterminowo, po zakończeniu okresu próbnego.
 
 ## Zasoby
 Aby dowiedzieć się więcej na temat Aspose.PDF, przejrzyj poniższe zasoby:

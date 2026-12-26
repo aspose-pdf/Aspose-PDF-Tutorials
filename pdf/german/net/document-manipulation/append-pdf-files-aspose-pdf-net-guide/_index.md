@@ -117,20 +117,21 @@ In diesem Handbuch erfahren Sie, wie Sie Ihre Umgebung mit Aspose.PDF für .NET 
 Möchten Sie diese Lösung in Ihren Projekten implementieren? Besuchen Sie [Aspose-Dokumentation](https://reference.aspose.com/pdf/net/) für weitere Einblicke und Unterstützung von der Community auf [Aspose Forum](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-Bereich
-**1. Kann ich PDF-Dateien anhängen, ohne Aspose.PDF zu verwenden?**
-- Ja, aber für die manuelle Handhabung von Dateistrukturen ist komplexerer Code erforderlich.
 
-**2. Wie kann ich mit Aspose.PDF große PDF-Dateien effizient verarbeiten?**
-- Erwägen Sie die Verarbeitung in Blöcken und optimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte umgehend entsorgen.
+**1. Kann ich PDF-Dateien anhängen, ohne Aspose.PDF zu verwenden?**  
+Ja, aber für die manuelle Handhabung von Dateistrukturen ist komplexerer Code erforderlich.
 
-**3. Wie hoch sind die Lizenzkosten für Aspose.PDF?**
-- Die Lizenzierungsoptionen variieren; prüfen Sie [Asposes Kaufseite](https://purchase.aspose.com/buy) für Details.
+**2. Wie kann ich mit Aspose.PDF große PDF-Dateien effizient verarbeiten?**  
+Erwägen Sie die Verarbeitung in Blöcken und optimieren Sie die Speichernutzung, indem Sie nicht verwendete Objekte umgehend entsorgen.
 
-**4. Gibt es eine Begrenzung für die Anzahl der PDFs, die ich gleichzeitig anhängen kann?**
-- Aspose.PDF verarbeitet mehrere Dateien effizient, die Leistung kann jedoch von den Systemressourcen abhängen.
+**3. Wie hoch sind die Lizenzkosten für Aspose.PDF?**  
+Die Lizenzierungsoptionen variieren; prüfen Sie [Asposes Kaufseite](https://purchase.aspose.com/buy) für Details.
 
-**5. Kann Aspose.PDF neben PDF auch andere Dokumenttypen bearbeiten?**
-- Ja, es unterstützt verschiedene Formate wie DOCX und XLSX. Weitere Einzelheiten finden Sie in der Dokumentation.
+**4. Gibt es eine Begrenzung für die Anzahl der PDFs, die ich gleichzeitig anhängen kann?**  
+Aspose.PDF verarbeitet mehrere Dateien effizient, die Leistung kann jedoch von den Systemressourcen abhängen.
+
+**5. Kann Aspose.PDF neben PDF auch andere Dokumenttypen bearbeiten?**  
+Ja, es unterstützt verschiedene Formate wie DOCX und XLSX. Weitere Einzelheiten finden Sie in der Dokumentation.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF .NET Dokumentation](https://reference.aspose.com/pdf/net/)

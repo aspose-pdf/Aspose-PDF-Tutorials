@@ -132,20 +132,20 @@ Nästa steg kan innebära att utforska andra funktioner i Aspose.PDF, som att sa
 
 ## FAQ-sektion
 
-**1. Hur installerar jag Aspose.PDF för .NET?**
-- Du kan använda .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet för att lägga till Aspose.PDF i ditt projekt.
+**1. Hur installerar jag Aspose.PDF för .NET?**  
+Du kan använda .NET CLI, Package Manager-konsolen eller NuGet-gränssnittet för att lägga till Aspose.PDF i ditt projekt.
 
-**2. Vad är ett tillfälligt körkort, och varför skulle jag behöva det?**
-- En tillfällig licens låter dig testa alla funktioner i Aspose.PDF utan utvärderingsbegränsningar under en begränsad tid.
+**2. Vad är ett tillfälligt körkort, och varför skulle jag behöva det?**  
+En tillfällig licens låter dig testa alla funktioner i Aspose.PDF utan utvärderingsbegränsningar under en begränsad tid.
 
-**3. Kan jag ta bort specifika bilagor istället för alla?**
-- Ja, med hjälp av metoder som finns tillgängliga i `EmbeddedFiles` samling kan du rikta in dig på specifika filer efter namn eller ID.
+**3. Kan jag ta bort specifika bilagor istället för alla?**  
+Ja, med hjälp av metoder som finns tillgängliga i `EmbeddedFiles` samling kan du rikta in dig på specifika filer efter namn eller ID.
 
-**4. Vad ska jag göra om mitt program kraschar när jag laddar stora PDF-filer?**
-- Se till att ditt system har tillräckligt med minne och överväg att bearbeta stora dokument i bitar eller optimera resursanvändningen enligt beskrivningen.
+**4. Vad ska jag göra om mitt program kraschar när jag laddar stora PDF-filer?**  
+Se till att ditt system har tillräckligt med minne och överväg att bearbeta stora dokument i bitar eller optimera resursanvändningen enligt beskrivningen.
 
-**5. Hur hanterar Aspose.PDF säkerhetsfunktioner som kryptering?**
-- Aspose.PDF stöder kryptering, dekryptering och andra säkerhetsfunktioner för att garantera dokumentsäkerhet under manipulation.
+**5. Hur hanterar Aspose.PDF säkerhetsfunktioner som kryptering?**  
+Aspose.PDF stöder kryptering, dekryptering och andra säkerhetsfunktioner för att garantera dokumentsäkerhet under manipulation.
 
 ## Resurser
 

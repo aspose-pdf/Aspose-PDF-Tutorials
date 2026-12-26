@@ -143,20 +143,21 @@ Du har lärt dig hur du lägger till en roterande bildvattenstämpel på specifi
 För att utforska Aspose.PDFs möjligheter ytterligare kan du experimentera med ytterligare funktioner som textvattenstämplar eller flersidiga dokument.
 
 ## FAQ-sektion
-**F1: Kan jag lägga till vattenstämplar på alla sidor?**
-- Ja, ställ in `aStamp.Pages` till en array som innehåller alla sidnummer som du vill vattenmärka.
 
-**F2: Hur roterar jag vattenstämpeln med en annan vinkel?**
-- Ändra `aStamp.Rotation` till önskad grad (t.ex. 45 för en diagonal effekt).
+**F1: Kan jag lägga till vattenstämplar på alla sidor?**  
+Ja, ställ in `aStamp.Pages` till en array som innehåller alla sidnummer som du vill vattenmärka.
 
-**F3: Kan jag använda den här metoden i ett .NET Core-program?**
-- Absolut, Aspose.PDF stöder både .NET Framework- och .NET Core-miljöer.
+**F2: Hur roterar jag vattenstämpeln med en annan vinkel?**  
+Ändra `aStamp.Rotation` till önskad grad (t.ex. 45 för en diagonal effekt).
 
-**F4: Vilka filformat stöds som vattenstämplar?**
-- JPEG, PNG, BMP, GIF, TIFF och andra. Se till att bildformatet är kompatibelt med ditt användningsfall.
+**F3: Kan jag använda den här metoden i ett .NET Core-program?**  
+Absolut, Aspose.PDF stöder både .NET Framework- och .NET Core-miljöer.
 
-**F5: Hur löser jag licensproblem?**
-- Ansök om en tillfällig licens eller köp en från Aspose för att ta bort begränsningar i testperioden.
+**F4: Vilka filformat stöds som vattenstämplar?**  
+JPEG, PNG, BMP, GIF, TIFF och andra. Se till att bildformatet är kompatibelt med ditt användningsfall.
+
+**F5: Hur löser jag licensproblem?**  
+Ansök om en tillfällig licens eller köp en från Aspose för att ta bort begränsningar i testperioden.
 
 ## Resurser
 För att fördjupa din förståelse, hänvisa till dessa resurser:

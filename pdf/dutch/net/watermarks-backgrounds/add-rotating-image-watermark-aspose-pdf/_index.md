@@ -143,20 +143,21 @@ Je hebt geleerd hoe je met Aspose.PDF voor .NET een roterend watermerk aan speci
 Als u de mogelijkheden van Aspose.PDF verder wilt ontdekken, kunt u experimenteren met extra functies, zoals tekstwatermerken of documenten met meerdere pagina's.
 
 ## FAQ-sectie
-**V1: Kan ik watermerken aan alle pagina's toevoegen?**
-- Ja, ingesteld `aStamp.Pages` naar een matrix met alle paginanummers die u van een watermerk wilt voorzien.
 
-**V2: Hoe kan ik het watermerk roteren met een andere hoek?**
-- Wijziging `aStamp.Rotation` in de door u gewenste mate (bijvoorbeeld 45 voor een diagonaal effect).
+**V1: Kan ik watermerken aan alle pagina's toevoegen?**  
+Ja, ingesteld `aStamp.Pages` naar een matrix met alle paginanummers die u van een watermerk wilt voorzien.
 
-**V3: Kan ik deze methode gebruiken in een .NET Core-toepassing?**
-- Jazeker, Aspose.PDF ondersteunt zowel .NET Framework- als .NET Core-omgevingen.
+**V2: Hoe kan ik het watermerk roteren met een andere hoek?**  
+Wijziging `aStamp.Rotation` in de door u gewenste mate (bijvoorbeeld 45 voor een diagonaal effect).
 
-**V4: Welke bestandsindelingen worden ondersteund als watermerken?**
-- JPEG, PNG, BMP, GIF, TIFF en andere. Zorg ervoor dat het afbeeldingsformaat compatibel is met uw gebruiksdoel.
+**V3: Kan ik deze methode gebruiken in een .NET Core-toepassing?**  
+Jazeker, Aspose.PDF ondersteunt zowel .NET Framework- als .NET Core-omgevingen.
 
-**V5: Hoe los ik licentieproblemen op?**
-- Vraag een tijdelijke licentie aan of koop er een bij Aspose om de beperkingen van de proefversie te omzeilen.
+**V4: Welke bestandsindelingen worden ondersteund als watermerken?**  
+JPEG, PNG, BMP, GIF, TIFF en andere. Zorg ervoor dat het afbeeldingsformaat compatibel is met uw gebruiksdoel.
+
+**V5: Hoe los ik licentieproblemen op?**  
+Vraag een tijdelijke licentie aan of koop er een bij Aspose om de beperkingen van de proefversie te omzeilen.
 
 ## Bronnen
 Voor meer inzicht kunt u de volgende bronnen raadplegen:

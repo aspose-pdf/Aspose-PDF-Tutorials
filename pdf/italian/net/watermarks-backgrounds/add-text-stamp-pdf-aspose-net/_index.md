@@ -174,20 +174,20 @@ Seguendo questa guida, hai imparato come aggiungere timbri di testo ai PDF utili
 
 ## Sezione FAQ
 
-**1. Come faccio ad aggiungere un timbro di testo a più pagine?**
-- Imposta il `Pages` proprietà del `Stamp` oggetto in un array contenente tutti i numeri di pagina desiderati.
+**1. Come faccio ad aggiungere un timbro di testo a più pagine?**  
+Imposta il `Pages` proprietà del `Stamp` oggetto in un array contenente tutti i numeri di pagina desiderati.
 
-**2. Posso modificare la dimensione del carattere del mio timbro di testo?**
-- Sì, regola l'ultimo parametro nel `FormattedText` costruttore per modificare la dimensione del carattere.
+**2. Posso modificare la dimensione del carattere del mio timbro di testo?**  
+Sì, regola l'ultimo parametro nel `FormattedText` costruttore per modificare la dimensione del carattere.
 
-**3. Cosa succede se il timbro del testo non viene visualizzato correttamente?**
-- Verificare la presenza di problemi con le coordinate di posizionamento o le impostazioni di visibilità come `IsBackground`.
+**3. Cosa succede se il timbro del testo non viene visualizzato correttamente?**  
+Verificare la presenza di problemi con le coordinate di posizionamento o le impostazioni di visibilità come `IsBackground`.
 
-**4. Come posso garantire che il mio PDF timbrato mantenga un'elevata qualità?**
-- Per preservare la qualità del documento, utilizza immagini ad alta risoluzione e caratteri chiari nei tuoi timbri.
+**4. Come posso garantire che il mio PDF timbrato mantenga un'elevata qualità?**  
+Per preservare la qualità del documento, utilizza immagini ad alta risoluzione e caratteri chiari nei tuoi timbri.
 
-**5. Esiste un modo per visualizzare in anteprima le modifiche prima di salvare il PDF?**
-- Aspose.PDF non supporta anteprime dirette, ma è possibile salvare i passaggi intermedi per la revisione.
+**5. Esiste un modo per visualizzare in anteprima le modifiche prima di salvare il PDF?**  
+Aspose.PDF non supporta anteprime dirette, ma è possibile salvare i passaggi intermedi per la revisione.
 
 ## Risorse
 

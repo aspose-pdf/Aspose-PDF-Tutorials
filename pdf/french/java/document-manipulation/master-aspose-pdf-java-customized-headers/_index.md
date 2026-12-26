@@ -164,20 +164,21 @@ Les en-têtes personnalisés dans les fichiers PDF peuvent être appliqués dans
 Vous maîtrisez désormais l'ajout d'en-têtes à vos documents PDF avec Aspose.PDF pour Java. Grâce à ces techniques, vous pouvez améliorer la présentation et la lisibilité de vos documents et leur donner une touche professionnelle. Explorez les autres fonctionnalités d'Aspose.PDF pour optimiser vos capacités de traitement PDF.
 
 ## Section FAQ
-**Q1 : Comment installer Aspose.PDF sur mon système ?**
-- A1 : Suivez les instructions de configuration pour Maven ou Gradle comme indiqué dans ce guide.
 
-**Q2 : Puis-je personnaliser les styles de police au-delà de ce qui est affiché ici ?**
-- A2 : Oui, vous pouvez utiliser toutes les polices TrueType disponibles sur votre système avec `FontRepository`.
+**Q1: Comment installer Aspose.PDF sur mon système ?**  
+Suivez les instructions de configuration pour Maven ou Gradle comme indiqué dans ce guide.
 
-**Q3 : Que se passe-t-il si mes en-têtes chevauchent le contenu de la page ?**
-- A3 : Ajustez les facteurs d’alignement et de mise à l’échelle pour garantir que les en-têtes s’intègrent bien dans la mise en page de votre document.
+**Q2: Puis-je personnaliser les styles de police au-delà de ce qui est affiché ici ?**  
+Oui, vous pouvez utiliser toutes les polices TrueType disponibles sur votre système avec `FontRepository`.
 
-**Q4 : Est-il possible de faire pivoter le texte dans d’autres directions ?**
-- A4 : Absolument, utilisez des valeurs d'angle différentes dans `setRotateAngle()` pour divers effets de rotation.
+**Q3: Que se passe-t-il si mes en-têtes chevauchent le contenu de la page ?**  
+Ajustez les facteurs d’alignement et de mise à l’échelle pour garantir que les en-têtes s’intègrent bien dans la mise en page de votre document.
 
-**Q5 : Comment puis-je gérer les erreurs lors du traitement PDF ?**
-- A5 : Implémentez des blocs try-catch autour de votre code pour gérer avec élégance les exceptions et consigner les problèmes selon les besoins.
+**Q4: Est-il possible de faire pivoter le texte dans d’autres directions ?**  
+Absolument, utilisez des valeurs d'angle différentes dans `setRotateAngle()` pour divers effets de rotation.
+
+**Q5: Comment puis-je gérer les erreurs lors du traitement PDF ?**  
+Implémentez des blocs try-catch autour de votre code pour gérer avec élégance les exceptions et consigner les problèmes selon les besoins.
 
 ## Ressources
 - **Documentation**: Explorer [Documentation Java Aspose.PDF](https://reference.aspose.com/pdf/java/) pour des informations plus détaillées.

@@ -139,20 +139,20 @@ Bạn đã sẵn sàng đưa việc quản lý tài liệu của mình lên mộ
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể chuyển đổi nhiều tệp TeX cùng lúc bằng Aspose.PDF không?**
-- A: Có, bạn có thể lặp lại một thư mục các tệp TeX và áp dụng quy trình chuyển đổi hàng loạt bằng cách sử dụng vòng lặp.
+**Câu hỏi 1: Tôi có thể chuyển đổi nhiều tệp TeX cùng lúc bằng Aspose.PDF không?**  
+Có, bạn có thể lặp lại một thư mục các tệp TeX và áp dụng quy trình chuyển đổi hàng loạt bằng cách sử dụng vòng lặp.
 
-**Câu hỏi 2: Nếu tệp TeX của tôi có các gói LaTeX tùy chỉnh thì sao?**
-- A: Đảm bảo rằng tất cả các gói cần thiết được cài đặt trên hệ thống của bạn. Một số cấu hình có thể yêu cầu thiết lập bổ sung trong `TeXLoadOptions`.
+**Câu hỏi 2: Nếu tệp TeX của tôi có các gói LaTeX tùy chỉnh thì sao?**  
+Đảm bảo rằng tất cả các gói cần thiết được cài đặt trên hệ thống của bạn. Một số cấu hình có thể yêu cầu thiết lập bổ sung trong `TeXLoadOptions`.
 
-**Câu hỏi 3: Làm thế nào tôi có thể xử lý hiệu quả các đầu ra PDF lớn?**
-- A: Sử dụng các kỹ thuật quản lý bộ nhớ trong .NET, chẳng hạn như loại bỏ các đối tượng và xử lý luồng một cách thích hợp.
+**Câu hỏi 3: Làm thế nào tôi có thể xử lý hiệu quả các đầu ra PDF lớn?**  
+Sử dụng các kỹ thuật quản lý bộ nhớ trong .NET, chẳng hạn như loại bỏ các đối tượng và xử lý luồng một cách thích hợp.
 
-**Câu hỏi 4: Có hỗ trợ cho các phiên bản tệp TeX khác nhau không?**
-- A: Aspose.PDF hỗ trợ nhiều định dạng TeX. Kiểm tra tài liệu để biết bất kỳ cân nhắc phiên bản cụ thể nào.
+**Câu hỏi 4: Có hỗ trợ cho các phiên bản tệp TeX khác nhau không?**  
+Aspose.PDF hỗ trợ nhiều định dạng TeX. Kiểm tra tài liệu để biết bất kỳ cân nhắc phiên bản cụ thể nào.
 
-**Câu hỏi 5: Tôi phải làm gì nếu chuyển đổi của tôi không thành công?**
-- A: Xem lại thông báo lỗi trong khối xử lý ngoại lệ để chẩn đoán các sự cố như đường dẫn không chính xác hoặc các tính năng không được hỗ trợ.
+**Câu hỏi 5: Tôi phải làm gì nếu chuyển đổi của tôi không thành công?**  
+Xem lại thông báo lỗi trong khối xử lý ngoại lệ để chẩn đoán các sự cố như đường dẫn không chính xác hoặc các tính năng không được hỗ trợ.
 
 ## Tài nguyên
 - **Tài liệu**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ Para obter informações mais detalhadas e suporte, consulte os recursos forneci
 
 ## Seção de perguntas frequentes
 
-**P1: O que é um arquivo CGM?**
-- Um Computer Graphics Metafile (CGM) é um formato de arquivo gráfico usado para armazenar imagens vetoriais 2D.
+**P1: O que é um arquivo CGM?**  
+Um Computer Graphics Metafile (CGM) é um formato de arquivo gráfico usado para armazenar imagens vetoriais 2D.
 
-**P2: Como lidar com arquivos CGM grandes de forma eficiente?**
-- Use as opções de carregamento do Aspose.PDF e considere processar em partes menores ou usar métodos assíncronos para gerenciar o desempenho.
+**P2: Como lidar com arquivos CGM grandes de forma eficiente?**  
+Use as opções de carregamento do Aspose.PDF e considere processar em partes menores ou usar métodos assíncronos para gerenciar o desempenho.
 
-**P3: Posso converter outros formatos gráficos com o Aspose.PDF?**
-- Sim, o Aspose.PDF suporta vários formatos de arquivo. Consulte a documentação para mais detalhes.
+**P3: Posso converter outros formatos gráficos com o Aspose.PDF?**  
+Sim, o Aspose.PDF suporta vários formatos de arquivo. Consulte a documentação para mais detalhes.
 
-**P4: O que devo fazer se minha licença não estiver funcionando?**
-- Certifique-se de que o caminho e a referência do arquivo de licença estejam corretos. Verifique se há restrições ou expiração na sua licença atual.
+**P4: O que devo fazer se minha licença não estiver funcionando?**  
+Certifique-se de que o caminho e a referência do arquivo de licença estejam corretos. Verifique se há restrições ou expiração na sua licença atual.
 
-**P5: Há limites para o número de documentos que posso converter em uma sessão?**
-- O Aspose.PDF não impõe limites rígidos, mas o desempenho pode variar com base nos recursos do sistema e na complexidade do documento.
+**P5: Há limites para o número de documentos que posso converter em uma sessão?**  
+O Aspose.PDF não impõe limites rígidos, mas o desempenho pode variar com base nos recursos do sistema e na complexidade do documento.
 
 ## Recursos
 

@@ -143,20 +143,21 @@ Hai imparato come aggiungere una filigrana con un'immagine rotante a pagine spec
 Per esplorare ulteriormente le capacità di Aspose.PDF, potresti provare a sperimentare funzionalità aggiuntive come filigrane di testo o documenti multipagina.
 
 ## Sezione FAQ
-**D1: Posso aggiungere filigrane a tutte le pagine?**
-- Sì, imposta `aStamp.Pages` in una matrice contenente tutti i numeri di pagina a cui si desidera aggiungere la filigrana.
 
-**D2: Come faccio a ruotare la filigrana di un'angolazione diversa?**
-- Modifica `aStamp.Rotation` fino al grado desiderato (ad esempio 45 per un effetto diagonale).
+**D1: Posso aggiungere filigrane a tutte le pagine?**  
+Sì, imposta `aStamp.Pages` in una matrice contenente tutti i numeri di pagina a cui si desidera aggiungere la filigrana.
 
-**D3: Posso usare questo metodo in un'applicazione .NET Core?**
-- Certamente, Aspose.PDF supporta sia gli ambienti .NET Framework che .NET Core.
+**D2: Come faccio a ruotare la filigrana di un'angolazione diversa?**  
+Modifica `aStamp.Rotation` fino al grado desiderato (ad esempio 45 per un effetto diagonale).
 
-**D4: Quali formati di file sono supportati come filigrane?**
-- JPEG, PNG, BMP, GIF, TIFF e altri. Assicurati che il formato dell'immagine sia compatibile con il tuo caso d'uso.
+**D3: Posso usare questo metodo in un'applicazione .NET Core?**  
+Certamente, Aspose.PDF supporta sia gli ambienti .NET Framework che .NET Core.
 
-**D5: Come posso risolvere i problemi di licenza?**
-- Richiedi una licenza temporanea o acquistane una da Aspose per rimuovere le limitazioni della versione di prova.
+**D4: Quali formati di file sono supportati come filigrane?**  
+JPEG, PNG, BMP, GIF, TIFF e altri. Assicurati che il formato dell'immagine sia compatibile con il tuo caso d'uso.
+
+**D5: Come posso risolvere i problemi di licenza?**  
+Richiedi una licenza temporanea o acquistane una da Aspose per rimuovere le limitazioni della versione di prova.
 
 ## Risorse
 Per approfondire la tua comprensione, consulta queste risorse:

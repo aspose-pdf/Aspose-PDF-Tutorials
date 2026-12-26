@@ -148,20 +148,20 @@ Részletesebb információkért és támogatásért tekintse meg az alábbi forr
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a CGM-fájl?**
-- A számítógépes grafikai metafájl (CGM) egy grafikus fájlformátum, amelyet 2D vektoros képek tárolására használnak.
+**1. kérdés: Mi az a CGM-fájl?**  
+A számítógépes grafikai metafájl (CGM) egy grafikus fájlformátum, amelyet 2D vektoros képek tárolására használnak.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű CGM-fájlokat?**
-- Használd az Aspose.PDF betöltési beállításait, és fontold meg a kisebb darabokban történő feldolgozást, vagy aszinkron metódusokat a teljesítmény kezelése érdekében.
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű CGM-fájlokat?**  
+Használd az Aspose.PDF betöltési beállításait, és fontold meg a kisebb darabokban történő feldolgozást, vagy aszinkron metódusokat a teljesítmény kezelése érdekében.
 
-**3. kérdés: Konvertálhatok más grafikus formátumokat az Aspose.PDF segítségével?**
-- Igen, az Aspose.PDF számos fájlformátumot támogat. További részletekért lásd a dokumentációt.
+**3. kérdés: Konvertálhatok más grafikus formátumokat az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF számos fájlformátumot támogat. További részletekért lásd a dokumentációt.
 
-**4. kérdés: Mit tegyek, ha nem működik a jogosítványom?**
-- Győződjön meg arról, hogy a licencfájl elérési útja és hivatkozása helyes. Ellenőrizze a jelenlegi licencére vonatkozó esetleges korlátozásokat vagy lejáratokat.
+**4. kérdés: Mit tegyek, ha nem működik a jogosítványom?**  
+Győződjön meg arról, hogy a licencfájl elérési útja és hivatkozása helyes. Ellenőrizze a jelenlegi licencére vonatkozó esetleges korlátozásokat vagy lejáratokat.
 
-**5. kérdés: Vannak-e korlátai annak, hogy hány dokumentumot konvertálhatok egy munkamenetben?**
-- Az Aspose.PDF nem szab szigorú korlátokat, de a teljesítmény a rendszer erőforrásaitól és a dokumentum összetettségétől függően változhat.
+**5. kérdés: Vannak-e korlátai annak, hogy hány dokumentumot konvertálhatok egy munkamenetben?**  
+Az Aspose.PDF nem szab szigorú korlátokat, de a teljesítmény a rendszer erőforrásaitól és a dokumentum összetettségétől függően változhat.
 
 ## Erőforrás
 

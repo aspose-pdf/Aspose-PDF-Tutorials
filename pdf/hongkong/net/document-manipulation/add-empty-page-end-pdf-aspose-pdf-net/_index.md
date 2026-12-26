@@ -102,16 +102,22 @@ doc.Save(dataDir);
 隨著您對 Aspose.PDF 越來越熟悉，請考慮探索其他功能，例如合併文件或提取文字。您進入以程式設計方式處理 PDF 世界的旅程才剛開始！
 準備好將所學付諸實踐了嗎？立即開始在您的專案中嘗試使用 Aspose.PDF，並開啟管理文件工作流程的新可能性。
 ## 常見問題部分
-**問題 1：我可以一次使用 Aspose.PDF 一次新增多個空白頁面嗎？**
-- 是的，透過致電 `Pages.Add()` 方法多次後再儲存文件。
-**Q2：新增空白頁會影響 PDF 元資料嗎？**
-- 不，它只會修改頁數和佈局，而不會改變現有的元資料。
-**Q3：儲存PDF文件時出現異常如何處理？**
-- 將保存作業包裝在 try-catch 區塊中，以處理任何潛在的 `IOException` 或其他相關例外情況。
-**Q4：Aspose.PDF 可以同時用於 .NET Framework 和 .NET Core 應用程式嗎？**
-- 是的，它相容於多個版本的.NET，包括.NET Core 和 Framework。
-**Q5：使用 Aspose.PDF 的系統需求是什麼？**
-- 確保您安裝了相容版本的 .NET。該程式庫支援 Windows、Linux 和 macOS 等各種平台。
+
+**我可以一次使用 Aspose.PDF 一次新增多個空白頁面嗎？**  
+是的，透過致電 `Pages.Add()` 方法多次後再儲存文件。
+
+**新增空白頁會影響 PDF 元資料嗎？**  
+不，它只會修改頁數和佈局，而不會改變現有的元資料。
+
+**儲存PDF文件時出現異常如何處理？**  
+將保存作業包裝在 try-catch 區塊中，以處理任何潛在的 `IOException` 或其他相關例外情況。
+
+**Aspose.PDF 可以同時用於 .NET Framework 和 .NET Core 應用程式嗎？**  
+是的，它相容於多個版本的.NET，包括.NET Core 和 Framework。
+
+**使用 Aspose.PDF 的系統需求是什麼？**  
+確保您安裝了相容版本的 .NET。該程式庫支援 Windows、Linux 和 macOS 等各種平台。
+
 ## 資源
 如需進一步探索與支援：
 - **文件:** [Aspose PDF .NET 文檔](https://reference.aspose.com/pdf/net/)

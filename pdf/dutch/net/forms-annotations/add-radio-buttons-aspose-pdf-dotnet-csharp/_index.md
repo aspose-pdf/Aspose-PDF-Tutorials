@@ -156,20 +156,20 @@ Klaar voor de volgende stap? Probeer dit eens in een echt project en zie hoe het
 
 ## FAQ-sectie
 
-**V1: Hoe ga ik om met meerdere pagina's met formuliervelden?**
-- Creëren `RadioButtonField` instanties voor elke pagina indien nodig.
+**V1: Hoe ga ik om met meerdere pagina's met formuliervelden?**  
+Creëren `RadioButtonField` instanties voor elke pagina indien nodig.
 
-**V2: Kan ik mijn keuzerondjes in de PDF een eigen stijl geven?**
-- Ja, u kunt het uiterlijk aanpassen met eigenschappen zoals randen en kleuren.
+**V2: Kan ik mijn keuzerondjes in de PDF een eigen stijl geven?**  
+Ja, u kunt het uiterlijk aanpassen met eigenschappen zoals randen en kleuren.
 
-**V3: Is Aspose.PDF compatibel met andere .NET-frameworks?**
-- Verschillende versies worden ondersteund. Raadpleeg de compatibiliteitsnotities voor meer informatie.
+**V3: Is Aspose.PDF compatibel met andere .NET-frameworks?**  
+Verschillende versies worden ondersteund. Raadpleeg de compatibiliteitsnotities voor meer informatie.
 
-**V4: Wat moet ik doen als er fouten optreden bij het opslaan van een document?**
-- Controleer of de bestandspaden juist zijn en of de map bestaat.
+**V4: Wat moet ik doen als er fouten optreden bij het opslaan van een document?**  
+Controleer of de bestandspaden juist zijn en of de map bestaat.
 
-**V5: Hoe krijg ik ondersteuning bij complexe problemen?**
-- Maak gebruik van de ondersteuningsforums van Aspose of neem contact op met hun klantenservice.
+**V5: Hoe krijg ik ondersteuning bij complexe problemen?**  
+Maak gebruik van de ondersteuningsforums van Aspose of neem contact op met hun klantenservice.
 
 ## Bronnen
 - **Documentatie**: [Aspose.PDF .NET-documentatie](https://reference.aspose.com/pdf/net/)

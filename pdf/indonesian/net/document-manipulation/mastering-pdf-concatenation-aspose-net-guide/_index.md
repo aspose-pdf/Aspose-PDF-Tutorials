@@ -156,20 +156,20 @@ Jika Anda memiliki pertanyaan atau memerlukan bantuan lebih lanjut, jangan ragu 
 
 ## Bagian FAQ
 
-**Q1: Apa itu Aspose.PDF untuk .NET?**
-- A: Ini adalah pustaka yang kuat untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
+**Q1: Apa itu Aspose.PDF untuk .NET?**  
+Ini adalah pustaka yang kuat untuk membuat dan memanipulasi berkas PDF dalam aplikasi .NET.
 
-**Q2: Dapatkah saya menggabungkan lebih dari dua PDF sekaligus?**
-- A: Ya, itu `Concatenate` Metode ini mendukung penggabungan beberapa dokumen PDF menjadi satu berkas.
+**Q2: Dapatkah saya menggabungkan lebih dari dua PDF sekaligus?**  
+Ya, itu `Concatenate` Metode ini mendukung penggabungan beberapa dokumen PDF menjadi satu berkas.
 
-**Q3: Bagaimana cara menangani PDF yang rusak selama penggabungan?**
-- A: Gunakan `PdfFileEditor.ConcatenateCorruptedFileAction` untuk menentukan bagaimana Anda ingin menangani file yang rusak—abaikan saja atau batalkan prosesnya.
+**Q3: Bagaimana cara menangani PDF yang rusak selama penggabungan?**  
+Gunakan `PdfFileEditor.ConcatenateCorruptedFileAction` untuk menentukan bagaimana Anda ingin menangani file yang rusak—abaikan saja atau batalkan prosesnya.
 
-**Q4: Apakah ada batasan ukuran PDF yang dapat saya gabungkan?**
-- J: Meskipun Aspose.PDF menangani dokumen besar secara efisien, kinerjanya dapat bervariasi berdasarkan sumber daya sistem. Sebaiknya uji coba dengan kasus penggunaan spesifik Anda.
+**Q4: Apakah ada batasan ukuran PDF yang dapat saya gabungkan?**  
+Meskipun Aspose.PDF menangani dokumen besar secara efisien, kinerjanya dapat bervariasi berdasarkan sumber daya sistem. Sebaiknya uji coba dengan kasus penggunaan spesifik Anda.
 
-**Q5: Dapatkah saya menggunakan Aspose.PDF untuk tujuan komersial?**
-- A: Ya, tetapi Anda perlu membeli lisensi untuk penggunaan jangka panjang di luar masa uji coba.
+**Q5: Dapatkah saya menggunakan Aspose.PDF untuk tujuan komersial?**  
+Ya, tetapi Anda perlu membeli lisensi untuk penggunaan jangka panjang di luar masa uji coba.
 
 ## Sumber daya
 Jelajahi sumber daya ini untuk mempelajari lebih lanjut tentang Aspose.PDF:

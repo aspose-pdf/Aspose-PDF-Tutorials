@@ -122,20 +122,21 @@ Vous savez maintenant comment extraire des pages spécifiques d'un PDF avec Aspo
 Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités d'Aspose.PDF ou d'intégrer cette fonctionnalité à des projets plus importants. Pourquoi ne pas essayer de l'implémenter dans l'une de vos applications actuelles ?
 
 ## Section FAQ
-**Q1 : Comment gérer efficacement les extractions PDF multipages ?**
-- Utilisez le traitement par lots pour extraire plusieurs pages en une seule fois.
 
-**Q2 : Puis-je utiliser Aspose.PDF avec .NET Core ?**
-- Oui, Aspose.PDF est compatible avec les projets .NET Core.
+**Q1: Comment gérer efficacement les extractions PDF multipages ?**  
+Utilisez le traitement par lots pour extraire plusieurs pages en une seule fois.
 
-**Q3 : Quelles sont les erreurs courantes lors de l’extraction de pages et comment peuvent-elles être résolues ?**
-- Les problèmes courants incluent des chemins de fichiers incorrects ou des autorisations insuffisantes. Vérifiez votre configuration pour résoudre ces problèmes.
+**Q2: Puis-je utiliser Aspose.PDF avec .NET Core ?**  
+Oui, Aspose.PDF est compatible avec les projets .NET Core.
 
-**Q4 : Est-il possible d'extraire des pages non contiguës ?**
-- Oui, spécifiez les numéros de page exacts dans le tableau que vous souhaitez extraire.
+**Q3: Quelles sont les erreurs courantes lors de l’extraction de pages et comment peuvent-elles être résolues ?**  
+Les problèmes courants incluent des chemins de fichiers incorrects ou des autorisations insuffisantes. Vérifiez votre configuration pour résoudre ces problèmes.
 
-**Q5 : Comment puis-je garantir que mon application reste réactive lors d’opérations PDF volumineuses ?**
-- Implémentez un traitement asynchrone ou utilisez des tâches en arrière-plan pour les opérations lourdes.
+**Q4: Est-il possible d'extraire des pages non contiguës ?**  
+Oui, spécifiez les numéros de page exacts dans le tableau que vous souhaitez extraire.
+
+**Q5: Comment puis-je garantir que mon application reste réactive lors d’opérations PDF volumineuses ?**  
+Implémentez un traitement asynchrone ou utilisez des tâches en arrière-plan pour les opérations lourdes.
 
 ## Ressources
 Pour une exploration et un soutien plus approfondis :

@@ -164,20 +164,21 @@ A PDF-ekben található testreszabott fejlécek számos iparágban alkalmazható
 Most már elsajátítottad a fejlécek PDF-dokumentumaidhoz való hozzáadásának művészetét az Aspose.PDF for Java segítségével. Ezekkel a technikákkal javíthatod a dokumentumok megjelenítését, javíthatod az olvashatóságot és professzionális megjelenést adhatsz hozzájuk. Fedezd fel az Aspose.PDF további funkcióit, hogy tovább fokozd PDF-kezelési képességeidet.
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.PDF fájlt a rendszeremre?**
-- 1. válasz: Kövesse a Maven vagy a Gradle telepítési utasításait az ebben az útmutatóban leírtak szerint.
 
-**2. kérdés: Testreszabhatom a betűtípusokat az itt láthatókon túl is?**
-- V2: Igen, a rendszerén elérhető bármelyik TrueType betűtípust használhatja a következővel: `FontRepository`.
+**1. kérdés: Hogyan telepíthetem az Aspose.PDF fájlt a rendszeremre?**  
+1. válasz: Kövesse a Maven vagy a Gradle telepítési utasításait az ebben az útmutatóban leírtak szerint.
 
-**3. kérdés: Mi van, ha a fejléceim átfedésben vannak a tartalommal az oldalon?**
-- A3: Állítsa be az igazítási és méretezési tényezőket, hogy a fejlécek jól illeszkedjenek a dokumentum elrendezésébe.
+**2. kérdés: Testreszabhatom a betűtípusokat az itt láthatókon túl is?**  
+Igen, a rendszerén elérhető bármelyik TrueType betűtípust használhatja a következővel: `FontRepository`.
 
-**4. kérdés: Lehetséges a szöveg más irányokba forgatása?**
-- A4: Természetesen, használjon különböző szögértékeket a `setRotateAngle()` különféle forgatási effektusokhoz.
+**3. kérdés: Mi van, ha a fejléceim átfedésben vannak a tartalommal az oldalon?**  
+Állítsa be az igazítási és méretezési tényezőket, hogy a fejlécek jól illeszkedjenek a dokumentum elrendezésébe.
 
-**5. kérdés: Hogyan kezelhetem a PDF feldolgozása során fellépő hibákat?**
-- 5. válasz: Implementáljon try-catch blokkokat a kód köré a kivételek gördülékeny kezelése és a problémák szükség szerinti naplózása érdekében.
+**4. kérdés: Lehetséges a szöveg más irányokba forgatása?**  
+Természetesen, használjon különböző szögértékeket a `setRotateAngle()` különféle forgatási effektusokhoz.
+
+**5. kérdés: Hogyan kezelhetem a PDF feldolgozása során fellépő hibákat?**  
+5. válasz: Implementáljon try-catch blokkokat a kód köré a kivételek gördülékeny kezelése és a problémák szükség szerinti naplózása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**Felfedezés [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/) részletesebb információkért.

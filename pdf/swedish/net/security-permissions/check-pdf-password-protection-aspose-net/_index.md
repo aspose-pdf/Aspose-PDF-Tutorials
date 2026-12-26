@@ -139,20 +139,20 @@ Vi uppmuntrar dig att prova att implementera lösningen som diskuteras här och 
 
 ## FAQ-sektion
 
-**F1: Hur kontrollerar jag om en PDF är lösenordsskyddad med Aspose.PDF?**
-- Använda `PdfFileInfo` för att komma åt `IsEncrypted` egenskap som anger krypteringsstatus.
+**F1: Hur kontrollerar jag om en PDF är lösenordsskyddad med Aspose.PDF?**  
+Använda `PdfFileInfo` för att komma åt `IsEncrypted` egenskap som anger krypteringsstatus.
 
-**F2: Vilka är några vanliga problem när man konfigurerar Aspose.PDF för .NET?**
-- Se till att du har installerat paketet korrekt och konfigurerat din licens om det behövs. Kontrollera filsökvägar och behörigheter om fel uppstår.
+**F2: Vilka är några vanliga problem när man konfigurerar Aspose.PDF för .NET?**  
+Se till att du har installerat paketet korrekt och konfigurerat din licens om det behövs. Kontrollera filsökvägar och behörigheter om fel uppstår.
 
-**F3: Kan jag använda Aspose.PDF med andra programmeringsspråk?**
-- Ja, Aspose erbjuder bibliotek för olika plattformar, inklusive Java, C++ och andra.
+**F3: Kan jag använda Aspose.PDF med andra programmeringsspråk?**  
+Ja, Aspose erbjuder bibliotek för olika plattformar, inklusive Java, C++ och andra.
 
-**F4: Hur kan jag hantera stora PDF-filer effektivt med Aspose.PDF?**
-- Överväg att använda asynkrona operationer och säkerställ korrekt resurshantering för att hantera minnet effektivt.
+**F4: Hur kan jag hantera stora PDF-filer effektivt med Aspose.PDF?**  
+Överväg att använda asynkrona operationer och säkerställ korrekt resurshantering för att hantera minnet effektivt.
 
-**F5: Var kan jag hitta fler exempel på användning av Aspose.PDF?**
-- De [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) är en utmärkt resurs för detaljerade guider och kodexempel.
+**F5: Var kan jag hitta fler exempel på användning av Aspose.PDF?**  
+De [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) är en utmärkt resurs för detaljerade guider och kodexempel.
 
 ## Resurser
 

@@ -137,20 +137,21 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć wszechstronne portfoli
 Aby lepiej poznać możliwości Aspose.PDF, rozważ eksperymentowanie z dodatkowymi funkcjami, takimi jak zarządzanie metadanymi lub szyfrowanie. Zachęcamy do wypróbowania wdrożenia tego rozwiązania w swoich projektach!
 
 ## Sekcja FAQ
-**P1: Jakie formaty plików mogę uwzględnić w portfolio PDF?**
-- Możesz dodawać różne typy dokumentów, w tym arkusze kalkulacyjne Excel, dokumenty Word, obrazy i inne.
 
-**P2: Czy istnieje limit liczby plików w portfolio PDF?**
-- Nie ma ścisłego limitu, ale wydajność może się różnić w przypadku bardzo dużych portfeli.
+**P1: Jakie formaty plików mogę uwzględnić w portfolio PDF?**  
+Możesz dodawać różne typy dokumentów, w tym arkusze kalkulacyjne Excel, dokumenty Word, obrazy i inne.
 
-**P3: Jak wygląda kwestia licencjonowania pliku Aspose.PDF?**
-- Możesz zacząć od bezpłatnego okresu próbnego lub zakupić licencję dającą pełny dostęp.
+**P2: Czy istnieje limit liczby plików w portfolio PDF?**  
+Nie ma ścisłego limitu, ale wydajność może się różnić w przypadku bardzo dużych portfeli.
 
-**P4: Czy mogę dodać ochronę hasłem do mojego portfolio PDF?**
-- Tak, Aspose.PDF obsługuje dodawanie haseł i szyfrowanie plików.
+**P3: Jak wygląda kwestia licencjonowania pliku Aspose.PDF?**  
+Możesz zacząć od bezpłatnego okresu próbnego lub zakupić licencję dającą pełny dostęp.
 
-**P5: Jakie są najlepsze praktyki przy zarządzaniu dużymi portfelami?**
-- Optymalizuj rozmiary plików przed dołączeniem i efektywnie zarządzaj zasobami pamięci podczas przetwarzania.
+**P4: Czy mogę dodać ochronę hasłem do mojego portfolio PDF?**  
+Tak, Aspose.PDF obsługuje dodawanie haseł i szyfrowanie plików.
+
+**P5: Jakie są najlepsze praktyki przy zarządzaniu dużymi portfelami?**  
+Optymalizuj rozmiary plików przed dołączeniem i efektywnie zarządzaj zasobami pamięci podczas przetwarzania.
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/pdf/net/)

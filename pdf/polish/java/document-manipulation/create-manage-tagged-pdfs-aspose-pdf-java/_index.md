@@ -173,20 +173,21 @@ Podczas pracy z Aspose.PDF dla Java należy wziąć pod uwagę następujące kwe
 Tworzenie oznaczonych plików PDF za pomocą Aspose.PDF dla Java to skuteczny sposób na zapewnienie dostępności w dokumentach cyfrowych. Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skonfigurować środowisko, tworzyć ustrukturyzowaną zawartość i skutecznie zarządzać właściwościami dokumentu. Kontynuuj eksplorację innych funkcji Aspose.PDF, aby jeszcze bardziej udoskonalić swoje aplikacje.
 
 ## Sekcja FAQ
-**P1: Jakie są główne zalety korzystania z tagowanych plików PDF?**
-- Oznaczone pliki PDF poprawiają dostępność, zapewniając strukturę dla technologii wspomagających.
 
-**P2: Czy mogę dostosować wartości identyfikatorów w elementach notatki?**
-- Tak, podczas tworzenia elementów notatek możesz przypisać konkretne identyfikatory, aby zapewnić lepszą organizację.
+**P1: Jakie są główne zalety korzystania z tagowanych plików PDF?**  
+Oznaczone pliki PDF poprawiają dostępność, zapewniając strukturę dla technologii wspomagających.
 
-**P3: Jak skonfigurować Aspose.PDF, jeśli używam innego narzędzia do kompilacji?**
-- Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) Aby uzyskać instrukcje dotyczące różnych narzędzi.
+**P2: Czy mogę dostosować wartości identyfikatorów w elementach notatki?**  
+Tak, podczas tworzenia elementów notatek możesz przypisać konkretne identyfikatory, aby zapewnić lepszą organizację.
 
-**P4: Czy istnieje limit liczby tagów, jakie można dodać do dokumentu PDF?**
-- Chociaż nie ma ścisłego limitu, należy pamiętać o wydajności podczas dodawania wielu elementów.
+**P3: Jak skonfigurować Aspose.PDF, jeśli używam innego narzędzia do kompilacji?**  
+Odnieś się do [Dokumentacja Aspose](https://reference.aspose.com/pdf/java/) Aby uzyskać instrukcje dotyczące różnych narzędzi.
 
-**P5: Czy mogę używać pliku Aspose.PDF w zastosowaniach komercyjnych?**
-- Tak, po zakupieniu licencji możesz zintegrować Aspose.PDF ze swoimi projektami komercyjnymi.
+**P4: Czy istnieje limit liczby tagów, jakie można dodać do dokumentu PDF?**  
+Chociaż nie ma ścisłego limitu, należy pamiętać o wydajności podczas dodawania wielu elementów.
+
+**P5: Czy mogę używać pliku Aspose.PDF w zastosowaniach komercyjnych?**  
+Tak, po zakupieniu licencji możesz zintegrować Aspose.PDF ze swoimi projektami komercyjnymi.
 
 ## Zasoby
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

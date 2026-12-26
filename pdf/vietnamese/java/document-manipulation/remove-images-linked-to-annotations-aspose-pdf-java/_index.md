@@ -158,20 +158,20 @@ Trong hướng dẫn này, bạn đã học cách xóa hình ảnh được liê
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi phải xử lý nhiều trang như thế nào?**
-- Mở rộng logic trong hướng dẫn này bằng cách lặp qua tất cả các trang bằng vòng lặp.
+**Câu hỏi 1: Tôi phải xử lý nhiều trang như thế nào?**  
+Mở rộng logic trong hướng dẫn này bằng cách lặp qua tất cả các trang bằng vòng lặp.
 
-**Câu hỏi 2: Aspose.PDF có thể xử lý các tệp PDF được mã hóa không?**
-- Có, nhưng trước tiên bạn cần phải giải mã chúng hoặc cung cấp mật khẩu cần thiết trong quá trình tải.
+**Câu hỏi 2: Aspose.PDF có thể xử lý các tệp PDF được mã hóa không?**  
+Có, nhưng trước tiên bạn cần phải giải mã chúng hoặc cung cấp mật khẩu cần thiết trong quá trình tải.
 
-**Câu hỏi 3: Nếu tôi gặp phải một `NullPointerException`?**
-- Đảm bảo đường dẫn tài liệu của bạn là chính xác và tệp tồn tại. Kiểm tra lại các khởi tạo đối tượng.
+**Câu hỏi 3: Nếu tôi gặp phải một `NullPointerException`?**  
+Đảm bảo đường dẫn tài liệu của bạn là chính xác và tệp tồn tại. Kiểm tra lại các khởi tạo đối tượng.
 
-**Câu hỏi 4: Làm thế nào để khắc phục sự cố về hiệu suất?**
-- Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng sau khi sử dụng, đặc biệt là trong các tài liệu lớn.
+**Câu hỏi 4: Làm thế nào để khắc phục sự cố về hiệu suất?**  
+Tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ các đối tượng sau khi sử dụng, đặc biệt là trong các tài liệu lớn.
 
-**Câu hỏi 5: Tôi có thể tìm thêm ví dụ hoặc hỗ trợ ở đâu?**
-- Truy cập tài liệu chính thức và diễn đàn của Aspose để biết hướng dẫn chi tiết và nhận được sự hỗ trợ của cộng đồng.
+**Câu hỏi 5: Tôi có thể tìm thêm ví dụ hoặc hỗ trợ ở đâu?**  
+Truy cập tài liệu chính thức và diễn đàn của Aspose để biết hướng dẫn chi tiết và nhận được sự hỗ trợ của cộng đồng.
 
 ## Tài nguyên
 

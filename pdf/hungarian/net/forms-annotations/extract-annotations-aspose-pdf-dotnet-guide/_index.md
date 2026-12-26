@@ -134,20 +134,20 @@ Következő lépésként érdemes lehet az Aspose.PDF egyéb funkcióit is felfe
 
 ## GYIK szekció
 
-**1. kérdés: Milyen típusú annotációkat tudok kinyerni az Aspose.PDF segítségével?**
-- Különböző megjegyzéseket, például szöveget, kiemeléseket, aláhúzásokat stb. kinyerhet a típus megadásával a `ExtractAnnotations` módszer.
+**1. kérdés: Milyen típusú annotációkat tudok kinyerni az Aspose.PDF segítségével?**  
+Különböző megjegyzéseket, például szöveget, kiemeléseket, aláhúzásokat stb. kinyerhet a típus megadásával a `ExtractAnnotations` módszer.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-- Használjon hatékony memóriakezelést, és lehetőség szerint darabokban dolgozza fel a fájlokat.
+**2. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon hatékony memóriakezelést, és lehetőség szerint darabokban dolgozza fel a fájlokat.
 
-**3. kérdés: Az Aspose.PDF bármilyen .NET verzióval működik?**
-- Igen, de mindig ellenőrizd a kompatibilitást az adott keretrendszer verziójával.
+**3. kérdés: Az Aspose.PDF bármilyen .NET verzióval működik?**  
+Igen, de mindig ellenőrizd a kompatibilitást az adott keretrendszer verziójával.
 
-**4. kérdés: Mi a különbség az ideiglenes és a teljes jogosítvány között?**
-- Egy ideiglenes licenc lehetővé teszi a funkciók korlátozás nélküli kipróbálását, míg egy teljes licenc véglegesen eltávolítja az összes értékelési korlátozást.
+**4. kérdés: Mi a különbség az ideiglenes és a teljes jogosítvány között?**  
+Egy ideiglenes licenc lehetővé teszi a funkciók korlátozás nélküli kipróbálását, míg egy teljes licenc véglegesen eltávolítja az összes értékelési korlátozást.
 
-**5. kérdés: Hogyan oldhatom meg az Aspose.PDF fájlban található problémákat?**
-- Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/pdf/10) gyakori megoldásokért, és szükség esetén vegye fel a kapcsolatot az ügyfélszolgálattal.
+**5. kérdés: Hogyan oldhatom meg az Aspose.PDF fájlban található problémákat?**  
+Ellenőrizze a [Aspose fórumok](https://forum.aspose.com/c/pdf/10) gyakori megoldásokért, és szükség esetén vegye fel a kapcsolatot az ügyfélszolgálattal.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/)

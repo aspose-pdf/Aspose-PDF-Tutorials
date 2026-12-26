@@ -137,20 +137,21 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak çok yönlü bir PDF p
 Aspose.PDF'nin yeteneklerini daha fazla keşfetmek için meta veri yönetimi veya şifreleme gibi ek özellikler denemeyi düşünün. Bu çözümü projelerinize uygulamaya çalışmanızı öneririz!
 
 ## SSS Bölümü
-**S1: PDF portföyüne hangi dosya formatlarını ekleyebilirim?**
-- Excel elektronik tabloları, Word belgeleri, resimler ve daha fazlası dahil olmak üzere çeşitli belge türlerini ekleyebilirsiniz.
 
-**S2: PDF portföyündeki dosya sayısında bir sınırlama var mı?**
-- Kesin bir sınır yoktur ancak çok büyük portföylerde performans değişiklik gösterebilir.
+**S1: PDF portföyüne hangi dosya formatlarını ekleyebilirim?**  
+Excel elektronik tabloları, Word belgeleri, resimler ve daha fazlası dahil olmak üzere çeşitli belge türlerini ekleyebilirsiniz.
 
-**S3: Aspose.PDF için lisanslama işlemini nasıl yaparım?**
-- Ücretsiz denemeyle başlayabilir veya tam erişim için lisans satın alabilirsiniz.
+**S2: PDF portföyündeki dosya sayısında bir sınırlama var mı?**  
+Kesin bir sınır yoktur ancak çok büyük portföylerde performans değişiklik gösterebilir.
 
-**S4: PDF portföyüme parola koruması ekleyebilir miyim?**
-- Evet, Aspose.PDF şifre eklemeyi ve dosyaları şifrelemeyi destekler.
+**S3: Aspose.PDF için lisanslama işlemini nasıl yaparım?**  
+Ücretsiz denemeyle başlayabilir veya tam erişim için lisans satın alabilirsiniz.
 
-**S5: Büyük portföyleri yönetirken en iyi uygulamalar nelerdir?**
-- Dahil etmeden önce dosya boyutlarını optimize edin ve işleme sırasında bellek kaynaklarını verimli bir şekilde yönetin.
+**S4: PDF portföyüme parola koruması ekleyebilir miyim?**  
+Evet, Aspose.PDF şifre eklemeyi ve dosyaları şifrelemeyi destekler.
+
+**S5: Büyük portföyleri yönetirken en iyi uygulamalar nelerdir?**  
+Dahil etmeden önce dosya boyutlarını optimize edin ve işleme sırasında bellek kaynaklarını verimli bir şekilde yönetin.
 
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/pdf/net/)

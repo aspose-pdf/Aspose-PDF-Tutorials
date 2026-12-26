@@ -122,20 +122,21 @@ Most már megtanultad, hogyan kinyerhetsz bizonyos oldalakat egy PDF-ből az Asp
 Következő lépésként érdemes lehet az Aspose.PDF egyéb funkcióit is megvizsgálni, vagy ezt a funkciót nagyobb projektekbe integrálni. Miért ne próbálnád meg megvalósítani az egyik jelenlegi alkalmazásodban?
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem hatékonyan a többoldalas PDF-kivonásokat?**
-- Kötegelt feldolgozással több oldalt egyszerre kinyerhet.
 
-**2. kérdés: Használhatom az Aspose.PDF fájlt .NET Core-ral?**
-- Igen, az Aspose.PDF kompatibilis a .NET Core projektekkel.
+**1. kérdés: Hogyan kezelhetem hatékonyan a többoldalas PDF-kivonásokat?**  
+Kötegelt feldolgozással több oldalt egyszerre kinyerhet.
 
-**3. kérdés: Milyen gyakori hibák fordulnak elő oldalak kinyerésekor, és hogyan lehet ezeket kijavítani?**
-- Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem megfelelő jogosultságok. Ellenőrizze a beállításokat ezek megoldása érdekében.
+**2. kérdés: Használhatom az Aspose.PDF fájlt .NET Core-ral?**  
+Igen, az Aspose.PDF kompatibilis a .NET Core projektekkel.
 
-**4. kérdés: Lehetséges-e a nem összefüggő oldalak kinyerése?**
-- Igen, adja meg a kinyerni kívánt tömbben található pontos oldalszámokat.
+**3. kérdés: Milyen gyakori hibák fordulnak elő oldalak kinyerésekor, és hogyan lehet ezeket kijavítani?**  
+Gyakori problémák lehetnek a helytelen fájlelérési utak vagy a nem megfelelő jogosultságok. Ellenőrizze a beállításokat ezek megoldása érdekében.
 
-**5. kérdés: Hogyan biztosíthatom, hogy az alkalmazásom reszponzív maradjon nagyméretű PDF-műveletek során?**
-- Aszinkron feldolgozást valósíthat meg, vagy háttérfeladatokat használhat nehéz műveletekhez.
+**4. kérdés: Lehetséges-e a nem összefüggő oldalak kinyerése?**  
+Igen, adja meg a kinyerni kívánt tömbben található pontos oldalszámokat.
+
+**5. kérdés: Hogyan biztosíthatom, hogy az alkalmazásom reszponzív maradjon nagyméretű PDF-műveletek során?**  
+Aszinkron feldolgozást valósíthat meg, vagy háttérfeladatokat használhat nehéz műveletekhez.
 
 ## Erőforrás
 További információkért és támogatásért:

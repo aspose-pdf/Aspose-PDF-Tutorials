@@ -182,14 +182,14 @@ Ten przewodnik przedstawia kompleksowe podejście do dodawania różnych pól fo
 
 ## Sekcja FAQ
 
-**P1: Czy mogę używać Aspose.PDF dla .NET w aplikacji komercyjnej?**
-- Tak, nadaje się do zastosowań komercyjnych. Rozważ zakup licencji na pełny dostęp do funkcji.
+**P1: Czy mogę używać Aspose.PDF dla .NET w aplikacji komercyjnej?**  
+Tak, nadaje się do zastosowań komercyjnych. Rozważ zakup licencji na pełny dostęp do funkcji.
 
-**P2: Jak dostosować wygląd pól formularza?**
-- Dostosuj właściwości pola, takie jak rozmiar czcionki i kolor, korzystając z dodatkowych metod dostępnych w bibliotece.
+**P2: Jak dostosować wygląd pól formularza?**  
+Dostosuj właściwości pola, takie jak rozmiar czcionki i kolor, korzystając z dodatkowych metod dostępnych w bibliotece.
 
-**P3: Jaka jest maksymalna liczba pól, które można dodać do pliku PDF?**
-- Praktyczne ograniczenie zależy od struktury dokumentu i kwestii wydajności, ale Aspose.PDF sprawnie obsługuje wiele pól.
+**P3: Jaka jest maksymalna liczba pól, które można dodać do pliku PDF?**  
+Praktyczne ograniczenie zależy od struktury dokumentu i kwestii wydajności, ale Aspose.PDF sprawnie obsługuje wiele pól.
 
-**P4: Czy mogę dodawać pola formularza programowo, nie modyfikując istniejącej zawartości?**
-- Tak, możesz dodawać pola formularza, nie zmieniając ich istniejącej zawartości.
+**P4: Czy mogę dodawać pola formularza programowo, nie modyfikując istniejącej zawartości?**  
+Tak, możesz dodawać pola formularza, nie zmieniając ich istniejącej zawartości.

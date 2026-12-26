@@ -174,20 +174,20 @@ Az útmutató követésével megtanultad, hogyan adhatsz hozzá szövegbélyegz�
 
 ## GYIK szekció
 
-**1. Hogyan adhatok hozzá szövegbélyegzőt több oldalhoz?**
-- Állítsa be a `Pages` a tulajdona `Stamp` objektumot egy tömbbe, amely az összes kívánt oldalszámot tartalmazza.
+**1. Hogyan adhatok hozzá szövegbélyegzőt több oldalhoz?**  
+Állítsa be a `Pages` a tulajdona `Stamp` objektumot egy tömbbe, amely az összes kívánt oldalszámot tartalmazza.
 
-**2. Megváltoztathatom a szövegbélyegző betűméretét?**
-- Igen, állítsa be az utolsó paramétert a `FormattedText` konstruktor a betűméret módosításához.
+**2. Megváltoztathatom a szövegbélyegző betűméretét?**  
+Igen, állítsa be az utolsó paramétert a `FormattedText` konstruktor a betűméret módosításához.
 
-**3. Mi van, ha a szövegbélyegzőm nem jelenik meg helyesen?**
-- Ellenőrizze a helymeghatározási koordinátákkal vagy a láthatósági beállításokkal kapcsolatos problémákat, például `IsBackground`.
+**3. Mi van, ha a szövegbélyegzőm nem jelenik meg helyesen?**  
+Ellenőrizze a helymeghatározási koordinátákkal vagy a láthatósági beállításokkal kapcsolatos problémákat, például `IsBackground`.
 
-**4. Hogyan biztosíthatom, hogy a bélyegzett PDF-em kiváló minőségű maradjon?**
-- Használjon nagy felbontású képeket és tiszta betűtípusokat a bélyegzőiben a dokumentum minőségének megőrzése érdekében.
+**4. Hogyan biztosíthatom, hogy a bélyegzett PDF-em kiváló minőségű maradjon?**  
+Használjon nagy felbontású képeket és tiszta betűtípusokat a bélyegzőiben a dokumentum minőségének megőrzése érdekében.
 
-**5. Van mód a módosítások előnézetére a PDF mentése előtt?**
-- Az Aspose.PDF nem támogatja a közvetlen előnézeteket, de a közbenső lépéseket elmentheti ellenőrzés céljából.
+**5. Van mód a módosítások előnézetére a PDF mentése előtt?**  
+Az Aspose.PDF nem támogatja a közvetlen előnézeteket, de a közbenső lépéseket elmentheti ellenőrzés céljából.
 
 ## Erőforrás
 

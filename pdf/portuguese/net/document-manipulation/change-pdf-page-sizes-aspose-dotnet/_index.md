@@ -157,17 +157,17 @@ Pronto para começar a implementar esta solução em seus projetos? Mergulhe na 
 
 ## Seção de perguntas frequentes
 
-**1. O que é Aspose.PDF?**
-- Aspose.PDF é uma biblioteca .NET abrangente projetada para criar, editar e gerenciar arquivos PDF.
+**1. O que é Aspose.PDF?**  
+Aspose.PDF é uma biblioteca .NET abrangente projetada para criar, editar e gerenciar arquivos PDF.
 
-**2. Como posso alterar o tamanho das páginas em documentos grandes de forma eficiente?**
-- Processe páginas em lotes para gerenciar o uso de memória de forma eficaz.
+**2. Como posso alterar o tamanho das páginas em documentos grandes de forma eficiente?**  
+Processe páginas em lotes para gerenciar o uso de memória de forma eficaz.
 
-**3. Posso aplicar tamanhos diferentes a várias páginas simultaneamente?**
-- Sim, especifique todos os índices de página desejados em `ProcessPages`.
+**3. Posso aplicar tamanhos diferentes a várias páginas simultaneamente?**  
+Sim, especifique todos os índices de página desejados em `ProcessPages`.
 
-**4. Há limitações quanto ao número de páginas que posso modificar de uma vez?**
-- Embora o Aspose.PDF seja robusto, o desempenho pode variar com arquivos extremamente grandes. Teste e ajuste conforme necessário.
+**4. Há limitações quanto ao número de páginas que posso modificar de uma vez?**  
+Embora o Aspose.PDF seja robusto, o desempenho pode variar com arquivos extremamente grandes. Teste e ajuste conforme necessário.
 
-**5. Como lidar com problemas de licenciamento ao usar o Aspose.PDF?**
-- Siga os passos para adquirir uma licença temporária ou completa de [Aspose](https://purchase.aspose.com/temporary-license/).
+**5. Como lidar com problemas de licenciamento ao usar o Aspose.PDF?**  
+Siga os passos para adquirir uma licença temporária ou completa de [Aspose](https://purchase.aspose.com/temporary-license/).

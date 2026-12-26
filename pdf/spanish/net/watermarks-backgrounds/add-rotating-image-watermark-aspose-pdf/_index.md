@@ -143,20 +143,21 @@ Aprendió a agregar una marca de agua de imagen rotatoria a páginas específica
 Para explorar más a fondo las capacidades de Aspose.PDF, considere experimentar con funciones adicionales como marcas de agua de texto o documentos de varias páginas.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo agregar marcas de agua a todas las páginas?**
-- Sí, listo `aStamp.Pages` a una matriz que contiene todos los números de página que desea marcar con una marca de agua.
 
-**P2: ¿Cómo puedo girar la marca de agua en un ángulo diferente?**
-- Cambiar `aStamp.Rotation` en el grado deseado (por ejemplo, 45 para un efecto diagonal).
+**¿Puedo agregar marcas de agua a todas las páginas?**  
+Sí, listo `aStamp.Pages` a una matriz que contiene todos los números de página que desea marcar con una marca de agua.
 
-**P3: ¿Puedo utilizar este método en una aplicación .NET Core?**
-- Por supuesto, Aspose.PDF es compatible con entornos .NET Framework y .NET Core.
+**¿Cómo puedo girar la marca de agua en un ángulo diferente?**  
+Cambiar `aStamp.Rotation` en el grado deseado (por ejemplo, 45 para un efecto diagonal).
 
-**P4: ¿Qué formatos de archivos se admiten como marcas de agua?**
-- JPEG, PNG, BMP, GIF, TIFF y otros. Asegúrese de que el formato de imagen sea compatible con su caso de uso.
+**¿Puedo utilizar este método en una aplicación .NET Core?**  
+Por supuesto, Aspose.PDF es compatible con entornos .NET Framework y .NET Core.
 
-**Q5: ¿Cómo puedo resolver problemas de licencia?**
-- Solicite una licencia temporal o compre una en Aspose para eliminar las limitaciones de prueba.
+**¿Qué formatos de archivos se admiten como marcas de agua?**  
+JPEG, PNG, BMP, GIF, TIFF y otros. Asegúrese de que el formato de imagen sea compatible con su caso de uso.
+
+**¿Cómo puedo resolver problemas de licencia?**  
+Solicite una licencia temporal o compre una en Aspose para eliminar las limitaciones de prueba.
 
 ## Recursos
 Para profundizar su comprensión, consulte estos recursos:

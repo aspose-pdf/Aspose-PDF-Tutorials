@@ -164,20 +164,21 @@ Le intestazioni personalizzate nei PDF possono essere applicate in vari settori:
 Ora hai imparato ad aggiungere intestazioni ai tuoi documenti PDF utilizzando Aspose.PDF per Java. Con queste tecniche, puoi migliorare la presentazione dei documenti, migliorarne la leggibilità e aggiungere un tocco professionale. Continua a esplorare le altre funzionalità di Aspose.PDF per migliorare ulteriormente le tue capacità di gestione dei PDF.
 
 ## Sezione FAQ
-**D1: Come faccio a installare Aspose.PDF sul mio sistema?**
-- A1: Seguire le istruzioni di configurazione per Maven o Gradle descritte in questa guida.
 
-**D2: Posso personalizzare gli stili dei caratteri oltre a quelli mostrati qui?**
-- A2: Sì, puoi utilizzare tutti i font TrueType disponibili sul tuo sistema con `FontRepository`.
+**D1: Come faccio a installare Aspose.PDF sul mio sistema?**  
+Seguire le istruzioni di configurazione per Maven o Gradle descritte in questa guida.
 
-**D3: Cosa succede se le mie intestazioni si sovrappongono al contenuto della pagina?**
-- A3: Regolare i fattori di allineamento e scala per garantire che le intestazioni si adattino bene al layout del documento.
+**D2: Posso personalizzare gli stili dei caratteri oltre a quelli mostrati qui?**  
+Sì, puoi utilizzare tutti i font TrueType disponibili sul tuo sistema con `FontRepository`.
 
-**D4: È possibile ruotare il testo in altre direzioni?**
-- A4: Assolutamente, usa valori di angolo diversi in `setRotateAngle()` per vari effetti di rotazione.
+**D3: Cosa succede se le mie intestazioni si sovrappongono al contenuto della pagina?**  
+Regolare i fattori di allineamento e scala per garantire che le intestazioni si adattino bene al layout del documento.
 
-**D5: Come posso gestire gli errori durante l'elaborazione del PDF?**
-- A5: Implementa blocchi try-catch nel tuo codice per gestire in modo efficiente le eccezioni e registrare i problemi secondo necessità.
+**D4: È possibile ruotare il testo in altre direzioni?**  
+Assolutamente, usa valori di angolo diversi in `setRotateAngle()` per vari effetti di rotazione.
+
+**D5: Come posso gestire gli errori durante l'elaborazione del PDF?**  
+Implementa blocchi try-catch nel tuo codice per gestire in modo efficiente le eccezioni e registrare i problemi secondo necessità.
 
 ## Risorse
 - **Documentazione**: Esplora [Documentazione Java di Aspose.PDF](https://reference.aspose.com/pdf/java/) per informazioni più dettagliate.

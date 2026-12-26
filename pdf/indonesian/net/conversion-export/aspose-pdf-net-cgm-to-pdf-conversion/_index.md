@@ -148,20 +148,20 @@ Untuk informasi dan dukungan lebih rinci, lihat sumber daya yang disediakan di b
 
 ## Bagian FAQ
 
-**Q1: Apa itu berkas CGM?**
-- Computer Graphics Metafile (CGM) adalah format berkas grafik yang digunakan untuk menyimpan gambar vektor 2D.
+**Q1: Apa itu berkas CGM?**  
+Computer Graphics Metafile (CGM) adalah format berkas grafik yang digunakan untuk menyimpan gambar vektor 2D.
 
-**Q2: Bagaimana cara menangani file CGM berukuran besar secara efisien?**
-- Gunakan opsi muat Aspose.PDF dan pertimbangkan pemrosesan dalam potongan yang lebih kecil atau gunakan metode asinkron untuk mengelola kinerja.
+**Q2: Bagaimana cara menangani file CGM berukuran besar secara efisien?**  
+Gunakan opsi muat Aspose.PDF dan pertimbangkan pemrosesan dalam potongan yang lebih kecil atau gunakan metode asinkron untuk mengelola kinerja.
 
-**Q3: Dapatkah saya mengonversi format grafik lain dengan Aspose.PDF?**
-- Ya, Aspose.PDF mendukung berbagai format file. Lihat dokumentasi untuk keterangan lebih lanjut.
+**Q3: Dapatkah saya mengonversi format grafik lain dengan Aspose.PDF?**  
+Ya, Aspose.PDF mendukung berbagai format file. Lihat dokumentasi untuk keterangan lebih lanjut.
 
-**Q4: Apa yang harus saya lakukan bila lisensi saya tidak berfungsi?**
-- Pastikan jalur dan referensi berkas lisensi Anda sudah benar. Periksa apakah ada pembatasan atau masa berlaku lisensi Anda saat ini.
+**Q4: Apa yang harus saya lakukan bila lisensi saya tidak berfungsi?**  
+Pastikan jalur dan referensi berkas lisensi Anda sudah benar. Periksa apakah ada pembatasan atau masa berlaku lisensi Anda saat ini.
 
-**Q5: Apakah ada batasan jumlah dokumen yang dapat saya konversi dalam satu sesi?**
-- Aspose.PDF tidak memberlakukan batasan yang ketat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas dokumen.
+**Q5: Apakah ada batasan jumlah dokumen yang dapat saya konversi dalam satu sesi?**  
+Aspose.PDF tidak memberlakukan batasan yang ketat, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan kompleksitas dokumen.
 
 ## Sumber daya
 

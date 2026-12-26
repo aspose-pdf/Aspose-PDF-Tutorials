@@ -143,20 +143,21 @@ Aspose.PDF for .NET kullanarak bir PDF'nin belirli sayfalarına dönen bir resim
 Aspose.PDF'in yeteneklerini daha fazla keşfetmek için metin filigranları veya çok sayfalı belgeler gibi ek özellikleri denemeyi düşünün.
 
 ## SSS Bölümü
-**S1: Tüm sayfalara filigran ekleyebilir miyim?**
-- Evet, ayarla `aStamp.Pages` filigran eklemek istediğiniz tüm sayfa numaralarını içeren bir diziye.
 
-**S2: Filigranı farklı bir açıyla nasıl döndürebilirim?**
-- Değiştirmek `aStamp.Rotation` istediğiniz dereceye kadar (örneğin, çapraz bir etki için 45).
+**S1: Tüm sayfalara filigran ekleyebilir miyim?**  
+Evet, ayarla `aStamp.Pages` filigran eklemek istediğiniz tüm sayfa numaralarını içeren bir diziye.
 
-**S3: Bu yöntemi bir .NET Core uygulamasında kullanabilir miyim?**
-- Kesinlikle, Aspose.PDF hem .NET Framework hem de .NET Core ortamlarını destekler.
+**S2: Filigranı farklı bir açıyla nasıl döndürebilirim?**  
+Değiştirmek `aStamp.Rotation` istediğiniz dereceye kadar (örneğin, çapraz bir etki için 45).
 
-**S4: Filigran olarak hangi dosya biçimleri destekleniyor?**
-- JPEG, PNG, BMP, GIF, TIFF ve diğerleri. Görüntü formatının kullanım durumunuzla uyumlu olduğundan emin olun.
+**S3: Bu yöntemi bir .NET Core uygulamasında kullanabilir miyim?**  
+Kesinlikle, Aspose.PDF hem .NET Framework hem de .NET Core ortamlarını destekler.
 
-**S5: Lisanslama sorunlarını nasıl çözebilirim?**
-- Deneme sürümü sınırlamalarını kaldırmak için geçici lisans başvurusunda bulunun veya Aspose'dan satın alın.
+**S4: Filigran olarak hangi dosya biçimleri destekleniyor?**  
+JPEG, PNG, BMP, GIF, TIFF ve diğerleri. Görüntü formatının kullanım durumunuzla uyumlu olduğundan emin olun.
+
+**S5: Lisanslama sorunlarını nasıl çözebilirim?**  
+Deneme sürümü sınırlamalarını kaldırmak için geçici lisans başvurusunda bulunun veya Aspose'dan satın alın.
 
 ## Kaynaklar
 Anlayışınızı derinleştirmek için şu kaynaklara başvurun:

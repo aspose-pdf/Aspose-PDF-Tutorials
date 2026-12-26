@@ -174,20 +174,20 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách thêm tem v�
 
 ## Phần Câu hỏi thường gặp
 
-**1. Làm thế nào để thêm dấu văn bản vào nhiều trang?**
-- Đặt `Pages` tài sản của `Stamp` đối tượng thành một mảng chứa tất cả các số trang mong muốn.
+**1. Làm thế nào để thêm dấu văn bản vào nhiều trang?**  
+Đặt `Pages` tài sản của `Stamp` đối tượng thành một mảng chứa tất cả các số trang mong muốn.
 
-**2. Tôi có thể thay đổi kích thước phông chữ của con dấu văn bản không?**
-- Có, điều chỉnh tham số cuối cùng trong `FormattedText` hàm tạo để sửa đổi kích thước phông chữ.
+**2. Tôi có thể thay đổi kích thước phông chữ của con dấu văn bản không?**  
+Có, điều chỉnh tham số cuối cùng trong `FormattedText` hàm tạo để sửa đổi kích thước phông chữ.
 
-**3. Nếu con dấu văn bản của tôi không hiển thị đúng thì sao?**
-- Kiểm tra các vấn đề về tọa độ định vị hoặc cài đặt khả năng hiển thị như `IsBackground`.
+**3. Nếu con dấu văn bản của tôi không hiển thị đúng thì sao?**  
+Kiểm tra các vấn đề về tọa độ định vị hoặc cài đặt khả năng hiển thị như `IsBackground`.
 
-**4. Làm thế nào để đảm bảo tệp PDF có đóng dấu của tôi vẫn có chất lượng cao?**
-- Sử dụng hình ảnh có độ phân giải cao và phông chữ rõ ràng trong con dấu để giữ nguyên chất lượng tài liệu.
+**4. Làm thế nào để đảm bảo tệp PDF có đóng dấu của tôi vẫn có chất lượng cao?**  
+Sử dụng hình ảnh có độ phân giải cao và phông chữ rõ ràng trong con dấu để giữ nguyên chất lượng tài liệu.
 
-**5. Có cách nào để xem trước những thay đổi trước khi lưu PDF không?**
-- Aspose.PDF không hỗ trợ xem trước trực tiếp, nhưng bạn có thể lưu các bước trung gian để xem lại.
+**5. Có cách nào để xem trước những thay đổi trước khi lưu PDF không?**  
+Aspose.PDF không hỗ trợ xem trước trực tiếp, nhưng bạn có thể lưu các bước trung gian để xem lại.
 
 ## Tài nguyên
 

@@ -148,20 +148,20 @@ Daha detaylı bilgi ve destek için aşağıda verilen kaynaklara başvurabilirs
 
 ## SSS Bölümü
 
-**S1: CGM dosyası nedir?**
-- Bilgisayar Grafikleri Meta Dosyası (CGM), 2 boyutlu vektör görüntülerini depolamak için kullanılan bir grafik dosya biçimidir.
+**S1: CGM dosyası nedir?**  
+Bilgisayar Grafikleri Meta Dosyası (CGM), 2 boyutlu vektör görüntülerini depolamak için kullanılan bir grafik dosya biçimidir.
 
-**S2: Büyük CGM dosyalarını verimli bir şekilde nasıl yönetebilirim?**
-- Aspose.PDF'nin yükleme seçeneklerini kullanın ve performansı yönetmek için daha küçük parçalar halinde işlemeyi veya asenkron yöntemleri kullanmayı düşünün.
+**S2: Büyük CGM dosyalarını verimli bir şekilde nasıl yönetebilirim?**  
+Aspose.PDF'nin yükleme seçeneklerini kullanın ve performansı yönetmek için daha küçük parçalar halinde işlemeyi veya asenkron yöntemleri kullanmayı düşünün.
 
-**S3: Aspose.PDF ile diğer grafik formatlarını dönüştürebilir miyim?**
-- Evet, Aspose.PDF çeşitli dosya biçimlerini destekler. Daha fazla ayrıntı için belgelere bakın.
+**S3: Aspose.PDF ile diğer grafik formatlarını dönüştürebilir miyim?**  
+Evet, Aspose.PDF çeşitli dosya biçimlerini destekler. Daha fazla ayrıntı için belgelere bakın.
 
-**S4: Ehliyetim çalışmıyorsa ne yapmalıyım?**
-- Lisans dosyanızın yolunun ve referansınızın doğru olduğundan emin olun. Mevcut lisansınızda herhangi bir kısıtlama veya son kullanma tarihi olup olmadığını kontrol edin.
+**S4: Ehliyetim çalışmıyorsa ne yapmalıyım?**  
+Lisans dosyanızın yolunun ve referansınızın doğru olduğundan emin olun. Mevcut lisansınızda herhangi bir kısıtlama veya son kullanma tarihi olup olmadığını kontrol edin.
 
-**S5: Bir oturumda dönüştürebileceğim belge sayısında bir sınırlama var mı?**
-- Aspose.PDF kesin sınırlar koymaz, ancak performans sistem kaynaklarına ve belgenin karmaşıklığına bağlı olarak değişebilir.
+**S5: Bir oturumda dönüştürebileceğim belge sayısında bir sınırlama var mı?**  
+Aspose.PDF kesin sınırlar koymaz, ancak performans sistem kaynaklarına ve belgenin karmaşıklığına bağlı olarak değişebilir.
 
 ## Kaynaklar
 

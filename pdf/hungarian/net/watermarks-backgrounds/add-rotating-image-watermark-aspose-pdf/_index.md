@@ -143,20 +143,21 @@ Megtanultad, hogyan adhatsz hozzá forgó képes vízjelet egy PDF adott oldalai
 Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet további funkciókkal, például szöveges vízjelekkel vagy többoldalas dokumentumokkal kísérletezni.
 
 ## GYIK szekció
-**1. kérdés: Hozzáadhatok vízjelet az összes oldalhoz?**
-- Igen, beállítva `aStamp.Pages` egy tömbbe, amely tartalmazza az összes vízjelezni kívánt oldalszámot.
 
-**2. kérdés: Hogyan forgathatom el a vízjelet különböző szögben?**
-- Változás `aStamp.Rotation` a kívánt mértékben (pl. 45 átlós hatáshoz).
+**1. kérdés: Hozzáadhatok vízjelet az összes oldalhoz?**  
+Igen, beállítva `aStamp.Pages` egy tömbbe, amely tartalmazza az összes vízjelezni kívánt oldalszámot.
 
-**3. kérdés: Használhatom ezt a metódust egy .NET Core alkalmazásban?**
-- Az Aspose.PDF természetesen mind a .NET Framework, mind a .NET Core környezeteket támogatja.
+**2. kérdés: Hogyan forgathatom el a vízjelet különböző szögben?**  
+Változás `aStamp.Rotation` a kívánt mértékben (pl. 45 átlós hatáshoz).
 
-**4. kérdés: Milyen fájlformátumok támogatottak vízjelként?**
-- JPEG, PNG, BMP, GIF, TIFF és egyebek. Győződjön meg arról, hogy a képformátum kompatibilis a felhasználási esettel.
+**3. kérdés: Használhatom ezt a metódust egy .NET Core alkalmazásban?**  
+Az Aspose.PDF természetesen mind a .NET Framework, mind a .NET Core környezeteket támogatja.
 
-**5. kérdés: Hogyan oldhatom meg a licencelési problémákat?**
-- Igényeljen ideiglenes licencet, vagy vásároljon egyet az Aspose-tól a próbaverzió korlátozásainak feloldásához.
+**4. kérdés: Milyen fájlformátumok támogatottak vízjelként?**  
+JPEG, PNG, BMP, GIF, TIFF és egyebek. Győződjön meg arról, hogy a képformátum kompatibilis a felhasználási esettel.
+
+**5. kérdés: Hogyan oldhatom meg a licencelési problémákat?**  
+Igényeljen ideiglenes licencet, vagy vásároljon egyet az Aspose-tól a próbaverzió korlátozásainak feloldásához.
 
 ## Erőforrás
 A megértés elmélyítéséhez tekintse meg ezeket a forrásokat:

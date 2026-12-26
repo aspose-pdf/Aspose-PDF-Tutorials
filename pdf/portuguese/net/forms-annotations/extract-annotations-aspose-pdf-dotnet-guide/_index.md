@@ -134,20 +134,20 @@ Como próximo passo, considere explorar outros recursos do Aspose.PDF, como a cr
 
 ## Seção de perguntas frequentes
 
-**P1: Que tipos de anotações posso extrair usando o Aspose.PDF?**
-- Você pode extrair várias anotações como texto, destaques, sublinhados, etc., especificando o tipo no `ExtractAnnotations` método.
+**Que tipos de anotações posso extrair usando o Aspose.PDF?**  
+Você pode extrair várias anotações como texto, destaques, sublinhados, etc., especificando o tipo no `ExtractAnnotations` método.
 
-**P2: Como lidar com arquivos PDF grandes de forma eficiente?**
-- Use um gerenciamento de memória eficiente e processe os arquivos em partes, se possível.
+**Como lidar com arquivos PDF grandes de forma eficiente?**  
+Use um gerenciamento de memória eficiente e processe os arquivos em partes, se possível.
 
-**Q3: O Aspose.PDF funciona com qualquer versão do .NET?**
-- Sim, mas sempre verifique a compatibilidade com sua versão específica do framework.
+**O Aspose.PDF funciona com qualquer versão do .NET?**  
+Sim, mas sempre verifique a compatibilidade com sua versão específica do framework.
 
-**Q4: Qual é a diferença entre uma licença temporária e uma licença completa?**
-- Uma licença temporária permite que você experimente recursos sem limitações, enquanto uma licença completa remove todas as restrições de avaliação permanentemente.
+**Qual é a diferença entre uma licença temporária e uma licença completa?**  
+Uma licença temporária permite que você experimente recursos sem limitações, enquanto uma licença completa remove todas as restrições de avaliação permanentemente.
 
-**P5: Como soluciono problemas no Aspose.PDF?**
-- Verifique o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para soluções comuns e entre em contato com o suporte, se necessário.
+**Como soluciono problemas no Aspose.PDF?**  
+Verifique o [Fóruns Aspose](https://forum.aspose.com/c/pdf/10) para soluções comuns e entre em contato com o suporte, se necessário.
 
 ## Recursos
 - **Documentação**: Explore referências detalhadas de API em [Documentação Aspose](https://reference.aspose.com/pdf/net/)

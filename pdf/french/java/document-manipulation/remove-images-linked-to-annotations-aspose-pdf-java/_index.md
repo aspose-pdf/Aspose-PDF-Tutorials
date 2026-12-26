@@ -158,20 +158,20 @@ Pour explorer davantage les fonctionnalités d'Aspose.PDF, explorez d'autres fon
 
 ## Section FAQ
 
-**Q1 : Comment gérer plusieurs pages ?**
-- Étendez la logique de ce didacticiel en parcourant toutes les pages à l’aide d’une boucle.
+**Q1: Comment gérer plusieurs pages ?**  
+Étendez la logique de ce didacticiel en parcourant toutes les pages à l’aide d’une boucle.
 
-**Q2 : Aspose.PDF peut-il traiter des PDF cryptés ?**
-- Oui, mais vous devrez d'abord les décrypter ou fournir les mots de passe nécessaires lors du chargement.
+**Q2: Aspose.PDF peut-il traiter des PDF cryptés ?**  
+Oui, mais vous devrez d'abord les décrypter ou fournir les mots de passe nécessaires lors du chargement.
 
-**Q3 : Que se passe-t-il si je rencontre un `NullPointerException`?**
-- Assurez-vous que le chemin d'accès au document est correct et que le fichier existe. Vérifiez les initialisations des objets.
+**Q3: Que se passe-t-il si je rencontre un `NullPointerException`?**  
+Assurez-vous que le chemin d'accès au document est correct et que le fichier existe. Vérifiez les initialisations des objets.
 
-**Q4 : Comment résoudre les problèmes de performances ?**
-- Optimisez l'utilisation de la mémoire en supprimant les objets après utilisation, en particulier dans les documents volumineux.
+**Q4: Comment résoudre les problèmes de performances ?**  
+Optimisez l'utilisation de la mémoire en supprimant les objets après utilisation, en particulier dans les documents volumineux.
 
-**Q5 : Où puis-je trouver plus d’exemples ou d’assistance ?**
-- Visitez la documentation officielle et les forums d'Aspose pour des guides détaillés et le support de la communauté.
+**Q5: Où puis-je trouver plus d’exemples ou d’assistance ?**  
+Visitez la documentation officielle et les forums d'Aspose pour des guides détaillés et le support de la communauté.
 
 ## Ressources
 

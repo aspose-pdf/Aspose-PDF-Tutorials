@@ -134,20 +134,20 @@ Pour une prochaine étape, envisagez d'explorer d'autres fonctionnalités d'Aspo
 
 ## Section FAQ
 
-**Q1 : Quels types d’annotations puis-je extraire à l’aide d’Aspose.PDF ?**
-- Vous pouvez extraire diverses annotations telles que du texte, des surlignages, des soulignements, etc., en spécifiant le type dans le `ExtractAnnotations` méthode.
+**Q1: Quels types d’annotations puis-je extraire à l’aide d’Aspose.PDF ?**  
+Vous pouvez extraire diverses annotations telles que du texte, des surlignages, des soulignements, etc., en spécifiant le type dans le `ExtractAnnotations` méthode.
 
-**Q2 : Comment gérer efficacement les fichiers PDF volumineux ?**
-- Utilisez une gestion efficace de la mémoire et traitez les fichiers par morceaux si possible.
+**Q2: Comment gérer efficacement les fichiers PDF volumineux ?**  
+Utilisez une gestion efficace de la mémoire et traitez les fichiers par morceaux si possible.
 
-**Q3 : Aspose.PDF peut-il fonctionner avec n’importe quelle version de .NET ?**
-- Oui, mais vérifiez toujours la compatibilité avec votre version de framework spécifique.
+**Q3: Aspose.PDF peut-il fonctionner avec n’importe quelle version de .NET ?**  
+Oui, mais vérifiez toujours la compatibilité avec votre version de framework spécifique.
 
-**Q4 : Quelle est la différence entre une licence temporaire et une licence complète ?**
-- Une licence temporaire vous permet d'essayer des fonctionnalités sans limitations, tandis qu'une licence complète supprime définitivement toutes les restrictions d'évaluation.
+**Q4: Quelle est la différence entre une licence temporaire et une licence complète ?**  
+Une licence temporaire vous permet d'essayer des fonctionnalités sans limitations, tandis qu'une licence complète supprime définitivement toutes les restrictions d'évaluation.
 
-**Q5 : Comment résoudre les problèmes dans Aspose.PDF ?**
-- Vérifiez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour des solutions courantes et contacter le support si nécessaire.
+**Q5: Comment résoudre les problèmes dans Aspose.PDF ?**  
+Vérifiez le [Forums Aspose](https://forum.aspose.com/c/pdf/10) pour des solutions courantes et contacter le support si nécessaire.
 
 ## Ressources
 - **Documentation**: Explorez les références API détaillées sur [Documentation Aspose](https://reference.aspose.com/pdf/net/)

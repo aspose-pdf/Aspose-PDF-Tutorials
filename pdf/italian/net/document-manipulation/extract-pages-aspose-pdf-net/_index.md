@@ -122,20 +122,21 @@ Ora hai imparato come estrarre pagine specifiche da un PDF utilizzando Aspose.PD
 Come passo successivo, valuta l'opportunità di esplorare altre funzionalità di Aspose.PDF o di integrarla in progetti più ampi. Perché non provi a implementarla in una delle tue applicazioni attuali?
 
 ## Sezione FAQ
-**D1: Come posso gestire in modo efficiente le estrazioni di PDF multipagina?**
-- Utilizzare l'elaborazione batch per estrarre più pagine in una sola volta.
 
-**D2: Posso usare Aspose.PDF con .NET Core?**
-- Sì, Aspose.PDF è compatibile con i progetti .NET Core.
+**D1: Come posso gestire in modo efficiente le estrazioni di PDF multipagina?**  
+Utilizzare l'elaborazione batch per estrarre più pagine in una sola volta.
 
-**D3: Quali sono alcuni errori comuni durante l'estrazione delle pagine e come possono essere risolti?**
-- Problemi comuni includono percorsi di file errati o autorizzazioni insufficienti. Controlla attentamente la configurazione per risolvere questi problemi.
+**D2: Posso usare Aspose.PDF con .NET Core?**  
+Sì, Aspose.PDF è compatibile con i progetti .NET Core.
 
-**D4: È possibile estrarre pagine non contigue?**
-- Sì, specifica i numeri di pagina esatti nell'array che vuoi estrarre.
+**D3: Quali sono alcuni errori comuni durante l'estrazione delle pagine e come possono essere risolti?**  
+Problemi comuni includono percorsi di file errati o autorizzazioni insufficienti. Controlla attentamente la configurazione per risolvere questi problemi.
 
-**D5: Come posso garantire che la mia applicazione rimanga reattiva durante le operazioni PDF di grandi dimensioni?**
-- Implementare l'elaborazione asincrona o utilizzare attività in background per le operazioni pesanti.
+**D4: È possibile estrarre pagine non contigue?**  
+Sì, specifica i numeri di pagina esatti nell'array che vuoi estrarre.
+
+**D5: Come posso garantire che la mia applicazione rimanga reattiva durante le operazioni PDF di grandi dimensioni?**  
+Implementare l'elaborazione asincrona o utilizzare attività in background per le operazioni pesanti.
 
 ## Risorse
 Per ulteriori approfondimenti e supporto:

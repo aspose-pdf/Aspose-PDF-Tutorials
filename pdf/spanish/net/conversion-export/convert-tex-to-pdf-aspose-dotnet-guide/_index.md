@@ -139,20 +139,20 @@ En este tutorial, exploramos cómo convertir archivos TeX a PDF usando **Aspose.
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo convertir varios archivos TeX a la vez con Aspose.PDF?**
-- R: Sí, puedes iterar sobre un directorio de archivos TeX y aplicar el proceso de conversión en masa usando bucles.
+**¿Puedo convertir varios archivos TeX a la vez con Aspose.PDF?**  
+Sí, puedes iterar sobre un directorio de archivos TeX y aplicar el proceso de conversión en masa usando bucles.
 
-**P2: ¿Qué pasa si mi archivo TeX tiene paquetes LaTeX personalizados?**
-- A: Asegúrese de que todos los paquetes necesarios estén instalados en su sistema. Algunas configuraciones pueden requerir configuración adicional. `TeXLoadOptions`.
+**¿Qué pasa si mi archivo TeX tiene paquetes LaTeX personalizados?**  
+Asegúrese de que todos los paquetes necesarios estén instalados en su sistema. Algunas configuraciones pueden requerir configuración adicional. `TeXLoadOptions`.
 
-**P3: ¿Cómo puedo gestionar archivos PDF de gran tamaño de manera eficiente?**
-- A: Utilice técnicas de administración de memoria en .NET, como la eliminación de objetos y el manejo adecuado de flujos.
+**¿Cómo puedo gestionar archivos PDF de gran tamaño de manera eficiente?**  
+Utilice técnicas de administración de memoria en .NET, como la eliminación de objetos y el manejo adecuado de flujos.
 
-**P4: ¿Hay soporte para diferentes versiones de archivos TeX?**
-- R: Aspose.PDF es compatible con una amplia gama de formatos TeX. Consulte la documentación para conocer las consideraciones específicas de cada versión.
+**¿Hay soporte para diferentes versiones de archivos TeX?**  
+Aspose.PDF es compatible con una amplia gama de formatos TeX. Consulte la documentación para conocer las consideraciones específicas de cada versión.
 
-**Q5: ¿Qué debo hacer si mi conversión falla?**
-- A: Revise los mensajes de error en su bloque de manejo de excepciones para diagnosticar problemas como rutas incorrectas o funciones no compatibles.
+**¿Qué debo hacer si mi conversión falla?**  
+Revise los mensajes de error en su bloque de manejo de excepciones para diagnosticar problemas como rutas incorrectas o funciones no compatibles.
 
 ## Recursos
 - **Documentación**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

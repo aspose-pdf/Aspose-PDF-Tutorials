@@ -122,20 +122,21 @@ Sie haben nun gelernt, wie Sie mit Aspose.PDF für .NET bestimmte Seiten aus ein
 Als nächste Schritte sollten Sie weitere Funktionen von Aspose.PDF erkunden oder diese Funktionalität in größere Projekte integrieren. Warum nicht versuchen, sie in eine Ihrer aktuellen Anwendungen zu implementieren?
 
 ## FAQ-Bereich
-**F1: Wie kann ich mehrseitige PDF-Extraktionen effizient handhaben?**
-- Verwenden Sie die Stapelverarbeitung, um mehrere Seiten auf einmal zu extrahieren.
 
-**F2: Kann ich Aspose.PDF mit .NET Core verwenden?**
-- Ja, Aspose.PDF ist mit .NET Core-Projekten kompatibel.
+**F1: Wie kann ich mehrseitige PDF-Extraktionen effizient handhaben?**  
+Verwenden Sie die Stapelverarbeitung, um mehrere Seiten auf einmal zu extrahieren.
 
-**F3: Welche häufigen Fehler treten beim Extrahieren von Seiten auf und wie können sie behoben werden?**
-- Häufige Probleme sind falsche Dateipfade oder unzureichende Berechtigungen. Überprüfen Sie Ihr Setup, um diese zu beheben.
+**F2: Kann ich Aspose.PDF mit .NET Core verwenden?**  
+Ja, Aspose.PDF ist mit .NET Core-Projekten kompatibel.
 
-**F4: Ist es möglich, nicht zusammenhängende Seiten zu extrahieren?**
-- Ja, geben Sie die genauen Seitenzahlen im Array an, das Sie extrahieren möchten.
+**F3: Welche häufigen Fehler treten beim Extrahieren von Seiten auf und wie können sie behoben werden?**  
+Häufige Probleme sind falsche Dateipfade oder unzureichende Berechtigungen. Überprüfen Sie Ihr Setup, um diese zu beheben.
 
-**F5: Wie stelle ich sicher, dass meine Anwendung bei großen PDF-Vorgängen reagiert?**
-- Implementieren Sie asynchrone Verarbeitung oder verwenden Sie Hintergrundaufgaben für schwere Vorgänge.
+**F4: Ist es möglich, nicht zusammenhängende Seiten zu extrahieren?**  
+Ja, geben Sie die genauen Seitenzahlen im Array an, das Sie extrahieren möchten.
+
+**F5: Wie stelle ich sicher, dass meine Anwendung bei großen PDF-Vorgängen reagiert?**  
+Implementieren Sie asynchrone Verarbeitung oder verwenden Sie Hintergrundaufgaben für schwere Vorgänge.
 
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:

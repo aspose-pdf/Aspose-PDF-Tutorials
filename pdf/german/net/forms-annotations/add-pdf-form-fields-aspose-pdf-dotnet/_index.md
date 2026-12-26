@@ -182,14 +182,14 @@ Diese Anleitung bietet einen umfassenden Ansatz zum Hinzufügen verschiedener Fo
 
 ## FAQ-Bereich
 
-**F1: Kann ich Aspose.PDF für .NET in einer kommerziellen Anwendung verwenden?**
-- Ja, es ist für kommerzielle Anwendungen geeignet. Erwägen Sie den Erwerb einer Lizenz für den vollen Funktionszugriff.
+**F1: Kann ich Aspose.PDF für .NET in einer kommerziellen Anwendung verwenden?**  
+Ja, es ist für kommerzielle Anwendungen geeignet. Erwägen Sie den Erwerb einer Lizenz für den vollen Funktionszugriff.
 
-**F2: Wie passe ich das Erscheinungsbild von Formularfeldern an?**
-- Passen Sie Feldeigenschaften wie Schriftgröße und Farbe mithilfe zusätzlicher in der Bibliothek verfügbarer Methoden an.
+**F2: Wie passe ich das Erscheinungsbild von Formularfeldern an?**  
+Passen Sie Feldeigenschaften wie Schriftgröße und Farbe mithilfe zusätzlicher in der Bibliothek verfügbarer Methoden an.
 
-**F3: Wie viele Felder können maximal zu einer PDF-Datei hinzugefügt werden?**
-- Die praktische Grenze hängt von der Struktur und Leistungsaspekten Ihres Dokuments ab, aber Aspose.PDF verarbeitet mehrere Felder effizient.
+**F3: Wie viele Felder können maximal zu einer PDF-Datei hinzugefügt werden?**  
+Die praktische Grenze hängt von der Struktur und Leistungsaspekten Ihres Dokuments ab, aber Aspose.PDF verarbeitet mehrere Felder effizient.
 
-**F4: Kann ich Formularfelder programmgesteuert hinzufügen, ohne vorhandene Inhalte zu ändern?**
-- Ja, Sie können Formularfelder hinzufügen, ohne den vorhandenen Inhalt zu ändern.
+**F4: Kann ich Formularfelder programmgesteuert hinzufügen, ohne vorhandene Inhalte zu ändern?**  
+Ja, Sie können Formularfelder hinzufügen, ohne den vorhandenen Inhalt zu ändern.

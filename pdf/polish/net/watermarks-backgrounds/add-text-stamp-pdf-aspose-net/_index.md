@@ -174,20 +174,20 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak dodawać stemple
 
 ## Sekcja FAQ
 
-**1. Jak dodać stempel tekstowy do wielu stron?**
-- Ustaw `Pages` własność `Stamp` obiekt do tablicy zawierającej wszystkie żądane numery stron.
+**1. Jak dodać stempel tekstowy do wielu stron?**  
+Ustaw `Pages` własność `Stamp` obiekt do tablicy zawierającej wszystkie żądane numery stron.
 
-**2. Czy mogę zmienić rozmiar czcionki mojego stempla tekstowego?**
-- Tak, dostosuj ostatni parametr w `FormattedText` konstruktor do modyfikacji rozmiaru czcionki.
+**2. Czy mogę zmienić rozmiar czcionki mojego stempla tekstowego?**  
+Tak, dostosuj ostatni parametr w `FormattedText` konstruktor do modyfikacji rozmiaru czcionki.
 
-**3. Co zrobić, jeśli mój stempel tekstowy nie wyświetla się prawidłowo?**
-- Sprawdź, czy nie występują problemy z współrzędnymi położenia lub ustawieniami widoczności, takimi jak `IsBackground`.
+**3. Co zrobić, jeśli mój stempel tekstowy nie wyświetla się prawidłowo?**  
+Sprawdź, czy nie występują problemy z współrzędnymi położenia lub ustawieniami widoczności, takimi jak `IsBackground`.
 
-**4. Jak mogę mieć pewność, że mój ostemplowany plik PDF zachowa wysoką jakość?**
-- Aby zachować jakość dokumentu, w swoich pieczątkach stosuj obrazy o wysokiej rozdzielczości i wyraźne czcionki.
+**4. Jak mogę mieć pewność, że mój ostemplowany plik PDF zachowa wysoką jakość?**  
+Aby zachować jakość dokumentu, w swoich pieczątkach stosuj obrazy o wysokiej rozdzielczości i wyraźne czcionki.
 
-**5. Czy istnieje możliwość podglądu zmian przed zapisaniem pliku PDF?**
-- Aspose.PDF nie obsługuje bezpośredniego podglądu, ale można zapisać kroki pośrednie i je przejrzeć.
+**5. Czy istnieje możliwość podglądu zmian przed zapisaniem pliku PDF?**  
+Aspose.PDF nie obsługuje bezpośredniego podglądu, ale można zapisać kroki pośrednie i je przejrzeć.
 
 ## Zasoby
 

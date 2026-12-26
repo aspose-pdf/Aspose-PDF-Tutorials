@@ -149,20 +149,20 @@ Bu kılavuz, .NET için Aspose.PDF kullanarak bir PDF kitapçığı oluşturma k
 
 ## SSS Bölümü
 
-**S1: PDF kitapçık oluşturmanın temel kullanım durumu nedir?**
-- A: Kitapçıklar etkinlik programları veya raporlar gibi bilgileri derli toplu bir şekilde sunmak için idealdir.
+**S1: PDF kitapçık oluşturmanın temel kullanım durumu nedir?**  
+Kitapçıklar etkinlik programları veya raporlar gibi bilgileri derli toplu bir şekilde sunmak için idealdir.
 
-**S2: Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**
-- A: Parçalar halinde işleme yaparak ve dosya akışlarını etkili bir şekilde yöneterek optimize edin.
+**S2: Aspose.PDF ile büyük PDF dosyalarını nasıl verimli bir şekilde işleyebilirim?**  
+Parçalar halinde işleme yaparak ve dosya akışlarını etkili bir şekilde yöneterek optimize edin.
 
-**S3: Sayfa düzenini sol/sağ sayfalardan daha fazla özelleştirebilir miyim?**
-- A: Evet, keşfedin `PdfFileEditor` ek özelleştirme seçenekleri için sınıf.
+**S3: Sayfa düzenini sol/sağ sayfalardan daha fazla özelleştirebilir miyim?**  
+Evet, keşfedin `PdfFileEditor` ek özelleştirme seçenekleri için sınıf.
 
-**S4: Aspose.PDF ile ilgili bir sınırlamayla karşılaşırsam ne yapmalıyım?**
-- A: Lisans kurulumunuzu doğrulayın veya Aspose forumlarından destek isteyin.
+**S4: Aspose.PDF ile ilgili bir sınırlamayla karşılaşırsam ne yapmalıyım?**  
+Lisans kurulumunuzu doğrulayın veya Aspose forumlarından destek isteyin.
 
-**S5: Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**
-- A: Otomatik belge iş akışları için veritabanlarına, web servislerine ve daha fazlasına bağlanmak amacıyla API'lerini kullanın.
+**S5: Aspose.PDF'yi diğer sistemlerle nasıl entegre edebilirim?**  
+Otomatik belge iş akışları için veritabanlarına, web servislerine ve daha fazlasına bağlanmak amacıyla API'lerini kullanın.
 
 ## Kaynaklar
 

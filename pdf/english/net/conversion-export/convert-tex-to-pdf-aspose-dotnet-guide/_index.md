@@ -144,20 +144,20 @@ Ready to take your document management to the next level? Try implementing this 
 
 ## FAQ Section
 
-**Q1: Can I convert multiple TeX files at once with Aspose.PDF?**
-- A: Yes, you can iterate over a directory of TeX files and apply the conversion process in bulk using loops.
+**Q1: Can I convert multiple TeX files at once with Aspose.PDF?**  
+Yes, you can iterate over a directory of TeX files and apply the conversion process in bulk using loops.
 
-**Q2: What if my TeX file has custom LaTeX packages?**
-- A: Ensure that all required packages are installed on your system. Some configurations may require additional setup within `TeXLoadOptions`.
+**Q2: What if my TeX file has custom LaTeX packages?**  
+Ensure that all required packages are installed on your system. Some configurations may require additional setup within `TeXLoadOptions`.
 
-**Q3: How can I handle large PDF outputs efficiently?**
-- A: Utilize memory management techniques in .NET, such as disposing of objects and handling streams properly.
+**Q3: How can I handle large PDF outputs efficiently?**  
+Utilize memory management techniques in .NET, such as disposing of objects and handling streams properly.
 
-**Q4: Is there support for different TeX file versions?**
-- A: Aspose.PDF supports a wide range of TeX formats. Check the documentation for any specific version considerations.
+**Q4: Is there support for different TeX file versions?**  
+Aspose.PDF supports a wide range of TeX formats. Check the documentation for any specific version considerations.
 
-**Q5: What should I do if my conversion fails?**
-- A: Review error messages in your exception handling block to diagnose issues like incorrect paths or unsupported features.
+**Q5: What should I do if my conversion fails?**  
+Review error messages in your exception handling block to diagnose issues like incorrect paths or unsupported features.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

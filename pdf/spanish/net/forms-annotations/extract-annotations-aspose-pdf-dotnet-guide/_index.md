@@ -134,20 +134,20 @@ Como siguiente paso, considere explorar otras funciones de Aspose.PDF, como la c
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Qué tipos de anotaciones puedo extraer usando Aspose.PDF?**
-- Puede extraer varias anotaciones como texto, resaltados, subrayados, etc., especificando el tipo en el `ExtractAnnotations` método.
+**¿Qué tipos de anotaciones puedo extraer usando Aspose.PDF?**  
+Puede extraer varias anotaciones como texto, resaltados, subrayados, etc., especificando el tipo en el `ExtractAnnotations` método.
 
-**P2: ¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**
-- Utilice una gestión de memoria eficiente y procese los archivos en fragmentos si es posible.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente?**  
+Utilice una gestión de memoria eficiente y procese los archivos en fragmentos si es posible.
 
-**P3: ¿Aspose.PDF puede funcionar con cualquier versión .NET?**
-- Sí, pero verifique siempre la compatibilidad con su versión específica del marco.
+**¿Aspose.PDF puede funcionar con cualquier versión .NET?**  
+Sí, pero verifique siempre la compatibilidad con su versión específica del marco.
 
-**P4: ¿Cuál es la diferencia entre una licencia temporal y una licencia completa?**
-- Una licencia temporal le permite probar funciones sin limitaciones, mientras que una licencia completa elimina todas las restricciones de evaluación de forma permanente.
+**¿Cuál es la diferencia entre una licencia temporal y una licencia completa?**  
+Una licencia temporal le permite probar funciones sin limitaciones, mientras que una licencia completa elimina todas las restricciones de evaluación de forma permanente.
 
-**Q5: ¿Cómo puedo solucionar problemas en Aspose.PDF?**
-- Comprueba el [Foros de Aspose](https://forum.aspose.com/c/pdf/10) para soluciones comunes y contactar con soporte si es necesario.
+**¿Cómo puedo solucionar problemas en Aspose.PDF?**  
+Comprueba el [Foros de Aspose](https://forum.aspose.com/c/pdf/10) para soluciones comunes y contactar con soporte si es necesario.
 
 ## Recursos
 - **Documentación**:Explore referencias API detalladas en [Documentación de Aspose](https://reference.aspose.com/pdf/net/)

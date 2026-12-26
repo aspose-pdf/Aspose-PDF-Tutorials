@@ -164,20 +164,21 @@ Tiêu đề tùy chỉnh trong tệp PDF có thể được áp dụng trong nhi
 Bây giờ bạn đã thành thạo nghệ thuật thêm tiêu đề vào tài liệu PDF của mình bằng Aspose.PDF cho Java. Với các kỹ thuật này, bạn có thể cải thiện cách trình bày tài liệu, cải thiện khả năng đọc và thêm nét chuyên nghiệp. Tiếp tục khám phá các tính năng khác của Aspose.PDF để nâng cao hơn nữa khả năng xử lý PDF của bạn.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.PDF trên hệ thống của tôi?**
-- A1: Thực hiện theo hướng dẫn thiết lập cho Maven hoặc Gradle như được nêu trong hướng dẫn này.
 
-**Câu hỏi 2: Tôi có thể tùy chỉnh kiểu phông chữ ngoài những kiểu được hiển thị ở đây không?**
-- A2: Có, bạn có thể sử dụng bất kỳ phông chữ TrueType nào có sẵn trên hệ thống của bạn với `FontRepository`.
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.PDF trên hệ thống của tôi?**  
+Thực hiện theo hướng dẫn thiết lập cho Maven hoặc Gradle như được nêu trong hướng dẫn này.
 
-**Câu hỏi 3: Nếu tiêu đề của tôi chồng lên nội dung trên trang thì sao?**
-- A3: Điều chỉnh các yếu tố căn chỉnh và tỷ lệ để đảm bảo tiêu đề phù hợp với bố cục tài liệu của bạn.
+**Câu hỏi 2: Tôi có thể tùy chỉnh kiểu phông chữ ngoài những kiểu được hiển thị ở đây không?**  
+Có, bạn có thể sử dụng bất kỳ phông chữ TrueType nào có sẵn trên hệ thống của bạn với `FontRepository`.
 
-**Câu hỏi 4: Có thể xoay văn bản theo các hướng khác không?**
-- A4: Hoàn toàn đúng, hãy sử dụng các giá trị góc khác nhau trong `setRotateAngle()` để tạo ra nhiều hiệu ứng xoay khác nhau.
+**Câu hỏi 3: Nếu tiêu đề của tôi chồng lên nội dung trên trang thì sao?**  
+Điều chỉnh các yếu tố căn chỉnh và tỷ lệ để đảm bảo tiêu đề phù hợp với bố cục tài liệu của bạn.
 
-**Câu hỏi 5: Tôi có thể xử lý lỗi trong quá trình xử lý PDF như thế nào?**
-- A5: Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo và ghi lại các sự cố khi cần.
+**Câu hỏi 4: Có thể xoay văn bản theo các hướng khác không?**  
+Hoàn toàn đúng, hãy sử dụng các giá trị góc khác nhau trong `setRotateAngle()` để tạo ra nhiều hiệu ứng xoay khác nhau.
+
+**Câu hỏi 5: Tôi có thể xử lý lỗi trong quá trình xử lý PDF như thế nào?**  
+Triển khai các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo và ghi lại các sự cố khi cần.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá [Tài liệu Java Aspose.PDF](https://reference.aspose.com/pdf/java/) để biết thêm thông tin chi tiết.

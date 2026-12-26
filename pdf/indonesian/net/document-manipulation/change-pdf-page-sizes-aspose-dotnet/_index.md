@@ -157,17 +157,17 @@ Siap untuk mulai menerapkan solusi ini di proyek Anda? Pelajari lebih lanjut [Do
 
 ## Bagian FAQ
 
-**1. Apa itu Aspose.PDF?**
-- Aspose.PDF adalah pustaka .NET komprehensif yang dirancang untuk membuat, mengedit, dan mengelola file PDF.
+**1. Apa itu Aspose.PDF?**  
+Aspose.PDF adalah pustaka .NET komprehensif yang dirancang untuk membuat, mengedit, dan mengelola file PDF.
 
-**2. Bagaimana cara mengubah ukuran halaman dalam dokumen besar secara efisien?**
-- Memproses halaman secara batch untuk mengelola penggunaan memori secara efektif.
+**2. Bagaimana cara mengubah ukuran halaman dalam dokumen besar secara efisien?**  
+Memproses halaman secara batch untuk mengelola penggunaan memori secara efektif.
 
-**3. Dapatkah saya menerapkan ukuran yang berbeda ke beberapa halaman secara bersamaan?**
-- Ya, tentukan semua indeks halaman yang diinginkan di `ProcessPages`.
+**3. Dapatkah saya menerapkan ukuran yang berbeda ke beberapa halaman secara bersamaan?**  
+Ya, tentukan semua indeks halaman yang diinginkan di `ProcessPages`.
 
-**4. Apakah ada batasan jumlah halaman yang dapat saya modifikasi sekaligus?**
-- Meskipun Aspose.PDF tangguh, kinerjanya dapat bervariasi dengan file yang sangat besar. Uji dan sesuaikan sesuai kebutuhan.
+**4. Apakah ada batasan jumlah halaman yang dapat saya modifikasi sekaligus?**  
+Meskipun Aspose.PDF tangguh, kinerjanya dapat bervariasi dengan file yang sangat besar. Uji dan sesuaikan sesuai kebutuhan.
 
-**5. Bagaimana cara menangani masalah lisensi saat menggunakan Aspose.PDF?**
-- Ikuti langkah-langkah untuk mendapatkan lisensi sementara atau penuh dari [Asumsikan](https://purchase.aspose.com/temporary-license/).
+**5. Bagaimana cara menangani masalah lisensi saat menggunakan Aspose.PDF?**  
+Ikuti langkah-langkah untuk mendapatkan lisensi sementara atau penuh dari [Asumsikan](https://purchase.aspose.com/temporary-license/).

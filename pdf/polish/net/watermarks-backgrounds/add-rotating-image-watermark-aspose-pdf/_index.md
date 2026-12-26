@@ -143,20 +143,21 @@ Nauczyłeś się, jak dodać obrotowy znak wodny do określonych stron pliku PDF
 Aby jeszcze lepiej wykorzystać możliwości programu Aspose.PDF, rozważ eksperymentowanie z dodatkowymi funkcjami, takimi jak znaki wodne w tekście lub dokumenty wielostronicowe.
 
 ## Sekcja FAQ
-**P1: Czy mogę dodać znaki wodne do wszystkich stron?**
-- Tak, ustaw `aStamp.Pages` do tablicy zawierającej wszystkie numery stron, na których chcesz umieścić znak wodny.
 
-**P2: Jak obrócić znak wodny o inny kąt?**
-- Zmiana `aStamp.Rotation` do pożądanego stopnia (np. 45 dla efektu diagonalnego).
+**P1: Czy mogę dodać znaki wodne do wszystkich stron?**  
+Tak, ustaw `aStamp.Pages` do tablicy zawierającej wszystkie numery stron, na których chcesz umieścić znak wodny.
 
-**P3: Czy mogę użyć tej metody w aplikacji .NET Core?**
-- Oczywiście, Aspose.PDF obsługuje zarówno środowiska .NET Framework, jak i .NET Core.
+**P2: Jak obrócić znak wodny o inny kąt?**  
+Zmiana `aStamp.Rotation` do pożądanego stopnia (np. 45 dla efektu diagonalnego).
 
-**P4: Jakie formaty plików są obsługiwane jako znaki wodne?**
-- JPEG, PNG, BMP, GIF, TIFF i inne. Upewnij się, że format obrazu jest zgodny z Twoim przypadkiem użycia.
+**P3: Czy mogę użyć tej metody w aplikacji .NET Core?**  
+Oczywiście, Aspose.PDF obsługuje zarówno środowiska .NET Framework, jak i .NET Core.
 
-**P5: Jak rozwiązać problemy z licencją?**
-- Złóż wniosek o tymczasową licencję lub zakup ją od Aspose, aby usunąć ograniczenia wersji próbnej.
+**P4: Jakie formaty plików są obsługiwane jako znaki wodne?**  
+JPEG, PNG, BMP, GIF, TIFF i inne. Upewnij się, że format obrazu jest zgodny z Twoim przypadkiem użycia.
+
+**P5: Jak rozwiązać problemy z licencją?**  
+Złóż wniosek o tymczasową licencję lub zakup ją od Aspose, aby usunąć ograniczenia wersji próbnej.
 
 ## Zasoby
 Aby pogłębić swoją wiedzę, zapoznaj się z poniższymi materiałami:

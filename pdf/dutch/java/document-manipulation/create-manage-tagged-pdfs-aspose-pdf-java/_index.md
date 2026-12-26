@@ -173,20 +173,21 @@ Houd bij het werken met Aspose.PDF voor Java rekening met het volgende:
 Het maken van getagde PDF's met Aspose.PDF voor Java is een krachtige manier om de toegankelijkheid van uw digitale documenten te garanderen. Door deze handleiding te volgen, hebt u geleerd hoe u uw omgeving instelt, gestructureerde content creëert en documenteigenschappen effectief beheert. Ontdek verder de andere functies van Aspose.PDF om uw applicaties verder te verbeteren.
 
 ## FAQ-sectie
-**V1: Wat zijn de belangrijkste voordelen van het gebruik van getagde PDF's?**
-- Gelabelde PDF's verbeteren de toegankelijkheid door structuur te bieden voor ondersteunende technologieën.
 
-**V2: Kan ik ID-waarden in notitie-elementen aanpassen?**
-- Ja, u kunt specifieke ID's toewijzen bij het maken van notitie-elementen, voor een betere organisatie.
+**V1: Wat zijn de belangrijkste voordelen van het gebruik van getagde PDF's?**  
+Gelabelde PDF's verbeteren de toegankelijkheid door structuur te bieden voor ondersteunende technologieën.
 
-**V3: Hoe stel ik Aspose.PDF in als ik een andere buildtool gebruik?**
-- Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor instructies over verschillende gereedschappen.
+**V2: Kan ik ID-waarden in notitie-elementen aanpassen?**  
+Ja, u kunt specifieke ID's toewijzen bij het maken van notitie-elementen, voor een betere organisatie.
 
-**V4: Is er een limiet aan het aantal tags dat aan een PDF-document kan worden toegevoegd?**
-- Hoewel er geen strikte limiet is, moet u rekening houden met de prestaties als u grote aantallen elementen toevoegt.
+**V3: Hoe stel ik Aspose.PDF in als ik een andere buildtool gebruik?**  
+Raadpleeg de [Aspose-documentatie](https://reference.aspose.com/pdf/java/) voor instructies over verschillende gereedschappen.
 
-**V5: Kan ik Aspose.PDF gebruiken voor commerciële toepassingen?**
-- Ja, na aanschaf van een licentie kunt u Aspose.PDF integreren in uw commerciële projecten.
+**V4: Is er een limiet aan het aantal tags dat aan een PDF-document kan worden toegevoegd?**  
+Hoewel er geen strikte limiet is, moet u rekening houden met de prestaties als u grote aantallen elementen toevoegt.
+
+**V5: Kan ik Aspose.PDF gebruiken voor commerciële toepassingen?**  
+Ja, na aanschaf van een licentie kunt u Aspose.PDF integreren in uw commerciële projecten.
 
 ## Bronnen
 - [Aspose.PDF-documentatie](https://reference.aspose.com/pdf/java/)

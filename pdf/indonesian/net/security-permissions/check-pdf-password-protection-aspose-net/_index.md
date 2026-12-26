@@ -139,20 +139,20 @@ Kami mendorong Anda untuk mencoba menerapkan solusi yang dibahas di sini dan mel
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara memeriksa apakah PDF dilindungi kata sandi menggunakan Aspose.PDF?**
-- Menggunakan `PdfFileInfo` untuk mengakses `IsEncrypted` properti yang menunjukkan status enkripsi.
+**Q1: Bagaimana cara memeriksa apakah PDF dilindungi kata sandi menggunakan Aspose.PDF?**  
+Menggunakan `PdfFileInfo` untuk mengakses `IsEncrypted` properti yang menunjukkan status enkripsi.
 
-**Q2: Apa saja masalah umum saat menyiapkan Aspose.PDF untuk .NET?**
-- Pastikan Anda telah menginstal paket dengan benar dan mengatur lisensi jika diperlukan. Periksa jalur file dan izin jika terjadi kesalahan.
+**Q2: Apa saja masalah umum saat menyiapkan Aspose.PDF untuk .NET?**  
+Pastikan Anda telah menginstal paket dengan benar dan mengatur lisensi jika diperlukan. Periksa jalur file dan izin jika terjadi kesalahan.
 
-**Q3: Dapatkah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**
-- Ya, Aspose menawarkan pustaka untuk berbagai platform termasuk Java, C++, dan lainnya.
+**Q3: Dapatkah saya menggunakan Aspose.PDF dengan bahasa pemrograman lain?**  
+Ya, Aspose menawarkan pustaka untuk berbagai platform termasuk Java, C++, dan lainnya.
 
-**Q4: Bagaimana saya dapat menangani PDF besar secara efisien dengan Aspose.PDF?**
-- Pertimbangkan untuk menggunakan operasi asinkron dan pastikan pembuangan sumber daya yang tepat untuk mengelola memori secara efektif.
+**Q4: Bagaimana saya dapat menangani PDF besar secara efisien dengan Aspose.PDF?**  
+Pertimbangkan untuk menggunakan operasi asinkron dan pastikan pembuangan sumber daya yang tepat untuk mengelola memori secara efektif.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**
-- Itu [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) merupakan sumber yang sangat baik untuk panduan terperinci dan contoh kode.
+**Q5: Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.PDF?**  
+Itu [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/) merupakan sumber yang sangat baik untuk panduan terperinci dan contoh kode.
 
 ## Sumber daya
 

@@ -149,20 +149,20 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümleri ger�
 
 ## SSS Bölümü
 
-**S1: PDF/A nedir ve neden kullanmalıyım?**
-- **A**: PDF/A, dijital korumaya yönelik özel bir ISO standardizasyonlu PDF sürümüdür. Belgelerin gelecekte güvenilir bir şekilde yeniden üretilebilmesini sağlar.
+**S1: PDF/A nedir ve neden kullanmalıyım?**  
+**A**: PDF/A, dijital korumaya yönelik özel bir ISO standardizasyonlu PDF sürümüdür. Belgelerin gelecekte güvenilir bir şekilde yeniden üretilebilmesini sağlar.
 
-**S2: Aspose.PDF kullanarak tek bir PDF belgesine birden fazla ek ekleyebilir miyim?**
-- **A**: Evet, birden fazla ek oluşturarak birden fazla ek ekleyebilirsiniz. `FileSpecification` nesneleri ve bunları sırayla eklemeyi içerir.
+**S2: Aspose.PDF kullanarak tek bir PDF belgesine birden fazla ek ekleyebilir miyim?**  
+**A**: Evet, birden fazla ek oluşturarak birden fazla ek ekleyebilirsiniz. `FileSpecification` nesneleri ve bunları sırayla eklemeyi içerir.
 
-**S3: PDF/A'ya dönüştürme işlemi başarısız olursa ne yapmalıyım?**
-- **A**: Sorunları teşhis etmenize yardımcı olabilecek ayrıntılı hata mesajları için dönüştürme işlemi sırasında belirtilen günlük dosyasını kontrol edin.
+**S3: PDF/A'ya dönüştürme işlemi başarısız olursa ne yapmalıyım?**  
+**A**: Sorunları teşhis etmenize yardımcı olabilecek ayrıntılı hata mesajları için dönüştürme işlemi sırasında belirtilen günlük dosyasını kontrol edin.
 
-**S4: Aspose.PDF .NET büyük ölçekli belge işleme için uygun mudur?**
-- **A**: Evet, kapsamlı toplu işlemleri verimli bir şekilde idare etmek için tasarlanmıştır. Ancak, yüksek hacimli senaryolarda performans optimizasyon tekniklerini göz önünde bulundurun.
+**S4: Aspose.PDF .NET büyük ölçekli belge işleme için uygun mudur?**  
+**A**: Evet, kapsamlı toplu işlemleri verimli bir şekilde idare etmek için tasarlanmıştır. Ancak, yüksek hacimli senaryolarda performans optimizasyon tekniklerini göz önünde bulundurun.
 
-**S5: Aspose.PDF .NET ile lisansları nasıl yönetebilirim?**
-- **A**: Aspose web sitesinden bir lisans dosyası edinin ve bunu aşağıdakini kullanarak uygulamanıza uygulayın: `License` Sınıf Aspose.PDF tarafından sağlanmıştır.
+**S5: Aspose.PDF .NET ile lisansları nasıl yönetebilirim?**  
+**A**: Aspose web sitesinden bir lisans dosyası edinin ve bunu aşağıdakini kullanarak uygulamanıza uygulayın: `License` Sınıf Aspose.PDF tarafından sağlanmıştır.
 
 ## Kaynaklar
 

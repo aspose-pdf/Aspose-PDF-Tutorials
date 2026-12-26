@@ -169,11 +169,11 @@ Ready to try it out? Start implementing this solution today!
 
 ## FAQ Section
 
-**Q2: How do I change the expiry message in the alert?**
-- A2: Modify the JavaScript string within `JavascriptAction` to customize the alert message.
+**Q1: How do I change the expiry message in the alert?**  
+Modify the JavaScript string within `JavascriptAction` to customize the alert message.
 
-**Q3: Is it possible to set an expiry date based on a user's timezone?**
-- A3: Yes, but you'll need to adjust the JavaScript logic to consider time zone differences.
+**Q2: Is it possible to set an expiry date based on a user's timezone?**  
+Yes, but you'll need to adjust the JavaScript logic to consider time zone differences.
 
 ## Resources
 

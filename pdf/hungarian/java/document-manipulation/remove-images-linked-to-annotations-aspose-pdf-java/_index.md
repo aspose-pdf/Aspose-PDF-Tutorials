@@ -158,20 +158,20 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet más funk
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek több oldalt?**
-- Bővítsd ki a bemutató logikáját egy ciklus segítségével az összes oldalon végighaladva.
+**1. kérdés: Hogyan kezelhetek több oldalt?**  
+Bővítsd ki a bemutató logikáját egy ciklus segítségével az összes oldalon végighaladva.
 
-**2. kérdés: Fel tudja dolgozni az Aspose.PDF a titkosított PDF-eket?**
-- Igen, de először vissza kell dekódolnia őket, vagy meg kell adnia a szükséges jelszavakat a betöltés során.
+**2. kérdés: Fel tudja dolgozni az Aspose.PDF a titkosított PDF-eket?**  
+Igen, de először vissza kell dekódolnia őket, vagy meg kell adnia a szükséges jelszavakat a betöltés során.
 
-**3. kérdés: Mi van, ha találkozom egy `NullPointerException`?**
-- Győződjön meg arról, hogy a dokumentum elérési útja helyes, és a fájl létezik. Ellenőrizze az objektumok inicializálását.
+**3. kérdés: Mi van, ha találkozom egy `NullPointerException`?**  
+Győződjön meg arról, hogy a dokumentum elérési útja helyes, és a fájl létezik. Ellenőrizze az objektumok inicializálását.
 
-**4. kérdés: Hogyan oldhatom meg a teljesítményproblémákat?**
-- Optimalizálja a memóriahasználatot az objektumok használat utáni eltávolításával, különösen nagy dokumentumok esetén.
+**4. kérdés: Hogyan oldhatom meg a teljesítményproblémákat?**  
+Optimalizálja a memóriahasználatot az objektumok használat utáni eltávolításával, különösen nagy dokumentumok esetén.
 
-**5. kérdés: Hol találok további példákat vagy támogatást?**
-- Látogass el az Aspose hivatalos dokumentációjába és fórumaira részletes útmutatókért és közösségi támogatásért.
+**5. kérdés: Hol találok további példákat vagy támogatást?**  
+Látogass el az Aspose hivatalos dokumentációjába és fórumaira részletes útmutatókért és közösségi támogatásért.
 
 ## Erőforrás
 

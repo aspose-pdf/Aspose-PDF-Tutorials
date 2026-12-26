@@ -156,20 +156,20 @@ Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa, destek 
 
 ## SSS Bölümü
 
-**S1: Aspose.PDF for .NET nedir?**
-- A: .NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
+**S1: Aspose.PDF for .NET nedir?**  
+.NET uygulamalarında PDF dosyaları oluşturmak ve düzenlemek için güçlü bir kütüphanedir.
 
-**S2: Aynı anda ikiden fazla PDF'yi birleştirebilir miyim?**
-- A: Evet, `Concatenate` yöntem birden fazla PDF belgesinin tek bir dosyada birleştirilmesini destekler.
+**S2: Aynı anda ikiden fazla PDF'yi birleştirebilir miyim?**  
+Evet, `Concatenate` yöntem birden fazla PDF belgesinin tek bir dosyada birleştirilmesini destekler.
 
-**S3: Birleştirme sırasında bozulan PDF'leri nasıl hallederim?**
-- A: Kullanım `PdfFileEditor.ConcatenateCorruptedFileAction` bozuk dosyalarla nasıl başa çıkmak istediğinizi belirtmek için; dosyaları yoksayın veya işlemi sonlandırın.
+**S3: Birleştirme sırasında bozulan PDF'leri nasıl hallederim?**  
+Kullanım `PdfFileEditor.ConcatenateCorruptedFileAction` bozuk dosyalarla nasıl başa çıkmak istediğinizi belirtmek için; dosyaları yoksayın veya işlemi sonlandırın.
 
-**S4: Birleştirebileceğim PDF'lerin boyutuyla ilgili herhangi bir sınırlama var mı?**
-- A: Aspose.PDF büyük belgeleri verimli bir şekilde işlerken, performans sistem kaynaklarına bağlı olarak değişebilir. Belirli kullanım durumunuzla test etmeniz önerilir.
+**S4: Birleştirebileceğim PDF'lerin boyutuyla ilgili herhangi bir sınırlama var mı?**  
+Aspose.PDF büyük belgeleri verimli bir şekilde işlerken, performans sistem kaynaklarına bağlı olarak değişebilir. Belirli kullanım durumunuzla test etmeniz önerilir.
 
-**S5: Aspose.PDF'yi ticari amaçlarla kullanabilir miyim?**
-- C: Evet, ancak deneme süresinin ötesinde uzun süreli kullanım için lisans satın almanız gerekiyor.
+**S5: Aspose.PDF'yi ticari amaçlarla kullanabilir miyim?**  
+Evet, ancak deneme süresinin ötesinde uzun süreli kullanım için lisans satın almanız gerekiyor.
 
 ## Kaynaklar
 Aspose hakkında daha fazla bilgi edinmek için bu kaynakları inceleyin.PDF:

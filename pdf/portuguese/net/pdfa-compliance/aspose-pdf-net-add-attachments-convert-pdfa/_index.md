@@ -149,20 +149,20 @@ Pronto para aprimorar suas habilidades? Experimente implementar essas soluções
 
 ## Seção de perguntas frequentes
 
-**P1: O que é PDF/A e por que devo usá-lo?**
-- **UM**: PDF/A é uma versão padronizada pela ISO do PDF, especializada em preservação digital. Ela garante que os documentos possam ser reproduzidos de forma confiável no futuro.
+**O que é PDF/A e por que devo usá-lo?**  
+**UM**: PDF/A é uma versão padronizada pela ISO do PDF, especializada em preservação digital. Ela garante que os documentos possam ser reproduzidos de forma confiável no futuro.
 
-**P2: Posso adicionar vários anexos a um único documento PDF usando o Aspose.PDF?**
-- **UM**:Sim, você pode adicionar vários anexos criando vários `FileSpecification` objetos e adicioná-los sequencialmente.
+**Posso adicionar vários anexos a um único documento PDF usando o Aspose.PDF?**  
+**UM**:Sim, você pode adicionar vários anexos criando vários `FileSpecification` objetos e adicioná-los sequencialmente.
 
-**P3: O que devo fazer se a conversão para PDF/A falhar?**
-- **UM**: Verifique o arquivo de log especificado durante o processo de conversão para obter mensagens de erro detalhadas que podem ajudar a diagnosticar problemas.
+**O que devo fazer se a conversão para PDF/A falhar?**  
+**UM**: Verifique o arquivo de log especificado durante o processo de conversão para obter mensagens de erro detalhadas que podem ajudar a diagnosticar problemas.
 
-**T4: O Aspose.PDF .NET é adequado para processamento de documentos em larga escala?**
-- **UM**Sim, ele foi projetado para lidar com processamento em lote extensivo com eficiência. No entanto, considere técnicas de otimização de desempenho em cenários de alto volume.
+**O Aspose.PDF .NET é adequado para processamento de documentos em larga escala?**  
+**UM**Sim, ele foi projetado para lidar com processamento em lote extensivo com eficiência. No entanto, considere técnicas de otimização de desempenho em cenários de alto volume.
 
-**P5: Como gerencio licenças com o Aspose.PDF .NET?**
-- **UM**: Obtenha um arquivo de licença no site da Aspose e aplique-o em seu aplicativo usando o `License` aula fornecida por Aspose.PDF.
+**Como gerencio licenças com o Aspose.PDF .NET?**  
+**UM**: Obtenha um arquivo de licença no site da Aspose e aplique-o em seu aplicativo usando o `License` aula fornecida por Aspose.PDF.
 
 ## Recursos
 

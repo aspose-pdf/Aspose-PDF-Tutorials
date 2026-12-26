@@ -156,20 +156,20 @@ Prêt à passer à l'étape suivante ? Essayez cette fonctionnalité dans un pr
 
 ## Section FAQ
 
-**Q1 : Comment gérer plusieurs pages de champs de formulaire ?**
-- Créer `RadioButtonField` instances pour chaque page selon les besoins.
+**Q1: Comment gérer plusieurs pages de champs de formulaire ?**  
+Créer `RadioButtonField` instances pour chaque page selon les besoins.
 
-**Q2 : Puis-je styliser mes boutons radio dans le PDF ?**
-- Oui, personnalisez l'apparence à l'aide de propriétés telles que les bordures et les couleurs.
+**Q2: Puis-je styliser mes boutons radio dans le PDF ?**  
+Oui, personnalisez l'apparence à l'aide de propriétés telles que les bordures et les couleurs.
 
-**Q3 : Aspose.PDF est-il compatible avec d'autres frameworks .NET ?**
-- Il prend en charge différentes versions ; consultez les notes de compatibilité pour plus de détails.
+**Q3: Aspose.PDF est-il compatible avec d'autres frameworks .NET ?**  
+Il prend en charge différentes versions ; consultez les notes de compatibilité pour plus de détails.
 
-**Q4 : Que se passe-t-il si je rencontre des erreurs lors de l’enregistrement d’un document ?**
-- Assurez-vous que les chemins d’accès aux fichiers sont corrects et que le répertoire existe.
+**Q4: Que se passe-t-il si je rencontre des erreurs lors de l’enregistrement d’un document ?**  
+Assurez-vous que les chemins d’accès aux fichiers sont corrects et que le répertoire existe.
 
-**Q5 : Comment puis-je obtenir de l’aide pour des problèmes complexes ?**
-- Utilisez les forums d'assistance d'Aspose ou contactez leur service client.
+**Q5: Comment puis-je obtenir de l’aide pour des problèmes complexes ?**  
+Utilisez les forums d'assistance d'Aspose ou contactez leur service client.
 
 ## Ressources
 - **Documentation**: [Documentation .NET d'Aspose.PDF](https://reference.aspose.com/pdf/net/)

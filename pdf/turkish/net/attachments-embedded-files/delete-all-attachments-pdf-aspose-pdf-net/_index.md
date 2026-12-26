@@ -132,20 +132,20 @@ Sonraki adımlar, Aspose.PDF'nin belgeleri birleştirme veya filigran ekleme gib
 
 ## SSS Bölümü
 
-**1. Aspose.PDF for .NET'i nasıl yüklerim?**
-- Aspose.PDF'yi projenize eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet kullanıcı arayüzünü kullanabilirsiniz.
+**1. Aspose.PDF for .NET'i nasıl yüklerim?**  
+Aspose.PDF'yi projenize eklemek için .NET CLI, Paket Yöneticisi Konsolu veya NuGet kullanıcı arayüzünü kullanabilirsiniz.
 
-**2. Geçici lisans nedir ve neden buna ihtiyacım olur?**
-- Geçici lisans, Aspose.PDF'nin tüm özelliklerini sınırlı bir süre boyunca değerlendirme sınırlaması olmaksızın test etmenize olanak tanır.
+**2. Geçici lisans nedir ve neden buna ihtiyacım olur?**  
+Geçici lisans, Aspose.PDF'nin tüm özelliklerini sınırlı bir süre boyunca değerlendirme sınırlaması olmaksızın test etmenize olanak tanır.
 
-**3. Tüm ekleri silmek yerine belirli ekleri silebilir miyim?**
-- Evet, mevcut yöntemleri kullanarak `EmbeddedFiles` koleksiyon, belirli dosyaları adına veya kimliğine göre hedefleyebilirsiniz.
+**3. Tüm ekleri silmek yerine belirli ekleri silebilir miyim?**  
+Evet, mevcut yöntemleri kullanarak `EmbeddedFiles` koleksiyon, belirli dosyaları adına veya kimliğine göre hedefleyebilirsiniz.
 
-**4. Büyük PDF'leri yüklerken uygulamam çökerse ne yapmalıyım?**
-- Sisteminizin yeterli belleğe sahip olduğundan emin olun ve büyük belgeleri parçalar halinde işlemeyi veya kaynak kullanımını açıklandığı şekilde optimize etmeyi düşünün.
+**4. Büyük PDF'leri yüklerken uygulamam çökerse ne yapmalıyım?**  
+Sisteminizin yeterli belleğe sahip olduğundan emin olun ve büyük belgeleri parçalar halinde işlemeyi veya kaynak kullanımını açıklandığı şekilde optimize etmeyi düşünün.
 
-**5. Aspose.PDF şifreleme gibi güvenlik özelliklerini nasıl ele alıyor?**
-- Aspose.PDF, düzenleme sırasında belge güvenliğini sağlamak için şifreleme, şifre çözme ve diğer güvenlik özelliklerini destekler.
+**5. Aspose.PDF şifreleme gibi güvenlik özelliklerini nasıl ele alıyor?**  
+Aspose.PDF, düzenleme sırasında belge güvenliğini sağlamak için şifreleme, şifre çözme ve diğer güvenlik özelliklerini destekler.
 
 ## Kaynaklar
 

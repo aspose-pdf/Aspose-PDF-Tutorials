@@ -137,20 +137,21 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een veelzijdige PDF-portfo
 Om de mogelijkheden van Aspose.PDF verder te verkennen, kunt u experimenteren met extra functies zoals metadatabeheer of encryptie. We raden u aan deze oplossing in uw projecten te implementeren!
 
 ## FAQ-sectie
-**V1: Welke bestandsformaten kan ik in een PDF-portfolio opnemen?**
-- U kunt verschillende documenttypen toevoegen, waaronder Excel-spreadsheets, Word-documenten, afbeeldingen en meer.
 
-**V2: Is er een limiet aan het aantal bestanden in een PDF-portfolio?**
-- Er is geen strikte limiet, maar de prestaties kunnen variëren bij zeer grote portefeuilles.
+**V1: Welke bestandsformaten kan ik in een PDF-portfolio opnemen?**  
+U kunt verschillende documenttypen toevoegen, waaronder Excel-spreadsheets, Word-documenten, afbeeldingen en meer.
 
-**V3: Hoe regel ik licenties voor Aspose.PDF?**
-- U kunt beginnen met een gratis proefversie of een licentie kopen voor volledige toegang.
+**V2: Is er een limiet aan het aantal bestanden in een PDF-portfolio?**  
+Er is geen strikte limiet, maar de prestaties kunnen variëren bij zeer grote portefeuilles.
 
-**V4: Kan ik wachtwoordbeveiliging toevoegen aan mijn PDF-portfolio?**
-- Ja, Aspose.PDF ondersteunt het toevoegen van wachtwoorden en het versleutelen van bestanden.
+**V3: Hoe regel ik licenties voor Aspose.PDF?**  
+U kunt beginnen met een gratis proefversie of een licentie kopen voor volledige toegang.
 
-**V5: Wat zijn enkele best practices voor het beheren van grote portefeuilles?**
-- Optimaliseer bestandsgroottes voordat ze worden opgenomen en beheer geheugenbronnen efficiënt tijdens de verwerking.
+**V4: Kan ik wachtwoordbeveiliging toevoegen aan mijn PDF-portfolio?**  
+Ja, Aspose.PDF ondersteunt het toevoegen van wachtwoorden en het versleutelen van bestanden.
+
+**V5: Wat zijn enkele best practices voor het beheren van grote portefeuilles?**  
+Optimaliseer bestandsgroottes voordat ze worden opgenomen en beheer geheugenbronnen efficiënt tijdens de verwerking.
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/pdf/net/)

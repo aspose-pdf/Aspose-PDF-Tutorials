@@ -139,20 +139,20 @@ Prêt à faire passer votre gestion documentaire au niveau supérieur ? Essayez
 
 ## Section FAQ
 
-**Q1 : Puis-je convertir plusieurs fichiers TeX à la fois avec Aspose.PDF ?**
-- : Oui, vous pouvez parcourir un répertoire de fichiers TeX et appliquer le processus de conversion en masse à l’aide de boucles.
+**Q1: Puis-je convertir plusieurs fichiers TeX à la fois avec Aspose.PDF ?**  
+: Oui, vous pouvez parcourir un répertoire de fichiers TeX et appliquer le processus de conversion en masse à l’aide de boucles.
 
-**Q2 : Que se passe-t-il si mon fichier TeX contient des packages LaTeX personnalisés ?**
-- R : Assurez-vous que tous les packages requis sont installés sur votre système. Certaines configurations peuvent nécessiter une configuration supplémentaire. `TeXLoadOptions`.
+**Q2: Que se passe-t-il si mon fichier TeX contient des packages LaTeX personnalisés ?**  
+Assurez-vous que tous les packages requis sont installés sur votre système. Certaines configurations peuvent nécessiter une configuration supplémentaire. `TeXLoadOptions`.
 
-**Q3 : Comment puis-je gérer efficacement les sorties PDF volumineuses ?**
-- A : Utilisez des techniques de gestion de la mémoire dans .NET, telles que la suppression des objets et la gestion correcte des flux.
+**Q3: Comment puis-je gérer efficacement les sorties PDF volumineuses ?**  
+Utilisez des techniques de gestion de la mémoire dans .NET, telles que la suppression des objets et la gestion correcte des flux.
 
-**Q4 : Existe-t-il un support pour différentes versions de fichiers TeX ?**
-- R : Aspose.PDF prend en charge un large éventail de formats TeX. Consultez la documentation pour toute information spécifique à la version.
+**Q4: Existe-t-il un support pour différentes versions de fichiers TeX ?**  
+Aspose.PDF prend en charge un large éventail de formats TeX. Consultez la documentation pour toute information spécifique à la version.
 
-**Q5 : Que dois-je faire si ma conversion échoue ?**
-- A : Examinez les messages d’erreur dans votre bloc de gestion des exceptions pour diagnostiquer des problèmes tels que des chemins incorrects ou des fonctionnalités non prises en charge.
+**Q5: Que dois-je faire si ma conversion échoue ?**  
+Examinez les messages d’erreur dans votre bloc de gestion des exceptions pour diagnostiquer des problèmes tels que des chemins incorrects ou des fonctionnalités non prises en charge.
 
 ## Ressources
 - **Documentation**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

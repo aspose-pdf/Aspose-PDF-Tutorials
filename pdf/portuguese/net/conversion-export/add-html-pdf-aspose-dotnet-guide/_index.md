@@ -173,20 +173,21 @@ Ao dominar essas técnicas, você poderá criar documentos PDF com qualidade pro
 Pronto para aprimorar suas habilidades? Experimente explorar recursos adicionais do Aspose.PDF ou integre essa funcionalidade a projetos maiores.
 
 ## Seção de perguntas frequentes
-**P1: Posso adicionar estilos CSS ao meu conteúdo HTML em PDFs com o Aspose.PDF?**
-- Sim, você pode incluir CSS embutido em seus fragmentos HTML para estilização.
 
-**P2: É possível converter páginas da web inteiras em PDFs usando o Aspose.PDF?**
-- Embora a conversão direta de página para PDF não seja suportada nativamente, você pode extrair e incorporar elementos individuais conforme necessário.
+**Posso adicionar estilos CSS ao meu conteúdo HTML em PDFs com o Aspose.PDF?**  
+Sim, você pode incluir CSS embutido em seus fragmentos HTML para estilização.
 
-**T3: Como lidar com documentos grandes com vários fragmentos de HTML?**
-- Considere processar em pedaços ou otimizar a complexidade dos fragmentos para melhor desempenho.
+**É possível converter páginas da web inteiras em PDFs usando o Aspose.PDF?**  
+Embora a conversão direta de página para PDF não seja suportada nativamente, você pode extrair e incorporar elementos individuais conforme necessário.
 
-**P4: O que devo fazer se meu conteúdo HTML não for renderizado corretamente no PDF?**
-- Valide a compatibilidade do seu HTML e certifique-se de que ele esteja formatado corretamente.
+**Como lidar com documentos grandes com vários fragmentos de HTML?**  
+Considere processar em pedaços ou otimizar a complexidade dos fragmentos para melhor desempenho.
 
-**P5: O Aspose.PDF pode ser usado em um ambiente de nuvem?**
-- Sim, você pode aproveitar a API de nuvem do Aspose para processar PDFs remotamente.
+**O que devo fazer se meu conteúdo HTML não for renderizado corretamente no PDF?**  
+Valide a compatibilidade do seu HTML e certifique-se de que ele esteja formatado corretamente.
+
+**O Aspose.PDF pode ser usado em um ambiente de nuvem?**  
+Sim, você pode aproveitar a API de nuvem do Aspose para processar PDFs remotamente.
 
 ## Recursos
 Para mais exploração e suporte, considere estes recursos:

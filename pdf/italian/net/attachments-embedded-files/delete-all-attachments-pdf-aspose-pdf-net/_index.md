@@ -132,20 +132,20 @@ I prossimi passi potrebbero includere l'esplorazione di altre funzionalità di A
 
 ## Sezione FAQ
 
-**1. Come faccio a installare Aspose.PDF per .NET?**
-- È possibile utilizzare .NET CLI, Package Manager Console o NuGet UI per aggiungere Aspose.PDF al progetto.
+**1. Come faccio a installare Aspose.PDF per .NET?**  
+È possibile utilizzare .NET CLI, Package Manager Console o NuGet UI per aggiungere Aspose.PDF al progetto.
 
-**2. Che cos'è una licenza temporanea e perché ne avrei bisogno?**
-- Una licenza temporanea consente di testare tutte le funzionalità di Aspose.PDF senza limitazioni di valutazione per un periodo di tempo limitato.
+**2. Che cos'è una licenza temporanea e perché ne avrei bisogno?**  
+Una licenza temporanea consente di testare tutte le funzionalità di Aspose.PDF senza limitazioni di valutazione per un periodo di tempo limitato.
 
-**3. Posso eliminare allegati specifici invece di tutti?**
-- Sì, utilizzando metodi disponibili nel `EmbeddedFiles` raccolta, è possibile indirizzare file specifici in base al nome o all'ID.
+**3. Posso eliminare allegati specifici invece di tutti?**  
+Sì, utilizzando metodi disponibili nel `EmbeddedFiles` raccolta, è possibile indirizzare file specifici in base al nome o all'ID.
 
-**4. Cosa devo fare se la mia applicazione si blocca durante il caricamento di PDF di grandi dimensioni?**
-- Assicuratevi che il sistema disponga di memoria adeguata e valutate la possibilità di elaborare documenti di grandi dimensioni in blocchi o di ottimizzare l'utilizzo delle risorse come descritto.
+**4. Cosa devo fare se la mia applicazione si blocca durante il caricamento di PDF di grandi dimensioni?**  
+Assicuratevi che il sistema disponga di memoria adeguata e valutate la possibilità di elaborare documenti di grandi dimensioni in blocchi o di ottimizzare l'utilizzo delle risorse come descritto.
 
-**5. In che modo Aspose.PDF gestisce le funzionalità di sicurezza come la crittografia?**
-- Aspose.PDF supporta la crittografia, la decrittografia e altre funzionalità di sicurezza per garantire la sicurezza dei documenti durante la manipolazione.
+**5. In che modo Aspose.PDF gestisce le funzionalità di sicurezza come la crittografia?**  
+Aspose.PDF supporta la crittografia, la decrittografia e altre funzionalità di sicurezza per garantire la sicurezza dei documenti durante la manipolazione.
 
 ## Risorse
 

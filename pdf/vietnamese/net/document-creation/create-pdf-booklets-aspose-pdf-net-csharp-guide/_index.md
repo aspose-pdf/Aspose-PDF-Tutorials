@@ -149,20 +149,20 @@ Hướng dẫn này hướng dẫn bạn cách tạo một tập sách PDF bằn
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Mục đích sử dụng chính của việc tạo tập sách PDF là gì?**
-- A: Sách nhỏ lý tưởng để trình bày thông tin một cách ngắn gọn, chẳng hạn như chương trình sự kiện hoặc báo cáo.
+**Câu hỏi 1: Mục đích sử dụng chính của việc tạo tập sách PDF là gì?**  
+Sách nhỏ lý tưởng để trình bày thông tin một cách ngắn gọn, chẳng hạn như chương trình sự kiện hoặc báo cáo.
 
-**Câu hỏi 2: Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-- A: Tối ưu hóa bằng cách xử lý theo từng phần và quản lý luồng tệp hiệu quả.
+**Câu hỏi 2: Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Tối ưu hóa bằng cách xử lý theo từng phần và quản lý luồng tệp hiệu quả.
 
-**Câu hỏi 3: Tôi có thể tùy chỉnh bố cục trang nhiều hơn ngoài các trang bên trái/bên phải không?**
-- A: Vâng, hãy khám phá `PdfFileEditor` lớp để có thêm tùy chọn tùy chỉnh.
+**Câu hỏi 3: Tôi có thể tùy chỉnh bố cục trang nhiều hơn ngoài các trang bên trái/bên phải không?**  
+Vâng, hãy khám phá `PdfFileEditor` lớp để có thêm tùy chọn tùy chỉnh.
 
-**Câu hỏi 4: Tôi phải làm gì nếu gặp phải giới hạn khi sử dụng Aspose.PDF?**
-- A: Xác minh thiết lập giấy phép của bạn hoặc yêu cầu hỗ trợ từ diễn đàn Aspose.
+**Câu hỏi 4: Tôi phải làm gì nếu gặp phải giới hạn khi sử dụng Aspose.PDF?**  
+Xác minh thiết lập giấy phép của bạn hoặc yêu cầu hỗ trợ từ diễn đàn Aspose.
 
-**Câu hỏi 5: Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác?**
-- A: Sử dụng API để kết nối với cơ sở dữ liệu, dịch vụ web và nhiều thứ khác để tự động hóa quy trình xử lý tài liệu.
+**Câu hỏi 5: Làm thế nào tôi có thể tích hợp Aspose.PDF với các hệ thống khác?**  
+Sử dụng API để kết nối với cơ sở dữ liệu, dịch vụ web và nhiều thứ khác để tự động hóa quy trình xử lý tài liệu.
 
 ## Tài nguyên
 

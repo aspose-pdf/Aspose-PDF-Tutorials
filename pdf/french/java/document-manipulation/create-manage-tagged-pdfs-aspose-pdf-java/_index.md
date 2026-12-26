@@ -173,20 +173,21 @@ Lorsque vous travaillez avec Aspose.PDF pour Java, tenez compte des éléments s
 Créer des PDF balisés avec Aspose.PDF pour Java est un moyen efficace de garantir l'accessibilité de vos documents numériques. En suivant ce guide, vous avez appris à configurer votre environnement, à créer du contenu structuré et à gérer efficacement les propriétés des documents. Explorez les autres fonctionnalités d'Aspose.PDF pour optimiser vos applications.
 
 ## Section FAQ
-**Q1 : Quels sont les principaux avantages de l’utilisation de PDF balisés ?**
-- Les PDF balisés améliorent l’accessibilité en fournissant une structure aux technologies d’assistance.
 
-**Q2 : Puis-je personnaliser les valeurs d’ID dans les éléments de note ?**
-- Oui, vous pouvez attribuer des identifiants spécifiques lors de la création d'éléments de note pour une meilleure organisation.
+**Q1: Quels sont les principaux avantages de l’utilisation de PDF balisés ?**  
+Les PDF balisés améliorent l’accessibilité en fournissant une structure aux technologies d’assistance.
 
-**Q3 : Comment configurer Aspose.PDF si j'utilise un autre outil de création ?**
-- Se référer à la [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour obtenir des instructions sur divers outils.
+**Q2: Puis-je personnaliser les valeurs d’ID dans les éléments de note ?**  
+Oui, vous pouvez attribuer des identifiants spécifiques lors de la création d'éléments de note pour une meilleure organisation.
 
-**Q4 : Existe-t-il une limite au nombre de balises pouvant être ajoutées à un document PDF ?**
-- Bien qu'il n'y ait pas de limite stricte, gardez les performances à l'esprit lorsque vous ajoutez de nombreux éléments.
+**Q3: Comment configurer Aspose.PDF si j'utilise un autre outil de création ?**  
+Se référer à la [Documentation Aspose](https://reference.aspose.com/pdf/java/) pour obtenir des instructions sur divers outils.
 
-**Q5 : Puis-je utiliser Aspose.PDF pour des applications commerciales ?**
-- Oui, après l'achat d'une licence, vous pouvez intégrer Aspose.PDF dans vos projets commerciaux.
+**Q4: Existe-t-il une limite au nombre de balises pouvant être ajoutées à un document PDF ?**  
+Bien qu'il n'y ait pas de limite stricte, gardez les performances à l'esprit lorsque vous ajoutez de nombreux éléments.
+
+**Q5: Puis-je utiliser Aspose.PDF pour des applications commerciales ?**  
+Oui, après l'achat d'une licence, vous pouvez intégrer Aspose.PDF dans vos projets commerciaux.
 
 ## Ressources
 - [Documentation Aspose.PDF](https://reference.aspose.com/pdf/java/)

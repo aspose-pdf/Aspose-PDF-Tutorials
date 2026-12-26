@@ -148,20 +148,21 @@ You've learned how to add a rotating image watermark to specific pages of a PDF 
 To further explore Aspose.PDF's capabilities, consider experimenting with additional features like text watermarks or multi-page documents.
 
 ## FAQ Section
-**Q1: Can I add watermarks to all pages?**
-- Yes, set `aStamp.Pages` to an array containing all page numbers you wish to watermark.
 
-**Q2: How do I rotate the watermark by a different angle?**
-- Change `aStamp.Rotation` to your desired degree (e.g., 45 for a diagonal effect).
+**Q1: Can I add watermarks to all pages?**  
+Yes, set `aStamp.Pages` to an array containing all page numbers you wish to watermark.
 
-**Q3: Can I use this method in a .NET Core application?**
-- Absolutely, Aspose.PDF supports both .NET Framework and .NET Core environments.
+**Q2: How do I rotate the watermark by a different angle?**  
+Change `aStamp.Rotation` to your desired degree (e.g., 45 for a diagonal effect).
 
-**Q4: What file formats are supported as watermarks?**
-- Bind a common raster image such as a JPEG or PNG file with `BindImage`; test any other format with your own files first.
+**Q3: Can I use this method in a .NET Core application?**  
+Absolutely, Aspose.PDF supports both .NET Framework and .NET Core environments.
 
-**Q5: How do I resolve licensing issues?**
-- Apply for a temporary license or purchase one from Aspose to remove trial limitations.
+**Q4: What file formats are supported as watermarks?**  
+Bind a common raster image such as a JPEG or PNG file with `BindImage`; test any other format with your own files first.
+
+**Q5: How do I resolve licensing issues?**  
+Apply for a temporary license or purchase one from Aspose to remove trial limitations.
 
 ## Resources
 To deepen your understanding, refer to these resources:

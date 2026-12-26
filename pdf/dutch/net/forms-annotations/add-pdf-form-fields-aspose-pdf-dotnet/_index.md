@@ -182,14 +182,14 @@ Deze handleiding biedt een uitgebreide aanpak voor het toevoegen van diverse for
 
 ## FAQ-sectie
 
-**V1: Kan ik Aspose.PDF voor .NET gebruiken in een commerciële toepassing?**
-- Ja, het is geschikt voor commerciële toepassingen. Overweeg een licentie aan te schaffen voor volledige toegang tot de functies.
+**V1: Kan ik Aspose.PDF voor .NET gebruiken in een commerciële toepassing?**  
+Ja, het is geschikt voor commerciële toepassingen. Overweeg een licentie aan te schaffen voor volledige toegang tot de functies.
 
-**V2: Hoe pas ik het uiterlijk van formuliervelden aan?**
-- Pas veldeigenschappen aan, zoals lettergrootte en kleur, met behulp van aanvullende methoden die beschikbaar zijn in de bibliotheek.
+**V2: Hoe pas ik het uiterlijk van formuliervelden aan?**  
+Pas veldeigenschappen aan, zoals lettergrootte en kleur, met behulp van aanvullende methoden die beschikbaar zijn in de bibliotheek.
 
-**V3: Wat is het maximale aantal velden dat aan een PDF kan worden toegevoegd?**
-- De praktische limiet hangt af van de structuur van uw document en de prestaties, maar Aspose.PDF kan meerdere velden efficiënt verwerken.
+**V3: Wat is het maximale aantal velden dat aan een PDF kan worden toegevoegd?**  
+De praktische limiet hangt af van de structuur van uw document en de prestaties, maar Aspose.PDF kan meerdere velden efficiënt verwerken.
 
-**V4: Kan ik programmatisch formuliervelden toevoegen zonder de bestaande inhoud te wijzigen?**
-- Ja, u kunt formuliervelden toevoegen zonder de bestaande inhoud te wijzigen.
+**V4: Kan ik programmatisch formuliervelden toevoegen zonder de bestaande inhoud te wijzigen?**  
+Ja, u kunt formuliervelden toevoegen zonder de bestaande inhoud te wijzigen.

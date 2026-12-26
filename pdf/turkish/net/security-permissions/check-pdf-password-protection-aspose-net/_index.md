@@ -139,20 +139,20 @@ Burada tartışılan çözümü uygulamaya çalışmanızı ve projelerinize nas
 
 ## SSS Bölümü
 
-**S1: Aspose.PDF kullanarak bir PDF'in parola korumalı olup olmadığını nasıl kontrol edebilirim?**
-- Kullanmak `PdfFileInfo` erişmek için `IsEncrypted` Şifreleme durumunu belirten özellik.
+**S1: Aspose.PDF kullanarak bir PDF'in parola korumalı olup olmadığını nasıl kontrol edebilirim?**  
+Kullanmak `PdfFileInfo` erişmek için `IsEncrypted` Şifreleme durumunu belirten özellik.
 
-**S2: Aspose.PDF for .NET kurulumunda karşılaşılan yaygın sorunlar nelerdir?**
-- Paketi doğru bir şekilde yüklediğinizden ve gerekirse lisansınızı ayarladığınızdan emin olun. Hatalar ortaya çıkarsa dosya yollarını ve izinleri kontrol edin.
+**S2: Aspose.PDF for .NET kurulumunda karşılaşılan yaygın sorunlar nelerdir?**  
+Paketi doğru bir şekilde yüklediğinizden ve gerekirse lisansınızı ayarladığınızdan emin olun. Hatalar ortaya çıkarsa dosya yollarını ve izinleri kontrol edin.
 
-**S3: Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**
-- Evet, Aspose Java, C++ ve diğerleri de dahil olmak üzere farklı platformlar için kütüphaneler sunuyor.
+**S3: Aspose.PDF'yi diğer programlama dilleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose Java, C++ ve diğerleri de dahil olmak üzere farklı platformlar için kütüphaneler sunuyor.
 
-**S4: Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**
-- Belleği etkili bir şekilde yönetmek için asenkron işlemleri kullanmayı düşünün ve kaynakların uygun şekilde dağıtıldığından emin olun.
+**S4: Aspose.PDF ile büyük PDF'leri nasıl verimli bir şekilde işleyebilirim?**  
+Belleği etkili bir şekilde yönetmek için asenkron işlemleri kullanmayı düşünün ve kaynakların uygun şekilde dağıtıldığından emin olun.
 
-**S5: Aspose.PDF kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
-- The [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve kod örnekleri için mükemmel bir kaynaktır.
+**S5: Aspose.PDF kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
+The [Aspose Belgeleri](https://reference.aspose.com/pdf/net/) Ayrıntılı kılavuzlar ve kod örnekleri için mükemmel bir kaynaktır.
 
 ## Kaynaklar
 

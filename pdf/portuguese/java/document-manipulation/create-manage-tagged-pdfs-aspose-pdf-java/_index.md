@@ -173,20 +173,21 @@ Ao trabalhar com Aspose.PDF para Java, considere o seguinte:
 Criar PDFs marcados com o Aspose.PDF para Java é uma maneira poderosa de garantir a acessibilidade em seus documentos digitais. Seguindo este guia, você aprendeu a configurar seu ambiente, criar conteúdo estruturado e gerenciar as propriedades do documento com eficiência. Continue explorando outros recursos do Aspose.PDF para aprimorar ainda mais seus aplicativos.
 
 ## Seção de perguntas frequentes
-**P1: Quais são as principais vantagens de usar PDFs marcados?**
-- PDFs marcados melhoram a acessibilidade ao fornecer estrutura para tecnologias assistivas.
 
-**T2: Posso personalizar valores de ID em elementos de nota?**
-- Sim, você pode atribuir IDs específicas ao criar elementos de nota para melhor organização.
+**Quais são as principais vantagens de usar PDFs marcados?**  
+PDFs marcados melhoram a acessibilidade ao fornecer estrutura para tecnologias assistivas.
 
-**P3: Como configuro o Aspose.PDF se estou usando uma ferramenta de compilação diferente?**
-- Consulte o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para obter instruções sobre várias ferramentas.
+**Posso personalizar valores de ID em elementos de nota?**  
+Sim, você pode atribuir IDs específicas ao criar elementos de nota para melhor organização.
 
-**P4: Existe um limite para quantas tags podem ser adicionadas a um documento PDF?**
-- Embora não haja um limite estrito, tenha em mente o desempenho ao adicionar vários elementos.
+**Como configuro o Aspose.PDF se estou usando uma ferramenta de compilação diferente?**  
+Consulte o [Documentação Aspose](https://reference.aspose.com/pdf/java/) para obter instruções sobre várias ferramentas.
 
-**P5: Posso usar o Aspose.PDF para aplicações comerciais?**
-- Sim, após comprar uma licença, você pode integrar o Aspose.PDF aos seus projetos comerciais.
+**Existe um limite para quantas tags podem ser adicionadas a um documento PDF?**  
+Embora não haja um limite estrito, tenha em mente o desempenho ao adicionar vários elementos.
+
+**Posso usar o Aspose.PDF para aplicações comerciais?**  
+Sim, após comprar uma licença, você pode integrar o Aspose.PDF aos seus projetos comerciais.
 
 ## Recursos
 - [Documentação Aspose.PDF](https://reference.aspose.com/pdf/java/)

@@ -182,14 +182,14 @@ Ez az útmutató átfogó megközelítést kínál különféle űrlapmezők hoz
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**
-- Igen, alkalmas kereskedelmi alkalmazásokhoz. Fontolja meg egy licenc megvásárlását a teljes funkcionalitás eléréséhez.
+**1. kérdés: Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**  
+Igen, alkalmas kereskedelmi alkalmazásokhoz. Fontolja meg egy licenc megvásárlását a teljes funkcionalitás eléréséhez.
 
-**2. kérdés: Hogyan szabhatom testre az űrlapmezők megjelenését?**
-- A mezőtulajdonságokat, például a betűméretet és a színt a könyvtárban elérhető további metódusok segítségével szabhatja testre.
+**2. kérdés: Hogyan szabhatom testre az űrlapmezők megjelenését?**  
+A mezőtulajdonságokat, például a betűméretet és a színt a könyvtárban elérhető további metódusok segítségével szabhatja testre.
 
-**3. kérdés: Legfeljebb hány mező adható hozzá egy PDF-hez?**
-- A gyakorlati korlát a dokumentum szerkezetétől és a teljesítménybeli megfontolásoktól függ, de az Aspose.PDF hatékonyan kezel több mezőt.
+**3. kérdés: Legfeljebb hány mező adható hozzá egy PDF-hez?**  
+A gyakorlati korlát a dokumentum szerkezetétől és a teljesítménybeli megfontolásoktól függ, de az Aspose.PDF hatékonyan kezel több mezőt.
 
-**4. kérdés: Hozzáadhatok űrlapmezőket programozottan a meglévő tartalom módosítása nélkül?**
-- Igen, hozzáadhat űrlapmezőket a meglévő tartalom módosítása nélkül.
+**4. kérdés: Hozzáadhatok űrlapmezőket programozottan a meglévő tartalom módosítása nélkül?**  
+Igen, hozzáadhat űrlapmezőket a meglévő tartalom módosítása nélkül.

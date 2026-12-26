@@ -139,20 +139,20 @@ Console.WriteLine($"Is the PDF password protected? {encrypted}");
 
 ## 常见问题解答部分
 
-**问题 1：如何使用 Aspose.PDF 检查 PDF 是否受密码保护？**
-- 使用 `PdfFileInfo` 访问 `IsEncrypted` 指示加密状态的属性。
+**如何使用 Aspose.PDF 检查 PDF 是否受密码保护？**  
+使用 `PdfFileInfo` 访问 `IsEncrypted` 指示加密状态的属性。
 
-**问题 2：设置 Aspose.PDF for .NET 时常见问题有哪些？**
-- 确保您已正确安装软件包，并根据需要设置许可证。如果出现错误，请检查文件路径和权限。
+**设置 Aspose.PDF for .NET 时常见问题有哪些？**  
+确保您已正确安装软件包，并根据需要设置许可证。如果出现错误，请检查文件路径和权限。
 
-**问题3：我可以将 Aspose.PDF 与其他编程语言一起使用吗？**
-- 是的，Aspose 为不同的平台提供库，包括 Java、C++ 和其他平台。
+**我可以将 Aspose.PDF 与其他编程语言一起使用吗？**  
+是的，Aspose 为不同的平台提供库，包括 Java、C++ 和其他平台。
 
-**问题 4：如何使用 Aspose.PDF 高效处理大型 PDF？**
-- 考虑使用异步操作并确保适当的资源处置以有效地管理内存。
+**如何使用 Aspose.PDF 高效处理大型 PDF？**  
+考虑使用异步操作并确保适当的资源处置以有效地管理内存。
 
-**Q5：在哪里可以找到更多 Aspose.PDF 使用示例？**
-- 这 [Aspose 文档](https://reference.aspose.com/pdf/net/) 是详细指南和代码示例的极佳资源。
+**在哪里可以找到更多 Aspose.PDF 使用示例？**  
+这 [Aspose 文档](https://reference.aspose.com/pdf/net/) 是详细指南和代码示例的极佳资源。
 
 ## 资源
 

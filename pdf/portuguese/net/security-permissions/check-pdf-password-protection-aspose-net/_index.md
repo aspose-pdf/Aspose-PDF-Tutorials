@@ -139,20 +139,20 @@ Incentivamos você a tentar implementar a solução discutida aqui e ver como el
 
 ## Seção de perguntas frequentes
 
-**P1: Como posso verificar se um PDF é protegido por senha usando o Aspose.PDF?**
-- Usar `PdfFileInfo` para acessar o `IsEncrypted` propriedade que indica o status da criptografia.
+**Como posso verificar se um PDF é protegido por senha usando o Aspose.PDF?**  
+Usar `PdfFileInfo` para acessar o `IsEncrypted` propriedade que indica o status da criptografia.
 
-**P2: Quais são alguns problemas comuns ao configurar o Aspose.PDF para .NET?**
-- Certifique-se de ter instalado o pacote corretamente e configurado sua licença, se necessário. Verifique os caminhos dos arquivos e as permissões caso ocorram erros.
+**Quais são alguns problemas comuns ao configurar o Aspose.PDF para .NET?**  
+Certifique-se de ter instalado o pacote corretamente e configurado sua licença, se necessário. Verifique os caminhos dos arquivos e as permissões caso ocorram erros.
 
-**P3: Posso usar o Aspose.PDF com outras linguagens de programação?**
-- Sim, o Aspose oferece bibliotecas para diferentes plataformas, incluindo Java, C++ e outras.
+**Posso usar o Aspose.PDF com outras linguagens de programação?**  
+Sim, o Aspose oferece bibliotecas para diferentes plataformas, incluindo Java, C++ e outras.
 
-**T4: Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**
-- Considere usar operações assíncronas e garanta o descarte adequado de recursos para gerenciar a memória de forma eficaz.
+**Como posso lidar com PDFs grandes de forma eficiente com o Aspose.PDF?**  
+Considere usar operações assíncronas e garanta o descarte adequado de recursos para gerenciar a memória de forma eficaz.
 
-**P5: Onde posso encontrar mais exemplos de uso do Aspose.PDF?**
-- O [Documentação Aspose](https://reference.aspose.com/pdf/net/) é um excelente recurso para guias detalhados e exemplos de código.
+**Onde posso encontrar mais exemplos de uso do Aspose.PDF?**  
+O [Documentação Aspose](https://reference.aspose.com/pdf/net/) é um excelente recurso para guias detalhados e exemplos de código.
 
 ## Recursos
 

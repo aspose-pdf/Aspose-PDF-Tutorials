@@ -164,20 +164,20 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai giải pháp 
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể đặt nhiều ngày hết hạn trên một tệp PDF không?**
-- A1: Không, triển khai hiện tại hỗ trợ một ngày hết hạn cho mỗi tài liệu. Bạn sẽ cần logic tùy chỉnh cho các tình huống phức tạp hơn.
+**Câu hỏi 1: Tôi có thể đặt nhiều ngày hết hạn trên một tệp PDF không?**  
+Không, triển khai hiện tại hỗ trợ một ngày hết hạn cho mỗi tài liệu. Bạn sẽ cần logic tùy chỉnh cho các tình huống phức tạp hơn.
 
-**Câu hỏi 2: Làm thế nào để thay đổi thông báo hết hạn trong cảnh báo?**
-- A2: Sửa đổi chuỗi JavaScript trong `JavascriptAction` để tùy chỉnh thông báo cảnh báo.
+**Câu hỏi 2: Làm thế nào để thay đổi thông báo hết hạn trong cảnh báo?**  
+Sửa đổi chuỗi JavaScript trong `JavascriptAction` để tùy chỉnh thông báo cảnh báo.
 
-**Câu hỏi 3: Có thể thiết lập ngày hết hạn dựa trên múi giờ của người dùng không?**
-- A3: Có, nhưng bạn sẽ cần phải điều chỉnh logic JavaScript để tính đến sự khác biệt về múi giờ.
+**Câu hỏi 3: Có thể thiết lập ngày hết hạn dựa trên múi giờ của người dùng không?**  
+Có, nhưng bạn sẽ cần phải điều chỉnh logic JavaScript để tính đến sự khác biệt về múi giờ.
 
-**Câu hỏi 4: Tôi có thể sử dụng Aspose.PDF cho .NET trong môi trường không phải .NET không?**
-- A4: Không, Aspose.PDF được thiết kế riêng cho các ứng dụng .NET. Tuy nhiên, các tính năng tương tự có sẵn trong các thư viện Aspose khác như Java hoặc C++.
+**Câu hỏi 4: Tôi có thể sử dụng Aspose.PDF cho .NET trong môi trường không phải .NET không?**  
+Không, Aspose.PDF được thiết kế riêng cho các ứng dụng .NET. Tuy nhiên, các tính năng tương tự có sẵn trong các thư viện Aspose khác như Java hoặc C++.
 
-**Câu hỏi 5: Nếu trình xem PDF không hỗ trợ JavaScript thì sao?**
-- A5: Tính năng hết hạn có thể không hoạt động như mong đợi. Đảm bảo người dùng đã cài đặt trình xem PDF tương thích.
+**Câu hỏi 5: Nếu trình xem PDF không hỗ trợ JavaScript thì sao?**  
+Tính năng hết hạn có thể không hoạt động như mong đợi. Đảm bảo người dùng đã cài đặt trình xem PDF tương thích.
 
 ## Tài nguyên
 

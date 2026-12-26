@@ -156,20 +156,20 @@ Si vous avez des questions ou avez besoin d'une assistance supplémentaire, n'h�
 
 ## Section FAQ
 
-**Q1 : Qu'est-ce qu'Aspose.PDF pour .NET ?**
-- R : C'est une bibliothèque robuste pour créer et manipuler des fichiers PDF dans les applications .NET.
+**Q1: Qu'est-ce qu'Aspose.PDF pour .NET ?**  
+C'est une bibliothèque robuste pour créer et manipuler des fichiers PDF dans les applications .NET.
 
-**Q2 : Puis-je concaténer plus de deux PDF à la fois ?**
-- A : Oui, le `Concatenate` la méthode prend en charge la fusion de plusieurs documents PDF en un seul fichier.
+**Q2: Puis-je concaténer plus de deux PDF à la fois ?**  
+Oui, le `Concatenate` la méthode prend en charge la fusion de plusieurs documents PDF en un seul fichier.
 
-**Q3 : Comment gérer les fichiers PDF corrompus lors de la concaténation ?**
-- A : Utiliser `PdfFileEditor.ConcatenateCorruptedFileAction` pour spécifier comment vous souhaitez traiter les fichiers corrompus : ignorez-les ou abandonnez le processus.
+**Q3: Comment gérer les fichiers PDF corrompus lors de la concaténation ?**  
+Utiliser `PdfFileEditor.ConcatenateCorruptedFileAction` pour spécifier comment vous souhaitez traiter les fichiers corrompus : ignorez-les ou abandonnez le processus.
 
-**Q4 : Existe-t-il des limites quant à la taille des fichiers PDF que je peux concaténer ?**
-- R : Bien qu'Aspose.PDF gère efficacement les documents volumineux, ses performances peuvent varier en fonction des ressources système. Il est conseillé de tester votre cas d'utilisation spécifique.
+**Q4: Existe-t-il des limites quant à la taille des fichiers PDF que je peux concaténer ?**  
+Bien qu'Aspose.PDF gère efficacement les documents volumineux, ses performances peuvent varier en fonction des ressources système. Il est conseillé de tester votre cas d'utilisation spécifique.
 
-**Q5 : Puis-je utiliser Aspose.PDF à des fins commerciales ?**
-- R : Oui, mais vous devez acheter une licence pour une utilisation à long terme au-delà de la période d’essai.
+**Q5: Puis-je utiliser Aspose.PDF à des fins commerciales ?**  
+Oui, mais vous devez acheter une licence pour une utilisation à long terme au-delà de la période d’essai.
 
 ## Ressources
 Explorez ces ressources pour en savoir plus sur Aspose.PDF :

@@ -180,20 +180,20 @@ Siap untuk meningkatkan solusi manajemen dokumen Anda? Cobalah dan lihat perbeda
 
 ## Bagian FAQ
 
-**Q1: Apa keuntungan menerapkan lisensi Aspose.PDF?**
-- Versi berlisensi menghilangkan tanda air dan batasan, memungkinkan akses fitur lengkap.
+**Q1: Apa keuntungan menerapkan lisensi Aspose.PDF?**  
+Versi berlisensi menghilangkan tanda air dan batasan, memungkinkan akses fitur lengkap.
 
-**Q2: Bagaimana cara menyesuaikan CSS selama konversi PDF ke HTML?**
-- Menggunakan `HtmlSaveOptions` dengan strategi khusus untuk pembuatan dan penyimpanan URL CSS.
+**Q2: Bagaimana cara menyesuaikan CSS selama konversi PDF ke HTML?**  
+Menggunakan `HtmlSaveOptions` dengan strategi khusus untuk pembuatan dan penyimpanan URL CSS.
 
-**Q3: Dapatkah Aspose.PDF menangani dokumen besar secara efisien?**
-- Ya, tetapi kinerja dapat dioptimalkan dengan mengelola memori dan sumber daya secara efektif.
+**Q3: Dapatkah Aspose.PDF menangani dokumen besar secara efisien?**  
+Ya, tetapi kinerja dapat dioptimalkan dengan mengelola memori dan sumber daya secara efektif.
 
-**Q4: Apakah mungkin untuk mengintegrasikan Aspose.PDF dengan sistem perangkat lunak lain?**
-- Tentu saja. Aspose.PDF menawarkan integrasi API untuk konektivitas yang lancar dengan berbagai platform.
+**Q4: Apakah mungkin untuk mengintegrasikan Aspose.PDF dengan sistem perangkat lunak lain?**  
+Tentu saja. Aspose.PDF menawarkan integrasi API untuk konektivitas yang lancar dengan berbagai platform.
 
-**Q5: Dukungan apa yang tersedia jika saya mengalami masalah?**
-- Akses forum Aspose, dokumentasi, atau saluran dukungan pelanggan untuk mendapatkan bantuan.
+**Q5: Dukungan apa yang tersedia jika saya mengalami masalah?**  
+Akses forum Aspose, dokumentasi, atau saluran dukungan pelanggan untuk mendapatkan bantuan.
 
 ## Sumber daya
 

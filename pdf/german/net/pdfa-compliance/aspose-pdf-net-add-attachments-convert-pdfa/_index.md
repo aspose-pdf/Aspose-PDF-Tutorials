@@ -149,20 +149,20 @@ Bereit, Ihre Fähigkeiten zu erweitern? Versuchen Sie, diese Lösungen in einem 
 
 ## FAQ-Bereich
 
-**F1: Was ist PDF/A und warum sollte ich es verwenden?**
-- **A**: PDF/A ist eine ISO-standardisierte Version von PDF, die speziell für die digitale Archivierung entwickelt wurde. Sie gewährleistet die zukünftige zuverlässige Reproduktion von Dokumenten.
+**F1: Was ist PDF/A und warum sollte ich es verwenden?**  
+**A**: PDF/A ist eine ISO-standardisierte Version von PDF, die speziell für die digitale Archivierung entwickelt wurde. Sie gewährleistet die zukünftige zuverlässige Reproduktion von Dokumenten.
 
-**F2: Kann ich mit Aspose.PDF einem einzelnen PDF-Dokument mehrere Anhänge hinzufügen?**
-- **A**: Ja, Sie können mehrere Anhänge hinzufügen, indem Sie mehrere `FileSpecification` Objekte und fügen Sie sie sequenziell hinzu.
+**F2: Kann ich mit Aspose.PDF einem einzelnen PDF-Dokument mehrere Anhänge hinzufügen?**  
+**A**: Ja, Sie können mehrere Anhänge hinzufügen, indem Sie mehrere `FileSpecification` Objekte und fügen Sie sie sequenziell hinzu.
 
-**F3: Was soll ich tun, wenn die Konvertierung in PDF/A fehlschlägt?**
-- **A**: Überprüfen Sie die während des Konvertierungsvorgangs angegebene Protokolldatei auf detaillierte Fehlermeldungen, die bei der Diagnose von Problemen helfen können.
+**F3: Was soll ich tun, wenn die Konvertierung in PDF/A fehlschlägt?**  
+**A**: Überprüfen Sie die während des Konvertierungsvorgangs angegebene Protokolldatei auf detaillierte Fehlermeldungen, die bei der Diagnose von Problemen helfen können.
 
-**F4: Ist Aspose.PDF .NET für die Verarbeitung umfangreicher Dokumente geeignet?**
-- **A**: Ja, es ist für die effiziente Verarbeitung umfangreicher Stapelverarbeitungen ausgelegt. Bei hohen Datenvolumen sollten Sie jedoch Techniken zur Leistungsoptimierung in Betracht ziehen.
+**F4: Ist Aspose.PDF .NET für die Verarbeitung umfangreicher Dokumente geeignet?**  
+**A**: Ja, es ist für die effiziente Verarbeitung umfangreicher Stapelverarbeitungen ausgelegt. Bei hohen Datenvolumen sollten Sie jedoch Techniken zur Leistungsoptimierung in Betracht ziehen.
 
-**F5: Wie verwalte ich Lizenzen mit Aspose.PDF .NET?**
-- **A**: Besorgen Sie sich eine Lizenzdatei von der Aspose-Website und wenden Sie diese in Ihrer Anwendung an. `License` Klasse bereitgestellt von Aspose.PDF.
+**F5: Wie verwalte ich Lizenzen mit Aspose.PDF .NET?**  
+**A**: Besorgen Sie sich eine Lizenzdatei von der Aspose-Website und wenden Sie diese in Ihrer Anwendung an. `License` Klasse bereitgestellt von Aspose.PDF.
 
 ## Ressourcen
 

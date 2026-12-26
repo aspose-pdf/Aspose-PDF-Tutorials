@@ -174,20 +174,20 @@ Door deze handleiding te volgen, hebt u geleerd hoe u tekststempels aan PDF's ku
 
 ## FAQ-sectie
 
-**1. Hoe voeg ik een tekststempel toe aan meerdere pagina's?**
-- Stel de `Pages` eigendom van de `Stamp` object toe aan een matrix met alle gewenste paginanummers.
+**1. Hoe voeg ik een tekststempel toe aan meerdere pagina's?**  
+Stel de `Pages` eigendom van de `Stamp` object toe aan een matrix met alle gewenste paginanummers.
 
-**2. Kan ik de lettergrootte van mijn tekststempel wijzigen?**
-- Ja, pas de laatste parameter aan in de `FormattedText` constructor om de lettergrootte te wijzigen.
+**2. Kan ik de lettergrootte van mijn tekststempel wijzigen?**  
+Ja, pas de laatste parameter aan in de `FormattedText` constructor om de lettergrootte te wijzigen.
 
-**3. Wat moet ik doen als mijn tekststempel niet correct wordt weergegeven?**
-- Controleer op problemen met positioneringscoördinaten of zichtbaarheidsinstellingen zoals `IsBackground`.
+**3. Wat moet ik doen als mijn tekststempel niet correct wordt weergegeven?**  
+Controleer op problemen met positioneringscoördinaten of zichtbaarheidsinstellingen zoals `IsBackground`.
 
-**4. Hoe zorg ik ervoor dat mijn gestempelde PDF-bestand een hoge kwaliteit behoudt?**
-- Gebruik afbeeldingen met een hoge resolutie en duidelijke lettertypen voor uw stempels om de kwaliteit van uw documenten te behouden.
+**4. Hoe zorg ik ervoor dat mijn gestempelde PDF-bestand een hoge kwaliteit behoudt?**  
+Gebruik afbeeldingen met een hoge resolutie en duidelijke lettertypen voor uw stempels om de kwaliteit van uw documenten te behouden.
 
-**5. Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik de PDF opsla?**
-- Aspose.PDF ondersteunt geen directe voorbeelden, maar u kunt tussenstappen opslaan ter beoordeling.
+**5. Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik de PDF opsla?**  
+Aspose.PDF ondersteunt geen directe voorbeelden, maar u kunt tussenstappen opslaan ter beoordeling.
 
 ## Bronnen
 

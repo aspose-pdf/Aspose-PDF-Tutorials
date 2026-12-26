@@ -143,20 +143,21 @@ Anda kini telah menguasai seni mengoptimalkan file PDF menggunakan FlateDecode C
 Siap untuk mencobanya? Mulailah menerapkan pengoptimalan ini dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-**Q1: Apa itu kompresi FlateDecode, dan mengapa menggunakannya dengan PDF?**
-- Kompresi FlateDecode adalah metode kompresi data lossless yang digunakan untuk mengurangi ukuran gambar dalam dokumen PDF tanpa kehilangan kualitas. Metode ini ideal untuk mengoptimalkan ukuran file sambil mempertahankan ketepatan gambar.
 
-**Q2: Dapatkah saya menggunakan Aspose.PDF di macOS atau Linux?**
-- Ya, Aspose.PDF untuk .NET dapat digunakan pada platform apa pun yang mendukung .NET Core, termasuk macOS dan Linux.
+**Q1: Apa itu kompresi FlateDecode, dan mengapa menggunakannya dengan PDF?**  
+Kompresi FlateDecode adalah metode kompresi data lossless yang digunakan untuk mengurangi ukuran gambar dalam dokumen PDF tanpa kehilangan kualitas. Metode ini ideal untuk mengoptimalkan ukuran file sambil mempertahankan ketepatan gambar.
 
-**Q3: Bagaimana cara memecahkan masalah kesalahan pengoptimalan PDF di Aspose.PDF?**
-- Pastikan versi Aspose.PDF Anda adalah 18.12 atau lebih tinggi. Periksa jalur file dan izin akses, serta tinjau log untuk pesan kesalahan terperinci.
+**Q2: Dapatkah saya menggunakan Aspose.PDF di macOS atau Linux?**  
+Ya, Aspose.PDF untuk .NET dapat digunakan pada platform apa pun yang mendukung .NET Core, termasuk macOS dan Linux.
 
-**Q4: Apa keuntungan menggunakan kompresi FlateDecode dibandingkan metode lain?**
-- FlateDecode menawarkan keseimbangan yang baik antara rasio kompresi dan kualitas gambar, membuatnya cocok untuk gambar beresolusi tinggi di mana pelestarian kualitas sangat penting.
+**Q3: Bagaimana cara memecahkan masalah kesalahan pengoptimalan PDF di Aspose.PDF?**  
+Pastikan versi Aspose.PDF Anda adalah 18.12 atau lebih tinggi. Periksa jalur file dan izin akses, serta tinjau log untuk pesan kesalahan terperinci.
 
-**Q5: Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.PDF?**
-- Ya, Aspose menyediakan [dukungan komprehensif](https://forum.aspose.com/c/pdf/10) melalui forum mereka, menawarkan bantuan pada berbagai topik terkait manipulasi PDF.
+**Q4: Apa keuntungan menggunakan kompresi FlateDecode dibandingkan metode lain?**  
+FlateDecode menawarkan keseimbangan yang baik antara rasio kompresi dan kualitas gambar, membuatnya cocok untuk gambar beresolusi tinggi di mana pelestarian kualitas sangat penting.
+
+**Q5: Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.PDF?**  
+Ya, Aspose menyediakan [dukungan komprehensif](https://forum.aspose.com/c/pdf/10) melalui forum mereka, menawarkan bantuan pada berbagai topik terkait manipulasi PDF.
 
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut, kunjungi sumber daya berikut:

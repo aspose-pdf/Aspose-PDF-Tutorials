@@ -122,20 +122,21 @@ Teraz wiesz, jak wyodrębnić określone strony z pliku PDF za pomocą Aspose.PD
 Jako kolejne kroki rozważ zbadanie innych funkcji Aspose.PDF lub zintegrowanie tej funkcjonalności z większymi projektami. Dlaczego nie spróbować zaimplementować jej w jednej z bieżących aplikacji?
 
 ## Sekcja FAQ
-**P1: Jak mogę wydajnie obsługiwać wyodrębnianie wielostronicowych plików PDF?**
-- Użyj przetwarzania wsadowego, aby wyodrębnić wiele stron na raz.
 
-**P2: Czy mogę używać Aspose.PDF z platformą .NET Core?**
-- Tak, Aspose.PDF jest zgodny z projektami .NET Core.
+**P1: Jak mogę wydajnie obsługiwać wyodrębnianie wielostronicowych plików PDF?**  
+Użyj przetwarzania wsadowego, aby wyodrębnić wiele stron na raz.
 
-**P3: Jakie są najczęstsze błędy występujące przy wyodrębnianiu stron i jak można je rozwiązać?**
-- Typowe problemy obejmują nieprawidłowe ścieżki plików lub niewystarczające uprawnienia. Sprawdź dwukrotnie swoją konfigurację, aby je rozwiązać.
+**P2: Czy mogę używać Aspose.PDF z platformą .NET Core?**  
+Tak, Aspose.PDF jest zgodny z projektami .NET Core.
 
-**P4: Czy możliwe jest wyodrębnienie stron, które nie sąsiadują ze sobą?**
-- Tak, podaj dokładne numery stron w tablicy, którą chcesz wyodrębnić.
+**P3: Jakie są najczęstsze błędy występujące przy wyodrębnianiu stron i jak można je rozwiązać?**  
+Typowe problemy obejmują nieprawidłowe ścieżki plików lub niewystarczające uprawnienia. Sprawdź dwukrotnie swoją konfigurację, aby je rozwiązać.
 
-**P5: Jak mogę mieć pewność, że moja aplikacja pozostanie responsywna podczas wykonywania dużych operacji na plikach PDF?**
-- Wdróż przetwarzanie asynchroniczne lub wykorzystaj zadania działające w tle w przypadku intensywnych operacji.
+**P4: Czy możliwe jest wyodrębnienie stron, które nie sąsiadują ze sobą?**  
+Tak, podaj dokładne numery stron w tablicy, którą chcesz wyodrębnić.
+
+**P5: Jak mogę mieć pewność, że moja aplikacja pozostanie responsywna podczas wykonywania dużych operacji na plikach PDF?**  
+Wdróż przetwarzanie asynchroniczne lub wykorzystaj zadania działające w tle w przypadku intensywnych operacji.
 
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:

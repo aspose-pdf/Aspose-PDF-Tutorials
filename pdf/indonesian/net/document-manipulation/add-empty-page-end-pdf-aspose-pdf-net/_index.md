@@ -102,16 +102,22 @@ Anda telah berhasil mempelajari cara menambahkan halaman kosong di akhir dokumen
 Saat Anda semakin terbiasa dengan Aspose.PDF, pertimbangkan untuk menjelajahi fungsi tambahan seperti menggabungkan dokumen atau mengekstrak teks. Perjalanan Anda ke dunia penanganan PDF secara terprogram baru saja dimulai!
 Siap untuk mempraktikkan apa yang telah Anda pelajari? Mulailah bereksperimen dengan Aspose.PDF dalam proyek Anda hari ini dan temukan kemungkinan baru untuk mengelola alur kerja dokumen.
 ## Bagian FAQ
-**Q1: Dapatkah saya menambahkan beberapa halaman kosong sekaligus menggunakan Aspose.PDF?**
-- Ya, dengan menelepon `Pages.Add()` metode beberapa kali sebelum menyimpan dokumen.
-**Q2: Apakah menambahkan halaman kosong memengaruhi metadata PDF?**
-- Tidak, ini hanya mengubah jumlah halaman dan tata letak tanpa mengubah metadata yang ada.
-**Q3: Bagaimana cara menangani pengecualian saat menyimpan berkas PDF?**
-- Bungkus operasi penyimpanan Anda dalam blok try-catch untuk menangani potensi apa pun `IOException` atau pengecualian terkait lainnya.
-**Q4: Dapatkah Aspose.PDF digunakan untuk aplikasi .NET Framework dan .NET Core?**
-- Ya, ini kompatibel dengan beberapa versi .NET, termasuk .NET Core dan Framework.
-**Q5: Apa persyaratan sistem untuk menggunakan Aspose.PDF?**
-- Pastikan Anda telah memasang versi .NET yang kompatibel. Pustaka ini mendukung berbagai platform seperti Windows, Linux, dan macOS.
+
+**Q1: Dapatkah saya menambahkan beberapa halaman kosong sekaligus menggunakan Aspose.PDF?**  
+Ya, dengan menelepon `Pages.Add()` metode beberapa kali sebelum menyimpan dokumen.
+
+**Q2: Apakah menambahkan halaman kosong memengaruhi metadata PDF?**  
+Tidak, ini hanya mengubah jumlah halaman dan tata letak tanpa mengubah metadata yang ada.
+
+**Q3: Bagaimana cara menangani pengecualian saat menyimpan berkas PDF?**  
+Bungkus operasi penyimpanan Anda dalam blok try-catch untuk menangani potensi apa pun `IOException` atau pengecualian terkait lainnya.
+
+**Q4: Dapatkah Aspose.PDF digunakan untuk aplikasi .NET Framework dan .NET Core?**  
+Ya, ini kompatibel dengan beberapa versi .NET, termasuk .NET Core dan Framework.
+
+**Q5: Apa persyaratan sistem untuk menggunakan Aspose.PDF?**  
+Pastikan Anda telah memasang versi .NET yang kompatibel. Pustaka ini mendukung berbagai platform seperti Windows, Linux, dan macOS.
+
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut:
 - **Dokumentasi:** [Dokumentasi Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

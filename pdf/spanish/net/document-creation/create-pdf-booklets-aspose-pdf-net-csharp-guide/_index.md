@@ -149,20 +149,20 @@ Esta guía le ha guiado en la creación de un folleto PDF con Aspose.PDF para .N
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cuál es el caso de uso principal para la creación de folletos en PDF?**
-- R: Los folletos son ideales para presentar información de forma compacta, como programas de eventos o informes.
+**¿Cuál es el caso de uso principal para la creación de folletos en PDF?**  
+Los folletos son ideales para presentar información de forma compacta, como programas de eventos o informes.
 
-**P2: ¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**
-- A: Optimice procesando en fragmentos y administrando flujos de archivos de manera efectiva.
+**¿Cómo puedo manejar archivos PDF grandes de manera eficiente con Aspose.PDF?**  
+Optimice procesando en fragmentos y administrando flujos de archivos de manera efectiva.
 
-**P3: ¿Puedo personalizar el diseño de la página más allá de las páginas izquierda/derecha?**
-- A: Sí, explorar el `PdfFileEditor` clase para opciones de personalización adicionales.
+**¿Puedo personalizar el diseño de la página más allá de las páginas izquierda/derecha?**  
+Sí, explorar el `PdfFileEditor` clase para opciones de personalización adicionales.
 
-**P4: ¿Qué debo hacer si encuentro una limitación con Aspose.PDF?**
-- A: Verifique la configuración de su licencia o solicite ayuda en los foros de Aspose.
+**¿Qué debo hacer si encuentro una limitación con Aspose.PDF?**  
+Verifique la configuración de su licencia o solicite ayuda en los foros de Aspose.
 
-**Q5: ¿Cómo puedo integrar Aspose.PDF con otros sistemas?**
-- A: Utilice sus API para conectarse con bases de datos, servicios web y más para flujos de trabajo de documentos automatizados.
+**¿Cómo puedo integrar Aspose.PDF con otros sistemas?**  
+Utilice sus API para conectarse con bases de datos, servicios web y más para flujos de trabajo de documentos automatizados.
 
 ## Recursos
 

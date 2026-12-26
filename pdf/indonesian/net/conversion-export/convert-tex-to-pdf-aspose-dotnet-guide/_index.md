@@ -139,20 +139,20 @@ Siap membawa pengelolaan dokumen Anda ke tingkat berikutnya? Cobalah terapkan so
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya mengonversi beberapa file TeX sekaligus dengan Aspose.PDF?**
-- A: Ya, Anda dapat mengulangi direktori file TeX dan menerapkan proses konversi secara massal menggunakan loop.
+**Q1: Dapatkah saya mengonversi beberapa file TeX sekaligus dengan Aspose.PDF?**  
+Ya, Anda dapat mengulangi direktori file TeX dan menerapkan proses konversi secara massal menggunakan loop.
 
-**Q2: Bagaimana jika berkas TeX saya memiliki paket LaTeX khusus?**
-- A: Pastikan semua paket yang diperlukan telah terinstal di sistem Anda. Beberapa konfigurasi mungkin memerlukan pengaturan tambahan dalam `TeXLoadOptions`.
+**Q2: Bagaimana jika berkas TeX saya memiliki paket LaTeX khusus?**  
+Pastikan semua paket yang diperlukan telah terinstal di sistem Anda. Beberapa konfigurasi mungkin memerlukan pengaturan tambahan dalam `TeXLoadOptions`.
 
-**Q3: Bagaimana saya dapat menangani keluaran PDF besar secara efisien?**
-- A: Memanfaatkan teknik manajemen memori dalam .NET, seperti membuang objek dan menangani aliran dengan benar.
+**Q3: Bagaimana saya dapat menangani keluaran PDF besar secara efisien?**  
+Memanfaatkan teknik manajemen memori dalam .NET, seperti membuang objek dan menangani aliran dengan benar.
 
-**Q4: Apakah ada dukungan untuk versi file TeX yang berbeda?**
-- J: Aspose.PDF mendukung berbagai format TeX. Periksa dokumentasi untuk mengetahui pertimbangan versi tertentu.
+**Q4: Apakah ada dukungan untuk versi file TeX yang berbeda?**  
+Aspose.PDF mendukung berbagai format TeX. Periksa dokumentasi untuk mengetahui pertimbangan versi tertentu.
 
-**Q5: Apa yang harus saya lakukan jika konversi saya gagal?**
-- A: Tinjau pesan kesalahan di blok penanganan pengecualian Anda untuk mendiagnosis masalah seperti jalur yang salah atau fitur yang tidak didukung.
+**Q5: Apa yang harus saya lakukan jika konversi saya gagal?**  
+Tinjau pesan kesalahan di blok penanganan pengecualian Anda untuk mendiagnosis masalah seperti jalur yang salah atau fitur yang tidak didukung.
 
 ## Sumber daya
 - **Dokumentasi**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

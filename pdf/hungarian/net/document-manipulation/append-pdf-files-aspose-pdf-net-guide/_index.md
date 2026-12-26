@@ -117,20 +117,21 @@ Ebben az útmutatóban megtanultad, hogyan állíthatod be a környezetedet az A
 Készen állsz kipróbálni ennek a megoldásnak a megvalósítását a projektjeidben? Látogass el ide: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) további információkért és támogatásért a közösségtől a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/pdf/10).
 
 ## GYIK szekció
-**1. Hozzáfűzhetek PDF fájlokat az Aspose.PDF használata nélkül?**
-- Igen, de összetettebb kódot igényel a fájlszerkezetek manuális kezelése.
 
-**2. Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**
-- Fontolja meg a darabokban történő feldolgozást és a memóriahasználat optimalizálását a nem használt objektumok azonnali megsemmisítésével.
+**1. Hozzáfűzhetek PDF fájlokat az Aspose.PDF használata nélkül?**  
+Igen, de összetettebb kódot igényel a fájlszerkezetek manuális kezelése.
 
-**3. Mennyibe kerül az Aspose.PDF licencelése?**
-- A licencelési lehetőségek eltérőek; ellenőrizze [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
+**2. Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Fontolja meg a darabokban történő feldolgozást és a memóriahasználat optimalizálását a nem használt objektumok azonnali megsemmisítésével.
 
-**4. Van-e korlátozás arra vonatkozóan, hogy egyszerre hány PDF-fájlhoz fűzhetek hozzá egy dokumentumot?**
-- Az Aspose.PDF hatékonyan kezel több fájlt, de a teljesítmény függhet a rendszer erőforrásaitól.
+**3. Mennyibe kerül az Aspose.PDF licencelése?**  
+A licencelési lehetőségek eltérőek; ellenőrizze [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
 
-**5. Az Aspose.PDF szerkeszthet más dokumentumtípusokat is a PDF-en kívül?**
-- Igen, támogatja a különféle formátumokat, például a DOCX-et és az XLSX-et; további részletekért tekintse meg a dokumentációt.
+**4. Van-e korlátozás arra vonatkozóan, hogy egyszerre hány PDF-fájlhoz fűzhetek hozzá egy dokumentumot?**  
+Az Aspose.PDF hatékonyan kezel több fájlt, de a teljesítmény függhet a rendszer erőforrásaitól.
+
+**5. Az Aspose.PDF szerkeszthet más dokumentumtípusokat is a PDF-en kívül?**  
+Igen, támogatja a különféle formátumokat, például a DOCX-et és az XLSX-et; további részletekért tekintse meg a dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

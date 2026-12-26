@@ -164,20 +164,21 @@ Los encabezados personalizados en archivos PDF se pueden aplicar en diversas ind
 Ya dominas el arte de añadir encabezados a tus documentos PDF con Aspose.PDF para Java. Con estas técnicas, puedes mejorar la presentación de tus documentos, mejorar su legibilidad y darles un toque profesional. Continúa explorando otras funciones de Aspose.PDF para optimizar aún más tus capacidades de gestión de PDF.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo instalo Aspose.PDF en mi sistema?**
-- A1: Siga las instrucciones de configuración de Maven o Gradle como se describe en esta guía.
 
-**P2: ¿Puedo personalizar estilos de fuente más allá de lo que se muestra aquí?**
-- A2: Sí, puede utilizar cualquier fuente TrueType disponible en su sistema con `FontRepository`.
+**¿Cómo instalo Aspose.PDF en mi sistema?**  
+Siga las instrucciones de configuración de Maven o Gradle como se describe en esta guía.
 
-**P3: ¿Qué pasa si mis encabezados se superponen al contenido de la página?**
-- A3: Ajuste los factores de alineación y escala para garantizar que los encabezados se ajusten bien al diseño de su documento.
+**¿Puedo personalizar estilos de fuente más allá de lo que se muestra aquí?**  
+Sí, puede utilizar cualquier fuente TrueType disponible en su sistema con `FontRepository`.
 
-**Q4: ¿Es posible rotar el texto en otras direcciones?**
-- A4: Por supuesto, utilice diferentes valores de ángulo en `setRotateAngle()` para varios efectos de rotación.
+**¿Qué pasa si mis encabezados se superponen al contenido de la página?**  
+Ajuste los factores de alineación y escala para garantizar que los encabezados se ajusten bien al diseño de su documento.
 
-**Q5: ¿Cómo puedo manejar errores durante el procesamiento de PDF?**
-- A5: Implemente bloques try-catch alrededor de su código para administrar con elegancia las excepciones y registrar problemas según sea necesario.
+**¿Es posible rotar el texto en otras direcciones?**  
+Por supuesto, utilice diferentes valores de ángulo en `setRotateAngle()` para varios efectos de rotación.
+
+**¿Cómo puedo manejar errores durante el procesamiento de PDF?**  
+Implemente bloques try-catch alrededor de su código para administrar con elegancia las excepciones y registrar problemas según sea necesario.
 
 ## Recursos
 - **Documentación**: Explorar [Documentación de Java Aspose.PDF](https://reference.aspose.com/pdf/java/) para obtener información más detallada.

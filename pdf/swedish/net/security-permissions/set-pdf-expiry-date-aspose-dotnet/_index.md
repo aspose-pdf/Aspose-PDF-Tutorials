@@ -164,20 +164,20 @@ Redo att testa det? Börja implementera lösningen idag!
 
 ## FAQ-sektion
 
-**F1: Kan jag ange flera utgångsdatum på en och samma PDF?**
-- A1: Nej, den nuvarande implementeringen stöder ett utgångsdatum per dokument. Du skulle behöva anpassad logik för mer komplexa scenarier.
+**F1: Kan jag ange flera utgångsdatum på en och samma PDF?**  
+Nej, den nuvarande implementeringen stöder ett utgångsdatum per dokument. Du skulle behöva anpassad logik för mer komplexa scenarier.
 
-**F2: Hur ändrar jag utgångsmeddelandet i aviseringen?**
-- A2: Ändra JavaScript-strängen inom `JavascriptAction` för att anpassa varningsmeddelandet.
+**F2: Hur ändrar jag utgångsmeddelandet i aviseringen?**  
+Ändra JavaScript-strängen inom `JavascriptAction` för att anpassa varningsmeddelandet.
 
-**F3: Är det möjligt att ställa in ett utgångsdatum baserat på en användares tidszon?**
-- A3: Ja, men du måste justera JavaScript-logiken för att ta hänsyn till skillnader i tidszoner.
+**F3: Är det möjligt att ställa in ett utgångsdatum baserat på en användares tidszon?**  
+Ja, men du måste justera JavaScript-logiken för att ta hänsyn till skillnader i tidszoner.
 
-**F4: Kan jag använda Aspose.PDF för .NET i miljöer som inte är .NET?**
-- A4: Nej, Aspose.PDF är specifikt utformat för .NET-applikationer. Liknande funktioner finns dock tillgängliga i andra Aspose-bibliotek som Java eller C++.
+**F4: Kan jag använda Aspose.PDF för .NET i miljöer som inte är .NET?**  
+Nej, Aspose.PDF är specifikt utformat för .NET-applikationer. Liknande funktioner finns dock tillgängliga i andra Aspose-bibliotek som Java eller C++.
 
-**F5: Vad händer om PDF-läsaren inte stöder JavaScript?**
-- A5: Utgångsfunktionen kanske inte fungerar som förväntat. Se till att användarna har kompatibla PDF-läsare installerade.
+**F5: Vad händer om PDF-läsaren inte stöder JavaScript?**  
+Utgångsfunktionen kanske inte fungerar som förväntat. Se till att användarna har kompatibla PDF-läsare installerade.
 
 ## Resurser
 

@@ -180,20 +180,20 @@ Belge yönetim çözümlerinizi geliştirmeye hazır mısınız? Deneyin ve fark
 
 ## SSS Bölümü
 
-**S1: Aspose.PDF lisansını uygulamanın faydası nedir?**
-- Lisanslı sürüm filigranları ve sınırlamaları kaldırarak tüm özelliklere erişime olanak tanır.
+**S1: Aspose.PDF lisansını uygulamanın faydası nedir?**  
+Lisanslı sürüm filigranları ve sınırlamaları kaldırarak tüm özelliklere erişime olanak tanır.
 
-**S2: PDF'i HTML'e dönüştürme sırasında CSS'yi nasıl özelleştirebilirim?**
-- Kullanmak `HtmlSaveOptions` CSS URL oluşturma ve kaydetme için özel stratejilerle.
+**S2: PDF'i HTML'e dönüştürme sırasında CSS'yi nasıl özelleştirebilirim?**  
+Kullanmak `HtmlSaveOptions` CSS URL oluşturma ve kaydetme için özel stratejilerle.
 
-**S3: Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**
-- Evet, ancak bellek ve kaynakların etkin bir şekilde yönetilmesiyle performans optimize edilebilir.
+**S3: Aspose.PDF büyük belgeleri verimli bir şekilde işleyebilir mi?**  
+Evet, ancak bellek ve kaynakların etkin bir şekilde yönetilmesiyle performans optimize edilebilir.
 
-**S4: Aspose.PDF'i diğer yazılım sistemleriyle entegre etmek mümkün müdür?**
-- Kesinlikle. Aspose.PDF, çeşitli platformlarla sorunsuz bağlantı için API entegrasyonları sunar.
+**S4: Aspose.PDF'i diğer yazılım sistemleriyle entegre etmek mümkün müdür?**  
+Kesinlikle. Aspose.PDF, çeşitli platformlarla sorunsuz bağlantı için API entegrasyonları sunar.
 
-**S5: Sorunlarla karşılaşırsam hangi destekten faydalanabilirim?**
-- Yardım için Aspose forumlarına, belgelere veya müşteri destek kanallarına erişin.
+**S5: Sorunlarla karşılaşırsam hangi destekten faydalanabilirim?**  
+Yardım için Aspose forumlarına, belgelere veya müşteri destek kanallarına erişin.
 
 ## Kaynaklar
 

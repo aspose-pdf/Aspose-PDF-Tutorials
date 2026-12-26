@@ -139,20 +139,20 @@ Gotowy, aby przenieść zarządzanie dokumentami na wyższy poziom? Spróbuj wdr
 
 ## Sekcja FAQ
 
-**P1: Czy mogę konwertować wiele plików TeX jednocześnie za pomocą Aspose.PDF?**
-- O: Tak, można przeglądać katalog plików TeX i stosować proces konwersji zbiorczo, wykorzystując pętle.
+**P1: Czy mogę konwertować wiele plików TeX jednocześnie za pomocą Aspose.PDF?**  
+Tak, można przeglądać katalog plików TeX i stosować proces konwersji zbiorczo, wykorzystując pętle.
 
-**P2: Co zrobić, jeśli mój plik TeX zawiera niestandardowe pakiety LaTeX?**
-- A: Upewnij się, że wszystkie wymagane pakiety są zainstalowane w systemie. Niektóre konfiguracje mogą wymagać dodatkowej konfiguracji w `TeXLoadOptions`.
+**P2: Co zrobić, jeśli mój plik TeX zawiera niestandardowe pakiety LaTeX?**  
+Upewnij się, że wszystkie wymagane pakiety są zainstalowane w systemie. Niektóre konfiguracje mogą wymagać dodatkowej konfiguracji w `TeXLoadOptions`.
 
-**P3: Jak mogę wydajnie obsługiwać duże pliki PDF?**
-- A: Wykorzystaj techniki zarządzania pamięcią w .NET, takie jak usuwanie obiektów i prawidłowa obsługa strumieni.
+**P3: Jak mogę wydajnie obsługiwać duże pliki PDF?**  
+Wykorzystaj techniki zarządzania pamięcią w .NET, takie jak usuwanie obiektów i prawidłowa obsługa strumieni.
 
-**P4: Czy istnieją wsparcie dla różnych wersji plików TeX?**
-- A: Aspose.PDF obsługuje szeroki zakres formatów TeX. Sprawdź dokumentację pod kątem konkretnych kwestii dotyczących wersji.
+**P4: Czy istnieją wsparcie dla różnych wersji plików TeX?**  
+Aspose.PDF obsługuje szeroki zakres formatów TeX. Sprawdź dokumentację pod kątem konkretnych kwestii dotyczących wersji.
 
-**P5: Co powinienem zrobić, jeśli konwersja się nie powiedzie?**
-- A: Przejrzyj komunikaty o błędach w bloku obsługi wyjątków, aby zdiagnozować problemy, takie jak nieprawidłowe ścieżki lub nieobsługiwane funkcje.
+**P5: Co powinienem zrobić, jeśli konwersja się nie powiedzie?**  
+Przejrzyj komunikaty o błędach w bloku obsługi wyjątków, aby zdiagnozować problemy, takie jak nieprawidłowe ścieżki lub nieobsługiwane funkcje.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

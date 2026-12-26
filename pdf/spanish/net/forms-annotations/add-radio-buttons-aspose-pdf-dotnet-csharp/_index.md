@@ -156,20 +156,20 @@ En este tutorial, aprendiste a agregar campos de botón de opción a archivos PD
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Cómo puedo gestionar varias páginas de campos de formulario?**
-- Crear `RadioButtonField` instancias para cada página según sea necesario.
+**¿Cómo puedo gestionar varias páginas de campos de formulario?**  
+Crear `RadioButtonField` instancias para cada página según sea necesario.
 
-**P2: ¿Puedo darle estilo a mis botones de opción en el PDF?**
-- Sí, personalice la apariencia usando propiedades como bordes y colores.
+**¿Puedo darle estilo a mis botones de opción en el PDF?**  
+Sí, personalice la apariencia usando propiedades como bordes y colores.
 
-**P3: ¿Aspose.PDF es compatible con otros marcos .NET?**
-- Admite varias versiones; consulte las notas de compatibilidad para obtener detalles específicos.
+**¿Aspose.PDF es compatible con otros marcos .NET?**  
+Admite varias versiones; consulte las notas de compatibilidad para obtener detalles específicos.
 
-**P4: ¿Qué pasa si encuentro errores al guardar un documento?**
-- Asegúrese de que las rutas de los archivos sean correctas y que el directorio exista.
+**¿Qué pasa si encuentro errores al guardar un documento?**  
+Asegúrese de que las rutas de los archivos sean correctas y que el directorio exista.
 
-**Q5: ¿Cómo puedo obtener ayuda para problemas complejos?**
-- Utilice los foros de soporte de Aspose o comuníquese con su servicio de atención al cliente.
+**¿Cómo puedo obtener ayuda para problemas complejos?**  
+Utilice los foros de soporte de Aspose o comuníquese con su servicio de atención al cliente.
 
 ## Recursos
 - **Documentación**: [Documentación de Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

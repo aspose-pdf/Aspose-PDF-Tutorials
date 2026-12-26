@@ -137,20 +137,21 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat portofolio PDF
 Untuk mengeksplorasi lebih jauh kemampuan Aspose.PDF, pertimbangkan untuk bereksperimen dengan fitur tambahan seperti manajemen metadata atau enkripsi. Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda!
 
 ## Bagian FAQ
-**Q1: Format file apa yang dapat saya sertakan dalam portofolio PDF?**
-- Anda dapat menambahkan berbagai jenis dokumen termasuk lembar kerja Excel, dokumen Word, gambar, dan banyak lagi.
 
-**Q2: Apakah ada batasan jumlah file dalam portofolio PDF?**
-- Tidak ada batasan yang ketat, tetapi kinerja dapat bervariasi pada portofolio yang sangat besar.
+**Format file apa yang dapat saya sertakan dalam portofolio PDF?**  
+Anda dapat menambahkan berbagai jenis dokumen termasuk lembar kerja Excel, dokumen Word, gambar, dan banyak lagi.
 
-**Q3: Bagaimana cara menangani lisensi untuk Aspose.PDF?**
-- Anda dapat memulai dengan uji coba gratis atau membeli lisensi untuk akses penuh.
+**Apakah ada batasan jumlah file dalam portofolio PDF?**  
+Tidak ada batasan yang ketat, tetapi kinerja dapat bervariasi pada portofolio yang sangat besar.
 
-**Q4: Dapatkah saya menambahkan proteksi kata sandi pada portofolio PDF saya?**
-- Ya, Aspose.PDF mendukung penambahan kata sandi dan enkripsi file.
+**Bagaimana cara menangani lisensi untuk Aspose.PDF?**  
+Anda dapat memulai dengan uji coba gratis atau membeli lisensi untuk akses penuh.
 
-**T5: Apa saja praktik terbaik saat mengelola portofolio besar?**
-- Optimalkan ukuran file sebelum penyertaan dan kelola sumber daya memori secara efisien selama pemrosesan.
+**Dapatkah saya menambahkan proteksi kata sandi pada portofolio PDF saya?**  
+Ya, Aspose.PDF mendukung penambahan kata sandi dan enkripsi file.
+
+**Apa saja praktik terbaik saat mengelola portofolio besar?**  
+Optimalkan ukuran file sebelum penyertaan dan kelola sumber daya memori secara efisien selama pemrosesan.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/pdf/net/)

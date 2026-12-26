@@ -164,20 +164,20 @@ Siap untuk mencobanya? Mulailah menerapkan solusi ini hari ini!
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menetapkan beberapa tanggal kedaluwarsa pada satu PDF?**
-- A1: Tidak, implementasi saat ini mendukung satu tanggal kedaluwarsa per dokumen. Anda memerlukan logika khusus untuk skenario yang lebih kompleks.
+**Q1: Dapatkah saya menetapkan beberapa tanggal kedaluwarsa pada satu PDF?**  
+Tidak, implementasi saat ini mendukung satu tanggal kedaluwarsa per dokumen. Anda memerlukan logika khusus untuk skenario yang lebih kompleks.
 
-**Q2: Bagaimana cara mengubah pesan kedaluwarsa pada peringatan?**
-- A2: Ubah string JavaScript di dalam `JavascriptAction` untuk menyesuaikan pesan peringatan.
+**Q2: Bagaimana cara mengubah pesan kedaluwarsa pada peringatan?**  
+Ubah string JavaScript di dalam `JavascriptAction` untuk menyesuaikan pesan peringatan.
 
-**Q3: Apakah mungkin untuk menetapkan tanggal kedaluwarsa berdasarkan zona waktu pengguna?**
-- A3: Ya, tetapi Anda perlu menyesuaikan logika JavaScript untuk mempertimbangkan perbedaan zona waktu.
+**Q3: Apakah mungkin untuk menetapkan tanggal kedaluwarsa berdasarkan zona waktu pengguna?**  
+Ya, tetapi Anda perlu menyesuaikan logika JavaScript untuk mempertimbangkan perbedaan zona waktu.
 
-**Q4: Dapatkah saya menggunakan Aspose.PDF untuk .NET di lingkungan non-.NET?**
-- A4: Tidak, Aspose.PDF dirancang khusus untuk aplikasi .NET. Namun, fitur serupa tersedia di pustaka Aspose lainnya seperti Java atau C++.
+**Q4: Dapatkah saya menggunakan Aspose.PDF untuk .NET di lingkungan non-.NET?**  
+Tidak, Aspose.PDF dirancang khusus untuk aplikasi .NET. Namun, fitur serupa tersedia di pustaka Aspose lainnya seperti Java atau C++.
 
-**Q5: Bagaimana jika penampil PDF tidak mendukung JavaScript?**
-- A5: Fitur kedaluwarsa mungkin tidak berfungsi sebagaimana mestinya. Pastikan pengguna telah memasang penampil PDF yang kompatibel.
+**Q5: Bagaimana jika penampil PDF tidak mendukung JavaScript?**  
+Fitur kedaluwarsa mungkin tidak berfungsi sebagaimana mestinya. Pastikan pengguna telah memasang penampil PDF yang kompatibel.
 
 ## Sumber daya
 

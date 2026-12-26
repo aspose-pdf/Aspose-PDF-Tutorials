@@ -180,20 +180,20 @@ Bạn đã sẵn sàng nâng cao giải pháp quản lý tài liệu của mình
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Lợi ích của việc áp dụng giấy phép Aspose.PDF là gì?**
-- Phiên bản được cấp phép sẽ xóa hình mờ và các hạn chế, cho phép truy cập đầy đủ tính năng.
+**Câu hỏi 1: Lợi ích của việc áp dụng giấy phép Aspose.PDF là gì?**  
+Phiên bản được cấp phép sẽ xóa hình mờ và các hạn chế, cho phép truy cập đầy đủ tính năng.
 
-**Câu hỏi 2: Làm thế nào để tùy chỉnh CSS trong quá trình chuyển đổi PDF sang HTML?**
-- Sử dụng `HtmlSaveOptions` với các chiến lược tùy chỉnh để tạo và lưu URL CSS.
+**Câu hỏi 2: Làm thế nào để tùy chỉnh CSS trong quá trình chuyển đổi PDF sang HTML?**  
+Sử dụng `HtmlSaveOptions` với các chiến lược tùy chỉnh để tạo và lưu URL CSS.
 
-**Câu hỏi 3: Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**
-- Có, nhưng hiệu suất có thể được tối ưu hóa bằng cách quản lý bộ nhớ và tài nguyên hiệu quả.
+**Câu hỏi 3: Aspose.PDF có thể xử lý các tài liệu lớn một cách hiệu quả không?**  
+Có, nhưng hiệu suất có thể được tối ưu hóa bằng cách quản lý bộ nhớ và tài nguyên hiệu quả.
 
-**Câu hỏi 4: Có thể tích hợp Aspose.PDF với các hệ thống phần mềm khác không?**
-- Hoàn toàn có thể. Aspose.PDF cung cấp tích hợp API để kết nối liền mạch với nhiều nền tảng khác nhau.
+**Câu hỏi 4: Có thể tích hợp Aspose.PDF với các hệ thống phần mềm khác không?**  
+Hoàn toàn có thể. Aspose.PDF cung cấp tích hợp API để kết nối liền mạch với nhiều nền tảng khác nhau.
 
-**Câu hỏi 5: Tôi sẽ nhận được hỗ trợ gì nếu gặp sự cố?**
-- Truy cập diễn đàn, tài liệu hoặc kênh hỗ trợ khách hàng của Aspose để được trợ giúp.
+**Câu hỏi 5: Tôi sẽ nhận được hỗ trợ gì nếu gặp sự cố?**  
+Truy cập diễn đàn, tài liệu hoặc kênh hỗ trợ khách hàng của Aspose để được trợ giúp.
 
 ## Tài nguyên
 

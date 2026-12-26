@@ -164,20 +164,21 @@ Dostosowane nagłówki w plikach PDF można stosować w różnych branżach:
 Opanowałeś już sztukę dodawania nagłówków do dokumentów PDF za pomocą Aspose.PDF dla Java. Dzięki tym technikom możesz ulepszyć prezentację dokumentu, poprawić czytelność i dodać profesjonalny akcent. Kontynuuj eksplorację innych funkcji Aspose.PDF, aby jeszcze bardziej zwiększyć możliwości obsługi plików PDF.
 
 ## Sekcja FAQ
-**P1: Jak zainstalować Aspose.PDF w moim systemie?**
-- A1: Postępuj zgodnie z instrukcjami konfiguracji Maven lub Gradle przedstawionymi w tym przewodniku.
 
-**P2: Czy mogę dostosować style czcionek poza tymi, które są tutaj pokazane?**
-- A2: Tak, możesz używać dowolnych czcionek TrueType dostępnych w systemie. `FontRepository`.
+**P1: Jak zainstalować Aspose.PDF w moim systemie?**  
+Postępuj zgodnie z instrukcjami konfiguracji Maven lub Gradle przedstawionymi w tym przewodniku.
 
-**P3: Co się stanie, jeśli moje nagłówki będą nachodzić na treść strony?**
-- A3: Dostosuj współczynniki wyrównania i skalowania, aby mieć pewność, że nagłówki dobrze pasują do układu dokumentu.
+**P2: Czy mogę dostosować style czcionek poza tymi, które są tutaj pokazane?**  
+Tak, możesz używać dowolnych czcionek TrueType dostępnych w systemie. `FontRepository`.
 
-**P4: Czy można obracać tekst w innych kierunkach?**
-- A4: Oczywiście, użyj różnych wartości kątowych `setRotateAngle()` dla różnych efektów obrotu.
+**P3: Co się stanie, jeśli moje nagłówki będą nachodzić na treść strony?**  
+Dostosuj współczynniki wyrównania i skalowania, aby mieć pewność, że nagłówki dobrze pasują do układu dokumentu.
 
-**P5: Jak radzić sobie z błędami podczas przetwarzania plików PDF?**
-- A5: Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami i rejestrować problemy w razie potrzeby.
+**P4: Czy można obracać tekst w innych kierunkach?**  
+Oczywiście, użyj różnych wartości kątowych `setRotateAngle()` dla różnych efektów obrotu.
+
+**P5: Jak radzić sobie z błędami podczas przetwarzania plików PDF?**  
+Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami i rejestrować problemy w razie potrzeby.
 
 ## Zasoby
 - **Dokumentacja**: Badać [Aspose.PDF Dokumentacja Java](https://reference.aspose.com/pdf/java/) Aby uzyskać bardziej szczegółowe informacje.

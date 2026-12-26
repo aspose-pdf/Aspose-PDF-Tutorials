@@ -156,20 +156,20 @@ Pronto para dar o próximo passo? Experimente implementar isso em um projeto rea
 
 ## Seção de perguntas frequentes
 
-**T1: Como lidar com várias páginas de campos de formulário?**
-- Criar `RadioButtonField` instâncias para cada página, conforme necessário.
+**Como lidar com várias páginas de campos de formulário?**  
+Criar `RadioButtonField` instâncias para cada página, conforme necessário.
 
-**P2: Posso estilizar meus botões de opção no PDF?**
-- Sim, personalize a aparência usando propriedades como bordas e cores.
+**Posso estilizar meus botões de opção no PDF?**  
+Sim, personalize a aparência usando propriedades como bordas e cores.
 
-**Q3: O Aspose.PDF é compatível com outras estruturas .NET?**
-- Ele suporta várias versões; verifique as notas de compatibilidade para detalhes específicos.
+**O Aspose.PDF é compatível com outras estruturas .NET?**  
+Ele suporta várias versões; verifique as notas de compatibilidade para detalhes específicos.
 
-**P4: O que acontece se eu encontrar erros ao salvar um documento?**
-- Verifique se os caminhos dos arquivos estão corretos e se o diretório existe.
+**O que acontece se eu encontrar erros ao salvar um documento?**  
+Verifique se os caminhos dos arquivos estão corretos e se o diretório existe.
 
-**P5: Como obtenho suporte para problemas complexos?**
-- Utilize os fóruns de suporte da Aspose ou entre em contato com o atendimento ao cliente.
+**Como obtenho suporte para problemas complexos?**  
+Utilize os fóruns de suporte da Aspose ou entre em contato com o atendimento ao cliente.
 
 ## Recursos
 - **Documentação**: [Documentação Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

@@ -148,20 +148,20 @@ Per informazioni più dettagliate e supporto, fare riferimento alle risorse forn
 
 ## Sezione FAQ
 
-**D1: Che cos'è un file CGM?**
-- Un Computer Graphics Metafile (CGM) è un formato di file grafico utilizzato per memorizzare immagini vettoriali 2D.
+**D1: Che cos'è un file CGM?**  
+Un Computer Graphics Metafile (CGM) è un formato di file grafico utilizzato per memorizzare immagini vettoriali 2D.
 
-**D2: Come posso gestire in modo efficiente i file CGM di grandi dimensioni?**
-- Utilizza le opzioni di caricamento di Aspose.PDF e valuta l'elaborazione in blocchi più piccoli o l'utilizzo di metodi asincroni per gestire le prestazioni.
+**D2: Come posso gestire in modo efficiente i file CGM di grandi dimensioni?**  
+Utilizza le opzioni di caricamento di Aspose.PDF e valuta l'elaborazione in blocchi più piccoli o l'utilizzo di metodi asincroni per gestire le prestazioni.
 
-**D3: Posso convertire altri formati grafici con Aspose.PDF?**
-- Sì, Aspose.PDF supporta vari formati di file. Consulta la documentazione per maggiori dettagli.
+**D3: Posso convertire altri formati grafici con Aspose.PDF?**  
+Sì, Aspose.PDF supporta vari formati di file. Consulta la documentazione per maggiori dettagli.
 
-**D4: Cosa devo fare se la mia licenza non funziona?**
-- Assicurati che il percorso e il riferimento del file di licenza siano corretti. Controlla eventuali restrizioni o scadenze sulla tua licenza attuale.
+**D4: Cosa devo fare se la mia licenza non funziona?**  
+Assicurati che il percorso e il riferimento del file di licenza siano corretti. Controlla eventuali restrizioni o scadenze sulla tua licenza attuale.
 
-**D5: Ci sono limiti al numero di documenti che posso convertire in una sessione?**
-- Aspose.PDF non impone limiti rigidi, ma le prestazioni possono variare in base alle risorse del sistema e alla complessità del documento.
+**D5: Ci sono limiti al numero di documenti che posso convertire in una sessione?**  
+Aspose.PDF non impone limiti rigidi, ma le prestazioni possono variare in base alle risorse del sistema e alla complessità del documento.
 
 ## Risorse
 

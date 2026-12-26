@@ -181,20 +181,20 @@ By following this guide, you've learned how to add text stamps to PDFs using Asp
 
 ## FAQ Section
 
-**1. How do I add a text stamp to multiple pages?**
-- Set the `Pages` property of the `Stamp` object to an array containing all desired page numbers.
+**1. How do I add a text stamp to multiple pages?**  
+Set the `Pages` property of the `Stamp` object to an array containing all desired page numbers.
 
-**2. Can I change the font size of my text stamp?**
-- Yes, adjust the last parameter in the `FormattedText` constructor to modify the font size.
+**2. Can I change the font size of my text stamp?**  
+Yes, adjust the last parameter in the `FormattedText` constructor to modify the font size.
 
-**3. What if my text stamp doesn't appear correctly?**
-- Check for issues with positioning coordinates or visibility settings like `IsBackground`.
+**3. What if my text stamp doesn't appear correctly?**  
+Check for issues with positioning coordinates or visibility settings like `IsBackground`.
 
-**4. How do I ensure my stamped PDF maintains high quality?**
-- Use high-resolution images and clear fonts in your stamps to preserve document quality.
+**4. How do I ensure my stamped PDF maintains high quality?**  
+Use high-resolution images and clear fonts in your stamps to preserve document quality.
 
-**5. Is there a way to preview changes before saving the PDF?**
-- Aspose.PDF doesn't support direct previews, but you can save intermediate steps for review.
+**5. Is there a way to preview changes before saving the PDF?**  
+Aspose.PDF doesn't support direct previews, but you can save intermediate steps for review.
 
 ## Resources
 

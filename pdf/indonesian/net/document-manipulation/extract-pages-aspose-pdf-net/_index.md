@@ -122,20 +122,21 @@ Anda kini telah mempelajari cara mengekstrak halaman tertentu dari PDF menggunak
 Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur Aspose.PDF lainnya atau mengintegrasikan fungsi ini ke dalam proyek-proyek yang lebih besar. Mengapa tidak mencoba menerapkannya di salah satu aplikasi Anda saat ini?
 
 ## Bagian FAQ
-**Q1: Bagaimana cara menangani ekstraksi PDF multi-halaman secara efisien?**
-- Gunakan pemrosesan batch untuk mengekstrak beberapa halaman sekaligus.
 
-**Q2: Dapatkah saya menggunakan Aspose.PDF dengan .NET Core?**
-- Ya, Aspose.PDF kompatibel dengan proyek .NET Core.
+**Q1: Bagaimana cara menangani ekstraksi PDF multi-halaman secara efisien?**  
+Gunakan pemrosesan batch untuk mengekstrak beberapa halaman sekaligus.
 
-**Q3: Apa saja kesalahan umum saat mengekstrak halaman dan bagaimana cara mengatasinya?**
-- Masalah umum meliputi jalur file yang salah atau izin yang tidak memadai. Periksa kembali pengaturan Anda untuk mengatasinya.
+**Q2: Dapatkah saya menggunakan Aspose.PDF dengan .NET Core?**  
+Ya, Aspose.PDF kompatibel dengan proyek .NET Core.
 
-**Q4: Apakah mungkin untuk mengekstrak halaman yang tidak bersebelahan?**
-- Ya, tentukan nomor halaman yang tepat dalam array yang ingin Anda ekstrak.
+**Q3: Apa saja kesalahan umum saat mengekstrak halaman dan bagaimana cara mengatasinya?**  
+Masalah umum meliputi jalur file yang salah atau izin yang tidak memadai. Periksa kembali pengaturan Anda untuk mengatasinya.
 
-**Q5: Bagaimana cara memastikan aplikasi saya tetap responsif selama operasi PDF besar?**
-- Terapkan pemrosesan asinkron atau gunakan tugas latar belakang untuk operasi berat.
+**Q4: Apakah mungkin untuk mengekstrak halaman yang tidak bersebelahan?**  
+Ya, tentukan nomor halaman yang tepat dalam array yang ingin Anda ekstrak.
+
+**Q5: Bagaimana cara memastikan aplikasi saya tetap responsif selama operasi PDF besar?**  
+Terapkan pemrosesan asinkron atau gunakan tugas latar belakang untuk operasi berat.
 
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut:

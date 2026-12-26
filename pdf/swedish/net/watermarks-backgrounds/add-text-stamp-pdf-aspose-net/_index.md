@@ -174,20 +174,20 @@ Genom att följa den här guiden har du lärt dig hur du lägger till textstämp
 
 ## FAQ-sektion
 
-**1. Hur lägger jag till en textstämpel på flera sidor?**
-- Ställ in `Pages` egendomen tillhörande `Stamp` objekt till en array som innehåller alla önskade sidnummer.
+**1. Hur lägger jag till en textstämpel på flera sidor?**  
+Ställ in `Pages` egendomen tillhörande `Stamp` objekt till en array som innehåller alla önskade sidnummer.
 
-**2. Kan jag ändra teckenstorleken på min textstämpel?**
-- Ja, justera den sista parametern i `FormattedText` konstruktor för att ändra teckenstorleken.
+**2. Kan jag ändra teckenstorleken på min textstämpel?**  
+Ja, justera den sista parametern i `FormattedText` konstruktor för att ändra teckenstorleken.
 
-**3. Vad händer om min textstämpel inte visas korrekt?**
-- Kontrollera om det finns problem med positioneringskoordinater eller synlighetsinställningar, som `IsBackground`.
+**3. Vad händer om min textstämpel inte visas korrekt?**  
+Kontrollera om det finns problem med positioneringskoordinater eller synlighetsinställningar, som `IsBackground`.
 
-**4. Hur säkerställer jag att min stämplade PDF håller hög kvalitet?**
-- Använd högupplösta bilder och tydliga teckensnitt i dina stämplar för att bevara dokumentkvaliteten.
+**4. Hur säkerställer jag att min stämplade PDF håller hög kvalitet?**  
+Använd högupplösta bilder och tydliga teckensnitt i dina stämplar för att bevara dokumentkvaliteten.
 
-**5. Finns det ett sätt att förhandsgranska ändringarna innan PDF-filen sparas?**
-- Aspose.PDF stöder inte direkta förhandsgranskningar, men du kan spara mellansteg för granskning.
+**5. Finns det ett sätt att förhandsgranska ändringarna innan PDF-filen sparas?**  
+Aspose.PDF stöder inte direkta förhandsgranskningar, men du kan spara mellansteg för granskning.
 
 ## Resurser
 

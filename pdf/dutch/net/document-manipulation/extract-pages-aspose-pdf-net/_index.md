@@ -122,20 +122,21 @@ Je hebt nu geleerd hoe je specifieke pagina's uit een PDF kunt halen met Aspose.
 Overweeg als volgende stap om andere functies van Aspose.PDF te verkennen of deze functionaliteit te integreren in grotere projecten. Waarom probeert u het niet eens in een van uw huidige applicaties?
 
 ## FAQ-sectie
-**V1: Hoe kan ik PDF-bestanden van meerdere pagina's efficiënt extraheren?**
-- Gebruik batchverwerking om meerdere pagina's in één keer te extraheren.
 
-**V2: Kan ik Aspose.PDF gebruiken met .NET Core?**
-- Ja, Aspose.PDF is compatibel met .NET Core-projecten.
+**Hoe kan ik PDF-bestanden van meerdere pagina's efficiënt extraheren?**  
+Gebruik batchverwerking om meerdere pagina's in één keer te extraheren.
 
-**Vraag 3: Wat zijn enkele veelvoorkomende fouten bij het extraheren van pagina's en hoe kunnen deze worden opgelost?**
-- Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of onvoldoende rechten. Controleer uw instellingen om dit op te lossen.
+**Kan ik Aspose.PDF gebruiken met .NET Core?**  
+Ja, Aspose.PDF is compatibel met .NET Core-projecten.
 
-**V4: Is het mogelijk om niet-aaneengesloten pagina's te extraheren?**
-- Ja, geef de exacte paginanummers op in de matrix die u wilt extraheren.
+**Wat zijn enkele veelvoorkomende fouten bij het extraheren van pagina's en hoe kunnen deze worden opgelost?**  
+Veelvoorkomende problemen zijn onder andere onjuiste bestandspaden of onvoldoende rechten. Controleer uw instellingen om dit op te lossen.
 
-**V5: Hoe zorg ik ervoor dat mijn applicatie responsief blijft tijdens grote PDF-bewerkingen?**
-- Implementeer asynchrone verwerking of gebruik achtergrondtaken voor zware bewerkingen.
+**Is het mogelijk om niet-aaneengesloten pagina's te extraheren?**  
+Ja, geef de exacte paginanummers op in de matrix die u wilt extraheren.
+
+**Hoe zorg ik ervoor dat mijn applicatie responsief blijft tijdens grote PDF-bewerkingen?**  
+Implementeer asynchrone verwerking of gebruik achtergrondtaken voor zware bewerkingen.
 
 ## Bronnen
 Voor verdere verkenning en ondersteuning:

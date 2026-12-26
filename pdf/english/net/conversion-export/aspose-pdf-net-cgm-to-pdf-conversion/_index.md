@@ -153,20 +153,20 @@ For more detailed information and support, refer to the resources provided below
 
 ## FAQ Section
 
-**Q1: What is a CGM file?**
-- A Computer Graphics Metafile (CGM) is a graphics file format used for storing 2D vector images.
+**Q1: What is a CGM file?**  
+A Computer Graphics Metafile (CGM) is a graphics file format used for storing 2D vector images.
 
-**Q2: How do I handle large CGM files efficiently?**
-- Use Aspose.PDF's load options and consider processing in smaller chunks or using asynchronous methods to manage performance.
+**Q2: How do I handle large CGM files efficiently?**  
+Use Aspose.PDF's load options and consider processing in smaller chunks or using asynchronous methods to manage performance.
 
-**Q3: Can I convert other graphic formats with Aspose.PDF?**
-- Yes, Aspose.PDF supports various file formats. Refer to the documentation for more details.
+**Q3: Can I convert other graphic formats with Aspose.PDF?**  
+Yes, Aspose.PDF supports various file formats. Refer to the documentation for more details.
 
-**Q4: What should I do if my license is not working?**
-- Ensure your license file path and reference are correct. Check for any restrictions or expiration on your current license.
+**Q4: What should I do if my license is not working?**  
+Ensure your license file path and reference are correct. Check for any restrictions or expiration on your current license.
 
-**Q5: Are there limits to the number of documents I can convert in a session?**
-- Aspose.PDF does not impose hard limits, but performance may vary based on system resources and document complexity.
+**Q5: Are there limits to the number of documents I can convert in a session?**  
+Aspose.PDF does not impose hard limits, but performance may vary based on system resources and document complexity.
 
 ## Resources
 

@@ -148,20 +148,20 @@ Ausführlichere Informationen und Unterstützung erhalten Sie in den unten angeg
 
 ## FAQ-Bereich
 
-**F1: Was ist eine CGM-Datei?**
-- Ein Computer Graphics Metafile (CGM) ist ein Grafikdateiformat zum Speichern von 2D-Vektorbildern.
+**F1: Was ist eine CGM-Datei?**  
+Ein Computer Graphics Metafile (CGM) ist ein Grafikdateiformat zum Speichern von 2D-Vektorbildern.
 
-**F2: Wie gehe ich effizient mit großen CGM-Dateien um?**
-- Verwenden Sie die Ladeoptionen von Aspose.PDF und erwägen Sie die Verarbeitung in kleineren Blöcken oder die Verwendung asynchroner Methoden zur Verwaltung der Leistung.
+**F2: Wie gehe ich effizient mit großen CGM-Dateien um?**  
+Verwenden Sie die Ladeoptionen von Aspose.PDF und erwägen Sie die Verarbeitung in kleineren Blöcken oder die Verwendung asynchroner Methoden zur Verwaltung der Leistung.
 
-**F3: Kann ich mit Aspose.PDF andere Grafikformate konvertieren?**
-- Ja, Aspose.PDF unterstützt verschiedene Dateiformate. Weitere Informationen finden Sie in der Dokumentation.
+**F3: Kann ich mit Aspose.PDF andere Grafikformate konvertieren?**  
+Ja, Aspose.PDF unterstützt verschiedene Dateiformate. Weitere Informationen finden Sie in der Dokumentation.
 
-**F4: Was soll ich tun, wenn meine Lizenz nicht funktioniert?**
-- Stellen Sie sicher, dass Pfad und Referenz Ihrer Lizenzdatei korrekt sind. Überprüfen Sie, ob Ihre aktuelle Lizenz Einschränkungen aufweist oder abgelaufen ist.
+**F4: Was soll ich tun, wenn meine Lizenz nicht funktioniert?**  
+Stellen Sie sicher, dass Pfad und Referenz Ihrer Lizenzdatei korrekt sind. Überprüfen Sie, ob Ihre aktuelle Lizenz Einschränkungen aufweist oder abgelaufen ist.
 
-**F5: Gibt es eine Begrenzung für die Anzahl der Dokumente, die ich in einer Sitzung konvertieren kann?**
-- Aspose.PDF setzt keine festen Grenzen, die Leistung kann jedoch je nach Systemressourcen und Dokumentkomplexität variieren.
+**F5: Gibt es eine Begrenzung für die Anzahl der Dokumente, die ich in einer Sitzung konvertieren kann?**  
+Aspose.PDF setzt keine festen Grenzen, die Leistung kann jedoch je nach Systemressourcen und Dokumentkomplexität variieren.
 
 ## Ressourcen
 

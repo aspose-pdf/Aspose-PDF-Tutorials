@@ -117,20 +117,21 @@ W tym przewodniku dowiedziałeś się, jak skonfigurować środowisko z Aspose.P
 Gotowy, aby wypróbować wdrożenie tego rozwiązania w swoich projektach? Przejdź do [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) aby uzyskać więcej informacji i wsparcia od społeczności [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sekcja FAQ
-**1. Czy mogę dołączać pliki PDF bez używania Aspose.PDF?**
-- Tak, ale wymaga to bardziej złożonego kodu do ręcznej obsługi struktur plików.
 
-**2. Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-- Rozważ przetwarzanie w blokach i optymalizację wykorzystania pamięci poprzez szybkie usuwanie nieużywanych obiektów.
+**1. Czy mogę dołączać pliki PDF bez używania Aspose.PDF?**  
+Tak, ale wymaga to bardziej złożonego kodu do ręcznej obsługi struktur plików.
 
-**3. Jaki jest koszt licencji na Aspose.PDF?**
-- Opcje licencjonowania są różne; sprawdź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
+**2. Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Rozważ przetwarzanie w blokach i optymalizację wykorzystania pamięci poprzez szybkie usuwanie nieużywanych obiektów.
 
-**4. Czy istnieje limit liczby plików PDF, które mogę dołączyć jednocześnie?**
-- Aspose.PDF sprawnie obsługuje wiele plików, ale wydajność może zależeć od zasobów systemowych.
+**3. Jaki jest koszt licencji na Aspose.PDF?**  
+Opcje licencjonowania są różne; sprawdź [Strona zakupu Aspose](https://purchase.aspose.com/buy) Więcej szczegółów.
 
-**5. Czy Aspose.PDF pozwala edytować inne typy dokumentów niż PDF?**
-- Tak, obsługuje różne formaty, takie jak DOCX i XLSX. Więcej szczegółów znajdziesz w dokumentacji.
+**4. Czy istnieje limit liczby plików PDF, które mogę dołączyć jednocześnie?**  
+Aspose.PDF sprawnie obsługuje wiele plików, ale wydajność może zależeć od zasobów systemowych.
+
+**5. Czy Aspose.PDF pozwala edytować inne typy dokumentów niż PDF?**  
+Tak, obsługuje różne formaty, takie jak DOCX i XLSX. Więcej szczegółów znajdziesz w dokumentacji.
 
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

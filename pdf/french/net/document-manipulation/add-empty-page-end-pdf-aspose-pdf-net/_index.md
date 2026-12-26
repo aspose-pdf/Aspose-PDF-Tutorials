@@ -102,16 +102,22 @@ Vous avez appris à ajouter une page vide à la fin d'un document PDF avec Aspos
 À mesure que vous vous familiariserez avec Aspose.PDF, explorez des fonctionnalités supplémentaires comme la fusion de documents ou l'extraction de texte. Votre aventure dans le monde de la gestion programmatique des PDF ne fait que commencer !
 Prêt à mettre en pratique vos connaissances ? Commencez dès aujourd'hui à expérimenter Aspose.PDF dans vos projets et découvrez de nouvelles possibilités de gestion de vos flux documentaires.
 ## Section FAQ
-**Q1 : Puis-je ajouter plusieurs pages vides à la fois en utilisant Aspose.PDF ?**
-- Oui, en appelant le `Pages.Add()` méthode plusieurs fois avant d'enregistrer le document.
-**Q2 : L’ajout d’une page vide affecte-t-il les métadonnées PDF ?**
-- Non, il modifie uniquement le nombre de pages et la mise en page sans altérer les métadonnées existantes.
-**Q3 : Comment gérer les exceptions lors de l'enregistrement d'un fichier PDF ?**
-- Enveloppez votre opération de sauvegarde dans un bloc try-catch pour gérer tout problème potentiel `IOException` ou d’autres exceptions connexes.
-**Q4 : Aspose.PDF peut-il être utilisé à la fois pour les applications .NET Framework et .NET Core ?**
-- Oui, il est compatible avec plusieurs versions de .NET, notamment .NET Core et Framework.
-**Q5 : Quelle est la configuration système requise pour utiliser Aspose.PDF ?**
-- Assurez-vous d'avoir installé une version compatible de .NET. La bibliothèque est compatible avec diverses plateformes comme Windows, Linux et macOS.
+
+**Q1: Puis-je ajouter plusieurs pages vides à la fois en utilisant Aspose.PDF ?**  
+Oui, en appelant le `Pages.Add()` méthode plusieurs fois avant d'enregistrer le document.
+
+**Q2: L’ajout d’une page vide affecte-t-il les métadonnées PDF ?**  
+Non, il modifie uniquement le nombre de pages et la mise en page sans altérer les métadonnées existantes.
+
+**Q3: Comment gérer les exceptions lors de l'enregistrement d'un fichier PDF ?**  
+Enveloppez votre opération de sauvegarde dans un bloc try-catch pour gérer tout problème potentiel `IOException` ou d’autres exceptions connexes.
+
+**Q4: Aspose.PDF peut-il être utilisé à la fois pour les applications .NET Framework et .NET Core ?**  
+Oui, il est compatible avec plusieurs versions de .NET, notamment .NET Core et Framework.
+
+**Q5: Quelle est la configuration système requise pour utiliser Aspose.PDF ?**  
+Assurez-vous d'avoir installé une version compatible de .NET. La bibliothèque est compatible avec diverses plateformes comme Windows, Linux et macOS.
+
 ## Ressources
 Pour une exploration et un soutien plus approfondis :
 - **Documentation:** [Documentation PDF .NET d'Aspose](https://reference.aspose.com/pdf/net/)

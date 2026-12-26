@@ -132,20 +132,20 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 
 ## Phần Câu hỏi thường gặp
 
-**1. Làm thế nào để cài đặt Aspose.PDF cho .NET?**
-- Bạn có thể sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm Aspose.PDF vào dự án của mình.
+**1. Làm thế nào để cài đặt Aspose.PDF cho .NET?**  
+Bạn có thể sử dụng .NET CLI, Package Manager Console hoặc NuGet UI để thêm Aspose.PDF vào dự án của mình.
 
-**2. Giấy phép tạm thời là gì và tại sao tôi cần nó?**
-- Giấy phép tạm thời cho phép bạn kiểm tra tất cả các tính năng của Aspose.PDF mà không có giới hạn đánh giá trong thời gian có hạn.
+**2. Giấy phép tạm thời là gì và tại sao tôi cần nó?**  
+Giấy phép tạm thời cho phép bạn kiểm tra tất cả các tính năng của Aspose.PDF mà không có giới hạn đánh giá trong thời gian có hạn.
 
-**3. Tôi có thể xóa các tệp đính kèm cụ thể thay vì xóa tất cả không?**
-- Có, sử dụng các phương pháp có sẵn trong `EmbeddedFiles` bộ sưu tập, bạn có thể nhắm mục tiêu các tệp cụ thể theo tên hoặc ID.
+**3. Tôi có thể xóa các tệp đính kèm cụ thể thay vì xóa tất cả không?**  
+Có, sử dụng các phương pháp có sẵn trong `EmbeddedFiles` bộ sưu tập, bạn có thể nhắm mục tiêu các tệp cụ thể theo tên hoặc ID.
 
-**4. Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố khi tải các tệp PDF lớn?**
-- Đảm bảo hệ thống của bạn có đủ bộ nhớ và cân nhắc xử lý các tài liệu lớn theo từng phần hoặc tối ưu hóa việc sử dụng tài nguyên như mô tả.
+**4. Tôi phải làm gì nếu ứng dụng của tôi gặp sự cố khi tải các tệp PDF lớn?**  
+Đảm bảo hệ thống của bạn có đủ bộ nhớ và cân nhắc xử lý các tài liệu lớn theo từng phần hoặc tối ưu hóa việc sử dụng tài nguyên như mô tả.
 
-**5. Aspose.PDF xử lý các tính năng bảo mật như mã hóa như thế nào?**
-- Aspose.PDF hỗ trợ mã hóa, giải mã và các tính năng bảo mật khác để đảm bảo an toàn cho tài liệu trong quá trình thao tác.
+**5. Aspose.PDF xử lý các tính năng bảo mật như mã hóa như thế nào?**  
+Aspose.PDF hỗ trợ mã hóa, giải mã và các tính năng bảo mật khác để đảm bảo an toàn cho tài liệu trong quá trình thao tác.
 
 ## Tài nguyên
 

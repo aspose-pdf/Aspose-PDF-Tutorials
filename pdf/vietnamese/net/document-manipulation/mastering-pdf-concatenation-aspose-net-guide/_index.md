@@ -156,20 +156,20 @@ Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, vui l�
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Aspose.PDF dành cho .NET là gì?**
-- A: Đây là thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
+**Câu hỏi 1: Aspose.PDF dành cho .NET là gì?**  
+Đây là thư viện mạnh mẽ để tạo và xử lý các tệp PDF trong các ứng dụng .NET.
 
-**Câu hỏi 2: Tôi có thể nối nhiều hơn hai tệp PDF cùng một lúc không?**
-- A: Vâng, `Concatenate` Phương pháp này hỗ trợ việc ghép nhiều tài liệu PDF thành một tệp.
+**Câu hỏi 2: Tôi có thể nối nhiều hơn hai tệp PDF cùng một lúc không?**  
+Vâng, `Concatenate` Phương pháp này hỗ trợ việc ghép nhiều tài liệu PDF thành một tệp.
 
-**Câu hỏi 3: Tôi phải xử lý các tệp PDF bị hỏng trong quá trình nối như thế nào?**
-- A: Sử dụng `PdfFileEditor.ConcatenateCorruptedFileAction` để chỉ định cách bạn muốn xử lý các tệp bị hỏng—bỏ qua chúng hoặc hủy bỏ quy trình.
+**Câu hỏi 3: Tôi phải xử lý các tệp PDF bị hỏng trong quá trình nối như thế nào?**  
+Sử dụng `PdfFileEditor.ConcatenateCorruptedFileAction` để chỉ định cách bạn muốn xử lý các tệp bị hỏng—bỏ qua chúng hoặc hủy bỏ quy trình.
 
-**Câu hỏi 4: Có giới hạn nào về kích thước tệp PDF mà tôi có thể nối không?**
-- A: Mặc dù Aspose.PDF xử lý các tài liệu lớn một cách hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống. Bạn nên thử nghiệm với trường hợp sử dụng cụ thể của mình.
+**Câu hỏi 4: Có giới hạn nào về kích thước tệp PDF mà tôi có thể nối không?**  
+Mặc dù Aspose.PDF xử lý các tài liệu lớn một cách hiệu quả, hiệu suất có thể thay đổi tùy theo tài nguyên hệ thống. Bạn nên thử nghiệm với trường hợp sử dụng cụ thể của mình.
 
-**Câu hỏi 5: Tôi có thể sử dụng Aspose.PDF cho mục đích thương mại không?**
-- A: Có, nhưng bạn cần phải mua giấy phép để sử dụng lâu dài sau thời gian dùng thử.
+**Câu hỏi 5: Tôi có thể sử dụng Aspose.PDF cho mục đích thương mại không?**  
+Có, nhưng bạn cần phải mua giấy phép để sử dụng lâu dài sau thời gian dùng thử.
 
 ## Tài nguyên
 Khám phá các tài nguyên này để tìm hiểu thêm về Aspose.PDF:

@@ -164,20 +164,20 @@ Pronti a provarlo? Iniziate a implementare questa soluzione oggi stesso!
 
 ## Sezione FAQ
 
-**D1: Posso impostare più date di scadenza su un singolo PDF?**
-- R1: No, l'implementazione attuale supporta una data di scadenza per documento. Per scenari più complessi, sarebbe necessaria una logica personalizzata.
+**D1: Posso impostare più date di scadenza su un singolo PDF?**  
+No, l'implementazione attuale supporta una data di scadenza per documento. Per scenari più complessi, sarebbe necessaria una logica personalizzata.
 
-**D2: Come posso modificare il messaggio di scadenza nell'avviso?**
-- A2: Modificare la stringa JavaScript all'interno `JavascriptAction` per personalizzare il messaggio di avviso.
+**D2: Come posso modificare il messaggio di scadenza nell'avviso?**  
+Modificare la stringa JavaScript all'interno `JavascriptAction` per personalizzare il messaggio di avviso.
 
-**D3: È possibile impostare una data di scadenza in base al fuso orario di un utente?**
-- R3: Sì, ma sarà necessario adattare la logica di JavaScript per tenere conto delle differenze di fuso orario.
+**D3: È possibile impostare una data di scadenza in base al fuso orario di un utente?**  
+Sì, ma sarà necessario adattare la logica di JavaScript per tenere conto delle differenze di fuso orario.
 
-**D4: Posso utilizzare Aspose.PDF per .NET in ambienti non .NET?**
-- R4: No, Aspose.PDF è progettato specificamente per applicazioni .NET. Tuttavia, funzionalità simili sono disponibili in altre librerie Aspose come Java o C++.
+**D4: Posso utilizzare Aspose.PDF per .NET in ambienti non .NET?**  
+No, Aspose.PDF è progettato specificamente per applicazioni .NET. Tuttavia, funzionalità simili sono disponibili in altre librerie Aspose come Java o C++.
 
-**D5: Cosa succede se il visualizzatore PDF non supporta JavaScript?**
-- R5: La funzione di scadenza potrebbe non funzionare come previsto. Assicurarsi che gli utenti abbiano installato visualizzatori PDF compatibili.
+**D5: Cosa succede se il visualizzatore PDF non supporta JavaScript?**  
+La funzione di scadenza potrebbe non funzionare come previsto. Assicurarsi che gli utenti abbiano installato visualizzatori PDF compatibili.
 
 ## Risorse
 

@@ -134,20 +134,20 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur-fitur Aspose.P
 
 ## Bagian FAQ
 
-**Q1: Jenis anotasi apa yang dapat saya ekstrak menggunakan Aspose.PDF?**
-- Anda dapat mengekstrak berbagai anotasi seperti teks, sorotan, garis bawah, dll., dengan menentukan jenis di `ExtractAnnotations` metode.
+**Q1: Jenis anotasi apa yang dapat saya ekstrak menggunakan Aspose.PDF?**  
+Anda dapat mengekstrak berbagai anotasi seperti teks, sorotan, garis bawah, dll., dengan menentukan jenis di `ExtractAnnotations` metode.
 
-**Q2: Bagaimana cara menangani berkas PDF besar secara efisien?**
-- Gunakan manajemen memori yang efisien dan proses berkas dalam beberapa bagian jika memungkinkan.
+**Q2: Bagaimana cara menangani berkas PDF besar secara efisien?**  
+Gunakan manajemen memori yang efisien dan proses berkas dalam beberapa bagian jika memungkinkan.
 
-**Q3: Bisakah Aspose.PDF bekerja dengan versi .NET apa pun?**
-- Ya, tetapi selalu periksa kompatibilitas dengan versi kerangka kerja spesifik Anda.
+**Q3: Bisakah Aspose.PDF bekerja dengan versi .NET apa pun?**  
+Ya, tetapi selalu periksa kompatibilitas dengan versi kerangka kerja spesifik Anda.
 
-**Q4: Apa perbedaan antara lisensi sementara dan lisensi penuh?**
-- Lisensi sementara memungkinkan Anda mencoba fitur tanpa batasan, sementara lisensi penuh menghapus semua batasan evaluasi secara permanen.
+**Q4: Apa perbedaan antara lisensi sementara dan lisensi penuh?**  
+Lisensi sementara memungkinkan Anda mencoba fitur tanpa batasan, sementara lisensi penuh menghapus semua batasan evaluasi secara permanen.
 
-**Q5: Bagaimana cara memecahkan masalah di Aspose.PDF?**
-- Periksa [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk solusi umum dan menghubungi dukungan jika diperlukan.
+**Q5: Bagaimana cara memecahkan masalah di Aspose.PDF?**  
+Periksa [Forum Aspose](https://forum.aspose.com/c/pdf/10) untuk solusi umum dan menghubungi dukungan jika diperlukan.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi referensi API terperinci di [Dokumentasi Aspose](https://reference.aspose.com/pdf/net/)

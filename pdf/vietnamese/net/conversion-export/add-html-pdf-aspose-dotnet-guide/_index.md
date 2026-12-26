@@ -173,20 +173,21 @@ Bằng cách thành thạo các kỹ thuật này, bạn có thể tạo các t�
 Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử khám phá các tính năng bổ sung của Aspose.PDF hoặc tích hợp chức năng này vào các dự án lớn hơn.
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể thêm kiểu CSS vào nội dung HTML trong tệp PDF bằng Aspose.PDF không?**
-- Có, bạn có thể đưa CSS nội tuyến vào trong các đoạn HTML để tạo kiểu.
 
-**Câu hỏi 2: Có thể chuyển đổi toàn bộ trang web thành PDF bằng Aspose.PDF không?**
-- Mặc dù tính năng chuyển đổi trực tiếp từ trang sang PDF không được hỗ trợ, bạn vẫn có thể trích xuất và nhúng từng phần tử khi cần.
+**Câu hỏi 1: Tôi có thể thêm kiểu CSS vào nội dung HTML trong tệp PDF bằng Aspose.PDF không?**  
+Có, bạn có thể đưa CSS nội tuyến vào trong các đoạn HTML để tạo kiểu.
 
-**Câu hỏi 3: Làm thế nào để xử lý các tài liệu lớn có nhiều đoạn HTML?**
-- Hãy cân nhắc xử lý theo từng phần hoặc tối ưu hóa độ phức tạp của đoạn để có hiệu suất tốt hơn.
+**Câu hỏi 2: Có thể chuyển đổi toàn bộ trang web thành PDF bằng Aspose.PDF không?**  
+Mặc dù tính năng chuyển đổi trực tiếp từ trang sang PDF không được hỗ trợ, bạn vẫn có thể trích xuất và nhúng từng phần tử khi cần.
 
-**Câu hỏi 4: Tôi phải làm gì nếu nội dung HTML của tôi không hiển thị chính xác trong PDF?**
-- Xác thực tính tương thích của HTML và đảm bảo định dạng của nó đúng.
+**Câu hỏi 3: Làm thế nào để xử lý các tài liệu lớn có nhiều đoạn HTML?**  
+Hãy cân nhắc xử lý theo từng phần hoặc tối ưu hóa độ phức tạp của đoạn để có hiệu suất tốt hơn.
 
-**Câu hỏi 5: Aspose.PDF có thể sử dụng trong môi trường đám mây không?**
-- Có, bạn có thể tận dụng API đám mây của Aspose để xử lý PDF từ xa.
+**Câu hỏi 4: Tôi phải làm gì nếu nội dung HTML của tôi không hiển thị chính xác trong PDF?**  
+Xác thực tính tương thích của HTML và đảm bảo định dạng của nó đúng.
+
+**Câu hỏi 5: Aspose.PDF có thể sử dụng trong môi trường đám mây không?**  
+Có, bạn có thể tận dụng API đám mây của Aspose để xử lý PDF từ xa.
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm, hãy cân nhắc các nguồn sau:

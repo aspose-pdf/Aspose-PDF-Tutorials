@@ -149,20 +149,20 @@ Este guia orientou você na criação de um livreto em PDF usando o Aspose.PDF p
 
 ## Seção de perguntas frequentes
 
-**P1: Qual é o principal caso de uso para a criação de livretos em PDF?**
-- R: Os livretos são ideais para apresentar informações de forma compacta, como programas de eventos ou relatórios.
+**P1: Qual é o principal caso de uso para a criação de livretos em PDF?**  
+Os livretos são ideais para apresentar informações de forma compacta, como programas de eventos ou relatórios.
 
-**P2: Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**
-- R: Otimize processando em partes e gerenciando fluxos de arquivos de forma eficaz.
+**P2: Como posso lidar com arquivos PDF grandes de forma eficiente com o Aspose.PDF?**  
+Otimize processando em partes e gerenciando fluxos de arquivos de forma eficaz.
 
-**P3: Posso personalizar o layout da página além das páginas esquerda/direita?**
-- R: Sim, explore o `PdfFileEditor` classe para opções adicionais de personalização.
+**P3: Posso personalizar o layout da página além das páginas esquerda/direita?**  
+Sim, explore o `PdfFileEditor` classe para opções adicionais de personalização.
 
-**P4: O que devo fazer se encontrar uma limitação no Aspose.PDF?**
-- R: Verifique a configuração da sua licença ou solicite suporte nos fóruns do Aspose.
+**P4: O que devo fazer se encontrar uma limitação no Aspose.PDF?**  
+Verifique a configuração da sua licença ou solicite suporte nos fóruns do Aspose.
 
-**P5: Como posso integrar o Aspose.PDF com outros sistemas?**
-- R: Utilize suas APIs para se conectar com bancos de dados, serviços web e muito mais para fluxos de trabalho de documentos automatizados.
+**P5: Como posso integrar o Aspose.PDF com outros sistemas?**  
+Utilize suas APIs para se conectar com bancos de dados, serviços web e muito mais para fluxos de trabalho de documentos automatizados.
 
 ## Recursos
 

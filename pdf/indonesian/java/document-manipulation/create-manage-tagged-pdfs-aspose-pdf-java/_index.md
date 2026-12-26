@@ -173,20 +173,21 @@ Saat bekerja dengan Aspose.PDF untuk Java, pertimbangkan hal berikut:
 Membuat PDF yang diberi tag dengan Aspose.PDF untuk Java merupakan cara yang ampuh untuk memastikan aksesibilitas dalam dokumen digital Anda. Dengan mengikuti panduan ini, Anda telah mempelajari cara menyiapkan lingkungan, membuat konten terstruktur, dan mengelola properti dokumen secara efektif. Terus jelajahi fitur-fitur Aspose.PDF lainnya untuk lebih menyempurnakan aplikasi Anda.
 
 ## Bagian FAQ
-**Q1: Apa keuntungan utama menggunakan PDF yang diberi tag?**
-- PDF yang diberi tag meningkatkan aksesibilitas dengan menyediakan struktur untuk teknologi bantuan.
 
-**Q2: Dapatkah saya menyesuaikan nilai ID dalam elemen catatan?**
-- Ya, Anda dapat menetapkan ID tertentu saat membuat elemen catatan untuk pengorganisasian yang lebih baik.
+**Q1: Apa keuntungan utama menggunakan PDF yang diberi tag?**  
+PDF yang diberi tag meningkatkan aksesibilitas dengan menyediakan struktur untuk teknologi bantuan.
 
-**Q3: Bagaimana cara menyiapkan Aspose.PDF jika saya menggunakan alat pembuat yang berbeda?**
-- Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk petunjuk tentang berbagai alat.
+**Q2: Dapatkah saya menyesuaikan nilai ID dalam elemen catatan?**  
+Ya, Anda dapat menetapkan ID tertentu saat membuat elemen catatan untuk pengorganisasian yang lebih baik.
 
-**Q4: Apakah ada batasan berapa banyak tag yang dapat ditambahkan ke dokumen PDF?**
-- Meskipun tidak ada batasan yang ketat, tetap perhatikan kinerja saat menambahkan banyak elemen.
+**Q3: Bagaimana cara menyiapkan Aspose.PDF jika saya menggunakan alat pembuat yang berbeda?**  
+Mengacu kepada [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk petunjuk tentang berbagai alat.
 
-**Q5: Dapatkah saya menggunakan Aspose.PDF untuk aplikasi komersial?**
-- Ya, setelah membeli lisensi, Anda dapat mengintegrasikan Aspose.PDF ke dalam proyek komersial Anda.
+**Q4: Apakah ada batasan berapa banyak tag yang dapat ditambahkan ke dokumen PDF?**  
+Meskipun tidak ada batasan yang ketat, tetap perhatikan kinerja saat menambahkan banyak elemen.
+
+**Q5: Dapatkah saya menggunakan Aspose.PDF untuk aplikasi komersial?**  
+Ya, setelah membeli lisensi, Anda dapat mengintegrasikan Aspose.PDF ke dalam proyek komersial Anda.
 
 ## Sumber daya
 - [Dokumentasi Aspose.PDF](https://reference.aspose.com/pdf/java/)

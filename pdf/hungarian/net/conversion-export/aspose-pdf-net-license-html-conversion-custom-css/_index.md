@@ -180,20 +180,20 @@ Készen áll dokumentumkezelési megoldásai fejlesztésére? Próbálja ki, és
 
 ## GYIK szekció
 
-**1. kérdés: Mi az előnye az Aspose.PDF licenc alkalmazásának?**
-- A licencelt verzió eltávolítja a vízjeleket és a korlátozásokat, így teljes hozzáférést biztosít a funkciókhoz.
+**1. kérdés: Mi az előnye az Aspose.PDF licenc alkalmazásának?**  
+A licencelt verzió eltávolítja a vízjeleket és a korlátozásokat, így teljes hozzáférést biztosít a funkciókhoz.
 
-**2. kérdés: Hogyan szabhatom testre a CSS-t PDF HTML-be konvertálása során?**
-- Használat `HtmlSaveOptions` egyéni stratégiákkal CSS URL létrehozásához és mentéséhez.
+**2. kérdés: Hogyan szabhatom testre a CSS-t PDF HTML-be konvertálása során?**  
+Használat `HtmlSaveOptions` egyéni stratégiákkal CSS URL létrehozásához és mentéséhez.
 
-**3. kérdés: Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**
-- Igen, de a teljesítmény optimalizálható a memória és az erőforrások hatékony kezelésével.
+**3. kérdés: Az Aspose.PDF hatékonyan tudja kezelni a nagyméretű dokumentumokat?**  
+Igen, de a teljesítmény optimalizálható a memória és az erőforrások hatékony kezelésével.
 
-**4. kérdés: Lehetséges az Aspose.PDF integrálása más szoftverrendszerekkel?**
-- Abszolút. Az Aspose.PDF API-integrációkat kínál a zökkenőmentes kapcsolódás érdekében a különböző platformokkal.
+**4. kérdés: Lehetséges az Aspose.PDF integrálása más szoftverrendszerekkel?**  
+Abszolút. Az Aspose.PDF API-integrációkat kínál a zökkenőmentes kapcsolódás érdekében a különböző platformokkal.
 
-**5. kérdés: Milyen támogatás érhető el, ha problémákba ütközöm?**
-- Segítségért látogassa meg az Aspose fórumokat, dokumentációt vagy ügyfélszolgálati csatornákat.
+**5. kérdés: Milyen támogatás érhető el, ha problémákba ütközöm?**  
+Segítségért látogassa meg az Aspose fórumokat, dokumentációt vagy ügyfélszolgálati csatornákat.
 
 ## Erőforrás
 

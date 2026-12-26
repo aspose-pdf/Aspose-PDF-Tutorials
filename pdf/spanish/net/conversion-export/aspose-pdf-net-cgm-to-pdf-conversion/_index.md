@@ -148,20 +148,20 @@ Para obtener información y asistencia más detallada, consulte los recursos que
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Qué es un archivo CGM?**
-- Un metarchivo de gráficos de computadora (CGM) es un formato de archivo de gráficos utilizado para almacenar imágenes vectoriales 2D.
+**P1: ¿Qué es un archivo CGM?**  
+Un metarchivo de gráficos de computadora (CGM) es un formato de archivo de gráficos utilizado para almacenar imágenes vectoriales 2D.
 
-**P2: ¿Cómo puedo manejar archivos CGM grandes de manera eficiente?**
-- Utilice las opciones de carga de Aspose.PDF y considere procesar en fragmentos más pequeños o usar métodos asincrónicos para administrar el rendimiento.
+**P2: ¿Cómo puedo manejar archivos CGM grandes de manera eficiente?**  
+Utilice las opciones de carga de Aspose.PDF y considere procesar en fragmentos más pequeños o usar métodos asincrónicos para administrar el rendimiento.
 
-**P3: ¿Puedo convertir otros formatos gráficos con Aspose.PDF?**
-- Sí, Aspose.PDF admite varios formatos de archivo. Consulte la documentación para obtener más información.
+**P3: ¿Puedo convertir otros formatos gráficos con Aspose.PDF?**  
+Sí, Aspose.PDF admite varios formatos de archivo. Consulte la documentación para obtener más información.
 
-**P4: ¿Qué debo hacer si mi licencia no funciona?**
-- Asegúrese de que la ruta y la referencia de su archivo de licencia sean correctas. Compruebe si su licencia actual tiene restricciones o ha expirado.
+**P4: ¿Qué debo hacer si mi licencia no funciona?**  
+Asegúrese de que la ruta y la referencia de su archivo de licencia sean correctas. Compruebe si su licencia actual tiene restricciones o ha expirado.
 
-**P5: ¿Existen límites en la cantidad de documentos que puedo convertir en una sesión?**
-- Aspose.PDF no impone límites estrictos, pero el rendimiento puede variar según los recursos del sistema y la complejidad del documento.
+**P5: ¿Existen límites en la cantidad de documentos que puedo convertir en una sesión?**  
+Aspose.PDF no impone límites estrictos, pero el rendimiento puede variar según los recursos del sistema y la complejidad del documento.
 
 ## Recursos
 

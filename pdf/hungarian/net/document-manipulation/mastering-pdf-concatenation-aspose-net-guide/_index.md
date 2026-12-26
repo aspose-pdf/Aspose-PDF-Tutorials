@@ -156,20 +156,20 @@ Ha bármilyen kérdése van, vagy további segítségre van szüksége, forduljo
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.PDF .NET-hez?**
-- V: Ez egy robusztus függvénykönyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
+**1. kérdés: Mi az Aspose.PDF .NET-hez?**  
+Ez egy robusztus függvénykönyvtár PDF fájlok létrehozásához és kezeléséhez .NET alkalmazásokban.
 
-**2. kérdés: Összefűzhetek egyszerre kettőnél több PDF-fájlt?**
-- V: Igen, a `Concatenate` A módszer támogatja több PDF dokumentum egyesítését egyetlen fájlba.
+**2. kérdés: Összefűzhetek egyszerre kettőnél több PDF-fájlt?**  
+Igen, a `Concatenate` A módszer támogatja több PDF dokumentum egyesítését egyetlen fájlba.
 
-**3. kérdés: Hogyan kezeljem a sérült PDF fájlokat összefűzés közben?**
-- V: Használat `PdfFileEditor.ConcatenateCorruptedFileAction` megadhatja, hogyan szeretné kezelni a sérült fájlokat – vagy figyelmen kívül hagyja őket, vagy megszakítja a folyamatot.
+**3. kérdés: Hogyan kezeljem a sérült PDF fájlokat összefűzés közben?**  
+Használat `PdfFileEditor.ConcatenateCorruptedFileAction` megadhatja, hogyan szeretné kezelni a sérült fájlokat – vagy figyelmen kívül hagyja őket, vagy megszakítja a folyamatot.
 
-**4. kérdés: Vannak-e korlátozások az összefűzhető PDF-ek méretére vonatkozóan?**
-- V: Bár az Aspose.PDF hatékonyan kezeli a nagyméretű dokumentumokat, a teljesítménye a rendszer erőforrásaitól függően változhat. Célszerű a konkrét felhasználási esetre tesztelni.
+**4. kérdés: Vannak-e korlátozások az összefűzhető PDF-ek méretére vonatkozóan?**  
+Bár az Aspose.PDF hatékonyan kezeli a nagyméretű dokumentumokat, a teljesítménye a rendszer erőforrásaitól függően változhat. Célszerű a konkrét felhasználási esetre tesztelni.
 
-**5. kérdés: Használhatom az Aspose.PDF-et kereskedelmi célokra?**
-- V: Igen, de a próbaidőszakon túli hosszú távú használathoz licencet kell vásárolnia.
+**5. kérdés: Használhatom az Aspose.PDF-et kereskedelmi célokra?**  
+Igen, de a próbaidőszakon túli hosszú távú használathoz licencet kell vásárolnia.
 
 ## Erőforrás
 További információkért az Aspose.PDF fájlról, tekintse meg ezeket a forrásokat:

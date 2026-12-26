@@ -180,20 +180,20 @@ Pronto para aprimorar suas soluções de gerenciamento de documentos? Experiment
 
 ## Seção de perguntas frequentes
 
-**P1: Qual é o benefício de aplicar uma licença Aspose.PDF?**
-- Uma versão licenciada remove marcas d'água e limitações, permitindo acesso a todos os recursos.
+**Qual é o benefício de aplicar uma licença Aspose.PDF?**  
+Uma versão licenciada remove marcas d'água e limitações, permitindo acesso a todos os recursos.
 
-**P2: Como posso personalizar o CSS durante a conversão de PDF para HTML?**
-- Usar `HtmlSaveOptions` com estratégias personalizadas para criação e salvamento de URL CSS.
+**Como posso personalizar o CSS durante a conversão de PDF para HTML?**  
+Usar `HtmlSaveOptions` com estratégias personalizadas para criação e salvamento de URL CSS.
 
-**Q3: O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**
-- Sim, mas o desempenho pode ser otimizado gerenciando a memória e os recursos de forma eficaz.
+**O Aspose.PDF pode lidar com documentos grandes de forma eficiente?**  
+Sim, mas o desempenho pode ser otimizado gerenciando a memória e os recursos de forma eficaz.
 
-**P4: É possível integrar o Aspose.PDF com outros sistemas de software?**
-- Com certeza. O Aspose.PDF oferece integrações de API para conectividade perfeita com diversas plataformas.
+**É possível integrar o Aspose.PDF com outros sistemas de software?**  
+Com certeza. O Aspose.PDF oferece integrações de API para conectividade perfeita com diversas plataformas.
 
-**P5: Que suporte está disponível se eu tiver problemas?**
-- Acesse os fóruns, a documentação ou os canais de suporte ao cliente do Aspose para obter assistência.
+**Que suporte está disponível se eu tiver problemas?**  
+Acesse os fóruns, a documentação ou os canais de suporte ao cliente do Aspose para obter assistência.
 
 ## Recursos
 

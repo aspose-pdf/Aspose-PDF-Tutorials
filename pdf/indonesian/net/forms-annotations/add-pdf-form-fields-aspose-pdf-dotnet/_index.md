@@ -182,14 +182,14 @@ Panduan ini menyediakan pendekatan komprehensif untuk menambahkan berbagai bidan
 
 ## Bagian FAQ
 
-**Q1: Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**
-- Ya, cocok untuk aplikasi komersial. Pertimbangkan untuk membeli lisensi untuk akses fitur lengkap.
+**Q1: Dapatkah saya menggunakan Aspose.PDF untuk .NET dalam aplikasi komersial?**  
+Ya, cocok untuk aplikasi komersial. Pertimbangkan untuk membeli lisensi untuk akses fitur lengkap.
 
-**Q2: Bagaimana cara menyesuaikan tampilan kolom formulir?**
-- Sesuaikan properti bidang seperti ukuran font dan warna menggunakan metode tambahan yang tersedia di perpustakaan.
+**Q2: Bagaimana cara menyesuaikan tampilan kolom formulir?**  
+Sesuaikan properti bidang seperti ukuran font dan warna menggunakan metode tambahan yang tersedia di perpustakaan.
 
-**Q3: Berapa jumlah maksimum bidang yang dapat ditambahkan ke PDF?**
-- Batasan praktis bergantung pada struktur dokumen dan pertimbangan kinerja Anda, tetapi Aspose.PDF menangani banyak bidang secara efisien.
+**Q3: Berapa jumlah maksimum bidang yang dapat ditambahkan ke PDF?**  
+Batasan praktis bergantung pada struktur dokumen dan pertimbangan kinerja Anda, tetapi Aspose.PDF menangani banyak bidang secara efisien.
 
-**Q4: Dapatkah saya menambahkan kolom formulir secara terprogram tanpa mengubah konten yang ada?**
-- Ya, Anda dapat menambahkan kolom formulir tanpa mengubah konten yang ada.
+**Q4: Dapatkah saya menambahkan kolom formulir secara terprogram tanpa mengubah konten yang ada?**  
+Ya, Anda dapat menambahkan kolom formulir tanpa mengubah konten yang ada.

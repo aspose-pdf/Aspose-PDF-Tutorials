@@ -156,20 +156,20 @@ Wenn Sie Fragen haben oder weitere Hilfe benötigen, können Sie sich gerne übe
 
 ## FAQ-Bereich
 
-**F1: Was ist Aspose.PDF für .NET?**
-- A: Es ist eine robuste Bibliothek zum Erstellen und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
+**F1: Was ist Aspose.PDF für .NET?**  
+Es ist eine robuste Bibliothek zum Erstellen und Bearbeiten von PDF-Dateien in .NET-Anwendungen.
 
-**F2: Kann ich mehr als zwei PDFs gleichzeitig zusammenfügen?**
-- A: Ja, die `Concatenate` Die Methode unterstützt das Zusammenführen mehrerer PDF-Dokumente in einer Datei.
+**F2: Kann ich mehr als zwei PDFs gleichzeitig zusammenfügen?**  
+Ja, die `Concatenate` Die Methode unterstützt das Zusammenführen mehrerer PDF-Dokumente in einer Datei.
 
-**F3: Wie gehe ich mit beschädigten PDFs während der Verkettung um?**
-- A: Verwenden `PdfFileEditor.ConcatenateCorruptedFileAction` um anzugeben, wie mit beschädigten Dateien verfahren werden soll – entweder ignorieren oder den Vorgang abbrechen.
+**F3: Wie gehe ich mit beschädigten PDFs während der Verkettung um?**  
+Verwenden `PdfFileEditor.ConcatenateCorruptedFileAction` um anzugeben, wie mit beschädigten Dateien verfahren werden soll – entweder ignorieren oder den Vorgang abbrechen.
 
-**F4: Gibt es Einschränkungen hinsichtlich der Größe der PDFs, die ich verketten kann?**
-- A: Obwohl Aspose.PDF große Dokumente effizient verarbeitet, kann die Leistung je nach Systemressourcen variieren. Es ist ratsam, Tests in Ihrem spezifischen Anwendungsfall durchzuführen.
+**F4: Gibt es Einschränkungen hinsichtlich der Größe der PDFs, die ich verketten kann?**  
+Obwohl Aspose.PDF große Dokumente effizient verarbeitet, kann die Leistung je nach Systemressourcen variieren. Es ist ratsam, Tests in Ihrem spezifischen Anwendungsfall durchzuführen.
 
-**F5: Kann ich Aspose.PDF für kommerzielle Zwecke verwenden?**
-- A: Ja, aber für die langfristige Nutzung über den Testzeitraum hinaus müssen Sie eine Lizenz erwerben.
+**F5: Kann ich Aspose.PDF für kommerzielle Zwecke verwenden?**  
+Ja, aber für die langfristige Nutzung über den Testzeitraum hinaus müssen Sie eine Lizenz erwerben.
 
 ## Ressourcen
 Erkunden Sie diese Ressourcen, um mehr über Aspose.PDF zu erfahren:

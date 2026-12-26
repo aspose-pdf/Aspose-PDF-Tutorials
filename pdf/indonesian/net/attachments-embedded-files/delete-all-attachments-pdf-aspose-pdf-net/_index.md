@@ -132,20 +132,20 @@ Langkah selanjutnya dapat melibatkan penjelajahan fitur-fitur Aspose.PDF lainnya
 
 ## Bagian FAQ
 
-**1. Bagaimana cara menginstal Aspose.PDF untuk .NET?**
-- Anda dapat menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet untuk menambahkan Aspose.PDF ke proyek Anda.
+**1. Bagaimana cara menginstal Aspose.PDF untuk .NET?**  
+Anda dapat menggunakan .NET CLI, Konsol Manajer Paket, atau UI NuGet untuk menambahkan Aspose.PDF ke proyek Anda.
 
-**2. Apa itu lisensi sementara, dan mengapa saya memerlukannya?**
-- Lisensi sementara memungkinkan Anda menguji semua fitur Aspose.PDF tanpa batasan evaluasi untuk waktu terbatas.
+**2. Apa itu lisensi sementara, dan mengapa saya memerlukannya?**  
+Lisensi sementara memungkinkan Anda menguji semua fitur Aspose.PDF tanpa batasan evaluasi untuk waktu terbatas.
 
-**3. Bisakah saya menghapus lampiran tertentu dan bukan semuanya?**
-- Ya, menggunakan metode yang tersedia di `EmbeddedFiles` koleksi, Anda dapat menargetkan file tertentu berdasarkan nama atau ID.
+**3. Bisakah saya menghapus lampiran tertentu dan bukan semuanya?**  
+Ya, menggunakan metode yang tersedia di `EmbeddedFiles` koleksi, Anda dapat menargetkan file tertentu berdasarkan nama atau ID.
 
-**4. Apa yang harus saya lakukan jika aplikasi saya mogok saat memuat PDF berukuran besar?**
-- Pastikan sistem Anda memiliki memori yang memadai dan pertimbangkan untuk memproses dokumen besar dalam beberapa bagian atau mengoptimalkan penggunaan sumber daya seperti yang dijelaskan.
+**4. Apa yang harus saya lakukan jika aplikasi saya mogok saat memuat PDF berukuran besar?**  
+Pastikan sistem Anda memiliki memori yang memadai dan pertimbangkan untuk memproses dokumen besar dalam beberapa bagian atau mengoptimalkan penggunaan sumber daya seperti yang dijelaskan.
 
-**5. Bagaimana Aspose.PDF menangani fitur keamanan seperti enkripsi?**
-- Aspose.PDF mendukung enkripsi, dekripsi, dan fitur keamanan lainnya untuk memastikan keamanan dokumen selama manipulasi.
+**5. Bagaimana Aspose.PDF menangani fitur keamanan seperti enkripsi?**  
+Aspose.PDF mendukung enkripsi, dekripsi, dan fitur keamanan lainnya untuk memastikan keamanan dokumen selama manipulasi.
 
 ## Sumber daya
 

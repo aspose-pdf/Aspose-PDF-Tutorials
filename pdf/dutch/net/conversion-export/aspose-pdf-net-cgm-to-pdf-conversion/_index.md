@@ -148,20 +148,20 @@ Voor meer gedetailleerde informatie en ondersteuning kunt u de onderstaande bron
 
 ## FAQ-sectie
 
-**V1: Wat is een CGM-bestand?**
-- Een Computer Graphics Metafile (CGM) is een grafisch bestandsformaat dat wordt gebruikt voor het opslaan van 2D-vectorafbeeldingen.
+**Wat is een CGM-bestand?**  
+Een Computer Graphics Metafile (CGM) is een grafisch bestandsformaat dat wordt gebruikt voor het opslaan van 2D-vectorafbeeldingen.
 
-**Vraag 2: Hoe verwerk ik grote CGM-bestanden efficiënt?**
-- Gebruik de laadopties van Aspose.PDF en overweeg om de gegevens in kleinere delen te verwerken of asynchrone methoden te gebruiken om de prestaties te beheren.
+**Hoe verwerk ik grote CGM-bestanden efficiënt?**  
+Gebruik de laadopties van Aspose.PDF en overweeg om de gegevens in kleinere delen te verwerken of asynchrone methoden te gebruiken om de prestaties te beheren.
 
-**V3: Kan ik andere grafische formaten converteren met Aspose.PDF?**
-- Ja, Aspose.PDF ondersteunt verschillende bestandsformaten. Raadpleeg de documentatie voor meer informatie.
+**Kan ik andere grafische formaten converteren met Aspose.PDF?**  
+Ja, Aspose.PDF ondersteunt verschillende bestandsformaten. Raadpleeg de documentatie voor meer informatie.
 
-**V4: Wat moet ik doen als mijn licentie niet werkt?**
-- Zorg ervoor dat het pad en de referentie van uw licentiebestand correct zijn. Controleer of er beperkingen of een verlopen licentie op uw huidige licentie van toepassing is.
+**Wat moet ik doen als mijn licentie niet werkt?**  
+Zorg ervoor dat het pad en de referentie van uw licentiebestand correct zijn. Controleer of er beperkingen of een verlopen licentie op uw huidige licentie van toepassing is.
 
-**V5: Zijn er limieten aan het aantal documenten dat ik in één sessie kan converteren?**
-- Aspose.PDF kent geen harde limieten, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van het document.
+**Zijn er limieten aan het aantal documenten dat ik in één sessie kan converteren?**  
+Aspose.PDF kent geen harde limieten, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de complexiteit van het document.
 
 ## Bronnen
 

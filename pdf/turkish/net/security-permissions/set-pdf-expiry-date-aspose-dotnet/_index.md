@@ -164,20 +164,20 @@ Denemeye hazır mısınız? Bu çözümü bugün uygulamaya başlayın!
 
 ## SSS Bölümü
 
-**S1: Tek bir PDF'e birden fazla son kullanma tarihi ayarlayabilir miyim?**
-- A1: Hayır, mevcut uygulama belge başına bir son kullanma tarihini destekler. Daha karmaşık senaryolar için özel mantığa ihtiyacınız olacaktır.
+**S1: Tek bir PDF'e birden fazla son kullanma tarihi ayarlayabilir miyim?**  
+Hayır, mevcut uygulama belge başına bir son kullanma tarihini destekler. Daha karmaşık senaryolar için özel mantığa ihtiyacınız olacaktır.
 
-**S2: Uyarıdaki son kullanma mesajını nasıl değiştirebilirim?**
-- A2: JavaScript dizesini değiştirin `JavascriptAction` uyarı mesajını özelleştirmek için.
+**S2: Uyarıdaki son kullanma mesajını nasıl değiştirebilirim?**  
+JavaScript dizesini değiştirin `JavascriptAction` uyarı mesajını özelleştirmek için.
 
-**S3: Kullanıcının zaman dilimine göre bir son kullanma tarihi belirlemek mümkün müdür?**
-- C3: Evet, ancak saat dilimi farklılıklarını dikkate alacak şekilde JavaScript mantığını ayarlamanız gerekecektir.
+**S3: Kullanıcının zaman dilimine göre bir son kullanma tarihi belirlemek mümkün müdür?**  
+Evet, ancak saat dilimi farklılıklarını dikkate alacak şekilde JavaScript mantığını ayarlamanız gerekecektir.
 
-**S4: Aspose.PDF for .NET'i .NET dışı ortamlarda kullanabilir miyim?**
-- C4: Hayır, Aspose.PDF özellikle .NET uygulamaları için tasarlanmıştır. Ancak, Java veya C++ gibi diğer Aspose kütüphanelerinde de benzer özellikler mevcuttur.
+**S4: Aspose.PDF for .NET'i .NET dışı ortamlarda kullanabilir miyim?**  
+Hayır, Aspose.PDF özellikle .NET uygulamaları için tasarlanmıştır. Ancak, Java veya C++ gibi diğer Aspose kütüphanelerinde de benzer özellikler mevcuttur.
 
-**S5: PDF görüntüleyicisi JavaScript'i desteklemiyorsa ne olur?**
-- A5: Son kullanma tarihi özelliği beklendiği gibi çalışmayabilir. Kullanıcıların uyumlu PDF görüntüleyicilerinin yüklü olduğundan emin olun.
+**S5: PDF görüntüleyicisi JavaScript'i desteklemiyorsa ne olur?**  
+Son kullanma tarihi özelliği beklendiği gibi çalışmayabilir. Kullanıcıların uyumlu PDF görüntüleyicilerinin yüklü olduğundan emin olun.
 
 ## Kaynaklar
 

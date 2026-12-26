@@ -143,20 +143,21 @@ Vous avez appris à ajouter un filigrane d'image rotative à des pages spécifiq
 Pour explorer davantage les capacités d'Aspose.PDF, envisagez d'expérimenter des fonctionnalités supplémentaires telles que des filigranes de texte ou des documents multipages.
 
 ## Section FAQ
-**Q1 : Puis-je ajouter des filigranes à toutes les pages ?**
-- Oui, ensemble `aStamp.Pages` à un tableau contenant tous les numéros de page que vous souhaitez filigraner.
 
-**Q2 : Comment faire pivoter le filigrane selon un angle différent ?**
-- Changement `aStamp.Rotation` au degré souhaité (par exemple, 45 pour un effet diagonal).
+**Q1: Puis-je ajouter des filigranes à toutes les pages ?**  
+Oui, ensemble `aStamp.Pages` à un tableau contenant tous les numéros de page que vous souhaitez filigraner.
 
-**Q3 : Puis-je utiliser cette méthode dans une application .NET Core ?**
-- Absolument, Aspose.PDF prend en charge les environnements .NET Framework et .NET Core.
+**Q2: Comment faire pivoter le filigrane selon un angle différent ?**  
+Changement `aStamp.Rotation` au degré souhaité (par exemple, 45 pour un effet diagonal).
 
-**Q4 : Quels formats de fichiers sont pris en charge comme filigranes ?**
-- JPEG, PNG, BMP, GIF, TIFF et autres. Assurez-vous que le format d'image est compatible avec votre utilisation.
+**Q3: Puis-je utiliser cette méthode dans une application .NET Core ?**  
+Absolument, Aspose.PDF prend en charge les environnements .NET Framework et .NET Core.
 
-**Q5 : Comment résoudre les problèmes de licence ?**
-- Demandez une licence temporaire ou achetez-en une auprès d'Aspose pour supprimer les limitations d'essai.
+**Q4: Quels formats de fichiers sont pris en charge comme filigranes ?**  
+JPEG, PNG, BMP, GIF, TIFF et autres. Assurez-vous que le format d'image est compatible avec votre utilisation.
+
+**Q5: Comment résoudre les problèmes de licence ?**  
+Demandez une licence temporaire ou achetez-en une auprès d'Aspose pour supprimer les limitations d'essai.
 
 ## Ressources
 Pour approfondir votre compréhension, référez-vous à ces ressources :

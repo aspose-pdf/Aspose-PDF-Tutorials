@@ -137,20 +137,21 @@ En suivant ce guide, vous avez appris à créer un portfolio PDF polyvalent avec
 Pour explorer davantage les fonctionnalités d'Aspose.PDF, pensez à expérimenter des fonctionnalités supplémentaires telles que la gestion des métadonnées ou le chiffrement. Nous vous encourageons à essayer cette solution dans vos projets !
 
 ## Section FAQ
-**Q1 : Quels formats de fichiers puis-je inclure dans un portfolio PDF ?**
-- Vous pouvez ajouter différents types de documents, notamment des feuilles de calcul Excel, des documents Word, des images, etc.
 
-**Q2 : Existe-t-il une limite au nombre de fichiers dans un portfolio PDF ?**
-- Il n’y a pas de limite stricte, mais les performances peuvent varier avec des portefeuilles très importants.
+**Q1: Quels formats de fichiers puis-je inclure dans un portfolio PDF ?**  
+Vous pouvez ajouter différents types de documents, notamment des feuilles de calcul Excel, des documents Word, des images, etc.
 
-**Q3 : Comment gérer les licences pour Aspose.PDF ?**
-- Vous pouvez commencer par un essai gratuit ou acheter une licence pour un accès complet.
+**Q2: Existe-t-il une limite au nombre de fichiers dans un portfolio PDF ?**  
+Il n’y a pas de limite stricte, mais les performances peuvent varier avec des portefeuilles très importants.
 
-**Q4 : Puis-je ajouter une protection par mot de passe à mon portfolio PDF ?**
-- Oui, Aspose.PDF prend en charge l'ajout de mots de passe et le cryptage des fichiers.
+**Q3: Comment gérer les licences pour Aspose.PDF ?**  
+Vous pouvez commencer par un essai gratuit ou acheter une licence pour un accès complet.
 
-**Q5 : Quelles sont les meilleures pratiques en matière de gestion de portefeuilles importants ?**
-- Optimisez la taille des fichiers avant l'inclusion et gérez efficacement les ressources mémoire pendant le traitement.
+**Q4: Puis-je ajouter une protection par mot de passe à mon portfolio PDF ?**  
+Oui, Aspose.PDF prend en charge l'ajout de mots de passe et le cryptage des fichiers.
+
+**Q5: Quelles sont les meilleures pratiques en matière de gestion de portefeuilles importants ?**  
+Optimisez la taille des fichiers avant l'inclusion et gérez efficacement les ressources mémoire pendant le traitement.
 
 ## Ressources
 - [Documentation](https://reference.aspose.com/pdf/net/)

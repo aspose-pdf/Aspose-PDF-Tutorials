@@ -164,20 +164,20 @@ Ya domina cómo establecer una fecha de caducidad en un PDF con Aspose.PDF para 
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Puedo establecer varias fechas de vencimiento en un solo PDF?**
-- R1: No, la implementación actual admite una fecha de caducidad por documento. Se necesitaría una lógica personalizada para escenarios más complejos.
+**P1: ¿Puedo establecer varias fechas de vencimiento en un solo PDF?**  
+No, la implementación actual admite una fecha de caducidad por documento. Se necesitaría una lógica personalizada para escenarios más complejos.
 
-**P2: ¿Cómo puedo cambiar el mensaje de vencimiento en la alerta?**
-- A2: Modificar la cadena de JavaScript dentro `JavascriptAction` para personalizar el mensaje de alerta.
+**P2: ¿Cómo puedo cambiar el mensaje de vencimiento en la alerta?**  
+Modificar la cadena de JavaScript dentro `JavascriptAction` para personalizar el mensaje de alerta.
 
-**P3: ¿Es posible establecer una fecha de vencimiento en función de la zona horaria de un usuario?**
-- A3: Sí, pero necesitarás ajustar la lógica de JavaScript para tener en cuenta las diferencias de zona horaria.
+**P3: ¿Es posible establecer una fecha de vencimiento en función de la zona horaria de un usuario?**  
+Sí, pero necesitarás ajustar la lógica de JavaScript para tener en cuenta las diferencias de zona horaria.
 
-**P4: ¿Puedo usar Aspose.PDF para .NET en entornos que no sean .NET?**
-- A4: No, Aspose.PDF está diseñado específicamente para aplicaciones .NET. Sin embargo, existen funciones similares en otras bibliotecas de Aspose, como Java o C++.
+**P4: ¿Puedo usar Aspose.PDF para .NET en entornos que no sean .NET?**  
+No, Aspose.PDF está diseñado específicamente para aplicaciones .NET. Sin embargo, existen funciones similares en otras bibliotecas de Aspose, como Java o C++.
 
-**P5: ¿Qué pasa si el visor de PDF no admite JavaScript?**
-- A5: Es posible que la función de caducidad no funcione correctamente. Asegúrese de que los usuarios tengan instalados visores de PDF compatibles.
+**P5: ¿Qué pasa si el visor de PDF no admite JavaScript?**  
+Es posible que la función de caducidad no funcione correctamente. Asegúrese de que los usuarios tengan instalados visores de PDF compatibles.
 
 ## Recursos
 

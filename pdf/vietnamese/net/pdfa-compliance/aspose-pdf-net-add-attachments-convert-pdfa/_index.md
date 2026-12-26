@@ -149,20 +149,20 @@ Sẵn sàng nâng cao kỹ năng của bạn? Hãy thử triển khai các giả
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: PDF/A là gì và tại sao tôi nên sử dụng nó?**
-- **MỘT**: PDF/A là phiên bản PDF chuẩn ISO chuyên dùng cho bảo quản kỹ thuật số. Nó đảm bảo rằng các tài liệu có thể được sao chép đáng tin cậy trong tương lai.
+**Câu hỏi 1: PDF/A là gì và tại sao tôi nên sử dụng nó?**  
+**MỘT**: PDF/A là phiên bản PDF chuẩn ISO chuyên dùng cho bảo quản kỹ thuật số. Nó đảm bảo rằng các tài liệu có thể được sao chép đáng tin cậy trong tương lai.
 
-**Câu hỏi 2: Tôi có thể thêm nhiều tệp đính kèm vào một tài liệu PDF bằng Aspose.PDF không?**
-- **MỘT**: Có, bạn có thể thêm nhiều tệp đính kèm bằng cách tạo nhiều `FileSpecification` các đối tượng và thêm chúng theo trình tự.
+**Câu hỏi 2: Tôi có thể thêm nhiều tệp đính kèm vào một tài liệu PDF bằng Aspose.PDF không?**  
+**MỘT**: Có, bạn có thể thêm nhiều tệp đính kèm bằng cách tạo nhiều `FileSpecification` các đối tượng và thêm chúng theo trình tự.
 
-**Câu hỏi 3: Tôi phải làm gì nếu việc chuyển đổi sang PDF/A không thành công?**
-- **MỘT**: Kiểm tra tệp nhật ký được chỉ định trong quá trình chuyển đổi để biết thông báo lỗi chi tiết có thể giúp chẩn đoán sự cố.
+**Câu hỏi 3: Tôi phải làm gì nếu việc chuyển đổi sang PDF/A không thành công?**  
+**MỘT**: Kiểm tra tệp nhật ký được chỉ định trong quá trình chuyển đổi để biết thông báo lỗi chi tiết có thể giúp chẩn đoán sự cố.
 
-**Câu hỏi 4: Aspose.PDF .NET có phù hợp để xử lý tài liệu quy mô lớn không?**
-- **MỘT**: Có, nó được thiết kế để xử lý hàng loạt hiệu quả. Tuy nhiên, hãy cân nhắc các kỹ thuật tối ưu hóa hiệu suất trong các tình huống khối lượng lớn.
+**Câu hỏi 4: Aspose.PDF .NET có phù hợp để xử lý tài liệu quy mô lớn không?**  
+**MỘT**: Có, nó được thiết kế để xử lý hàng loạt hiệu quả. Tuy nhiên, hãy cân nhắc các kỹ thuật tối ưu hóa hiệu suất trong các tình huống khối lượng lớn.
 
-**Câu hỏi 5: Làm thế nào để quản lý giấy phép với Aspose.PDF .NET?**
-- **MỘT**: Lấy tệp giấy phép từ trang web Aspose và áp dụng nó trong ứng dụng của bạn bằng cách sử dụng `License` lớp được cung cấp bởi Aspose.PDF.
+**Câu hỏi 5: Làm thế nào để quản lý giấy phép với Aspose.PDF .NET?**  
+**MỘT**: Lấy tệp giấy phép từ trang web Aspose và áp dụng nó trong ứng dụng của bạn bằng cách sử dụng `License` lớp được cung cấp bởi Aspose.PDF.
 
 ## Tài nguyên
 

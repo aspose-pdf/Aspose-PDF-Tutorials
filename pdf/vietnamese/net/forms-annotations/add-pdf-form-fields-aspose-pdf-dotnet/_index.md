@@ -182,14 +182,14 @@ Hướng dẫn này cung cấp phương pháp tiếp cận toàn diện để th
 
 ## Phần Câu hỏi thường gặp
 
-**Câu hỏi 1: Tôi có thể sử dụng Aspose.PDF cho .NET trong ứng dụng thương mại không?**
-- Có, nó phù hợp cho các ứng dụng thương mại. Hãy cân nhắc mua giấy phép để có quyền truy cập đầy đủ tính năng.
+**Câu hỏi 1: Tôi có thể sử dụng Aspose.PDF cho .NET trong ứng dụng thương mại không?**  
+Có, nó phù hợp cho các ứng dụng thương mại. Hãy cân nhắc mua giấy phép để có quyền truy cập đầy đủ tính năng.
 
-**Câu hỏi 2: Làm thế nào để tùy chỉnh giao diện của các trường biểu mẫu?**
-- Tùy chỉnh các thuộc tính trường như kích thước phông chữ và màu sắc bằng các phương pháp bổ sung có sẵn trong thư viện.
+**Câu hỏi 2: Làm thế nào để tùy chỉnh giao diện của các trường biểu mẫu?**  
+Tùy chỉnh các thuộc tính trường như kích thước phông chữ và màu sắc bằng các phương pháp bổ sung có sẵn trong thư viện.
 
-**Câu hỏi 3: Số lượng trường tối đa có thể thêm vào tệp PDF là bao nhiêu?**
-- Giới hạn thực tế phụ thuộc vào cấu trúc tài liệu và các cân nhắc về hiệu suất, nhưng Aspose.PDF có thể xử lý hiệu quả nhiều trường.
+**Câu hỏi 3: Số lượng trường tối đa có thể thêm vào tệp PDF là bao nhiêu?**  
+Giới hạn thực tế phụ thuộc vào cấu trúc tài liệu và các cân nhắc về hiệu suất, nhưng Aspose.PDF có thể xử lý hiệu quả nhiều trường.
 
-**Câu hỏi 4: Tôi có thể thêm trường biểu mẫu theo chương trình mà không cần sửa đổi nội dung hiện có không?**
-- Có, bạn có thể thêm trường biểu mẫu mà không cần thay đổi nội dung hiện có.
+**Câu hỏi 4: Tôi có thể thêm trường biểu mẫu theo chương trình mà không cần sửa đổi nội dung hiện có không?**  
+Có, bạn có thể thêm trường biểu mẫu mà không cần thay đổi nội dung hiện có.

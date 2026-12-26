@@ -137,20 +137,21 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo danh m�
 Để khám phá thêm khả năng của Aspose.PDF, hãy cân nhắc thử nghiệm các tính năng bổ sung như quản lý siêu dữ liệu hoặc mã hóa. Chúng tôi khuyến khích bạn thử triển khai giải pháp này trong các dự án của mình!
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể đưa những định dạng tệp nào vào danh mục PDF?**
-- Bạn có thể thêm nhiều loại tài liệu khác nhau bao gồm bảng tính Excel, tài liệu Word, hình ảnh, v.v.
 
-**Câu hỏi 2: Có giới hạn số lượng tệp trong danh mục PDF không?**
-- Không có giới hạn nghiêm ngặt, nhưng hiệu suất có thể thay đổi tùy theo danh mục đầu tư rất lớn.
+**Câu hỏi 1: Tôi có thể đưa những định dạng tệp nào vào danh mục PDF?**  
+Bạn có thể thêm nhiều loại tài liệu khác nhau bao gồm bảng tính Excel, tài liệu Word, hình ảnh, v.v.
 
-**Câu hỏi 3: Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**
-- Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép để có quyền truy cập đầy đủ.
+**Câu hỏi 2: Có giới hạn số lượng tệp trong danh mục PDF không?**  
+Không có giới hạn nghiêm ngặt, nhưng hiệu suất có thể thay đổi tùy theo danh mục đầu tư rất lớn.
 
-**Câu hỏi 4: Tôi có thể thêm mật khẩu bảo vệ vào danh mục PDF của mình không?**
-- Có, Aspose.PDF hỗ trợ thêm mật khẩu và mã hóa tệp.
+**Câu hỏi 3: Tôi phải xử lý việc cấp phép cho Aspose.PDF như thế nào?**  
+Bạn có thể bắt đầu bằng bản dùng thử miễn phí hoặc mua giấy phép để có quyền truy cập đầy đủ.
 
-**Câu hỏi 5: Một số biện pháp tốt nhất khi quản lý danh mục đầu tư lớn là gì?**
-- Tối ưu hóa kích thước tệp trước khi đưa vào và quản lý tài nguyên bộ nhớ hiệu quả trong quá trình xử lý.
+**Câu hỏi 4: Tôi có thể thêm mật khẩu bảo vệ vào danh mục PDF của mình không?**  
+Có, Aspose.PDF hỗ trợ thêm mật khẩu và mã hóa tệp.
+
+**Câu hỏi 5: Một số biện pháp tốt nhất khi quản lý danh mục đầu tư lớn là gì?**  
+Tối ưu hóa kích thước tệp trước khi đưa vào và quản lý tài nguyên bộ nhớ hiệu quả trong quá trình xử lý.
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/pdf/net/)

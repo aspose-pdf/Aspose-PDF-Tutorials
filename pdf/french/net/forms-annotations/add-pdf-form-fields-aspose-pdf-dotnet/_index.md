@@ -182,14 +182,14 @@ Ce guide propose une approche complète pour ajouter divers champs de formulaire
 
 ## Section FAQ
 
-**Q1 : Puis-je utiliser Aspose.PDF pour .NET dans une application commerciale ?**
-- Oui, il est adapté aux applications commerciales. Envisagez l'achat d'une licence pour accéder à toutes les fonctionnalités.
+**Q1: Puis-je utiliser Aspose.PDF pour .NET dans une application commerciale ?**  
+Oui, il est adapté aux applications commerciales. Envisagez l'achat d'une licence pour accéder à toutes les fonctionnalités.
 
-**Q2 : Comment personnaliser l’apparence des champs de formulaire ?**
-- Personnalisez les propriétés des champs telles que la taille et la couleur de la police à l'aide de méthodes supplémentaires disponibles dans la bibliothèque.
+**Q2: Comment personnaliser l’apparence des champs de formulaire ?**  
+Personnalisez les propriétés des champs telles que la taille et la couleur de la police à l'aide de méthodes supplémentaires disponibles dans la bibliothèque.
 
-**Q3 : Quel est le nombre maximum de champs pouvant être ajoutés à un PDF ?**
-- La limite pratique dépend de la structure de votre document et des considérations de performances, mais Aspose.PDF gère efficacement plusieurs champs.
+**Q3: Quel est le nombre maximum de champs pouvant être ajoutés à un PDF ?**  
+La limite pratique dépend de la structure de votre document et des considérations de performances, mais Aspose.PDF gère efficacement plusieurs champs.
 
-**Q4 : Puis-je ajouter des champs de formulaire par programmation sans modifier le contenu existant ?**
-- Oui, vous pouvez ajouter des champs de formulaire sans modifier le contenu existant.
+**Q4: Puis-je ajouter des champs de formulaire par programmation sans modifier le contenu existant ?**  
+Oui, vous pouvez ajouter des champs de formulaire sans modifier le contenu existant.

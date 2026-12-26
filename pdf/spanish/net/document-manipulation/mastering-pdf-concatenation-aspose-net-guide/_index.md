@@ -156,20 +156,20 @@ Si tiene alguna pregunta o necesita más ayuda, no dude en comunicarse con nosot
 
 ## Sección de preguntas frecuentes
 
-**P1: ¿Qué es Aspose.PDF para .NET?**
-- R: Es una biblioteca robusta para crear y manipular archivos PDF en aplicaciones .NET.
+**¿Qué es Aspose.PDF para .NET?**  
+Es una biblioteca robusta para crear y manipular archivos PDF en aplicaciones .NET.
 
-**P2: ¿Puedo concatenar más de dos archivos PDF a la vez?**
-- A: Sí, el `Concatenate` El método admite la fusión de varios documentos PDF en un solo archivo.
+**¿Puedo concatenar más de dos archivos PDF a la vez?**  
+Sí, el `Concatenate` El método admite la fusión de varios documentos PDF en un solo archivo.
 
-**P3: ¿Cómo puedo manejar archivos PDF dañados durante la concatenación?**
-- A: Uso `PdfFileEditor.ConcatenateCorruptedFileAction` para especificar cómo desea tratar los archivos dañados: ignorarlos o cancelar el proceso.
+**¿Cómo puedo manejar archivos PDF dañados durante la concatenación?**  
+Uso `PdfFileEditor.ConcatenateCorruptedFileAction` para especificar cómo desea tratar los archivos dañados: ignorarlos o cancelar el proceso.
 
-**P4: ¿Existen limitaciones en el tamaño de los archivos PDF que puedo concatenar?**
-- R: Aunque Aspose.PDF gestiona documentos grandes de forma eficiente, el rendimiento puede variar según los recursos del sistema. Se recomienda realizar pruebas con su caso de uso específico.
+**¿Existen limitaciones en el tamaño de los archivos PDF que puedo concatenar?**  
+Aunque Aspose.PDF gestiona documentos grandes de forma eficiente, el rendimiento puede variar según los recursos del sistema. Se recomienda realizar pruebas con su caso de uso específico.
 
-**Q5: ¿Puedo utilizar Aspose.PDF para fines comerciales?**
-- R: Sí, pero es necesario adquirir una licencia para uso a largo plazo más allá del período de prueba.
+**¿Puedo utilizar Aspose.PDF para fines comerciales?**  
+Sí, pero es necesario adquirir una licencia para uso a largo plazo más allá del período de prueba.
 
 ## Recursos
 Explore estos recursos para obtener más información sobre Aspose.PDF:

@@ -137,20 +137,21 @@ Seguindo este guia, você aprendeu a criar um portfólio em PDF versátil usando
 Para explorar ainda mais os recursos do Aspose.PDF, considere experimentar recursos adicionais, como gerenciamento de metadados ou criptografia. Recomendamos que você experimente implementar esta solução em seus projetos!
 
 ## Seção de perguntas frequentes
-**P1: Quais formatos de arquivo posso incluir em um portfólio em PDF?**
-- Você pode adicionar vários tipos de documentos, incluindo planilhas do Excel, documentos do Word, imagens e muito mais.
 
-**P2: Existe um limite para o número de arquivos em um portfólio PDF?**
-- Não há um limite estrito, mas o desempenho pode variar com portfólios muito grandes.
+**Quais formatos de arquivo posso incluir em um portfólio em PDF?**  
+Você pode adicionar vários tipos de documentos, incluindo planilhas do Excel, documentos do Word, imagens e muito mais.
 
-**T3: Como faço para gerenciar o licenciamento do Aspose.PDF?**
-- Você pode começar com um teste gratuito ou comprar uma licença para acesso total.
+**Existe um limite para o número de arquivos em um portfólio PDF?**  
+Não há um limite estrito, mas o desempenho pode variar com portfólios muito grandes.
 
-**T4: Posso adicionar proteção por senha ao meu portfólio em PDF?**
-- Sim, o Aspose.PDF suporta adição de senhas e criptografia de arquivos.
+**Como faço para gerenciar o licenciamento do Aspose.PDF?**  
+Você pode começar com um teste gratuito ou comprar uma licença para acesso total.
 
-**Q5: Quais são algumas práticas recomendadas ao gerenciar grandes portfólios?**
-- Otimize o tamanho dos arquivos antes da inclusão e gerencie os recursos de memória com eficiência durante o processamento.
+**Posso adicionar proteção por senha ao meu portfólio em PDF?**  
+Sim, o Aspose.PDF suporta adição de senhas e criptografia de arquivos.
+
+**Quais são algumas práticas recomendadas ao gerenciar grandes portfólios?**  
+Otimize o tamanho dos arquivos antes da inclusão e gerencie os recursos de memória com eficiência durante o processamento.
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/pdf/net/)

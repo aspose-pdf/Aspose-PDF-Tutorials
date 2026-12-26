@@ -117,20 +117,21 @@ In questa guida, hai imparato come configurare il tuo ambiente con Aspose.PDF pe
 Pronti a provare a implementare questa soluzione nei vostri progetti? Andate su [Documentazione di Aspose](https://reference.aspose.com/pdf/net/) per ulteriori approfondimenti e supporto dalla comunità su [Forum Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Sezione FAQ
-**1. Posso allegare file PDF senza utilizzare Aspose.PDF?**
-- Sì, ma per gestire manualmente le strutture dei file è necessario un codice più complesso.
 
-**2. Come posso gestire in modo efficiente file PDF di grandi dimensioni con Aspose.PDF?**
-- Si consiglia di elaborare i dati in blocchi e di ottimizzare l'utilizzo della memoria eliminando tempestivamente gli oggetti inutilizzati.
+**1. Posso allegare file PDF senza utilizzare Aspose.PDF?**  
+Sì, ma per gestire manualmente le strutture dei file è necessario un codice più complesso.
 
-**3. Qual è il costo della licenza per Aspose.PDF?**
-- Le opzioni di licenza variano; controlla [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per maggiori dettagli.
+**2. Come posso gestire in modo efficiente file PDF di grandi dimensioni con Aspose.PDF?**  
+Si consiglia di elaborare i dati in blocchi e di ottimizzare l'utilizzo della memoria eliminando tempestivamente gli oggetti inutilizzati.
 
-**4. Esiste un limite al numero di PDF che posso allegare contemporaneamente?**
-- Aspose.PDF gestisce in modo efficiente più file, ma le prestazioni potrebbero dipendere dalle risorse del sistema.
+**3. Qual è il costo della licenza per Aspose.PDF?**  
+Le opzioni di licenza variano; controlla [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per maggiori dettagli.
 
-**5. Aspose.PDF può modificare altri tipi di documenti oltre al PDF?**
-- Sì, supporta vari formati come DOCX e XLSX; per maggiori dettagli, consulta la documentazione.
+**4. Esiste un limite al numero di PDF che posso allegare contemporaneamente?**  
+Aspose.PDF gestisce in modo efficiente più file, ma le prestazioni potrebbero dipendere dalle risorse del sistema.
+
+**5. Aspose.PDF può modificare altri tipi di documenti oltre al PDF?**  
+Sì, supporta vari formati come DOCX e XLSX; per maggiori dettagli, consulta la documentazione.
 
 ## Risorse
 - **Documentazione:** [Documentazione di Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

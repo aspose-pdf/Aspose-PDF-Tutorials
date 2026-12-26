@@ -157,17 +157,17 @@ Console.WriteLine($"New Page Size: {size}");
 
 ## 常见问题解答部分
 
-**1.什么是Aspose.PDF？**
-- Aspose.PDF 是一个综合性的 .NET 库，专为创建、编辑和管理 PDF 文件而设计。
+**1.什么是Aspose.PDF？**  
+Aspose.PDF 是一个综合性的 .NET 库，专为创建、编辑和管理 PDF 文件而设计。
 
-**2. 如何有效地更改大型文档的页面大小？**
-- 分批处理页面以有效管理内存使用情况。
+**2. 如何有效地更改大型文档的页面大小？**  
+分批处理页面以有效管理内存使用情况。
 
-**3. 我可以同时将不同的尺寸应用于多个页面吗？**
-- 是的，指定所有所需的页面索引 `ProcessPages`。
+**3. 我可以同时将不同的尺寸应用于多个页面吗？**  
+是的，指定所有所需的页面索引 `ProcessPages`。
 
-**4. 我一次可以修改的页面数量有限制吗？**
-- Aspose.PDF 虽然功能强大，但处理超大文件时性能可能会有所不同。请根据需要进行测试和调整。
+**4. 我一次可以修改的页面数量有限制吗？**  
+Aspose.PDF 虽然功能强大，但处理超大文件时性能可能会有所不同。请根据需要进行测试和调整。
 
-**5. 使用 Aspose.PDF 时如何处理许可问题？**
-- 按照步骤获取临时或完整许可证 [Aspose](https://purchase。aspose.com/temporary-license/).
+**5. 使用 Aspose.PDF 时如何处理许可问题？**  
+按照步骤获取临时或完整许可证 [Aspose](https://purchase。aspose.com/temporary-license/).

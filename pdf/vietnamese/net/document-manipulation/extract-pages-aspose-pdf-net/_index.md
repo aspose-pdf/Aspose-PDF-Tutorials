@@ -122,20 +122,21 @@ Bây giờ bạn đã học cách trích xuất các trang cụ thể từ PDF b
 Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của Aspose.PDF hoặc tích hợp chức năng này vào các dự án lớn hơn. Tại sao không thử triển khai nó trong một trong các ứng dụng hiện tại của bạn?
 
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để xử lý việc trích xuất nhiều trang PDF một cách hiệu quả?**
-- Sử dụng xử lý hàng loạt để trích xuất nhiều trang cùng một lúc.
 
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.PDF với .NET Core không?**
-- Có, Aspose.PDF tương thích với các dự án .NET Core.
+**Câu hỏi 1: Làm thế nào để xử lý việc trích xuất nhiều trang PDF một cách hiệu quả?**  
+Sử dụng xử lý hàng loạt để trích xuất nhiều trang cùng một lúc.
 
-**Câu hỏi 3: Một số lỗi thường gặp khi trích xuất trang là gì và làm thế nào để giải quyết chúng?**
-- Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc quyền không đủ. Kiểm tra lại thiết lập của bạn để giải quyết những vấn đề này.
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.PDF với .NET Core không?**  
+Có, Aspose.PDF tương thích với các dự án .NET Core.
 
-**Câu hỏi 4: Có thể trích xuất các trang không liền kề không?**
-- Có, hãy chỉ định số trang chính xác trong mảng mà bạn muốn trích xuất.
+**Câu hỏi 3: Một số lỗi thường gặp khi trích xuất trang là gì và làm thế nào để giải quyết chúng?**  
+Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng hoặc quyền không đủ. Kiểm tra lại thiết lập của bạn để giải quyết những vấn đề này.
 
-**Câu hỏi 5: Làm thế nào để đảm bảo ứng dụng của tôi vẫn phản hồi tốt trong quá trình xử lý PDF lớn?**
-- Triển khai xử lý không đồng bộ hoặc sử dụng tác vụ nền cho các hoạt động nặng.
+**Câu hỏi 4: Có thể trích xuất các trang không liền kề không?**  
+Có, hãy chỉ định số trang chính xác trong mảng mà bạn muốn trích xuất.
+
+**Câu hỏi 5: Làm thế nào để đảm bảo ứng dụng của tôi vẫn phản hồi tốt trong quá trình xử lý PDF lớn?**  
+Triển khai xử lý không đồng bộ hoặc sử dụng tác vụ nền cho các hoạt động nặng.
 
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:

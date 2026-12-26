@@ -157,17 +157,17 @@ Klaar om deze oplossing in uw projecten te implementeren? Duik in de [Aspose.PDF
 
 ## FAQ-sectie
 
-**1. Wat is Aspose.PDF?**
-- Aspose.PDF is een uitgebreide .NET-bibliotheek die is ontworpen voor het maken, bewerken en beheren van PDF-bestanden.
+**1. Wat is Aspose.PDF?**  
+Aspose.PDF is een uitgebreide .NET-bibliotheek die is ontworpen voor het maken, bewerken en beheren van PDF-bestanden.
 
-**2. Hoe kan ik de paginagrootte in grote documenten efficiënt wijzigen?**
-- Verwerk pagina's in batches om het geheugengebruik effectief te beheren.
+**2. Hoe kan ik de paginagrootte in grote documenten efficiënt wijzigen?**  
+Verwerk pagina's in batches om het geheugengebruik effectief te beheren.
 
-**3. Kan ik verschillende formaten tegelijkertijd op meerdere pagina's toepassen?**
-- Ja, geef alle gewenste pagina-indexen op in `ProcessPages`.
+**3. Kan ik verschillende formaten tegelijkertijd op meerdere pagina's toepassen?**  
+Ja, geef alle gewenste pagina-indexen op in `ProcessPages`.
 
-**4. Zijn er beperkingen aan het aantal pagina's dat ik tegelijk kan wijzigen?**
-- Hoewel Aspose.PDF robuust is, kunnen de prestaties variëren bij extreem grote bestanden. Test en pas indien nodig aan.
+**4. Zijn er beperkingen aan het aantal pagina's dat ik tegelijk kan wijzigen?**  
+Hoewel Aspose.PDF robuust is, kunnen de prestaties variëren bij extreem grote bestanden. Test en pas indien nodig aan.
 
-**5. Hoe ga ik om met licentieproblemen bij het gebruik van Aspose.PDF?**
-- Volg de stappen om een tijdelijke of volledige licentie te verkrijgen van [Aspose](https://purchase.aspose.com/temporary-license/).
+**5. Hoe ga ik om met licentieproblemen bij het gebruik van Aspose.PDF?**  
+Volg de stappen om een tijdelijke of volledige licentie te verkrijgen van [Aspose](https://purchase.aspose.com/temporary-license/).

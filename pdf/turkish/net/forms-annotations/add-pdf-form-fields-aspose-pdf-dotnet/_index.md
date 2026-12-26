@@ -182,14 +182,14 @@ Bu kılavuz, .NET için Aspose.PDF kullanarak çeşitli form alanları eklemeye 
 
 ## SSS Bölümü
 
-**S1: Aspose.PDF for .NET'i ticari bir uygulamada kullanabilir miyim?**
-- Evet, ticari uygulamalar için uygundur. Tam özellik erişimi için bir lisans satın almayı düşünün.
+**S1: Aspose.PDF for .NET'i ticari bir uygulamada kullanabilir miyim?**  
+Evet, ticari uygulamalar için uygundur. Tam özellik erişimi için bir lisans satın almayı düşünün.
 
-**S2: Form alanlarının görünümünü nasıl özelleştirebilirim?**
-- Kütüphanede bulunan ek yöntemleri kullanarak yazı tipi boyutu ve rengi gibi alan özelliklerini özelleştirin.
+**S2: Form alanlarının görünümünü nasıl özelleştirebilirim?**  
+Kütüphanede bulunan ek yöntemleri kullanarak yazı tipi boyutu ve rengi gibi alan özelliklerini özelleştirin.
 
-**S3: Bir PDF'e eklenebilecek maksimum alan sayısı nedir?**
-- Pratik sınır, belgenizin yapısına ve performans değerlendirmelerine bağlıdır, ancak Aspose.PDF birden fazla alanı verimli bir şekilde işler.
+**S3: Bir PDF'e eklenebilecek maksimum alan sayısı nedir?**  
+Pratik sınır, belgenizin yapısına ve performans değerlendirmelerine bağlıdır, ancak Aspose.PDF birden fazla alanı verimli bir şekilde işler.
 
-**S4: Mevcut içeriği değiştirmeden form alanlarını program aracılığıyla ekleyebilir miyim?**
-- Evet, mevcut içeriği değiştirmeden form alanları ekleyebilirsiniz.
+**S4: Mevcut içeriği değiştirmeden form alanlarını program aracılığıyla ekleyebilir miyim?**  
+Evet, mevcut içeriği değiştirmeden form alanları ekleyebilirsiniz.

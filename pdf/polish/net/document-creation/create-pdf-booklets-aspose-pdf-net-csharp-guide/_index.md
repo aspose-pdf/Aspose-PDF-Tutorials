@@ -149,20 +149,20 @@ Ten przewodnik przeprowadzi Cię przez proces tworzenia broszury PDF przy użyci
 
 ## Sekcja FAQ
 
-**P1: Jaki jest główny cel tworzenia broszur w formacie PDF?**
-- A: Broszury idealnie nadają się do kompaktowego prezentowania informacji, np. programów wydarzeń lub raportów.
+**P1: Jaki jest główny cel tworzenia broszur w formacie PDF?**  
+Broszury idealnie nadają się do kompaktowego prezentowania informacji, np. programów wydarzeń lub raportów.
 
-**P2: Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-- A: Optymalizacja poprzez przetwarzanie w częściach i efektywne zarządzanie strumieniami plików.
+**P2: Jak efektywnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Optymalizacja poprzez przetwarzanie w częściach i efektywne zarządzanie strumieniami plików.
 
-**P3: Czy mogę dostosować układ strony bardziej niż tylko do stron lewych/prawych?**
-- A: Tak, zbadaj `PdfFileEditor` klasa dla dodatkowych opcji dostosowywania.
+**P3: Czy mogę dostosować układ strony bardziej niż tylko do stron lewych/prawych?**  
+Tak, zbadaj `PdfFileEditor` klasa dla dodatkowych opcji dostosowywania.
 
-**P4: Co powinienem zrobić, jeśli napotkam ograniczenia w pliku Aspose.PDF?**
-- A: Sprawdź ustawienia licencji lub poproś o pomoc na forach Aspose.
+**P4: Co powinienem zrobić, jeśli napotkam ograniczenia w pliku Aspose.PDF?**  
+Sprawdź ustawienia licencji lub poproś o pomoc na forach Aspose.
 
-**P5: W jaki sposób mogę zintegrować Aspose.PDF z innymi systemami?**
-- A: Wykorzystaj interfejsy API do łączenia się z bazami danych, usługami sieciowymi i innymi elementami w celu zautomatyzowania obiegu dokumentów.
+**P5: W jaki sposób mogę zintegrować Aspose.PDF z innymi systemami?**  
+Wykorzystaj interfejsy API do łączenia się z bazami danych, usługami sieciowymi i innymi elementami w celu zautomatyzowania obiegu dokumentów.
 
 ## Zasoby
 

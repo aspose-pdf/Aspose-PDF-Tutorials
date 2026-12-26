@@ -117,20 +117,21 @@ pdfEditor.Append(inputStream, portStream, 1, 1, outputStream);
 准备好在你的项目中尝试实施这个解决方案了吗？前往 [Aspose 文档](https://reference.aspose.com/pdf/net/) 获得社区的更多见解和支持 [Aspose 论坛](https://forum。aspose.com/c/pdf/10).
 
 ## 常见问题解答部分
-**1. 我可以不使用 Aspose.PDF 来附加 PDF 文件吗？**
-- 是的，但手动处理文件结构需要更复杂的代码。
 
-**2. 如何使用 Aspose.PDF 高效处理大型 PDF 文件？**
-- 考虑分块处理并通过及时处理未使用的对象来优化内存使用。
+**1. 我可以不使用 Aspose.PDF 来附加 PDF 文件吗？**  
+是的，但手动处理文件结构需要更复杂的代码。
 
-**3. Aspose.PDF 的许可费用是多少？**
-- 许可选项各不相同；检查 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详情。
+**2. 如何使用 Aspose.PDF 高效处理大型 PDF 文件？**  
+考虑分块处理并通过及时处理未使用的对象来优化内存使用。
 
-**4. 我一次可以附加的 PDF 数量有限制吗？**
-- Aspose.PDF 可以高效处理多个文件，但性能可能取决于系统资源。
+**3. Aspose.PDF 的许可费用是多少？**  
+许可选项各不相同；检查 [Aspose的购买页面](https://purchase.aspose.com/buy) 了解详情。
 
-**5. Aspose.PDF 除了可以编辑 PDF 之外，还可以编辑其他文档类型吗？**
-- 是的，它支持各种格式，如 DOCX 和 XLSX；探索文档以了解更多详细信息。
+**4. 我一次可以附加的 PDF 数量有限制吗？**  
+Aspose.PDF 可以高效处理多个文件，但性能可能取决于系统资源。
+
+**5. Aspose.PDF 除了可以编辑 PDF 之外，还可以编辑其他文档类型吗？**  
+是的，它支持各种格式，如 DOCX 和 XLSX；探索文档以了解更多详细信息。
 
 ## 资源
 - **文档：** [Aspose PDF .NET 文档](https://reference.aspose.com/pdf/net/)

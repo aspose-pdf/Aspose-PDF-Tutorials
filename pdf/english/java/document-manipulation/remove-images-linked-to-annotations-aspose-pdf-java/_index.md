@@ -163,20 +163,20 @@ To continue exploring Aspose.PDF's capabilities, consider delving into other fea
 
 ## FAQ Section
 
-**Q1: How do I handle multiple pages?**
-- Extend the logic in this tutorial by iterating through all pages using a loop.
+**Q1: How do I handle multiple pages?**  
+Extend the logic in this tutorial by iterating through all pages using a loop.
 
-**Q2: Can Aspose.PDF process encrypted PDFs?**
-- Yes, but you'll need to decrypt them first or supply necessary passwords during loading.
+**Q2: Can Aspose.PDF process encrypted PDFs?**  
+Yes, but you'll need to decrypt them first or supply necessary passwords during loading.
 
-**Q3: What if I encounter a `NullPointerException`?**
-- Ensure that your document path is correct and the file exists. Double-check object initializations.
+**Q3: What if I encounter a `NullPointerException`?**  
+Ensure that your document path is correct and the file exists. Double-check object initializations.
 
-**Q4: How do I troubleshoot performance issues?**
-- Optimize memory usage by disposing of objects after use, especially in large documents.
+**Q4: How do I troubleshoot performance issues?**  
+Optimize memory usage by disposing of objects after use, especially in large documents.
 
-**Q5: Where can I find more examples or support?**
-- Visit Aspose's official documentation and forums for detailed guides and community support.
+**Q5: Where can I find more examples or support?**  
+Visit Aspose's official documentation and forums for detailed guides and community support.
 
 ## Resources
 

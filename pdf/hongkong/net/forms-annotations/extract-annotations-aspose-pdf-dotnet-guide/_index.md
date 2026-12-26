@@ -134,20 +134,20 @@ namespace PdfAnnotationExtractor
 
 ## 常見問題部分
 
-**問題 1：我可以使用 Aspose.PDF 提取哪些類型的註解？**
-- 您可以透過在 `ExtractAnnotations` 方法。
+**我可以使用 Aspose.PDF 提取哪些類型的註解？**  
+您可以透過在 `ExtractAnnotations` 方法。
 
-**問題2：如何有效率處理大型PDF文件？**
-- 如果可能的話，使用高效的記憶體管理並分塊處理檔案。
+**如何有效率處理大型PDF文件？**  
+如果可能的話，使用高效的記憶體管理並分塊處理檔案。
 
-**問題 3：Aspose.PDF 可以與任何 .NET 版本一起使用嗎？**
-- 是的，但請務必檢查與特定框架版本的兼容性。
+**Aspose.PDF 可以與任何 .NET 版本一起使用嗎？**  
+是的，但請務必檢查與特定框架版本的兼容性。
 
-**Q4：臨時駕照和正式駕照有什麼差別？**
-- 臨時許可證允許您無限制地試用功能，而完整許可證則永久消除所有評估限制。
+**臨時駕照和正式駕照有什麼差別？**  
+臨時許可證允許您無限制地試用功能，而完整許可證則永久消除所有評估限制。
 
-**問題5：如何解決 Aspose.PDF 中的問題？**
-- 檢查 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋找常見解決方案並在需要時聯絡支援。
+**如何解決 Aspose.PDF 中的問題？**  
+檢查 [Aspose 論壇](https://forum.aspose.com/c/pdf/10) 尋找常見解決方案並在需要時聯絡支援。
 
 ## 資源
 - **文件**：探索詳細的 API 參考 [Aspose 文檔](https://reference.aspose.com/pdf/net/)

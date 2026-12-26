@@ -137,20 +137,20 @@ Next steps could involve exploring other features of Aspose.PDF, such as merging
 
 ## FAQ Section
 
-**1. How do I install Aspose.PDF for .NET?**
-- You can use the .NET CLI, Package Manager Console, or NuGet UI to add Aspose.PDF to your project.
+**1. How do I install Aspose.PDF for .NET?**  
+You can use the .NET CLI, Package Manager Console, or NuGet UI to add Aspose.PDF to your project.
 
-**2. What is a temporary license, and why would I need it?**
-- A temporary license allows you to test all features of Aspose.PDF without evaluation limitations for a limited time.
+**2. What is a temporary license, and why would I need it?**  
+A temporary license allows you to test all features of Aspose.PDF without evaluation limitations for a limited time.
 
-**3. Can I delete specific attachments instead of all?**
-- Yes, using methods available in the `EmbeddedFiles` collection, you can target specific files by name or ID.
+**3. Can I delete specific attachments instead of all?**  
+Yes, using methods available in the `EmbeddedFiles` collection, you can target specific files by name or ID.
 
-**4. What should I do if my application crashes when loading large PDFs?**
-- Ensure your system has adequate memory and consider processing large documents in chunks or optimizing resource usage as described.
+**4. What should I do if my application crashes when loading large PDFs?**  
+Ensure your system has adequate memory and consider processing large documents in chunks or optimizing resource usage as described.
 
-**5. How does Aspose.PDF handle security features like encryption?**
-- Aspose.PDF supports encryption, decryption, and other security features to ensure document safety during manipulation.
+**5. How does Aspose.PDF handle security features like encryption?**  
+Aspose.PDF supports encryption, decryption, and other security features to ensure document safety during manipulation.
 
 ## Resources
 

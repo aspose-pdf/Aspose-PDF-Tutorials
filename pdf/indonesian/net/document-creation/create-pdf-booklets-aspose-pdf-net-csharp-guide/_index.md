@@ -149,20 +149,20 @@ Panduan ini memandu Anda membuat buklet PDF menggunakan Aspose.PDF untuk .NET. A
 
 ## Bagian FAQ
 
-**Q1: Apa kegunaan utama pembuatan buklet PDF?**
-- A: Buklet ideal untuk menyajikan informasi secara ringkas, seperti program acara atau laporan.
+**Q1: Apa kegunaan utama pembuatan buklet PDF?**  
+Buklet ideal untuk menyajikan informasi secara ringkas, seperti program acara atau laporan.
 
-**Q2: Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**
-- A: Optimalkan dengan memproses dalam potongan-potongan dan mengelola aliran file secara efektif.
+**Q2: Bagaimana cara menangani berkas PDF besar secara efisien dengan Aspose.PDF?**  
+Optimalkan dengan memproses dalam potongan-potongan dan mengelola aliran file secara efektif.
 
-**Q3: Dapatkah saya menyesuaikan tata letak halaman lebih jauh dari halaman kiri/kanan?**
-- A: Ya, jelajahi `PdfFileEditor` kelas untuk opsi penyesuaian tambahan.
+**Q3: Dapatkah saya menyesuaikan tata letak halaman lebih jauh dari halaman kiri/kanan?**  
+Ya, jelajahi `PdfFileEditor` kelas untuk opsi penyesuaian tambahan.
 
-**Q4: Apa yang harus saya lakukan jika saya menemui keterbatasan dengan Aspose.PDF?**
-- A: Verifikasi pengaturan lisensi Anda atau minta dukungan dari forum Aspose.
+**Q4: Apa yang harus saya lakukan jika saya menemui keterbatasan dengan Aspose.PDF?**  
+Verifikasi pengaturan lisensi Anda atau minta dukungan dari forum Aspose.
 
-**Q5: Bagaimana saya dapat mengintegrasikan Aspose.PDF dengan sistem lain?**
-- A: Memanfaatkan API untuk terhubung dengan basis data, layanan web, dan lainnya untuk alur kerja dokumen otomatis.
+**Q5: Bagaimana saya dapat mengintegrasikan Aspose.PDF dengan sistem lain?**  
+Memanfaatkan API untuk terhubung dengan basis data, layanan web, dan lainnya untuk alur kerja dokumen otomatis.
 
 ## Sumber daya
 

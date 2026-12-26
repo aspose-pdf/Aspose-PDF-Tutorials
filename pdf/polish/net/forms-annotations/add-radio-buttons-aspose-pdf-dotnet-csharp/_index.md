@@ -156,20 +156,20 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to w prawdziwym projekcie i zobacz, j
 
 ## Sekcja FAQ
 
-**P1: Jak radzić sobie z wieloma stronami pól formularza?**
-- Tworzyć `RadioButtonField` wystąpienia dla każdej strony w razie potrzeby.
+**P1: Jak radzić sobie z wieloma stronami pól formularza?**  
+Tworzyć `RadioButtonField` wystąpienia dla każdej strony w razie potrzeby.
 
-**P2: Czy mogę nadać styl przyciskom radiowym w pliku PDF?**
-- Tak, możesz dostosować wygląd za pomocą właściwości, takich jak obramowania i kolory.
+**P2: Czy mogę nadać styl przyciskom radiowym w pliku PDF?**  
+Tak, możesz dostosować wygląd za pomocą właściwości, takich jak obramowania i kolory.
 
-**P3: Czy Aspose.PDF jest kompatybilny z innymi platformami .NET?**
-- Obsługiwane są różne wersje; szczegóły można znaleźć w uwagach o zgodności.
+**P3: Czy Aspose.PDF jest kompatybilny z innymi platformami .NET?**  
+Obsługiwane są różne wersje; szczegóły można znaleźć w uwagach o zgodności.
 
-**P4: Co zrobić, jeśli podczas zapisywania dokumentu wystąpią błędy?**
-- Sprawdź, czy ścieżki do plików są poprawne i czy katalog istnieje.
+**P4: Co zrobić, jeśli podczas zapisywania dokumentu wystąpią błędy?**  
+Sprawdź, czy ścieżki do plików są poprawne i czy katalog istnieje.
 
-**P5: Jak uzyskać pomoc w przypadku bardziej złożonych problemów?**
-- Skorzystaj z forum wsparcia Aspose lub skontaktuj się z ich obsługą klienta.
+**P5: Jak uzyskać pomoc w przypadku bardziej złożonych problemów?**  
+Skorzystaj z forum wsparcia Aspose lub skontaktuj się z ich obsługą klienta.
 
 ## Zasoby
 - **Dokumentacja**: [Aspose.PDF Dokumentacja .NET](https://reference.aspose.com/pdf/net/)

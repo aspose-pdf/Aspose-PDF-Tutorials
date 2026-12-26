@@ -173,20 +173,21 @@ När du arbetar med Aspose.PDF för Java, tänk på följande:
 Att skapa taggade PDF-filer med Aspose.PDF för Java är ett kraftfullt sätt att säkerställa tillgänglighet i dina digitala dokument. Genom att följa den här guiden har du lärt dig hur du konfigurerar din miljö, skapar strukturerat innehåll och hanterar dokumentegenskaper effektivt. Fortsätt utforska andra funktioner i Aspose.PDF för att ytterligare förbättra dina applikationer.
 
 ## FAQ-sektion
-**F1: Vilka är de främsta fördelarna med att använda taggade PDF-filer?**
-- Taggade PDF-filer förbättrar tillgängligheten genom att ge struktur för hjälpmedelstekniker.
 
-**F2: Kan jag anpassa ID-värden i anteckningselement?**
-- Ja, du kan tilldela specifika ID:n när du skapar anteckningselement för bättre organisation.
+**F1: Vilka är de främsta fördelarna med att använda taggade PDF-filer?**  
+Taggade PDF-filer förbättrar tillgängligheten genom att ge struktur för hjälpmedelstekniker.
 
-**F3: Hur konfigurerar jag Aspose.PDF om jag använder ett annat byggverktyg?**
-- Se [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) för instruktioner om olika verktyg.
+**F2: Kan jag anpassa ID-värden i anteckningselement?**  
+Ja, du kan tilldela specifika ID:n när du skapar anteckningselement för bättre organisation.
 
-**F4: Finns det en gräns för hur många taggar som kan läggas till i ett PDF-dokument?**
-- Även om det inte finns någon strikt gräns, tänk på prestandan när du lägger till flera element.
+**F3: Hur konfigurerar jag Aspose.PDF om jag använder ett annat byggverktyg?**  
+Se [Aspose-dokumentation](https://reference.aspose.com/pdf/java/) för instruktioner om olika verktyg.
 
-**F5: Kan jag använda Aspose.PDF för kommersiella tillämpningar?**
-- Ja, efter att du har köpt en licens kan du integrera Aspose.PDF i dina kommersiella projekt.
+**F4: Finns det en gräns för hur många taggar som kan läggas till i ett PDF-dokument?**  
+Även om det inte finns någon strikt gräns, tänk på prestandan när du lägger till flera element.
+
+**F5: Kan jag använda Aspose.PDF för kommersiella tillämpningar?**  
+Ja, efter att du har köpt en licens kan du integrera Aspose.PDF i dina kommersiella projekt.
 
 ## Resurser
 - [Aspose.PDF-dokumentation](https://reference.aspose.com/pdf/java/)

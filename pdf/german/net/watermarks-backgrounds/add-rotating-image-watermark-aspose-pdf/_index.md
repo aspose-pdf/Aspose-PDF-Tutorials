@@ -143,20 +143,21 @@ Sie haben gelernt, wie Sie mit Aspose.PDF für .NET bestimmten Seiten einer PDF-
 Um die Möglichkeiten von Aspose.PDF weiter zu erkunden, können Sie mit zusätzlichen Funktionen wie Textwasserzeichen oder mehrseitigen Dokumenten experimentieren.
 
 ## FAQ-Bereich
-**F1: Kann ich allen Seiten Wasserzeichen hinzufügen?**
-- Ja, eingestellt `aStamp.Pages` in ein Array, das alle Seitenzahlen enthält, die Sie mit einem Wasserzeichen versehen möchten.
 
-**F2: Wie drehe ich das Wasserzeichen um einen anderen Winkel?**
-- Ändern `aStamp.Rotation` auf den gewünschten Grad (z. B. 45 für einen diagonalen Effekt).
+**F1: Kann ich allen Seiten Wasserzeichen hinzufügen?**  
+Ja, eingestellt `aStamp.Pages` in ein Array, das alle Seitenzahlen enthält, die Sie mit einem Wasserzeichen versehen möchten.
 
-**F3: Kann ich diese Methode in einer .NET Core-Anwendung verwenden?**
-- Absolut, Aspose.PDF unterstützt sowohl .NET Framework- als auch .NET Core-Umgebungen.
+**F2: Wie drehe ich das Wasserzeichen um einen anderen Winkel?**  
+Ändern `aStamp.Rotation` auf den gewünschten Grad (z. B. 45 für einen diagonalen Effekt).
 
-**F4: Welche Dateiformate werden als Wasserzeichen unterstützt?**
-- JPEG, PNG, BMP, GIF, TIFF und andere. Stellen Sie sicher, dass das Bildformat mit Ihrem Anwendungsfall kompatibel ist.
+**F3: Kann ich diese Methode in einer .NET Core-Anwendung verwenden?**  
+Absolut, Aspose.PDF unterstützt sowohl .NET Framework- als auch .NET Core-Umgebungen.
 
-**F5: Wie löse ich Lizenzprobleme?**
-- Beantragen Sie eine temporäre Lizenz oder kaufen Sie eine von Aspose, um die Testbeschränkungen aufzuheben.
+**F4: Welche Dateiformate werden als Wasserzeichen unterstützt?**  
+JPEG, PNG, BMP, GIF, TIFF und andere. Stellen Sie sicher, dass das Bildformat mit Ihrem Anwendungsfall kompatibel ist.
+
+**F5: Wie löse ich Lizenzprobleme?**  
+Beantragen Sie eine temporäre Lizenz oder kaufen Sie eine von Aspose, um die Testbeschränkungen aufzuheben.
 
 ## Ressourcen
 Um Ihr Verständnis zu vertiefen, nutzen Sie diese Ressourcen:

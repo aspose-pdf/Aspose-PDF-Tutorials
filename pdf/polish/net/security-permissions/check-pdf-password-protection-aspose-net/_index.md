@@ -139,20 +139,20 @@ Zachęcamy Cię do wypróbowania rozwiązania, o którym tutaj mowa, i przekonan
 
 ## Sekcja FAQ
 
-**P1: Jak sprawdzić, czy plik PDF jest chroniony hasłem za pomocą programu Aspose.PDF?**
-- Używać `PdfFileInfo` aby uzyskać dostęp do `IsEncrypted` właściwość wskazująca status szyfrowania.
+**P1: Jak sprawdzić, czy plik PDF jest chroniony hasłem za pomocą programu Aspose.PDF?**  
+Używać `PdfFileInfo` aby uzyskać dostęp do `IsEncrypted` właściwość wskazująca status szyfrowania.
 
-**P2: Jakie typowe problemy występują podczas konfigurowania Aspose.PDF dla platformy .NET?**
-- Upewnij się, że poprawnie zainstalowałeś pakiet i skonfigurowałeś licencję, jeśli jest to wymagane. Sprawdź ścieżki plików i uprawnienia, jeśli pojawią się błędy.
+**P2: Jakie typowe problemy występują podczas konfigurowania Aspose.PDF dla platformy .NET?**  
+Upewnij się, że poprawnie zainstalowałeś pakiet i skonfigurowałeś licencję, jeśli jest to wymagane. Sprawdź ścieżki plików i uprawnienia, jeśli pojawią się błędy.
 
-**P3: Czy mogę używać Aspose.PDF z innymi językami programowania?**
-- Tak, Aspose oferuje biblioteki dla różnych platform, w tym Java, C++ i innych.
+**P3: Czy mogę używać Aspose.PDF z innymi językami programowania?**  
+Tak, Aspose oferuje biblioteki dla różnych platform, w tym Java, C++ i innych.
 
-**P4: Jak mogę wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**
-- Należy rozważyć użycie operacji asynchronicznych i zapewnić odpowiednią utylizację zasobów, aby skutecznie zarządzać pamięcią.
+**P4: Jak mogę wydajnie obsługiwać duże pliki PDF za pomocą Aspose.PDF?**  
+Należy rozważyć użycie operacji asynchronicznych i zapewnić odpowiednią utylizację zasobów, aby skutecznie zarządzać pamięcią.
 
-**P5: Gdzie mogę znaleźć więcej przykładów wykorzystania pliku Aspose.PDF?**
-- Ten [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) jest doskonałym źródłem szczegółowych przewodników i przykładów kodu.
+**P5: Gdzie mogę znaleźć więcej przykładów wykorzystania pliku Aspose.PDF?**  
+Ten [Dokumentacja Aspose](https://reference.aspose.com/pdf/net/) jest doskonałym źródłem szczegółowych przewodników i przykładów kodu.
 
 ## Zasoby
 

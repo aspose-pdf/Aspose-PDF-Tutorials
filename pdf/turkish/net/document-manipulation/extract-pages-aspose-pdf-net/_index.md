@@ -122,20 +122,21 @@ Artık Aspose.PDF for .NET kullanarak bir PDF'den belirli sayfaları nasıl çı
 Sonraki adımlar olarak, Aspose.PDF'nin diğer özelliklerini keşfetmeyi veya bu işlevselliği daha büyük projelere entegre etmeyi düşünün. Neden bunu mevcut uygulamalarınızdan birinde uygulamaya çalışmıyorsunuz?
 
 ## SSS Bölümü
-**S1: Çok sayfalı PDF çıkarma işlemlerini nasıl verimli bir şekilde yapabilirim?**
-- Birden fazla sayfayı tek seferde çıkarmak için toplu işlemeyi kullanın.
 
-**S2: Aspose.PDF'yi .NET Core ile kullanabilir miyim?**
-- Evet, Aspose.PDF .NET Core projeleriyle uyumludur.
+**S1: Çok sayfalı PDF çıkarma işlemlerini nasıl verimli bir şekilde yapabilirim?**  
+Birden fazla sayfayı tek seferde çıkarmak için toplu işlemeyi kullanın.
 
-**S3: Sayfaları çıkarırken karşılaşılan yaygın hatalar nelerdir ve bunlar nasıl çözülebilir?**
-- Yaygın sorunlar arasında yanlış dosya yolları veya yetersiz izinler bulunur. Bunları çözmek için kurulumunuzu iki kez kontrol edin.
+**S2: Aspose.PDF'yi .NET Core ile kullanabilir miyim?**  
+Evet, Aspose.PDF .NET Core projeleriyle uyumludur.
 
-**S4: Bitişik olmayan sayfaları çıkarmak mümkün müdür?**
-- Evet, çıkarmak istediğiniz dizideki tam sayfa numaralarını belirtin.
+**S3: Sayfaları çıkarırken karşılaşılan yaygın hatalar nelerdir ve bunlar nasıl çözülebilir?**  
+Yaygın sorunlar arasında yanlış dosya yolları veya yetersiz izinler bulunur. Bunları çözmek için kurulumunuzu iki kez kontrol edin.
 
-**S5: Büyük PDF işlemleri sırasında uygulamamın duyarlı kalmasını nasıl sağlarım?**
-- Yoğun işlemler için asenkron işlemeyi uygulayın veya arka plan görevlerini kullanın.
+**S4: Bitişik olmayan sayfaları çıkarmak mümkün müdür?**  
+Evet, çıkarmak istediğiniz dizideki tam sayfa numaralarını belirtin.
+
+**S5: Büyük PDF işlemleri sırasında uygulamamın duyarlı kalmasını nasıl sağlarım?**  
+Yoğun işlemler için asenkron işlemeyi uygulayın veya arka plan görevlerini kullanın.
 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:

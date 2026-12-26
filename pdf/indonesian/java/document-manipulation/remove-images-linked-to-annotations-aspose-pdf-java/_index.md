@@ -158,20 +158,20 @@ Untuk terus mengeksplorasi kemampuan Aspose.PDF, pertimbangkan untuk mempelajari
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani banyak halaman?**
-- Perluas logika dalam tutorial ini dengan mengulangi semua halaman menggunakan loop.
+**Q1: Bagaimana cara menangani banyak halaman?**  
+Perluas logika dalam tutorial ini dengan mengulangi semua halaman menggunakan loop.
 
-**Q2: Bisakah Aspose.PDF memproses PDF yang terenkripsi?**
-- Ya, tetapi Anda harus mendekripsinya terlebih dahulu atau memberikan kata sandi yang diperlukan saat memuat.
+**Q2: Bisakah Aspose.PDF memproses PDF yang terenkripsi?**  
+Ya, tetapi Anda harus mendekripsinya terlebih dahulu atau memberikan kata sandi yang diperlukan saat memuat.
 
-**Q3: Bagaimana jika saya menemui `NullPointerException`....**
-- Pastikan jalur dokumen Anda benar dan berkasnya ada. Periksa kembali inisialisasi objek.
+**Q3: Bagaimana jika saya menemui `NullPointerException`....**  
+Pastikan jalur dokumen Anda benar dan berkasnya ada. Periksa kembali inisialisasi objek.
 
-**Q4: Bagaimana cara memecahkan masalah kinerja?**
-- Optimalkan penggunaan memori dengan membuang objek setelah digunakan, terutama dalam dokumen besar.
+**Q4: Bagaimana cara memecahkan masalah kinerja?**  
+Optimalkan penggunaan memori dengan membuang objek setelah digunakan, terutama dalam dokumen besar.
 
-**Q5: Di mana saya dapat menemukan lebih banyak contoh atau dukungan?**
-- Kunjungi dokumentasi dan forum resmi Aspose untuk panduan terperinci dan dukungan komunitas.
+**Q5: Di mana saya dapat menemukan lebih banyak contoh atau dukungan?**  
+Kunjungi dokumentasi dan forum resmi Aspose untuk panduan terperinci dan dukungan komunitas.
 
 ## Sumber daya
 

@@ -174,20 +174,20 @@ Bu kılavuzu takip ederek, Aspose.PDF for .NET kullanarak PDF'lere metin damgala
 
 ## SSS Bölümü
 
-**1. Birden fazla sayfaya metin damgası nasıl eklerim?**
-- Ayarla `Pages` mülkiyeti `Stamp` İstenilen tüm sayfa numaralarını içeren bir diziye nesne.
+**1. Birden fazla sayfaya metin damgası nasıl eklerim?**  
+Ayarla `Pages` mülkiyeti `Stamp` İstenilen tüm sayfa numaralarını içeren bir diziye nesne.
 
-**2. Metin damgamın yazı boyutunu değiştirebilir miyim?**
-- Evet, son parametreyi ayarlayın `FormattedText` yazı tipi boyutunu değiştirmek için yapıcı.
+**2. Metin damgamın yazı boyutunu değiştirebilir miyim?**  
+Evet, son parametreyi ayarlayın `FormattedText` yazı tipi boyutunu değiştirmek için yapıcı.
 
-**3. Metin damgam düzgün görünmezse ne olur?**
-- Konumlandırma koordinatları veya görünürlük ayarları gibi sorunlar olup olmadığını kontrol edin `IsBackground`.
+**3. Metin damgam düzgün görünmezse ne olur?**  
+Konumlandırma koordinatları veya görünürlük ayarları gibi sorunlar olup olmadığını kontrol edin `IsBackground`.
 
-**4. Damgalı PDF'imin yüksek kalitesini nasıl koruyabilirim?**
-- Belgenizin kalitesini korumak için pullarınızda yüksek çözünürlüklü görseller ve net yazı tipleri kullanın.
+**4. Damgalı PDF'imin yüksek kalitesini nasıl koruyabilirim?**  
+Belgenizin kalitesini korumak için pullarınızda yüksek çözünürlüklü görseller ve net yazı tipleri kullanın.
 
-**5. PDF'yi kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**
-- Aspose.PDF doğrudan önizlemeleri desteklemez, ancak inceleme için ara adımları kaydedebilirsiniz.
+**5. PDF'yi kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**  
+Aspose.PDF doğrudan önizlemeleri desteklemez, ancak inceleme için ara adımları kaydedebilirsiniz.
 
 ## Kaynaklar
 

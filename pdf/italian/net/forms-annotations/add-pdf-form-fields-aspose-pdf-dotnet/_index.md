@@ -182,14 +182,14 @@ Questa guida ha fornito un approccio completo all'aggiunta di vari campi modulo 
 
 ## Sezione FAQ
 
-**D1: Posso utilizzare Aspose.PDF per .NET in un'applicazione commerciale?**
-- Sì, è adatto per applicazioni commerciali. Si consiglia di acquistare una licenza per accedere a tutte le funzionalità.
+**D1: Posso utilizzare Aspose.PDF per .NET in un'applicazione commerciale?**  
+Sì, è adatto per applicazioni commerciali. Si consiglia di acquistare una licenza per accedere a tutte le funzionalità.
 
-**D2: Come posso personalizzare l'aspetto dei campi del modulo?**
-- Personalizza le proprietà del campo, come la dimensione e il colore del carattere, utilizzando metodi aggiuntivi disponibili nella libreria.
+**D2: Come posso personalizzare l'aspetto dei campi del modulo?**  
+Personalizza le proprietà del campo, come la dimensione e il colore del carattere, utilizzando metodi aggiuntivi disponibili nella libreria.
 
-**D3: Qual è il numero massimo di campi che possono essere aggiunti a un PDF?**
-- Il limite pratico dipende dalla struttura del documento e da considerazioni sulle prestazioni, ma Aspose.PDF gestisce in modo efficiente più campi.
+**D3: Qual è il numero massimo di campi che possono essere aggiunti a un PDF?**  
+Il limite pratico dipende dalla struttura del documento e da considerazioni sulle prestazioni, ma Aspose.PDF gestisce in modo efficiente più campi.
 
-**D4: Posso aggiungere campi modulo in modo programmatico senza modificare il contenuto esistente?**
-- Sì, puoi aggiungere campi modulo senza alterare il contenuto esistente.
+**D4: Posso aggiungere campi modulo in modo programmatico senza modificare il contenuto esistente?**  
+Sì, puoi aggiungere campi modulo senza alterare il contenuto esistente.

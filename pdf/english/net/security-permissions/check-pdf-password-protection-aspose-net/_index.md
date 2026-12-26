@@ -144,20 +144,20 @@ We encourage you to try implementing the solution discussed here and see how it 
 
 ## FAQ Section
 
-**Q1: How do I check if a PDF is password protected using Aspose.PDF?**
-- Use `PdfFileInfo` to access the `IsEncrypted` property which indicates encryption status.
+**Q1: How do I check if a PDF is password protected using Aspose.PDF?**  
+Use `PdfFileInfo` to access the `IsEncrypted` property which indicates encryption status.
 
-**Q2: What are some common issues when setting up Aspose.PDF for .NET?**
-- Ensure you have correctly installed the package and set up your license if required. Check file paths and permissions if errors arise.
+**Q2: What are some common issues when setting up Aspose.PDF for .NET?**  
+Ensure you have correctly installed the package and set up your license if required. Check file paths and permissions if errors arise.
 
-**Q3: Can I use Aspose.PDF with other programming languages?**
-- Yes, Aspose offers libraries for different platforms including Java, C++, and others.
+**Q3: Can I use Aspose.PDF with other programming languages?**  
+Yes, Aspose offers libraries for different platforms including Java, C++, and others.
 
-**Q4: How can I handle large PDFs efficiently with Aspose.PDF?**
-- Consider using asynchronous operations and ensure proper resource disposal to manage memory effectively.
+**Q4: How can I handle large PDFs efficiently with Aspose.PDF?**  
+Consider using asynchronous operations and ensure proper resource disposal to manage memory effectively.
 
-**Q5: Where can I find more examples of Aspose.PDF usage?**
-- The [Aspose Documentation](https://reference.aspose.com/pdf/net/) is an excellent resource for detailed guides and code samples.
+**Q5: Where can I find more examples of Aspose.PDF usage?**  
+The [Aspose Documentation](https://reference.aspose.com/pdf/net/) is an excellent resource for detailed guides and code samples.
 
 ## Resources
 

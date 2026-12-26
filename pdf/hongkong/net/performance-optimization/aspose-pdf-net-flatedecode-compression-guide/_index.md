@@ -143,20 +143,21 @@ doc.Save(dataDir + "FlateDecodeCompression.pdf");
 準備好嘗試了嗎？立即開始在您的專案中實施這些優化！
 
 ## 常見問題部分
-**問題 1：什麼是 FlateDecode 壓縮，為什麼要將它與 PDF 一起使用？**
-- FlateDecode 壓縮是一種無損資料壓縮方法，用於在不損失品質的情況下減少 PDF 文件中影像的大小。它非常適合在保持圖像保真度的同時優化檔案大小。
 
-**問題2：我可以在 macOS 或 Linux 上使用 Aspose.PDF 嗎？**
-- 是的，Aspose.PDF for .NET 可以在任何支援 .NET Core 的平台上使用，包括 macOS 和 Linux。
+**什麼是 FlateDecode 壓縮，為什麼要將它與 PDF 一起使用？**  
+FlateDecode 壓縮是一種無損資料壓縮方法，用於在不損失品質的情況下減少 PDF 文件中影像的大小。它非常適合在保持圖像保真度的同時優化檔案大小。
 
-**問題 3：如何解決 Aspose.PDF 中的 PDF 最佳化錯誤？**
-- 請確定您的 Aspose.PDF 版本為 18.12 或更高版本。檢查檔案路徑和存取權限，並查看日誌以取得詳細的錯誤訊息。
+**我可以在 macOS 或 Linux 上使用 Aspose.PDF 嗎？**  
+是的，Aspose.PDF for .NET 可以在任何支援 .NET Core 的平台上使用，包括 macOS 和 Linux。
 
-**Q4：與其他方法相比，使用 FlateDecode 壓縮有什麼好處？**
-- FlateDecode 在壓縮率和影像品質之間實現了良好的平衡，使其適用於品質保持至關重要的高解析度影像。
+**如何解決 Aspose.PDF 中的 PDF 最佳化錯誤？**  
+請確定您的 Aspose.PDF 版本為 18.12 或更高版本。檢查檔案路徑和存取權限，並查看日誌以取得詳細的錯誤訊息。
 
-**問題 5：如果我遇到 Aspose.PDF 問題，可以獲得支援嗎？**
-- 是的，Aspose 提供 [全面支持](https://forum.aspose.com/c/pdf/10) 透過他們的論壇，提供與 PDF 操作相關的廣泛主題的幫助。
+**與其他方法相比，使用 FlateDecode 壓縮有什麼好處？**  
+FlateDecode 在壓縮率和影像品質之間實現了良好的平衡，使其適用於品質保持至關重要的高解析度影像。
+
+**如果我遇到 Aspose.PDF 問題，可以獲得支援嗎？**  
+是的，Aspose 提供 [全面支持](https://forum.aspose.com/c/pdf/10) 透過他們的論壇，提供與 PDF 操作相關的廣泛主題的幫助。
 
 ## 資源
 如需進一步探索和支持，請造訪以下資源：

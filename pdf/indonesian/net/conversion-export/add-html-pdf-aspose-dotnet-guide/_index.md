@@ -173,20 +173,21 @@ Dengan menguasai teknik-teknik ini, Anda dapat membuat dokumen PDF berkualitas p
 Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menjelajahi fitur-fitur tambahan Aspose.PDF atau integrasikan fungsi ini ke dalam proyek-proyek yang lebih besar.
 
 ## Bagian FAQ
-**Q1: Dapatkah saya menambahkan gaya CSS ke konten HTML saya dalam PDF dengan Aspose.PDF?**
-- Ya, Anda dapat menyertakan CSS sebaris dalam fragmen HTML Anda untuk penataan gaya.
 
-**Q2: Apakah mungkin untuk mengubah seluruh halaman web menjadi PDF menggunakan Aspose.PDF?**
-- Meskipun konversi halaman langsung ke PDF tidak didukung secara asli, Anda dapat mengekstrak dan menyematkan elemen individual sesuai kebutuhan.
+**Q1: Dapatkah saya menambahkan gaya CSS ke konten HTML saya dalam PDF dengan Aspose.PDF?**  
+Ya, Anda dapat menyertakan CSS sebaris dalam fragmen HTML Anda untuk penataan gaya.
 
-**Q3: Bagaimana cara menangani dokumen besar dengan banyak fragmen HTML?**
-- Pertimbangkan pemrosesan dalam potongan atau optimalkan kompleksitas fragmen untuk kinerja yang lebih baik.
+**Q2: Apakah mungkin untuk mengubah seluruh halaman web menjadi PDF menggunakan Aspose.PDF?**  
+Meskipun konversi halaman langsung ke PDF tidak didukung secara asli, Anda dapat mengekstrak dan menyematkan elemen individual sesuai kebutuhan.
 
-**Q4: Apa yang harus saya lakukan jika konten HTML saya tidak ditampilkan dengan benar dalam PDF?**
-- Validasi HTML Anda untuk kompatibilitas dan pastikan formatnya benar.
+**Q3: Bagaimana cara menangani dokumen besar dengan banyak fragmen HTML?**  
+Pertimbangkan pemrosesan dalam potongan atau optimalkan kompleksitas fragmen untuk kinerja yang lebih baik.
 
-**Q5: Dapatkah Aspose.PDF digunakan di lingkungan cloud?**
-- Ya, Anda dapat memanfaatkan API cloud Aspose untuk memproses PDF dari jarak jauh.
+**Q4: Apa yang harus saya lakukan jika konten HTML saya tidak ditampilkan dengan benar dalam PDF?**  
+Validasi HTML Anda untuk kompatibilitas dan pastikan formatnya benar.
+
+**Q5: Dapatkah Aspose.PDF digunakan di lingkungan cloud?**  
+Ya, Anda dapat memanfaatkan API cloud Aspose untuk memproses PDF dari jarak jauh.
 
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut, pertimbangkan sumber daya berikut:

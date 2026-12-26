@@ -164,20 +164,20 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser 
 
 ## FAQ-Bereich
 
-**F1: Kann ich für eine einzelne PDF-Datei mehrere Ablaufdaten festlegen?**
-- A1: Nein, die aktuelle Implementierung unterstützt ein Ablaufdatum pro Dokument. Für komplexere Szenarien benötigen Sie eine benutzerdefinierte Logik.
+**F1: Kann ich für eine einzelne PDF-Datei mehrere Ablaufdaten festlegen?**  
+Nein, die aktuelle Implementierung unterstützt ein Ablaufdatum pro Dokument. Für komplexere Szenarien benötigen Sie eine benutzerdefinierte Logik.
 
-**F2: Wie ändere ich die Ablaufnachricht in der Warnung?**
-- A2: Ändern Sie den JavaScript-String innerhalb `JavascriptAction` um die Warnmeldung anzupassen.
+**F2: Wie ändere ich die Ablaufnachricht in der Warnung?**  
+Ändern Sie den JavaScript-String innerhalb `JavascriptAction` um die Warnmeldung anzupassen.
 
-**F3: Ist es möglich, ein Ablaufdatum basierend auf der Zeitzone eines Benutzers festzulegen?**
-- A3: Ja, aber Sie müssen die JavaScript-Logik anpassen, um Zeitzonenunterschiede zu berücksichtigen.
+**F3: Ist es möglich, ein Ablaufdatum basierend auf der Zeitzone eines Benutzers festzulegen?**  
+Ja, aber Sie müssen die JavaScript-Logik anpassen, um Zeitzonenunterschiede zu berücksichtigen.
 
-**F4: Kann ich Aspose.PDF für .NET in Nicht-.NET-Umgebungen verwenden?**
-- A4: Nein, Aspose.PDF ist speziell für .NET-Anwendungen konzipiert. Ähnliche Funktionen sind jedoch in anderen Aspose-Bibliotheken wie Java oder C++ verfügbar.
+**F4: Kann ich Aspose.PDF für .NET in Nicht-.NET-Umgebungen verwenden?**  
+Nein, Aspose.PDF ist speziell für .NET-Anwendungen konzipiert. Ähnliche Funktionen sind jedoch in anderen Aspose-Bibliotheken wie Java oder C++ verfügbar.
 
-**F5: Was ist, wenn der PDF-Viewer kein JavaScript unterstützt?**
-- A5: Die Ablauffunktion funktioniert möglicherweise nicht wie erwartet. Stellen Sie sicher, dass Benutzer kompatible PDF-Viewer installiert haben.
+**F5: Was ist, wenn der PDF-Viewer kein JavaScript unterstützt?**  
+Die Ablauffunktion funktioniert möglicherweise nicht wie erwartet. Stellen Sie sicher, dass Benutzer kompatible PDF-Viewer installiert haben.
 
 ## Ressourcen
 

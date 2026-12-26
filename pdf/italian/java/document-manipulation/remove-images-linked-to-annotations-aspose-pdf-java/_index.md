@@ -158,20 +158,20 @@ Per continuare a esplorare le potenzialità di Aspose.PDF, valuta l'opportunità
 
 ## Sezione FAQ
 
-**D1: Come faccio a gestire più pagine?**
-- Estendi la logica di questo tutorial iterando su tutte le pagine tramite un ciclo.
+**D1: Come faccio a gestire più pagine?**  
+Estendi la logica di questo tutorial iterando su tutte le pagine tramite un ciclo.
 
-**D2: Aspose.PDF può elaborare PDF crittografati?**
-- Sì, ma prima dovrai decifrarli o fornire le password necessarie durante il caricamento.
+**D2: Aspose.PDF può elaborare PDF crittografati?**  
+Sì, ma prima dovrai decifrarli o fornire le password necessarie durante il caricamento.
 
-**D3: Cosa succede se incontro un `NullPointerException`?**
-- Assicurati che il percorso del documento sia corretto e che il file esista. Controlla attentamente le inizializzazioni degli oggetti.
+**D3: Cosa succede se incontro un `NullPointerException`?**  
+Assicurati che il percorso del documento sia corretto e che il file esista. Controlla attentamente le inizializzazioni degli oggetti.
 
-**D4: Come posso risolvere i problemi di prestazioni?**
-- Ottimizza l'utilizzo della memoria eliminando gli oggetti dopo l'uso, soprattutto nei documenti di grandi dimensioni.
+**D4: Come posso risolvere i problemi di prestazioni?**  
+Ottimizza l'utilizzo della memoria eliminando gli oggetti dopo l'uso, soprattutto nei documenti di grandi dimensioni.
 
-**D5: Dove posso trovare altri esempi o supporto?**
-- Per guide dettagliate e supporto della community, visita la documentazione ufficiale e i forum di Aspose.
+**D5: Dove posso trovare altri esempi o supporto?**  
+Per guide dettagliate e supporto della community, visita la documentazione ufficiale e i forum di Aspose.
 
 ## Risorse
 

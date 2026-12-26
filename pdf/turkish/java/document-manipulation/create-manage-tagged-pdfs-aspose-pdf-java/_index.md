@@ -173,20 +173,21 @@ Java için Aspose.PDF ile çalışırken aşağıdakileri göz önünde bulundur
 Java için Aspose.PDF ile etiketli PDF'ler oluşturmak, dijital belgelerinizde erişilebilirliği sağlamanın güçlü bir yoludur. Bu kılavuzu izleyerek, ortamınızı nasıl kuracağınızı, yapılandırılmış içerik nasıl oluşturacağınızı ve belge özelliklerini etkili bir şekilde nasıl yöneteceğinizi öğrendiniz. Uygulamalarınızı daha da geliştirmek için Aspose.PDF'nin diğer özelliklerini keşfetmeye devam edin.
 
 ## SSS Bölümü
-**S1: Etiketli PDF kullanmanın temel avantajları nelerdir?**
-- Etiketli PDF'ler, yardımcı teknolojiler için yapı sağlayarak erişilebilirliği artırır.
 
-**S2: Not öğelerindeki kimlik değerlerini özelleştirebilir miyim?**
-- Evet, not öğelerini oluştururken daha iyi bir organizasyon için belirli kimlikler atayabilirsiniz.
+**S1: Etiketli PDF kullanmanın temel avantajları nelerdir?**  
+Etiketli PDF'ler, yardımcı teknolojiler için yapı sağlayarak erişilebilirliği artırır.
 
-**S3: Farklı bir derleme aracı kullanıyorsam Aspose.PDF'yi nasıl kurarım?**
-- Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Çeşitli araçlara ilişkin talimatlar için.
+**S2: Not öğelerindeki kimlik değerlerini özelleştirebilir miyim?**  
+Evet, not öğelerini oluştururken daha iyi bir organizasyon için belirli kimlikler atayabilirsiniz.
 
-**S4: Bir PDF belgesine eklenebilecek etiket sayısında bir sınırlama var mı?**
-- Kesin bir sınır olmamakla birlikte, çok sayıda öğe eklerken performansı göz önünde bulundurun.
+**S3: Farklı bir derleme aracı kullanıyorsam Aspose.PDF'yi nasıl kurarım?**  
+Şuna bakın: [Aspose belgeleri](https://reference.aspose.com/pdf/java/) Çeşitli araçlara ilişkin talimatlar için.
 
-**S5: Aspose.PDF'yi ticari uygulamalar için kullanabilir miyim?**
-- Evet, lisans satın aldıktan sonra Aspose.PDF'yi ticari projelerinize entegre edebilirsiniz.
+**S4: Bir PDF belgesine eklenebilecek etiket sayısında bir sınırlama var mı?**  
+Kesin bir sınır olmamakla birlikte, çok sayıda öğe eklerken performansı göz önünde bulundurun.
+
+**S5: Aspose.PDF'yi ticari uygulamalar için kullanabilir miyim?**  
+Evet, lisans satın aldıktan sonra Aspose.PDF'yi ticari projelerinize entegre edebilirsiniz.
 
 ## Kaynaklar
 - [Aspose.PDF Belgeleri](https://reference.aspose.com/pdf/java/)

@@ -139,20 +139,20 @@ Nous vous encourageons à essayer de mettre en œuvre la solution décrite ici e
 
 ## Section FAQ
 
-**Q1 : Comment vérifier si un PDF est protégé par mot de passe à l'aide d'Aspose.PDF ?**
-- Utiliser `PdfFileInfo` pour accéder au `IsEncrypted` propriété qui indique l'état de cryptage.
+**Q1: Comment vérifier si un PDF est protégé par mot de passe à l'aide d'Aspose.PDF ?**  
+Utiliser `PdfFileInfo` pour accéder au `IsEncrypted` propriété qui indique l'état de cryptage.
 
-**Q2 : Quels sont les problèmes courants lors de la configuration d’Aspose.PDF pour .NET ?**
-- Assurez-vous d'avoir correctement installé le package et configurez votre licence si nécessaire. Vérifiez les chemins d'accès et les autorisations des fichiers en cas d'erreur.
+**Q2: Quels sont les problèmes courants lors de la configuration d’Aspose.PDF pour .NET ?**  
+Assurez-vous d'avoir correctement installé le package et configurez votre licence si nécessaire. Vérifiez les chemins d'accès et les autorisations des fichiers en cas d'erreur.
 
-**Q3 : Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**
-- Oui, Aspose propose des bibliothèques pour différentes plates-formes, notamment Java, C++ et autres.
+**Q3: Puis-je utiliser Aspose.PDF avec d’autres langages de programmation ?**  
+Oui, Aspose propose des bibliothèques pour différentes plates-formes, notamment Java, C++ et autres.
 
-**Q4 : Comment puis-je gérer efficacement des fichiers PDF volumineux avec Aspose.PDF ?**
-- Envisagez d’utiliser des opérations asynchrones et assurez-vous d’une élimination appropriée des ressources pour gérer efficacement la mémoire.
+**Q4: Comment puis-je gérer efficacement des fichiers PDF volumineux avec Aspose.PDF ?**  
+Envisagez d’utiliser des opérations asynchrones et assurez-vous d’une élimination appropriée des ressources pour gérer efficacement la mémoire.
 
-**Q5 : Où puis-je trouver d'autres exemples d'utilisation d'Aspose.PDF ?**
-- Le [Documentation Aspose](https://reference.aspose.com/pdf/net/) est une excellente ressource pour des guides détaillés et des exemples de code.
+**Q5: Où puis-je trouver d'autres exemples d'utilisation d'Aspose.PDF ?**  
+Le [Documentation Aspose](https://reference.aspose.com/pdf/net/) est une excellente ressource pour des guides détaillés et des exemples de code.
 
 ## Ressources
 

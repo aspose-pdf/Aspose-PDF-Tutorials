@@ -161,17 +161,17 @@ Ready to take the next step? Try implementing this in a real project and see how
 
 ## FAQ Section
 
-**Q1: How do I handle multiple pages of form fields?**
-- Create `RadioButtonField` instances for each page as needed.
+**Q1: How do I handle multiple pages of form fields?**  
+Create `RadioButtonField` instances for each page as needed.
 
-**Q2: Can I style my radio buttons in the PDF?**
-- Yes, customize appearance using properties such as borders and colors.
+**Q2: Can I style my radio buttons in the PDF?**  
+Yes, customize appearance using properties such as borders and colors.
 
-**Q4: What if I encounter errors while saving a document?**
-- Ensure file paths are correct and the directory exists.
+**Q3: What if I encounter errors while saving a document?**  
+Ensure file paths are correct and the directory exists.
 
-**Q5: How do I get support for complex issues?**
-- Utilize Aspose's support forums or contact their customer service.
+**Q4: How do I get support for complex issues?**  
+Utilize Aspose's support forums or contact their customer service.
 
 ## Resources
 - **Documentation**: [Aspose.PDF .NET Documentation](https://reference.aspose.com/pdf/net/)

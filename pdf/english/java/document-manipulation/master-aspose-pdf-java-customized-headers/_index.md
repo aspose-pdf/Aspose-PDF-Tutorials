@@ -169,20 +169,21 @@ Customized headers in PDFs can be applied across various industries:
 You've now mastered the art of adding headers to your PDF documents using Aspose.PDF for Java. With these techniques, you can enhance document presentation, improve readability, and add a professional touch. Continue exploring other features of Aspose.PDF to further elevate your PDF handling capabilities.
 
 ## FAQ Section
-**Q1: How do I install Aspose.PDF on my system?**
-- A1: Follow the setup instructions for Maven or Gradle as outlined in this guide.
 
-**Q2: Can I customize font styles beyond what's shown here?**
-- A2: Yes, you can use any TrueType fonts available on your system with `FontRepository`.
+**Q1: How do I install Aspose.PDF on my system?**  
+Follow the setup instructions for Maven or Gradle as outlined in this guide.
 
-**Q3: What if my headers overlap content on the page?**
-- A3: Adjust alignment and scaling factors to ensure headers fit well within your document layout.
+**Q2: Can I customize font styles beyond what's shown here?**  
+Yes, you can use any TrueType fonts available on your system with `FontRepository`.
 
-**Q4: Is it possible to rotate text in other directions?**
-- A4: Absolutely, use different angle values in `setRotateAngle()` for various rotation effects.
+**Q3: What if my headers overlap content on the page?**  
+Adjust alignment and scaling factors to ensure headers fit well within your document layout.
 
-**Q5: How can I handle errors during PDF processing?**
-- A5: Implement try-catch blocks around your code to gracefully manage exceptions and log issues as needed.
+**Q4: Is it possible to rotate text in other directions?**  
+Absolutely, use different angle values in `setRotateAngle()` for various rotation effects.
+
+**Q5: How can I handle errors during PDF processing?**  
+Implement try-catch blocks around your code to gracefully manage exceptions and log issues as needed.
 
 ## Resources
 - **Documentation**: Explore [Aspose.PDF Java Documentation](https://reference.aspose.com/pdf/java/) for more detailed information.

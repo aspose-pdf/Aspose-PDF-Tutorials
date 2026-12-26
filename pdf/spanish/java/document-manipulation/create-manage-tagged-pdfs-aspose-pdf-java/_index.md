@@ -173,20 +173,21 @@ Al trabajar con Aspose.PDF para Java, tenga en cuenta lo siguiente:
 Crear PDF etiquetados con Aspose.PDF para Java es una forma eficaz de garantizar la accesibilidad de sus documentos digitales. Siguiendo esta guía, ha aprendido a configurar su entorno, crear contenido estructurado y administrar las propiedades de los documentos eficazmente. Continúe explorando otras funciones de Aspose.PDF para optimizar sus aplicaciones.
 
 ## Sección de preguntas frecuentes
-**P1: ¿Cuáles son las principales ventajas de utilizar archivos PDF etiquetados?**
-- Los PDF etiquetados mejoran la accesibilidad al proporcionar estructura para las tecnologías de asistencia.
 
-**P2: ¿Puedo personalizar los valores de identificación en los elementos de nota?**
-- Sí, puedes asignar identificaciones específicas al crear elementos de nota para una mejor organización.
+**¿Cuáles son las principales ventajas de utilizar archivos PDF etiquetados?**  
+Los PDF etiquetados mejoran la accesibilidad al proporcionar estructura para las tecnologías de asistencia.
 
-**P3: ¿Cómo configuro Aspose.PDF si estoy usando una herramienta de compilación diferente?**
-- Consulte la [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para obtener instrucciones sobre varias herramientas.
+**¿Puedo personalizar los valores de identificación en los elementos de nota?**  
+Sí, puedes asignar identificaciones específicas al crear elementos de nota para una mejor organización.
 
-**P4: ¿Existe un límite en la cantidad de etiquetas que se pueden agregar a un documento PDF?**
-- Si bien no existe un límite estricto, tenga en cuenta el rendimiento al agregar numerosos elementos.
+**¿Cómo configuro Aspose.PDF si estoy usando una herramienta de compilación diferente?**  
+Consulte la [Documentación de Aspose](https://reference.aspose.com/pdf/java/) para obtener instrucciones sobre varias herramientas.
 
-**Q5: ¿Puedo utilizar Aspose.PDF para aplicaciones comerciales?**
-- Sí, después de comprar una licencia, puede integrar Aspose.PDF en sus proyectos comerciales.
+**¿Existe un límite en la cantidad de etiquetas que se pueden agregar a un documento PDF?**  
+Si bien no existe un límite estricto, tenga en cuenta el rendimiento al agregar numerosos elementos.
+
+**¿Puedo utilizar Aspose.PDF para aplicaciones comerciales?**  
+Sí, después de comprar una licencia, puede integrar Aspose.PDF en sus proyectos comerciales.
 
 ## Recursos
 - [Documentación de Aspose.PDF](https://reference.aspose.com/pdf/java/)

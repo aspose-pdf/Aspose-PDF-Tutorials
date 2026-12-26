@@ -102,16 +102,22 @@ Aspose.PDF for .NET kullanarak bir PDF belgesinin sonuna boş bir sayfa eklemeyi
 Aspose.PDF'ye daha aşina oldukça, belgeleri birleştirme veya metin çıkarma gibi ek işlevleri keşfetmeyi düşünün. PDF'leri programlı olarak işleme dünyasına yolculuğunuz daha yeni başladı!
 Öğrendiklerinizi uygulamaya koymaya hazır mısınız? Projelerinizde Aspose.PDF'yi bugünden itibaren denemeye başlayın ve belge iş akışlarını yönetmek için yeni olasılıkların kilidini açın.
 ## SSS Bölümü
-**S1: Aspose.PDF kullanarak aynı anda birden fazla boş sayfa ekleyebilir miyim?**
-- Evet, arayarak `Pages.Add()` Belgeyi kaydetmeden önce yöntemi birkaç kez deneyin.
-**S2: Boş bir sayfa eklemek PDF meta verilerini etkiler mi?**
-- Hayır, mevcut meta verileri değiştirmeden yalnızca sayfa sayısını ve düzeni değiştirir.
-**S3: Bir PDF dosyasını kaydederken istisnaları nasıl ele alabilirim?**
-- Herhangi bir olası sorunu ele almak için kaydetme işleminizi bir try-catch bloğuna sarın `IOException` veya diğer ilgili istisnalar.
-**S4: Aspose.PDF hem .NET Framework hem de .NET Core uygulamaları için kullanılabilir mi?**
-- Evet, .NET Core ve Framework dahil olmak üzere .NET'in birden fazla sürümüyle uyumludur.
-**S5: Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**
-- Uyumlu bir .NET sürümünün yüklü olduğundan emin olun. Kütüphane Windows, Linux ve macOS gibi çeşitli platformları destekler.
+
+**S1: Aspose.PDF kullanarak aynı anda birden fazla boş sayfa ekleyebilir miyim?**  
+Evet, arayarak `Pages.Add()` Belgeyi kaydetmeden önce yöntemi birkaç kez deneyin.
+
+**S2: Boş bir sayfa eklemek PDF meta verilerini etkiler mi?**  
+Hayır, mevcut meta verileri değiştirmeden yalnızca sayfa sayısını ve düzeni değiştirir.
+
+**S3: Bir PDF dosyasını kaydederken istisnaları nasıl ele alabilirim?**  
+Herhangi bir olası sorunu ele almak için kaydetme işleminizi bir try-catch bloğuna sarın `IOException` veya diğer ilgili istisnalar.
+
+**S4: Aspose.PDF hem .NET Framework hem de .NET Core uygulamaları için kullanılabilir mi?**  
+Evet, .NET Core ve Framework dahil olmak üzere .NET'in birden fazla sürümüyle uyumludur.
+
+**S5: Aspose.PDF'i kullanmak için sistem gereksinimleri nelerdir?**  
+Uyumlu bir .NET sürümünün yüklü olduğundan emin olun. Kütüphane Windows, Linux ve macOS gibi çeşitli platformları destekler.
+
 ## Kaynaklar
 Daha fazla araştırma ve destek için:
 - **Belgeler:** [Aspose PDF .NET Belgeleri](https://reference.aspose.com/pdf/net/)

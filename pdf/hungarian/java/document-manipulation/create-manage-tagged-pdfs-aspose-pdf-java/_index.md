@@ -173,20 +173,21 @@ Az Aspose.PDF for Java használatakor a következőket kell figyelembe venni:
 Az Aspose.PDF for Java segítségével címkézett PDF-ek létrehozása hatékony módja a digitális dokumentumok akadálymentesítésének biztosítására. Az útmutató követésével megtanulta, hogyan állíthatja be környezetét, hogyan hozhat létre strukturált tartalmat, és hogyan kezelheti hatékonyan a dokumentum tulajdonságait. Folytassa az Aspose.PDF egyéb funkcióinak felfedezését az alkalmazásai további fejlesztése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Melyek a címkézett PDF-ek használatának fő előnyei?**
-- A címkézett PDF-ek javítják az akadálymentesítést azáltal, hogy struktúrát biztosítanak a segítő technológiák számára.
 
-**2. kérdés: Testreszabhatom az azonosító értékeket a jegyzetelemekben?**
-- Igen, a jegyzetelemek létrehozásakor hozzárendelhetsz egyedi azonosítókat a jobb rendszerezés érdekében.
+**1. kérdés: Melyek a címkézett PDF-ek használatának fő előnyei?**  
+A címkézett PDF-ek javítják az akadálymentesítést azáltal, hogy struktúrát biztosítanak a segítő technológiák számára.
 
-**3. kérdés: Hogyan állítsam be az Aspose.PDF fájlt, ha másik építőeszközt használok?**
-- Lásd a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) utasításokat a különböző eszközökhöz.
+**2. kérdés: Testreszabhatom az azonosító értékeket a jegyzetelemekben?**  
+Igen, a jegyzetelemek létrehozásakor hozzárendelhetsz egyedi azonosítókat a jobb rendszerezés érdekében.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány címkét lehet hozzáadni egy PDF dokumentumhoz?**
-- Bár nincsenek szigorú korlátok, számos elem hozzáadásakor tartsa szem előtt a teljesítményt.
+**3. kérdés: Hogyan állítsam be az Aspose.PDF fájlt, ha másik építőeszközt használok?**  
+Lásd a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) utasításokat a különböző eszközökhöz.
 
-**5. kérdés: Használhatom az Aspose.PDF-et kereskedelmi alkalmazásokhoz?**
-- Igen, a licenc megvásárlása után integrálhatja az Aspose.PDF-et kereskedelmi projektjeibe.
+**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány címkét lehet hozzáadni egy PDF dokumentumhoz?**  
+Bár nincsenek szigorú korlátok, számos elem hozzáadásakor tartsa szem előtt a teljesítményt.
+
+**5. kérdés: Használhatom az Aspose.PDF-et kereskedelmi alkalmazásokhoz?**  
+Igen, a licenc megvásárlása után integrálhatja az Aspose.PDF-et kereskedelmi projektjeibe.
 
 ## Erőforrás
 - [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/)

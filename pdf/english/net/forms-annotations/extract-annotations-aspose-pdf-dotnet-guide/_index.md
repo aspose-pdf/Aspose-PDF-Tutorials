@@ -139,20 +139,20 @@ As a next step, consider exploring other features of Aspose.PDF such as PDF crea
 
 ## FAQ Section
 
-**Q1: What types of annotations can I extract using Aspose.PDF?**
-- You can extract various annotations like text, highlights, underlines, etc., by specifying the type in the `ExtractAnnotations` method.
+**Q1: What types of annotations can I extract using Aspose.PDF?**  
+You can extract various annotations like text, highlights, underlines, etc., by specifying the type in the `ExtractAnnotations` method.
 
-**Q2: How do I handle large PDF files efficiently?**
-- Use efficient memory management and process files in chunks if possible.
+**Q2: How do I handle large PDF files efficiently?**  
+Use efficient memory management and process files in chunks if possible.
 
-**Q3: Can Aspose.PDF work with any .NET version?**
-- Yes, but always check for compatibility with your specific framework version.
+**Q3: Can Aspose.PDF work with any .NET version?**  
+Yes, but always check for compatibility with your specific framework version.
 
-**Q4: What is the difference between a temporary and full license?**
-- A temporary license allows you to try out features without limitations, while a full license removes all evaluation restrictions permanently.
+**Q4: What is the difference between a temporary and full license?**  
+A temporary license allows you to try out features without limitations, while a full license removes all evaluation restrictions permanently.
 
-**Q5: How do I troubleshoot issues in Aspose.PDF?**
-- Check the [Aspose forums](https://forum.aspose.com/c/pdf/10) for common solutions and contact support if needed.
+**Q5: How do I troubleshoot issues in Aspose.PDF?**  
+Check the [Aspose forums](https://forum.aspose.com/c/pdf/10) for common solutions and contact support if needed.
 
 ## Resources
 - **Documentation**: Explore detailed API references at [Aspose Documentation](https://reference.aspose.com/pdf/net/)

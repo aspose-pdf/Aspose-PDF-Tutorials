@@ -102,16 +102,22 @@ Sikeresen megtanultad, hogyan adhatsz hozzá egy üres oldalt egy PDF dokumentum
 Ahogy egyre jobban megismerkedsz az Aspose.PDF-fel, érdemes lehet további funkciókat is felfedezni, mint például a dokumentumok egyesítése vagy a szöveg kinyerése. A PDF-ek programozott kezelésének világába vezető utad még csak most kezdődött!
 Készen állsz arra, hogy a tanultakat a gyakorlatban is alkalmazd? Kezdj el kísérletezni az Aspose.PDF-fel a projektjeidben még ma, és tárj fel új lehetőségeket a dokumentum-munkafolyamatok kezelésére.
 ## GYIK szekció
-**1. kérdés: Hozzáadhatok egyszerre több üres oldalt az Aspose.PDF segítségével?**
-- Igen, felhívva a `Pages.Add()` metódust többször is a dokumentum mentése előtt.
-**2. kérdés: Befolyásolja-e a PDF metaadatait egy üres oldal hozzáadása?**
-- Nem, csak az oldalak számát és elrendezését módosítja a meglévő metaadatok megváltoztatása nélkül.
-**3. kérdés: Hogyan kezeljem a kivételeket PDF fájl mentésekor?**
-- A mentési műveletet csomagold be egy try-catch blokkba az esetleges `IOException` vagy más kapcsolódó kivételek.
-**4. kérdés: Használható az Aspose.PDF fájl mind a .NET Framework, mind a .NET Core alkalmazásokhoz?**
-- Igen, kompatibilis a .NET több verziójával is, beleértve a .NET Core-t és a Frameworköt is.
-**5. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**
-- Győződjön meg róla, hogy telepítve van a .NET kompatibilis verziója. A könyvtár számos platformot támogat, például Windowst, Linuxot és macOS-t.
+
+**1. kérdés: Hozzáadhatok egyszerre több üres oldalt az Aspose.PDF segítségével?**  
+Igen, felhívva a `Pages.Add()` metódust többször is a dokumentum mentése előtt.
+
+**2. kérdés: Befolyásolja-e a PDF metaadatait egy üres oldal hozzáadása?**  
+Nem, csak az oldalak számát és elrendezését módosítja a meglévő metaadatok megváltoztatása nélkül.
+
+**3. kérdés: Hogyan kezeljem a kivételeket PDF fájl mentésekor?**  
+A mentési műveletet csomagold be egy try-catch blokkba az esetleges `IOException` vagy más kapcsolódó kivételek.
+
+**4. kérdés: Használható az Aspose.PDF fájl mind a .NET Framework, mind a .NET Core alkalmazásokhoz?**  
+Igen, kompatibilis a .NET több verziójával is, beleértve a .NET Core-t és a Frameworköt is.
+
+**5. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**  
+Győződjön meg róla, hogy telepítve van a .NET kompatibilis verziója. A könyvtár számos platformot támogat, például Windowst, Linuxot és macOS-t.
+
 ## Erőforrás
 További információkért és támogatásért:
 - **Dokumentáció:** [Aspose PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

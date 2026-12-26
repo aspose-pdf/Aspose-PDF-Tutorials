@@ -174,20 +174,20 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.PDF für .NET Textstempel i
 
 ## FAQ-Bereich
 
-**1. Wie füge ich mehreren Seiten einen Textstempel hinzu?**
-- Legen Sie die `Pages` Eigentum der `Stamp` Objekt in ein Array, das alle gewünschten Seitenzahlen enthält.
+**1. Wie füge ich mehreren Seiten einen Textstempel hinzu?**  
+Legen Sie die `Pages` Eigentum der `Stamp` Objekt in ein Array, das alle gewünschten Seitenzahlen enthält.
 
-**2. Kann ich die Schriftgröße meines Textstempels ändern?**
-- Ja, passen Sie den letzten Parameter im `FormattedText` Konstruktor zum Ändern der Schriftgröße.
+**2. Kann ich die Schriftgröße meines Textstempels ändern?**  
+Ja, passen Sie den letzten Parameter im `FormattedText` Konstruktor zum Ändern der Schriftgröße.
 
-**3. Was ist, wenn mein Textstempel nicht richtig angezeigt wird?**
-- Überprüfen Sie, ob Probleme mit Positionierungskoordinaten oder Sichtbarkeitseinstellungen vorliegen, wie `IsBackground`.
+**3. Was ist, wenn mein Textstempel nicht richtig angezeigt wird?**  
+Überprüfen Sie, ob Probleme mit Positionierungskoordinaten oder Sichtbarkeitseinstellungen vorliegen, wie `IsBackground`.
 
-**4. Wie stelle ich sicher, dass mein gestempeltes PDF eine hohe Qualität behält?**
-- Verwenden Sie hochauflösende Bilder und klare Schriftarten in Ihren Stempeln, um die Dokumentqualität zu erhalten.
+**4. Wie stelle ich sicher, dass mein gestempeltes PDF eine hohe Qualität behält?**  
+Verwenden Sie hochauflösende Bilder und klare Schriftarten in Ihren Stempeln, um die Dokumentqualität zu erhalten.
 
-**5. Gibt es eine Möglichkeit, Änderungen vor dem Speichern der PDF-Datei in der Vorschau anzuzeigen?**
-- Aspose.PDF unterstützt keine direkte Vorschau, aber Sie können Zwischenschritte zur Überprüfung speichern.
+**5. Gibt es eine Möglichkeit, Änderungen vor dem Speichern der PDF-Datei in der Vorschau anzuzeigen?**  
+Aspose.PDF unterstützt keine direkte Vorschau, aber Sie können Zwischenschritte zur Überprüfung speichern.
 
 ## Ressourcen
 

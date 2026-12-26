@@ -117,20 +117,21 @@ I den här guiden har du lärt dig hur du konfigurerar din miljö med Aspose.PDF
 Redo att testa att implementera den här lösningen i dina projekt? Gå till [Aspose-dokumentation](https://reference.aspose.com/pdf/net/) för mer insikt och stöd från samhället på [Aspose-forumet](https://forum.aspose.com/c/pdf/10).
 
 ## FAQ-sektion
-**1. Kan jag lägga till PDF-filer utan att använda Aspose.PDF?**
-- Ja, men det kräver mer komplex kod för att hantera filstrukturer manuellt.
 
-**2. Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**
-- Överväg att bearbeta i bitar och optimera minnesanvändningen genom att kassera oanvända objekt omedelbart.
+**1. Kan jag lägga till PDF-filer utan att använda Aspose.PDF?**  
+Ja, men det kräver mer komplex kod för att hantera filstrukturer manuellt.
 
-**3. Vad kostar licensen för Aspose.PDF?**
-- Licensalternativen varierar; kontrollera [Asposes köpsida](https://purchase.aspose.com/buy) för detaljer.
+**2. Hur hanterar jag stora PDF-filer effektivt med Aspose.PDF?**  
+Överväg att bearbeta i bitar och optimera minnesanvändningen genom att kassera oanvända objekt omedelbart.
 
-**4. Finns det en gräns för hur många PDF-filer jag kan lägga till samtidigt?**
-- Aspose.PDF hanterar flera filer effektivt, men prestandan kan bero på systemresurser.
+**3. Vad kostar licensen för Aspose.PDF?**  
+Licensalternativen varierar; kontrollera [Asposes köpsida](https://purchase.aspose.com/buy) för detaljer.
 
-**5. Kan Aspose.PDF redigera andra dokumenttyper förutom PDF?**
-- Ja, den stöder olika format som DOCX och XLSX; utforska dokumentationen för mer information.
+**4. Finns det en gräns för hur många PDF-filer jag kan lägga till samtidigt?**  
+Aspose.PDF hanterar flera filer effektivt, men prestandan kan bero på systemresurser.
+
+**5. Kan Aspose.PDF redigera andra dokumenttyper förutom PDF?**  
+Ja, den stöder olika format som DOCX och XLSX; utforska dokumentationen för mer information.
 
 ## Resurser
 - **Dokumentation:** [Aspose PDF .NET-dokumentation](https://reference.aspose.com/pdf/net/)

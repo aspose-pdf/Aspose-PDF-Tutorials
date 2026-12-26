@@ -156,20 +156,20 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan ini dalam proyek ny
 
 ## Bagian FAQ
 
-**Q1: Bagaimana cara menangani banyak halaman kolom formulir?**
-- Membuat `RadioButtonField` contoh untuk setiap halaman sesuai kebutuhan.
+**Q1: Bagaimana cara menangani banyak halaman kolom formulir?**  
+Membuat `RadioButtonField` contoh untuk setiap halaman sesuai kebutuhan.
 
-**Q2: Dapatkah saya memberi gaya pada tombol radio saya dalam PDF?**
-- Ya, sesuaikan tampilan menggunakan properti seperti batas dan warna.
+**Q2: Dapatkah saya memberi gaya pada tombol radio saya dalam PDF?**  
+Ya, sesuaikan tampilan menggunakan properti seperti batas dan warna.
 
-**Q3: Apakah Aspose.PDF kompatibel dengan framework .NET lainnya?**
-- Mendukung berbagai versi; periksa catatan kompatibilitas untuk hal spesifik.
+**Q3: Apakah Aspose.PDF kompatibel dengan framework .NET lainnya?**  
+Mendukung berbagai versi; periksa catatan kompatibilitas untuk hal spesifik.
 
-**Q4: Bagaimana jika saya menemukan kesalahan saat menyimpan dokumen?**
-- Pastikan jalur berkas benar dan direktori ada.
+**Q4: Bagaimana jika saya menemukan kesalahan saat menyimpan dokumen?**  
+Pastikan jalur berkas benar dan direktori ada.
 
-**Q5: Bagaimana cara mendapatkan dukungan untuk masalah yang rumit?**
-- Manfaatkan forum dukungan Aspose atau hubungi layanan pelanggan mereka.
+**Q5: Bagaimana cara mendapatkan dukungan untuk masalah yang rumit?**  
+Manfaatkan forum dukungan Aspose atau hubungi layanan pelanggan mereka.
 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.PDF .NET](https://reference.aspose.com/pdf/net/)

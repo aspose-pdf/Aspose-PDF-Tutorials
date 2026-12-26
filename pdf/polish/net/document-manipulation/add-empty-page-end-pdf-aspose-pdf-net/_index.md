@@ -102,16 +102,22 @@ Udało Ci się nauczyć, jak dodać pustą stronę na końcu dokumentu PDF za po
 W miarę jak będziesz coraz bardziej zaznajamiać się z Aspose.PDF, rozważ eksplorację dodatkowych funkcjonalności, takich jak scalanie dokumentów lub wyodrębnianie tekstu. Twoja podróż do świata programowego przetwarzania plików PDF dopiero się zaczyna!
 Gotowy, aby wykorzystać zdobytą wiedzę w praktyce? Zacznij eksperymentować z Aspose.PDF w swoich projektach już dziś i odblokuj nowe możliwości zarządzania przepływami pracy nad dokumentami.
 ## Sekcja FAQ
-**P1: Czy mogę dodać wiele pustych stron jednocześnie, używając Aspose.PDF?**
-- Tak, dzwoniąc pod numer `Pages.Add()` Metodę należy powtórzyć kilka razy przed zapisaniem dokumentu.
-**P2: Czy dodanie pustej strony ma wpływ na metadane pliku PDF?**
-- Nie, modyfikuje tylko liczbę stron i układ, nie zmieniając istniejących metadanych.
-**P3: Jak radzić sobie z wyjątkami podczas zapisywania pliku PDF?**
-- Umieść operację zapisywania w bloku try-catch, aby obsłużyć wszelkie potencjalne `IOException` lub inne powiązane wyjątki.
-**P4: Czy pliku Aspose.PDF można używać zarówno w aplikacjach .NET Framework, jak i .NET Core?**
-- Tak, jest kompatybilny z wieloma wersjami .NET, w tym .NET Core i Framework.
-**P5: Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**
-- Upewnij się, że masz zainstalowaną kompatybilną wersję .NET. Biblioteka obsługuje różne platformy, takie jak Windows, Linux i macOS.
+
+**P1: Czy mogę dodać wiele pustych stron jednocześnie, używając Aspose.PDF?**  
+Tak, dzwoniąc pod numer `Pages.Add()` Metodę należy powtórzyć kilka razy przed zapisaniem dokumentu.
+
+**P2: Czy dodanie pustej strony ma wpływ na metadane pliku PDF?**  
+Nie, modyfikuje tylko liczbę stron i układ, nie zmieniając istniejących metadanych.
+
+**P3: Jak radzić sobie z wyjątkami podczas zapisywania pliku PDF?**  
+Umieść operację zapisywania w bloku try-catch, aby obsłużyć wszelkie potencjalne `IOException` lub inne powiązane wyjątki.
+
+**P4: Czy pliku Aspose.PDF można używać zarówno w aplikacjach .NET Framework, jak i .NET Core?**  
+Tak, jest kompatybilny z wieloma wersjami .NET, w tym .NET Core i Framework.
+
+**P5: Jakie są wymagania systemowe dla korzystania z Aspose.PDF?**  
+Upewnij się, że masz zainstalowaną kompatybilną wersję .NET. Biblioteka obsługuje różne platformy, takie jak Windows, Linux i macOS.
+
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Dokumentacja:** [Dokumentacja Aspose PDF .NET](https://reference.aspose.com/pdf/net/)

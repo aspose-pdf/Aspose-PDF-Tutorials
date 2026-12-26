@@ -174,20 +174,20 @@ Seguindo este guia, você aprendeu a adicionar carimbos de texto a PDFs usando o
 
 ## Seção de perguntas frequentes
 
-**1. Como adiciono um carimbo de texto a várias páginas?**
-- Defina o `Pages` propriedade do `Stamp` objeto para uma matriz contendo todos os números de páginas desejados.
+**1. Como adiciono um carimbo de texto a várias páginas?**  
+Defina o `Pages` propriedade do `Stamp` objeto para uma matriz contendo todos os números de páginas desejados.
 
-**2. Posso alterar o tamanho da fonte do meu carimbo de texto?**
-- Sim, ajuste o último parâmetro no `FormattedText` construtor para modificar o tamanho da fonte.
+**2. Posso alterar o tamanho da fonte do meu carimbo de texto?**  
+Sim, ajuste o último parâmetro no `FormattedText` construtor para modificar o tamanho da fonte.
 
-**3. E se meu carimbo de texto não aparecer corretamente?**
-- Verifique se há problemas com coordenadas de posicionamento ou configurações de visibilidade como `IsBackground`.
+**3. E se meu carimbo de texto não aparecer corretamente?**  
+Verifique se há problemas com coordenadas de posicionamento ou configurações de visibilidade como `IsBackground`.
 
-**4. Como posso garantir que meu PDF carimbado mantenha alta qualidade?**
-- Use imagens de alta resolução e fontes claras em seus carimbos para preservar a qualidade do documento.
+**4. Como posso garantir que meu PDF carimbado mantenha alta qualidade?**  
+Use imagens de alta resolução e fontes claras em seus carimbos para preservar a qualidade do documento.
 
-**5. Existe uma maneira de visualizar as alterações antes de salvar o PDF?**
-- O Aspose.PDF não suporta visualizações diretas, mas você pode salvar etapas intermediárias para revisão.
+**5. Existe uma maneira de visualizar as alterações antes de salvar o PDF?**  
+O Aspose.PDF não suporta visualizações diretas, mas você pode salvar etapas intermediárias para revisão.
 
 ## Recursos
 

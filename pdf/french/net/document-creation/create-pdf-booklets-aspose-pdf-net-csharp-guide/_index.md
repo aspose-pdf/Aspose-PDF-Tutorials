@@ -149,20 +149,20 @@ Ce guide vous a expliqué comment créer un livret PDF avec Aspose.PDF pour .NET
 
 ## Section FAQ
 
-**Q1 : Quel est le principal cas d’utilisation de la création de livrets PDF ?**
-- R : Les livrets sont idéaux pour présenter des informations de manière compacte, comme des programmes d’événements ou des rapports.
+**Q1: Quel est le principal cas d’utilisation de la création de livrets PDF ?**  
+Les livrets sont idéaux pour présenter des informations de manière compacte, comme des programmes d’événements ou des rapports.
 
-**Q2 : Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**
-- A : Optimisez en traitant par morceaux et en gérant efficacement les flux de fichiers.
+**Q2: Comment gérer efficacement les fichiers PDF volumineux avec Aspose.PDF ?**  
+Optimisez en traitant par morceaux et en gérant efficacement les flux de fichiers.
 
-**Q3 : Puis-je personnaliser la mise en page au-delà des pages gauche/droite ?**
-- A : Oui, explorez le `PdfFileEditor` classe pour des options de personnalisation supplémentaires.
+**Q3: Puis-je personnaliser la mise en page au-delà des pages gauche/droite ?**  
+Oui, explorez le `PdfFileEditor` classe pour des options de personnalisation supplémentaires.
 
-**Q4 : Que dois-je faire si je rencontre une limitation avec Aspose.PDF ?**
-- R : Vérifiez la configuration de votre licence ou demandez de l’aide sur les forums Aspose.
+**Q4: Que dois-je faire si je rencontre une limitation avec Aspose.PDF ?**  
+Vérifiez la configuration de votre licence ou demandez de l’aide sur les forums Aspose.
 
-**Q5 : Comment puis-je intégrer Aspose.PDF à d'autres systèmes ?**
-- A : Utilisez ses API pour vous connecter à des bases de données, des services Web et bien plus encore pour des flux de travail de documents automatisés.
+**Q5: Comment puis-je intégrer Aspose.PDF à d'autres systèmes ?**  
+Utilisez ses API pour vous connecter à des bases de données, des services Web et bien plus encore pour des flux de travail de documents automatisés.
 
 ## Ressources
 

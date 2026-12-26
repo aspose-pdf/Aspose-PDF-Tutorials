@@ -134,20 +134,20 @@ Overweeg als volgende stap om andere functies van Aspose.PDF te verkennen, zoals
 
 ## FAQ-sectie
 
-**V1: Welke soorten annotaties kan ik extraheren met Aspose.PDF?**
-- kunt verschillende annotaties zoals tekst, markeringen, onderstrepingen, enz. extraheren door het type in de `ExtractAnnotations` methode.
+**Welke soorten annotaties kan ik extraheren met Aspose.PDF?**  
+kunt verschillende annotaties zoals tekst, markeringen, onderstrepingen, enz. extraheren door het type in de `ExtractAnnotations` methode.
 
-**Vraag 2: Hoe kan ik grote PDF-bestanden efficiënt verwerken?**
-- Gebruik efficiënt geheugenbeheer en verwerk bestanden indien mogelijk in delen.
+**Hoe kan ik grote PDF-bestanden efficiënt verwerken?**  
+Gebruik efficiënt geheugenbeheer en verwerk bestanden indien mogelijk in delen.
 
-**V3: Werkt Aspose.PDF met elke .NET-versie?**
-- Ja, maar controleer altijd de compatibiliteit met uw specifieke frameworkversie.
+**Werkt Aspose.PDF met elke .NET-versie?**  
+Ja, maar controleer altijd de compatibiliteit met uw specifieke frameworkversie.
 
-**V4: Wat is het verschil tussen een tijdelijke en een volledige licentie?**
-- Met een tijdelijke licentie kunt u functies zonder beperkingen uitproberen, terwijl u met een volledige licentie alle evaluatiebeperkingen permanent verwijdert.
+**Wat is het verschil tussen een tijdelijke en een volledige licentie?**  
+Met een tijdelijke licentie kunt u functies zonder beperkingen uitproberen, terwijl u met een volledige licentie alle evaluatiebeperkingen permanent verwijdert.
 
-**V5: Hoe los ik problemen op in Aspose.PDF?**
-- Controleer de [Aspose-forums](https://forum.aspose.com/c/pdf/10) voor veelvoorkomende oplossingen en neem indien nodig contact op met de ondersteuning.
+**Hoe los ik problemen op in Aspose.PDF?**  
+Controleer de [Aspose-forums](https://forum.aspose.com/c/pdf/10) voor veelvoorkomende oplossingen en neem indien nodig contact op met de ondersteuning.
 
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde API-referenties op [Aspose-documentatie](https://reference.aspose.com/pdf/net/)

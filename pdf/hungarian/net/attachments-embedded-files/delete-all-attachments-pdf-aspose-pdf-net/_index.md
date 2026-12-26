@@ -132,20 +132,20 @@ A következő lépések magukban foglalhatják az Aspose.PDF egyéb funkcióinak
 
 ## GYIK szekció
 
-**1. Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
-- Az Aspose.PDF hozzáadásához a projektedhez használhatod a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét.
+**1. Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
+Az Aspose.PDF hozzáadásához a projektedhez használhatod a .NET CLI-t, a Package Manager Console-t vagy a NuGet felhasználói felületét.
 
-**2. Mi az az ideiglenes jogosítvány, és miért van rá szükségem?**
-- Egy ideiglenes licenc lehetővé teszi az Aspose.PDF összes funkciójának korlátozott ideig történő tesztelését értékelési korlátozások nélkül.
+**2. Mi az az ideiglenes jogosítvány, és miért van rá szükségem?**  
+Egy ideiglenes licenc lehetővé teszi az Aspose.PDF összes funkciójának korlátozott ideig történő tesztelését értékelési korlátozások nélkül.
 
-**3. Törölhetek csak bizonyos mellékleteket az összes helyett?**
-- Igen, a rendelkezésre álló módszerek használatával `EmbeddedFiles` gyűjteményben név vagy azonosító alapján célozhat meg konkrét fájlokat.
+**3. Törölhetek csak bizonyos mellékleteket az összes helyett?**  
+Igen, a rendelkezésre álló módszerek használatával `EmbeddedFiles` gyűjteményben név vagy azonosító alapján célozhat meg konkrét fájlokat.
 
-**4. Mit tegyek, ha az alkalmazásom összeomlik nagy PDF-ek betöltésekor?**
-- Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és fontolja meg a nagy dokumentumok darabokban történő feldolgozását, vagy az erőforrás-felhasználás optimalizálását a leírtak szerint.
+**4. Mit tegyek, ha az alkalmazásom összeomlik nagy PDF-ek betöltésekor?**  
+Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és fontolja meg a nagy dokumentumok darabokban történő feldolgozását, vagy az erőforrás-felhasználás optimalizálását a leírtak szerint.
 
-**5. Hogyan kezeli az Aspose.PDF az olyan biztonsági funkciókat, mint a titkosítás?**
-- Az Aspose.PDF támogatja a titkosítást, a visszafejtést és más biztonsági funkciókat a dokumentumok biztonságának garantálása érdekében a manipuláció során.
+**5. Hogyan kezeli az Aspose.PDF az olyan biztonsági funkciókat, mint a titkosítás?**  
+Az Aspose.PDF támogatja a titkosítást, a visszafejtést és más biztonsági funkciókat a dokumentumok biztonságának garantálása érdekében a manipuláció során.
 
 ## Erőforrás
 

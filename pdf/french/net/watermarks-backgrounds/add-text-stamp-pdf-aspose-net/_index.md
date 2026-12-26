@@ -174,20 +174,20 @@ En suivant ce guide, vous avez appris à ajouter des tampons de texte aux PDF av
 
 ## Section FAQ
 
-**1. Comment ajouter un tampon de texte à plusieurs pages ?**
-- Réglez le `Pages` propriété de la `Stamp` objet vers un tableau contenant tous les numéros de page souhaités.
+**1. Comment ajouter un tampon de texte à plusieurs pages ?**  
+Réglez le `Pages` propriété de la `Stamp` objet vers un tableau contenant tous les numéros de page souhaités.
 
-**2. Puis-je modifier la taille de la police de mon tampon texte ?**
-- Oui, ajustez le dernier paramètre dans le `FormattedText` constructeur pour modifier la taille de la police.
+**2. Puis-je modifier la taille de la police de mon tampon texte ?**  
+Oui, ajustez le dernier paramètre dans le `FormattedText` constructeur pour modifier la taille de la police.
 
-**3. Que faire si mon tampon texte n'apparaît pas correctement ?**
-- Vérifiez les problèmes liés aux coordonnées de positionnement ou aux paramètres de visibilité, comme `IsBackground`.
+**3. Que faire si mon tampon texte n'apparaît pas correctement ?**  
+Vérifiez les problèmes liés aux coordonnées de positionnement ou aux paramètres de visibilité, comme `IsBackground`.
 
-**4. Comment puis-je garantir que mon PDF estampillé conserve une haute qualité ?**
-- Utilisez des images haute résolution et des polices claires dans vos tampons pour préserver la qualité du document.
+**4. Comment puis-je garantir que mon PDF estampillé conserve une haute qualité ?**  
+Utilisez des images haute résolution et des polices claires dans vos tampons pour préserver la qualité du document.
 
-**5. Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le PDF ?**
-- Aspose.PDF ne prend pas en charge les aperçus directs, mais vous pouvez enregistrer les étapes intermédiaires pour révision.
+**5. Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer le PDF ?**  
+Aspose.PDF ne prend pas en charge les aperçus directs, mais vous pouvez enregistrer les étapes intermédiaires pour révision.
 
 ## Ressources
 

@@ -137,20 +137,21 @@ Seguendo questa guida, hai imparato a creare un portfolio PDF versatile utilizza
 Per esplorare ulteriormente le potenzialità di Aspose.PDF, valuta la possibilità di sperimentare funzionalità aggiuntive come la gestione dei metadati o la crittografia. Ti invitiamo a provare a implementare questa soluzione nei tuoi progetti!
 
 ## Sezione FAQ
-**D1: Quali formati di file posso includere in un portfolio PDF?**
-- È possibile aggiungere vari tipi di documenti, tra cui fogli di calcolo Excel, documenti Word, immagini e altro ancora.
 
-**D2: Esiste un limite al numero di file in un portfolio PDF?**
-- Non esiste un limite preciso, ma nel caso di portafogli molto ampi le performance possono variare.
+**D1: Quali formati di file posso includere in un portfolio PDF?**  
+È possibile aggiungere vari tipi di documenti, tra cui fogli di calcolo Excel, documenti Word, immagini e altro ancora.
 
-**D3: Come posso gestire le licenze per Aspose.PDF?**
-- Puoi iniziare con una prova gratuita o acquistare una licenza per l'accesso completo.
+**D2: Esiste un limite al numero di file in un portfolio PDF?**  
+Non esiste un limite preciso, ma nel caso di portafogli molto ampi le performance possono variare.
 
-**D4: Posso aggiungere la protezione tramite password al mio portfolio PDF?**
-- Sì, Aspose.PDF supporta l'aggiunta di password e la crittografia dei file.
+**D3: Come posso gestire le licenze per Aspose.PDF?**  
+Puoi iniziare con una prova gratuita o acquistare una licenza per l'accesso completo.
 
-**D5: Quali sono le best practice per la gestione di portafogli di grandi dimensioni?**
-- Ottimizza le dimensioni dei file prima dell'inclusione e gestisci in modo efficiente le risorse di memoria durante l'elaborazione.
+**D4: Posso aggiungere la protezione tramite password al mio portfolio PDF?**  
+Sì, Aspose.PDF supporta l'aggiunta di password e la crittografia dei file.
+
+**D5: Quali sono le best practice per la gestione di portafogli di grandi dimensioni?**  
+Ottimizza le dimensioni dei file prima dell'inclusione e gestisci in modo efficiente le risorse di memoria durante l'elaborazione.
 
 ## Risorse
 - [Documentazione](https://reference.aspose.com/pdf/net/)

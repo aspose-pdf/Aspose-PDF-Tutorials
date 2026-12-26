@@ -117,20 +117,21 @@ Trong hướng dẫn này, bạn đã học cách thiết lập môi trường c
 Sẵn sàng thử triển khai giải pháp này trong các dự án của bạn? Hãy đến [Tài liệu Aspose](https://reference.aspose.com/pdf/net/) để có thêm hiểu biết sâu sắc và sự hỗ trợ từ cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/pdf/10).
 
 ## Phần Câu hỏi thường gặp
-**1. Tôi có thể thêm tệp PDF mà không cần sử dụng Aspose.PDF không?**
-- Có, nhưng cần có mã phức tạp hơn để xử lý cấu trúc tệp theo cách thủ công.
 
-**2. Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**
-- Hãy cân nhắc xử lý theo từng phần và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ ngay các đối tượng không sử dụng.
+**1. Tôi có thể thêm tệp PDF mà không cần sử dụng Aspose.PDF không?**  
+Có, nhưng cần có mã phức tạp hơn để xử lý cấu trúc tệp theo cách thủ công.
 
-**3. Chi phí cấp phép cho Aspose.PDF là bao nhiêu?**
-- Tùy chọn cấp phép khác nhau; kiểm tra [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
+**2. Làm thế nào để xử lý các tệp PDF lớn một cách hiệu quả bằng Aspose.PDF?**  
+Hãy cân nhắc xử lý theo từng phần và tối ưu hóa việc sử dụng bộ nhớ bằng cách loại bỏ ngay các đối tượng không sử dụng.
 
-**4. Có giới hạn số lượng tệp PDF tôi có thể thêm cùng lúc không?**
-- Aspose.PDF xử lý nhiều tệp một cách hiệu quả, nhưng hiệu suất có thể phụ thuộc vào tài nguyên hệ thống.
+**3. Chi phí cấp phép cho Aspose.PDF là bao nhiêu?**  
+Tùy chọn cấp phép khác nhau; kiểm tra [Trang mua hàng của Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
 
-**5. Aspose.PDF có thể chỉnh sửa các loại tài liệu khác ngoài PDF không?**
-- Có, nó hỗ trợ nhiều định dạng khác nhau như DOCX và XLSX; hãy khám phá tài liệu để biết thêm chi tiết.
+**4. Có giới hạn số lượng tệp PDF tôi có thể thêm cùng lúc không?**  
+Aspose.PDF xử lý nhiều tệp một cách hiệu quả, nhưng hiệu suất có thể phụ thuộc vào tài nguyên hệ thống.
+
+**5. Aspose.PDF có thể chỉnh sửa các loại tài liệu khác ngoài PDF không?**  
+Có, nó hỗ trợ nhiều định dạng khác nhau như DOCX và XLSX; hãy khám phá tài liệu để biết thêm chi tiết.
 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu PDF .NET của Aspose](https://reference.aspose.com/pdf/net/)
