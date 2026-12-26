@@ -108,7 +108,6 @@ Aspose.PDF for Java — это комплексная библиотека, об
 
 Загрузите Maven‑артефакт первым; эта одна строка подтягивает все необходимые классы.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Aspose.PDF for Java — это комплексная библиотека, об
     <version>25.3</version>
 </dependency>
 ```
-```
 
 Если вы предпочитаете Gradle, используйте эквивалентное объявление:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### Приобретение лицензии
@@ -135,7 +131,6 @@ Aspose.PDF требует лицензии для неограниченного
 ### Базовая инициализация
 Класс `License` применяет вашу лицензию Aspose.PDF, позволяя использовать полный набор функций без ограничений оценки.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## Руководство по реализации
 
@@ -165,22 +159,18 @@ class InitializeAsposePDF {
 **Шаг 1: Загрузка исходного PDF‑документа**  
 Класс `Document` представляет PDF‑файл, загруженный в память, предоставляя методы доступа к страницам и выполнения конвертации.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **Шаг 2: Сохранение как DOC**  
 Вызовите метод `save` с параметром `SaveFormat.Doc`, чтобы получить документ Word 97‑2003.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### Сохранение PDF в формате DOCX
@@ -191,31 +181,25 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
 **Шаг 1: Загрузка исходного PDF‑документа**  
 Класс `Document` представляет PDF‑файл, загруженный в память, предоставляя методы доступа к страницам и выполнения конвертации.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **Шаг 2: Настройка DocSaveOptions**  
 Класс `DocSaveOptions` позволяет указать, как PDF сохраняется как документ Word, включая формат, распознавание макета и другие параметры конвертации.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **Шаг 3: Сохранение как DOCX**  
 Передайте настроенные параметры в `save`, чтобы сгенерировать окончательный DOCX.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### Использование DocSaveOptions для расширенных настроек конвертации
@@ -226,31 +210,25 @@ doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
 **Шаг 1: Загрузка исходного PDF‑документа**  
 `Document` — точка входа для любой операции с PDF.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **Шаг 2: Установка расширенных параметров сохранения**  
 `DocSaveOptions` предоставляет свойства, такие как `recognitionMode`, `setRecognizeBullets` и `setPreserveFormFields`.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **Шаг 3: Сохранение с расширенными настройками**  
 Примените параметры при вызове `save`, чтобы получить DOCX, максимально соответствующий структуре оригинального PDF.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## Советы по устранению неполадок

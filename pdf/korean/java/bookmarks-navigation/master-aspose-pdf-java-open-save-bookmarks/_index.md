@@ -75,7 +75,6 @@ Aspose.PDF for Java는 외부 도구가 전혀 필요 없는 순수 Java API를 
 프로젝트에 라이브러리를 추가하려면 아래 스니펫 중 하나를 사용하세요. 자리표시자는 그대로 두면 IDE에서 실제 코드로 대체됩니다.
 
 **Maven:**  
-```  
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -83,13 +82,10 @@ Aspose.PDF for Java는 외부 도구가 전혀 필요 없는 순수 Java API를 
     <version>25.3</version>
 </dependency>
 ```  
-```  
 
 **Gradle:**  
-```  
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```  
 ```  
 
 ### 라이선스 획득
@@ -98,10 +94,8 @@ implementation 'com.aspose:aspose-pdf:25.3'
 **기본 초기화 및 설정**  
 `Document` 클래스는 Aspose.PDF의 최상위 객체로, 메모리 내에서 단일 PDF 파일을 나타냅니다. 의존성을 추가한 후 네임스페이스를 임포트하고 클래스를 인스턴스화합니다:
 
-```  
 ```java
 import com.aspose.pdf.Document;
-```  
 ```  
 
 ## 구현 가이드
@@ -118,20 +112,16 @@ import com.aspose.pdf.Document;
 **Step 1: 디렉터리 경로 정의**  
 자리표시자를 실제 폴더 경로로 교체하세요.
 
-```  
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY"; // Replace with your actual document directory path
 String outputDir = "YOUR_OUTPUT_DIRECTORY"; // Replace with your actual output directory path
-```  
 ```  
 
 **Step 2: PDF 문서 열기**  
 `Document` 클래스를 사용해 파일을 메모리로 로드하면 페이지, 개요, 메타데이터 등에 접근할 수 있습니다.
 
-```  
 ```java
 Document pdfDocument = new Document(dataDir + "/input.pdf");
-```  
 ```  
 
 *왜 이 단계가 필요한가?* 문서를 열면 구조 전체에 접근할 수 있어 책갈피 생성 및 기타 편집이 가능해집니다.
@@ -139,10 +129,8 @@ Document pdfDocument = new Document(dataDir + "/input.pdf");
 **Step 3: 문서 저장**  
 (수정된) PDF를 새 위치에 기록합니다. `save` 메서드는 스트림 플러시와 파일 닫기를 자동으로 처리합니다.
 
-```  
 ```java
 pdfDocument.save(outputDir + "/output.pdf");
-```  
 ```  
 
 #### 기능 2: PDF에 책갈피 생성 및 구성
@@ -154,41 +142,33 @@ pdfDocument.save(outputDir + "/output.pdf");
 **Step 1: 원본 문서 열기**  
 책갈피를 추가하려는 PDF를 로드합니다.
 
-```  
 ```java
 Document pdfDocument = new Document(dataDir + "/input.pdf");
-```  
 ```  
 
 **Step 2: OutlineItemCollection 생성**  
 `OutlineItemCollection`은 PDF 개요 트리에서 단일 책갈피 항목을 나타냅니다. 제목, 색상, 스타일 등을 설정한 뒤 추가할 수 있습니다.
 
-```  
 ```java
 OutlineItemCollection pdfOutline = new OutlineItemCollection(pdfDocument.getOutlines());
 pdfOutline.setTitle("Test Outline"); // Set the bookmark title.
 pdfOutline.setItalic(true); // Style adjustments.
 pdfOutline.setBold(true);
 ```  
-```  
 
 **Step 3: 책갈피를 페이지에 연결**  
 대상 페이지 인덱스(0부터 시작)를 지정해 책갈피와 연결합니다. 필요하면 확대 수준도 설정할 수 있습니다.
 
-```  
 ```java
 pdfOutline.setAction(new GoToAction(pdfDocument.getPages().get_Item(1))); // Navigates to the first page.
-```  
 ```  
 
 **Step 4: 추가 및 저장**  
 책갈피를 문서의 개요 계층에 삽입하고 변경 사항을 영구 저장합니다.
 
-```  
 ```java
 document.getOutlines().add(pdfOutline);
 pdfDocument.save(outputDir + "/output.pdf");
-```  
 ```  
 
 ## Java에서 PDF 열기 (추가 팁)

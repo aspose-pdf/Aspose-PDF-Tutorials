@@ -108,7 +108,6 @@ Tải thư viện bằng một tọa độ Maven duy nhất, sau đó bạn đã
 
 Tải artifact Maven trước; dòng duy nhất này sẽ đưa vào tất cả các lớp cần thiết.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Tải artifact Maven trước; dòng duy nhất này sẽ đưa vào tất cả 
     <version>25.3</version>
 </dependency>
 ```
-```
 
 Nếu bạn thích Gradle, sử dụng khai báo tương đương:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### Cách lấy giấy phép
@@ -135,7 +131,6 @@ Aspose.PDF yêu cầu giấy phép để sử dụng không giới hạn. Bạn 
 ### Khởi tạo cơ bản
 Lớp `License` áp dụng giấy phép Aspose.PDF của bạn, cho phép đầy đủ tính năng mà không bị giới hạn đánh giá.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## Hướng dẫn thực hiện
 
@@ -165,22 +159,18 @@ Sử dụng cách tiếp cận đơn giản này khi bạn chỉ cần một t�
 **Bước 1: Tải tài liệu PDF nguồn**  
 Lớp `Document` đại diện cho một tệp PDF được tải vào bộ nhớ, cung cấp các phương thức truy cập trang và thực hiện chuyển đổi.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **Bước 2: Lưu dưới dạng tệp DOC**  
 Gọi phương thức `save` với `SaveFormat.Doc` để tạo tài liệu Word 97‑2003.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### Lưu PDF sang định dạng DOCX
@@ -191,31 +181,25 @@ Sử dụng `DocSaveOptions` để tạo tệp `.docx` hiện đại với khả
 **Bước 1: Tải tài liệu PDF nguồn**  
 Lớp `Document` đại diện cho một tệp PDF được tải vào bộ nhớ, cung cấp các phương thức truy cập trang và thực hiện chuyển đổi.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **Bước 2: Cấu hình DocSaveOptions**  
 Lớp `DocSaveOptions` cho phép bạn chỉ định cách PDF được lưu dưới dạng tài liệu Word, bao gồm định dạng, nhận dạng bố cục và các tham số chuyển đổi khác.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **Bước 3: Lưu dưới dạng tệp DOCX**  
 Gọi phương thức `save` với các tùy chọn đã cấu hình để tạo tệp DOCX cuối cùng.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### Sử dụng DocSaveOptions cho cài đặt chuyển đổi nâng cao
@@ -226,31 +210,25 @@ Trong ngữ cảnh này, `DocSaveOptions` được dùng để tinh chỉnh cài
 **Bước 1: Tải tài liệu PDF nguồn**  
 `Document` là điểm khởi đầu cho bất kỳ thao tác PDF nào.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **Bước 2: Đặt các tùy chọn lưu nâng cao**  
 `DocSaveOptions` cung cấp các thuộc tính như `recognitionMode`, `setRecognizeBullets`, và `setPreserveFormFields`.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **Bước 3: Lưu với cài đặt nâng cao**  
 Áp dụng các tùy chọn khi gọi `save` để có DOCX phản ánh cấu trúc gốc của PDF.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## Mẹo khắc phục sự cố

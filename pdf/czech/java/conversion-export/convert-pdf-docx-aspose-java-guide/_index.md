@@ -108,7 +108,6 @@ Načtěte knihovnu pomocí jediné Maven koordináty a budete připraveni začí
 
 Načtěte nejprve Maven artefakt; tento jediný řádek přinese všechny potřebné třídy.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Načtěte nejprve Maven artefakt; tento jediný řádek přinese všechny potře
     <version>25.3</version>
 </dependency>
 ```
-```
 
 Pokud dáváte přednost Gradle, použijte ekvivalentní deklaraci:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### Získání licence
@@ -135,7 +131,6 @@ Aspose.PDF vyžaduje licenci pro neomezené používání. Můžete získat jedn
 ### Základní inicializace
 Třída `License` aplikuje vaši Aspose.PDF licenci, což umožňuje plnou funkčnost bez omezení vyhodnocení.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## Průvodce implementací
 
@@ -166,22 +160,18 @@ Použijte tento jednoduchý přístup, pokud potřebujete pouze starší soubor 
 **Krok 1: Načtěte zdrojový PDF dokument**  
 Třída `Document` představuje PDF soubor načtený do paměti a poskytuje metody pro přístup k stránkám a provádění konverzí.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **Krok 2: Uložte jako soubor DOC**  
 Zavolejte metodu `save` s `SaveFormat.Doc`, abyste vytvořili dokument Word 97‑2003.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### Ukládání PDF do formátu DOCX
@@ -193,31 +183,25 @@ Využijte `DocSaveOptions` k vytvoření moderního souboru `.docx` s lepší ko
 **Krok 1: Načtěte zdrojový PDF dokument**  
 Třída `Document` představuje PDF soubor načtený do paměti a poskytuje metody pro přístup k stránkám a provádění konverzí.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **Krok 2: Nakonfigurujte DocSaveOptions**  
 Třída `DocSaveOptions` vám umožňuje určit, jak bude PDF uloženo jako Word dokument, včetně formátu, rozpoznání rozvržení a dalších parametrů konverze.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **Krok 3: Uložte jako soubor DOCX**  
 Předávejte nakonfigurované možnosti metodě `save` pro vytvoření finálního DOCX.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### Použití DocSaveOptions pro pokročilá nastavení konverze
@@ -229,31 +213,25 @@ V tomto kontextu se `DocSaveOptions` používá k jemnému nastavení konverzní
 **Krok 1: Načtěte zdrojový PDF dokument**  
 `Document` je vstupním bodem pro jakoukoli operaci s PDF.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **Krok 2: Nastavte pokročilé možnosti ukládání**  
 `DocSaveOptions` poskytuje vlastnosti jako `recognitionMode`, `setRecognizeBullets` a `setPreserveFormFields`.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **Krok 3: Uložte s pokročilými nastaveními**  
 Použijte možnosti při volání `save`, abyste získali DOCX, který odráží strukturu původního PDF.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## Tipy pro řešení problémů

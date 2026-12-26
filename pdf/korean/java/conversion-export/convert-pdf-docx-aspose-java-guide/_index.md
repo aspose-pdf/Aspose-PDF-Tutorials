@@ -108,7 +108,6 @@ Aspose.PDF for Java는 외부 도구 없이도 PDF를 Word 형식으로 고품�
 
 먼저 Maven 아티팩트를 로드합니다; 이 한 줄로 모든 필요한 클래스가 포함됩니다.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Aspose.PDF for Java는 외부 도구 없이도 PDF를 Word 형식으로 고품�
     <version>25.3</version>
 </dependency>
 ```
-```
 
 Gradle을 선호한다면, 동등한 선언을 사용하세요:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### 라이선스 획득
@@ -135,7 +131,6 @@ Aspose.PDF는 제한 없는 사용을 위해 라이선스가 필요합니다. �
 ### 기본 초기화
 `License` 클래스는 Aspose.PDF 라이선스를 적용하여 평가 제한 없이 전체 기능을 사용할 수 있게 합니다.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## 구현 가이드
 
@@ -165,22 +159,18 @@ class InitializeAsposePDF {
 **Step 1: 원본 PDF 문서 로드**  
 `Document` 클래스는 메모리에 로드된 PDF 파일을 나타내며, 페이지에 접근하고 변환을 수행하는 메서드를 제공합니다.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **Step 2: DOC 파일로 저장**  
 `SaveFormat.Doc`을 사용하여 `save` 메서드를 호출하면 Word 97‑2003 문서가 생성됩니다.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### PDF를 DOCX 형식으로 저장
@@ -191,31 +181,25 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
 **Step 1: 원본 PDF 문서 로드**  
 `Document` 클래스는 메모리에 로드된 PDF 파일을 나타내며, 페이지에 접근하고 변환을 수행하는 메서드를 제공합니다.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **Step 2: DocSaveOptions 구성**  
 `DocSaveOptions` 클래스는 PDF를 Word 문서로 저장하는 방식을 지정할 수 있게 하며, 형식, 레이아웃 인식 및 기타 변환 매개변수를 포함합니다.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **Step 3: DOCX 파일로 저장**  
 구성된 옵션을 `save`에 전달하여 최종 DOCX를 생성합니다.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### 고급 변환 설정을 위한 DocSaveOptions 사용
@@ -226,31 +210,25 @@ doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
 **Step 1: 원본 PDF 문서 로드**  
 `Document`는 모든 PDF 작업의 진입점입니다.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **Step 2: 고급 저장 옵션 설정**  
 `DocSaveOptions`는 `recognitionMode`, `setRecognizeBullets`, `setPreserveFormFields`와 같은 속성을 제공합니다.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **Step 3: 고급 설정으로 저장**  
 `save`를 호출할 때 옵션을 적용하면 원본 PDF 구조를 반영한 DOCX를 얻을 수 있습니다.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## 문제 해결 팁

@@ -108,7 +108,6 @@ Aspose.PDF for Java は、外部ツールを必要とせずに PDF を Word 形�
 
 最初に Maven アーティファクトをロードします。この一行で必要なクラスがすべて取り込まれます。
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Aspose.PDF for Java は、外部ツールを必要とせずに PDF を Word 形�
     <version>25.3</version>
 </dependency>
 ```
-```
 
 Gradle を使用する場合は、同等の宣言を使用してください：
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### ライセンス取得
@@ -135,7 +131,6 @@ Aspose.PDF は無制限に使用するためにライセンスが必要です。
 ### 基本的な初期化
 `License` クラスは Aspose.PDF のライセンスを適用し、評価版の制限なしでフル機能を利用できるようにします。
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## 実装ガイド
 
@@ -165,22 +159,18 @@ class InitializeAsposePDF {
 **ステップ 1: ソース PDF ドキュメントを読み込む**  
 `Document` クラスはメモリにロードされた PDF ファイルを表し、ページへのアクセスや変換メソッドを提供します。
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **ステップ 2: DOC ファイルとして保存**  
 `SaveFormat.Doc` を指定して `save` メソッドを呼び出すと、Word 97‑2003 文書が生成されます。
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### PDF を DOCX 形式で保存
@@ -191,31 +181,25 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
 **ステップ 1: ソース PDF ドキュメントを読み込む**  
 `Document` クラスはメモリにロードされた PDF ファイルを表し、ページへのアクセスや変換メソッドを提供します。
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **ステップ 2: DocSaveOptions を設定**  
 `DocSaveOptions` クラスを使用すると、PDF を Word ドキュメントとして保存する際の形式、レイアウト認識、その他の変換パラメータを指定できます。
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **ステップ 3: DOCX ファイルとして保存**  
 設定したオプションを `save` に渡して最終的な DOCX を生成します。
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### 高度な変換設定のための DocSaveOptions の使用
@@ -226,31 +210,25 @@ doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
 **ステップ 1: ソース PDF ドキュメントを読み込む**  
 `Document` は任意の PDF 操作のエントリーポイントです。
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **ステップ 2: 高度な保存オプションを設定**  
 `DocSaveOptions` は `recognitionMode`、`setRecognizeBullets`、`setPreserveFormFields` などのプロパティを提供します。
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **ステップ 3: 高度な設定で保存**  
 `save` 呼び出し時にオプションを適用し、元の PDF 構造を忠実に再現した DOCX を取得します。
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## トラブルシューティングのヒント

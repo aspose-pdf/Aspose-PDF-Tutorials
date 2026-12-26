@@ -109,7 +109,6 @@ Carregue a biblioteca com uma única coordenada Maven, então você está pronto
 
 Carregue o artefato Maven primeiro; esta única linha traz todas as classes necessárias.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -117,14 +116,11 @@ Carregue o artefato Maven primeiro; esta única linha traz todas as classes nece
     <version>25.3</version>
 </dependency>
 ```
-```
 
 Se preferir Gradle, use a declaração equivalente:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### Aquisição de Licença
@@ -136,7 +132,6 @@ Aspose.PDF requer uma licença para uso irrestrito. Você pode obter uma das op�
 ### Inicialização Básica
 A classe `License` aplica sua licença Aspose.PDF, habilitando funcionalidade completa sem restrições de avaliação.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -152,7 +147,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## Guia de Implementação
 
@@ -166,22 +160,18 @@ Use esta abordagem direta quando você precisar apenas de um arquivo `.doc` lega
 **Etapa 1: Carregar o PDF Fonte**  
 A classe `Document` representa um arquivo PDF carregado na memória, fornecendo métodos para acessar páginas e realizar conversões.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **Etapa 2: Salvar como Arquivo DOC**  
 Chame o método `save` com `SaveFormat.Doc` para produzir um documento Word 97‑2003.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### Salvando PDF no Formato DOCX
@@ -192,31 +182,25 @@ Aproveite `DocSaveOptions` para gerar um arquivo `.docx` moderno com melhor comp
 **Etapa 1: Carregar o PDF Fonte**  
 A classe `Document` representa um arquivo PDF carregado na memória, fornecendo métodos para acessar páginas e realizar conversões.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **Etapa 2: Configurar DocSaveOptions**  
 A classe `DocSaveOptions` permite especificar como o PDF será salvo como documento Word, incluindo formato, reconhecimento de layout e outros parâmetros de conversão.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **Etapa 3: Salvar como Arquivo DOCX**  
 Passe as opções configuradas para `save` para gerar o DOCX final.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### Usando DocSaveOptions para Configurações Avançadas de Conversão
@@ -227,31 +211,25 @@ Neste contexto, `DocSaveOptions` é usado para afinar as configurações de conv
 **Etapa 1: Carregar o PDF Fonte**  
 `Document` é o ponto de entrada para qualquer operação de PDF.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **Etapa 2: Definir Opções Avançadas de Salvamento**  
 `DocSaveOptions` fornece propriedades como `recognitionMode`, `setRecognizeBullets` e `setPreserveFormFields`.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **Etapa 3: Salvar com Configurações Avançadas**  
 Aplique as opções ao chamar `save` para obter um DOCX que espelha a estrutura original do PDF.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## Dicas de Solução de Problemas

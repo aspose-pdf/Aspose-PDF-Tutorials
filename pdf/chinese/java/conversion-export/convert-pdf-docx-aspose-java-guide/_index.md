@@ -108,7 +108,6 @@ Aspose.PDF for Java 是一套完整的库，能够在不依赖外部工具的情
 
 首先加载 Maven 构件；此行代码会引入所有必需的类。
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Aspose.PDF for Java 是一套完整的库，能够在不依赖外部工具的情
     <version>25.3</version>
 </dependency>
 ```
-```
 
 如果更喜欢 Gradle，请使用等效声明：
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### 许可证获取
@@ -135,7 +131,6 @@ Aspose.PDF 需要许可证才能无限制使用。您可以获取以下任意一
 ### 基本初始化
 `License` 类用于应用您的 Aspose.PDF 许可证，解除评估限制并启用全部功能。
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## 实现指南
 
@@ -165,22 +159,18 @@ class InitializeAsposePDF {
 **步骤 1：加载源 PDF 文档**  
 `Document` 类表示已加载到内存的 PDF 文件，提供访问页面和执行转换的方法。
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **步骤 2：保存为 DOC 文件**  
 使用 `SaveFormat.Doc` 调用 `save` 方法即可生成 Word 97‑2003 文档。
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### 将 PDF 保存为 DOCX 格式
@@ -191,31 +181,25 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
 **步骤 1：加载源 PDF 文档**  
 `Document` 类表示已加载到内存的 PDF 文件，提供访问页面和执行转换的方法。
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **步骤 2：配置 DocSaveOptions**  
 `DocSaveOptions` 类允许您指定 PDF 保存为 Word 文档的方式，包括格式、布局识别以及其他转换参数。
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **步骤 3：保存为 DOCX 文件**  
 将配置好的选项传递给 `save`，生成最终的 DOCX。
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### 使用 DocSaveOptions 进行高级转换设置
@@ -226,31 +210,25 @@ doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
 **步骤 1：加载源 PDF 文档**  
 `Document` 是任何 PDF 操作的入口。
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **步骤 2：设置高级保存选项**  
 `DocSaveOptions` 提供诸如 `recognitionMode`、`setRecognizeBullets` 和 `setPreserveFormFields` 等属性。
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **步骤 3：使用高级设置保存**  
 在调用 `save` 时应用这些选项，即可得到与原始 PDF 结构相匹配的 DOCX。
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## 故障排除技巧

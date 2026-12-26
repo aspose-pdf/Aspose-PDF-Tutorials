@@ -108,7 +108,6 @@ Töltsd be a könyvtárat egyetlen Maven koordinátával, majd készen állsz a 
 
 Load the Maven artifact first; this single line brings in all required classes.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Load the Maven artifact first; this single line brings in all required classes.
     <version>25.3</version>
 </dependency>
 ```
-```
 
 Ha inkább Gradle-t használsz, alkalmazd az ekvivalens deklarációt:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### Licenc beszerzése
@@ -135,7 +131,6 @@ Az Aspose.PDF licencet igényel a korlátlan használathoz. Az alábbiak közül
 ### Alapvető inicializálás
 A `License` osztály alkalmazza az Aspose.PDF licencet, lehetővé téve a teljes funkcionalitást értékelési korlátozások nélkül.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## Implementációs útmutató
 
@@ -165,22 +159,18 @@ Használd ezt az egyszerű megközelítést, ha csak egy régi `.doc` fájlra va
 **1. lépés: A forrás PDF dokumentum betöltése**  
 A `Document` osztály egy memóriába betöltött PDF fájlt képvisel, amely módszereket biztosít az oldalak eléréséhez és a konverziók végrehajtásához.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **2. lépés: Mentés DOC fájlként**  
 Hívd meg a `save` metódust a `SaveFormat.Doc` paraméterrel, hogy Word 97‑2003 dokumentumot kapj.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### PDF mentése DOCX formátumba
@@ -191,31 +181,25 @@ Használd a `DocSaveOptions`-t egy modern `.docx` fájl előállításához, job
 **1. lépés: A forrás PDF dokumentum betöltése**  
 A `Document` osztály egy memóriába betöltött PDF fájlt képvisel, amely módszereket biztosít az oldalak eléréséhez és a konverziók végrehajtásához.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **2. lépés: DocSaveOptions konfigurálása**  
 A `DocSaveOptions` osztály lehetővé teszi, hogy meghatározd, hogyan mentse a PDF-et Word dokumentumként, beleértve a formátumot, az elrendezés felismerését és egyéb konverziós paramétereket.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **3. lépés: Mentés DOCX fájlként**  
 Add meg a konfigurált beállításokat a `save` metódusnak a végleges DOCX generálásához.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### DocSaveOptions használata fejlett konverziós beállításokhoz
@@ -226,31 +210,25 @@ Ebben a kontextusban a `DocSaveOptions` a komplex PDF-ek konverziós beállítá
 **1. lépés: A forrás PDF dokumentum betöltése**  
 `Document` a belépési pont minden PDF művelethez.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **2. lépés: Haladó mentési beállítások megadása**  
 A `DocSaveOptions` olyan tulajdonságokat biztosít, mint a `recognitionMode`, a `setRecognizeBullets` és a `setPreserveFormFields`.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **3. lépés: Mentés haladó beállításokkal**  
 Alkalmazd a beállításokat a `save` hívásakor, hogy egy olyan DOCX-et kapj, amely tükrözi az eredeti PDF struktúráját.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## Hibaelhárítási tippek

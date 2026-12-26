@@ -108,7 +108,6 @@ Load the library with a single Maven coordinate, then you’re ready to start co
 
 Load the Maven artifact first; this single line brings in all required classes.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Load the Maven artifact first; this single line brings in all required classes.
     <version>25.3</version>
 </dependency>
 ```
-```
 
 If you prefer Gradle, use the equivalent declaration:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### Lisans Edinme
@@ -135,7 +131,6 @@ Aspose.PDF requires a license for unrestricted use. You can obtain one of the fo
 ### Temel Başlatma
 The `License` class applies your Aspose.PDF license, enabling full‑featured functionality without evaluation restrictions.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## Uygulama Kılavuzu
 
@@ -165,22 +159,18 @@ Use this straightforward approach when you only need a legacy `.doc` file withou
 **Adım 1: Kaynak PDF Belgesini Yükleyin**  
 The `Document` class represents a PDF file loaded into memory, providing methods to access pages and perform conversions.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **Adım 2: DOC Dosyası Olarak Kaydedin**  
 Call the `save` method with `SaveFormat.Doc` to produce a Word 97‑2003 document.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### PDF'yi DOCX Formatına Kaydetme
@@ -191,31 +181,25 @@ Leverage `DocSaveOptions` to produce a modern `.docx` file with better compatibi
 **Adım 1: Kaynak PDF Belgesini Yükleyin**  
 The `Document` class represents a PDF file loaded into memory, providing methods to access pages and perform conversions.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **Adım 2: DocSaveOptions'ı Yapılandırın**  
 The `DocSaveOptions` class lets you specify how the PDF is saved as a Word document, including format, layout recognition, and other conversion parameters.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **Adım 3: DOCX Dosyası Olarak Kaydedin**  
 Pass the configured options to `save` to generate the final DOCX.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### Gelişmiş Dönüşüm Ayarları için DocSaveOptions Kullanımı
@@ -226,31 +210,25 @@ In this context, `DocSaveOptions` is used to fine‑tune the conversion settings
 **Adım 1: Kaynak PDF Belgesini Yükleyin**  
 `Document` is the entry point for any PDF operation.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **Adım 2: Gelişmiş Kaydetme Seçeneklerini Ayarlayın**  
 `DocSaveOptions` provides properties such as `recognitionMode`, `setRecognizeBullets`, and `setPreserveFormFields`.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **Adım 3: Gelişmiş Ayarlarla Kaydedin**  
 Apply the options when calling `save` to get a DOCX that mirrors the original PDF’s structure.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## Sorun Giderme İpuçları

@@ -108,7 +108,6 @@ Aspose.PDF for Java مكتبة شاملة تتيح تحويلًا عالي ال�
 
 حمّل قطعة Maven أولاً؛ هذا السطر الواحد يجلب جميع الفئات المطلوبة.
 
-```text
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -116,14 +115,11 @@ Aspose.PDF for Java مكتبة شاملة تتيح تحويلًا عالي ال�
     <version>25.3</version>
 </dependency>
 ```
-```
 
 إذا كنت تفضّل Gradle، استخدم التعريف المكافئ:
 
-```text
 ```gradle
 implementation 'com.aspose:aspose-pdf:25.3'
-```
 ```
 
 ### الحصول على الترخيص
@@ -135,7 +131,6 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ### التهيئة الأساسية
 فئة `License` تطبق ترخيص Aspose.PDF الخاص بك، مما يتيح وظائف كاملة دون قيود التقييم.
 
-```text
 ```java
 import com.aspose.pdf.License;
 
@@ -151,7 +146,6 @@ class InitializeAsposePDF {
     }
 }
 ```
-```
 
 ## دليل التنفيذ
 
@@ -165,22 +159,18 @@ class InitializeAsposePDF {
 **الخطوة 1: تحميل مستند PDF المصدر**  
 فئة `Document` تمثل ملف PDF محمَّل في الذاكرة، وتوفر طرقًا للوصول إلى الصفحات وإجراء التحويلات.
 
-```text
 ```java
 import com.aspose.pdf.Document;
 
 String dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Document pdfDocument = new Document(dataDir + "/input2.pdf");
 ```
-```
 
 **الخطوة 2: حفظ كملف DOC**  
 استدعِ طريقة `save` مع `SaveFormat.Doc` لإنتاج مستند Word 97‑2003.
 
-```text
 ```java
 pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
-```
 ```
 
 ### حفظ PDF بصيغة DOCX
@@ -191,31 +181,25 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/TableHeightIssue.doc", SaveFormat.Doc);
 **الخطوة 1: تحميل مستند PDF المصدر**  
 فئة `Document` تمثل ملف PDF محمَّل في الذاكرة، وتوفر طرقًا للوصول إلى الصفحات وإجراء التحويلات.
 
-```text
 ```java
 Document doc = new Document(dataDir + "/input.pdf");
-```
 ```
 
 **الخطوة 2: تكوين DocSaveOptions**  
 فئة `DocSaveOptions` تسمح لك بتحديد كيفية حفظ PDF كمستند Word، بما في ذلك الصيغة، التعرف على التخطيط، ومعلمات التحويل الأخرى.
 
-```text
 ```java
 import com.aspose.pdf.DocSaveOptions;
 
 DocSaveOptions saveOptions = new DocSaveOptions();
 saveOptions.setFormat(DocSaveOptions.DocFormat.DocX);
 ```
-```
 
 **الخطوة 3: حفظ كملف DOCX**  
 مرّر الخيارات المكوَّنة إلى `save` لإنشاء ملف DOCX النهائي.
 
-```text
 ```java
 doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
-```
 ```
 
 ### استخدام DocSaveOptions لإعدادات تحويل متقدمة
@@ -226,31 +210,25 @@ doc.save("YOUR_OUTPUT_DIRECTORY/savingToDOCX.docx", saveOptions);
 **الخطوة 1: تحميل مستند PDF المصدر**  
 `Document` هو نقطة الدخول لأي عملية PDF.
 
-```text
 ```java
 Document document = new Document(dataDir + "/source.pdf");
-```
 ```
 
 **الخطوة 2: ضبط خيارات الحفظ المتقدمة**  
 `DocSaveOptions` يوفر خصائص مثل `recognitionMode`، `setRecognizeBullets`، و `setPreserveFormFields`.
 
-```text
 ```java
 DocSaveOptions saveOption = new DocSaveOptions();
 saveOption.setMode(DocSaveOptions.RecognitionMode.Flow);
 saveOption.setRelativeHorizontalProximity(2.5f);
 saveOption.setRecognizeBullets(true);
 ```
-```
 
 **الخطوة 3: حفظ باستخدام الإعدادات المتقدمة**  
 طبق الخيارات عند استدعاء `save` للحصول على DOCX يعكس بنية PDF الأصلية.
 
-```text
 ```java
 document.save("YOUR_OUTPUT_DIRECTORY/usingTheDocSaveOptionsClass.doc", saveOption);
-```
 ```
 
 ## نصائح استكشاف الأخطاء وإصلاحها
