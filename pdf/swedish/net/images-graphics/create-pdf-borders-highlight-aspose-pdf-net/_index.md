@@ -145,10 +145,3 @@ A4: Se till att dina sökvägar är korrekta och kontrollera Aspose.PDF:s dokume
 
 **F5: Kan den här metoden integreras med andra system?**  
 A5: Absolut. Du kan exportera den modifierade PDF-filen eller integrera den i webbapplikationer, rapporteringsverktyg eller dokumenthanteringssystem.
-
-## Nyckelord
-- Aspose.PDF .NET
-- Markera stycken i PDF-filen
-- Rita ramar runt texten
-- Anpassa PDF-utseendet
-- Effektiv PDF-hantering

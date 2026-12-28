@@ -17,8 +17,6 @@ keywords:
 
 Extracting attachments from a PDF is often challenging due to complex document structures. Whether you're managing sensitive files or optimizing data extraction processes, using the right tools makes a difference. This guide provides step-by-step instructions on extracting PDF attachments with Aspose.PDF for .NET.
 
-**Keywords**: Aspose.PDF for .NET, Extract PDF Attachments
-
 ### What You'll Learn:
 - How to set up Aspose.PDF for .NET in your development environment
 - The process of extracting attachments from a PDF document

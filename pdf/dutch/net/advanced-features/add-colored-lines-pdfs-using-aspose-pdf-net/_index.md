@@ -188,10 +188,3 @@ Houd rekening met de compatibiliteit van de PDF-viewer en consistente kleurweerg
 
 **Kan ik andere kleuren gebruiken dan rood, groen en blauw?**  
 Ja, pas de RGB-waarden aan in `SetRGBColorStroke` voor elke gewenste kleur.
-
-## Aanbevelingen voor trefwoorden
-- "Aspose.PDF voor .NET"
-- "Gekleurde lijnlagen PDF"
-- "PDF-documenten verbeteren"
-- "Regels toevoegen aan PDF"
-- "PDF-visualisatietechnieken"

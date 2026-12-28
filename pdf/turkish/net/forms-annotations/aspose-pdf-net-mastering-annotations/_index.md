@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 Bu kılavuzda, PDF belgelerini yüklemek, belirli sayfalara erişmek, açıklamaları almak ve açıklama özelliklerini çıkarmak için Aspose.PDF for .NET'in nasıl kullanılacağını ele aldık. Bu beceriler, belge yönetim sistemleri üzerinde çalışan veya PDF dosyalarını içeren rapor oluşturma görevlerini otomatikleştiren geliştiriciler için olmazsa olmazdır.
 
 Aspose.PDF özelliklerinin daha fazla keşfi için resmiyete bakın [Aspose.PDF belgeleri](https://docs.aspose.com/pdf/net/).
-
-**Anahtar kelimeler:** Aspose.PDF .NET ile PDF açıklamalarında ustalaşın, PDF açıklamalarını düzenleyin, PDF'leri .NET'te yükleyin ve erişin

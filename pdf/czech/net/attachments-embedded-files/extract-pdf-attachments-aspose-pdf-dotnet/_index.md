@@ -12,8 +12,6 @@
 
 Extrakce příloh z PDF je často náročná kvůli složitým strukturám dokumentů. Ať už spravujete citlivé soubory nebo optimalizujete procesy extrakce dat, použití správných nástrojů má smysl. Tato příručka poskytuje podrobné pokyny k extrakci PDF příloh pomocí Aspose.PDF pro .NET.
 
-**Klíčová slova**Aspose.PDF pro .NET, Extrahování PDF příloh
-
 ### Co se naučíte:
 - Jak nastavit Aspose.PDF pro .NET ve vašem vývojovém prostředí
 - Proces extrahování příloh z PDF dokumentu

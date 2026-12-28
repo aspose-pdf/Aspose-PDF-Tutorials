@@ -12,9 +12,6 @@
 
 W nowoczesnym krajobrazie opartym na danych wyodrębnianie tekstu z dokumentów PDF jest niezbędne do takich zadań, jak analiza danych, migracja treści i ulepszanie przepływów pracy przetwarzania dokumentów. Jeśli chcesz wykorzystać Aspose.PDF dla .NET do bezproblemowego wyodrębniania tekstu z plików PDF, ten szczegółowy samouczek przeprowadzi Cię przez każdy krok.
 
-**Główne słowo kluczowe:** Aspose.PDF .NET
-**Słowa kluczowe drugorzędne:** Ekstrakcja tekstu, C#, przetwarzanie PDF
-
 ### Czego się nauczysz:
 - Konfigurowanie Aspose.PDF dla .NET w środowisku programistycznym
 - Instrukcje krok po kroku dotyczące wyodrębniania tekstu z dokumentu PDF za pomocą języka C#

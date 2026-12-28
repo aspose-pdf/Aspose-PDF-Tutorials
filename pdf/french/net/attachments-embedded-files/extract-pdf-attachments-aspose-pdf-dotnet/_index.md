@@ -12,8 +12,6 @@
 
 L'extraction de pièces jointes d'un PDF est souvent complexe en raison de la complexité des structures des documents. Que vous gériez des fichiers sensibles ou optimisiez vos processus d'extraction de données, utiliser les bons outils fait toute la différence. Ce guide explique étape par étape comment extraire des pièces jointes PDF avec Aspose.PDF pour .NET.
 
-**Mots-clés**: Aspose.PDF pour .NET, extraire les pièces jointes PDF
-
 ### Ce que vous apprendrez :
 - Comment configurer Aspose.PDF pour .NET dans votre environnement de développement
 - Le processus d'extraction des pièces jointes d'un document PDF

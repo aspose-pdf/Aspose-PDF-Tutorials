@@ -146,6 +146,3 @@ Agora você domina a criação de documentos PDF acessíveis com tags usando o A
 **Próximos passos:**
 - Explore recursos adicionais do Aspose.PDF para enriquecer ainda mais seus recursos de criação de PDF.
 - Experimente diferentes opções de estilo para tabelas e outros elementos para encontrar o que melhor atende às suas necessidades.
-
-## Recomendações de palavras-chave:
-["PDF com tags acessíveis", "Aspose.PDF .NET", "Tabelas estilizadas em PDF", "Conformidade com PDF/UA", "Criação de PDF estruturado"]

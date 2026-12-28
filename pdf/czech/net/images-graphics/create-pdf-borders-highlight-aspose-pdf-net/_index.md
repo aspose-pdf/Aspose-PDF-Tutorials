@@ -140,9 +140,3 @@ A3: Ano, implementujte smyčku, která zpracovává více PDF souborů v adresá
 A4: Ujistěte se, že cesty k souborům jsou správné, a zkontrolujte dokumentaci k zpracování výjimek Aspose.PDF, kde najdete konkrétní typy chyb.
 **Q5: Lze tuto metodu integrovat s jinými systémy?**
 A5: Rozhodně. Upravený PDF soubor můžete exportovat nebo integrovat do webových aplikací, nástrojů pro tvorbu sestav nebo systémů pro správu dokumentů.
-## Klíčová slova
-- Aspose.PDF .NET
-- Zvýraznění odstavců v PDF
-- Kreslení ohraničení kolem textu
-- Přizpůsobení vzhledu PDF
-- Efektivní manipulace s PDF

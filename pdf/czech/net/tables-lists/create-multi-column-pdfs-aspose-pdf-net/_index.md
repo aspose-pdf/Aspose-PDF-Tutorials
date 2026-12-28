@@ -11,8 +11,6 @@
 ## Zavedení
 V dnešní digitální době jsou dokumenty klíčovou součástí obchodní i osobní komunikace. Ať už vytváříte zprávy, newslettery nebo brožury, vícesloupcové rozvržení je často vizuálně přitažlivější a snáze čitelné. Ruční vytváření těchto formátů však může být časově náročné a náchylné k chybám. Představujeme Aspose.PDF pro .NET, výkonnou knihovnu, která tento úkol zjednodušuje tím, že umožňuje vývojářům snadno vytvářet profesionálně vypadající vícesloupcové dokumenty PDF.
 
-**Klíčová slova:** Aspose.PDF .NET, vícesloupcový PDF dokument
-
 V tomto tutoriálu se naučíte, jak:
 - Nastavte si vývojové prostředí s Aspose.PDF pro .NET
 - Vytvořte vícesloupcový PDF dokument od nuly pomocí C#

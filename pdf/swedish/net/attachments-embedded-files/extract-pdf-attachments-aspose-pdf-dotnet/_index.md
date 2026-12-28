@@ -12,8 +12,6 @@
 
 Att extrahera bilagor från en PDF är ofta utmanande på grund av komplexa dokumentstrukturer. Oavsett om du hanterar känsliga filer eller optimerar dataextraktionsprocesser, gör rätt verktyg skillnad. Den här guiden ger steg-för-steg-instruktioner om hur du extraherar PDF-bilagor med Aspose.PDF för .NET.
 
-**Nyckelord**Aspose.PDF för .NET, Extrahera PDF-bilagor
-
 ### Vad du kommer att lära dig:
 - Så här konfigurerar du Aspose.PDF för .NET i din utvecklingsmiljö
 - Processen att extrahera bilagor från ett PDF-dokument

@@ -146,6 +146,3 @@ Vous maîtrisez désormais la création de documents PDF balisés accessibles av
 **Prochaines étapes :**
 - Explorez les fonctionnalités supplémentaires d'Aspose.PDF pour enrichir davantage vos capacités de création de PDF.
 - Expérimentez différentes options de style pour les tables et autres éléments afin de trouver ce qui correspond le mieux à vos besoins.
-
-## Recommandations de mots clés :
-[« PDF balisé accessible », « Aspose.PDF .NET », « Tableaux stylisés dans PDF », « Conformité PDF/UA », « Création de PDF structurés »]

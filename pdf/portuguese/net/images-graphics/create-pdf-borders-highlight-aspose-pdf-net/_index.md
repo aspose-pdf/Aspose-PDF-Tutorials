@@ -145,10 +145,3 @@ Certifique-se de que os caminhos dos arquivos estejam corretos e verifique a doc
 
 **Este método pode ser integrado com outros sistemas?**  
 Com certeza. Você pode exportar o PDF modificado ou integrá-lo a aplicativos web, ferramentas de relatórios ou sistemas de gerenciamento de documentos.
-
-## Palavras-chave
-- Aspose.PDF .NET
-- Destacar parágrafos em PDF
-- Desenhar bordas ao redor do texto
-- Personalizar a aparência do PDF
-- Manipulação eficiente de PDF

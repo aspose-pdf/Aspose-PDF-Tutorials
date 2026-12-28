@@ -12,8 +12,6 @@
 
 PDF'den ekleri çıkarmak, karmaşık belge yapıları nedeniyle genellikle zordur. İster hassas dosyaları yönetiyor olun ister veri çıkarma süreçlerini optimize ediyor olun, doğru araçları kullanmak fark yaratır. Bu kılavuz, .NET için Aspose.PDF ile PDF eklerini çıkarma konusunda adım adım talimatlar sağlar.
 
-**Anahtar kelimeler**: Aspose.PDF for .NET, PDF Eklerini Çıkar
-
 ### Ne Öğreneceksiniz:
 - Geliştirme ortamınızda .NET için Aspose.PDF nasıl kurulur
 - Bir PDF belgesinden ekleri çıkarma süreci

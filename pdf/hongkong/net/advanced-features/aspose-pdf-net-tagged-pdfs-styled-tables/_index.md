@@ -146,6 +146,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 **後續步驟：**
 - 探索 Aspose.PDF 的附加功能，進一步豐富您的 PDF 建立能力。
 - 嘗試表格和其他元素的不同樣式選項，以找到最適合您需求的選項。
-
-## 關鍵字建議：
-[「可存取的標籤 PDF」、「Aspose.PDF .NET」、「PDF 中的樣式表」、「PDF/UA 合規性」、「結構化 PDF 建立」]

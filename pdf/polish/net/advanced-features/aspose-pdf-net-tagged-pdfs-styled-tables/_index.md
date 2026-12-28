@@ -146,6 +146,3 @@ Opanowałeś już tworzenie dostępnych, oznaczonych dokumentów PDF za pomocą 
 **Następne kroki:**
 - Poznaj dodatkowe funkcje Aspose.PDF, które jeszcze bardziej wzbogacą Twoje możliwości tworzenia plików PDF.
 - Eksperymentuj z różnymi opcjami stylizacji tabel i innych elementów, aby znaleźć opcję najlepiej odpowiadającą Twoim potrzebom.
-
-## Rekomendacje słów kluczowych:
-["Dostępny oznaczony plik PDF", "Aspose.PDF .NET", "Tabele ze stylami w formacie PDF", "Zgodność z PDF/UA", "Tworzenie ustrukturyzowanego pliku PDF"]

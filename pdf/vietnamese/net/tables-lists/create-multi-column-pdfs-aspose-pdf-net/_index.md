@@ -11,8 +11,6 @@
 ## Giới thiệu
 Trong thời đại kỹ thuật số ngày nay, tài liệu là một phần quan trọng trong giao tiếp kinh doanh và cá nhân. Cho dù bạn đang tạo báo cáo, bản tin hay tờ rơi, bố cục nhiều cột thường hấp dẫn hơn về mặt thị giác và dễ đọc hơn. Tuy nhiên, việc tạo các định dạng này theo cách thủ công có thể tốn thời gian và dễ xảy ra lỗi. Hãy sử dụng Aspose.PDF cho .NET, một thư viện mạnh mẽ giúp đơn giản hóa nhiệm vụ này bằng cách cho phép các nhà phát triển tạo các tài liệu PDF nhiều cột trông chuyên nghiệp một cách dễ dàng.
 
-**Từ khóa:** Aspose.PDF .NET, Tài liệu PDF nhiều cột
-
 Trong hướng dẫn này, bạn sẽ học cách:
 - Thiết lập môi trường phát triển của bạn với Aspose.PDF cho .NET
 - Tạo một tài liệu PDF nhiều cột từ đầu bằng C#

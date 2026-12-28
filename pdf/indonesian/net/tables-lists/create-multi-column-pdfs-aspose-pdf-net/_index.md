@@ -11,8 +11,6 @@
 ## Perkenalan
 Di era digital saat ini, dokumen merupakan bagian penting dari komunikasi bisnis dan pribadi. Baik Anda membuat laporan, buletin, atau brosur, tata letak multikolom sering kali lebih menarik secara visual dan lebih mudah dibaca. Namun, menyusun format ini secara manual dapat memakan waktu dan rentan terhadap kesalahan. Gunakan Aspose.PDF for .NET, pustaka canggih yang menyederhanakan tugas ini dengan memungkinkan pengembang membuat dokumen PDF multikolom yang tampak profesional dengan mudah.
 
-**Kata kunci:** Aspose.PDF .NET, Dokumen PDF Multi-Kolom
-
 Dalam tutorial ini, Anda akan mempelajari cara:
 - Siapkan lingkungan pengembangan Anda dengan Aspose.PDF untuk .NET
 - Buat dokumen PDF multi-kolom dari awal menggunakan C#

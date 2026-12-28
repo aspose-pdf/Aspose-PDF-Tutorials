@@ -145,10 +145,3 @@ A4: Assurez-vous que vos chemins de fichiers sont corrects et consultez la docum
 
 **Q5: Cette méthode peut-elle être intégrée à d’autres systèmes ?**  
 A5: Absolument. Vous pouvez exporter le PDF modifié ou l'intégrer dans des applications web, des outils de reporting ou des systèmes de gestion de documents.
-
-## Mots-clés
-- Aspose.PDF .NET
-- Surligner les paragraphes dans un PDF
-- Dessiner des bordures autour du texte
-- Personnaliser l'apparence du PDF
-- Manipulation efficace des PDF

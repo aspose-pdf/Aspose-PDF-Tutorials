@@ -188,10 +188,3 @@ Weź pod uwagę kompatybilność przeglądarki PDF i spójność odwzorowania ko
 
 **Czy mogę użyć innych kolorów oprócz czerwonego, zielonego i niebieskiego?**  
 Tak, dostosuj wartości RGB w `SetRGBColorStroke` dla dowolnego wybranego koloru.
-
-## Rekomendacje słów kluczowych
-- „Aspose.PDF dla .NET”
-- „Kolorowe warstwy linii PDF”
-- „Ulepsz dokumenty PDF”
-- „Dodaj wiersze do pliku PDF”
-- „Techniki wizualizacji PDF”

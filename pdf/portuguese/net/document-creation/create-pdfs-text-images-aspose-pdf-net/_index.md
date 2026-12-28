@@ -193,8 +193,3 @@ Sim, você pode automatizar o processo de criação usando loops ou processos em
 
 **Como posso solucionar problemas comuns com o Aspose.PDF?**  
 Consulte o [Fórum de suporte Aspose](https://forum.aspose.com/c/pdf/10) e documentação para orientação.
-
-## Recomendações de palavras-chave
-- "Criar PDFs .NET"
-- "Imagens de texto Aspose.PDF"
-- "Geração de documentos com Aspose"

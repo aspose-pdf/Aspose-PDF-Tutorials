@@ -188,10 +188,3 @@ Tänk på PDF-läsarens kompatibilitet och enhetlighet i färgåtergivningen mel
 
 **Kan jag använda andra färger förutom rött, grönt och blått?**  
 Ja, anpassa RGB-värdena i `SetRGBColorStroke` för valfri önskad färg.
-
-## Nyckelordsrekommendationer
-- "Aspose.PDF för .NET"
-- "PDF med färgade linjelager"
-- "Förbättra PDF-dokument"
-- "Lägg till rader i PDF"
-- "PDF-visualiseringstekniker"

@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 在本指南中，我們介紹如何使用 Aspose.PDF for .NET 載入 PDF 文件、存取特定頁面、檢索註解以及提取註解屬性。對於從事文件管理系統或自動執行涉及 PDF 文件的報告生成任務的開發人員來說，這些技能至關重要。
 
 若要進一步了解 Aspose.PDF 的功能，請參閱官方 [Aspose.PDF文檔](https://docs。aspose.com/pdf/net/).
-
-**關鍵字：** 使用 Aspose.PDF .NET 掌握 PDF 註釋，操作 PDF 註釋，在 .NET 中載入並存取 PDF

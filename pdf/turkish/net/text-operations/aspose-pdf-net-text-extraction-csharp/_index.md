@@ -12,9 +12,6 @@
 
 Modern veri odaklı ortamda, PDF belgelerinden metin çıkarmak, veri analizi, içerik taşıma ve belge işleme iş akışlarını geliştirme gibi görevler için olmazsa olmazdır. PDF dosyalarından metni sorunsuz bir şekilde çıkarmak için Aspose.PDF for .NET'i kullanmayı amaçlıyorsanız, bu ayrıntılı eğitim sizi her adımda yönlendirecektir.
 
-**Birincil Anahtar Kelime:** Aspose.PDF .NET
-**İkincil Anahtar Sözcükler:** Metin çıkarma, C#, PDF işleme
-
 ### Ne Öğreneceksiniz:
 - Geliştirme ortamınızda .NET için Aspose.PDF'yi kurma
 - C# kullanarak PDF belgesinden metin çıkarmaya ilişkin adım adım talimatlar

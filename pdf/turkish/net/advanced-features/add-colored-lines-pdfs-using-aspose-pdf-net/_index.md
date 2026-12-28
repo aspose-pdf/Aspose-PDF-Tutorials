@@ -188,10 +188,3 @@ Cihazlar arasında PDF görüntüleyici uyumluluğunu ve renk üretim tutarlıl�
 
 **Kırmızı, yeşil ve mavi dışında başka renkler kullanabilir miyim?**  
 Evet, RGB değerlerini özelleştirin `SetRGBColorStroke` istenilen her renk için.
-
-## Anahtar Kelime Önerileri
-- ".NET için Aspose.PDF"
-- "Renkli Çizgi Katmanları PDF"
-- "PDF Belgelerini Geliştir"
-- "PDF'ye Satır Ekle"
-- "PDF Görselleştirme Teknikleri"

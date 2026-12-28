@@ -12,8 +12,6 @@
 
 Wyodrębnianie załączników z pliku PDF jest często trudne ze względu na złożoną strukturę dokumentu. Niezależnie od tego, czy zarządzasz poufnymi plikami, czy optymalizujesz procesy wyodrębniania danych, użycie odpowiednich narzędzi robi różnicę. Ten przewodnik zawiera instrukcje krok po kroku dotyczące wyodrębniania załączników PDF za pomocą Aspose.PDF dla .NET.
 
-**Słowa kluczowe**: Aspose.PDF dla .NET, wyodrębnij załączniki PDF
-
 ### Czego się nauczysz:
 - Jak skonfigurować Aspose.PDF dla .NET w środowisku programistycznym
 - Proces wyodrębniania załączników z dokumentu PDF

@@ -193,8 +193,3 @@ Install-Package Aspose.PDF
 
 **मैं Aspose.PDF के साथ सामान्य समस्याओं का निवारण कैसे करूँ?**  
 देखें [Aspose समर्थन मंच](https://forum.aspose.com/c/pdf/10) और मार्गदर्शन के लिए दस्तावेज।
-
-## कीवर्ड अनुशंसाएँ
-- ".NET PDF बनाएं"
-- "Aspose.PDF पाठ छवियाँ"
-- "Aspose के साथ दस्तावेज़ निर्माण"

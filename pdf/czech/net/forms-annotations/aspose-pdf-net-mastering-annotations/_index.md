@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 V této příručce jsme se zabývali tím, jak používat Aspose.PDF pro .NET k načítání PDF dokumentů, přístupu ke konkrétním stránkám, načítání anotací a extrakci vlastností anotací. Tyto dovednosti jsou nezbytné pro vývojáře pracující na systémech pro správu dokumentů nebo automatizaci úloh generování sestav zahrnujících PDF soubory.
 
 Pro další zkoumání funkcí souboru Aspose.PDF se podívejte na oficiální [Dokumentace Aspose.PDF](https://docs.aspose.com/pdf/net/).
-
-**Klíčová slova:** Zvládnutí anotací PDF s Aspose.PDF .NET, manipulace s anotacemi PDF, načítání a přístup k PDF souborům v .NET

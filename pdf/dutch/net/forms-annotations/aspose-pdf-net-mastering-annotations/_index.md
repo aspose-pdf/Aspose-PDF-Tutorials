@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 In deze handleiding hebben we behandeld hoe u Aspose.PDF voor .NET kunt gebruiken om PDF-documenten te laden, specifieke pagina's te openen, annotaties op te halen en annotatie-eigenschappen te extraheren. Deze vaardigheden zijn essentieel voor ontwikkelaars die werken aan documentbeheersystemen of taken voor het genereren van rapporten met PDF-bestanden automatiseren.
 
 Voor meer informatie over de functies van Aspose.PDF kunt u de officiële website raadplegen. [Aspose.PDF-documentatie](https://docs.aspose.com/pdf/net/).
-
-**Trefwoorden:** PDF-annotaties onder de knie krijgen met Aspose.PDF .NET, PDF-annotaties bewerken, PDF's laden en openen in .NET

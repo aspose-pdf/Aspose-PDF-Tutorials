@@ -146,6 +146,3 @@ Nyní jste zvládli vytváření přístupných tagovaných PDF dokumentů pomoc
 **Další kroky:**
 - Prozkoumejte další funkce Aspose.PDF a dále rozšířte své možnosti tvorby PDF.
 - Experimentujte s různými možnostmi stylingu stolů a dalších prvků, abyste našli to, co nejlépe vyhovuje vašim potřebám.
-
-## Doporučení klíčových slov:
-[„PDF s tagy pro přístupnost“, „Aspose.PDF .NET“, „Stylizované tabulky v PDF“, „Soulad s PDF/UA“, „Vytváření strukturovaných PDF“]

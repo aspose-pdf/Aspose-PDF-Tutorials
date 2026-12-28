@@ -11,8 +11,6 @@
 ## Introduzione
 Nell'era digitale odierna, i documenti sono una parte cruciale della comunicazione aziendale e personale. Che si tratti di creare report, newsletter o brochure, i layout a più colonne sono spesso più accattivanti e facili da leggere. Tuttavia, creare manualmente questi formati può richiedere molto tempo ed essere soggetto a errori. Ecco Aspose.PDF per .NET, una potente libreria che semplifica questo compito consentendo agli sviluppatori di creare facilmente documenti PDF a più colonne dall'aspetto professionale.
 
-**Parole chiave:** Aspose.PDF .NET, documento PDF multicolonna
-
 In questo tutorial imparerai come:
 - Imposta il tuo ambiente di sviluppo con Aspose.PDF per .NET
 - Crea un documento PDF multicolonna da zero utilizzando C#

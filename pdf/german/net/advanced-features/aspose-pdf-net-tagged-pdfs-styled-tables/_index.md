@@ -146,6 +146,3 @@ Sie beherrschen nun die Erstellung barrierefreier, getaggter PDF-Dokumente mit A
 **Nächste Schritte:**
 - Entdecken Sie zusätzliche Funktionen von Aspose.PDF, um Ihre Möglichkeiten zur PDF-Erstellung weiter zu erweitern.
 - Experimentieren Sie mit verschiedenen Gestaltungsoptionen für Tabellen und andere Elemente, um herauszufinden, was Ihren Anforderungen am besten entspricht.
-
-## Keyword-Empfehlungen:
-["Barrierefreies getaggtes PDF", "Aspose.PDF .NET", "Formatierte Tabellen in PDF", "PDF/UA-Konformität", "Strukturierte PDF-Erstellung"]

@@ -145,10 +145,3 @@ A4: Upewnij się, że ścieżki do plików są poprawne i sprawdź dokumentację
 
 **P5: Czy tę metodę można zintegrować z innymi systemami?**  
 A5: Oczywiście. Możesz wyeksportować zmodyfikowany plik PDF lub zintegrować go z aplikacjami internetowymi, narzędziami do raportowania lub systemami zarządzania dokumentami.
-
-## Słowa kluczowe
-- Aspose.PDF .NET
-- Podświetlanie akapitów w pliku PDF
-- Narysuj obramowania wokół tekstu
-- Dostosuj wygląd PDF
-- Efektywna manipulacja plikami PDF

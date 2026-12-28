@@ -146,6 +146,3 @@ Bây giờ bạn đã thành thạo việc tạo tài liệu PDF có gắn thẻ
 **Các bước tiếp theo:**
 - Khám phá các tính năng bổ sung của Aspose.PDF để nâng cao hơn nữa khả năng tạo PDF của bạn.
 - Thử nghiệm nhiều tùy chọn kiểu dáng khác nhau cho bảng và các thành phần khác để tìm ra tùy chọn phù hợp nhất với nhu cầu của bạn.
-
-## Đề xuất từ khóa:
-["PDF có gắn thẻ có thể truy cập", "Aspose.PDF .NET", "Bảng có kiểu trong PDF", "Tuân thủ PDF/UA", "Tạo PDF có cấu trúc"]

@@ -188,10 +188,3 @@ Tenez compte de la compatibilité de la visionneuse PDF et de la cohérence de l
 
 **Puis-je utiliser d’autres couleurs que le rouge, le vert et le bleu ?**  
 Oui, personnalisez les valeurs RVB dans `SetRGBColorStroke` pour n'importe quelle couleur désirée.
-
-## Recommandations de mots clés
-- « Aspose.PDF pour .NET »
-- « Calques de lignes colorées PDF »
-- « Améliorer les documents PDF »
-- « Ajouter des lignes au PDF »
-- « Techniques de visualisation PDF »

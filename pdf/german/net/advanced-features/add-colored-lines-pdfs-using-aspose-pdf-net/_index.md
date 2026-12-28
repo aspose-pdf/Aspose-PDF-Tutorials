@@ -188,10 +188,3 @@ Berücksichtigen Sie die Kompatibilität des PDF-Viewers und die Konsistenz der 
 
 **Kann ich außer Rot, Grün und Blau auch andere Farben verwenden?**  
 Ja, passen Sie die RGB-Werte an in `SetRGBColorStroke` für jede gewünschte Farbe.
-
-## Keyword-Empfehlungen
-- "Aspose.PDF für .NET"
-- „Farbige Linienebenen PDF“
-- „PDF-Dokumente verbessern“
-- "Zeilen zu PDF hinzufügen"
-- „PDF-Visualisierungstechniken“

@@ -145,10 +145,3 @@ A4: Zorg ervoor dat de bestandspaden correct zijn en raadpleeg de documentatie v
 
 **V5: Kan deze methode worden geïntegreerd met andere systemen?**  
 A5: Absoluut. Je kunt de aangepaste PDF exporteren of integreren in webapplicaties, rapportagetools of documentbeheersystemen.
-
-## Trefwoorden
-- Aspose.PDF .NET
-- Paragrafen in PDF markeren
-- Randen rond tekst tekenen
-- PDF-uiterlijk aanpassen
-- Efficiënte PDF-manipulatie

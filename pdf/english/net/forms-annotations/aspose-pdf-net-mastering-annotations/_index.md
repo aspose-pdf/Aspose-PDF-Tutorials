@@ -209,5 +209,3 @@ namespace PDFAnnotationPropertiesExample {
 In this guide, we've covered how to use Aspose.PDF for .NET to load PDF documents, access specific pages, retrieve annotations, and extract annotation properties. These skills are essential for developers working on document management systems or automating report generation tasks involving PDF files.
 
 For further exploration of Aspose.PDF features, refer to the official [Aspose.PDF documentation](https://docs.aspose.com/pdf/net/).
-
-**Keywords:** Mastering PDF annotations with Aspose.PDF .NET, manipulate PDF annotations, load and access PDFs in .NET

@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 このガイドでは、Aspose.PDF for .NET を使用してPDFドキュメントを読み込み、特定のページにアクセスし、注釈を取得し、注釈のプロパティを抽出する方法について説明しました。これらのスキルは、ドキュメント管理システムの開発や、PDFファイルを使用したレポート生成タスクの自動化に取り組む開発者にとって不可欠です。
 
 Aspose.PDFの機能の詳細については、公式の [Aspose.PDF ドキュメント](https://docs。aspose.com/pdf/net/).
-
-**キーワード:** Aspose.PDF .NET で PDF 注釈をマスターし、PDF 注釈を操作し、.NET で PDF を読み込んでアクセスする

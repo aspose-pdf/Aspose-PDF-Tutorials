@@ -16,8 +16,6 @@ keywords:
 ## Introduction
 In today’s digital age, documents are a crucial part of business and personal communication. Whether you’re creating reports, newsletters, or brochures, multi-column layouts are often more visually appealing and easier to read. However, crafting these formats manually can be time-consuming and prone to errors. Enter Aspose.PDF for .NET, a powerful library that simplifies this task by allowing developers to create professional-looking multi-column PDF documents with ease.
 
-**Keywords:** Aspose.PDF .NET, Multi-Column PDF Document
-
 In this tutorial, you'll learn how to:
 - Set up your development environment with Aspose.PDF for .NET
 - Create a multi-column PDF document from scratch using C#

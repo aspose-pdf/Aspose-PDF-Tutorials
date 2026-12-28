@@ -146,6 +146,3 @@ Je beheerst nu het maken van toegankelijke, getagde PDF-documenten met Aspose.PD
 **Volgende stappen:**
 - Ontdek de extra functies van Aspose.PDF om uw mogelijkheden voor het maken van PDF's verder uit te breiden.
 - Experimenteer met verschillende stijlopties voor tabellen en andere elementen om te ontdekken wat het beste bij uw behoeften past.
-
-## Aanbevelingen voor trefwoorden:
-["Toegankelijke PDF met tags", "Aspose.PDF .NET", "Gestileerde tabellen in PDF", "PDF/UA-compatibiliteit", "Gestructureerde PDF-creatie"]

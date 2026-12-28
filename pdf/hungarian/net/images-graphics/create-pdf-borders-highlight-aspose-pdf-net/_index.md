@@ -145,10 +145,3 @@ Igen, implementáljon egy ciklust, amely több PDF-fájlt dolgoz fel egy könyvt
 
 **Integrálható ez a módszer más rendszerekkel?**  
 Természetesen. A módosított PDF-et exportálhatja, vagy integrálhatja webes alkalmazásokba, jelentéskészítő eszközökbe vagy dokumentumkezelő rendszerekbe.
-
-## Kulcsszavak
-- Aspose.PDF .NET
-- Jelölje ki a bekezdéseket PDF-ben
-- Szöveg körüli szegély rajzolása
-- PDF megjelenésének testreszabása
-- Hatékony PDF-szerkesztés

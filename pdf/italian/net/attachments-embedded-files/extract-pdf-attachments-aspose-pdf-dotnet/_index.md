@@ -12,8 +12,6 @@
 
 Estrarre allegati da un PDF è spesso complicato a causa della complessità delle strutture dei documenti. Che si tratti di gestire file sensibili o di ottimizzare i processi di estrazione dati, utilizzare gli strumenti giusti fa la differenza. Questa guida fornisce istruzioni dettagliate sull'estrazione di allegati PDF con Aspose.PDF per .NET.
 
-**Parole chiave**: Aspose.PDF per .NET, estrai allegati PDF
-
 ### Cosa imparerai:
 - Come configurare Aspose.PDF per .NET nel tuo ambiente di sviluppo
 - Il processo di estrazione degli allegati da un documento PDF

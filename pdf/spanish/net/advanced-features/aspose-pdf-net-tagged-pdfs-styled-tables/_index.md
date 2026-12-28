@@ -146,6 +146,3 @@ Ya domina la creación de documentos PDF accesibles y etiquetados con Aspose.PDF
 **Próximos pasos:**
 - Explore las características adicionales de Aspose.PDF para enriquecer aún más sus capacidades de creación de PDF.
 - Experimente con diferentes opciones de estilo para mesas y otros elementos para encontrar lo que mejor se adapte a sus necesidades.
-
-## Recomendaciones de palabras clave:
-["PDF con etiquetas accesibles", "Aspose.PDF .NET", "Tablas con estilos en PDF", "Compatibilidad con PDF/UA", "Creación de PDF estructurados"]

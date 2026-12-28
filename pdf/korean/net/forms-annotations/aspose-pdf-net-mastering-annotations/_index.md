@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 이 가이드에서는 Aspose.PDF for .NET을 사용하여 PDF 문서를 로드하고, 특정 페이지에 접근하고, 주석을 가져오고, 주석 속성을 추출하는 방법을 살펴보았습니다. 이러한 기술은 문서 관리 시스템 개발자나 PDF 파일 관련 보고서 생성 작업을 자동화하는 개발자에게 필수적입니다.
 
 Aspose.PDF 기능에 대한 자세한 내용은 공식을 참조하세요. [Aspose.PDF 문서](https://docs.aspose.com/pdf/net/).
-
-**키워드:** Aspose.PDF .NET을 사용하여 PDF 주석 마스터하기, PDF 주석 조작, .NET에서 PDF 로드 및 액세스

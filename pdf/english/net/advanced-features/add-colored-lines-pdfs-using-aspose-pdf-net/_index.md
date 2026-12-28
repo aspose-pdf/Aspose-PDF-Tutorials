@@ -196,10 +196,3 @@ Consider PDF viewer compatibility and color reproduction consistency across devi
 
 **Can I use other colors besides red, green, and blue?**  
 Yes, customize the RGB values in `SetRGBColorStroke` for any desired color.
-
-## Keyword Recommendations
-- "Aspose.PDF for .NET"
-- "Colored Line Layers PDF"
-- "Enhance PDF Documents"
-- "Add Lines to PDF"
-- "PDF Visualization Techniques"

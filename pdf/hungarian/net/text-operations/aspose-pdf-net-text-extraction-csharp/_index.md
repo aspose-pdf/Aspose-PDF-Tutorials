@@ -12,9 +12,6 @@
 
 A modern, adatvezérelt környezetben a szöveg kinyerése PDF dokumentumokból elengedhetetlen olyan feladatokhoz, mint az adatelemzés, a tartalommigráció és a dokumentumfeldolgozási munkafolyamatok javítása. Ha az Aspose.PDF for .NET segítségével zökkenőmentesen szeretné kinyerni a szöveget PDF fájlokból, ez a részletes oktatóanyag végigvezeti Önt minden lépésen.
 
-**Elsődleges kulcsszó:** Aspose.PDF .NET
-**Másodlagos kulcsszavak:** Szövegkinyerés, C#, PDF feldolgozás
-
 ### Amit tanulni fogsz:
 - Az Aspose.PDF .NET-hez való beállítása a fejlesztői környezetben
 - Lépésről lépésre útmutató szöveg kinyeréséhez PDF dokumentumból C# használatával

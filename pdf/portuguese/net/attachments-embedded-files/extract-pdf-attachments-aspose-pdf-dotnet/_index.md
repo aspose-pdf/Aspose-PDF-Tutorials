@@ -12,8 +12,6 @@
 
 Extrair anexos de um PDF costuma ser desafiador devido à complexidade das estruturas dos documentos. Seja gerenciando arquivos confidenciais ou otimizando processos de extração de dados, usar as ferramentas certas faz a diferença. Este guia fornece instruções passo a passo sobre como extrair anexos de PDF com o Aspose.PDF para .NET.
 
-**Palavras-chave**: Aspose.PDF para .NET, Extrair anexos em PDF
-
 ### O que você aprenderá:
 - Como configurar o Aspose.PDF para .NET em seu ambiente de desenvolvimento
 - O processo de extração de anexos de um documento PDF

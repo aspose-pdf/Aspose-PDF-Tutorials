@@ -146,6 +146,3 @@ Du har nu bemästrat hur man skapar tillgängliga taggade PDF-dokument med Aspos
 **Nästa steg:**
 - Utforska ytterligare funktioner i Aspose.PDF för att ytterligare berika dina PDF-skapandemöjligheter.
 - Experimentera med olika stilalternativ för tabeller och andra element för att hitta det som bäst passar dina behov.
-
-## Nyckelordsrekommendationer:
-["Tillgänglig taggad PDF", "Aspose.PDF .NET", "Formulerade tabeller i PDF", "PDF/UA-efterlevnad", "Skapande av strukturerad PDF"]

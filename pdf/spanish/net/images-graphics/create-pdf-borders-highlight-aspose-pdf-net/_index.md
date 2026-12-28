@@ -145,10 +145,3 @@ A: Asegúrese de que las rutas de sus archivos sean correctas y consulte la docu
 
 **¿Puede este método integrarse con otros sistemas?**  
 A: Por supuesto. Puedes exportar el PDF modificado o integrarlo en aplicaciones web, herramientas de informes o sistemas de gestión documental.
-
-## Palabras clave
-- Aspose.PDF .NET
-- Resaltar párrafos en PDF
-- Dibujar bordes alrededor del texto
-- Personalizar la apariencia del PDF
-- Manipulación eficiente de PDF

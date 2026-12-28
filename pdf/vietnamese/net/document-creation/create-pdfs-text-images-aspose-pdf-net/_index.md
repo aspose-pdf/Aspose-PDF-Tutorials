@@ -193,8 +193,3 @@ Có, bạn có thể tự động hóa quá trình tạo bằng cách sử dụn
 
 **Làm thế nào để khắc phục những sự cố thường gặp với Aspose.PDF?**  
 Tham khảo [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10) và tài liệu hướng dẫn.
-
-## Khuyến nghị từ khóa
-- "Tạo PDF .NET"
-- "Hình ảnh văn bản Aspose.PDF"
-- "Tạo tài liệu bằng Aspose"

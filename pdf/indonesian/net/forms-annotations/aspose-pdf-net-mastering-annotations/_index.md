@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 Dalam panduan ini, kami telah membahas cara menggunakan Aspose.PDF untuk .NET guna memuat dokumen PDF, mengakses halaman tertentu, mengambil anotasi, dan mengekstrak properti anotasi. Keterampilan ini penting bagi pengembang yang bekerja pada sistem manajemen dokumen atau mengotomatiskan tugas pembuatan laporan yang melibatkan file PDF.
 
 Untuk eksplorasi lebih lanjut mengenai fitur Aspose.PDF, lihat situs web resmi [Dokumentasi Aspose.PDF](https://docs.aspose.com/pdf/net/).
-
-**Kata kunci:** Menguasai anotasi PDF dengan Aspose.PDF .NET, memanipulasi anotasi PDF, memuat dan mengakses PDF dalam .NET

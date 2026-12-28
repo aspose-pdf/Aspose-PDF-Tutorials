@@ -12,8 +12,6 @@
 
 Het extraheren van bijlagen uit een PDF is vaak een uitdaging vanwege complexe documentstructuren. Of u nu gevoelige bestanden beheert of gegevensextractieprocessen optimaliseert, de juiste tools maken een verschil. Deze handleiding biedt stapsgewijze instructies voor het extraheren van PDF-bijlagen met Aspose.PDF voor .NET.
 
-**Trefwoorden**: Aspose.PDF voor .NET, PDF-bijlagen extraheren
-
 ### Wat je leert:
 - Hoe u Aspose.PDF voor .NET in uw ontwikkelomgeving instelt
 - Het proces van het extraheren van bijlagen uit een PDF-document

@@ -12,8 +12,6 @@
 
 Mengekstrak lampiran dari PDF sering kali menjadi tantangan karena struktur dokumen yang rumit. Baik Anda mengelola berkas sensitif atau mengoptimalkan proses ekstraksi data, penggunaan alat yang tepat akan menghasilkan perbedaan. Panduan ini menyediakan petunjuk langkah demi langkah tentang cara mengekstrak lampiran PDF dengan Aspose.PDF untuk .NET.
 
-**Kata Kunci**: Aspose.PDF untuk .NET, Ekstrak Lampiran PDF
-
 ### Apa yang Akan Anda Pelajari:
 - Cara mengatur Aspose.PDF untuk .NET di lingkungan pengembangan Anda
 - Proses mengekstrak lampiran dari dokumen PDF

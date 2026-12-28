@@ -193,8 +193,3 @@ Install-Package Aspose.PDF
 
 **如何解决 Aspose.PDF 的常见问题？**  
 请参阅 [Aspose 支持论坛](https://forum.aspose.com/c/pdf/10) 以及指导文件。
-
-## 关键词推荐
-- “使用 .NET 创建 PDF”
-- “Aspose.PDF文本图像”
-- “使用 Aspose 生成文档”

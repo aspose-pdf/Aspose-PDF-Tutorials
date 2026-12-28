@@ -11,8 +11,6 @@
 ## Bevezetés
 A mai digitális korban a dokumentumok az üzleti és személyes kommunikáció kulcsfontosságú részét képezik. Akár jelentéseket, hírleveleket vagy brosúrákat készít, a többoszlopos elrendezések gyakran vizuálisan vonzóbbak és könnyebben olvashatók. Azonban ezeknek a formátumoknak a manuális elkészítése időigényes és hibalehetőségeket rejt magában. Íme az Aspose.PDF for .NET, egy hatékony könyvtár, amely leegyszerűsíti ezt a feladatot azáltal, hogy lehetővé teszi a fejlesztők számára, hogy könnyedén professzionális megjelenésű, többoszlopos PDF dokumentumokat készítsenek.
 
-**Kulcsszavak:** Aspose.PDF .NET, Többoszlopos PDF dokumentum
-
 Ebben az oktatóanyagban megtanulod, hogyan:
 - Állítsa be fejlesztői környezetét az Aspose.PDF for .NET segítségével
 - Több oszlopból álló PDF dokumentum létrehozása a semmiből C# használatával

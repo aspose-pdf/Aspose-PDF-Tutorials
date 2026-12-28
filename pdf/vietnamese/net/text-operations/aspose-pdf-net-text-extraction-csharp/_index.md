@@ -12,9 +12,6 @@
 
 Trong bối cảnh dữ liệu hiện đại, việc trích xuất văn bản từ tài liệu PDF là điều cần thiết cho các tác vụ như phân tích dữ liệu, di chuyển nội dung và tăng cường quy trình xử lý tài liệu. Nếu bạn muốn sử dụng Aspose.PDF cho .NET để trích xuất văn bản từ tệp PDF một cách liền mạch, hướng dẫn chi tiết này sẽ hướng dẫn bạn từng bước.
 
-**Từ khóa chính:** Aspose.PDF .NET
-**Từ khóa phụ:** Trích xuất văn bản, C#, xử lý PDF
-
 ### Những gì bạn sẽ học được:
 - Thiết lập Aspose.PDF cho .NET trong môi trường phát triển của bạn
 - Hướng dẫn từng bước về cách trích xuất văn bản từ tài liệu PDF bằng C#

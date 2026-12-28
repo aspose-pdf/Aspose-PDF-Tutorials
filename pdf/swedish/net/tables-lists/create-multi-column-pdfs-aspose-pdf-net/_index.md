@@ -11,8 +11,6 @@
 ## Introduktion
 I dagens digitala tidsålder är dokument en viktig del av både affärs- och personlig kommunikation. Oavsett om du skapar rapporter, nyhetsbrev eller broschyrer är flerkolumnslayouter ofta mer visuellt tilltalande och lättare att läsa. Att skapa dessa format manuellt kan dock vara tidskrävande och felbenäget. Här är Aspose.PDF för .NET, ett kraftfullt bibliotek som förenklar denna uppgift genom att låta utvecklare enkelt skapa professionella PDF-dokument med flera kolumner.
 
-**Nyckelord:** Aspose.PDF .NET, PDF-dokument med flera kolumner
-
 I den här handledningen lär du dig hur du:
 - Konfigurera din utvecklingsmiljö med Aspose.PDF för .NET
 - Skapa ett PDF-dokument med flera kolumner från grunden med C#

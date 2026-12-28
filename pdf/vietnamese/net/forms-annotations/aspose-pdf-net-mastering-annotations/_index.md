@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 Trong hướng dẫn này, chúng tôi đã đề cập đến cách sử dụng Aspose.PDF cho .NET để tải tài liệu PDF, truy cập các trang cụ thể, lấy chú thích và trích xuất các thuộc tính chú thích. Những kỹ năng này rất cần thiết cho các nhà phát triển làm việc trên hệ thống quản lý tài liệu hoặc tự động hóa các tác vụ tạo báo cáo liên quan đến tệp PDF.
 
 Để khám phá thêm các tính năng của Aspose.PDF, hãy tham khảo trang web chính thức [Tài liệu Aspose.PDF](https://docs.aspose.com/pdf/net/).
-
-**Từ khóa:** Làm chủ chú thích PDF với Aspose.PDF .NET, thao tác chú thích PDF, tải và truy cập PDF trong .NET

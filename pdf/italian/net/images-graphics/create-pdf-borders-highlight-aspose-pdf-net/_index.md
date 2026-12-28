@@ -145,10 +145,3 @@ A4: Assicurati che i percorsi dei file siano corretti e consulta la documentazio
 
 **D5: Questo metodo può essere integrato con altri sistemi?**  
 A5: Assolutamente sì. Puoi esportare il PDF modificato o integrarlo in applicazioni web, strumenti di reporting o sistemi di gestione documentale.
-
-## Parole chiave
-- Aspose.PDF .NET
-- Evidenzia i paragrafi in PDF
-- Disegna i bordi attorno al testo
-- Personalizza l'aspetto del PDF
-- Manipolazione efficiente dei PDF

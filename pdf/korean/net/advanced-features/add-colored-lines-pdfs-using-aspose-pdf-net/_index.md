@@ -188,10 +188,3 @@ Aspose.PDF for .NET을 사용하여 PDF에 빨간색, 녹색, 파란색 선 레�
 
 **빨간색, 초록색, 파란색 외에 다른 색상을 사용할 수 있나요?**  
 네, RGB 값을 사용자 정의합니다. `SetRGBColorStroke` 원하는 색상으로.
-
-## 키워드 추천
-- ".NET용 Aspose.PDF"
-- "색상선 레이어 PDF"
-- "PDF 문서 향상"
-- "PDF에 줄 추가"
-- "PDF 시각화 기술"

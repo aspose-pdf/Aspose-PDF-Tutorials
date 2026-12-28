@@ -183,10 +183,3 @@ Nyní jste se naučili, jak přidat do PDF vrstvy s červenými, zelenými a mod
    - Zvažte kompatibilitu prohlížečů PDF a konzistenci reprodukce barev napříč zařízeními.
 5. **Mohu použít i jiné barvy než červenou, zelenou a modrou?**
    - Ano, upravit hodnoty RGB v `SetRGBColorStroke` pro jakoukoli požadovanou barvu.
-
-## Doporučení klíčových slov
-- „Aspose.PDF pro .NET“
-- "PDF s barevnými linkami"
-- "Vylepšení PDF dokumentů"
-- "Přidat řádky do PDF"
-- "Techniky vizualizace PDF"

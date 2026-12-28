@@ -12,9 +12,6 @@
 
 In der modernen datengetriebenen Landschaft ist das Extrahieren von Text aus PDF-Dokumenten für Aufgaben wie Datenanalyse, Inhaltsmigration und die Verbesserung von Dokumentenverarbeitungs-Workflows unerlässlich. Wenn Sie Aspose.PDF für .NET nutzen möchten, um Text nahtlos aus PDF-Dateien zu extrahieren, führt Sie dieses ausführliche Tutorial Schritt für Schritt durch die einzelnen Schritte.
 
-**Primäres Schlüsselwort:** Aspose.PDF .NET
-**Sekundäre Schlüsselwörter:** Textextraktion, C#, PDF-Verarbeitung
-
 ### Was Sie lernen werden:
 - Einrichten von Aspose.PDF für .NET in Ihrer Entwicklungsumgebung
 - Schritt-für-Schritt-Anleitung zum Extrahieren von Text aus einem PDF-Dokument mit C#

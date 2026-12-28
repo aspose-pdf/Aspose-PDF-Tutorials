@@ -146,6 +146,3 @@ for (int colIndex = 0; colIndex < 3; colIndex++) {
 **后续步骤：**
 - 探索 Aspose.PDF 的附加功能，进一步丰富您的 PDF 创建能力。
 - 尝试表格和其他元素的不同样式选项，以找到最适合您需求的选项。
-
-## 关键词建议：
-[“可访问的标签 PDF”、“Aspose.PDF .NET”、“PDF 中的样式表”、“PDF/UA 合规性”、“结构化 PDF 创建”]

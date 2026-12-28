@@ -12,9 +12,6 @@
 
 V moderním prostředí založeném na datech je extrakce textu z PDF dokumentů nezbytná pro úkoly, jako je analýza dat, migrace obsahu a vylepšení pracovních postupů zpracování dokumentů. Pokud chcete pomocí Aspose.PDF pro .NET bezproblémově extrahovat text ze souborů PDF, tento podrobný tutoriál vás provede jednotlivými kroky.
 
-**Primární klíčové slovo:** Aspose.PDF .NET
-**Sekundární klíčová slova:** Extrakce textu, C#, zpracování PDF
-
 ### Co se naučíte:
 - Nastavení Aspose.PDF pro .NET ve vašem vývojovém prostředí
 - Podrobné pokyny pro extrahování textu z PDF dokumentu pomocí C#

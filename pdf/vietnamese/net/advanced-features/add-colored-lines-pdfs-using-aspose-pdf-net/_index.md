@@ -188,10 +188,3 @@ Hãy xem xét khả năng tương thích của trình xem PDF và tính nhất q
 
 **Tôi có thể sử dụng màu khác ngoài màu đỏ, xanh lá cây và xanh dương không?**  
 Có, tùy chỉnh các giá trị RGB trong `SetRGBColorStroke` cho bất kỳ màu sắc mong muốn nào.
-
-## Khuyến nghị từ khóa
-- "Aspose.PDF cho .NET"
-- "Lớp đường màu PDF"
-- "Nâng cao tài liệu PDF"
-- "Thêm dòng vào PDF"
-- "Kỹ thuật trực quan hóa PDF"

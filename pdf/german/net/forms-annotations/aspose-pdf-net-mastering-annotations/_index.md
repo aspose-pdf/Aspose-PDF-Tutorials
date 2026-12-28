@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 In diesem Handbuch erfahren Sie, wie Sie mit Aspose.PDF für .NET PDF-Dokumente laden, auf bestimmte Seiten zugreifen, Anmerkungen abrufen und Anmerkungseigenschaften extrahieren. Diese Kenntnisse sind für Entwickler unerlässlich, die an Dokumentenmanagementsystemen arbeiten oder die Berichterstellung mit PDF-Dateien automatisieren.
 
 Weitere Informationen zu den Funktionen von Aspose.PDF finden Sie in der offiziellen [Aspose.PDF-Dokumentation](https://docs.aspose.com/pdf/net/).
-
-**Schlüsselwörter:** PDF-Anmerkungen mit Aspose.PDF .NET beherrschen, PDF-Anmerkungen bearbeiten, PDFs in .NET laden und darauf zugreifen

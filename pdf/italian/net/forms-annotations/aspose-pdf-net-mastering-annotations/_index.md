@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 In questa guida, abbiamo illustrato come utilizzare Aspose.PDF per .NET per caricare documenti PDF, accedere a pagine specifiche, recuperare annotazioni ed estrarne le proprietà. Queste competenze sono essenziali per gli sviluppatori che lavorano su sistemi di gestione documentale o che automatizzano le attività di generazione di report che coinvolgono file PDF.
 
 Per ulteriori approfondimenti sulle funzionalità di Aspose.PDF, fare riferimento al sito ufficiale [Documentazione Aspose.PDF](https://docs.aspose.com/pdf/net/).
-
-**Parole chiave:** Padroneggiare le annotazioni PDF con Aspose.PDF .NET, manipolare le annotazioni PDF, caricare e accedere ai PDF in .NET

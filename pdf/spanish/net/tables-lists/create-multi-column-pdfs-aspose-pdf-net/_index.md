@@ -11,8 +11,6 @@
 ## Introducción
 En la era digital actual, los documentos son una parte crucial de la comunicación empresarial y personal. Ya sea que cree informes, boletines informativos o folletos, los diseños de varias columnas suelen ser más atractivos visualmente y fáciles de leer. Sin embargo, crear estos formatos manualmente puede llevar mucho tiempo y ser propenso a errores. Descubre Aspose.PDF para .NET, una potente biblioteca que simplifica esta tarea, permitiendo a los desarrolladores crear fácilmente documentos PDF de varias columnas con aspecto profesional.
 
-**Palabras clave:** Aspose.PDF .NET, documento PDF de varias columnas
-
 En este tutorial aprenderás a:
 - Configure su entorno de desarrollo con Aspose.PDF para .NET
 - Cree un documento PDF de varias columnas desde cero usando C#

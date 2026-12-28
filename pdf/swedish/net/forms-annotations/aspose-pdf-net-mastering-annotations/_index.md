@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 I den här guiden har vi gått igenom hur man använder Aspose.PDF för .NET för att läsa in PDF-dokument, komma åt specifika sidor, hämta anteckningar och extrahera anteckningsegenskaper. Dessa färdigheter är viktiga för utvecklare som arbetar med dokumenthanteringssystem eller automatiserar rapportgenereringsuppgifter som involverar PDF-filer.
 
 För ytterligare information om Aspose.PDF-funktioner, se den officiella [Aspose.PDF-dokumentation](https://docs.aspose.com/pdf/net/).
-
-**Nyckelord:** Bemästra PDF-anteckningar med Aspose.PDF .NET, manipulera PDF-anteckningar, ladda och komma åt PDF-filer i .NET

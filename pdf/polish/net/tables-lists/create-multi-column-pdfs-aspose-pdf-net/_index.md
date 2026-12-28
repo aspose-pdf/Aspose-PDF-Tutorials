@@ -11,8 +11,6 @@
 ## Wstęp
 W dzisiejszej erze cyfrowej dokumenty są kluczową częścią komunikacji biznesowej i osobistej. Niezależnie od tego, czy tworzysz raporty, newslettery czy broszury, układy wielokolumnowe są często bardziej atrakcyjne wizualnie i łatwiejsze do odczytania. Jednak ręczne tworzenie tych formatów może być czasochłonne i podatne na błędy. Wprowadź Aspose.PDF dla .NET, potężną bibliotekę, która upraszcza to zadanie, umożliwiając programistom łatwe tworzenie profesjonalnie wyglądających dokumentów PDF z wieloma kolumnami.
 
-**Słowa kluczowe:** Aspose.PDF .NET, wielokolumnowy dokument PDF
-
 W tym samouczku dowiesz się, jak:
 - Skonfiguruj środowisko programistyczne za pomocą Aspose.PDF dla .NET
 - Utwórz wielokolumnowy dokument PDF od podstaw za pomocą języka C#

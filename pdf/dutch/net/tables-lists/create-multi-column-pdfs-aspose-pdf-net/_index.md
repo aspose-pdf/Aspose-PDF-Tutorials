@@ -11,8 +11,6 @@
 ## Invoering
 In het huidige digitale tijdperk zijn documenten een cruciaal onderdeel van zakelijke en persoonlijke communicatie. Of u nu rapporten, nieuwsbrieven of brochures maakt, lay-outs met meerdere kolommen zijn vaak visueel aantrekkelijker en gemakkelijker te lezen. Het handmatig opstellen van deze formaten kan echter tijdrovend en foutgevoelig zijn. Maak kennis met Aspose.PDF voor .NET, een krachtige bibliotheek die deze taak vereenvoudigt door ontwikkelaars in staat te stellen om eenvoudig professioneel ogende PDF-documenten met meerdere kolommen te maken.
 
-**Trefwoorden:** Aspose.PDF .NET, PDF-document met meerdere kolommen
-
 In deze tutorial leert u het volgende:
 - Stel uw ontwikkelomgeving in met Aspose.PDF voor .NET
 - Maak een PDF-document met meerdere kolommen vanaf nul met C#

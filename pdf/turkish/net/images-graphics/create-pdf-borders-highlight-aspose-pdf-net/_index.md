@@ -145,10 +145,3 @@ Dosya yollarınızın doğru olduğundan emin olun ve belirli hata türleri içi
 
 **S5: Bu yöntem diğer sistemlerle entegre edilebilir mi?**  
 Kesinlikle. Değiştirilmiş PDF'yi dışa aktarabilir veya web uygulamalarına, raporlama araçlarına veya belge yönetim sistemlerine entegre edebilirsiniz.
-
-## Anahtar kelimeler
-- Aspose.PDF .NET
-- PDF'deki paragrafları vurgula
-- Metnin etrafına kenarlıklar çizin
-- PDF görünümünü özelleştirin
-- Verimli PDF düzenleme

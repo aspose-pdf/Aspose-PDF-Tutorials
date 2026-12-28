@@ -12,8 +12,6 @@
 
 Das Extrahieren von Anhängen aus PDF-Dateien ist aufgrund komplexer Dokumentstrukturen oft eine Herausforderung. Ob Sie vertrauliche Dateien verwalten oder Datenextraktionsprozesse optimieren – die richtigen Tools machen den Unterschied. Diese Anleitung bietet Schritt-für-Schritt-Anleitungen zum Extrahieren von PDF-Anhängen mit Aspose.PDF für .NET.
 
-**Schlüsselwörter**: Aspose.PDF für .NET, PDF-Anhänge extrahieren
-
 ### Was Sie lernen werden:
 - So richten Sie Aspose.PDF für .NET in Ihrer Entwicklungsumgebung ein
 - Der Prozess des Extrahierens von Anhängen aus einem PDF-Dokument

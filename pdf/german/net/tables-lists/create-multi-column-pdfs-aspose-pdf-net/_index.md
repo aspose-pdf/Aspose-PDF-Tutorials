@@ -11,8 +11,6 @@
 ## Einführung
 Im heutigen digitalen Zeitalter sind Dokumente ein wichtiger Bestandteil der geschäftlichen und persönlichen Kommunikation. Ob Berichte, Newsletter oder Broschüren – mehrspaltige Layouts sind oft optisch ansprechender und leichter zu lesen. Die manuelle Erstellung dieser Formate kann jedoch zeitaufwändig und fehleranfällig sein. Aspose.PDF für .NET vereinfacht diese Aufgabe, indem Entwickler mühelos professionell aussehende mehrspaltige PDF-Dokumente erstellen können.
 
-**Schlüsselwörter:** Aspose.PDF .NET, mehrspaltiges PDF-Dokument
-
 In diesem Tutorial lernen Sie Folgendes:
 - Richten Sie Ihre Entwicklungsumgebung mit Aspose.PDF für .NET ein
 - Erstellen Sie mit C# ein mehrspaltiges PDF-Dokument von Grund auf neu

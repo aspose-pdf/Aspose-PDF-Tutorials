@@ -188,10 +188,3 @@ Pertimbangkan kompatibilitas penampil PDF dan konsistensi reproduksi warna di se
 
 **Bisakah saya menggunakan warna lain selain merah, hijau, dan biru?**  
 Ya, sesuaikan nilai RGB di `SetRGBColorStroke` untuk warna yang diinginkan.
-
-## Rekomendasi Kata Kunci
-- "Aspose.PDF untuk .NET"
-- "Lapisan Garis Berwarna PDF"
-- "Tingkatkan Dokumen PDF"
-- "Tambahkan Baris ke PDF"
-- "Teknik Visualisasi PDF"

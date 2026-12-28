@@ -145,10 +145,3 @@ A: Đảm bảo đường dẫn tệp của bạn chính xác và kiểm tra tà
 
 **Câu hỏi 5: Phương pháp này có thể tích hợp với các hệ thống khác không?**  
 A: Hoàn toàn được. Bạn có thể xuất PDF đã chỉnh sửa hoặc tích hợp vào các ứng dụng web, công cụ báo cáo hoặc hệ thống quản lý tài liệu.
-
-## Từ khóa
-- Aspose.PDF .NET
-- Đánh dấu các đoạn văn trong PDF
-- Vẽ đường viền xung quanh văn bản
-- Tùy chỉnh giao diện PDF
-- Thao tác PDF hiệu quả

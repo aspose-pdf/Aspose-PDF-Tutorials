@@ -145,10 +145,3 @@ A4: Pastikan jalur file Anda benar dan periksa dokumentasi penanganan pengecuali
 
 **Q5: Bisakah metode ini diintegrasikan dengan sistem lain?**  
 A5: Tentu saja. Anda dapat mengekspor PDF yang dimodifikasi atau mengintegrasikannya ke dalam aplikasi web, alat pelaporan, atau sistem manajemen dokumen.
-
-## Kata Kunci
-- Aspose.PDF .NET
-- Sorot paragraf dalam PDF
-- Menggambar batas di sekitar teks
-- Sesuaikan tampilan PDF
-- Manipulasi PDF yang efisien

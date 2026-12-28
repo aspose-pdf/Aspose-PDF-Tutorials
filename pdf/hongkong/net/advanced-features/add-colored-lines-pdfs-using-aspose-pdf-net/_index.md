@@ -188,10 +188,3 @@ doc.Save(dataDir);
 
 **我可以使用紅色、綠色和藍色以外的其他顏色嗎？**  
 是的，自訂 RGB 值 `SetRGBColorStroke` 任何想要的顏色。
-
-## 關鍵字推薦
-- “Aspose.PDF for .NET”
-- “彩色線條圖層 PDF”
-- “增強 PDF 文件”
-- “為 PDF 添加線條”
-- 《PDF視覺化技術》

@@ -11,8 +11,6 @@
 ## Introduction
 À l'ère du numérique, les documents sont un élément essentiel de la communication professionnelle et personnelle. Que vous créiez des rapports, des newsletters ou des brochures, les mises en page multicolonnes sont souvent plus attrayantes et plus faciles à lire. Cependant, la création manuelle de ces formats peut être chronophage et source d'erreurs. Découvrez Aspose.PDF pour .NET, une bibliothèque puissante qui simplifie cette tâche en permettant aux développeurs de créer facilement des documents PDF multicolonnes d'aspect professionnel.
 
-**Mots-clés:** Aspose.PDF .NET, document PDF multicolonne
-
 Dans ce tutoriel, vous apprendrez à :
 - Configurez votre environnement de développement avec Aspose.PDF pour .NET
 - Créez un document PDF multicolonne à partir de zéro en utilisant C#

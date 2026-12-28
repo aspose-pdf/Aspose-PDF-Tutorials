@@ -146,6 +146,3 @@ Ora hai imparato a creare documenti PDF accessibili con tag con Aspose.PDF .NET.
 **Prossimi passi:**
 - Esplora le funzionalità aggiuntive di Aspose.PDF per arricchire ulteriormente le tue capacità di creazione di PDF.
 - Sperimenta diverse opzioni di stile per tavoli e altri elementi per trovare quella più adatta alle tue esigenze.
-
-## Consigli per le parole chiave:
-["PDF con tag accessibile", "Aspose.PDF .NET", "Tabelle con stili in PDF", "Conformità PDF/UA", "Creazione di PDF strutturati"]

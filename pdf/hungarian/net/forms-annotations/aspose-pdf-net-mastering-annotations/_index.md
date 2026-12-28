@@ -204,5 +204,3 @@ namespace PDFAnnotationPropertiesExample {
 Ebben az útmutatóban bemutattuk, hogyan használható az Aspose.PDF for .NET PDF dokumentumok betöltésére, adott oldalak elérésére, jegyzetek lekérésére és jegyzettulajdonságok kinyerésére. Ezek a készségek elengedhetetlenek a dokumentumkezelő rendszereken dolgozó fejlesztők számára, vagy a PDF fájlokat tartalmazó jelentéskészítési feladatok automatizálására.
 
 Az Aspose.PDF funkcióinak további megismeréséhez lásd a hivatalos [Aspose.PDF dokumentáció](https://docs.aspose.com/pdf/net/).
-
-**Kulcsszavak:** PDF-jegyzetek elsajátítása Aspose.PDF .NET segítségével, PDF-jegyzetek kezelése, PDF-ek betöltése és elérése .NET-ben

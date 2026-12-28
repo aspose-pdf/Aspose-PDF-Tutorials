@@ -193,8 +193,3 @@ Oui, vous pouvez automatiser le processus de création à l’aide de boucles ou
 
 **Comment résoudre les problèmes courants avec Aspose.PDF ?**  
 Se référer à la [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/10) et une documentation à titre indicatif.
-
-## Recommandations de mots clés
-- « Créer des PDF .NET »
-- « Images de texte Aspose.PDF »
-- « Génération de documents avec Aspose »

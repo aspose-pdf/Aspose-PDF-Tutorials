@@ -188,10 +188,3 @@ Vegye figyelembe a PDF-megjelenítő kompatibilitását és a színvisszaadás e
 
 **Használhatok más színeket is a piros, zöld és kék mellett?**  
 Igen, testreszabom az RGB értékeket a `SetRGBColorStroke` bármilyen kívánt színhez.
-
-## Kulcsszóajánlások
-- "Aspose.PDF .NET-hez"
-- "Színes vonalrétegek PDF"
-- "PDF dokumentumok javítása"
-- "Sorok hozzáadása PDF-hez"
-- "PDF vizualizációs technikák"

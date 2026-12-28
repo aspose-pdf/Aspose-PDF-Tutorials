@@ -12,8 +12,6 @@
 
 PDF-ekből való mellékletek kinyerése gyakran kihívást jelent a bonyolult dokumentumszerkezetek miatt. Akár érzékeny fájlokat kezel, akár adatkinyerési folyamatokat optimalizál, a megfelelő eszközök használata nagy különbséget jelent. Ez az útmutató lépésről lépésre bemutatja a PDF-mellékletek kinyerését az Aspose.PDF for .NET segítségével.
 
-**Kulcsszavak**Aspose.PDF .NET-hez, PDF-mellékletek kinyerése
-
 ### Amit tanulni fogsz:
 - Az Aspose.PDF .NET-hez való beállítása a fejlesztői környezetben
 - A PDF dokumentumból csatolmányok kinyerésének folyamata

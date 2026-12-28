@@ -12,9 +12,6 @@
 
 Dalam lanskap berbasis data modern, mengekstraksi teks dari dokumen PDF sangat penting untuk tugas-tugas seperti analisis data, migrasi konten, dan peningkatan alur kerja pemrosesan dokumen. Jika Anda ingin memanfaatkan Aspose.PDF for .NET untuk mengekstraksi teks dari file PDF dengan lancar, tutorial terperinci ini akan memandu Anda melalui setiap langkah.
 
-**Kata Kunci Utama:** Aspose.PDF .NET
-**Kata Kunci Sekunder:** Ekstraksi teks, C#, pemrosesan PDF
-
 ### Apa yang Akan Anda Pelajari:
 - Menyiapkan Aspose.PDF untuk .NET di lingkungan pengembangan Anda
 - Petunjuk langkah demi langkah untuk mengekstrak teks dari dokumen PDF menggunakan C#

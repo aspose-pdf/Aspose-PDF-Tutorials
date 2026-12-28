@@ -146,6 +146,3 @@ Most már elsajátítottad az akadálymentesített, címkézett PDF dokumentumok
 **Következő lépések:**
 - Fedezze fel az Aspose.PDF további funkcióit, hogy tovább gazdagítsa PDF-készítési lehetőségeit.
 - Kísérletezzen a különböző stíluslehetőségekkel az asztalok és más elemek esetében, hogy megtalálja az igényeinek leginkább megfelelőt.
-
-## Kulcsszóajánlások:
-[„Akadálymentesített címkézett PDF”, „Aspose.PDF .NET”, „Stílusos táblázatok PDF-ben”, „PDF/UA megfelelőség”, „Strukturált PDF létrehozása”]

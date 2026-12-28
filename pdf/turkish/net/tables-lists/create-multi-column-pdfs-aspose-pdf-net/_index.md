@@ -11,8 +11,6 @@
 ## giriiş
 Günümüzün dijital çağında, belgeler iş ve kişisel iletişimin önemli bir parçasıdır. İster raporlar, ister bültenler veya broşürler oluşturun, çok sütunlu düzenler genellikle görsel olarak daha çekici ve okunması daha kolaydır. Ancak, bu biçimleri manuel olarak oluşturmak zaman alıcı olabilir ve hatalara açık olabilir. Geliştiricilerin profesyonel görünümlü çok sütunlu PDF belgelerini kolaylıkla oluşturmasına olanak tanıyarak bu görevi basitleştiren güçlü bir kütüphane olan Aspose.PDF for .NET'e girin.
 
-**Anahtar kelimeler:** Aspose.PDF .NET, Çok Sütunlu PDF Belgesi
-
 Bu eğitimde şunları öğreneceksiniz:
 - Geliştirme ortamınızı Aspose.PDF for .NET ile kurun
 - C# kullanarak sıfırdan çok sütunlu bir PDF belgesi oluşturun

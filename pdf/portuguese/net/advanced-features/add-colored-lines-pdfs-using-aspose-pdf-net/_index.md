@@ -188,10 +188,3 @@ Considere a compatibilidade do visualizador de PDF e a consistência da reprodu�
 
 **Posso usar outras cores além de vermelho, verde e azul?**  
 Sim, personalize os valores RGB em `SetRGBColorStroke` para qualquer cor desejada.
-
-## Recomendações de palavras-chave
-- "Aspose.PDF para .NET"
-- "Camadas de Linhas Coloridas em PDF"
-- "Aprimorar documentos PDF"
-- "Adicionar linhas ao PDF"
-- "Técnicas de visualização de PDF"

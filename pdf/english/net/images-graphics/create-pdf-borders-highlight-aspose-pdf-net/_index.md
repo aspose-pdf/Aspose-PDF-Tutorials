@@ -152,10 +152,3 @@ A4: Ensure your file paths are correct and check Aspose.PDF’s exception handli
 
 **Q5: Can this method be integrated with other systems?**  
 A5: Absolutely. You can export the modified PDF or integrate it into web applications, reporting tools, or document management systems.
-
-## Keywords
-- Aspose.PDF .NET
-- Highlight paragraphs in PDF
-- Draw borders around text
-- Customize PDF appearance
-- Efficient PDF manipulation

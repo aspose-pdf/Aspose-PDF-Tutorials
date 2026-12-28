@@ -12,8 +12,6 @@
 
 Trích xuất tệp đính kèm từ PDF thường là một thách thức do cấu trúc tài liệu phức tạp. Cho dù bạn đang quản lý các tệp nhạy cảm hay tối ưu hóa quy trình trích xuất dữ liệu, việc sử dụng đúng công cụ sẽ tạo nên sự khác biệt. Hướng dẫn này cung cấp hướng dẫn từng bước về cách trích xuất tệp đính kèm PDF bằng Aspose.PDF cho .NET.
 
-**Từ khóa**: Aspose.PDF cho .NET, Trích xuất tệp đính kèm PDF
-
 ### Những gì bạn sẽ học được:
 - Cách thiết lập Aspose.PDF cho .NET trong môi trường phát triển của bạn
 - Quá trình trích xuất tệp đính kèm từ tài liệu PDF
