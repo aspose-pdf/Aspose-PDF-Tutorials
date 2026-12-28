@@ -173,7 +173,7 @@ PDF からテキストを抽出してみませんか? このソリューショ�
 ### よくある質問
 
 **.NET Core プロジェクトに Aspose.PDF をインストールするにはどうすればよいですか?**  
-使用 `.NET CLI` 指示： `dotnet add package Aspose。PDF`.
+使用 `.NET CLI` 指示： `dotnet add package Aspose.PDF`.
 
 **パスワードで保護された PDF からテキストを抽出できますか?**  
 はい、ドキュメントを読み込むときにパスワードを指定します `Document doc = new Document(dataDir, "password");`。

@@ -157,7 +157,7 @@ Aspose.PDF for .NET 提供多種應用程式：
 ## 常見問題部分
 
 **如果我的專案使用 .NET Core，我該如何安裝 Aspose.PDF？**  
-使用 .NET CLI `dotnet add package Aspose。PDF`.
+使用 .NET CLI `dotnet add package Aspose.PDF`.
 
 **我可以一次修改多個書籤嗎？**  
 是的，使用循環根據需要迭代和修改每個書籤。

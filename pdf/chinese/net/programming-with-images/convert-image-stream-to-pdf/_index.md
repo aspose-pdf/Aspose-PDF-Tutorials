@@ -73,7 +73,7 @@ Aspose.Pdf.Page sec = pdf1.Pages.Add();
 FileStream fs = File.OpenRead(dataDir + "aspose.jpg");
 ```
 
-这 `FileStream` 从指定的目录中读取图像文件 `dataDir`确保图像文件的名称正确——这里我们使用 `aspose。jpg`.
+这 `FileStream` 从指定的目录中读取图像文件 `dataDir`确保图像文件的名称正确——这里我们使用 `aspose.jpg`.
 
 ## 步骤 5：将图像转换为字节数组
 

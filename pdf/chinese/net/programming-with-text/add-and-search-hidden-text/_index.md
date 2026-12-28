@@ -28,7 +28,7 @@
 
 ### 设置你的项目
 1. 打开 Visual Studio 并创建一个新的 C# 项目或使用现有项目。
-2. 通过添加 NuGet 包来安装 Aspose.PDF。您可以导航到 NuGet 包管理器并搜索 `Aspose。PDF`. 
+2. 通过添加 NuGet 包来安装 Aspose.PDF。您可以导航到 NuGet 包管理器并搜索 `Aspose.PDF`. 
 3. 或者，你可以直接从 [这里](https://releases.aspose.com/pdf/net/) 并将其作为参考添加到您的项目中。
 
 ### 导入所需的命名空间

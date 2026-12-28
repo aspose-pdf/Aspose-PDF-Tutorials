@@ -157,7 +157,7 @@ bookmarkEditor.Save("YOUR_OUTPUT_DIRECTORY\\AddChildBookmark_out.pdf");
 A: ブックマークの作成や編集など、.NET アプリケーションで PDF ファイルを処理するための包括的なライブラリです。
 
 **Q: Aspose.PDF for .NET をインストールするにはどうすればよいですか?**
-A: NuGetパッケージマネージャーまたはCLIコマンドを使用します `dotnet add package Aspose。PDF`.
+A: NuGetパッケージマネージャーまたはCLIコマンドを使用します `dotnet add package Aspose.PDF`.
 
 **Q: このライブラリを使用してネストされたブックマークを作成できますか?**
 A: はい、親ブックマークと子ブックマークを作成して PDF を効果的に構造化できます。

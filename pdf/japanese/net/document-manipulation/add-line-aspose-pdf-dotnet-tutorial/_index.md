@@ -115,7 +115,7 @@ Aspose.PDF for .NET を使用して、PDF ドキュメントに線オブジェ�
 
 ## FAQセクション
 **Q: Aspose.PDF for .NET をインストールするにはどうすればよいですか?**
-A: NuGetパッケージマネージャーを使用して追加できます。 `Install-Package Aspose。PDF`.
+A: NuGetパッケージマネージャーを使用して追加できます。 `Install-Package Aspose.PDF`.
 
 **Q: このライブラリを使用して破線を作成できますか?**
 A: はい、 `DashArray` そして `DashPhase` 線オブジェクトのプロパティ。

@@ -132,7 +132,7 @@ pdfDocument.Save(dataDir + "RemoveAllText_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 是的，您可以修改循环以针对特定页面，而不是所有页面。
 
 ### 我可以将 PDF 保存为哪些格式？
-您可以使用以下方式保存各种格式的 PDF `Aspose。Pdf.SaveFormat`.
+您可以使用以下方式保存各种格式的 PDF `Aspose.Pdf.SaveFormat`.
 
 ### Aspose.PDF 与其他编程语言兼容吗？
 Aspose.PDF 主要用于 .NET，但也有适用于 Java、Python 等的版本。

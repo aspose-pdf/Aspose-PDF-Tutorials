@@ -115,7 +115,7 @@ doc.Save(outputDir + dataDir);
 
 ## 常见问题解答部分
 **问：如何安装 Aspose.PDF for .NET？**
-答：您可以通过 NuGet 包管理器添加它 `Install-Package Aspose。PDF`.
+答：您可以通过 NuGet 包管理器添加它 `Install-Package Aspose.PDF`.
 
 **问：我可以用这个库创建虚线吗？**
 答：是的，通过设置 `DashArray` 和 `DashPhase` 线对象的属性。

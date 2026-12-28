@@ -159,7 +159,7 @@ Aspose.PDF for .NET 可讓您在各種實際場景中建立和操作 PDF：
 
 ## 常見問題部分
 **Q1：如何改變填滿矩形的顏色？**
-A1：您可以設定 `FillColor` 財產 `Rectangle` 反對任何有效的 `Aspose。Pdf.Color`.
+A1：您可以設定 `FillColor` 財產 `Rectangle` 反對任何有效的 `Aspose.Pdf.Color`.
 
 **問題 2：我可以為單一 PDF 頁面新增多個矩形嗎？**
 A2：是的，只需建立並配置額外的 `Rectangle` 對象並將它們添加到 `Graph.Shapes` 收藏。

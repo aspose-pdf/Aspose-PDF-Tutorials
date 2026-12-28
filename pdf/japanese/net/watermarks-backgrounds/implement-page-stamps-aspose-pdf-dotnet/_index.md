@@ -130,7 +130,7 @@ PDFの結合やテキストの抽出など、Aspose.PDF for .NETの追加機能�
 
 ### FAQセクション
 1. **Aspose.PDF for .NET をインストールするにはどうすればよいですか?**
-   - NuGetコマンドを使ってインストールする `dotnet add package Aspose。PDF`.
+   - NuGetコマンドを使ってインストールする `dotnet add package Aspose.PDF`.
 2. **スタンプを任意の角度に回転できますか?**
    - はい、スタンプの回転プロパティを任意の角度に設定できます。
 3. **Aspose.PDF はどのようなファイル形式をサポートしていますか?**

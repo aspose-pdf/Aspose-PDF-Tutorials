@@ -173,7 +173,7 @@ Aspose.PDF 可以與資料庫、Web 應用程式或其他企業系統集成，�
 ### 常見問題
 
 **如何在 .NET Core 專案中安裝 Aspose.PDF？**  
-使用 `.NET CLI` 命令： `dotnet add package Aspose。PDF`.
+使用 `.NET CLI` 命令： `dotnet add package Aspose.PDF`.
 
 **我可以從受密碼保護的 PDF 中提取文字嗎？**  
 是的，使用載入文件時指定密碼 `Document doc = new Document(dataDir, "password");`。

@@ -136,7 +136,7 @@ for (int passwordcount = 0; passwordcount < passwords.Length; passwordcount++)
 ## 常见问题解答部分
 
 **如何安装 Aspose.PDF for .NET？**  
-您可以使用 NuGet 安装它 `dotnet add package Aspose.PDF` 或者通过包管理器 `Install-Package Aspose。PDF`.
+您可以使用 NuGet 安装它 `dotnet add package Aspose.PDF` 或者通过包管理器 `Install-Package Aspose.PDF`.
 
 **如果我的 PDF 没有密码保护怎么办？**  
 该代码只会表明不存在密码保护，您可以继续操作而无需验证密码。

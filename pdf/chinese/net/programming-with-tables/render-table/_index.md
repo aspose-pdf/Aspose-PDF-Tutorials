@@ -35,7 +35,7 @@ using Aspose.Pdf;
 using Aspose.Pdf.Text;
 ```
 
-确保已在项目中添加对 Aspose.PDF 库的必要引用。如果您使用 NuGet，可以通过搜索以下代码轻松添加： `Aspose。PDF`.
+确保已在项目中添加对 Aspose.PDF 库的必要引用。如果您使用 NuGet，可以通过搜索以下代码轻松添加： `Aspose.PDF`.
 
 现在一切设置完毕，让我们将流程分解成几个易于管理的步骤，以便在 PDF 文档中渲染表格。别担心，我会用清晰的说明引导您完成每个步骤！
 

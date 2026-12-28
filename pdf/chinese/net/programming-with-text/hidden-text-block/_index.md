@@ -181,7 +181,7 @@ document.Save(outputFile);
 Aspose.PDF for .NET 是一个强大的库，允许开发人员在 .NET 应用程序中创建、操作和转换 PDF 文档。
 
 ### 如何安装 Aspose.PDF？  
-您可以通过 Visual Studio 中的 NuGet 包管理器安装它。只需使用以下命令： `Install-Package Aspose。PDF`.
+您可以通过 Visual Studio 中的 NuGet 包管理器安装它。只需使用以下命令： `Install-Package Aspose.PDF`.
 
 ### 我可以在 PDF 中创建其他交互元素吗？  
 是的，除了隐藏的文本块之外，您还可以使用 Aspose.PDF 添加按钮、超链接、注释等。

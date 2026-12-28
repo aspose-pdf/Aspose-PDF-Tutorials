@@ -141,7 +141,7 @@ doc.Save(dataDir + "DashLength_out.pdf");
 ## 常見問題部分
 
 **如何改變虛線的顏色？**  
-設定 `GraphInfo.Color` 任何有效的財產 `Aspose。Pdf.Color`.
+設定 `GraphInfo.Color` 任何有效的財產 `Aspose.Pdf.Color`.
 
 **我可以創建具有更複雜圖案的虛線嗎？**  
 是的，調整 `DashArray` 數組來定義自訂模式。

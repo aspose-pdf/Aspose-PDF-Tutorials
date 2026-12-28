@@ -130,7 +130,7 @@ fileStamp.Close();
 
 ### 常見問題部分
 1. **如何安裝 Aspose.PDF for .NET？**
-   - 使用指令透過 NuGet 安裝 `dotnet add package Aspose。PDF`.
+   - 使用指令透過 NuGet 安裝 `dotnet add package Aspose.PDF`.
 2. **我可以以任意角度旋轉郵票嗎？**
    - 是的，將圖章的旋轉屬性設定為任何所需的角度。
 3. **Aspose.PDF 支援哪些文件格式？**

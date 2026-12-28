@@ -167,7 +167,7 @@ Aspose.PDF for .NET の機能をさらに詳しく調べるには、包括的な
 A1: これは、.NET アプリケーション内でプログラムによって PDF ドキュメントを作成、編集、管理するために設計されたライブラリです。
 
 **Q2: Visual Studio プロジェクトに Aspose.PDF をインストールするにはどうすればよいですか?**
-A2: NuGetパッケージマネージャーは、 `Install-Package Aspose.PDF` または.NET CLI経由で `dotnet add package Aspose。PDF`.
+A2: NuGetパッケージマネージャーは、 `Install-Package Aspose.PDF` または.NET CLI経由で `dotnet add package Aspose.PDF`.
 
 **Q3: 複数のフォーム フィールドを一度に削除できますか?**
 A3: はい、フィールド名のリストをループして、 `Delete` それぞれの方法。

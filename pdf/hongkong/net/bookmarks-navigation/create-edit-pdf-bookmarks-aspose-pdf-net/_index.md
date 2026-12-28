@@ -157,7 +157,7 @@ bookmarkEditor.Save("YOUR_OUTPUT_DIRECTORY\\AddChildBookmark_out.pdf");
 答：它是一個在 .NET 應用程式中處理 PDF 檔案的綜合庫，包括建立和編輯書籤。
 
 **Q：如何安裝 Aspose.PDF for .NET？**
-答：使用 NuGet 套件管理器或 CLI 指令 `dotnet add package Aspose。PDF`.
+答：使用 NuGet 套件管理器或 CLI 指令 `dotnet add package Aspose.PDF`.
 
 **Q：我可以用這個庫建立巢狀書籤嗎？**
 答：是的，您可以建立父書籤和子書籤來有效地建立您的 PDF。

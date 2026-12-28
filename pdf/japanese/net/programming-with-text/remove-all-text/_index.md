@@ -132,7 +132,7 @@ pdfDocument.Save(dataDir + "RemoveAllText_out.pdf", Aspose.Pdf.SaveFormat.Pdf);
 はい、すべてのページではなく特定のページをターゲットにするようにループを変更できます。
 
 ### PDF はどのような形式で保存できますか?
-PDFをさまざまな形式で保存するには、 `Aspose。Pdf.SaveFormat`.
+PDFをさまざまな形式で保存するには、 `Aspose.Pdf.SaveFormat`.
 
 ### Aspose.PDF は他のプログラミング言語と互換性がありますか?
 Aspose.PDF は主に .NET 用ですが、Java、Python などのバージョンもあります。

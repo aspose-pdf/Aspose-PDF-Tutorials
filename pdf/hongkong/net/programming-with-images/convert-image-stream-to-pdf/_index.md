@@ -73,7 +73,7 @@ Aspose.Pdf.Page sec = pdf1.Pages.Add();
 FileStream fs = File.OpenRead(dataDir + "aspose.jpg");
 ```
 
-這 `FileStream` 從指定的目錄中讀取映像文件 `dataDir`。確保圖像檔案的名稱正確——這裡我們使用 `aspose。jpg`.
+這 `FileStream` 從指定的目錄中讀取映像文件 `dataDir`。確保圖像檔案的名稱正確——這裡我們使用 `aspose.jpg`.
 
 ## 步驟 5：將影像轉換為位元組數組
 

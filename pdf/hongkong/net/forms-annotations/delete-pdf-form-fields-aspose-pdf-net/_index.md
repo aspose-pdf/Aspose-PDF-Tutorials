@@ -167,7 +167,7 @@ using (Document pdfDocument = new Document("path"))
 A1：它是一個用於在 .NET 應用程式中以程式設計方式建立、編輯和管理 PDF 文件的函式庫。
 
 **問題2：如何在我的Visual Studio專案中安裝Aspose.PDF？**
-A2：您可以使用 NuGet 套件管理器 `Install-Package Aspose.PDF` 或透過 .NET CLI 使用 `dotnet add package Aspose。PDF`.
+A2：您可以使用 NuGet 套件管理器 `Install-Package Aspose.PDF` 或透過 .NET CLI 使用 `dotnet add package Aspose.PDF`.
 
 **Q3：我可以一次刪除多個表單域嗎？**
 A3：是的，您可以循環遍歷欄位名稱清單並調用 `Delete` 方法。

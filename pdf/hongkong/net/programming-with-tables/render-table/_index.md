@@ -35,7 +35,7 @@ using Aspose.Pdf;
 using Aspose.Pdf.Text;
 ```
 
-請確定您已在專案中新增了對 Aspose.PDF 庫的必要引用。如果您使用 NuGet，則可以透過搜尋輕鬆新增 `Aspose。PDF`.
+請確定您已在專案中新增了對 Aspose.PDF 庫的必要引用。如果您使用 NuGet，則可以透過搜尋輕鬆新增 `Aspose.PDF`.
 
 現在我們已經完成了所有設置，讓我們將流程分解為可管理的步驟，以便在 PDF 文件中呈現表格。不用擔心;我將透過清晰的說明引導您完成每個步驟！
 

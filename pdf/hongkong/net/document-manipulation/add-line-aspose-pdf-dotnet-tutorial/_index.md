@@ -115,7 +115,7 @@ doc.Save(outputDir + dataDir);
 
 ## 常見問題部分
 **Q：如何安裝 Aspose.PDF for .NET？**
-答：您可以透過 NuGet 套件管理器新增它 `Install-Package Aspose。PDF`.
+答：您可以透過 NuGet 套件管理器新增它 `Install-Package Aspose.PDF`.
 
 **Q：我可以用這個庫創建虛線嗎？**
 答：是的，透過設定 `DashArray` 和 `DashPhase` 線對象的屬性。

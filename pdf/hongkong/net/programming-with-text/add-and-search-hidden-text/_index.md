@@ -28,7 +28,7 @@
 
 ### 設定你的項目
 1. 開啟 Visual Studio 並建立一個新的 C# 專案或使用現有專案。
-2. 透過新增 NuGet 套件來安裝 Aspose.PDF。您可以透過導航到 NuGet 套件管理器並蒐索 `Aspose。PDF`. 
+2. 透過新增 NuGet 套件來安裝 Aspose.PDF。您可以透過導航到 NuGet 套件管理器並蒐索 `Aspose.PDF`. 
 3. 或者，你可以直接從 [這裡](https://releases.aspose.com/pdf/net/) 並將其作為參考添加到您的項目中。
 
 ### 導入所需的命名空間

@@ -151,7 +151,7 @@ Aspose.PDF for .NET を使用する場合は、次のパフォーマンスのヒ
 大文字と小文字の区別を含め、検索フレーズが完全に一致していることを確認し、コードにタイプミスがないか確認してください。
 
 **Aspose.PDF を使用してテキストの色を変更するにはどうすればよいでしょうか?**  
-使用 `TextState.ForegroundColor` 希望の色を設定するには `Aspose。Pdf.Color.FromRgb()`.
+使用 `TextState.ForegroundColor` 希望の色を設定するには `Aspose.Pdf.Color.FromRgb()`.
 
 **Aspose.PDF で処理できる PDF の数に制限はありますか?**  
 固有の制限はありませんが、多数のファイルを処理するには、効率的なリソース管理と、場合によってはバッチ処理技術が必要になる場合があります。

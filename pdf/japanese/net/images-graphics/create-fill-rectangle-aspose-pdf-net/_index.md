@@ -159,7 +159,7 @@ Aspose.PDF for .NET を使用する場合は、パフォーマンスを最適化
 
 ## FAQセクション
 **Q1: 塗りつぶされた四角形の色を変更するにはどうすればよいですか?**
-A1: 設定できます `FillColor` 不動産 `Rectangle` 有効なものに異議を唱える `Aspose。Pdf.Color`.
+A1: 設定できます `FillColor` 不動産 `Rectangle` 有効なものに異議を唱える `Aspose.Pdf.Color`.
 
 **Q2: 1 つの PDF ページに複数の四角形を追加できますか?**
 A2: はい、追加の作成と設定を行うだけです `Rectangle` オブジェクトを追加して `Graph.Shapes` コレクション。

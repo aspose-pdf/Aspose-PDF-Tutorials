@@ -32,7 +32,7 @@
 
 ### 安装 Aspose.PDF for .NET
 1. 导航到工具->NuGet 包管理器->管理解决方案的 NuGet 包。
-2. 搜索 `Aspose。PDF`.
+2. 搜索 `Aspose.PDF`.
 3. 单击“安装”将该库添加到您的项目中。
 
 ### 添加使用指令

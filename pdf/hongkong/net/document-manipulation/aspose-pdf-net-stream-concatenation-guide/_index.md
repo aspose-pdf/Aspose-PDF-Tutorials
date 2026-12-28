@@ -65,7 +65,7 @@ license.SetLicense("Path to License File");
 
 ## 實施指南
 
-設定完成後，讓我們實現 PDF 流連接 `Aspose。PDF for .NET`.
+設定完成後，讓我們實現 PDF 流連接 `Aspose.PDF for .NET`.
 
 ### 建立和配置 PdfFileEditor 對象
 

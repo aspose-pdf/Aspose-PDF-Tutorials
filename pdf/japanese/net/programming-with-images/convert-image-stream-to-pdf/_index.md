@@ -73,7 +73,7 @@ PDFに画像を挿入する前に、ファイルシステムから画像を読�
 FileStream fs = File.OpenRead(dataDir + "aspose.jpg");
 ```
 
-その `FileStream` 指定されたディレクトリから画像ファイルを読み込みます。 `dataDir`画像ファイル名が正しいことを確認してください。ここでは `aspose。jpg`.
+その `FileStream` 指定されたディレクトリから画像ファイルを読み込みます。 `dataDir`画像ファイル名が正しいことを確認してください。ここでは `aspose.jpg`.
 
 ## ステップ5: 画像をバイト配列に変換する
 

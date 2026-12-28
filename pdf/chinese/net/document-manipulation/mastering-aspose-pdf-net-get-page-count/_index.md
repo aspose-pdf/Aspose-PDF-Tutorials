@@ -157,7 +157,7 @@ namespace Aspose.Pdf.Examples.CSharp.AsposePDF.Pages
 它是一个综合性的库，允许开发人员以编程方式创建、编辑和操作 PDF 文件。
 
 **如何在我的计算机上安装 Aspose.PDF？**  
-您可以使用命令通过 NuGet 包管理器安装它 `Install-Package Aspose。PDF`.
+您可以使用命令通过 NuGet 包管理器安装它 `Install-Package Aspose.PDF`.
 
 **我需要 Aspose.PDF 的许可证吗？**  
 可以免费试用，但要无限制地进行生产使用，您需要购买或申请临时许可证。

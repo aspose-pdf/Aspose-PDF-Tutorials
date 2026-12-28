@@ -42,7 +42,7 @@
 ### 添加对 Aspose.PDF 库的引用
 
 1. 在 Visual Studio 中的解决方案资源管理器中，右键单击您的项目并选择“管理 NuGet 包”。
-2. 转到“浏览”选项卡并搜索 `Aspose。PDF`.
+2. 转到“浏览”选项卡并搜索 `Aspose.PDF`.
 3. 单击该包并点击“安装”按钮。
 
 ```csharp

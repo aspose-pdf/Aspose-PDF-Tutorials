@@ -136,7 +136,7 @@ C#を使ってAspose.PDF for .NETでPDFのパスワードを検証する方法�
 ## FAQセクション
 
 **Aspose.PDF for .NET をインストールするにはどうすればよいですか?**  
-NuGet経由でインストールするには `dotnet add package Aspose.PDF` またはパッケージマネージャーから `Install-Package Aspose。PDF`.
+NuGet経由でインストールするには `dotnet add package Aspose.PDF` またはパッケージマネージャーから `Install-Package Aspose.PDF`.
 
 **PDF がパスワードで保護されていない場合はどうなりますか?**  
 コードは単にパスワード保護が存在しないことを示すだけなので、パスワードを確認することなく続行できます。

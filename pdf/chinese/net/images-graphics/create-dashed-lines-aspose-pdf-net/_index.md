@@ -141,7 +141,7 @@ doc.Save(dataDir + "DashLength_out.pdf");
 ## 常见问题解答部分
 
 **如何更改虚线的颜色？**  
-设置 `GraphInfo.Color` 任何有效的财产 `Aspose。Pdf.Color`.
+设置 `GraphInfo.Color` 任何有效的财产 `Aspose.Pdf.Color`.
 
 **我可以创建具有更复杂图案的虚线吗？**  
 是的，调整 `DashArray` 数组来定义自定义模式。

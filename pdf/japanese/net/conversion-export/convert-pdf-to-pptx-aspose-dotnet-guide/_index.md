@@ -76,7 +76,7 @@ using Aspose.Pdf;
 string dataDir = "YOUR_DOCUMENT_DIRECTORY";
 Aspose.Pdf.Document doc = new Aspose.Pdf.Document(dataDir + "/input.pdf");
 ```
-*説明*ここでは、指定されたディレクトリからPDFをロードします。 `Aspose。Pdf.Document`.
+*説明*ここでは、指定されたディレクトリからPDFをロードします。 `Aspose.Pdf.Document`.
 
 **ステップ2：PPTX保存オプションを設定する**
 ```csharp

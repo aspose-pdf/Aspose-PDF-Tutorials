@@ -151,7 +151,7 @@ pdfDocument.Save("YOUR_OUTPUT_DIRECTORY/ReplaceTextPage_out.pdf");
 確保搜尋短語完全匹配，包括區分大小寫，並檢查程式碼中是否有任何拼字錯誤。
 
 **如何使用 Aspose.PDF 更改文字顏色？**  
-使用 `TextState.ForegroundColor` 使用以下方式設定所需的顏色 `Aspose。Pdf.Color.FromRgb()`.
+使用 `TextState.ForegroundColor` 使用以下方式設定所需的顏色 `Aspose.Pdf.Color.FromRgb()`.
 
 **使用 Aspose.PDF 處理的 PDF 數量有限制嗎？**  
 沒有固有的限制，但處理大量文件可能需要高效的資源管理以及可能的批次技術。

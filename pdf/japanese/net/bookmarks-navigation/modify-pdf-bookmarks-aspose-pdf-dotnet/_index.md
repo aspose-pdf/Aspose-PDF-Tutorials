@@ -157,7 +157,7 @@ Aspose.PDF の使用を最適化することは、効率的なリソース使用
 ## FAQセクション
 
 **プロジェクトで .NET Core を使用する場合、Aspose.PDF をインストールするにはどうすればよいですか?**  
-.NET CLIを使用する `dotnet add package Aspose。PDF`.
+.NET CLIを使用する `dotnet add package Aspose.PDF`.
 
 **複数のブックマークを一度に変更できますか?**  
 はい、ループを使用して、必要に応じて各ブックマークを反復処理して変更します。

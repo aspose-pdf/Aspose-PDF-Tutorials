@@ -65,7 +65,7 @@ license.SetLicense("Path to License File");
 
 ## 実装ガイド
 
-セットアップが完了したら、PDFストリームの連結を実装してみましょう。 `Aspose。PDF for .NET`.
+セットアップが完了したら、PDFストリームの連結を実装してみましょう。 `Aspose.PDF for .NET`.
 
 ### PdfFileEditor オブジェクトの作成と構成
 
