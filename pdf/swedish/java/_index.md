@@ -1,18 +1,26 @@
 ---
-date: 2026-06-17
-description: Lär dig hur du skapar PDF Java-filer, lägger till annotationer, extraherar
-  text, konverterar PDF till Word, lägger till vattenstämplar och tillämpar digitala
-  signaturer med Aspose.PDF för Java.
+date: 2026-12-28
+description: Lär dig hur du skapar PDF Java-filer, lägger till annotations, extraherar
+  text, konverterar PDF till Word, lägger till watermarks och tillämpar digital signatures
+  med Aspose.PDF for Java.
 keywords:
 - create pdf java
-- convert pdf to word
-- add watermark pdf
+- pdf to word java
+- digital signature pdf java
 - java pdf manipulation
-- apply digital signature pdf
-linktitle: Aspose.PDF för Java-handledningar
+- extract text pdf java
+- add watermark pdf java
+lastmod: 2026-12-28
+linktitle: Aspose.PDF for Java handledning
+og_description: Lär dig hur du skapar PDF Java-filer, lägger till annotations, extraherar
+  text, konverterar PDF till Word, lägger till watermarks och tillämpar digital signatures
+  med Aspose.PDF for Java.
+og_image_alt: 'Developer guide: add annotations, watermarks, and digital signatures
+  to PDF files with Aspose.PDF for Java'
+og_title: Skapa PDF Java – Add Annotations med Aspose.PDF
 schemas:
 - author: Aspose
-  dateModified: '2026-06-17'
+  dateModified: '2026-12-28'
   description: Learn how to create PDF Java files, add annotations, extract text,
     convert PDF to Word, add watermarks, and apply digital signatures with Aspose.PDF
     for Java.
@@ -35,204 +43,235 @@ schemas:
     question: Is it possible to add both a watermark and a digital signature to the
       same PDF?
   type: FAQPage
-title: Skapa PDF Java – Lägg till annotationer med Aspose.PDF
+tags:
+- create pdf
+- Aspose.PDF
+- Java PDF manipulation
+- PDF annotations
+- PDF conversion
+title: Skapa PDF Java – Add Annotations med Aspose.PDF
 url: /sv/java/
 weight: 10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Skapa PDF Java – Lägg till kommentarer med Aspose.PDF
+# Skapa PDF Java – Lägg till anteckningar med Aspose.PDF
 
-Om du vill **lägga till kommentarer i PDF**‑filer programatiskt, har du kommit till rätt ställe. I den här guiden går vi igenom varför Aspose.PDF för Java är ett toppval för PDF‑manipulation, visar hur du snabbt kommer igång och pekar på djupgående handledningar som täcker allt från att skapa PDF‑filer till att applicera digitala signaturer.
+I den här guiden om **how to create PDF Java** filer med Aspose.PDF kommer du att lära dig varför biblioteket är ett förstahandsval för PDF-manipulation, se ett snabbstartsexempel för att lägga till anteckningar och upptäcka var du hittar djupgående handledningar för allt från att skapa PDF-filer till att applicera digitala signaturer.
 
 ## Snabba svar
-- **Vad är det enklaste sättet att lägga till kommentarer i en PDF i Java?** Använd Aspose.PDF:s `Annotation`‑klasser (t.ex. `TextAnnotation`, `LinkAnnotation`).  
-- **Behöver jag en licens för produktionsanvändning?** Ja – en kommersiell licens tar bort utvärderingsbegränsningar och låser upp hela funktionsuppsättningen.  
-- **Kan jag också skapa PDF‑filer och extrahera text med samma bibliotek?** Absolut; Aspose.PDF stödjer skapande, redigering, extraktion, konvertering, vattenstämpling och digitala signaturer.  
-- **Vilken Java‑version krävs?** Java 8 eller högre stöds fullt ut, och biblioteket är kompatibelt med Java 11, 17 och nyare LTS‑utgåvor.  
-- **Finns inbyggt stöd för PDF/A‑efterlevnad?** Ja – du kan generera och validera PDF/A‑1a, PDF/A‑2b och PDF/A‑3u‑dokument direkt.
+- **Vad är det enklaste sättet att lägga till anteckningar i en PDF i Java?** Use Aspose.PDF’s `Annotation` classes (e.g., `TextAnnotation`, `LinkAnnotation`).  
+- **Behöver jag en licens för produktionsbruk?** Yes – a commercial license removes evaluation limitations and unlocks the full feature set.  
+- **Kan jag också skapa PDF-filer och extrahera text med samma bibliotek?** Absolutely; Aspose.PDF supports creation, editing, extraction, conversion, watermarking, and digital signatures.  
+- **Vilken Java-version krävs?** Java 8 or higher is fully supported, and the library is compatible with Java 11, 17, and newer LTS releases.  
+- **Finns det inbyggt stöd för PDF/A‑kompatibilitet?** Yes – you can generate and validate PDF/A‑1a, PDF/A‑2b, and PDF/A‑3u documents directly.
 
-## Hur man lägger till kommentarer i PDF med Aspose.PDF för Java
-Läs in din PDF, skapa en lämplig `Annotation`‑subklass, konfigurera dess egenskaper och fäst den på önskad sida. Detta hela arbetsflöde kan göras på under tio rader Java‑kod, vilket ger dig en snabb väg till interaktiva dokument.
+## Hur lägger man till anteckningar i PDF med Aspose.PDF för Java?
 
-**Direkt svar (40‑70 ord):**  
-Skapa ett `Document`‑objekt, anropa `getPages().get_Item(pageNumber)` för att hämta mål‑sidan, skapa en `TextAnnotation` (eller en annan subklass), sätt dess rektangel, innehåll och författare, och lägg sedan till den i sidans annotations‑samling. Biblioteket skriver automatiskt annoteringsobjekten i PDF‑strukturen och bevarar befintligt innehåll.
+Skapa ett `Document`-objekt, anropa `getPages().get_Item(pageNumber)` för att hämta mål sidan, instansiera en `TextAnnotation` (eller en annan underklass), sätt dess rektangel, innehåll och författare, och lägg sedan till den i sidans samling av anteckningar. Biblioteket skriver automatiskt annotation‑objekten i PDF‑strukturen och bevarar befintligt innehåll. Detta tillvägagångssätt fungerar för enkelsidiga eller flersidiga PDF‑filer och behåller den ursprungliga layouten.
 
-**Definition ankare:**  
-`Annotation`‑klasser representerar interaktiva PDF‑element såsom kommentarer, länkar och markeringar som en visare kan klicka på eller redigera.
+**Definition anchor:**  
+`Annotation`-klasser representerar interaktiva PDF‑element såsom kommentarer, länkar och markeringar som en läsare kan klicka på eller redigera.
 
-## Hur man skapar PDF i Java med Aspose.PDF
-Aspose.PDF låter dig generera en PDF från grunden eller från befintliga mallar. Du kan lägga till sidor, text, bilder, tabeller och till och med komplexa vektorgrafik med ett flytande API som abstraherar lågnivå‑PDF‑syntax.
+## Hur skapar man PDF i Java med Aspose.PDF?
 
-**Direkt svar:**  
-Instansiera ett `Document`, använd `Page page = doc.getPages().add()` för att lägga till en ny sida, och använd sedan `TextFragment`, `Image` eller `Table`‑objekt för att fylla sidan, avsluta med `doc.save("output.pdf")`. Detta tillvägagångssätt skapar en fullt‑kompatibel PDF med bara några få satser.
+Klassen `Document` representerar hela PDF‑filen i minnet. Instansiera ett `Document`, använd `Page page = doc.getPages().add()` för att lägga till en ny sida, använd sedan `TextFragment`, `Image` eller `Table`‑objekt för att fylla sidan, och avsluta med att anropa `doc.save("output.pdf")`. Detta tillvägagångssätt skapar en fullt kompatibel PDF med bara några rader kod. Du kan också ställa in sidstorlek, marginaler och lägga till metadata innan du sparar.
 
-**Definition ankare:**  
-`Document`‑klassen är Aspose.PDF:s översta objekt som representerar en enskild PDF‑fil i minnet.
+**Definition anchor:**  
+`Document`-klassen är Aspose.PDF:s översta objekt som representerar en enskild PDF‑fil i minnet.
 
-## Hur man extraherar text från PDF i Java
-När du behöver hämta råtext för indexering, analys eller migrering, går `TextAbsorber`‑klassen igenom PDF‑ens innehållsströmmar och returnerar ordnade textsträngar, bevarar styckebrytningar och Unicode‑tecken.
+## Hur extraherar man text från PDF i Java?
 
-**Direkt svar:**  
-Skapa en `Document`‑instans, instansiera `TextAbsorber absorber = new TextAbsorber()`, anropa `doc.getPages().accept(absorber)`, och läs sedan `absorber.getText()` för att få den fullständiga textrepresentationen. Absorberen respekterar layout, tabeller och höger‑till‑vänster‑skript automatiskt.
+Skapa en `Document`‑instans, instansiera `TextAbsorber absorber = new TextAbsorber()`, anropa `doc.getPages().accept(absorber)`, och läs sedan `absorber.getText()` för att få den fullständiga textrepresentationen. Absorbern respekterar layout, tabeller och höger‑till‑vänster‑skript automatiskt. Den extraherade texten behåller den ursprungliga läsordningen, vilket gör den lämplig för indexering eller vidare bearbetning.
 
-**Definition ankare:**  
-`TextAbsorber` är ett högpresterande verktyg som extraherar synlig text från PDF‑sidor samtidigt som läsordningen bibehålls.
+**Definition anchor:**  
+`TextAbsorber` är ett högpresterande verktyg som extraherar synlig text från PDF‑sidor samtidigt som läsordningen bevaras.
 
-## Hur man konverterar PDF till Word i Java
-Aspose.PDF:s konverteringsmotor mappar PDF‑objekt till Word‑strukturens DOC/DOCX‑format, bevarar teckensnitt, bilder, tabeller och komplex layout utan att behöva Microsoft Word på servern.
+## Hur konverterar man PDF till Word i Java?
 
-**Direkt svar:**  
-Läs in PDF‑en med `Document pdf = new Document("source.pdf")` och anropa `pdf.save("result.docx", SaveFormat.DocX)`. API‑et hanterar automatiskt teckensnitts‑inbäddning, tabell‑rekonstruktion och bildkonvertering, och levererar ett troget Word‑dokument i ett enda metodanrop.
+Läs in PDF‑filen med `Document pdf = new Document("source.pdf")` och anropa `pdf.save("result.docx", SaveFormat.DocX)`. API‑et hanterar automatiskt inbäddning av teckensnitt, återuppbyggnad av tabeller och bildkonvertering, och levererar ett troget Word‑dokument i ett enda metodanrop. Konverteringen bevarar teckensnitt, tabeller och bilder, vilket säkerställer att Word‑filen ser identisk ut med käll‑PDF‑filen.
 
-**Definition ankare:**  
-`SaveFormat.DocX` är ett uppräkningvärde som talar om för Aspose.PDF att exportera dokumentet i Microsoft Words DOCX‑format.
+**Definition anchor:**  
+`SaveFormat.DocX` är ett uppräkningsvärde som instruerar Aspose.PDF att exportera dokumentet i Microsoft Words DOCX‑format.
 
-## Hur man lägger till vattenstämpel i PDF med Aspose.PDF
-Vattenstämplar kan vara text eller bilder och appliceras som sid‑nivå‑överlagringar. Du kan styra opacitet, rotation, skalning och position för att möta varumärkes‑ eller säkerhetskrav.
+## Hur lägger man till vattenstämpel i PDF med Aspose.PDF?
 
-**Direkt svar:**  
-Skapa ett `TextWatermark` (eller `ImageWatermark`), sätt dess `setOpacity`, `setRotateAngle` samt `setHorizontalAlignment`/`setVerticalAlignment`‑egenskaper, och anropa sedan `pdf.addWatermark(watermark)` för att applicera den på varje sida, eller iterera sidor för selektiv placering.
+Skapa ett `TextWatermark` (eller `ImageWatermark`), sätt dess `setOpacity`, `setRotateAngle` och `setHorizontalAlignment`/`setVerticalAlignment`‑egenskaper, och anropa sedan `pdf.addWatermark(watermark)` för att applicera den på varje sida, eller iterera sidor för selektiv placering. Du kan också anpassa färg, opacitet och rotation för att matcha varumärkeskrav.
 
-**Definition ankare:**  
-Ett `TextWatermark`‑objekt representerar en halvtransparent text‑överlappning som kan renderas ovanpå befintligt PDF‑innehåll.
+**Definition anchor:**  
+Ett `TextWatermark`‑objekt representerar ett halvtransparent textöverlägg som kan renderas ovanpå befintligt PDF‑innehåll.
 
-## Hur man applicerar digital signatur i PDF med Aspose.PDF
-Digitala signaturer garanterar äkthet och integritet. Aspose.PDF stödjer PKCS#12‑certifikat, tidsstämplings‑servrar och anpassning av visuell signaturutseende.
+## Hur applicerar man digital signatur på PDF med Aspose.PDF?
 
-**Direkt svar:**  
-Läs in PDF‑en, skapa ett `PdfSignature`‑objekt med ditt certifikat (`new PdfSignature(certPath, certPassword)`), sätt `setLocation`, `setReason` och eventuellt en `SignatureAppearance`, och anropa sedan `doc.sign(1, signature)` på önskad sida. Biblioteket bäddar in CMS‑signaturen och uppdaterar dokumentets byte‑range automatiskt.
+Läs in PDF‑filen, skapa ett `PdfSignature`‑objekt med ditt certifikat (`new PdfSignature(certPath, certPassword)`), sätt `setLocation`, `setReason` och eventuellt en `SignatureAppearance`, och anropa sedan `doc.sign(1, signature)` på den önskade sidan. Biblioteket bäddar in CMS‑signaturen och uppdaterar dokumentets byte‑intervall automatiskt.
 
-**Definition ankare:**  
+**Definition anchor:**  
 `PdfSignature` kapslar in all data som krävs för att bädda in en kryptografisk signatur i en PDF‑sida.
 
-## Varför använda Aspose.PDF för Java?
-Aspose.PDF för Java erbjuder ett omfattande, högpresterande API som stödjer över 50 format, PDF/A‑efterlevnad och avancerade funktioner som vattenstämpling och digitala signaturer. Det bearbetar stora dokument med låg minnesanvändning, ger sömlös konvertering till Word, Excel och bilder, samt inkluderar omfattande dokumentation och support, vilket gör det idealiskt för företagslösningar.
+## Hur skapar man PDF Java‑filer med Aspose.PDF?
 
-Aspose.PDF stödjer **50+** in‑ och utdataformat – inklusive DOCX, XLSX, PPTX, HTML, SVG och över 150 bildtyper – samtidigt som det bearbetar PDF‑filer med flera hundra sidor utan att ladda hela filen i minnet. Benchmark‑tester visar konvertering av en 300‑sidig PDF till DOCX på under 12 sekunder på en standard‑4‑kärnig VM, och vattenstämpling av en 500‑sidig fil förbrukar mindre än 150 MB RAM.
+`Document`‑klassen är kärnobjektet som innehåller alla PDF‑element. Läs in `Aspose.PDF`‑biblioteket, instansiera ett `Document`, lägg till sidor, infoga text eller bilder, och anropa slutligen `save`. Detta enstegssflöde låter dig **create PDF Java** filer programatiskt utan att behöva hantera låg‑nivå PDF‑syntax. Du kan också sätta dokumentegenskaper såsom författare och titel innan du sparar.
+
+**Definition anchor:**  
+Att skapa en PDF Java‑fil innebär att generera ett PDF‑dokument från en Java‑applikation med hjälp av Aspose.PDF‑API‑et.
+
+## Varför använda Aspose.PDF för Java?
+
+Aspose.PDF för Java erbjuder ett omfattande, högpresterande API som stödjer över 50 in‑ och utdataformat, PDF/A‑kompatibilitet och avancerade funktioner som vattenstämpling och digitala signaturer. Det bearbetar stora dokument med låg minnesanvändning, ger sömlös konvertering till Word, Excel och bilder, och inkluderar omfattande dokumentation och support, vilket gör det idealiskt för företagslösningar.
+
+Aspose.PDF stödjer **50+** in‑ och utdataformat—inklusive DOCX, XLSX, PPTX, HTML, SVG och över 150 bildtyper—samtidigt som det bearbetar hundratals‑sidiga PDF‑filer utan att ladda hela filen i minnet. Benchmark‑tester visar konvertering av en 300‑sidig PDF till DOCX på under 12 sekunder på en standard 4‑kärnig VM, och vattenstämpling av en 500‑sidig fil förbrukar mindre än 150 MB RAM.
 
 ## Förutsättningar
 - Java 8 eller nyare (Java 11/17 rekommenderas)
-- Maven‑ eller Gradle‑byggsystem för att hämta `aspose-pdf`‑beroendet
+- Maven eller Gradle‑byggsystem för att hämta `aspose-pdf`‑beroendet
 - En giltig Aspose.PDF för Java‑licensfil (`Aspose.PDF.lic`) för produktionsbruk
 - Valfritt: PKCS#12‑certifikat för digital signering
 
-## Vanliga användningsfall
-- **Företagsrapportering:** Generera fakturor, kontoutdrag och regulatoriska inlagor automatiskt.  
-- **Dokumentarkivering:** Konvertera äldre PDF‑filer till PDF/A för långsiktig bevarande.  
-- **Samarbetsplattformar:** Lägg till kommentarer, markeringar och länkar så att granskare kan interagera direkt i PDF‑en.  
-- **Datamigrering:** Extrahera text och bilder för indexering i sökmotorer eller innehållshanteringssystem.  
+## Vanliga användningsområden
+- **Företagsrapportering:** Generera fakturor, utskick och regulatoriska inlagor automatiskt.
+- **Dokumentarkivering:** Konvertera äldre PDF‑filer till PDF/A för långsiktig bevarande.
+- **Samarbetsplattformar:** Lägg till kommentarer, markeringar och länkar så granskare kan interagera direkt i PDF‑filen.
+- **Datamigrering:** Extrahera text och bilder för indexering i sökmotorer eller innehållshanteringssystem.
 - **Säkerhets‑efterlevnad:** Applicera vattenstämplar och digitala signaturer för att uppfylla juridiska och företagsmässiga policyer.
 
 ## Vanliga frågor
 
 **Q: Kan jag använda Aspose.PDF för Java i ett kommersiellt projekt?**  
-A: Ja, förutsatt att du har en giltig kommersiell licens. En gratis provversion finns tillgänglig för utvärdering.
+**A:** Ja, förutsatt att du har en giltig kommersiell licens. En gratis provversion finns tillgänglig för utvärdering.
 
 **Q: Stöder biblioteket lösenordsskyddade PDF‑filer?**  
-A: Absolut. Du kan öppna krypterade PDF‑filer genom att ange lösenordet vid inläsning av dokumentet.
+**A:** Absolut. Du kan öppna krypterade PDF‑filer genom att ange lösenordet när du läser in dokumentet.
 
 **Q: Vilka Java‑versioner är kompatibla med Aspose.PDF?**  
-A: Java 8, 11, 17 och nyare LTS‑utgåvor stöds fullt ut.
+**A:** Java 8, 11, 17 och nyare LTS‑utgåvor stöds fullt ut.
 
 **Q: Hur hanterar jag mycket stora PDF‑filer utan att få slut på minne?**  
-A: Använd metoden `Document.optimizeResources()` och bearbeta sidor i ett strömnings‑sätt för att minska minnesavtrycket.
+**A:** Använd metoden `Document.optimizeResources()` och bearbeta sidor i ett strömningsläge för att minska minnesfotavtrycket.
 
 **Q: Är det möjligt att lägga till både en vattenstämpel och en digital signatur i samma PDF?**  
-A: Ja. Applicera vattenstämpeln först, sedan signera dokumentet; signaturen täcker det slutgiltiga innehållet.
+**A:** Ja. Applicera vattenstämpeln först, sedan signera dokumentet; signaturen kommer att täcka det slutliga innehållet.
 
 ---
 
-**Senast uppdaterad:** 2026-06-17  
-**Testad med:** Aspose.PDF för Java 24.11 (senaste vid skrivtillfället)  
-**Författare:** Aspose  
+**Last Updated:** 2026-12-28  
+**Tested With:** Aspose.PDF for Java 24.11 (latest at time of writing)  
+**Author:** Aspose  
 
 ## Aspose.PDF för Java‑handledningar
-### [Kom igång](./getting-started/)
-Steg‑för‑steg‑handledningar för installation, licensiering, konfiguration och skapande av ditt första PDF‑dokument i Java‑applikationer.
-### [PDF‑kommentarer](./pdf-annotations/)
-Utforska PDF‑kommentar‑handledningar med Aspose.PDF för Java, lär dig lägga till interaktivitet, kommentarer och mer i dina PDF‑filer.
+### [Komma igång](./getting-started/)
+Step-by-step tutorials for Aspose.PDF installation, licensing, setup, and creating your first PDF document in Java applications.
+
+### [PDF‑anteckningar](./pdf-annotations/)
+Utforska handledningar om PDF‑anteckningar med Aspose.PDF för Java, lär dig att lägga till interaktivitet, kommentarer och mer i dina PDF‑filer.
+
 ### [PDF‑bilagor](./pdf-attachments/)
-Lär dig hantera PDF‑bilagor i Java med Aspose.PDF. Bifoga filer, bilder och mer till dina PDF‑dokument utan ansträngning.
+Lär dig att hantera PDF‑bilagor i Java med Aspose.PDF. Bifoga filer, bilder och mer till dina PDF‑filer utan ansträngning.
+
 ### [PDF‑bokmärken](./pdf-bookmarks/)
-Lär dig skapa interaktiva PDF‑bokmärken med Aspose.PDF för Java. Höj dokumentnavigering och användarupplevelse.
+Lär dig att skapa interaktiva PDF‑bokmärken med Aspose.PDF för Java. Förbättra dokumentnavigering och användarupplevelse.
+
 ### [PDF‑konvertering & transformation](./pdf-conversion-transformation/)
-Lås upp kraften i PDF‑konvertering & transformation med Aspose.PDF för Java – Omfattande handledningar för utvecklare. Förbättra dina PDF‑bearbetningskunskaper idag!
+Lås upp kraften i PDF‑konvertering & transformation med Aspose.PDF för Java – omfattande handledningar för utvecklare. Förbättra dina PDF‑bearbetningskunskaper idag!
+
 ### [PDF‑bilder](./pdf-images/)
-Utforska PDF‑bildmanipulation med Aspose.PDF för Java. Lär dig infoga, modifiera och optimera bilder i PDF‑filer utan ansträngning.
+Utforska bildmanipulation i PDF med Aspose.PDF för Java. Lär dig att infoga, ändra och optimera bilder i PDF‑filer utan ansträngning.
+
 ### [PDF‑bildmanipulation](./pdf-image-manipulation/)
-Lär dig PDF‑bildmanipulation med Aspose.PDF för Java. Transformera, redigera och optimera bilder i dina PDF‑dokument utan ansträngning.
+Lär dig bildmanipulation i PDF med Aspose.PDF för Java. Transformera, redigera och optimera bilder i dina PDF‑dokument utan ansträngning.
+
 ### [PDF‑dokumentlänkar](./pdf-document-links/)
 Utforska PDF‑dokumentlänkar i Java med Aspose.PDF för Java‑handledningar. Skapa hyperlänkar, bokmärken och interaktiva PDF‑filer utan ansträngning.
+
 ### [PDF‑sidhantering](./pdf-page-manipulation/)
-Utforska PDF‑sidhantering med Aspose.PDF för Java. Lär dig omarrangera, extrahera och förbättra PDF‑sidor utan ansträngning.
+Utforska sidhantering i PDF med Aspose.PDF för Java. Lär dig att omordna, extrahera och förbättra PDF‑sidor utan ansträngning.
+
 ### [PDF‑dokumentoperationer](./pdf-document-operations/)
-Utforska PDF‑dokumentoperationer med Aspose.PDF för Java. Lär dig manipulera, skapa och förbättra PDF‑filer sömlöst i Java.
+Utforska PDF‑dokumentoperationer med Aspose.PDF för Java. Lär dig att manipulera, skapa och förbättra PDF‑filer sömlöst i Java.
+
 ### [PDF‑formulärfält](./pdf-form-fields/)
-Lär dig skapa interaktiva PDF‑formulär med Aspose.PDF för Java. Omfattande handledningar för effektiv hantering av formulärfält.
+Lär dig att skapa interaktiva PDF‑formulär med Aspose.PDF för Java. Omfattande handledningar för effektiv hantering av formulärfält.
+
 ### [PDF‑tabeller](./pdf-tables/)
-Utforska PDF‑tabeller med Aspose.PDF för Java. Skapa och manipulera tabeller i dina PDF‑dokument utan ansträngning. 
+Utforska PDF‑tabeller med Aspose.PDF för Java. Skapa och manipulera tabeller i dina PDF‑dokument utan ansträngning.
+
 ### [PDF‑struktur‑element](./pdf-structure-elements/)
 Utforska Aspose.PDF för Java‑handledningar för att bemästra PDF‑struktur‑element. Skapa organiserade, tillgängliga PDF‑filer utan ansträngning.
+
 ### [PDF‑taggar och struktur](./pdf-tags-and-structure/)
 Behärska PDF‑taggar och struktur i Java med Aspose.PDF för Java‑handledningar. Skapa tillgängliga och organiserade PDF‑filer utan ansträngning.
+
 ### [PDF‑stilar och formatering](./pdf-styles-and-formatting/)
 Lär dig PDF‑stilar och formatering i Java med Aspose.PDF för Java. Bemästra PDF‑estetik och layout för imponerande dokument.
+
 ### [PDF‑textextraktion](./pdf-text-extraction/)
-Lär dig PDF‑textextraktion med Aspose.PDF för Java. Få steg‑för‑steg‑handledningar för effektiv textextraktion från PDF‑filer.
+Lär dig textextraktion i PDF med Aspose.PDF för Java. Få steg‑för‑steg‑handledningar för effektiv textextraktion från PDF‑filer.
+
 ### [PDF‑validering och verifiering](./pdf-validation-and-verification/)
 Utforska PDF‑validering och verifiering med Aspose.PDF för Java. Säkerställ dokumentintegritet och efterlevnad i våra omfattande handledningar.
-### [Dokumentskapande](./document-creation/)
-Lär dig skapa PDF‑dokument från grunden, mallar och andra format med Aspose.PDF för Java genom detaljerade handledningar.
-### [Dokumentmanipulation](./document-manipulation/)
-Fullständiga handledningar för att lägga till, modifiera och manipulera innehåll i PDF‑dokument med Aspose.PDF för Java.
+
+### [Dokument‑skapande](./document-creation/)
+Lär dig hur du skapar PDF‑dokument från grunden, mallar och andra format med Aspose.PDF för Java genom detaljerade handledningar.
+
+### [Dokument‑manipulation](./document-manipulation/)
+Fullständiga handledningar för att lägga till, ändra och manipulera innehåll i PDF‑dokument med Aspose.PDF för Java.
+
 ### [Text‑operationer](./text-operations/)
 Steg‑för‑steg‑handledningar för att arbeta med text, teckensnitt, formatering och textextraktion i PDF‑dokument med Aspose.PDF för Java.
+
 ### [Bilder & grafik](./images-graphics/)
-Lär dig arbeta med bilder, vektorgrafik och visuella element i PDF‑dokument med dessa Aspose.PDF Java‑handledningar.
+Lär dig att arbeta med bilder, vektorgrafik och visuella element i PDF‑dokument med dessa Aspose.PDF Java‑handledningar.
+
 ### [Tabeller & listor](./tables-lists/)
 Fullständiga handledningar för att skapa och manipulera tabeller, listor och strukturerat innehåll i PDF‑dokument med Aspose.PDF för Java.
-### [Formulär & kommentarer](./forms-annotations/)
-Steg‑för‑steg‑handledningar för att arbeta med interaktiva formulär, kommentarer och annoteringar i PDF‑dokument med Aspose.PDF för Java.
+
+### [Formulär & anteckningar](./forms-annotations/)
+Steg‑för‑steg‑handledningar för att arbeta med interaktiva formulär, anteckningar och kommentarer i PDF‑dokument med Aspose.PDF för Java.
+
 ### [Säkerhet & behörigheter](./security-permissions/)
-Lär dig implementera dokumentkryptering, digitala signaturer, maskering och åtkomstkontroller i PDF‑dokument med Aspose.PDF Java‑handledningar.
+Lär dig att implementera dokumentkryptering, digitala signaturer, maskering och åtkomstkontroller i PDF‑dokument med Aspose.PDF Java‑handledningar.
+
 ### [Konvertering & export](./conversion-export/)
 Fullständiga handledningar för att konvertera PDF‑dokument till och från andra format (DOC, DOCX, HTML, bilder) med Aspose.PDF för Java.
+
 ### [Utskrift & rendering](./printing-rendering/)
 Steg‑för‑steg‑handledningar för att implementera utskriftsfunktionalitet, visuell rendering och PDF‑förhandsgranskning med Aspose.PDF för Java.
+
 ### [Bilagor & inbäddade filer](./attachments-embedded-files/)
-Lär dig arbeta med filbilagor, inbäddade resurser och länkat innehåll i PDF‑dokument med Aspose.PDF för Java.
+Lär dig att arbeta med filbilagor, inbäddade resurser och länkat innehåll i PDF‑dokument med Aspose.PDF för Java.
+
 ### [Metadata & dokumentinfo](./metadata-document-info/)
 Fullständiga handledningar för att hantera dokumentegenskaper, metadata och informationsfält i PDF‑filer med Aspose.PDF för Java.
+
 ### [PDF/A‑efterlevnad](./pdfa-compliance/)
 Steg‑för‑steg‑handledningar för att skapa och validera PDF/A‑kompatibla dokument för arkivering med Aspose.PDF för Java.
+
 ### [Bokmärken & navigation](./bookmarks-navigation/)
-Lär dig implementera dokumentbokmärken, hyperlänkar och navigeringselement i PDF‑dokument med Aspose.PDF Java‑handledningar.
+Lär dig att implementera dokumentbokmärken, hyperlänkar och navigeringselement i PDF‑dokument med Aspose.PDF Java‑handledningar.
+
 ### [Vattenstämplar & bakgrunder](./watermarks-backgrounds/)
-Fullständiga handledningar för att lägga till text‑ och bildvattenstämplar, bakgrunder och dekorativa element i PDF‑dokument med Aspose.PDF för Java.
+Fullständiga handledningar för att lägga till text- och bildvattenstämplar, bakgrunder och dekorativa element i PDF‑dokument med Aspose.PDF för Java.
+
 ### [Digitala signaturer](./digital-signatures/)
 Steg‑för‑steg‑handledningar för att implementera digitala signaturer, certifikat och signaturvalidering i PDF‑dokument med Aspose.PDF för Java.
+
 ### [Avancerade funktioner](./advanced-features/)
-Lär dig implementera lager, portföljer, tillgänglighetsfunktioner och avancerad PDF‑funktionalitet med dessa Aspose.PDF Java‑handledningar.
+Lär dig att implementera lager, portföljer, tillgänglighetsfunktioner och avancerad PDF‑funktionalitet med dessa Aspose.PDF Java‑handledningar.
+
 ### [Prestandaoptimering](./performance-optimization/)
 Steg‑för‑steg‑handledningar för att optimera minnesanvändning, förbättra bearbetningshastighet och hantera stora PDF‑filer med Aspose.PDF för Java.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
-- [How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
-- [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
-- [PDF Document Manipulation Tutorials for Aspose.PDF Java](/pdf/java/document-manipulation/)
-
+- [Hur man lägger till fria textanteckningar i PDF med Aspose.PDF för Java: En omfattande guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
+- [Hur man lägger till länkar och fria textanteckningar i PDF med Aspose.PDF för Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
+- [PDF‑dokumentmanipuleringshandledningar för Aspose.PDF Java](/pdf/java/document-manipulation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
