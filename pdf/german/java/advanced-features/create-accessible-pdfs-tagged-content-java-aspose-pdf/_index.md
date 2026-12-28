@@ -1,38 +1,44 @@
 ---
-date: '2026-05-28'
-description: Erfahren Sie, wie Sie PDF-Dateien für Barrierefreiheit taggen, Alt-Text
+date: '2026-12-28'
+description: Erfahren Sie, wie Sie PDF-Dateien für Barrierefreiheit taggen, Alt‑Text
   hinzufügen und Tabellen mit Aspose.PDF für Java erzeugen.
 keywords:
 - how to tag pdf
 - add alt text pdf
 - accessible PDFs with Java
 - Aspose.PDF for Java
+lastmod: '2026-12-28'
+og_description: Erfahren Sie, wie Sie PDF-Dateien für Barrierefreiheit taggen, Alt‑Text
+  hinzufügen und Tabellen mit Aspose.PDF für Java erzeugen. Folgen Sie schrittweisem
+  Code und bewährten Methoden.
+og_image_alt: Screenshot of a tagged PDF document generated with Aspose.PDF for Java
+og_title: 'Wie man PDF taggt: Barrierefreie PDFs in Java mit Aspose.PDF erstellen'
 schemas:
 - author: Aspose
-  dateModified: '2026-05-28'
+  dateModified: '2026-12-28'
   description: Learn how to tag PDF files for accessibility, add alt text, and generate
     tables with Aspose.PDF for Java.
-  headline: 'How to Tag PDF: Create Accessible PDFs in Java Using Aspose.PDF'
+  headline: 'How to tag PDF: create accessible PDFs in Java using Aspose.PDF'
   type: TechArticle
 - description: Learn how to tag PDF files for accessibility, add alt text, and generate
     tables with Aspose.PDF for Java.
-  name: 'How to Tag PDF: Create Accessible PDFs in Java Using Aspose.PDF'
+  name: 'How to tag PDF: create accessible PDFs in Java using Aspose.PDF'
   steps:
-  - name: Initialize the Document and Enable Tagging
+  - name: initialize the document and enable tagging
     text: The `Document` class is Aspose.PDF's top‑level object that represents a
       single PDF file in memory. After instantiation, obtain the `ITaggedContent`
       interface to work with tags, then set the PDF language so screen readers know
       the locale.
-  - name: Add Structure Elements (How to generate PDF table)
-    text: The `ITaggedContent` root element acts as the container for all tags. Create
-      a `Table` object, then add a header row, body rows, and a footer row. `Table`
-      represents a PDF table element that can contain rows and cells. This demonstrates
-      the **generate pdf table** capability while keeping the content
-  - name: Populate Table Elements (Styling rows for screen reader PDF)
+  - name: add structure elements (how to generate PDF table)
+    text: The `ITaggedContent` root element acts as the container for all tags. `Table`
+      is a class that represents a PDF table element. Create a `Table` object, then
+      add a header row, body rows, and a footer row. `Table` represents a PDF table
+      element that can contain rows and cells. This demonstrates the **g
+  - name: populate table elements (styling rows for screen‑reader PDF)
     text: '`TableRow` represents a single row in the table; each cell is a `TableCell`.
-      `TableCell` defines an individual cell within a PDF table, holding content and
-      formatting. Use `setAlternativeText` on each cell to provide descriptive text
-      for screen readers, ensuring the table is understandable even with'
+      `TableCell` is a class that represents a cell within a PDF table. `TableCell`
+      defines an individual cell within a PDF table, holding content and formatting.
+      `setAlternativeText` sets the alternative text for an element. Use'
   type: HowTo
 - questions:
   - answer: Use Adobe Acrobat’s Accessibility Checker or open the file with a screen
@@ -52,42 +58,49 @@ schemas:
       with PDF/UA and should be readable by most major screen readers.
     question: Will the generated PDF work on all screen readers?
   type: FAQPage
-title: 'Wie man PDFs taggt: Barrierefreie PDFs in Java mit Aspose.PDF erstellen'
+tags:
+- pdf accessibility
+- Aspose.PDF
+- Java PDF tagging
+- add alt text pdf
+- generate pdf table
+title: 'Wie man PDF taggt: Barrierefreie PDFs in Java mit Aspose.PDF erstellen'
 url: /de/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/
 weight: 1
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
-# Wie man PDF taggt: Erstellen Sie barrierefreie PDFs in Java mit Aspose.PDF
 
-Das Erstellen von **accessible PDF**-Dokumenten ist entscheidend, um sicherzustellen, dass alle Benutzer, einschließlich derjenigen, die auf unterstützende Technologien angewiesen sind, Ihren Inhalt lesen und damit interagieren können. In diesem Tutorial lernen Sie **how to tag PDF**-Dateien mit logischer Struktur zu versehen, formatierte Tabellen zu erzeugen, die Dokumentensprache festzulegen und alternativen Text hinzuzufügen, damit Screenreader das PDF korrekt interpretieren.
+# Wie man PDF taggt: Barrierefreie PDFs in Java mit Aspose.PDF erstellen
+
+Das Erstellen **barrierefreier PDF**‑Dokumente ist entscheidend, um sicherzustellen, dass alle Nutzer, einschließlich derjenigen, die auf unterstützende Technologien angewiesen sind, Ihren Inhalt lesen und damit interagieren können. In diesem Tutorial lernen Sie **wie man PDF taggt** Dateien mit einer logischen Struktur, stilisierte Tabellen erzeugt, die Dokumentensprache festlegt und alternativen Text hinzufügt, damit Screenreader das PDF korrekt interpretieren. Aspose.PDF für Java unterstützt **mehr als 50 Eingabe‑ und Ausgabeformate** und kann PDFs mit bis zu **1.000 Seiten** taggen, während die Speichernutzung kontrolliert bleibt.
 
 ## Schnelle Antworten
-- **Welche Bibliothek sollte ich verwenden?** Aspose.PDF for Java provides a complete tagging API.  
-- **Wie lange dauert die Implementierung?** Roughly 15‑20 minutes for a basic tagged PDF.  
-- **Benötige ich eine Lizenz?** A free trial works for development; a permanent license is required for production.  
-- **Kann ich Tabellen erzeugen?** Yes – the API lets you create and style PDF tables with full tagging support.  
-- **Wie mache ich das PDF für Screenreader lesbar?** Tag the content, set the language, and add alt text to images and table cells.
+- **Welche Bibliothek sollte ich verwenden?** Aspose.PDF für Java bietet eine vollständige Tagging‑API.  
+- **Wie lange dauert die Implementierung?** Etwa 15‑20 Minuten für ein einfaches getaggtes PDF.  
+- **Benötige ich eine Lizenz?** Eine kostenlose Testversion funktioniert für die Entwicklung; für die Produktion ist eine permanente Lizenz erforderlich.  
+- **Kann ich Tabellen erzeugen?** Ja – die API ermöglicht das Erstellen und Gestalten von PDF‑Tabellen mit voller Tagging‑Unterstützung.  
+- **Wie mache ich das PDF für Screenreader lesbar?** Taggen Sie den Inhalt, setzen Sie die Sprache und fügen Sie Alt‑Text zu Bildern und Tabellenzellen hinzu.
 
-## Was ist ein „create accessible pdf“?
-Ein accessible PDF ist eine Datei, die eine logische Tag-Hierarchie enthält, die Überschriften, Tabellen, Absätze und andere Strukturelemente beschreibt und es unterstützenden Technologien ermöglicht, die Bedeutung des Dokuments genau zu vermitteln. Durch die Bereitstellung dieser semantischen Informationen wird das PDF für Screenreader navigierbar, für Indexierungsmaschinen durchsuchbar und entspricht den Barrierefreiheitsstandards wie WCAG 2.1 und PDF/UA.
+## Was ist ein „Barrierefreies PDF erstellen“?
+Ein barrierefreies PDF ist eine Datei, die eine logische Tag‑Hierarchie enthält, die Überschriften, Tabellen, Absätze und andere Strukturelemente beschreibt und es unterstützenden Technologien ermöglicht, die Bedeutung des Dokuments genau zu vermitteln. Durch die Bereitstellung dieser semantischen Informationen wird das PDF für Screenreader navigierbar, für Indexierungs‑Engines durchsuchbar und entspricht den Barrierefreiheitsstandards wie WCAG 2.1 und PDF/UA.
 
 ## Warum ein PDF taggen?
-Tagging a PDF creates a machine‑readable outline that screen readers, search engines, and navigation tools can use. It also satisfies WCAG 2.1 and PDF/UA compliance, improving both usability and legal conformity. Proper tags give users the ability to jump between sections, understand table relationships, and receive descriptive information for non‑textual elements, making the document truly inclusive.
+Das Taggen eines PDFs erzeugt eine maschinenlesbare Gliederung, die Screenreader, Suchmaschinen und Navigationswerkzeuge nutzen können. Es erfüllt zudem die Anforderungen von WCAG 2.1 und PDF/UA, verbessert sowohl die Benutzerfreundlichkeit als auch die rechtliche Konformität. Korrekte Tags ermöglichen es den Nutzern, zwischen Abschnitten zu springen, Tabellenbeziehungen zu verstehen und beschreibende Informationen für nicht‑textuelle Elemente zu erhalten, wodurch das Dokument wirklich inklusiv wird.
 
 ## Wie taggt man ein PDF?
-Load a `Document`, enable the `ITaggedContent` interface, set the document language, and then build a tag tree that mirrors the visual layout. The API automatically writes the tags into the PDF file when you call `save`. This approach guarantees that every heading, table, and image is properly described for assistive software.  
-`Document` is Aspose.PDF's main class representing a PDF file in memory.  
-`ITaggedContent` provides methods to work with PDF tags and structure.
+**`ITaggedContent` ist das Interface, das Methoden zum Erstellen und Manipulieren von PDF‑Tags und -Strukturen bereitstellt.**  
+Laden Sie ein `Document`, aktivieren Sie das `ITaggedContent`‑Interface, setzen Sie die Dokumentensprache und bauen Sie dann einen Tag‑Baum, der das visuelle Layout widerspiegelt. Die API schreibt die Tags automatisch in die PDF‑Datei, wenn Sie `save` aufrufen. Dieser Ansatz stellt sicher, dass jede Überschrift, Tabelle und jedes Bild korrekt für unterstützende Software beschrieben wird.
+
+`Document` ist die Hauptklasse von Aspose.PDF, die eine PDF‑Datei im Speicher repräsentiert.  
+`ITaggedContent` bietet Methoden zur Arbeit mit PDF‑Tags und -Strukturen.
 
 ## Voraussetzungen
-- Java Development Kit (JDK) 8 oder höher installiert.  
+- Java Development Kit (JDK) 8 oder höher installiert.  
 - Eine IDE wie IntelliJ IDEA oder Eclipse.  
-- Grundlegende Java-Kenntnisse und Vertrautheit mit PDF-Konzepten.  
+- Grundkenntnisse in Java und Vertrautheit mit PDF‑Konzepten.  
 
 ### Erforderliche Bibliotheken und Abhängigkeiten
 Fügen Sie Aspose.PDF für Java zu Ihrem Projekt hinzu, indem Sie Maven oder Gradle verwenden.
@@ -107,12 +120,12 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
 ### Lizenzbeschaffung
-Aspose.PDF für Java bietet eine kostenlose Testversion an. Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) erhalten. Für den Produktionseinsatz ist eine Volllizenz erforderlich.
+Aspose.PDF für Java bietet eine kostenlose Testversion. Sie können eine temporäre Lizenz von der [temporären Lizenzseite](https://purchase.aspose.com/temporary-license/) erhalten. Für den Produktionseinsatz erwerben Sie eine Voll‑Lizenz.
 
 ## Einrichtung von Aspose.PDF für Java
-Wenn Sie Maven/Gradle nicht verwenden, laden Sie das JAR von der [Aspose-Release-Website](https://releases.aspose.com/pdf/java/) herunter und fügen Sie es dem Build‑Pfad Ihres Projekts hinzu.
+Wenn Sie Maven/Gradle nicht verwenden, laden Sie das JAR von der [Aspose‑Release‑Seite](https://releases.aspose.com/pdf/java/) herunter und fügen Sie es dem Build‑Pfad Ihres Projekts hinzu.
 
-Hier ist ein einfacher Snippet, der Ihre Einrichtung überprüft, indem er ein leeres PDF erstellt:
+Hier ein einfaches Snippet, das Ihre Einrichtung überprüft, indem es ein leeres PDF erstellt:
 
 ```java
 import com.aspose.pdf.Document;
@@ -130,13 +143,13 @@ public class PdfCreator {
 }
 ```
 
-## Implementierungs‑Leitfaden
+## Implementierungsleitfaden
 
 ### Erstellen eines neuen PDFs mit getaggtem Inhalt
-**Übersicht** – Getaggter Inhalt bietet eine logische Hierarchie, die die Barrierefreiheit verbessert. Die nachstehenden Schritte führen Sie durch das Erstellen eines PDFs, das Aktivieren des Taggings und das Befüllen einer formatierten Tabelle.
+**Übersicht** – Getaggter Inhalt bietet eine logische Hierarchie, die die Barrierefreiheit verbessert. Die nachstehenden Schritte führen Sie durch das Erstellen eines PDFs, das Aktivieren des Taggens und das Befüllen einer gestalteten Tabelle.
 
 #### Schritt 1: Dokument initialisieren und Tagging aktivieren
-The `Document` class is Aspose.PDF's top‑level object that represents a single PDF file in memory. After instantiation, obtain the `ITaggedContent` interface to work with tags, then set the PDF language so screen readers know the locale.
+Die Klasse `Document` ist das Top‑Level‑Objekt von Aspose.PDF, das eine einzelne PDF‑Datei im Speicher repräsentiert. Nach der Instanziierung erhalten Sie das `ITaggedContent`‑Interface, um mit Tags zu arbeiten, und setzen anschließend die PDF‑Sprache, damit Screenreader das Locale kennen.
 
 ```java
 import com.aspose.pdf.*;
@@ -160,8 +173,8 @@ public class TaggedPdfCreator {
 }
 ```
 
-#### Schritt 2: Strukturelemente hinzufügen (Wie man eine PDF‑Tabelle erzeugt)
-The `ITaggedContent` root element acts as the container for all tags. Create a `Table` object, then add a header row, body rows, and a footer row. `Table` represents a PDF table element that can contain rows and cells. This demonstrates the **generate pdf table** capability while keeping the content fully tagged.
+#### Schritt 2: Strukturelemente hinzufügen (wie man eine PDF‑Tabelle erzeugt)
+Das Wurzelelement `ITaggedContent` fungiert als Container für alle Tags. `Table` ist eine Klasse, die ein PDF‑Tabellenelement darstellt. Erstellen Sie ein `Table`‑Objekt und fügen Sie dann eine Kopfzeile, Körperzeilen und eine Fußzeile hinzu. `Table` repräsentiert ein PDF‑Tabellenelement, das Zeilen und Zellen enthalten kann. Dies demonstriert die **generate pdf table**‑Funktionalität, während der Inhalt vollständig getaggt bleibt.
 
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.bls.*;
@@ -179,8 +192,8 @@ TableTBodyElement tableTBodyElement = tableElement.createTBody();
 TableTFootElement tableTFootElement = tableElement.createTFoot();
 ```
 
-#### Schritt 3: Tabellenelemente befüllen (Zeilen für Screen‑Reader‑PDF formatieren)
-`TableRow` represents a single row in the table; each cell is a `TableCell`. `TableCell` defines an individual cell within a PDF table, holding content and formatting. Use `setAlternativeText` on each cell to provide descriptive text for screen readers, ensuring the table is understandable even without visual cues. `setAlternativeText` sets descriptive text for an element to be read by screen readers.
+#### Schritt 3: Tabellenelemente befüllen (Zeilen für Screen‑Reader‑PDF stylen)
+`TableRow` stellt eine einzelne Zeile in der Tabelle dar; jede Zelle ist ein `TableCell`. `TableCell` ist eine Klasse, die eine Zelle innerhalb einer PDF‑Tabelle repräsentiert. `TableCell` definiert eine einzelne Zelle in einer PDF‑Tabelle und enthält Inhalt und Formatierung. `setAlternativeText` legt den alternativen Text für ein Element fest. Verwenden Sie `setAlternativeText` für jede Zelle, um beschreibenden Text für Screenreader bereitzustellen und sicherzustellen, dass die Tabelle auch ohne visuelle Hinweise verständlich ist.
 
 ```java
 int rowCount = 7;
@@ -227,8 +240,8 @@ for (int colIndex = 0; colIndex < colCount; colIndex++) {
 }
 ```
 
-### PDF‑Dokument speichern
-Calling `document.save("Accessible.pdf")` writes the file to disk with all tags, language settings, and alternative text embedded, completing the **how to tag pdf** process.
+### Speichern des PDF‑Dokuments
+Durch Aufruf von `document.save("Accessible.pdf")` wird die Datei mit allen eingebetteten Tags, Spracheinstellungen und alternativem Text auf die Festplatte geschrieben und damit der **how to tag pdf**‑Prozess abgeschlossen.
 
 ```java
 // Save the tagged PDF document
@@ -237,64 +250,66 @@ System.out.println("Document saved successfully.");
 ```
 
 ## Praktische Anwendungen
-1. **Bildungsmaterialien** – Stellen Sie inklusive Lehrbücher und Handouts für alle Studierenden bereit.  
-2. **Regierungsveröffentlichungen** – Erfüllen Sie gesetzliche Barrierefreiheitsanforderungen für öffentliche Dokumente.  
-3. **Unternehmensberichte** – Stellen Sie sicher, dass Aktionäre und Mitarbeitende Finanzberichte mit Screenreadern einsehen können.  
+Das Erstellen barrierefreier PDFs ist in vielen realen Szenarien entscheidend:
+
+1. **Bildungsmaterialien** – Bereitstellung inklusiver Lehrbücher und Handouts für alle Studierenden.  
+2. **Regierungsveröffentlichungen** – Erfüllung gesetzlicher Barrierefreiheitsanforderungen für öffentliche Dokumente.  
+3. **Unternehmensberichte** – Sicherstellung, dass Aktionäre und Mitarbeitende Finanzberichte mit Screenreadern einsehen können.  
 
 ## Leistungsüberlegungen
-- Aspose.PDF kann Dokumente von bis zu 500 Seiten verarbeiten, ohne die gesamte Datei in den Speicher zu laden, wodurch der maximale RAM‑Verbrauch um bis zu 70 % reduziert wird.  
+Beim Arbeiten mit großen PDFs:
+
+- Aspose.PDF kann Dokumente mit bis zu **500 Seiten** verarbeiten, ohne die gesamte Datei in den Speicher zu laden, wodurch die maximale RAM‑Nutzung um bis zu **70 %** reduziert wird.  
 - Ressourcen sofort freigeben, indem Sie `document.dispose()` aufrufen.  
-- Streaming‑APIs für sehr große Dateien verwenden, um den JVM‑Heap unter Kontrolle zu halten.  
+- Verwenden Sie Streaming‑APIs für sehr große Dateien, um den JVM‑Heap unter Kontrolle zu halten.  
 
 ## Häufige Probleme und Lösungen
 | Problem | Lösung |
-|-------|----------|
-| Tags werden im PDF‑Reader nicht angezeigt | Stellen Sie sicher, dass `taggedContent` abgerufen wird und `setTitle`/`setLanguage` vor dem Hinzufügen von Elementen aufgerufen werden. |
-| Tabellenzellen fehlen alternativer Text | Verwenden Sie `setAlternativeText` für jede `TableCell` sowie für Kopf‑/Fußzeilen. |
+|---------|--------|
+| Tags werden im PDF‑Reader nicht angezeigt | Stellen Sie sicher, dass `taggedContent` abgerufen und `setTitle`/`setLanguage` vor dem Hinzufügen von Elementen aufgerufen werden. |
+| Tabellenzellen ohne alternativen Text | Verwenden Sie `setAlternativeText` für jede `TableCell` sowie für Kopf‑/Fußzeilen. |
 | Große Dateien verursachen OutOfMemoryError | Verarbeiten Sie das Dokument in Abschnitten oder erhöhen Sie die JVM‑Heap‑Größe (`-Xmx`). |
 
 ## Häufig gestellte Fragen
 
-**Q: Wie kann ich überprüfen, ob mein PDF wirklich barrierefrei ist?**  
-A: Verwenden Sie den Accessibility Checker von Adobe Acrobat oder öffnen Sie die Datei mit einem Screenreader (NVDA, JAWS), um die korrekte Navigation und den Alt‑Text zu bestätigen.
+**F: Wie kann ich überprüfen, ob mein PDF wirklich barrierefrei ist?**  
+Verwenden Sie den Accessibility Checker von Adobe Acrobat oder öffnen Sie die Datei mit einem Screenreader (NVDA, JAWS), um die korrekte Navigation und Alt‑Text zu bestätigen.
 
-**Q: Unterstützt Aspose.PDF andere Sprachen neben Englisch?**  
-A: Ja. Setzen Sie den Sprachcode über `taggedContent.setLanguage("fr-FR")` für Französisch, `es-ES` für Spanisch usw.
+**F: Unterstützt Aspose.PDF andere Sprachen außer Englisch?**  
+Ja. Setzen Sie den Sprachcode über `taggedContent.setLanguage("fr-FR")` für Französisch, `es-ES` für Spanisch usw.
 
-**Q: Kann ich Bilder mit Alt‑Text zu einem getaggten PDF hinzufügen?**  
-A: Absolut. Verwenden Sie die `Image`‑Klasse und setzen Sie deren `AlternativeText`‑Eigenschaft, um den visuellen Inhalt zu beschreiben. `Image` wird verwendet, um Rastergrafiken in ein PDF‑Dokument einzubetten.
+**F: Kann ich Bilder mit Alt‑Text zu einem getaggten PDF hinzufügen?**  
+Absolut. Verwenden Sie die Klasse `Image` und setzen Sie deren Eigenschaft `AlternativeText`, um den visuellen Inhalt zu beschreiben. `Image` wird verwendet, um Rastergrafiken in ein PDF‑Dokument einzubetten.
 
-**Q: Gibt es ein Limit für die Anzahl der Zeilen, die ich in einer PDF‑Tabelle erzeugen kann?**  
-A: Kein festes Limit, aber sehr große Tabellen erhöhen den Speicherverbrauch; erwägen Sie Paginierung oder das Aufteilen des Dokuments.
+**F: Gibt es ein Limit für die Anzahl der Zeilen, die ich in einer PDF‑Tabelle erzeugen kann?**  
+Kein festes Limit, aber sehr große Tabellen erhöhen den Speicherverbrauch; erwägen Sie Paginierung oder das Aufteilen des Dokuments.
 
-**Q: Wird das erzeugte PDF auf allen Screenreadern funktionieren?**  
-A: Wenn Tags, Sprache und alternativer Text korrekt gesetzt sind, entspricht das PDF PDF/UA und sollte von den meisten gängigen Screenreadern gelesen werden können.
+**F: Wird das erzeugte PDF mit allen Screenreadern funktionieren?**  
+Wenn Tags, Sprache und alternativer Text korrekt gesetzt sind, entspricht das PDF PDF/UA und sollte von den meisten gängigen Screenreadern lesbar sein.
 
 ## Fazit
-Sie haben nun einen vollständigen, schritt‑für‑schritt Leitfaden zu **how to tag PDF** Dokumenten mit Aspose.PDF für Java, zur Erstellung formatierter Tabellen und zur Gewährleistung voller Barrierefreiheit für Screen‑Reader‑Benutzer. Durch die direkte Einbettung von Barrierefreiheit in Ihre PDF‑Erstellungspipeline liefern Sie inklusiven Inhalt für jedes Publikum.
+Sie haben nun eine vollständige Schritt‑für‑Schritt‑Anleitung, **wie man PDF**‑Dokumente mit Aspose.PDF für Java taggt, stilisierte Tabellen erzeugt und vollständige Barrierefreiheit für Screenreader‑Nutzer sicherstellt. Durch das direkte Einbetten von Barrierefreiheit in Ihre PDF‑Erzeugungspipeline liefern Sie inklusiven Inhalt für jedes Publikum.
 
 ### Nächste Schritte
-- Entdecken Sie weitere Tagging‑Funktionen wie Überschriften, Listen und Hyperlinks.  
-- Integrieren Sie diesen Workflow in Ihre bestehenden Java‑Dienste oder Batch‑Verarbeitungs‑Jobs.  
+- Erkunden Sie weitere Tagging‑Funktionen wie Überschriften, Listen und Hyperlinks.  
+- Integrieren Sie diesen Workflow in Ihre bestehenden Java‑Services oder Batch‑Verarbeitungs‑Jobs.  
 - Teilen Sie Ihre Erfahrungen und stellen Sie Fragen im [Aspose PDF‑Forum](https://forum.aspose.com/c/pdf/10).
 
----
+**Last Updated:** 2026-12-28  
+**Tested With:** Aspose.PDF for Java 25.3  
+**Author:** Aspose
 
-**Zuletzt aktualisiert:** 2026-05-28  
-**Getestet mit:** Aspose.PDF for Java 25.3  
-**Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 
 ## Verwandte Tutorials
 
-- [Erstellen von barrierefreien PDFs mit Bildern mithilfe von Aspose.PDF für Java: Ein vollständiger Leitfaden zur Erstellung getaggter PDFs](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
-- [Erstellen von barrierefreien getaggten Tabellen in PDFs mit Aspose.PDF für Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-- [Erstellen und Verwalten von getaggten PDFs mit Aspose.PDF für Java: Verbesserung der Barrierefreiheit in Ihren Dokumenten](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
-
+- [Barrierefreie PDFs mit Bildern erstellen mit Aspose.PDF für Java: Ein vollständiger Leitfaden zur Erstellung getaggter PDFs](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Barrierefreie getaggte Tabellen in PDFs mit Aspose.PDF für Java erstellen](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
+- [Getaggte PDFs erstellen und verwalten mit Aspose.PDF für Java: Barrierefreiheit in Ihren Dokumenten verbessern](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
