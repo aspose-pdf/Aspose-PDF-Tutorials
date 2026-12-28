@@ -1,18 +1,24 @@
 ---
-date: 2026-06-17
-description: เรียนรู้วิธีสร้างไฟล์ PDF ด้วย Java, เพิ่มคำอธิบายประกอบ, ดึงข้อความ,
-  แปลง PDF เป็น Word, เพิ่ม watermarks, และใช้ digital signatures ด้วย Aspose.PDF
-  for Java.
+date: 2026-12-28
+description: เรียนรู้วิธีสร้างไฟล์ PDF Java, เพิ่ม annotations, ดึงข้อความ, แปลง PDF
+  เป็น Word, เพิ่ม watermarks, และใช้ digital signatures ด้วย Aspose.PDF for Java.
 keywords:
 - create pdf java
-- convert pdf to word
-- add watermark pdf
+- pdf to word java
+- digital signature pdf java
 - java pdf manipulation
-- apply digital signature pdf
-linktitle: Aspose.PDF for Java บทแนะนำ
+- extract text pdf java
+- add watermark pdf java
+lastmod: 2026-12-28
+linktitle: บทเรียน Aspose.PDF for Java
+og_description: เรียนรู้วิธีสร้างไฟล์ PDF Java, เพิ่ม annotations, ดึงข้อความ, แปลง
+  PDF เป็น Word, เพิ่ม watermarks, และใช้ digital signatures ด้วย Aspose.PDF for Java.
+og_image_alt: 'Developer guide: add annotations, watermarks, and digital signatures
+  to PDF files with Aspose.PDF for Java'
+og_title: สร้าง PDF Java – เพิ่ม Annotations ด้วย Aspose.PDF
 schemas:
 - author: Aspose
-  dateModified: '2026-06-17'
+  dateModified: '2026-12-28'
   description: Learn how to create PDF Java files, add annotations, extract text,
     convert PDF to Word, add watermarks, and apply digital signatures with Aspose.PDF
     for Java.
@@ -35,204 +41,159 @@ schemas:
     question: Is it possible to add both a watermark and a digital signature to the
       same PDF?
   type: FAQPage
-title: สร้าง PDF ด้วย Java – เพิ่มคำอธิบายประกอบด้วย Aspose.PDF
+tags:
+- create pdf
+- Aspose.PDF
+- Java PDF manipulation
+- PDF annotations
+- PDF conversion
+title: สร้าง PDF Java – เพิ่ม Annotations ด้วย Aspose.PDF
 url: /th/java/
 weight: 10
 ---
 
 {{< blocks/products/pf/main-wrap-class >}}
-
 {{< blocks/products/pf/main-container >}}
-
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# สร้าง PDF ด้วย Java – เพิ่มคำอธิบายด้วย Aspose.PDF
+# สร้าง PDF Java – เพิ่มคำอธิบายด้วย Aspose.PDF
 
-If you're looking to **add annotations to PDF** files programmatically, you’ve come to the right place. In this guide we’ll walk through why Aspose.PDF for Java is a top‑choice for PDF manipulation, show you how to get started quickly, and point you to the deep‑dive tutorials that cover everything from creating PDFs to applying digital signatures.
+ในคู่มือนี้เกี่ยวกับ **วิธีสร้าง PDF Java** ด้วย Aspose.PDF, คุณจะได้เรียนรู้ว่าทำไมไลบรารีนี้จึงเป็นตัวเลือกอันดับต้น ๆ สำหรับการจัดการ PDF, ดูตัวอย่างเริ่มต้นอย่างรวดเร็วสำหรับการเพิ่มคำอธิบาย, และค้นพบว่าที่ไหนสามารถหา tutorial เชิงลึกสำหรับทุกอย่างตั้งแต่การสร้าง PDF ไปจนถึงการใช้ลายเซ็นดิจิทัล
 
 ## คำตอบด่วน
-- **What is the easiest way to add annotations to a PDF in Java?** Use Aspose.PDF’s `Annotation` classes (e.g., `TextAnnotation`, `LinkAnnotation`).  
-- **Do I need a license for production use?** Yes – a commercial license removes evaluation limitations and unlocks full feature set.  
-- **Can I also create PDFs and extract text with the same library?** Absolutely; Aspose.PDF supports creation, editing, extraction, conversion, watermarking, and digital signatures.  
-- **Which Java version is required?** Java 8 or higher is fully supported, and the library is compatible with Java 11, 17, and newer LTS releases.  
-- **Is there built‑in support for PDF/A compliance?** Yes – you can generate and validate PDF/A‑1a, PDF/A‑2b, and PDF/A‑3u documents directly.
+- **วิธีที่ง่ายที่สุดในการเพิ่มคำอธิบายลงใน PDF ด้วย Java คืออะไร?** ใช้คลาส `Annotation` ของ Aspose.PDF (เช่น `TextAnnotation`, `LinkAnnotation`).  
+- **ฉันต้องการใบอนุญาตสำหรับการใช้งานในผลิตภัณฑ์หรือไม่?** ใช่ – ใบอนุญาตเชิงพาณิชย์จะลบข้อจำกัดการประเมินและเปิดใช้งานคุณสมบัติทั้งหมด.  
+- **ฉันสามารถสร้าง PDF และดึงข้อความด้วยไลบรารีเดียวกันได้หรือไม่?** แน่นอน; Aspose.PDF รองรับการสร้าง, การแก้ไข, การดึงข้อมูล, การแปลง, การใส่ลายน้ำ, และลายเซ็นดิจิทัล.  
+- **ต้องการเวอร์ชัน Java ใด?** รองรับ Java 8 หรือสูงกว่าอย่างเต็มที่, และไลบรารีเข้ากันได้กับ Java 11, 17, และรุ่น LTS ใหม่ ๆ.  
+- **มีการสนับสนุนในตัวสำหรับการปฏิบัติตาม PDF/A หรือไม่?** ใช่ – คุณสามารถสร้างและตรวจสอบความถูกต้องของเอกสาร PDF/A‑1a, PDF/A‑2b, และ PDF/A‑3u ได้โดยตรง.
 
-## วิธีเพิ่มคำอธิบายลงใน PDF ด้วย Aspose.PDF สำหรับ Java
-Load your PDF, instantiate the appropriate `Annotation` subclass, configure its properties, and attach it to the desired page. This whole workflow can be done in under ten lines of Java code, giving you a fast path to interactive documents.
+## วิธีเพิ่มคำอธิบายลงใน PDF ด้วย Aspose.PDF สำหรับ Java?
+สร้างอ็อบเจ็กต์ `Document`, เรียก `getPages().get_Item(pageNumber)` เพื่อดึงหน้าที่ต้องการ, สร้างอินสแตนซ์ `TextAnnotation` (หรือคลาสย่อยอื่น), ตั้งค่าตรงสี่เหลี่ยม, เนื้อหา, และผู้เขียน, จากนั้นเพิ่มลงในคอลเลกชันคำอธิบายของหน้า. ไลบรารีจะเขียนอ็อบเจ็กต์คำอธิบายลงในโครงสร้าง PDF โดยอัตโนมัติ, รักษาเนื้อหาที่มีอยู่. วิธีนี้ทำงานกับ PDF หน้าเดียวหรือหลายหน้าและรักษาเลย์เอาต์เดิม.
 
-**Direct answer (40‑70 words):**  
-Create a `Document` object, call `getPages().get_Item(pageNumber)` to fetch the target page, instantiate a `TextAnnotation` (or another subclass), set its rectangle, contents, and author, then add it to the page’s annotations collection. The library automatically writes the annotation objects into the PDF structure, preserving existing content.
+**คำนิยาม:**  
+คลาส `Annotation` แสดงถึงองค์ประกอบ PDF แบบโต้ตอบ เช่น ความคิดเห็น, ลิงก์, และไฮไลท์ ที่ผู้ดูสามารถคลิกหรือแก้ไขได้.
 
-**Definition anchor:**  
-`Annotation` classes represent interactive PDF elements such as comments, links, and highlights that a viewer can click or edit.
+## วิธีสร้าง PDF ใน Java ด้วย Aspose.PDF?
+คลาส `Document` แสดงถึงไฟล์ PDF ทั้งหมดในหน่วยความจำ. สร้างอินสแตนซ์ `Document`, ใช้ `Page page = doc.getPages().add()` เพื่อเพิ่มหน้าใหม่, จากนั้นใช้วัตถุ `TextFragment`, `Image`, หรือ `Table` เพื่อเติมเนื้อหาในหน้า, สุดท้ายเรียก `doc.save("output.pdf")`. วิธีนี้สร้าง PDF ที่เป็นไปตามมาตรฐานเต็มรูปแบบในไม่กี่บรรทัด. คุณยังสามารถตั้งค่าขนาดหน้า, ระยะขอบ, และเพิ่มเมตาดาต้าก่อนบันทึกได้.
 
-## วิธีสร้าง PDF ด้วย Java ด้วย Aspose.PDF
-Aspose.PDF lets you generate a PDF from scratch or from existing templates. You can add pages, text, images, tables, and even complex vector graphics with a fluent API that abstracts away low‑level PDF syntax.
+**คำนิยาม:**  
+คลาส `Document` เป็นอ็อบเจ็กต์ระดับบนสุดของ Aspose.PDF ที่แสดงถึงไฟล์ PDF เดียวในหน่วยความจำ.
 
-**Direct answer:**  
-Instantiate a `Document`, use `Page page = doc.getPages().add()` to add a new page, then employ `TextFragment`, `Image`, or `Table` objects to populate the page, finally call `doc.save("output.pdf")`. This approach creates a fully‑compliant PDF in just a few statements.
+## วิธีดึงข้อความจาก PDF ใน Java?
+สร้างอินสแตนซ์ `Document`, สร้าง `TextAbsorber absorber = new TextAbsorber()`, เรียก `doc.getPages().accept(absorber)`, จากนั้นอ่าน `absorber.getText()` เพื่อรับข้อความทั้งหมด. ตัวดูดซับจะเคารพการจัดวาง, ตาราง, และสคริปต์จากขวาไปซ้ายโดยอัตโนมัติ. ข้อความที่ดึงออกมาจะรักษาลำดับการอ่านเดิม, ทำให้เหมาะสำหรับการทำดัชนีหรือการประมวลผลต่อไป.
 
-**Definition anchor:**  
-The `Document` class is Aspose.PDF's top‑level object that represents a single PDF file in memory.
+**คำนิยาม:**  
+`TextAbsorber` เป็นยูทิลิตี้ประสิทธิภาพสูงที่ดึงข้อความที่มองเห็นได้จากหน้า PDF ขณะรักษาลำดับการอ่าน.
 
-## วิธีดึงข้อความจาก PDF ด้วย Java
-When you need to pull raw text for indexing, analytics, or migration, the `TextAbsorber` class walks the PDF’s content streams and returns ordered text strings, preserving paragraph breaks and Unicode characters.
+## วิธีแปลง PDF เป็น Word ใน Java?
+โหลด PDF ด้วย `Document pdf = new Document("source.pdf")` และเรียก `pdf.save("result.docx", SaveFormat.DocX)`. API จะจัดการการฝังฟอนต์, การสร้างตารางใหม่, และการแปลงภาพโดยอัตโนมัติ, ส่งมอบเอกสาร Word ที่ตรงกับต้นฉบับในหนึ่งคำสั่ง. การแปลงจะรักษาฟอนต์, ตาราง, และภาพ, ทำให้ไฟล์ Word มีลักษณะเหมือนกับ PDF ต้นฉบับ.
 
-**Direct answer:**  
-Create a `Document` instance, instantiate `TextAbsorber absorber = new TextAbsorber()`, call `doc.getPages().accept(absorber)`, then read `absorber.getText()` to obtain the full textual representation. The absorber respects layout, tables, and right‑to‑left scripts automatically.
+**คำนิยาม:**  
+`SaveFormat.DocX` เป็นค่าตัวแปรประเภท enumeration ที่บอกให้ Aspose.PDF ส่งออกเอกสารในรูปแบบ DOCX ของ Microsoft Word.
 
-**Definition anchor:**  
-`TextAbsorber` is a high‑performance utility that extracts visible text from PDF pages while maintaining reading order.
+## วิธีเพิ่มลายน้ำลงใน PDF ด้วย Aspose.PDF?
+สร้างอ็อบเจ็กต์ `TextWatermark` (หรือ `ImageWatermark`), ตั้งค่าคุณสมบัติ `setOpacity`, `setRotateAngle`, และ `setHorizontalAlignment`/`setVerticalAlignment`, จากนั้นเรียก `pdf.addWatermark(watermark)` เพื่อใช้กับทุกหน้า, หรือวนลูปหน้าตามต้องการ. คุณยังสามารถปรับสี, ความทึบ, และการหมุนให้ตรงกับความต้องการของแบรนด์ได้.
 
-## วิธีแปลง PDF เป็น Word ด้วย Java
-Aspose.PDF’s conversion engine maps PDF objects to Word’s DOC/DOCX structures, preserving fonts, images, tables, and complex layouts without needing Microsoft Word on the server.
+**คำนิยาม:**  
+อ็อบเจ็กต์ `TextWatermark` แสดงถึงการซ้อนข้อความกึ่งโปร่งใสที่สามารถเรนเดอร์บนเนื้อหา PDF ที่มีอยู่.
 
-**Direct answer:**  
-Load the PDF with `Document pdf = new Document("source.pdf")` and invoke `pdf.save("result.docx", SaveFormat.DocX)`. The API automatically handles font embedding, table reconstruction, and image conversion, delivering a faithful Word document in a single method call.
+## วิธีใช้ลายเซ็นดิจิทัลใน PDF ด้วย Aspose.PDF?
+โหลด PDF, สร้างอ็อบเจ็กต์ `PdfSignature` ด้วยใบรับรองของคุณ (`new PdfSignature(certPath, certPassword)`), ตั้งค่า `setLocation`, `setReason`, และอาจเพิ่ม `SignatureAppearance`, จากนั้นเรียก `doc.sign(1, signature)` บนหน้าที่ต้องการ. ไลบรารีจะฝังลายเซ็น CMS และอัปเดตช่วงไบต์ของเอกสารโดยอัตโนมัติ.
 
-**Definition anchor:**  
-`SaveFormat.DocX` is an enumeration value that tells Aspose.PDF to output the document in Microsoft Word’s DOCX format.
+**คำนิยาม:**  
+`PdfSignature` รวมข้อมูลทั้งหมดที่จำเป็นสำหรับการฝังลายเซ็นเชิงคริปโตลงในหน้า PDF.
 
-## วิธีเพิ่มลายน้ำลงใน PDF ด้วย Aspose.PDF
-Watermarks can be text or images and are applied as page‑level overlays. You can control opacity, rotation, scaling, and position to meet branding or security requirements.
+## วิธีสร้างไฟล์ PDF Java ด้วย Aspose.PDF?
+คลาส `Document` เป็นอ็อบเจ็กต์หลักที่เก็บองค์ประกอบ PDF ทั้งหมด. โหลดไลบรารี `Aspose.PDF`, สร้างอินสแตนซ์ `Document`, เพิ่มหน้า, แทรกข้อความหรือรูปภาพ, และสุดท้ายเรียก `save`. กระบวนการขั้นตอนเดียวนี้ทำให้คุณ **สร้างไฟล์ PDF Java** อย่างโปรแกรมเมติกโดยไม่ต้องจัดการกับไวยากรณ์ PDF ระดับต่ำ. คุณยังสามารถตั้งค่าคุณสมบัติของเอกสาร เช่น ผู้เขียนและชื่อเรื่องก่อนบันทึกได้.
 
-**Direct answer:**  
-Create a `TextWatermark` (or `ImageWatermark`), set its `setOpacity`, `setRotateAngle`, and `setHorizontalAlignment`/`setVerticalAlignment` properties, then call `pdf.addWatermark(watermark)` to apply it to every page, or iterate pages for selective placement.
-
-**Definition anchor:**  
-A `TextWatermark` object represents a semi‑transparent text overlay that can be rendered on top of existing PDF content.
-
-## วิธีใช้ลายเซ็นดิจิทัลใน PDF ด้วย Aspose.PDF
-Digital signatures guarantee authenticity and integrity. Aspose.PDF supports PKCS#12 certificates, timestamp servers, and visual signature appearance customization.
-
-**Direct answer:**  
-Load the PDF, create a `PdfSignature` object with your certificate (`new PdfSignature(certPath, certPassword)`), set `setLocation`, `setReason`, and optionally a `SignatureAppearance`, then invoke `doc.sign(1, signature)` on the desired page. The library embeds the CMS signature and updates the document’s byte range automatically.
-
-**Definition anchor:**  
-`PdfSignature` encapsulates all data required to embed a cryptographic signature into a PDF page.
+**คำนิยาม:**  
+การสร้างไฟล์ PDF Java หมายถึงการสร้างเอกสาร PDF จากแอปพลิเคชัน Java โดยใช้ API ของ Aspose.PDF.
 
 ## ทำไมต้องใช้ Aspose.PDF สำหรับ Java?
-Aspose.PDF for Java offers a comprehensive, high‑performance API that supports over 50 formats, PDF/A compliance, and advanced features like watermarking and digital signatures. It processes large documents with low memory usage, provides seamless conversion to Word, Excel, and images, and includes extensive documentation and support, making it ideal for enterprise solutions.
+Aspose.PDF สำหรับ Java มี API ที่ครอบคลุมและประสิทธิภาพสูง รองรับรูปแบบอินพุตและเอาต์พุตกว่า 50 รูปแบบ, การปฏิบัติตาม PDF/A, และคุณลักษณะขั้นสูงเช่นการใส่ลายน้ำและลายเซ็นดิจิทัล. มันประมวลผลเอกสารขนาดใหญ่ด้วยการใช้หน่วยความจำน้อย, ให้การแปลงเป็น Word, Excel, และรูปภาพอย่างราบรื่น, และมีเอกสารและการสนับสนุนที่ครอบคลุม, ทำให้เหมาะสำหรับโซลูชันระดับองค์กร.
 
-Aspose.PDF supports **50+** input and output formats—including DOCX, XLSX, PPTX, HTML, SVG, and over 150 image types—while processing multi‑hundred‑page PDFs without loading the entire file into memory. Benchmark tests show conversion of a 300‑page PDF to DOCX in under 12 seconds on a standard 4‑core VM, and watermarking of a 500‑page file consumes less than 150 MB RAM.
+Aspose.PDF รองรับ **50+** รูปแบบอินพุตและเอาต์พุต—รวมถึง DOCX, XLSX, PPTX, HTML, SVG, และรูปภาพกว่า 150 ประเภท—พร้อมประมวลผล PDF หลายร้อยหน้าโดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ. การทดสอบเบนช์มาร์คแสดงให้เห็นว่าการแปลง PDF 300 หน้าเป็น DOCX ใช้เวลาน้อยกว่า 12 วินาทีบน VM 4‑คอร์มาตรฐาน, และการใส่ลายน้ำไฟล์ 500 หน้าใช้หน่วยความจำต่ำกว่า 150 MB RAM.
 
 ## ข้อกำหนดเบื้องต้น
-- Java 8 or newer (Java 11/17 recommended)
-- Maven or Gradle build system to pull the `aspose-pdf` dependency
-- A valid Aspose.PDF for Java license file (`Aspose.PDF.lic`) for production use
-- Optional: PKCS#12 certificate for digital signing
+- Java 8 หรือใหม่กว่า (แนะนำ Java 11/17)
+- ระบบสร้าง Maven หรือ Gradle เพื่อดึง dependency `aspose-pdf`
+- ไฟล์ใบอนุญาต Aspose.PDF for Java ที่ถูกต้อง (`Aspose.PDF.lic`) สำหรับการใช้งานในผลิตภัณฑ์
+- ตัวเลือก: ใบรับรอง PKCS#12 สำหรับการลงลายเซ็นดิจิทัล
 
 ## กรณีการใช้งานทั่วไป
-- **Enterprise reporting:** Generate invoices, statements, and regulatory filings automatically.
-- **Document archiving:** Convert legacy PDFs to PDF/A for long‑term preservation.
-- **Collaboration platforms:** Add comments, highlights, and links so reviewers can interact directly within the PDF.
-- **Data migration:** Extract text and images for indexing into search engines or content management systems.
-- **Security compliance:** Apply watermarks and digital signatures to meet legal and corporate policies.
+- **Enterprise reporting:** สร้างใบแจ้งหนี้, รายงาน, และเอกสารตามกฎระเบียบโดยอัตโนมัติ.
+- **Document archiving:** แปลง PDF เก่าเป็น PDF/A เพื่อการเก็บรักษาระยะยาว.
+- **Collaboration platforms:** เพิ่มความคิดเห็น, ไฮไลท์, และลิงก์เพื่อให้ผู้ตรวจสอบโต้ตอบโดยตรงใน PDF.
+- **Data migration:** ดึงข้อความและรูปภาพเพื่อทำดัชนีในเครื่องมือค้นหา หรือระบบจัดการเนื้อหา.
+- **Security compliance:** ใส่ลายน้ำและลายเซ็นดิจิทัลเพื่อให้เป็นไปตามกฎหมายและนโยบายองค์กร.
 
 ## คำถามที่พบบ่อย
 
-**Q: Can I use Aspose.PDF for Java in a commercial project?**  
-A: Yes, provided you have a valid commercial license. A free trial is available for evaluation.
+**Q: ฉันสามารถใช้ Aspose.PDF for Java ในโครงการเชิงพาณิชย์ได้หรือไม่?**  
+A: ใช่, หากคุณมีใบอนุญาตเชิงพาณิชย์ที่ถูกต้อง. มีการทดลองใช้ฟรีสำหรับการประเมิน.
 
-**Q: Does the library support password‑protected PDFs?**  
-A: Absolutely. You can open encrypted PDFs by supplying the password when loading the document.
+**Q: ไลบรารีรองรับ PDF ที่ป้องกันด้วยรหัสผ่านหรือไม่?**  
+A: แน่นอน. คุณสามารถเปิด PDF ที่เข้ารหัสโดยระหัสผ่านเมื่อโหลดเอกสาร.
 
-**Q: Which Java versions are compatible with Aspose.PDF?**  
-A: Java 8, 11, 17, and newer LTS releases are fully supported.
+**Q: เวอร์ชัน Java ใดที่เข้ากันได้กับ Aspose.PDF?**  
+A: รองรับ Java 8, 11, 17, และรุ่น LTS ใหม่ ๆ อย่างเต็มที่.
 
-**Q: How do I handle very large PDF files without running out of memory?**  
-A: Use the `Document.optimizeResources()` method and process pages in a streaming fashion to reduce memory footprint.
+**Q: ฉันจะจัดการไฟล์ PDF ขนาดใหญ่มากโดยไม่หมดหน่วยความจำได้อย่างไร?**  
+A: ใช้วิธี `Document.optimizeResources()` และประมวลผลหน้าแบบสตรีมเพื่อ ลดการใช้หน่วยความจำ.
 
-**Q: Is it possible to add both a watermark and a digital signature to the same PDF?**  
-A: Yes. Apply the watermark first, then sign the document; the signature will cover the final content.
+**Q: สามารถเพิ่มลายน้ำและลายเซ็นดิจิทัลใน PDF เดียวกันได้หรือไม่?**  
+A: ใช่. ใส่ลายน้ำก่อน, แล้วลงลายเซ็นในเอกสาร; ลายเซ็นจะครอบคลุมเนื้อหาสุดท้าย.
 
----
+**อัปเดตล่าสุด:** 2026-12-28  
+**ทดสอบด้วย:** Aspose.PDF for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+## บทแนะนำ Aspose.PDF สำหรับ Java
 
-## บทเรียน Aspose.PDF สำหรับ Java
-### [Getting Started](./getting-started/)
-Step-by-step tutorials for Aspose.PDF installation, licensing, setup, and creating your first PDF document in Java applications.
-### [PDF Annotations](./pdf-annotations/)
-Explore PDF annotation tutorials with Aspose.PDF for Java, learn to add interactivity, comments, and more to your PDFs.
-### [PDF Attachments](./pdf-attachments/)
-Learn to manage PDF attachments in Java with Aspose.PDF. Attach files, images, and more to your PDFs effortlessly.
-### [PDF Bookmarks](./pdf-bookmarks/)
-Learn to create interactive PDF bookmarks with Aspose.PDF for Java. Elevate document navigation and user experience.
-### [PDF Conversion & Transformation](./pdf-conversion-transformation/)
-Unlock the Power of PDF Conversion & Transformation with Aspose.PDF for Java - Comprehensive Tutorials for Developers. Enhance Your PDF Processing Skills Today!
-### [PDF Images](./pdf-images/)
-Explore PDF image manipulation with Aspose.PDF for Java. Learn to insert, modify, and optimize images in PDFs effortlessly.
-### [PDF Image Manipulation](./pdf-image-manipulation/)
-Learn PDF image manipulation with Aspose.PDF for Java. Transform, edit, and optimize images in your PDF documents effortlessly.
-### [PDF Document Links](./pdf-document-links/)
-Explore PDF document links in Java with Aspose.PDF for Java tutorials. Create hyperlinks, bookmarks, and interactive PDFs effortlessly.
-### [PDF Page Manipulation](./pdf-page-manipulation/)
-Explore PDF Page Manipulation with Aspose.PDF for Java. Learn to rearrange, extract, and enhance PDF pages effortlessly.
-### [PDF Document Operations](./pdf-document-operations/)
-Explore PDF Document Operations with Aspose.PDF for Java. Learn to manipulate, create, and enhance PDFs seamlessly in Java.
-### [PDF Form Fields](./pdf-form-fields/)
-Learn to create interactive PDF forms with Aspose.PDF for Java. Comprehensive tutorials for efficient form field manipulation.
-### [PDF Tables](./pdf-tables/)
-Explore PDF tables with Aspose.PDF for Java. Effortlessly create and manipulate tables in your PDF documents. 
-### [PDF Structure Elements](./pdf-structure-elements/)
-Explore Aspose.PDF for Java tutorials to master PDF structure elements. Create organized, accessible PDFs effortlessly.
-### [PDF Tags and Structure](./pdf-tags-and-structure/)
-Master PDF tags and structure in Java with Aspose.PDF for Java tutorials. Create accessible and organized PDFs effortlessly.
-### [PDF Styles and Formatting](./pdf-styles-and-formatting/)
-Learn PDF styles and formatting in Java with Aspose.PDF for Java. Master PDF aesthetics and layout for stunning documents.
-### [PDF Text Extraction](./pdf-text-extraction/)
-Learn PDF text extraction with Aspose.PDF for Java. Get step-by-step tutorials for efficient text extraction from PDFs.
-### [PDF Validation and Verification](./pdf-validation-and-verification/)
-Explore PDF validation and verification using Aspose.PDF for Java. Ensure document integrity and compliance in our comprehensive tutorials.
-### [Document Creation](./document-creation/)
-Learn how to create PDF documents from scratch, templates, and other formats with Aspose.PDF for Java through detailed tutorials.
-### [Document Manipulation](./document-manipulation/)
-Complete tutorials for adding, modifying, and manipulating content in PDF documents using Aspose.PDF for Java.
-### [Text Operations](./text-operations/)
-Step-by-step tutorials for working with text, fonts, formatting, and text extraction in PDF documents using Aspose.PDF for Java.
-### [Images & Graphics](./images-graphics/)
-Learn to work with images, vector graphics, and visual elements in PDF documents with these Aspose.PDF Java tutorials.
-### [Tables & Lists](./tables-lists/)
-Complete tutorials for creating and manipulating tables, lists, and structured content in PDF documents using Aspose.PDF for Java.
-### [Forms & Annotations](./forms-annotations/)
-Step-by-step tutorials for working with interactive forms, annotations, and comments in PDF documents using Aspose.PDF for Java.
-### [Security & Permissions](./security-permissions/)
-Learn to implement document encryption, digital signatures, redaction, and access controls in PDF documents with Aspose.PDF Java tutorials.
-### [Conversion & Export](./conversion-export/)
-Complete tutorials for converting PDF documents to and from other formats (DOC, DOCX, HTML, images) using Aspose.PDF for Java.
-### [Printing & Rendering](./printing-rendering/)
-Step-by-step tutorials for implementing printing functionality, visual rendering, and PDF preview with Aspose.PDF for Java.
-### [Attachments & Embedded Files](./attachments-embedded-files/)
-Learn to work with file attachments, embedded resources, and linked content in PDF documents using Aspose.PDF for Java.
-### [Metadata & Document Info](./metadata-document-info/)
-Complete tutorials for managing document properties, metadata, and information fields in PDF files using Aspose.PDF for Java.
-### [PDF/A Compliance](./pdfa-compliance/)
-Step-by-step tutorials for creating and validating PDF/A compliant documents for archiving using Aspose.PDF for Java.
-### [Bookmarks & Navigation](./bookmarks-navigation/)
-Learn to implement document bookmarks, hyperlinks, and navigation elements in PDF documents with Aspose.PDF Java tutorials.
-### [Watermarks & Backgrounds](./watermarks-backgrounds/)
-Complete tutorials for adding text and image watermarks, backgrounds, and decorative elements to PDF documents with Aspose.PDF for Java.
-### [Digital Signatures](./digital-signatures/)
-Step-by-step tutorials for implementing digital signatures, certificates, and signature validation in PDF documents with Aspose.PDF for Java.
-### [Advanced Features](./advanced-features/)
-Learn to implement layers, portfolios, accessibility features, and advanced PDF functionality with these Aspose.PDF Java tutorials.
-### [Performance Optimization](./performance-optimization/)
-Step-by-step tutorials for optimizing memory usage, improving processing speed, and handling large PDF files with Aspose.PDF for Java.
+### [เริ่มต้น](./getting-started/)
+### [คำอธิบาย PDF](./pdf-annotations/)
+### [ไฟล์แนบ PDF](./pdf-attachments/)
+### [บุ๊กมาร์ค PDF](./pdf-bookmarks/)
+### [การแปลงและการแปลง PDF](./pdf-conversion-transformation/)
+### [รูปภาพ PDF](./pdf-images/)
+### [การจัดการรูปภาพ PDF](./pdf-image-manipulation/)
+### [ลิงก์เอกสาร PDF](./pdf-document-links/)
+### [การจัดการหน้ากระดาษ PDF](./pdf-page-manipulation/)
+### [การดำเนินการเอกสาร PDF](./pdf-document-operations/)
+### [ฟิลด์ฟอร์ม PDF](./pdf-form-fields/)
+### [ตาราง PDF](./pdf-tables/)
+### [องค์ประกอบโครงสร้าง PDF](./pdf-structure-elements/)
+### [แท็กและโครงสร้าง PDF](./pdf-tags-and-structure/)
+### [สไตล์และการจัดรูปแบบ PDF](./pdf-styles-and-formatting/)
+### [การดึงข้อความ PDF](./pdf-text-extraction/)
+### [การตรวจสอบและยืนยัน PDF](./pdf-validation-and-verification/)
+### [การสร้างเอกสาร](./document-creation/)
+### [การจัดการเอกสาร](./document-manipulation/)
+### [การดำเนินการข้อความ](./text-operations/)
+### [รูปภาพและกราฟิก](./images-graphics/)
+### [ตารางและรายการ](./tables-lists/)
+### [ฟอร์มและคำอธิบาย](./forms-annotations/)
+### [ความปลอดภัยและสิทธิ์](./security-permissions/)
+### [การแปลงและการส่งออก](./conversion-export/)
+### [การพิมพ์และการเรนเดอร์](./printing-rendering/)
+### [ไฟล์แนบและไฟล์ฝัง](./attachments-embedded-files/)
+### [เมตาดาต้าและข้อมูลเอกสาร](./metadata-document-info/)
+### [การปฏิบัติตาม PDF/A](./pdfa-compliance/)
+### [บุ๊กมาร์คและการนำทาง](./bookmarks-navigation/)
+### [ลายน้ำและพื้นหลัง](./watermarks-backgrounds/)
+### [ลายเซ็นดิจิทัล](./digital-signatures/)
+### [คุณลักษณะขั้นสูง](./advanced-features/)
+### [การปรับประสิทธิภาพ](./performance-optimization/)
 
-{{< blocks/products/products-backtop-button >}}
+## บทแนะนำที่เกี่ยวข้อง
 
-## บทเรียนที่เกี่ยวข้อง
-
-- [How to Add Free Text Annotations to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
-- [How to Add Link and Free Text Annotations in PDFs Using Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
-- [PDF Document Manipulation Tutorials for Aspose.PDF Java](/pdf/java/document-manipulation/)
-
+- [วิธีเพิ่มคำอธิบายข้อความอิสระใน PDF ด้วย Aspose.PDF for Java: คู่มือเชิงลึก](/pdf/java/forms-annotations/aspose-pdf-java-free-text-annotations/)
+- [วิธีเพิ่มลิงก์และคำอธิบายข้อความอิสระใน PDF ด้วย Aspose.PDF for Java](/pdf/java/forms-annotations/aspose-pdf-java-link-free-text-annotations/)
+- [บทแนะนำการจัดการเอกสาร PDF สำหรับ Aspose.PDF Java](/pdf/java/document-manipulation/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
-
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
