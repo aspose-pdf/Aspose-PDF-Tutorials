@@ -135,20 +135,20 @@ C#を使ってAspose.PDF for .NETでPDFのパスワードを検証する方法�
 
 ## FAQセクション
 
-1. **Aspose.PDF for .NET をインストールするにはどうすればよいですか?**
-   - NuGet経由でインストールするには `dotnet add package Aspose.PDF` またはパッケージマネージャーから `Install-Package Aspose。PDF`.
+**Aspose.PDF for .NET をインストールするにはどうすればよいですか?**  
+NuGet経由でインストールするには `dotnet add package Aspose.PDF` またはパッケージマネージャーから `Install-Package Aspose。PDF`.
 
-2. **PDF がパスワードで保護されていない場合はどうなりますか?**
-   - コードは単にパスワード保護が存在しないことを示すだけなので、パスワードを確認することなく続行できます。
+**PDF がパスワードで保護されていない場合はどうなりますか?**  
+コードは単にパスワード保護が存在しないことを示すだけなので、パスワードを確認することなく続行できます。
 
-3. **これを複数のファイルのバッチ処理に使用できますか?**
-   - はい、スクリプトを変更して、ファイルのディレクトリを反復処理し、同じ検証ロジックを適用します。
+**これを複数のファイルのバッチ処理に使用できますか?**  
+はい、スクリプトを変更して、ファイルのディレクトリを反復処理し、同じ検証ロジックを適用します。
 
-4. **間違ったパスワードを入力するとどうなりますか?**
-   - アン `InvalidPasswordException` キャッチされ、アプリケーション内で適切に処理できるようになります。
+**間違ったパスワードを入力するとどうなりますか?**  
+アン `InvalidPasswordException` キャッチされ、アプリケーション内で適切に処理できるようになります。
 
-5. **Aspose.PDF for .NET に関するその他のリソースはどこで入手できますか?**
-   - 訪問 [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) 追加機能について調べてみましょう。
+**Aspose.PDF for .NET に関するその他のリソースはどこで入手できますか?**  
+訪問 [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/) 追加機能について調べてみましょう。
 
 ## リソース
 - **ドキュメント**： [Aspose.PDF ドキュメント](https://reference.aspose.com/pdf/net/)

@@ -175,20 +175,20 @@ exportDoc.Save("YOUR_OUTPUT_DIRECTORY/ConvertedWithBorders_out.html", htmlOption
 
 ## FAQセクション
 
-1. **Aspose.PDF for .NET とは何ですか?**
-   - Aspose.PDF for .NET は、開発者が .NET アプリケーションで PDF ファイルを作成、変更、変換できるようにするライブラリです。
-   
-2. **PDF を HTML に変換するときにページ境界線のスタイルをカスタマイズできますか?**
-   - はい、異なる境界線スタイルを設定できます。 `HtmlSaveOptions`。
+**Aspose.PDF for .NET とは何ですか?**  
+Aspose.PDF for .NET は、開発者が .NET アプリケーションで PDF ファイルを作成、変更、変換できるようにするライブラリです。
 
-3. **変換中に大きな PDF ドキュメントを処理するにはどうすればよいですか?**
-   - 次のようなメモリ効率の高いテクニックを使用する `MemoryStream` バッチ処理も行えます。
+**PDF を HTML に変換するときにページ境界線のスタイルをカスタマイズできますか?**  
+はい、異なる境界線スタイルを設定できます。 `HtmlSaveOptions`。
 
-4. **Aspose.PDF for .NET はすべての .NET バージョンと互換性がありますか?**
-   - .NET Framework と .NET Core の両方をサポートしていますが、常にドキュメント サイトで最新の互換性の詳細を確認してください。
+**変換中に大きな PDF ドキュメントを処理するにはどうすればよいですか?**  
+次のようなメモリ効率の高いテクニックを使用する `MemoryStream` バッチ処理も行えます。
 
-5. **問題が発生した場合、どこでサポートを受けることができますか?**
-   - 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10) コミュニティの専門家と Aspose スタッフからのサポートを受けられます。
+**Aspose.PDF for .NET はすべての .NET バージョンと互換性がありますか?**  
+.NET Framework と .NET Core の両方をサポートしていますが、常にドキュメント サイトで最新の互換性の詳細を確認してください。
+
+**問題が発生した場合、どこでサポートを受けることができますか?**  
+訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/pdf/10) コミュニティの専門家と Aspose スタッフからのサポートを受けられます。
 
 ## リソース
 

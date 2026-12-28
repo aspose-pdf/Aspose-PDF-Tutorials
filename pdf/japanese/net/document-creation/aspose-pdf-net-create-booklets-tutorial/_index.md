@@ -128,16 +128,21 @@ public class Feature2_MakeBookletFromPDF
 **次のステップ**PDF の結合やテキストの抽出など、ドキュメント処理機能を強化するその他の Aspose.PDF 機能について説明します。
 
 ## FAQセクション
-1. **Aspose.PDF とは何ですか?**
-   - .NET アプリケーションで PDF ファイルを作成および操作するための強力なライブラリ。
-2. **Aspose.PDF で大きな PDF ファイルを処理するにはどうすればよいでしょうか?**
-   - チャンク処理と非同期メソッドを使用して、メモリ使用量を効率的に管理します。
-3. **Aspose.PDF は .NET のすべてのバージョンと互換性がありますか?**
-   - はい、.NET Framework や .NET Core を含むさまざまなバージョンをサポートしています。
-4. **Aspose.PDF を商用プロジェクトに使用できますか?**
-   - もちろんです。ただし、商用利用の場合は適切なライセンスがあることを確認してください。
-5. **Aspose.PDF の使用に関する詳細なリソースはどこで入手できますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/pdf/net/) そして、彼らの [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
+
+**Aspose.PDF とは何ですか?**  
+.NET アプリケーションで PDF ファイルを作成および操作するための強力なライブラリ。
+
+**Aspose.PDF で大きな PDF ファイルを処理するにはどうすればよいでしょうか?**  
+チャンク処理と非同期メソッドを使用して、メモリ使用量を効率的に管理します。
+
+**Aspose.PDF は .NET のすべてのバージョンと互換性がありますか?**  
+はい、.NET Framework や .NET Core を含むさまざまなバージョンをサポートしています。
+
+**Aspose.PDF を商用プロジェクトに使用できますか?**  
+もちろんです。ただし、商用利用の場合は適切なライセンスがあることを確認してください。
+
+**Aspose.PDF の使用に関する詳細なリソースはどこで入手できますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/pdf/net/) そして、彼らの [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
 
 ## リソース
 - **ドキュメント**： [Aspose PDF .NET リファレンス](https://reference.aspose.com/pdf/net/)

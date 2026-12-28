@@ -122,16 +122,21 @@ Console.WriteLine("\nBookmarks updated successfully.\nFile saved at " + dataDir)
 - Aspose.PDF ライブラリで利用可能なその他のカスタマイズ オプションを調べてください。
 
 ## FAQセクション
-1. **Aspose.PDF for .NET を使い始めるにはどうすればよいですか?**
-   - NuGet 経由でインストールし、プロジェクトに必要な名前空間をインポートします。
-2. **複数のブックマークに異なるズーム レベルを設定できますか?**
-   - はい、別途作成します `OutlineItemCollection` 明確な `XYZExplicitDestination` 設定。
-3. **XYZExplicitDestination の '0' パラメータは何を意味しますか?**
-   - 全ページ表示（ズームレベル 0）を表します。
-4. **この機能を新しく作成された PDF に適用することは可能ですか?**
-   - もちろんです！作成プロセス中にブックマークを追加したり、ズームレベルを設定したりできます。
-5. **Aspose.PDF のより高度な機能はどこで見つかりますか?**
-   - 訪問 [Aspose ドキュメント](https://reference.aspose.com/pdf/net/) 包括的なガイドについては。
+
+**Aspose.PDF for .NET を使い始めるにはどうすればよいですか?**  
+NuGet 経由でインストールし、プロジェクトに必要な名前空間をインポートします。
+
+**複数のブックマークに異なるズーム レベルを設定できますか?**  
+はい、別途作成します `OutlineItemCollection` 明確な `XYZExplicitDestination` 設定。
+
+**XYZExplicitDestination の '0' パラメータは何を意味しますか?**  
+全ページ表示（ズームレベル 0）を表します。
+
+**この機能を新しく作成された PDF に適用することは可能ですか?**  
+もちろんです！作成プロセス中にブックマークを追加したり、ズームレベルを設定したりできます。
+
+**Aspose.PDF のより高度な機能はどこで見つかりますか?**  
+訪問 [Aspose ドキュメント](https://reference.aspose.com/pdf/net/) 包括的なガイドについては。
 
 ## リソース
 - **ドキュメント**： [Aspose PDF .NET ドキュメント](https://reference.aspose.com/pdf/net/)

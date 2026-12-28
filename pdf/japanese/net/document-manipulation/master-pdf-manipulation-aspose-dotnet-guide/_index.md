@@ -183,20 +183,20 @@ Aspose.PDF を使用する際のパフォーマンスを最適化するには:
 
 ## FAQセクション
 
-1. **Aspose.PDF for .NET とは何ですか?**
-   - C# を使用してプログラム的に PDF ファイルを作成、編集、操作するために設計されたライブラリ。
-   
-2. **Aspose.PDF は無料で使用できますか?**
-   - はい、購入前に機能をテストできる試用版をご利用いただけます。
+**Aspose.PDF for .NET とは何ですか?**  
+C# を使用してプログラム的に PDF ファイルを作成、編集、操作するために設計されたライブラリ。
 
-3. **Aspose.PDF を使用して大きな PDF を効率的に処理するにはどうすればよいですか?**
-   - 非同期メソッドを使用し、使用後にオブジェクトを破棄することでメモリを管理します。
+**Aspose.PDF は無料で使用できますか?**  
+はい、購入前に機能をテストできる試用版をご利用いただけます。
 
-4. **Aspose.PDF .NET は、.NET Framework のすべてのバージョンと互換性がありますか?**
-   - はい、幅広い .NET Framework および .NET Core バージョンをサポートしています。
+**Aspose.PDF を使用して大きな PDF を効率的に処理するにはどうすればよいですか?**  
+非同期メソッドを使用し、使用後にオブジェクトを破棄することでメモリを管理します。
 
-5. **Aspose.PDF for .NET の使用に関する詳細なリソースはどこで入手できますか?**
-   - チェックしてください [公式文書](https://reference.aspose.com/pdf/net/) そして [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
+**Aspose.PDF .NET は、.NET Framework のすべてのバージョンと互換性がありますか?**  
+はい、幅広い .NET Framework および .NET Core バージョンをサポートしています。
+
+**Aspose.PDF for .NET の使用に関する詳細なリソースはどこで入手できますか?**  
+チェックしてください [公式文書](https://reference.aspose.com/pdf/net/) そして [サポートフォーラム](https://forum。aspose.com/c/pdf/10).
 
 ## リソース
 - **ドキュメント:** [Aspose.PDF .NET ドキュメント](https://reference.aspose.com/pdf/net/)

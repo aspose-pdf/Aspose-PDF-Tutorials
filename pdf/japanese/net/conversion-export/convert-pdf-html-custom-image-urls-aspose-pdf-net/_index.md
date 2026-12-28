@@ -179,9 +179,12 @@ document.Save("output.html", options);
 ぜひこのソリューションをプロジェクトに実装し、Aspose.PDF for .NET の幅広い機能をお試しください。
 
 ## FAQセクション
-1. **Aspose.PDF for .NET とは何ですか?**
-   - Aspose.PDF for .NET は、開発者が Adobe Acrobat を必要とせずに、プログラムによって PDF ドキュメントを作成、操作、変換、レンダリング、保護、印刷、分析できるようにするライブラリです。
-2. **PDF から HTML への変換中に画像を保存する方法をカスタマイズできますか?**
-   - はい、 `CustomResourceSavingStrategy`、変換された HTML ファイル内の画像を保存および参照するためのカスタム ロジックを定義できます。
-3. **Aspose.PDF for .NET を他の言語またはプラットフォームで使用することは可能ですか?**
-   - このチュートリアルでは C# と .NET に焦点を当てていますが、Aspose.PDF は Java、Python、PHP などの複数のプログラミング言語とプラットフォームで使用でき、同様の機能を提供します。
+
+**Aspose.PDF for .NET とは何ですか?**  
+Aspose.PDF for .NET は、開発者が Adobe Acrobat を必要とせずに、プログラムによって PDF ドキュメントを作成、操作、変換、レンダリング、保護、印刷、分析できるようにするライブラリです。
+
+**PDF から HTML への変換中に画像を保存する方法をカスタマイズできますか?**  
+はい、 `CustomResourceSavingStrategy`、変換された HTML ファイル内の画像を保存および参照するためのカスタム ロジックを定義できます。
+
+**Aspose.PDF for .NET を他の言語またはプラットフォームで使用することは可能ですか?**  
+このチュートリアルでは C# と .NET に焦点を当てていますが、Aspose.PDF は Java、Python、PHP などの複数のプログラミング言語とプラットフォームで使用でき、同様の機能を提供します。
