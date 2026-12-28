@@ -179,5 +179,3 @@ We hebben zojuist laten zien hoe je **PDF-document maken C#** en naadloos **Bate
 Klaar voor de volgende stap? Probeer dit te combineren met Aspose’s **watermark**‑functie, of genereer een samenvattende index die elk Bates‑nummer vermeldt naast een korte beschrijving van de paginainhoud. De mogelijkheden zijn eindeloos, en de code die je nu hebt is een solide basis voor elke document‑automatiseringsworkflow.
 
 Veel plezier met coderen, en moge je PDF’s altijd perfect genummerd zijn!
-
-![Schermafbeelding van een PDF-viewer die PDF-document maken C# met Bates-nummers toont](image-placeholder.png "PDF-document maken C# met Bates-nummers")

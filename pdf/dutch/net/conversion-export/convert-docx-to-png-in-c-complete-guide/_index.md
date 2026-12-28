@@ -177,8 +177,6 @@ Loaded document with 3 page(s).
 Successfully converted first page png: C:\Samples\page1.png
 ```
 
-![Convert docx to png example](https://example.com/images/convert-docx-to-png.png "Screenshot showing the PNG output after converting docx to png")
-
 *Alt text: “convert docx to png voorbeeld – eerste pagina van een Word‑document gerenderd als een PNG‑afbeelding.”*
 
 ## Meerdere pagina's verwerken – De oplossing uitbreiden

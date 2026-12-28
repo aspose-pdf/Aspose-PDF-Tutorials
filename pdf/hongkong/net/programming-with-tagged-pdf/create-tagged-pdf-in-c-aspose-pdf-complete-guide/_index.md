@@ -57,8 +57,6 @@ class Program
 
 *為何重要：* `Document` 類別不僅保存頁面，還包含 Aspose 用於儲存語意資訊的 **TaggedContent** 階層。如果跳過此步，之後就無法附加 **span** 或 **paragraph** 等標記。
 
-![顯示建立標記 PDF 工作流程的圖示](https://example.com/images/create-tagged-pdf-workflow.png "顯示建立標記 PDF 工作流程的圖示")
-
 ---
 
 ## 新增空白頁 PDF – 插入新頁面

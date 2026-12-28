@@ -30,8 +30,6 @@ I den här handledningen går vi igenom ett kortfattat, end‑to‑end‑exempel
 
 > **Obs:** Koden fungerar med Aspose.Pdf för .NET ≥ 23.3. Om du använder en äldre version kan vissa metodsignaturer skilja sig något.
 
-![Diagram som illustrerar hur man skapar pdf steg‑för‑steg](https://example.com/diagram.png "diagram för hur man skapar pdf")
-
 ## Vad du kommer att lära dig
 
 - Initiera ett nytt PDF-dokument (grunden för **how to create pdf**)

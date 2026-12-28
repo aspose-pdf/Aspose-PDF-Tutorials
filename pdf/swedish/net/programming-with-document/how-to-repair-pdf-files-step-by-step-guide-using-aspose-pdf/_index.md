@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Kör programmet, öppna `repaired.pdf`, och du bör se ett perfekt läsbart dokument. Om den ursprungliga filen var **fix broken pdf**, har du just förvandlat den till en hälsosam tillgång.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "exempel på hur man reparerar pdf")
-
 *Bildtext: illustration som visar före/efter av en korrupt PDF.*
 
 ## Slutsats

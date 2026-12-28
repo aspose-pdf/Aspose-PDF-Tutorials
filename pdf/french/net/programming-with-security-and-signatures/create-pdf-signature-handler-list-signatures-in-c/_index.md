@@ -214,5 +214,3 @@ Ensuite, vous pourriez explorer :
 - Intégration du gestionnaire dans une API ASP.NET Core pour des audits de signatures à la demande  
 
 Essayez-les, et vous disposerez bientôt d’une boîte à outils complète de signature PDF à portée de main. Vous avez des questions ou rencontrez un cas particulier de PDF ? Laissez un commentaire ci‑dessous — bon codage !
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

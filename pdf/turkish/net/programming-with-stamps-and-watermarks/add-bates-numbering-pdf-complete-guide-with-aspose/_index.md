@@ -188,8 +188,6 @@ class Program
 
 > **Beklenen çıktı:** `output.pdf` dosyasını açtığınızda her sayfanın sol‑alt köşesinde “CASE‑01000”, “CASE‑01001”, … gibi değerler göreceksiniz.
 
-![Bir PDF sayfasının sol‑alt köşesinde Bates numaraları – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Görsel alt metni: *add bates numbering pdf example* – örnek bir PDF’e uygulanan Bates numaralarını gösterir.)*
 
 ## Bates Nasıl Eklenir – Facade’i Anlamak

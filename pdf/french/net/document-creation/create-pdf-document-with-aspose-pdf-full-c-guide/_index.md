@@ -143,8 +143,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Ouvrez *MultiWidgetField.pdf* avec Adobe Acrobat Reader. Vous verrez la même zone de texte sur les pages 1, 2 et 3. Tapez quelque chose dans le champ sur n’importe quelle page — le texte apparaît instantanément sur les autres pages car elles partagent le même champ de formulaire sous‑jacent.
 
-![Exemple de création de document PDF montrant une zone de texte sur trois pages](https://example.com/placeholder-image.png "Exemple de création de document PDF")
-
 *Texte alternatif de l’image : Exemple de création de document PDF montrant une zone de texte sur trois pages.*
 
 ## Exemple complet, prêt à être exécuté

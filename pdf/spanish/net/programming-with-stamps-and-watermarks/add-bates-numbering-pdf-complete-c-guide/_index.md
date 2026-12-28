@@ -220,5 +220,3 @@ class Program
 - **Combinar con marcas de agua:** Añade un logo semitransparente junto al número Bates para la marca.  
 
 Siéntete libre de experimentar—quizás descubras una forma más inteligente de procesar por lotes miles de archivos. Si encuentras problemas, deja un comentario o consulta la documentación oficial de Aspose (es sorprendentemente clara). ¡Feliz codificación!  
-
-![add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "Screenshot showing add bates numbering pdf in a PDF viewer")

@@ -46,8 +46,6 @@ Wyobraź sobie, że generujesz umowy prawne i musisz oznaczyć „CONFIDENTIAL�
 
 Jeśli masz to wszystko, zanurzmy się.
 
-![utwórz pełnostronicowe powiadomienie PDF](https://example.com/placeholder-image.png "utwórz pełnostronicowe powiadomienie PDF")
-
 ## Krok 1: Wczytaj dokument źródłowy
 
 Zanim będziemy mogli cokolwiek oznaczyć, potrzebujemy obiektu `Document`, który reprezentuje plik, który chcemy zmodyfikować.

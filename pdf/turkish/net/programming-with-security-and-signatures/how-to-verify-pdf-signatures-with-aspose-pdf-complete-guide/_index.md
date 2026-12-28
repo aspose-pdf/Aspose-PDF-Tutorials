@@ -225,8 +225,6 @@ Bu senaryoları anlamak, PDF temiz olmasa bile **PDF dijital imzasını doğrula
 
 ## Görsel Açıklama
 
-![pdf doğrulama örneği](https://example.com/verify-pdf-diagram.png "PDF doğrulama akışını gösteren diyagram – pdf nasıl doğrulanır")
-
 *Alt metin, SEO için ana anahtar kelimeyi içerir.*
 
 ---

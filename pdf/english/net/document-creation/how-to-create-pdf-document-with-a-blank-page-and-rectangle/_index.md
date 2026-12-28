@@ -82,8 +82,6 @@ The whole process consists of four logical steps:
 
 Each step is isolated in its own section so you can reuse or replace parts as needed.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="Screenshot showing a PDF document with a drawn rectangle on a blank page"}
-
 ## Add blank page pdf
 
 A PDF must contain at least one page before any graphics can be placed. The `Pages.Add()` method creates an empty page with default dimensions (A4). If you need a different size, pass a `PageSize` argument.

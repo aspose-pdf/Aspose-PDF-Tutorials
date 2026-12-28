@@ -46,8 +46,6 @@ Prima di immergerci, assicurati di avere:
 
 Tutto qui—nessun pacchetto NuGet aggiuntivo oltre a Aspose.Pdf.
 
-![Diagramma che illustra come modificare PDF con tag usando Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Come modificare PDF con tag – panoramica visiva")
-
 ## Passo 1 – Caricare il PDF con tag esistente
 
 La prima cosa da fare è aprire il PDF che vuoi modificare. Con **Aspose.Pdf**, è semplice come istanziare un oggetto `Document` con il percorso del file.

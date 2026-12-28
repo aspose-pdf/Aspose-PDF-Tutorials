@@ -78,8 +78,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Jeśli wyobrazisz to na standardowej stronie formatu A4, prostokąt znajdzie się wygodnie pośrodku, pozostawiając przyjemny margines ze wszystkich stron.
 
-![Diagram przedstawiający prostokąt wewnątrz strony PDF](image-placeholder.png){: .align-center alt="przykład tworzenia dokumentu pdf z prostokątem"}
-
 ## Krok 4 – Zweryfikuj, czy prostokąt mieści się na stronie
 
 Zanim narysujemy, warto potwierdzić, że kształt pozostaje w granicach strony. Zapobiega to wyjątkom w czasie wykonywania i utrzymuje układ w porządku.

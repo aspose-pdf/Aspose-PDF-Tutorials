@@ -87,8 +87,6 @@ W tym samouczku przeprowadzimy Cię przez praktyczne, kompleksowe rozwiązanie, 
 
 *Wymagania wstępne:* .NET 6+ (lub .NET Framework 4.6+), licencja lub wersja ewaluacyjna Aspose.PDF oraz podstawowe środowisko programistyczne C# (Visual Studio, Rider lub VS Code). Nie wymagana jest wcześniejsza znajomość wewnętrznych mechanizmów PDF — po prostu podążaj za instrukcjami.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Zrzut ekranu pokazujący stronę PDF z półprzezroczystymi kształtami po zastosowaniu kodu Aspose.PDF"}
-
 ## Dodawanie przezroczystości do PDF – Przegląd
 
 Zanim przejdziemy do kodu, wyjaśnijmy, co tak naprawdę oznacza „dodawanie przezroczystości” w świecie PDF. PDF‑y przechowują instrukcje rysowania w *strumieniach zawartości*. Strumienie te odwołują się do obiektów **stanu graficznego**, które kontrolują sposób renderowania kształtów. Dwa klucze są kluczowe:

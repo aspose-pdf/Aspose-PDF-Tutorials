@@ -194,8 +194,6 @@ Az Aspose.PDF számos kimeneti formátumot támogat (PDF/A, PDF/E, stream, byte 
 
 ## Vizuális összefoglaló
 
-![How to create PDF example showing two text boxes on different pages](https://example.com/images/multi-widget-screenshot.png "How to create PDF example")
-
 *Alt szöveg:* **How to create PDF** képernyőkép, amely egy szövegdoboz mezőt mutat az 1. oldalon és annak duplikált widgetjét a 2. oldalon.
 
 ---

@@ -78,8 +78,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 표준 A4 크기 페이지에 적용하면, 사각형은 페이지 중앙에 편안히 위치하고 주변에 충분한 여백을 남깁니다.
 
-![Diagram showing a rectangle inside a PDF page](image-placeholder.png){: .align-center alt="PDF 페이지 내부에 사각형이 있는 다이어그램"}
-
 ## 4단계 – 사각형이 페이지에 맞는지 확인
 
 그리기 전에 도형이 페이지 경계 안에 있는지 확인하는 것이 현명합니다. 이렇게 하면 런타임 예외를 방지하고 레이아웃을 깔끔하게 유지할 수 있습니다.

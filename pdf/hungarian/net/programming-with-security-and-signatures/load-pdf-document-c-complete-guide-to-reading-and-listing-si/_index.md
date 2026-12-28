@@ -229,6 +229,4 @@ Mindezek a műveletek ugyanazon `PdfFileSignature` példányra épülnek, így n
 
 Megmutattuk, hogyan lehet egy PDF-et **loaded pdf document c#**, és bemutattuk, hogyan **read pdf signatures**, **extract digital signatures pdf**, és **list all signatures pdf** az Aspose.PDF segítségével. A megoldás teljes, tartalmaz hibakezelést, és működik bármely .NET 6+ projektben. Próbáld ki, módosítsd a kimeneti formátumot, vagy illeszd be a kódot egy nagyobb dokumentum‑feldolgozó csővezetékbe. A lehetőségek határtalanok, ha programozottan **inspect pdf digital signatures**.
 
-![Konzol kimenet képernyőképe, amely az aláírásneveket mutatja – load pdf document c# példa](image-placeholder.png "load pdf document c# konzol kimenet")
-
 *Kép alt szöveg: load pdf document c# konzol kimenet, amely a aláírásnevek listáját jeleníti meg*

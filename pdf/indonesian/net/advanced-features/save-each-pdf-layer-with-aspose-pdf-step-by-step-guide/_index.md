@@ -264,8 +264,6 @@ Memahami **how to extract PDF layers** memungkinkan Anda membangun pipeline yang
 
 ## Gambaran Visual
 
-![Diagram yang menggambarkan cara menyimpan setiap lapisan pdf menggunakan Aspose.Pdf – proses dimulai dari memuat dokumen, mengiterasi lapisan, dan menulis setiap lapisan ke file terpisah.](https://example.com/images/save-each-pdf-layer-diagram.png "Ilustrasi cara menyimpan setiap lapisan pdf menggunakan Aspose.Pdf")
-
 *Teks alt gambar:* **Ilustrasi cara menyimpan setiap lapisan pdf menggunakan Aspose.Pdf** (membantu SEO dan aksesibilitas).
 
 ---

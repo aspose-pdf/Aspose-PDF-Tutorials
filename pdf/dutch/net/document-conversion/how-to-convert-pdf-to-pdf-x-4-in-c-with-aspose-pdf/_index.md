@@ -182,6 +182,4 @@ Klaar voor de volgende uitdaging? Probeer deze conversie te combineren met ander
 
 Veel plezier met coderen, en moge je PDF's altijd conform zijn! 
 
-![Diagram dat de workflow voor het converteren van pdf illustreert met Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "workflow diagram voor het converteren van pdf")
-
 *Afbeeldings‑alt‑tekst: “workflow‑diagram voor het converteren van pdf, toont laad‑, converteer‑ en opslaan‑stappen”*

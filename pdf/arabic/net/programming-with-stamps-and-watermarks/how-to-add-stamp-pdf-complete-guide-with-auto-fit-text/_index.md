@@ -134,7 +134,6 @@ using (var document = new Document(@"YOUR_DIRECTORY\input.pdf"))
 
 افتح `autoFontStamp.pdf` في أي عارض PDF. يجب أن ترى تسمية مستطيلة على الصفحة الأولى، **بأبعاد 300 × 100 نقطة** بالضبط، تحتوي على العبارة “Long text that must fit”. إذا كان النص الأصلي أطول من المستطيل عند حجم الخط الافتراضي، ستلاحظ أن النص قد تقلص بما يكفي للبقاء داخل المستطيل—بدون قطع، بدون تجاوز.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *نص بديل: لقطة شاشة لملف PDF مع ختم متكيف تلقائيًا يظهر حجم الخط المعدل.*
 
 ## الحالات الخاصة والاختلافات

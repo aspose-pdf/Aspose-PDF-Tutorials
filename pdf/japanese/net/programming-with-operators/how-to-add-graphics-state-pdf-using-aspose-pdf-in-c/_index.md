@@ -157,10 +157,6 @@ pdfDocument.Save(outputPath);
 
 ### 期待される結果
 
-| Before | After (with GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="元の PDF ページ"} | ![After PDF page](placeholder-after.png){.img-fluid alt="graphics state pdf を追加し不透明度設定を行った後の PDF ページ"} |
-
 ## よくある質問とエッジケース
 
 | Question | Answer |

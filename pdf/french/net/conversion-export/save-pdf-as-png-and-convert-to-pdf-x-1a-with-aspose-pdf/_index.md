@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Exemple de sauvegarde PDF en PNG](https://example.com/images/save-pdf-as-png.png "Exemple d’une page PDF enregistrée en PNG")
-
 Le drapeau `AnalyzeFonts` indique à Aspose d’incorporer les informations de police dans les métadonnées du PNG, une astuce pratique si vous devez plus tard faire le lien avec le texte original.
 
 ## Étape 5 : Ajouter un Watermark Stamp PDF

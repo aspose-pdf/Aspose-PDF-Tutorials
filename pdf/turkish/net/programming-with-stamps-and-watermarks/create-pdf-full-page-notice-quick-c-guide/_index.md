@@ -46,8 +46,6 @@ Düşünün ki yasal sözleşmeler üretiyorsunuz ve ikinci sayfaya “CONFIDENT
 
 Bu koşullara sahipseniz, başlayalım.
 
-![create pdf full-page notice](https://example.com/placeholder-image.png "create pdf full-page notice")
-
 ## Adım 1: Kaynak belgeyi yükleyin
 
 Herhangi bir damga eklemeden önce, değiştirmek istediğimiz dosyayı temsil eden bir `Document` nesnesine ihtiyacımız var.

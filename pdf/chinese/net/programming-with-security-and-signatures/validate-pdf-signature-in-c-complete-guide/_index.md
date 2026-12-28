@@ -44,8 +44,6 @@ url: /zh/net/programming-with-security-and-signatures/validate-pdf-signature-in-
 
 > **专业提示：** 如果手头没有已签名的 PDF，Aspose 也可以创建——只需搜索 “create PDF signature with Aspose” 即可找到快速代码片段。
 
-![Validate PDF signature example](https://example.com/validate-pdf-signature.png "Screenshot of a PDF with a highlighted signature – validate pdf signature")
-
 ## 步骤 1：创建项目并添加依赖
 
 首先，创建一个控制台应用（或将代码集成到现有解决方案中），然后添加 Aspose.Pdf 包。

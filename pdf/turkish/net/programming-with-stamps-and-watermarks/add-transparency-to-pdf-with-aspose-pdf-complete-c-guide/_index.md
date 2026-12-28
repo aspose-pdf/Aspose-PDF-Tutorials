@@ -88,8 +88,6 @@ Bu öğreticide, Aspose.PDF for .NET kullanarak **PDF'ye şeffaflık ekleyen** p
 
 *Önkoşullar:* .NET 6+ (veya .NET Framework 4.6+), bir lisans veya değerlendirme kopyası Aspose.PDF, ve temel bir C# geliştirme ortamı (Visual Studio, Rider veya VS Code). PDF iç yapıları hakkında önceden bilgi gerekmez—sadece adımları izleyin.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Aspose.PDF kodu uygulandıktan sonra yarı şeffaf şekiller içeren bir PDF sayfasının ekran görüntüsü"}
-
 ## PDF'ye Şeffaflık Ekleme – Genel Bakış
 
 Kodlara girmeden önce, “şeffaflık ekleme”nin PDF dünyasında aslında ne anlama geldiğini açıklığa kavuşturalım. PDF'ler çizim talimatlarını *içerik akışları* içinde depolar. Bu akışlar, şekillerin nasıl render edildiğini kontrol eden **grafik durumu** nesnelerine referans verir. İki anahtar kritiktir:

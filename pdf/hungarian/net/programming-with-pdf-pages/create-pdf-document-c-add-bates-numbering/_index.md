@@ -181,5 +181,3 @@ Most már tudod, hogyan **PDF dokumentum C#**‑t hozhatsz létre, és hogyan **
 Készen állsz a következő lépésre? Próbáld ki az Aspose **watermark** funkciójával, vagy generálj egy összefoglaló indexet, amely minden Bates számot egy rövid oldal‑leírással párosít. A lehetőségek végtelenek, és a most megszerzett kód szilárd alapot nyújt bármilyen dokumentum‑automatizálási munkafolyamathoz.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig tökéletesen számozottak! 
-
-![PDF néző képernyőképe, amely a create pdf document c# Bates számokkal ellátott példát mutatja](image-placeholder.png "create pdf document c# Bates számokkal")

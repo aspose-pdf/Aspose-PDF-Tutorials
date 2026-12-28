@@ -160,8 +160,6 @@ namespace AsposePdfConversionDemo
 
 ## ビジュアルサマリー
 
-![How to save PDF using Aspose PDF conversion example](https://example.com/images/aspose-save-pdf.png "How to save PDF using Aspose PDF conversion example")
-
 *画像代替テキスト:* how to save pdf using Aspose PDF conversion example
 
 図はフローを示しています：**PDF を開く → 変換オプションを設定 → 変換 → 保存**。

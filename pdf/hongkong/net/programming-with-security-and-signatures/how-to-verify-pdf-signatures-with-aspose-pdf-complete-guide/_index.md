@@ -203,8 +203,6 @@ Press any key to exit...
 
 ## 圖示說明
 
-![如何驗證 PDF 範例](https://example.com/verify-pdf-diagram.png "顯示 PDF 驗證流程的圖示 – 如何驗證 PDF")
-
 *Alt 文字包含主要關鍵字以符合 SEO 需求。*
 
 ## 相關主題你可能想深入了解

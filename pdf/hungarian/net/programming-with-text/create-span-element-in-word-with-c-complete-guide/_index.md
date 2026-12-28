@@ -60,8 +60,6 @@ Az Aspose.Words for .NET könyvtárat fogjuk használni, amely megkönnyíti a W
 
 Ennyi—nincs extra eszköz, nincs rejtett függőség. Kész? Merüljünk el benne.
 
-![Create span element positioned in Word document](image-placeholder.png)
-
 *Alt szöveg: span elem létrehozása és elhelyezése Word dokumentumban*
 
 ## 1. lépés: A dokumentum inicializálása és egy span elem létrehozása

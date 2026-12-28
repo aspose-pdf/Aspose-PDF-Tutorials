@@ -72,8 +72,6 @@ Se hai bisogno di **modificare l'opacità di un PDF** per elementi specifici, qu
 
 Modificare l'opacità di un PDF è utile quando vuoi filigrane, grafiche sovrapposte o effetti visivi sottili senza ricostruire l'intero documento. La guida presuppone che tu abbia un ambiente C# di base e la libreria Aspose.Pdf per .NET installata.
 
-![how to change PDF opacity using Aspose.Pdf in C#](https://example.com/og-image.png)
-
 ## Prerequisiti
 
 Prima di iniziare, assicurati di avere:

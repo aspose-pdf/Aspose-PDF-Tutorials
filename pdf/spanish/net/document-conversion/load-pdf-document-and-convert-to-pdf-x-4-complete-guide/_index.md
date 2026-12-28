@@ -72,8 +72,6 @@ Cubrirémos todo, desde leer el archivo fuente, configurar las opciones de conve
 
 Si ya los tienes, genial—¡vamos a sumergirnos!
 
-![Diagrama que ilustra cómo cargar un documento PDF, convertir a PDF/X‑4 y guardar el PDF convertido](https://example.com/convert-flow.png "Cargar documento PDF → Convertir PDF/X‑4 → Guardar PDF convertido")
-
 *Texto alternativo: Diagrama que muestra la carga de un documento PDF, la conversión a PDF/X‑4 y el guardado del PDF convertido.*
 
 ## Paso 1: Cargar documento PDF

@@ -39,8 +39,6 @@ url: /ru/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 
 И всё. Никаких дополнительных пакетов NuGet помимо Aspose.PDF, никаких obscure‑конфигураций. Приступим.
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## Шаг 1 – Загрузка PDF‑документа в C# (Основы)
 
 Прежде чем подписать что‑либо, нужен объект PDF в памяти. Класс `Document` из Aspose.PDF представляет весь файл, и его удобно обернуть в блок `using`, чтобы ресурсы освобождались автоматически.

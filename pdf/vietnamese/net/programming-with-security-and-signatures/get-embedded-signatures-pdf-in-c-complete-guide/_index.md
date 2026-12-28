@@ -289,8 +289,6 @@ class SignatureExtractor
 
 ### Kết quả Dự kiến
 
-![Ảnh chụp màn hình kết quả lấy chữ ký nhúng PDF](https://example.com/placeholder.png "Đầu ra console hiển thị tên các chữ ký")
-
 Ảnh chụp màn hình trên minh họa console sau khi thực thi thành công. Bạn sẽ thấy mỗi tên chữ ký được đặt trước bằng dấu gạch ngang, tiếp theo là tổng số.
 
 ## Kết luận  

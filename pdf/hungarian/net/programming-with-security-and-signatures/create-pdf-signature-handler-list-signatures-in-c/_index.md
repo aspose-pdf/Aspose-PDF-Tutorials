@@ -214,5 +214,3 @@ A következőket érdemes felfedezni:
 - A kezelő integrálása egy ASP.NET Core API-ba az igény szerinti aláírás-ellenőrzésekhez  
 
 Próbáld ki ezeket, és hamarosan egy teljeskörű PDF aláírási eszköztárad lesz a kezedben. Van kérdésed vagy furcsa PDF szélhelyzetbe ütközöl? Hagyj egy megjegyzést alább – jó kódolást!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

@@ -54,8 +54,6 @@ class Program
 
 *Why this matters:* The `Document` class not only holds pages but also a **TaggedContent** hierarchy that Aspose uses to store semantic information. If you skip this, you can’t later attach tags like **span** or **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Add Blank Page PDF – Insert a New Page

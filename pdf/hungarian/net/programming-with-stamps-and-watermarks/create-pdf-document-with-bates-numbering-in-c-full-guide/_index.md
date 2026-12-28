@@ -106,7 +106,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Amikor megnyitod a `BatesStamped.pdf` fájlt bármely nézőben, egy apró “Bates‑001” feliratot kell látnod a jobb alsó sarokban az üres oldalon.
 
 > **Várt kimenet:**  
-> ![PDF Bates számmal bélyegzett](image-placeholder.png "PDF Bates számmal bélyegzett")  
 > *Alt szöveg: PDF Bates számmal bélyegzett a jobb‑alsó sarokban.*
 
 Ha a szám nem jelenik meg, ellenőrizd a margóértékeket, és győződj meg róla, hogy az oldal mérete nem túl kicsi (az alapértelmezett A4 megfelelő). Továbbá ellenőrizd, hogy a `Artifact` jelzőt nem távolította-e el valamilyen utófeldolgozó eszköz.

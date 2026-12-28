@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## Podsumowanie wizualne
 
-![How to save PDF using Aspose PDF conversion example](https://example.com/images/aspose-save-pdf.png "How to save PDF using Aspose PDF conversion example")
-
 *Tekst alternatywny obrazu:* how to save pdf using Aspose PDF conversion example
 
 Diagram przedstawia przepływ: **Open PDF → Set Conversion Options → Convert → Save**.

@@ -256,5 +256,3 @@ Chúng tôi vừa trình bày mọi thứ bạn cần để **tạo trang PDF tr
 Tiếp theo, bạn có thể khám phá việc thêm chú thích văn bản, tạo bảng, hoặc hợp nhất nhiều PDF lại với nhau. Tất cả các công việc này tuân theo cùng một mẫu: bắt đầu với một **trang PDF trống**, sau đó lớp nội dung từng bước.
 
 Có ý tưởng nào bạn muốn thử không? Hãy để lại bình luận, và chúng ta sẽ tiếp tục thảo luận. Chúc lập trình vui vẻ!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

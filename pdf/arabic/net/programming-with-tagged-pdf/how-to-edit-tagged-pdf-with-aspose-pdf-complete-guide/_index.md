@@ -45,8 +45,6 @@ url: /ar/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-
 
 هذا كل ما تحتاجه—لا حزم NuGet إضافية بخلاف Aspose.Pdf.
 
-![مخطط يوضح كيفية تعديل PDF الموسوم باستخدام Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "كيفية تعديل PDF الموسوم – نظرة بصرية")
-
 ## الخطوة 1 – تحميل PDF الموسوم الموجود
 
 أول شيء تحتاج إلى القيام به هو فتح ملف PDF الذي تريد تعديله. باستخدام **Aspose.Pdf**، هذا بسيط كما هو إنشاء كائن `Document` مع مسار الملف.

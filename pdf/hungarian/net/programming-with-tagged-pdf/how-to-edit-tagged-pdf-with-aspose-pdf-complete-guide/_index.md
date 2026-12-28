@@ -48,8 +48,6 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következőkkel rendelkezel:
 
 Ennyi – nincs szükség extra NuGet csomagokra az Aspose.Pdf‑n kívül.
 
-![Diagram, amely bemutatja a címkézett PDF szerkesztését az Aspose.Pdf‑vel](https://example.com/images/edit-tagged-pdf.png "Hogyan szerkesszünk címkézett PDF-et – vizuális áttekintés")
-
 ## 1. lépés – A meglévő címkézett PDF betöltése
 
 Az első teendő a módosítani kívánt PDF megnyitása. Az **Aspose.Pdf**‑vel ez egyszerűen egy `Document` objektum példányosításával a fájl útvonalával történik.

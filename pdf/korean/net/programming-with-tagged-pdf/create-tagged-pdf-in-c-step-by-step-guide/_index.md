@@ -268,5 +268,3 @@ pdfDocument.Convert(ConvertFormat.PdfA1b);
 다음 도전에 준비되셨나요? `<Table>` 태그로 표를 추가하거나 보관용으로 PDF/A‑2b 준수 레이어를 삽입해 보세요. 로드 → 논리 구조 접근 → 태그 생성 → 시각 콘텐츠 연결 → 저장이라는 동일한 패턴이 대부분의 PDF 접근성 작업에 적용됩니다.
 
 문제가 발생하거나 여기서 다루지 않은 사용 사례가 있다면 아래에 댓글을 남겨 주세요. 즐거운 태깅 되시고, 모두가 읽을 수 있는 PDF 만들기를 즐기세요! 
-
-![Figure 태그와 이미지가 포함된 PDF를 보여주는 다이어그램 – create tagged pdf 만드는 방법을 설명](placeholder-image.png "create tagged pdf 예시")

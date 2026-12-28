@@ -179,8 +179,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 그리고 `page1.png` 파일은 `input.docx` 의 첫 페이지와 똑같이 보일 것입니다.
 
-![docx를 png로 변환 예시](https://example.com/images/convert-docx-to-png.png "docx를 png로 변환한 후 PNG 출력 결과를 보여주는 스크린샷")
-
 *Alt text: “docx를 png로 변환 예시 – Word 문서의 첫 페이지가 PNG 이미지로 렌더링된 모습.”*
 
 ## Handling Multiple Pages – 솔루션 확장

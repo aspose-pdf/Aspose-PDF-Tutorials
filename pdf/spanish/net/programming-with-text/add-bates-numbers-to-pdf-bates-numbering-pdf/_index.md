@@ -38,8 +38,6 @@ En este tutorial recorreremos todo el proceso: desde importar la biblioteca Aspo
 
 Eso es todo—sin herramientas extra, sin editores PDF pesados. Vamos a sumergirnos.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Paso 1: Agregar números Bates – Cargar el documento PDF
 
 Primero, necesitamos un objeto `Document` que represente el PDF que vamos a modificar. Piensa en esto como abrir un documento de Word antes de comenzar a escribir.

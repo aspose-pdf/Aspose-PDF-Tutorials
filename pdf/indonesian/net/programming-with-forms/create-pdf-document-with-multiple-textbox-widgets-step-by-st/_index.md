@@ -120,8 +120,6 @@ Saat Anda membuka `multiWidget.pdf` di Adobe Acrobat, Foxit, atau bahkan penampi
 - Dua widget textbox berlabel “First widget”.  
 - Kedua kotak berbagi nama bidang yang sama, sehingga mereka mencerminkan konten satu sama lain.
 
-![Buat dokumen PDF dengan beberapa widget textbox](https://example.com/images/multi-widget.png "Contoh dokumen PDF")
-
 *Teks alternatif gambar:* dokumen pdf yang menunjukkan dua widget textbox
 
 ## Pertanyaan Umum & Kasus Tepi

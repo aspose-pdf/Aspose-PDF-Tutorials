@@ -133,7 +133,6 @@ Enfin, nous écrivons les modifications sur le disque. Le nom du fichier de sort
 
 Ouvrez `autoFontStamp.pdf` dans n’importe quel lecteur PDF. Vous devriez voir une étiquette rectangulaire sur la première page, **exactement 300 × 100 points**, contenant la phrase « Long text that must fit ». Si la chaîne originale est plus longue que le rectangle ne peut contenir avec la taille de police par défaut, vous remarquerez que le texte a été réduit juste assez pour rester à l’intérieur — aucune coupe, aucun débordement.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Texte alternatif : Capture d’écran du PDF avec tampon auto‑ajusté montrant la taille de police ajustée.*
 
 ## Cas limites et variantes

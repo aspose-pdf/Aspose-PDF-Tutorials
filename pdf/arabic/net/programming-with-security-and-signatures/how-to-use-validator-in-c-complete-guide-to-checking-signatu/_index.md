@@ -60,8 +60,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **نصيحة احترافية:** إذا كان مسار الملف قد يحتوي على مسافات أو أحرف خاصة، غلفه بـ `Path.GetFullPath()` لتجنب المفاجآت المتعلقة بالمسار.
 
-![كيفية استخدام validator – تحميل مستند في C#](https://example.com/validator-screenshot.png "كيفية استخدام validator – تحميل مستند")
-
 *نص بديل: كيفية استخدام validator – تحميل مستند في C#*
 
 ## كيفية استخدام Validator – تكوين خادم CA

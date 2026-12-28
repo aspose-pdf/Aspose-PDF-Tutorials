@@ -192,8 +192,6 @@ Aspose.PDF hỗ trợ nhiều định dạng đầu ra (PDF/A, PDF/E, stream, by
 
 ## Tóm Tắt Hình Ảnh
 
-![How to create PDF example showing two text boxes on different pages](https://example.com/images/multi-widget-screenshot.png "How to create PDF example")
-
 *Alt text:* **How to create PDF** ảnh chụp màn hình hiển thị một trường textbox trên trang 1 và widget trùng lặp trên trang 2.
 
 ---

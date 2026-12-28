@@ -72,8 +72,6 @@ Om du behöver **hur man ändrar PDF-opacitet** för specifika element, visar de
 
 Att ändra PDF-opacitet är användbart när du vill ha vattenstämplar, överlagrade grafik eller subtila visuella effekter utan att bygga om hela dokumentet. Handledningen förutsätter att du har en grundläggande C#‑miljö och Aspose.Pdf för .NET‑biblioteket installerat.
 
-![hur man ändrar PDF-opacitet med Aspose.Pdf i C#](https://example.com/og-image.png)
-
 ## Förutsättningar
 
 * .NET 6.0 eller senare (koden fungerar också med .NET Framework 4.7+)

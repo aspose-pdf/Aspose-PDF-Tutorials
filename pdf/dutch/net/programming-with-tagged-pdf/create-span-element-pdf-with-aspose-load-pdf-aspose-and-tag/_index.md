@@ -232,8 +232,6 @@ Volgende stap: experimenteer met andere tag‑types zoals `DivElement` of `LinkA
 
 Heb je een eigen twist die je probeert? Deel het in de reacties, en happy coding! 
 
-![Diagram illustrating the create span element pdf workflow, showing load pdf aspose, define rectangle bounds, and append to tagged content tree](image-placeholder.png "
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.

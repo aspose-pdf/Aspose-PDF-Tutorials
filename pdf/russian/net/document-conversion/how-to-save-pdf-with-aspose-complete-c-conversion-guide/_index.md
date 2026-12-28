@@ -163,8 +163,6 @@ namespace AsposePdfConversionDemo
 
 ## Визуальное резюме
 
-![Как сохранить PDF с помощью Aspose PDF conversion example](https://example.com/images/aspose-save-pdf.png "Как сохранить PDF с помощью Aspose PDF conversion example")
-
 *Текст альтернативного изображения:* как сохранить pdf с помощью Aspose PDF conversion example
 
 Диаграмма показывает поток: **Open PDF → Set Conversion Options → Convert → Save**.

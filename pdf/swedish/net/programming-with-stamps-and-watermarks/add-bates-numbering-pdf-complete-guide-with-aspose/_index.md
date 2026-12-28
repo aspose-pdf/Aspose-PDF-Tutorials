@@ -188,8 +188,6 @@ class Program
 
 > **Förväntad output:** Öppna `output.pdf` och du kommer att se “CASE‑01000”, “CASE‑01001”, … längst ner till vänster på varje sida.
 
-![Skärmbild av en PDF‑sida med Bates‑nummer i nedre vänstra hörnet – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Bildens alt‑text: *add bates numbering pdf example* – visar Bates‑numren som tillämpats på en exempel‑PDF.)*
 
 ## Hur man lägger till Bates – Förstå facaden

@@ -60,8 +60,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **专业提示：** 如果文件路径可能包含空格或特殊字符，请使用 `Path.GetFullPath()` 包裹，以避免路径相关的意外。
 
-![how to use validator screenshot](https://example.com/validator-screenshot.png "how to use validator – loading a document")
-
 *Alt text: how to use validator – loading a document in C#*
 
 ## 如何使用 Validator – 配置 CA 服务器

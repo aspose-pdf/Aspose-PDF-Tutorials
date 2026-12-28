@@ -72,8 +72,6 @@ Kaynak dosyayı okuma, dönüşüm seçeneklerini yapılandırma, gerçek dönü
 
 Bu gereksinimlere sahipseniz, başlayalım.
 
-![PDF belgesi yükleme, PDF/X‑4’e dönüştürme ve dönüştürülmüş PDF kaydetme sürecini gösteren diyagram](https://example.com/convert-flow.png "PDF Belgesi Yükle → PDF/X‑4’e Dönüştür → Dönüştürülmüş PDF’yi Kaydet")
-
 *Alt metin: PDF belgesi yükleme, PDF/X‑4’e dönüştürme ve dönüştürülmüş PDF’yi kaydetme sürecini gösteren diyagram.*
 
 ## Adım 1: PDF Belgesi Yükleme

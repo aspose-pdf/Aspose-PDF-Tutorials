@@ -134,7 +134,6 @@ Till sist skriver vi tillbaka ändringarna till disk. Filnamnet på utdata gör 
 
 Öppna `autoFontStamp.pdf` i någon PDF‑visare. Du bör se en rektangulär etikett på den första sidan, **exakt 300 × 100 points**, som innehåller frasen “Long text that must fit”. Om den ursprungliga strängen är längre än rektangeln kan rymma med standardteckenstorlek, kommer du märka att texten har krympt precis tillräckligt för att stanna inom – ingen avklippning, ingen översvämning.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "exempel på auto‑fit text i pdf")  
 *Alt text: Skärmdump av PDF med auto‑fit stämpel som visar justerad teckenstorlek.*
 
 ## Kantfall & variationer

@@ -87,8 +87,6 @@ V tomto tutoriálu projdeme praktickým, end‑to‑end řešením, které **př
 
 *Předpoklady:* .NET 6+ (nebo .NET Framework 4.6+), licence nebo evaluační kopie Aspose.PDF a základní vývojové prostředí C# (Visual Studio, Rider nebo VS Code). Předchozí znalost vnitřní struktury PDF není vyžadována – stačí sledovat postup.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Snímek obrazovky ukazující PDF stránku s poloprůhlednými tvary po aplikaci kódu Aspose.PDF"}
-
 ## Přidání průhlednosti do PDF – Přehled
 
 Než se pustíme do kódu, objasníme, co ve světě PDF vlastně **přidání průhlednosti** znamená. PDF ukládají kreslicí instrukce v *content stream* (obsahových tocích). Tyto toky odkazují na **grafické stavy**, které řídí, jak jsou tvary vykreslovány. Dva klíčové položky jsou zásadní:

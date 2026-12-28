@@ -59,8 +59,6 @@ Word dosyalarıyla çalışmayı çocuk oyuncağı haline getiren Aspose.Words f
 
 Hepsi bu—ekstra araç yok, gizli bağımlılıklar yok. Hazır mısınız? Hadi başlayalım.
 
-![Word belgesinde konumlandırılmış span elementi oluşturma](image-placeholder.png)
-
 *Alt metin: Word belgesinde konumlandırılmış span elementi oluşturma*
 
 ## Adım 1: Belgeyi Başlatma ve Span Elementi Oluşturma

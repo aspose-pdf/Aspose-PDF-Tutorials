@@ -72,8 +72,6 @@ Bevor wir starten, stellen Sie sicher, dass Sie Folgendes auf Ihrem Rechner habe
 
 Keine weiteren Abhängigkeiten – Aspose.Pdf übernimmt alles intern.
 
-![wie man pdf digital signature prüft](https://example.com/images/check-pdf-signature.png "Diagramm, das die Schritte zur Prüfung einer PDF‑Digitalunterschrift zeigt")
-
 ## Schritt 1 – **How to Check PDF Digital Signature**: Dokument laden
 
 Das allererste, was Sie tun müssen, ist das PDF zu öffnen, das Sie prüfen wollen. Die `Document`‑Klasse von Aspose.Pdf abstrahiert die Dateiverarbeitung, sodass Sie sich nicht um Streams oder Low‑Level‑I/O kümmern müssen.

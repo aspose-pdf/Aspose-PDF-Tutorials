@@ -73,8 +73,6 @@ Belirli öğeler için **PDF saydamlığını nasıl değiştireceğinizi** öğ
 
 PDF saydamlığını değiştirmek, su işaretleri, üst üste grafikler veya belgenin tamamını yeniden oluşturmak zorunda kalmadan ince görsel efektler istediğinizde faydalıdır. Rehber, temel bir C# ortamına ve Aspose.Pdf for .NET kütüphanesinin kurulu olduğuna varsayımda bulunur.
 
-![C# ile Aspose.Pdf kullanarak PDF saydamlığını nasıl değiştireceğiniz](https://example.com/og-image.png)
-
 ## Önkoşullar
 
 * .NET 6.0 veya daha yeni (kod .NET Framework 4.7+ ile de çalışır)

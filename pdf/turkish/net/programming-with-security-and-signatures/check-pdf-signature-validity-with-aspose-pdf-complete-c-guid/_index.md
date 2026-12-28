@@ -53,8 +53,6 @@ Saçınızı çekmeden **check PDF signature validity** nasıl yapılır diye hi
 
 Bu öğreticide Aspose.PDF for .NET kullanarak gerçek bir örnek üzerinden ilerleyecek, her satırın neden önemli olduğunu gösterecek ve bugün herhangi bir projeye ekleyebileceğiniz hazır‑çalıştır kod örneği sunacağız.
 
-![PDF imza geçerliliği kontrol akış şeması](https://example.com/images/check-pdf-signature-validity.png "PDF imza geçerliliği kontrol akış şeması")
-
 ## İmzalı PDF Yükleme – Ön Koşullar ve Kurulum
 
 PDF imza geçerliliğini **check PDF signature validity** kontrol edebilmek için, içinde zaten bir dijital imza bulunan bir PDF'ye ihtiyacımız var. İşte ihtiyacınız olanlar:

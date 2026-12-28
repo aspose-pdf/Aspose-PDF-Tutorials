@@ -164,8 +164,6 @@ namespace AsposePdfConversionDemo
 
 ## Résumé visuel
 
-![exemple de conversion PDF avec Aspose PDF pour enregistrer un PDF](https://example.com/images/aspose-save-pdf.png "exemple de conversion PDF avec Aspose PDF pour enregistrer un PDF")
-
 *Texte alternatif de l'image :* exemple de conversion PDF avec Aspose PDF pour enregistrer un PDF
 
 Le diagramme montre le flux : **Open PDF → Set Conversion Options → Convert → Save**.

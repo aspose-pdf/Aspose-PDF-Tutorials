@@ -38,8 +38,6 @@ Pada tutorial ini kami akan membahas seluruh proses: mulai dari mengimpor librar
 
 Itu saja—tanpa alat tambahan, tanpa editor PDF yang berat. Mari kita mulai.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Langkah 1: Tambahkan Bates Numbers – Muat Dokumen PDF
 
 Pertama, kita memerlukan objek `Document` yang mewakili PDF yang akan dimodifikasi. Anggap ini seperti membuka dokumen Word sebelum mulai mengetik.

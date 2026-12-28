@@ -212,5 +212,3 @@ class Program
 - ASP.NET Core API에 핸들러를 통합해 온‑디맨드 서명 감사를 구현  
 
 시도해 보시고, 질문이 있거나 특이한 PDF 엣지 케이스에 부딪히면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!  
-
-![PDF 서명 핸들러 흐름도](https://example.com/placeholder.png "PDF 서명 핸들러 흐름도")

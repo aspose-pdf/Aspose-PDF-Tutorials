@@ -65,8 +65,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro tipp:** Ha az elérési út tartalmazhat szóközöket vagy speciális karaktereket, csomagold be `Path.GetFullPath()`‑ba, hogy elkerüld az útvonallal kapcsolatos meglepetéseket.
 
-![how to use validator screenshot](https://example.com/validator-screenshot.png "how to use validator – loading a document")
-
 *Alt szöveg: how to use validator – dokumentum betöltése C#‑ban*
 
 ## Hogyan használjuk a Validator‑t – a CA szerver konfigurálása

@@ -32,8 +32,6 @@ In diesem Tutorial führen wir Sie durch ein kompaktes, End‑to‑End‑Beispie
 
 > **Hinweis:** Der Code funktioniert mit Aspose.Pdf für .NET ≥ 23.3. Wenn Sie eine ältere Version verwenden, können sich einige Methodensignaturen leicht unterscheiden.
 
-![Diagramm, das zeigt, wie man PDF Schritt für Schritt erstellt](https://example.com/diagram.png "Diagramm zur PDF-Erstellung")
-
 ## Was Sie lernen werden
 
 - Initialisieren eines neuen PDF‑Dokuments (die Grundlage von **how to create pdf**)

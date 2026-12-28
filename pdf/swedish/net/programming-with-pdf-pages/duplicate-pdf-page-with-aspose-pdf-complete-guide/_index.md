@@ -63,8 +63,6 @@ Vi kommer att använda det populära **Aspose.Pdf for .NET**‑biblioteket efter
 
 Det är allt—inga extra beroenden, inga externa verktyg. Låt oss hoppa rakt in i koden.
 
-![exempel på duplicerad pdf-sida](https://example.com/duplicate-pdf-page.png "Illustration av ett PDF‑dokument efter att ha duplicerat en sida och lagt till en tom sida")  
-
 *Bildtext: illustration av duplicerad pdf‑sida som visar den nya andra sidan och en tom sida i slutet.*
 
 ## Steg 1: Ladda PDF‑dokumentet (Duplicate PDF Page)

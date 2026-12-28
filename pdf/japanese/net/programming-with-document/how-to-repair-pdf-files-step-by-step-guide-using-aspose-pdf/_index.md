@@ -206,8 +206,6 @@ class PdfRepairDemo
 
 プログラムを実行し、`repaired.pdf` を開けば、完璧に読めるドキュメントが確認できます。元のファイルが **fix broken pdf** だった場合、健康な資産に変換できたことになります。
 
-![PDF修復のイラスト](https://example.com/images/repair-pdf.png "PDF修復例")
-
 *画像代替テキスト: 破損した PDF のビフォー/アフターを示す PDF 修復イラスト*
 
 ## 結論

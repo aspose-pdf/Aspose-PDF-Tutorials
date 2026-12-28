@@ -32,8 +32,6 @@ En este tutorial recorreremos un ejemplo conciso, de extremo a extremo, que hace
 
 > **Nota:** El código funciona con Aspose.Pdf para .NET ≥ 23.3. Si utilizas una versión anterior, algunas firmas de método podrían diferir ligeramente.
 
-![Diagrama que ilustra cómo crear pdf paso a paso](https://example.com/diagram.png "diagrama de cómo crear pdf")
-
 ## Lo que aprenderás
 
 - Inicializar un nuevo documento PDF (la base de **how to create pdf**)

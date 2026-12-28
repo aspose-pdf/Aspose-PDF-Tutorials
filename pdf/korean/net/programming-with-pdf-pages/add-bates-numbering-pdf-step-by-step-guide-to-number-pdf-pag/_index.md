@@ -227,5 +227,3 @@ A: 물론입니다. 동일한 코드는 .NET Core, .NET 5+, 그리고 .NET�
 - **PDF/A 호환성** – 번호 매긴 후 `pdfDocument.Convert(..., PdfFormat.PdfA2b)` 를 호출해 장기 보존을 보장합니다.
 
 실험해 보고, 발견한 내용을 공유하거나 댓글로 질문을 남겨 주세요. 즐거운 코딩 되시고, PDF가 언제나 완벽히 인덱싱되길 바랍니다! 
-
-![Bates 번호가 오른쪽 하단에 표시된 PDF 페이지의 스크린샷](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

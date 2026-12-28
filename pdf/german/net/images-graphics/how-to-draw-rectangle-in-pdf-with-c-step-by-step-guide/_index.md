@@ -211,8 +211,6 @@ Aspose.Pdf Version 23.9 (veröffentlicht Anfang 2026) unterstützt die oben 
 
 Unten sehen Sie einen schnellen Screenshot des erzeugten PDFs (das Rechteck ist hellgrau hervorgehoben). Der Alt‑Text enthält das Hauptkeyword für SEO.
 
-![wie man ein Rechteck in PDF zeichnet Beispiel](https://example.com/images/rectangle-demo.png "wie man ein Rechteck in PDF zeichnet Beispiel")
-
 ## Fazit
 
 Wir haben **wie man ein Rechteck in ein PDF zeichnet** mit Aspose.Pdf für C# behandelt. Durch das Erstellen eines `Document`, das Hinzufügen einer `Page`, das Definieren eines `Rectangle`‑Shapes und schließlich **das Hinzufügen einer Form zu einem PDF** können Sie vektorbasierte Grafiken mit nur wenigen Zeilen Code erzeugen. Egal, ob Sie **ein Rechteck zu einem PDF hinzufügen** möchten, um Hervorhebungen, Layout‑Debugging oder UI‑Overlays zu erstellen – dieser Ansatz skaliert gut.

@@ -223,8 +223,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Tổng quan trực quan  
 
-![Sơ đồ chuyển đổi PDF/A](https://example.com/images/pdfa-conversion.png "Cách tạo PDF/A")
-
 *Văn bản thay thế hình ảnh:* **cách tạo pdf/a** lưu đồ chuyển đổi hiển thị PDF đầu vào → Aspose PdfA4Converter → đầu ra PDF/A‑4.
 
 ---

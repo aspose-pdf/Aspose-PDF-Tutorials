@@ -188,8 +188,6 @@ class Program
 
 > **Verwacht resultaat:** Open `output.pdf` en je ziet “CASE‑01000”, “CASE‑01001”, … onderaan‑links op elke pagina.
 
-![add bates numbering pdf voorbeeld](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf voorbeeld")
-
 *(Afbeeldings‑alt‑tekst: *add bates numbering pdf voorbeeld* – toont de Bates‑nummers toegepast op een voorbeeld‑PDF.)*
 
 ## Hoe Bates toe te voegen – Begrijpen van de Facade

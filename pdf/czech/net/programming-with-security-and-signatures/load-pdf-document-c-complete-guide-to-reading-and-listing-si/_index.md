@@ -248,6 +248,4 @@ Vezmeme PDF, **loaded pdf document c#**, a ukázali jsme vám, jak **read pdf si
 
 Vyzkoušejte ho, upravte formát výstupu nebo zapojte kód do většího pipeline pro zpracování dokumentů. Možnosti jsou neomezené, když můžete programově **inspect pdf digital signatures**.
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *Alt text obrázku: load pdf document c# console output zobrazující seznam názvů podpisů*

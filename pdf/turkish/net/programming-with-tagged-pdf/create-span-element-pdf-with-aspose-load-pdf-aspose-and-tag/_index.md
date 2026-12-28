@@ -234,8 +234,6 @@ Bir sonraki adımda, `DivElement` veya `LinkAnnotation` gibi diğer etiket türl
 
 Deneyimlerinizi yorumlarda paylaşın, mutlu kodlamalar!
 
-![Diagram illustrating the create span element pdf workflow, showing load pdf aspose, define rectangle bounds, and append to tagged content tree](image-placeholder.png "
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece API’nin ek özelliklerini kavrayabilir ve projelerinizde alternatif yaklaşımları keşfedebilirsiniz.

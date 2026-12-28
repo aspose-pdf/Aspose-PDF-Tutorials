@@ -71,8 +71,6 @@ Başlamadan önce makinenizde aşağıdakilerin yüklü olduğundan emin olun:
 
 Başka bir bağımlılık yok—Aspose.Pdf her şeyi dahili olarak yönetir.
 
-![how to check pdf digital signature](https://example.com/images/check-pdf-signature.png "Diagram showing steps to check pdf digital signature")
-
 ## Adım 1 – **PDF Dijital İmzası Nasıl Kontrol Edilir**: Belgeyi Yükleyin
 
 İlk yapmanız gereken, doğrulamak istediğiniz PDF’i açmaktır. Aspose.Pdf’in `Document` sınıfı dosya işlemlerini soyutladığı için akışlar veya düşük‑seviye I/O ile uğraşmanıza gerek yok.

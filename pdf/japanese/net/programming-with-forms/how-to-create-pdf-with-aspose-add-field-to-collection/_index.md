@@ -182,8 +182,6 @@ Aspose.PDF は多数の出力形式（PDF/A、PDF/E、ストリーム、バイ�
 
 ## ビジュアルサマリー
 
-![異なるページに2つのテキストボックスが表示された PDF 作成例](https://example.com/images/multi-widget-screenshot.png "PDF作成例")
-
 *Alt text:* **PDF作成方法** のスクリーンショットで、ページ 1 のテキストボックスフィールドと、ページ 2 の同一ウィジェットが表示されています。
 
 ## まとめ – カバーした内容

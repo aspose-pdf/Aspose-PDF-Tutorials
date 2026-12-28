@@ -146,8 +146,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Что ожидать*: откройте `output.pdf` в Adobe Reader или любом другом просмотрщике, и вы увидите чёткий красный прямоугольник, привязанный к левому нижнему углу первой страницы.
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "пример как добавить форму в pdf")
-
 *Alt text*: "как добавить форму в pdf – прямоугольник, нарисованный на первой странице PDF‑файла"
 
 ## Шаг 7: Полный рабочий пример (готовый к копированию)

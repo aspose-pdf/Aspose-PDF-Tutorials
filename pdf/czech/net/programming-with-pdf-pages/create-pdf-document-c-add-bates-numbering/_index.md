@@ -179,5 +179,3 @@ Právě jsme ukázali, jak **create PDF document C#** a bez problémů **add Bat
 Jste připraveni na další krok? Zkuste kombinovat toto s funkcí **watermark** od Aspose, nebo vygenerujte souhrnný index, který uvádí každé Bates číslo spolu s krátkým popisem obsahu stránky. Možnosti jsou neomezené a kód, který nyní máte, je pevnou základnou pro jakýkoli workflow automatizace dokumentů.
 
 Šťastné programování a ať jsou vaše PDF vždy perfektně očíslované! 
-
-![Snímek obrazovky PDF prohlížeče zobrazující create pdf document c# s aplikovanými Bates čísly](image-placeholder.png "create pdf document c# s Bates čísly")

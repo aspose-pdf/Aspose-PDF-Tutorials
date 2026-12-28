@@ -209,8 +209,6 @@ class PdfRepairDemo
 
 Futtassa a programot, nyissa meg a `repaired.pdf`‑et, és egy tökéletesen olvasható dokumentumot kell látnia. Ha az eredeti fájl **javította a hibás pdf**‑et, akkor most egy egészséges eszközzé alakította át.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Kép alt szöveg: hogyan javítsuk meg a pdf illusztrációt, amely egy sérült PDF előtte/utána állapotát mutatja.*
 
 ## Összegzés

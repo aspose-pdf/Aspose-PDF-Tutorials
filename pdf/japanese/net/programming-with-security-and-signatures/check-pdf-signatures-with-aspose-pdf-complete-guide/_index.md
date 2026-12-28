@@ -40,8 +40,6 @@ PDF署名を**チェック**したいが、どこから始めればよいか分�
 
 以上です。Aspose.Pdf 以外に追加の NuGet パッケージは必要ありません。
 
-![PDF署名チェックワークフロー図](https://example.com/check-pdf-signatures.png "PDF署名のチェック")
-
 *Alt text: PDF署名チェックワークフロー図*
 
 ## ステップ 1: PDF ドキュメントの読み込み – パズルの最初のピース

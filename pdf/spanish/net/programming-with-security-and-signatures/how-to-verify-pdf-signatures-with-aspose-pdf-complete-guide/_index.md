@@ -223,8 +223,6 @@ Si la firma está dañada, verás una lista de errores como “Certificate is ex
 
 ## Ilustración
 
-![ejemplo de cómo verificar pdf](https://example.com/verify-pdf-diagram.png "Diagrama que muestra el flujo de verificación de PDF – cómo verificar pdf")
-
 *El texto alternativo incluye la palabra clave principal para satisfacer SEO.*
 
 ---

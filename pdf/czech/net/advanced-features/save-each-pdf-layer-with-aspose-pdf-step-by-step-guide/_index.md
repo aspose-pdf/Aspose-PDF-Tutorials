@@ -263,8 +263,6 @@ Pochopenie **ako extrahovať vrstvy PDF** vám umožní vytvoriť pipeline, ktor
 
 ## Vizualizácia
 
-![Diagram zobrazující, jak uložit každou vrstvu PDF pomocí Aspose.Pdf – proces probíhá od načtení dokumentu, iterace přes vrstvy a zápisu každé vrstvy do samostatného souboru.](https://example.com/images/save-each-pdf-layer-diagram.png "Ilustrace, jak uložit každou vrstvu PDF pomocí Aspose.Pdf")
-
 *Alternativní text obrázku:* **Ilustrace, jak uložit každou vrstvu PDF pomocí Aspose.Pdf** (pomáhá jak SEO, tak přístupnosti).
 
 ---

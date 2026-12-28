@@ -47,8 +47,6 @@ url: /el/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-
 
 Αυτό είναι όλο—δεν χρειάζονται επιπλέον πακέτα NuGet εκτός από το Aspose.Pdf.
 
-![Διάγραμμα που απεικονίζει πώς να επεξεργαστείτε tagged pdf χρησιμοποιώντας Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Πώς να επεξεργαστείτε tagged PDF – οπτική επισκόπηση")
-
 ## Βήμα 1 – Φόρτωση του Υπάρχοντος Tagged PDF
 
 Το πρώτο που πρέπει να κάνετε είναι να ανοίξετε το PDF που θέλετε να τροποποιήσετε. Χρησιμοποιώντας **Aspose.Pdf**, αυτό είναι τόσο απλό όσο η δημιουργία ενός αντικειμένου `Document` με τη διαδρομή του αρχείου.

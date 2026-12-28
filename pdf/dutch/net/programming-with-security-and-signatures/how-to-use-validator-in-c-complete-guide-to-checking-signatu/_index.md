@@ -65,8 +65,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro tip:** Als het bestandspad spaties of speciale tekens kan bevatten, wikkel het dan in `Path.GetFullPath()` om pad‑gerelateerde verrassingen te vermijden.
 
-![screenshot van hoe validator te gebruiken](https://example.com/validator-screenshot.png "hoe validator te gebruiken – een document laden")
-
 *Alt‑tekst: screenshot van hoe validator te gebruiken – een document laden in C#*
 
 ## Hoe je Validator gebruikt – Het configureren van de CA‑server

@@ -60,8 +60,6 @@ Useremo la libreria Aspose.Words per .NET, che rende la gestione dei file Word u
 
 È tutto—nessuno strumento extra, nessuna dipendenza oscura. Pronto? Immergiamoci.
 
-![Crea elemento span posizionato nel documento Word](image-placeholder.png)
-
 *Testo alternativo: crea elemento span posizionato nel documento Word*
 
 ## Passo 1: Inizializzare il documento e creare un elemento Span

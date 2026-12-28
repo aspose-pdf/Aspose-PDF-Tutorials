@@ -37,8 +37,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình: tải
 
 Không cần bất kỳ gói NuGet bổ sung nào ngoài Aspose.PDF.
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## Bước 1: Tải tài liệu PDF nguồn
 
 Trước khi bạn có thể **add bates numbering pdf**, bạn cần một đối tượng `Document` đại diện cho tệp trên đĩa.

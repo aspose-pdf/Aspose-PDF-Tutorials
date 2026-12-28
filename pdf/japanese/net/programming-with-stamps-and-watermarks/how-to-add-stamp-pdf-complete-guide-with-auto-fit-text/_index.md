@@ -130,7 +130,6 @@ using (var document = new Document(@"YOUR_DIRECTORY\input.pdf"))
 
 `autoFontStamp.pdf` を任意の PDF ビューアで開きます。1ページ目に **300 × 100 ポイント** の矩形ラベルが表示され、フレーズ “Long text that must fit” が含まれているはずです。元の文字列がデフォルトフォントサイズで矩形に収まらない場合、テキストは内部に収まるようにちょうど縮小されます—切り取られず、はみ出しもありません。
 
-![自動フィットスタンプ付きPDFのスクリーンショット](https://example.com/auto-fit-stamp.png "pdfの自動フィットテキスト例")  
 *Alt テキスト: 自動フィットスタンプ付きPDFのスクリーンショット（調整されたフォントサイズを表示）.*
 
 ## エッジケースとバリエーション

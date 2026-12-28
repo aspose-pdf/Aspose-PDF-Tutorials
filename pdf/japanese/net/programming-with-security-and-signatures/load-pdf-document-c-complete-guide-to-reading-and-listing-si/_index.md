@@ -246,6 +246,4 @@ Give it a spin, tweak the output format, or plug the code into a larger document
 
 ---
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# コンソール出力")
-
 *Image alt text: load pdf document c# コンソール出力（署名名のリストを表示）*

@@ -181,5 +181,3 @@ Wir haben gerade gezeigt, wie man **create PDF document C#** und nahtlos **add B
 Bereit für den nächsten Schritt? Kombinieren Sie dies mit Aspose’s **watermark**‑Funktion oder erzeugen Sie ein Inhalts‑Index, das jede Bates‑Nummer zusammen mit einer kurzen Beschreibung des Seiteninhalts auflistet. Die Möglichkeiten sind endlos, und der Code, den Sie jetzt besitzen, bildet ein solides Fundament für jede Dokument‑Automatisierungs‑Workflow.
 
 Viel Spaß beim Coden und mögen Ihre PDFs stets perfekt nummeriert sein!
-
-![Screenshot eines PDF‑Viewers, der das erstellte PDF‑Dokument C# mit angewendeten Bates‑Nummern zeigt](image-placeholder.png "PDF‑Dokument C# mit Bates‑Nummern")

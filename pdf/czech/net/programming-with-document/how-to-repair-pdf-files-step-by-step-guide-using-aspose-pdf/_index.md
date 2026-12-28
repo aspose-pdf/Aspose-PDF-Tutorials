@@ -207,8 +207,6 @@ class PdfRepairDemo
 
 Spusťte program, otevřete `repaired.pdf` a měli byste vidět perfektně čitelný dokument. Pokud byl původní soubor **fix broken pdf**, právě jste jej proměnili v zdravý asset.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Alt text obrázku: ilustrace jak opravit pdf ukazující před/po poškozeném PDF.*
 
 ## Závěr

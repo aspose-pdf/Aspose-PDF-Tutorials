@@ -46,8 +46,6 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout—aucun package NuGet supplémentaire au‑delà d’Aspose.Pdf.
 
-![Diagramme illustrant comment modifier un PDF balisé avec Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Comment modifier un PDF balisé – aperçu visuel")
-
 ## Étape 1 – Charger le PDF balisé existant
 
 La première chose à faire est d’ouvrir le PDF que vous souhaitez modifier. Avec **Aspose.Pdf**, c’est aussi simple que d’instancier un objet `Document` avec le chemin du fichier.

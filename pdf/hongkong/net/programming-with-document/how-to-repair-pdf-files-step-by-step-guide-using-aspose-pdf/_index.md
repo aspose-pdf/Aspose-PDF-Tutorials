@@ -206,7 +206,6 @@ class PdfRepairDemo
 
 執行程式、開啟 `repaired.pdf`，你應該會看到一份完好無損的文件。若原始檔案是 **fix broken pdf**，現在已成功轉變為健康資產。
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
 *圖片說明：修復 PDF 示意圖，展示損毀 PDF 前後的對比。*
 
 ## 結論

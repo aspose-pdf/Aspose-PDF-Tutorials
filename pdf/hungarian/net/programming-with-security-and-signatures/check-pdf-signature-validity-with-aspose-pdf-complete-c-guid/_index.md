@@ -54,8 +54,6 @@ Gondoltad már, hogyan **ellenőrizheted a PDF aláírás érvényességét** an
 
 Ebben az útmutatóban egy valós példán keresztül vezetünk végig az Aspose.PDF for .NET használatával, megmutatjuk, miért fontos minden sor, és adunk egy azonnal futtatható kódrészletet, amelyet ma bármelyik projektbe beilleszthetsz.
 
-![PDF aláírás érvényességének ellenőrzése folyamatábra](https://example.com/images/check-pdf-signature-validity.png "PDF aláírás érvényességének ellenőrzése")
-
 ## Aláírt PDF betöltése – Előkövetelmények és beállítás
 
 Mielőtt **ellenőrizhetjük a PDF aláírás érvényességét**, szükségünk van egy már digitális aláírást tartalmazó PDF‑re. Íme, amire szükséged lesz:

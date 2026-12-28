@@ -214,5 +214,3 @@ Als Nächstes könnten Sie erkunden:
 - Integration des Handlers in eine ASP.NET Core‑API für On‑Demand‑Signatur‑Audits  
 
 Probieren Sie das aus, und Sie haben bald ein vollwertiges PDF‑Signatur‑Toolkit zur Hand. Fragen oder ein seltsamer PDF‑Edge‑Case? Hinterlassen Sie einen Kommentar unten – happy coding!  
-
-![Ablaufdiagramm zum Erstellen eines PDF‑Signatur‑Handlers](https://example.com/placeholder.png "Ablaufdiagramm zum Erstellen eines PDF‑Signatur‑Handlers")

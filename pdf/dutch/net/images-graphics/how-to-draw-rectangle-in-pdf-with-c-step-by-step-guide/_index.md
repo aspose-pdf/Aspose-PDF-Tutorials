@@ -211,8 +211,6 @@ Aspose.Pdf versie 23.9 (uitgebracht begin 2026) ondersteunt volledig de hier
 
 Hieronder staat een snelle screenshot van de gegenereerde PDF (de rechthoek is gemarkeerd in lichtgrijs). De alt‑tekst bevat het primaire trefwoord voor SEO.
 
-![how to draw rectangle in PDF example](https://example.com/images/rectangle-demo.png "how to draw rectangle in PDF example")
-
 ## Conclusie
 
 We hebben **how to draw rectangle** in een PDF behandeld met Aspose.Pdf voor C#. Door een `Document` te maken, een `Page` toe te voegen, een `Rectangle`‑shape te definiëren, en uiteindelijk **adding shape to PDF**, kun je vector‑gebaseerde graphics genereren met slechts een handvol regels. Of je nu **add rectangle to pdf** nodig hebt voor markering, lay‑out debugging, of UI‑overlays, de aanpak schaalt goed.

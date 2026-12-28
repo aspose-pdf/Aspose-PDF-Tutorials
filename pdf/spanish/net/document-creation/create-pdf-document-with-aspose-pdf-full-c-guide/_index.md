@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Abre *MultiWidgetField.pdf* en Adobe Acrobat Reader. Verás el mismo textbox en las páginas 1, 2 y 3. Escribe algo en el campo en cualquier página — el texto aparecerá instantáneamente en las otras páginas porque comparten el mismo campo de formulario subyacente.
 
-![Ejemplo de crear documento PDF que muestra un textbox en tres páginas](https://example.com/placeholder-image.png "Ejemplo de crear documento PDF que muestra un textbox en tres páginas")
-
 *Texto alternativo de la imagen: Ejemplo de crear documento PDF que muestra un textbox en tres páginas.*
 
 ## Ejemplo completo, listo para ejecutar

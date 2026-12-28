@@ -252,6 +252,4 @@ Experimente, ajuste o formato da saída ou integre o código a um pipeline maior
 
 ---
 
-![Captura de tela da saída do console mostrando nomes das assinaturas – exemplo carregar documento pdf c#](image-placeholder.png "saída do console ao carregar documento pdf c#")
-
 *Texto alternativo da imagem: saída do console ao carregar documento pdf c# exibindo lista de nomes de assinaturas*

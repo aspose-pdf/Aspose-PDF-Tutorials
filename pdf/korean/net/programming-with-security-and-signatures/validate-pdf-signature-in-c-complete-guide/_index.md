@@ -46,8 +46,6 @@ PDF 서명을 **검증**해야 하는데 어디서 시작해야 할지 몰라 �
 
 > **프로 팁:** 서명된 PDF가 없으면 Aspose에서 생성할 수 있습니다—“create PDF signature with Aspose” 를 검색해 간단한 스니펫을 찾아보세요.
 
-![Validate PDF signature example](https://example.com/validate-pdf-signature.png "Screenshot of a PDF with a highlighted signature – validate pdf signature")
-
 ## 1단계: 프로젝트 설정 및 종속성 추가
 
 먼저 콘솔 앱을 만들고(또는 기존 솔루션에 코드 통합) Aspose.Pdf 패키지를 추가합니다.

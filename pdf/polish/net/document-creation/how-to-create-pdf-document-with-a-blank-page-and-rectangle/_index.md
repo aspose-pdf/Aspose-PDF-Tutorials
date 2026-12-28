@@ -82,8 +82,6 @@ Cały proces składa się z czterech logicznych kroków:
 
 Każdy krok jest wydzielony w osobnej sekcji, aby można było go ponownie użyć lub zamienić w razie potrzeby.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="Zrzut ekranu pokazujący dokument PDF z narysowanym prostokątem na pustej stronie"}
-
 ## Dodawanie pustej strony pdf
 
 PDF musi zawierać przynajmniej jedną stronę, zanim zostaną umieszczone jakiekolwiek elementy graficzne. Metoda `Pages.Add()` tworzy pustą stronę o domyślnych wymiarach (A4). Jeśli potrzebujesz innego rozmiaru, przekaż argument `PageSize`.

@@ -101,7 +101,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 When you open `BatesStamped.pdf` in any viewer you should see a tiny “Bates‑001” tucked neatly in the lower‑right corner of the blank page.
 
 > **Expected output:**  
-> ![PDF with Bates number stamp](image-placeholder.png "PDF with Bates number stamp")  
 > *Alt text: PDF with Bates number stamp on the bottom‑right corner.*
 
 ## Full Working Example

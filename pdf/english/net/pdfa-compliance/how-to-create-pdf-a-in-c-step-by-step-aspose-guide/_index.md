@@ -238,8 +238,6 @@ using (var outputStream = new MemoryStream())
 
 ## Visual Overview  
 
-![How to create PDF/A conversion diagram](https://example.com/images/pdfa-conversion.png "How to create PDF/A")
-
 *Image alt text:* **how to create pdf/a** conversion flowchart showing input PDF → Aspose conversion → PDF/A‑4 output.
 
 ---

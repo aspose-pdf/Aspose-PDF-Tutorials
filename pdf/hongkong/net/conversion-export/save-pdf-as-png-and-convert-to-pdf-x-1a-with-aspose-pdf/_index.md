@@ -96,8 +96,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![將 PDF 儲存為 PNG 範例](https://example.com/images/save-pdf-as-png.png "PDF 頁面儲存為 PNG 的範例")
-
 `AnalyzeFonts` 旗標會指示 Aspose 在 PNG 中嵌入字型資訊，若日後需要對應回原始文字，這個技巧相當實用。
 
 ## 第 5 步：加入 Watermark Stamp PDF

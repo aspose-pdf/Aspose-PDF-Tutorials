@@ -214,5 +214,3 @@ Selanjutnya Anda mungkin ingin menjelajahi:
 - Mengintegrasikan penangan ke dalam API ASP.NET Core untuk audit tanda tangan on‑demand  
 
 Coba itu, dan Anda akan segera memiliki toolkit penandatangan PDF lengkap di ujung jari Anda. Ada pertanyaan atau menemukan kasus tepi PDF yang aneh? Tinggalkan komentar di bawah—selamat coding!  
-
-![Diagram alur Membuat Penangan Tanda Tangan PDF](https://example.com/placeholder.png "Membuat Penangan Tanda Tangan PDF")

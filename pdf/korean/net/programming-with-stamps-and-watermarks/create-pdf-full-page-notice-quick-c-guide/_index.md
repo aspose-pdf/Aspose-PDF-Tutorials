@@ -44,8 +44,6 @@ url: /ko/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-
 
 필요한 조건을 갖추셨다면, 시작해 봅시다.
 
-![PDF 전체 페이지 공지 만들기](https://example.com/placeholder-image.png "PDF 전체 페이지 공지 만들기")
-
 ## 단계 1: 원본 문서 로드
 
 스탬프를 적용하기 전에, 수정하려는 파일을 나타내는 `Document` 객체가 필요합니다.

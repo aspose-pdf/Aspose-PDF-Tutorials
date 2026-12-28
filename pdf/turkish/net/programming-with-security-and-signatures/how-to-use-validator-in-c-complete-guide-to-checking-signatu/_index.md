@@ -64,8 +64,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **İpucu:** Dosya yolu boşluk veya özel karakter içeriyorsa, `Path.GetFullPath()` ile sarmalayarak yol‑ile ilgili sürprizlerden kaçının.
 
-![how to use validator screenshot](https://example.com/validator-screenshot.png "how to use validator – loading a document")
-
 *Alt metin: validator nasıl kullanılır – C#’ta bir belge yükleme*
 
 ## Validator Nasıl Kullanılır – CA Sunucusunu Yapılandırma

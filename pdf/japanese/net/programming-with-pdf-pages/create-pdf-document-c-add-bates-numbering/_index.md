@@ -177,5 +177,3 @@ class Program
 次のステップに進みませんか？ Aspose の **watermark** 機能と組み合わせたり、各ベーツ番号とページ内容の簡易索引を生成したりしてみてください。可能性は無限大です。今手に入れたコードは、あらゆるドキュメント自動化ワークフローの堅実な基盤となります。
 
 Happy coding, and may your PDFs always be perfectly numbered! 
-
-![PDFビューアでベーツ番号が適用された PDF ドキュメント作成 C# のスクリーンショット](image-placeholder.png "PDFビューアでベーツ番号が適用された PDF ドキュメント作成 C#")

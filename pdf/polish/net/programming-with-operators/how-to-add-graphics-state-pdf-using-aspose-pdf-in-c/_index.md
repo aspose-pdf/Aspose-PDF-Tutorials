@@ -159,10 +159,6 @@ Po zapisaniu otwórz `output.pdf` w przeglądarce PDF. Wszystkie wypełnione ksz
 
 ### Oczekiwany rezultat
 
-| Before | After (with GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Oryginalna strona PDF"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Strona PDF po dodaniu graphics state pdf z ustawieniami krycia"} |
-
 Kolumna „After” pokazuje półprzezroczyste wypełnienia, podczas gdy linie pozostają pełne, dokładnie tak jak zdefiniowano w słowniku graphics state.
 
 ## Częste pytania i przypadki brzegowe

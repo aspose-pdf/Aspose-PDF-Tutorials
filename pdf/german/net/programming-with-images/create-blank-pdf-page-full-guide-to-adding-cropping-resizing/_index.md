@@ -257,5 +257,3 @@ Wir haben gerade alles behandelt, was Sie benötigen, um **create blank PDF page
 Als Nächstes könnten Sie das Hinzufügen von Textanmerkungen, das Erzeugen von Tabellen oder das Zusammenführen mehrerer PDFs erkunden. All diese Aufgaben folgen demselben Muster: Beginnen Sie mit einer **blank PDF page**, dann schichten Sie den Inhalt Schritt für Schritt.
 
 Haben Sie eine Variante, die Sie interessiert? Hinterlassen Sie einen Kommentar, und wir führen die Diskussion weiter. Viel Spaß beim Coden!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Ejemplo de guardar PDF como PNG](https://example.com/images/save-pdf-as-png.png "Ejemplo de una página PDF guardada como PNG")
-
 La bandera `AnalyzeFonts` indica a Aspose que incruste información de fuentes en los metadatos del PNG, un truco útil si más adelante necesitas mapear de vuelta al texto original.
 
 ## Paso 5: Añadir un sello de marca de agua PDF

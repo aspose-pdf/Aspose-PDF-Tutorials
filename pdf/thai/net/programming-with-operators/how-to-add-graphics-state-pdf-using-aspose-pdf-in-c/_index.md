@@ -161,10 +161,6 @@ pdfDocument.Save(outputPath);
 
 ### ผลลัพธ์ที่คาดหวัง
 
-| ก่อน | หลัง (พร้อม GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="หน้าต้นฉบับ PDF"} | ![After PDF page](placeholder-after.png){.img-fluid alt="หน้าตัว PDF หลังจากเพิ่ม graphics state pdf พร้อมการตั้งค่าความทึบแสง"} |
-
 คอลัมน์ “หลัง” แสดงการเติมสีแบบกึ่งโปร่งใสในขณะที่เส้นขอบยังคงทึบเต็มตามที่กำหนดใน graphics state dictionary
 
 ## คำถามที่พบบ่อย & กรณีขอบ

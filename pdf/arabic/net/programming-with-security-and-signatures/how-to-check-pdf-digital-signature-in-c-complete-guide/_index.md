@@ -70,8 +70,6 @@ url: /ar/net/programming-with-security-and-signatures/how-to-check-pdf-digital-s
 
 لا توجد تبعيات أخرى—Aspose.Pdf يتولى كل شيء داخليًا.
 
-![كيفية التحقق من التوقيع الرقمي لملف PDF](https://example.com/images/check-pdf-signature.png "مخطط يوضح خطوات التحقق من التوقيع الرقمي لملف PDF")
-
 ## الخطوة 1 – **كيفية التحقق من التوقيع الرقمي لملف PDF**: تحميل المستند
 
 أول شيء يجب القيام به هو فتح ملف PDF الذي تريد التحقق منه. فئة `Document` في Aspose.Pdf تُج abstract عملية التعامل مع الملفات، لذا لا تحتاج للقلق بشأن الـ streams أو الـ I/O منخفض المستوى.

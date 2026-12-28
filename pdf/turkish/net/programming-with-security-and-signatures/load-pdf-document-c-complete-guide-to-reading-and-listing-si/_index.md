@@ -252,6 +252,4 @@ Deneyin, çıktı formatını özelleştirin ya da kodu daha büyük bir belge�
 
 ---
 
-![load pdf document c# console output gösteren imza adları ekran görüntüsü](image-placeholder.png "load pdf document c# console output")
-
 *Görsel alt metni: load pdf document c# console output imza adlarını listeleyen ekran görüntüsü*

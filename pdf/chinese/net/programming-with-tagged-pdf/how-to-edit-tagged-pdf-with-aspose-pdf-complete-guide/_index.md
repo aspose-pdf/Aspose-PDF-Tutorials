@@ -43,8 +43,6 @@ url: /zh/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-
 
 就这些——不需要除 Aspose.Pdf 之外的额外 NuGet 包。
 
-![Diagram illustrating how to edit tagged pdf using Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "How to edit tagged PDF – visual overview")
-
 ## 第一步 – 加载已有的带标签 PDF
 
 首先需要打开要修改的 PDF。使用 **Aspose.Pdf**，只需实例化一个 `Document` 对象并传入文件路径即可。

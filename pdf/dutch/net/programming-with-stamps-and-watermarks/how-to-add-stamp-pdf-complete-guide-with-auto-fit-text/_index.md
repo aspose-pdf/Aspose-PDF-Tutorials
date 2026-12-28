@@ -135,7 +135,6 @@ Tot slot schrijven we de wijzigingen terug naar schijf. De bestandsnaam maakt du
 
 Open `autoFontStamp.pdf` in een PDF‑viewer. Je zou een rechthoekig label op de eerste pagina moeten zien, **exact 300 × 100 punten**, met de tekst “Long text that must fit”. Als de oorspronkelijke string langer is dan de rechthoek bij de standaardlettergrootte, zul je merken dat de tekst net genoeg is gekrompen om binnen te blijven – geen afsnijding, geen overflow.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Alt‑tekst: Screenshot van PDF met auto‑fit stempel die aangepaste lettergrootte toont.*
 
 ## Randgevallen & Variaties

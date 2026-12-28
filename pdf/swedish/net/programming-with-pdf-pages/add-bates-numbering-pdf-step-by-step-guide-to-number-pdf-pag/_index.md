@@ -229,5 +229,3 @@ Redo för nästa steg? Prova att kombinera detta tillvägagångssätt med:
 - **PDF/A‑efterlevnad** – efter numrering, anropa `pdfDocument.Convert(..., PdfFormat.PdfA2b)` för att säkerställa långsiktig bevarande.
 
 Känn dig fri att experimentera, dela dina resultat eller ställa frågor i kommentarerna. Lycka till med kodandet, och må dina PDF‑filer alltid vara perfekt indexerade! 
-
-![Skärmbild av en PDF‑sida med Bates‑nummer i det nedre högra hörnet](https://example.com/images/bates-numbered.png "exempel på add bates numbering pdf")

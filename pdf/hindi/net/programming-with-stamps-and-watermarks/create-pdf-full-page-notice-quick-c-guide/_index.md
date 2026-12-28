@@ -45,8 +45,6 @@ url: /hi/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-
 
 यदि आपके पास ये हैं, तो चलिए शुरू करते हैं।
 
-![PDF पूर्ण-पृष्ठ नोटिस बनाएं](https://example.com/placeholder-image.png "PDF पूर्ण-पृष्ठ नोटिस बनाएं")
-
 ## चरण 1: स्रोत दस्तावेज़ लोड करें
 
 किसी भी चीज़ को स्टैम्प करने से पहले, हमें एक `Document` ऑब्जेक्ट चाहिए जो उस फ़ाइल का प्रतिनिधित्व करता है जिसे हम संशोधित करना चाहते हैं।

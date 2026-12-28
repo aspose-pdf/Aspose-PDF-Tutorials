@@ -186,8 +186,6 @@ class Program
 
 > **Várható kimenet:** Nyisd meg a `output.pdf`‑t, és minden oldal bal alsó sarkában látni fogod a „CASE‑01000”, „CASE‑01001”, … szöveget.
 
-![Képernyőkép egy PDF oldalról, amelyen a Bates számok a bal alsó sarokban vannak – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Kép alt szöveg: *add bates numbering pdf example* – mutatja a Bates számok alkalmazását egy minta PDF‑en.)*
 
 ## Hogyan adjunk hozzá Bates‑t – A Facade megértése

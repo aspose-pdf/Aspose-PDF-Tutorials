@@ -181,8 +181,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 Ve `page1.png` dosyası, `input.docx` dosyasının ilk sayfası gibi görünecek.
 
-![docx'i png'ye dönüştür örneği](https://example.com/images/convert-docx-to-png.png "docx'i png'ye dönüştürdükten sonra PNG çıktısını gösteren ekran görüntüsü")
-
 *Alt metin: “docx'i png'ye dönüştür örneği – bir Word belgesinin ilk sayfası PNG görüntüsü olarak işlenmiş.”*
 
 ## Birden Çok Sayfa İşleme – Çözümü Genişletme

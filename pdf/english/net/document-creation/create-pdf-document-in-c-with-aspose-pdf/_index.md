@@ -110,8 +110,6 @@ pdfDocument.Save(outputPath);
 
 When the program finishes, `output.pdf` contains a single page with the text **Important note** placed at the specified coordinates (X = 50, Y = 750). Open the file in any PDF viewer to verify the placement.
 
-![Generated PDF document created with C# Aspose.Pdf showing positioned note](https://example.com/images/generated-pdf.png)
-
 *Image alt text: Generated PDF document created with C# Aspose.Pdf showing positioned note* (includes primary keyword).
 
 ## Full, runnable example

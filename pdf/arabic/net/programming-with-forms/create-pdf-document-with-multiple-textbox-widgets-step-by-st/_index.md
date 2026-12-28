@@ -119,8 +119,6 @@ public class MultiWidgetExample
 - عنصران TextBox مسميين “First widget”.  
 - كلا الصندوقين يشتركان في نفس اسم الحقل، لذا يعكسان محتوى بعضهما البعض.
 
-![إنشاء مستند PDF مع عدة عناصر TextBox](https://example.com/images/multi-widget.png "مثال على إنشاء مستند PDF")
-
 *نص بديل للصورة:* create pdf document showing two textbox widgets
 
 ## أسئلة شائعة وحالات خاصة

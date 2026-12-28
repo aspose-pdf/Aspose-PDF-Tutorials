@@ -161,10 +161,6 @@ After saving, open `output.pdf` in a PDF viewer. Any filled shapes you draw afte
 
 ### 예상 결과
 
-| Before | After (with GS0) |
-|--------|------------------|
-| ![수정 전 PDF 페이지](placeholder-before.png){.img-fluid alt="원본 PDF 페이지"} | ![수정 후 PDF 페이지](placeholder-after.png){.img-fluid alt="그래픽 상태 PDF 추가 후 불투명도 설정이 적용된 PDF 페이지"} |
-
 The “After” column shows semi‑transparent fills while strokes stay solid, exactly as defined in the graphics state dictionary.
 
 ## 일반적인 질문 및 예외 상황

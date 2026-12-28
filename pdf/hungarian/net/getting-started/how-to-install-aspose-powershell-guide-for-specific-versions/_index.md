@@ -203,5 +203,3 @@ A kimenetben egy zöld pipa jelzi a verzió sikeres telepítését, majd opcion�
 Ezután érdemes lehet megvizsgálni a **install nuget package powershell** témát más könyvtárakhoz, vagy mélyebben belemerülni az Aspose saját API‑jába PDF‑ek generálásához. Ha elakadsz, nézd meg újra a „Gyakori buktatók” táblázatot; a legtöbb probléma jogosultsági vagy elavult provider kérdés.
 
 Jó kódolást, és legyenek a NuGet‑telepítéseid örökké hibamentesek! 
-
-![hogyan telepítsük az aspose‑t PowerShell képernyőkép](https://example.com/images/install-aspose-powershell.png)

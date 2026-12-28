@@ -80,8 +80,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Jika Anda membayangkan ini pada halaman berukuran A4 standar, persegi panjang akan berada dengan nyaman di tengah, meninggalkan margin yang bagus di sekelilingnya.
 
-![Diagram yang menunjukkan persegi panjang di dalam halaman PDF](image-placeholder.png){: .align-center alt="contoh membuat dokumen pdf persegi panjang"}
-
 ## Langkah 4 – Verifikasi Persegi Panjang Muat di Halaman
 
 Sebelum menggambar, sebaiknya pastikan bentuk tetap berada di dalam batas halaman. Ini mencegah pengecualian runtime dan menjaga tata letak tetap rapi.

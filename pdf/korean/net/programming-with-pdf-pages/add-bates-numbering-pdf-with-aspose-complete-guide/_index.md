@@ -44,8 +44,6 @@ PDF 파일에 **bates 번호 매기기**를 추가해야 하는데 어디서 시
 
 특별한 설정은 필요 없습니다—라이브러리와 PDF 파일만 있으면 됩니다.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "PDF 페이지에 Bates 번호가 추가된 다이어그램")
-
 ## Step 1 – 소스 PDF 로드 (기초 단계)
 
 **bates 번호 매기기 PDF**를 추가하려면 먼저 작업할 문서 객체가 필요합니다. `Document`를 캔버스로 생각하면 됩니다; 이것 없이는 스탬프를 찍을 수 없습니다.

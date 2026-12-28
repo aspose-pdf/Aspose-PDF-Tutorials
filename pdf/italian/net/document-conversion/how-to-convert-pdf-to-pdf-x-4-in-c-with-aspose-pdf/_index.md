@@ -198,6 +198,4 @@ Pronto per la prossima sfida? Prova a concatenare questa conversione con le altr
 
 Buon coding, e che i tuoi PDF siano sempre conformi! 
 
-![Diagram illustrating the how to convert pdf workflow using Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "diagramma del flusso di lavoro per convertire pdf")
-
 *Testo alternativo immagine: "diagramma del flusso di lavoro per convertire pdf che mostra i passaggi di load, convert e save"*

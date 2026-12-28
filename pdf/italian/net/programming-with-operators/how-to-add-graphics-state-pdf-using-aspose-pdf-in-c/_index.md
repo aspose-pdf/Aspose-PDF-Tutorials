@@ -163,10 +163,6 @@ Dopo il salvataggio, apri `output.pdf` in un visualizzatore PDF. Qualsiasi forma
 
 ### Risultato atteso
 
-| Prima | Dopo (con GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Pagina PDF originale"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Pagina PDF dopo l'aggiunta di graphics state pdf con impostazioni di opacità"} |
-
 La colonna “Dopo” mostra riempimenti semitrasparenti mentre i tratti restano solidi, esattamente come definito nel dizionario di graphics state.
 
 ## Domande frequenti & casi particolari

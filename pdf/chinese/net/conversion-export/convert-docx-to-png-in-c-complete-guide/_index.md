@@ -181,7 +181,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 并且文件 `page1.png` 将与 `input.docx` 的第一页一模一样。
 
-![Convert docx to png example](https://example.com/images/convert-docx-to-png.png "转换 docx 为 png 后的 PNG 输出截图")
 *Alt text: “convert docx to png 示例 – Word 文档的第一页渲染为 PNG 图像。”*
 
 ## 处理多页 – 扩展解决方案

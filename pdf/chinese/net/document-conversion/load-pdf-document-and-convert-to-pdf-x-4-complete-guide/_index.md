@@ -70,8 +70,6 @@ url: /zh/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 如果你已经具备上述条件，太好了——让我们开始吧。
 
-![展示如何加载 PDF 文档、转换为 PDF/X‑4 并保存转换后 PDF 的示意图](https://example.com/convert-flow.png "加载 PDF 文档 → 转换 PDF/X‑4 → 保存转换后 PDF")
-
 *Alt text: 展示加载 PDF 文档、转换为 PDF/X‑4 并保存转换后 PDF 的示意图。*
 
 ## 步骤 1：加载 PDF 文档

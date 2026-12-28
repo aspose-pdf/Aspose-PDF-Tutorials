@@ -120,8 +120,6 @@ public class MultiWidgetExample
 - दो टेक्स्टबॉक्स विजेट्स जिनका लेबल “First widget” है।  
 - दोनों बॉक्स एक ही फ़ील्ड नाम साझा करते हैं, इसलिए उनका कंटेंट एक‑दूसरे की प्रतिलिपि बनाता है।
 
-![Create PDF document with multiple textbox widgets](https://example.com/images/multi-widget.png "Create PDF document example")
-
 *छवि वैकल्पिक पाठ:* दो टेक्स्टबॉक्स विजेट्स दिखाते हुए PDF दस्तावेज़ बनाना
 
 ## सामान्य प्रश्न एवं किनारी स्थितियाँ

@@ -70,8 +70,6 @@ url: /ko/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspo
 
 PDF 불투명도를 변경하면 워터마크, 오버레이 그래픽 또는 미묘한 시각 효과를 전체 문서를 다시 만들지 않고 적용할 수 있어 유용합니다. 이 가이드는 기본적인 C# 환경과 Aspose.Pdf for .NET 라이브러리가 설치되어 있다고 가정합니다.
 
-![C#에서 Aspose.Pdf를 사용하여 PDF 불투명도 변경 방법](https://example.com/og-image.png)
-
 ## 사전 요구 사항
 
 * .NET 6.0 이상 (코드는 .NET Framework 4.7+에서도 작동합니다)

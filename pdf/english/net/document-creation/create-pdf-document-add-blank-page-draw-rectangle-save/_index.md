@@ -82,8 +82,6 @@ rectShape.GraphInfo.LineWidth = 1;               // outline thickness
 
 If you picture this on a standard A4‑size page, the rectangle will sit comfortably in the middle, leaving a nice margin all around.
 
-![Diagram showing a rectangle inside a PDF page](image-placeholder.png){: .align-center alt="create pdf document rectangle example"}
-
 ## Step 4 – Draw Rectangle on the Page
 
 Aspose draws vector graphics through a `Graph` object. Add the rectangle shape to the graph and then add the graph to the page’s paragraph collection.

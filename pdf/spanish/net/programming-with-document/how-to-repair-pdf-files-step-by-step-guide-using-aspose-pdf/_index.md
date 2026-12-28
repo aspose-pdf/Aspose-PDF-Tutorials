@@ -207,8 +207,6 @@ class PdfRepairDemo
 
 Ejecuta el programa, abre `repaired.pdf` y deberías ver un documento perfectamente legible. Si el archivo original era **fix broken pdf**, lo acabas de convertir en un recurso saludable.
 
-![Ilustración de cómo reparar PDF mostrando antes/después de un PDF corrupto](https://example.com/images/repair-pdf.png "ejemplo de cómo reparar pdf")
-
 *Texto alternativo de la imagen: ilustración de cómo reparar pdf mostrando antes/después de un PDF corrupto.*
 
 ## Conclusión

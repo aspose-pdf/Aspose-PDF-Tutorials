@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## Οπτική Σύνοψη
 
-![πώς να αποθηκεύσετε pdf χρησιμοποιώντας παράδειγμα μετατροπής Aspose PDF](https://example.com/images/aspose-save-pdf.png "πώς να αποθηκεύσετε pdf χρησιμοποιώντας παράδειγμα μετατροπής Aspose PDF")
-
 *Κείμενο alt εικόνας:* πώς να αποθηκεύσετε pdf χρησιμοποιώντας παράδειγμα μετατροπής Aspose PDF
 
 Το διάγραμμα δείχνει τη ροή: **Open PDF → Set Conversion Options → Convert → Save**.

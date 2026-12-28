@@ -223,8 +223,6 @@ Zrozumienie tych scenariuszy pomaga **walidować cyfrowy podpis PDF** niezawodni
 
 ## Ilustracja obrazkowa
 
-![przykład weryfikacji pdf](https://example.com/verify-pdf-diagram.png "Diagram pokazujący przepływ weryfikacji PDF – jak zweryfikować pdf")
-
 *Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
 
 ---

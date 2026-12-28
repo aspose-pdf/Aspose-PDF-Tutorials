@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Bạn sẽ thấy*: Mở `output.pdf` trong Adobe Reader hoặc bất kỳ trình xem nào và bạn sẽ thấy một hình chữ nhật đỏ sắc nét được gắn vào góc dưới‑trái của trang đầu tiên.
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "ví dụ cách thêm hình vào pdf")
-
 *Alt text*: "cách thêm hình vào pdf – hình chữ nhật được vẽ trên trang đầu tiên của file PDF"
 
 ## Bước 7: Ví Dụ Hoàn Chỉnh (Sẵn Sàng Sao Chép‑Dán)

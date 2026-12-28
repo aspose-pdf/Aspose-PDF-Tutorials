@@ -287,8 +287,6 @@ class SignatureExtractor
 
 ### 預期輸出
 
-![取得嵌入式簽名 PDF 輸出截圖](https://example.com/placeholder.png "顯示簽名名稱的主控台輸出")
-
 上圖示範了成功執行後的主控台畫面。你會看到每個簽名名稱前都有一個短線，最後會顯示總計數量。
 
 ## 結論

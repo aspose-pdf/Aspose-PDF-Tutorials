@@ -44,8 +44,6 @@ Zanim zaczniemy, upewnij się, że masz:
 
 To wszystko. Nie są wymagane dodatkowe pakiety NuGet poza Aspose.Pdf.
 
-![Check PDF signatures workflow diagram](https://example.com/check-pdf-signatures.png "Check PDF signatures")
-
 *Alt text: diagram przepływu sprawdzania podpisów PDF*
 
 ## Krok 1: Załaduj dokument PDF – pierwszy element układanki

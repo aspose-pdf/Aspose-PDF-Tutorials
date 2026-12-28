@@ -236,5 +236,3 @@ Kami baru saja membahas semua yang Anda perlukan untuk **create blank PDF page**
 Selanjutnya, Anda dapat mengeksplorasi menambahkan anotasi teks, menghasilkan tabel, atau menggabungkan beberapa PDF bersama. Semua tugas tersebut mengikuti pola yang sama: mulai dengan **blank PDF page**, lalu lapis konten langkah demi langkah.
 
 Ada variasi yang Anda penasaran? Tinggalkan komentar, dan mari teruskan diskusi. Selamat coding!  
-
-![Buat halaman PDF kosong dengan gambar terpotong menggunakan C#](https://example.com/placeholder-image.png "Buat halaman PDF kosong dengan gambar terpotong menggunakan C#")

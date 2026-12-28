@@ -131,8 +131,6 @@ pdfDocument.Save(outputPath);
 
 プログラムが終了すると、`output.pdf` にはテキスト **Important note** が右上付近（X = 50、Y = 750）に配置された 1 ページが保存されます。任意の PDF ビューアで開き、配置を確認してください。
 
-![Generated PDF document created with C# Aspose.Pdf showing positioned note](https://example.com/images/generated-pdf.png)
-
 *画像の代替テキスト: C# Aspose.Pdf で作成された PDF ドキュメント（配置されたノートを表示）*（主要キーワードを含む）。
 
 ## 完全な実行可能サンプル

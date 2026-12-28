@@ -72,8 +72,6 @@ Nous couvrirons tout, de la lecture du fichier source, à la configuration des o
 
 Si vous avez déjà tout cela, super—plongeons-y.
 
-![Diagramme illustrant comment charger un document PDF, le convertir en PDF/X‑4 et enregistrer le PDF converti](https://example.com/convert-flow.png "Charger le document PDF → Convertir en PDF/X‑4 → Enregistrer le PDF converti")
-
 *Texte alternatif : Diagramme montrant le chargement d’un document PDF, la conversion en PDF/X‑4 et l’enregistrement du PDF converti.*
 
 ## Étape 1 : Charger le document PDF

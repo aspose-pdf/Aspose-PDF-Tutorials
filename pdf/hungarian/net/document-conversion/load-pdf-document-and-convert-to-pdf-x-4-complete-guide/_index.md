@@ -73,7 +73,6 @@ Mindent lefedünk a forrásfájl beolvasásától, a konverziós beállítások 
 
 Ha már megvannak ezek, nagyszerű — vágjunk bele.
 
-![Diagram illustrating how to load PDF document, convert to PDF/X‑4, and save converted PDF](https://example.com/convert-flow.png "Load PDF Document → Convert PDF/X‑4 → Save Converted PDF")
 *Alt szöveg: Diagram, amely bemutatja a PDF-dokumentum betöltését, PDF/X‑4‑re konvertálását és a konvertált PDF mentését.*
 
 ## 1. lépés: PDF-dokumentum betöltése

@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Запустите программу, откройте `repaired.pdf`, и вы увидите полностью читаемый документ. Если исходный файл был **fix broken pdf**, вы только что превратили его в здоровый ресурс.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Текст альтернативы изображения: иллюстрация «как исправить pdf», показывающая «до/после» повреждённого PDF.*
 
 ## Заключение

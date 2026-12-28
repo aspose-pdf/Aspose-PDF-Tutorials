@@ -66,8 +66,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Tip profesional:** Jika jalur file mungkin mengandung spasi atau karakter khusus, bungkuslah dengan `Path.GetFullPath()` untuk menghindari kejutan terkait jalur.
 
-![tangkapan layar cara menggunakan validator](https://example.com/validator-screenshot.png "cara menggunakan validator – memuat dokumen")
-
 *Alt text: cara menggunakan validator – memuat dokumen di C#*
 
 ## Cara Menggunakan Validator – Mengonfigurasi Server CA

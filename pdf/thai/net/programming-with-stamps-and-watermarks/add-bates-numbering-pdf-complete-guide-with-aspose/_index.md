@@ -188,8 +188,6 @@ class Program
 
 > **Expected output:** เปิด `output.pdf` แล้วคุณจะเห็น “CASE‑01000”, “CASE‑01001”, … ที่มุมล่าง‑ซ้ายของแต่ละหน้า.
 
-![ภาพหน้าจอของหน้า PDF ที่มีหมายเลข Bates ที่มุมล่าง‑ซ้าย – ตัวอย่าง add bates numbering pdf](https://example.com/bates-numbering-screenshot.png "ตัวอย่าง add bates numbering pdf")
-
 *(ข้อความอธิบายภาพ: *add bates numbering pdf example* – แสดงหมายเลข Bates ที่ใช้กับ PDF ตัวอย่าง)*
 
 ## วิธีเพิ่ม Bates – ทำความเข้าใจ Facade

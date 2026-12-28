@@ -257,5 +257,3 @@ Abbiamo appena coperto tutto ciò che serve per **create blank PDF page**, poi *
 Come passo successivo, potresti esplorare l’aggiunta di annotazioni di testo, la generazione di tabelle, o la fusione di più PDF. Tutti questi compiti seguono lo stesso schema: inizia con una **blank PDF page**, poi aggiungi contenuti a strati.
 
 Hai qualche variante di cui sei curioso? Lascia un commento e continuiamo la conversazione. Buon coding!  
-
-![Crea una pagina PDF vuota con immagine ritagliata usando C#](https://example.com/placeholder-image.png "Crea una pagina PDF vuota con immagine ritagliata usando C#")

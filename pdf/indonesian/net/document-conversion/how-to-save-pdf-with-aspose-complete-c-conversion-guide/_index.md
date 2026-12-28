@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## Visual Summary
 
-![Cara menyimpan PDF menggunakan contoh konversi Aspose PDF](https://example.com/images/aspose-save-pdf.png "Cara menyimpan PDF menggunakan contoh konversi Aspose PDF")
-
 *Teks alt gambar:* cara menyimpan pdf menggunakan contoh konversi Aspose PDF
 
 Diagram menunjukkan alur: **Open PDF → Set Conversion Options → Convert → Save**.

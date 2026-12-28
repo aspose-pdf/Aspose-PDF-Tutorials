@@ -46,8 +46,6 @@ url: /th/net/programming-with-security-and-signatures/validate-pdf-signature-in-
 
 > **เคล็ดลับ:** หากคุณไม่มี PDF ที่ลงลายเซ็นอยู่แล้ว Aspose สามารถสร้างให้ได้ — ค้นหา “create PDF signature with Aspose” เพื่อดูโค้ดสั้น ๆ
 
-![Validate PDF signature example](https://example.com/validate-pdf-signature.png "ภาพหน้าจอของ PDF ที่มีลายเซ็นไฮไลท์ – ตรวจสอบลายเซ็น PDF")
-
 ## ขั้นตอน 1: ตั้งค่าโปรเจกต์และเพิ่ม Dependencies
 
 แรกสุด สร้างแอปคอนโซล (หรือผสานโค้ดเข้ากับโซลูชันที่มีอยู่) แล้วเพิ่มแพคเกจ Aspose.Pdf

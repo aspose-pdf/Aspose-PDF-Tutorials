@@ -104,7 +104,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Khi bạn mở `BatesStamped.pdf` bằng bất kỳ trình xem nào, bạn sẽ thấy một “Bates‑001” nhỏ gọn nằm gọn ở góc dưới‑phải của trang trống.
 
 > **Kết quả mong đợi:**  
-> ![PDF có dấu số Bates](image-placeholder.png "PDF có dấu số Bates")  
 > *Alt text: PDF có dấu số Bates ở góc dưới‑phải.*
 
 Nếu số không hiển thị, hãy kiểm tra lại giá trị lề và đảm bảo kích thước trang không quá nhỏ (mặc định A4 hoạt động tốt). Cũng xác nhận rằng cờ `Artifact` không bị các công cụ xử lý hậu kỳ loại bỏ.

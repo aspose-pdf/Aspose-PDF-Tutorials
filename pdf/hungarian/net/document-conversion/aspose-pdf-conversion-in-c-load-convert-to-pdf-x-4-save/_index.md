@@ -47,8 +47,6 @@ dotnet add package Aspose.Pdf
 
 Ez minden a beállításhoz. Merüljünk bele.
 
-![Aspose PDF conversion example](https://example.com/images/aspose-pdf-conversion.png "aspose pdf conversion in C#")
-
 ## 1. lépés: A forrás PDF dokumentum betöltése
 
 ### Miért fontos a betöltés

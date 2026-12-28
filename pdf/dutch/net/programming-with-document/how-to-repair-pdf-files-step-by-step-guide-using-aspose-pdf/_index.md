@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Voer het programma uit, open `repaired.pdf`, en je zou een perfect leesbaar document moeten zien. Als het originele bestand **fix broken pdf** was, heb je het net omgezet in een gezond asset.
 
-![Illustratie hoe PDF te repareren](https://example.com/images/repair-pdf.png "voorbeeld van hoe pdf te repareren")
-
 *Afbeeldingsalttekst: illustratie hoe pdf te repareren die vóór/na een beschadigde PDF toont.*
 
 ## Conclusie

@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## ملخص بصري
 
-![كيفية حفظ PDF باستخدام مثال تحويل Aspose PDF](https://example.com/images/aspose-save-pdf.png "كيفية حفظ PDF باستخدام مثال تحويل Aspose PDF")
-
 *نص بديل للصورة:* كيفية حفظ PDF باستخدام مثال تحويل Aspose PDF
 
 المخطط يُظهر التدفق: **فتح PDF → ضبط خيارات التحويل → تحويل → حفظ**.

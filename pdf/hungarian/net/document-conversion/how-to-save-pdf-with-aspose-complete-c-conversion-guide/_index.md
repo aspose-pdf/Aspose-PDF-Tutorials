@@ -160,8 +160,6 @@ namespace AsposePdfConversionDemo
 
 ## Vizuális összefoglaló
 
-![hogyan mentse a pdf-et az Aspose PDF konverzió példával](https://example.com/images/aspose-save-pdf.png "hogyan mentse a pdf-et az Aspose PDF konverzió példával")
-
 *Kép alternatív szöveg:* hogyan mentse a pdf-et az Aspose PDF konverzió példával
 
 A diagram a folyamatot mutatja: **Open PDF → Set Conversion Options → Convert → Save**.

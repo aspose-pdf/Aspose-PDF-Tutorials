@@ -182,8 +182,6 @@ Aspose.PDF รองรับรูปแบบเอาต์พุตหลา
 
 ## สรุปภาพรวม
 
-![How to create PDF example showing two text boxes on different pages](https://example.com/images/multi-widget-screenshot.png "ตัวอย่างการสร้าง PDF")
-
 *Alt text:* **วิธีสร้าง PDF** ภาพหน้าจอแสดงฟิลด์กล่องข้อความบนหน้า 1 และวิดเจ็ตสำเนาบนหน้า 2.
 
 ## สรุป – สิ่งที่เราได้ครอบคลุม

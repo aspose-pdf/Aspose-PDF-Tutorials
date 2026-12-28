@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Co očekávat*: Otevřete `output.pdf` v Adobe Readeru nebo jakémkoli prohlížeči a měli byste vidět ostrý červený obdélník umístěný v levém dolním rohu první stránky.
 
-![Diagram ukazující přidaný obdélník do PDF](https://example.com/rectangle-diagram.png "jak přidat tvar do pdf příklad")
-
 *Alt text*: "jak přidat tvar do pdf – obdélník nakreslený na první stránce PDF souboru"
 
 ## Krok 7: Kompletní funkční příklad (připravený ke zkopírování)

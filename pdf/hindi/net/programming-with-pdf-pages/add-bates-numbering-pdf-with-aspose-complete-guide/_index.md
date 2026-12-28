@@ -46,8 +46,6 @@ url: /hi/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-comp
 
 कोई जटिल कॉन्फ़िगरेशन नहीं—सिर्फ लाइब्रेरी और एक PDF चाहिए।
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "PDF पेज में बेट्स नंबरिंग दिखाने वाला आरेख")
-
 ## चरण 1 – स्रोत PDF लोड करें (बुनियाद)
 
 **add bates numbering pdf** करने से पहले आपको एक डॉक्यूमेंट ऑब्जेक्ट चाहिए। `Document` को कैनवास समझें; इसके बिना स्टैम्प लगाने के लिए कुछ नहीं रहेगा।

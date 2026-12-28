@@ -64,8 +64,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Consejo profesional:** Si la ruta del archivo puede contener espacios o caracteres especiales, envuélvela en `Path.GetFullPath()` para evitar sorpresas relacionadas con la ruta.
 
-![captura de pantalla de how to use validator](https://example.com/validator-screenshot.png "how to use validator – cargando un documento")
-
 *Texto alternativo: how to use validator – cargando un documento en C#*
 
 ## Cómo usar Validator – Configurando el servidor CA

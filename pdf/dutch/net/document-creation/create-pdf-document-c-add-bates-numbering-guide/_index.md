@@ -39,8 +39,6 @@ In deze gids lopen we het volledige proces door: een bestaande PDF laden, **add 
 
 Geen extra NuGet‑pakketten naast Aspose.PDF zijn nodig.
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## Stap 1: Laad het bron‑PDF‑document
 
 Voordat je **add bates numbering pdf** kunt uitvoeren, heb je een `Document`‑object nodig dat het bestand op schijf vertegenwoordigt.

@@ -163,10 +163,6 @@ Após salvar, abra `output.pdf` em um visualizador PDF. Qualquer forma preenchid
 
 ### Resultado esperado
 
-| Antes | Depois (com GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Página PDF original"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Página PDF após adicionar estado gráfico pdf com configurações de opacidade"} |
-
 A coluna “Depois” mostra preenchimentos semitransparentes enquanto os traços permanecem sólidos, exatamente como definido no dicionário de estado gráfico.
 
 ## Perguntas frequentes & casos especiais

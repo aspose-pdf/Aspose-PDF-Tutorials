@@ -268,5 +268,3 @@ Başlangıçtan sona kadar **create tagged pdf** yaptık, **add image to pdf** g
 Bir sonraki meydan okumaya hazır mısınız? `<Table>` etiketleriyle tablolar eklemeyi deneyin veya arşivleme amaçlı bir PDF/A‑2b uyumluluk katmanı ekleyin. Aynı desen—yükle, mantıksal yapıya eriş, bir etiket oluştur, görsel içeriği ekle, kaydet—çoğu PDF erişilebilirlik görevinde geçerlidir.
 
 Bir sorunla karşılaşırsanız veya burada ele alınmayan bir kullanım senaryonuz varsa, aşağıya yorum bırakın. Etiketlemeye iyi çalışmalar ve herkesin okuyabileceği PDF’ler oluşturmaktan keyif alın! 
-
-![Figure etiketi ve görüntüsü olan bir PDF gösteren diyagram – etiketli pdf oluşturmayı açıklar](placeholder-image.png "etiketli pdf örneği")

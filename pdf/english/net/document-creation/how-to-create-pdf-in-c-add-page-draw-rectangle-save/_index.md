@@ -28,8 +28,6 @@ Ever wondered **how to create PDF** files directly from your C# code without jug
 
 In this tutorial we’ll walk through a concise, end‑to‑end example that does exactly that using Aspose.Pdf. By the end you’ll know **how to add page PDF**, how to **draw rectangle in PDF**, and how to **save PDF to file** with confidence.
 
-![Diagram illustrating how to create pdf step‑by‑step](https://example.com/diagram.png "how to create pdf diagram")
-
 ## What You’ll Learn
 
 - Initialize a new PDF document (the foundation of **how to create pdf**)

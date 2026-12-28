@@ -207,8 +207,6 @@ class PdfRepairDemo
 
 Run the program, open `repaired.pdf`, and you should see a perfectly readable document. If the original file was **fix broken pdf**, you’ve just turned it into a healthy asset.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Image alt text: how to repair pdf illustration showing before/after of a corrupted PDF.*
 
 ## Conclusion

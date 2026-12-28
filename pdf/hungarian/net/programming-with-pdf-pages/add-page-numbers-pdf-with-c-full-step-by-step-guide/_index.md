@@ -208,8 +208,6 @@ using (var pdfDocument = new Document(sourcePdfPath))
 
 Mentsd el ezt `AddPageNumbers.cs` néven, állítsd vissza az Aspose.Pdf NuGet csomagot (`Install-Package Aspose.Pdf`), és futtasd. Kapsz egy **oldalszámozást tartalmazó pdf** fájlt, amely bemutatja a **Bates-számozás hozzáadását**, a **lábléc szövegének hozzáadását**, az **egyéni vízjel hozzáadását** és a klasszikus **pdf oldalakon keresztüli ciklusos léptetést** mintát – mindezt egyetlen rendezett szkriptben.
 
-![oldalszámozás hozzáadása pdf példa](https://example.com/images/add-page-numbers-pdf.png "Képernyőkép, amely számozott PDF oldalakat mutat lábléccel és vízjellel")
-
 ## Konklúzió
 
 Mindent lefedtünk, amire szükséged van az **oldalszámozáshoz pdf** fájlokban az Aspose.Pdf használatával C#-ban. Az egyes oldalakon keresztüli ciklusoktól kezdve a Bates-számok pecsételésén át az egyéni lábléc szövegének hozzáfűzéséig és egy félig átlátszó vízjel rétegezéséig a kód elég kompakt ahhoz, hogy bármilyen meglévő projektbe beilleszthető legyen.

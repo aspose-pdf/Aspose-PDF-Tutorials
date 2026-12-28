@@ -59,8 +59,6 @@ url: /ru/net/programming-with-text/create-span-element-in-word-with-c-complete-g
 
 И всё — никаких дополнительных инструментов, никаких obscure‑зависимостей. Готовы? Поехали.
 
-![Create span element positioned in Word document](image-placeholder.png)
-
 *Alt text: create span element positioned in Word document*
 
 ## Шаг 1: Инициализация документа и создание элемента Span

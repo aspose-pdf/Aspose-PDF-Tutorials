@@ -71,8 +71,6 @@ url: /ko/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 이미 준비가 되었다면, 바로 시작해봅시다.
 
-![Diagram illustrating how to load PDF document, convert to PDF/X‑4, and save converted PDF](https://example.com/convert-flow.png "Load PDF Document → Convert PDF/X‑4 → Save Converted PDF")
-
 *Alt text: PDF 문서를 로드하고 PDF/X‑4로 변환한 뒤 변환된 PDF를 저장하는 과정을 보여주는 다이어그램.*
 
 ## Step 1: Load PDF Document

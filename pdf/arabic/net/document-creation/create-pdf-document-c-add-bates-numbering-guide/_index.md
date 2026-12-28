@@ -37,8 +37,6 @@ url: /ar/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 
 لا توجد حزم NuGet إضافية مطلوبة بخلاف Aspose.PDF.
 
-![إنشاء مستند PDF باستخدام C# مع ترقيم Bates](https://example.com/image.png "مثال إنشاء مستند PDF باستخدام C#")
-
 ## الخطوة 1: تحميل مستند PDF المصدر
 
 قبل أن تتمكن من **add bates numbering pdf**، تحتاج إلى كائن `Document` يمثل الملف على القرص.

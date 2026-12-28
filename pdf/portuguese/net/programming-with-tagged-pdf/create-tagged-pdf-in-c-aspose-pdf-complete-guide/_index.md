@@ -57,8 +57,6 @@ class Program
 
 *Por que isso importa:* A classe `Document` não apenas contém páginas, mas também uma hierarquia **TaggedContent** que a Aspose usa para armazenar informações semânticas. Se você pular isso, não poderá posteriormente anexar tags como **span** ou **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Adicionar Página em Branco ao PDF – Inserir uma Nova Página

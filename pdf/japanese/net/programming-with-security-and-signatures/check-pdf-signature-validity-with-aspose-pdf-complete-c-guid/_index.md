@@ -51,8 +51,6 @@ url: /ja/net/programming-with-security-and-signatures/check-pdf-signature-validi
 
 このチュートリアルでは、Aspose.PDF for .NET を使用した実践的な例を順に解説し、各行がなぜ重要かを示し、すぐにどのプロジェクトにも組み込める実行可能なコードサンプルを提供します。
 
-![PDF 署名有効性チェック フローチャート](https://example.com/images/check-pdf-signature-validity.png "PDF 署名有効性チェック")
-
 ## 署名済み PDF の読み込み – 前提条件とセットアップ
 
 **PDF 署名の有効性をチェック** する前に、デジタル署名がすでに含まれている PDF が必要です。必要なものは以下の通りです：

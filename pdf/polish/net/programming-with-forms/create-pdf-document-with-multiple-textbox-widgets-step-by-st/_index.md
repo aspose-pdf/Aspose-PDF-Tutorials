@@ -120,8 +120,6 @@ Kiedy otworzysz `multiWidget.pdf` w Adobe Acrobat, Foxit lub nawet w przeglądar
 - Dwa widżety pola tekstowego oznaczone „First widget”.  
 - Oba pola mają tę samą nazwę pola, więc odzwierciedlają zawartość nawzajem.
 
-![Create PDF document with multiple textbox widgets](https://example.com/images/multi-widget.png "Create PDF document example")
-
 *Image alt text:* create pdf document pokazujący dwa textbox widgets
 
 ## Częste pytania i przypadki brzegowe

@@ -73,8 +73,6 @@ Ha konkrét elemek **PDF átlátszóságának módosítására** van szükséged
 
 A PDF átlátszóságának módosítása akkor hasznos, ha vízjelet, átfedő grafikát vagy finom vizuális hatásokat szeretnél anélkül, hogy újra kellene építeni a teljes dokumentumot. Az útmutató feltételezi, hogy rendelkezel egy alap C# környezettel és az Aspose.Pdf for .NET könyvtárral telepítve.
 
-![hogyan változtassuk meg a PDF átlátszóságát Aspose.Pdf használatával C#‑ban](https://example.com/og-image.png)
-
 ## Előkövetelmények
 
 Mielőtt elkezdenéd, győződj meg róla, hogy rendelkezel a következőkkel:

@@ -159,10 +159,6 @@ pdfDocument.Save(outputPath);
 
 ### 預期結果
 
-| 之前 | 之後（使用 GS0） |
-|--------|------------------|
-| ![Original PDF page](placeholder-before.png){.img-fluid alt="原始 PDF 頁面"} | ![PDF page after adding graphics state pdf with opacity settings](placeholder-after.png){.img-fluid alt="加入圖形狀態（不透明度設定）後的 PDF 頁面"} |
-
 “之後”欄位顯示填充半透明，而描邊仍保持實心，正如圖形狀態字典中所定義的效果。
 
 ## 常見問題與邊緣案例

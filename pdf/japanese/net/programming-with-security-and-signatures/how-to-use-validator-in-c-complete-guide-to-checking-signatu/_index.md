@@ -58,8 +58,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **プロのコツ:** ファイルパスにスペースや特殊文字が含まれる可能性がある場合は、`Path.GetFullPath()` でラップしてパス関連のサプライズを防ぎましょう。
 
-![validator の使用方法 – C# でドキュメントをロードする](https://example.com/validator-screenshot.png "validator の使用方法 – ドキュメントのロード")
-
 *Alt text: validator の使用方法 – C# でドキュメントをロードする*
 
 ## Validator の使用方法 – CA サーバーの設定

@@ -213,5 +213,3 @@ Następnie możesz zbadać:
 - Integrację obsługi z API ASP.NET Core w celu audytów podpisów na żądanie  
 
 Spróbuj tego, a wkrótce będziesz mieć w pełni funkcjonalny zestaw narzędzi do podpisywania PDF pod ręką. Masz pytania lub napotykasz dziwny przypadek PDF? Dodaj komentarz poniżej — miłego kodowania!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

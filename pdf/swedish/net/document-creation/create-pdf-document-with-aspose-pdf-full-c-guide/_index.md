@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Öppna *MultiWidgetField.pdf* i Adobe Acrobat Reader. Du kommer att se samma textruta på sidor 1, 2 och 3. Skriv något i fältet på någon sida—​texten visas omedelbart på de andra sidorna eftersom de delar samma underliggande formulärfält.
 
-![Exempel på skapa PDF-dokument som visar en textruta på tre sidor](https://example.com/placeholder-image.png "Exempel på skapa PDF-dokument")
-
 *Bildtext: Exempel på skapa PDF-dokument som visar en textruta på tre sidor.*
 
 ## Fullt, körklart exempel

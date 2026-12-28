@@ -133,7 +133,6 @@ Zum Schluss schreiben wir die Änderungen zurück auf die Festplatte. Der Ausgab
 
 Öffnen Sie `autoFontStamp.pdf` in einem beliebigen PDF‑Betrachter. Sie sollten ein rechteckiges Etikett auf der ersten Seite sehen, **genau 300 × 100 Points**, das den Text „Long text that must fit“ enthält. Wenn die ursprüngliche Zeichenkette länger ist als das Rechteck bei der Standardschriftgröße, wird der Text gerade genug verkleinert, um hinein zu passen – kein Abschneiden, kein Überlauf.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "Beispiel für Auto‑Fit‑Text im PDF")  
 *Alt‑Text: Screenshot des PDFs mit Auto‑Fit‑Stempel, der die angepasste Schriftgröße zeigt.*
 
 ## Randfälle & Variationen

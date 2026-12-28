@@ -180,8 +180,6 @@ Aspose.PDF 支援多種輸出格式（PDF/A、PDF/E、串流、位元組陣列�
 
 ## 視覺摘要
 
-![如何建立 PDF 範例，顯示不同頁面的兩個文字方塊](https://example.com/images/multi-widget-screenshot.png "如何建立 PDF 範例")
-
 *Alt text:* **如何建立 PDF** 截圖，顯示第 1 頁的文字方塊欄位以及第 2 頁的重複 widget。
 
 ## 重點回顧 – 我們涵蓋的內容

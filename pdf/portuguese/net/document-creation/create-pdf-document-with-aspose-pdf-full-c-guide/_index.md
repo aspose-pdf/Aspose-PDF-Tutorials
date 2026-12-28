@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Abra *MultiWidgetField.pdf* no Adobe Acrobat Reader. Você verá a mesma caixa de texto nas páginas 1, 2 e 3. Digite algo no campo em qualquer página—o texto aparecerá instantaneamente nas outras páginas porque elas compartilham o mesmo campo de formulário subjacente.
 
-![Exemplo de Criação de Documento PDF mostrando uma caixa de texto em três páginas](https://example.com/placeholder-image.png "Exemplo de Criação de Documento PDF")
-
 *Texto alternativo da imagem: Exemplo de Criação de Documento PDF mostrando uma caixa de texto em três páginas.*
 
 ## Exemplo Completo, Pronto‑para‑Executar

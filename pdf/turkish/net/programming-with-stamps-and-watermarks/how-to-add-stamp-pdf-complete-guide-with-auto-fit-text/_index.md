@@ -134,7 +134,6 @@ Son olarak değişiklikleri diske yazıyoruz. Çıktı dosya adı, damganın yaz
 
 `autoFontStamp.pdf` dosyasını herhangi bir PDF görüntüleyicide açın. İlk sayfada **tam olarak 300 × 100 point** boyutunda bir dikdörtgen etiket görmelisiniz; içinde “Long text that must fit” ifadesi yer alır. Orijinal metin, dikdörtgenin varsayılan yazı tipi boyutunda sığamayacak kadar uzunsa, metnin tam olarak sığacak şekilde küçüldüğünü fark edeceksiniz – kesilme ya da taşma yok.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")
 *Alt metin: Otomatik uyumlu damga ile PDF ekran görüntüsü, ayarlanmış yazı tipi boyutunu gösteriyor.*
 
 ## Kenar Durumları ve Varyasyonlar

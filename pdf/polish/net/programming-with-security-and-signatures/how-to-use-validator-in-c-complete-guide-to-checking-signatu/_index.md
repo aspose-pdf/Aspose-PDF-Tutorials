@@ -63,8 +63,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Wskazówka:** Jeśli ścieżka do pliku może zawierać spacje lub znaki specjalne, otocz ją `Path.GetFullPath()`, aby uniknąć niespodzianek związanych ze ścieżką.
 
-![how to use validator screenshot](https://example.com/validator-screenshot.png "how to use validator – loading a document")
-
 *Alt text: jak używać walidatora – ładowanie dokumentu w C#*
 
 ## Jak używać walidatora – konfigurowanie serwera CA

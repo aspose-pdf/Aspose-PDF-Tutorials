@@ -181,8 +181,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 Và file `page1.png` sẽ trông giống hệt trang đầu tiên của `input.docx`.
 
-![Convert docx to png example](https://example.com/images/convert-docx-to-png.png "Screenshot showing the PNG output after converting docx to png")
-
 *Alt text: “convert docx to png example – first page of a Word document rendered as a PNG image.”*
 
 ## Xử lý nhiều trang – Mở rộng giải pháp

@@ -215,8 +215,6 @@ class Program
 
 **期待される出力:** `output.pdf` を開くと、各ページの左下に “CASE‑01000”、 “CASE‑01001”、 … が表示されます。
 
-![Bates番号が左下に表示されたPDFページのスクリーンショット – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(画像代替テキスト: *add bates numbering pdf example* – サンプルPDFに適用されたBates番号を示しています。)*
 
 ## Batesの追加方法 – Facadeの理解

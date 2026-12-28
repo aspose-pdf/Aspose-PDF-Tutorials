@@ -39,8 +39,6 @@ Ebben az útmutatóban végigvezetünk a PDF dokumentum C#‑ban történő bet�
 
 Ennyi. Nincs extra NuGet csomag az Aspose.PDF‑n kívül, nincs rejtett konfigurációs fájl. Kezdjünk is hozzá.
 
-![Digitális aláírás PDF példa](image-placeholder.png "Digitális aláírás PDF példa")
-
 ## 1. lépés – PDF dokumentum betöltése C#‑ban (Az alap)
 
 Mielőtt bármit aláírnál, szükséged van egy PDF objektumra a memóriában. Az Aspose.PDF `Document` osztálya képviseli az egész fájlt, és egy `using` blokkba csomagolhatod, hogy az erőforrások automatikusan felszabaduljanak.

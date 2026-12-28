@@ -48,8 +48,6 @@ Ebben az útmutatóban végigvezetünk egy **teljes, futtatható megoldáson**, 
 
 > **Pro tipp:** Ha nincs kéznél aláírt PDF, az Aspose is tud létrehozni egyet – egyszerűen keress rá a „create PDF signature with Aspose” kifejezésre egy gyors kódrészletért.
 
-![Validate PDF signature example](https://example.com/validate-pdf-signature.png "Screenshot of a PDF with a highlighted signature – validate pdf signature")
-
 ## 1. lépés: A projekt beállítása és a függőségek hozzáadása
 
 Először hozz létre egy konzolalkalmazást (vagy integráld a kódot a meglévő megoldásodba). Ezután add hozzá az Aspose.Pdf csomagot.

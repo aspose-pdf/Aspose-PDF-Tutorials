@@ -131,8 +131,6 @@ pdfDocument.Save(outputPath);
 
 程式結束時，`output.pdf` 會包含一個頁面，文字 **Important note** 位於右上方附近 (X = 50, Y = 750)。使用任何 PDF 檢視器開啟檔案，即可驗證位置是否正確。
 
-![Generated PDF document created with C# Aspose.Pdf showing positioned note](https://example.com/images/generated-pdf.png)
-
 *Image alt text: Generated PDF document created with C# Aspose.Pdf showing positioned note* (includes primary keyword).
 
 ## 完整、可執行的範例

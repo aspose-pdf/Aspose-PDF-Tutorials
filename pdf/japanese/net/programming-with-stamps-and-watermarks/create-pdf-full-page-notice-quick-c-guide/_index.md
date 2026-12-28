@@ -43,8 +43,6 @@ PDF フルページ通知を**すぐに作成**したいですか？このチュ
 
 これらが揃っていれば、さっそく始めましょう。
 
-![PDF フルページ通知を作成](https://example.com/placeholder-image.png "PDF フルページ通知を作成")
-
 ## Step 1: Load the source document
 
 スタンプを付ける前に、変更したいファイルを表す `Document` オブジェクトが必要です。

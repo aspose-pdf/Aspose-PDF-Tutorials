@@ -80,8 +80,6 @@ Tüm süreç dört mantıksal adımdan oluşur:
 
 Her adım kendi bölümünde izole edilmiştir, böylece gerektiğinde parçaları yeniden kullanabilir veya değiştirebilirsiniz.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="Boş bir sayfada çizilmiş bir dikdörtgen içeren PDF belgesinin ekran görüntüsü"}
-
 ## Boş sayfa ekleme pdf
 
 Herhangi bir grafik yerleştirilebilmesi için PDF en az bir sayfa içermelidir. `Pages.Add()` yöntemi varsayılan boyutlarda (A4) boş bir sayfa oluşturur. Farklı bir boyuta ihtiyacınız varsa, bir `PageSize` argümanı geçirin.

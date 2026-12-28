@@ -84,8 +84,6 @@ Der gesamte Prozess besteht aus vier logischen Schritten:
 
 Jeder Schritt ist in einem eigenen Abschnitt isoliert, sodass Sie Teile bei Bedarf wiederverwenden oder ersetzen können.
 
-![Diagramm eines PDFs mit einem Rechteck auf einer leeren Seite](https://example.com/placeholder-image.png){.img-fluid alt="Screenshot, der ein PDF‑Dokument mit einem gezeichneten Rechteck auf einer leeren Seite zeigt"}
-
 ## Leere Seite hinzufügen (pdf)
 
 Ein PDF muss mindestens eine Seite enthalten, bevor Grafiken platziert werden können. Die Methode `Pages.Add()` erzeugt eine leere Seite mit Standardmaßen (A4). Wenn Sie eine andere Größe benötigen, übergeben Sie ein `PageSize`‑Argument.

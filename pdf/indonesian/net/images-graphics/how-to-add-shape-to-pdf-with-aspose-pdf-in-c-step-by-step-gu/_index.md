@@ -149,8 +149,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Apa yang diharapkan*: Buka `output.pdf` di Adobe Reader atau penampil apa pun dan Anda akan melihat persegi panjang merah tajam yang terpasang di sudut kiri‑bawah halaman pertama.
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "how to add shape to pdf example")
-
 *Alt text*: "how to add shape to pdf – rectangle drawn on first page of a PDF file"
 
 ## Langkah 7: Contoh Lengkap yang Siap Salin‑Tempel

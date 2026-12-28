@@ -201,5 +201,3 @@ if ($csproj) {
 다음으로는 다른 라이브러리를 위해 **install nuget package powershell**을 탐색하거나 Aspose 자체 API를 활용해 PDF 생성에 도전해 보세요. 문제가 발생하면 “Common pitfalls” 표를 다시 확인하세요; 대부분 권한 문제나 오래된 공급자 때문입니다.
 
 행복한 코딩 되시길 바라며, NuGet 설치가 언제나 오류 없이 진행되길 바랍니다! 
-
-![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)

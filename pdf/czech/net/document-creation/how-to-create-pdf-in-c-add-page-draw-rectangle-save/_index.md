@@ -30,8 +30,6 @@ V tomto tutoriálu projdeme stručným, kompletním příkladem, který přesně
 
 > **Poznámka:** Kód funguje s Aspose.Pdf pro .NET ≥ 23.3. Pokud používáte starší verzi, některé signatury metod se mohou mírně lišit.
 
-![Diagram ilustrující postup tvorby pdf krok za krokem](https://example.com/diagram.png "diagram tvorby pdf")
-
 ## Co se naučíte
 
 - Inicializovat nový PDF dokument (základ **jak vytvořit pdf**)

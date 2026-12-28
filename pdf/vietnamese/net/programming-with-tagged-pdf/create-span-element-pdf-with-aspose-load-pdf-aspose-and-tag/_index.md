@@ -231,8 +231,6 @@ Tiếp theo, bạn có thể khám phá việc thêm các loại thẻ khác nh�
 
 Có ý tưởng nào bạn đang thử nghiệm? Hãy chia sẻ trong phần bình luận, và chúc bạn lập trình vui vẻ! 
 
-![Diagram illustrating the create span element pdf workflow, showing load pdf aspose, define rectangle bounds, and append to tagged content tree](image-placeholder.png " 
-
 ## What Should You Learn Next?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

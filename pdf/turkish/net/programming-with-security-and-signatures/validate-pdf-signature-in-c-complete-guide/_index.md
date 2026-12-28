@@ -48,8 +48,6 @@ Bu öğreticide, Aspose.Pdf kütüphanesini kullanarak **PDF dijital imzasını 
 
 > **Pro ipucu:** Elinizde imzalı bir PDF yoksa, Aspose bir tane oluşturabilir—hızlı bir örnek için “create PDF signature with Aspose” ifadesini arayın.
 
-![PDF imzasını doğrulama örneği](https://example.com/validate-pdf-signature.png "Vurgulanmış bir imza içeren PDF'nin ekran görüntüsü – PDF imzasını doğrulama")
-
 ## Adım 1: Projeyi Kurun ve Bağımlılıkları Ekleyin
 
 İlk olarak, bir konsol uygulaması oluşturun (veya kodu mevcut çözümünüze entegre edin). Ardından Aspose.Pdf paketini ekleyin.

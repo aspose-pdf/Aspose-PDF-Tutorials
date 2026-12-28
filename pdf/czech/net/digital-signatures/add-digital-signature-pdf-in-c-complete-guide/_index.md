@@ -38,8 +38,6 @@ V tomto tutoriálu vás provedeme načtením PDF dokumentu v C#, vytvořením PK
 
 To je vše. Žádné další NuGet balíčky kromě Aspose.PDF, žádné nejasné konfigurační soubory. Pojďme na to.
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## Krok 1 – Načtení PDF dokumentu v C# (Základ)
 
 Než budete moci něco podepsat, potřebujete v paměti PDF objekt. Třída `Document` z Aspose.PDF představuje celý soubor a můžete ji zabalit do bloku `using`, aby se prostředky uvolnily automaticky.

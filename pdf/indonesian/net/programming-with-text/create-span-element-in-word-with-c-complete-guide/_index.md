@@ -60,8 +60,6 @@ Kami akan menggunakan pustaka Aspose.Words untuk .NET, yang memudahkan penangana
 
 Itu saja—tanpa alat tambahan, tanpa dependensi yang rumit. Siap? Mari kita mulai.
 
-![Create span element positioned in Word document](image-placeholder.png)
-
 *Alt text: elemen span yang diposisikan dalam dokumen Word*
 
 ## Langkah 1: Inisialisasi Dokumen dan Buat Elemen Span

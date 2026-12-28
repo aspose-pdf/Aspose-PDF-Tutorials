@@ -121,8 +121,6 @@ Cuando abras `multiWidget.pdf` en Adobe Acrobat, Foxit, o incluso en un visor PD
 - Dos widgets de cuadro de texto etiquetados “First widget”.  
 - Ambas cajas comparten el mismo nombre de campo, por lo que reflejan el contenido de la otra.
 
-![Crear documento PDF mostrando dos widgets de cuadro de texto](https://example.com/images/multi-widget.png "Ejemplo de documento PDF")
-
 *Texto alternativo de la imagen:* crear documento pdf mostrando dos widgets de cuadro de texto
 
 ## Preguntas frecuentes y casos límite

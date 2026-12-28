@@ -38,8 +38,6 @@ W tym tutorialu przeprowadzimy Cię przez cały proces: od pobrania biblioteki A
 
 To wszystko — żadnych dodatkowych narzędzi, żadnych ciężkich edytorów PDF. Zanurzmy się.
 
-![przykład dodawania numerów Batesa](https://example.com/images/add-bates-numbers.png "przykład dodawania numerów Batesa")
-
 ## Krok 1: Dodaj numery Batesa – Załaduj dokument PDF
 
 Najpierw potrzebujemy obiektu `Document`, który reprezentuje PDF, który zamierzamy zmodyfikować. Pomyśl o tym jak o otwarciu dokumentu Word przed rozpoczęciem pisania.

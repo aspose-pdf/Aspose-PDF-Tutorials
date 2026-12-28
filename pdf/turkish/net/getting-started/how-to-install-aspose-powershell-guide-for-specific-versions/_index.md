@@ -201,5 +201,3 @@ Sürümü onaylayan yeşil bir işaret görmeli, ardından isteğe bağlı bir p
 Sonraki adımda, diğer kütüphaneler için **install nuget package powershell**'ı keşfedebilir veya PDF üretmeye başlamak için Aspose'un kendi API'sine dalabilirsiniz. Bir sorunla karşılaşırsanız, “Yaygın tuzaklar” tablosuna tekrar bakın; çoğu sorun izinler veya güncel olmayan bir sağlayıcıdan kaynaklanır.
 
 Kodlamaktan keyif alın, ve NuGet kurulumlarınızın daima hatasız olmasını dileriz!
-
-![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)

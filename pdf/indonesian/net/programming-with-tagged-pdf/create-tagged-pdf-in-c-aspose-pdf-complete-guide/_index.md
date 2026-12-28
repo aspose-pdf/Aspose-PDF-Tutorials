@@ -58,8 +58,6 @@ class Program
 
 *Mengapa ini penting:* Kelas `Document` tidak hanya menyimpan halaman tetapi juga hierarki **TaggedContent** yang digunakan Aspose untuk menyimpan informasi semantik. Jika Anda melewatkan ini, Anda tidak dapat menambahkan tag seperti **span** atau **paragraph** nanti.
 
-![Diagram yang menunjukkan alur kerja membuat pdf bertag](https://example.com/images/create-tagged-pdf-workflow.png "Diagram yang menunjukkan alur kerja membuat pdf bertag")
-
 ---
 
 ## Menambahkan Halaman Kosong PDF – Menyisipkan Halaman Baru

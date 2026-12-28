@@ -44,8 +44,6 @@ url: /ar/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-
 
 إذا كان لديك هذه المتطلبات، لنبدأ.
 
-![create pdf full-page notice](https://example.com/placeholder-image.png "create pdf full-page notice")
-
 ## الخطوة 1: تحميل المستند المصدر
 
 قبل أن نتمكن من طبع أي شيء، نحتاج إلى كائن `Document` يمثل الملف الذي نريد تعديله.

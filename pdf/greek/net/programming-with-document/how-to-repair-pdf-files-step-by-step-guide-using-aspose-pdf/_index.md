@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Τρέξτε το πρόγραμμα, ανοίξτε το `repaired.pdf`, και θα δείτε ένα τέλεια αναγνώσιμο έγγραφο. Αν το αρχικό αρχείο ήταν **fix broken pdf**, το μετατρέψατε σε ένα υγιές περιουσιακό στοιχείο.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Image alt text: illustration showing before/after of a corrupted PDF.*
 
 ## Συμπέρασμα

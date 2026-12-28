@@ -289,8 +289,6 @@ class SignatureExtractor
 
 ### Beklenen Çıktı
 
-![Gömülü imzalar PDF çıktısı ekran görüntüsü](https://example.com/placeholder.png "İmza adlarını gösteren konsol çıktısı")
-
 Yukarıdaki ekran görüntüsü, başarılı çalıştırmadan sonra konsolu gösterir. Her imza adı bir tire ile ön eklenmiş ve ardından toplam sayı görüntülenir.
 
 ## Sonuç  

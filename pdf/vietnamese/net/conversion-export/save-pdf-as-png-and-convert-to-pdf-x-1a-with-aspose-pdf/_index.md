@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Lưu PDF dưới dạng PNG ví dụ](https://example.com/images/save-pdf-as-png.png "Ví dụ một trang PDF được lưu dưới dạng PNG")
-
 Cờ `AnalyzeFonts` báo cho Aspose nhúng thông tin phông chữ vào siêu dữ liệu PNG, một thủ thuật hữu ích nếu bạn sau này cần ánh xạ lại tới văn bản gốc.
 
 ## Bước 5: Thêm Watermark Stamp PDF

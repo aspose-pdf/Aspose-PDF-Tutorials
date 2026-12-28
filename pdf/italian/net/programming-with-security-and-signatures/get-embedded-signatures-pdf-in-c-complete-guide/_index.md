@@ -290,8 +290,6 @@ class SignatureExtractor
 
 ### Output previsto
 
-![Get embedded signatures PDF output screenshot](https://example.com/placeholder.png "Console output showing signature names")
-
 Lo screenshot sopra illustra la console dopo un'esecuzione riuscita. Vedrai ogni nome di firma preceduto da un trattino, seguito dal conteggio totale.
 
 ## Conclusione  

@@ -44,8 +44,6 @@ Hãy tưởng tượng bạn đang tạo các hợp đồng pháp lý và phải
 
 Nếu bạn đã có những thứ trên, hãy cùng bắt đầu.
 
-![tạo thông báo toàn trang PDF](https://example.com/placeholder-image.png "tạo thông báo toàn trang PDF")
-
 ## Bước 1: Tải tài liệu nguồn
 
 Trước khi chúng ta có thể dán dấu, cần một đối tượng `Document` đại diện cho tệp mà chúng ta muốn chỉnh sửa.

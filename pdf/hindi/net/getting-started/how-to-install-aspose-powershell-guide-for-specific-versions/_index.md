@@ -202,5 +202,3 @@ if ($csproj) {
 अब आप **install nuget package powershell** जैसे अन्य लाइब्रेरीज़ को भी एक्सप्लोर कर सकते हैं, या Aspose के अपने API में डुबकी लगाकर PDF बनाना शुरू कर सकते हैं। यदि कोई अड़चन आती है, तो “सामान्य समस्याएँ” तालिका को फिर से देखें; अधिकांश समस्याएँ अनुमति या पुरानी प्रोवाइडर से जुड़ी होती हैं।
 
 कोडिंग का आनंद लें, और आपके NuGet इंस्टॉल हमेशा त्रुटि‑रहित रहें! 
-
-![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)

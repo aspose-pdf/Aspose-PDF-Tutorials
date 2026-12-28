@@ -74,8 +74,6 @@ url: /el/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 Αν έχετε ήδη όλα αυτά, τέλεια—ας ξεκινήσουμε.
 
-![Diagram illustrating how to load PDF document, convert to PDF/X‑4, and save converted PDF](https://example.com/convert-flow.png "Load PDF Document → Convert PDF/X‑4 → Save Converted PDF")
-
 *Alt text: Διάγραμμα που δείχνει τη φόρτωση ενός εγγράφου PDF, τη μετατροπή σε PDF/X‑4 και την αποθήκευση του μετατρεπόμενου PDF.*
 
 ## Βήμα 1: Φόρτωση Εγγράφου PDF

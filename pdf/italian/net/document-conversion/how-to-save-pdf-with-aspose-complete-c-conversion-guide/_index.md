@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## Riepilogo visivo
 
-![Esempio di salvataggio PDF usando la conversione Aspose PDF](https://example.com/images/aspose-save-pdf.png "Esempio di salvataggio PDF usando la conversione Aspose PDF")
-
 *Testo alternativo dell'immagine:* esempio di salvataggio pdf usando Aspose PDF conversion example
 
 Il diagramma mostra il flusso: **Apri PDF → Imposta opzioni di conversione → Converti → Salva**.

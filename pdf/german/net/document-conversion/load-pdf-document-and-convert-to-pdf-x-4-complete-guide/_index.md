@@ -73,8 +73,6 @@ Wir decken alles ab, vom Einlesen der Quelldatei, über das Konfigurieren der Ko
 
 Wenn Sie das bereits haben, großartig – lassen Sie uns loslegen.
 
-![Diagram illustrating how to load PDF document, convert to PDF/X‑4, and save converted PDF](https://example.com/convert-flow.png "Load PDF Document → Convert PDF/X‑4 → Save Converted PDF")
-
 *Alt‑Text: Diagramm, das das Laden eines PDF‑Dokuments, die Konvertierung zu PDF/X‑4 und das Speichern des konvertierten PDFs zeigt.*
 
 ## Step 1: Load PDF Document

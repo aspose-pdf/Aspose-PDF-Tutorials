@@ -47,8 +47,6 @@ V tomto tutoriálu projdeme **kompletní, spustitelným řešením**, které vá
 
 > **Tip:** Pokud nemáte po ruce podepsaný PDF, Aspose jej také může vytvořit – stačí vyhledat “create PDF signature with Aspose” pro rychlý úryvek.
 
-![Příklad ověření PDF podpisu](https://example.com/validate-pdf-signature.png "Snímek obrazovky PDF s vyznačeným podpisem – ověření pdf podpisu")
-
 ## Krok 1: Nastavení projektu a přidání závislostí
 
 Nejprve vytvořte konzolovou aplikaci (nebo integrujte kód do existujícího řešení). Poté přidejte balíček Aspose.Pdf.

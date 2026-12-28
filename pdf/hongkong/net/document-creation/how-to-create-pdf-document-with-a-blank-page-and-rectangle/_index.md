@@ -80,8 +80,6 @@ url: /zh-hant/net/document-creation/how-to-create-pdf-document-with-a-blank-page
 
 每個步驟皆獨立於各自的章節，方便您依需求重複使用或替換。
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="顯示在空白頁面上繪製矩形的 PDF 文件截圖"}
-
 ## 新增空白頁面 PDF
 
 在放置任何圖形之前，PDF 必須至少包含一個頁面。`Pages.Add()` 方法會以預設尺寸（A4）建立空白頁面。若需其他尺寸，請傳入 `PageSize` 參數。

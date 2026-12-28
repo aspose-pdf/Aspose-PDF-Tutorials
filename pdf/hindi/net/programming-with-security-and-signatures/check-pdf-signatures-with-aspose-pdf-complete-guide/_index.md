@@ -44,8 +44,6 @@ url: /hi/net/programming-with-security-and-signatures/check-pdf-signatures-with-
 
 बस इतना ही। Aspose.Pdf के अलावा कोई अतिरिक्त NuGet पैकेज की ज़रूरत नहीं है।
 
-![PDF हस्ताक्षर जांच वर्कफ़्लो आरेख](https://example.com/check-pdf-signatures.png "PDF हस्ताक्षर जांच")
-
 *Alt text: PDF हस्ताक्षर जांच वर्कफ़्लो आरेख*
 
 ## चरण 1: PDF दस्तावेज़ लोड करें – पहेली का पहला टुकड़ा

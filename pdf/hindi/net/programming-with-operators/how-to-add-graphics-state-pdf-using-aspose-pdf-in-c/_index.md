@@ -161,10 +161,6 @@ pdfDocument.Save(outputPath);
 
 ### अपेक्षित परिणाम
 
-| पहले | बाद (GS0 के साथ) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="मूल PDF पृष्ठ"} | ![After PDF page](placeholder-after.png){.img-fluid alt="अपारदर्शिता सेटिंग्स के साथ graphics state pdf जोड़ने के बाद PDF पृष्ठ"} |
-
 ## सामान्य प्रश्न एवं किनारे के मामलों
 
 | प्रश्न | उत्तर |

@@ -38,8 +38,6 @@ In questo tutorial vedremo come caricare un documento PDF in C#, creare una firm
 
 Tutto qui. Nessun pacchetto NuGet aggiuntivo oltre ad Aspose.PDF, nessun file di configurazione obscuro. Iniziamo.
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## Passo 1 – Caricare il documento PDF in C# (La base)
 
 Prima di poter firmare qualcosa devi avere un oggetto PDF in memoria. La classe `Document` di Aspose.PDF rappresenta l’intero file, e puoi avvolgerla in un blocco `using` così le risorse vengono rilasciate automaticamente.

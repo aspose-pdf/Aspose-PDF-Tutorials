@@ -57,8 +57,6 @@ class Program
 
 *Perché è importante:* La classe `Document` non solo contiene le pagine ma anche una gerarchia **TaggedContent** che Aspose utilizza per memorizzare informazioni semantiche. Se la salti, non potrai successivamente aggiungere tag come **span** o **paragraph**.
 
-![Diagramma che mostra il flusso di lavoro per creare PDF con tag](https://example.com/images/create-tagged-pdf-workflow.png "Diagramma che mostra il flusso di lavoro per creare PDF con tag")
-
 ---
 
 ## Aggiungi pagina PDF vuota – Inserisci una nuova pagina

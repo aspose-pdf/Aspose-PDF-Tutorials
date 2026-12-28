@@ -56,8 +56,6 @@ url: /zh-hant/net/programming-with-text/create-span-element-in-word-with-c-compl
 
 就這樣——不需要額外工具，也沒有不常見的相依性。準備好了嗎？讓我們開始吧。
 
-![在 Word 文件中定位的 span 元素](image-placeholder.png)
-
 *Alt text: 在 Word 文件中定位的 span 元素*
 
 ## 第一步：初始化文件並建立 Span 元素

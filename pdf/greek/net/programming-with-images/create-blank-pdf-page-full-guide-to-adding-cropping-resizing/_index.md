@@ -258,5 +258,3 @@ class CreatePdfWithCroppedImage
 Στο επόμενο βήμα μπορείτε να εξερευνήσετε την προσθήκη σχολίων κειμένου, τη δημιουργία πινάκων ή τη συγχώνευση πολλαπλών PDF. Όλες αυτές οι εργασίες ακολουθούν το ίδιο μοτίβο: ξεκινήστε με μια **blank PDF page**, μετά στρώστε το περιεχόμενο βήμα‑βήμα.
 
 Έχετε κάποια ιδέα ή απορία; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική διασκέδαση!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

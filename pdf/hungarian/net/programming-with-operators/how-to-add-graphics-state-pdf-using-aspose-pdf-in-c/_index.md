@@ -162,10 +162,6 @@ A mentés után nyissa meg az `output.pdf`‑et egy PDF‑megtekintőben. A `GS0
 
 ### Várható eredmény
 
-| Before | After (with GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Eredeti PDF oldal"} | ![After PDF page](placeholder-after.png){.img-fluid alt="PDF oldal a grafikai állapot hozzáadása után átlátszósági beállításokkal"} |
-
 A „After” oszlop félig átlátszó kitöltéseket mutat, míg a vonalak szilárdak maradnak, pontosan úgy, ahogy a grafikai állapot szótárban definiáltuk.
 
 ## Gyakori kérdések és speciális esetek

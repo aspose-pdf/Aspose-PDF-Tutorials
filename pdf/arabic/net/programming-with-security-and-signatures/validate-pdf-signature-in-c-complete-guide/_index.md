@@ -46,8 +46,6 @@ url: /ar/net/programming-with-security-and-signatures/validate-pdf-signature-in-
 
 > **نصيحة احترافية:** إذا لم يكن لديك PDF موقع، يمكن لـ Aspose أيضًا إنشاء واحد—ابحث عن “create PDF signature with Aspose” للحصول على مقتطف سريع.
 
-![مثال على التحقق من توقيع PDF](https://example.com/validate-pdf-signature.png "لقطة شاشة لملف PDF مع توقيع مميز – تحقق من توقيع PDF")
-
 ## الخطوة 1: إعداد المشروع وإضافة الاعتمادات
 
 أولاً، أنشئ تطبيقًا سطحيًا (أو دمج الكود في حلّك الحالي). ثم أضف حزمة Aspose.Pdf.

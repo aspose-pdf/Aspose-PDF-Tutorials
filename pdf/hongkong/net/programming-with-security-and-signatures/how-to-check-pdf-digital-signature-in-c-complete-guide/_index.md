@@ -67,8 +67,6 @@ url: /zh-hant/net/programming-with-security-and-signatures/how-to-check-pdf-digi
 
 除此之外不需要其他相依套件——Aspose.Pdf 內部已處理所有功能。
 
-![how to check pdf digital signature](https://example.com/images/check-pdf-signature.png "Diagram showing steps to check pdf digital signature")
-
 ## 步驟 1 – **如何檢查 PDF 數位簽章**：載入文件
 
 首先，你必須開啟要驗證的 PDF。Aspose.Pdf 的 `Document` 類別抽象化了檔案處理，讓你不必擔心串流或低階 I/O。

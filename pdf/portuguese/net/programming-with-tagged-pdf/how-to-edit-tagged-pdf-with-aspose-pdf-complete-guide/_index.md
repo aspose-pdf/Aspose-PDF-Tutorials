@@ -46,8 +46,6 @@ Antes de começarmos, certifique‑se de que você tem:
 
 É só isso—nenhum pacote NuGet extra além do Aspose.Pdf.
 
-![Diagrama ilustrando como editar PDF marcado usando Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Como editar PDF marcado – visão geral visual")
-
 ## Etapa 1 – Carregar o PDF Marcado Existente
 
 A primeira coisa a fazer é abrir o PDF que você deseja modificar. Usando **Aspose.Pdf**, isso é tão simples quanto instanciar um objeto `Document` com o caminho do arquivo.

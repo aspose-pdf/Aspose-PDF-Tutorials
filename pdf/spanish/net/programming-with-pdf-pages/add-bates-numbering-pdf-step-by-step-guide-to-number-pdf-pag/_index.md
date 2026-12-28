@@ -229,5 +229,3 @@ Acabamos de cubrir cómo **añadir numeración bates pdf** a archivos, cómo **n
 - **Cumplimiento PDF/A** – después de numerar, llama a `pdfDocument.Convert(..., PdfFormat.PdfA2b)` para garantizar la preservación a largo plazo.
 
 Siéntete libre de experimentar, compartir tus hallazgos o hacer preguntas en los comentarios. ¡Feliz codificación y que tus PDFs siempre estén perfectamente indexados! 
-
-![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

@@ -44,8 +44,6 @@ url: /zh-hant/net/programming-with-security-and-signatures/validate-pdf-signatur
 
 > **專業提示：** 若手邊沒有已簽署的 PDF，Aspose 也能產生簽名——只要搜尋「create PDF signature with Aspose」即可取得快速範例。
 
-![驗證 PDF 簽名範例](https://example.com/validate-pdf-signature.png "PDF 截圖，顯示已標註的簽名 – 驗證 PDF 簽名")
-
 ## 步驟 1：設定專案並加入相依性
 
 首先，建立一個主控台應用程式（或將程式碼整合到現有解決方案中）。接著加入 Aspose.Pdf 套件。

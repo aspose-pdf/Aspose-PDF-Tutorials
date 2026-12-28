@@ -72,8 +72,6 @@ Kami akan membahas semuanya mulai dari membaca file sumber, mengonfigurasi opsi 
 
 Jika Anda sudah memiliki semua itu, bagus—mari kita mulai.
 
-![Diagram yang menggambarkan cara memuat dokumen PDF, mengonversi ke PDF/X‑4, dan menyimpan PDF yang telah dikonversi](https://example.com/convert-flow.png "Memuat Dokumen PDF → Mengonversi PDF/X‑4 → Menyimpan PDF yang Dikonversi")
-
 *Alt text: Diagram yang menunjukkan proses memuat dokumen PDF, mengonversi ke PDF/X‑4, dan menyimpan PDF yang telah dikonversi.*
 
 ## Langkah 1: Memuat Dokumen PDF

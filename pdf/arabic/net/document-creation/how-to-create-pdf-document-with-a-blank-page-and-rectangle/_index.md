@@ -82,8 +82,6 @@ url: /ar/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-
 
 كل خطوة معزولة في قسمها الخاص حتى يمكنك إعادة استخدامها أو استبدالها حسب الحاجة.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="لقطة شاشة تُظهر مستند PDF مع مستطيل مرسوم على صفحة فارغة"}
-
 ## إضافة صفحة فارغة pdf
 
 يجب أن يحتوي ملف PDF على صفحة واحدة على الأقل قبل أن يتم وضع أي رسومات. طريقة `Pages.Add()` تنشئ صفحة فارغة بأبعاد افتراضية (A4). إذا كنت تحتاج إلى حجم مختلف، مرّر معامل `PageSize`.

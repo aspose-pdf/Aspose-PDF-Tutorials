@@ -215,5 +215,3 @@ class Program
 - **Combine with watermarks:** Bates 番号と一緒に半透明ロゴを追加し、ブランディングを行います。  
 
 自由に試してみてください—数千ファイルのバッチ処理により賢い方法が見つかるかもしれません。問題が発生したらコメントを残すか、Aspose の公式ドキュメント（意外と分かりやすいです）を確認してください。ハッピーコーディング！
-
-![add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "Screenshot showing add bates numbering pdf in a PDF viewer")

@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## Vizualizace
 
-![Jak uložit PDF pomocí Aspose PDF konverze](https://example.com/images/aspose-save-pdf.png "Jak uložit PDF pomocí Aspose PDF konverze")
-
 *Alternativní text obrázku:* jak uložit pdf pomocí Aspose PDF konverze
 
 Diagram ukazuje tok: **Open PDF → Set Conversion Options → Convert → Save**.

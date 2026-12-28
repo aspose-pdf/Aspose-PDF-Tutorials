@@ -163,10 +163,6 @@ Po uložení otevřete `output.pdf` v PDF prohlížeči. Jakékoli výplně, kte
 
 ### Očekávaný výsledek
 
-| Před | Po (s GS0) |
-|------|------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Původní stránka PDF"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Stránka PDF po přidání grafického stavu PDF s nastavením průhlednosti"} |
-
 Ve sloupci „Po“ jsou viditelné poloprůhledné výplně, zatímco tahy zůstávají plné, přesně podle definice ve slovníku grafického stavu.
 
 ## Často kladené otázky a okrajové případy

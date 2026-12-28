@@ -247,5 +247,3 @@ Logic gắn tag vẫn giữ nguyên.
 Chúng tôi vừa **create tagged pdf** từ đầu đến cuối, trình diễn **add image to pdf**, và cho thấy cách **set figure position** đồng thời trả lời **how to tag pdf** và **how to add image** trong một ví dụ duy nhất, mạch lạc. Mã nguồn đã sẵn sàng chạy, các giải thích bao gồm “tại sao” cho mỗi bước, và bạn giờ đã có nền tảng vững chắc để xây dựng PDF có khả năng truy cập trong C#.  
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm bảng với các tag `<Table>`, hoặc nhúng lớp tuân thủ PDF/A‑2b cho mục đích lưu trữ. Mẫu tương tự—tải, truy cập cấu trúc logic, tạo tag, gắn nội dung hình ảnh, lưu—áp dụng cho hầu hết các nhiệm vụ khả năng truy cập PDF.  
 Nếu bạn gặp khó khăn hoặc có trường hợp sử dụng chưa được đề cập ở đây, hãy để lại bình luận bên dưới. Chúc bạn gắn tag vui vẻ, và tận hưởng việc xây dựng PDF mà mọi người đều có thể đọc!
-
-![Sơ đồ cho thấy PDF với tag Figure và hình ảnh – minh họa cách tạo tagged pdf](placeholder-image.png "ví dụ tạo tagged pdf")

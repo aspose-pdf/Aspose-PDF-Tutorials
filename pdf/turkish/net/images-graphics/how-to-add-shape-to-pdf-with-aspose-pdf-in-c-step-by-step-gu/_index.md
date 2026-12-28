@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Beklenen sonuç*: `output.pdf` dosyasını Adobe Reader ya da herhangi bir görüntüleyicide açtığınızda, ilk sayfanın sol‑alt köşesine sabitlenmiş net kırmızı bir dikdörtgen görmelisiniz.
 
-![PDF’e eklenen dikdörtgeni gösteren diyagram](https://example.com/rectangle-diagram.png "pdf’e şekil ekleme örneği")
-
 *Alt metin*: "pdf’e şekil ekleme – bir PDF dosyasının ilk sayfasına çizilen dikdörtgen"
 
 ## Adım 7: Tam Çalışan Örnek (Kopyala‑Yapıştır Hazır)

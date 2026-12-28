@@ -42,8 +42,6 @@ url: /zh/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-
 
 如果您已经具备这些条件，让我们开始吧。
 
-![create pdf full-page notice](https://example.com/placeholder-image.png "create pdf full-page notice")
-
 ## 第一步：加载源文档
 
 在我们可以盖章之前，需要一个代表要修改文件的 `Document` 对象。

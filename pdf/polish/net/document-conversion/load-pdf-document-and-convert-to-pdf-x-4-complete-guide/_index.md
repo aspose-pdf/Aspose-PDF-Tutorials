@@ -74,8 +74,6 @@ Omówimy wszystko, od odczytu pliku źródłowego, konfiguracji opcji konwersji,
 
 Jeśli już je masz, świetnie — zanurzmy się.
 
-![Diagram illustrating how to load PDF document, convert to PDF/X‑4, and save converted PDF](https://example.com/convert-flow.png "Load PDF Document → Convert PDF/X‑4 → Save Converted PDF")
-
 *Alt text: Diagram przedstawiający ładowanie dokumentu PDF, konwersję do PDF/X‑4 oraz zapis skonwertowanego PDF.*
 
 ## Krok 1: Załaduj dokument PDF

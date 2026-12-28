@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Vad du kan förvänta dig*: Öppna `output.pdf` i Adobe Reader eller någon annan läsare så bör du se en skarp röd rektangel förankrad i sidans nedre vänstra hörn på den första sidan.
 
-![Diagram som visar rektangel tillagd i PDF](https://example.com/rectangle-diagram.png "exempel på hur man lägger till en form i pdf")
-
 *Alt‑text*: "exempel på hur man lägger till en form i pdf – rektangel ritad på första sidan av en PDF‑fil"
 
 ## Steg 7: Fullt fungerande exempel (klar att kopiera och klistra in)

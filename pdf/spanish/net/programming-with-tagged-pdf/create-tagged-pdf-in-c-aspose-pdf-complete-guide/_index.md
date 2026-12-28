@@ -58,8 +58,6 @@ class Program
 
 *Por qué es importante:* La clase `Document` no solo contiene páginas sino también una jerarquía **TaggedContent** que Aspose usa para almacenar información semántica. Si omites esto, no podrás luego adjuntar etiquetas como **span** o **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ## Agregar página PDF en blanco – Insertar una nueva página
 
 Un PDF sin páginas es tan útil como un libro sin páginas. Agregar una página en blanco nos brinda una superficie para colocar nuestros elementos etiquetados.

@@ -72,8 +72,6 @@ Chúng tôi sẽ bao phủ mọi thứ từ việc đọc tệp nguồn, cấu h
 
 Nếu bạn đã có những thứ này, tuyệt vời—hãy bắt đầu.
 
-![Sơ đồ minh họa cách tải tài liệu PDF, chuyển đổi sang PDF/X‑4 và lưu PDF đã chuyển đổi](https://example.com/convert-flow.png "Tải tài liệu PDF → Chuyển đổi PDF/X‑4 → Lưu PDF đã chuyển đổi")
-
 *Alt text: Sơ đồ cho thấy việc tải tài liệu PDF, chuyển đổi sang PDF/X‑4 và lưu PDF đã chuyển đổi.*
 
 ## Bước 1: Load PDF Document

@@ -39,8 +39,6 @@ url: /el/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 
 Δεν απαιτούνται επιπλέον πακέτα NuGet πέρα από το Aspose.PDF.
 
-![Δημιουργία PDF Εγγράφου C# με αριθμηση Bates](https://example.com/image.png "Παράδειγμα δημιουργίας PDF Εγγράφου C#")
-
 ## Βήμα 1: Φόρτωση του Πηγαίου PDF Εγγράφου
 
 Πριν μπορέσετε να **προσθέσετε αριθμηση bates pdf**, χρειάζεστε ένα αντικείμενο `Document` που να αντιπροσωπεύει το αρχείο στο δίσκο.

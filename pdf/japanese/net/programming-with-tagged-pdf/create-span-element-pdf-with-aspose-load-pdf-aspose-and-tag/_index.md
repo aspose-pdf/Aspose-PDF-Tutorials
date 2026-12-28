@@ -230,8 +230,6 @@ namespace AsposeSpanDemo
 
 何か独自の工夫や疑問があればコメントで共有してください。ハッピーコーディング！
 
-![Diagram illustrating the create span element pdf workflow, showing load pdf aspose, define rectangle bounds, and append to tagged content tree](image-placeholder.png "
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。

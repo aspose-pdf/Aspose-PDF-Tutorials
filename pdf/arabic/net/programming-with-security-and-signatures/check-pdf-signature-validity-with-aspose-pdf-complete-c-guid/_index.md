@@ -52,8 +52,6 @@ url: /ar/net/programming-with-security-and-signatures/check-pdf-signature-validi
 
 في هذا الدرس سنستعرض مثالًا واقعيًا باستخدام Aspose.PDF for .NET، نشرح لماذا كل سطر مهم، ونقدم لك عينة كود جاهزة للتنفيذ يمكنك إدراجها في أي مشروع اليوم.
 
-![Check PDF signature validity flowchart](https://example.com/images/check-pdf-signature-validity.png "Check PDF signature validity")
-
 ## تحميل PDF موقع – المتطلبات والإعداد
 
 قبل أن نتمكن من **check PDF signature validity**، نحتاج إلى ملف PDF يحتوي بالفعل على توقيع رقمي. إليك ما ستحتاجه:

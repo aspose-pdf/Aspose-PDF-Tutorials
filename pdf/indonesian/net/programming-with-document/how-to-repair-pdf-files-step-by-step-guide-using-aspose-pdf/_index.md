@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Jalankan program, buka `repaired.pdf`, dan Anda akan melihat dokumen yang dapat dibaca dengan sempurna. Jika file asli **fix broken pdf**, Anda baru saja mengubahnya menjadi aset yang sehat.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Teks alt gambar: ilustrasi cara memperbaiki pdf yang menunjukkan sebelum/setelah PDF yang rusak.*
 
 ## Kesimpulan

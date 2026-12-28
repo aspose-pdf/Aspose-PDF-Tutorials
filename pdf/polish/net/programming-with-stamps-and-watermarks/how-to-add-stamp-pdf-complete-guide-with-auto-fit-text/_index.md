@@ -135,7 +135,6 @@ Na koniec zapisujemy zmiany na dysku. Nazwa pliku wyjściowego jasno wskazuje, �
 
 Otwórz `autoFontStamp.pdf` w dowolnym przeglądarce PDF. Powinieneś zobaczyć prostokątną etykietę na pierwszej stronie, **dokładnie 300 × 100 punktów**, zawierającą frazę „Long text that must fit”. Jeśli oryginalny ciąg jest dłuższy niż prostokąt przy domyślnym rozmiarze czcionki, zauważysz, że tekst skurczył się na tyle, aby zmieścić się w środku — bez przycinania, bez przepełnienia.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")
 *Alt text: Zrzut ekranu PDF z automatycznie dopasowaną pieczęcią pokazujący zmieniony rozmiar czcionki.*
 
 ## Przypadki brzegowe i warianty

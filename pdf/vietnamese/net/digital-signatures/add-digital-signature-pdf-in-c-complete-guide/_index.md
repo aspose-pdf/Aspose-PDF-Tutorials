@@ -37,8 +37,6 @@ Trong tutorial này, chúng ta sẽ đi qua các bước tải tài liệu PDF t
 
 Đó là tất cả. Không cần thêm gói NuGet nào ngoài Aspose.PDF, không có file cấu hình lạ. Bắt đầu thôi.
 
-![Thêm chữ ký số PDF ví dụ](image-placeholder.png "Thêm chữ ký số PDF ví dụ")
-
 ## Bước 1 – Tải Tài Liệu PDF C# (Nền Tảng)
 
 Trước khi ký bất kỳ thứ gì, bạn cần có một đối tượng PDF trong bộ nhớ. Lớp `Document` của Aspose.PDF đại diện cho toàn bộ file, và bạn có thể bọc nó trong một khối `using` để tài nguyên được giải phóng tự động.

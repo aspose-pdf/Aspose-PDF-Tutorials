@@ -183,6 +183,4 @@ Prêt pour le prochain défi ? Essayez d’enchaîner cette conversion avec d�
 
 Bon codage, et que vos PDF soient toujours conformes ! 
 
-![Diagramme illustrant le flux de travail de conversion de PDF avec Aspose PDF en C#](https://example.com/convert-pdf-workflow.png "diagramme du flux de travail de conversion de pdf")
-
 *Texte alternatif de l’image : « diagramme du flux de travail de conversion de pdf montrant les étapes charger, convertir et enregistrer »*

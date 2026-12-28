@@ -46,8 +46,6 @@ Neste tutorial vamos percorrer um cenário real: você tem um PDF de origem, que
 
 Nenhuma configuração sofisticada é necessária — apenas a biblioteca e um PDF para brincar.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "Diagram showing Bates numbering added to a PDF page")
-
 ## Etapa 1 – Carregar o PDF de origem (A Base)
 
 Antes de poder **adicionar numeração bates pdf**, você precisa de um objeto documento para trabalhar. Pense no `Document` como a tela; sem ele, não há nada para carimbar.

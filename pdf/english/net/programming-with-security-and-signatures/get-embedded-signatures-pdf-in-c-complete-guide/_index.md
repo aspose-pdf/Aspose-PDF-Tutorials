@@ -309,8 +309,6 @@ class SignatureExtractor
 
 ### Expected Output
 
-![Get embedded signatures PDF output screenshot](https://example.com/placeholder.png "Console output showing signature names")
-
 The screenshot above illustrates the console after successful execution. You’ll see each signature name prefixed with a dash, followed by a total count.
 
 ---

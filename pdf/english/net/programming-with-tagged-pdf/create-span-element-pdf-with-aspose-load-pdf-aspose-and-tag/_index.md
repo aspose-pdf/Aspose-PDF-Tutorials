@@ -232,8 +232,6 @@ Next up, you might explore adding other tag types like `DivElement` or `LinkAnno
 
 Got a twist you’re trying out? Share it in the comments, and happy coding! 
 
-![Diagram illustrating the create span element pdf workflow, showing load pdf aspose, define rectangle bounds, and append to tagged content tree](image-placeholder.png "
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

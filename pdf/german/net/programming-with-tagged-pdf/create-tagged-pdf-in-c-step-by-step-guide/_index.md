@@ -270,5 +270,3 @@ Wir haben gerade **create tagged pdf** von Anfang bis Ende umgesetzt, **add imag
 Bereit für die nächste Herausforderung? Versuchen Sie, Tabellen mit `<Table>`‑Tags hinzuzufügen oder eine PDF/A‑2b‑Compliance‑Schicht für Archivierungszwecke einzubetten. Das gleiche Muster – laden, logische Struktur zugreifen, Tag erstellen, visuelle Inhalte anhängen, speichern – gilt für die meisten PDF‑Barrierefreiheits‑Aufgaben.
 
 Wenn Sie auf ein Problem stoßen oder einen Anwendungsfall haben, der hier nicht abgedeckt ist, hinterlassen Sie einen Kommentar unten. Viel Spaß beim Taggen und beim Erstellen von PDFs, die jeder lesen kann! 
-
-![Diagramm, das ein PDF mit einem Figure‑Tag und Bild zeigt – veranschaulicht, wie man ein tagged pdf erstellt](placeholder-image.png "create tagged pdf example")

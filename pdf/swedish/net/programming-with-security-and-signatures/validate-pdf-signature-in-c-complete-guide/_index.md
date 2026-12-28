@@ -47,8 +47,6 @@ I den här handledningen går vi igenom en **fullständig, körbar lösning** so
 
 > **Pro tip:** Om du inte har en signerad PDF till hands kan Aspose också skapa en – sök bara “create PDF signature with Aspose” för ett snabbt kodexempel.
 
-![Validate PDF signature example](https://example.com/validate-pdf-signature.png "Skärmbild av en PDF med en markerad signatur – validera PDF‑signatur")
-
 ## Steg 1: Ställ in projektet och lägg till beroenden
 
 Skapa först en konsolapp (eller integrera koden i din befintliga lösning). Lägg sedan till Aspose.Pdf‑paketet.

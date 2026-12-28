@@ -63,8 +63,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Mẹo chuyên nghiệp:** Nếu đường dẫn tệp có thể chứa dấu cách hoặc ký tự đặc biệt, hãy bọc nó bằng `Path.GetFullPath()` để tránh các bất ngờ liên quan đến đường dẫn.
 
-![cảnh chụp màn hình cách sử dụng validator](https://example.com/validator-screenshot.png "cách sử dụng validator – tải tài liệu")
-
 *Alt text: cách sử dụng validator – tải tài liệu trong C#*
 
 ## Cách Sử Dụng Validator – Cấu Hình Máy Chủ CA

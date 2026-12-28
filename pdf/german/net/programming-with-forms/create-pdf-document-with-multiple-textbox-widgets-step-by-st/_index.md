@@ -121,8 +121,6 @@ Wenn Sie `multiWidget.pdf` in Adobe Acrobat, Foxit oder sogar einem Browser‑PD
 - Zwei Textbox-Widgets mit der Beschriftung „First widget“.  
 - Beide Felder teilen denselben Feldnamen, sodass sie den Inhalt des jeweils anderen spiegeln.
 
-![PDF-Dokument mit mehreren Textbox-Widgets](https://example.com/images/multi-widget.png "Beispiel für PDF-Dokument")
-
 *Bild‑Alt‑Text:* PDF-Dokument, das zwei Textbox-Widgets zeigt
 
 ## Häufige Fragen & Sonderfälle

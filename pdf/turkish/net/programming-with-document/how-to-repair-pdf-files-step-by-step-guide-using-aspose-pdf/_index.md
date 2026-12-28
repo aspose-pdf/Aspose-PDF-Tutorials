@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Programı çalıştırın, `repaired.pdf` dosyasını açın ve tamamen okunabilir bir belge görmelisiniz. Orijinal dosya **bozuk PDF'i düzeltmek** gerekiyorsa, onu sağlıklı bir varlığa dönüştürmüş oldunuz.
 
-![PDF Onarma Görseli](https://example.com/images/repair-pdf.png "pdf onarma örneği")
-
 *Görsel alt metni: bozuk bir PDF'in öncesi/sonrası gösteren PDF onarma illüstrasyonu.*
 
 ## Sonuç

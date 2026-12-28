@@ -223,8 +223,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Visueel overzicht  
 
-![Hoe PDF/A conversie diagram](https://example.com/images/pdfa-conversion.png "Hoe PDF/A")
-
 *Afbeeldings‑alt‑tekst:* **hoe pdf/a te maken** conversie‑stroomschema dat input‑PDF → Aspose PdfA4Converter → PDF/A‑4‑output toont.
 
 ---

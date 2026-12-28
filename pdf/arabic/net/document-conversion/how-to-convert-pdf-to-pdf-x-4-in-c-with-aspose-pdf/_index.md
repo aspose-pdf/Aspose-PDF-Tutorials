@@ -199,6 +199,4 @@ class PdfConverter
 
 ---
 
-![مخطط يوضح سير عمل تحويل PDF باستخدام Aspose PDF في C#](https://example.com/convert-pdf-workflow.png "مخطط سير عمل تحويل pdf")
-
 *نص بديل للصورة: "مخطط يوضح سير عمل تحويل PDF باستخدام Aspose PDF في C#"*

@@ -134,7 +134,6 @@ Nakonec zapíšeme změny zpět na disk. Název výstupního souboru jasně ukaz
 
 Otevřete `autoFontStamp.pdf` v libovolném prohlížeči PDF. Měli byste vidět obdélníkový popisek na první stránce, **přesně 300 × 100 bodů**, obsahující frázi „Long text that must fit“. Pokud je původní řetězec delší, než obdélník může při výchozí velikosti písma pojmout, všimnete si, že text se zmenšil právě natolik, aby zůstal uvnitř – žádné ořezání, žádný přetečení.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Alt text: Screenshot of PDF with auto‑fit stamp showing adjusted font size.*
 
 ## Okrajové případy a varianty

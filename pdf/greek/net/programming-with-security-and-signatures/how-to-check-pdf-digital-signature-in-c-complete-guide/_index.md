@@ -70,8 +70,6 @@ url: /el/net/programming-with-security-and-signatures/how-to-check-pdf-digital-s
 
 Καμία άλλη εξάρτηση—το Aspose.Pdf διαχειρίζεται τα πάντα εσωτερικά.
 
-![πώς να ελέγξετε ψηφιακή υπογραφή pdf](https://example.com/images/check-pdf-signature.png "Διάγραμμα που δείχνει τα βήματα για να ελέγξετε ψηφιακή υπογραφή pdf")
-
 ## Βήμα 1 – **How to Check PDF Digital Signature**: Φόρτωση του Εγγράφου
 
 Το πρώτο πράγμα που πρέπει να κάνετε είναι να ανοίξετε το PDF που θέλετε να επαληθεύσετε. Η κλάση `Document` του Aspose.Pdf αφαιρεί την διαχείριση αρχείων, έτσι δεν χρειάζεται να ανησυχείτε για ροές ή χαμηλού επιπέδου I/O.

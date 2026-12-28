@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## สรุปภาพรวม
 
-![วิธีบันทึก PDF ด้วยตัวอย่างการแปลง Aspose PDF](https://example.com/images/aspose-save-pdf.png "วิธีบันทึก PDFด้วยตัวอย่างการแปลง Aspose PDF")
-
 *ข้อความแทนภาพ:* วิธีบันทึก pdf ด้วยการแปลง Aspose PDF
 
 แผนภาพแสดงขั้นตอนการทำงาน: **Open PDF → Set Conversion Options → Convert → Save**.

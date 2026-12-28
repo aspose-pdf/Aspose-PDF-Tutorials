@@ -46,8 +46,6 @@ Bayangkan Anda membuat kontrak hukum dan harus menempelkan “CONFIDENTIAL” di
 
 Jika Anda sudah memiliki itu, mari kita mulai.
 
-![buat pemberitahuan pdf seluruh halaman](https://example.com/placeholder-image.png "buat pemberitahuan pdf seluruh halaman")
-
 ## Langkah 1: Muat dokumen sumber
 
 Sebelum kita dapat menempelkan apa pun, kita memerlukan objek `Document` yang mewakili file yang ingin kita ubah.

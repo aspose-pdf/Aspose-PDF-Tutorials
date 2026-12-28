@@ -105,7 +105,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 `BatesStamped.pdf` dosyasını herhangi bir görüntüleyicide açtığınızda, boş sayfanın sağ‑alt köşesinde küçük bir “Bates‑001” görmelisiniz.
 
 > **Beklenen çıktı:**  
-> ![PDF with Bates number stamp](image-placeholder.png "PDF with Bates number stamp")  
 > *Alt metin: Alt‑sağ köşede Bates numarası damgası bulunan PDF.*
 
 Numara görünmüyorsa, kenar boşluğu değerlerini iki kez kontrol edin ve sayfa boyutunun çok küçük olmadığından emin olun (varsayılan A4 iyi çalışır). Ayrıca `Artifact` bayrağının herhangi bir son‑işlem aracılığıyla kaldırılmadığını doğrulayın.

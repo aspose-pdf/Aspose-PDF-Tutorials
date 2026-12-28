@@ -263,8 +263,6 @@ Entender **como extrair camadas de PDF** permite construir pipelines que geram a
 
 ## Visão geral visual
 
-![Diagrama ilustrando como salvar cada camada de pdf usando Aspose.Pdf – o processo vai desde o carregamento do documento, iteração sobre as camadas, até a gravação de cada camada em um arquivo separado.](https://example.com/images/save-each-pdf-layer-diagram.png "Ilustração de como salvar cada camada de pdf usando Aspose.Pdf")
-
 *Texto alternativo da imagem:* **Ilustração de como salvar cada camada de pdf usando Aspose.Pdf** (ajuda tanto no SEO quanto na acessibilidade).
 
 ---

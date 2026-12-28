@@ -39,8 +39,6 @@ Dans ce guide, nous parcourrons l’ensemble du processus : charger un PDF exist
 
 Aucun paquet NuGet supplémentaire au-delà d’Aspose.PDF n’est nécessaire.
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## Étape 1 : Charger le document PDF source
 
 Avant de pouvoir **add bates numbering pdf**, vous avez besoin d’un objet `Document` qui représente le fichier sur le disque.

@@ -289,8 +289,6 @@ class SignatureExtractor
 
 ### 예상 출력
 
-![Get embedded signatures PDF output screenshot](https://example.com/placeholder.png "Console output showing signature names")
-
 위 스크린샷은 성공적으로 실행된 후 콘솔 화면을 보여줍니다. 각 서명 이름 앞에 대시(-)가 붙고, 총 개수가 표시됩니다.
 
 ## 결론  

@@ -60,8 +60,6 @@ url: /zh-hant/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-
 
 就是這樣——不需要額外的相依性，也不需要外部工具。讓我們直接進入程式碼。
 
-![複製 PDF 頁面範例](https://example.com/duplicate-pdf-page.png "複製頁面並新增空白頁後的 PDF 文件示意圖")  
-
 *圖片說明：duplicate pdf page illustration 顯示新第二頁與最後的空白頁。*
 
 ---

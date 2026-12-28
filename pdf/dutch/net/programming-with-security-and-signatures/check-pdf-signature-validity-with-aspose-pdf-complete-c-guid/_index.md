@@ -53,8 +53,6 @@ Heb je je ooit afgevraagd hoe je **PDF-handtekening geldigheid** kunt controlere
 
 In deze tutorial lopen we een praktijkvoorbeeld door met Aspose.PDF voor .NET, laten we zien waarom elke regel belangrijk is, en geven we je een kant-en-klare code‑voorbeeld die je vandaag nog in elk project kunt gebruiken.
 
-![Stroomschema voor controle PDF-handtekening geldigheid](https://example.com/images/check-pdf-signature-validity.png "Controle PDF-handtekening geldigheid")
-
 ## Ondertekende PDF laden – Vereisten en installatie
 
 Voordat we **PDF-handtekening geldigheid** kunnen **controleren**, hebben we een PDF nodig die al een digitale handtekening bevat. Dit heb je nodig:

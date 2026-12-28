@@ -289,8 +289,6 @@ class SignatureExtractor
 
 ### Förväntad utskrift
 
-![Get embedded signatures PDF output screenshot](https://example.com/placeholder.png "Console output showing signature names")
-
 Skärmdumpen ovan visar konsolen efter lyckad körning. Du kommer att se varje signaturnamn föregånget av ett bindestreck, följt av ett totalt antal.
 
 ## Slutsats  

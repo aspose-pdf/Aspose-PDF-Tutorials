@@ -46,8 +46,6 @@ Dalam tutorial ini kami akan membahas skenario dunia nyata: Anda memiliki PDF su
 
 Tidak diperlukan konfigurasi rumit—hanya pustaka dan PDF untuk dicoba.
 
-![Contoh penomoran bates pdf](https://example.com/placeholder.png "Diagram yang menunjukkan penomoran Bates ditambahkan ke halaman PDF")
-
 ## Langkah 1 – Memuat PDF Sumber (Dasar)
 
 Sebelum Anda dapat **add bates numbering pdf**, Anda memerlukan objek dokumen untuk bekerja. Anggap `Document` sebagai kanvas; tanpa itu, tidak ada yang dapat ditempeli stempel.

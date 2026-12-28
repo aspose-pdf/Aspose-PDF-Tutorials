@@ -52,8 +52,6 @@ Už jste se někdy zamysleli, jak **zkontrolovat platnost podpisu PDF** bez toho
 
 V tomto tutoriálu projdeme reálný příklad s použitím Aspose.PDF pro .NET, ukážeme vám, proč je každý řádek důležitý, a poskytneme vám připravený ukázkový kód, který můžete dnes vložit do jakéhokoli projektu.
 
-![Diagram kontroly platnosti podpisu PDF](https://example.com/images/check-pdf-signature-validity.png "Kontrola platnosti podpisu PDF")
-
 ## Načtení podepsaného PDF – Požadavky a nastavení
 
 Než budeme moci **zkontrolovat platnost podpisu PDF**, potřebujeme PDF, které již obsahuje digitální podpis. Zde je, co budete potřebovat:

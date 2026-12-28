@@ -47,8 +47,6 @@ In deze tutorial lopen we door een **complete, uitvoerbare oplossing** die laat 
 
 > **Pro tip:** Als je geen ondertekende PDF bij de hand hebt, kan Aspose er ook een maken—zoek gewoon “create PDF signature with Aspose” voor een snel fragment.
 
-![Voorbeeld van PDF-handtekening validatie](https://example.com/validate-pdf-signature.png "Schermafbeelding van een PDF met een gemarkeerde handtekening – PDF-handtekening valideren")
-
 ## Stap 1: Het project opzetten en afhankelijkheden toevoegen
 
 Maak eerst een console‑app (of integreer de code in je bestaande oplossing). Voeg daarna het Aspose.Pdf‑pakket toe.

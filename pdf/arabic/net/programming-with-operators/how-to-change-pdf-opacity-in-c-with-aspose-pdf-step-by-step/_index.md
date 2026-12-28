@@ -70,8 +70,6 @@ url: /ar/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspo
 
 تغيير شفافية PDF مفيد عندما تريد علامات مائية، رسومات فوقية، أو تأثيرات بصرية خفيفة دون الحاجة إلى إعادة بناء المستند بالكامل. يفترض الدليل أنك تمتلك بيئة C# أساسية ومكتبة Aspose.Pdf for .NET مثبتة.
 
-![كيفية تغيير شفافية PDF باستخدام Aspose.Pdf في C#](https://example.com/og-image.png)
-
 ## المتطلبات المسبقة
 
 * .NET 6.0 أو أحدث (الكود يعمل أيضاً مع .NET Framework 4.7+)

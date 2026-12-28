@@ -44,8 +44,6 @@ url: /th/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-comp
 
 ไม่ต้องตั้งค่าซับซ้อน—แค่ไลบรารีและ PDF ที่จะทดลองก็พอ
 
-![ตัวอย่างการเพิ่มหมายเลขบาเตสใน PDF](https://example.com/placeholder.png "แผนภาพแสดงการเพิ่ม Bates numbering ลงในหน้า PDF")
-
 ## Step 1 – Load the Source PDF (The Foundation)
 
 Before you can **add bates numbering pdf**, you need a document object to work with. Think of `Document` as the canvas; without it, there’s nothing to stamp.

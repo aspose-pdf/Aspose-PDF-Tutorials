@@ -134,7 +134,6 @@ Finally, we write the changes back to disk. The output file name makes it clear 
 
 Open `autoFontStamp.pdf` in any PDF viewer. You should see a rectangular label on the first page, **exactly 300 × 100 points**, containing the phrase “Long text that must fit”. If the original string is longer than the rectangle can accommodate at the default font size, you’ll notice the text has shrunk just enough to stay inside—no clipping, no overflow.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Alt text: Screenshot of PDF with auto‑fit stamp showing adjusted font size.*
 
 ## Edge Cases & Variations

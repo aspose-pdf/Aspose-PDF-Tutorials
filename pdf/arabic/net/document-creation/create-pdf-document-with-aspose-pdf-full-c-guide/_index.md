@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 افتح *MultiWidgetField.pdf* في Adobe Acrobat Reader. ستظهر نفس مربع النص في الصفحات 1، 2، و 3. اكتب شيئًا في الحقل على أي صفحة — سيظهر النص فورًا في الصفحات الأخرى لأنهما يشتركان في نفس حقل النموذج الأساسي.
 
-![Create PDF Document example showing a textbox on three pages](https://example.com/placeholder-image.png "مثال إنشاء مستند PDF يظهر مربع نص على ثلاث صفحات")
-
 *نص بديل للصورة: مثال إنشاء مستند PDF يظهر مربع نص على ثلاث صفحات.*
 
 ## مثال كامل جاهز للتنفيذ

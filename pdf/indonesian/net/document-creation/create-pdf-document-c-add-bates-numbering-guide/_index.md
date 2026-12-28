@@ -39,8 +39,6 @@ Dalam panduan ini kami akan menjelaskan seluruh proses: memuat PDF yang sudah ad
 
 Tidak diperlukan paket NuGet tambahan selain Aspose.PDF.
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## Langkah 1: Muat Dokumen PDF Sumber
 
 Sebelum Anda dapat **add bates numbering pdf**, Anda memerlukan objek `Document` yang mewakili file di disk.

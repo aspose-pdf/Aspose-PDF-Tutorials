@@ -46,8 +46,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 Đó là tất cả—không cần thêm bất kỳ gói NuGet nào ngoài Aspose.Pdf.
 
-![Sơ đồ minh họa cách chỉnh sửa pdf có thẻ bằng Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Cách chỉnh sửa PDF có thẻ – tổng quan trực quan")
-
 ## Bước 1 – Tải PDF có thẻ hiện có
 
 Điều đầu tiên bạn cần làm là mở PDF mà bạn muốn sửa đổi. Sử dụng **Aspose.Pdf**, việc này đơn giản như khởi tạo một đối tượng `Document` với đường dẫn file.

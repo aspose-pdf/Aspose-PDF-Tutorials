@@ -234,8 +234,6 @@ Als Nächstes könnten Sie weitere Tag‑Typen wie `DivElement` oder `LinkAnnota
 
 Haben Sie eine eigene Idee, die Sie ausprobieren? Teilen Sie sie in den Kommentaren, und happy coding! 
 
-![Diagramm, das den Workflow zum Erstellen eines Span‑Elements‑PDF zeigt, mit Laden von PDF via Aspose, Definieren von Rechteck‑Grenzen und Anhängen an den Tag‑Content‑Baum](image-placeholder.png "
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

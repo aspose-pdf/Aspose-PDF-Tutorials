@@ -223,8 +223,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Vizuální přehled
 
-![Diagram konverze PDF/A](https://example.com/images/pdfa-conversion.png "Jak vytvořit PDF/A")
-
 *Text alternativy obrázku:* **jak vytvořit pdf/a** diagram toku ukazující vstupní PDF → Aspose PdfA4Converter → PDF/A‑4 výstup.
 
 ---

@@ -120,8 +120,6 @@ Son olarak belgeyi diske yazıyoruz. Dosya iki senkronize metin kutusu widget'ı
 - “First widget” etiketiyle iki metin kutusu widget'ı.  
 - Her iki kutu da aynı alan adını paylaştığı için içerikleri birbirini yansıtır.
 
-![Birden Çok Metin Kutusu Widget'ı ile PDF Belgesi Oluşturma](https://example.com/images/multi-widget.png "PDF Belgesi Oluşturma örneği")
-
 *Resim alt metni:* iki metin kutusu widget'ı gösteren pdf belgesi
 
 ## Yaygın Sorular & Kenar Durumları

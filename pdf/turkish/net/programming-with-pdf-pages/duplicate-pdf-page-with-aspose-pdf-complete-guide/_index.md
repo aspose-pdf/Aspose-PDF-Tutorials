@@ -63,8 +63,6 @@ Popüler **Aspose.Pdf for .NET** kütüphanesini kullanacağız çünkü PDF yap
 
 Hepsi bu—ekstra bağımlılık yok, harici araç yok. Hadi doğrudan koda geçelim.
 
-![duplicate pdf page görseli, yeni ikinci sayfayı ve sonunda bir boş sayfayı gösteriyor.](https://example.com/duplicate-pdf-page.png "Bir sayfayı çoğaltıp boş bir sayfa ekledikten sonra bir PDF belgesinin illüstrasyonu")  
-
 *Görsel alt metni: duplicate pdf page görseli, yeni ikinci sayfayı ve sonunda bir boş sayfayı gösteriyor.*
 
 ## Adım 1: PDF Belgesini Yükle (Duplicate PDF Page)

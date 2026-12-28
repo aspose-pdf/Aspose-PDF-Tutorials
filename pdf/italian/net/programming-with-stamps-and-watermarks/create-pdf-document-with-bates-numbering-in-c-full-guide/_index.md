@@ -106,7 +106,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Quando apri `BatesStamped.pdf` in qualsiasi visualizzatore dovresti vedere un piccolo “Bates‑001” posizionato ordinatamente nell'angolo in basso a destra della pagina vuota.
 
 > **Output previsto:**  
-> ![PDF with Bates number stamp](image-placeholder.png "PDF with Bates number stamp")  
 > *Testo alternativo: PDF con timbro del numero Bates nell'angolo in basso a destra.*
 
 Se il numero non compare, ricontrolla i valori dei margini e assicurati che le dimensioni della pagina non siano troppo piccole (il formato A4 predefinito funziona bene). Verifica inoltre che il flag `Artifact` non venga rimosso da eventuali strumenti di post‑processing.

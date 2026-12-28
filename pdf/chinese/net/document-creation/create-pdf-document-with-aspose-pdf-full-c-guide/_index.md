@@ -140,8 +140,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 在 Adobe Acrobat Reader 中打开 *MultiWidgetField.pdf*。你会看到第 1、2、3 页都有相同的文本框。在任意页面的字段中输入内容——文本会立即在其他页面同步显示，因为它们共享同一个底层表单字段。
 
-![创建 PDF 文档示例，展示三页上的文本框](https://example.com/placeholder-image.png "创建 PDF 文档示例")
-
 *图片替代文字：创建 PDF 文档示例，展示三页上的文本框。*
 
 ## 完整、可直接运行的示例

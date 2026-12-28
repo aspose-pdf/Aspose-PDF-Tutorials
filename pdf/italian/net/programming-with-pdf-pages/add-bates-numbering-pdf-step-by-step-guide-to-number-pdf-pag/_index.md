@@ -230,5 +230,3 @@ Pronto per il passo successivo? Prova a combinare questo approccio con:
 - **PDF/A compliance** – dopo la numerazione, chiama `pdfDocument.Convert(..., PdfFormat.PdfA2b)` per garantire la conservazione a lungo termine.
 
 Sentiti libero di sperimentare, condividere i tuoi risultati o porre domande nei commenti. Buona programmazione, e che i tuoi PDF rimangano sempre perfettamente indicizzati! 
-
-![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

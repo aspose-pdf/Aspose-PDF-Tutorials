@@ -44,8 +44,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles. Geen extra NuGet‑pakketten naast Aspose.Pdf zijn vereist.
 
-![Check PDF signatures workflow diagram](https://example.com/check-pdf-signatures.png "Check PDF signatures")
-
 *Alt-tekst: check pdf signatures workflow diagram*
 
 ## Stap 1: Laad het PDF‑document – Het eerste puzzelstukje

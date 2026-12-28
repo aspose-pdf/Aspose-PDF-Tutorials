@@ -211,8 +211,6 @@ Aspose.Pdf verze 23.9 (vydaná začátkem 2026) plně podporuje výše uvede
 
 Níže je rychlý snímek vygenerovaného PDF (obdélník je zvýrazněn světle šedě). Alt text obsahuje hlavní klíčové slovo pro SEO.
 
-![jak nakreslit obdélník v PDF příklad](https://example.com/images/rectangle-demo.png "jak nakreslit obdélník v PDF příklad")
-
 ## Závěr
 
 Probrali jsme **jak nakreslit obdélník** v PDF pomocí Aspose.Pdf pro C#. Vytvořením `Document`, přidáním `Page`, definováním tvaru `Rectangle` a nakonec **přidáním tvaru do PDF** můžete generovat vektorovou grafiku pouhými několika řádky kódu. Ať už potřebujete **přidat obdélník do pdf** pro zvýraznění, ladění rozvržení nebo UI překrytí, tento přístup se dobře škáluje.

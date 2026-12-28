@@ -91,8 +91,6 @@ tlátszóságot ad a PDF-hez** az Aspose.PDF for .NET segítségével. A végér
 
 *Előfeltételek:* .NET 6+ (vagy .NET Framework 4.6+), egy licenc vagy értékelő példány az Aspose.PDF‑ből, valamint egy alap C# fejlesztői környezet (Visual Studio, Rider vagy VS Code). Nem szükséges előzetes PDF‑belső ismeret – csak kövesd a lépéseket.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Képernyőkép, amely egy PDF oldalt mutat félig átlátszó alakzatokkal az Aspose.PDF kód alkalmazása után"}
-
 ## Átlátszóság hozzáadása PDF-hez – Áttekintés
 
 Mielőtt a kódba merülnénk, tisztázzuk, mit jelent valójában az „átlátszóság hozzáadása” a PDF világában. A PDF-ek rajzolási utasításokat tárolnak *tartalmi adatfolyamokban*. Ezek az adatfolyamok **grafikai állapot** objektumokra hivatkoznak, amelyek meghatározzák, hogyan jelennek meg a formák. Két kulcs kulcsfontosságú:

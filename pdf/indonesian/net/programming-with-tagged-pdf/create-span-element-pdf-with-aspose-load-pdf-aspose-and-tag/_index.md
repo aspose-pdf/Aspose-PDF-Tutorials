@@ -215,8 +215,6 @@ Selanjutnya, Anda mungkin ingin menjelajahi penambahan tipe tag lain seperti `Di
 
 Ada variasi yang Anda coba? Bagikan di komentar, dan selamat coding! 
 
-![Diagram yang menggambarkan alur kerja create span element pdf, menampilkan load pdf aspose, mendefinisikan batas rectangle, dan menambahkan ke pohon tagged content](image-placeholder.png "
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

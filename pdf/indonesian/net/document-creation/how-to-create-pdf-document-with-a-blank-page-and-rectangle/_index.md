@@ -80,8 +80,6 @@ Seluruh proses terdiri dari empat langkah logis:
 
 Setiap langkah diisolasi dalam bagiannya masing‑masing sehingga Anda dapat menggunakan kembali atau mengganti bagian sesuai kebutuhan.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="Tangkapan layar yang menunjukkan dokumen PDF dengan persegi panjang yang digambar pada halaman kosong"}
-
 ## Tambahkan halaman kosong pdf
 
 Sebuah PDF harus berisi setidaknya satu halaman sebelum grafik apa pun dapat ditempatkan. Metode `Pages.Add()` membuat halaman kosong dengan dimensi default (A4). Jika Anda memerlukan ukuran berbeda, berikan argumen `PageSize`.

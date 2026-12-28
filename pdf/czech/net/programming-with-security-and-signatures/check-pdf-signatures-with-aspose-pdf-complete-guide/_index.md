@@ -42,8 +42,6 @@ Probereme vše od načtení podepsaného PDF po dotazování na stav každého p
 
 To je vše. Žádné další NuGet balíčky kromě Aspose.Pdf nejsou potřeba.
 
-![diagram pracovního postupu kontroly PDF podpisů](https://example.com/check-pdf-signatures.png "Kontrola PDF podpisů")
-
 *Alt text: diagram pracovního postupu kontroly PDF podpisů*
 
 ## Krok 1: Načtení PDF dokumentu – První část skládačky

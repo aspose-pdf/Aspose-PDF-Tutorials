@@ -225,8 +225,6 @@ Comprendre ces scénarios vous aide à **validate PDF digital signature** de man
 
 ## Illustration
 
-![exemple de vérification pdf](https://example.com/verify-pdf-diagram.png "Diagramme montrant le flux de vérification PDF – comment vérifier pdf")
-
 *Le texte alternatif inclut le mot‑clé principal pour satisfaire le SEO.*
 
 ---

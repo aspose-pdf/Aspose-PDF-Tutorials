@@ -225,8 +225,6 @@ Entender esses cenários ajuda você a **validar assinatura digital PDF** de for
 
 ## Ilustração de Imagem
 
-![exemplo de como verificar pdf](https://example.com/verify-pdf-diagram.png "Diagrama mostrando o fluxo de verificação de PDF – como verificar pdf")
-
 *O texto alternativo inclui a palavra‑chave principal para satisfazer SEO.*
 
 ---

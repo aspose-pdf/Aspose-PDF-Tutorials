@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Mở *MultiWidgetField.pdf* trong Adobe Acrobat Reader. Bạn sẽ thấy cùng một textbox trên các trang 1, 2 và 3. Gõ bất kỳ nội dung nào vào trường trên bất kỳ trang nào—văn bản sẽ ngay lập tức xuất hiện trên các trang khác vì chúng chia sẻ cùng một trường biểu mẫu cơ bản.
 
-![Ví dụ tạo tài liệu PDF hiển thị một textbox trên ba trang](https://example.com/placeholder-image.png "Ví dụ tạo tài liệu PDF")
-
 *Văn bản thay thế hình ảnh: Ví dụ tạo tài liệu PDF hiển thị một textbox trên ba trang.*
 
 ## Ví dụ đầy đủ, sẵn sàng chạy

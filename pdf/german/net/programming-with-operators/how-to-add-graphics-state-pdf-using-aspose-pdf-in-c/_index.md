@@ -163,10 +163,6 @@ Nach dem Speichern öffnen Sie `output.pdf` in einem PDF‑Betrachter. Alle gef�
 
 ### Erwartetes Ergebnis
 
-| Before | After (with GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Originale PDF-Seite"} | ![After PDF page](placeholder-after.png){.img-fluid alt="PDF-Seite nach dem Hinzufügen von graphics state pdf mit Deckkrafteinstellungen"} |
-
 Die Spalte „After“ zeigt halbtransparente Füllungen, während Striche solide bleiben, genau wie im Graphics‑State‑Wörterbuch definiert.
 
 ## Häufige Fragen & Sonderfälle

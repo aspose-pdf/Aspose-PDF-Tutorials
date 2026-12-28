@@ -81,8 +81,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Si vous visualisez cela sur une page au format A4 standard, le rectangle sera confortablement centré, laissant une belle marge tout autour.
 
-![Diagram showing a rectangle inside a PDF page](image-placeholder.png){: .align-center alt="exemple de rectangle dans un document PDF"}
-
 ## Étape 4 – Vérifier que le rectangle tient dans la page
 
 Avant de dessiner, il est judicieux de confirmer que la forme reste à l’intérieur des limites de la page. Cela évite les exceptions d’exécution et garde votre mise en page propre.

@@ -229,5 +229,3 @@ Készen állsz a következő lépésre? Próbáld meg kombinálni ezt a megköze
 - **PDF/A compliance** – a számozás után hívd meg a `pdfDocument.Convert(..., PdfFormat.PdfA2b)`‑t a hosszú távú megőrzés biztosításához.
 
 Nyugodtan kísérletezz, oszd meg a tapasztalataidat, vagy tegyél fel kérdéseket a megjegyzésekben. Boldog kódolást, és legyenek a PDF-jeid mindig tökéletesen indexelve!
-
-![Képernyőképernyő egy PDF oldalról, amelyen a Bates számok alul‑jobbra vannak elhelyezve](https://example.com/images/bates-numbered.png "add bates numbering pdf példa")

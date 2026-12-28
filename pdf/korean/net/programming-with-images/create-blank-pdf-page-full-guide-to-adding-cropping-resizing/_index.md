@@ -254,5 +254,3 @@ class CreatePdfWithCroppedImage
 다음 단계로 텍스트 주석 추가, 표 생성, 여러 PDF 병합 등을 탐색해 볼 수 있습니다. 모든 작업은 동일한 패턴을 따릅니다: **blank PDF page**를 시작점으로 삼고, 단계별로 콘텐츠를 레이어링합니다.
 
 궁금한 변형이 있나요? 댓글을 남겨 주세요. 함께 이야기를 이어가요. Happy coding!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

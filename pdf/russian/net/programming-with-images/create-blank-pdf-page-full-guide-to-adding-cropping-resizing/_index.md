@@ -257,5 +257,3 @@ class CreatePdfWithCroppedImage
 Далее вы можете поэкспериментировать с добавлением текстовых аннотаций, генерацией таблиц или объединением нескольких PDF‑файлов. Все эти задачи следуют той же схеме: начать с **blank PDF page**, затем поэтапно накладывать контент.
 
 Есть идея, которую хотите реализовать? Оставьте комментарий, и давайте продолжим обсуждение. Счастливого кодинга!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

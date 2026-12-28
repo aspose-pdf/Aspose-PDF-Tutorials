@@ -106,7 +106,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Když otevřete `BatesStamped.pdf` v libovolném prohlížeči, měli byste vidět drobné „Bates‑001“ umístěné úhledně v pravém dolním rohu prázdné stránky.
 
 > **Očekávaný výstup:**  
-> ![PDF s Bates číslem](image-placeholder.png "PDF s Bates číslem")  
 > *Alternativní text: PDF s Bates číslem v pravém dolním rohu.*
 
 Pokud se číslo nezobrazuje, zkontrolujte hodnoty okrajů a ujistěte se, že velikost stránky není příliš malá (výchozí A4 funguje dobře). Také ověřte, že příznak `Artifact` není odstraňován žádnými nástroji pro následné zpracování.

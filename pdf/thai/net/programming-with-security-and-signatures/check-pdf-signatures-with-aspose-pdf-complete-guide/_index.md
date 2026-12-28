@@ -44,8 +44,6 @@ url: /th/net/programming-with-security-and-signatures/check-pdf-signatures-with-
 
 เท่านี้เอง ไม่ต้องใช้ NuGet แพคเกจเพิ่มเติมนอกจาก Aspose.Pdf
 
-![แผนภาพการตรวจสอบลายเซ็น PDF](https://example.com/check-pdf-signatures.png "ตรวจสอบลายเซ็น PDF")
-
 *ข้อความแทน: แผนภาพการตรวจสอบลายเซ็น PDF*
 
 ## ขั้นตอนที่ 1: โหลดเอกสาร PDF – ชิ้นแรกของปริศนา

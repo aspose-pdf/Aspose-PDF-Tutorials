@@ -37,8 +37,6 @@ I den här handledningen går vi igenom hela processen: från att hämta Aspose.
 
 Det är allt—inga extra verktyg, inga tunga PDF‑redigerare. Låt oss dyka in.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Steg 1: Lägg till Bates-nummer – Ladda PDF‑dokumentet
 
 Först behöver vi ett `Document`‑objekt som representerar PDF‑filen vi ska modifiera. Tänk på det som att öppna ett Word‑dokument innan du börjar skriva.

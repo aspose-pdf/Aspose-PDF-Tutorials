@@ -251,6 +251,4 @@ Wir haben ein PDF **pdf document c# geladen** und Ihnen gezeigt, wie Sie **pdf s
 
 Probieren Sie es aus, passen Sie das Ausgabeformat an oder binden Sie den Code in eine größere Dokument‑Verarbeitungspipeline ein. Der Himmel ist die Grenze, wenn Sie programmatisch **pdf digital signatures untersuchen** können.
 
-![Screenshot der Konsolenausgabe, die Signaturnamen zeigt – Beispiel load pdf document c#](image-placeholder.png "load pdf document c# Konsolenausgabe")
-
 *Bildbeschreibung: load pdf document c# Konsolenausgabe, die eine Liste von Signaturnamen anzeigt*

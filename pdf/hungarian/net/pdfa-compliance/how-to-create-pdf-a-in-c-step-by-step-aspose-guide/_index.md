@@ -207,8 +207,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Vizuális áttekintés  
 
-![PDF/A konverzió diagram](https://example.com/images/pdfa-conversion.png "Hogyan hozzunk létre PDF/A")
-
 *Kép alt szöveg:* **hogyan hozzunk létre pdf/a** konverziós folyamatábra, amely bemeneti PDF → Aspose PdfA4Converter → PDF/A‑4 kimenet.
 
 ## Összefoglalás – Amit lefedtünk  

@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## Visual Summary
 
-![Aspose PDF dönüşüm örneği ile PDF kaydetme](https://example.com/images/aspose-save-pdf.png "Aspose PDF dönüşüm örneği ile PDF kaydetme")
-
 *Image alt text:* Aspose PDF dönüşüm örneği ile PDF kaydetme
 
 Diagram, akışı gösterir: **Open PDF → Set Conversion Options → Convert → Save**.

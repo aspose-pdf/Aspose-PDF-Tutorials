@@ -96,8 +96,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![مثال على حفظ PDF كـ PNG](https://example.com/images/save-pdf-as-png.png "مثال لصفحة PDF تم حفظها كـ PNG")
-
 علامة `AnalyzeFonts` تخبر Aspose بتضمين معلومات الخط في بيانات PNG الوصفية، وهي حيلة مفيدة إذا احتجت لاحقاً للعودة إلى النص الأصلي.
 
 ## الخطوة 5: إضافة ختم علامة مائية PDF

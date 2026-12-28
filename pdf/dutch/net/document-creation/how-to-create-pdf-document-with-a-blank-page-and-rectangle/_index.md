@@ -81,8 +81,6 @@ Het volledige proces bestaat uit vier logische stappen:
 
 Elke stap staat in een eigen sectie, zodat je onderdelen kunt hergebruiken of vervangen indien nodig.
 
-![Diagram van een PDF met een rechthoek op een lege pagina](https://example.com/placeholder-image.png){.img-fluid alt="Schermafbeelding die een PDF-document toont met een getekende rechthoek op een lege pagina"}
-
 ## Lege pagina toevoegen pdf
 
 Een PDF moet minimaal één pagina bevatten voordat er grafische elementen geplaatst kunnen worden. De methode `Pages.Add()` maakt een lege pagina met standaardafmetingen (A4). Als je een andere grootte nodig hebt, geef je een `PageSize`‑argument mee.

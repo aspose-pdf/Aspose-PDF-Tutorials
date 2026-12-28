@@ -265,8 +265,6 @@ A **hogyan lehet PDF rétegeket kinyerni** megértése lehetővé teszi, hogy ol
 
 ## Vizuális áttekintés
 
-![Diagram illustrating how to save each pdf layer using Aspose.Pdf – the process goes from loading the document, iterating over layers, and writing each layer to a separate file.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustration of how to save each pdf layer using Aspose.Pdf")
-
 *Kép alternatív szövege:* **Ábra arról, hogyan mentheted el minden PDF réteget az Aspose.Pdf segítségével** (segíti a SEO‑t és a hozzáférhetőséget).
 
 ---

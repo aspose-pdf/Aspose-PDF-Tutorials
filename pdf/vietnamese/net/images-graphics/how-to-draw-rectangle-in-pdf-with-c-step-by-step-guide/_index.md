@@ -211,8 +211,6 @@ Aspose.Pdf phiên bản 23.9 (phát hành đầu năm 2026) hoàn toàn hỗ
 
 Dưới đây là một ảnh chụp nhanh của PDF đã tạo (hình chữ nhật được tô sáng màu xám nhạt). Văn bản alt bao gồm từ khóa chính cho SEO.
 
-![cách vẽ hình chữ nhật trong PDF ví dụ](https://example.com/images/rectangle-demo.png "cách vẽ hình chữ nhật trong PDF ví dụ")
-
 ## Kết Luận
 
 Chúng ta đã tìm hiểu **cách vẽ hình chữ nhật** trong PDF bằng Aspose.Pdf cho C#. Bằng cách tạo một `Document`, thêm một `Page`, định nghĩa một hình dạng `Rectangle`, và cuối cùng **thêm hình dạng vào PDF**, bạn có thể tạo đồ họa vector chỉ với vài dòng mã. Dù bạn cần **thêm hình chữ nhật vào pdf** để làm nổi bật, gỡ lỗi bố cục, hay tạo lớp phủ UI, cách tiếp cận này mở rộng tốt.

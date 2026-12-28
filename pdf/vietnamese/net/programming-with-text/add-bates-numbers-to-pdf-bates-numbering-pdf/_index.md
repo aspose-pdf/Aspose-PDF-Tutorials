@@ -36,8 +36,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: từ vi
 
 Đó là tất cả—không cần công cụ bổ sung, không cần trình chỉnh sửa PDF nặng. Hãy bắt đầu.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Bước 1: Thêm Số Bates – Tải Tài Liệu PDF
 
 Đầu tiên, chúng ta cần một đối tượng `Document` đại diện cho PDF mà chúng ta sắp sửa chỉnh sửa. Hãy nghĩ về nó như mở một tài liệu Word trước khi bắt đầu gõ.

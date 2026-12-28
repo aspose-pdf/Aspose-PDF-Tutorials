@@ -106,7 +106,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Al abrir `BatesStamped.pdf` en cualquier visor deberías ver un pequeño “Bates‑001” ubicado discretamente en la esquina inferior derecha de la página en blanco.
 
 > **Salida esperada:**  
-> ![PDF con sello de número Bates](image-placeholder.png "PDF con sello de número Bates")  
 > *Texto alternativo: PDF con sello de número Bates en la esquina inferior‑derecha.*
 
 Si el número no aparece, verifica los valores de margen y asegúrate de que el tamaño de página no sea demasiado pequeño (el A4 predeterminado funciona bien). También confirma que la bandera `Artifact` no esté siendo eliminada por herramientas de post‑procesamiento.

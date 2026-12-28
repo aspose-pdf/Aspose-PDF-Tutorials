@@ -179,5 +179,3 @@ class Program
 พร้อมก้าวต่อไปหรือยัง? ลองผสานกับฟีเจอร์ **watermark** ของ Aspose, หรือสร้างดัชนีสรุปที่แสดงหมายเลข Bates พร้อมคำอธิบายสั้น ๆ ของเนื้อหาหน้า ความเป็นไปได้ไม่มีที่สิ้นสุด และโค้ดที่คุณมีตอนนี้เป็นพื้นฐานที่มั่นคงสำหรับกระบวนการอัตโนมัติเอกสารใด ๆ
 
 Happy coding, and may your PDFs always be perfectly numbered! 
-
-![Screenshot of a PDF viewer showing create pdf document c# with Bates numbers applied](image-placeholder.png "สร้างเอกสาร pdf c# พร้อมหมายเลข Bates")

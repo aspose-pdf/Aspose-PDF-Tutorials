@@ -38,8 +38,6 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: az Aspose.Pdf könyv
 
 Ennyi—nincs extra eszköz, nincs nehéz PDF szerkesztő. Merüljünk bele.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## 1. lépés: Bates-számok hozzáadása – PDF dokumentum betöltése
 
 Először szükségünk van egy `Document` objektumra, amely a módosítani kívánt PDF-et képviseli. Gondolj rá úgy, mint egy Word dokumentum megnyitására, mielőtt elkezdenél gépelni.

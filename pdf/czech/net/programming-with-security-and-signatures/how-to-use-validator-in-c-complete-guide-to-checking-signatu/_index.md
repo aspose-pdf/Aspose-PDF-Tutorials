@@ -60,8 +60,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro tip:** Pokud cesta k souboru může obsahovat mezery nebo speciální znaky, zabalte ji do `Path.GetFullPath()`, abyste se vyhnuli překvapením souvisejícím s cestou.
 
-![screenshot použití validatoru](https://example.com/validator-screenshot.png "použití validatoru – načítání dokumentu")
-
 *Alt text: použití validatoru – načítání dokumentu v C#*
 
 ## Jak používat Validator – Konfigurace CA serveru

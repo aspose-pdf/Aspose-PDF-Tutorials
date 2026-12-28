@@ -44,8 +44,6 @@ Avant de commencer, assurez‑vous d’avoir :
 
 C’est tout. Aucun package NuGet supplémentaire n’est requis en dehors d’Aspose.Pdf.
 
-![Diagramme du flux de vérification des signatures PDF](https://example.com/check-pdf-signatures.png "Vérifier les signatures PDF")
-
 *Texte alternatif : diagramme du flux de vérification des signatures PDF*
 
 ## Étape 1 : Charger le document PDF – La première pièce du puzzle

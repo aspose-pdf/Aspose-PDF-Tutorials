@@ -80,8 +80,6 @@ Celý proces se skládá ze čtyř logických kroků:
 
 Každý krok je oddělen ve své vlastní sekci, takže jej můžete podle potřeby znovu použít nebo nahradit.
 
-![Diagram PDF s obdélníkem na prázdné stránce](https://example.com/placeholder-image.png){.img-fluid alt="Snímek obrazovky ukazující PDF dokument s nakresleným obdélníkem na prázdné stránce"}
-
 ## Přidání prázdné stránky PDF
 
 PDF musí obsahovat alespoň jednu stránku, než lze umístit jakoukoli grafiku. Metoda `Pages.Add()` vytvoří prázdnou stránku s výchozími rozměry (A4). Pokud potřebujete jinou velikost, předávejte argument `PageSize`.

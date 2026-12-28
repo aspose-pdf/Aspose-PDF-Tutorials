@@ -299,8 +299,6 @@ class SignatureExtractor
 
 ### Várt kimenet
 
-![Beágyazott aláírások PDF kimeneti képernyőkép](https://example.com/placeholder.png "Konzol kimenet, amely a aláírások nevét mutatja")
-
 A fenti képernyőkép a sikeres futtatás utáni konzolt ábrázolja. Minden aláírás neve egy kötőjellel lesz előtagolva, majd a teljes darabszám következik.
 
 ---

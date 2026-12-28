@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Otevřete *MultiWidgetField.pdf* v Adobe Acrobat Readeru. Uvidíte stejné textbox na stránkách 1, 2 a 3. Napište něco do pole na kterékoliv stránce – text se okamžitě objeví na ostatních stránkách, protože sdílejí stejné podkladové formulářové pole.
 
-![Příklad vytvoření PDF dokumentu zobrazující textové pole na třech stránkách](https://example.com/placeholder-image.png "Příklad vytvoření PDF dokumentu")
-
 *Text obrázku: Příklad vytvoření PDF dokumentu zobrazující textové pole na třech stránkách.*
 
 ## Kompletní, připravený k spuštění příklad

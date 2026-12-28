@@ -63,8 +63,6 @@ Usaremos a popular biblioteca **Aspose.Pdf for .NET** porque ela oferece uma for
 
 É só isso — sem dependências extras, sem ferramentas externas. Vamos direto ao código.
 
-![duplicate pdf page example](https://example.com/duplicate-pdf-page.png "Illustration of a PDF document after duplicating a page and adding a blank page")  
-
 *Texto alternativo da imagem: ilustração de duplicação de página PDF mostrando a nova segunda página e uma página em branco ao final.*
 
 ---

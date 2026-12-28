@@ -134,7 +134,6 @@ using (var document = new Document(@"YOUR_DIRECTORY\input.pdf"))
 
 `autoFontStamp.pdf`를 아무 PDF 뷰어에서 열어보세요. 첫 번째 페이지에 **정확히 300 × 100 포인트** 크기의 사각형 레이블이 표시되며, 텍스트는 “Long text that must fit”이라는 문구를 포함합니다. 원본 문자열이 기본 폰트 크기에서 사각형을 초과한다면, 텍스트가 충분히 축소되어 안에 들어가게 됩니다—클리핑도, 오버플로우도 없습니다.
 
-![자동 맞춤 스탬프가 적용된 PDF 스크린샷](https://example.com/auto-fit-stamp.png "PDF 자동 맞춤 텍스트 예시")  
 *Alt text: 자동 맞춤 스탬프가 적용된 PDF 스크린샷 – 조정된 폰트 크기 표시.*
 
 ## Edge Cases & Variations

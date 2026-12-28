@@ -42,8 +42,6 @@ url: /ja/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-comp
 
 特別な設定は不要です。ライブラリと PDF があればすぐに始められます。
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "PDF ページにベーツ番号が追加された図")
-
 ## Step 1 – ソース PDF を読み込む（基礎）
 
 **add bates numbering pdf** を行う前に、操作対象となる Document オブジェクトが必要です。`Document` はキャンバスのようなものです。これがなければスタンプを貼る対象がありません。

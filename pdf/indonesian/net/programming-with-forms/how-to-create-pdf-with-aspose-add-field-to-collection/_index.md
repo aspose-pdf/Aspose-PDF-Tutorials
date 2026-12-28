@@ -191,8 +191,6 @@ Aspose.PDF mendukung banyak format output (PDF/A, PDF/E, stream, byte array). Di
 
 ## Ringkasan Visual
 
-![Contoh cara membuat PDF yang menampilkan dua kotak teks pada halaman yang berbeda](https://example.com/images/multi-widget-screenshot.png "Contoh cara membuat PDF")
-
 *Alt text:* **How to create PDF** tangkapan layar yang menampilkan field kotak teks pada halaman 1 dan widget duplikasinya pada halaman 2.
 
 ---

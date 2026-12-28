@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Adobe Acrobat Reader에서 *MultiWidgetField.pdf*를 엽니다. 페이지 1, 2, 3에 동일한 텍스트박스가 표시됩니다. 어느 페이지에서든 필드에 입력하면, 동일한 기본 폼 필드를 공유하기 때문에 다른 페이지에서도 즉시 텍스트가 나타납니다.
 
-![세 페이지에 텍스트박스가 표시된 PDF 문서 생성 예시](https://example.com/placeholder-image.png "세 페이지에 텍스트박스가 표시된 PDF 문서 생성 예시")
-
 *이미지 대체 텍스트: 세 페이지에 텍스트박스가 표시된 PDF 문서 생성 예시.*
 
 ## 전체 실행 가능한 예제

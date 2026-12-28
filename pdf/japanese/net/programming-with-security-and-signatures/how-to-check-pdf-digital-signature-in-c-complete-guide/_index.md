@@ -66,8 +66,6 @@ url: /ja/net/programming-with-security-and-signatures/how-to-check-pdf-digital-s
 
 他に依存関係は不要です—Aspose.Pdf がすべて内部で処理します。
 
-![pdf デジタル署名のチェック方法](https://example.com/images/check-pdf-signature.png "pdf デジタル署名のチェック手順を示す図")
-
 ## ステップ 1 – **PDF デジタル署名のチェック方法**: ドキュメントの読み込み
 
 最初に行うべきことは、検証対象の PDF を開くことです。Aspose.Pdf の `Document` クラスはファイル処理を抽象化しているため、ストリームや低レベルの I/O を意識する必要はありません。

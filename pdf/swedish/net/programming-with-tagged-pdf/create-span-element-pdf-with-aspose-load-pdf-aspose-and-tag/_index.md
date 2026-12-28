@@ -233,8 +233,6 @@ Nästa steg kan vara att utforska andra taggtyper som `DivElement` eller `LinkAn
 
 Har du en variant du testar? Dela den i kommentarerna, och lycka till med kodandet! 
 
-![Diagram illustrating the create span element pdf workflow, showing load pdf aspose, define rectangle bounds, and append to tagged content tree](image-placeholder.png "
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.

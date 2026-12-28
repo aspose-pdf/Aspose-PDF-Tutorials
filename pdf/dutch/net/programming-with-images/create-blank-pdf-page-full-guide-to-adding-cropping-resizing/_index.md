@@ -257,5 +257,3 @@ We hebben zojuist alles behandeld wat je nodig hebt om een **blank PDF page** te
 Vervolgens kun je tekstannotaties toevoegen, tabellen genereren, of meerdere PDF‑bestanden samenvoegen. Al deze taken volgen hetzelfde patroon: begin met een **blank PDF page**, en leg vervolgens stap voor stap content erop.
 
 Heb je een variant waar je nieuwsgierig naar bent? Laat een reactie achter, en laten we het gesprek voortzetten. Veel programmeerplezier!  
-
-![Maak een lege PDF‑pagina met bijgesneden afbeelding met C#](https://example.com/placeholder-image.png "Maak een lege PDF‑pagina met bijgesneden afbeelding met C#")

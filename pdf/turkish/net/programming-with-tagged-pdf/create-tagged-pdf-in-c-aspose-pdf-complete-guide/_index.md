@@ -58,8 +58,6 @@ class Program
 
 *Neden bu önemli:* `Document` sınıfı sadece sayfaları tutmakla kalmaz, aynı zamanda Aspose'un anlamsal bilgileri depolamak için kullandığı bir **TaggedContent** hiyerarşisine sahiptir. Bunu atlayarsanız, daha sonra **span** veya **paragraph** gibi etiketler ekleyemezsiniz.
 
-![Etiketli PDF oluşturma iş akışını gösteren diyagram](https://example.com/images/create-tagged-pdf-workflow.png "Etiketli PDF oluşturma iş akışını gösteren diyagram")
-
 ---
 
 ## Boş Sayfa PDF Ekle – Yeni Sayfa Ekle

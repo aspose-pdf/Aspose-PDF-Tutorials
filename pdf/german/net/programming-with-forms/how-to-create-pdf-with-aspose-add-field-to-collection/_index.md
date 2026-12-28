@@ -194,8 +194,6 @@ Aspose.PDF unterstützt viele Ausgabeformate (PDF/A, PDF/E, Stream, Byte‑Array
 
 ## Visuelle Zusammenfassung
 
-![Beispiel zur PDF-Erstellung mit zwei Textfeldern auf verschiedenen Seiten](https://example.com/images/multi-widget-screenshot.png "Beispiel zur PDF-Erstellung")
-
 *Alt‑Text:* **Wie man PDFs erstellt** Screenshot, der ein Textfeld auf Seite 1 und sein dupliziertes Widget auf Seite 2 zeigt.
 
 ---

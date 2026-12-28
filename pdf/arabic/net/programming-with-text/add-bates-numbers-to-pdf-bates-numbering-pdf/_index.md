@@ -36,8 +36,6 @@ url: /ar/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 
 هذا كل ما تحتاجه—لا أدوات إضافية، لا محررات PDF ثقيلة. لنبدأ.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## الخطوة 1: إضافة أرقام باتس – تحميل مستند PDF
 
 أولًا، نحتاج إلى كائن `Document` يمثل ملف PDF الذي سنقوم بتعديله. فكر فيه كفتح مستند Word قبل أن تبدأ الكتابة.

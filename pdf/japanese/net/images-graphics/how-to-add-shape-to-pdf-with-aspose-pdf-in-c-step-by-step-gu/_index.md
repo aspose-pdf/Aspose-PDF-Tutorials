@@ -144,8 +144,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *期待される結果*: `output.pdf` を Adobe Reader などのビューアで開くと、1 ページ目の左下隅に鮮明な赤い矩形が表示されます。
 
-![PDF に追加された矩形を示す図](https://example.com/rectangle-diagram.png "PDF に形状を追加する例")
-
 *Alt text*: "PDF に形状を追加する – PDF ファイルの 1 ページ目に描かれた矩形"
 
 ## ステップ 7: 完全動作例（コピー＆ペースト可能）

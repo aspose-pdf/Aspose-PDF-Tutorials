@@ -45,8 +45,6 @@ url: /ko/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-
 
 그 외에 Aspose.Pdf 외의 추가 NuGet 패키지는 필요하지 않습니다.
 
-![Aspose.Pdf를 사용해 태그된 PDF를 편집하는 방법을 보여주는 다이어그램](https://example.com/images/edit-tagged-pdf.png "태그된 PDF 편집 – 시각적 개요")
-
 ## 1단계 – 기존 태그된 PDF 로드하기
 
 먼저 수정하려는 PDF를 엽니다. **Aspose.Pdf**를 사용하면 파일 경로를 지정해 `Document` 객체를 인스턴스화하는 것만으로 간단히 로드할 수 있습니다.

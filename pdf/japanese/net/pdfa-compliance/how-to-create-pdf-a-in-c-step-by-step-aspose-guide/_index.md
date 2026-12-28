@@ -222,8 +222,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## ビジュアル概要
 
-![PDF/A 変換フローチャート](https://example.com/images/pdfa-conversion.png "PDF/A 変換フローチャート")
-
 *画像の代替テキスト:* **PDF/A の作成方法** 変換フローチャートで、入力 PDF → Aspose PdfA4Converter → PDF/A‑4 出力 を示しています。
 
 ---

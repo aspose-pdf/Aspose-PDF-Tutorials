@@ -232,8 +232,6 @@ Następnym krokiem może być eksploracja innych typów tagów, takich jak `DivE
 
 Masz własny pomysł, który testujesz? Podziel się w komentarzach i powodzenia w kodowaniu! 
 
-![Diagram illustrating the create span element pdf workflow, showing load pdf aspose, define rectangle bounds, and append to tagged content tree](image-placeholder.png "
-
 ## Co warto się nauczyć dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

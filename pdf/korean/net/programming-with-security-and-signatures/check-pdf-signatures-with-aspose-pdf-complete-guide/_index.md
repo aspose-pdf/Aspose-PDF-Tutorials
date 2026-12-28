@@ -42,8 +42,6 @@ PDF 서명을 **check PDF signatures** 해야 했지만 어디서 시작해야 �
 
 그게 전부입니다. Aspose.Pdf 외에 추가 NuGet 패키지는 필요하지 않습니다.
 
-![Check PDF signatures workflow diagram](https://example.com/check-pdf-signatures.png "Check PDF signatures")
-
 *Alt text: PDF 서명 워크플로우 다이어그램*
 
 ## 1단계: PDF 문서 로드 – 퍼즐의 첫 번째 조각

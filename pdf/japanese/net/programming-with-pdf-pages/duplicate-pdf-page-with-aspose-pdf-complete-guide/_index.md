@@ -61,8 +61,6 @@ url: /ja/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-compl
 
 以上です。追加の依存関係や外部ツールは不要です。さっそくコードに入りましょう。
 
-![duplicate pdf page example](https://example.com/duplicate-pdf-page.png "ページを複製し空白ページを追加した後の PDF ドキュメントのイラスト")  
-
 *画像代替テキスト: 複製された 2 ページ目と末尾に追加された空白ページを示す PDF ページのイラスト*
 
 ---

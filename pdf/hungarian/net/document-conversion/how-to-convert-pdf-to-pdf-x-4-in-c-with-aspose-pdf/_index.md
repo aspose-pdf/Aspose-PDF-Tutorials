@@ -198,5 +198,3 @@ Most végigmentünk azon, **hogyan konvertálj PDF** fájlokat a PDF/X‑4 szabv
 Készen állsz a következő kihívásra? Próbáld meg összekapcsolni ezt a konverziót az **Aspose.PDF** további funkcióival – például bélyegzőkkel, egyesítéssel vagy oldalak kinyerésével – hogy egy teljes körű PDF feldolgozó csővezetéket építs. Ha kíváncsi vagy más megfelelőségi szintekre, nézd meg a `PdfFormat` felsorolást a PDF/A, PDF/E és egyéb formátumokhoz.
 
 Boldog kódolást, és legyenek a PDF-jeid mindig megfelelők!
-
-![Diagram a PDF konvertálási munkafolyamatról Aspose PDF használatával C#-ban](https://example.com/convert-pdf-workflow.png "PDF konvertálási munkafolyamat diagram")

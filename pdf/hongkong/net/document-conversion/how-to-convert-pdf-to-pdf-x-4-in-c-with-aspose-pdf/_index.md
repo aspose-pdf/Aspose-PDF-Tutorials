@@ -199,6 +199,4 @@ A: 註解在 PDF/X‑4 中是被允許的，會在轉換後保留下來。若發
 
 ---
 
-![Diagram illustrating the how to convert pdf workflow using Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "how to convert pdf workflow diagram")
-
 *Image alt text: "how to convert pdf workflow diagram showing load, convert, and save steps"*

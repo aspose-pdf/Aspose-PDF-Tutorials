@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Сохранить PDF как PNG пример](https://example.com/images/save-pdf-as-png.png "Пример сохранённой страницы PDF в PNG")
-
 Флаг `AnalyzeFonts` заставляет Aspose включать информацию о шрифте в метаданные PNG, что удобно, если позже понадобится сопоставить изображение с оригинальным текстом.
 
 ## Шаг 5: Добавление водяного знака PDF

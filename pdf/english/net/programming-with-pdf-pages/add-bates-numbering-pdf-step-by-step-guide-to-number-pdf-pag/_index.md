@@ -206,5 +206,3 @@ Ready for the next step? Try combining this approach with:
 - **Dynamic prefixes** – pull case IDs from a database and inject them per document.
 
 Feel free to experiment, share your findings, or ask questions in the comments. Happy coding, and may your PDFs always stay perfectly indexed! 
-
-![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

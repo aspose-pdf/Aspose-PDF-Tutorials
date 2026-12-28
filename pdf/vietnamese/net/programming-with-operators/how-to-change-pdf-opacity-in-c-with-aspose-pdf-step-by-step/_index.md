@@ -73,8 +73,6 @@ Nếu bạn cần **cách thay đổi độ trong suốt PDF** cho các thành p
 
 Thay đổi độ trong suốt PDF hữu ích khi bạn muốn thêm watermark, đồ họa chồng lên, hoặc hiệu ứng hình ảnh nhẹ nhàng mà không cần xây dựng lại toàn bộ tài liệu. Hướng dẫn giả định bạn đã có môi trường C# cơ bản và đã cài đặt thư viện Aspose.Pdf cho .NET.
 
-![how to change PDF opacity using Aspose.Pdf in C#](https://example.com/og-image.png)
-
 ## Yêu cầu trước
 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:

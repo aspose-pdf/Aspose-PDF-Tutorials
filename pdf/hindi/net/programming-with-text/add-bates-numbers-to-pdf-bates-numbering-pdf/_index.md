@@ -36,8 +36,6 @@ url: /hi/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 
 बस इतना ही—कोई अतिरिक्त टूल नहीं, कोई भारी PDF एडिटर नहीं। चलिए शुरू करते हैं।
 
-![bates numbers जोड़ने का उदाहरण](https://example.com/images/add-bates-numbers.png "bates numbers जोड़ने का उदाहरण")
-
 ## Step 1: Add Bates Numbers – Load the PDF Document
 
 सबसे पहले, हमें एक `Document` ऑब्जेक्ट चाहिए जो उस PDF को दर्शाता है जिसे हम संशोधित करने वाले हैं। इसे ऐसे समझें जैसे आप टाइपिंग शुरू करने से पहले Word दस्तावेज़ खोलते हैं।

@@ -34,8 +34,6 @@ PDFに **ベーツ番号を追加** したいと思ったことはあります�
 
 以上です—余計なツールや重い PDF エディタは不要です。さっそく始めましょう。
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## ステップ 1: ベーツ番号を追加 – PDF ドキュメントの読み込み
 
 まず、変更対象の PDF を表す `Document` オブジェクトが必要です。これは、入力を始める前に Word 文書を開くことに似ています。

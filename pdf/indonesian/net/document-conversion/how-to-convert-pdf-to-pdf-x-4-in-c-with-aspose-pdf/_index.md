@@ -201,6 +201,4 @@ Selamat coding, semoga PDF Anda selalu patuh!
 
 ---
 
-![Diagram illustrating the how to convert pdf workflow using Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "Diagram alur kerja cara mengonversi PDF menggunakan Aspose PDF di C#")
-
 *Teks alt gambar: "Diagram alur kerja cara mengonversi PDF yang menunjukkan langkah muat, konversi, dan simpan"*

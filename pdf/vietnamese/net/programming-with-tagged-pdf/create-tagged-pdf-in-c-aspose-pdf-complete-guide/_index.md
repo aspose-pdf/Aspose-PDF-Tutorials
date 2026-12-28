@@ -57,8 +57,6 @@ class Program
 
 *Tiêu đề tại sao điều này quan trọng:* Lớp `Document` không chỉ chứa các trang mà còn có một cây **TaggedContent** mà Aspose dùng để lưu trữ thông tin ngữ nghĩa. Nếu bỏ qua bước này, bạn sẽ không thể gắn thẻ như **span** hay **paragraph** sau này.
 
-![Sơ đồ mô tả quy trình tạo PDF có thẻ](https://example.com/images/create-tagged-pdf-workflow.png "Sơ đồ mô tả quy trình tạo PDF có thẻ")
-
 ---
 
 ## Thêm trang PDF trống – Chèn một trang mới

@@ -70,8 +70,6 @@ url: /zh-hant/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-c
 
 如果你已具備上述條件，太好了——讓我們直接開始。
 
-![說明如何載入 PDF 文件、轉換為 PDF/X‑4，並儲存已轉換 PDF 的流程圖](https://example.com/convert-flow.png "載入 PDF 文件 → 轉換 PDF/X‑4 → 儲存已轉換 PDF")
-
 *替代文字：說明載入 PDF 文件、轉換為 PDF/X‑4，並儲存已轉換 PDF 的流程圖。*
 
 ## 步驟 1：載入 PDF 文件

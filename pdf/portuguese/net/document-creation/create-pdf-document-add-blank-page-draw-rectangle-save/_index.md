@@ -79,8 +79,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Se você imaginar isso em uma página padrão tamanho A4, o retângulo ficará confortavelmente no centro, deixando uma boa margem ao redor.
 
-![Diagrama mostrando um retângulo dentro de uma página PDF](image-placeholder.png){: .align-center alt="exemplo de retângulo em documento pdf"}
-
 ## Etapa 4 – Verificar se o Retângulo Cabe na Página
 
 Antes de desenhar, é prudente confirmar que a forma permanece dentro dos limites da página. Isso evita exceções em tempo de execução e mantém seu layout organizado.

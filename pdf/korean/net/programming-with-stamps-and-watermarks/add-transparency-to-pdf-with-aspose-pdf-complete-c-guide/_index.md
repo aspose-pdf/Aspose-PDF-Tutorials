@@ -87,8 +87,6 @@ url: /ko/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with
 
 *Prerequisites:* .NET 6+ (or .NET Framework 4.6+), a license or evaluation copy of Aspose.PDF, and a basic C# development environment (Visual Studio, Rider, or VS Code). No prior knowledge of PDF internals is required—just follow along.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Aspose.PDF 코드를 적용한 후 반투명 형태가 있는 PDF 페이지를 보여주는 스크린샷"}
-
 ## PDF에 투명도 추가 – 개요
 
 코드에 들어가기 전에 “투명도 추가”가 PDF 세계에서 실제로 무엇을 의미하는지 살펴보겠습니다. PDF는 *컨텐츠 스트림*에 그리기 명령을 저장합니다. 이 스트림은 도형이 어떻게 렌더링되는지를 제어하는 **그래픽 상태** 객체를 참조합니다. 중요한 두 키는 다음과 같습니다:

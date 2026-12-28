@@ -133,8 +133,6 @@ pdfDocument.Save(outputPath);
 
 Khi chương trình kết thúc, `output.pdf` chứa một trang duy nhất với văn bản **Important note** được đặt gần góc trên‑phải (X = 50, Y = 750). Mở tệp trong bất kỳ trình xem PDF nào để xác minh vị trí.
 
-![Tài liệu PDF được tạo bằng C# Aspose.Pdf hiển thị ghi chú đã định vị](https://example.com/images/generated-pdf.png)
-
 *Văn bản thay thế hình ảnh: Tài liệu PDF được tạo bằng C# Aspose.Pdf hiển thị ghi chú đã định vị* (bao gồm từ khóa chính).
 
 ## Ví dụ đầy đủ, có thể chạy

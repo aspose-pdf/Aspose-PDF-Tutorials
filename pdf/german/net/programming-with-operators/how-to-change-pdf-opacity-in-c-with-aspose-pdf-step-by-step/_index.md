@@ -72,8 +72,6 @@ Wenn Sie **die PDF-Deckkraft** für bestimmte Elemente ändern müssen, zeigt di
 
 Das Ändern der PDF-Deckkraft ist nützlich, wenn Sie Wasserzeichen, überlagernde Grafiken oder subtile visuelle Effekte hinzufügen möchten, ohne das gesamte Dokument neu zu erstellen. Der Leitfaden geht davon aus, dass Sie eine grundlegende C#‑Umgebung und die Aspose.Pdf für .NET‑Bibliothek installiert haben.
 
-![Wie man die PDF-Deckkraft mit Aspose.Pdf in C# ändert](https://example.com/og-image.png)
-
 ## Voraussetzungen
 
 * .NET 6.0 oder höher (der Code funktioniert auch mit .NET Framework 4.7+)

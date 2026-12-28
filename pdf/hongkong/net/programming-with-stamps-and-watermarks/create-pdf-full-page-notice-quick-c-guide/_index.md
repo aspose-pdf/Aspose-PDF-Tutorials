@@ -42,8 +42,6 @@ url: /zh-hant/net/programming-with-stamps-and-watermarks/create-pdf-full-page-no
 
 如果您已具備上述條件，讓我們開始吧。
 
-![建立 PDF 全頁通知](https://example.com/placeholder-image.png "建立 PDF 全頁通知")
-
 ## 步驟 1：載入來源文件
 
 在我們能蓋印之前，需要一個代表欲修改檔案的 `Document` 物件。

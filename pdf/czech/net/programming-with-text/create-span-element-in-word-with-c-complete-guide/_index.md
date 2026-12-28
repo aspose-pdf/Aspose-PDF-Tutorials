@@ -58,8 +58,6 @@ Budeme používat knihovnu Aspose.Words pro .NET, která usnadňuje práci se so
 
 To je vše — žádné další nástroje, žádné skryté závislosti. Připravení? Pojďme na to.
 
-![Vytvořený element span umístěný v dokumentu Word](image-placeholder.png)
-
 *Alt text: vytvořený element span umístěný v dokumentu Word*
 
 ## Krok 1: Inicializace dokumentu a vytvoření elementu span

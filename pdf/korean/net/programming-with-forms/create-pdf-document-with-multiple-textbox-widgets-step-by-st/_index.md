@@ -119,8 +119,6 @@ public class MultiWidgetExample
 - “First widget” 라벨이 붙은 두 개의 텍스트박스 위젯.  
 - 두 박스 모두 같은 필드 이름을 공유하므로 내용이 서로 반영됩니다.
 
-![여러 텍스트박스 위젯이 있는 PDF 문서 만들기](https://example.com/images/multi-widget.png "PDF 문서 예시 만들기")
-
 *이미지 대체 텍스트:* 두 개의 텍스트박스 위젯을 보여주는 create pdf document
 
 ## 일반적인 질문 및 엣지 케이스

@@ -46,8 +46,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja—tidak ada paket NuGet tambahan selain Aspose.Pdf.
 
-![Diagram yang menggambarkan cara mengedit pdf ber‑tag menggunakan Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Cara mengedit PDF ber‑tag – ikhtisar visual")
-
 ## Langkah 1 – Muat PDF Ber‑tag yang Ada
 
 Hal pertama yang harus Anda lakukan adalah membuka PDF yang ingin dimodifikasi. Dengan **Aspose.Pdf**, ini semudah menginstansiasi objek `Document` dengan jalur file.

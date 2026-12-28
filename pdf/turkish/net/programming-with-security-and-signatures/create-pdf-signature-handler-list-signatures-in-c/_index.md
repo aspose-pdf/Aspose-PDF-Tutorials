@@ -213,5 +213,3 @@ Sonraki adımda şunları keşfedebilirsiniz:
 - İşleyiciyi isteğe bağlı imza denetimleri için bir ASP.NET Core API'sine entegre etmek  
 
 Bunları deneyin, yakında elinizde tam özellikli bir PDF imzalama araç seti olacak. Sorularınız mı var ya da garip bir PDF uç durumu mu buldunuz? Aşağıya yorum bırakın—iyi kodlamalar!
-
-![PDF İmza İşleyicisi akış şeması](https://example.com/placeholder.png "PDF İmza İşleyicisi")

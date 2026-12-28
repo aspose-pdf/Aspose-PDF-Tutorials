@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![PDF को PNG के रूप में सहेजने का उदाहरण](https://example.com/images/save-pdf-as-png.png "PDF पेज को PNG के रूप में सहेजने का उदाहरण")
-
 `AnalyzeFonts` फ़्लैग Aspose को PNG मेटाडेटा में फ़ॉन्ट जानकारी एम्बेड करने के लिए बताता है, जो तब उपयोगी होता है जब आपको बाद में मूल टेक्स्ट से मैप करना हो।
 
 ## चरण 5: Watermark Stamp PDF जोड़ें

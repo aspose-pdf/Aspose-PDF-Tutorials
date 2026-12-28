@@ -121,8 +121,6 @@ Quando apri `multiWidget.pdf` in Adobe Acrobat, Foxit, o anche in un visualizzat
 - Due widget textbox etichettati “First widget”.  
 - Entrambe le caselle condividono lo stesso nome campo, quindi riflettono il contenuto dell'altra.
 
-![Crea documento PDF con più widget textbox](https://example.com/images/multi-widget.png "Esempio di creazione documento PDF")
-
 *Testo alternativo dell'immagine:* crea documento pdf che mostra due widget textbox
 
 ## Domande comuni e casi particolari

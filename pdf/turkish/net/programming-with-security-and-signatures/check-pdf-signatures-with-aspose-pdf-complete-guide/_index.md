@@ -43,8 +43,6 @@ PDF imzalarını **check PDF signatures** kontrol etmeniz gerektiğinde nereden 
 
 Hepsi bu. Aspose.Pdf dışındaki ekstra NuGet paketlerine gerek yok.
 
-![PDF imzalarını kontrol et iş akışı diyagramı](https://example.com/check-pdf-signatures.png "PDF imzalarını kontrol et")
-
 *Alt metin: PDF imzalarını kontrol et iş akışı diyagramı*
 
 ## Adım 1: PDF Belgesini Yükleyin – Bulmacanın İlk Parçası

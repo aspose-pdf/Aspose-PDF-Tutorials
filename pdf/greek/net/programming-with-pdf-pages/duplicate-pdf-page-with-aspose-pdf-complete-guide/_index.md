@@ -63,7 +63,6 @@ url: /el/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-compl
 
 Αυτό είναι όλο—χωρίς επιπλέον εξαρτήσεις, χωρίς εξωτερικά εργαλεία. Ας περάσουμε κατευθείαν στον κώδικα.
 
-![duplicate pdf page example](https://example.com/duplicate-pdf-page.png "Illustration of a PDF document after duplicating a page and adding a blank page")  
 *Κείμενο εναλλακτικού κειμένου εικόνας: εικονογράφηση διπλασιασμού σελίδας PDF που δείχνει τη νέα δεύτερη σελίδα και μια κενή σελίδα στο τέλος.*
 
 ---

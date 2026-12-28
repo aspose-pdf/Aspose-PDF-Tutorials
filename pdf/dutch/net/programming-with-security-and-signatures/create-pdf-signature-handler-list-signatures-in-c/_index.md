@@ -214,5 +214,3 @@ Vervolgens kun je verkennen:
 - Het integreren van de handler in een ASP.NET Core API voor on‑demand handtekening‑audits  
 
 Probeer het uit, en je hebt al snel een volledige PDF‑handtekening‑toolkit binnen handbereik. Vragen of een vreemd PDF‑randgeval? Laat een reactie achter—happy coding!  
-
-![Create PDF Signature Handler stroomdiagram](https://example.com/placeholder.png "Create PDF Signature Handler")

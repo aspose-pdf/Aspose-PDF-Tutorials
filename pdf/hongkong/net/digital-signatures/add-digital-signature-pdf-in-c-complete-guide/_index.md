@@ -36,8 +36,6 @@ url: /zh-hant/net/digital-signatures/add-digital-signature-pdf-in-c-complete-gui
 
 就這樣。除了 Aspose.PDF 之外不需要額外的 NuGet 套件，也不需要奇怪的設定檔。讓我們開始吧。
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## 步驟 1 – 載入 PDF 文件 C#（基礎）
 
 在簽署任何內容之前，你必須先在記憶體中擁有一個 PDF 物件。Aspose.PDF 的 `Document` 類別代表整個檔案，你可以將它包在 `using` 區塊中，以自動釋放資源。

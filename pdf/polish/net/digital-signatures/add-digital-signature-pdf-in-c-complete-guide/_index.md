@@ -38,8 +38,6 @@ W tym tutorialu przejdziemy przez ładowanie dokumentu PDF w C#, tworzenie odł�
 
 To wszystko. Nie potrzebujesz dodatkowych pakietów NuGet poza Aspose.PDF, ani skomplikowanych plików konfiguracyjnych. Zaczynajmy.
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## Krok 1 – Ładowanie dokumentu PDF w C# (Podstawa)
 
 Zanim będziesz mógł coś podpisać, potrzebujesz obiektu PDF w pamięci. Klasa `Document` z Aspose.PDF reprezentuje cały plik i możesz ją objąć blokiem `using`, aby zasoby były zwalniane automatycznie.

@@ -44,8 +44,6 @@ url: /th/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-
 
 ถ้าคุณมีทั้งหมดนี้แล้ว ไปเริ่มกันเลย
 
-![สร้างการแจ้งเตือนเต็มหน้า pdf](https://example.com/placeholder-image.png "สร้างการแจ้งเตือนเต็มหน้า pdf")
-
 ## ขั้นตอนที่ 1: โหลดเอกสารต้นฉบับ
 
 ก่อนที่เราจะตราอะไรได้ เราต้องมีอ็อบเจ็กต์ `Document` ที่แทนไฟล์ที่ต้องการแก้ไข

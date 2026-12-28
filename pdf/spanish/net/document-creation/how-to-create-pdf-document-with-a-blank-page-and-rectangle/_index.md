@@ -82,8 +82,6 @@ El proceso completo consta de cuatro pasos lógicos:
 
 Cada paso está aislado en su propia sección para que puedas reutilizar o reemplazar partes según sea necesario.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="Diagrama de un PDF con un rectángulo en una página en blanco"}
-
 ## Agregar página en blanco pdf
 
 Un PDF debe contener al menos una página antes de que se puedan colocar gráficos. El método `Pages.Add()` crea una página vacía con dimensiones predeterminadas (A4). Si necesitas un tamaño diferente, pasa un argumento `PageSize`.

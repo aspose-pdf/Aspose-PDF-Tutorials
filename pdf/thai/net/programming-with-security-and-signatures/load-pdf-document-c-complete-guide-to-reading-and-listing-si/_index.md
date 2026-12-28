@@ -230,6 +230,4 @@ class Program
 
 ลองใช้ ปรับรูปแบบผลลัพธ์ หรือเชื่อมโค้ดเข้ากับ pipeline การประมวลผลเอกสารของคุณ ไม่จำกัดอะไรเมื่อคุณสามารถ **inspect pdf digital signatures** ได้อย่างโปรแกรมเมติก
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *ข้อความแทนภาพ: โหลด pdf document c# console output แสดงรายการชื่อลายเซ็น*

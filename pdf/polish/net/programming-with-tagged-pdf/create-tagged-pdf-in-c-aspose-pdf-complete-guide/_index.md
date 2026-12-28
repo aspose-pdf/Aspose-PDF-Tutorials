@@ -57,8 +57,6 @@ class Program
 
 *Dlaczego to ważne:* Klasa `Document` nie tylko przechowuje strony, ale także hierarchię **TaggedContent**, której Aspose używa do przechowywania informacji semantycznych. Jeśli pominiesz ten krok, nie będziesz mógł później dołączyć znaczników takich jak **span** czy **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Dodaj pustą stronę PDF – Wstaw nową stronę

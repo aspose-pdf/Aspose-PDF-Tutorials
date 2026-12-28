@@ -205,8 +205,6 @@ Als de handtekening beschadigd is, zie je een lijst met fouten zoals “Certific
 
 ## Afbeeldingsillustratie
 
-![voorbeeld hoe pdf te verifiëren](https://example.com/verify-pdf-diagram.png "Diagram dat PDF‑verificatiestroom toont – hoe pdf te verifiëren")
-
 *Alt‑tekst bevat het primaire zoekwoord om aan SEO‑vereisten te voldoen.*
 
 ## Gerelateerde onderwerpen die je later kunt verkennen

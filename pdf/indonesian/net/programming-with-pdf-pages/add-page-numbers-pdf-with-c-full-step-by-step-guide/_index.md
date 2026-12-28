@@ -207,8 +207,6 @@ using (var pdfDocument = new Document(sourcePdfPath))
 
 Simpan ini sebagai `AddPageNumbers.cs`, pulihkan paket NuGet Aspose.Pdf (`Install-Package Aspose.Pdf`), dan jalankan. Anda akan mendapatkan file **tambahkan nomor halaman pdf** yang juga mendemonstrasikan **tambahkan penomoran bates**, **tambahkan teks footer**, **tambahkan tanda air khusus**, dan pola **loop through pdf halaman** klasik—semua dalam satu skrip rapi.
 
-![contoh menambahkan nomor halaman pdf](https://example.com/images/add-page-numbers-pdf.png "Tangkapan layar menampilkan halaman PDF berangka dengan footer dan watermark")
-
 ## Kesimpulan
 
 Kami telah membahas semua yang Anda perlukan untuk **menambahkan nomor halaman pdf** menggunakan Aspose.Pdf di C#. Dari looping melalui setiap halaman, menempelkan nomor Bates, menambahkan teks footer khusus, hingga melapisi watermark semi-transparan, kode ini cukup ringkas untuk dimasukkan ke proyek apa pun.

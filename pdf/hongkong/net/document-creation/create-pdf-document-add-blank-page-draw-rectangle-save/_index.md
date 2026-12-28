@@ -76,8 +76,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 如果把它想像成標準 A4 大小的頁面，矩形會舒適地置於中間，四周都有適當的邊距。
 
-![顯示 PDF 頁面內矩形的示意圖](image-placeholder.png){: .align-center alt="建立 PDF 文件矩形範例"}
-
 ## 步驟 4 – 驗證矩形是否適合頁面
 
 在繪製之前，先確認形狀是否仍在頁面範圍內。這可以避免執行時例外，並保持版面整齊。

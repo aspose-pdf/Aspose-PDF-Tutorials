@@ -70,8 +70,6 @@ url: /ko/net/programming-with-security-and-signatures/how-to-check-pdf-digital-s
 
 그 외 추가 의존성은 없습니다—Aspose.Pdf가 모든 작업을 내부적으로 처리합니다.
 
-![pdf 디지털 서명 확인 방법](https://example.com/images/check-pdf-signature.png "pdf 디지털 서명 확인 단계 다이어그램")
-
 ## 1단계 – **PDF 디지털 서명 확인 방법**: 문서 로드
 
 가장 먼저 해야 할 일은 검증하려는 PDF를 여는 것입니다. Aspose.Pdf의 `Document` 클래스가 파일 처리를 추상화해 주므로 스트림이나 저수준 I/O를 직접 다룰 필요가 없습니다.

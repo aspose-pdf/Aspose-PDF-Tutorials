@@ -249,6 +249,4 @@ class Program
 
 ---
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *图片替代文字：load pdf document c# 控制台输出显示签名名称列表*

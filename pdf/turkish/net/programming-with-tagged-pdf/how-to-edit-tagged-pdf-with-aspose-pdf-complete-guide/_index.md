@@ -46,8 +46,6 @@ Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 
 Hepsi bu—Aspose.Pdf dışındaki ekstra NuGet paketine gerek yok.
 
-![Aspose.Pdf kullanarak etiketli pdf nasıl düzenlenir gösteren diyagram](https://example.com/images/edit-tagged-pdf.png "Etiketli PDF'yi düzenleme – görsel özet")
-
 ## Adım 1 – Mevcut Etiketli PDF'yi Yükleme
 
 İlk yapmanız gereken, değiştirmek istediğiniz PDF'yi açmaktır. **Aspose.Pdf** ile bu, dosya yolunu belirterek bir `Document` nesnesi oluşturmak kadar basittir.

@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Wat je kunt verwachten*: Open `output.pdf` in Adobe Reader of een andere viewer en je zou een scherpe rode rechthoek moeten zien die verankerd is in de linksonderhoek van de eerste pagina.
 
-![Diagram dat een rechthoek toont die aan een PDF is toegevoegd](https://example.com/rectangle-diagram.png "voorbeeld hoe een vorm aan pdf toe te voegen")
-
 *Alt‑tekst*: "hoe een vorm aan pdf – rechthoek getekend op de eerste pagina van een PDF‑bestand"
 
 ## Stap 7: Volledig werkend voorbeeld (klaar om te kopiëren‑plakken)

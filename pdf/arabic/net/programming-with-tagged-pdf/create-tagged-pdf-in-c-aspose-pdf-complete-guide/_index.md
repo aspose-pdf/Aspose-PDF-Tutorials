@@ -57,8 +57,6 @@ class Program
 
 *لماذا هذا مهم:* فئة `Document` لا تحتفظ بالصفحات فقط بل تحتوي أيضًا على تسلسل هرمي **TaggedContent** تستخدمه Aspose لتخزين المعلومات الدلالية. إذا تخطيت هذه الخطوة، لن تتمكن لاحقًا من إرفاق علامات مثل **span** أو **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## إضافة صفحة PDF فارغة – إدراج صفحة جديدة

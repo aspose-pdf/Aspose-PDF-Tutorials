@@ -263,8 +263,6 @@ Entender **cómo extraer capas de PDF** te permite crear pipelines que generan a
 
 ## Visión General Visual
 
-![Diagram illustrating how to save each pdf layer using Aspose.Pdf – the process goes from loading the document, iterating over layers, and writing each layer to a separate file.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustration of how to save each pdf layer using Aspose.Pdf")
-
 *Texto alternativo de la imagen:* **Ilustración de cómo guardar cada capa de PDF usando Aspose.Pdf** (ayuda tanto al SEO como a la accesibilidad).
 
 ---

@@ -211,8 +211,6 @@ float y = (float)(150 * mmToPt);
 
 Ниже представлен быстрый скриншот сгенерированного PDF (прямоугольник выделен светло‑серым). Текст alt включает основной ключевой запрос для SEO.
 
-![how to draw rectangle in PDF example](https://example.com/images/rectangle-demo.png "how to draw rectangle in PDF example")
-
 ## Заключение
 
 Мы рассмотрели **how to draw rectangle** в PDF с помощью Aspose.Pdf для C#. Создав `Document`, добавив `Page`, определив форму `Rectangle` и, наконец, **adding shape to PDF**, вы можете генерировать векторную графику всего несколькими строками кода. Независимо от того, нужно ли вам **add rectangle to pdf** для выделения, отладки макета или наложения UI, такой подход масштабируется без проблем.

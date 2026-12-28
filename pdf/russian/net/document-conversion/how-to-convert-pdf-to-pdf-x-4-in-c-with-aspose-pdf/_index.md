@@ -200,6 +200,4 @@ class PdfConverter
 
 ---
 
-![Diagram illustrating the how to convert pdf workflow using Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "how to convert pdf workflow diagram")
-
 *Текст альтернативы изображения: "диаграмма процесса конвертации pdf, показывающая шаги загрузки, конвертации и сохранения"* 

@@ -46,8 +46,6 @@ In questo tutorial percorreremo uno scenario reale: hai un PDF di origine, vuoi 
 
 Nessuna configurazione complicata necessaria—solo la libreria e un PDF con cui sperimentare.
 
-![Esempio di aggiunta numerazione Bates PDF](https://example.com/placeholder.png "Diagramma che mostra la numerazione Bates aggiunta a una pagina PDF")
-
 ## Passo 1 – Carica il PDF di origine (La base)
 
 Prima di poter **add bates numbering pdf**, hai bisogno di un oggetto documento con cui lavorare. Pensa a `Document` come a una tela; senza di esso, non c'è nulla da timbrare.

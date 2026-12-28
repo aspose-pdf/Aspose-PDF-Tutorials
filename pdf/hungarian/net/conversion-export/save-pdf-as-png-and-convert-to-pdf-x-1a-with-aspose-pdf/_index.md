@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Save PDF as PNG example](https://example.com/images/save-pdf-as-png.png "Example of a PDF page saved as PNG")
-
 Az `AnalyzeFonts` jelző azt mondja az Aspose-nak, hogy ágyazza be a betűkészlet információkat a PNG metaadatokba, ami hasznos trükk, ha később vissza kell térned az eredeti szöveghez.
 
 ## 5. lépés: Watermark Stamp PDF hozzáadása

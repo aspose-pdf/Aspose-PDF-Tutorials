@@ -180,5 +180,3 @@ class Program
 Bir sonraki adıma hazır mısınız? Bunu Aspose'un **watermark** özelliğiyle birleştirmeyi deneyin ya da her Bates numarasını sayfanın içeriğine kısa bir açıklama eşliğinde listeleyen bir özet indeks oluşturun. Olasılıklar sınırsızdır ve artık elinizdeki kod, herhangi bir belge‑otomasyon iş akışı için sağlam bir temeldir.
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman mükemmel şekilde numaralandırılmış olsun! 
-
-![Bates numaraları uygulanmış bir PDF görüntüleyicisinin ekran görüntüsü](image-placeholder.png "Bates numaralarıyla PDF belgesi oluşturma C#")

@@ -70,8 +70,6 @@ url: /th/net/programming-with-security-and-signatures/how-to-check-pdf-digital-s
 
 ไม่มีการพึ่งพาอื่น ๆ—Aspose.Pdf จัดการทุกอย่างภายใน
 
-![how to check pdf digital signature](https://example.com/images/check-pdf-signature.png "Diagram showing steps to check pdf digital signature")
-
 ## ขั้นตอนที่ 1 – **วิธีตรวจสอบลายเซ็นดิจิทัลของ PDF**: โหลดเอกสาร
 
 สิ่งแรกที่คุณต้องทำคือเปิด PDF ที่ต้องการตรวจสอบ Aspose.Pdf’s `Document` class จะจัดการไฟล์ให้โดยไม่ต้องกังวลเรื่องสตรีมหรือ I/O ระดับต่ำ

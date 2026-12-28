@@ -163,10 +163,6 @@ Setelah menyimpan, buka `output.pdf` di penampil PDF. Setiap bentuk yang diisi s
 
 ### Hasil yang diharapkan
 
-| Sebelum | Setelah (dengan GS0) |
-|--------|----------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Halaman PDF asli"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Halaman PDF setelah menambahkan graphics state pdf dengan pengaturan opacity"} |
-
 Kolom “Setelah” menampilkan isian semi‑transparan sementara stroke tetap solid, persis seperti yang didefinisikan dalam kamus graphics state.
 
 ## Pertanyaan umum & kasus khusus

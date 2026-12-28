@@ -252,6 +252,4 @@ Probeer het, pas het output‑formaat aan, of koppel de code aan een grotere doc
 
 ---
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *Afbeeldings‑alt‑tekst: load pdf document c# console output die een lijst met handtekeningnamen weergeeft*

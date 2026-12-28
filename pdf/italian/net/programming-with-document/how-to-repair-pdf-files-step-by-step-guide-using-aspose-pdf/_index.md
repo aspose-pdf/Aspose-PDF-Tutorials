@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Esegui il programma, apri `repaired.pdf`, e dovresti vedere un documento perfettamente leggibile. Se il file originale era **fix broken pdf**, lo hai appena trasformato in un asset sano.
 
-![Illustrazione su come riparare PDF](https://example.com/images/repair-pdf.png "esempio di come riparare PDF")
-
 *Testo alternativo immagine: illustrazione su come riparare PDF che mostra prima/dopo di un PDF corrotto.*
 
 ## Conclusione

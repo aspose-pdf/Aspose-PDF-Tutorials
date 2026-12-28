@@ -104,7 +104,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 เมื่อคุณเปิด `BatesStamped.pdf` ในโปรแกรมดูใดก็ได้ คุณควรเห็น “Bates‑001” เล็ก ๆ ติดมุมล่าง‑ขวาของหน้าว่างอย่างเรียบร้อย
 
 > **Expected output:**  
-> ![PDF with Bates number stamp](image-placeholder.png "PDF with Bates number stamp")  
 > *Alt text: PDF with Bates number stamp on the bottom‑right corner.*
 
 หากหมายเลขไม่แสดง ตรวจสอบค่าขอบอีกครั้งและให้แน่ใจว่าขนาดหน้ากระดาษไม่เล็กเกินไป (ขนาด A4 ปริยายทำงานได้ดี) อีกทั้งตรวจสอบว่าแฟล็ก `Artifact` ไม่ถูกตัดออกโดยเครื่องมือหลังการประมวลผลใด ๆ

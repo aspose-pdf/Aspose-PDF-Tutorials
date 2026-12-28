@@ -46,8 +46,6 @@ Ebben a bemutatóban egy valós helyzetet dolgozunk fel: van egy forrás PDF-ed,
 
 Nem szükséges semmilyen bonyolult konfiguráció – csak a könyvtár és egy PDF a kísérletezéshez.
 
-![Bates számozás PDF példa](https://example.com/placeholder.png "Diagram, amely bemutatja a Bates számozás hozzáadását egy PDF oldalhoz")
-
 ## 1. lépés – A forrás PDF betöltése (Az alap)
 
 Mielőtt **add bates numbering pdf** műveletet végrehajtanád, szükséged van egy dokumentumobjektumra. Tekintsd a `Document`-ot vászonként; nélküle nincs mit pecsételni.

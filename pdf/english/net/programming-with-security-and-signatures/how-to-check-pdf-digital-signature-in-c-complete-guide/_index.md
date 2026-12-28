@@ -70,8 +70,6 @@ Before we dive, make sure you have the following on your machine:
 
 No other dependencies—Aspose.Pdf handles everything internally.
 
-![how to check pdf digital signature](https://example.com/images/check-pdf-signature.png "Diagram showing steps to check pdf digital signature")
-
 ## Step 1 – **How to Check PDF Digital Signature**: Load the Document
 
 The very first thing you have to do is open the PDF you intend to verify. Aspose.Pdf’s `Document` class abstracts file handling, so you don’t need to worry about streams or low‑level I/O.

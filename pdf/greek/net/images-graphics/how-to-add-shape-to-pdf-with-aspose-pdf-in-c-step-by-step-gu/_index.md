@@ -149,8 +149,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Τι να περιμένετε*: Ανοίξτε το `output.pdf` σε Adobe Reader ή οποιονδήποτε προβολέα και θα δείτε ένα καθαρό κόκκινο ορθογώνιο αγκυροβολημένο στην κάτω‑αριστερή γωνία της πρώτης σελίδας.
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "how to add shape to pdf example")
-
 *Alt text*: "how to add shape to pdf – rectangle drawn on first page of a PDF file"
 
 ## Βήμα 7: Πλήρες Παράδειγμα Εργασίας (Ready‑to‑Copy)

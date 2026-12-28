@@ -181,5 +181,3 @@ Kami baru saja menunjukkan cara **create PDF document C#** dan secara mulus **ad
 Siap untuk langkah selanjutnya? Cobalah menggabungkan ini dengan fitur **watermark** Aspose, atau buat indeks ringkasan yang mencantumkan setiap nomor Bates beserta deskripsi singkat isi halaman. Kemungkinannya tak terbatas, dan kode yang Anda miliki kini menjadi fondasi yang kuat untuk alur kerja otomatisasi dokumen apa pun.
 
 Selamat coding, dan semoga PDF Anda selalu bernomor dengan sempurna! 
-
-![Tangkapan layar penampil PDF yang menampilkan create pdf document c# dengan nomor Bates yang diterapkan](image-placeholder.png "create pdf document c# dengan nomor Bates")

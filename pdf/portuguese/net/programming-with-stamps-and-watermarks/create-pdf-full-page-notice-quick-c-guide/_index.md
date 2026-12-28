@@ -46,8 +46,6 @@ Imagine que você está gerando contratos legais e precisa carimbar “CONFIDENT
 
 Se você tem isso, vamos mergulhar.
 
-![create pdf full-page notice](https://example.com/placeholder-image.png "create pdf full-page notice")
-
 ## Etapa 1: Carregar o documento fonte
 
 Antes de podermos carimbar qualquer coisa, precisamos de um objeto `Document` que represente o arquivo que queremos modificar.

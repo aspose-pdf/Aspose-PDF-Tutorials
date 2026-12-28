@@ -69,8 +69,6 @@ También incluiremos algunos conceptos relacionados como **pdf signature verific
 
 No hay otras dependencias—Aspose.Pdf maneja todo internamente.
 
-![cómo verificar la firma digital de pdf](https://example.com/images/check-pdf-signature.png "Diagrama que muestra los pasos para verificar la firma digital de pdf")
-
 ## Paso 1 – **Cómo verificar la firma digital de PDF**: Cargar el documento
 
 Lo primero que debes hacer es abrir el PDF que deseas verificar. La clase `Document` de Aspose.Pdf abstrae el manejo de archivos, por lo que no necesitas preocuparte por streams o I/O de bajo nivel.

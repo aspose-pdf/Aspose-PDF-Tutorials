@@ -200,6 +200,4 @@ Feliz codificação, e que seus PDFs estejam sempre em conformidade!
 
 ---
 
-![Diagrama ilustrando o fluxo de como converter PDF usando Aspose PDF em C#](https://example.com/convert-pdf-workflow.png "diagrama do fluxo de como converter pdf")
-
 *Texto alternativo da imagem: "diagrama do fluxo de como converter pdf mostrando etapas de carregar, converter e salvar"*

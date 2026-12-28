@@ -253,6 +253,4 @@ Wypróbuj je, zmodyfikuj format wyjścia lub włącz kod do większego potoku pr
 
 ---
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *Tekst alternatywny obrazu: wyjście konsoli pokazujące nazwy podpisów – przykład ładowania dokumentu PDF C#*

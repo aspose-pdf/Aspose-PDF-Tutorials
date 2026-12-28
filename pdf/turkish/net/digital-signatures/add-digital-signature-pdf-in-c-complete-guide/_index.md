@@ -39,8 +39,6 @@ Bu öğreticide, C#'ta bir PDF belgesi yüklemeyi, bir `.pfx` dosyasından PKC
 
 Bu kadar. Aspose.PDF dışındaki ekstra NuGet paketleri yok, gizli yapılandırma dosyaları da yok. Hadi başlayalım.
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## Adım 1 – PDF Belgesini C#'ta Yükleme (Temel)
 
 İmza eklemeden önce bellekte bir PDF nesnesine ihtiyacınız var. Aspose.PDF'nin `Document` sınıfı tüm dosyayı temsil eder ve kaynakların otomatik olarak serbest bırakılması için bir `using` bloğu içinde sarmalayabilirsiniz.

@@ -72,8 +72,6 @@ We behandelen alles van het lezen van het bronbestand, het configureren van de c
 
 Als je dat al hebt, geweldig—laten we beginnen.
 
-![Diagram die laat zien hoe een PDF‑document te laden, te converteren naar PDF/X‑4 en het geconverteerde PDF op te slaan](https://example.com/convert-flow.png "PDF‑document laden → PDF/X‑4 converteren → Converteerd PDF opslaan")
-
 *Alt‑tekst: Diagram dat het laden van een PDF‑document, het converteren naar PDF/X‑4 en het opslaan van het geconverteerde PDF toont.*
 
 ## Stap 1: PDF‑document laden

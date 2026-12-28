@@ -37,8 +37,6 @@ url: /ko/net/document-creation/create-pdf-document-c-add-bates-numbering-guide/
 
 Aspose.PDF 외에 추가 NuGet 패키지는 필요하지 않습니다.
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## Step 1: Load the Source PDF Document
 
 **add bates numbering pdf**를 수행하려면 디스크에 있는 파일을 나타내는 `Document` 객체가 필요합니다.

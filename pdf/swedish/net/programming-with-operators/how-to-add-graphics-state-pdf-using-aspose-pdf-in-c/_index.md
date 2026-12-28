@@ -162,10 +162,6 @@ Efter sparandet, öppna `output.pdf` i en PDF‑visare. Alla fyllda former du ri
 
 ### Förväntat resultat
 
-| Före | Efter (med GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Original PDF page"} | ![After PDF page](placeholder-after.png){.img-fluid alt="PDF page after adding graphics state pdf with opacity settings"} |
-
 Kolumnen “Efter” visar halvtransparenta fyllningar medan linjerna förblir solida, exakt som definierat i graphics state‑ordboken.
 
 ## Vanliga frågor & edge cases

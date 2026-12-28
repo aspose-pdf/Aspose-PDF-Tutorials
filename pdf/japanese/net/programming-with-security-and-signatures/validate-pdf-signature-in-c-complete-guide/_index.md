@@ -44,8 +44,6 @@ PDF 署名を **validate PDF signature** したいと思ったことはありま
 
 > **Pro tip:** 署名済み PDF が手元にない場合は、Aspose で作成することもできます—“create PDF signature with Aspose” で検索すれば簡単なサンプルが見つかります。
 
-![PDF 署名検証例](https://example.com/validate-pdf-signature.png "ハイライトされた署名が表示された PDF のスクリーンショット – validate pdf signature")
-
 ## 手順 1: プロジェクトのセットアップと依存関係の追加
 
 まず、コンソールアプリを作成します（既存のソリューションにコードを統合しても構いません）。次に Aspose.Pdf パッケージを追加します。

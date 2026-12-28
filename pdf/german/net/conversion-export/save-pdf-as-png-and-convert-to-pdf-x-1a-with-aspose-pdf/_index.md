@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Beispiel für PDF als PNG speichern](https://example.com/images/save-pdf-as-png.png "Beispiel einer PDF-Seite, die als PNG gespeichert wurde")
-
 Das Flag `AnalyzeFonts` weist Aspose an, Schriftinformationen in die PNG‑Metadaten einzubetten – ein praktischer Trick, falls Sie später auf den Originaltext zurückgreifen müssen.
 
 ## Schritt 5: Wasserzeichen‑Stempel PDF hinzufügen

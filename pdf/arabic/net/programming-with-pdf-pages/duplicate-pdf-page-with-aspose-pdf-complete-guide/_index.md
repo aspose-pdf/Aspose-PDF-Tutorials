@@ -61,8 +61,6 @@ url: /ar/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-compl
 
 هذا كل شيء—بدون تبعيات إضافية، بدون أدوات خارجية. لننقض مباشرة إلى الكود.
 
-![مثال على تكرار صفحة PDF](https://example.com/duplicate-pdf-page.png "رسم توضيحي لمستند PDF بعد تكرار صفحة وإضافة صفحة فارغة")  
-
 *نص بديل للصورة: توضيح لتكرار صفحة PDF يظهر الصفحة الثانية الجديدة وصفحة فارغة في النهاية.*
 
 ---

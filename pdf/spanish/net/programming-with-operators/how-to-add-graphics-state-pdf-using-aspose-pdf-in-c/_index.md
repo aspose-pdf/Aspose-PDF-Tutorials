@@ -163,10 +163,6 @@ Después de guardar, abre `output.pdf` en un visor PDF. Cualquier forma rellena 
 
 ### Resultado esperado
 
-| Antes | Después (con GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Página PDF original"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Página PDF después de agregar graphics state pdf con configuraciones de opacidad"} |
-
 La columna “Después” muestra rellenos semitransparentes mientras los trazos se mantienen sólidos, exactamente como se definió en el diccionario de estado gráfico.
 
 ## Preguntas comunes y casos límite

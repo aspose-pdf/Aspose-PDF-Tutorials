@@ -42,8 +42,6 @@ url: /ja/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-
 
 以上です—Aspose.Pdf 以外に追加の NuGet パッケージは必要ありません。
 
-![Aspose.Pdf を使用したタグ付き PDF の編集方法を示す図](https://example.com/images/edit-tagged-pdf.png "タグ付き PDF の編集方法 – ビジュアル概要")
-
 ## 手順 1 – 既存のタグ付き PDF を読み込む
 
 最初に行うべきことは、変更したい PDF を開くことです。**Aspose.Pdf** を使用すれば、ファイルパスを指定して `Document` オブジェクトをインスタンス化するだけで完了します。

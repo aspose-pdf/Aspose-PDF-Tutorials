@@ -143,8 +143,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Öffnen Sie *MultiWidgetField.pdf* in Adobe Acrobat Reader. Sie sehen dasselbe Textfeld auf den Seiten 1, 2 und 3. Geben Sie etwas in das Feld auf einer beliebigen Seite ein – der Text erscheint sofort auf den anderen Seiten, weil sie dasselbe zugrunde liegende Formularfeld teilen.
 
-![PDF-Dokument erstellen Beispiel, das ein Textfeld auf drei Seiten zeigt](https://example.com/placeholder-image.png "PDF-Dokument erstellen Beispiel")
-
 *Bild‑Alt‑Text: PDF-Dokument erstellen Beispiel, das ein Textfeld auf drei Seiten zeigt.*
 
 ## Vollständiges, sofort ausführbares Beispiel

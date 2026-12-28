@@ -46,8 +46,6 @@ Zanim przejdziemy dalej, upewnij się, że masz:
 
 To wszystko – nie potrzebujesz dodatkowych pakietów NuGet poza Aspose.Pdf.
 
-![Diagram ilustrujący, jak edytować oznaczony pdf przy użyciu Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Jak edytować oznaczony PDF – przegląd wizualny")
-
 ## Krok 1 – Wczytaj istniejący oznaczony PDF
 
 Pierwszą rzeczą, którą musisz zrobić, jest otwarcie PDF‑a, który chcesz zmodyfikować. Korzystając z **Aspose.Pdf**, wystarczy utworzyć obiekt `Document` z podaniem ścieżki do pliku.

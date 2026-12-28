@@ -187,8 +187,6 @@ class Program
 
 > **Kết quả mong đợi:** Mở `output.pdf` và bạn sẽ thấy “CASE‑01000”, “CASE‑01001”, … ở góc dưới‑trái của mỗi trang.
 
-![Ảnh chụp màn hình của một trang PDF có số Bates ở góc dưới‑trái – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Văn bản thay thế ảnh: *add bates numbering pdf example* – hiển thị các số Bates đã được áp dụng lên một PDF mẫu.)*
 
 ## Cách Thêm Bates – Hiểu Về Facade

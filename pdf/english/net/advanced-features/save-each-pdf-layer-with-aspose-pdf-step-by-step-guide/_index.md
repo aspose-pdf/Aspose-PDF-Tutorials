@@ -263,8 +263,6 @@ Understanding **how to extract PDF layers** lets you build pipelines that automa
 
 ## Visual Overview
 
-![Diagram illustrating how to save each pdf layer using Aspose.Pdf – the process goes from loading the document, iterating over layers, and writing each layer to a separate file.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustration of how to save each pdf layer using Aspose.Pdf")
-
 *Image alt text:* **Illustration of how to save each pdf layer using Aspose.Pdf** (helps both SEO and accessibility).
 
 ---

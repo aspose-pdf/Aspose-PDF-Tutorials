@@ -146,8 +146,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *预期结果*：在 Adobe Reader 或任意阅读器中打开 `output.pdf`，你应该能看到位于首页左下角的清晰红色矩形。
 
-![显示已添加矩形的 PDF 示例图](https://example.com/rectangle-diagram.png "如何向 PDF 添加形状示例")
-
 *Alt text*: “如何向 PDF 添加形状 – 在 PDF 文件的第一页绘制的矩形”
 
 ## 第 7 步：完整可运行示例（复制粘贴即用）

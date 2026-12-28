@@ -225,8 +225,6 @@ Comprendere questi scenari ti aiuta a **validate PDF digital signature** in modo
 
 ## Illustrazione
 
-![how to verify pdf example](https://example.com/verify-pdf-diagram.png "Diagram showing PDF verification flow – how to verify pdf")
-
 *Il testo alternativo include la keyword principale per soddisfare la SEO.*
 
 ---

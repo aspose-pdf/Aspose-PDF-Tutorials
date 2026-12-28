@@ -224,8 +224,6 @@ Pochopení těchto scénářů vám pomůže **validate PDF digital signature** 
 
 ## Ilustrace obrázku
 
-![how to verify pdf example](https://example.com/verify-pdf-diagram.png "Diagram showing PDF verification flow – how to verify pdf")
-
 *Alt text obsahuje primární klíčové slovo pro SEO.*
 
 ---

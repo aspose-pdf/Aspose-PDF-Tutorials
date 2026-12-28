@@ -47,8 +47,6 @@ url: /ru/net/programming-with-security-and-signatures/validate-pdf-signature-in-
 
 > **Pro tip:** Если у вас нет подписанного PDF, Aspose также умеет его создать — просто найдите «create PDF signature with Aspose» для быстрого примера.
 
-![Validate PDF signature example](https://example.com/validate-pdf-signature.png "Screenshot of a PDF with a highlighted signature – validate pdf signature")
-
 ## Шаг 1: Создайте проект и добавьте зависимости
 
 Сначала создайте консольное приложение (или интегрируйте код в существующее решение). Затем добавьте пакет Aspose.Pdf.

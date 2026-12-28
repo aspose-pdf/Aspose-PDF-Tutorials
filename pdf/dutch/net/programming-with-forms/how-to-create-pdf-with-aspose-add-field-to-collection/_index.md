@@ -194,8 +194,6 @@ Aspose.PDF ondersteunt vele uitvoerformaten (PDF/A, PDF/E, stream, byte‑array)
 
 ## Visuele samenvatting
 
-![Voorbeeld van hoe PDF te maken met twee tekstvakken op verschillende pagina's](https://example.com/images/multi-widget-screenshot.png "Voorbeeld van hoe PDF te maken")
-
 *Alt‑tekst:* **Hoe PDF te maken** screenshot die een tekstvakveld op pagina 1 en de duplicaat‑widget op pagina 2 toont.
 
 ---

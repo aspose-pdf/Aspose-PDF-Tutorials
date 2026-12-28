@@ -39,8 +39,6 @@ url: /hi/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 
 बस इतना ही। Aspose.PDF के अलावा कोई अतिरिक्त NuGet पैकेज नहीं, कोई अजीब कॉन्फ़िगरेशन फ़ाइल नहीं। चलिए शुरू करते हैं।
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## Step 1 – Load the PDF Document C# (The Foundation)
 
 साइन करने से पहले आपको मेमोरी में एक PDF ऑब्जेक्ट चाहिए। Aspose.PDF की `Document` क्लास पूरी फ़ाइल का प्रतिनिधित्व करती है, और आप इसे `using` ब्लॉक में रैप कर सकते हैं ताकि रिसोर्सेज़ ऑटोमैटिकली रिलीज़ हो जाएँ।

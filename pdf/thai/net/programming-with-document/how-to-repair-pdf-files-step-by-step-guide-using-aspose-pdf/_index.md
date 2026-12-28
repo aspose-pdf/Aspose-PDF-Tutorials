@@ -207,8 +207,6 @@ class PdfRepairDemo
 
 รันโปรแกรม, เปิด `repaired.pdf` แล้วคุณจะเห็นเอกสารที่อ่านได้อย่างสมบูรณ์ หากไฟล์ต้นฉบับเป็น **fix broken pdf** คุณก็ได้แปลงมันเป็นสินทรัพย์ที่สุขภาพดีแล้ว
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Image alt text: how to repair pdf illustration showing before/after of a corrupted PDF.*
 
 ## สรุป

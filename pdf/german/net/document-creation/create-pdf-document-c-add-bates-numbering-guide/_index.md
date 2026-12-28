@@ -39,8 +39,6 @@ In diesem Leitfaden gehen wir den gesamten Prozess durch: Laden eines bestehende
 
 Keine zusätzlichen NuGet‑Pakete außer Aspose.PDF sind erforderlich.
 
-![PDF-Dokument in C# mit Bates‑Nummerierung erstellen](https://example.com/image.png "PDF-Dokument in C# Beispiel")
-
 ## Schritt 1: Laden des Quell‑PDF‑Dokuments
 
 Bevor Sie **add bates numbering pdf** ausführen können, benötigen Sie ein `Document`‑Objekt, das die Datei auf dem Datenträger repräsentiert.

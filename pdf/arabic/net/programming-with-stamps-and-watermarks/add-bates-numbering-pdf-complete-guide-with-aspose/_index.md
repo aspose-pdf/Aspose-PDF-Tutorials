@@ -188,8 +188,6 @@ class Program
 
 > **الناتج المتوقع:** افتح `output.pdf` وسترى “CASE‑01000”، “CASE‑01001”، … في أسفل‑يسار كل صفحة.
 
-![لقطة شاشة لصفحة PDF بأرقام Bates في الزاوية السفلية اليسرى – مثال إضافة ترقيم بايتس PDF](https://example.com/bates-numbering-screenshot.png "مثال إضافة ترقيم بايتس PDF")
-
 *(نص بديل للصورة: *add bates numbering pdf example* – يُظهر أرقام Bates المطبقة على ملف PDF تجريبي.)*
 
 ## كيفية إضافة Bates – فهم الواجهة

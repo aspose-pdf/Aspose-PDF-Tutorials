@@ -58,8 +58,6 @@ class Program
 
 *Почему это важно:* Класс `Document` хранит не только страницы, но и иерархию **TaggedContent**, которую Aspose использует для хранения семантической информации. Если пропустить этот шаг, позже нельзя будет добавить такие теги, как **span** или **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Добавление пустой страницы PDF – Вставка новой страницы

@@ -159,8 +159,6 @@ namespace AsposePdfConversionDemo
 
 ## Visuelle Zusammenfassung
 
-![Wie man PDF mit Aspose PDF-Konvertierung speichert – Beispiel](https://example.com/images/aspose-save-pdf.png "Wie man PDF mit Aspose PDF-Konvertierung speichert – Beispiel")
-
 *Bildbeschreibung:* wie man PDF mit Aspose PDF‑Konvertierung speichert – Beispiel
 
 Das Diagramm zeigt den Ablauf: **Open PDF → Set Conversion Options → Convert → Save**.

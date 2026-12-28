@@ -299,8 +299,6 @@ class SignatureExtractor
 
 ### Verwachte Output
 
-![Get embedded signatures PDF output screenshot](https://example.com/placeholder.png "Console output showing signature names")
-
 De bovenstaande screenshot toont de console na een succesvolle uitvoering. Je ziet elke handtekeningnaam voorafgegaan door een streepje, gevolgd door een totaal aantal.
 
 ---

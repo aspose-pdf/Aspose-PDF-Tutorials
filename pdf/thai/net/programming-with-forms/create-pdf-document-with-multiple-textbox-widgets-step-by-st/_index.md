@@ -119,8 +119,6 @@ public class MultiWidgetExample
 - สองวิดเจ็ต TextBox ที่มีป้ายว่า “First widget”.  
 - ทั้งสองกล่องใช้ชื่อฟิลด์เดียวกัน จึงแสดงเนื้อหาเดียวกัน
 
-![สร้างเอกสาร PDF พร้อมหลายวิดเจ็ต TextBox](https://example.com/images/multi-widget.png "ตัวอย่างการสร้างเอกสาร PDF")
-
 *ข้อความแทนภาพ:* สร้างเอกสาร pdf แสดงสองวิดเจ็ต TextBox
 
 ## คำถามทั่วไป & กรณีขอบ

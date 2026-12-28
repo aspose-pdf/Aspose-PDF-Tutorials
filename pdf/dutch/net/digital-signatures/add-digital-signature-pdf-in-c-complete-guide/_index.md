@@ -39,8 +39,6 @@ In deze tutorial lopen we door het laden van een PDF‑document in C#, het maken
 
 Dat is alles. Geen extra NuGet‑pakketten behalve Aspose.PDF, geen obscure configuratiebestanden. Laten we aan de slag gaan.
 
-![Digitale handtekening PDF voorbeeld](image-placeholder.png "Digitale handtekening PDF voorbeeld")
-
 ## Stap 1 – PDF‑document laden C# (De basis)
 
 Voordat je iets kunt ondertekenen, heb je een PDF‑object in het geheugen nodig. De `Document`‑klasse van Aspose.PDF vertegenwoordigt het volledige bestand, en je kunt het in een `using`‑blok plaatsen zodat bronnen automatisch worden vrijgegeven.

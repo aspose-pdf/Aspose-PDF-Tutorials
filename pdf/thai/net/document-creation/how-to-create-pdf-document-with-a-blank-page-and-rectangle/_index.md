@@ -82,8 +82,6 @@ url: /th/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-
 
 แต่ละขั้นตอนถูกแยกเป็นส่วนของตนเองเพื่อให้คุณสามารถนำกลับมาใช้ใหม่หรือเปลี่ยนส่วนต่าง ๆ ตามต้องการ.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="ภาพหน้าจอแสดงเอกสาร PDF ที่มีสี่เหลี่ยมวาดบนหน้าว่าง"}
-
 ## เพิ่มหน้าว่าง pdf
 
 PDF ต้องมีอย่างน้อยหนึ่งหน้า ก่อนที่จะวางกราฟิกใด ๆ  

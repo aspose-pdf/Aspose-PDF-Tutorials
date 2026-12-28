@@ -60,8 +60,6 @@ url: /zh/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-compl
 
 就是这样——无需额外依赖，也不需要外部工具。让我们直接进入代码。
 
-![复制 PDF 页面示例](https://example.com/duplicate-pdf-page.png "复制页面并添加空白页后的 PDF 文档示意图")  
-
 *图片说明：展示新第二页以及末尾空白页的 duplicate pdf page 插图。*
 
 ## 步骤 1：加载 PDF 文档（Duplicate PDF Page）

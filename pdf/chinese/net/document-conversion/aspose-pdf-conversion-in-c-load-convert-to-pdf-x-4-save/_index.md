@@ -43,8 +43,6 @@ dotnet add package Aspose.Pdf
 
 以上就是全部准备工作。让我们开始吧。
 
-![Aspose PDF 转换示例](https://example.com/images/aspose-pdf-conversion.png "aspose pdf conversion in C#")
-
 ## 步骤 1：加载源 PDF 文档
 
 ### 为什么要先加载

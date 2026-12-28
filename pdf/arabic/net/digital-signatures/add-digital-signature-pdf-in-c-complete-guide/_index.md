@@ -37,8 +37,6 @@ url: /ar/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 
 هذا كل شيء. لا توجد حزم NuGet إضافية بخلاف Aspose.PDF، ولا ملفات إعدادات غامضة. هيا نبدأ.
 
-![مثال على إضافة توقيع رقمي PDF](image-placeholder.png "مثال على إضافة توقيع رقمي PDF")
-
 ## الخطوة 1 – تحميل مستند PDF في C# (الأساس)
 
 قبل أن تتمكن من توقيع أي شيء تحتاج إلى كائن PDF في الذاكرة. تمثل فئة `Document` في Aspose.PDF الملف بالكامل، ويمكنك تغليفه داخل كتلة `using` حتى يتم تحرير الموارد تلقائيًا.

@@ -179,5 +179,3 @@ class Program
 다음 단계가 궁금하신가요? Aspose의 **watermark** 기능과 결합하거나, 각 베이츠 번호와 페이지 내용 요약을 나열한 인덱스를 생성해 보세요. 가능성은 무궁무진하며, 지금 만든 코드는 모든 문서 자동화 워크플로우의 견고한 기반이 될 것입니다.
 
 행복한 코딩 되세요, 그리고 여러분의 PDF가 언제나 정확히 번호 매겨지길 바랍니다! 
-
-![PDF 뷰어에서 베이츠 번호가 적용된 create pdf document c# 화면 스크린샷](image-placeholder.png "create pdf document c# with Bates numbers")

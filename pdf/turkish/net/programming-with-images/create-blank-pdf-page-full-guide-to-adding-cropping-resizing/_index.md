@@ -256,5 +256,3 @@ Aspose.Pdf for .NET kullanarak **boş PDF sayfası oluşturma**, ardından **PDF
 Sonraki adımda metin açıklamaları eklemeyi, tablolar oluşturmayı veya birden çok PDF'i birleştirmeyi keşfedebilirsiniz. Bu görevlerin tümü aynı modeli izler: **boş PDF sayfası** ile başlayın, ardından içeriği adım adım katmanlayın.
 
 Merak ettiğiniz bir farklılık mı var? Yorum bırakın, sohbeti sürdürelim. Kodlamanın tadını çıkarın!  
-
-![Kırpılmış resimle boş PDF sayfası oluşturma C# kullanarak](https://example.com/placeholder-image.png "Kırpılmış resimle boş PDF sayfası oluşturma C# kullanarak")

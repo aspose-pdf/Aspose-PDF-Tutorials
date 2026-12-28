@@ -38,8 +38,6 @@ url: /el/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering-pdf/
 
 Αυτό είναι όλο—χωρίς επιπλέον εργαλεία, χωρίς βαριές εφαρμογές PDF. Ας βουτήξουμε.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Βήμα 1: Προσθήκη Bates Numbers – Φόρτωση του Εγγράφου PDF
 
 Πρώτα, χρειαζόμαστε ένα αντικείμενο `Document` που αντιπροσωπεύει το PDF που πρόκειται να τροποποιήσουμε. Σκεφτείτε το ως το άνοιγμα ενός εγγράφου Word πριν αρχίσετε να πληκτρολογείτε.

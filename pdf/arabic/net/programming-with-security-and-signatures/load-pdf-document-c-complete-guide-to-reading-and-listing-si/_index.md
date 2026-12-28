@@ -230,6 +230,4 @@ class Program
 
 جرّبه، عدّل تنسيق الإخراج، أو دمج الشيفرة في خط أنابيب معالجة مستندات أكبر. السماء هي الحد عندما تستطيع برمجيًا **inspect pdf digital signatures**.
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *نص بديل للصورة: مخرجات وحدة التحكم تُظهر أسماء التوقيعات – مثال تحميل مستند PDF C#*

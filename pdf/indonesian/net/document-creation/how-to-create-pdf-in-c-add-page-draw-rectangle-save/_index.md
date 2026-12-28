@@ -31,8 +31,6 @@ Dalam tutorial ini kami akan membahas contoh singkat, end‑to‑end yang melaku
 
 > **Catatan:** Kode ini bekerja dengan Aspose.Pdf untuk .NET ≥ 23.3. Jika Anda menggunakan versi yang lebih lama, beberapa tanda tangan metode mungkin sedikit berbeda.
 
-![Diagram yang menggambarkan cara membuat pdf langkah demi langkah](https://example.com/diagram.png "diagram cara membuat pdf")
-
 ## Apa yang Akan Anda Pelajari
 
 - Menginisialisasi dokumen PDF baru (dasar dari **cara membuat pdf**)

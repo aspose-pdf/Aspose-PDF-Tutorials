@@ -194,8 +194,6 @@ pdfDocument.Save("multiWidget.pdf");
 
 ## Οπτική Σύνοψη
 
-![How to create PDF example showing two text boxes on different pages](https://example.com/images/multi-widget-screenshot.png "How to create PDF example")
-
 *Alt text:* **How to create PDF** screenshot showing a textbox field on page 1 and its duplicate widget on page 2.
 
 ---

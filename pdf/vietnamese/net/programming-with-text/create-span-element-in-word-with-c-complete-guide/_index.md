@@ -58,8 +58,6 @@ Chúng ta sẽ sử dụng thư viện Aspose.Words for .NET, giúp việc làm 
 
 Đó là tất cả—không cần công cụ bổ sung, không có phụ thuộc lạ. Sẵn sàng chưa? Hãy bắt đầu.
 
-![Tạo phần tử span được định vị trong tài liệu Word](image-placeholder.png)
-
 *Alt text: tạo phần tử span được định vị trong tài liệu Word*
 
 ## Bước 1: Khởi tạo Document và Tạo Phần tử Span

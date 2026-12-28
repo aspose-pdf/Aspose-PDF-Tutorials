@@ -42,8 +42,6 @@ Vi kommer att gå igenom allt från att läsa in en signerad PDF till att unders
 
 Det är allt. Inga extra NuGet‑paket utöver Aspose.Pdf behövs.
 
-![Check PDF signatures workflow diagram](https://example.com/check-pdf-signatures.png "Check PDF signatures")
-
 *Alt text: check pdf signatures arbetsflödesdiagram*
 
 ## Steg 1: Ladda PDF‑dokumentet – Den första pusselbiten

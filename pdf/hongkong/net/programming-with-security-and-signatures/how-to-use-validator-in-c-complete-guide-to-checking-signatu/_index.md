@@ -58,8 +58,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro tip:** 如果檔案路徑可能包含空格或特殊字元，請使用 `Path.GetFullPath()` 包裹，以避免路徑相關的意外。
 
-![how to use validator 截圖](https://example.com/validator-screenshot.png "how to use validator – 載入文件")
-
 *Alt text: how to use validator – 在 C# 中載入文件*
 
 ## 如何使用驗證器 – 設定 CA 伺服器

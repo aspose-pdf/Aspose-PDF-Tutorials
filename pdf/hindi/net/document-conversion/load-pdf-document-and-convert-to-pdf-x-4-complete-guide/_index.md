@@ -73,8 +73,6 @@ url: /hi/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 यदि आपके पास ये सब हैं, तो बढ़िया—आइए शुरू करते हैं।
 
-![PDF दस्तावेज़ लोड करने, PDF/X‑4 में परिवर्तित करने, और परिवर्तित PDF को सहेजने का आरेख](https://example.com/convert-flow.png "PDF दस्तावेज़ लोड करें → PDF/X‑4 में परिवर्तित करें → परिवर्तित PDF सहेजें")
-
 *Alt text: PDF दस्तावेज़ लोड करने, PDF/X‑4 में परिवर्तित करने, और परिवर्तित PDF को सहेजने का आरेख.*
 
 ## चरण 1: PDF दस्तावेज़ लोड करें

@@ -192,8 +192,6 @@ Aspose.PDF suporta muitos formatos de saída (PDF/A, PDF/E, stream, byte array).
 
 ## Resumo Visual
 
-![Exemplo de como criar PDF mostrando duas caixas de texto em páginas diferentes](https://example.com/images/multi-widget-screenshot.png "Exemplo de como criar PDF")
-
 *Texto alternativo:* **Exemplo de como criar PDF** mostrando um campo de caixa de texto na página 1 e seu widget duplicado na página 2.
 
 ---

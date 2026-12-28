@@ -53,8 +53,6 @@ Har du någonsin undrat hur man **check PDF signature validity** utan att dra i 
 
 I den här handledningen går vi igenom ett verkligt exempel med Aspose.PDF för .NET, visar varför varje rad är viktig och ger dig ett färdigt kodexempel som du kan klistra in i vilket projekt som helst idag.
 
-![Flödesschema för kontroll av PDF-signaturens giltighet](https://example.com/images/check-pdf-signature-validity.png "Flödesschema för kontroll av PDF-signaturens giltighet")
-
 ## Ladda signerad PDF – Förutsättningar och installation
 
 Innan vi kan **check PDF signature validity** behöver vi en PDF som redan innehåller en digital signatur. Så här ser vad du behöver ut:

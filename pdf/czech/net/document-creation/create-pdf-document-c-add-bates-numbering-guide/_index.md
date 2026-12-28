@@ -39,8 +39,6 @@ V tomto průvodci projdeme celý proces: načtení existujícího PDF, nastaven�
 
 Žádné další NuGet balíčky kromě Aspose.PDF nejsou potřeba.
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## Krok 1: Načtení zdrojového PDF dokumentu
 
 Než budete moci **add bates numbering pdf**, potřebujete objekt `Document`, který představuje soubor na disku.

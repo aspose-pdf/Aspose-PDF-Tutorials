@@ -149,8 +149,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Was Sie erwarten können*: Öffnen Sie `output.pdf` in Adobe Reader oder einem anderen Viewer und Sie sollten ein klares rotes Rechteck sehen, das an der linken unteren Ecke der ersten Seite verankert ist.
 
-![Diagramm, das das hinzugefügte Rechteck in einer PDF zeigt](https://example.com/rectangle-diagram.png "Beispiel, wie man einer PDF eine Form hinzufügt")
-
 *Alt‑Text*: "wie man einer PDF eine Form hinzufügt – Rechteck auf der ersten Seite einer PDF‑Datei gezeichnet"
 
 ## Schritt 7: Vollständiges Beispiel (Einfaches Kopieren & Einfügen)

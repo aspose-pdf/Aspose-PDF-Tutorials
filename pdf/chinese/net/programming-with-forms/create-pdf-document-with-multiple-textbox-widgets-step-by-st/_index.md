@@ -117,8 +117,6 @@ public class MultiWidgetExample
 - 两个标记为 “First widget” 的 textbox 小部件。  
 - 两个框共享相同的字段名，因此它们的内容会相互镜像。
 
-![创建 PDF 文档，包含多个文本框小部件](https://example.com/images/multi-widget.png "创建 PDF 文档示例")
-
 *图片替代文字:* 创建 PDF 文档显示两个文本框小部件
 
 ## 常见问题与边缘情况

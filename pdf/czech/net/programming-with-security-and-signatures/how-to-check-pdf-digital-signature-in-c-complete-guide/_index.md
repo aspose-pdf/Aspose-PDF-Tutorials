@@ -71,8 +71,6 @@ Než se ponoříme, ujistěte se, že máte na svém počítači:
 
 Žádné další závislosti — Aspose.Pdf vše řeší interně.
 
-![how to check pdf digital signature](https://example.com/images/check-pdf-signature.png "Diagram showing steps to check pdf digital signature")
-
 ## Krok 1 – **Jak zkontrolovat digitální podpis PDF**: Načtení dokumentu
 
 První věc, kterou musíte udělat, je otevřít PDF, který chcete ověřit. Třída `Document` z Aspose.Pdf abstrahuje práci se soubory, takže se nemusíte starat o streamy nebo nízkoúrovňové I/O.

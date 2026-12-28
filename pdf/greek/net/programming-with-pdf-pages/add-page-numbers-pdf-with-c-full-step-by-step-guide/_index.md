@@ -207,8 +207,6 @@ using (var pdfDocument = new Document(sourcePdfPath))
 
 Αποθηκεύστε το ως `AddPageNumbers.cs`, επαναφέρετε το πακέτο NuGet Aspose.Pdf (`Install-Package Aspose.Pdf`) και τρέξτε το. Θα πάρετε ένα **add page numbers pdf** αρχείο που επίσης δείχνει **add bates numbering**, **add footer text**, **add custom watermark**, και το κλασικό **loop through pdf pages** πρότυπο—όλα σε ένα καθαρό script.
 
-![add page numbers pdf example](https://example.com/images/add-page-numbers-pdf.png "Στιγμιότυπο που δείχνει αριθμημένες σελίδες PDF με υποσέλιδο και υδατογράφημα")
-
 ## Συμπέρασμα
 
 Καλύψαμε όλα όσα χρειάζεστε για να **προσθέσετε αριθμούς σελίδας pdf** χρησιμοποιώντας το Aspose.Pdf σε C#. Από τη διασχίση κάθε σελίδας, στη σφράγιση αριθμών Bates, στην προσθήκη προσαρμοσμένου κειμένου υποσέλιδου, και ακόμη στην τοποθέτηση ημιδιαφανούς υδατογραφήματος, ο κώδικας είναι αρκετά συμπαγής ώστε να ενσωματωθεί σε οποιοδήποτε υπάρχον έργο.  

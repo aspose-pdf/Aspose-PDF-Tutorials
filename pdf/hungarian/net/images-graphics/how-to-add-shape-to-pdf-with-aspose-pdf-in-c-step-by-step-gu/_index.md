@@ -150,8 +150,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *Mi várható*: Nyisd meg az `output.pdf`‑t az Adobe Readerben vagy bármely más nézőben, és látnod kell egy éles piros téglalapot, amely az első oldal bal‑alsó sarkához van rögzítve.
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "how to add shape to pdf example")
-
 *Alt szöveg*: "hogyan adjunk hozzá alakzatot pdf‑hez – téglalap rajzolva egy PDF fájl első oldalára"
 
 ## 7. lépés: Teljes, működő példa (másolás‑beillesztés kész)

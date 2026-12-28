@@ -133,8 +133,6 @@ pdfDocument.Save(outputPath);
 
 Program bittiğinde, `output.pdf` tek bir sayfada **Important note** metnini üst‑sağ köşeye yakın bir konumda (X = 50, Y = 750) içerir. Yerleşimi doğrulamak için dosyayı herhangi bir PDF görüntüleyicide açın.
 
-![C# Aspose.Pdf ile oluşturulmuş, konumlandırılmış notu gösteren oluşturulmuş PDF belgesi](https://example.com/images/generated-pdf.png)
-
 *Görsel alt metni: C# Aspose.Pdf ile oluşturulmuş, konumlandırılmış notu gösteren oluşturulmuş PDF belgesi* (includes primary keyword).
 
 ## Tam, çalıştırılabilir örnek

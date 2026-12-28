@@ -257,5 +257,3 @@ Vi har nu gått igenom allt du behöver för att **create blank PDF page**, seda
 Nästa steg kan vara att lägga till textanteckningar, generera tabeller eller slå ihop flera PDF‑filer. Alla dessa uppgifter följer samma mönster: börja med en **blank PDF page**, och bygg sedan upp innehållet lager för lager.
 
 Har du någon twist du är nyfiken på? Lämna en kommentar så fortsätter vi diskussionen. Lycka till med kodandet!  
-
-![Skapa tom PDF‑sida med beskuren bild med C#](https://example.com/placeholder-image.png "Skapa tom PDF‑sida med beskuren bild med C#")

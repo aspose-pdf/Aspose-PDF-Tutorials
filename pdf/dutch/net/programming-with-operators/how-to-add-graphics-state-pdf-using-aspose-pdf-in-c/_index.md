@@ -161,10 +161,6 @@ Na het opslaan, open `output.pdf` in een PDF‑viewer. Alle gevulde vormen die j
 
 ### Verwacht resultaat
 
-| Voor | Na (met GS0) |
-|------|--------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Originele PDF‑pagina"} | ![After PDF page](placeholder-after.png){.img-fluid alt="PDF‑pagina na het toevoegen van graphics state pdf met opacity‑instellingen"} |
-
 De kolom “Na” toont half‑transparante vullingen terwijl strokes solide blijven, precies zoals gedefinieerd in het graphics‑state‑woordenboek.
 
 ## Veelgestelde vragen & randgevallen

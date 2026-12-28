@@ -42,8 +42,6 @@ url: /ar/net/programming-with-security-and-signatures/check-pdf-signatures-with-
 
 هذا كل شيء. لا توجد حزم NuGet إضافية مطلوبة بخلاف Aspose.Pdf.
 
-![مخطط تدفق فحص توقيعات PDF](https://example.com/check-pdf-signatures.png "فحص توقيعات PDF")
-
 *نص بديل: مخطط تدفق فحص توقيعات PDF*
 
 ## الخطوة 1: تحميل مستند PDF – القطعة الأولى من اللغز

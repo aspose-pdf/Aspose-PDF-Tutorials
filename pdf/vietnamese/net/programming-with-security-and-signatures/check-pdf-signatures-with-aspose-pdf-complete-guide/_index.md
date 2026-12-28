@@ -42,8 +42,6 @@ Chúng tôi sẽ bao phủ mọi thứ từ việc tải một PDF đã ký đ�
 
 Đó là tất cả. Không cần gói NuGet bổ sung nào ngoài Aspose.Pdf.
 
-![Check PDF signatures workflow diagram](https://example.com/check-pdf-signatures.png "Check PDF signatures")
-
 *Alt text: sơ đồ quy trình kiểm tra chữ ký PDF*
 
 ## Bước 1: Tải tài liệu PDF – Mảnh ghép đầu tiên của câu đố

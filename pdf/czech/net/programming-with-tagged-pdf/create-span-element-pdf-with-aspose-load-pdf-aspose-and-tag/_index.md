@@ -230,8 +230,6 @@ Dále můžete zkoumat přidávání dalších typů tagů, jako jsou `DivElemen
 
 Máte vlastní nápad, který zkoušíte? Podělte se o něj v komentářích a šťastné programování! 
 
-![Diagram znázorňující workflow vytvoření span element pdf, ukazující načtení pdf aspose, definování hranic obdélníku a připojení ke stromu označeného obsahu](image-placeholder.png "
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

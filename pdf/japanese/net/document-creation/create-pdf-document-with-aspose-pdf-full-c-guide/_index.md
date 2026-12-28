@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 *MultiWidgetField.pdf* を Adobe Acrobat Reader で開くと、1、2、3 ページすべてに同じテキストボックスが表示されます。任意のページでフィールドに入力すると、他のページでも即座に同じテキストが表示されます。
 
-![3 ページにテキストボックスが表示された PDF ドキュメントの例](https://example.com/placeholder-image.png "3 ページにテキストボックスが表示された PDF ドキュメントの例")
-
 *画像代替テキスト: 3 ページにテキストボックスが表示された PDF ドキュメントの例。*
 
 ## 完全な実行可能サンプル

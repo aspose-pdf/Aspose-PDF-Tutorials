@@ -158,8 +158,6 @@ namespace AsposePdfConversionDemo
 
 ## दृश्य सारांश
 
-![Aspose PDF रूपांतरण उदाहरण का उपयोग करके PDF कैसे सहेजें](https://example.com/images/aspose-save-pdf.png "Aspose PDF रूपांतरण उदाहरण का उपयोग करके PDF कैसे सहेजें")
-
 *Image alt text:* Aspose PDF रूपांतरण उदाहरण का उपयोग करके PDF कैसे सहेजें
 
 डायग्राम प्रवाह दिखाता है: **Open PDF → Set Conversion Options → Convert → Save**।

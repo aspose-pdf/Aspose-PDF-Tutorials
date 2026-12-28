@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## 시각적 요약
 
-![Aspose PDF 변환 예시로 PDF 저장하기](https://example.com/images/aspose-save-pdf.png "Aspose PDF 변환 예시로 PDF 저장하기")
-
 *Image alt text:* Aspose PDF 변환 예시로 PDF 저장하기
 
 다이어그램은 흐름을 보여줍니다: **Open PDF → Set Conversion Options → Convert → Save**.

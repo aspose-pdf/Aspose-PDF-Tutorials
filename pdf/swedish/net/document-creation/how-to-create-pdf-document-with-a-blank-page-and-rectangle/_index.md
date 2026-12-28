@@ -80,8 +80,6 @@ Hela processen består av fyra logiska steg:
 
 Varje steg är isolerat i sin egen sektion så att du kan återanvända eller ersätta delar vid behov.
 
-![Diagram av en PDF med en rektangel på en tom sida](https://example.com/placeholder-image.png){.img-fluid alt="Skärmdump som visar ett PDF-dokument med en ritad rektangel på en tom sida"}
-
 ## Lägg till tom sida pdf
 
 En PDF måste innehålla minst en sida innan någon grafik kan placeras. Metoden `Pages.Add()` skapar en tom sida med standarddimensioner (A4). Om du behöver en annan storlek, skicka ett `PageSize`-argument.

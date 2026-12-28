@@ -44,8 +44,6 @@ url: /zh-hant/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose
 
 不需要任何複雜設定——只要有套件與 PDF 即可開始。
 
-![新增 Bates 編號 PDF 範例](https://example.com/placeholder.png "示意圖：在 PDF 頁面上加入 Bates 編號")
-
 ## 步驟 1 – 載入來源 PDF（基礎）
 
 在 **add bates numbering pdf** 之前，你必須先取得可操作的文件物件。把 `Document` 想成畫布，沒有它就無法蓋章。

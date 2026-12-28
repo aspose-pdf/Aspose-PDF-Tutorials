@@ -119,8 +119,6 @@ Wanneer je `multiWidget.pdf` opent in Adobe Acrobat, Foxit, of zelfs een browser
 - Twee textbox-widgets gelabeld “First widget”.  
 - Beide vakken delen dezelfde veldnaam, waardoor ze elkaars inhoud spiegelen.
 
-![PDF-document maken met meerdere textbox-widgets](https://example.com/images/multi-widget.png "Voorbeeld PDF-document")
-
 *Afbeeldings‑alt‑tekst:* create pdf document showing two textbox widgets
 
 ## Veelgestelde vragen & randgevallen

@@ -220,5 +220,3 @@ class Program
 - **Mit Wasserzeichen kombinieren:** Ein halbtransparentes Logo neben der Bates‑Nummer für Branding hinzufügen.  
 
 Fühlen Sie sich frei zu experimentieren – vielleicht entdecken Sie einen clevereren Weg, Tausende von Dateien stapelweise zu verarbeiten. Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar oder schauen Sie in die offiziellen Aspose‑Docs (sie sind überraschend klar). Viel Spaß beim Coden!  
-
-![add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "Screenshot showing add bates numbering pdf in a PDF viewer")

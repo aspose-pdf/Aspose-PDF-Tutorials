@@ -134,7 +134,6 @@ Por fim, gravamos as alterações de volta ao disco. O nome do arquivo de saída
 
 Abra `autoFontStamp.pdf` em qualquer visualizador de PDF. Você deverá ver um rótulo retangular na primeira página, **exatamente 300 × 100 pontos**, contendo a frase “Long text that must fit”. Se a string original for maior que o retângulo pode acomodar no tamanho de fonte padrão, você notará que o texto encolheu o suficiente para permanecer dentro — sem corte, sem transbordamento.
 
-![Captura de tela de PDF com selo auto‑ajustado](https://example.com/auto-fit-stamp.png "exemplo de texto auto‑ajustado em PDF")  
 *Texto alternativo: Captura de tela de PDF com selo auto‑ajustado mostrando o tamanho de fonte ajustado.*
 
 ## Casos de borda e variações

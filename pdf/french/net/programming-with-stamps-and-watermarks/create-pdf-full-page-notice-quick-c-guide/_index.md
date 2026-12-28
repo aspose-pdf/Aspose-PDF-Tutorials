@@ -46,8 +46,6 @@ Imaginez que vous générez des contrats légaux et devez tamponner « CONFIDE
 
 Si vous avez tout cela, plongeons‑y.
 
-![créer un avis plein‑page pdf](https://example.com/placeholder-image.png "créer un avis plein‑page pdf")
-
 ## Étape 1 : Charger le document source
 
 Avant de pouvoir tamponner quoi que ce soit, nous avons besoin d’un objet `Document` qui représente le fichier que nous voulons modifier.

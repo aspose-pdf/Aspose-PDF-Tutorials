@@ -203,5 +203,3 @@ Nous avons couvert **comment installer aspose** avec PowerShell du début à la 
 Ensuite, vous pourrez explorer **install nuget package powershell** pour d’autres bibliothèques, ou plonger dans l’API d’Aspose pour commencer à générer des PDFs. Si vous rencontrez un problème, revenez à la table « Pièges courants » ; la plupart des difficultés se résument à des permissions ou à un fournisseur obsolète.
 
 Bon codage, et que vos installations NuGet restent toujours sans erreur ! 
-
-![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)

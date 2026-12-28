@@ -70,8 +70,6 @@ We zullen ook een paar verwante concepten behandelen, zoals **pdf signature veri
 
 Geen andere afhankelijkheden—Aspose.Pdf regelt alles intern.
 
-![how to check pdf digital signature](https://example.com/images/check-pdf-signature.png "Diagram showing steps to check pdf digital signature")
-
 ## Stap 1 – **How to Check PDF Digital Signature**: Document Laden
 
 Het eerste wat je moet doen is de PDF die je wilt verifiëren openen. De `Document`‑klasse van Aspose.Pdf abstraheert bestandsafhandeling, zodat je je geen zorgen hoeft te maken over streams of low‑level I/O.

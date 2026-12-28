@@ -158,8 +158,6 @@ namespace AsposePdfConversionDemo
 
 ## Visuell sammanfattning
 
-![Hur man sparar PDF med Aspose PDF-konverteringsexempel](https://example.com/images/aspose-save-pdf.png "Hur man sparar PDF med Aspose PDF-konverteringsexempel")
-
 *Bildtext:* how to save pdf using Aspose PDF conversion example
 
 Diagrammet visar flödet: **Open PDF → Set Conversion Options → Convert → Save**.

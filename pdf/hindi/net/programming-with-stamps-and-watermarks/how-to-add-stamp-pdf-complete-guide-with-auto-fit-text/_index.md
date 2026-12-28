@@ -134,7 +134,6 @@ using (var document = new Document(@"YOUR_DIRECTORY\input.pdf"))
 
 `autoFontStamp.pdf` को किसी भी PDF व्यूअर में खोलें। आपको पहले पेज पर एक आयताकार लेबल दिखेगा, **बिल्कुल 300 × 100 पॉइंट्स**, जिसमें वाक्य “Long text that must fit” होगा। यदि मूल स्ट्रिंग आयत के डिफ़ॉल्ट फ़ॉन्ट साइज पर फिट नहीं होती, तो आप देखेंगे कि टेक्स्ट इतना छोटा हो गया है कि वह पूरी तरह अंदर रह गया—कोई क्लिपिंग नहीं, कोई ओवरफ़्लो नहीं।
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Alt text: Screenshot of PDF with auto‑fit stamp showing adjusted font size.*
 
 ## Edge Cases & Variations

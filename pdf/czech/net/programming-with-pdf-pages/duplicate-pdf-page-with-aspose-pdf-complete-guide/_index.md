@@ -63,8 +63,6 @@ Použijeme populární knihovnu **Aspose.Pdf for .NET**, protože nabízí čist
 
 To je vše – žádné další závislosti, žádné externí nástroje. Pojďme rovnou kódem.
 
-![příklad duplikace stránky PDF](https://example.com/duplicate-pdf-page.png "Ilustrace PDF dokumentu po duplikaci stránky a přidání prázdné stránky")  
-
 *Text obrázku: ilustrace duplikace stránky PDF ukazující novou druhou stránku a prázdnou stránku na konci.*
 
 ---

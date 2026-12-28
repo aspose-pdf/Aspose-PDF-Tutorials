@@ -44,8 +44,6 @@ url: /ar/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-comp
 
 لا تحتاج إلى إعدادات معقدة—فقط المكتبة وملف PDF لتجربته.
 
-![إضافة مثال ترقيم بايتس PDF](https://example.com/placeholder.png "مخطط يوضح إضافة ترقيم بايتس إلى صفحة PDF")
-
 ## الخطوة 1 – تحميل ملف PDF المصدر (الأساس)
 
 قبل أن تتمكن من **add bates numbering pdf**، تحتاج إلى كائن مستند للعمل معه. فكر في `Document` كالقماش؛ بدونها لا شيء لتضع عليه الختم.

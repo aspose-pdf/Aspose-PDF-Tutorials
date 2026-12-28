@@ -72,8 +72,6 @@ Probereme vše od načtení zdrojového souboru, nastavení možností konverze,
 
 Pokud už je máte, skvělé – pojďme na to.
 
-![Diagram ukazující, jak načíst PDF dokument, převést na PDF/X‑4 a uložit převedený PDF](https://example.com/convert-flow.png "Načíst PDF dokument → Převést PDF/X‑4 → Uložit převedený PDF")
-
 *Alt text: Diagram ukazující načtení PDF dokumentu, konverzi na PDF/X‑4 a uložení převedeného PDF.*
 
 ## Krok 1: Načíst PDF dokument

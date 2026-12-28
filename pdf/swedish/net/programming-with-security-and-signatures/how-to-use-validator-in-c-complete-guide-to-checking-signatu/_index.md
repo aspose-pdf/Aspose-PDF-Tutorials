@@ -62,8 +62,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro tip:** Om filsökvägen kan innehålla mellanslag eller specialtecken, omslut den med `Path.GetFullPath()` för att undvika oväntade problem med sökvägen.
 
-![hur man använder validator – laddar ett dokument i C#](https://example.com/validator-screenshot.png "hur man använder validator – laddar ett dokument i C#")
-
 *Alt text: hur man använder validator – laddar ett dokument i C#*
 
 ## Hur man använder Validator – Konfigurering av CA‑servern

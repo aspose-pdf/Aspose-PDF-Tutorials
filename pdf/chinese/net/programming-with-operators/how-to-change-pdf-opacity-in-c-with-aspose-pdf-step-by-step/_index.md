@@ -68,8 +68,6 @@ url: /zh/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspo
 
 更改 PDF 不透明度在需要水印、叠加图形或细腻视觉效果而不重新生成整个文档时非常有用。本文假设您已经具备基本的 C# 环境并安装了 Aspose.Pdf for .NET 库。
 
-![使用 Aspose.Pdf 在 C# 中更改 PDF 不透明度](https://example.com/og-image.png)
-
 ## 前置条件
 
 在开始之前，请确保您拥有：

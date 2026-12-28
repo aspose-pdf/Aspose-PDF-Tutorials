@@ -256,5 +256,3 @@ Most már mindent megtanultál, hogyan **create blank PDF page**, majd **add ima
 A következő lépésként érdemes lehet szöveges megjegyzéseket hozzáadni, táblázatokat generálni, vagy több PDF‑et egyesíteni. Ezek a feladatok ugyanazzal a mintával működnek: kezdj egy **blank PDF page**‑el, majd lépésről lépésre építsd fel a tartalmat.
 
 Van valami saját ötleted? Írj kommentet, és folytassuk a beszélgetést. Jó kódolást!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

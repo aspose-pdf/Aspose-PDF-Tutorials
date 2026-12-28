@@ -53,8 +53,6 @@ Pernah bertanya-tanya bagaimana cara **check PDF signature validity** tanpa memb
 
 Pada tutorial ini kami akan membahas contoh dunia nyata menggunakan Aspose.PDF untuk .NET, menunjukkan mengapa setiap baris penting, dan memberi Anda contoh kode siap‑jalankan yang dapat Anda masukkan ke proyek mana pun hari ini.
 
-![Check PDF signature validity flowchart](https://example.com/images/check-pdf-signature-validity.png "Check PDF signature validity")
-
 ## Memuat PDF yang Ditandatangani – Prasyarat dan Penyiapan
 
 Sebelum kita dapat **check PDF signature validity**, kita memerlukan PDF yang sudah berisi tanda tangan digital. Berikut yang Anda perlukan:

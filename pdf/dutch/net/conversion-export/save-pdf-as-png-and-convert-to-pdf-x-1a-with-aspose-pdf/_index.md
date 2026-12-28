@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Voorbeeld van PDF opslaan als PNG](https://example.com/images/save-pdf-as-png.png "Voorbeeld van een PDF-pagina opgeslagen als PNG")
-
 De `AnalyzeFonts`‑vlag vertelt Aspose om lettertype‑informatie in de PNG‑metadata in te sluiten, een handige truc als je later moet terugkoppelen naar de originele tekst.
 
 ## Stap 5: Voeg een Watermark Stamp PDF toe

@@ -192,8 +192,6 @@ Aspose.PDF birçok çıktı formatını destekler (PDF/A, PDF/E, akış, bayt di
 
 ## Görsel Özet
 
-![Farklı sayfalarda iki metin kutusu gösteren PDF oluşturma örneği](https://example.com/images/multi-widget-screenshot.png "PDF oluşturma örneği")
-
 *Alt metin:* **How to create PDF** ekran görüntüsü, sayfa 1'de bir metin kutusu alanı ve sayfa 2'de aynı widget'ı gösterir.
 
 ---

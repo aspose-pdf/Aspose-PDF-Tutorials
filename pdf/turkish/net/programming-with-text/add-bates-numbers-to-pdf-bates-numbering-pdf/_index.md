@@ -37,8 +37,6 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: Aspose.Pdf kütüphanes
 
 Hepsi bu—ekstra araç yok, ağır PDF editörleri de yok. Hadi başlayalım.
 
-![bates numaraları ekleme örneği](https://example.com/images/add-bates-numbers.png "bates numaraları ekleme örneği")
-
 ## Adım 1: Bates Numaraları Ekle – PDF Belgesini Yükle
 
 İlk olarak, üzerinde değişiklik yapacağımız PDF'yi temsil eden bir `Document` nesnesine ihtiyacımız var. Bunu, yazmaya başlamadan önce bir Word belgesi açmak gibi düşünün.

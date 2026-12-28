@@ -42,8 +42,6 @@ url: /zh-hant/net/programming-with-security-and-signatures/check-pdf-signatures-
 
 就這些。除了 Aspose.Pdf，無需額外的 NuGet 套件。
 
-![檢查 PDF 簽章工作流程圖](https://example.com/check-pdf-signatures.png "檢查 PDF 簽章")
-
 *Alt text: 檢查 PDF 簽章工作流程圖*
 
 ## Step 1: 載入 PDF 文件 – 拼圖的第一塊

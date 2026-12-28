@@ -43,8 +43,6 @@ url: /zh-hant/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose
 
 就這些——不需要額外的 NuGet 套件，只要 Aspose.Pdf 即可。
 
-![說明如何使用 Aspose.Pdf 編輯已標記 PDF 的圖示](https://example.com/images/edit-tagged-pdf.png "如何編輯已標記 PDF – 視覺概覽")
-
 ## 第一步 – 載入既有的已標記 PDF
 
 首先要做的事就是開啟要修改的 PDF。使用 **Aspose.Pdf** 時，只要以檔案路徑建立 `Document` 物件即可。

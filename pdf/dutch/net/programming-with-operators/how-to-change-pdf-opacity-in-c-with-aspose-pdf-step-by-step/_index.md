@@ -72,8 +72,6 @@ Als je **hoe PDF‑opaciteit te wijzigen** voor specifieke elementen nodig hebt,
 
 PDF‑opaciteit wijzigen is handig wanneer je watermerken, overlay‑graphics of subtiele visuele effecten wilt zonder het hele document opnieuw op te bouwen. De gids gaat ervan uit dat je een basis C#‑omgeving en de Aspose.Pdf for .NET‑bibliotheek geïnstalleerd hebt.
 
-![hoe PDF‑opaciteit te wijzigen met Aspose.Pdf in C#](https://example.com/og-image.png)
-
 ## Vereisten
 
 * .NET 6.0 of later (de code werkt ook met .NET Framework 4.7+)

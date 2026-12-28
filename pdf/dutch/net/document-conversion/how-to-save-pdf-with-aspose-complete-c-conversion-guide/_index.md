@@ -160,8 +160,6 @@ namespace AsposePdfConversionDemo
 
 ## Visuele Samenvatting
 
-![Hoe PDF opslaan met Aspose PDF conversie voorbeeld](https://example.com/images/aspose-save-pdf.png "Hoe PDF opslaan met Aspose PDF conversie voorbeeld")
-
 *Afbeeldings‑alt‑tekst:* hoe PDF op te slaan met Aspose PDF conversie voorbeeld
 
 Het diagram toont de stroom: **Open PDF → Stel Conversie‑Opties In → Converteer → Sla op**.

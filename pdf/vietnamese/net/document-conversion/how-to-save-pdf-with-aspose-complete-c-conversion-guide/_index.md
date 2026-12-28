@@ -162,8 +162,6 @@ namespace AsposePdfConversionDemo
 
 ## Visual Summary
 
-![Cách lưu pdf bằng ví dụ chuyển đổi Aspose PDF](https://example.com/images/aspose-save-pdf.png "Cách lưu PDF bằng ví dụ chuyển đổi Aspose PDF")
-
 *Image alt text:* cách lưu pdf bằng ví dụ chuyển đổi Aspose PDF
 
 Sơ đồ cho thấy luồng: **Open PDF → Set Conversion Options → Convert → Save**.

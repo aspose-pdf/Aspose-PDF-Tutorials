@@ -177,8 +177,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 而 `page1.png` 檔案將與 `input.docx` 的第一頁完全相同。
 
-![convert docx to png 範例 – 以 PNG 影像呈現的 Word 文件第一頁。](https://example.com/images/convert-docx-to-png.png "螢幕截圖顯示將 docx 轉換為 png 後的 PNG 輸出")
-
 ## 處理多頁 – 擴充解決方案
 
 上述程式碼聚焦於 **convert first page png** 情境，但若您需要為整份文件 **export word page image**，也可以輕鬆迴圈處理所有頁面。

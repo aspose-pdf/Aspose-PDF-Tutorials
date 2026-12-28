@@ -132,8 +132,6 @@ pdfDocument.Save(outputPath);
 
 程序结束后，`output.pdf` 包含单页，文本 **Important note** 位于右上角附近 (X = 50, Y = 750)。使用任意 PDF 查看器打开文件即可验证位置。
 
-![使用 C# Aspose.Pdf 创建的生成 PDF 文档，显示定位的注释](https://example.com/images/generated-pdf.png)
-
 *图片 alt 文本：使用 C# Aspose.Pdf 创建的生成 PDF 文档，显示定位的注释*（包含主要关键词）。
 
 ## 完整、可运行的示例

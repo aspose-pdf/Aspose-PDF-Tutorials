@@ -60,8 +60,6 @@ Wir verwenden die Bibliothek Aspose.Words für .NET, die den Umgang mit Word‑D
 
 Das war’s – keine zusätzlichen Werkzeuge, keine obskuren Abhängigkeiten. Bereit? Dann legen wir los.
 
-![Create span element positioned in Word document](image-placeholder.png)
-
 *Alt‑Text: Span‑Element positioniert in Word‑Dokument*
 
 ## Schritt 1: Dokument initialisieren und ein Span‑Element erstellen

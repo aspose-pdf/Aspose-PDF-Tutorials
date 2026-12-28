@@ -80,8 +80,6 @@ url: /ko/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-
 
 각 단계는 별도의 섹션으로 구분되어 필요에 따라 부분을 재사용하거나 교체할 수 있습니다.
 
-![빈 페이지에 사각형이 있는 PDF 다이어그램](https://example.com/placeholder-image.png){.img-fluid alt="빈 페이지에 그려진 사각형이 있는 PDF 문서를 보여주는 스크린샷"}
-
 ## 빈 페이지 PDF 추가
 
 그래픽을 배치하기 전에 PDF에는 최소 하나의 페이지가 있어야 합니다. `Pages.Add()` 메서드는 기본 크기(A4)로 빈 페이지를 생성합니다. 다른 크기가 필요하면 `PageSize` 인수를 전달하면 됩니다.

@@ -133,8 +133,6 @@ pdfDocument.Save(outputPath);
 
 프로그램이 종료되면 `output.pdf`에 텍스트 **Important note**가 오른쪽 상단 근처(X = 50, Y = 750)에 배치된 단일 페이지가 저장됩니다. PDF 뷰어에서 파일을 열어 배치를 확인하세요.
 
-![C# Aspose.Pdf로 생성된 PDF 문서(위치 지정된 메모 포함)](https://example.com/images/generated-pdf.png)
-
 *이미지 대체 텍스트: C# Aspose.Pdf로 생성된 PDF 문서(위치 지정된 메모 포함)* (주요 키워드 포함).
 
 ## 전체 실행 가능한 예제

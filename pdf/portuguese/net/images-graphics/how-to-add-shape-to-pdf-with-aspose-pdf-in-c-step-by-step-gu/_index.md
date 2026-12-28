@@ -146,8 +146,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *O que esperar*: Abra `output.pdf` no Adobe Reader ou em qualquer visualizador e você deverá ver um retângulo vermelho nítido ancorado ao canto inferior‑esquerdo da primeira página.
 
-![Diagrama mostrando retângulo adicionado ao PDF](https://example.com/rectangle-diagram.png "exemplo de como adicionar forma ao pdf")
-
 *Alt text*: "como adicionar forma ao pdf – retângulo desenhado na primeira página de um arquivo PDF"
 
 ## Passo 7: Exemplo Completo Funcional (Pronto para Copiar e Colar)

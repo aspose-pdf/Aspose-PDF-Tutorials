@@ -47,8 +47,6 @@ In questo tutorial percorreremo una **soluzione completa e eseguibile** che most
 
 > **Suggerimento:** Se non hai a disposizione un PDF firmato, Aspose può anche crearne uno—basta cercare “create PDF signature with Aspose” per uno snippet veloce.
 
-![Esempio di convalida firma PDF](https://example.com/validate-pdf-signature.png "Screenshot di un PDF con firma evidenziata – convalida firma PDF")
-
 ## Passo 1: Configura il progetto e aggiungi le dipendenze
 
 Per prima cosa, crea un'app console (o integra il codice nella tua soluzione esistente). Poi aggiungi il pacchetto Aspose.Pdf.

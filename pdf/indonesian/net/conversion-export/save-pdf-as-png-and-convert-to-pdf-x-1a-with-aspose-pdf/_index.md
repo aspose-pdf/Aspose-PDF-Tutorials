@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Contoh menyimpan PDF sebagai PNG](https://example.com/images/save-pdf-as-png.png "Contoh halaman PDF yang disimpan sebagai PNG")
-
 Flag `AnalyzeFonts` memberi tahu Aspose untuk menanamkan informasi font dalam metadata PNG, trik berguna jika Anda nanti perlu memetakan kembali ke teks asli.
 
 ## Langkah 5: Tambahkan Watermark Stamp PDF

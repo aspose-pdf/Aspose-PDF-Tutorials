@@ -68,8 +68,6 @@ url: /ja/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspo
 
 PDF の透明度を変更すると、透かしやオーバーレイ画像、微妙な視覚効果を文書全体を作り直すことなく実現できます。本ガイドは、基本的な C# 環境と Aspose.Pdf for .NET ライブラリがインストールされていることを前提としています。
 
-![C# で Aspose.Pdf を使用した PDF 透明度の変更方法](https://example.com/og-image.png)
-
 ## 前提条件
 
 * .NET 6.0 以降（コードは .NET Framework 4.7+ でも動作します）

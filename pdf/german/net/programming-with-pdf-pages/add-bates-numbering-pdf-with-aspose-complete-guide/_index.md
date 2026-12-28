@@ -46,8 +46,6 @@ In diesem Tutorial gehen wir ein reales Szenario durch: Sie haben ein Quell‑PD
 
 Keine aufwändige Konfiguration nötig – nur die Bibliothek und ein PDF zum Ausprobieren.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "Diagramm, das Bates‑Nummerierung auf einer PDF‑Seite zeigt")
-
 ## Schritt 1 – Quell‑PDF laden (Das Fundament)
 
 Bevor Sie **add bates numbering pdf** durchführen können, benötigen Sie ein Dokument‑Objekt, mit dem Sie arbeiten. Denken Sie an `Document` als die Leinwand; ohne sie gibt es nichts zu stempeln.

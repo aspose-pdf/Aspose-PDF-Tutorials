@@ -229,5 +229,3 @@ A: Absolutely. The same code works in .NET Core, .NET 5+, and .NET Framewo
 - **PDF/A compliance** – หลังการใส่หมายเลข, เรียก `pdfDocument.Convert(..., PdfFormat.PdfA2b)` เพื่อรับประกันการเก็บรักษาระยะยาว
 
 อย่าลังเลทดลอง, แบ่งปันผลลัพธ์, หรือถามคำถามในคอมเมนต์ ขอให้เขียนโค้ดสนุกและ PDF ของคุณถูกจัดทำดัชนีอย่างสมบูรณ์!
-
-![ภาพหน้าจอของหน้า PDF ที่มีหมายเลข Bates อยู่มุมล่าง‑ขวา](https://example.com/images/bates-numbered.png "ตัวอย่าง add bates numbering pdf")

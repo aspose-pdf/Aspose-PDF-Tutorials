@@ -63,8 +63,6 @@ A népszerű **Aspose.Pdf for .NET** könyvtárat fogjuk használni, mivel tiszt
 
 Ennyi—nincs extra függőség, nincs külső eszköz. Lépjünk közvetlenül a kódra.
 
-![duplicate pdf page example](https://example.com/duplicate-pdf-page.png "Illusztráció egy PDF dokumentumról, miután egy oldalt duplikáltunk és egy üres oldalt hozzáadtunk")  
-
 *Image alt text: pdf oldal duplikálásának példája, amely a második új oldalt és a végén lévő üres oldalt mutatja.*
 
 ---

@@ -120,8 +120,6 @@ public class MultiWidgetExample
 - Δύο widgets textbox με ετικέτα “First widget”.  
 - Και τα δύο κουτιά μοιράζονται το ίδιο όνομα πεδίου, έτσι αντικατοπτρίζουν το περιεχόμενο το ένα του άλλου.
 
-![Δημιουργία εγγράφου PDF με πολλαπλά widgets TextBox](https://example.com/images/multi-widget.png "Παράδειγμα δημιουργίας εγγράφου PDF")
-
 *Image alt text:* create pdf document showing two textbox widgets
 
 ## Συχνές Ερωτήσεις & Ακραίες Περιπτώσεις

@@ -211,8 +211,6 @@ Az Aspose.Pdf 23.9-es verziója (2026 elején kiadva) teljes mértékben támoga
 
 Alább egy gyors képernyőfotó a generált PDF‑ről (a téglalap világosszürkével ki van emelve). Az alt szöveg tartalmazza a fő kulcsszót a SEO‑hoz.
 
-![hogyan kell téglalapot rajzolni PDF-ben példa](https://example.com/images/rectangle-demo.png "hogyan kell téglalapot rajzolni PDF-ben példa")
-
 ## Összegzés
 
 Áttekintettük, **hogyan kell téglalapot rajzolni** PDF‑ben az Aspose.Pdf for C# segítségével. Egy `Document` létrehozásával, egy `Page` hozzáadásával, egy `Rectangle` alak definiálásával és végül **alak PDF‑hez adásával** vektoros grafikákat generálhatsz néhány sor kóddal. Akár **téglalapot adsz a pdf‑hez** kiemeléshez, elrendezés‑debugoláshoz vagy UI‑átfedésekhez, ez a megközelítés könnyen skálázható.

@@ -250,6 +250,4 @@ Give it a spin, tweak the output format, or plug the code into a larger document
 
 ---
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *Image alt text: load pdf document c# console output displaying list of signature names*

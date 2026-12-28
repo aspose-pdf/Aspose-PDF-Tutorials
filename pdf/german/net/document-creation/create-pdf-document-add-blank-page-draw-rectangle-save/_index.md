@@ -80,8 +80,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Stellen Sie sich das auf einer Standard‑A4‑Seite vor: Das Rechteck sitzt bequem in der Mitte und lässt rundherum einen schönen Rand.
 
-![Diagramm, das ein Rechteck in einer PDF‑Seite zeigt](image-placeholder.png){: .align-center alt="Beispiel für Rechteck in PDF‑Dokument erstellen"}
-
 ## Schritt 4 – Prüfen, ob das Rechteck auf die Seite passt
 
 Bevor wir zeichnen, ist es ratsam zu bestätigen, dass die Form innerhalb der Seitenränder bleibt. Das verhindert Laufzeit‑Ausnahmen und hält Ihr Layout sauber.

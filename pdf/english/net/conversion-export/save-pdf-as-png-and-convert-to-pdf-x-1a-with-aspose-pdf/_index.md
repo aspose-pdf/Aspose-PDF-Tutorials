@@ -96,8 +96,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Save PDF as PNG example](https://example.com/images/save-pdf-as-png.png "Example of a PDF page saved as PNG")
-
 The `AnalyzeFonts` flag tells Aspose to embed font information in the PNG metadata, a handy trick if you later need to map back to the original text.
 
 ## Step 5: Add a Watermark Stamp PDF

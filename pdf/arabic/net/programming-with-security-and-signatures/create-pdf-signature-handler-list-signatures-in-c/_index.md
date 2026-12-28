@@ -213,5 +213,3 @@ class Program
 - دمج المعالج في واجهة API لـ ASP.NET Core لتدقيق التوقيعات عند الطلب  
 
 جرّب ذلك، وستحصل قريبًا على مجموعة أدوات توقيع PDF متكاملة بين يديك. هل لديك أسئلة أو صادفت حالة PDF غريبة؟ اترك تعليقًا أدناه—برمجة سعيدة!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

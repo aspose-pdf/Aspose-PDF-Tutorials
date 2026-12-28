@@ -192,8 +192,6 @@ Aspose.PDF는 다양한 출력 형식(PDF/A, PDF/E, 스트림, 바이트 배열 
 
 ## 시각적 요약
 
-![다른 페이지에 두 개의 텍스트 박스를 보여주는 PDF 생성 예시](https://example.com/images/multi-widget-screenshot.png "PDF 생성 예시")
-
 *Alt text:* **PDF 생성** 스크린샷으로 페이지 1에 텍스트 박스가, 페이지 2에 동일 위젯이 표시됩니다.
 
 ---

@@ -82,8 +82,6 @@ Quá trình toàn bộ bao gồm bốn bước logic:
 
 Mỗi bước được tách riêng trong phần của nó để bạn có thể tái sử dụng hoặc thay thế các phần khi cần.
 
-![Sơ đồ một PDF với hình chữ nhật trên trang trắng](https://example.com/placeholder-image.png){.img-fluid alt="Ảnh chụp màn hình hiển thị tài liệu PDF với một hình chữ nhật được vẽ trên trang trắng"}
-
 ## Thêm trang trắng pdf
 
 Một PDF phải có ít nhất một trang trước khi có thể đặt bất kỳ đồ họa nào. Phương thức `Pages.Add()` tạo một trang trống với kích thước mặc định (A4). Nếu bạn cần kích thước khác, hãy truyền một đối số `PageSize`.

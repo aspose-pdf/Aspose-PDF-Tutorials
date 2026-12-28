@@ -30,8 +30,6 @@ url: /hi/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-sa
 
 > **Note:** यह कोड Aspose.Pdf for .NET ≥ 23.3 के साथ काम करता है। यदि आप पुराने संस्करण पर हैं, तो कुछ मेथड सिग्नेचर थोड़े अलग हो सकते हैं।
 
-![PDF बनाने की चरण‑दर‑चरण प्रक्रिया दर्शाने वाला आरेख](https://example.com/diagram.png "PDF बनाने का आरेख")
-
 ## आप क्या सीखेंगे
 
 - एक नया PDF दस्तावेज़ इनिशियलाइज़ करें ( **how to create pdf** की बुनियाद)

@@ -133,8 +133,6 @@ pdfDocument.Save(outputPath);
 
 Po dokončení programu `output.pdf` obsahuje jednu stránku s textem **Important note** umístěným blízko pravého horního rohu (X = 50, Y = 750). Otevřete soubor v libovolném PDF prohlížeči a ověřte umístění.
 
-![Vygenerovaný PDF dokument vytvořený pomocí C# Aspose.Pdf zobrazující umístěnou poznámku](https://example.com/images/generated-pdf.png)
-
 *Text alternativy obrázku: Vygenerovaný PDF dokument vytvořený pomocí C# Aspose.Pdf zobrazující umístěnou poznámku* (obsahuje primární klíčové slovo).
 
 ## Kompletní, spustitelný příklad

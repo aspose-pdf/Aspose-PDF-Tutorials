@@ -57,8 +57,6 @@ class Program
 
 *Proč je to důležité:* Třída `Document` neobsahuje jen stránky, ale také hierarchii **TaggedContent**, kterou Aspose používá k ukládání sémantických informací. Pokud to přeskočíte, nebudete moci později připojit značky jako **span** nebo **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Přidání prázdné stránky PDF – Vložení nové stránky

@@ -188,8 +188,6 @@ class Program
 
 > **Output yang diharapkan:** Buka `output.pdf` dan Anda akan melihat “CASE‑01000”, “CASE‑01001”, … di pojok kiri‑bawah setiap halaman.
 
-![Screenshot halaman PDF dengan nomor Bates di pojok kiri‑bawah – contoh add bates numbering pdf](https://example.com/bates-numbering-screenshot.png "contoh add bates numbering pdf")
-
 *(Teks alt gambar: *contoh add bates numbering pdf* – menampilkan nomor Bates yang diterapkan pada PDF contoh.)*
 
 ## Cara Menambahkan Bates – Memahami Facade

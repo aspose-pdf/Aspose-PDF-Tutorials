@@ -51,8 +51,6 @@ url: /ko/net/programming-with-security-and-signatures/check-pdf-signature-validi
 
 이 튜토리얼에서는 Aspose.PDF for .NET을 사용한 실제 예제를 단계별로 살펴보고, 각 라인이 왜 중요한지 설명하며, 오늘 바로 프로젝트에 적용할 수 있는 실행 가능한 코드 샘플을 제공합니다.
 
-![PDF 서명 유효성 검사 흐름도](https://example.com/images/check-pdf-signature-validity.png "PDF 서명 유효성 검사 흐름도")
-
 ## Signed PDF 로드 – 전제 조건 및 설정
 
 **PDF 서명 유효성을 검사**하려면 이미 디지털 서명이 포함된 PDF가 필요합니다. 준비물은 다음과 같습니다:

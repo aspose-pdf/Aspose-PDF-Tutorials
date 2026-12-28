@@ -299,8 +299,6 @@ class SignatureExtractor
 
 ### Sortie attendue
 
-![Capture d’écran de la sortie des signatures intégrées PDF](https://example.com/placeholder.png "Sortie console affichant les noms des signatures")
-
 La capture d’écran ci‑dessus illustre la console après une exécution réussie. Vous verrez chaque nom de signature précédé d’un tiret, suivi du nombre total.
 
 ---

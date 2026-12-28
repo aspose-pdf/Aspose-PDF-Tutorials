@@ -218,5 +218,3 @@ class Program
 - **Combine with watermarks**：在 Bates 編號旁加入半透明標誌，以作品牌標示。  
 
 盡情嘗試吧——或許你會發現更聰明的方式來批次處理數千個檔案。若遇到問題，歡迎留言或查閱 Aspose 官方文件（相當清晰）。祝開發愉快！  
-
-![add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "Screenshot showing add bates numbering pdf in a PDF viewer")

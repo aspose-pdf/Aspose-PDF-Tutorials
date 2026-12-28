@@ -220,5 +220,3 @@ class Program
 - **Kombinera med vattenstämplar:** Lägg till en halvtransparent logotyp tillsammans med Bates-numret för varumärkesbyggande.  
 
 Känn dig fri att experimentera—kanske upptäcker du ett smartare sätt att batch‑processa tusentals filer. Om du stöter på problem, lämna en kommentar eller kolla Asposes officiella dokumentation (den är förvånansvärt tydlig). Lycka till med kodandet!  
-
-![exempel på add bates numbering pdf](https://example.com/bates-numbering-screenshot.png "Skärmbild som visar add bates numbering pdf i en PDF‑visare")

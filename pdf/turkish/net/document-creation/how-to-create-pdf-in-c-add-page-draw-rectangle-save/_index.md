@@ -31,8 +31,6 @@ Bu öğreticide Aspose.Pdf kullanarak tam olarak bunu yapan kısa, uçtan uca bi
 
 > **Note:** Kodu Aspose.Pdf for .NET ≥ 23.3 ile çalışır. Daha eski bir sürüm kullanıyorsanız, bazı metod imzaları biraz farklı olabilir.
 
-![Diagram illustrating how to create pdf step‑by‑step](https://example.com/diagram.png "how to create pdf diagram")
-
 ## Öğrenecekleriniz
 
 - Yeni bir PDF belgesi başlatın (**how to create pdf** temelini oluşturur)

@@ -213,5 +213,3 @@ Dále můžete zkoumat:
 - Integraci handleru do ASP.NET Core API pro on‑demand audit podpisů  
 
 Vyzkoušejte to a brzy budete mít plnohodnotný PDF podepisovací nástroj po ruce. Máte otázky nebo narazíte na podivný PDF okrajový případ? Zanechte komentář níže—šťastné programování!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

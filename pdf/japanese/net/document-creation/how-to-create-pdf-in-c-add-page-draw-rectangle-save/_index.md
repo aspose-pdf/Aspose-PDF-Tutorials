@@ -29,8 +29,6 @@ url: /ja/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-sa
 
 > **注意:** このコードは Aspose.Pdf for .NET ≥ 23.3 で動作します。古いバージョンを使用している場合、いくつかのメソッドシグネチャが若干異なる可能性があります。
 
-![PDF の作成手順を示す図](https://example.com/diagram.png "PDF 作成図")
-
 ## 学習内容
 
 - 新しい PDF ドキュメントを初期化する（**PDF の作成方法** の基礎）

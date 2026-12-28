@@ -44,8 +44,6 @@ Imagine you’re generating legal contracts and must stamp “CONFIDENTIAL” ac
 
 If you’ve got those, let’s dive in.
 
-![create pdf full-page notice](https://example.com/placeholder-image.png "create pdf full-page notice")
-
 ## Step 1: Load the source document
 
 Before we can stamp anything, we need a `Document` object that represents the file we want to modify.

@@ -295,8 +295,6 @@ class SignatureExtractor
 
 ### 预期输出
 
-![获取嵌入式签名 PDF 输出截图](https://example.com/placeholder.png "控制台输出显示签名名称")
-
 上图展示了成功执行后的控制台输出。每个签名名称前都有一个短横线，随后是总计数量。
 
 ---

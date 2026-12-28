@@ -30,8 +30,6 @@ url: /ar/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-sa
 
 > **ملاحظة:** يعمل الكود مع Aspose.Pdf for .NET ≥ 23.3. إذا كنت تستخدم نسخة أقدم، قد تختلف بعض توقيعات الدوال قليلًا.
 
-![مخطط يوضح كيفية إنشاء PDF خطوة بخطوة](https://example.com/diagram.png "مخطط كيفية إنشاء PDF")
-
 ## ما ستتعلمه
 
 - تهيئة مستند PDF جديد (الأساس لـ **كيفية إنشاء PDF**)

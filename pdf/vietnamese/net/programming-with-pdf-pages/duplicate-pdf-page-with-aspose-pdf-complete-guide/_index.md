@@ -62,8 +62,6 @@ Chúng tôi sẽ sử dụng thư viện **Aspose.Pdf for .NET** phổ biến v�
 
 Chỉ vậy—không cần phụ thuộc bổ sung, không công cụ bên ngoài. Hãy chuyển thẳng vào mã.
 
-![ví dụ sao chép trang pdf](https://example.com/duplicate-pdf-page.png "Minh hoạ tài liệu PDF sau khi sao chép một trang và thêm trang trắng")  
-
 *Văn bản thay thế hình ảnh: minh hoạ sao chép trang pdf cho thấy trang thứ hai mới và một trang trắng ở cuối.*
 
 ## Bước 1: Tải tài liệu PDF (Duplicate PDF Page)

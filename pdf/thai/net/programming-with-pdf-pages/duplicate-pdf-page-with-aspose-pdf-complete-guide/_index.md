@@ -61,8 +61,6 @@ url: /th/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-compl
 
 เท่านี้—ไม่มีการพึ่งพาเพิ่มเติม, ไม่มีเครื่องมือภายนอก มาเริ่มเขียนโค้ดกันเลย
 
-![ตัวอย่างการทำสำเนาหน้า pdf](https://example.com/duplicate-pdf-page.png "ภาพประกอบของเอกสาร PDF หลังจากทำสำเนาหน้าและเพิ่มหน้าว่าง")  
-
 *Image alt text: ภาพประกอบการทำสำเนาหน้า pdf แสดงหน้าที่สองใหม่และหน้าว่างที่ส่วนท้าย*
 
 ---

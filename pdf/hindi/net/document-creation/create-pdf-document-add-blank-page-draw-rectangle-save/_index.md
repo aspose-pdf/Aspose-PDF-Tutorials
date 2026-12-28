@@ -78,8 +78,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 यदि आप इसे एक मानक A4‑साइज़ पेज पर कल्पना करें, तो आयत मध्य में आराम से स्थित होगी, चारों ओर एक अच्छा मार्जिन छोड़ते हुए।
 
-![Diagram showing a rectangle inside a PDF page](image-placeholder.png){: .align-center alt="create pdf document rectangle example"}
-
 ## चरण 4 – जाँचें कि आयत पेज में फिट होती है
 
 ड्रॉ करने से पहले, यह समझदारी है कि आकार पेज की सीमाओं के भीतर ही रहे। यह रनटाइम एक्सेप्शन को रोकता है और आपका लेआउट साफ़ रखता है।

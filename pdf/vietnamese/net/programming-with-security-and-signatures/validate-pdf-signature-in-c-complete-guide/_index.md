@@ -46,8 +46,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một **giải pháp hoàn ch�
 
 > **Mẹo chuyên nghiệp:** Nếu bạn không có sẵn PDF đã ký, Aspose cũng có thể tạo một—chỉ cần tìm “create PDF signature with Aspose” để có đoạn mã nhanh.
 
-![Ví dụ xác thực chữ ký PDF](https://example.com/validate-pdf-signature.png "Ảnh chụp màn hình PDF với chữ ký được đánh dấu – validate pdf signature")
-
 ## Bước 1: Thiết Lập Dự Án và Thêm Các Phụ Thuộc
 
 Đầu tiên, tạo một ứng dụng console (hoặc tích hợp mã vào giải pháp hiện có). Sau đó thêm gói Aspose.Pdf.

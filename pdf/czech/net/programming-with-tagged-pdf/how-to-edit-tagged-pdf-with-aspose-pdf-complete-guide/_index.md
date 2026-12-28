@@ -45,8 +45,6 @@ Než se pustíme do práce, ujistěte se, že máte:
 
 To je vše – žádné další NuGet balíčky kromě Aspose.Pdf.
 
-![Diagram ilustrující, jak upravit označený pdf pomocí Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Jak upravit označený PDF – vizuální přehled")
-
 ## Krok 1 – Načtení existujícího označeného PDF
 
 Prvním krokem je otevřít PDF, které chcete upravit. S **Aspose.Pdf** je to tak jednoduché, jako vytvořit objekt `Document` s cestou k souboru.

@@ -118,8 +118,6 @@ public class MultiWidgetExample
 - 「First widget」とラベル付けされた2つの textbox ウィジェット。  
 - 両方のボックスは同じフィールド名を共有しているため、内容が相互にミラーリングされます。
 
-![複数の textbox ウィジェットを持つ PDF ドキュメントの作成](https://example.com/images/multi-widget.png "PDF ドキュメント作成例")
-
 *画像の代替テキスト:* 2つの textbox ウィジェットを示す pdf ドキュメント
 
 ## よくある質問とエッジケース

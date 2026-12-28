@@ -76,8 +76,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 如果你把它想象在标准的 A4 纸张上，矩形将舒适地居中，四周留有适当的边距。
 
-![显示 PDF 页面内部矩形的示意图](image-placeholder.png){: .align-center alt="创建 PDF 文档矩形示例"}
-
 ## 步骤 4 – 验证矩形是否适合页面
 
 在绘制之前，最好确认形状位于页面边界内。这可以避免运行时异常，并保持布局整洁。

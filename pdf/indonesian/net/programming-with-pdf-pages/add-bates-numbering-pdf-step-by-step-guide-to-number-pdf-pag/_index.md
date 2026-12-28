@@ -229,5 +229,3 @@ Siap untuk langkah selanjutnya? Coba menggabungkan pendekatan ini dengan:
 - **Kepatuhan PDF/A** – setelah penomoran, panggil `pdfDocument.Convert(..., PdfFormat.PdfA2b)` untuk memastikan preservasi jangka panjang.
 
 Silakan bereksperimen, bagikan temuan Anda, atau ajukan pertanyaan di komentar. Selamat coding, dan semoga PDF Anda selalu terindeks dengan sempurna!
-
-![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

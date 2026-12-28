@@ -134,7 +134,6 @@ Végül visszaírjuk a változtatásokat a lemezre. A kimeneti fájlnév egyért
 
 Nyissa meg az `autoFontStamp.pdf`-et bármely PDF-megjelenítőben. Az első oldalon egy téglalap alakú címkét kell látnia, **pontosan 300 × 100 pont**, amely a „Long text that must fit” kifejezést tartalmazza. Ha az eredeti szöveg hosszabb, mint a téglalap a alapértelmezett betűmérettel befogad, észre fogja venni, hogy a szöveg annyira zsugorodott, hogy belül marad – nincs levágás, nincs túlcsordulás.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Alt text: Képernyőkép a PDF-ről automatikus méretezésű pecséttel, amely a beállított betűméretet mutatja.*
 
 ## Szélsőséges esetek és változatok

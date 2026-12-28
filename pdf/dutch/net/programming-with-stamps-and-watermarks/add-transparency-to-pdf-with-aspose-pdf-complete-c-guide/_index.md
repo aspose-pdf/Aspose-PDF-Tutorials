@@ -87,8 +87,6 @@ In deze tutorial lopen we een praktische, end‑to‑end oplossing door die **tr
 
 *Prerequisites:* .NET 6+ (of .NET Framework 4.6+), een licentie of evaluatiekopie van Aspose.PDF, en een basis C#‑ontwikkelomgeving (Visual Studio, Rider, of VS Code). Geen voorafgaande kennis van PDF‑internals vereist — volg gewoon de stappen.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Schermafbeelding die een PDF‑pagina toont met semi‑transparante vormen na het toepassen van Aspose.PDF‑code"}
-
 ## Transparantie toevoegen aan PDF – Overzicht
 
 Voordat we in de code duiken, laten we verduidelijken wat “transparantie toevoegen” eigenlijk betekent in de PDF‑wereld. PDFs slaan tekeninstructies op in *content streams*. Die streams verwijzen naar **graphics state**‑objecten die bepalen hoe vormen worden gerenderd. Twee sleutels zijn cruciaal:

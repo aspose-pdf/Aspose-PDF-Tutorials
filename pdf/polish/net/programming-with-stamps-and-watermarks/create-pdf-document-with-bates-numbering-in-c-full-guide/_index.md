@@ -105,7 +105,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Gdy otworzysz `BatesStamped.pdf` w dowolnym przeglądarce, powinieneś zobaczyć mały „Bates‑001” umieszczony starannie w prawym dolnym rogu pustej strony.
 
 > **Expected output:**  
-> ![PDF z numerem Bates](image-placeholder.png "PDF z numerem Bates")  
 > *Alt text: PDF z numerem Bates w prawym dolnym rogu.*
 
 Jeśli numer się nie wyświetla, sprawdź wartości marginesów i upewnij się, że rozmiar strony nie jest zbyt mały (domyślny A4 działa dobrze). Upewnij się także, że flaga `Artifact` nie jest usuwana przez żadne narzędzia post‑processingowe.

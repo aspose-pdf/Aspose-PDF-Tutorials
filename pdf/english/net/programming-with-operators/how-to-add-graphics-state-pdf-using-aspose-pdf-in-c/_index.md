@@ -161,10 +161,6 @@ After saving, open `output.pdf` in a PDF viewer. Any filled shapes you draw afte
 
 ### Expected result
 
-| Before | After (with GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Original PDF page"} | ![After PDF page](placeholder-after.png){.img-fluid alt="PDF page after adding graphics state pdf with opacity settings"} |
-
 The “After” column shows semi‑transparent fills while strokes stay solid, exactly as defined in the graphics state dictionary.
 
 ## Common questions & edge cases

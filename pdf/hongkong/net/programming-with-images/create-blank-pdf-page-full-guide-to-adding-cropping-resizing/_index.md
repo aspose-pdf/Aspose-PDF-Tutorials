@@ -253,5 +253,3 @@ class CreatePdfWithCroppedImage
 接下來，你可以探索加入文字註解、產生表格，或合併多個 PDF。所有這些操作的流程都相同：先建立 **空白 PDF 頁面**，再一步步疊加內容。
 
 有任何想法或疑問嗎？歡迎留言討論，讓我們持續交流。祝開發順利！  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

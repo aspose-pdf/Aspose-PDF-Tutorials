@@ -205,8 +205,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## ภาพรวมเชิงภาพ  
 
-![How to create PDF/A conversion diagram](https://example.com/images/pdfa-conversion.png "How to create PDF/A")
-
 *ข้อความแทนภาพ:* **how to create pdf/a** แผนผังการแปลงแสดง input PDF → Aspose PdfA4Converter → ผลลัพธ์ PDF/A‑4
 
 ## สรุป – สิ่งที่เราได้ครอบคลุม  

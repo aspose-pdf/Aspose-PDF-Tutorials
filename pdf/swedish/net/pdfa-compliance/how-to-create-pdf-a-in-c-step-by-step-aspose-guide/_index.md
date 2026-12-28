@@ -205,8 +205,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Visuell översikt  
 
-![Diagram för hur man skapar PDF/A‑konvertering](https://example.com/images/pdfa-conversion.png "Hur man skapar PDF/A")
-
 *Bildtext:* **hur man skapar pdf/a** flödesschema som visar input‑PDF → Aspose PdfA4Converter → PDF/A‑4‑output.
 
 ## Sammanfattning – Vad vi gick igenom  

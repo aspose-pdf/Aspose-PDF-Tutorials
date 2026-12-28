@@ -38,8 +38,6 @@ In deze tutorial lopen we het volledige proces door: van het importeren van de A
 
 Dat is alles—geen extra tools, geen zware PDF‑editors. Laten we beginnen.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Stap 1: Voeg Bates-nummers toe – Laad het PDF‑document
 
 Eerst hebben we een `Document`‑object nodig dat het PDF‑bestand vertegenwoordigt dat we gaan aanpassen. Zie dit als het openen van een Word‑document voordat je begint te typen.

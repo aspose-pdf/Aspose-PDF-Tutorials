@@ -72,8 +72,6 @@ Si necesitas **cambiar la opacidad de PDF** para elementos específicos, este tu
 
 Cambiar la opacidad de PDF es útil cuando deseas marcas de agua, gráficos superpuestos o efectos visuales sutiles sin reconstruir todo el documento. La guía asume que tienes un entorno básico de C# y la biblioteca Aspose.Pdf para .NET instalada.
 
-![cómo cambiar la opacidad de PDF usando Aspose.Pdf en C#](https://example.com/og-image.png)
-
 ## Requisitos previos
 
 Antes de comenzar, asegúrate de tener:

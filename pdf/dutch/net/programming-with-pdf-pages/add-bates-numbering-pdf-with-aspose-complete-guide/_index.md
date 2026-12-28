@@ -46,8 +46,6 @@ In deze tutorial lopen we een real‑world scenario door: je hebt een bron‑PDF
 
 Geen ingewikkelde configuratie nodig—alleen de bibliotheek en een PDF om mee te werken.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "Diagram showing Bates numbering added to a PDF page")
-
 ## Stap 1 – Laad de bron‑PDF (De basis)
 
 Voordat je **add bates numbering pdf** kunt uitvoeren, heb je een documentobject nodig om mee te werken. Beschouw `Document` als het canvas; zonder dit is er niets om te stempelen.

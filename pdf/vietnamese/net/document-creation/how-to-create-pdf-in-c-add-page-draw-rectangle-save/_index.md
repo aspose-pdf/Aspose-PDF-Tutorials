@@ -30,8 +30,6 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ ngắn gọn, toàn d
 
 > **Note:** The code works with Aspose.Pdf for .NET ≥ 23.3. If you’re on an older version, some method signatures might differ slightly.
 
-![Sơ đồ minh họa cách tạo pdf từng bước](https://example.com/diagram.png "sơ đồ cách tạo pdf")
-
 ## Những Điều Bạn Sẽ Học
 
 - Khởi tạo một tài liệu PDF mới (nền tảng của **cách tạo pdf**)

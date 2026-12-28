@@ -42,8 +42,6 @@ Mindent lefedünk a aláírt PDF betöltésétől kezdve az egyes aláírások �
 
 Ennyi. Az Aspose.Pdf‑n kívül nincs szükség további NuGet csomagokra.
 
-![PDF-aláírások ellenőrzésének munkafolyamat-diagramja](https://example.com/check-pdf-signatures.png "PDF-aláírások ellenőrzése")
-
 *Alt szöveg: PDF-aláírások ellenőrzésének munkafolyamat-diagramja*
 
 ## 1. lépés: PDF dokumentum betöltése – A kirakós első darabja

@@ -205,8 +205,6 @@ Wenn die Signatur beschädigt ist, sehen Sie eine Liste von Fehlern wie „Zerti
 
 ## Bildillustration
 
-![how to verify pdf example](https://example.com/verify-pdf-diagram.png "Diagram showing PDF verification flow – how to verify pdf")
-
 *Alt‑Text enthält das Haupt‑Keyword, um SEO zu erfüllen.*
 
 ## Verwandte Themen, die Sie als Nächstes erkunden könnten

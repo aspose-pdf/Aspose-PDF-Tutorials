@@ -181,5 +181,3 @@ Acabamos de repasar **cómo convertir PDF** a la norma PDF/X‑4 usando Aspose.P
 ¿Listo para el próximo desafío? Prueba encadenar esta conversión con otras funcionalidades de **Aspose.PDF** —como estampado, fusión o extracción de páginas— para crear una canalización de procesamiento de PDF completa. Y si tienes curiosidad por otros niveles de conformidad, explora la enumeración `PdfFormat` para PDF/A, PDF/E y más.
 
 ¡Feliz codificación, y que tus PDFs siempre cumplan con la normativa! 
-
-![Diagrama que ilustra el flujo de trabajo de cómo convertir PDF usando Aspose PDF en C#](https://example.com/convert-pdf-workflow.png "diagrama del flujo de trabajo de cómo convertir pdf")

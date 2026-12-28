@@ -179,8 +179,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 A soubor `page1.png` bude vypadat přesně jako první stránka `input.docx`.
 
-![convert docx to png example – první stránka dokumentu Word vykreslená jako PNG obrázek.](https://example.com/images/convert-docx-to-png.png "Screenshot showing the PNG output after converting docx to png")
-
 *Alt text: “convert docx to png example – první stránka dokumentu Word vykreslená jako PNG obrázek.”*
 
 ## Zpracování více stránek – Rozšíření řešení

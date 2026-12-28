@@ -119,8 +119,6 @@ Khi bạn mở `multiWidget.pdf` trong Adobe Acrobat, Foxit, hoặc ngay trong t
 - Hai widget hộp văn bản mang nhãn “First widget”.  
 - Cả hai hộp chia sẻ cùng một tên trường, vì vậy chúng phản chiếu nội dung của nhau.
 
-![Create PDF document with multiple textbox widgets](https://example.com/images/multi-widget.png "Create PDF document example")
-
 *Image alt text:* create pdf document showing two textbox widgets
 
 ## Câu Hỏi Thường Gặp & Các Trường Hợp Cạnh

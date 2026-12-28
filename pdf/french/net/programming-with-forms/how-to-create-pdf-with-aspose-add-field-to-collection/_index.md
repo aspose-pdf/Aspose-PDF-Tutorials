@@ -194,8 +194,6 @@ Aspose.PDF prend en charge de nombreux formats de sortie (PDF/A, PDF/E, flux, ta
 
 ## Résumé visuel
 
-![How to create PDF example showing two text boxes on different pages](https://example.com/images/multi-widget-screenshot.png "How to create PDF example")
-
 *Texte alternatif :* **Comment créer un PDF** – capture d’écran montrant une zone de texte sur la page 1 et son widget dupliqué sur la page 2.
 
 ---

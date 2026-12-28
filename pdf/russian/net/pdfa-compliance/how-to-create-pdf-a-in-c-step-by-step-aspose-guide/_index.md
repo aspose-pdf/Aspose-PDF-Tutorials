@@ -224,8 +224,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Визуальный обзор  
 
-![Диаграмма конвертации PDF/A](https://example.com/images/pdfa-conversion.png "Как создать PDF/A")
-
 *Текст alt изображения:* **как создать pdf/a** схема конвертации, показывающая входной PDF → Aspose PdfA4Converter → PDF/A‑4 вывод.
 
 ---

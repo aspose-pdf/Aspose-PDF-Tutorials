@@ -257,5 +257,3 @@ Právě jsme probrali vše, co potřebujete k **vytvoření prázdné PDF strán
 Dále můžete zkoumat přidávání textových anotací, generování tabulek nebo slučování více PDF dohromady. Všechny tyto úkoly následují stejný vzor: začněte s **prázdnou PDF stránkou**, pak postupně vrstvěte obsah.
 
 Máte nápad, který vás zajímá? Zanechte komentář a pojďme pokračovat v diskusi. Šťastné programování!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

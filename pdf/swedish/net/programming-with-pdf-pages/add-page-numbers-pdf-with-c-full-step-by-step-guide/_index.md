@@ -207,8 +207,6 @@ using (var pdfDocument = new Document(sourcePdfPath))
 
 Spara detta som `AddPageNumbers.cs`, återställ Aspose.Pdf‑NuGet‑paketet (`Install-Package Aspose.Pdf`), och kör det. Du får en **lägga till sidnummer i pdf**‑fil som också demonstrerar **lägga till Bates‑numrering**, **lägga till sidfotstext**, **lägga till anpassad vattenstämpel**, och det klassiska **loopa igenom pdf‑sidor**‑mönstret—allt i ett prydligt skript.
 
-![lägga till sidnummer i pdf‑exempel](https://example.com/images/add-page-numbers-pdf.png "Skärmbild som visar numrerade PDF‑sidor med sidfot och vattenstämpel")
-
 ## Slutsats
 
 Vi har gått igenom allt du behöver för att **lägga till sidnummer i pdf**‑filer med Aspose.Pdf i C#. Från att loopa igenom varje sida, till att stämpla Bates‑nummer, lägga till anpassad sidfotstext och till och med lägga ett halvtransparent vattenstämpel‑lager, koden är kompakt nog att slänga in i vilket befintligt projekt som helst.  

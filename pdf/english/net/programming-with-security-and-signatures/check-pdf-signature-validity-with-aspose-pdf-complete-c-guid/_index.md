@@ -50,8 +50,6 @@ Ever wondered how to **check PDF signature validity** without pulling your hair 
 
 In this tutorial we’ll walk through a real‑world example using Aspose.PDF for .NET, show you why each line matters, and give you a ready‑to‑run code sample that you can drop into any project today.
 
-![Check PDF signature validity flowchart](https://example.com/images/check-pdf-signature-validity.png "Check PDF signature validity")
-
 ## Load Signed PDF – Prerequisites and Setup
 
 Before we can **check PDF signature validity**, we need a PDF that already contains a digital signature. Here’s what you’ll need:

@@ -52,8 +52,6 @@ Bạn đã bao giờ tự hỏi làm thế nào để **kiểm tra tính hợp l
 
 Trong tutorial này, chúng tôi sẽ hướng dẫn qua một ví dụ thực tế sử dụng Aspose.PDF cho .NET, giải thích tại sao mỗi dòng mã lại quan trọng, và cung cấp cho bạn một mẫu mã sẵn sàng chạy mà bạn có thể đưa vào bất kỳ dự án nào ngay hôm nay.
 
-![Lưu đồ kiểm tra tính hợp lệ của chữ ký PDF](https://example.com/images/check-pdf-signature-validity.png "Kiểm tra tính hợp lệ của chữ ký PDF")
-
 ## Tải PDF đã ký – Yêu cầu trước và Cài đặt
 
 Trước khi chúng ta có thể **kiểm tra tính hợp lệ của chữ ký PDF**, chúng ta cần một tệp PDF đã chứa chữ ký số. Những gì bạn sẽ cần:

@@ -160,8 +160,6 @@ namespace AsposePdfConversionDemo
 
 ## 視覺摘要
 
-![使用 Aspose PDF 轉換範例儲存 PDF 的示意圖](https://example.com/images/aspose-save-pdf.png "使用 Aspose PDF 轉換範例儲存 PDF 的示意圖")
-
 *圖片說明文字：* how to save pdf using Aspose PDF conversion example
 
 圖表顯示流程：**Open PDF → Set Conversion Options → Convert → Save**。

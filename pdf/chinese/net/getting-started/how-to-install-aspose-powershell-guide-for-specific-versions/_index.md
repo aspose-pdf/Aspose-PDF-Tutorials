@@ -199,5 +199,3 @@ if ($csproj) {
 接下来，你可以探索 **install nuget package powershell** 来安装其他库，或深入 Aspose 的 API 开始生成 PDF。如果遇到问题，回顾 “常见陷阱” 表格；大多数问题都归结为权限或提供程序过期。
 
 祝编码愉快，愿你的 NuGet 安装永远无错误！
-
-![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)

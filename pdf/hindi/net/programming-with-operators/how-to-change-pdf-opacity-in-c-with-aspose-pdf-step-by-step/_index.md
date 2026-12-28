@@ -72,8 +72,6 @@ url: /hi/net/programming-with-operators/how-to-change-pdf-opacity-in-c-with-aspo
 
 PDF अपारदर्शिता बदलना उपयोगी होता है जब आप वॉटरमार्क, ओवरले ग्राफ़िक्स, या सूक्ष्म दृश्य प्रभाव बनाना चाहते हैं बिना पूरे दस्तावेज़ को पुनः निर्मित किए। गाइड मानता है कि आपके पास एक बेसिक C# वातावरण और Aspose.Pdf for .NET लाइब्रेरी स्थापित है।
 
-![how to change PDF opacity using Aspose.Pdf in C#](https://example.com/og-image.png)
-
 ## आवश्यकताएँ
 
 * .NET 6.0 या बाद का (कोड .NET Framework 4.7+ के साथ भी काम करता है)

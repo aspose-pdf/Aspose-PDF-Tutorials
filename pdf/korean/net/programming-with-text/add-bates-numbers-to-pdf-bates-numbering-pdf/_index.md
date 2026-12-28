@@ -36,8 +36,6 @@ PDF에 **베이츠 번호**를 추가해야 했지만 어디서 시작해야 할
 
 그게 전부입니다—추가 도구도 없고, 무거운 PDF 편집기도 필요 없습니다. 바로 시작해봅시다.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## 단계 1: 베이츠 번호 추가 – PDF 문서 로드
 
 먼저, 수정하려는 PDF를 나타내는 `Document` 객체가 필요합니다. 이는 타이핑을 시작하기 전에 Word 문서를 여는 것과 같습니다.

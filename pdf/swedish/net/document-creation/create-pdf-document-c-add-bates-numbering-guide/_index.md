@@ -39,8 +39,6 @@ I den här guiden går vi igenom hela processen: läsa in en befintlig PDF, konf
 
 Inga extra NuGet‑paket behövs utöver Aspose.PDF.
 
-![Skapa PDF-dokument C# med Bates‑numrering](https://example.com/image.png "Create PDF Document C# example")
-
 ## Steg 1: Läs in käll‑PDF‑dokumentet
 
 Innan du kan **add bates numbering pdf** behöver du ett `Document`‑objekt som representerar filen på disken.

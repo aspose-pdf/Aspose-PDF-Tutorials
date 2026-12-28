@@ -46,8 +46,6 @@ Stel je voor dat je juridische contracten genereert en “CONFIDENTIAL” over d
 
 Als je dat hebt, laten we beginnen.
 
-![pdf full-page notice maken](https://example.com/placeholder-image.png "pdf full-page notice maken")
-
 ## Stap 1: Laad het brondocument
 
 Voordat we iets kunnen stempelen, hebben we een `Document`‑object nodig dat het bestand vertegenwoordigt dat we willen wijzigen.

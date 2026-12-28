@@ -146,8 +146,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *預期結果*：在 Adobe Reader 或任何檢視器中開啟 `output.pdf`，應可看到位於第一頁左下角的銳利紅色矩形。
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "如何在 PDF 中新增圖形範例")
-
 *替代文字*：「如何在 PDF 中新增圖形 – 在 PDF 檔第一頁繪製的矩形」
 
 ## 第七步：完整可直接執行的範例

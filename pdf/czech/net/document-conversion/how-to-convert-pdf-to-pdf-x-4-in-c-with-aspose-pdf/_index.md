@@ -199,6 +199,4 @@ Jste připraveni na další výzvu? Zkuste propojit tuto konverzi s dalšími fu
 
 ---
 
-![Diagram illustrating the how to convert pdf workflow using Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "how to convert pdf workflow diagram")
-
 *Text alternativy obrázku: "diagram pracovního postupu převodu pdf ukazující kroky načtení, konverze a uložení"*

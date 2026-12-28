@@ -247,6 +247,4 @@ class Program
 
 試著執行、調整輸出格式，或將程式碼整合到更大的文件處理流程中。只要能以程式方式 **inspect pdf digital signatures**，就沒有做不到的事。
 
-![載入 pdf document c# 範例的主控台輸出顯示簽章名稱](image-placeholder.png "載入 pdf document c# 主控台輸出")
-
 *圖片說明文字：載入 pdf document c# 主控台輸出顯示簽章名稱清單*

@@ -48,8 +48,6 @@ url: /hi/net/programming-with-security-and-signatures/validate-pdf-signature-in-
 
 > **Pro tip:** यदि आपके पास हस्ताक्षरित PDF नहीं है, तो Aspose भी एक बना सकता है—बस “create PDF signature with Aspose” खोजें एक त्वरित स्निपेट के लिए।
 
-![Validate PDF signature example](https://example.com/validate-pdf-signature.png "Screenshot of a PDF with a highlighted signature – validate pdf signature")
-
 ## चरण 1: प्रोजेक्ट सेट अप करें और निर्भरताएँ जोड़ें
 
 पहले, एक कंसोल ऐप बनाएं (या कोड को अपने मौजूदा समाधान में एकीकृत करें)। फिर Aspose.Pdf पैकेज जोड़ें।

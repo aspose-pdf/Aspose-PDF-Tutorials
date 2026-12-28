@@ -78,8 +78,6 @@ url: /ja/net/document-creation/how-to-create-pdf-document-with-a-blank-page-and-
 
 各ステップは独立したセクションに分かれているため、必要に応じて部分を再利用または置き換えることができます。
 
-![空白ページ上の矩形を含む PDF の図](https://example.com/placeholder-image.png){.img-fluid alt="矩形が描かれた空白ページの PDF ドキュメントを示すスクリーンショット"}
-
 ## 空白ページの追加 (pdf)
 
 PDF にはグラフィックを配置する前に少なくとも 1 ページが必要です。`Pages.Add()` メソッドはデフォルトサイズ（A4）の空ページを作成します。別のサイズが必要な場合は、`PageSize` 引数を渡してください。

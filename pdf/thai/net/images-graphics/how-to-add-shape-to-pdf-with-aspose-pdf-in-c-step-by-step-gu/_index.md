@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *สิ่งที่คาดว่าจะเห็น*: เปิด `output.pdf` ด้วย Adobe Reader หรือโปรแกรมดูอื่น ๆ คุณจะเห็นสี่เหลี่ยมสีแดงคมชัดที่แนบอยู่ที่มุมล่างซ้ายของหน้าที่หนึ่ง
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "how to add shape to pdf example")
-
 *ข้อความแทน*: "วิธีเพิ่มรูปทรงลงใน PDF – สี่เหลี่ยมที่วาดบนหน้าที่หนึ่งของไฟล์ PDF"
 
 ## ขั้นตอนที่ 7: ตัวอย่างทำงานเต็มรูปแบบ (พร้อมคัดลอก‑วาง)

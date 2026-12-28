@@ -214,5 +214,3 @@ class Program
 - Интеграцию обработчика в ASP.NET Core API для аудита подписей по запросу  
 
 Попробуйте, и вскоре у вас будет полноценный набор инструментов для работы с подписями PDF. Есть вопросы или столкнулись с необычным случаем PDF? Оставьте комментарий ниже — happy coding!
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

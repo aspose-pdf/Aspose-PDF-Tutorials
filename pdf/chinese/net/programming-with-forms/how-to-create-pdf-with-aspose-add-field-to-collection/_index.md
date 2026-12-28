@@ -190,8 +190,6 @@ Aspose.PDF 支持多种输出格式（PDF/A、PDF/E、流、字节数组）。�
 
 ## 可视化摘要
 
-![How to create PDF example showing two text boxes on different pages](https://example.com/images/multi-widget-screenshot.png "如何使用 Aspose 创建 PDF 示例")
-
 *Alt text:* **如何使用 Aspose 创建 PDF** 示例，展示第 1 页的文本框字段及其在第 2 页的复制小部件。
 
 ---

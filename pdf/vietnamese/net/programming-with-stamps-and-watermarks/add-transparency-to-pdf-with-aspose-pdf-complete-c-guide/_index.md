@@ -88,8 +88,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế
 
 *Yêu cầu trước:* .NET 6+ (hoặc .NET Framework 4.6+), giấy phép hoặc bản dùng thử Aspose.PDF, và môi trường phát triển C# cơ bản (Visual Studio, Rider, hoặc VS Code). Không cần kiến thức sâu về cấu trúc PDF—chỉ cần làm theo các bước.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Ảnh chụp màn hình cho thấy một trang PDF với các hình dạng bán trong suốt sau khi áp dụng mã Aspose.PDF"}
-
 ## Thêm độ trong suốt vào PDF – Tổng quan
 
 Trước khi chúng ta đi vào mã, hãy giải thích rõ “thêm độ trong suốt” nghĩa là gì trong thế giới PDF. PDF lưu trữ các lệnh vẽ trong *content streams*. Các stream này tham chiếu tới các đối tượng **graphics state** kiểm soát cách các hình dạng được render. Hai khóa quan trọng là:

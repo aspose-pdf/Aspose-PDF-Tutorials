@@ -252,6 +252,4 @@ Essayez‑la, modifiez le format de sortie, ou intégrez le code dans un pipelin
 
 ---
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *Texte alternatif de l’image : sortie console du chargement du document PDF C# affichant la liste des noms de signature*

@@ -63,8 +63,6 @@ We gebruiken de populaire **Aspose.Pdf for .NET** bibliotheek omdat deze een sch
 
 Dat is alles—geen extra afhankelijkheden, geen externe tools. Laten we meteen naar de code gaan.
 
-![duplicate pdf page example](https://example.com/duplicate-pdf-page.png "Illustration of a PDF document after duplicating a page and adding a blank page")  
-
 *Afbeeldings‑alt‑tekst: duplicate pdf page illustratie die de nieuwe tweede pagina en een lege pagina aan het einde toont.*
 
 ---

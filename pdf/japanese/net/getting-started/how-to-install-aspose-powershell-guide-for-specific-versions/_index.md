@@ -199,5 +199,3 @@ PowerShell を使用した **how to install aspose** の手順を最初から最
 次に、他のライブラリ向けに **install nuget package powershell** を調べたり、Aspose の API に取り組んで PDF の生成を始めたりできます。問題が発生した場合は、“よくある落とし穴” の表を再確認してください。ほとんどの問題は権限や古いプロバイダーに起因します。
 
 コーディングを楽しんで、NuGet のインストールが永遠にエラーなしであることを願っています！
-
-![how to install aspose PowerShell screenshot](https://example.com/images/install-aspose-powershell.png)

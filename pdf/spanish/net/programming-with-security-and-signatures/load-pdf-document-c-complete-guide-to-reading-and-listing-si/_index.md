@@ -252,6 +252,4 @@ Pruébala, ajusta el formato de salida o integra el código en una canalización
 
 ---
 
-![Captura de pantalla de la salida de consola mostrando los nombres de las firmas – ejemplo de cargar documento pdf c#](image-placeholder.png "salida de consola de cargar documento pdf c#")
-
 *Texto alternativo de la imagen: captura de pantalla de la salida de consola mostrando los nombres de las firmas – ejemplo de cargar documento pdf c#*

@@ -55,8 +55,6 @@ class Program
 
 *이것이 중요한 이유:* `Document` 클래스는 페이지를 보유할 뿐만 아니라 Aspose가 의미 정보를 저장하는 **TaggedContent** 계층 구조도 포함합니다. 이를 생략하면 나중에 **span**이나 **paragraph**와 같은 태그를 붙일 수 없습니다.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ## 빈 페이지 PDF 추가 – 새 페이지 삽입
 
 페이지가 없는 PDF는 페이지가 없는 책만큼 쓸모가 없습니다. 빈 페이지를 추가하면 태그가 있는 요소를 배치할 수 있는 공간이 생깁니다.

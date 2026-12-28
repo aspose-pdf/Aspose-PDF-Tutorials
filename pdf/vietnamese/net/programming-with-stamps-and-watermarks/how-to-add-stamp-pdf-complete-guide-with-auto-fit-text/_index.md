@@ -133,7 +133,6 @@ Cuối cùng, chúng ta ghi các thay đổi trở lại đĩa. Tên file đầu
 
 Mở `autoFontStamp.pdf` bằng bất kỳ trình xem PDF nào. Bạn sẽ thấy một nhãn hình chữ nhật trên trang đầu, **đúng 300 × 100 points**, chứa cụm từ “Long text that must fit”. Nếu chuỗi gốc dài hơn hình chữ nhật cho phép ở kích thước phông chữ mặc định, bạn sẽ nhận thấy văn bản đã thu nhỏ vừa đủ để nằm trong đó—không bị cắt, không tràn.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Alt text: Ảnh chụp màn hình PDF với stamp tự động điều chỉnh kích thước phông chữ.*
 
 ## Các trường hợp đặc biệt & Biến thể

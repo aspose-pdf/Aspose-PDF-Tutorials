@@ -132,7 +132,6 @@ using (var document = new Document(@"YOUR_DIRECTORY\input.pdf"))
 
 เปิด `autoFontStamp.pdf` ด้วยโปรแกรมดู PDF ใดก็ได้ คุณควรเห็นป้ายสี่เหลี่ยมบนหน้าแรก **ขนาด 300 × 100 points** อย่างแม่นยำ มีข้อความ “Long text that must fit” หากสตริงต้นฉบับยาวกว่าที่สี่เหลี่ยมจะรับได้ที่ขนาดฟอนต์เริ่มต้น คุณจะสังเกตว่าข้อความหดลงพอที่จะอยู่ภายใน—ไม่มีการตัดหรือโอเวอร์ฟลว์.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *ข้อความแทน: ภาพหน้าจอของ PDF ที่มีสแตมป์ auto‑fit แสดงขนาดฟอนต์ที่ปรับแล้ว.*
 
 ## กรณีขอบและการเปลี่ยนแปลง

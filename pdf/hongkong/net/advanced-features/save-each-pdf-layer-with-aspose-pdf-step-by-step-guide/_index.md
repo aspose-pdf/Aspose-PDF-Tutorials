@@ -261,8 +261,6 @@ namespace PdfLayerExtractor
 
 ## 視覺概覽
 
-![說明如何使用 Aspose.Pdf 保存每個 PDF 層的圖示 – 流程從載入文件、遍歷層，到將每個層寫入單獨檔案。](https://example.com/images/save-each-pdf-layer-diagram.png "使用 Aspose.Pdf 保存每個 PDF 層的示意圖")
-
 *圖片替代文字:* **使用 Aspose.Pdf 保存每個 PDF 層的示意圖**（有助於 SEO 與可及性）。
 
 ---

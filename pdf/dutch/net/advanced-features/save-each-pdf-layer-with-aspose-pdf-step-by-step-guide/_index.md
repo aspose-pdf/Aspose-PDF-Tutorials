@@ -263,8 +263,6 @@ Het begrijpen van **how to extract PDF layers** stelt je in staat om pipelines t
 
 ## Visueel overzicht
 
-![Diagram dat laat zien hoe je elke pdf-laag opslaat met Aspose.Pdf – het proces gaat van het laden van het document, itereren over lagen, en elke laag naar een afzonderlijk bestand schrijven.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustratie van hoe je elke pdf-laag opslaat met Aspose.Pdf")
-
 *Afbeeldings‑alt‑tekst:* **Illustratie van hoe je elke pdf-laag opslaat met Aspose.Pdf** (helpt zowel SEO als toegankelijkheid).
 
 ---

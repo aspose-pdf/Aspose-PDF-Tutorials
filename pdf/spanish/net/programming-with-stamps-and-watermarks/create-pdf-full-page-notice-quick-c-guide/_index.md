@@ -46,8 +46,6 @@ Imagina que estás generando contratos legales y debes estampar “CONFIDENTIAL�
 
 Si los tienes, vamos a sumergirnos.
 
-![crear aviso de página completa en pdf](https://example.com/placeholder-image.png "crear aviso de página completa en pdf")
-
 ## Step 1: Load the source document
 
 Antes de poder estampar cualquier cosa, necesitamos un objeto `Document` que represente el archivo que queremos modificar.

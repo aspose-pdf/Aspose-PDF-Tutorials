@@ -225,8 +225,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Οπτική επισκόπηση  
 
-![Διάγραμμα μετατροπής δημιουργίας PDF/A](https://example.com/images/pdfa-conversion.png "Διάγραμμα μετατροπής δημιουργίας PDF/A")
-
 *Κείμενο alt εικόνας:* **διαγράμματα δημιουργίας pdf/a** ροή που δείχνει input PDF → Aspose PdfA4Converter → έξοδο PDF/A‑4.
 
 ---

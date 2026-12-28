@@ -46,8 +46,6 @@ Bevor wir starten, stellen Sie sicher, dass Sie Folgendes haben:
 
 Das war’s – keine zusätzlichen NuGet‑Pakete außer Aspose.Pdf.
 
-![Diagramm, das zeigt, wie man getaggte PDFs mit Aspose.Pdf bearbeitet](https://example.com/images/edit-tagged-pdf.png "Wie man getaggte PDFs bearbeitet – visuelle Übersicht")
-
 ## Schritt 1 – Laden des vorhandenen getaggten PDFs
 
 Das Erste, was Sie tun müssen, ist das PDF zu öffnen, das Sie ändern möchten. Mit **Aspose.Pdf** ist das so einfach wie das Instanziieren eines `Document`‑Objekts mit dem Dateipfad.

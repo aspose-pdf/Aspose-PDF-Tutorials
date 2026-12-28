@@ -62,8 +62,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro tip:** หากเส้นทางไฟล์อาจมีช่องว่างหรืออักขระพิเศษ ให้ห่อด้วย `Path.GetFullPath()` เพื่อหลีกเลี่ยงปัญหาเกี่ยวกับเส้นทาง
 
-![ภาพหน้าจอวิธีใช้ validator – การโหลดเอกสาร](https://example.com/validator-screenshot.png "วิธีใช้ validator – การโหลดเอกสาร")
-
 *ข้อความแทนภาพ: วิธีใช้ validator – การโหลดเอกสารใน C#*
 
 ## วิธีใช้ Validator – การกำหนดค่าเซิร์ฟเวอร์ CA

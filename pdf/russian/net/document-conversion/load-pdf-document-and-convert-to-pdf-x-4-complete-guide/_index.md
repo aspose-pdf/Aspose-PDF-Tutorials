@@ -72,8 +72,6 @@ url: /ru/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 Если всё это уже есть, отлично — приступаем.
 
-![Diagram illustrating how to load PDF document, convert to PDF/X‑4, and save converted PDF](https://example.com/convert-flow.png "Load PDF Document → Convert PDF/X‑4 → Save Converted PDF")
-
 *Alt text: Диаграмма, показывающая загрузку PDF‑документа, конвертацию в PDF/X‑4 и сохранение конвертированного PDF.*
 
 ## Шаг 1: Загрузка PDF‑документа

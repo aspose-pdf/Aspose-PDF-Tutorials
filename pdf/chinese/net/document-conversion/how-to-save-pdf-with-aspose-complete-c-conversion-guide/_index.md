@@ -156,8 +156,6 @@ namespace AsposePdfConversionDemo
 
 ## 可视化概览
 
-![使用 Aspose PDF 转换示例保存 PDF](https://example.com/images/aspose-save-pdf.png "使用 Aspose PDF 转换示例保存 PDF")
-
 *图片替代文字：* 使用 Aspose PDF 转换示例保存 PDF
 
 该图展示了流程：**Open PDF → Set Conversion Options → Convert → Save**。

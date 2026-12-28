@@ -135,8 +135,6 @@ pdfDocument.Save(outputPath);
 
 Amikor a program befejeződik, az `output.pdf` egyetlen oldalt tartalmaz, amelyen a **Important note** szöveg a jobb‑felső sarok közelében helyezkedik el (X = 50, Y = 750). Nyisd meg a fájlt bármely PDF megjelenítőben a pozíció ellenőrzéséhez.
 
-![Generált PDF dokumentum C# Aspose.Pdf segítségével, amely a pozicionált megjegyzést mutatja](https://example.com/images/generated-pdf.png)
-
 *Kép alt szöveg: Generált PDF dokumentum C# Aspose.Pdf segítségével, amely a pozicionált megjegyzést mutatja* (tartalmazza az elsődleges kulcsszót).
 
 ## Teljes, futtatható példa

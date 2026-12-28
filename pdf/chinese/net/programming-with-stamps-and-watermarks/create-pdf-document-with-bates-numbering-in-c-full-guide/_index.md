@@ -102,7 +102,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 当你在任意查看器中打开 `BatesStamped.pdf` 时，应该能看到一个小小的 “Bates‑001” 整齐地位于空白页的右下角。
 
 > **预期输出：**  
-> ![PDF with Bates number stamp](image-placeholder.png "PDF with Bates number stamp")  
 > *替代文字：PDF 在右下角的 Bates 编号印章.*
 
 如果编号未显示，请仔细检查边距值，并确保页面尺寸不太小（默认 A4 正常）。还要确认 `Artifact` 标记没有被任何后处理工具剥离。

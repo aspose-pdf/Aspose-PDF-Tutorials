@@ -210,8 +210,6 @@ Aspose.Pdf संस्करण 23.9 (early 2026 में रिलीज�
 
 नीचे जनरेटेड PDF का एक त्वरित स्क्रीनशॉट है (आयत लाइट ग्रे में हाइलाइटेड है)। alt टेक्स्ट में SEO के लिए मुख्य कीवर्ड शामिल है।
 
-![how to draw rectangle in PDF example](https://example.com/images/rectangle-demo.png "how to draw rectangle in PDF example")
-
 ## निष्कर्ष
 
 हमने Aspose.Pdf for C# का उपयोग करके PDF में **how to draw rectangle** को कवर किया है। `Document` बनाकर, `Page` जोड़कर, `Rectangle` shape को परिभाषित करके, और अंत में **adding shape to PDF** करके, आप कुछ ही लाइनों से वेक्टर‑बेस्ड ग्राफिक्स जेनरेट कर सकते हैं। चाहे आपको हाइलाइटिंग, लेआउट डिबगिंग, या UI ओवरलेज़ के लिए **add rectangle to pdf** चाहिए, यह तरीका अच्छी स्केलेबिलिटी प्रदान करता है।

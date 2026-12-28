@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Open *MultiWidgetField.pdf* in Adobe Acrobat Reader. Je ziet hetzelfde tekstvak op pagina 1, 2 en 3. Typ iets in het veld op een willekeurige pagina—de tekst verschijnt direct op de andere pagina’s omdat ze hetzelfde onderliggende formulierveld delen.
 
-![Voorbeeld van PDF‑document maken met een tekstvak op drie pagina’s](https://example.com/placeholder-image.png "Voorbeeld van PDF‑document maken met een tekstvak op drie pagina’s")
-
 *Afbeeldings‑alt‑tekst: Voorbeeld van PDF‑document maken met een tekstvak op drie pagina’s.*
 
 ## Volledig, kant‑klaar voorbeeld

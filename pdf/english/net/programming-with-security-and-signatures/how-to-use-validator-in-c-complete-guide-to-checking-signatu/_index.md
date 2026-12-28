@@ -61,8 +61,6 @@ Document document = new Document("YOUR_DIRECTORY/input.pdf");
 
 > **Pro tip:** If the file path might contain spaces or special characters, wrap it in `Path.GetFullPath()` to avoid path‑related surprises.
 
-![how to use validator screenshot](https://example.com/validator-screenshot.png "how to use validator – loading a document")
-
 *Alt text: how to use validator – loading a document in C#*
 
 ## How to Use Validator – Configuring Validation Options

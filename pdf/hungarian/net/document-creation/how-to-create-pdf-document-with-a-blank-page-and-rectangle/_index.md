@@ -81,8 +81,6 @@ A teljes folyamat négy logikai lépésből áll:
 
 Minden lépés saját szekcióban van elkülönítve, így szükség szerint újra felhasználhatod vagy cserélheted a részeket.
 
-![Diagram egy PDF-ről, amelyen egy téglalap van egy üres oldalon](https://example.com/placeholder-image.png){.img-fluid alt="Képernyőkép, amely egy PDF dokumentumot mutat, rajzolt téglalappal egy üres oldalon"}
-
 ## Üres oldal hozzáadása PDF-hez
 
 Egy PDF-nek legalább egy oldalt kell tartalmaznia, mielőtt bármilyen grafikát elhelyezhetnénk. A `Pages.Add()` metódus egy üres oldalt hoz létre alapértelmezett méretekkel (A4). Ha más méretre van szükséged, adj meg egy `PageSize` argumentumot.

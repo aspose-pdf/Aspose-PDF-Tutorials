@@ -209,8 +209,6 @@ Aspose.Pdf 버전 23.9(2026년 초 출시)는 위에 표시된 API를 완전�
 
 아래는 생성된 PDF의 빠른 스크린샷입니다(사각형이 연한 회색으로 강조됨). alt 텍스트에는 SEO를 위한 주요 키워드가 포함되어 있습니다.
 
-![how to draw rectangle in PDF example](https://example.com/images/rectangle-demo.png "how to draw rectangle in PDF example")
-
 ## Conclusion
 
 우리는 Aspose.Pdf for C#를 사용하여 PDF에서 **how to draw rectangle**하는 방법을 다루었습니다. `Document`를 만들고, `Page`를 추가하고, `Rectangle` 도형을 정의한 뒤 마지막으로 **adding shape to PDF**하면 몇 줄만으로 벡터 기반 그래픽을 생성할 수 있습니다. 강조, 레이아웃 디버깅 또는 UI 오버레이를 위해 **add rectangle to pdf**가 필요하든, 이 접근 방식은 잘 확장됩니다.

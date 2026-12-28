@@ -133,7 +133,6 @@ Akhirnya, kami menulis perubahan kembali ke disk. Nama file output memperjelas b
 
 Buka `autoFontStamp.pdf` di penampil PDF apa pun. Anda akan melihat label persegi panjang pada halaman pertama, **tepat 300 × 100 poin**, berisi frasa “Long text that must fit”. Jika string asli lebih panjang daripada yang dapat ditampung persegi panjang pada ukuran font default, Anda akan melihat teks menyusut cukup untuk tetap berada di dalamnya—tanpa pemotongan, tanpa overflow.
 
-![Tangkapan layar PDF dengan stamp auto‑fit](https://example.com/auto-fit-stamp.png "contoh teks auto‑fit dalam pdf")  
 *Alt text: Tangkapan layar PDF dengan stamp auto‑fit yang menunjukkan ukuran font yang disesuaikan.*
 
 ## Kasus Tepi & Variasi

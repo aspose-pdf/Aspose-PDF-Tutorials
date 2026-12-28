@@ -297,8 +297,6 @@ class SignatureExtractor
 
 ### Expected Output
 
-![Get embedded signatures PDF output screenshot](https://example.com/placeholder.png "Console output showing signature names")
-
 ภาพหน้าจอด้านบนแสดงคอนโซลหลังจากรันสำเร็จ คุณจะเห็นชื่อลายเซ็นแต่ละรายการที่มีเครื่องหมายขีดหน้าชื่อและจำนวนรวมท้ายรายการ
 
 ---

@@ -133,8 +133,6 @@ pdfDocument.Save(outputPath);
 
 När programmet avslutas innehåller `output.pdf` en enda sida med texten **Important note** placerad nära övre högra hörnet (X = 50, Y = 750). Öppna filen i någon PDF‑visare för att verifiera placeringen.
 
-![Genererat PDF-dokument skapat med C# Aspose.Pdf som visar placerad anteckning](https://example.com/images/generated-pdf.png)
-
 *Bildtext: Genererat PDF-dokument skapat med C# Aspose.Pdf som visar placerad anteckning* (inkluderar primärt nyckelord).
 
 ## Fullständigt, körbart exempel

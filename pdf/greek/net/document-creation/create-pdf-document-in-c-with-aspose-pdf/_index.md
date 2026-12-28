@@ -135,8 +135,6 @@ pdfDocument.Save(outputPath);
 
 Όταν το πρόγραμμα ολοκληρωθεί, το `output.pdf` περιέχει μια σελίδα με το κείμενο **Important note** τοποθετημένο κοντά στην επάνω‑δεξιά γωνία (X = 50, Y = 750). Ανοίξτε το αρχείο σε οποιονδήποτε προβολέα PDF για να επαληθεύσετε τη θέση.
 
-![Generated PDF document created with C# Aspose.Pdf showing positioned note](https://example.com/images/generated-pdf.png)
-
 *Image alt text: Generated PDF document created with C# Aspose.Pdf showing positioned note* (includes primary keyword).
 
 ## Πλήρες, εκτελέσιμο παράδειγμα

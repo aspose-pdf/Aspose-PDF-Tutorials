@@ -186,8 +186,6 @@ class Program
 
 > **預期結果：** 開啟 `output.pdf`，即可在每頁左下角看到 “CASE‑01000”、 “CASE‑01001”、 … 等編號。
 
-![PDF 頁面底左角顯示 Bates 編號的螢幕截圖 – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(圖片說明文字：*add bates numbering pdf example* – 顯示在範例 PDF 上套用的 Bates 編號。)*
 
 ## 如何新增 Bates – 了解 Facade

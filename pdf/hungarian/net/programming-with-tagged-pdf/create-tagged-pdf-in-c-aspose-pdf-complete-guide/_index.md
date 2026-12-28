@@ -59,8 +59,6 @@ class Program
 
 *Miért fontos:* A `Document` osztály nem csak oldalakat tárol, hanem egy **TaggedContent** hierarchiát is, amelyet az Aspose a szemantikai információk tárolására használ. Ha kihagyod, később nem tudsz **span** vagy **paragraph** címkéket hozzáadni.
 
-![Diagram a címkézett PDF létrehozásának munkafolyamatáról](https://example.com/images/create-tagged-pdf-workflow.png "Diagram a címkézett PDF létrehozásának munkafolyamatáról")
-
 ---
 
 ## Üres oldal PDF hozzáadása – Új oldal beszúrása

@@ -133,7 +133,6 @@ Infine, scriviamo le modifiche su disco. Il nome del file di output rende chiaro
 
 Apri `autoFontStamp.pdf` in qualsiasi visualizzatore PDF. Dovresti vedere un'etichetta rettangolare sulla prima pagina, **esattamente 300 × 100 punti**, contenente la frase “Long text that must fit”. Se la stringa originale è più lunga del rettangolo a dimensione di carattere predefinita, noterai che il testo si è ridotto abbastanza da stare all'interno—senza ritagli, senza overflow.
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")  
 *Testo alternativo: Screenshot del PDF con timbro auto‑fit che mostra la dimensione del carattere regolata.*
 
 ## Casi limite e variazioni

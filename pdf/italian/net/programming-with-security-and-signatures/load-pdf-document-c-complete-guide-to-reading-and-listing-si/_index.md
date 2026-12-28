@@ -250,6 +250,4 @@ Abbiamo preso un PDF, **caricato documento pdf c#**, e ti abbiamo mostrato come 
 
 Provalo, modifica il formato di output, o integra il codice in una pipeline di elaborazione documenti più ampia. Il cielo è il limite quando puoi **ispezionare le firme digitali PDF** programmaticamente.
 
-![Screenshot dell'output della console che mostra i nomi delle firme – esempio carica documento pdf c#](image-placeholder.png "output console carica documento pdf c#")
-
 *Testo alternativo dell'immagine: output console carica documento pdf c# che mostra l'elenco dei nomi delle firme*

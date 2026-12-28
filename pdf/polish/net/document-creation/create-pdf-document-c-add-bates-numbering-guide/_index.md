@@ -38,8 +38,6 @@ W tym przewodniku przeprowadzimy Cię przez cały proces: wczytanie istniejąceg
 
 Nie są potrzebne dodatkowe pakiety NuGet poza Aspose.PDF.
 
-![Utwórz dokument PDF C# z numeracją Batesa](https://example.com/image.png "Przykład tworzenia dokumentu PDF C#")
-
 ## Krok 1: Wczytaj źródłowy dokument PDF
 
 Zanim będziesz mógł **add bates numbering pdf**, potrzebujesz obiektu `Document`, który reprezentuje plik na dysku.

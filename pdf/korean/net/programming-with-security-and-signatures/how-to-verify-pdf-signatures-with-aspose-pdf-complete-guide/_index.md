@@ -223,8 +223,6 @@ Press any key to exit...
 
 ## Image Illustration
 
-![PDF 검증 예시](https://example.com/verify-pdf-diagram.png "PDF 검증 흐름을 보여주는 다이어그램 – how to verify pdf")
-
 *Alt 텍스트는 주요 키워드를 포함하여 SEO를 만족시킵니다.*
 
 ---

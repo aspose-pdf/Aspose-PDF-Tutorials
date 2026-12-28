@@ -224,8 +224,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Görsel Genel Bakış  
 
-![PDF/A dönüşüm diyagramı nasıl oluşturulur](https://example.com/images/pdfa-conversion.png "PDF/A Nasıl Oluşturulur")
-
 *Görsel alt metni:* **pdf/a nasıl oluşturulur** dönüşüm akış şeması, giriş PDF → Aspose PdfA4Converter → PDF/A‑4 çıktı.
 
 ---

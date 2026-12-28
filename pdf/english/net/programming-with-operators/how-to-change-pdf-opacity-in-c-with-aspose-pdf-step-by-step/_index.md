@@ -90,8 +90,6 @@ If you need to **how to change PDF opacity** for specific elements, this tutoria
 
 Changing PDF opacity is useful when you want watermarks, overlay graphics, or subtle visual effects without rebuilding the whole document. The guide assumes you have a basic C# environment and the Aspose.Pdf for .NET library installed.
 
-![how to change PDF opacity using Aspose.Pdf in C#](https://example.com/og-image.png)
-
 ## Prerequisites
 
 Before you start, make sure you have:

@@ -46,8 +46,6 @@ Stellen Sie sich vor, Sie erzeugen juristische Verträge und müssen „VERTRAUL
 
 Wenn Sie das haben, legen wir los.
 
-![PDF‑Vollseitige Notiz erstellen](https://example.com/placeholder-image.png "PDF‑Vollseitige Notiz erstellen")
-
 ## Schritt 1: Das Quell‑Dokument laden
 
 Bevor wir etwas stempeln können, benötigen wir ein `Document`‑Objekt, das die Datei repräsentiert, die wir ändern wollen.

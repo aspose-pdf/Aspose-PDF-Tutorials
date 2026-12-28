@@ -45,8 +45,6 @@ url: /th/net/programming-with-tagged-pdf/how-to-edit-tagged-pdf-with-aspose-pdf-
 
 เท่านี้—ไม่มีแพ็กเกจ NuGet เพิ่มเติมนอกจาก Aspose.Pdf
 
-![ภาพแสดงวิธีแก้ไข PDF ที่มีแท็กโดยใช้ Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "วิธีแก้ไข PDF ที่มีแท็ก – ภาพรวม")
-
 ## ขั้นตอนที่ 1 – โหลด PDF ที่มีแท็กอยู่แล้ว
 
 สิ่งแรกที่ต้องทำคือเปิด PDF ที่คุณต้องการแก้ไข ด้วย **Aspose.Pdf** เพียงแค่สร้างอ็อบเจกต์ `Document` พร้อมเส้นทางไฟล์

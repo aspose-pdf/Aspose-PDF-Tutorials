@@ -229,5 +229,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp cách tiếp cận n
 - **PDF/A compliance** – sau khi đánh số, gọi `pdfDocument.Convert(..., PdfFormat.PdfA2b)` để đảm bảo lưu trữ lâu dài.
 
 Hãy thoải mái thử nghiệm, chia sẻ kết quả, hoặc đặt câu hỏi trong phần bình luận. Chúc lập trình vui vẻ, và mong các PDF của bạn luôn được lập chỉ mục một cách hoàn hảo! 
-
-![Ảnh chụp màn hình một trang PDF với số Bates ở góc dưới‑phải](https://example.com/images/bates-numbered.png "ví dụ thêm số bates vào pdf")

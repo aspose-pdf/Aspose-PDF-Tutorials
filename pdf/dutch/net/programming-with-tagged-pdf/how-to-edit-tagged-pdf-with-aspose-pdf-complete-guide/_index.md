@@ -46,8 +46,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles—geen extra NuGet‑pakketten naast Aspose.Pdf.
 
-![Diagram dat laat zien hoe je een getagde pdf bewerkt met Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Hoe getagde PDF bewerken – visueel overzicht")
-
 ## Stap 1 – Laad de Bestaande Getagde PDF
 
 Het eerste wat je moet doen is de PDF openen die je wilt aanpassen. Met **Aspose.Pdf** is dit zo simpel als een `Document`‑object instantiëren met het bestandspad.

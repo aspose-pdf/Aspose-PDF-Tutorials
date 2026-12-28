@@ -198,6 +198,4 @@ Happy coding, and may your PDFs always be compliant!
 
 ---
 
-![Aspose PDF を使用した C# での PDF 変換ワークフロー図](https://example.com/convert-pdf-workflow.png "PDF 変換ワークフローダイアグラム")
-
 *Image alt text: "PDF を変換するワークフロー図（ロード、変換、保存ステップ）"*

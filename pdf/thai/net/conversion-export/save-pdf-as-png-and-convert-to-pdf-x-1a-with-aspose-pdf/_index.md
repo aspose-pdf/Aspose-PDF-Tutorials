@@ -96,8 +96,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![ตัวอย่างการบันทึก PDF เป็น PNG](https://example.com/images/save-pdf-as-png.png "ตัวอย่างหน้าของ PDF ที่บันทึกเป็น PNG")
-
 แฟล็ก `AnalyzeFonts` บอก Aspose ให้ฝังข้อมูลฟอนต์ในเมตาดาต้า PNG ซึ่งเป็นเทคนิคที่สะดวกหากคุณต้องการแมปกลับไปยังข้อความต้นฉบับในภายหลัง
 
 ## ขั้นตอนที่ 5: เพิ่ม Watermark Stamp PDF

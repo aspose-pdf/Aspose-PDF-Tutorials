@@ -34,8 +34,6 @@ url: /zh-hant/net/programming-with-text/add-bates-numbers-to-pdf-bates-numbering
 
 就這樣——不需要額外工具，也不需要大型 PDF 編輯器。讓我們開始吧。
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## 步驟 1：添加 Bates 編號 – 載入 PDF 文件
 
 首先，我們需要一個代表即將修改的 PDF 的 `Document` 物件。可以把它想像成在開始打字前先開啟 Word 文件。

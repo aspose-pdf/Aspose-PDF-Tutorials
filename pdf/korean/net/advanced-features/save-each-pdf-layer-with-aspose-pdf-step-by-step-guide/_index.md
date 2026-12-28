@@ -263,8 +263,6 @@ namespace PdfLayerExtractor
 
 ## 시각적 개요
 
-![Diagram illustrating how to save each pdf layer using Aspose.Pdf – the process goes from loading the document, iterating over layers, and writing each layer to a separate file.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustration of how to save each pdf layer using Aspose.Pdf")
-
 *이미지 대체 텍스트:* **Aspose.Pdf를 사용해 각 PDF 레이어를 저장하는 방법을 보여주는 일러스트레이션** (SEO와 접근성을 모두 향상시킵니다).
 
 ---

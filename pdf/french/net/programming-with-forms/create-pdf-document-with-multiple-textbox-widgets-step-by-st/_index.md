@@ -121,8 +121,6 @@ Lorsque vous ouvrez `multiWidget.pdf` dans Adobe Acrobat, Foxit, ou même un vis
 - Deux widgets de zone de texte libellés « First widget ».  
 - Les deux boîtes partagent le même nom de champ, donc elles reflètent le contenu l'une de l'autre.
 
-![document pdf créé montrant deux widgets de zone de texte](https://example.com/images/multi-widget.png "Exemple de création de document PDF")
-
 *Texte alternatif de l'image :* document pdf créé montrant deux widgets de zone de texte
 
 ## Questions fréquentes & cas particuliers

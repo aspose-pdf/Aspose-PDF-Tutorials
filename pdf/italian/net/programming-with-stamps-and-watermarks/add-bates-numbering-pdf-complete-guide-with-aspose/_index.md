@@ -188,8 +188,6 @@ class Program
 
 > **Output previsto:** Apri `output.pdf` e vedrai “CASE‑01000”, “CASE‑01001”, … in basso‑sinistra di ogni pagina.
 
-![Screenshot of a PDF page with Bates numbers at the bottom-left corner – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Testo alternativo immagine: *add bates numbering pdf example* – mostra i numeri Bates applicati a un PDF di esempio.)*
 
 ## Come Aggiungere Bates – Comprendere la Facade

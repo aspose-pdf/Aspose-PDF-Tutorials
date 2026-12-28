@@ -37,8 +37,6 @@ url: /zh-hant/net/document-creation/create-pdf-document-c-add-bates-numbering-gu
 
 不需要除 Aspose.PDF 之外的其他 NuGet 套件。
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## 第一步：載入來源 PDF 文件
 
 在你能 **add bates numbering pdf** 之前，需要一個代表磁碟上檔案的 `Document` 物件。

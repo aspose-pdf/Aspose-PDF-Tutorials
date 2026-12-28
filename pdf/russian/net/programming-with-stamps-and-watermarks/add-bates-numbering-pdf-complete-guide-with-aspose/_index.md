@@ -188,8 +188,6 @@ class Program
 
 > **Expected output:** Откройте `output.pdf`, и вы увидите «CASE‑01000», «CASE‑01001», … в левом нижнем углу каждой страницы.
 
-![Скриншот страницы PDF с нумерацией Бейтса в левом нижнем углу – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Текст альтернативного описания изображения: *пример добавления нумерации Бейтса в PDF* – показывает, как нумерация Бейтса применена к образцу PDF.)*
 
 ## Как добавить Бейтс – понимание фасада

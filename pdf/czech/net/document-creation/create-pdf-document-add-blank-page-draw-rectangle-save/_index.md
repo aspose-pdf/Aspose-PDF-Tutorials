@@ -78,8 +78,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Pokud si to představíte na standardní stránce formátu A4, obdélník bude pohodlně uprostřed, s pěkným okrajem kolem.
 
-![Diagram ukazující obdélník uvnitř PDF stránky](image-placeholder.png){: .align-center alt="create pdf document rectangle example"}
-
 ## Krok 4 – Ověření, že obdélník se vejde na stránku
 
 Než začneme kreslit, je rozumné zkontrolovat, že tvar zůstane uvnitř hranic stránky. Tím se předejde výjimkám za běhu a udrží se čistý layout.

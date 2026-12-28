@@ -135,8 +135,6 @@ pdfDocument.Save(outputPath);
 
 Ketika program selesai, `output.pdf` berisi satu halaman dengan teks **Important note** yang ditempatkan di dekat sudut kanan‑atas (X = 50, Y = 750). Buka file tersebut di penampil PDF apa pun untuk memverifikasi penempatan.
 
-![Dokumen PDF yang dihasilkan dibuat dengan C# Aspose.Pdf menampilkan catatan yang diposisikan](https://example.com/images/generated-pdf.png)
-
 *Teks alt gambar: Dokumen PDF yang dihasilkan dibuat dengan C# Aspose.Pdf menampilkan catatan yang diposisikan* (includes primary keyword).
 
 ## Contoh lengkap yang dapat dijalankan

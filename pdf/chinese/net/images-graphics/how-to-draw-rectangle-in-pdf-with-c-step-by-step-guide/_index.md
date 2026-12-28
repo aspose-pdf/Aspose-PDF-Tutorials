@@ -208,8 +208,6 @@ Aspose.Pdf 23.9 版（2026 年初发布）完全支持上述 API。旧版本可�
 
 下面是一张生成的 PDF 截图（矩形以浅灰色高亮）。alt 文本已包含主要关键词以利 SEO。
 
-![在 PDF 中绘制矩形示例](https://example.com/images/rectangle-demo.png "在 PDF 中绘制矩形示例")
-
 ## 结论
 
 我们已经介绍了如何使用 Aspose.Pdf for C# **在 PDF 中绘制矩形**。通过创建 `Document`、添加 `Page`、定义 `Rectangle` 形状，最后 **向 PDF 添加形状**，即可仅用几行代码生成矢量图形。无论是用于高亮、布局调试还是 UI 覆盖，**向 PDF 添加矩形** 的方法都具备良好的可扩展性。

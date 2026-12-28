@@ -213,5 +213,3 @@ Successivamente potresti esplorare:
 - Integrare il gestore in un'API ASP.NET Core per audit di firme on‑demand  
 
 Provali, e avrai presto a disposizione un toolkit completo per la firma PDF. Hai domande o incontri un caso limite strano di PDF? Lascia un commento qui sotto—buon coding!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

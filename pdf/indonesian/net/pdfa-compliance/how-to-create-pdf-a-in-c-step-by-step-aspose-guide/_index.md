@@ -224,8 +224,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Gambaran Visual  
 
-![Diagram konversi cara membuat PDF/A](https://example.com/images/pdfa-conversion.png "Cara membuat PDF/A")
-
 *Teks alt gambar:* **cara membuat pdf/a** flowchart konversi yang menunjukkan input PDF → Aspose PdfA4Converter → output PDF/A‑4.
 
 ---

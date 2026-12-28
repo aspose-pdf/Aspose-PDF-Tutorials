@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 *MultiWidgetField.pdf* को Adobe Acrobat Reader में खोलें। आपको पेज 1, 2, और 3 पर एक ही टेक्स्टबॉक्स दिखाई देगा। किसी भी पेज पर फ़ील्ड में टाइप करें—टेक्स्ट तुरंत अन्य पेजों पर भी दिखेगा क्योंकि वे एक ही बैकएंड फ़ॉर्म फ़ील्ड को शेयर करते हैं।
 
-![Create PDF Document example showing a textbox on three pages](https://example.com/placeholder-image.png "Create PDF Document example")
-
 *छवि वैकल्पिक पाठ: तीन पृष्ठों पर टेक्स्टबॉक्स दिखाते हुए PDF दस्तावेज़ का उदाहरण।*
 
 ## पूर्ण, रन‑टू‑डेड उदाहरण

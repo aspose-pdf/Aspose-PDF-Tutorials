@@ -82,8 +82,6 @@ Le processus complet se compose de quatre étapes logiques :
 
 Chaque étape est isolée dans sa propre section afin que vous puissiez réutiliser ou remplacer des parties selon les besoins.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="Capture d'écran montrant un document PDF avec un rectangle dessiné sur une page vierge"}
-
 ## Ajouter une page vierge pdf
 
 Un PDF doit contenir au moins une page avant que des graphiques puissent être placés. La méthode `Pages.Add()` crée une page vide avec des dimensions par défaut (A4). Si vous avez besoin d'une taille différente, passez un argument `PageSize`.

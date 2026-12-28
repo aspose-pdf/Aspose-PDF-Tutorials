@@ -39,8 +39,6 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: egy meglévő PDF be
 
 Az Aspose.PDF‑n kívül nincs szükség további NuGet csomagokra.
 
-![Create PDF Document C# with Bates numbering](https://example.com/image.png "Create PDF Document C# example")
-
 ## 1. lépés: A forrás PDF dokumentum betöltése
 
 Mielőtt **add bates numbering pdf**‑t végrehajtanád, szükséged van egy `Document` objektumra, amely a lemezen lévő fájlt képviseli.

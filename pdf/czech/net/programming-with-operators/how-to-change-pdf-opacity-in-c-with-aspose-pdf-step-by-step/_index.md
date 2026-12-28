@@ -72,8 +72,6 @@ Pokud potřebujete **jak změnit neprůhlednost PDF** pro konkrétní prvky, ten
 
 Změna neprůhlednosti PDF je užitečná, když chcete vodoznaky, překryvné grafiky nebo jemné vizuální efekty bez nutnosti přestavovat celý dokument. Průvodce předpokládá, že máte základní prostředí C# a nainstalovanou knihovnu Aspose.Pdf pro .NET.
 
-![how to change PDF opacity using Aspose.Pdf in C#](https://example.com/og-image.png)
-
 ## Požadavky
 
 * .NET 6.0 nebo novější (kód také funguje s .NET Framework 4.7+)

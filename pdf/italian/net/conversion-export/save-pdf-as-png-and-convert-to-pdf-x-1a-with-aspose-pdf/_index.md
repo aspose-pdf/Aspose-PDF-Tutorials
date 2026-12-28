@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Esempio di salvataggio PDF come PNG](https://example.com/images/save-pdf-as-png.png "Esempio di una pagina PDF salvata come PNG")
-
 Il flag `AnalyzeFonts` indica ad Aspose di incorporare le informazioni sui font nei metadati PNG, un trucco utile se in seguito devi mappare nuovamente al testo originale.
 
 ## Passo 5: Aggiungi un Watermark Stamp PDF

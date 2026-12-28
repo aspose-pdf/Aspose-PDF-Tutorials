@@ -105,7 +105,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 När du öppnar `BatesStamped.pdf` i någon visare bör du se en liten “Bates‑001” prydligt placerad i det nedre högra hörnet på den tomma sidan.
 
 > **Förväntat resultat:**  
-> ![PDF with Bates number stamp](image-placeholder.png "PDF with Bates number stamp")  
 > *Alt text:* PDF med Bates‑nummerstämpling i nedre högra hörnet.
 
 Om numret inte visas, dubbelkolla marginalvärdena och se till att sidstorleken inte är för liten (standard A4 fungerar bra). Bekräfta också att `Artifact`‑flaggan inte tas bort av några efterbearbetningsverktyg.

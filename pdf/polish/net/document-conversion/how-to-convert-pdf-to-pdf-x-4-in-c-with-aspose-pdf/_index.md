@@ -200,6 +200,4 @@ Miłego kodowania i niech Twoje PDF-y zawsze będą zgodne!
 
 ---
 
-![Diagram ilustrujący przepływ konwersji PDF przy użyciu Aspose PDF w C#](https://example.com/convert-pdf-workflow.png "diagram przepływu konwersji PDF")
-
 *Tekst alternatywny obrazu: "Diagram ilustrujący przepływ konwersji PDF przy użyciu Aspose PDF w C#"*

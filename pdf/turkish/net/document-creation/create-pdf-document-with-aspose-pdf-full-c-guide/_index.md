@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 *MultiWidgetField.pdf* dosyasını Adobe Acrobat Reader'da açın. Sayfa 1, 2 ve 3'te aynı textbox'ı göreceksiniz. Herhangi bir sayfadaki alana bir şeyler yazın—metin diğer sayfalarda anında görünecek çünkü aynı temel form alanını paylaşıyorlar.
 
-![Üç sayfada bir textbox gösteren PDF Belgesi Oluşturma örneği](https://example.com/placeholder-image.png "PDF Belgesi Oluşturma örneği")
-
 *Resim alt metni: Üç sayfada bir textbox gösteren PDF Belgesi Oluşturma örneği.*
 
 ## Tam, Çalıştırmaya Hazır Örnek

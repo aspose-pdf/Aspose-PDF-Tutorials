@@ -36,8 +36,6 @@ By the end you’ll also know how to **add footer to pdf**, **add page numbers p
 
 That’s it—no extra tools, no heavyweight PDF editors. Let’s dive in.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Step 1: Add Bates Numbers – Load the PDF Document
 
 First, we need a `Document` object that represents the PDF we’re about to modify. Think of this as opening a Word document before you start typing.

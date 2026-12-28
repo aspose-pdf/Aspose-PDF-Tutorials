@@ -182,5 +182,3 @@ Redo för nästa utmaning? Prova att kedja denna konvertering med **Aspose.PDF**
 Lycka till med kodandet, och må dina PDF‑filer alltid vara kompatibla! 
 
 ---
-
-![Diagram som illustrerar arbetsflödet för hur man konverterar PDF med Aspose PDF i C#](https://example.com/convert-pdf-workflow.png "diagram för arbetsflöde för hur man konverterar PDF")

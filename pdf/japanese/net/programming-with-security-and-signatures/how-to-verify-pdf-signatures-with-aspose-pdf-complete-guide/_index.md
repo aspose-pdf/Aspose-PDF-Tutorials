@@ -206,8 +206,6 @@ Press any key to exit...
 
 ## 画像イラスト
 
-![PDF 検証例](https://example.com/verify-pdf-diagram.png "Diagram showing PDF verification flow – how to verify pdf")
-
 *Alt テキストには SEO を満たすための主要キーワードが含まれています。*
 
 ## 次に探求できる関連トピック

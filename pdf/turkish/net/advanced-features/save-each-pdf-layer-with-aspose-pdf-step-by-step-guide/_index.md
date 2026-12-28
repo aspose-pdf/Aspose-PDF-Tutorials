@@ -264,8 +264,6 @@ Son hedef sadece dosya ayırma olmadığında **PDF katmanlarını nasıl çıka
 
 ## Görsel Genel Bakış
 
-![Aspose.Pdf kullanarak her pdf katmanını nasıl kaydedeceğinizi gösteren diyagram – süreç belgeyi yüklemekten, katmanları döngüyle işlemeye ve her katmanı ayrı bir dosyaya yazmaya kadar gider.](https://example.com/images/save-each-pdf-layer-diagram.png "Aspose.Pdf kullanarak her pdf katmanını nasıl kaydedeceğinizi gösteren illüstrasyon")
-
 *Görsel alt metni:* **Aspose.Pdf kullanarak her pdf katmanını nasıl kaydedeceğinizi gösteren illüstrasyon** (hem SEO hem de erişilebilirlik için faydalıdır).
 
 ---

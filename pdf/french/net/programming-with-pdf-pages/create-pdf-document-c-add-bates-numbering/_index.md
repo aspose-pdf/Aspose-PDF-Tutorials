@@ -181,5 +181,3 @@ Nous venons de montrer comment **créer un document PDF C#** et ajouter sans eff
 Prêt pour l’étape suivante ? Essayez de combiner cela avec la fonctionnalité **watermark** d’Aspose, ou générez un index récapitulatif listant chaque numéro Bates avec une brève description du contenu de la page. Les possibilités sont infinies, et le code que vous avez maintenant constitue une base solide pour tout flux de travail d’automatisation de documents.
 
 Bon codage, et que vos PDF soient toujours parfaitement numérotés ! 
-
-![Capture d’écran d’un visualiseur PDF montrant la création d’un document pdf c# avec des numéros Bates appliqués](image-placeholder.png "création d’un document pdf c# avec des numéros Bates")

@@ -46,8 +46,6 @@ Bu öğreticide gerçek bir senaryoyu adım adım inceleyeceğiz: bir kaynak PDF
 
 Hiçbir karmaşık yapılandırma gerekmez—sadece kütüphane ve üzerinde çalışabileceğiniz bir PDF.
 
-![Bates numaralandırma PDF örneği](https://example.com/placeholder.png "PDF sayfasına eklenen Bates numaralandırmasını gösteren diyagram")
-
 ## Adım 1 – Kaynak PDF'yi Yükle (Temel)
 
 **add bates numbering pdf** yapmadan önce, üzerinde çalışabileceğiniz bir belge nesnesine ihtiyacınız var. `Document`'i bir tuval olarak düşünün; onsuz damgalayacak bir şey yok.

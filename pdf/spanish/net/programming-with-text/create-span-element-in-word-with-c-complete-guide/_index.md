@@ -60,8 +60,6 @@ Utilizaremos la biblioteca Aspose.Words for .NET, que facilita el manejo de arch
 
 Eso es todo—sin herramientas adicionales, sin dependencias ocultas. ¿Listo? Vamos a sumergirnos.
 
-![Crear elemento span posicionado en documento Word](image-placeholder.png)
-
 *Texto alternativo: crear elemento span posicionado en documento Word*
 
 ## Paso 1: Inicializar el documento y crear un elemento Span

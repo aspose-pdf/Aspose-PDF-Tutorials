@@ -63,8 +63,6 @@ Kami akan menggunakan pustaka **Aspose.Pdf for .NET** yang populer karena menawa
 
 Itu saja—tidak ada dependensi tambahan, tidak ada alat eksternal. Mari langsung masuk ke kode.
 
-![contoh duplikat halaman pdf](https://example.com/duplicate-pdf-page.png "Ilustrasi dokumen PDF setelah menduplikasi halaman dan menambahkan halaman kosong")  
-
 *Teks alt gambar: ilustrasi duplikat halaman pdf yang menunjukkan halaman kedua baru dan halaman kosong di akhir.*
 
 ---

@@ -179,5 +179,3 @@ class Program
 準備好進一步探索了嗎？試著結合 Aspose 的 **watermark** 功能，或產生一份索引，列出每個 Bates 編號與該頁簡要說明。可能性無窮，而你現在手上的程式碼已是任何文件自動化工作流的堅實基礎。
 
 祝開發順利，願你的 PDF 永遠編號正確！
-
-![PDF 檢視器顯示已套用 Bates 編號的 C# 建立 PDF 文件畫面](image-placeholder.png "使用 Bates 編號的 C# 建立 PDF 文件")

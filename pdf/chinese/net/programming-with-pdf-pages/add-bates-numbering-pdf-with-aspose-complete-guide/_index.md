@@ -43,8 +43,6 @@ url: /zh/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-comp
 
 无需复杂配置——只需库和一个 PDF 即可使用。
 
-![添加 Bates 编号 PDF 示例](https://example.com/placeholder.png "展示在 PDF 页面上添加 Bates 编号的示意图")
-
 ## 步骤 1 – 加载源 PDF（基础）
 
 在您能够**添加 Bates 编号 PDF**之前，需要一个文档对象来操作。将 `Document` 视为画布；没有它，就没有可加盖印章的对象。

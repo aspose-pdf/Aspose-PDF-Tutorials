@@ -132,7 +132,6 @@ using (var document = new Document(@"YOUR_DIRECTORY\input.pdf"))
 
 在任意 PDF 阅读器中打开 `autoFontStamp.pdf`。您应当看到第一页上有一个 **300 × 100 points** 的矩形标签，内容为 “Long text that must fit”。如果原始字符串在默认字体大小下超出矩形范围，您会看到文字已自动缩小至恰好容纳——没有裁剪，也没有溢出。
 
-![Screenshot of PDF with auto‑fit stamp](https://example.com/auto-fit-stamp.png "auto‑fit text in pdf example")
 *替代文字：自动适配印章的 PDF 截图，展示已调整的字体大小。*
 
 ## 边缘情况与变体

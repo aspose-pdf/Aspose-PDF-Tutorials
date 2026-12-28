@@ -213,5 +213,3 @@ Nästa steg kan du utforska:
 - Integrera hanteraren i ett ASP.NET Core‑API för signaturgranskning på begäran
 
 Prova dem, så har du snart ett fullständigt PDF‑signeringsverktyg till hands. Har du frågor eller stöter på ett märkligt PDF‑kantfall? Lämna en kommentar nedan—lycklig kodning!
-
-![Flödesdiagram för Skapa PDF‑signaturhanterare](https://example.com/placeholder.png "Skapa PDF‑signaturhanterare")

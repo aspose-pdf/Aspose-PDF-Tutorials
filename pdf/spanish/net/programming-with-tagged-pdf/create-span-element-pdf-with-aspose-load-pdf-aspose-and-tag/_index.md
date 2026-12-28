@@ -214,8 +214,6 @@ Lo siguiente, podrías explorar añadir otros tipos de etiquetas como `DivElemen
 
 ¿Tienes una variante que estás probando? ¡Compártela en los comentarios y feliz codificación! 
 
-![Diagrama que ilustra el flujo de trabajo de create span element pdf, mostrando load pdf aspose, definir los límites del rectángulo y añadir al árbol de contenido etiquetado](image-placeholder.png "
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

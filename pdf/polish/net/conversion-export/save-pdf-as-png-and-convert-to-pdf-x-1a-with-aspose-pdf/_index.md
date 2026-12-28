@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Przykład zapisu PDF jako PNG](https://example.com/images/save-pdf-as-png.png "Przykład strony PDF zapisanej jako PNG")
-
 Flaga `AnalyzeFonts` instruuje Aspose, aby osadził informacje o czcionkach w metadanych PNG, przydatny trik, jeśli później potrzebujesz odnieść się do oryginalnego tekstu.
 
 ## Krok 5: Dodaj znak wodny Watermark Stamp PDF

@@ -119,8 +119,6 @@ När du öppnar `multiWidget.pdf` i Adobe Acrobat, Foxit eller till och med en w
 - Två textbox‑widgetar märkta “First widget”.  
 - Båda rutorna delar samma fältnamn, så de speglar varandras innehåll.
 
-![Skapa PDF-dokument med flera textbox‑widgetar](https://example.com/images/multi-widget.png "Exempel på PDF-dokument")
-
 *Bildtext:* create pdf document showing two textbox widgets
 
 ## Vanliga frågor & kantfall

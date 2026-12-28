@@ -57,8 +57,6 @@ class Program
 
 *Waarom dit belangrijk is:* De `Document`‑klasse bevat niet alleen pagina's maar ook een **TaggedContent**‑hiërarchie die Aspose gebruikt om semantische informatie op te slaan. Als je dit overslaat, kun je later geen tags zoals **span** of **paragraph** meer toevoegen.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Blanco pagina PDF toevoegen – Een nieuwe pagina invoegen

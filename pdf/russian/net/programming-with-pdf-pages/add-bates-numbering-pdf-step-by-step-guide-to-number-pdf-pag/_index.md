@@ -228,5 +228,3 @@ pdfDocument.AddBatesNumbering(confidentialOptions);
 - **PDF/A compliance** — после нумерации вызвать `pdfDocument.Convert(..., PdfFormat.PdfA2b)`, чтобы обеспечить долговременное хранение.
 
 Не стесняйтесь экспериментировать, делиться результатами или задавать вопросы в комментариях. Приятного кодинга, и пусть ваши PDF‑файлы всегда остаются идеально проиндексированными! 
-
-![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

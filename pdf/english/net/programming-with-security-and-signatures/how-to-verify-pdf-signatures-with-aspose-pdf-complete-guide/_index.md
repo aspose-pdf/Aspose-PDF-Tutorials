@@ -231,8 +231,6 @@ Understanding these scenarios helps you **validate PDF digital signature** relia
 
 ## Image Illustration
 
-![how to verify pdf example](https://example.com/verify-pdf-diagram.png "Diagram showing PDF verification flow – how to verify pdf")
-
 *Alt text includes the primary keyword to satisfy SEO.*
 
 ---

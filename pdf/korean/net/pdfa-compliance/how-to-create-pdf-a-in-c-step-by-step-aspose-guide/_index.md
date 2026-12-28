@@ -223,8 +223,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## Visual Overview  
 
-![How to create PDF/A conversion diagram](https://example.com/images/pdfa-conversion.png "PDF/A 생성 방법")
-
 *Image alt text:* **PDF/A 생성** 흐름도 – 입력 PDF → Aspose PdfA4Converter → PDF/A‑4 출력.
 
 ---

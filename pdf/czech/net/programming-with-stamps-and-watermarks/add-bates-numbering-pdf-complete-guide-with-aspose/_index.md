@@ -188,8 +188,6 @@ class Program
 
 > **Očekávaný výstup:** Otevřete `output.pdf` a uvidíte „CASE‑01000“, „CASE‑01001“, … v levém dolním rohu každé stránky.
 
-![Snímek obrazovky PDF stránky s Bates numbers v levém dolním rohu – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Alt text obrázku: *add bates numbering pdf example* – ukazuje Bates čísla aplikovaná na ukázkový PDF.)*
 
 ## Jak přidat Bates – Porozumění Facade

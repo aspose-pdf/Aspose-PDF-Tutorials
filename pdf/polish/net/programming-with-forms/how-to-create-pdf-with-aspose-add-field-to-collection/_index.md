@@ -192,8 +192,6 @@ Aspose.PDF obsługuje wiele formatów wyjściowych (PDF/A, PDF/E, strumień, tab
 
 ## Podsumowanie wizualne
 
-![Jak tworzyć PDF przykład pokazujący dwa pola tekstowe na różnych stronach](https://example.com/images/multi-widget-screenshot.png "Jak tworzyć PDF przykład")
-
 *Tekst alternatywny:* **Jak tworzyć PDF** zrzut ekranu pokazujący pole tekstowe na stronie 1 i jego duplikat widgetu na stronie 2.
 
 ---

@@ -39,8 +39,6 @@ I den här handledningen går vi igenom hur du laddar ett PDF‑dokument i C#, s
 
 Det är allt. Inga extra NuGet‑paket utöver Aspose.PDF, inga kryptiska konfigurationsfiler. Nu kör vi igång.
 
-![Lägg till digital signatur PDF‑exempel](image-placeholder.png "Lägg till digital signatur PDF‑exempel")
-
 ## Steg 1 – Ladda PDF‑dokumentet i C# (Grunden)
 
 Innan du kan signera något behöver du ett PDF‑objekt i minnet. Aspose.PDF:s `Document`‑klass representerar hela filen, och du kan omsluta den i ett `using`‑block så att resurser frigörs automatiskt.

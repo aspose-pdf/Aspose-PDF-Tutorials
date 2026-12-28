@@ -32,8 +32,6 @@ Ebben az útmutatóban egy tömör, vég‑től‑végig példán keresztül mut
 
 > **Megjegyzés:** A kód az Aspose.Pdf for .NET ≥ 23.3 verzióval működik. Ha régebbi verziót használsz, egyes metódus aláírások kissé eltérhetnek.
 
-![Diagram, amely lépésről‑lépésre bemutatja a PDF létrehozását](https://example.com/diagram.png "PDF létrehozás diagram")
-
 ## Mit fogsz megtanulni
 
 - Új PDF dokumentum inicializálása (a **hogyan hozzunk létre PDF-et** alapja)

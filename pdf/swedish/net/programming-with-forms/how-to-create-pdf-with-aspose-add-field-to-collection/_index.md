@@ -192,8 +192,6 @@ Aspose.PDF stödjer många utdataformat (PDF/A, PDF/E, stream, byte‑array). H�
 
 ## Visuell sammanfattning
 
-![Exempel på hur man skapar PDF som visar två textrutor på olika sidor](https://example.com/images/multi-widget-screenshot.png "Exempel på hur man skapar PDF")
-
 *Alt‑text:* **How to create PDF** skärmdump som visar ett textrutefält på sida 1 och dess dubbla widget på sida 2.
 
 ---

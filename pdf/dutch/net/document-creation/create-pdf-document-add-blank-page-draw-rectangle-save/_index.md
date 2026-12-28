@@ -79,8 +79,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Als je dit visualiseert op een standaard A4‑formaat, zal de rechthoek comfortabel in het midden liggen, met een mooie marge rondom.
 
-![Diagram dat een rechthoek binnen een PDF-pagina toont](image-placeholder.png){: .align-center alt="maak pdf document rechthoek voorbeeld"}
-
 ## Stap 4 – Controleren of de rechthoek op de pagina past
 
 Voordat we tekenen, is het verstandig te bevestigen dat de vorm binnen de paginagrenzen blijft. Dit voorkomt runtime‑exceptions en houdt je lay‑out netjes.

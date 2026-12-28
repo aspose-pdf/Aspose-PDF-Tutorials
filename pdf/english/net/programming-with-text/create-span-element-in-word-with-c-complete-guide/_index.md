@@ -58,8 +58,6 @@ We’ll be using the Aspose.Words for .NET library, which makes dealing with Wor
 
 That’s it—no extra tools, no obscure dependencies. Ready? Let’s dive in.
 
-![Create span element positioned in Word document](image-placeholder.png)
-
 *Alt text: create span element positioned in Word document*
 
 ## Step 1: Initialize the Document and Create a Span Element

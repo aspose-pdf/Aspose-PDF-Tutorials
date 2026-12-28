@@ -39,8 +39,6 @@ Dalam tutorial ini kami akan menelusuri cara memuat dokumen PDF di C#, membuat t
 
 Itu saja. Tidak ada paket NuGet tambahan selain Aspose.PDF, tidak ada file konfigurasi yang rumit. Mari kita mulai.
 
-![Contoh menambahkan tanda tangan digital PDF](image-placeholder.png "Add digital signature PDF example")
-
 ## Langkah 1 – Memuat Dokumen PDF C# (Dasar)
 
 Sebelum Anda dapat menandatangani apa pun, Anda memerlukan objek PDF di memori. Kelas `Document` milik Aspose.PDF mewakili seluruh file, dan Anda dapat membungkusnya dalam blok `using` sehingga sumber daya dilepaskan secara otomatis.

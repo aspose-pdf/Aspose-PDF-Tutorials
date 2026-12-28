@@ -46,8 +46,6 @@ W tym samouczku przeprowadzimy Cię przez realistyczny scenariusz: masz źródł
 
 Nie potrzebna jest żadna skomplikowana konfiguracja — wystarczy biblioteka i PDF do pracy.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "Diagram showing Bates numbering added to a PDF page")
-
 ## Krok 1 – Wczytaj źródłowy PDF (Podstawa)
 
 Zanim będziesz mógł **add bates numbering pdf**, potrzebujesz obiektu dokumentu, na którym będziesz pracować. Pomyśl o `Document` jako o płótnie; bez niego nie ma czego stemplować.

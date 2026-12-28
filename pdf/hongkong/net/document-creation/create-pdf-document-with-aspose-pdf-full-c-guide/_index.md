@@ -140,8 +140,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 在 Adobe Acrobat Reader 開啟 *MultiWidgetField.pdf*。你會看到第 1、2、3 頁都有相同的文字方塊。無論在任一頁輸入文字，其他頁的文字方塊會即時同步，因為它們共享同一個底層表單欄位。
 
-![建立 PDF 文件範例，顯示三頁上的文字方塊](https://example.com/placeholder-image.png "建立 PDF 文件範例，顯示三頁上的文字方塊")
-
 *圖片替代文字：建立 PDF 文件範例，顯示三頁上的文字方塊。*
 
 ## 完整、可直接執行的範例

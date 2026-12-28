@@ -163,10 +163,6 @@ After saving, open `output.pdf` in a PDF viewer. Any filled shapes you draw afte
 
 ### Expected result
 
-| Trước | Sau (với GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Trang PDF gốc"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Trang PDF sau khi thêm graphics state pdf với cài đặt độ trong suốt"} |
-
 The “After” column shows semi‑transparent fills while strokes stay solid, exactly as defined in the graphics state dictionary.
 
 ## Common questions & edge cases

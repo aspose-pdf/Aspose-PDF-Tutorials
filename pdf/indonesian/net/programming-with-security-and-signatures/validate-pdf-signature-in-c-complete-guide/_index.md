@@ -47,8 +47,6 @@ Dalam tutorial ini kami akan menelusuri **solusi lengkap yang dapat dijalankan**
 
 > **Pro tip:** Jika Anda tidak memiliki PDF yang sudah ditandatangani, Aspose juga dapat membuatnya—cari “create PDF signature with Aspose” untuk cuplikan cepat.
 
-![Contoh validasi tanda tangan PDF](https://example.com/validate-pdf-signature.png "Tangkapan layar PDF dengan tanda tangan yang disorot – validasi tanda tangan pdf")
-
 ## Langkah 1: Siapkan Proyek dan Tambahkan Dependensi
 
 Pertama, buat aplikasi console (atau integrasikan kode ke dalam solusi yang sudah ada). Kemudian tambahkan paket Aspose.Pdf.

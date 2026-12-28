@@ -179,8 +179,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 E o arquivo `page1.png` terá a mesma aparência da primeira página de `input.docx`.
 
-![Exemplo de conversão de docx para png](https://example.com/images/convert-docx-to-png.png "Captura de tela mostrando a saída PNG após converter docx para png")
-
 *Texto alternativo: “exemplo de conversão de docx para png – primeira página de um documento Word renderizada como imagem PNG.”*
 
 ## Manipulando Múltiplas Páginas – Expandindo a Solução

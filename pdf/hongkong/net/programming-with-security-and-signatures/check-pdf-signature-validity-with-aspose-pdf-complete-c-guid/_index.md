@@ -51,8 +51,6 @@ url: /zh-hant/net/programming-with-security-and-signatures/check-pdf-signature-v
 
 在本教學中，我們將以 Aspose.PDF for .NET 為例，逐步說明真實情境、解釋每一行程式碼的意義，並提供一個可直接放入任何專案的即用程式碼範例。
 
-![檢查 PDF 簽名有效性流程圖](https://example.com/images/check-pdf-signature-validity.png "檢查 PDF 簽名有效性")
-
 ## 載入已簽署的 PDF – 前置條件與設定
 
 在我們能 **check PDF signature validity** 之前，需要先取得已包含數位簽章的 PDF。以下是所需項目：

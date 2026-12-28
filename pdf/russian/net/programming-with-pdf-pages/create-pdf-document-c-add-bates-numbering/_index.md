@@ -181,5 +181,3 @@ class Program
 Готовы к следующему шагу? Попробуйте сочетать это с функцией **watermark** от Aspose или сгенерировать индекс, где каждому номеру Бейтса сопоставлено краткое описание содержимого страницы. Возможностей бесконечно много, а полученный код — надёжный фундамент для любой автоматизации работы с документами.
 
 Happy coding, and may your PDFs always be perfectly numbered! 
-
-![Скриншот PDF‑просмотрщика, показывающий create pdf document c# с применёнными номерами Бейтса](image-placeholder.png "create pdf document c# with Bates numbers")

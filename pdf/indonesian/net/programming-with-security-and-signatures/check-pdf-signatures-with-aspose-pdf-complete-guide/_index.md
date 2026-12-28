@@ -42,8 +42,6 @@ Kami akan membahas semuanya mulai dari memuat PDF yang ditandatangani hingga mem
 
 Itu saja. Tidak diperlukan paket NuGet tambahan selain Aspose.Pdf.
 
-![Diagram alur memeriksa tanda tangan PDF](https://example.com/check-pdf-signatures.png "Memeriksa tanda tangan PDF")
-
 *Alt text: diagram alur memeriksa tanda tangan PDF*
 
 ## Langkah 1: Muat Dokumen PDF – Potongan Pertama dari Puzzle

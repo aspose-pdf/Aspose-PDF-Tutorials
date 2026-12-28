@@ -42,8 +42,6 @@ Copriremo tutto, dal caricamento di un PDF firmato all'interrogazione dello stat
 
 È tutto. Non sono necessari pacchetti NuGet aggiuntivi oltre a Aspose.Pdf.
 
-![diagramma del flusso di verifica delle firme PDF](https://example.com/check-pdf-signatures.png "Verifica firme PDF")
-
 *Testo alternativo: diagramma del flusso di verifica delle firme PDF*
 
 ## Passo 1: Caricare il documento PDF – Il primo pezzo del puzzle

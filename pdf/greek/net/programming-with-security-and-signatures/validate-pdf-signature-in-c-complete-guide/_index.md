@@ -48,8 +48,6 @@ url: /el/net/programming-with-security-and-signatures/validate-pdf-signature-in-
 
 > **Συμβουλή:** Αν δεν έχετε διαθέσιμο υπογεγραμμένο PDF, το Aspose μπορεί επίσης να δημιουργήσει ένα—απλώς αναζητήστε “create PDF signature with Aspose” για ένα γρήγορο απόσπασμα.
 
-![Παράδειγμα επικύρωσης υπογραφής PDF](https://example.com/validate-pdf-signature.png "Στιγμιότυπο οθόνης PDF με επισημασμένη υπογραφή – validate pdf signature")
-
 ## Βήμα 1: Ρύθμιση του Έργου και Προσθήκη Εξαρτήσεων
 
 Αρχικά, δημιουργήστε μια εφαρμογή κονσόλας (ή ενσωματώστε τον κώδικα στην υπάρχουσα λύση σας). Στη συνέχεια προσθέστε το πακέτο Aspose.Pdf.

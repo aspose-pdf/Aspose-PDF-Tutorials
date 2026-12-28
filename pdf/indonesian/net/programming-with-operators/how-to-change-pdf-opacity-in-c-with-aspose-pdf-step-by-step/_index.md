@@ -72,8 +72,6 @@ Jika Anda perlu **cara mengubah opacity PDF** untuk elemen tertentu, tutorial in
 
 Mengubah opacity PDF berguna ketika Anda menginginkan watermark, grafik overlay, atau efek visual halus tanpa harus membangun ulang seluruh dokumen. Panduan ini mengasumsikan Anda memiliki lingkungan C# dasar dan pustaka Aspose.Pdf untuk .NET terpasang.
 
-![cara mengubah opacity PDF menggunakan Aspose.Pdf di C#](https://example.com/og-image.png)
-
 ## Prasyarat
 
 Sebelum memulai, pastikan Anda memiliki:

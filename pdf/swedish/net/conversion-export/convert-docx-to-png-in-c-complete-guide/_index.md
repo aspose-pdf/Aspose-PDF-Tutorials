@@ -181,8 +181,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 Och filen `page1.png` kommer att se ut precis som den första sidan i `input.docx`.
 
-![Convert docx to png example](https://example.com/images/convert-docx-to-png.png "Screenshot showing the PNG output after converting docx to png")
-
 *Alt text: “convert docx to png example – first page of a Word document rendered as a PNG image.”*
 
 ## Hantera flera sidor – Utöka lösningen

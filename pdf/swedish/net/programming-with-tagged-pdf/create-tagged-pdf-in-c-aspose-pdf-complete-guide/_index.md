@@ -57,8 +57,6 @@ class Program
 
 *Varför detta är viktigt:* `Document`-klassen innehåller inte bara sidor utan också en **TaggedContent**-hierarki som Aspose använder för att lagra semantisk information. Om du hoppar över detta kan du senare inte bifoga taggar som **span** eller **paragraph**.
 
-![Diagram som visar arbetsflöde för att skapa taggad pdf](https://example.com/images/create-tagged-pdf-workflow.png "Diagram som visar arbetsflöde för att skapa taggad pdf")
-
 ---
 
 ## Lägg till tom PDF‑sida – Infoga en ny sida

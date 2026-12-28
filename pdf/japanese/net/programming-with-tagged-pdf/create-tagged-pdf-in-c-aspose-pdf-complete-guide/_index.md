@@ -56,8 +56,6 @@ class Program
 
 *Why this matters:* `Document` クラスはページを保持するだけでなく、Aspose が意味情報を格納する **TaggedContent** 階層も保持します。これを省略すると、後で **span** や **paragraph** のようなタグを付けることができません。
 
-![タグ付き PDF 作成ワークフローを示す図](https://example.com/images/create-tagged-pdf-workflow.png "タグ付き PDF 作成ワークフローを示す図")
-
 ---
 
 ## 空白ページ PDF の追加 – 新しいページの挿入

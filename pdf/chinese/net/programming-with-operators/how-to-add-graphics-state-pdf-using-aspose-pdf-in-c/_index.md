@@ -159,10 +159,6 @@ pdfDocument.Save(outputPath);
 
 ### 预期结果
 
-| 之前 | 之后（使用 GS0） |
-|--------|------------------|
-| ![原始 PDF 页面](placeholder-before.png){.img-fluid alt="Original PDF page"} | ![添加图形状态后的 PDF 页面](placeholder-after.png){.img-fluid alt="PDF page after adding graphics state pdf with opacity settings"} |
-
 “之后”列展示了半透明填充，而描边保持实线，正如图形状态字典中定义的那样。
 
 ## 常见问题与边缘情况

@@ -44,8 +44,6 @@ In this tutorial we’ll walk through a real‑world scenario: you have a source
 
 No fancy configuration needed—just the library and a PDF to play with.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "Diagram showing Bates numbering added to a PDF page")
-
 ## Step 1 – Load the Source PDF (The Foundation)
 
 Before you can **add bates numbering pdf**, you need a document object to work with. Think of `Document` as the canvas; without it, there’s nothing to stamp.

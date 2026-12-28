@@ -216,8 +216,6 @@ If you run into compile errors, verify that you are referencing the correct name
 
 Below is a quick screenshot of the generated PDF (the rectangle is highlighted in light gray). The alt text includes the primary keyword for SEO.
 
-![how to draw rectangle in PDF example](https://example.com/images/rectangle-demo.png "how to draw rectangle in PDF example")
-
 ## Conclusion
 
 We’ve covered **how to draw rectangle** in a PDF using Aspose.Pdf for C#. By creating a `Document`, adding a `Page`, defining a `Rectangle` shape, and finally **adding shape to PDF** via a `Graph`, you can generate vector‑based graphics with just a handful of lines. Whether you need to **add rectangle to pdf** for highlighting, layout debugging, or UI overlays, the approach scales nicely.

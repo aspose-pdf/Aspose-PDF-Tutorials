@@ -263,8 +263,6 @@ Zrozumienie **how to extract PDF layers** pozwala budować pipeline’y, które 
 
 ## Przegląd wizualny
 
-![Diagram ilustrujący, jak zapisać każdą warstwę pdf przy użyciu Aspose.Pdf – proces polega na załadowaniu dokumentu, iteracji po warstwach i zapisaniu każdej warstwy do osobnego pliku.](https://example.com/images/save-each-pdf-layer-diagram.png "Ilustracja, jak zapisać każdą warstwę pdf przy użyciu Aspose.Pdf")
-
 *Tekst alternatywny obrazu:* **Ilustracja, jak zapisać każdą warstwę pdf przy użyciu Aspose.Pdf** (pomaga zarówno SEO, jak i dostępności).
 
 ---

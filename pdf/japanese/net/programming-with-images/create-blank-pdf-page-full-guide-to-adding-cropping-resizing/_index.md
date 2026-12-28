@@ -253,5 +253,3 @@ class CreatePdfWithCroppedImage
 次のステップとして、テキスト注釈の追加、テーブル生成、複数 PDF の結合などに挑戦できるでしょう。これらの作業もすべて同じパターンに従います：**blank PDF page** を作成し、ステップごとにコンテンツを重ねていきます。
 
 何か別のやり方に興味がありますか？コメントで教えてください。会話を続けましょう。コーディングを楽しんで！
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

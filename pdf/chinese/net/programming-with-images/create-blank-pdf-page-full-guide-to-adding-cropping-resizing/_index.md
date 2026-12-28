@@ -253,5 +253,3 @@ class CreatePdfWithCroppedImage
 接下来，你可以尝试添加文本批注、生成表格，或合并多个 PDF。所有这些操作的模式相同：从 **blank PDF page** 开始，逐步叠加内容。
 
 有什么新需求想尝试？欢迎留言讨论，保持交流。祝编码愉快！  
-
-![使用 C# 创建带裁剪图像的空白 PDF 页面](https://example.com/placeholder-image.png "使用 C# 创建带裁剪图像的空白 PDF 页面")

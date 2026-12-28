@@ -116,8 +116,6 @@ In this tutorial we'll walk through a practical, end‑to‑end solution that **
 
 No prior knowledge of PDF internals is required—just follow along.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="Screenshot showing a PDF page with semi‑transparent shapes after applying Aspose.PDF code"}
-
 ## Add transparency to PDF – Overview
 
 Before we dive into code, let’s demystify what “adding transparency” actually means in the PDF world. PDFs store drawing instructions in *content streams*. Those streams reference **graphics state** objects that control how shapes are rendered. Two keys are crucial:

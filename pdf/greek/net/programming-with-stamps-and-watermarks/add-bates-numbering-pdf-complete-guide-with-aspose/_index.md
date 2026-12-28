@@ -188,8 +188,6 @@ class Program
 
 > **Αναμενόμενο αποτέλεσμα:** Ανοίξτε το `output.pdf` και θα δείτε “CASE‑01000”, “CASE‑01001”, … στην κάτω‑αριστερή γωνία κάθε σελίδας.
 
-![Στιγμιότυπο οθόνης μιας σελίδας PDF με αριθμούς Bates στην κάτω‑αριστερή γωνία – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Κείμενο alt εικόνας: *add bates numbering pdf example* – δείχνει τους αριθμούς Bates που εφαρμόζονται σε ένα δείγμα PDF.)*
 
 ## Πώς να Προσθέσετε Bates – Κατανόηση του Facade

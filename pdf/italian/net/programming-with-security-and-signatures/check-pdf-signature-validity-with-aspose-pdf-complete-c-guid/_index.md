@@ -53,8 +53,6 @@ Ti sei mai chiesto come **verificare la validità della firma PDF** senza impazz
 
 In questo tutorial percorreremo un esempio reale usando Aspose.PDF per .NET, ti mostreremo perché ogni riga è importante e ti forniremo un esempio di codice pronto all'uso che puoi inserire in qualsiasi progetto oggi.
 
-![Diagramma di flusso per la verifica della validità della firma PDF](https://example.com/images/check-pdf-signature-validity.png "Diagramma di flusso per la verifica della validità della firma PDF")
-
 ## Carica PDF firmato – Prerequisiti e configurazione
 
 Prima di poter **verificare la validità della firma PDF**, ci serve un PDF che contenga già una firma digitale. Ecco cosa ti serve:

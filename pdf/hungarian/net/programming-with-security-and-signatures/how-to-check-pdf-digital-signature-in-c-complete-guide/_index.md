@@ -70,8 +70,6 @@ Be fogunk szórni néhány kapcsolódó koncepciót is, mint például a **pdf s
 
 Nincs más függőség – az Aspose.Pdf mindent belsőleg kezel.
 
-![how to check pdf digital signature](https://example.com/images/check-pdf-signature.png "Diagram showing steps to check pdf digital signature")
-
 ## 1. lépés – **How to Check PDF Digital Signature**: Dokumentum betöltése
 
 Az első dolog, amit tenned kell, hogy megnyisd a ellenőrizni kívánt PDF-et. Az Aspose.Pdf `Document` osztálya elrejti a fájlkezelést, így nem kell a stream-ekkel vagy az alacsony szintű I/O-val foglalkoznod.

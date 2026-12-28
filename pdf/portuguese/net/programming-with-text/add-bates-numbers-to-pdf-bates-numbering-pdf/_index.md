@@ -38,8 +38,6 @@ Neste tutorial vamos percorrer todo o processo: desde a importação da bibliote
 
 É só isso—nenhuma ferramenta extra, nenhum editor de PDF pesado. Vamos lá.
 
-![add bates numbers example](https://example.com/images/add-bates-numbers.png "add bates numbers example")
-
 ## Etapa 1: Add Bates Numbers – Carregar o Documento PDF
 
 Primeiro, precisamos de um objeto `Document` que represente o PDF que será modificado. Pense nisso como abrir um documento do Word antes de começar a digitar.

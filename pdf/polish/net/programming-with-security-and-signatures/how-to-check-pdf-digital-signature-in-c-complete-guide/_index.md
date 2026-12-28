@@ -71,8 +71,6 @@ Zanim zaczniemy, upewnij się, że masz na swoim komputerze:
 
 Bez dodatkowych zależności — Aspose.Pdf obsługuje wszystko wewnętrznie.
 
-![jak sprawdzić cyfrowy podpis PDF](https://example.com/images/check-pdf-signature.png "Diagram przedstawiający kroki sprawdzania cyfrowego podpisu PDF")
-
 ## Krok 1 – **Jak sprawdzić cyfrowy podpis PDF**: Załaduj dokument
 
 Pierwszą rzeczą, którą musisz zrobić, jest otwarcie PDF‑a, który zamierzasz zweryfikować. Klasa `Document` z Aspose.Pdf abstrahuje obsługę plików, więc nie musisz martwić się strumieniami ani niskopoziomowym I/O.

@@ -232,6 +232,4 @@ Vi har tagit en PDF, **loaded pdf document c#**, och visat dig hur du **read pdf
 
 Ge den ett försök, justera utskriftsformatet, eller koppla in koden i en större dokument‑bearbetningspipeline. Himlen är gränsen när du programatiskt kan **inspect pdf digital signatures**.
 
-![Screenshot of console output showing signature names – load pdf document c# example](image-placeholder.png "load pdf document c# console output")
-
 *Image alt text: Skärmbild av konsolutdata som visar signaturnamn – load pdf document c# exempel*

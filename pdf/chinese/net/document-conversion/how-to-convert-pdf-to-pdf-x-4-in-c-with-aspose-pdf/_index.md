@@ -199,6 +199,4 @@ A: 批注在 PDF/X‑4 中是被允许的，转换后会保留下来。如果发
 
 ---
 
-![Diagram illustrating the how to convert pdf workflow using Aspose PDF in C#](https://example.com/convert-pdf-workflow.png "how to convert pdf workflow diagram")
-
 *图片替代文字：* “展示使用 Aspose PDF 在 C# 中转换 PDF 工作流的图示，显示加载、转换和保存步骤”

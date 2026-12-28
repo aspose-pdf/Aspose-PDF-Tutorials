@@ -57,8 +57,6 @@ class Program
 
 *ทำไมจึงสำคัญ:* คลาส `Document` ไม่ได้เก็บเพียงหน้าเท่านั้น แต่ยังมีโครงสร้าง **TaggedContent** ที่ Aspose ใช้เก็บข้อมูลเชิงความหมาย หากข้ามขั้นตอนนี้ คุณจะไม่สามารถแนบแท็กเช่น **span** หรือ **paragraph** ได้ในภายหลัง
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Add Blank Page PDF – Insert a New Page

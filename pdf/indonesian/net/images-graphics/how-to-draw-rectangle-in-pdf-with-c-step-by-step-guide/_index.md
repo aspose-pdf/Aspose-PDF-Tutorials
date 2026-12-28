@@ -211,8 +211,6 @@ Aspose.Pdf versi 23.9 (dirilis awal 2026) sepenuhnya mendukung API yang ditu
 
 Berikut adalah tangkapan layar cepat dari PDF yang dihasilkan (persegi panjang disorot dengan abu‑abu muda). Teks alt mencakup kata kunci utama untuk SEO.
 
-![contoh cara menggambar persegi panjang di PDF](https://example.com/images/rectangle-demo.png "contoh cara menggambar persegi panjang di PDF")
-
 ## Kesimpulan
 
 Kami telah membahas **cara menggambar persegi panjang** di PDF menggunakan Aspose.Pdf untuk C#. Dengan membuat `Document`, menambahkan `Page`, mendefinisikan bentuk `Rectangle`, dan akhirnya **menambahkan bentuk ke PDF**, Anda dapat menghasilkan grafik berbasis vektor hanya dengan beberapa baris kode. Baik Anda perlu **menambahkan persegi panjang ke pdf** untuk sorotan, debugging tata letak, atau overlay UI, pendekatan ini skalabel dengan baik.

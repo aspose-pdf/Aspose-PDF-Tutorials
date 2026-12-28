@@ -120,8 +120,6 @@ Když otevřete `multiWidget.pdf` v Adobe Acrobat, Foxit nebo dokonce v prohlí�
 - Dva textbox widgety označené „First widget“.  
 - Obě pole sdílejí stejný název pole, takže si navzájem zrcadlí obsah.
 
-![vytvoření pdf dokumentu ukazující dva textbox widgety](https://example.com/images/multi-widget.png "Příklad vytvoření PDF dokumentu")
-
 *Image alt text:* create pdf document showing two textbox widgets
 
 ## Časté otázky a okrajové případy

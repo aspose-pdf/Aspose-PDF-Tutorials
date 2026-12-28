@@ -53,8 +53,6 @@ Zastanawiałeś się kiedyś, jak **sprawdzić ważność podpisu PDF** bez wyry
 
 W tym samouczku przeprowadzimy Cię przez rzeczywisty przykład przy użyciu Aspose.PDF dla .NET, pokażemy, dlaczego każda linia ma znaczenie, i dostarczymy gotowy do uruchomienia fragment kodu, który możesz wkleić do dowolnego projektu już dziś.
 
-![Sprawdź ważność podpisu PDF - diagram przepływu](https://example.com/images/check-pdf-signature-validity.png "Sprawdź ważność podpisu PDF")
-
 ## Wczytaj podpisany PDF – Wymagania wstępne i konfiguracja
 
 Zanim będziemy mogli **sprawdzić ważność podpisu PDF**, potrzebujemy pliku PDF, który już zawiera cyfrowy podpis. Oto, czego będziesz potrzebować:

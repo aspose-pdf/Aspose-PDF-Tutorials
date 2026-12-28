@@ -162,10 +162,6 @@ Kaydettikten sonra `output.pdf` dosyasını bir PDF görüntüleyicide açın. `
 
 ### Expected result
 
-| Önce | Sonra (GS0 ile) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Orijinal PDF sayfası"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Opacity ayarlarıyla graphics state PDF eklenmiş PDF sayfası"} |
-
 “Sonra” sütunu, doldurma işlemlerinin yarı saydam, çizgilerin ise katı kalmasını gösterir; bu da graphics state sözlüğünde tanımlanan değerlerin tam olarak uygulandığını kanıtlar.
 
 ## Common questions & edge cases

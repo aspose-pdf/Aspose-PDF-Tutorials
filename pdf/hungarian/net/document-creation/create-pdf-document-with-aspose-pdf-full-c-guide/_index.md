@@ -144,8 +144,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Nyisd meg a *MultiWidgetField.pdf* fájlt az Adobe Acrobat Reader‑ben. Ugyanazt a szövegmezőt fogod látni az 1., 2. és 3. oldalon. Írj valamit a mezőbe bármelyik oldalon – a szöveg azonnal megjelenik a többi oldalon is, mivel ugyanazt a háttér‑űrlapmezőt osztják meg.
 
-![PDF dokumentum létrehozása példa, három oldalon megjelenő szövegmező](https://example.com/placeholder-image.png "PDF dokumentum létrehozása példa")
-
 *Kép alt szöveg: PDF dokumentum létrehozása példa, három oldalon megjelenő szövegmező.*
 
 ## Teljes, azonnal futtatható példa

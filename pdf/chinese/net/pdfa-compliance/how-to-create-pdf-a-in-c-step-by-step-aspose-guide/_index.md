@@ -223,8 +223,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## 可视化概览
 
-![如何创建 PDF/A 转换图](https://example.com/images/pdfa-conversion.png "如何创建 PDF/A")
-
 *图片说明:* **how to create pdf/a** 转换流程图，显示 input PDF → Aspose PdfA4Converter → PDF/A‑4 输出。
 
 ---

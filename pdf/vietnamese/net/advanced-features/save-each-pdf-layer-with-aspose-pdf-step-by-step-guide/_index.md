@@ -263,8 +263,6 @@ Hiểu **cách trích xuất lớp PDF** cho phép bạn xây dựng các pipeli
 
 ## Tổng Quan Hình Ảnh
 
-![Sơ đồ minh họa cách lưu mỗi lớp pdf bằng Aspose.Pdf – quy trình bắt đầu từ tải tài liệu, duyệt qua các lớp, và ghi mỗi lớp thành một tệp riêng.](https://example.com/images/save-each-pdf-layer-diagram.png "Minh họa cách lưu mỗi lớp pdf bằng Aspose.Pdf")
-
 *Văn bản thay thế hình ảnh:* **Minh họa cách lưu mỗi lớp pdf bằng Aspose.Pdf** (hỗ trợ SEO và khả năng truy cập).
 
 ---

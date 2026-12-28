@@ -44,8 +44,6 @@ Trong tutorial này, chúng ta sẽ đi qua một kịch bản thực tế: bạ
 
 Không cần cấu hình phức tạp—chỉ cần thư viện và một PDF để thử nghiệm.
 
-![Ví dụ thêm bates numbering pdf](https://example.com/placeholder.png "Sơ đồ hiển thị số Bates được thêm vào một trang PDF")
-
 ## Bước 1 – Tải PDF nguồn (Nền tảng)
 
 Trước khi bạn có thể **add bates numbering pdf**, bạn cần một đối tượng tài liệu để làm việc. Hãy nghĩ `Document` như một canvas; nếu không có nó, sẽ không có gì để dán dấu.

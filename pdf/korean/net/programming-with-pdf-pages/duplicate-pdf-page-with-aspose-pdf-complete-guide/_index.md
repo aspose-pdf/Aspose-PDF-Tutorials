@@ -61,8 +61,6 @@ url: /ko/net/programming-with-pdf-pages/duplicate-pdf-page-with-aspose-pdf-compl
 
 그게 전부입니다—추가 종속성도 없고 외부 도구도 필요하지 않습니다. 바로 코드로 들어가 보겠습니다.
 
-![duplicate pdf page example](https://example.com/duplicate-pdf-page.png "Illustration of a PDF document after duplicating a page and adding a blank page")  
-
 *Image alt text: duplicate pdf page illustration showing the new second page and a blank page at the end.* → *이미지 대체 텍스트: 새 두 번째 페이지와 끝에 추가된 빈 페이지를 보여주는 PDF 페이지 복제 일러스트레이션.*
 
 ---

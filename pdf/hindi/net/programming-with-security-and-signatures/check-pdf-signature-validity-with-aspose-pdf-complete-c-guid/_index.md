@@ -53,8 +53,6 @@ url: /hi/net/programming-with-security-and-signatures/check-pdf-signature-validi
 
 इस ट्यूटोरियल में हम Aspose.PDF for .NET का उपयोग करके एक वास्तविक उदाहरण से गुजरेंगे, आपको बताएँगे कि प्रत्येक पंक्ति क्यों महत्वपूर्ण है, और एक तैयार‑चलाने‑योग्य कोड नमूना देंगे जिसे आप आज ही किसी भी प्रोजेक्ट में डाल सकते हैं।
 
-![Check PDF signature validity flowchart](https://example.com/images/check-pdf-signature-validity.png "Check PDF signature validity")
-
 ## साइन किए गए PDF को लोड करें – आवश्यकताएँ और सेटअप
 
 PDF हस्ताक्षर वैधता जाँचने से पहले, हमें एक ऐसा PDF चाहिए जिसमें पहले से डिजिटल हस्ताक्षर मौजूद हो। आपको यह चाहिए:

@@ -264,8 +264,6 @@ Comprendre **comment extraire les couches PDF** vous permet de créer des pipeli
 
 ## Vue d'ensemble visuelle
 
-![Diagram illustrating how to save each pdf layer using Aspose.Pdf – the process goes from loading the document, iterating over layers, and writing each layer to a separate file.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustration of how to save each pdf layer using Aspose.Pdf")
-
 *Texte alternatif de l'image :* **Illustration de la façon d'enregistrer chaque couche PDF avec Aspose.Pdf** (utile pour le SEO et l'accessibilité).
 
 ---

@@ -231,5 +231,3 @@ Bir sonraki adıma hazır mısınız? Bu yaklaşımı şu senaryolarla birleşti
 - **PDF/A compliance** – numaralandırmadan sonra `pdfDocument.Convert(..., PdfFormat.PdfA2b)` çağırarak uzun vadeli koruma sağlayın.
 
 Deney yapmaktan, bulgularınızı paylaşmaktan ya da yorumlarda sorular sormaktan çekinmeyin. İyi kodlamalar, ve PDF’leriniz her zaman mükemmel şekilde indekslenmiş olsun! 
-
-![Alt köşede Bates numaraları bulunan bir PDF sayfasının ekran görüntüsü](https://example.com/images/bates-numbered.png "add bates numbering pdf örneği")

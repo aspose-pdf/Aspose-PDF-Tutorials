@@ -46,8 +46,6 @@ url: /el/net/programming-with-pdf-pages/add-bates-numbering-pdf-with-aspose-comp
 
 Δεν απαιτείται περίπλοκη διαμόρφωση—μόνο η βιβλιοθήκη και ένα PDF για να πειραματιστείτε.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "Diagram showing Bates numbering added to a PDF page")
-
 ## Βήμα 1 – Φόρτωση του Πηγαίου PDF (Το Θεμέλιο)
 
 Πριν μπορέσετε να **add bates numbering pdf**, χρειάζεστε ένα αντικείμενο εγγράφου για να εργαστείτε. Σκεφτείτε το `Document` ως τον καμβά· χωρίς αυτό, δεν υπάρχει τίποτα για σφράγισμα.

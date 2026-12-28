@@ -46,8 +46,6 @@ Immagina di generare contratti legali e di dover timbrare “CONFIDENTIAL” sul
 
 Se li hai, immergiamoci.
 
-![crea avviso a pagina intera PDF](https://example.com/placeholder-image.png "crea avviso a pagina intera PDF")
-
 ## Passo 1: Carica il documento sorgente
 
 Prima di poter timbrare qualcosa, abbiamo bisogno di un oggetto `Document` che rappresenti il file che desideriamo modificare.

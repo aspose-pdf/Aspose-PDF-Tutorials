@@ -299,8 +299,6 @@ class SignatureExtractor
 
 ### Expected Output
 
-![Get embedded signatures PDF output screenshot](https://example.com/placeholder.png "Console output showing signature names")
-
 ऊपर का स्क्रीनशॉट सफल निष्पादन के बाद कंसोल को दर्शाता है। आप प्रत्येक सिग्नेचर नाम को डैश के साथ प्रीफ़िक्स होते देखेंगे, उसके बाद कुल संख्या होगी।
 
 ---

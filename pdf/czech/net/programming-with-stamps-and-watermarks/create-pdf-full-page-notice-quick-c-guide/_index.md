@@ -46,8 +46,6 @@ Představte si, že generujete právní smlouvy a musíte razítkem označit „
 
 Pokud je máte, pojďme na to.
 
-![vytvořit PDF oznámení na celou stránku](https://example.com/placeholder-image.png "vytvořit PDF oznámení na celou stránku")
-
 ## Krok 1: Načtení zdrojového dokumentu
 
 Než budeme moci něco razítkovat, potřebujeme objekt `Document`, který představuje soubor, který chceme upravit.

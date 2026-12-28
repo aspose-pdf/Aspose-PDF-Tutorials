@@ -63,8 +63,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro‑Tipp:** Wenn der Dateipfad Leerzeichen oder Sonderzeichen enthalten könnte, wickeln Sie ihn in `Path.GetFullPath()` ein, um pfadbezogene Überraschungen zu vermeiden.
 
-![Screenshot zur Verwendung des Validators](https://example.com/validator-screenshot.png "Verwendung des Validators – Laden eines Dokuments")
-
 *Alt-Text: Verwendung des Validators – Laden eines Dokuments in C#*
 
 ## Verwendung des Validators – Konfiguration des CA‑Servers

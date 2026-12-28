@@ -188,8 +188,6 @@ class Program
 
 > **Expected output:** `output.pdf` खोलें और आप “CASE‑01000”, “CASE‑01001”, … को प्रत्येक पेज के बॉटम‑लेफ़्ट कोने में देखेंगे।
 
-![बॉटम‑लेफ़्ट कोने में Bates नंबरों के साथ PDF पेज का स्क्रीनशॉट – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(छवि वैकल्पिक पाठ: *add bates numbering pdf example* – एक नमूना PDF पर लागू किए गए Bates नंबर दिखाता है।)*
 
 ## Bates कैसे जोड़ें – फ़साड को समझना

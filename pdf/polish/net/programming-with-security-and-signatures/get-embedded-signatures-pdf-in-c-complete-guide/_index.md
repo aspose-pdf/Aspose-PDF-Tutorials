@@ -290,8 +290,6 @@ class SignatureExtractor
 
 ### Oczekiwany wynik
 
-![Zrzut ekranu wyjścia pobierania osadzonych podpisów PDF](https://example.com/placeholder.png "Wyjście konsoli pokazujące nazwy podpisów")
-
 Powyższy zrzut ekranu ilustruje konsolę po pomyślnym wykonaniu. Zobaczysz każdą nazwę podpisu poprzedzoną myślnikiem, a na końcu łączną liczbę.
 
 ## Podsumowanie  

@@ -96,8 +96,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Save PDF as PNG example](https://example.com/images/save-pdf-as-png.png "Example of a PDF page saved as PNG")
-
 `AnalyzeFonts` 플래그는 Aspose에게 PNG 메타데이터에 폰트 정보를 삽입하도록 지시합니다. 이는 나중에 원본 텍스트와 매핑해야 할 경우 유용한 트릭입니다.
 
 ## 5단계: 워터마크 스탬프 PDF 추가

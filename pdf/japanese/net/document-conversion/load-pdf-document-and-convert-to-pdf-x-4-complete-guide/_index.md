@@ -70,8 +70,6 @@ url: /ja/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 それらがすでに揃っているなら、素晴らしいです—さっそく始めましょう。
 
-![PDFドキュメントを読み込み、PDF/X‑4に変換し、変換されたPDFを保存するフローを示す図](https://example.com/convert-flow.png "PDFドキュメントを読み込む → PDF/X‑4に変換 → 変換されたPDFを保存")
-
 *Alt text: PDFドキュメントを読み込み、PDF/X‑4に変換し、変換されたPDFを保存する図です。*
 
 ## 手順 1: PDFドキュメントを読み込む

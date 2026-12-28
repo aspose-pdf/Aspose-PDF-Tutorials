@@ -47,8 +47,6 @@ In diesem Tutorial führen wir Sie durch eine **vollständige, ausführbare Lös
 
 > **Pro‑Tipp:** Wenn Sie kein signiertes PDF zur Hand haben, kann Aspose auch eines erstellen – suchen Sie einfach nach „create PDF signature with Aspose“ für ein kurzes Beispiel.
 
-![Beispiel für die Validierung einer PDF‑Signatur](https://example.com/validate-pdf-signature.png "Screenshot eines PDFs mit hervorgehobener Signatur – PDF‑Signatur validieren")
-
 ## Schritt 1: Projekt einrichten und Abhängigkeiten hinzufügen
 
 Zuerst erstellen Sie eine Konsolen‑App (oder integrieren den Code in Ihre bestehende Lösung). Dann fügen Sie das Aspose.Pdf‑Paket hinzu.

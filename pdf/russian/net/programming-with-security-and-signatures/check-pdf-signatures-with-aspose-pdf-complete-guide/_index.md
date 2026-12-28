@@ -44,8 +44,6 @@ url: /ru/net/programming-with-security-and-signatures/check-pdf-signatures-with-
 
 Это всё. Дополнительные пакеты NuGet, помимо Aspose.Pdf, не требуются.
 
-![диаграмма рабочего процесса проверки подписей PDF](https://example.com/check-pdf-signatures.png "Проверка подписей PDF")
-
 *Alt text: диаграмма рабочего процесса проверки подписей PDF*
 
 ## Шаг 1: Загрузка PDF‑документа – первая часть головоломки

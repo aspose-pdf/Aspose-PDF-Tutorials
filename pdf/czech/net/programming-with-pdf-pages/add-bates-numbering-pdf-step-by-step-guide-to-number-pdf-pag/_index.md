@@ -230,5 +230,3 @@ Jste připraveni na další krok? Vyzkoušejte kombinaci s:
 - **PDF/A compliance** – po číslování zavolat `pdfDocument.Convert(..., PdfFormat.PdfA2b)`, aby byla zajištěna dlouhodobá archivace.
 
 Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentářích. Šťastné kódování a ať jsou vaše PDF vždy perfektně indexována! 
-
-![Snímek obrazovky PDF stránky s Bates čísly v pravém dolním rohu](https://example.com/images/bates-numbered.png "příklad přidání bates číslování pdf")

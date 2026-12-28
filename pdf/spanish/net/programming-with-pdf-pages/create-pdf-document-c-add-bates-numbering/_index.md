@@ -180,5 +180,3 @@ Acabamos de mostrar cómo **crear documento PDF C#** y añadir de forma fluida l
 ¿Listo para el siguiente paso? Prueba combinar esto con la función de **marca de agua** de Aspose, o genera un índice resumido que liste cada número Bates junto con una breve descripción del contenido de la página. Las posibilidades son infinitas, y el código que ahora tienes es una base sólida para cualquier flujo de trabajo de automatización de documentos.
 
 ¡Feliz codificación, y que tus PDFs siempre estén perfectamente numerados!
-
-![Captura de pantalla de un visor de PDF mostrando crear documento pdf c# con números Bates aplicados](image-placeholder.png "crear documento pdf c# con números Bates")

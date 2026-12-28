@@ -56,8 +56,6 @@ class Program
 
 *Why this matters:* `Document` 类不仅保存页面，还包含 Aspose 用于存储语义信息的 **TaggedContent** 层次结构。如果跳过这一步，之后就无法附加 **span** 或 **paragraph** 等标签。
 
-![创建带标签 PDF 工作流示意图](https://example.com/images/create-tagged-pdf-workflow.png "创建带标签 PDF 工作流示意图")
-
 ---
 
 ## 添加空白页 PDF – 插入新页面

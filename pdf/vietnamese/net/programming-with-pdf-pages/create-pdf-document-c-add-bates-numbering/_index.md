@@ -179,5 +179,3 @@ Chúng ta vừa trình bày cách **create PDF document C#** và một cách li�
 Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp với tính năng **watermark** của Aspose, hoặc tạo một chỉ mục tóm tắt liệt kê mỗi số Bates cùng mô tả ngắn gọn nội dung trang. Khả năng là vô hạn, và đoạn mã bạn vừa có là nền tảng vững chắc cho bất kỳ quy trình tự động hoá tài liệu nào.
 
 Happy coding, và chúc các PDF của bạn luôn được đánh số hoàn hảo! 
-
-![Ảnh chụp màn hình của trình xem PDF hiển thị tạo tài liệu pdf c# với số Bates đã áp dụng](image-placeholder.png "tạo tài liệu pdf c# với số Bates")

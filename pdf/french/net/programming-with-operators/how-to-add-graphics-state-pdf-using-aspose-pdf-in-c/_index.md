@@ -161,10 +161,6 @@ Après l'enregistrement, ouvrez `output.pdf` dans un visualiseur PDF. Toutes les
 
 ### Résultat attendu
 
-| Avant | Après (avec GS0) |
-|--------|------------------|
-| ![Before PDF page](placeholder-before.png){.img-fluid alt="Page PDF originale"} | ![After PDF page](placeholder-after.png){.img-fluid alt="Page PDF après ajout d'un état graphique pdf avec paramètres d'opacité"} |
-
 La colonne « Après » montre des remplissages semi‑transparents tandis que les traits restent solides, exactement comme défini dans le dictionnaire d'état graphique.
 
 ## Questions fréquentes & cas particuliers

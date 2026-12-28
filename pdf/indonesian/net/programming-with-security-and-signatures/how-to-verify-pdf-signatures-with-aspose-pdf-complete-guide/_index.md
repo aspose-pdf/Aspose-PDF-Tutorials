@@ -207,8 +207,6 @@ Memahami skenario ini membantu Anda **validate PDF digital signature** secara an
 
 ## Ilustrasi Gambar
 
-![contoh cara memverifikasi pdf](https://example.com/verify-pdf-diagram.png "Diagram showing PDF verification flow – how to verify pdf")
-
 *Teks alt mencakup kata kunci utama untuk memenuhi SEO.*
 
 ## Topik Terkait yang Mungkin Anda Jelajahi Selanjutnya

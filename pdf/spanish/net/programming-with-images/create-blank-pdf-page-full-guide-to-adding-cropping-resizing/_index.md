@@ -237,5 +237,3 @@ Acabamos de cubrir todo lo que necesitas para **create blank PDF page**, luego *
 A continuación, podrías explorar añadir anotaciones de texto, generar tablas o combinar varios PDFs. Todas esas tareas siguen el mismo patrón: comienza con una **blank PDF page**, luego agrega contenido capa por capa.
 
 ¿Tienes una variante que te intrigue? Deja un comentario y sigamos la conversación. ¡Feliz codificación!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Παράδειγμα αποθήκευσης PDF ως PNG](https://example.com/images/save-pdf-as-png.png "Παράδειγμα μιας σελίδας PDF αποθηκευμένης ως PNG")
-
 Η σημαία `AnalyzeFonts` λέει στο Aspose να ενσωματώσει πληροφορίες γραμματοσειράς στα μεταδεδομένα του PNG, ένα χρήσιμο κόλπο αν αργότερα χρειαστείτε αντιστοίχιση με το αρχικό κείμενο.
 
 ## Βήμα 5: Προσθήκη Watermark Stamp PDF

@@ -179,8 +179,6 @@ Successfully converted first page png: C:\Samples\page1.png
 
 És a `page1.png` fájl pontosan úgy fog kinézni, mint az `input.docx` első oldala.
 
-![Convert docx to png example](https://example.com/images/convert-docx-to-png.png "Screenshot showing the PNG output after converting docx to png")
-
 *Alt text: “convert docx to png példa – egy Word‑dokumentum első oldala PNG‑képként renderelve.”*
 
 ## Több oldal kezelése – A megoldás kiterjesztése

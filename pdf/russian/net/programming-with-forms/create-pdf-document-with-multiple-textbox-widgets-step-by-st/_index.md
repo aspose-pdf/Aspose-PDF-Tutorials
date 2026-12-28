@@ -120,8 +120,6 @@ public class MultiWidgetExample
 - Два виджета TextBox с подписью «First widget».  
 - Оба поля используют одно и то же имя, поэтому их содержимое зеркалируется.
 
-![Create PDF document with multiple textbox widgets](https://example.com/images/multi-widget.png "Create PDF document example")
-
 *Текст альтернативы изображения:* create pdf document showing two textbox widgets
 
 ## Часто задаваемые вопросы и особые случаи

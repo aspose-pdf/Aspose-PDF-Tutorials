@@ -122,8 +122,6 @@ Quando você abrir `multiWidget.pdf` no Adobe Acrobat, Foxit ou até mesmo em um
 - Dois widgets de caixa de texto rotulados “First widget”.  
 - Ambas as caixas compartilham o mesmo nome de campo, portanto espelham o conteúdo uma da outra.
 
-![Criar documento PDF com múltiplos widgets de caixa de texto](https://example.com/images/multi-widget.png "Exemplo de criação de documento PDF")
-
 *Texto alternativo da imagem:* documento pdf criado mostrando dois widgets de caixa de texto
 
 ## Perguntas Frequentes & Casos Limítrofes

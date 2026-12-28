@@ -213,5 +213,3 @@ class Program
 - การรวม handler เข้าใน ASP.NET Core API เพื่อทำการตรวจสอบลายเซ็นตามคำขอ  
 
 ลองทำตามดู แล้วคุณจะมีชุดเครื่องมือการลงลายเซ็น PDF ครบวงจรในมือ หากมีคำถามหรือเจอกรณี PDF ที่แปลกประหลาด แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!  
-
-![สร้าง PDF Signature Handler flowchart](https://example.com/placeholder.png "สร้าง PDF Signature Handler")

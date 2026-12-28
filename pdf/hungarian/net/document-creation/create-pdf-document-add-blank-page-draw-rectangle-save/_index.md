@@ -81,8 +81,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Ha ezt egy szabványos A4‑es oldalra vetíted, a téglalap kényelmesen a középen helyezkedik el, körülötte szép margóval.
 
-![Diagram, amely egy téglalapot mutat egy PDF oldalon](image-placeholder.png){: .align-center alt="Diagram, amely egy téglalapot mutat egy PDF oldalon"}
-
 ## 4. lépés – Ellenőrzés, hogy a téglalap belefér-e az oldalba
 
 Mielőtt rajzolnánk, érdemes megerősíteni, hogy az alakzat a lap határain belül marad. Ez megakadályozza a futásidejű kivételeket és rendezetten tartja a layoutot.

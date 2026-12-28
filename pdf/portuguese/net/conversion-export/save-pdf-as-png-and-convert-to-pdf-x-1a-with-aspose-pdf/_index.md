@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Save PDF as PNG example](https://example.com/images/save-pdf-as-png.png "Example of a PDF page saved as PNG")
-
 A flag `AnalyzeFonts` indica ao Aspose para incorporar informações de fonte nos metadados do PNG, um truque útil caso você precise mapear de volta ao texto original.
 
 ## Etapa 5: Adicionar um Carimbo de Marca‑d’água PDF

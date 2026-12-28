@@ -72,8 +72,6 @@ url: /ar/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 إذا كان لديك كل ذلك، رائع—لنبدأ.
 
-![مخطط يوضح كيفية تحميل مستند PDF، تحويله إلى PDF/X‑4، وحفظ PDF المحول](https://example.com/convert-flow.png "تحميل مستند PDF → تحويل PDF/X‑4 → حفظ PDF المحول")
-
 *نص بديل: مخطط يوضح تحميل مستند PDF، تحويله إلى PDF/X‑4، وحفظ PDF المحول.*
 
 ## الخطوة 1: تحميل مستند PDF

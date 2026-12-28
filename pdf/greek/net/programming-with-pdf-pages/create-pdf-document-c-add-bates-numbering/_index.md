@@ -181,5 +181,3 @@ class Program
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να το συνδυάσετε με τη λειτουργία **watermark** του Aspose, ή δημιουργήστε ένα ευρετήριο σύνοψης που καταγράφει κάθε αριθμό Bates μαζί με μια σύντομη περιγραφή του περιεχομένου της σελίδας. Οι δυνατότητες είναι απεριόριστες, και ο κώδικας που έχετε τώρα αποτελεί ισχυρό θεμέλιο για οποιοδήποτε workflow αυτοματοποίησης εγγράφων.
 
 Καλή προγραμματιστική, και ας είναι τα PDF σας πάντα τέλεια αριθμημένα! 
-
-![Screenshot of a PDF viewer showing create pdf document c# with Bates numbers applied](image-placeholder.png "create pdf document c# with Bates numbers")

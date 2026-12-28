@@ -98,8 +98,6 @@ PngDevice pngDevice = new PngDevice
 pngDevice.Process(pdfDocument.Pages[1], "YOUR_DIRECTORY/page1.png");
 ```
 
-![Příklad uložení PDF jako PNG](https://example.com/images/save-pdf-as-png.png "Příklad PDF stránky uložené jako PNG")
-
 Příznak `AnalyzeFonts` říká Aspose, aby vložil informace o fontu do metadat PNG, což je užitečný trik, pokud později potřebujete mapovat zpět na původní text.
 
 ## Krok 5: Přidejte vodotiskový razítko PDF

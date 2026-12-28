@@ -39,8 +39,6 @@ Bu rehberde tüm süreci adım adım inceleyeceğiz: mevcut bir PDF'yi yükleme,
 
 Aspose.PDF dışındaki ekstra bir NuGet paketi gerekmez.
 
-![Bates numaralandırmalı C# ile PDF Belgesi Oluşturma](https://example.com/image.png "C# ile PDF Belgesi Oluşturma örneği")
-
 ## Adım 1: Kaynak PDF Belgesini Yükleme
 
 **add bates numbering pdf** yapmadan önce, diskteki dosyayı temsil eden bir `Document` nesnesine ihtiyacınız var.

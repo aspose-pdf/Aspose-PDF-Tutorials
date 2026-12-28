@@ -192,8 +192,6 @@ Aspose.PDF podporuje mnoho výstupních formátů (PDF/A, PDF/E, stream, byte ar
 
 ## Vizualizace
 
-![How to create PDF example showing two text boxes on different pages](https://example.com/images/multi-widget-screenshot.png "How to create PDF example")
-
 *Alt text:* **Jak vytvořit PDF** – snímek obrazovky ukazující textové pole na stránce 1 a jeho duplikát widgetu na stránce 2.
 
 ---

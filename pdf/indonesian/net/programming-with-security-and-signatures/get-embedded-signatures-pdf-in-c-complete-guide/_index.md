@@ -292,8 +292,6 @@ class SignatureExtractor
 
 ### Output yang Diharapkan
 
-![Screenshot output get embedded signatures PDF](https://example.com/placeholder.png "Output konsol menampilkan nama tanda tangan")
-
 Screenshot di atas menggambarkan konsol setelah eksekusi berhasil. Anda akan melihat setiap nama tanda tangan diawali dengan tanda hubung, diikuti oleh total jumlah.
 
 ## Kesimpulan  

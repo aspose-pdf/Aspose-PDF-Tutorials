@@ -254,5 +254,3 @@ We’ve just covered everything you need to **create blank PDF page**, then **ad
 Next, you might explore adding text annotations, generating tables, or merging multiple PDFs together. All of those tasks follow the same pattern: start with a **blank PDF page**, then layer content step by step.
 
 Got a twist you’re curious about? Drop a comment, and let’s keep the conversation going. Happy coding!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

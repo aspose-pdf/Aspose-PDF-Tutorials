@@ -46,8 +46,6 @@ url: /ru/net/programming-with-stamps-and-watermarks/create-pdf-full-page-notice-
 
 Если всё это у вас есть, давайте начнём.
 
-![создание pdf уведомления на всю страницу](https://example.com/placeholder-image.png "создание pdf уведомления на всю страницу")
-
 ## Шаг 1: Загрузка исходного документа
 
 Прежде чем ставить штамп, нам нужен объект `Document`, представляющий файл, который мы хотим изменить.

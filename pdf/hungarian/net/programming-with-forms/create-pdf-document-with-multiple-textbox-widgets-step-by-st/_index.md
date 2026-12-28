@@ -120,8 +120,6 @@ Amikor megnyitod a `multiWidget.pdf`-et Adobe Acrobatban, Foxitban vagy akár eg
 - Két textbox widget, amely “First widget” felirattal rendelkezik.  
 - Mindkét doboz ugyanazt a mezőnevet használja, így a tartalmuk tükröződik.
 
-![PDF dokumentum létrehozása több textbox widgettel](https://example.com/images/multi-widget.png "PDF dokumentum példája")
-
 *Kép alternatív szövege:* create pdf document két textbox widgetet mutat
 
 ## Gyakori kérdések és speciális esetek

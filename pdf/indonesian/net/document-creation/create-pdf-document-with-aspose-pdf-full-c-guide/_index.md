@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 Buka *MultiWidgetField.pdf* di Adobe Acrobat Reader. Anda akan melihat textbox yang sama pada halaman 1, 2, dan 3. Ketik sesuatu ke dalam bidang pada halaman mana pun—teks tersebut langsung muncul di halaman lain karena mereka berbagi bidang form yang sama.
 
-![Contoh Membuat Dokumen PDF yang menampilkan textbox pada tiga halaman](https://example.com/placeholder-image.png "Contoh Membuat Dokumen PDF")
-
 *Teks alt gambar: Contoh Membuat Dokumen PDF yang menampilkan textbox pada tiga halaman.*
 
 ## Contoh Lengkap, Siap‑Jalankan

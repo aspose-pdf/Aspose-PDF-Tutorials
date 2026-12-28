@@ -208,8 +208,6 @@ Aspose.Pdf 版本 23.9（2026 年初發布）完整支援上述 API。較舊�
 
 以下是一張快速截圖，展示產生的 PDF（矩形以淡灰色標示）。alt 文字已包含主要關鍵字以利 SEO。
 
-![how to draw rectangle in PDF example](https://example.com/images/rectangle-demo.png "how to draw rectangle in PDF example")
-
 ## 結論
 
 我們已說明如何使用 Aspose.Pdf for C# **how to draw rectangle** 在 PDF 中。透過建立 `Document`、加入 `Page`、定義 `Rectangle` 形狀，最後 **add shape to PDF**，即可僅用幾行程式碼產生向量圖形。無論是 **add rectangle to pdf** 用於突顯、版面除錯或 UI 疊加，此方法都具備良好擴充性。

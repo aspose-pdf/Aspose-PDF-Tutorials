@@ -72,8 +72,6 @@ Vi täcker allt från att läsa källfilen, konfigurera konverteringsalternative
 
 Om du redan har detta, bra – låt oss dyka ner.
 
-![Diagram som visar hur man laddar PDF‑dokument, konverterar till PDF/X‑4 och sparar konverterad PDF](https://example.com/convert-flow.png "Ladda PDF‑dokument → Konvertera PDF/X‑4 → Spara konverterad PDF")
-
 *Alt‑text: Diagram som visar laddning av ett PDF‑dokument, konvertering till PDF/X‑4 och sparande av den konverterade PDF‑filen.*
 
 ## Steg 1: Ladda PDF‑dokument

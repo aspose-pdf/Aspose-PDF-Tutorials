@@ -68,8 +68,6 @@ url: /zh/net/programming-with-security-and-signatures/how-to-check-pdf-digital-s
 
 除此之外无需其他依赖——Aspose.Pdf 已内部处理所有细节。
 
-![如何检查 PDF 数字签名](https://example.com/images/check-pdf-signature.png "展示检查 PDF 数字签名步骤的示意图")
-
 ## 步骤 1 – **如何检查 PDF 数字签名**：加载文档
 
 首先要做的就是打开你想要验证的 PDF。Aspose.Pdf 的 `Document` 类封装了文件处理，你无需关心流或底层 I/O。

@@ -37,8 +37,6 @@ url: /ko/net/digital-signatures/add-digital-signature-pdf-in-c-complete-guide/
 
 그게 전부입니다. Aspose.PDF 외에 추가 NuGet 패키지는 필요 없으며, 특수한 설정 파일도 없습니다. 바로 시작해 봅시다.
 
-![디지털 서명 PDF 예시](image-placeholder.png "디지털 서명 PDF 예시")
-
 ## Step 1 – PDF 문서 로드 C# (기본)
 
 무언가에 서명하려면 먼저 메모리 상에 PDF 객체가 있어야 합니다. Aspose.PDF의 `Document` 클래스는 전체 파일을 나타내며, `using` 블록으로 감싸면 리소스가 자동으로 해제됩니다.

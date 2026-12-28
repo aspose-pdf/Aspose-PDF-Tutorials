@@ -181,5 +181,3 @@ Pokazaliśmy, jak **tworzyć dokument PDF w C#** i płynnie **dodawać numeracj�
 Gotowy na kolejny krok? Spróbuj połączyć to z funkcją **watermark** Aspose lub wygeneruj indeks podsumowujący, w którym każdy numer Batesa jest powiązany z krótkim opisem zawartości strony. Możliwości są nieograniczone, a posiadany kod stanowi solidną bazę dla każdego workflow automatyzacji dokumentów.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze będą idealnie ponumerowane! 
-
-![Screenshot of a PDF viewer showing create pdf document c# with Bates numbers applied](image-placeholder.png "create pdf document c# with Bates numbers")

@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *What to expect*: Open `output.pdf` in Adobe Reader or any viewer and you should see a crisp red rectangle anchored to the bottom‑left corner of the first page.
 
-![Diagram showing rectangle added to PDF](https://example.com/rectangle-diagram.png "how to add shape to pdf example")
-
 *Alt text*: "how to add shape to pdf – rectangle drawn on first page of a PDF file"
 
 ## Step 7: Full Working Example (Copy‑Paste Ready)

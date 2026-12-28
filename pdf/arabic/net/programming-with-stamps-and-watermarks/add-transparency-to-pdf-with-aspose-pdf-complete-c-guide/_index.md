@@ -87,8 +87,6 @@ url: /ar/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with
 
 *المتطلبات المسبقة:* .NET 6+ (أو .NET Framework 4.6+)، رخصة أو نسخة تجريبية من Aspose.PDF، وبيئة تطوير C# أساسية (Visual Studio، Rider، أو VS Code). لا تحتاج إلى معرفة مسبقة بداخلية PDF—فقط اتبع الخطوات.
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="لقطة شاشة تُظهر صفحة PDF بأشكال شبه شفافة بعد تطبيق كود Aspose.PDF"}
-
 ## إضافة شفافية إلى PDF – نظرة عامة
 
 قبل أن نغوص في الكود، دعونا نوضح ما يعنيه “إضافة شفافية” في عالم PDF. تخزن ملفات PDF تعليمات الرسم في *تدفقات المحتوى*. تلك التدفقات تشير إلى كائنات **حالة الرسومات** التي تتحكم في كيفية عرض الأشكال. مفتاحان أساسيان:

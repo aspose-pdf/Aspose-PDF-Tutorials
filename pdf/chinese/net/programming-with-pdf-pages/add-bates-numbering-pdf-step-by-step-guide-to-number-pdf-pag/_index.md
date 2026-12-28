@@ -227,5 +227,3 @@ pdfDocument.AddBatesNumbering(confidentialOptions);
 - **PDF/A 合规** – 编号后调用 `pdfDocument.Convert(..., PdfFormat.PdfA2b)`，确保长期保存。
 
 欢迎实验、分享你的发现，或在评论区提问。祝编码愉快，愿你的 PDF 永远井然有序！
-
-![PDF 页面底部右侧带有 Bates 编号的截图](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

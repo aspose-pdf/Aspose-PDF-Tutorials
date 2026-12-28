@@ -142,8 +142,6 @@ Console.WriteLine($"PDF saved successfully to {outputPath}");
 
 เปิด *MultiWidgetField.pdf* ด้วย Adobe Acrobat Reader. คุณจะเห็น textbox เดียวกันบนหน้า 1, 2, และ 3. พิมพ์ข้อความใดหน้าหนึ่ง—ข้อความจะปรากฏทันทีบนหน้าที่เหลือเพราะใช้ฟิลด์เดียวกัน
 
-![Create PDF Document example showing a textbox on three pages](https://example.com/placeholder-image.png "Create PDF Document example")
-
 *ข้อความแทนภาพ: ตัวอย่างการสร้างเอกสาร PDF แสดง textbox บนสามหน้า.*
 
 ## ตัวอย่างเต็มพร้อมรัน

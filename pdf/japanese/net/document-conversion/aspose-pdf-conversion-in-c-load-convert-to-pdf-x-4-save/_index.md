@@ -43,8 +43,6 @@ dotnet add package Aspose.Pdf
 
 これでセットアップは完了です。さっそく始めましょう。
 
-![Aspose PDF 変換例](https://example.com/images/aspose-pdf-conversion.png "C# での Aspose PDF 変換")
-
 ## 手順 1: ソース PDF ドキュメントの読み込み
 
 ### 読み込みが重要な理由

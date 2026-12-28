@@ -227,5 +227,3 @@ A: もちろんです。 同じコードは .NET Core、.NET 5+、および 
 - **PDF/A 準拠** – 番号付後に `pdfDocument.Convert(..., PdfFormat.PdfA2b)` を呼び出し、長期保存を保証  
 
 ぜひ実験し、結果や質問をコメントで共有してください。 コーディングを楽しみながら、PDFが常に完璧にインデックス付けされることを願っています！
-
-![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

@@ -223,8 +223,6 @@ using (var outputStream = new System.IO.MemoryStream())
 
 ## نظرة بصرية  
 
-![How to create PDF/A conversion diagram](https://example.com/images/pdfa-conversion.png "How to create PDF/A")
-
 *نص بديل للصورة:* **مخطط تدفق إنشاء تحويل pdf/a** يوضح: PDF الإدخال → Aspose PdfA4Converter → مخرج PDF/A‑4.
 
 ---

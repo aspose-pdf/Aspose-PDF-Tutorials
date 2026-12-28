@@ -289,8 +289,6 @@ class SignatureExtractor
 
 ### Očekávaný výstup
 
-![Snímek obrazovky výstupu získání vložených podpisů PDF](https://example.com/placeholder.png "Výstup konzole zobrazující názvy podpisů")
-
 Výše uvedený snímek obrazovky ilustruje konzoli po úspěšném spuštění. Uvidíte každý název podpisu s pomlčkou před ním, následovaný celkovým počtem.
 
 ## Závěr  

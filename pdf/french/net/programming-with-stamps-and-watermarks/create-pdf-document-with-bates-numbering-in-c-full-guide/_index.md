@@ -106,7 +106,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Lorsque vous ouvrirez `BatesStamped.pdf` dans n’importe quel visualiseur, vous devriez voir un petit « Bates‑001 » discrètement placé dans le coin inférieur droit de la page blanche.
 
 > **Résultat attendu :**  
-> ![PDF avec tampon de numéro Bates](image-placeholder.png "PDF avec tampon de numéro Bates")  
 > *Texte alternatif : PDF avec tampon de numéro Bates dans le coin inférieur droit.*
 
 Si le numéro n’apparaît pas, revérifiez les valeurs de marge et assurez‑vous que la taille de la page n’est pas trop petite (le format A4 par défaut fonctionne bien). Vérifiez également que le drapeau `Artifact` n’est pas supprimé par un outil de post‑traitement.

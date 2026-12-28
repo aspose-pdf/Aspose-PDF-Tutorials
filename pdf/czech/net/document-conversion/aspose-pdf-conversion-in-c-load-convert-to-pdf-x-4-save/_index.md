@@ -46,8 +46,6 @@ dotnet add package Aspose.Pdf
 
 To je vše, co je potřeba nastavit. Pojďme na to.
 
-![Příklad konverze Aspose PDF](https://example.com/images/aspose-pdf-conversion.png "konverze aspose pdf v C#")
-
 ## Krok 1: Načtení zdrojového PDF dokumentu
 
 ### Proč je načtení důležité

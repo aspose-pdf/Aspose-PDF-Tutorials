@@ -59,8 +59,6 @@ class Program
 
 *Why this matters:* `Document` क्लास न केवल पेज रखती है बल्कि एक **TaggedContent** पदानुक्रम भी रखती है जिसे Aspose सेमान्टिक जानकारी संग्रहीत करने के लिए उपयोग करता है। यदि आप इसे छोड़ देते हैं, तो बाद में **span** या **paragraph** जैसे टैग नहीं जोड़ पाएंगे।
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Add Blank Page PDF – Insert a New Page

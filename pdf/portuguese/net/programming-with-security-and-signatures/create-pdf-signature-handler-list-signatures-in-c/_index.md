@@ -214,5 +214,3 @@ Em seguida, você pode explorar:
 - Integrar o manipulador em uma API ASP.NET Core para auditorias de assinatura sob demanda
 
 Experimente isso, e em breve você terá um conjunto completo de ferramentas de assinatura PDF ao seu alcance. Tem dúvidas ou encontrou um caso estranho de PDF? Deixe um comentário abaixo — feliz codificação!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

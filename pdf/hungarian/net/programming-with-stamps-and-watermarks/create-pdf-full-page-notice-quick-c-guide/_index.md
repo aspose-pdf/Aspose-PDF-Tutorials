@@ -46,8 +46,6 @@ Képzeld el, hogy jogi szerződéseket generálsz, és a második oldalra a „C
 
 Ha ezek megvannak, vágjunk bele.
 
-![create pdf full-page notice](https://example.com/placeholder-image.png "create pdf full-page notice")
-
 ## 1. lépés: A forrásdokumentum betöltése
 
 Mielőtt bármit pecsételnénk, szükségünk van egy `Document` objektumra, amely a módosítani kívánt fájlt képviseli.

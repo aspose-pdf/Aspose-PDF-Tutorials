@@ -227,5 +227,3 @@ A: 完全可以。相同程式碼在 .NET Core、.NET 5+ 以及 .NET Frame
 - **PDF/A 相容** – 編號完成後，呼叫 `pdfDocument.Convert(..., PdfFormat.PdfA2b)` 以確保長期保存。
 
 歡迎自行實驗、分享心得，或在留言區提問。祝程式開發順利，讓你的 PDF 永遠保持完美索引！
-
-![Screenshot of a PDF page with Bates numbers in the bottom‑right corner](https://example.com/images/bates-numbered.png "add bates numbering pdf example")

@@ -72,8 +72,6 @@ url: /th/net/document-conversion/load-pdf-document-and-convert-to-pdf-x-4-comple
 
 หากคุณมีทั้งหมดแล้ว, ยอดเยี่ยม—มาเริ่มกันเลย.
 
-![แผนภาพแสดงวิธีการโหลดเอกสาร PDF, แปลงเป็น PDF/X‑4, และบันทึก PDF ที่แปลงแล้ว](https://example.com/convert-flow.png "Load PDF Document → Convert PDF/X‑4 → Save Converted PDF")
-
 *ข้อความแทนภาพ: แผนภาพแสดงการโหลดเอกสาร PDF, การแปลงเป็น PDF/X‑4, และการบันทึก PDF ที่แปลงแล้ว.*
 
 ## ขั้นตอนที่ 1: โหลดเอกสาร PDF

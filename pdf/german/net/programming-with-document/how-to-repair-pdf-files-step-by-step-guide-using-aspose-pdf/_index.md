@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Führen Sie das Programm aus, öffnen Sie `repaired.pdf` und Sie sollten ein perfekt lesbares Dokument sehen. Wenn die Originaldatei **defekte PDFs** enthielt, haben Sie sie gerade in ein gesundes Asset verwandelt.
 
-![Illustration zur Reparatur von PDF](https://example.com/images/repair-pdf.png "Beispiel zur Reparatur von PDF")
-
 *Bildbeschreibung: Illustration zur Reparatur von PDF, die Vorher/Nachher eines beschädigten PDFs zeigt.*
 
 ## Fazit

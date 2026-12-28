@@ -47,8 +47,6 @@ dotnet add package Aspose.Pdf
 
 To wszystko w kwestii konfiguracji. Zanurzmy się.
 
-![Aspose PDF conversion example](https://example.com/images/aspose-pdf-conversion.png "aspose pdf conversion in C#")
-
 ## Krok 1: Załaduj źródłowy dokument PDF
 
 ### Dlaczego ładowanie ma znaczenie

@@ -263,8 +263,6 @@ Att förstå **how to extract PDF layers** låter dig bygga pipelines som automa
 
 ## Visuell översikt
 
-![Diagram som illustrerar hur man sparar varje pdf lager med Aspose.Pdf – processen går från att ladda dokumentet, iterera över lager och skriva varje lager till en separat fil.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustration av hur man sparar varje pdf lager med Aspose.Pdf")
-
 *Bildtext:* **Illustration av hur man sparar varje pdf lager med Aspose.Pdf** (hjälper både SEO och tillgänglighet).
 
 ---

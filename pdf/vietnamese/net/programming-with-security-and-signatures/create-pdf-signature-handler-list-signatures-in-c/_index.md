@@ -213,5 +213,3 @@ Tiếp theo bạn có thể khám phá:
 - Tích hợp handler vào một API ASP.NET Core để kiểm tra chữ ký theo yêu cầu  
 
 Hãy thử những điều trên, và bạn sẽ sớm có một bộ công cụ ký PDF đầy đủ tính năng trong tay. Có câu hỏi hoặc gặp trường hợp PDF lạ? Để lại bình luận bên dưới—chúc lập trình vui!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

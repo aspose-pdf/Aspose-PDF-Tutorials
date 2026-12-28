@@ -73,8 +73,6 @@ Jeśli potrzebujesz **jak zmienić przezroczystość PDF** dla konkretnych eleme
 
 Zmiana przezroczystości PDF jest przydatna, gdy potrzebujesz znaków wodnych, nakładek graficznych lub subtelnych efektów wizualnych bez konieczności przebudowy całego dokumentu. Poradnik zakłada, że masz podstawowe środowisko C# oraz zainstalowaną bibliotekę Aspose.Pdf dla .NET.
 
-![how to change PDF opacity using Aspose.Pdf in C#](https://example.com/og-image.png)
-
 ## Wymagania wstępne
 
 * .NET 6.0 lub nowszy (kod działa również z .NET Framework 4.7+)

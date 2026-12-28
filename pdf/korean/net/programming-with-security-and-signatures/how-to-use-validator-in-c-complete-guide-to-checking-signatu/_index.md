@@ -62,8 +62,6 @@ Document document = new Document("YOUR_DIRECTORY/input.docx");
 
 > **Pro tip:** If the file path might contain spaces or special characters, wrap it in `Path.GetFullPath()` to avoid path‑related surprises.
 
-![validator 사용 방법 스크린샷](https://example.com/validator-screenshot.png "validator 사용 방법 – 문서 로드")
-
 *Alt text: validator 사용 방법 – C#에서 문서 로드*
 
 ## How to Use Validator – Configuring the CA Server

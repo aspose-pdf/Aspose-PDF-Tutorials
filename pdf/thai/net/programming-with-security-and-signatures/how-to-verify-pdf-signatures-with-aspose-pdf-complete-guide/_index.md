@@ -223,8 +223,6 @@ Press any key to exit...
 
 ## ภาพประกอบ
 
-![how to verify pdf example](https://example.com/verify-pdf-diagram.png "Diagram showing PDF verification flow – how to verify pdf")
-
 *ข้อความแทนภาพรวมถึงคีย์เวิร์ดหลักเพื่อรองรับ SEO*
 
 ---

@@ -147,8 +147,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *예상 결과*: `output.pdf`를 Adobe Reader 또는 다른 뷰어에서 열면 첫 페이지 왼쪽 하단에 선명한 빨간색 사각형이 표시됩니다.
 
-![PDF에 사각형이 추가된 다이어그램](https://example.com/rectangle-diagram.png "PDF에 도형 추가 예시")
-
 *Alt text*: "PDF에 도형 추가 – 첫 페이지에 사각형이 그려진 예시"
 
 ## Step 7: Full Working Example (Copy‑Paste Ready)

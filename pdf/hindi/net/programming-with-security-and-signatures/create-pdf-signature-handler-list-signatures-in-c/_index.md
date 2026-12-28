@@ -213,5 +213,3 @@ class Program
 - हैंडलर को ASP.NET Core API में इंटीग्रेट करना ताकि ऑन‑डिमांड सिग्नेचर ऑडिट हो सके  
 
 इनको ट्राय करें, और जल्द ही आपके पास एक फुल‑फ़ीचर PDF साइनिंग टूलकिट हाथ में होगा। कोई सवाल या अजीब PDF एज केस मिला? नीचे कमेंट करें—हैप्पी कोडिंग!  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

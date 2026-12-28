@@ -200,5 +200,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp chuyển đổi
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn tuân thủ!
 
 ---
-
-![Sơ đồ minh họa quy trình chuyển đổi pdf bằng Aspose PDF trong C#](https://example.com/convert-pdf-workflow.png "sơ đồ quy trình chuyển đổi pdf")

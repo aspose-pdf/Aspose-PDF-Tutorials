@@ -78,8 +78,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Om du föreställer dig detta på en standard A4‑sida sitter rektangeln bekvämt i mitten, med en fin marginal runtom.
 
-![Diagram showing a rectangle inside a PDF page](image-placeholder.png){: .align-center alt="exempel på rektangel i PDF-dokument"}
-
 ## Steg 4 – Verifiera att rektangeln får plats på sidan
 
 Innan vi ritar är det klokt att bekräfta att formen ligger inom sidans gränser. Detta förhindrar körningsfel och håller layouten prydlig.

@@ -28,8 +28,6 @@ url: /zh-hant/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectang
 
 > **注意：** 此程式碼適用於 Aspose.Pdf for .NET ≥ 23.3。若使用較舊版本，某些方法簽名可能略有不同。
 
-![Diagram illustrating how to create pdf step‑by‑step](https://example.com/diagram.png "how to create pdf diagram")
-
 ## 你將學會
 
 - 初始化新的 PDF 文件（**how to create pdf** 的基礎）

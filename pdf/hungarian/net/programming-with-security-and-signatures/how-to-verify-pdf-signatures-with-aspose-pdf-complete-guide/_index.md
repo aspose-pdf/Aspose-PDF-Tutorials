@@ -211,8 +211,6 @@ Ezeknek a helyzeteknek a megértése segít megbízhatóan **validate PDF digita
 
 ## Kép illusztráció
 
-![PDF ellenőrzés példája](https://example.com/verify-pdf-diagram.png "Diagram a PDF ellenőrzési folyamatról – hogyan ellenőrizd a pdf")
-
 *Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO érdekében.*
 
 ## Kapcsolódó témák, amelyeket érdemes felfedezni

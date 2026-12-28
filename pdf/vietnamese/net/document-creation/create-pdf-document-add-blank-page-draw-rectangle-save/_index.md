@@ -78,8 +78,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Nếu bạn hình dung điều này trên một trang A4 tiêu chuẩn, hình chữ nhật sẽ nằm thoải mái ở giữa, để lại lề đẹp quanh toàn bộ.
 
-![Sơ đồ hiển thị một hình chữ nhật bên trong trang PDF](image-placeholder.png){: .align-center alt="ví dụ hình chữ nhật trong tài liệu pdf"}
-
 ## Bước 4 – Xác minh Hình Chữ Nhật Phù hợp với Trang
 
 Trước khi vẽ, nên xác nhận hình dạng vẫn nằm trong giới hạn của trang. Điều này ngăn ngừa các ngoại lệ thời gian chạy và giữ bố cục của bạn gọn gàng.

@@ -39,8 +39,6 @@ In this tutorial we’ll walk through loading a PDF document in C#, creating a P
 
 That’s it. No extra NuGet packages beyond Aspose.PDF, no obscure configuration files. Let’s get cracking.
 
-![Add digital signature PDF example](image-placeholder.png "Add digital signature PDF example")
-
 ## Step 1 – Load the PDF Document C# (The Foundation)
 
 Before you can sign anything you need a PDF object in memory. Aspose.PDF’s `Document` class represents the whole file, and you can wrap it in a `using` block so resources are released automatically.

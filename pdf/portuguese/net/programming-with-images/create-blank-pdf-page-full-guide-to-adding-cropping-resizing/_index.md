@@ -257,5 +257,3 @@ Acabamos de cobrir tudo o que você precisa para **criar página PDF em branco**
 A seguir, você pode explorar a adição de anotações de texto, geração de tabelas ou mesclagem de múltiplos PDFs. Todas essas tarefas seguem o mesmo padrão: comece com uma **página PDF em branco**, depois vá adicionando camadas de conteúdo passo a passo.
 
 Tem alguma variação que você gostaria de experimentar? Deixe um comentário e vamos continuar a conversa. Boa codificação!  
-
-![Create blank PDF page with cropped image using C#](https://example.com/placeholder-image.png "Create blank PDF page with cropped image using C#")

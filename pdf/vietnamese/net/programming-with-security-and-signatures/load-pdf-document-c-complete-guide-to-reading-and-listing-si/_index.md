@@ -250,6 +250,4 @@ Chúng ta đã lấy một PDF, **loaded pdf document c#**, và cho bạn thấy
 
 Hãy thử nghiệm, điều chỉnh định dạng đầu ra, hoặc tích hợp code vào một pipeline xử lý tài liệu lớn hơn. Không gì là không thể khi bạn có thể lập trình **inspect pdf digital signatures**.
 
-![Ảnh chụp màn hình đầu ra console hiển thị tên chữ ký – ví dụ load pdf document c#](image-placeholder.png "đầu ra console load pdf document c#")
-
 *Văn bản thay thế hình ảnh: đầu ra console load pdf document c# hiển thị danh sách tên chữ ký*

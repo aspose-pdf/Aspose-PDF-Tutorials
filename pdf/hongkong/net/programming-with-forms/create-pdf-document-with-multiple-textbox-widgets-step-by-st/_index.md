@@ -117,8 +117,6 @@ public class MultiWidgetExample
 - 兩個標示為「First widget」的 textbox 小工具。  
 - 兩個方塊共用相同的欄位名稱，內容會相互鏡像。
 
-![Create PDF document with multiple textbox widgets](https://example.com/images/multi-widget.png "Create PDF document example")
-
 *圖片替代文字：* 建立 pdf 文件顯示兩個 textbox 小工具
 
 ## 常見問題與特殊情況

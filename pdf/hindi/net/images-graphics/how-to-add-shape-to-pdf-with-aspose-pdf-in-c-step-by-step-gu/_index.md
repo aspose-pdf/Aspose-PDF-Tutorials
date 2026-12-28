@@ -148,8 +148,6 @@ Console.WriteLine($"PDF saved as {outputPath}");
 
 *What to expect*: `output.pdf` को Adobe Reader या किसी भी व्यूअर में खोलें और आपको पहले पेज के बॉटम‑लेफ़्ट कोने में एक स्पष्ट लाल आयत दिखाई देगी।
 
-![PDF में जोड़ी गई आयत का चित्रण](https://example.com/rectangle-diagram.png "PDF में shape कैसे जोड़ें का उदाहरण")
-
 *Alt text*: "PDF में shape कैसे जोड़ें – पहले पृष्ठ पर आयत खींची गई"
 
 ## Step 7: Full Working Example (Copy‑Paste Ready)

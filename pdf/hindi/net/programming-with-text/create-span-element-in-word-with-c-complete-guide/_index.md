@@ -59,8 +59,6 @@ url: /hi/net/programming-with-text/create-span-element-in-word-with-c-complete-g
 
 बस इतना ही—कोई अतिरिक्त टूल नहीं, कोई अजीब डिपेंडेंसी नहीं। तैयार हैं? चलिए शुरू करते हैं।
 
-![Create span element positioned in Word document](image-placeholder.png)
-
 *Alt text: Word दस्तावेज़ में स्थित span एलिमेंट बनाएं*
 
 ## चरण 1: दस्तावेज़ को इनिशियलाइज़ करें और Span एलिमेंट बनाएं

@@ -46,8 +46,6 @@ url: /el/net/programming-with-security-and-signatures/check-pdf-signatures-with-
 
 Αυτό είναι όλο. Δεν απαιτούνται επιπλέον πακέτα NuGet εκτός από το Aspose.Pdf.
 
-![Check PDF signatures workflow diagram](https://example.com/check-pdf-signatures.png "Check PDF signatures")
-
 *Alt text: Διάγραμμα ροής ελέγχου υπογραφών PDF*
 
 ## Βήμα 1: Φόρτωση του Εγγράφου PDF – Το Πρώτο Κομμάτι του Παζλ

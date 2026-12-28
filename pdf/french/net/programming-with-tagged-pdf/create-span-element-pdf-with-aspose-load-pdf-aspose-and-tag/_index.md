@@ -233,8 +233,6 @@ Ensuite, vous pourriez explorer l’ajout d’autres types de balises comme `Div
 
 Vous avez une variante à tester ? Partagez‑la dans les commentaires, et bon codage ! 
 
-![Diagramme illustrant le flux de travail create span element pdf, montrant le chargement du pdf aspose, la définition des limites du rectangle et l’ajout à l’arbre du contenu balisé](image-placeholder.png "
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.

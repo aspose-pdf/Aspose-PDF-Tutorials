@@ -211,5 +211,3 @@ class Program
 - 将处理程序集成到 ASP.NET Core API 中，实现按需签名审计  
 
 尝试一下，你很快就能拥有完整的 PDF 签名工具箱。有什么问题或遇到奇怪的 PDF 边缘情况？在下方留言——祝编码愉快！  
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

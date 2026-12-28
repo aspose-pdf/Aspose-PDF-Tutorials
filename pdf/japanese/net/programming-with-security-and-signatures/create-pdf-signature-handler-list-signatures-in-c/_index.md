@@ -211,5 +211,3 @@ class Program
 - ハンドラを ASP.NET Core API に統合し、オンデマンドで署名監査を実施する  
 
 ぜひ試してみてください。質問や奇妙な PDF のエッジケースに遭遇したら、下のコメント欄で教えてください—ハッピーコーディング！
-
-![Create PDF Signature Handler flowchart](https://example.com/placeholder.png "Create PDF Signature Handler")

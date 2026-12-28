@@ -135,8 +135,6 @@ pdfDocument.Save(outputPath);
 
 Lorsque le programme se termine, `output.pdf` contient une seule page avec le texte **Important note** placé près du coin supérieur droit (X = 50, Y = 750). Ouvrez le fichier dans n’importe quel visualiseur PDF pour vérifier le placement.
 
-![Document PDF généré avec C# Aspose.Pdf montrant la note positionnée](https://example.com/images/generated-pdf.png)
-
 *Texte alternatif de l’image : Document PDF généré avec C# Aspose.Pdf montrant la note positionnée* (inclut le mot‑clé principal).
 
 ## Exemple complet et exécutable

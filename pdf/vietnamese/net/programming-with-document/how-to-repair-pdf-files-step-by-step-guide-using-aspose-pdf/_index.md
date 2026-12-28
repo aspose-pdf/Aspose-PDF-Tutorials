@@ -208,8 +208,6 @@ class PdfRepairDemo
 
 Chạy chương trình, mở `repaired.pdf`, và bạn sẽ thấy một tài liệu đọc được hoàn hảo. Nếu tệp gốc là **fix broken pdf**, bạn vừa biến nó thành một tài sản khỏe mạnh.
 
-![How to repair PDF illustration](https://example.com/images/repair-pdf.png "how to repair pdf example")
-
 *Image alt text: minh hoạ cách sửa pdf, hiển thị trước/sau của một PDF bị hỏng.*
 
 ## Kết Luận

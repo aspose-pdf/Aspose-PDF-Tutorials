@@ -181,5 +181,3 @@ Vi har just visat hur man **create PDF document C#** och sömlöst **add Bates n
 Redo för nästa steg? Prova att kombinera detta med Asposes **watermark**‑funktion, eller generera ett sammanfattnings‑index som listar varje Bates‑nummer tillsammans med en kort beskrivning av sidans innehåll. Möjligheterna är oändliga, och koden du nu har är en solid grund för alla dokument‑automatiseringsarbetsflöden.
 
 Lycka till med kodandet, och må dina PDF‑filer alltid vara perfekt numrerade! 
-
-![Screenshot of a PDF viewer showing create pdf document c# with Bates numbers applied](image-placeholder.png "create pdf document c# with Bates numbers")

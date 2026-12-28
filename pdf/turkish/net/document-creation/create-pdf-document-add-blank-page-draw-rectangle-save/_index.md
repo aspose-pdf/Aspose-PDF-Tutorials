@@ -78,8 +78,6 @@ Rectangle rectangle = new Rectangle(50, 50, 550, 800);
 
 Bunu standart bir A4 sayfası üzerinde hayal ederseniz, dikdörtgen ortada rahatça oturur ve etrafında güzel bir kenar boşluğu bırakır.
 
-![PDF sayfası içinde bir dikdörtgen gösteren diyagram](image-placeholder.png){: .align-center alt="pdf belgesi dikdörtgen örneği oluştur"}
-
 ## Adım 4 – Dikdörtgenin Sayfaya Sığdığını Doğrula
 
 Çizmeye başlamadan önce şeklin sayfa sınırları içinde kaldığından emin olmak akıllıca bir adımdır. Bu, çalışma zamanı istisnalarını önler ve düzeninizi temiz tutar.

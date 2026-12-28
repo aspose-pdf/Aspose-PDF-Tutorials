@@ -184,8 +184,6 @@ class Program
 
 > **Expected output:** Open `output.pdf` and you’ll see “CASE‑01000”, “CASE‑01001”, … on each page.
 
-![Screenshot of a PDF page with Bates numbers at the bottom-left corner – add bates numbering pdf example](https://example.com/bates-numbering-screenshot.png "add bates numbering pdf example")
-
 *(Image alt text: *add bates numbering pdf example* – shows the Bates numbers applied to a sample PDF.)*
 
 ## How to Add Bates – Understanding the Artifact

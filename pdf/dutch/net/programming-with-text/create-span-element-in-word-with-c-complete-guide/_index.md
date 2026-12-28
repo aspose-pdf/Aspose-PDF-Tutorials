@@ -60,8 +60,6 @@ We gebruiken de Aspose.Words for .NET‑bibliotheek, die het werken met Word‑b
 
 Dat is alles—geen extra tools, geen obscure afhankelijkheden. Klaar? Laten we duiken.
 
-![Create span element positioned in Word document](image-placeholder.png)
-
 *Alt‑tekst: span‑element gepositioneerd in Word‑document*
 
 ## Stap 1: Initialiseer het document en maak een Span-element

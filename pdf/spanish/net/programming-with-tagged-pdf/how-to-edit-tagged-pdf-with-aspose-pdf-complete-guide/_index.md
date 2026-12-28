@@ -46,8 +46,6 @@ Antes de comenzar, asegúrate de contar con:
 
 Eso es todo—no se requieren paquetes NuGet adicionales más allá de Aspose.Pdf.
 
-![Diagrama que ilustra cómo editar PDF etiquetado usando Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "Cómo editar PDF etiquetado – visión general visual")
-
 ## Paso 1 – Cargar el PDF etiquetado existente
 
 Lo primero que debes hacer es abrir el PDF que deseas modificar. Con **Aspose.Pdf**, esto es tan simple como instanciar un objeto `Document` con la ruta del archivo.

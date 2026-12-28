@@ -206,8 +206,6 @@ Hiểu những kịch bản này giúp bạn **validate PDF digital signature** 
 
 ## Minh hoạ hình ảnh
 
-![ví dụ cách xác minh pdf](https://example.com/verify-pdf-diagram.png "Sơ đồ mô tả luồng xác minh PDF – cách xác minh pdf")
-
 *Văn bản thay thế bao gồm từ khóa chính để đáp ứng SEO.*
 
 ## Các chủ đề liên quan bạn có thể khám phá tiếp theo

@@ -211,5 +211,3 @@ Next you might explore:
 - Integrating the handler into an ASP.NET Core API for on‑demand signature audits  
 
 Give those a try, and you’ll soon have a full‑featured PDF signing toolkit at your fingertips. Got questions or run into a weird PDF edge case? Drop a comment below—happy coding!  
-
-![建立 PDF 簽署處理程式流程圖](https://example.com/placeholder.png "建立 PDF 簽署處理程式")

@@ -45,8 +45,6 @@ Before we dive in, make sure you have:
 
 That’s it—no extra NuGet packages beyond Aspose.Pdf.
 
-![Diagram illustrating how to edit tagged pdf using Aspose.Pdf](https://example.com/images/edit-tagged-pdf.png "How to edit tagged PDF – visual overview")
-
 ## Step 1 – Load the Existing Tagged PDF
 
 The first thing you need to do is open the PDF you want to modify. Using **Aspose.Pdf**, this is as simple as instantiating a `Document` object with the file path.

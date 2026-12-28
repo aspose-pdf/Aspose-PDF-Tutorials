@@ -106,7 +106,6 @@ pdfDocument.Save("YOUR_DIRECTORY/BatesStamped.pdf");
 Wanneer je `BatesStamped.pdf` opent in een viewer, zou je een klein “Bates‑001” netjes in de rechter‑onderhoek van de lege pagina moeten zien.
 
 > **Verwachte output:**  
-> ![PDF met Bates‑nummerstempel](image-placeholder.png "PDF met Bates‑nummerstempel")  
 > *Alt‑tekst: PDF met Bates‑nummerstempel in de rechter‑onderhoek.*
 
 Als het nummer niet verschijnt, controleer dan de marge‑waarden en zorg dat de paginagrootte niet te klein is (standaard A4 werkt prima). Controleer ook of de `Artifact`‑vlag niet wordt verwijderd door eventuele post‑processing‑tools.

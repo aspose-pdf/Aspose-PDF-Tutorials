@@ -205,8 +205,6 @@ Press any key to exit...
 
 ## 图片示例
 
-![如何验证 pdf 示例](https://example.com/verify-pdf-diagram.png "展示 PDF 验证流程的图示 – how to verify pdf")
-
 *Alt 文本包含主要关键词，以满足 SEO 要求。*
 
 ## 您可能感兴趣的相关主题

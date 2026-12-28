@@ -101,8 +101,6 @@ When you open `multiWidget.pdf` in a PDF viewer, you’ll see the two text boxes
 
 - A single‑page PDF named `multiWidget.pdf`.  
 
-![Create PDF document with multiple textbox widgets](https://example.com/images/multi-widget.png "Create PDF document example")
-
 *Image alt text:* create pdf document showing two textbox widgets
 
 ## Common Questions & Edge Cases

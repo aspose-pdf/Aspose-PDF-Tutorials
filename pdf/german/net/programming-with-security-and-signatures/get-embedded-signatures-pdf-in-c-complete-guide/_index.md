@@ -291,8 +291,6 @@ class SignatureExtractor
 
 ### Erwartete Ausgabe
 
-![Screenshot der Ausgabe von eingebetteten Signaturen im PDF](https://example.com/placeholder.png "Konsolenausgabe, die Signaturnamen zeigt")
-
 Der obige Screenshot zeigt die Konsole nach erfolgreicher Ausführung. Sie sehen jeden Signaturnamen, dem ein Bindestrich vorangestellt ist, gefolgt von einer Gesamtsumme.
 
 ## Fazit  

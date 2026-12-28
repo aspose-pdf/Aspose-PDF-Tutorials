@@ -80,8 +80,6 @@ L'intero processo consiste in quattro passaggi logici:
 
 Ogni passaggio è isolato nella propria sezione così puoi riutilizzare o sostituire le parti secondo necessità.
 
-![Diagram of a PDF with a rectangle on a blank page](https://example.com/placeholder-image.png){.img-fluid alt="Screenshot che mostra un documento PDF con un rettangolo disegnato su una pagina vuota"}
-
 ## Aggiungere pagina vuota pdf
 
 Un PDF deve contenere almeno una pagina prima di poter inserire grafica. Il metodo `Pages.Add()` crea una pagina vuota con dimensioni predefinite (A4). Se ti serve una dimensione diversa, passa un argomento `PageSize`.

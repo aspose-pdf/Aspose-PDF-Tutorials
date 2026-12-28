@@ -59,8 +59,6 @@ class Program
 
 *Γιατί είναι σημαντικό:* Η κλάση `Document` δεν κρατά μόνο τις σελίδες αλλά και μια ιεραρχία **TaggedContent** που το Aspose χρησιμοποιεί για την αποθήκευση σημασιολογικών πληροφοριών. Αν το παραλείψετε, δεν θα μπορείτε αργότερα να προσθέσετε ετικέτες όπως **span** ή **paragraph**.
 
-![Diagram showing create tagged pdf workflow](https://example.com/images/create-tagged-pdf-workflow.png "Diagram showing create tagged pdf workflow")
-
 ---
 
 ## Προσθήκη Κενής Σελίδας PDF – Εισαγωγή Νέας Σελίδας

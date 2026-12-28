@@ -31,8 +31,6 @@ In deze tutorial lopen we een beknopt, end‑to‑end voorbeeld door dat precies
 
 > **Opmerking:** De code werkt met Aspose.Pdf for .NET ≥ 23.3. Als je een oudere versie gebruikt, kunnen enkele methodesignatures iets afwijken.
 
-![Diagram die stap‑voor‑stap laat zien hoe je een pdf maakt](https://example.com/diagram.png "diagram hoe je pdf maakt")
-
 ## Wat je gaat leren
 
 - Een nieuw PDF‑document initialiseren (de basis van **hoe je pdf maakt**)

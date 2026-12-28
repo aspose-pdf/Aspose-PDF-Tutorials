@@ -46,8 +46,6 @@ V tomto tutoriálu projdeme reálným scénářem: máte zdrojové PDF, chcete v
 
 Žádná složitá konfigurace není potřeba — stačí knihovna a PDF, se kterým můžete pracovat.
 
-![Add bates numbering pdf example](https://example.com/placeholder.png "Diagram showing Bates numbering added to a PDF page")
-
 ## Krok 1 – Načtení zdrojového PDF (Základ)
 
 Než budete moci **add bates numbering pdf**, potřebujete objekt dokumentu, se kterým budete pracovat. Představte si `Document` jako plátno; bez něj není co razítkovat.

@@ -263,8 +263,6 @@ Das Verständnis von **wie man PDF‑Ebenen extrahiert** ermöglicht es Ihnen, P
 
 ## Visuelle Übersicht
 
-![Diagramm, das zeigt, wie man jede PDF‑Ebene mit Aspose.Pdf speichert – der Prozess geht vom Laden des Dokuments über das Durchlaufen der Ebenen bis zum Schreiben jeder Ebene in eine separate Datei.](https://example.com/images/save-each-pdf-layer-diagram.png "Illustration, wie man jede PDF‑Ebene mit Aspose.Pdf speichert")
-
 *Bild‑Alt‑Text:* **Illustration, wie man jede PDF‑Ebene mit Aspose.Pdf speichert** (hilft sowohl für SEO als auch für Barrierefreiheit).
 
 ---

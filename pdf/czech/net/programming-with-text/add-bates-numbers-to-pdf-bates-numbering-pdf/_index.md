@@ -38,8 +38,6 @@ V tomto tutoriálu projdeme celý proces: od načtení knihovny Aspose.Pdf, nač
 
 To je vše – žádné další nástroje, žádné těžké PDF editory. Pojďme na to.
 
-![příklad přidání Batesových čísel](https://example.com/images/add-bates-numbers.png "příklad přidání Batesových čísel")
-
 ## Krok 1: Přidání Batesových čísel – Načtení PDF dokumentu
 
 Nejprve potřebujeme objekt `Document`, který představuje PDF, které budeme upravovat. Představte si to jako otevření Word dokumentu před začátkem psaní.

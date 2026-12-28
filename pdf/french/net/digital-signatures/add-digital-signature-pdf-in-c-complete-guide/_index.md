@@ -39,8 +39,6 @@ Dans ce tutoriel, nous allons parcourir le chargement d’un document PDF en C#,
 
 C’est tout. Aucun package NuGet supplémentaire au‑delà d’Aspose.PDF, aucun fichier de configuration obscur. Allons-y.
 
-![Exemple d'ajout de signature numérique PDF](image-placeholder.png "Exemple d'ajout de signature numérique PDF")
-
 ## Étape 1 – Charger le document PDF en C# (Les bases)
 
 Avant de pouvoir signer quoi que ce soit, vous avez besoin d’un objet PDF en mémoire. La classe `Document` d’Aspose.PDF représente le fichier complet, et vous pouvez l’envelopper dans un bloc `using` afin que les ressources soient libérées automatiquement.

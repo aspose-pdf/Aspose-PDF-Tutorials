@@ -46,8 +46,6 @@ I den här handledningen går vi igenom ett verkligt scenario: du har en käll-P
 
 Ingen komplicerad konfiguration behövs—bara biblioteket och en PDF att arbeta med.
 
-![Exempel på bates-nummerering pdf](https://example.com/placeholder.png "Diagram som visar Bates-nummerering tillagd på en PDF-sida")
-
 ## Steg 1 – Läs in käll‑PDF:en (Grunden)
 
 Innan du kan **add bates numbering pdf** behöver du ett dokumentobjekt att arbeta med. Tänk på `Document` som duken; utan den finns det inget att stämpla.

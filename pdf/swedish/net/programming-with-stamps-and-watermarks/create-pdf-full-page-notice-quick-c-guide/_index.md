@@ -46,8 +46,6 @@ Föreställ dig att du genererar juridiska kontrakt och måste stämpla “CONFI
 
 Om du har detta, låt oss dyka ner.
 
-![skapa pdf full‑sidig notis](https://example.com/placeholder-image.png "skapa pdf full‑sidig notis")
-
 ## Steg 1: Ladda källdokumentet
 
 Innan vi kan stämpla något behöver vi ett `Document`‑objekt som representerar filen vi vill modifiera.

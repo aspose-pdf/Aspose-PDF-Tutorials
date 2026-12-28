@@ -50,8 +50,6 @@ url: /th/net/programming-with-security-and-signatures/check-pdf-signature-validi
 
 เคยสงสัยไหมว่าจะแนวทาง **check PDF signature validity** อย่างไรโดยไม่ต้องบิดหัว? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องการ **verify digital signature pdf**, **validate pdf signature**, หรือเพียงแค่ **load signed pdf** เพื่อทำการตรวจสอบ กระบวนการอาจดูเหมือนลึกลับอยู่บ้าง  
 
-![แผนผังการตรวจสอบความถูกต้องของลายเซ็น PDF](https://example.com/images/check-pdf-signature-validity.png "แผนผังการตรวจสอบความถูกต้องของลายเซ็น PDF")
-
 ## โหลด PDF ที่ลงลายเซ็น – ข้อกำหนดเบื้องต้นและการตั้งค่า
 
 ก่อนที่เราจะ **check PDF signature validity** เราต้องมี PDF ที่มีลายเซ็นดิจิทัลอยู่แล้ว นี่คือสิ่งที่คุณต้องมี:

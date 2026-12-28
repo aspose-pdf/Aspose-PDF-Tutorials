@@ -57,8 +57,6 @@ class Program
 
 *Pourquoi c’est important :* La classe `Document` ne contient pas seulement des pages mais aussi une hiérarchie **TaggedContent** qu’Aspose utilise pour stocker des informations sémantiques. Si vous sautez cette étape, vous ne pourrez plus plus tard attacher des balises comme **span** ou **paragraph**.
 
-![Diagramme montrant le flux de création d’un PDF balisé](https://example.com/images/create-tagged-pdf-workflow.png "Diagramme montrant le flux de création d’un PDF balisé")
-
 ---
 
 ## Ajouter une page PDF vierge – Insérer une nouvelle page

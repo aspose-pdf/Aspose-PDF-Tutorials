@@ -85,8 +85,6 @@ url: /zh-hant/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf
 
 *先決條件:* .NET 6+ (或 .NET Framework 4.6+)，Aspose.PDF 的授權或評估版，以及基本的 C# 開發環境（Visual Studio、Rider 或 VS Code）。不需要事先了解 PDF 內部結構——只要跟著步驟做即可。
 
-![Add transparency to PDF example](https://example.com/og-image.png){alt="套用 Aspose.PDF 程式碼後，PDF 頁面顯示半透明圖形的螢幕截圖"}
-
 ## 為 PDF 加入透明度 – 概述
 
 在深入程式碼之前，我們先釐清「加入透明度」在 PDF 世界中的意義。PDF 以 *content streams* 儲存繪圖指令，這些串流會參照 **graphics state** 物件，控制形狀的呈現方式。以下兩個鍵值尤為重要：

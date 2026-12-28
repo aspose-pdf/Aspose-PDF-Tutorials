@@ -207,8 +207,6 @@ Att förstå dessa scenarier hjälper dig att **validate PDF digital signature**
 
 ## Bildillustration
 
-![exempel på hur man verifierar pdf](https://example.com/verify-pdf-diagram.png "Diagram som visar PDF‑verifieringsflöde – hur man verifierar pdf")
-
 *Alt‑texten innehåller huvudnyckelordet för att uppfylla SEO.*
 
 ## Relaterade ämnen du kanske vill utforska härnäst
