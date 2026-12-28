@@ -31,10 +31,8 @@ schemas:
   - answer: Create multiple `BatesNumberingStamp` instances, configure each with its
       own `Prefix`, and apply them only to the appropriate page ranges.
     question: What if I need different prefixes per case?
-  - answer: 'Aspose.Pdf offers a 30‑day trial. For production use you’ll need a license,
-      but the API surface remains identical. --- ## Conclusion We’ve just covered
-      **how to add bates numbering** to any PDF using Aspose.Pdf, demonstrated how
-      to **add bates numbers pdf** in a clean, repeatable fashion, and showed'
+  - answer: Aspose.Pdf offers a 30‑day trial. For production use you’ll need a license,
+      but the API surface remains identical.
     question: Is the library free?
   type: FAQPage
 tags:

@@ -33,10 +33,8 @@ schemas:
       Libraries like Aspose.Words or the Open XML SDK combined with a renderer are
       the industry‑standard, and they guarantee you’re not reinventing the wheel.
     question: Is there a way to convert DOCX to HTML **without** a third‑party library?
-  - answer: 'Ensure the output encoding is UTF‑8 (the default for Aspose.Words). If
+  - answer: Ensure the output encoding is UTF‑8 (the default for Aspose.Words). If
       you see garbled characters, explicitly set `htmlSaveOptions.Encoding = Encoding.UTF8`.
-      ## Next Steps – Extending Your Export Word to HTML Pipeline Now that you’ve
-      mastered the basics of **convert docx to html**, consider these up'
     question: How do I handle multilingual documents?
   type: FAQPage
 tags:

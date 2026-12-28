@@ -29,10 +29,8 @@ schemas:
     question: Does this work with .NET Core?
   - answer: 'Load the document with the password: `new Document(inputPath, "myPassword")`.'
     question: What if I need to convert a password‑protected PDF?
-  - answer: 'Yes—Aspose also offers `SvgSaveOptions`. The workflow mirrors the HTML
-      example; just replace the options class. --- ## Conclusion We’ve covered **how
-      to export PDF** to HTML using Aspose.Pdf in C#. From loading the document, configuring
-      Unicode‑first font handling, to saving the result as a single H'
+  - answer: Yes—Aspose also offers `SvgSaveOptions`. The workflow mirrors the HTML
+      example; just replace the options class.
     question: Can I export to other web formats like SVG?
   type: FAQPage
 tags:

@@ -55,19 +55,7 @@ schemas:
 - questions:
   - answer: Render each PDF layer as a separate HTML element while you **save pdf
       as html**.
-    question: 'Load pdf document java** – opening a PDF file with Aspose.PDF
-
-      - Configuring HTML save options to render layers separately
-
-      - Saving a PDF as an HTML file with specific layer configurations
-
-      - Real‑world use cases for a **java pdf conversion library**
-
-      Let''s begin by outlining the prerequisites.
-
-      ## Quick Answers
-
-      - **What is the main purpose?'
+    question: What is the main purpose?
   - answer: Aspose.PDF for Java, the leading **java pdf conversion library**.
     question: Which library is used?
   - answer: A trial works for testing; a full license is required for production.

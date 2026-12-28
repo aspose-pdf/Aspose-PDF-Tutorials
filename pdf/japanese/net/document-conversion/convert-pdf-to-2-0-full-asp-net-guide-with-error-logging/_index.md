@@ -40,10 +40,9 @@ schemas:
   - answer: Only objects that cannot be represented in the target format are removed.
       Regular text, images, and vector graphics survive the upgrade.
     question: Does `ConvertErrorAction.Delete` remove text?
-  - answer: 'Inject `PdfProcessor` as a service, call `ConvertAndSave()` inside an
+  - answer: Inject `PdfProcessor` as a service, call `ConvertAndSave()` inside an
       action, and return the generated file with `FileResult`. Remember to clean up
-      temporary files after the response. ## Conclusion You now have a solid, end‑to‑end
-      pattern for **convert pdf to 2.0**, **save pdf document**, and **writ'
+      temporary files after the response.
     question: How do I integrate this into an ASP.NET MVC controller?
   type: FAQPage
 tags:

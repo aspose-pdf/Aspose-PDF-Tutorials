@@ -54,10 +54,9 @@ schemas:
   - answer: PDF/X‑1A requires a single output intent for the whole document, so per‑page
       profiles aren’t allowed. You’d need separate PDFs.
     question: Can I set a different ICC profile per page?
-  - answer: 'Replace `PdfFormat.PDF_X_1A` with `PdfFormat.PDF_A_1B` (or another PDF/A
+  - answer: Replace `PdfFormat.PDF_X_1A` with `PdfFormat.PDF_A_1B` (or another PDF/A
       level) and adjust the conversion options accordingly. The ICC handling stays
-      the same. ## Conclusion We’ve covered **how to set icc** for a PDF/X‑1A conversion
-      using Aspose PDF in C#. Starting from **load pdf c#**, we showed ho'
+      the same.
     question: What if I need PDF/A instead of PDF/X‑1A?
   type: FAQPage
 tags:

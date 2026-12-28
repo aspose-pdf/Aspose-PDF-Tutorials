@@ -64,10 +64,8 @@ schemas:
       you need to blend both, you’ll have to merge masks manually—a more advanced
       scenario beyond this tutorial.
     question: Does this work with PDFs that have transparency already?
-  - answer: 'Set `pdfDocument.PickTrayByPdfSize = false;` and then use `PdfPageInfo.Tray`
-      on individual pages to pick a specific tray. --- ## Tips & best practices (E‑E‑A‑T
-      signals) - **Validate file paths** – use `Path.Combine` to avoid accidental
-      directory traversal bugs. - **Dispose streams** – the `using var'
+  - answer: Set `pdfDocument.PickTrayByPdfSize = false;` and then use `PdfPageInfo.Tray`
+      on individual pages to pick a specific tray.
     question: Can I disable automatic tray selection for a single page?
   type: FAQPage
 tags:
