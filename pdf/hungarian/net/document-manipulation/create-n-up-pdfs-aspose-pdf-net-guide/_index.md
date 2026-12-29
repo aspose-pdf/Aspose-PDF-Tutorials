@@ -160,19 +160,19 @@ Készen állsz arra, hogy PDF-feldolgozási készségeidet a következő szintre
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetek dinamikusan több bemeneti PDF fájlt?**
-A1: Használjon ciklust a FileStreams megnyitásához a könyvtár tartalma vagy a felhasználói bemenetek alapján.
+**Hogyan kezelhetek dinamikusan több bemeneti PDF fájlt?**  
+Használjon ciklust a FileStreams megnyitásához a könyvtár tartalma vagy a felhasználói bemenetek alapján.
 
-**2. kérdés: Testreszabhatom az N-Up oldalak elrendezését?**
-A2: Igen, módosítsa a paramétereket a `MakeNUp` különböző sor- és oszlopkonfigurációkhoz.
+**Testreszabhatom az N-Up oldalak elrendezését?**  
+Igen, módosítsa a paramétereket a `MakeNUp` különböző sor- és oszlopkonfigurációkhoz.
 
-**3. kérdés: Mi van, ha az egyesített PDF-em túl nagy?**
-A3: Fontolja meg a kimeneti fájl tömörítését vagy kisebb részekre bontását.
+**Mi van, ha az egyesített PDF-em túl nagy?**  
+Fontolja meg a kimeneti fájl tömörítését vagy kisebb részekre bontását.
 
-**4. kérdés: Alkalmas-e az Aspose.PDF nagy mennyiségű dokumentum feldolgozására?**
-A4: Természetesen, robusztus funkciói hatékonyan kezelik a nagyméretű műveleteket.
+**Alkalmas-e az Aspose.PDF nagy mennyiségű dokumentum feldolgozására?**  
+Természetesen, robusztus funkciói hatékonyan kezelik a nagyméretű műveleteket.
 
-**5. kérdés: Hogyan oldhatom meg az Aspose.PDF licencelési problémáit?**
+**Hogyan oldhatom meg az Aspose.PDF licencelési problémáit?**  
 5. válasz: Győződjön meg arról, hogy a licence érvényes és megfelelően van konfigurálva az alkalmazás telepítési fázisában.
 
 ## Erőforrás

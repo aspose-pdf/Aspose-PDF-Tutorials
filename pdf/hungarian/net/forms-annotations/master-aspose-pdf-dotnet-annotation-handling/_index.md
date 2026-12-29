@@ -138,19 +138,19 @@ Készen állsz arra, hogy ezt bevezesd a projektjeidbe? Próbáld ki, és nézd 
 
 ### Gyakori kérdések az Aspose.PDF for .NET fájllal kapcsolatban
 
-**1. kérdés: Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-A1: Használjon memóriakezelési technikákat, például streamelést, és dolgozza fel az oldalakat inkrementálisan.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriakezelési technikákat, például streamelést, és dolgozza fel az oldalakat inkrementálisan.
 
-**2. kérdés: Módosíthatom a megjegyzéseket az Aspose.PDF segítségével?**
-A2: Igen, programozottan is hozzáadhat, szerkeszthet vagy eltávolíthat jegyzeteket.
+**Módosíthatom a megjegyzéseket az Aspose.PDF segítségével?**  
+Igen, programozottan is hozzáadhat, szerkeszthet vagy eltávolíthat jegyzeteket.
 
-**3. kérdés: Milyen típusú annotációkat támogat az Aspose.PDF?**
-A3: Különféle annotációtípusokat támogat, beleértve a szöveges, kiemelt és szabad szöveges annotációkat.
+**Milyen típusú annotációkat támogat az Aspose.PDF?**  
+Különféle annotációtípusokat támogat, beleértve a szöveges, kiemelt és szabad szöveges annotációkat.
 
-**4. kérdés: Lehetséges az Aspose.PDF integrálása más rendszerekkel?**
+**Lehetséges az Aspose.PDF integrálása más rendszerekkel?**  
 4. válasz: Igen, az Aspose.PDF integrálható webszolgáltatásokba, asztali alkalmazásokba és egyebekbe az átfogó dokumentumkezelési megoldások érdekében.
 
-**5. kérdés: Hogyan oldhatom meg a PDF-fájl betöltésekor felmerülő problémákat?**
+**Hogyan oldhatom meg a PDF-fájl betöltésekor felmerülő problémákat?**  
 5. válasz: Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze a hiányzó fájlokra vagy jogosultsági hibákra utaló kivételeket.
 
 ## Erőforrás

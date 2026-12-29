@@ -111,20 +111,21 @@ Most már elsajátítottad az Aspose.PDF for Java használatát az összes betű
 Az Aspose.PDF képességeinek további felfedezéséhez érdemes áttanulmányozni a kiterjedt dokumentációját, vagy kipróbálni más funkciókat, például a szövegkinyerést és a PDF-manipulációt.
 
 ## GYIK szekció
-**1. kérdés: Használhatom ezt a módszert titkosított PDF-ekhez?**
-V1: Igen, de először vissza kell fejteni a dokumentumot az Aspose.PDF visszafejtési metódusaival.
 
-**2. kérdés: Hogyan kezelhetem a beágyazott betűtípusokat?**
-A2: Az Aspose.PDF zökkenőmentesen képes kinyerni mind a rendszer-, mind a beágyazott betűtípusokat; nincs szükség további lépésekre.
+**Használhatom ezt a módszert titkosított PDF-ekhez?**  
+Igen, de először vissza kell fejteni a dokumentumot az Aspose.PDF visszafejtési metódusaival.
 
-**3. kérdés: Mi van, ha memóriaproblémákba ütközöm nagy PDF-fájlok esetén?**
+**Hogyan kezelhetem a beágyazott betűtípusokat?**  
+Az Aspose.PDF zökkenőmentesen képes kinyerni mind a rendszer-, mind a beágyazott betűtípusokat; nincs szükség további lépésekre.
+
+**Mi van, ha memóriaproblémákba ütközöm nagy PDF-fájlok esetén?**  
 3. válasz: Fontolja meg a fájl kisebb szegmensekben történő feldolgozását, vagy a Java környezet memóriabeállításainak optimalizálását.
 
-**4. kérdés: Integrálható ez a módszer egy webes alkalmazásba?**
-V4: Teljesen egyetértek. Az Aspose.PDF használható szerveroldalon betűtípusok dinamikus kinyerésére a feltöltött dokumentumokból.
+**Integrálható ez a módszer egy webes alkalmazásba?**  
+Teljesen egyetértek. Az Aspose.PDF használható szerveroldalon betűtípusok dinamikus kinyerésére a feltöltött dokumentumokból.
 
-**K5: Van támogatás más programozási nyelvekhez?**
-V5: Igen, az Aspose hasonló funkciókat kínál többek között .NET-ben és C++-ban.
+**Van támogatás más programozási nyelvekhez?**  
+Igen, az Aspose hasonló funkciókat kínál többek között .NET-ben és C++-ban.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF Java referencia](https://reference.aspose.com/pdf/java/)

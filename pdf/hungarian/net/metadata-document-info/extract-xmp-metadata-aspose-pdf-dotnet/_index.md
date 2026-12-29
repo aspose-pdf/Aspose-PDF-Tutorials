@@ -128,20 +128,20 @@ A további felfedezéshez érdemes lehet megfontolni az Aspose.PDF által kíná
 
 ## GYIK szekció
 
-**1. kérdés: Kinyerhetek metaadatokat titkosított PDF fájlokból?**
-V1: Igen, de a kibontás megkísérlése előtt győződjön meg arról, hogy rendelkezik a visszafejtéshez szükséges megfelelő engedélyekkel és jelszavakkal.
+**Kinyerhetek metaadatokat titkosított PDF fájlokból?**  
+Igen, de a kibontás megkísérlése előtt győződjön meg arról, hogy rendelkezik a visszafejtéshez szükséges megfelelő engedélyekkel és jelszavakkal.
 
-**2. kérdés: Milyen típusú XMP metaadatok kinyerhetők?**
-A2: A PDF-fájlba ágyazott szabványos vagy egyéni XMP-tulajdonságok az Aspose.PDF-en keresztül érhetők el.
+**Milyen típusú XMP metaadatok kinyerhetők?**  
+A PDF-fájlba ágyazott szabványos vagy egyéni XMP-tulajdonságok az Aspose.PDF-en keresztül érhetők el.
 
-**3. kérdés: Van-e korlátozás arra vonatkozóan, hogy egyszerre hány dokumentumot tudok feldolgozni?**
+**Van-e korlátozás arra vonatkozóan, hogy egyszerre hány dokumentumot tudok feldolgozni?**  
 3. válasz: Bár nincs explicit korlát, érdemes lehet a dokumentumokat egyenként feldolgozni a jobb teljesítménykezelés érdekében.
 
-**4. kérdés: Hogyan kezeljem a sérült PDF fájlokat kibontás közben?**
-A4: Használjon kivételkezelést a kódjában a sérült fájlok betöltésekor vagy elérésekor fellépő hibák észleléséhez és kezeléséhez.
+**Hogyan kezeljem a sérült PDF fájlokat kibontás közben?**  
+Használjon kivételkezelést a kódjában a sérült fájlok betöltésekor vagy elérésekor fellépő hibák észleléséhez és kezeléséhez.
 
-**5. kérdés: Használható az Aspose.PDF webes alkalmazásban?**
-V5: Igen, az Aspose.PDF kompatibilis az ASP.NET alkalmazásokkal, és zökkenőmentesen integrálható webes projektekbe.
+**Használható az Aspose.PDF webes alkalmazásban?**  
+Igen, az Aspose.PDF kompatibilis az ASP.NET alkalmazásokkal, és zökkenőmentesen integrálható webes projektekbe.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

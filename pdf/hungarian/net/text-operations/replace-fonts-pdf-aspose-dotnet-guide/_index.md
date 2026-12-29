@@ -182,19 +182,19 @@ Vágj bele, és kezdj kísérletezni PDF dokumentumaiddal még ma!
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.PDF?**
+**Mi az Aspose.PDF?**  
 V: Ez egy .NET könyvtár, amelyet PDF fájlok programozott létrehozására, módosítására és kezelésére terveztek.
 
-**2. kérdés: Hogyan távolíthatok el nem használt betűtípusokat a PDF-fájljaimból az Aspose.PDF segítségével?**
+**Hogyan távolíthatok el nem használt betűtípusokat a PDF-fájljaimból az Aspose.PDF segítségével?**  
 V: Beállítással `TextEditOptions.FontReplace.RemoveUnusedFonts` amikor létrehozod `TextFragmentAbsorber`.
 
-**3. kérdés: Lecserélhetek több betűtípust egyetlen futtatásban?**
+**Lecserélhetek több betűtípust egyetlen futtatásban?**  
 V: Igen, végigmehetek a szövegrészeken, és feltételeket alkalmazhatok minden egyes betűtípusra, amelyet le szeretnék cserélni.
 
-**4. kérdés: Mit tegyek, ha a PDF dokumentumaim túl nagyok?**
+**Mit tegyek, ha a PDF dokumentumaim túl nagyok?**  
 V: A teljesítmény jobb kezelése érdekében kisebb tételekben vagy szakaszokban dolgozza fel őket.
 
-**5. kérdés: Vannak más módok is a PDF-ek testreszabására az Aspose.PDF segítségével a betűtípusok módosításán kívül?**
+**Vannak más módok is a PDF-ek testreszabására az Aspose.PDF segítségével a betűtípusok módosításán kívül?**  
 V: Természetesen, a vízjelek hozzáadásától a dokumentumok egyesítéséig az Aspose.PDF számos funkciót kínál a PDF-szerkesztéshez.
 
 ## Erőforrás

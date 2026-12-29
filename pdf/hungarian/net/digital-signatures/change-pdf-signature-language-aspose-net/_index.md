@@ -160,20 +160,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan szabhatja testre a digitál
 Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet kipróbálni más funkciókat is, például a titkosítást vagy az űrlapkitöltést. Bármilyen kérdés vagy további segítség esetén forduljon a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) kiváló erőforrás.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem a különböző dátumformátumokat a különböző területi beállításokban?**
-A1: Használat `signatureCustomAppearance.DateTimeFormat` a kívánt formátum megadásához minden egyes támogatott területi beállításhoz.
 
-**2. kérdés: Használhatom az Aspose.PDF fájlt kereskedelmi célokra licenc nélkül?**
+**Hogyan kezelhetem a különböző dátumformátumokat a különböző területi beállításokban?**  
+Használat `signatureCustomAppearance.DateTimeFormat` a kívánt formátum megadásához minden egyes támogatott területi beállításhoz.
+
+**Használhatom az Aspose.PDF fájlt kereskedelmi célokra licenc nélkül?**  
 2. válasz: Ingyenes próbaverzióval kezdheti, de a hosszú távú kereskedelmi használathoz licenc vásárlása szükséges. Látogassa meg a következő weboldalt: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) további információkért.
 
-**3. kérdés: Mi van, ha az aláírásom szövege meghaladja a megadott téglalap méretét?**
-A3: Győződjön meg arról, hogy a betűméret és a tartalom illeszkedik a kijelölt területhez, vagy ennek megfelelően növelje a téglalap méreteit.
+**Mi van, ha az aláírásom szövege meghaladja a megadott téglalap méretét?**  
+Győződjön meg arról, hogy a betűméret és a tartalom illeszkedik a kijelölt területhez, vagy ennek megfelelően növelje a téglalap méreteit.
 
-**4. kérdés: Hogyan alkalmazhatok több, különböző nyelvű aláírást egyetlen PDF-ben?**
-A4: Ismételje meg az aláírási folyamatot minden aláírásblokk esetében, konfigurálva `SignatureCustomAppearance` ahogy az egyes nyelvekhez szükséges.
+**Hogyan alkalmazhatok több, különböző nyelvű aláírást egyetlen PDF-ben?**  
+Ismételje meg az aláírási folyamatot minden aláírásblokk esetében, konfigurálva `SignatureCustomAppearance` ahogy az egyes nyelvekhez szükséges.
 
-**5. kérdés: Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-V5: Az Aspose.PDF számos .NET verziót támogat. Ellenőrizze. [Az Aspose dokumentációja](https://reference.aspose.com/pdf/net/) a legfrissebb kompatibilitási részletekért.
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+Az Aspose.PDF számos .NET verziót támogat. Ellenőrizze. [Az Aspose dokumentációja](https://reference.aspose.com/pdf/net/) a legfrissebb kompatibilitási részletekért.
 
 ## Erőforrás
 - **Dokumentáció**: [Hivatalos dokumentáció](https://reference.aspose.com/pdf/net/)

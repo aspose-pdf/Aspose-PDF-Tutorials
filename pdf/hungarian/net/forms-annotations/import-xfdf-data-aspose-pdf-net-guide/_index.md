@@ -198,20 +198,20 @@ Próbáld ki ezeket a megoldásokat a projektjeidben, és oszd meg a tapasztalat
 
 ## GYIK szekció
 
-**1. kérdés: Importálhatok XFDF adatokat nem interaktív PDF űrlapokba?**
-V1: Nem, az XFDF importálási funkció interaktív, űrlapmezőkkel rendelkező PDF űrlapokkal működik.
+**Importálhatok XFDF adatokat nem interaktív PDF űrlapokba?**  
+Nem, az XFDF importálási funkció interaktív, űrlapmezőkkel rendelkező PDF űrlapokkal működik.
 
-**2. kérdés: Milyen gyakori hibák fordulnak elő XFDF adatok importálásakor?**
+**Milyen gyakori hibák fordulnak elő XFDF adatok importálásakor?**  
 2. válasz: Gyakori problémák lehetnek az XFDF és a PDF fájlban eltérő mezőnevek, vagy a fájlelérési útvonalak hibái. Győződjön meg arról, hogy az elérési utak helyesek és következetesek a fájlokban.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű XFDF fájlokat?**
-A3: Az erőforrások hatékony kezelése érdekében a fájlt streamelje a teljes memóriába való betöltés helyett.
+**Hogyan kezelhetem hatékonyan a nagyméretű XFDF fájlokat?**  
+Az erőforrások hatékony kezelése érdekében a fájlt streamelje a teljes memóriába való betöltés helyett.
 
-**4. kérdés: Használható az Aspose.PDF .NET több PDF kötegelt feldolgozására?**
+**Használható az Aspose.PDF .NET több PDF kötegelt feldolgozására?**  
 4. válasz: Igen, automatizálhatja a munkafolyamatokat PDF és XFDF fájlok gyűjteményeinek iterációjával az alkalmazáslogikájában.
 
-**5. kérdés: Hol találok további példákat és dokumentációt az Aspose.PDF-ben?**
-A5: Látogassa meg a hivatalos [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és kódmintákért.
+**Hol találok további példákat és dokumentációt az Aspose.PDF-ben?**  
+Látogassa meg a hivatalos [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és kódmintákért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose PDF .NET referencia](https://reference.aspose.com/pdf/net/)

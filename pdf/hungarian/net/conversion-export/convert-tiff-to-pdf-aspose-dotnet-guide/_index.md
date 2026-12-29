@@ -133,20 +133,21 @@ Ezzel az oktatóanyaggal megtanultad, hogyan konvertálhatsz több TIFF fájlt e
 Készen állsz a projektjeid fejlesztésére? Próbáld ki ezt a megoldást még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi a minimálisan szükséges .NET verzió az Aspose.PDF fájlhoz?**
-A1: Az Aspose.PDF számos .NET verziót támogat, a .NET Framework 4.0-s és újabb verzióitól kezdve.
 
-**2. kérdés: Ezzel a módszerrel színes TIFF képeket fekete-fehér PDF fájlokká konvertálhatok?**
-A2: Igen, a beállítás `IsBlackWhite` tulajdonság fekete-fehérré alakítja a képeket a kapott PDF fájlban.
+**Mi a minimálisan szükséges .NET verzió az Aspose.PDF fájlhoz?**  
+A: Az Aspose.PDF számos .NET verziót támogat, a .NET Framework 4.0-s és újabb verzióitól kezdve.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**
-A3: Használja a memóriakezelés legjobb gyakorlatait, és szükség esetén fontolja meg a képek kisebb kötegekben történő feldolgozását.
+**Ezzel a módszerrel színes TIFF képeket fekete-fehér PDF fájlokká konvertálhatok?**  
+A: Igen, a beállítás `IsBlackWhite` tulajdonság fekete-fehérré alakítja a képeket a kapott PDF fájlban.
 
-**4. kérdés: Lehetséges a képméretezés dinamikusan, a tartalom alapján módosítani?**
-A4: Igen, módosíthatja `ImageScale` programozottan, hogy megfeleljen az adott követelményeknek.
+**Hogyan kezelhetem hatékonyan a nagy TIFF fájlokat?**  
+A: Használja a memóriakezelés legjobb gyakorlatait, és szükség esetén fontolja meg a képek kisebb kötegekben történő feldolgozását.
 
-**5. kérdés: Mit tegyek, ha a PDF dokumentum nem jelenik meg megfelelően a konvertálás után?**
-A5: Ellenőrizze az oldal méreteit, és győződjön meg arról, hogy azok megegyeznek a TIFF képek felbontásával. Szükség szerint állítsa be a margókat.
+**Lehetséges a képméretezés dinamikusan, a tartalom alapján módosítani?**  
+A: Igen, módosíthatja `ImageScale` programozottan, hogy megfeleljen az adott követelményeknek.
+
+**Mit tegyek, ha a PDF dokumentum nem jelenik meg megfelelően a konvertálás után?**  
+A: Ellenőrizze az oldal méreteit, és győződjön meg arról, hogy azok megegyeznek a TIFF képek felbontásával. Szükség szerint állítsa be a margókat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

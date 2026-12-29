@@ -159,19 +159,19 @@ Próbáld meg megvalósítani a megoldást egy egyszerű, elforgatott szövegele
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan forgathatom el a szöveget torzítás nélkül?**
-A1: Állítsa be a `Rotation` A tulajdonságot gondosan ellenőrizze, és a változtatások áttekintése érdekében győződjön meg arról, hogy egyértelmű.
+**Hogyan forgathatom el a szöveget torzítás nélkül?**  
+Állítsa be a `Rotation` A tulajdonságot gondosan ellenőrizze, és a változtatások áttekintése érdekében győződjön meg arról, hogy egyértelmű.
 
-**2. kérdés: Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF-fájlokat?**
+**Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF-fájlokat?**  
 2. válasz: Igen, az Aspose.PDF fájl nagyméretű dokumentumokkal való teljesítményre van optimalizálva. Az optimális eredmény elérése érdekében vegye figyelembe a memóriakezelési gyakorlatokat.
 
-**3. kérdés: Milyen betűtípustípusokat támogat az Aspose.PDF?**
-A3: Az Aspose.PDF számos betűtípust támogat, beleértve a TrueType és az OpenType betűtípusokat is.
+**Milyen betűtípustípusokat támogat az Aspose.PDF?**  
+Az Aspose.PDF számos betűtípust támogat, beleértve a TrueType és az OpenType betűtípusokat is.
 
-**4. kérdés: Van mód a szöveg középpont körüli elforgatására PDF fájlokban az Aspose.PDF használatával?**
-A4: A szöveg elforgatása a pozíciója alapján történik; érdemes lehet a középre igazítás érdekében módosítani az elhelyezést.
+**Van mód a szöveg középpont körüli elforgatására PDF fájlokban az Aspose.PDF használatával?**  
+A szöveg elforgatása a pozíciója alapján történik; érdemes lehet a középre igazítás érdekében módosítani az elhelyezést.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel a szöveg Aspose.PDF-fel történő elforgatásakor?**
+**Milyen gyakori problémák merülnek fel a szöveg Aspose.PDF-fel történő elforgatásakor?**  
 5. válasz: Gyakori problémák közé tartozik a hibás illesztés vagy a váratlan elfordulások. Győződjön meg arról, hogy a `Rotation` tulajdonság megfelelően van beállítva, és teszteljen különböző szögeket.
 
 ## Erőforrás

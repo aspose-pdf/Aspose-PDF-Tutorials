@@ -150,20 +150,20 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan nyitható meg egy PDF-fájl
 
 ## GYIK szekció
 
-**1. kérdés: Mi a MIME típus?**
-A1: A MIME típus a Multipurpose Internet Mail Extensions (Multipurpose Internet Mail Extensions) rövidítése, és a dokumentum jellegét és formátumát jelzi. Segít az alkalmazásoknak megérteni, hogyan kezeljék a különböző fájltípusokat.
+**Mi a MIME típus?**  
+A MIME típus a Multipurpose Internet Mail Extensions (Multipurpose Internet Mail Extensions) rövidítése, és a dokumentum jellegét és formátumát jelzi. Segít az alkalmazásoknak megérteni, hogyan kezeljék a különböző fájltípusokat.
 
-**2. kérdés: Ki tudom nyerni egyszerre több mellékletet?**
-A2: Igen, végigmehetsz az összes bejegyzésen `document.EmbeddedFiles` több beágyazott fájl kinyeréséhez.
+**Ki tudom nyerni egyszerre több mellékletet?**  
+Igen, végigmehetsz az összes bejegyzésen `document.EmbeddedFiles` több beágyazott fájl kinyeréséhez.
 
-**3. kérdés: Mi van, ha a PDF-fájlom nem tartalmaz beágyazott fájlokat?**
-A3: A kód kivételt dob. Győződjön meg róla, hogy a PDF-fájl tartalmaz beágyazott fájlokat, mielőtt programozottan hozzáférne hozzájuk.
+**Mi van, ha a PDF-fájlom nem tartalmaz beágyazott fájlokat?**  
+A kód kivételt dob. Győződjön meg róla, hogy a PDF-fájl tartalmaz beágyazott fájlokat, mielőtt programozottan hozzáférne hozzájuk.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagy fájlokat?**
+**Hogyan kezelhetem hatékonyan a nagy fájlokat?**  
 4. válasz: Használjon memóriahatékony gyakorlatokat, például a fájlok tartalmának folyamatos átvitelét ahelyett, hogy mindent egyszerre töltene be a memóriába.
 
-**5. kérdés: Az Aspose.PDF for .NET kompatibilis a .NET összes verziójával?**
-V5: Igen, széles körben kompatibilis, de mindig ellenőrizze az adott verzió kompatibilitását a hivatalos dokumentációban.
+**Az Aspose.PDF for .NET kompatibilis a .NET összes verziójával?**  
+Igen, széles körben kompatibilis, de mindig ellenőrizze az adott verzió kompatibilitását a hivatalos dokumentációban.
 
 ## Erőforrás
 

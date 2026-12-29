@@ -215,11 +215,12 @@ Kísérletezz különböző szerkezeti elemekkel, és fedezd fel a [Aspose.PDF d
 ---
 
 ## GYIK szekció
-**1. kérdés: Mi az a címkézett PDF?**
+
+**Mi az a címkézett PDF?**  
 A címkézett PDF hierarchikusan rendszerezi a tartalmat, javítva az akadálymentességet azáltal, hogy lehetővé teszi a képernyőolvasók számára a dokumentum szerkezetének értelmezését.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**
+**Hogyan telepíthetem az Aspose.PDF for .NET fájlt?**  
 Telepítheted a .NET CLI-n, a Package Manageren vagy a NuGet Package Manager felhasználói felületén keresztül, a beállítási részben részletesen leírtak szerint.
 
-**3. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
 Igen, elkezdheti egy ideiglenes licenccel a funkcióinak kiértékelését.

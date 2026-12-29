@@ -136,25 +136,20 @@ Készen állsz a következő lépésre? Látogass el ide: [Az Aspose dokumentác
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a nagy PDF fájlokat ezzel a módszerrel?**
+**Hogyan kezelhetem a nagy PDF fájlokat ezzel a módszerrel?**  
+A: A memóriafelhasználás hatékony kezelése érdekében a dokumentumokat kisebb kötegekben vagy egyszerre egyenként dolgozza fel.
 
-A1: A memóriafelhasználás hatékony kezelése érdekében a dokumentumokat kisebb kötegekben vagy egyszerre egyenként dolgozza fel.
+**Az Aspose.PDF képes szöveget több oldalon keresztül is helyettesíteni?**  
+A: Igen, a `TextFragmentAbsorber` alapértelmezés szerint az összes oldalon keres, hacsak másképp nincs megadva.
 
-**2. kérdés: Az Aspose.PDF képes szöveget több oldalon keresztül is helyettesíteni?**
+**Mi van, ha a szöveg cseréje után módosítanom kell a betűstílusokat vagy -méreteket?**  
+A: Használat `TextState` olyan tulajdonságok, mint `FontSize` és `Font` a szöveg megjelenésének testreszabásához a csere után.
 
-A2: Igen, a `TextFragmentAbsorber` alapértelmezés szerint az összes oldalon keres, hacsak másképp nincs megadva.
+**Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás eléréséhez a tesztelés idejére?**  
+A: Ideiglenes engedélyt kell kérni a következő címen: [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
 
-**3. kérdés: Mi van, ha a szöveg cseréje után módosítanom kell a betűstílusokat vagy -méreteket?**
-
-A3: Használat `TextState` olyan tulajdonságok, mint `FontSize` és `Font` a szöveg megjelenésének testreszabásához a csere után.
-
-**4. kérdés: Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitás eléréséhez a tesztelés idejére?**
-
-A4: Ideiglenes engedélyt kell kérni a következő címen: [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-**5. kérdés: Hol találok további forrásokat, vagy hol tehetek fel kérdéseket, ha problémákba ütközöm?**
-
-A5: Látogassa meg az Aspose fórumokat a következő címen: [Aspose támogatás](https://forum.aspose.com/c/pdf/10) segítségért és további forrásokért.
+**Hol találok további forrásokat, vagy hol tehetek fel kérdéseket, ha problémákba ütközöm?**  
+A: Látogassa meg az Aspose fórumokat a következő címen: [Aspose támogatás](https://forum.aspose.com/c/pdf/10) segítségért és további forrásokért.
 
 ## Erőforrás
 

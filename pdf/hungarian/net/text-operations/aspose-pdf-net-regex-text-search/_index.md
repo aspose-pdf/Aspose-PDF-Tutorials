@@ -153,20 +153,20 @@ A következő lépések magukban foglalhatják az Aspose.PDF fejlettebb funkció
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan telepíthetem az Aspose.PDF fájlt a rendszeremre?  
-**A1:** Használd a NuGet csomagkezelőt, a .NET parancssori felületet, vagy töltsd le manuálisan és add hozzá a projektedhez.
+**Hogyan telepíthetem az Aspose.PDF fájlt a rendszeremre?**  
+**A:** Használd a NuGet csomagkezelőt, a .NET parancssori felületet, vagy töltsd le manuálisan és add hozzá a projektedhez.
 
-**2. kérdés:** Milyen reguláris kifejezésmintákat támogat az Aspose.PDF?  
-**A2:** Bármely érvényes C# reguláris kifejezés támogatott, ami lehetővé teszi a sokoldalú mintaillesztést.
+**Milyen reguláris kifejezésmintákat támogat az Aspose.PDF?**  
+**A:** Bármely érvényes C# reguláris kifejezés támogatott, ami lehetővé teszi a sokoldalú mintaillesztést.
 
-**3. kérdés:** Kereshetek egyszerre több PDF fájlban?  
-**A3:** Igen, de minden fájlon végig kell menni, és ugyanazt a módszert kell alkalmazni.
+**Kereshetek egyszerre több PDF fájlban?**  
+**A:** Igen, de minden fájlon végig kell menni, és ugyanazt a módszert kell alkalmazni.
 
-**4. negyedév:** Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?  
-**A4:** Fontold meg a reguláris kifejezések mintáinak optimalizálását és a keresések hatókörének szűkítését, ahol lehetséges.
+**Hogyan kezeljem hatékonyan a nagyméretű dokumentumokat?**  
+**A:** Fontold meg a reguláris kifejezések mintáinak optimalizálását és a keresések hatókörének szűkítését, ahol lehetséges.
 
-**5. kérdés:** Alkalmas az Aspose.PDF kereskedelmi célú felhasználásra?  
-**A5:** Igen, de a teljes funkcionalitás eléréséhez éles környezetben licencet kell vásárolnia.
+**Alkalmas az Aspose.PDF kereskedelmi célú felhasználásra?**  
+**A:** Igen, de a teljes funkcionalitás eléréséhez éles környezetben licencet kell vásárolnia.
 
 ## Erőforrás
 

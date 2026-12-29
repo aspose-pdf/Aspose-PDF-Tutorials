@@ -149,19 +149,19 @@ Készen állsz arra, hogy továbbfejlesszd a képességeidet? Próbáld ki ezeke
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a PDF/A, és miért érdemes használni?**  
+**Mi az a PDF/A, és miért érdemes használni?**  
 **Egy**A PDF/A a PDF ISO szabványú, digitális megőrzésre szakosodott változata. Biztosítja, hogy a dokumentumok a jövőben megbízhatóan reprodukálhatók legyenek.
 
-**2. kérdés: Hozzáadhatok több mellékletet egyetlen PDF dokumentumhoz az Aspose.PDF használatával?**  
+**Hozzáadhatok több mellékletet egyetlen PDF dokumentumhoz az Aspose.PDF használatával?**  
 **Egy**Igen, több mellékletet is hozzáadhat több létrehozásával `FileSpecification` objektumok, és sorban hozzáadjuk őket.
 
-**3. kérdés: Mit tegyek, ha a PDF/A formátumba konvertálás sikertelen?**  
+**Mit tegyek, ha a PDF/A formátumba konvertálás sikertelen?**  
 **Egy**: Ellenőrizze a konvertálási folyamat során megadott naplófájlt a problémák diagnosztizálásában segíthető részletes hibaüzenetekért.
 
-**4. kérdés: Alkalmas-e az Aspose.PDF .NET nagyméretű dokumentumfeldolgozásra?**  
+**Alkalmas-e az Aspose.PDF .NET nagyméretű dokumentumfeldolgozásra?**  
 **Egy**Igen, úgy tervezték, hogy hatékonyan kezelje a kiterjedt kötegelt feldolgozást. Nagy volumenű forgatókönyvek esetén azonban érdemes megfontolni a teljesítményoptimalizálási technikákat.
 
-**5. kérdés: Hogyan kezelhetem a licenceket az Aspose.PDF .NET segítségével?**  
+**Hogyan kezelhetem a licenceket az Aspose.PDF .NET segítségével?**  
 **Egy**Szerezzen be egy licencfájlt az Aspose weboldaláról, és alkalmazza azt az alkalmazásában a következő használatával: `License` az Aspose.PDF által biztosított osztály.
 
 ## Erőforrás

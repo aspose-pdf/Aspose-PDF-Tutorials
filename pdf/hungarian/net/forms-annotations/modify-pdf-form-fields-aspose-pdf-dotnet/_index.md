@@ -157,20 +157,21 @@ form.Save(outputPath);
 Az útmutató követésével megtanultad, hogyan módosíthatod a PDF űrlapmezőket az Aspose.PDF for .NET használatával. Akár a `Document` vagy `Form` osztályban ezek a metódusok robusztus megoldásokat kínálnak a PDF-manipulációk automatizálására. A további feltáráshoz érdemes megfontolni az Aspose.PDF más funkcióinak integrálását és a különböző konfigurációkkal való kísérletezést.
 
 ## GYIK szekció
-**1. kérdés: Módosíthatom a nem szöveges mezőket, például a jelölőnégyzeteket?**
-V1: Igen, módosíthatja a jelölőnégyzet mezőit a következővel: `CheckBoxField` osztály hasonló módon, mint a szövegmezők.
 
-**2. kérdés: Hogyan kezelhetem a titkosított PDF fájlokat?**
-A2: Használja a `Document.Decrypt()` metódust a mezők módosítása előtt, ha a PDF titkosítva van.
+**Módosíthatom a nem szöveges mezőket, például a jelölőnégyzeteket?**  
+Igen, módosíthatja a jelölőnégyzet mezőit a következővel: `CheckBoxField` osztály hasonló módon, mint a szövegmezők.
 
-**3. kérdés: Vannak-e fájlméret-korlátozások az Aspose.PDF használatakor?**
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Használja a `Document.Decrypt()` metódust a mezők módosítása előtt, ha a PDF titkosítva van.
+
+**Vannak-e fájlméret-korlátozások az Aspose.PDF használatakor?**  
 3. válasz: Bár az Aspose.PDF képes nagy fájlok kezelésére, a teljesítménye a rendszer erőforrásaitól függően változhat. Célszerű az adott felhasználási esetre tesztelni.
 
-**4. kérdés: Módosíthatom az űrlapokat kötegelt feldolgozásban?**
+**Módosíthatom az űrlapokat kötegelt feldolgozásban?**  
 4. válasz: Igen, több PDF-fájlon keresztül is végigmehet, és ugyanazt a módosítási logikát alkalmazhatja a kötegelt feldolgozáshoz.
 
-**5. kérdés: Hol találok további példákat az Aspose.PDF használatára?**
-A5: A [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókat és kódmintákat biztosít.
+**Hol találok további példákat az Aspose.PDF használatára?**  
+A [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) átfogó útmutatókat és kódmintákat biztosít.
 
 ## Erőforrás
 - **Dokumentáció**https://reference.aspose.com/pdf/net/

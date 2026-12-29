@@ -143,20 +143,20 @@ Most már elsajátítottad a PDF füzetek létrehozásának alapjait az Aspose.P
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.PDF .NET-hez?**
-V: Ez egy olyan könyvtár, amely átfogó eszközöket biztosít PDF fájlok létrehozásához, kezeléséhez és konvertálásához .NET alkalmazásokban.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy olyan könyvtár, amely átfogó eszközöket biztosít PDF fájlok létrehozásához, kezeléséhez és konvertálásához .NET alkalmazásokban.
 
-**2. kérdés: Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-A: Használjon memóriahatékony módszereket, és fontolja meg az aszinkron feldolgozást a nagyobb dokumentumok hatékony kezeléséhez.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Használjon memóriahatékony módszereket, és fontolja meg az aszinkron feldolgozást a nagyobb dokumentumok hatékony kezeléséhez.
 
-**3. kérdés: Testreszabhatom a füzet elrendezését a bal és jobb oldalakon túl is?**
-V: Igen. Fedezzen fel további funkciókat, például a margók beállítását, az oldalak elforgatását vagy könyvjelzők beszúrását az összetettebb elrendezésekhez.
+**Testreszabhatom a füzet elrendezését a bal és jobb oldalakon túl is?**  
+Igen. Fedezzen fel további funkciókat, például a margók beállítását, az oldalak elforgatását vagy könyvjelzők beszúrását az összetettebb elrendezésekhez.
 
-**4. kérdés: Mi van, ha lejár a jogosítványom?**
-V: Meg kell újítania az előfizetését, vagy új ideiglenes licencet kell kérnie az Aspose-tól.
+**Mi van, ha lejár a jogosítványom?**  
+Meg kell újítania az előfizetését, vagy új ideiglenes licencet kell kérnie az Aspose-tól.
 
-**5. kérdés: Vannak-e korlátok a feldolgozható oldalak számára vonatkozóan?**
-V: Bár az Aspose.PDF robusztus, a rendkívül nagy dokumentumok esetében további teljesítménybeli szempontok is szükségesek lehetnek.
+**Vannak-e korlátok a feldolgozható oldalak számára vonatkozóan?**  
+Bár az Aspose.PDF robusztus, a rendkívül nagy dokumentumok esetében további teljesítménybeli szempontok is szükségesek lehetnek.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

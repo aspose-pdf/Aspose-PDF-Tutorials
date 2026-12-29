@@ -158,20 +158,20 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást a proje
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.PDF for .NET fájlt?**
-A1: Ez egy robusztus könyvtár PDF-fájlok programozott létrehozásához, szerkesztéséhez, rendereléséhez, nyomtatásához és adatainak kinyeréséhez.
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy robusztus könyvtár PDF-fájlok programozott létrehozásához, szerkesztéséhez, rendereléséhez, nyomtatásához és adatainak kinyeréséhez.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**  
 2. válasz: A csomag projekthez való hozzáadásához használja a .NET CLI-t, a Package Manager konzolt vagy a NuGet Package Managert.
 
-**3. kérdés: Ki tudok nyerni szöveget jelszóval védett PDF fájlokból az Aspose.PDF segítségével?**
-V3: Igen, az Aspose.PDF támogatja a szöveg kinyerését titkosított dokumentumokból a szükséges visszafejtési kulcs megadásával.
+**Ki tudok nyerni szöveget jelszóval védett PDF fájlokból az Aspose.PDF segítségével?**  
+Igen, az Aspose.PDF támogatja a szöveg kinyerését titkosított dokumentumokból a szükséges visszafejtési kulcs megadásával.
 
-**4. kérdés: Vannak-e méretkorlátozások az Aspose.PDF segítségével feldolgozható PDF fájlok tekintetében?**
+**Vannak-e méretkorlátozások az Aspose.PDF segítségével feldolgozható PDF fájlok tekintetében?**  
 4. válasz: Bár az Aspose.PDF képes nagy fájlok kezelésére, a teljesítménye a rendszer erőforrásaitól és a dokumentum összetettségétől függően változhat.
 
-**5. kérdés: Hogyan kezelhetek több nyelvet egy PDF dokumentumban szöveg kinyerésekor?**
-A5: Az Aspose.PDF támogatja az Unicode-ot, és pontosan képes kinyerni a szöveget a különféle nyelvi kódolású dokumentumokból.
+**Hogyan kezelhetek több nyelvet egy PDF dokumentumban szöveg kinyerésekor?**  
+Az Aspose.PDF támogatja az Unicode-ot, és pontosan képes kinyerni a szöveget a különféle nyelvi kódolású dokumentumokból.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).

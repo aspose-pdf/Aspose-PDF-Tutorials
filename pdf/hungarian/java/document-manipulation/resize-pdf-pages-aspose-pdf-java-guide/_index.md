@@ -183,11 +183,12 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogy az Aspose.PDF for Java hogyan e
 Ezután érdemes lehet az Aspose.PDF további funkcióit is megvizsgálni, például a dokumentumok egyesítését vagy vízjelek hozzáadását a PDF-kezelési megoldások további fejlesztése érdekében.
 
 ## GYIK szekció (H2)
-**1. kérdés: Mi az Aspose.PDF Java-hoz?**
-A1: Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, kezelését és konvertálását Java alkalmazásokban.
 
-**2. kérdés: Átméretezhetem az összes oldalt, vagy csak bizonyos oldalakat?**
-A2: A híváskor megadhatja az oldalszámokat, így átméretezheti az összes oldalt vagy csak bizonyos oldalakat. `resizeContents`.
+**Mi az Aspose.PDF Java-hoz?**  
+Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára PDF fájlok létrehozását, kezelését és konvertálását Java alkalmazásokban.
 
-**3. kérdés: Hogyan kezeljem a kivételeket a PDF feldolgozása során?**
+**Átméretezhetem az összes oldalt, vagy csak bizonyos oldalakat?**  
+A híváskor megadhatja az oldalszámokat, így átméretezheti az összes oldalt vagy csak bizonyos oldalakat. `resizeContents`.
+
+**Hogyan kezeljem a kivételeket a PDF feldolgozása során?**  
 3. válasz: Használjon try-catch blokkokat a kód körül a potenciális hibák szabályos kezeléséhez, és tájékozott üzeneteket biztosítson a hibaelhárításhoz.

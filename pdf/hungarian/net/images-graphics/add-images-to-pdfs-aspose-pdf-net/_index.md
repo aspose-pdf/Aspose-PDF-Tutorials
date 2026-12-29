@@ -196,19 +196,19 @@ Fedezzen fel további funkciókat, például PDF-ek egyesítését vagy szövegs
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok több képet egyetlen PDF-fájlhoz?**
+**Hozzáadhatok több képet egyetlen PDF-fájlhoz?**  
 Igen, végigmehetsz a képfájlokon, és hasonló lépéseket követve hozzáadhatod őket.
 
-**2. kérdés: Vannak-e támogatások más képformátumokhoz?**
+**Vannak-e támogatások más képformátumokhoz?**  
 Az Aspose.PDF támogatja a JPEG, PNG, BMP, GIF, TIFF és más formátumokat.
 
-**3. kérdés: Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
 A memória hatékony kezelése érdekében érdemes lehet kötegelt oldalakat feldolgozni, vagy aszinkron módszereket használni.
 
-**4. kérdés: Csak bizonyos oldalakhoz adhatok hozzá képeket?**
+**Csak bizonyos oldalakhoz adhatok hozzá képeket?**  
 Igen, válassza ki az oldalindexet innen `pdfDocument.Pages` és ennek megfelelően alkalmazza a műveleteit.
 
-**5. kérdés: Mi a legjobb módja a képelhelyezési problémák elhárításának?**
+**Mi a legjobb módja a képelhelyezési problémák elhárításának?**  
 Ellenőrizd a koordinátaértékeket, és győződj meg róla, hogy azok illeszkednek a PDF méretéhez; szükség esetén használj hibakereső eszközöket.
 
 ## Erőforrás

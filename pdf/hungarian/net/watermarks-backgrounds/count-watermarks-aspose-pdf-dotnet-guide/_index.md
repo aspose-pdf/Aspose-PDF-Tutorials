@@ -147,20 +147,21 @@ Most már rendelkezik a PDF-fájlokban található vízjelek számlálásának k
 Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket a koncepciókat a saját projektjeidben is!
 
 ## GYIK szekció
-**1. kérdés: Számíthatja-e az Aspose.PDF a vízjeleket a titkosított PDF-ekben?**
-V1: Igen, de a dokumentum megnyitásához és feldolgozásához szüksége lesz a helyes visszafejtési jelszóra.
 
-**2. kérdés: Hogyan kezeli ez a megoldás a többoldalas PDF fájlokat?**
-A2: A PDF egyes oldalain végiglépkedhet a következő eléréssel: `document.Pages` gyűjtemény, és ugyanazt a logikát alkalmazza több oldalra, mint a fent látható.
+**Számíthatja-e az Aspose.PDF a vízjeleket a titkosított PDF-ekben?**  
+Igen, de a dokumentum megnyitásához és feldolgozásához szüksége lesz a helyes visszafejtési jelszóra.
 
-**3. kérdés: Mi van, ha különböző típusú műtermékeket kell számolnom, nem csak a vízjeleket?**
-A3: Állítsa be a `if` feltétel a műtermék-ellenőrzési ciklusban, hogy egyezzen másokkal `ArtifactSubtype` értékek, mint például a Stamp (bélyegző), FileAttachment (fájlmelléklet) stb.
+**Hogyan kezeli ez a megoldás a többoldalas PDF fájlokat?**  
+A PDF egyes oldalain végiglépkedhet a következő eléréssel: `document.Pages` gyűjtemény, és ugyanazt a logikát alkalmazza több oldalra, mint a fent látható.
 
-**4. kérdés: Hatékony ez a módszer valós idejű alkalmazásokhoz?**
+**Mi van, ha különböző típusú műtermékeket kell számolnom, nem csak a vízjeleket?**  
+Állítsa be a `if` feltétel a műtermék-ellenőrzési ciklusban, hogy egyezzen másokkal `ArtifactSubtype` értékek, mint például a Stamp (bélyegző), FileAttachment (fájlmelléklet) stb.
+
+**Hatékony ez a módszer valós idejű alkalmazásokhoz?**  
 4. válasz: Valós idejű alkalmazások esetén érdemes megfontolni a korábban említett teljesítményoptimalizálást, és esetleg a műveletek aszinkron futtatását.
 
-**5. kérdés: Hol találok haladóbb példákat az Aspose.PDF használatára?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
+**Hol találok haladóbb példákat az Aspose.PDF használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció:** https://reference.aspose.com/pdf/net/

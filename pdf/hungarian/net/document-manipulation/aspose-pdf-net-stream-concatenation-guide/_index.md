@@ -126,20 +126,20 @@ Felfedeztük a következők használatát `Aspose.PDF for .NET` PDF-folyamok ös
 
 ## GYIK szekció
 
-**1. kérdés: Összefűzhetek kettőnél több PDF fájlt?**
-V1: Igen, egyszerűen húzza meg a `inputStreams` tömb további fájlok beillesztéséhez.
+**Összefűzhetek kettőnél több PDF fájlt?**  
+Igen, egyszerűen húzza meg a `inputStreams` tömb további fájlok beillesztéséhez.
 
-**2. kérdés: Hogyan kezeljem a nagy PDF-fájlokat összefűzéskor?**
-A2: Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és szükség esetén fontolja meg a darabokban történő feldolgozást.
+**Hogyan kezeljem a nagy PDF-fájlokat összefűzéskor?**  
+Győződjön meg arról, hogy a rendszer elegendő memóriával rendelkezik, és szükség esetén fontolja meg a darabokban történő feldolgozást.
 
-**3. kérdés: Van mód PDF fájlok egyesítésére lemezterület használata nélkül?**
-A3: Természetesen, ez az útmutató a lemezes tárhelytől független, stream-alapú műveletekre összpontosít.
+**Van mód PDF fájlok egyesítésére lemezterület használata nélkül?**  
+Természetesen, ez az útmutató a lemezes tárhelytől független, stream-alapú műveletekre összpontosít.
 
-**4. kérdés: Mit tegyek, ha a kimeneti fájl sérült?**
-A4: Ellenőrizze a bemeneti adatfolyamok megfelelő megnyitását, és győződjön meg arról, hogy nincsenek zárolva vagy máshol használatban az összefűzés során.
+**Mit tegyek, ha a kimeneti fájl sérült?**  
+Ellenőrizze a bemeneti adatfolyamok megfelelő megnyitását, és győződjön meg arról, hogy nincsenek zárolva vagy máshol használatban az összefűzés során.
 
-**5. kérdés: Hogyan bővíthetem ki ezt a funkciót más formátumok támogatására?**
-A5: Fedezze fel az Aspose átfogó könyvtárát, amely különféle dokumentumformátumokat támogat, beleértve a Wordöt és az Excelt is.
+**Hogyan bővíthetem ki ezt a funkciót más formátumok támogatására?**  
+Fedezze fel az Aspose átfogó könyvtárát, amely különféle dokumentumformátumokat támogat, beleértve a Wordöt és az Excelt is.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

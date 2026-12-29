@@ -167,20 +167,20 @@ Készen állsz kipróbálni? Merülj el az alábbi forrásokban, és kezdj el k�
 
 ## GYIK szekció
 
-**1. kérdés: A .NET mely verziói kompatibilisek az Aspose.PDF for .NET fájllal?**
-A1: Az Aspose.PDF támogatja a .NET Framework, a .NET Core és a Xamarin rendszereket.
+**A .NET mely verziói kompatibilisek az Aspose.PDF for .NET fájllal?**  
+A: Az Aspose.PDF támogatja a .NET Framework, a .NET Core és a Xamarin rendszereket.
 
-**2. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
-A2: Igen, vásárlás előtt ingyenes próbalicenccel tesztelheti a funkciókat.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+A: Igen, vásárlás előtt ingyenes próbalicenccel tesztelheti a funkciókat.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF használatával?**
-A3: Optimalizálja a képméreteket és kezelje a memóriahasználatot az objektumok megfelelő eltávolításával.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF használatával?**  
+A: Optimalizálja a képméreteket és kezelje a memóriahasználatot az objektumok megfelelő eltávolításával.
 
-**4. kérdés: Lehetséges képeket dinamikusan hozzáadni felhasználói bevitelből?**
-A4: Igen, módosíthatja a kódot úgy, hogy futásidőben elfogadja a képelérési utakat vagy adatfolyamokat.
+**Lehetséges képeket dinamikusan hozzáadni felhasználói bevitelből?**  
+A: Igen, módosíthatja a kódot úgy, hogy futásidőben elfogadja a képelérési utakat vagy adatfolyamokat.
 
-**5. kérdés: Testreszabhatom a cellaszegélyeket egy táblázatban?**
-A5: Természetesen! Szabja testre a szegélystílusokat és a vastagságot a `BorderInfo` osztály.
+**Testreszabhatom a cellaszegélyeket egy táblázatban?**  
+A: Természetesen! Szabja testre a szegélystílusokat és a vastagságot a `BorderInfo` osztály.
 
 ## Erőforrás
 

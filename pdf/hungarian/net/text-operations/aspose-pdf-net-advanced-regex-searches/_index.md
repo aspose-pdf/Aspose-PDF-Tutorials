@@ -173,17 +173,17 @@ Az Aspose.PDF for .NET ezen fejlett reguláris kifejezéskeresési technikáinak
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan kezeljem a kis- és nagybetűk megkülönböztetését PDF-ben való szövegkereséskor?
-- **V:** Használd a `(?i)` jelzőt a reguláris kifejezésekben a kis- és nagybetűket megkülönböztető keresések végrehajtásához.
+**Hogyan kezeljem a kis- és nagybetűk megkülönböztetését PDF-ben való szövegkereséskor?**  
+Használd a `(?i)` jelzőt a reguláris kifejezésekben a kis- és nagybetűket megkülönböztető keresések végrehajtásához.
 
-**2. kérdés:** Az Aspose.PDF képes képeket kinyerni dokumentumokból?
-- **V:** Igen, de ehhez más módszereket kell alkalmazni, mint például `XImageCollection` képkinyeréshez.
+**Az Aspose.PDF képes képeket kinyerni dokumentumokból?**  
+Igen, de ehhez más módszereket kell alkalmazni, mint például `XImageCollection` képkinyeréshez.
 
-**3. kérdés:** Lehetséges egyszerre több PDF-ben keresni?
-- **V:** Implementáljon egy ciklust, amely végigmegy egy Dokumentum objektumgyűjteményen, és alkalmazza a reguláris kifejezésekkel végzett kereséseket.
+**Lehetséges egyszerre több PDF-ben keresni?**  
+Implementáljon egy ciklust, amely végigmegy egy Dokumentum objektumgyűjteményen, és alkalmazza a reguláris kifejezésekkel végzett kereséseket.
 
-**4. negyedév:** Hogyan oldhatom meg a problémát, ha a reguláris kifejezésmintám nem a várt módon működik?
-- **V:** Teszteld a reguláris kifejezésmintákat külön-külön online eszközökkel, majd igazítsd őket az adott PDF-kontextushoz.
+**Hogyan oldhatom meg a problémát, ha a reguláris kifejezésmintám nem a várt módon működik?**  
+Teszteld a reguláris kifejezésmintákat külön-külön online eszközökkel, majd igazítsd őket az adott PDF-kontextushoz.
 
 **5. kérdés:** Milyen long tail kulcsszavak kapcsolódnak az Aspose.PDF .NET használatához?
 - „Az Aspose.PDF használata .NET-hez dokumentumautomatizálásban”

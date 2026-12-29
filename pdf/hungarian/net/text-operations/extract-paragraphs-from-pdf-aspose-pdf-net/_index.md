@@ -147,20 +147,21 @@ Most már elsajátítottad a bekezdések kinyerését PDF-ből az Aspose.PDF for
 Javasoljuk, hogy alkalmazd ezeket a technikákat a projektjeidben, és fedezd fel jobban az Aspose.PDF for .NET lehetőségeit. Jó kódolást!
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem a nagy PDF fájlokat?**
-A1: A dokumentumokat darabokban vagy oldalakonként dolgozza fel, minden oldal feldolgozása után erőforrásokat szabadítva fel a túlzott memóriahasználat elkerülése érdekében.
 
-**2. kérdés: Ki tudom nyerni a szöveget a beolvasott PDF-ekből?**
+**Hogyan kezelhetem a nagy PDF fájlokat?**  
+A dokumentumokat darabokban vagy oldalakonként dolgozza fel, minden oldal feldolgozása után erőforrásokat szabadítva fel a túlzott memóriahasználat elkerülése érdekében.
+
+**Ki tudom nyerni a szöveget a beolvasott PDF-ekből?**  
 2. válasz: Igen, de győződjön meg arról, hogy az OCR (optikai karakterfelismerés) képességek engedélyezve vannak, ha szükséges. Az Aspose.PDF támogatja ezt a funkciót harmadik féltől származó integrációkkal.
 
-**3. kérdés: Van-e korlátozás a kinyerhető bekezdések számára?**
-V3: Nincs explicit korlát, de a teljesítmény romolhat nagyon nagy dokumentumok esetén a memóriakorlátok miatt.
+**Van-e korlátozás a kinyerhető bekezdések számára?**  
+Nincs explicit korlát, de a teljesítmény romolhat nagyon nagy dokumentumok esetén a memóriakorlátok miatt.
 
-**4. kérdés: Hogyan oldhatom meg a bekezdések kiemelésével kapcsolatos problémákat?**
-A4: Ellenőrizze a dokumentum szerkezetét az Aspose.PDF segédprogramokkal, és gondoskodjon arról, hogy a kód illeszkedjen a várt oldaljelölési struktúrákhoz.
+**Hogyan oldhatom meg a bekezdések kiemelésével kapcsolatos problémákat?**  
+Ellenőrizze a dokumentum szerkezetét az Aspose.PDF segédprogramokkal, és gondoskodjon arról, hogy a kód illeszkedjen a várt oldaljelölési struktúrákhoz.
 
-**5. kérdés: Ez a módszer képes képeket vagy nem szöveges tartalmat kinyerni?**
-V5: A megadott példa szövegre összpontosít. A képek kinyeréséhez lásd az Aspose.PDF dokumentációt az olyan módszerekért, mint a `XImageCollection`.
+**Ez a módszer képes képeket vagy nem szöveges tartalmat kinyerni?**  
+A megadott példa szövegre összpontosít. A képek kinyeréséhez lásd az Aspose.PDF dokumentációt az olyan módszerekért, mint a `XImageCollection`.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

@@ -116,20 +116,21 @@ Most már megtanulta, hogyan állíthat be alapértelmezett betűtípust PDF dok
 Fedezze fel az Aspose.PDF további funkcióit, például a PDF-ek egyesítését, felosztását és vízjelezését a projektek további fejlesztése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem a rendszeremen nem elérhető betűtípusokat?**
-A1: Használat `PdfSaveOptions.DefaultFontName` egy olyan tartalék betűtípus beállításához, amelyről tudja, hogy telepítve van a rendszeren.
 
-**2. kérdés: Alkalmazhatom ezt a módszert egyszerre több PDF-fájlra?**
+**Hogyan kezelhetem a rendszeremen nem elérhető betűtípusokat?**  
+Használat `PdfSaveOptions.DefaultFontName` egy olyan tartalék betűtípus beállításához, amelyről tudja, hogy telepítve van a rendszeren.
+
+**Alkalmazhatom ezt a módszert egyszerre több PDF-fájlra?**  
 2. válasz: Igen, ismételje meg a könyvtárban található több fájlt, és alkalmazza ugyanazt a folyamatot.
 
-**3. kérdés: Vannak-e költségek az Aspose.PDF for .NET használatának?**
-A3: Ingyenes próbaverzió érhető el; a hosszú távú használathoz licenc vásárlása szükséges. Látogassa meg a következő weboldalt: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
+**Vannak-e költségek az Aspose.PDF for .NET használatának?**  
+Ingyenes próbaverzió érhető el; a hosszú távú használathoz licenc vásárlása szükséges. Látogassa meg a következő weboldalt: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) a részletekért.
 
-**4. kérdés: Mi van, ha a kívánt betűtípust nem támogatják a PDF szabványok?**
+**Mi van, ha a kívánt betűtípust nem támogatják a PDF szabványok?**  
 4. válasz: A kompatibilitási problémák elkerülése érdekében alapértelmezettként használjon univerzálisan támogatott betűtípusokat, például Arialt vagy Times New Romant.
 
-**K5: Hogyan igényelhetek ideiglenes engedélyt?**
-A5: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) a beszerzésére vonatkozó utasításokért.
+**Hogyan igényelhetek ideiglenes engedélyt?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) a beszerzésére vonatkozó utasításokért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az Aspose.PDF funkcióinak teljes skáláját a következő címen: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).

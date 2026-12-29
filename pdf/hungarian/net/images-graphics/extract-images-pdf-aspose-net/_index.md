@@ -152,20 +152,21 @@ Ez az oktatóanyag azt vizsgálta, hogyan használható az Aspose.PDF for .NET a
 Az Aspose.PDF-fel kapcsolatos készségeid további fejlesztéséhez érdemes lehet további funkciókat is kipróbálnod, mint például a szövegkinyerés vagy a PDF-konvertálás. Próbáld ki ezeket a technikákat egy projektben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az ExtractImageMode elsődleges felhasználási módja?**
-A1: `ExtractImageMode` meghatározza, hogyan kell a képeket kinyerni egy PDF-fájlból, a beágyazott képek különböző részeit vagy típusait célozva meg.
 
-**2. kérdés: Ki tudom nyerni bizonyos oldalak képeit az Aspose.PDF segítségével?**
-A2: Igen, beállíthatja `PdfExtractor` adott oldalak megcélzásához az oldaltartományok beállításával a kinyerés előtt.
+**Mi az ExtractImageMode elsődleges felhasználási módja?**  
+`ExtractImageMode` meghatározza, hogyan kell a képeket kinyerni egy PDF-fájlból, a beágyazott képek különböző részeit vagy típusait célozva meg.
 
-**3. kérdés: Vannak-e korlátozások a képek titkosított PDF-ekből való kinyerésekor?**
+**Ki tudom nyerni bizonyos oldalak képeit az Aspose.PDF segítségével?**  
+Igen, beállíthatja `PdfExtractor` adott oldalak megcélzásához az oldaltartományok beállításával a kinyerés előtt.
+
+**Vannak-e korlátozások a képek titkosított PDF-ekből való kinyerésekor?**  
 3. válasz: A titkosított PDF-ek tartalmának, beleértve a képeket is, eléréséhez a megfelelő jelszó szükséges. Győződjön meg arról, hogy rendelkezik a szükséges engedélyekkel és hitelesítő adatokkal.
 
-**4. kérdés: Hogyan kezeli az Aspose.PDF a képformátumokat a kibontás során?**
-A4: A kibontott képek a .NET által támogatott különféle formátumokban menthetők. `ImageFormat`, például PNG vagy JPEG.
+**Hogyan kezeli az Aspose.PDF a képformátumokat a kibontás során?**  
+A kibontott képek a .NET által támogatott különféle formátumokban menthetők. `ImageFormat`, például PNG vagy JPEG.
 
-**5. kérdés: Van támogatás a vektorgrafikák PDF-ekből való kinyeréséhez?**
-V5: Bár az Aspose.PDF a raszteres képekre összpontosít, bizonyos vektorgrafikákat is kezelhet a dokumentum szerkezetétől és a tartalom típusától függően.
+**Van támogatás a vektorgrafikák PDF-ekből való kinyeréséhez?**  
+Bár az Aspose.PDF a raszteres képekre összpontosít, bizonyos vektorgrafikákat is kezelhet a dokumentum szerkezetétől és a tartalom típusától függően.
 
 ## Erőforrás
 További információkért és támogatásért:

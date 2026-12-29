@@ -166,20 +166,20 @@ Készen áll arra, hogy ezeket a megoldásokat megvalósítsa projektjeiben? Pr�
 
 ## GYIK szekció
 
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF .NET használatára?**
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF .NET használatára?**  
 1. válasz: Győződjön meg róla, hogy telepítve van a .NET Core vagy a .NET Framework. A szabványos fejlesztői környezeteken túl nincsenek speciális hardverkövetelmények.
 
-**2. kérdés: Hogyan kezeljem a HTML-ből PDF-be konvertálás során fellépő hibákat?**
-A2: Implementáljon try-catch blokkokat a konverziós kód köré a kivételek észleléséhez és naplózásához a hibaelhárítás érdekében.
+**Hogyan kezeljem a HTML-ből PDF-be konvertálás során fellépő hibákat?**  
+Implementáljon try-catch blokkokat a konverziós kód köré a kivételek észleléséhez és naplózásához a hibaelhárítás érdekében.
 
-**3. kérdés: Az Aspose.PDF hatékonyan tud nagy HTML fájlokat konvertálni?**
+**Az Aspose.PDF hatékonyan tud nagy HTML fájlokat konvertálni?**  
 3. válasz: Igen, de győződjön meg arról, hogy elegendő memória áll rendelkezésre. Fontolja meg a kisebb darabokban történő feldolgozást, ha teljesítményproblémákba ütközik.
 
-**4. kérdés: Hogyan használhatok ideiglenes licencet tesztelési célokra?**
-A4: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) ideiglenes licencfájlt kérhet a teljes hozzáféréshez az értékelési időszak alatt.
+**Hogyan használhatok ideiglenes licencet tesztelési célokra?**  
+Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) ideiglenes licencfájlt kérhet a teljes hozzáféréshez az értékelési időszak alatt.
 
-**5. kérdés: Lehetséges a PDF kimenet további testreszabása a konvertálás után?**
-V5: Teljesen egyetértek. Az Aspose.PDF további testreszabási lehetőségeket kínál a konvertálás után, például a szövegtulajdonságok módosítását és annotációk hozzáadását.
+**Lehetséges a PDF kimenet további testreszabása a konvertálás után?**  
+Teljesen egyetértek. Az Aspose.PDF további testreszabási lehetőségeket kínál a konvertálás után, például a szövegtulajdonságok módosítását és annotációk hozzáadását.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentációja](https://reference.aspose.com/pdf/net/)

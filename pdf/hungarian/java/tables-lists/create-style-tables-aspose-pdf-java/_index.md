@@ -190,22 +190,17 @@ Következő lépésként érdemes lehet megfontolni az Aspose.PDF fájlban elér
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.PDF-et Java-hoz?**
+**Hogyan telepíthetem az Aspose.PDF-et Java-hoz?**  
+Hozzáadhatod a projektedhez Maven vagy Gradle segítségével a fent látható függőség beillesztésével. Alternatív megoldásként letöltheted közvetlenül a következő helyről: [Aspose weboldal](https://releases.aspose.com/pdf/java/).
 
-V1: Hozzáadhatod a projektedhez Maven vagy Gradle segítségével a fent látható függőség beillesztésével. Alternatív megoldásként letöltheted közvetlenül a következő helyről: [Aspose weboldal](https://releases.aspose.com/pdf/java/).
-
-**2. kérdés: Használhatom az Aspose.PDF fájlt licenc nélkül?**
-
+**Használhatom az Aspose.PDF fájlt licenc nélkül?**  
 2. válasz: Igen, a könyvtárat ingyenes próbaverzióval is használhatja, amely bizonyos korlátozásokkal jár. Az összes funkció teljes eléréséhez érdemes lehet ideiglenes vagy vásárolt licencet vásárolni.
 
-**3. kérdés: Mik azok a függőleges törések a táblázatokban?**
+**Mik azok a függőleges törések a táblázatokban?**  
+A függőleges törések lehetővé teszik, hogy a táblázat tartalma a következő oldalakon is folytatódjon, ha nem fér el teljesen egy oldalon, így biztosítva a zökkenőmentes olvasási élményt.
 
-A3: A függőleges törések lehetővé teszik, hogy a táblázat tartalma a következő oldalakon is folytatódjon, ha nem fér el teljesen egy oldalon, így biztosítva a zökkenőmentes olvasási élményt.
+**Hogyan formázhatom a táblázatcellákat az Aspose.PDF fájlban?**  
+Használjon olyan módszereket, mint például `setColSpan()` és `setBackgroundColor()` az egyes cellák formázásához, ahogy az a fejlécsor formázása részben látható.
 
-**4. kérdés: Hogyan formázhatom a táblázatcellákat az Aspose.PDF fájlban?**
-
-A4: Használjon olyan módszereket, mint például `setColSpan()` és `setBackgroundColor()` az egyes cellák formázásához, ahogy az a fejlécsor formázása részben látható.
-
-**5. kérdés: Hozzáadhatok képeket a PDF táblázataimhoz?**
-
-V5: Igen, az Aspose.PDF API-jával képeket szúrhat be a táblázat celláiba. A képek hozzáadásával kapcsolatos részletes utasításokért lásd a dokumentációt.
+**Hozzáadhatok képeket a PDF táblázataimhoz?**  
+Igen, az Aspose.PDF API-jával képeket szúrhat be a táblázat celláiba. A képek hozzáadásával kapcsolatos részletes utasításokért lásd a dokumentációt.

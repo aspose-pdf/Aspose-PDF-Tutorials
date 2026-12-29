@@ -133,20 +133,20 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes elmerülni a be
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.PDF .NET-hez?**
-V: Ez egy átfogó könyvtár PDF fájlok feldolgozásához és kezeléséhez .NET alkalmazásokban.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy átfogó könyvtár PDF fájlok feldolgozásához és kezeléséhez .NET alkalmazásokban.
 
-**2. kérdés: Szerkeszthetem a PDF-eket az Aspose.PDF segítségével?**
-V: Igen, támogatja a PDF dokumentumok létrehozását, szerkesztését és konvertálását.
+**Szerkeszthetem a PDF-eket az Aspose.PDF segítségével?**  
+Igen, támogatja a PDF dokumentumok létrehozását, szerkesztését és konvertálását.
 
-**3. kérdés: Vannak-e költségek az Aspose.PDF használatához?**
-V: Ingyenes próbaverzió érhető el. A bővített funkciókhoz licencvásárlás vagy ideiglenes licenc szükséges.
+**Vannak-e költségek az Aspose.PDF használatához?**  
+Ingyenes próbaverzió érhető el. A bővített funkciókhoz licencvásárlás vagy ideiglenes licenc szükséges.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-A: A jobb teljesítmény érdekében használjon kötegelt feldolgozást, optimalizálja a memóriahasználatot és egyszerűsítse a keresési lekérdezéseket.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+A jobb teljesítmény érdekében használjon kötegelt feldolgozást, optimalizálja a memóriahasználatot és egyszerűsítse a keresési lekérdezéseket.
 
-**5. kérdés: Ki tudok nyerni képeket PDF-ekből az Aspose.PDF segítségével?**
-V: Igen, a könyvtár tartalmaz funkciókat képek és szöveg kinyerésére.
+**Ki tudok nyerni képeket PDF-ekből az Aspose.PDF segítségével?**  
+Igen, a könyvtár tartalmaz funkciókat képek és szöveg kinyerésére.
 
 ## Erőforrás
 

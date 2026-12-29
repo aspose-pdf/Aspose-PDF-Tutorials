@@ -153,20 +153,20 @@ Fedezze fel az Aspose.PDF további funkcióit, amelyekkel javíthatja dokumentum
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
-V1: Igen, ingyenes próbaverzióval kezdheti. Hosszabb távú használathoz ideiglenes vagy teljes licenc szükséges.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzióval kezdheti. Hosszabb távú használathoz ideiglenes vagy teljes licenc szükséges.
 
-**2. kérdés: Lehetséges-e csak egy adott szöveget eltávolítani egy PDF-ből?**
-A2: Míg ez az oktatóanyag az összes szöveg eltávolítására összpontosít, az Aspose.PDF lehetővé teszi a szelektív szövegmanipulációt az átfogó API-ján keresztül.
+**Lehetséges-e csak egy adott szöveget eltávolítani egy PDF-ből?**  
+Míg ez az oktatóanyag az összes szöveg eltávolítására összpontosít, az Aspose.PDF lehetővé teszi a szelektív szövegmanipulációt az átfogó API-ján keresztül.
 
-**3. kérdés: Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**
-A3: A titkosított dokumentumokat feloldhatja és módosíthatja a helyes jelszó megadásával a dokumentum betöltése során.
+**Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**  
+A titkosított dokumentumokat feloldhatja és módosíthatja a helyes jelszó megadásával a dokumentum betöltése során.
 
-**4. kérdés: Befolyásolhatja ez a módszer a PDF-ben található képeket?**
-A4: Nem, csak a szöveges tartalmat célozza meg. A képek és más nem szöveges elemek változatlanok maradnak.
+**Befolyásolhatja ez a módszer a PDF-ben található képeket?**  
+Nem, csak a szöveges tartalmat célozza meg. A képek és más nem szöveges elemek változatlanok maradnak.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel szöveg eltávolításakor nagy PDF-ekből?**
-V5: A gyakori kihívások közé tartozik a megnövekedett memóriahasználat és a hosszabb feldolgozási idők, amelyeket az erőforrás-kezelési stratégiák optimalizálásával lehet enyhíteni.
+**Milyen gyakori problémák merülnek fel szöveg eltávolításakor nagy PDF-ekből?**  
+A gyakori kihívások közé tartozik a megnövekedett memóriahasználat és a hosszabb feldolgozási idők, amelyeket az erőforrás-kezelési stratégiák optimalizálásával lehet enyhíteni.
 
 ## Erőforrás
 

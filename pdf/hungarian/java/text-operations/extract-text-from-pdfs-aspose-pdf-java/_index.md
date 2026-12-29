@@ -133,19 +133,20 @@ Most már elsajátítottad a szöveg kinyerését PDF-ekből az Aspose.PDF for J
 Nyugodtan próbáld ki ezt a megoldást a projektjeidben!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.PDF?**
+
+**Mi az Aspose.PDF?**  
 A1. Az Aspose.PDF for Java egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és kinyerjenek tartalmat PDF fájlokból.
 
-**2. kérdés: Hogyan oldhatom meg a szövegkiemelés gyakori problémáit?**
+**Hogyan oldhatom meg a szövegkiemelés gyakori problémáit?**  
 A2. Győződjön meg arról, hogy a bemeneti/kimeneti fájlokhoz helyes elérési utak vannak beállítva, és szükség esetén ellenőrizze a licencbeállításokat.
 
-**3. kérdés: Használhatom az Aspose.PDF-et kereskedelmi alkalmazásban?**
+**Használhatom az Aspose.PDF-et kereskedelmi alkalmazásban?**  
 A3. Igen, de a próbaverzió kipróbálása után érvényes licencet kell vásárolnia.
 
-**4. kérdés: Melyik Java verzió kompatibilis az Aspose.PDF 25.3-mal?**
+**Melyik Java verzió kompatibilis az Aspose.PDF 25.3-mal?**  
 4. válasz. A JDK 8 vagy újabb verzió ajánlott a könyvtár verziójával való kompatibilitás érdekében.
 
-**5. kérdés: Vannak-e alternatívái az Aspose.PDF-nek szöveg kinyerésére Java-ban?**
+**Vannak-e alternatívái az Aspose.PDF-nek szöveg kinyerésére Java-ban?**  
 V5. Igen, az olyan könyvtárak, mint az Apache PDFBox és az iText, népszerű alternatívák, de funkcióikban és használatuk egyszerűségében eltérhetnek.
 
 ## Erőforrás

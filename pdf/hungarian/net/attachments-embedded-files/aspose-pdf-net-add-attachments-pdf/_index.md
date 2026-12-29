@@ -136,19 +136,19 @@ Készen állsz a gyakorlatba ültetni? Próbáld meg megvalósítani a megoldás
 
 ## GYIK szekció
 
-**1. kérdés: Csatolhatok több fájlt egyetlen PDF-hez?**
+**Csatolhatok több fájlt egyetlen PDF-hez?**  
 V: Igen, többször is hívhat `AddDocumentAttachment` minden hozzáadni kívánt fájlhoz.
 
-**2. kérdés: Milyen típusú fájlok csatolhatók az Aspose.PDF segítségével?**
+**Milyen típusú fájlok csatolhatók az Aspose.PDF segítségével?**  
 V: Bármely, a rendszer által támogatott fájltípus csatolható, amennyiben az elérési út érvényes.
 
-**3. kérdés: Hogyan kezelhetem a mellékleteket egy jelszóval védett PDF-ben?**
+**Hogyan kezelhetem a mellékleteket egy jelszóval védett PDF-ben?**  
 V: A dokumentum kötésekor meg kell adnia a helyes jelszót. `BindPdf`.
 
-**4. kérdés: Vannak-e korlátozások a mellékletek méretére vonatkozóan?**
+**Vannak-e korlátozások a mellékletek méretére vonatkozóan?**  
 V: Bár az Aspose.PDF nem szab szigorú korlátokat, vegye figyelembe a dokumentum teljes méretét és a rendszermemória korlátait.
 
-**5. kérdés: Hogyan távolíthatok el egy csatolt fájlt egy PDF-ből?**
+**Hogyan távolíthatok el egy csatolt fájlt egy PDF-ből?**  
 V: Használja a `RemoveAttachments` módszer a korábban hozzáadott fájlok leválasztására `AddDocumentAttachment`.
 
 ## Erőforrás

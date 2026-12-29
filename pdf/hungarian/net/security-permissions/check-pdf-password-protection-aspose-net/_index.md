@@ -139,19 +139,19 @@ Javasoljuk, hogy próbálja meg megvalósítani az itt tárgyalt megoldást, és
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan ellenőrizhetem az Aspose.PDF segítségével, hogy egy PDF jelszóval védett-e?**  
+**Hogyan ellenőrizhetem az Aspose.PDF segítségével, hogy egy PDF jelszóval védett-e?**  
 Használat `PdfFileInfo` hogy hozzáférjen a `IsEncrypted` tulajdonság, amely a titkosítás állapotát jelzi.
 
-**2. kérdés: Milyen gyakori problémák merülhetnek fel az Aspose.PDF .NET-hez való beállításakor?**  
+**Milyen gyakori problémák merülhetnek fel az Aspose.PDF .NET-hez való beállításakor?**  
 Győződjön meg róla, hogy helyesen telepítette a csomagot, és szükség esetén állítsa be a licencet. Ellenőrizze a fájlelérési utakat és az engedélyeket, ha hibák merülnek fel.
 
-**3. kérdés: Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
+**Használhatom az Aspose.PDF-et más programozási nyelvekkel?**  
 Igen, az Aspose különböző platformokhoz kínál könyvtárakat, beleértve a Java-t, a C++-t és másokat.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
 Fontolja meg aszinkron műveletek használatát, és gondoskodjon a megfelelő erőforrás-elhelyezésről a memória hatékony kezelése érdekében.
 
-**5. kérdés: Hol találok további példákat az Aspose.PDF használatára?**  
+**Hol találok további példákat az Aspose.PDF használatára?**  
 A [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) kiváló forrás részletes útmutatókhoz és kódmintákhoz.
 
 ## Erőforrás

@@ -171,20 +171,20 @@ Alig várod, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Próbáld 
 
 ## GYIK szekció
 
-**1. kérdés:** Mi az Aspose.PDF Java-hoz?
-**A1:** Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, manipuláljanak és konvertáljanak PDF dokumentumokat.
+**Mi az Aspose.PDF Java-hoz?**  
+**A:** Ez egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, manipuláljanak és konvertáljanak PDF dokumentumokat.
 
-**2. kérdés:** Hogyan kezdhetem el az Aspose.PDF használatát a projektemben?
-**A2:** Állítsa be Maven vagy Gradle függőségek használatával, és kövesse a mellékelt telepítési útmutatót.
+**Hogyan kezdhetem el az Aspose.PDF használatát a projektemben?**  
+**A:** Állítsa be Maven vagy Gradle függőségek használatával, és kövesse a mellékelt telepítési útmutatót.
 
-**3. kérdés:** Szerkeszthetek egy PDF fájl egyes részeit?
-**A3:** Igen, a `PdfPageEditor` Az osztály metódusokat kínál a dokumentumok bizonyos területeinek manipulálására.
+**Szerkeszthetek egy PDF fájl egyes részeit?**  
+**A:** Igen, a `PdfPageEditor` Az osztály metódusokat kínál a dokumentumok bizonyos területeinek manipulálására.
 
-**4. negyedév:** Lehetséges teljes PDF fájlokat képekké konvertálni az Aspose.PDF segítségével?
-**A4:** Feltétlenül! Használd `PdfConverter` szükség szerint kiválaszthat és konvertálhat adott oldalakat vagy teljes dokumentumokat.
+**Lehetséges teljes PDF fájlokat képekké konvertálni az Aspose.PDF segítségével?**  
+**A:** Feltétlenül! Használd `PdfConverter` szükség szerint kiválaszthat és konvertálhat adott oldalakat vagy teljes dokumentumokat.
 
-**5. kérdés:** Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?
-**A5:** Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) segítségért, vagy tekintse át a dokumentációt útmutatásért.
+**Milyen támogatási lehetőségek állnak rendelkezésre, ha problémákba ütközöm?**  
+**A:** Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) segítségért, vagy tekintse át a dokumentációt útmutatásért.
 
 ## Erőforrás
 - **Dokumentáció:** Részletes API-referenciákat itt talál: [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/).

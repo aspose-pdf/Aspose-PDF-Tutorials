@@ -112,19 +112,20 @@ Az útmutató követésével megtanultad, hogyan frissítheted a könyvjelzők c
 Készen állsz kipróbálni? További információkért és támogatásért látogasd meg az alábbi forrásokat tartalmazó részt.
 
 ## GYIK szekció
-**1. kérdés: Frissíthetem a könyvjelzőket egy jelszóval védett PDF-ben az Aspose.PDF segítségével?**
-V1: Igen, megteheti. Először töltse be a dokumentumot a megfelelő jelszóval.
 
-**2. kérdés: Hogyan alkalmazhatok színstílusokat a könyvjelző szövegére?**
+**Frissíthetem a könyvjelzőket egy jelszóval védett PDF-ben az Aspose.PDF segítségével?**  
+Igen, megteheti. Először töltse be a dokumentumot a megfelelő jelszóval.
+
+**Hogyan alkalmazhatok színstílusokat a könyvjelző szövegére?**  
 2. válasz: Bár a közvetlen színezés nem érhető el az OutlineItemCollection-ön keresztül, alternatív megközelítésként érdemes lehet színes megjegyzéseket beágyazni.
 
-**3. kérdés: Mi van, ha a PDF-fájlomban nincsenek könyvjelzők?**
-V3: Új könyvjelzőket hozhat létre a következő használatával: `Document.Outlines` gyűjtemény és újak hozzáadása `OutlineItemCollection` tárgyak.
+**Mi van, ha a PDF-fájlomban nincsenek könyvjelzők?**  
+Új könyvjelzőket hozhat létre a következő használatával: `Document.Outlines` gyűjtemény és újak hozzáadása `OutlineItemCollection` tárgyak.
 
-**4. kérdés: Az Aspose.PDF kompatibilis az összes .NET keretrendszerrel?**
-A4: Az Aspose.PDF számos .NET platformot támogat, beleértve a .NET Core-t, a .NET Framework-öt és a Xamarin-t.
+**Az Aspose.PDF kompatibilis az összes .NET keretrendszerrel?**  
+Az Aspose.PDF számos .NET platformot támogat, beleértve a .NET Core-t, a .NET Framework-öt és a Xamarin-t.
 
-**5. kérdés: Hogyan kezeljem a kivételeket PDF-ek mentésekor?**
+**Hogyan kezeljem a kivételeket PDF-ek mentésekor?**  
 5. válasz: Implementáljon try-catch blokkokat a mentési logika köré, hogy szabályosan kezelhesse a fájlműveletek során előforduló hibákat.
 
 ## Erőforrás

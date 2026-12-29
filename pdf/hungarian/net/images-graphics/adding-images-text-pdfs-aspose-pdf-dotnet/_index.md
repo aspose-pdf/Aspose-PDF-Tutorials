@@ -159,17 +159,18 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan adhatsz hozzá képeket és s
 Készen állsz, hogy a következő szintre emeld a képességeidet? Fedezz fel további funkciókat, és integráld őket projektjeidbe még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan adhatok hozzá több képet egyetlen PDF-oldalhoz az Aspose.PDF for .NET használatával?**
-A1: Ismételje meg a `AddImage` módszert használ, minden képhez különböző koordinátákkal, ügyelve arra, hogy azok ne fedjék át egymást.
 
-**2. kérdés: Módosíthatom a PDF-hez hozzáadott szöveg betűméretét?**
-A2: Igen, megadhatja a kívánt betűméretet létrehozásakor. `FormattedText` objektum.
+**Hogyan adhatok hozzá több képet egyetlen PDF-oldalhoz az Aspose.PDF for .NET használatával?**  
+Ismételje meg a `AddImage` módszert használ, minden képhez különböző koordinátákkal, ügyelve arra, hogy azok ne fedjék át egymást.
 
-**3. kérdés: Lehetséges képeket és szöveget hozzáadni ugyanazon művelettel?**
-A3: Bár az Aspose.PDF ezeket a műveleteket külön kezeli, ugyanazon a szkripten belül egymás után is végrehajthatók.
+**Módosíthatom a PDF-hez hozzáadott szöveg betűméretét?**  
+Igen, megadhatja a kívánt betűméretet létrehozásakor. `FormattedText` objektum.
 
-**4. kérdés: Mit tegyek, ha a képem nem jelenik meg a PDF-hez való hozzáadását követően?**
-A4: Ellenőrizze a fájl elérési útját, győződjön meg a koordináták helyességéről, és győződjön meg arról, hogy a képfolyam megfelelően meg van-e nyitva.
+**Lehetséges képeket és szöveget hozzáadni ugyanazon művelettel?**  
+Bár az Aspose.PDF ezeket a műveleteket külön kezeli, ugyanazon a szkripten belül egymás után is végrehajthatók.
 
-**5. kérdés: Hogyan optimalizálhatom a teljesítményt nagyméretű PDF-fájlok kezelésekor?**
+**Mit tegyek, ha a képem nem jelenik meg a PDF-hez való hozzáadását követően?**  
+Ellenőrizze a fájl elérési útját, győződjön meg a koordináták helyességéről, és győződjön meg arról, hogy a képfolyam megfelelően meg van-e nyitva.
+
+**Hogyan optimalizálhatom a teljesítményt nagyméretű PDF-fájlok kezelésekor?**  
 5. válasz: Fontolja meg a kötegelt feldolgozást, a képméretek optimalizálását és a hatékony memóriakezelés biztosítását a streamek azonnali eltávolításával.

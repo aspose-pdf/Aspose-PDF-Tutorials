@@ -164,19 +164,19 @@ Készen áll a kipróbálásra? Kezdje el a megoldás bevezetését még ma!
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatok több lejárati dátumot egyetlen PDF-fájlon?**  
+**Beállíthatok több lejárati dátumot egyetlen PDF-fájlon?**  
 Nem, a jelenlegi implementáció dokumentumonként egy lejárati dátumot támogat. Összetettebb forgatókönyvekhez egyéni logikára lenne szükség.
 
-**2. kérdés: Hogyan módosíthatom a lejárati üzenetet a riasztásban?**  
+**Hogyan módosíthatom a lejárati üzenetet a riasztásban?**  
 Módosítsa a JavaScript karakterláncot a következőben: `JavascriptAction` a riasztási üzenet testreszabásához.
 
-**3. kérdés: Lehetséges lejárati dátumot beállítani a felhasználó időzónája alapján?**  
+**Lehetséges lejárati dátumot beállítani a felhasználó időzónája alapján?**  
 Igen, de ehhez módosítania kell a JavaScript logikáját az időzóna-különbségek figyelembevételével.
 
-**4. kérdés: Használhatom az Aspose.PDF for .NET fájlt nem .NET környezetekben?**  
+**Használhatom az Aspose.PDF for .NET fájlt nem .NET környezetekben?**  
 Nem, az Aspose.PDF kifejezetten .NET alkalmazásokhoz készült. Hasonló funkciók azonban más Aspose könyvtárakban, például Java vagy C++ nyelven is elérhetők.
 
-**5. kérdés: Mi a teendő, ha a PDF-megjelenítő nem támogatja a JavaScriptet?**  
+**Mi a teendő, ha a PDF-megjelenítő nem támogatja a JavaScriptet?**  
 5. válasz: Előfordulhat, hogy a lejárati funkció nem a várt módon működik. Győződjön meg arról, hogy a felhasználók telepítve vannak kompatibilis PDF-megjelenítők.
 
 ## Erőforrás

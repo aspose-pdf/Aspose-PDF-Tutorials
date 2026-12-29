@@ -156,20 +156,20 @@ Tedd meg a következő lépést – próbáld ki ezt a megoldást a projektjeidb
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.PDF?**
-V: Ez egy .NET könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PDF fájlokat.
+**Mi az Aspose.PDF?**  
+Ez egy .NET könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és manipuláljanak PDF fájlokat.
 
-**2. kérdés: Törölhetek egyszerre több könyvjelzőt az Aspose.PDF segítségével?**
-V: Igen, végiglépkedhet a könyvjelzők címein, vagy adott feltételek segítségével egyszerre több könyvjelzőt is eltávolíthat.
+**Törölhetek egyszerre több könyvjelzőt az Aspose.PDF segítségével?**  
+Igen, végiglépkedhet a könyvjelzők címein, vagy adott feltételek segítségével egyszerre több könyvjelzőt is eltávolíthat.
 
-**3. kérdés: Hogyan kezeljem a kivételeket könyvjelzők törlésekor?**
-A: A try-catch blokkok segítségével kezelheti a lehetséges hibákat, például a fájlhozzáférési problémákat vagy a helytelen könyvjelzőneveket.
+**Hogyan kezeljem a kivételeket könyvjelzők törlésekor?**  
+A try-catch blokkok segítségével kezelheti a lehetséges hibákat, például a fájlhozzáférési problémákat vagy a helytelen könyvjelzőneveket.
 
-**4. kérdés: Ingyenesen használható az Aspose.PDF?**
-V: Bár elérhető egy ingyenes próbaverzió, a további használathoz licenc vásárlása szükséges. Ideiglenes licenc vásárolható tesztelési célokra.
+**Ingyenesen használható az Aspose.PDF?**  
+Bár elérhető egy ingyenes próbaverzió, a további használathoz licenc vásárlása szükséges. Ideiglenes licenc vásárolható tesztelési célokra.
 
-**5. kérdés: Hogyan biztosíthatom a PDF-fájljaim biztonságát a módosítások után?**
-V: Fontolja meg PDF-fájljai titkosítását, vagy az Aspose.PDF biztonsági funkcióival beállíthatja az engedélyeket a bizalmas információk védelme érdekében.
+**Hogyan biztosíthatom a PDF-fájljaim biztonságát a módosítások után?**  
+Fontolja meg PDF-fájljai titkosítását, vagy az Aspose.PDF biztonsági funkcióival beállíthatja az engedélyeket a bizalmas információk védelme érdekében.
 
 ## Erőforrás
 

@@ -147,20 +147,21 @@ Az Aspose.PDF használatakor az optimális teljesítmény érdekében:
 Elsajátítottad a címkézett PDF-ek képekkel való létrehozását az Aspose.PDF for Java segítségével! Ez javítja az akadálymentesítést és szélesíti a dokumentum hatókörét. További felfedezéshez kísérletezz különböző címkékkel, vagy integráld ezt a funkciót egy nagyobb alkalmazásba. Készen állsz arra, hogy egy szinttel feljebb lépj? Alkalmazd ezeket a technikákat a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Mi a címkézett PDF-ek fontossága?**
-A1: A címkézett PDF-ek javítják a látássérült felhasználók hozzáférését és a keresőoptimalizálást (SEO).
 
-**2. kérdés: Használhatom az Aspose.PDF for Java programot más képformátumokkal?**
-A2: Igen, több képformátumot is támogat, például JPEG, PNG stb.
+**Mi a címkézett PDF-ek fontossága?**  
+A: A címkézett PDF-ek javítják a látássérült felhasználók hozzáférését és a keresőoptimalizálást (SEO).
 
-**3. kérdés: Hogyan oldhatom meg a címkézett PDF-ek létrehozásakor előforduló gyakori problémákat?**
-A3: Ellenőrizze a dokumentációt, győződjön meg arról, hogy minden címke megfelelően van beállítva, ellenőrizze a képek elérési útját és a dokumentum jogosultságait.
+**Használhatom az Aspose.PDF for Java programot más képformátumokkal?**  
+A: Igen, több képformátumot is támogat, például JPEG, PNG stb.
 
-**4. kérdés: Az Aspose.PDF for Java alkalmas nagyméretű alkalmazásokhoz?**
-A4: Igen, hatékonyan kezeli a kiterjedt dokumentumfeldolgozást.
+**Hogyan oldhatom meg a címkézett PDF-ek létrehozásakor előforduló gyakori problémákat?**  
+A: Ellenőrizze a dokumentációt, győződjön meg arról, hogy minden címke megfelelően van beállítva, ellenőrizze a képek elérési útját és a dokumentum jogosultságait.
 
-**5. kérdés: Hogyan járulhatok hozzá az Aspose közösséghez?**
-A5: Csatlakozz a fórumokhoz, adj visszajelzést, vagy oszd meg tapasztalataidat és megoldásaidat!
+**Az Aspose.PDF for Java alkalmas nagyméretű alkalmazásokhoz?**  
+A: Igen, hatékonyan kezeli a kiterjedt dokumentumfeldolgozást.
+
+**Hogyan járulhatok hozzá az Aspose közösséghez?**  
+A: Csatlakozz a fórumokhoz, adj visszajelzést, vagy oszd meg tapasztalataidat és megoldásaidat!
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java referencia](https://reference.aspose.com/pdf/java/)

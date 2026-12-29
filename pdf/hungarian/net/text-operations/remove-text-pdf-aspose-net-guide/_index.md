@@ -149,20 +149,20 @@ Készen áll a kipróbálásra? Kezdje el a megoldás megvalósítását még ma
 
 ## GYIK szekció
 
-**1. kérdés: Eltávolíthatok szöveget a képeket tartalmazó PDF-ekből az Aspose.PDF for .NET segítségével?**
-V1: Igen, `TextFragmentAbsorber` csak a szöveges tartalmat célozza meg, a képeket érintetlenül hagyja.
+**Eltávolíthatok szöveget a képeket tartalmazó PDF-ekből az Aspose.PDF for .NET segítségével?**  
+Igen, `TextFragmentAbsorber` csak a szöveges tartalmat célozza meg, a képeket érintetlenül hagyja.
 
-**2. kérdés: Vannak-e költségek az Aspose.PDF for .NET használatának?**
-A2: Bár elérhető ingyenes próbaverzió, a további használathoz licenc vásárlása szükséges. 
+**Vannak-e költségek az Aspose.PDF for .NET használatának?**  
+Bár elérhető ingyenes próbaverzió, a további használathoz licenc vásárlása szükséges. 
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-A3: Használjon kötegelt feldolgozást és az Aspose.PDF memóriakezelési funkcióit.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Használjon kötegelt feldolgozást és az Aspose.PDF memóriakezelési funkcióit.
 
-**4. kérdés: Integrálható ez a módszer egy meglévő .NET alkalmazásba?**
-A4: Teljesen biztos! A könyvtárat úgy tervezték, hogy zökkenőmentesen integrálható legyen a különféle .NET alkalmazásokkal.
+**Integrálható ez a módszer egy meglévő .NET alkalmazásba?**  
+Teljesen biztos! A könyvtárat úgy tervezték, hogy zökkenőmentesen integrálható legyen a különféle .NET alkalmazásokkal.
 
-**K5: Hol kaphatok segítséget, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) segítségért és közösségi támogatásért.
+**Hol kaphatok segítséget, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/pdf/10) segítségért és közösségi támogatásért.
 
 ## Erőforrás
 

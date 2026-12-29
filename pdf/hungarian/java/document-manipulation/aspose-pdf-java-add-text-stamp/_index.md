@@ -153,17 +153,18 @@ Mostanra már jól felkészültnek kell lennie arra, hogy szöveges pecséteket 
 Következő lépésként érdemes lehet az Aspose.PDF fejlettebb funkcióit is felfedezni, vagy integrálni a meglévő Java-alkalmazásokba. Próbálja meg alkalmazni ezeket a technikákat, és figyelje meg, hogyan javítják a dokumentumfeldolgozási feladatokat.
 
 ## GYIK szekció
-**1. kérdés:** Melyek az Aspose.PDF Java-ban való használatának fő előnyei?
-- **A1:** Átfogó PDF-manipulációs lehetőségeket kínál, beleértve a szövegbélyegzők hozzáadását is, minimális beállítással.
 
-**2. kérdés:** Testreszabhatom a szövegbélyegző betűtípusát és színét?
-- **A2:** Igen, beállíthatod mind a betűtípust (pl. félkövér, dőlt), mind a színt az igényeidnek megfelelően.
+**Melyek az Aspose.PDF Java-ban való használatának fő előnyei?**  
+Átfogó PDF-manipulációs lehetőségeket kínál, beleértve a szövegbélyegzők hozzáadását is, minimális beállítással.
 
-**3. kérdés:** Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?
-- **A3:** Optimalizálja a memóriahasználatot, és a jobb teljesítmény érdekében vegye figyelembe az aszinkron feldolgozást.
+**Testreszabhatom a szövegbélyegző betűtípusát és színét?**  
+Igen, beállíthatod mind a betűtípust (pl. félkövér, dőlt), mind a színt az igényeidnek megfelelően.
 
-**4. negyedév:** Lehetséges csak bizonyos oldalakra bélyegzőket hozzáadni?
-- **A4:** Természetesen. Az oktatóanyagban bemutatott módon célozhatsz meg egyes oldalakat.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Optimalizálja a memóriahasználatot, és a jobb teljesítmény érdekében vegye figyelembe az aszinkron feldolgozást.
+
+**Lehetséges csak bizonyos oldalakra bélyegzőket hozzáadni?**  
+Természetesen. Az oktatóanyagban bemutatott módon célozhatsz meg egyes oldalakat.
 
 **5. kérdés:** Hol találok további forrásokat vagy támogatást, ha szükségem van rá?
 - [Aspose dokumentáció](https://reference.aspose.com/pdf/java/)

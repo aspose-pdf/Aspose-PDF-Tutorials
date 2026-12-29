@@ -145,20 +145,21 @@ Most már megtanulta, hogyan frissíthet bizonyos táblázatcellákat egy PDF do
 Inspirációt érzel? Próbáld ki ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Frissíthetek egyszerre több cellát az Aspose.PDF for Java használatával?**
-V1: Igen, egy táblázaton belüli szövegrészek gyűjteményén iterálhat, és szükség szerint frissítheti azokat.
 
-**2. kérdés: Hogyan kezelhetem a sok táblázatot tartalmazó nagy PDF-fájlokat?**
-A2: A memória hatékony kezelése érdekében minden oldalt külön dolgozzon fel. Szükség esetén fontolja meg a dokumentum felosztását.
+**Frissíthetek egyszerre több cellát az Aspose.PDF for Java használatával?**  
+Igen, egy táblázaton belüli szövegrészek gyűjteményén iterálhat, és szükség szerint frissítheti azokat.
 
-**3. kérdés: Lehetséges új sorokat vagy oszlopokat hozzáadni az Aspose.PDF for Java használatával?**
+**Hogyan kezelhetem a sok táblázatot tartalmazó nagy PDF-fájlokat?**  
+A memória hatékony kezelése érdekében minden oldalt külön dolgozzon fel. Szükség esetén fontolja meg a dokumentum felosztását.
+
+**Lehetséges új sorokat vagy oszlopokat hozzáadni az Aspose.PDF for Java használatával?**  
 3. válasz: Bár a közvetlen sor/oszlop hozzáadás nem támogatott, a meglévő struktúrákat új szövegrészek stratégiai hozzáadásával manipulálhatja.
 
-**4. kérdés: Mit tegyek, ha az alkalmazásom összeomlik PDF-ek feldolgozása közben?**
-A4: Biztosítsa a megfelelő kivételkezelést és erőforrás-gazdálkodást. Használja a try-catch blokkokat a potenciális hibák szabályos kezeléséhez.
+**Mit tegyek, ha az alkalmazásom összeomlik PDF-ek feldolgozása közben?**  
+Biztosítsa a megfelelő kivételkezelést és erőforrás-gazdálkodást. Használja a try-catch blokkokat a potenciális hibák szabályos kezeléséhez.
 
-**5. kérdés: Hogyan viszonyul az Aspose.PDF for Java más PDF könyvtárakhoz?**
-A5: Az Aspose.PDF robusztus funkciókat, könnyű kezelhetőséget és kiváló dokumentációt kínál, így számos fejlesztő kedvelt választása.
+**Hogyan viszonyul az Aspose.PDF for Java más PDF könyvtárakhoz?**  
+Az Aspose.PDF robusztus funkciókat, könnyű kezelhetőséget és kiváló dokumentációt kínál, így számos fejlesztő kedvelt választása.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF Java referenciaként](https://reference.aspose.com/pdf/java/)

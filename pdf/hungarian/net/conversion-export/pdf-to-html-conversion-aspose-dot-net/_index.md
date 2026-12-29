@@ -152,19 +152,19 @@ Készen állsz a konvertálás megkezdésére? Töltsd le az Aspose.PDF for .NET
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom a böngészők közötti kompatibilitást HTML-be ágyazott erőforrások esetén?**
-A1: Használjon em mértékegységeket a betűk elhelyezéséhez, és mentse el a betűtípusokat minden formátumban a vizuális egységesség megőrzése érdekében a böngészők között.
+**Hogyan biztosíthatom a böngészők közötti kompatibilitást HTML-be ágyazott erőforrások esetén?**  
+Használjon em mértékegységeket a betűk elhelyezéséhez, és mentse el a betűtípusokat minden formátumban a vizuális egységesség megőrzése érdekében a böngészők között.
 
-**2. kérdés: Milyen előnyei vannak annak, ha az összes erőforrást egy HTML-fájlba ágyazzuk?**
-A2: Az erőforrások beágyazása biztosítja, hogy a dokumentum önálló legyen, csökkentve a külső fájloktól való függőséget és javítva a betöltési időket.
+**Milyen előnyei vannak annak, ha az összes erőforrást egy HTML-fájlba ágyazzuk?**  
+Az erőforrások beágyazása biztosítja, hogy a dokumentum önálló legyen, csökkentve a külső fájloktól való függőséget és javítva a betöltési időket.
 
-**3. kérdés: Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**
-A3: Igen, de licencet kell vásárolnia. Az első teszteléshez ingyenes próbaverzió áll rendelkezésre.
+**Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**  
+Igen, de licencet kell vásárolnia. Az első teszteléshez ingyenes próbaverzió áll rendelkezésre.
 
-**4. kérdés: Mit tegyek, ha a konvertált HTML-fájl nem jelenik meg megfelelően az Internet Explorerben?**
-A4: Győződjön meg arról, hogy a `LettersPositioningMethod` em mértékegységek és CSS kerekítési hibakompenzáció használatára van beállítva.
+**Mit tegyek, ha a konvertált HTML-fájl nem jelenik meg megfelelően az Internet Explorerben?**  
+Győződjön meg arról, hogy a `LettersPositioningMethod` em mértékegységek és CSS kerekítési hibakompenzáció használatára van beállítva.
 
-**5. kérdés: Hogyan optimalizálhatom a teljesítményt nagy PDF fájlok konvertálásakor?**
+**Hogyan optimalizálhatom a teljesítményt nagy PDF fájlok konvertálásakor?**  
 5. válasz: Készítsen profilt az alkalmazásához, hatékonyan kezelje a memóriát, és ahol lehetséges, fontolja meg a beágyazott erőforrások méretének csökkentését.
 
 ## Erőforrás

@@ -146,20 +146,21 @@ Az Aspose.PDF használatakor az optimális teljesítmény érdekében:
 Ebben az útmutatóban megtanultad, hogyan kérhetsz le webes tartalmakat és hogyan konvertálhatod azokat PDF formátumba az Aspose.PDF for .NET segítségével. Ezek a készségek nagymértékben javíthatják a dokumentumkezelési folyamatokat, lehetővé téve a hatékony adatkezelést és -elosztást. Ezután érdemes lehet megfontolni az Aspose.PDF speciális funkcióinak felfedezését, vagy integrálni ezt a funkciót más rendszerekkel, például adatbázisokkal vagy felhasználói felületekkel.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a hitelesítést weboldalak lekérésekor?**
-A1: Használat `CredentialCache.DefaultCredentials` vagy adjon meg egyéni hitelesítő adatokat a HTTP-kérelemben a hitelesített hozzáféréshez.
 
-**2. kérdés: Több weboldalt egyetlen PDF dokumentummá konvertálhatok?**
-A2: Igen, több HTML-tartalmat is hozzáfűzhet egyetlen adatfolyamhoz a PDF létrehozása előtt.
+**Hogyan kezeljem a hitelesítést weboldalak lekérésekor?**  
+A: Használat `CredentialCache.DefaultCredentials` vagy adjon meg egyéni hitelesítő adatokat a HTTP-kérelemben a hitelesített hozzáféréshez.
 
-**3. kérdés: Vannak-e korlátozások a hosszú weboldalak konvertálására?**
-A3: Bár az Aspose.PDF jól kezeli a nagy dokumentumokat, biztosítson elegendő memória-foglalást, és fontolja meg a túlzottan hosszú tartalom felosztását.
+**Több weboldalt egyetlen PDF dokumentummá konvertálhatok?**  
+A: Igen, több HTML-tartalmat is hozzáfűzhet egyetlen adatfolyamhoz a PDF létrehozása előtt.
 
-**4. kérdés: Hogyan módosíthatom az oldal elrendezését a létrehozott PDF-ben?**
-A4: Módosítás `HtmlLoadOptions.PageInfo` tulajdonságok a margók, a tájolás vagy a méret beállításához.
+**Vannak-e korlátozások a hosszú weboldalak konvertálására?**  
+A: Bár az Aspose.PDF jól kezeli a nagy dokumentumokat, biztosítson elegendő memória-foglalást, és fontolja meg a túlzottan hosszú tartalom felosztását.
 
-**5. kérdés: Mi van, ha a weboldalam interaktív elemeket, például űrlapokat tartalmaz?**
-A5: Az Aspose.PDF a statikus tartalomra összpontosít. Az interaktív elemek jellemzően nem őrződnek meg a konvertálás során.
+**Hogyan módosíthatom az oldal elrendezését a létrehozott PDF-ben?**  
+A: Módosítás `HtmlLoadOptions.PageInfo` tulajdonságok a margók, a tájolás vagy a méret beállításához.
+
+**Mi van, ha a weboldalam interaktív elemeket, például űrlapokat tartalmaz?**  
+A: Az Aspose.PDF a statikus tartalomra összpontosít. Az interaktív elemek jellemzően nem őrződnek meg a konvertálás során.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

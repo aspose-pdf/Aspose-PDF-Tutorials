@@ -193,17 +193,18 @@ Most már megtanultad, hogyan hozhatsz létre és formázhatsz táblázatokat eg
 Készen állsz arra, hogy PDF-készítési készségeidet a következő szintre emeld? Próbáld ki ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Hogyan adhatok hozzá háttérszínt a táblázat celláihoz az Aspose.PDF for Java használatával?**
-V: Használja a `setBackground` metódust a cella objektumokon, és adja meg a kívánt színt.
 
-**2. kérdés: Egyesíthetek több oszlopot egy PDF táblázatban az Aspose.PDF for Java programmal?**
-V: Igen, használja a `setColSpan` metódus a tábla fejlécén vagy adatcellákon, hogy több oszlopra terjedjen ki.
+**Hogyan adhatok hozzá háttérszínt a táblázat celláihoz az Aspose.PDF for Java használatával?**  
+Használja a `setBackground` metódust a cella objektumokon, és adja meg a kívánt színt.
 
-**3. kérdés: Lehetséges-e táblázatokat exportálni Excelből PDF-be az Aspose.PDF használatával?**
-V: Míg az Aspose.PDF PDF-ek kezelésére szolgál, az Aspose.Cells segítségével Excel-fájlokat exportálhat és konvertálhat PDF-be.
+**Egyesíthetek több oszlopot egy PDF táblázatban az Aspose.PDF for Java programmal?**  
+Igen, használja a `setColSpan` metódus a tábla fejlécén vagy adatcellákon, hogy több oszlopra terjedjen ki.
 
-**4. kérdés: Milyen gyakori formázási lehetőségek érhetők el az Aspose.PDF for Java fájlban?**
-A: Testreszabhatja a szegélyeket, a cellakitöltést, a szöveg igazítását, a betűstílusokat és egyebeket.
+**Lehetséges-e táblázatokat exportálni Excelből PDF-be az Aspose.PDF használatával?**  
+Míg az Aspose.PDF PDF-ek kezelésére szolgál, az Aspose.Cells segítségével Excel-fájlokat exportálhat és konvertálhat PDF-be.
 
-**5. kérdés: Hogyan kezelhetem a nagy adathalmazokat, amikor táblázatokat hozok létre PDF-ekben az Aspose.PDF for Java segítségével?**
-A: Optimalizálja a teljesítményt az adatok szükség szerinti oldalazásával és hatékony memóriakezelési technikák alkalmazásával.
+**Milyen gyakori formázási lehetőségek érhetők el az Aspose.PDF for Java fájlban?**  
+Testreszabhatja a szegélyeket, a cellakitöltést, a szöveg igazítását, a betűstílusokat és egyebeket.
+
+**Hogyan kezelhetem a nagy adathalmazokat, amikor táblázatokat hozok létre PDF-ekben az Aspose.PDF for Java segítségével?**  
+Optimalizálja a teljesítményt az adatok szükség szerinti oldalazásával és hatékony memóriakezelési technikák alkalmazásával.

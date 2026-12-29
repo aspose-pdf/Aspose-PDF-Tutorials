@@ -148,20 +148,21 @@ Az Aspose.PDF for .NET segítségével címkézett PDF-ek létrehozása javítja
 következő lépések magukban foglalhatják az Aspose.PDF fejlettebb funkcióinak felfedezését vagy nagyobb alkalmazásokba való integrálását. Miért ne próbálná meg ezeket a technikákat a következő projektjében is megvalósítani?
 
 ## GYIK szekció
-**1. kérdés: Mi a címkézett PDF-ek használatának fő előnye?**
-A1: Javítják az akadálymentesítést, megkönnyítve a dokumentumok navigálását a képernyőolvasók számára.
 
-**2. kérdés: Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-A2: Csomagonként dolgozza fel őket, és az objektumokat azonnal selejtezze a memória hatékony kezelése érdekében.
+**Mi a címkézett PDF-ek használatának fő előnye?**  
+A: Javítják az akadálymentesítést, megkönnyítve a dokumentumok navigálását a képernyőolvasók számára.
 
-**3. kérdés: Testreszabhatom a címkézett elemeim megjelenését és érzetét?**
-A3: Igen, sok tulajdonság lehetővé teszi a stílus és a struktúra testreszabását.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+A: Csomagonként dolgozza fel őket, és az objektumokat azonnal selejtezze a memória hatékony kezelése érdekében.
 
-**4. kérdés: Van elérhető ingyenes verziója az Aspose.PDF-nek?**
-A4: Ingyenes próbaverzióval kezdheti, vagy ideiglenes licencet szerezhet a funkcióinak felfedezéséhez.
+**Testreszabhatom a címkézett elemeim megjelenését és érzetét?**  
+A: Igen, sok tulajdonság lehetővé teszi a stílus és a struktúra testreszabását.
 
-**5. kérdés: Melyek a legjobb gyakorlatok az akadálymentes PDF-ek létrehozására?**
-A5: Használjon megfelelő címkéket, adjon meg alternatív szöveget a képekhez, és logikusan strukturálja a tartalmat.
+**Van elérhető ingyenes verziója az Aspose.PDF-nek?**  
+A: Ingyenes próbaverzióval kezdheti, vagy ideiglenes licencet szerezhet a funkcióinak felfedezéséhez.
+
+**Melyek a legjobb gyakorlatok az akadálymentes PDF-ek létrehozására?**  
+A: Használjon megfelelő címkéket, adjon meg alternatív szöveget a képekhez, és logikusan strukturálja a tartalmat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

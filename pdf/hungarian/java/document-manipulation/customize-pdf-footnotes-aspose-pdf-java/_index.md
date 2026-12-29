@@ -157,20 +157,21 @@ Ezen ajánlott gyakorlatok alkalmazása biztosítja, hogy alkalmazásai továbbr
 Ebben az oktatóanyagban megtanultad, hogyan szabhatod testre a lábjegyzetek vonalstílusait és címkéit, valamint hogyan hozhatsz létre végjegyzeteket az Aspose.PDF for Java segítségével. Ezek a funkciók lehetővé teszik a PDF-dokumentumok professzionalizmusának és olvashatóságának jelentős javítását. Az Aspose.PDF funkcióinak további felfedezéséhez érdemes átböngészni a kiterjedt dokumentációjukat, vagy kipróbálni a könyvtárukban elérhető egyéb testreszabási lehetőségeket.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.PDF Java-hoz?**
-A1: Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PDF fájlokat hozzanak létre és manipuláljanak programozottan Java használatával.
 
-**2. kérdés: Hogyan alkalmazhatok egyéni vonalstílusokat a lábjegyzetekre?**
-A2: Használja a `GraphInfo` osztály a kívánt vonalstílus meghatározásához és alkalmazásához `setNoteLineStyle`.
+**Mi az Aspose.PDF Java-hoz?**  
+Ez egy robusztus könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PDF fájlokat hozzanak létre és manipuláljanak programozottan Java használatával.
 
-**3. kérdés: Testreszabhatom a lábjegyzet-címkéket az Aspose.PDF for Java fájlban?**
-A3: Igen, használja a `setText` módszer egy `Note` objektum a lábjegyzet-feliratok testreszabásához.
+**Hogyan alkalmazhatok egyéni vonalstílusokat a lábjegyzetekre?**  
+Használja a `GraphInfo` osztály a kívánt vonalstílus meghatározásához és alkalmazásához `setNoteLineStyle`.
 
-**4. kérdés: Mik azok a végjegyzetek, és miért érdemes őket használnom?**
-A4: A végjegyzetek hivatkozásokat vagy kiegészítő információkat tartalmaznak a dokumentum végén. Segítenek tisztán tartani a fő tartalmat, miközben szükség esetén részletesebb részleteket is tartalmaznak.
+**Testreszabhatom a lábjegyzet-címkéket az Aspose.PDF for Java fájlban?**  
+Igen, használja a `setText` módszer egy `Note` objektum a lábjegyzet-feliratok testreszabásához.
 
-**5. kérdés: Vannak-e teljesítménybeli szempontok az Aspose.PDF Java-ban történő használatakor?**
-V5: Igen, az erőforrásokat mindig hatékonyan kell kezelni a dokumentumok feldolgozás utáni lezárásával és az egyes oldalakon végzett összetett műveletek minimalizálásával.
+**Mik azok a végjegyzetek, és miért érdemes őket használnom?**  
+A végjegyzetek hivatkozásokat vagy kiegészítő információkat tartalmaznak a dokumentum végén. Segítenek tisztán tartani a fő tartalmat, miközben szükség esetén részletesebb részleteket is tartalmaznak.
+
+**Vannak-e teljesítménybeli szempontok az Aspose.PDF Java-ban történő használatakor?**  
+Igen, az erőforrásokat mindig hatékonyan kell kezelni a dokumentumok feldolgozás utáni lezárásával és az egyes oldalakon végzett összetett műveletek minimalizálásával.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

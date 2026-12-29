@@ -173,20 +173,20 @@ Készen állsz alkalmazni a tanultakat? Merülj el a .NET PDF-szerkesztés vilá
 
 ## GYIK szekció
 
-**1. kérdés: Mi a teendő, ha hibákat tapasztalok egy PDF dokumentum betöltésekor?**
-V1: Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy nincsenek-e hibásan formázott PDF-struktúrák.
+**Mi a teendő, ha hibákat tapasztalok egy PDF dokumentum betöltésekor?**  
+Győződjön meg arról, hogy a fájl elérési útja helyes, és ellenőrizze, hogy nincsenek-e hibásan formázott PDF-struktúrák.
 
-**2. kérdés: Eltávolítható ez a módszer a hiperhivatkozások a PDF összes oldaláról?**
-A2: Igen, az egyes oldalakon található jegyzetek ismétlésével kiterjesztheti ezt a funkciót egy teljes dokumentumra.
+**Eltávolítható ez a módszer a hiperhivatkozások a PDF összes oldaláról?**  
+Igen, az egyes oldalakon található jegyzetek ismétlésével kiterjesztheti ezt a funkciót egy teljes dokumentumra.
 
-**3. kérdés: Hogyan kezeli az Aspose.PDF a nagyméretű dokumentumokat?**
-A3: Az Aspose.PDF teljesítményre van optimalizálva, de nagyon nagy fájlok vagy több fájl egyidejű feldolgozásakor ügyeljen a memóriahasználatra.
+**Hogyan kezeli az Aspose.PDF a nagyméretű dokumentumokat?**  
+Az Aspose.PDF teljesítményre van optimalizálva, de nagyon nagy fájlok vagy több fájl egyidejű feldolgozásakor ügyeljen a memóriahasználatra.
 
-**4. kérdés: Vannak-e korlátozások a hiperhivatkozások eltávolítására vonatkozóan?**
-A4: Ez a módszer a következő célokat tűzte ki célul: `GoToURIAction` hiperhivatkozások. Más típusok további kezelést igényelhetnek az adott műveleteik alapján.
+**Vannak-e korlátozások a hiperhivatkozások eltávolítására vonatkozóan?**  
+Ez a módszer a következő célokat tűzte ki célul: `GoToURIAction` hiperhivatkozások. Más típusok további kezelést igényelhetnek az adott műveleteik alapján.
 
-**5. kérdés: Mit tegyek, ha a kimeneti PDF nem tükrözi a változtatásokat?**
-V5: Mentés előtt ellenőrizze, hogy a megjegyzések megfelelően vannak-e azonosítva és törölve, és győződjön meg arról, hogy a feldolgozás során nem történik kivétel.
+**Mit tegyek, ha a kimeneti PDF nem tükrözi a változtatásokat?**  
+Mentés előtt ellenőrizze, hogy a megjegyzések megfelelően vannak-e azonosítva és törölve, és győződjön meg arról, hogy a feldolgozás során nem történik kivétel.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET-hez](https://reference.aspose.com/pdf/net/)

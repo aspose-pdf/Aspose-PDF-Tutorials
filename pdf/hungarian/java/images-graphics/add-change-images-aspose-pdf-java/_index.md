@@ -153,16 +153,21 @@ Most már elsajátítottad, hogyan adhatsz hozzá új képeket PDF-ekhez, és ho
 Készen állsz a következő lépésre? Vezesd be ezeket a megoldásokat még ma a projektjeidbe, és nézd meg, hogyan alakíthatják át a munkafolyamatodat!
 
 ## GYIK szekció
-1. **Hogyan kezdhetem el az Aspose.PDF for Java használatát, ha még csak most ismerkedem a PDF-feldolgozással?**
-   - Kezdje a könyvtár beállításával a leírtak szerint, és tekintse át a minta kódrészleteket, hogy megismerkedjen az alapvető műveletekkel.
-2. **Használhatom az Aspose.PDF for Java programot Windows és Linux környezetben is.**
-   - Igen, több platformon is működik, és kompatibilis a különböző operációs rendszerekkel, feltéve, hogy a Java támogatott.
-3. **Milyen gyakori problémák merülnek fel képek PDF-ekhez való hozzáadásakor az Aspose.PDF segítségével?**
-   - Győződjön meg arról, hogy a képfájlok elérési útjai helyesek, és hogy megfelelően kezeli a fájl I/O műveletek kivételeit.
-4. **Van-e korlátozás arra vonatkozóan, hogy hány képet vagy oldalt tudok egy PDF-ben manipulálni az Aspose.PDF segítségével?**
-   - Bár technikailag korlátozottak a rendszer erőforrásai, az Aspose.PDF-et úgy tervezték, hogy hatékonyan kezelje a nagyméretű dokumentumokat.
-5. **Hogyan befolyásolja a képfelbontás megváltoztatása a dokumentum minőségét és méretét?**
-   - Az alacsonyabb felbontás csökkenti a fájlméretet, de ronthatja a vizuális minőséget; az egyensúly a felhasználási eset követelményeitől függ.
+
+**Hogyan kezdhetem el az Aspose.PDF for Java használatát, ha még csak most ismerkedem a PDF-feldolgozással?**  
+Kezdje a könyvtár beállításával a leírtak szerint, és tekintse át a minta kódrészleteket, hogy megismerkedjen az alapvető műveletekkel.
+
+**Használhatom az Aspose.PDF for Java programot Windows és Linux környezetben is.**  
+Igen, több platformon is működik, és kompatibilis a különböző operációs rendszerekkel, feltéve, hogy a Java támogatott.
+
+**Milyen gyakori problémák merülnek fel képek PDF-ekhez való hozzáadásakor az Aspose.PDF segítségével?**  
+Győződjön meg arról, hogy a képfájlok elérési útjai helyesek, és hogy megfelelően kezeli a fájl I/O műveletek kivételeit.
+
+**Van-e korlátozás arra vonatkozóan, hogy hány képet vagy oldalt tudok egy PDF-ben manipulálni az Aspose.PDF segítségével?**  
+Bár technikailag korlátozottak a rendszer erőforrásai, az Aspose.PDF-et úgy tervezték, hogy hatékonyan kezelje a nagyméretű dokumentumokat.
+
+**Hogyan befolyásolja a képfelbontás megváltoztatása a dokumentum minőségét és méretét?**  
+Az alacsonyabb felbontás csökkenti a fájlméretet, de ronthatja a vizuális minőséget; az egyensúly a felhasználási eset követelményeitől függ.
 
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/pdf/java/)

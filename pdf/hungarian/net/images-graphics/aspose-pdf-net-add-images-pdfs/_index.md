@@ -153,19 +153,20 @@ Most már megtanulta, hogyan adhat hozzá képeket PDF-ekhez az Aspose.PDF for .
 Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Hozzáadhatok több képet egyetlen PDF-oldalhoz?**
-V1: Igen, annyi képet adhat hozzá, amennyire szüksége van, ha minden képnél megismétli a folyamatot, és ennek megfelelően módosítja a koordinátáikat.
 
-**2. kérdés: Milyen fájlformátumok támogatottak a képek esetében?**
-A2: Az Aspose.PDF számos képformátumot támogat, beleértve a JPEG, PNG, BMP és GIF formátumokat. Győződjön meg róla, hogy a képek kompatibilis formátumúak, mielőtt hozzáadná őket a PDF-hez.
+**Hozzáadhatok több képet egyetlen PDF-oldalhoz?**  
+Igen, annyi képet adhat hozzá, amennyire szüksége van, ha minden képnél megismétli a folyamatot, és ennek megfelelően módosítja a koordinátáikat.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PDF dokumentumokat?**
-A3: Optimalizálja kódját dokumentumok darabokban történő feldolgozásával vagy aszinkron metódusok használatával a teljesítmény hatékony kezelése érdekében.
+**Milyen fájlformátumok támogatottak a képek esetében?**  
+Az Aspose.PDF számos képformátumot támogat, beleértve a JPEG, PNG, BMP és GIF formátumokat. Győződjön meg róla, hogy a képek kompatibilis formátumúak, mielőtt hozzáadná őket a PDF-hez.
 
-**4. kérdés: Lehetséges képeket hozzáadni egy PDF dokumentum összes oldalához?**
-A4: Igen, iterálhat a következőn keresztül: `pdfDocument.Pages` gyűjteményt, és alkalmazza a képhozzáadási folyamatot minden oldalra külön-külön.
+**Hogyan kezelhetem hatékonyan a nagyméretű PDF dokumentumokat?**  
+Optimalizálja kódját dokumentumok darabokban történő feldolgozásával vagy aszinkron metódusok használatával a teljesítmény hatékony kezelése érdekében.
 
-**5. kérdés: Mit tegyek, ha hiba történik egy kép hozzáadása közben?**
+**Lehetséges képeket hozzáadni egy PDF dokumentum összes oldalához?**  
+Igen, iterálhat a következőn keresztül: `pdfDocument.Pages` gyűjteményt, és alkalmazza a képhozzáadási folyamatot minden oldalra külön-külön.
+
+**Mit tegyek, ha hiba történik egy kép hozzáadása közben?**  
 5. válasz: Győződjön meg arról, hogy a fájlelérési utak helyesek, a képek támogatott formátumban vannak, és ellenőrizze, hogy nem történt-e kivétel a végrehajtás során. Használja a try-catch blokkokat a hibák szabályos kezeléséhez.
 
 ## Erőforrás

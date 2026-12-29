@@ -141,20 +141,21 @@ Az útmutató követésével megtanulta, hogyan törölhet hatékonyan listaelem
 Készen állsz arra, hogy továbbfejlesszd a képességeidet? Vezesd be a megoldást a projektjeidbe, és nézd meg, hogyan alakítja át a PDF-kezelési folyamataidat!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.PDF .NET-hez?**
-A1: Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszthessenek és manipulálhassanak PDF dokumentumokat.
 
-**2. kérdés: Használhatom az Aspose.PDF fájlt a .NET bármely verziójával?**
-A2: Igen, több verziót is támogat, beleértve a .NET Framework és a .NET Core/5+/6+ verziókat.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy átfogó könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkeszthessenek és manipulálhassanak PDF dokumentumokat.
 
-**3. kérdés: Van-e korlátozás a törölhető listaelemek számára?**
-A3: A könyvtár nem szab meg konkrét korlátozásokat; a teljesítmény azonban a dokumentum méretétől függően változhat.
+**Használhatom az Aspose.PDF fájlt a .NET bármely verziójával?**  
+Igen, több verziót is támogat, beleértve a .NET Framework és a .NET Core/5+/6+ verziókat.
 
-**4. kérdés: Hogyan kezdhetem el az Aspose.PDF ingyenes próbaverzióját?**
-A4: Látogatás [Az Aspose ingyenes próbaverziós oldala](https://releases.aspose.com/pdf/net/) a csomag letöltéséhez és a kísérletezés megkezdéséhez.
+**Van-e korlátozás a törölhető listaelemek számára?**  
+A könyvtár nem szab meg konkrét korlátozásokat; a teljesítmény azonban a dokumentum méretétől függően változhat.
 
-**5. kérdés: Mit tegyek, ha a licencfájlomat nem ismeri fel a rendszer?**
-V5: Győződjön meg arról, hogy a licenc elérési útja helyes, és hogy megfelelően inicializálta a kódban a fent látható módon.
+**Hogyan kezdhetem el az Aspose.PDF ingyenes próbaverzióját?**  
+Látogatás [Az Aspose ingyenes próbaverziós oldala](https://releases.aspose.com/pdf/net/) a csomag letöltéséhez és a kísérletezés megkezdéséhez.
+
+**Mit tegyek, ha a licencfájlomat nem ismeri fel a rendszer?**  
+Győződjön meg arról, hogy a licenc elérési útja helyes, és hogy megfelelően inicializálta a kódban a fent látható módon.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

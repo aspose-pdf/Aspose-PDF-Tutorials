@@ -165,19 +165,19 @@ Most már elsajátítottad a fejlécek PDF-dokumentumaidhoz való hozzáadásán
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan telepíthetem az Aspose.PDF fájlt a rendszeremre?**  
+**Hogyan telepíthetem az Aspose.PDF fájlt a rendszeremre?**  
 1. válasz: Kövesse a Maven vagy a Gradle telepítési utasításait az ebben az útmutatóban leírtak szerint.
 
-**2. kérdés: Testreszabhatom a betűtípusokat az itt láthatókon túl is?**  
+**Testreszabhatom a betűtípusokat az itt láthatókon túl is?**  
 Igen, a rendszerén elérhető bármelyik TrueType betűtípust használhatja a következővel: `FontRepository`.
 
-**3. kérdés: Mi van, ha a fejléceim átfedésben vannak a tartalommal az oldalon?**  
+**Mi van, ha a fejléceim átfedésben vannak a tartalommal az oldalon?**  
 Állítsa be az igazítási és méretezési tényezőket, hogy a fejlécek jól illeszkedjenek a dokumentum elrendezésébe.
 
-**4. kérdés: Lehetséges a szöveg más irányokba forgatása?**  
+**Lehetséges a szöveg más irányokba forgatása?**  
 Természetesen, használjon különböző szögértékeket a `setRotateAngle()` különféle forgatási effektusokhoz.
 
-**5. kérdés: Hogyan kezelhetem a PDF feldolgozása során fellépő hibákat?**  
+**Hogyan kezelhetem a PDF feldolgozása során fellépő hibákat?**  
 5. válasz: Implementáljon try-catch blokkokat a kód köré a kivételek gördülékeny kezelése és a problémák szükség szerinti naplózása érdekében.
 
 ## Erőforrás

@@ -141,19 +141,20 @@ Az útmutató követésével haladó technikákat sajátított el PDF-ek Excel f
 Készen állsz arra, hogy ezeket a technikákat a gyakorlatba is átültesd? Kezdd el alkalmazni őket a saját projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.PDF .NET-hez?**
-A1: Ez egy hatékony .NET könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok programozott létrehozását, kezelését és konvertálását.
 
-**2. kérdés: Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
-A2: Optimalizálja a memóriahasználatot a dokumentumok darabokban történő feldolgozásával és az erőforrások azonnali felszabadításával a konvertálás után.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy hatékony .NET könyvtár, amely lehetővé teszi a fejlesztők számára PDF dokumentumok programozott létrehozását, kezelését és konvertálását.
 
-**3. kérdés: Testreszabhatom tovább az Excel kimeneti formátumát?**
-V3: Igen, az Aspose.PDF különféle beállításokat kínál az Excel kimenet testreszabásához az adott követelményeknek megfelelően.
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
+Optimalizálja a memóriahasználatot a dokumentumok darabokban történő feldolgozásával és az erőforrások azonnali felszabadításával a konvertálás után.
 
-**4. kérdés: Támogatott a kötegelt konverzió?**
-A4: Teljes mértékben. Automatizálhatja a folyamatot több PDF-fájlon keresztüli iterációval, és azok egymást követő vagy párhuzamos konvertálásával.
+**Testreszabhatom tovább az Excel kimeneti formátumát?**  
+Igen, az Aspose.PDF különféle beállításokat kínál az Excel kimenet testreszabásához az adott követelményeknek megfelelően.
 
-**5. kérdés: Mit tegyek, ha hibákat tapasztalok a konvertálás során?**
+**Támogatott a kötegelt konverzió?**  
+Teljes mértékben. Automatizálhatja a folyamatot több PDF-fájlon keresztüli iterációval, és azok egymást követő vagy párhuzamos konvertálásával.
+
+**Mit tegyek, ha hibákat tapasztalok a konvertálás során?**  
 5. válasz: Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy minden szükséges engedély be van állítva, és az Aspose dokumentációjában talál gyakori hibaelhárítási tippeket.
 
 ## Erőforrás

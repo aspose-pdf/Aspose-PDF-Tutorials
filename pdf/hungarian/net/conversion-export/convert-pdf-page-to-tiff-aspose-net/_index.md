@@ -160,19 +160,19 @@ Készen állsz, hogy a megvalósítási készségeidet a következő szintre eme
 
 ## GYIK szekció
 
-**1. kérdés: Mi az előnye a PDF oldalak TIFF képekké konvertálásának?**
-A1: A PDF-ek TIFF formátumba konvertálása kiváló minőségű, veszteségmentes képmegjelenítést biztosít, amely ideális archiváláshoz és nyomtatáshoz.
+**Mi az előnye a PDF oldalak TIFF képekké konvertálásának?**  
+A PDF-ek TIFF formátumba konvertálása kiváló minőségű, veszteségmentes képmegjelenítést biztosít, amely ideális archiváláshoz és nyomtatáshoz.
 
-**2. kérdés: Konvertálhatok egyszerre több oldalt az Aspose.PDF segítségével?**
-A2: Igen, megadhat egy tartományt híváskor `tiffDevice.Process()` több oldal különálló képekké vagy többoldalas TIFF fájllá konvertálásához.
+**Konvertálhatok egyszerre több oldalt az Aspose.PDF segítségével?**  
+Igen, megadhat egy tartományt híváskor `tiffDevice.Process()` több oldal különálló képekké vagy többoldalas TIFF fájllá konvertálásához.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PDF-fájlokat?**
-A3: PDF-ek kötegelt feldolgozása és az erőforrások kezelése megfelelő memória-eldobási technikákkal a hatékonyság biztosítása érdekében.
+**Hogyan kezelhetem hatékonyan a nagyméretű PDF-fájlokat?**  
+PDF-ek kötegelt feldolgozása és az erőforrások kezelése megfelelő memória-eldobási technikákkal a hatékonyság biztosítása érdekében.
 
-**4. kérdés: Az Aspose.PDF támogatja a fájlok kötegelt feldolgozását?**
-A4: Igen, az alkalmazáslogikán belül több dokumentumon keresztül is elvégezheti a kötegelt konverziók automatizálását.
+**Az Aspose.PDF támogatja a fájlok kötegelt feldolgozását?**  
+Igen, az alkalmazáslogikán belül több dokumentumon keresztül is elvégezheti a kötegelt konverziók automatizálását.
 
-**5. kérdés: Mi van, ha hibákba ütközöm a konvertálás során?**
+**Mi van, ha hibákba ütközöm a konvertálás során?**  
 5. válasz: Ellenőrizze a fájlelérési utakat, az engedélyeket, és győződjön meg arról, hogy a PDF nem sérült. A hibaelhárítási útmutatásért tekintse meg az Aspose dokumentációját.
 
 ## Erőforrás

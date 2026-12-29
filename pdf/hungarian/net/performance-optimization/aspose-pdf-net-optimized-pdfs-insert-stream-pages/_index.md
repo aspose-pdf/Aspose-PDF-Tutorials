@@ -150,20 +150,21 @@ Megtanultad, hogyan szúrhatsz be és streamelhetsz oldalakat PDF-ekbe az Aspose
 Készen állsz mélyebbre merülni? Vezesd be ezt a megoldást egy valós helyzetben még ma!
 
 ## GYIK szekció
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF használatára?**  
 1. válasz: Szükséges egy .NET környezet Visual Studio-val és a szükséges könyvtárakhoz való hozzáférés NuGet csomagokon keresztül.
 
-**2. kérdés: Használhatom az Aspose.PDF fájlt anélkül, hogy azonnal licencet vásárolnék?**
-A2: Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel.
+**Használhatom az Aspose.PDF fájlt anélkül, hogy azonnal licencet vásárolnék?**  
+Igen, kezdje egy ingyenes próbaverzióval vagy ideiglenes licenccel.
 
-**3. kérdés: Hogyan kezeljem a PDF-szerkesztés során fellépő hibákat?**
-A3: A kivételek hatékony kezelése érdekében implementáljon try-catch blokkokat a streamelési műveletek köré.
+**Hogyan kezeljem a PDF-szerkesztés során fellépő hibákat?**  
+A kivételek hatékony kezelése érdekében implementáljon try-catch blokkokat a streamelési műveletek köré.
 
-**4. kérdés: Beszúrhatok egyszerre több oldaltartományt?**
-A4: Az Aspose.PDF lehetővé teszi meghatározott oldalak beszúrását; többszörös beszúráshoz tömbökön keresztüli ciklusokat kell végrehajtani.
+**Beszúrhatok egyszerre több oldaltartományt?**  
+Az Aspose.PDF lehetővé teszi meghatározott oldalak beszúrását; többszörös beszúráshoz tömbökön keresztüli ciklusokat kell végrehajtani.
 
-**5. kérdés: Mi a legjobb gyakorlat a PDF-ek memóriakezelésére .NET-ben?**
-A5: Használat `using` nyilatkozatok a streamek azonnali lezárása és az erőforrások felszabadítása érdekében.
+**Mi a legjobb gyakorlat a PDF-ek memóriakezelésére .NET-ben?**  
+Használat `using` nyilatkozatok a streamek azonnali lezárása és az erőforrások felszabadítása érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

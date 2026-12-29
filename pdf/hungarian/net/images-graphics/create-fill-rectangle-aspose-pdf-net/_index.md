@@ -158,20 +158,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és tölthet 
 A következő lépések közé tartozik a különböző alakzatokkal való kísérletezés, a további tulajdonságok feltárása `Graph` osztály, valamint a PDF funkciók integrálása nagyobb alkalmazásokba.
 
 ## GYIK szekció
-**1. kérdés: Hogyan tudom megváltoztatni egy kitöltött téglalap színét?**
-A1: Beállíthatja a `FillColor` ingatlan a `Rectangle` kifogásol bármilyen érvényes `Aspose.Pdf.Color`.
 
-**2. kérdés: Hozzáadhatok több téglalapot egyetlen PDF-oldalhoz?**
-A2: Igen, egyszerűen hozzon létre és konfiguráljon továbbiakat `Rectangle` tárgyakat, és add hozzá őket a `Graph.Shapes` gyűjtemény.
+**Hogyan tudom megváltoztatni egy kitöltött téglalap színét?**  
+Beállíthatja a `FillColor` ingatlan a `Rectangle` kifogásol bármilyen érvényes `Aspose.Pdf.Color`.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel nagy PDF-ek Aspose.PDF segítségével történő mentésekor?**
+**Hozzáadhatok több téglalapot egyetlen PDF-oldalhoz?**  
+Igen, egyszerűen hozzon létre és konfiguráljon továbbiakat `Rectangle` tárgyakat, és add hozzá őket a `Graph.Shapes` gyűjtemény.
+
+**Milyen gyakori problémák merülnek fel nagy PDF-ek Aspose.PDF segítségével történő mentésekor?**  
 3. válasz: A nagy PDF-ek memóriaproblémákat okozhatnak. Fontolja meg a kód optimalizálását a fel nem használt erőforrások felszabadításával és inkrementális mentési módszerek használatával.
 
-**4. kérdés: Van mód átlátszóságot alkalmazni a kitöltött téglalapokra?**
+**Van mód átlátszóságot alkalmazni a kitöltött téglalapokra?**  
 4. válasz: Jelenleg közvetlenül beállíthatja a színt, de az átlátszóságot nem. A megkerülő megoldások rétegezést vagy egyéni renderelési logikát foglalnak magukban.
 
-**5. kérdés: Hogyan biztosíthatom, hogy a PDF-fájljaim kompatibilisek legyenek a különböző megjelenítőkkel?**
-V5: Ragaszkodjon a PDF szabványos funkcióihoz, és tesztelje dokumentumait különböző megjelenítőkben, például az Adobe Readerben, a Foxitban és böngészőalapú PDF-megjelenítőkben.
+**Hogyan biztosíthatom, hogy a PDF-fájljaim kompatibilisek legyenek a különböző megjelenítőkkel?**  
+Ragaszkodjon a PDF szabványos funkcióihoz, és tesztelje dokumentumait különböző megjelenítőkben, például az Adobe Readerben, a Foxitban és böngészőalapú PDF-megjelenítőkben.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

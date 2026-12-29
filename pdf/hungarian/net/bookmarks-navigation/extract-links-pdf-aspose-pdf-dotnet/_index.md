@@ -167,19 +167,19 @@ Javasoljuk, hogy merüljön el mélyebben, és fedezzen fel még több módszert
 
 ## GYIK szekció
 
-**1. kérdés: Ki tudom nyerni a hivatkozásokat jelszóval védett PDF-ekből?**
-V1: Igen, de először fel kell oldania a dokumentum zárolását az Aspose.PDF visszafejtési funkcióival.
+**Ki tudom nyerni a hivatkozásokat jelszóval védett PDF-ekből?**  
+Igen, de először fel kell oldania a dokumentum zárolását az Aspose.PDF visszafejtési funkcióival.
 
-**2. kérdés: Mi van, ha a PDF-em több száz oldalt és hivatkozást tartalmaz?**
-A2: Optimalizálás csak a szükséges oldalak feldolgozásával. A hatékonyság érdekében használjon párhuzamos feldolgozást.
+**Mi van, ha a PDF-em több száz oldalt és hivatkozást tartalmaz?**  
+Optimalizálás csak a szükséges oldalak feldolgozásával. A hatékonyság érdekében használjon párhuzamos feldolgozást.
 
-**3. kérdés: Kivonhatok más típusú annotációkat is a hiperhivatkozásokon kívül?**
-V3: Teljesen biztos! Az Aspose.PDF különféle annotációtípusokat támogat, beleértve a szöveges és a kiemelt annotációkat.
+**Kivonhatok más típusú annotációkat is a hiperhivatkozásokon kívül?**  
+Teljesen biztos! Az Aspose.PDF különféle annotációtípusokat támogat, beleértve a szöveges és a kiemelt annotációkat.
 
-**4. kérdés: Hogyan kezeljem a hibás hivatkozásokat egy PDF-ben?**
-A4: Hibakezelés implementálása a kivételek kezelésére érvénytelen URL-címek elérésekor.
+**Hogyan kezeljem a hibás hivatkozásokat egy PDF-ben?**  
+Hibakezelés implementálása a kivételek kezelésére érvénytelen URL-címek elérésekor.
 
-**5. kérdés: Van-e bármilyen korlátozás a kinyerhető linkek számára?**
+**Van-e bármilyen korlátozás a kinyerhető linkek számára?**  
 5. válasz: Nincsenek inherens korlátok. Azonban vegye figyelembe a teljesítményre gyakorolt hatásokat rendkívül nagyméretű dokumentumok esetén.
 
 ## Erőforrás

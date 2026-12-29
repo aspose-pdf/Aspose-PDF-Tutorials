@@ -117,19 +117,20 @@ Most már megtanultad, hogyan cserélhetsz ki képeket a PDF fájlokban az Aspos
 Készen állsz a megoldás megvalósítására? Próbáld ki a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF for .NET használatára?**
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.PDF for .NET használatára?**  
 1. válasz: Győződjön meg arról, hogy telepítve van a .NET kompatibilis verziója, és rendelkezik a fájlok olvasásához/írásához szükséges jogosultságokkal a gépén.
 
-**2. kérdés: Lecserélhetek egyszerre több képet az Aspose.PDF-fel?**
-A2: Igen, az oldalakon keresztüli ismétléssel és a `ReplaceImage` módszer ennek megfelelően.
+**Lecserélhetek egyszerre több képet az Aspose.PDF-fel?**  
+Igen, az oldalakon keresztüli ismétléssel és a `ReplaceImage` módszer ennek megfelelően.
 
-**3. kérdés: Hogyan kezeljem a hibákat a képfájl cseréje során?**
-A3: Kivételkezelés megvalósítása a feldolgozás során felmerülő problémák észlelésére és naplózására.
+**Hogyan kezeljem a hibákat a képfájl cseréje során?**  
+Kivételkezelés megvalósítása a feldolgozás során felmerülő problémák észlelésére és naplózására.
 
-**4. kérdés: Az Aspose.PDF támogatja az összes PDF verziót a képcseréhez?**
-A4: Igen, a PDF-specifikációk széles skáláját támogatja.
+**Az Aspose.PDF támogatja az összes PDF verziót a képcseréhez?**  
+Igen, a PDF-specifikációk széles skáláját támogatja.
 
-**5. kérdés: Milyen gyakori okai vannak? `ReplaceImage` kudarcok?**
+**Milyen gyakori okai vannak? `ReplaceImage` kudarcok?**  
 5. válasz: Gyakori problémák lehetnek a helytelen fájlelérési utak vagy indexértékek, valamint a dokumentum módosításához nem megfelelő jogosultságok.
 
 ## Erőforrás

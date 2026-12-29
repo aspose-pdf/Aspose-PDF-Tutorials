@@ -158,19 +158,19 @@ Fontolja meg az Aspose.PDF további funkcióinak felfedezését, például a ví
 
 ## GYIK szekció
 
-**1. kérdés: Mi a szövegbélyegző maximális mérete az Aspose.PDF fájlban?**
-V: Nincs előre meghatározott korlát; ügyeljen arra, hogy a szöveg illeszkedjen az oldal méreteihez, hogy elkerülje a levágást.
+**Mi a szövegbélyegző maximális mérete az Aspose.PDF fájlban?**  
+Nincs előre meghatározott korlát; ügyeljen arra, hogy a szöveg illeszkedjen az oldal méreteihez, hogy elkerülje a levágást.
 
-**2. kérdés: Megváltoztathatom a szövegbélyegző betűtípusát?**
+**Megváltoztathatom a szövegbélyegző betűtípusát?**  
 A `FormattedText` osztály lehetővé teszi a betűtípusok és stílusok testreszabását a létrehozása előtt `TextStamp`.
 
-**3. kérdés: Hogyan igazíthatom a szövegbélyegzőket a különböző oldalakon?**
+**Hogyan igazíthatom a szövegbélyegzőket a különböző oldalakon?**  
 Hurok végig `document.Pages`, és a kívánt tulajdonságokkal rendelkező szövegbélyegzőt alkalmazza minden oldalra.
 
-**4. kérdés: Mi van, ha a PDF-fájlom titkosítva van?**
+**Mi van, ha a PDF-fájlom titkosítva van?**  
 Az Aspose.PDF visszafejtési funkcióival feloldhatja és feldolgozhatja a dokumentumot a bélyegzők hozzáadása előtt.
 
-**5. kérdés: Hogyan kezelhetek hatékonyan nagy mennyiségű PDF-et?**
+**Hogyan kezelhetek hatékonyan nagy mennyiségű PDF-et?**  
 Fájlok szekvenciális feldolgozása és felhasználása `using` utasítások az automatikus erőforrás-kezeléshez .NET-ben.
 
 ## Erőforrás

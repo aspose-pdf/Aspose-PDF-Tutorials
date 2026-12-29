@@ -138,20 +138,21 @@ Tudásod elmélyítéséhez fedezd fel a kiterjedt [Aspose.PDF dokumentáció](h
 Készen állsz az indulásra? Alkalmazd ezeket a lépéseket a projektedben, és nézd meg, hogyan alakítják át a PDF-ek kezeléséhez való hozzáállásodat.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem az Aspose.PDF licencelését egy kereskedelmi alkalmazásban?**
-V1: Licenc vásárlása szükséges, ha kereskedelmi célú felhasználást tervez az Aspose.PDF fájlban. Ideiglenes licenc beszerezhető a weboldalukról kiértékelési célokra, amely biztosítja a teljes funkcionalitást a tesztelési fázisban.
 
-**2. kérdés: Az Aspose.PDF minden típusú PDF-ből képes képeket kinyerni?**
-A2: Igen, az Aspose.PDF támogatja a képek kinyerését számos PDF formátumból, beleértve a beágyazott titkosítással vagy összetett elrendezéssel rendelkezőket is.
+**Hogyan kezeljem az Aspose.PDF licencelését egy kereskedelmi alkalmazásban?**  
+Licenc vásárlása szükséges, ha kereskedelmi célú felhasználást tervez az Aspose.PDF fájlban. Ideiglenes licenc beszerezhető a weboldalukról kiértékelési célokra, amely biztosítja a teljes funkcionalitást a tesztelési fázisban.
 
-**3. kérdés: Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy PDF-fájlokat?**
+**Az Aspose.PDF minden típusú PDF-ből képes képeket kinyerni?**  
+Igen, az Aspose.PDF támogatja a képek kinyerését számos PDF formátumból, beleértve a beágyazott titkosítással vagy összetett elrendezéssel rendelkezőket is.
+
+**Hogyan biztosíthatom, hogy az alkalmazásom hatékonyan kezelje a nagy PDF-fájlokat?**  
 3. válasz: Az oldalakat egymás után dolgozza fel, és az erőforrásokat azonnal szabadítsa fel. Ha a teljesítményproblémák továbbra is fennállnak, fontolja meg a dokumentum kisebb részekre bontását.
 
-**4. kérdés: Milyen gyakori hibák fordulhatnak elő az Aspose.PDF fájllal végzett munka során, és hogyan lehet ezeket kijavítani?**
+**Milyen gyakori hibák fordulhatnak elő az Aspose.PDF fájllal végzett munka során, és hogyan lehet ezeket kijavítani?**  
 4. válasz: Gyakori problémák lehetnek a fájlelérési útvonal hibák vagy a licencelési problémák. A dokumentumok inicializálása előtt győződjön meg arról, hogy az elérési utak helyesek, és hogy megfelelően beállította a licencet.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.PDF-et más Java keretrendszerekkel?**
-V5: Az Aspose.PDF fájlt úgy tervezték, hogy zökkenőmentesen működjön a népszerű Java keretrendszerekkel. A Spring Boothoz vagy az Apache Mavenhez kapcsolódó integrációs útmutatókért tekintse meg a dokumentációjukat.
+**Hogyan integrálhatom az Aspose.PDF-et más Java keretrendszerekkel?**  
+Az Aspose.PDF fájlt úgy tervezték, hogy zökkenőmentesen működjön a népszerű Java keretrendszerekkel. A Spring Boothoz vagy az Apache Mavenhez kapcsolódó integrációs útmutatókért tekintse meg a dokumentációjukat.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF Java referencia](https://reference.aspose.com/pdf/java/)

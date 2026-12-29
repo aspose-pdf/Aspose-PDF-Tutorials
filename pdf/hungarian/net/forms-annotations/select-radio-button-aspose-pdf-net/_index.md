@@ -104,20 +104,20 @@ Fedezzen fel további funkciókat, mint például az űrlapmezők létrehozása,
 
 ## GYIK szekció
 
-**1. kérdés: Kijelölhetek egyszerre több rádiógombot?**
-V1: Nem, a választógombok csoportonként csak egy elemet tesznek lehetővé. Szükség esetén azonban programozottan válthat a lehetőségek között.
+**Kijelölhetek egyszerre több rádiógombot?**  
+Nem, a választógombok csoportonként csak egy elemet tesznek lehetővé. Szükség esetén azonban programozottan válthat a lehetőségek között.
 
-**2. kérdés: Hogyan találom meg egy választógomb mezőnevét a PDF-ben?**
-A2: Használjon PDF-szerkesztőket, például az Adobe Acrobatot az űrlapmezők nevének ellenőrzéséhez és feljegyzéséhez.
+**Hogyan találom meg egy választógomb mezőnevét a PDF-ben?**  
+Használjon PDF-szerkesztőket, például az Adobe Acrobatot az űrlapmezők nevének ellenőrzéséhez és feljegyzéséhez.
 
-**3. kérdés: Mit tegyek, ha az Aspose.PDF végrehajtás közben kivételt dob?**
+**Mit tegyek, ha az Aspose.PDF végrehajtás közben kivételt dob?**  
 3. válasz: Győződjön meg arról, hogy a licence megfelelően van beállítva, ellenőrizze a mezőneveket, és ellenőrizze, hogy helyes-e a dokumentum elérési útja.
 
-**4. kérdés: Használhatom az Aspose.PDF-et a C#-tól eltérő nyelvekkel?**
-V4: Igen, elérhetők Java, PHP, Python stb. könyvtárak. Ellenőrizze [Az Aspose hivatalos weboldala](https://www.aspose.com/) a részletekért.
+**Használhatom az Aspose.PDF-et a C#-tól eltérő nyelvekkel?**  
+Igen, elérhetők Java, PHP, Python stb. könyvtárak. Ellenőrizze [Az Aspose hivatalos weboldala](https://www.aspose.com/) a részletekért.
 
-**5. kérdés: Van-e korlátozás a módosítható űrlapmezők számára?**
-V5: Bár nincsenek szigorú korlátok, a teljesítmény csökkenhet nagyon nagy dokumentumok vagy összetett mezőstruktúrák esetén.
+**Van-e korlátozás a módosítható űrlapmezők számára?**  
+Bár nincsenek szigorú korlátok, a teljesítmény csökkenhet nagyon nagy dokumentumok vagy összetett mezőstruktúrák esetén.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók és API-referenciák a következő címen érhetők el: [Aspose dokumentáció](https://reference.aspose.com/pdf/net/).

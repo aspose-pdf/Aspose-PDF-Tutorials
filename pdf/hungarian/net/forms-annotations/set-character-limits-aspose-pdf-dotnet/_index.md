@@ -163,20 +163,21 @@ Fedezze fel az Aspose.PDF további funkcióit, például az űrlapbeküldés kez
 Próbáld ki a mellékelt kódrészleteket, hogy megtudd, milyen könnyen integrálhatod ezeket a funkciókat a projektjeidbe. Visszajelzésed segít nekünk az útmutató fejlesztésében!
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a kivételeket a mezőkorlátok beállításakor?**
-A1: Használjon try-catch blokkokat a kritikus műveletek körül a hibák szabályos kezelése érdekében.
 
-**2. kérdés: Beállíthatok karakterkorlátot több mezőre egyszerre?**
-A2: Igen, menj végig az űrlapmezőkön, és alkalmazd `SetFieldLimit` egyénileg.
+**Hogyan kezeljem a kivételeket a mezőkorlátok beállításakor?**  
+A: Használjon try-catch blokkokat a kritikus műveletek körül a hibák szabályos kezelése érdekében.
 
-**3. kérdés: Mi van, ha egy mezőhöz nem tartozik meglévő korlát?**
-A3: Definiálhat egyet a következővel: `SetFieldLimit`; létrehoz, ha nincs jelen.
+**Beállíthatok karakterkorlátot több mezőre egyszerre?**  
+A: Igen, menj végig az űrlapmezőkön, és alkalmazd `SetFieldLimit` egyénileg.
 
-**4. kérdés: Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-A4: Az Aspose.PDF támogatja a .NET Framework 4.5-ös és újabb verzióit, beleértve a .NET Core-t is.
+**Mi van, ha egy mezőhöz nem tartozik meglévő korlát?**  
+A: Definiálhat egyet a következővel: `SetFieldLimit`; létrehoz, ha nincs jelen.
 
-**5. kérdés: Hogyan biztosíthatom a biztonságot mezőkorlátok beállításakor a bizalmas dokumentumokban?**
-A5: Használja az Aspose.PDF által biztosított titkosítási funkciókat a PDF-fájlok biztonságossá tételéhez.
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+A: Az Aspose.PDF támogatja a .NET Framework 4.5-ös és újabb verzióit, beleértve a .NET Core-t is.
+
+**Hogyan biztosíthatom a biztonságot mezőkorlátok beállításakor a bizalmas dokumentumokban?**  
+A: Használja az Aspose.PDF által biztosított titkosítási funkciókat a PDF-fájlok biztonságossá tételéhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

@@ -124,14 +124,15 @@ Ezzel az oktatóanyaggal most már megtudhatja, hogyan használhatja az Aspose.P
 **Következő lépések:** Fedezze fel az Aspose.PDF haladóbb funkcióit az átfogó dokumentáció elolvasásával vagy a különböző annotációtípusok kísérletezésével.
 
 ## GYIK szekció
-**1. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
-V: Az Aspose.PDF fájlt letöltheti és tesztelheti egy ideiglenes licenccel, amely lehetővé teszi a teljes funkcionalitás korlátozás nélküli kiértékelését.
 
-**2. kérdés: Hogyan kezeljem az összetett hiperhivatkozás-szerkezeteket tartalmazó PDF-fájlokat?**
-A: Győződjön meg róla, hogy a kódja figyelembe veszi a beágyazott annotációkat, és a megfelelő szelektorokat használja a bemutatott módon.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Az Aspose.PDF fájlt letöltheti és tesztelheti egy ideiglenes licenccel, amely lehetővé teszi a teljes funkcionalitás korlátozás nélküli kiértékelését.
 
-**3. kérdés: Mi van, ha a linkjeim nem megfelelően kerülnek kinyerésre?**
-A: Ellenőrizze, hogy a dokumentum megfelelően be van-e töltve, és ellenőrizze az elérési utak érvényességét a szelektorokban.
+**Hogyan kezeljem az összetett hiperhivatkozás-szerkezeteket tartalmazó PDF-fájlokat?**  
+Győződjön meg róla, hogy a kódja figyelembe veszi a beágyazott annotációkat, és a megfelelő szelektorokat használja a bemutatott módon.
+
+**Mi van, ha a linkjeim nem megfelelően kerülnek kinyerésre?**  
+Ellenőrizze, hogy a dokumentum megfelelően be van-e töltve, és ellenőrizze az elérési utak érvényességét a szelektorokban.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

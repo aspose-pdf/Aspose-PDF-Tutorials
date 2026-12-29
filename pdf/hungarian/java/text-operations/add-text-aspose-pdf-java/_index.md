@@ -159,20 +159,21 @@ Most már megtanultad, hogyan adhatsz hozzá szöveget egy meglévő PDF-hez az 
 - Gondolja át, hogyan integrálható ez a funkció a nagyobb projektekbe vagy munkafolyamatokba, amelyeken dolgozik.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**
-A: Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve a kódban. Lásd: [Aspose licencelési dokumentáció](https://docs.aspose.com/pdf/java/licensing/).
 
-**2. kérdés: Hozzáadhatok képeket a szöveg mellé az Aspose.PDF for Java használatával?**
-V: Igen, az Aspose.PDF támogatja a képek hozzáadását; a képszerkesztésről a dokumentációjukban olvashat.
+**Hogyan kezelhetem az Aspose.PDF licencelési problémáit?**  
+Győződjön meg arról, hogy a licencfájl megfelelően van elhelyezve és betöltve a kódban. Lásd: [Aspose licencelési dokumentáció](https://docs.aspose.com/pdf/java/licensing/).
 
-**3. kérdés: Mit tegyek, ha a PDF fájl túl nagy, és az alkalmazásom összeomlik?**
-A: Optimalizáld a kódodat a memóriahasználat szempontjából, vagy dolgozd fel a dokumentumot darabokban.
+**Hozzáadhatok képeket a szöveg mellé az Aspose.PDF for Java használatával?**  
+Igen, az Aspose.PDF támogatja a képek hozzáadását; a képszerkesztésről a dokumentációjukban olvashat.
 
-**4. kérdés: Hogyan biztosíthatom a szöveg láthatóságát összetett hátterek esetén?**
-A: Kísérletezzen különböző színekkel, betűtípusokkal és méretekkel az olvashatóság javítása érdekében.
+**Mit tegyek, ha a PDF fájl túl nagy, és az alkalmazásom összeomlik?**  
+Optimalizáld a kódodat a memóriahasználat szempontjából, vagy dolgozd fel a dokumentumot darabokban.
 
-**5. kérdés: Lehetséges szöveget hozzáadni egy adott PDF oldalhoz az Aspose.PDF for Java használatával?**
-V: Igen, híváskor adja meg a kívánt oldalszámot `addText`.
+**Hogyan biztosíthatom a szöveg láthatóságát összetett hátterek esetén?**  
+Kísérletezzen különböző színekkel, betűtípusokkal és méretekkel az olvashatóság javítása érdekében.
+
+**Lehetséges szöveget hozzáadni egy adott PDF oldalhoz az Aspose.PDF for Java használatával?**  
+Igen, híváskor adja meg a kívánt oldalszámot `addText`.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF Java referenciaként](https://reference.aspose.com/pdf/java/)

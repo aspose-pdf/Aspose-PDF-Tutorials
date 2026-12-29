@@ -182,20 +182,20 @@ A következő lépések közé tartozik az Aspose.PDF egyéb funkcióinak kipró
 
 ## GYIK szekció
 
-**1. kérdés: Mi a PDF-tartalom átméretezésének elsődleges felhasználási esete?**
-A1: Gyakran használják dokumentumok adott elrendezésekhez való illesztésére, vagy nyomtatásra és digitális megjelenítésre való optimalizálására.
+**Mi a PDF-tartalom átméretezésének elsődleges felhasználási esete?**  
+Gyakran használják dokumentumok adott elrendezésekhez való illesztésére, vagy nyomtatásra és digitális megjelenítésre való optimalizálására.
 
-**2. kérdés: Átméretezhetek több oldalt egyszerre az Aspose.PDF segítségével?**
-A2: Igen, megadhat egy oldalszámozási tömböt, hogy ugyanazokat az átméretezési paramétereket több oldalra is alkalmazhassa.
+**Átméretezhetek több oldalt egyszerre az Aspose.PDF segítségével?**  
+Igen, megadhat egy oldalszámozási tömböt, hogy ugyanazokat az átméretezési paramétereket több oldalra is alkalmazhassa.
 
-**3. kérdés: Hogyan kezeljem a hibákat a PDF Aspose.PDF segítségével történő manipulálása során?**
-A3: Implementáljon try-catch blokkokat a kód köré, és tekintse meg az Aspose dokumentációját a hibakezelési legjobb gyakorlatokért.
+**Hogyan kezeljem a hibákat a PDF Aspose.PDF segítségével történő manipulálása során?**  
+Implementáljon try-catch blokkokat a kód köré, és tekintse meg az Aspose dokumentációját a hibakezelési legjobb gyakorlatokért.
 
-**4. kérdés: Lehetséges-e a margókat minden oldalhoz külön testre szabni?**
+**Lehetséges-e a margókat minden oldalhoz külön testre szabni?**  
 4. válasz: Bár a paramétereket globálisan is beállíthatja, az oldalankénti testreszabáshoz a beállításokat az egyes oldalakra való alkalmazás előtt módosítani kell.
 
-**5. kérdés: Hogyan biztosíthatom, hogy a Java projektem az Aspose.PDF legújabb verzióját használja?**
-V5: Rendszeresen ellenőrizze a Maven vagy Gradle adattárakat, és ennek megfelelően frissítse a függőségi konfigurációkat.
+**Hogyan biztosíthatom, hogy a Java projektem az Aspose.PDF legújabb verzióját használja?**  
+Rendszeresen ellenőrizze a Maven vagy Gradle adattárakat, és ennek megfelelően frissítse a függőségi konfigurációkat.
 
 ## Erőforrás
 

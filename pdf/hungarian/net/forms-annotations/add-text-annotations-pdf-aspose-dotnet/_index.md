@@ -140,25 +140,20 @@ Készen állsz a további felfedezésre? Nézd meg! [Az Aspose dokumentációja]
 
 ## GYIK szekció
 
-**1. kérdés: Mi a szöveges jegyzetek célja egy PDF dokumentumban?**
+**Mi a szöveges jegyzetek célja egy PDF dokumentumban?**  
+A szöveges megjegyzések további információkat, jegyzeteket vagy kontextust biztosítanak közvetlenül egy PDF oldalon. Hasznosak részletek kiemelésére, megjegyzések hozzáadására vagy pontosítások nyújtására az eredeti tartalom megváltoztatása nélkül.
 
-V1: A szöveges megjegyzések további információkat, jegyzeteket vagy kontextust biztosítanak közvetlenül egy PDF oldalon. Hasznosak részletek kiemelésére, megjegyzések hozzáadására vagy pontosítások nyújtására az eredeti tartalom megváltoztatása nélkül.
+**Testreszabhatom a szöveges megjegyzések megjelenését az Aspose.PDF for .NET segítségével?**  
+Igen, testreszabhatja az olyan tulajdonságokat, mint a szín, a szegély stílusa és az ikon, hogy az igényeinek megfelelően alakítsa a jegyzet megjelenését.
 
-**2. kérdés: Testreszabhatom a szöveges megjegyzések megjelenését az Aspose.PDF for .NET segítségével?**
+**Lehetséges több megjegyzést hozzáadni egyetlen PDF-oldalhoz?**  
+Természetesen. Többet is létrehozhatsz `TextAnnotation` objektumokat, és adja hozzá őket ugyanahhoz az oldalhoz a dokumentum jegyzetgyűjteményében.
 
-A2: Igen, testreszabhatja az olyan tulajdonságokat, mint a szín, a szegély stílusa és az ikon, hogy az igényeinek megfelelően alakítsa a jegyzet megjelenését.
-
-**3. kérdés: Lehetséges több megjegyzést hozzáadni egyetlen PDF-oldalhoz?**
-
-A3: Természetesen. Többet is létrehozhatsz `TextAnnotation` objektumokat, és adja hozzá őket ugyanahhoz az oldalhoz a dokumentum jegyzetgyűjteményében.
-
-**4. kérdés: Hogyan kezeljem a hibákat PDF Aspose.PDF for .NET betöltésekor vagy mentésekor?**
-
+**Hogyan kezeljem a hibákat PDF Aspose.PDF for .NET betöltésekor vagy mentésekor?**  
 4. válasz: Implementáljon try-catch blokkokat a kód köré a kivételek, például a „fájl nem található”, a „hozzáférés megtagadva” vagy az érvénytelen formátumú problémák szabályos kezelése érdekében. 
 
-**5. kérdés: Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**
-
-V5: Igen, az Aspose.PDF személyes és kereskedelmi projektekhez egyaránt alkalmas. Győződjön meg róla, hogy betartja a licencfeltételeket a választott licenctípus szerint. [vásárlási oldal](https://purchase.aspose.com/buy).
+**Használhatom az Aspose.PDF for .NET fájlt kereskedelmi alkalmazásban?**  
+Igen, az Aspose.PDF személyes és kereskedelmi projektekhez egyaránt alkalmas. Győződjön meg róla, hogy betartja a licencfeltételeket a választott licenctípus szerint. [vásárlási oldal](https://purchase.aspose.com/buy).
 
 ## Erőforrás
 

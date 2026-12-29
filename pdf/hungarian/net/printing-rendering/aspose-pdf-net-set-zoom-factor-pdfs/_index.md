@@ -110,20 +110,21 @@ Most már elsajátítottad az egyéni nagyítási tényező beállítását PDF 
 Készen állsz kipróbálni? Alkalmazd ezeket a készségeket a következő projektedben, és nézd meg, milyen különbséget jelentenek!
 
 ## GYIK szekció
-**1. kérdés: Beállíthatok nagyítási tényezőt több oldalhoz egyszerre?**
-V: Igen, minden oldalt külön-külön konfigurálhat a következő használatával: `XYZExplicitDestination`.
 
-**2. kérdés: Mi történik, ha a megadott célhely érvénytelen?**
-A: Az Aspose.PDF alapértelmezés szerint egyéni beállítások alkalmazása nélkül nyitja meg a dokumentumot.
+**Beállíthatok nagyítási tényezőt több oldalhoz egyszerre?**  
+Igen, minden oldalt külön-külön konfigurálhat a következő használatával: `XYZExplicitDestination`.
 
-**3. kérdés: Van-e korlátja a beállítható nagyítási tényezőnek?**
-A: A nagyítási tényezőnek 0 és 1 között kell lennie, ami 0% és 100% közötti százalékos értéket jelent.
+**Mi történik, ha a megadott célhely érvénytelen?**  
+Az Aspose.PDF alapértelmezés szerint egyéni beállítások alkalmazása nélkül nyitja meg a dokumentumot.
 
-**4. kérdés: Hogyan befolyásolja a nagyítási tényező beállítása a nyomtatást?**
-A: A nagyítási tényezők nem befolyásolják közvetlenül a nyomtatási beállításokat; csak a megtekintési feltételeket változtatják meg.
+**Van-e korlátja a beállítható nagyítási tényezőnek?**  
+A nagyítási tényezőnek 0 és 1 között kell lennie, ami 0% és 100% közötti százalékos értéket jelent.
 
-**5. kérdés: Automatizálhatom a folyamatot egy könyvtárban lévő több PDF fájl esetében?**
-V: Igen, végigmehetsz a könyvtár fájljain, és programozottan alkalmazhatod ugyanazt a logikát minden fájlra.
+**Hogyan befolyásolja a nagyítási tényező beállítása a nyomtatást?**  
+A nagyítási tényezők nem befolyásolják közvetlenül a nyomtatási beállításokat; csak a megtekintési feltételeket változtatják meg.
+
+**Automatizálhatom a folyamatot egy könyvtárban lévő több PDF fájl esetében?**  
+Igen, végigmehetsz a könyvtár fájljain, és programozottan alkalmazhatod ugyanazt a logikát minden fájlra.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

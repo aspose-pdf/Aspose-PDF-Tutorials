@@ -136,19 +136,19 @@ Fedezze fel az Aspose.PDF további funkcióit, hogy még jobban kihasználhassa 
 
 ## GYIK szekció
 
-**1. kérdés: Eltávolíthatok táblázatokat egy PDF összes oldaláról?**
+**Eltávolíthatok táblázatokat egy PDF összes oldaláról?**  
 Igen, bővítsd ki ezt a logikát, hogy több oldalon keresztül is végigfusson, és kitakarást alkalmazz.
 
-**2. kérdés: Mi van, ha néhány cellát érintetlenül szeretnék tartani?**
+**Mi van, ha néhány cellát érintetlenül szeretnék tartani?**  
 Módosítsa a szövegtisztítási lépést szelektíven a kritériumok alapján.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PDF-fájlokat?**
+**Hogyan kezelhetem hatékonyan a nagyméretű PDF-fájlokat?**  
 Fontolja meg a darabokban történő feldolgozást, vagy ha az Aspose.PDF támogatja, akkor streaming megközelítést használjon.
 
-**4. kérdés: Használható ez a módszer más elemekhez, például képekhez?**
+**Használható ez a módszer más elemekhez, például képekhez?**  
 Fedezze fel az Aspose.PDF további összetevőit a nem szöveges elemekhez.
 
-**5. kérdés: Mi történik, ha a PDF szerkezete összetett?**
+**Mi történik, ha a PDF szerkezete összetett?**  
 Győződjön meg arról, hogy a kódja megfelelően kezeli a beágyazott struktúrákat, esetleg az alelemek rekurzív feldolgozásával.
 
 ## Erőforrás

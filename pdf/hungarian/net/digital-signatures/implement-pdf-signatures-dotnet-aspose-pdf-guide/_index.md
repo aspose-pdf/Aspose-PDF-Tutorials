@@ -144,20 +144,20 @@ Készen állsz a tanultak alkalmazására? Kezdd el a digitális aláírások be
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a PKCS#1 aláírás?**
-A1: A PKCS#1 (Public-Key Cryptography Standards #1) szabványt határoz meg a nyilvános kulcsú titkosításra, beleértve az RSA titkosítást és aláírást is. Gyakran használják digitális tanúsítványokban.
+**Mi az a PKCS#1 aláírás?**  
+A PKCS#1 (Public-Key Cryptography Standards #1) szabványt határoz meg a nyilvános kulcsú titkosításra, beleértve az RSA titkosítást és aláírást is. Gyakran használják digitális tanúsítványokban.
 
-**2. kérdés: Hogyan juthatok hozzá egy .pfx tanúsítványfájlhoz?**
-A2: Generálhat egy `.pfx` tanúsítványt olyan eszközökkel, mint az OpenSSL, vagy beszerezhet egyet egy hitelesítésszolgáltatótól (CA).
+**Hogyan juthatok hozzá egy .pfx tanúsítványfájlhoz?**  
+Generálhat egy `.pfx` tanúsítványt olyan eszközökkel, mint az OpenSSL, vagy beszerezhet egyet egy hitelesítésszolgáltatótól (CA).
 
-**3. kérdés: Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF fájlokat?**
-V3: Igen, az Aspose.PDF nagyméretű dokumentumok kezelésére lett tervezve. Győződjön meg arról, hogy a rendszere rendelkezik megfelelő erőforrásokkal a feldolgozáshoz.
+**Az Aspose.PDF hatékonyan tudja kezelni a nagy PDF fájlokat?**  
+Igen, az Aspose.PDF nagyméretű dokumentumok kezelésére lett tervezve. Győződjön meg arról, hogy a rendszere rendelkezik megfelelő erőforrásokkal a feldolgozáshoz.
 
-**4. kérdés: Milyen gyakori hibák fordulnak elő PDF-ek aláírásakor?**
+**Milyen gyakori hibák fordulnak elő PDF-ek aláírásakor?**  
 4. válasz: Gyakori problémák lehetnek az érvénytelen tanúsítványfájlok, a PDF-hez tartozó jogosultságok hiánya vagy a helytelen jelszóbejegyzések.
 
-**5. kérdés: Hogyan tilthatom le az aláírás részleteit, például a helyet és az okot?**
-A5: Állítsa ezeket a mezőket üres karakterláncokra a `Sign` módszer, ahogy az a bemutatóban látható.
+**Hogyan tilthatom le az aláírás részleteit, például a helyet és az okot?**  
+Állítsa ezeket a mezőket üres karakterláncokra a `Sign` módszer, ahogy az a bemutatóban látható.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/net/)

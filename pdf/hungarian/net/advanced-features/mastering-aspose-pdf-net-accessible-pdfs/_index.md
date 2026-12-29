@@ -152,20 +152,20 @@ Javasoljuk, hogy próbálja ki ezeket a megvalósításokat a projektjeiben. Tov
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a PDF/UA-1?**
-A1: A PDF/UA-1 egy szabvány a hozzáférhető PDF dokumentumokhoz, amely biztosítja, hogy azok fogyatékkal élők számára is használhatók legyenek.
+**Mi az a PDF/UA-1?**  
+A PDF/UA-1 egy szabvány a hozzáférhető PDF dokumentumokhoz, amely biztosítja, hogy azok fogyatékkal élők számára is használhatók legyenek.
 
-**2. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
 2. válasz: Igen, elkezdheti az ingyenes próbaverzióval. Hosszabb használat esetén érdemes lehet licencet vásárolni vagy ideigleneset beszerezni.
 
-**3. kérdés: Hogyan javíthatom ki az érvényesítési hibákat?**
+**Hogyan javíthatom ki az érvényesítési hibákat?**  
 3. válasz: A részletes hibaleírásokért tekintse meg a létrehozott naplófájlt, és ellenőrizze a dokumentumot a PDF/UA-1 irányelvek alapján.
 
-**4. kérdés: Milyen gyakori teljesítményproblémák jelentkeznek nagy PDF-ek feldolgozásakor?**
+**Milyen gyakori teljesítményproblémák jelentkeznek nagy PDF-ek feldolgozásakor?**  
 4. válasz: A gyakori problémák közé tartozik a magas memóriahasználat és a lassú feldolgozási idő, amelyeket az erőforrás-kezelés optimalizálásával és aszinkron műveletek használatával lehet enyhíteni.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.PDF fájlt más rendszerekkel?**
-A5: Az Aspose.PDF kiterjedt API-kat kínál, amelyek megkönnyítik a különféle dokumentumkezelő és vállalati rendszerekkel való integrációt.
+**Hogyan integrálhatom az Aspose.PDF fájlt más rendszerekkel?**  
+Az Aspose.PDF kiterjedt API-kat kínál, amelyek megkönnyítik a különféle dokumentumkezelő és vállalati rendszerekkel való integrációt.
 
 ## Erőforrás
 

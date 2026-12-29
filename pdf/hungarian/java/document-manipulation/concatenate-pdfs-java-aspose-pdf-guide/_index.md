@@ -130,20 +130,21 @@ Most már elsajátítottad a PDF fájlok összefűzését az Aspose.PDF for Java
 Készen állsz a továbbiakra? Fedezd fel a [Aspose.PDF dokumentáció](https://reference.aspose.com/pdf/java/) fejlettebb funkciókért és csatlakozzon közösségünkhöz a [Aspose fórum](https://forum.aspose.com/c/pdf/10) ha bármilyen kérdése van.
 
 ## GYIK szekció
-**1. kérdés: Összefűzhetek kettőnél több PDF fájlt?**
-V1: Igen, egyszerűen bontsa ki a `FileInputStream` tömb további fájlok beillesztéséhez.
 
-**2. kérdés: Mi történik, ha az egyik bemeneti fájl hiányzik?**
-A2: A metódus egy `FileNotFoundException`Összefűzés előtt győződjön meg arról, hogy minden fájl létezik.
+**Összefűzhetek kettőnél több PDF fájlt?**  
+Igen, egyszerűen bontsa ki a `FileInputStream` tömb további fájlok beillesztéséhez.
 
-**3. kérdés: Van-e méretkorlátozás az egyesíthető PDF-fájlokra vonatkozóan?**
-A3: Nincs szigorú korlát, de győződjön meg arról, hogy a rendszerében elegendő memória van a nagy fájlokhoz.
+**Mi történik, ha az egyik bemeneti fájl hiányzik?**  
+A metódus egy `FileNotFoundException`Összefűzés előtt győződjön meg arról, hogy minden fájl létezik.
 
-**4. kérdés: Használhatom ezt a módszert egy webes alkalmazásban?**
-A4: Teljesen biztos! Az Aspose.PDF zökkenőmentesen integrálható a backend logikájával.
+**Van-e méretkorlátozás az egyesíthető PDF-fájlokra vonatkozóan?**  
+Nincs szigorú korlát, de győződjön meg arról, hogy a rendszerében elegendő memória van a nagy fájlokhoz.
 
-**K5: Mi a helyzet a hibakezeléssel az összefűzés során?**
-A5: Használjon try-catch blokkokat a kivételek kezelésére, mint például `IOException` és biztosítsa a robusztus hibakezelést.
+**Használhatom ezt a módszert egy webes alkalmazásban?**  
+Teljesen biztos! Az Aspose.PDF zökkenőmentesen integrálható a backend logikájával.
+
+**Mi a helyzet a hibakezeléssel az összefűzés során?**  
+Használjon try-catch blokkokat a kivételek kezelésére, mint például `IOException` és biztosítsa a robusztus hibakezelést.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF Java referencia](https://reference.aspose.com/pdf/java/)

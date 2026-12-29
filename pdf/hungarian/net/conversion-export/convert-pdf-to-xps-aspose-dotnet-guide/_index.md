@@ -114,20 +114,21 @@ Ez az útmutató megtanította, hogyan konvertálhat PDF dokumentumokat XPS form
 - Vegyen részt közösségi beszélgetésekben a következő témákban: [Aspose fóruma](https://forum.aspose.com/c/pdf/10).
 
 ## GYIK szekció
-**1. kérdés: Mi az XPS formátum?**
-V1: Az XPS (XML Paper Specification) formátum egy dokumentumbemutatási szabvány, amelyet elsősorban Microsoft Windows környezetekben használnak, és amely nagy felbontásáról és vektorgrafikus képességeiről ismert.
 
-**2. kérdés: Hogyan kezeljem a nagy PDF fájlokat konvertálás közben?**
-A2: A memóriafelhasználás hatékony kezelése érdekében a dokumentumokat szekvenciálisan dolgozza fel. Ha lehetséges, fontolja meg a nagyon nagy dokumentumok felosztását.
+**Mi az XPS formátum?**  
+Az XPS (XML Paper Specification) formátum egy dokumentumbemutatási szabvány, amelyet elsősorban Microsoft Windows környezetekben használnak, és amely nagy felbontásáról és vektorgrafikus képességeiről ismert.
 
-**3. kérdés: Az Aspose.PDF az XPS-en kívül más formátumokat is konvertálhat?**
-A3: Igen, a dokumentumkonvertálások széles skáláját támogatja, beleértve a DOCX, HTML és képformátumokat is.
+**Hogyan kezeljem a nagy PDF fájlokat konvertálás közben?**  
+A memóriafelhasználás hatékony kezelése érdekében a dokumentumokat szekvenciálisan dolgozza fel. Ha lehetséges, fontolja meg a nagyon nagy dokumentumok felosztását.
 
-**4. kérdés: Alkalmas-e az Aspose.PDF for .NET vállalati alkalmazásokhoz?**
-A4: Teljesen egyetértek. Robusztus, skálázható és zökkenőmentesen integrálható különféle rendszerekkel, így ideális vállalati felhasználásra.
+**Az Aspose.PDF az XPS-en kívül más formátumokat is konvertálhat?**  
+Igen, a dokumentumkonvertálások széles skáláját támogatja, beleértve a DOCX, HTML és képformátumokat is.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.PDF-en?**
-A5: Látogassa meg a [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
+**Alkalmas-e az Aspose.PDF for .NET vállalati alkalmazásokhoz?**  
+Teljesen egyetértek. Robusztus, skálázható és zökkenőmentesen integrálható különféle rendszerekkel, így ideális vállalati felhasználásra.
+
+**Hol találok további forrásokat az Aspose.PDF-en?**  
+Látogassa meg a [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

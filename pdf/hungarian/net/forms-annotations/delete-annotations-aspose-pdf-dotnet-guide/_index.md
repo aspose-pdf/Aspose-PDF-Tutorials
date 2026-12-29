@@ -127,19 +127,19 @@ Következő lépésként érdemes lehet más annotációs funkciókat is megvizs
 
 ## GYIK szekció
 
-**1. kérdés: Mi a PDF-ekből származó jegyzetek törlésének fő célja?**
+**Mi a PDF-ekből származó jegyzetek törlésének fő célja?**  
 A jegyzetek törlése segít a dokumentumok megjelenítéshez való tisztázásában, az adatvédelem javításában vagy szabványosított sablonok előkészítésében.
 
-**2. kérdés: Hogyan célozhatok meg csak bizonyos típusú annotációkat az összes helyett?**
+**Hogyan célozhatok meg csak bizonyos típusú annotációkat az összes helyett?**  
 Adott annotációtípusok eltávolításához ismételje meg a következő lépéseket: `Annotations` és törölni olyan kritériumok alapján, mint a típus vagy a tulajdonságok.
 
-**3. kérdés: Használhatom az Aspose.PDF fájlt jegyzetek hozzáadására is?**
+**Használhatom az Aspose.PDF fájlt jegyzetek hozzáadására is?**  
 Igen! Az Aspose.PDF támogatja a különféle típusú jegyzetek hozzáadását a PDF dokumentumokhoz.
 
-**4. kérdés: Mit tegyek, ha a licencem próbaidőszak alatt lejár?**
+**Mit tegyek, ha a licencem próbaidőszak alatt lejár?**  
 Aktív licenc nélkül korlátozott lesz a fájlok mentésének lehetősége. Fontolja meg ideiglenes licenc igénylését vagy teljes licenc vásárlását.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.PDF ingyenes verziójával kapcsolatban?**
+**Vannak-e korlátozások az Aspose.PDF ingyenes verziójával kapcsolatban?**  
 Az ingyenes verzióban korlátozások vannak a feldolgozható PDF-ek oldalszámát és méretét illetően.
 
 ## Erőforrás

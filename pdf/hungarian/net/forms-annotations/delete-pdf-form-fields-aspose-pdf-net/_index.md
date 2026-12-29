@@ -163,19 +163,19 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az Aspose.PDF for .NET fájlt?**
-A1: Ez egy olyan könyvtár, amelyet PDF dokumentumok programozott létrehozására, szerkesztésére és kezelésére terveztek .NET alkalmazásokon belül.
+**Mire használják az Aspose.PDF for .NET fájlt?**  
+Ez egy olyan könyvtár, amelyet PDF dokumentumok programozott létrehozására, szerkesztésére és kezelésére terveztek .NET alkalmazásokon belül.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.PDF fájlt a Visual Studio projektembe?**
-A2: A NuGet csomagkezelő használható a következővel: `Install-Package Aspose.PDF` vagy .NET CLI-n keresztül a következő használatával: `dotnet add package Aspose.PDF`.
+**Hogyan telepíthetem az Aspose.PDF fájlt a Visual Studio projektembe?**  
+A NuGet csomagkezelő használható a következővel: `Install-Package Aspose.PDF` vagy .NET CLI-n keresztül a következő használatával: `dotnet add package Aspose.PDF`.
 
-**3. kérdés: Törölhetek egyszerre több űrlapmezőt?**
-V3: Igen, végigmehet a mezőnevek listáján, és meghívhatja a `Delete` módszer mindegyikhez.
+**Törölhetek egyszerre több űrlapmezőt?**  
+Igen, végigmehet a mezőnevek listáján, és meghívhatja a `Delete` módszer mindegyikhez.
 
-**4. kérdés: Van mód az Aspose.PDF funkcióinak tesztelésére licencvásárlás előtt?**
-A4: Természetesen! Ingyenes próbaverzióval kezdheti, vagy kérhet ideiglenes licencet az összes funkció felfedezéséhez.
+**Van mód az Aspose.PDF funkcióinak tesztelésére licencvásárlás előtt?**  
+Természetesen! Ingyenes próbaverzióval kezdheti, vagy kérhet ideiglenes licencet az összes funkció felfedezéséhez.
 
-**5. kérdés: Hogyan kezeljem a licencelési hibákat az alkalmazásomban?**
+**Hogyan kezeljem a licencelési hibákat az alkalmazásomban?**  
 5. válasz: Győződjön meg arról, hogy a licencfájlra helyesen hivatkozik és azt helyesen tölti be a következő használatával: `SetLicense` metódust a kódfuttatás elején.
 
 ## Erőforrás

@@ -154,19 +154,19 @@ Készen állsz PDF-kezelési képességeid fejlesztésére? Próbáld ki ezt a m
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.PDF for .NET fájlt licenc nélkül?**
+**Használhatom az Aspose.PDF for .NET fájlt licenc nélkül?**  
 Igen, elkezdheti egy ingyenes próbaverzióval. Azonban vannak korlátozások, például vízjelek vagy használati korlátozások.
 
-**2. kérdés: Hogyan kezelhetem a titkosított PDF fájlokat?**
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
 Az Aspose.PDF támogatja a jelszóval védett fájlok visszafejtését. Lásd a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) a titkosítás kezelésével kapcsolatos részletekért.
 
-**3. kérdés: Alkalmas-e az Aspose.PDF nagyméretű alkalmazásokhoz?**
+**Alkalmas-e az Aspose.PDF nagyméretű alkalmazásokhoz?**  
 Abszolút! Teljesítményre tervezték, és megfelelő erőforrás-gazdálkodással integrálható vállalati szintű rendszerekbe.
 
-**4. kérdés: Ki tudok emelni bizonyos képeket egy PDF-ből?**
+**Ki tudok emelni bizonyos képeket egy PDF-ből?**  
 Igen, a képek között iterálhatsz a következő használatával: `HasNextImage` és minden képet külön-külön lekérhetsz.
 
-**5. kérdés: A szövegkinyerésen kívül milyen formátumokba konvertálható az Aspose.PDF?**
+**A szövegkinyerésen kívül milyen formátumokba konvertálható az Aspose.PDF?**  
 Az Aspose.PDF támogatja a konverziót különféle formátumokba, például DOCX, HTML és egyebekbe. Ellenőrizze a [konverziós lehetőségek](https://reference.aspose.com/pdf/net/) a részletekért.
 
 ## Erőforrás

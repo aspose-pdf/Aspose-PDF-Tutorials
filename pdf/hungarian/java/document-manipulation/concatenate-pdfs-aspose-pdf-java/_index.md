@@ -123,19 +123,20 @@ Most már megtanultad, hogyan fűzhetsz össze PDF fájlokat a vázlatok kezelé
 Készen áll a megoldás megvalósítására? Kezdje még ma az alábbi források felfedezésével!
 
 ## GYIK szekció
-**1. kérdés: Hogyan fűzhetek össze kettőnél több PDF fájlt az Aspose.PDF segítségével?**
+
+**Hogyan fűzhetek össze kettőnél több PDF fájlt az Aspose.PDF segítségével?**  
 A1. Használjon fájlútvonalak tömbjét a következővel: `concatenate` módszer több fájl egyidejű egyesítésére.
 
-**2. kérdés: Testreszabhatom, hogy mely körvonalak kerüljenek másolásra PDF-ek összefűzésekor?**
+**Testreszabhatom, hogy mely körvonalak kerüljenek másolásra PDF-ek összefűzésekor?**  
 A2. Jelenleg engedélyezheti vagy letilthatja az összes körvonal másolását, de nem választhat ki bizonyos körvonalakat a másoláshoz.
 
-**3. kérdés: Mit tegyek, ha az összefűzött PDF fájlom sérült?**
+**Mit tegyek, ha az összefűzött PDF fájlom sérült?**  
 A3. Győződjön meg arról, hogy a bemeneti fájlok sértetlenek, és próbálja meg egyenként feldolgozni őket a problémás dokumentumok azonosítása érdekében.
 
-**4. kérdés: Van mód a kimenet előnézetére mentés előtt?**
+**Van mód a kimenet előnézetére mentés előtt?**  
 A4. Bár az Aspose.PDF nem biztosít közvetlen előnézeti lehetőséget, további kódot valósíthat meg a PDF renderelési funkcióinak használatával erre a célra.
 
-**5. kérdés: Hogyan kezelhetem a nagy fájlokat memóriaproblémák nélkül?**
+**Hogyan kezelhetem a nagy fájlokat memóriaproblémák nélkül?**  
 A5. Optimalizálja Java alkalmazásának memóriabeállításait, és lehetőség szerint kisebb részletekben dolgozza fel a dokumentumokat.
 
 ## Erőforrás

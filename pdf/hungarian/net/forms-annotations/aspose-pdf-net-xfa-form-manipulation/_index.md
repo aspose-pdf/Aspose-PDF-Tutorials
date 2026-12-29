@@ -156,19 +156,19 @@ Készen állsz az XFA űrlapmanipuláció bevezetésére? Merülj el mélyebben 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a sok mezőt tartalmazó nagy PDF-eket az Aspose.PDF használatával?**
-V1: Nagy PDF-ek esetén biztosítsa a hatékony memóriakezelést az objektumok azonnali eltávolításával és lehetőség szerint darabokban történő feldolgozásával.
+**Hogyan kezelhetem a sok mezőt tartalmazó nagy PDF-eket az Aspose.PDF használatával?**  
+Nagy PDF-ek esetén biztosítsa a hatékony memóriakezelést az objektumok azonnali eltávolításával és lehetőség szerint darabokban történő feldolgozásával.
 
-**2. kérdés: Módosíthatom a nem XFA űrlapokat az Aspose.PDF for .NET segítségével?**
-V2: Igen, az Aspose.PDF támogatja az XFA-t és az AcroForms-ot is. Ellenőrizze az űrlap típusát, mielőtt konkrét műveleteket alkalmazna.
+**Módosíthatom a nem XFA űrlapokat az Aspose.PDF for .NET segítségével?**  
+Igen, az Aspose.PDF támogatja az XFA-t és az AcroForms-ot is. Ellenőrizze az űrlap típusát, mielőtt konkrét műveleteket alkalmazna.
 
-**3. kérdés: Milyen gyakori hibák fordulnak elő a mezőértékek beállításakor?**
+**Milyen gyakori hibák fordulnak elő a mezőértékek beállításakor?**  
 3. válasz: Gyakori problémák a helytelen mezőnevek vagy elérési utak. Győződjön meg arról, hogy a fájlelérési utak helyesek, és a mezőnevek megegyeznek a dokumentumban szereplőkkel.
 
-**4. kérdés: Hogyan frissíthetem az Aspose.PDF verziómat?**
+**Hogyan frissíthetem az Aspose.PDF verziómat?**  
 4. válasz: A NuGet csomagkezelővel keresse meg az „Aspose.PDF” fájlt, és telepítse a legújabb elérhető verziót.
 
-**5. kérdés: Van-e teljesítménybeli különbség a .NET Framework és a .NET Core között az Aspose.PDF fájllal?**
+**Van-e teljesítménybeli különbség a .NET Framework és a .NET Core között az Aspose.PDF fájllal?**  
 5. válasz: Mindkét platform támogatott, de a teljesítmény az adott projekt igényeitől és konfigurációitól függően változhat. Az optimális eredmény elérése érdekében tesztelje mindkét környezetet.
 
 ## Erőforrás

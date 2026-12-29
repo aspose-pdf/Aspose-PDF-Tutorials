@@ -148,20 +148,21 @@ Ebben az oktatóanyagban megtanultad, hogyan nyithatsz meg és szerkeszthetsz PD
 Következő lépések: Fedezze fel az Aspose.PDF fejlettebb funkcióit, vagy integrálja nagyobb alkalmazásokba a képességeinek teljes kihasználása érdekében.
 
 ## GYIK szekció
-**1. kérdés: Mi a minimálisan szükséges .NET verzió az Aspose.PDF fájlhoz?**
+
+**Mi a minimálisan szükséges .NET verzió az Aspose.PDF fájlhoz?**  
 1. válasz: .NET Framework 4.5-ös vagy újabb, illetve .NET Core 2.0-s vagy újabb verzióra van szüksége.
 
-**2. kérdés: Használhatom az Aspose.PDF-et egy webes alkalmazásban?**
-A2: Igen, teljesen kompatibilis az ASP.NET alkalmazásokkal.
+**Használhatom az Aspose.PDF-et egy webes alkalmazásban?**  
+Igen, teljesen kompatibilis az ASP.NET alkalmazásokkal.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-A3: A memóriahasználat csökkentése érdekében lehetőség szerint darabokban dolgozza fel őket.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+A memóriahasználat csökkentése érdekében lehetőség szerint darabokban dolgozza fel őket.
 
-**4. kérdés: Vannak-e korlátozások a dokumentumonkénti szerkesztések számára vonatkozóan?**
-A4: Nincsenek eredendő korlátok, de a teljesítmény túlzott módosításokkal romolhat.
+**Vannak-e korlátozások a dokumentumonkénti szerkesztések számára vonatkozóan?**  
+Nincsenek eredendő korlátok, de a teljesítmény túlzott módosításokkal romolhat.
 
-**5. kérdés: Kompatibilis az Aspose.PDF többplatformos .NET alkalmazásokkal?**
-V5: Igen, támogatja a platformfüggetlen fejlesztést a .NET Core-ral és újabb verziókkal.
+**Kompatibilis az Aspose.PDF többplatformos .NET alkalmazásokkal?**  
+Igen, támogatja a platformfüggetlen fejlesztést a .NET Core-ral és újabb verziókkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

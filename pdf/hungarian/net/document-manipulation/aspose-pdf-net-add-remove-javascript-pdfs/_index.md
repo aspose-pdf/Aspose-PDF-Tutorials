@@ -157,19 +157,20 @@ Következő lépések:
 - Fedezze fel az Aspose.PDF további funkcióit, hogy tovább javíthassa projektjeit.
 
 ## GYIK szekció
-**1. kérdés: Hozzáadhatok több JavaScript függvényt egyetlen PDF dokumentumhoz?**
-V1: Igen, több függvényt is beágyazhat egyedi kulcsok használatával a `doc.JavaScript` gyűjtemény.
 
-**2. kérdés: Lehetséges JavaScriptet futtatni PDF megnyitásakor?**
-V2: Természetesen! Beállíthatja, hogy a szkriptek dokumentum megnyitásakor fussanak, a megfelelő JavaScript eseménykezelő használatával.
+**Hozzáadhatok több JavaScript függvényt egyetlen PDF dokumentumhoz?**  
+Igen, több függvényt is beágyazhat egyedi kulcsok használatával a `doc.JavaScript` gyűjtemény.
 
-**3. kérdés: Hogyan biztosíthatom, hogy a JavaScript kódom kompatibilis az Aspose.PDF fájllal?**
-A3: Teszteld a szkripteket egy ellenőrzött környezetben, és a támogatott funkciókat az Aspose dokumentációjában találod.
+**Lehetséges JavaScriptet futtatni PDF megnyitásakor?**  
+Természetesen! Beállíthatja, hogy a szkriptek dokumentum megnyitásakor fussanak, a megfelelő JavaScript eseménykezelő használatával.
 
-**4. kérdés: Mit tegyek, ha a szkriptem nem a várt módon fut?**
+**Hogyan biztosíthatom, hogy a JavaScript kódom kompatibilis az Aspose.PDF fájllal?**  
+Teszteld a szkripteket egy ellenőrzött környezetben, és a támogatott funkciókat az Aspose dokumentációjában találod.
+
+**Mit tegyek, ha a szkriptem nem a várt módon fut?**  
 4. válasz: Ellenőrizze a szintaxist, keressen ütközéseket a meglévő szkriptekkel, és a hibanaplókban vagy a konzolkimenetben találjon nyomokat.
 
-**5. kérdés: Használható JavaScript adatkinyerésre PDF-ekben?**
+**Használható JavaScript adatkinyerésre PDF-ekben?**  
 5. válasz: Bár elsősorban interaktivitás céljából használható, a JavaScript segítségével adatokat lehet manipulálni PDF-ben. Kiterjedtebb kinyerési feladatokhoz érdemes további eszközöket is használni.
 
 ## Erőforrás

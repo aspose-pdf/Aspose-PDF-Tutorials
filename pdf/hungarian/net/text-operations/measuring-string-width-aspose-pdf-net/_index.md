@@ -167,20 +167,20 @@ Ebben az útmutatóban megtanultad, hogyan mérheted a karakterláncok széless�
 
 ## GYIK szekció
 
-**1. kérdés: Mi a különbség a karakterlánc szélességének Font és TextState használatával történő mérése között?**
-A1: Mérés a következővel: `Font` közvetlen betűtípus-alapú méréseket biztosít, miközben `TextState` nagyobb konfigurálhatóságot kínál további attribútumok, például a szín és a sorköz figyelembevételével.
+**Mi a különbség a karakterlánc szélességének Font és TextState használatával történő mérése között?**  
+Mérés a következővel: `Font` közvetlen betűtípus-alapú méréseket biztosít, miközben `TextState` nagyobb konfigurálhatóságot kínál további attribútumok, például a szín és a sorköz figyelembevételével.
 
-**2. kérdés: Használhatok más betűtípusokat is az Arial mellett?**
-A2: Igen, cserélje ki az „Arial”-t a `FindFont` metódus a környezetben elérhető bármely támogatott betűtípusnévvel.
+**Használhatok más betűtípusokat is az Arial mellett?**  
+Igen, cserélje ki az „Arial”-t a `FindFont` metódus a környezetben elérhető bármely támogatott betűtípusnévvel.
 
-**3. kérdés: Mi van, ha a mért húrszélesség helytelen?**
+**Mi van, ha a mért húrszélesség helytelen?**  
 3. válasz: Győződjön meg arról, hogy a betűtípusfájl megfelelően telepítve van és elérhető. Ellenőrizze azt is, hogy nincsenek-e eltérések a betűméret-beállításokban vagy a mérési logikában.
 
-**4. kérdés: Hogyan kezeljem a kivételeket mérés közben?**
-A4: A try-catch blokkok segítségével szabályosan kezelheti a kivételeket, és naplózhatja azokat további elemzés céljából.
+**Hogyan kezeljem a kivételeket mérés közben?**  
+A try-catch blokkok segítségével szabályosan kezelheti a kivételeket, és naplózhatja azokat további elemzés céljából.
 
-**5. kérdés: Az Aspose.PDF kompatibilis az összes .NET verzióval?**
-V5: Az Aspose.PDF számos .NET verziót támogat, beleértve a régebbi és az újabb verziókat is. Mindig ellenőrizze a hivatalos dokumentációt a kompatibilitási frissítésekért.
+**Az Aspose.PDF kompatibilis az összes .NET verzióval?**  
+Az Aspose.PDF számos .NET verziót támogat, beleértve a régebbi és az újabb verziókat is. Mindig ellenőrizze a hivatalos dokumentációt a kompatibilitási frissítésekért.
 
 ## Erőforrás
 

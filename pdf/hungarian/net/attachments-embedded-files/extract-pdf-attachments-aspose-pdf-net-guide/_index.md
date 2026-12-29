@@ -127,20 +127,21 @@ Elsajátítottad a PDF dokumentumok mellékleteinek kinyerését és mentését 
 Fedezze fel tovább ezeket a technikákat nagyobb munkafolyamatokba integrálva, vagy kísérletezzen az Aspose.PDF által kínált egyéb funkciókkal.
 
 ## GYIK szekció
-**1. kérdés: Ki tudom nyerni a mellékleteket jelszóval védett PDF-ekből?**
-V: Igen, de a dokumentum megnyitásakor meg kell adni a jelszót.
 
-**2. kérdés: Milyen fájltípusok bonthatók ki mellékletként?**
-A: A PDF-be beágyazott bármilyen fájltípus, beleértve a képeket és a dokumentumokat is.
+**Ki tudom nyerni a mellékleteket jelszóval védett PDF-ekből?**  
+Igen, de a dokumentum megnyitásakor meg kell adni a jelszót.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagy fájlokat?**
-V: A jobb teljesítmény érdekében érdemes lehet kisebb kötegekben feldolgozni a fájlokat, vagy aszinkron módszereket használni.
+**Milyen fájltípusok bonthatók ki mellékletként?**  
+A PDF-be beágyazott bármilyen fájltípus, beleértve a képeket és a dokumentumokat is.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány melléklet kinyerhető?**
-V: Nincs inherens korlát, de a rendszer erőforrásai korlátozhatják az egyidejűleg feldolgozott fájlok számát.
+**Hogyan kezelhetem hatékonyan a nagy fájlokat?**  
+A jobb teljesítmény érdekében érdemes lehet kisebb kötegekben feldolgozni a fájlokat, vagy aszinkron módszereket használni.
 
-**5. kérdés: Testreszabhatom a kimeneti fájlok nevét mellékletek mentésekor?**
-V: Igen, módosítsa a `outputFilePath` változót a kódban, hogy megfeleljen az elnevezési konvencióknak.
+**Van-e korlátozás arra vonatkozóan, hogy hány melléklet kinyerhető?**  
+Nincs inherens korlát, de a rendszer erőforrásai korlátozhatják az egyidejűleg feldolgozott fájlok számát.
+
+**Testreszabhatom a kimeneti fájlok nevét mellékletek mentésekor?**  
+Igen, módosítsa a `outputFilePath` változót a kódban, hogy megfeleljen az elnevezési konvencióknak.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

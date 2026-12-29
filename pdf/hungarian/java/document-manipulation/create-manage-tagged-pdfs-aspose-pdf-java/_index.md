@@ -174,19 +174,19 @@ Az Aspose.PDF for Java segítségével címkézett PDF-ek létrehozása hatékon
 
 ## GYIK szekció
 
-**1. kérdés: Melyek a címkézett PDF-ek használatának fő előnyei?**  
+**Melyek a címkézett PDF-ek használatának fő előnyei?**  
 A címkézett PDF-ek javítják az akadálymentesítést azáltal, hogy struktúrát biztosítanak a segítő technológiák számára.
 
-**2. kérdés: Testreszabhatom az azonosító értékeket a jegyzetelemekben?**  
+**Testreszabhatom az azonosító értékeket a jegyzetelemekben?**  
 Igen, a jegyzetelemek létrehozásakor hozzárendelhetsz egyedi azonosítókat a jobb rendszerezés érdekében.
 
-**3. kérdés: Hogyan állítsam be az Aspose.PDF fájlt, ha másik építőeszközt használok?**  
+**Hogyan állítsam be az Aspose.PDF fájlt, ha másik építőeszközt használok?**  
 Lásd a [Aspose dokumentáció](https://reference.aspose.com/pdf/java/) utasításokat a különböző eszközökhöz.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány címkét lehet hozzáadni egy PDF dokumentumhoz?**  
+**Van-e korlátozás arra vonatkozóan, hogy hány címkét lehet hozzáadni egy PDF dokumentumhoz?**  
 Bár nincsenek szigorú korlátok, számos elem hozzáadásakor tartsa szem előtt a teljesítményt.
 
-**5. kérdés: Használhatom az Aspose.PDF-et kereskedelmi alkalmazásokhoz?**  
+**Használhatom az Aspose.PDF-et kereskedelmi alkalmazásokhoz?**  
 Igen, a licenc megvásárlása után integrálhatja az Aspose.PDF-et kereskedelmi projektjeibe.
 
 ## Erőforrás

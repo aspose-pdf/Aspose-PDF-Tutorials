@@ -131,19 +131,20 @@ Most már elsajátítottad a soros megjegyzések tulajdonságainak olvasását a
 Készen áll a következő lépésre? Próbálja ki ezt a megoldást a projektjeiben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.PDF for .NET fájlt?**
+
+**Mire használják az Aspose.PDF for .NET fájlt?**  
 Az Aspose.PDF for .NET egy olyan könyvtár, amelyet PDF fájlok programozott létrehozására, kezelésére és konvertálására terveztek C# segítségével.
 
-**2. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
 Vásárlás előtt érdemes lehet egy ideiglenes licenccel kipróbálni a teljes funkcionalitását.
 
-**3. kérdés: Hogyan kezeljem a kivételeket annotációk olvasása közben?**
+**Hogyan kezeljem a kivételeket annotációk olvasása közben?**  
 Mindig ellenőrizd az annotációindexeket, és győződj meg arról, hogy az elért tulajdonságok nem null értékűek.
 
-**4. kérdés: Vannak-e teljesítménykorlátozások nagy PDF-fájlok használatakor?**
+**Vannak-e teljesítménykorlátozások nagy PDF-fájlok használatakor?**  
 A teljesítmény optimalizálható a memória hatékony kezelésével és a dokumentumok kötegelt feldolgozásával.
 
-**5. kérdés: Milyen egyéb funkciókat kínál az Aspose.PDF?**
+**Milyen egyéb funkciókat kínál az Aspose.PDF?**  
 Az Aspose.PDF számos funkciót támogat, beleértve a dokumentumok konvertálását, szerkesztését, egyesítését és egyebeket.
 
 ## Erőforrás

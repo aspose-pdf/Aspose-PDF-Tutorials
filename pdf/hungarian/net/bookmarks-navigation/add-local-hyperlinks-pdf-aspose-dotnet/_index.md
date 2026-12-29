@@ -120,20 +120,20 @@ Készen állsz a megvalósításra? Használd ezeket a lépéseket, hogy az Aspo
 
 ## GYIK szekció
 
-**1. kérdés:** Mi a célja a helyi hiperhivatkozásoknak a PDF fájlokban?
-**A1:** Lehetővé teszik a dokumentumon belüli gyors navigációt, ami javítja a használhatóságot.
+**Mi a célja a helyi hiperhivatkozásoknak a PDF fájlokban?**  
+**A:** Lehetővé teszik a dokumentumon belüli gyors navigációt, ami javítja a használhatóságot.
 
-**2. kérdés:** Használhatom ezt a funkciót meglévő PDF-ekkel?
-**A2:** Igen, az Aspose.PDF lehetővé teszi a már meglévő dokumentumok módosítását.
+**Használhatom ezt a funkciót meglévő PDF-ekkel?**  
+**A:** Igen, az Aspose.PDF lehetővé teszi a már meglévő dokumentumok módosítását.
 
-**3. kérdés:** Hogyan kezeljem a hibákat hiperhivatkozások hozzáadásakor?
-**A3:** Győződjön meg arról, hogy a céloldalszámok érvényesek, és használjon try-catch blokkokat a hibakezeléshez.
+**Hogyan kezeljem a hibákat hiperhivatkozások hozzáadásakor?**  
+**A:** Győződjön meg arról, hogy a céloldalszámok érvényesek, és használjon try-catch blokkokat a hibakezeléshez.
 
-**4. negyedév:** Mi van, ha a hiperhivatkozás nem a várt módon működik?
-**A4:** Ellenőrizd a linkek konfigurációját, és győződj meg róla, hogy meglévő oldalakat célozol meg.
+**Mi van, ha a hiperhivatkozás nem a várt módon működik?**  
+**A:** Ellenőrizd a linkek konfigurációját, és győződj meg róla, hogy meglévő oldalakat célozol meg.
 
-**5. kérdés:** Ingyenesen használható az Aspose.PDF?
-**A5:** Próbaverzió érhető el; egyes funkciókhoz teljes hozzáféréshez licenc szükséges.
+**Ingyenesen használható az Aspose.PDF?**  
+**A:** Próbaverzió érhető el; egyes funkciókhoz teljes hozzáféréshez licenc szükséges.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET referencia](https://reference.aspose.com/pdf/net/)

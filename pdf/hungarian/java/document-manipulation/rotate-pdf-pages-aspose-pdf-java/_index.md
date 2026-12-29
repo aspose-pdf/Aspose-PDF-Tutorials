@@ -129,20 +129,21 @@ Gratulálunk! Megtanultad, hogyan módosíthatod a PDF oldalak tájolását az A
 - Kísérletezzen különböző konfigurációkkal, hogy a kimenetet az Ön egyedi igényeihez igazítsa.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.PDF Java-hoz?**
-V: Ez egy hatékony könyvtár, amely lehetővé teszi PDF fájlok programozott létrehozását, kezelését és konvertálását Java használatával.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.PDF fájlt Maven projektekhez?**
-A: Adja hozzá a függőséget a `pom.xml` fájlt, ahogy az a fenti telepítési részben látható.
+**Mi az Aspose.PDF Java-hoz?**  
+Ez egy hatékony könyvtár, amely lehetővé teszi PDF fájlok programozott létrehozását, kezelését és konvertálását Java használatával.
 
-**3. kérdés: Elforgathatom a dokumentumban csak bizonyos oldalakat?**
-V: Igen, módosíthatja a ciklust úgy, hogy meghatározott oldalindexeket célozzon meg ahelyett, hogy az összes oldalon végigiterálna.
+**Hogyan telepíthetem az Aspose.PDF fájlt Maven projektekhez?**  
+Adja hozzá a függőséget a `pom.xml` fájlt, ahogy az a fenti telepítési részben látható.
 
-**4. kérdés: Mi van, ha a PDF-tartalmam nem illeszkedik jól az elforgatás után?**
-V: Előfordulhat, hogy a megfelelő illeszkedés érdekében manuálisan kell módosítania a tartalom méretezését vagy a margókat a kódban.
+**Elforgathatom a dokumentumban csak bizonyos oldalakat?**  
+Igen, módosíthatja a ciklust úgy, hogy meghatározott oldalindexeket célozzon meg ahelyett, hogy az összes oldalon végigiterálna.
 
-**5. kérdés: Vannak licencdíjak az Aspose.PDF használatáért?**
-V: Igen, bár elérhető egy ingyenes próbaverzió, a teljes hozzáféréshez licenc vásárlása szükséges. Ideiglenes licenc is igényelhető hosszabb kipróbálási célokra.
+**Mi van, ha a PDF-tartalmam nem illeszkedik jól az elforgatás után?**  
+Előfordulhat, hogy a megfelelő illeszkedés érdekében manuálisan kell módosítania a tartalom méretezését vagy a margókat a kódban.
+
+**Vannak licencdíjak az Aspose.PDF használatáért?**  
+Igen, bár elérhető egy ingyenes próbaverzió, a teljes hozzáféréshez licenc vásárlása szükséges. Ideiglenes licenc is igényelhető hosszabb kipróbálási célokra.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF Java dokumentáció](https://reference.aspose.com/pdf/java/)

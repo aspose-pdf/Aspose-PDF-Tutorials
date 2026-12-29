@@ -121,19 +121,19 @@ Készen állsz kipróbálni? További dokumentációért és támogatásért tek
 
 ## GYIK szekció
 
-**1. kérdés: Összeolvaszthatom az űrlapmezőket kötegelt feldolgozás során?**
+**Összeolvaszthatom az űrlapmezőket kötegelt feldolgozás során?**  
 Igen, automatizálhatja a lapítást több fájl programozott végigfutásával.
 
-**2. kérdés: Hogyan kezelhetem a sok űrlapmezős nagyméretű PDF-fájlokat?**
+**Hogyan kezelhetem a sok űrlapmezős nagyméretű PDF-fájlokat?**  
 Optimalizálja a teljesítményt hatékony memóriakezelési technikák alkalmazásával és szükség esetén a dokumentumok fokozatos feldolgozásával.
 
-**3. kérdés: Milyen korlátai vannak az űrlapmezők lapításának?**
+**Milyen korlátai vannak az űrlapmezők lapításának?**  
 Az összeolvasztott mezők nem szerkeszthetők, ezért az összeolvasztás előtt győződjön meg arról, hogy minden adat helyesen van megadva.
 
-**4. kérdés: Szükségem van licencre a termelési felhasználáshoz?**
+**Szükségem van licencre a termelési felhasználáshoz?**  
 Igen, a teljes funkcionalitás eléréséhez éles környezetben ajánlott licencet beszerezni.
 
-**5. kérdés: Integrálható-e az Aspose.PDF más rendszerekkel?**
+**Integrálható-e az Aspose.PDF más rendszerekkel?**  
 Abszolút. Adatbázisokkal és vállalati alkalmazásokkal együtt is működhet a dokumentumkezelési munkafolyamatok javítása érdekében.
 
 ## Erőforrás

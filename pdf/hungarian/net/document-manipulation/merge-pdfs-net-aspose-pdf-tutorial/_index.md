@@ -130,20 +130,21 @@ Fedezze fel az Aspose.PDF további funkcióit, például a dokumentumok feloszt�
 Javasoljuk, hogy kísérletezzen különböző konfigurációkkal, és integrálja ezt a megoldást nagyobb alkalmazásokba a maximális haszon érdekében. 
 
 ## GYIK szekció
-**1. kérdés: Egyesíthetek kettőnél több PDF fájlt az Aspose.PDF segítségével?**
-V1: Igen, a `MakeNUp` A metódus támogatja több fájl egyesítését fájlelérési utak tömbjének elfogadásával.
 
-**2. kérdés: Van-e korlátozás az egyesített PDF-ek oldalszámára?**
+**Egyesíthetek kettőnél több PDF fájlt az Aspose.PDF segítségével?**  
+Igen, a `MakeNUp` A metódus támogatja több fájl egyesítését fájlelérési utak tömbjének elfogadásával.
+
+**Van-e korlátozás az egyesített PDF-ek oldalszámára?**  
 2. válasz: Bár nincsenek szigorú korlátok, a nagy dokumentumok több memóriát igényelhetnek. Figyelje a rendszer erőforrásait a feldolgozás során.
 
-**3. kérdés: Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**
-A3: Használat `Document` osztálymetódusok a titkosított fájlok feloldásához és feldolgozásához az összevonás előtt.
+**Hogyan kezelhetem a titkosított PDF fájlokat az Aspose.PDF segítségével?**  
+Használat `Document` osztálymetódusok a titkosított fájlok feloldásához és feldolgozásához az összevonás előtt.
 
-**4. kérdés: Testreszabhatom az egyesített PDF-oldalak elrendezését?**
-A4: Igen, a `MakeNUp` A metódus lehetővé teszi az oldalak elrendezésének megadását a paraméterein keresztül.
+**Testreszabhatom az egyesített PDF-oldalak elrendezését?**  
+Igen, a `MakeNUp` A metódus lehetővé teszi az oldalak elrendezésének megadását a paraméterein keresztül.
 
-**5. kérdés: Mit tegyek, ha hibákba ütközöm az egyesítési folyamat során?**
-V5: Ellenőrizze a fájlelérési utakat és az engedélyeket, valamint győződjön meg arról, hogy az összes bemeneti fájl elérhető és sértetlen. 
+**Mit tegyek, ha hibákba ütközöm az egyesítési folyamat során?**  
+Ellenőrizze a fájlelérési utakat és az engedélyeket, valamint győződjön meg arról, hogy az összes bemeneti fájl elérhető és sértetlen. 
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentációhoz](https://reference.aspose.com/pdf/net/)

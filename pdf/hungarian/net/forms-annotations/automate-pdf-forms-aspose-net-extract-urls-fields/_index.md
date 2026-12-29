@@ -126,20 +126,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.PDF for .NE
 
 ## GYIK szekció
 
-1. **Hogyan kezelhetem a titkosított PDF fájlokat?**
-   - Visszafejtés a következővel: `Document.Decrypt("password")` mezők feldolgozása előtt.
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Visszafejtés a következővel: `Document.Decrypt("password")` mezők feldolgozása előtt.
 
-2. **Ki tudok nyerni képeket egy PDF űrlapból?**
-   - Igen, használom `XImageCollection` a dokumentumobjektum-modellen belül a képek eléréséhez.
+**Ki tudok nyerni képeket egy PDF űrlapból?**  
+Igen, használom `XImageCollection` a dokumentumobjektum-modellen belül a képek eléréséhez.
 
-3. **Mi van, ha a mező neve helytelen?**
-   - Győződjön meg arról, hogy a PDF-ben meghatározottak szerint helyesen használja a kis- és nagybetűket, valamint a helyesírást.
+**Mi van, ha a mező neve helytelen?**  
+Győződjön meg arról, hogy a PDF-ben meghatározottak szerint helyesen használja a kis- és nagybetűket, valamint a helyesírást.
 
-4. **Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**
-   - Oldalakat dolgozzon fel egyenként, vagy csak a szükséges részeket távolítsa el, amikor lehetséges.
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat?**  
+Oldalakat dolgozzon fel egyenként, vagy csak a szükséges részeket távolítsa el, amikor lehetséges.
 
-5. **Használhatom az Aspose.PDF-et más programozási nyelvekhez is.**
-   - Igen, az Aspose kínál könyvtárakat Java, C++ és egyebekhez!
+**Használhatom az Aspose.PDF-et más programozási nyelvekhez is.**  
+Igen, az Aspose kínál könyvtárakat Java, C++ és egyebekhez!
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

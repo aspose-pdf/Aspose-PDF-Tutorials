@@ -139,19 +139,19 @@ Készen áll arra, hogy dokumentumkezelését a következő szintre emelje? Pró
 
 ## GYIK szekció
 
-**1. kérdés: Konvertálhatok egyszerre több TeX fájlt az Aspose.PDF segítségével?**  
+**Konvertálhatok egyszerre több TeX fájlt az Aspose.PDF segítségével?**  
 Igen, végighaladhatsz egy TeX fájlokból álló könyvtáron, és tömegesen alkalmazhatod a konverziós folyamatot ciklusok segítségével.
 
-**2. kérdés: Mi van, ha a TeX fájlom egyéni LaTeX csomagokat tartalmaz?**  
+**Mi van, ha a TeX fájlom egyéni LaTeX csomagokat tartalmaz?**  
 Győződjön meg arról, hogy minden szükséges csomag telepítve van a rendszerén. Egyes konfigurációk további beállításokat igényelhetnek. `TeXLoadOptions`.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PDF-kimeneteket?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű PDF-kimeneteket?**  
 Használja a .NET memóriakezelési technikáit, például az objektumok eltávolítását és a streamek megfelelő kezelését.
 
-**4. kérdés: Van támogatás a TeX fájl különböző verzióihoz?**  
+**Van támogatás a TeX fájl különböző verzióihoz?**  
 Az Aspose.PDF számos TeX formátumot támogat. A konkrét verziókkal kapcsolatos tudnivalókért tekintse meg a dokumentációt.
 
-**5. kérdés: Mit tegyek, ha a konverzió sikertelen?**  
+**Mit tegyek, ha a konverzió sikertelen?**  
 Tekintse át a kivételkezelési blokkban található hibaüzeneteket az olyan problémák diagnosztizálásához, mint a helytelen elérési utak vagy a nem támogatott funkciók.
 
 ## Erőforrás

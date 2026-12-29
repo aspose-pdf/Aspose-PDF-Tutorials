@@ -161,20 +161,20 @@ Ebben az oktatóanyagban megtanultad, hogyan nyomtathatod hatékonyan egy PDF ad
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.PDF .NET-hez?**
-A1: Ez egy könyvtár PDF dokumentumok létrehozásához és kezeléséhez .NET alkalmazásokon belül.
+**Mi az Aspose.PDF .NET-hez?**  
+Ez egy könyvtár PDF dokumentumok létrehozásához és kezeléséhez .NET alkalmazásokon belül.
 
-**2. kérdés: Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**
+**Hogyan telepíthetem az Aspose.PDF fájlt a projektembe?**  
 2. válasz: A projekthez való hozzáadáshoz használja a NuGet csomagkezelőt, a parancssori felületet vagy a felhasználói felületet a korábban leírtak szerint.
 
-**3. kérdés: Kinyomtathatok nem összefüggő oldalakat?**
-A3: Igen, több beállításával `PrintingJobSettings` és sorban feldolgozza azokat.
+**Kinyomtathatok nem összefüggő oldalakat?**  
+Igen, több beállításával `PrintingJobSettings` és sorban feldolgozza azokat.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel az Aspose.PDF fájllal történő nyomtatás során?**
+**Milyen gyakori problémák merülhetnek fel az Aspose.PDF fájllal történő nyomtatás során?**  
 4. válasz: Gyakori problémák lehetnek a helytelen nyomtatóbeállítások vagy fájlelérési utak. Mindig ellenőrizze ezeket a konfigurációkat.
 
-**5. kérdés: Hogyan kaphatok támogatást az Aspose.PDF-hez?**
-A5: Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/pdf/10) a közösségi és hivatalos támogatásért.
+**Hogyan kaphatok támogatást az Aspose.PDF-hez?**  
+Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/pdf/10) a közösségi és hivatalos támogatásért.
 
 ## Erőforrás
 

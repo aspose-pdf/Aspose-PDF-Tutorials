@@ -140,20 +140,20 @@ Fontolja meg más annotációs típusok felfedezését, vagy az Aspose.PDF integ
 
 ## GYIK szekció
 
-**1. kérdés: Mi az a vonallánc-annotáció?**
-V1: A vonallánc-megjegyzések lehetővé teszik több összekapcsolt vonalszakasz rajzolását egy PDF-en belül.
+**Mi az a vonallánc-annotáció?**  
+A vonallánc-megjegyzések lehetővé teszik több összekapcsolt vonalszakasz rajzolását egy PDF-en belül.
 
-**2. kérdés: Hogyan állíthatom be egy vonallánc-felirat színét?**
-A2: Használja a `Color` tulajdonság a megjegyzés színének meghatározásához, pl. `area.Color = Color.Red;`.
+**Hogyan állíthatom be egy vonallánc-felirat színét?**  
+Használja a `Color` tulajdonság a megjegyzés színének meghatározásához, pl. `area.Color = Color.Red;`.
 
-**3. kérdés: Használhatok különböző mértékegységeket a megjegyzésekben?**
-V3: Igen, a mértékegységet a következővel konfigurálhatja: `Measure.DistanceFormat.UnitLabel` ingatlan.
+**Használhatok különböző mértékegységeket a megjegyzésekben?**  
+Igen, a mértékegységet a következővel konfigurálhatja: `Measure.DistanceFormat.UnitLabel` ingatlan.
 
-**4. kérdés: Milyen gyakori problémák merülnek fel vonallánc-jelölések létrehozásakor?**
+**Milyen gyakori problémák merülnek fel vonallánc-jelölések létrehozásakor?**  
 4. válasz: Gyakori problémák közé tartozik a helytelen csúcspont-koordináták és a megjegyzések oldalhoz való hozzáadásának elfelejtése. Győződjön meg arról, hogy a pontok pontosak, és mentés előtt mindig adjon hozzá megjegyzéseket.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**
-V5: Az Aspose.PDF számos integrációt támogat, beleértve a felhőszolgáltatásokat és a dokumentumkezelő rendszereket. Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) további részletekért.
+**Hogyan integrálhatom az Aspose.PDF-et más rendszerekkel?**  
+Az Aspose.PDF számos integrációt támogat, beleértve a felhőszolgáltatásokat és a dokumentumkezelő rendszereket. Ellenőrizze a [hivatalos dokumentáció](https://reference.aspose.com/pdf/net/) további részletekért.
 
 ## Erőforrás
 

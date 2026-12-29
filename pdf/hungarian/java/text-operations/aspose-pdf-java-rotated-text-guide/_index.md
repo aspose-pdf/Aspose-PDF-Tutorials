@@ -133,20 +133,21 @@ Gratulálunk! Sikeresen megtanultad, hogyan hozhatsz létre elforgatott szövegr
 Javasoljuk, hogy próbálja ki ezeket a technikákat, és nézze meg, hogyan alakíthatják át dokumentumkezelési folyamatait. Ha kérdése van, tekintse meg az alábbi GYIK részt.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezdhetem el az Aspose.PDF for Java használatát?**
-V1: Kezdje a Maven vagy Gradle függőségek beállításával a projektben, a korábban látható módon.
 
-**2. kérdés: Elforgathatom a szöveget 45 foknál nagyobb mértékben?**
-V2: Igen, bármilyen elforgatási szöget megadhat a használatával. `setRotation` módszer.
+**Hogyan kezdhetem el az Aspose.PDF for Java használatát?**  
+Kezdje a Maven vagy Gradle függőségek beállításával a projektben, a korábban látható módon.
 
-**3. kérdés: Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**
-A3: Módosítsa a szövegrészlet pozícióját az átfedés elkerülése és az érthetőség biztosítása érdekében.
+**Elforgathatom a szöveget 45 foknál nagyobb mértékben?**  
+Igen, bármilyen elforgatási szöget megadhat a használatával. `setRotation` módszer.
 
-**4. kérdés: Hogyan szabhatom testre a betűtípusstílusokat az Aspose.PDF fájlban?**
-A4: Használja a `FontRepository` osztály különféle betűtípusok kereséséhez és beállításához.
+**Mi van, ha az elforgatott szövegem átfedésben van más elemekkel?**  
+Módosítsa a szövegrészlet pozícióját az átfedés elkerülése és az érthetőség biztosítása érdekében.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel a PDF-ek mentésével kapcsolatban?**
-A5: Győződjön meg arról, hogy a fájlelérési utak helyesek, és az olyan erőforrások, mint a streamek, használat után megfelelően lezárásra kerülnek.
+**Hogyan szabhatom testre a betűtípusstílusokat az Aspose.PDF fájlban?**  
+Használja a `FontRepository` osztály különféle betűtípusok kereséséhez és beállításához.
+
+**Milyen gyakori problémák merülnek fel a PDF-ek mentésével kapcsolatban?**  
+Győződjön meg arról, hogy a fájlelérési utak helyesek, és az olyan erőforrások, mint a streamek, használat után megfelelően lezárásra kerülnek.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF Java dokumentációhoz](https://reference.aspose.com/pdf/java/)

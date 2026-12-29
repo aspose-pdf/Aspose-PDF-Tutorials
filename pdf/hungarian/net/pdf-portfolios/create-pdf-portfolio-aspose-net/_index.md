@@ -138,19 +138,19 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet további 
 
 ## GYIK szekció
 
-**1. kérdés: Milyen fájlformátumokat tartalmazhatok egy PDF portfólióban?**  
+**Milyen fájlformátumokat tartalmazhatok egy PDF portfólióban?**  
 Különböző típusú dokumentumokat adhatsz hozzá, beleértve az Excel-táblázatokat, Word-dokumentumokat, képeket és egyebeket.
 
-**2. kérdés: Van-e korlátozás a PDF portfólióban lévő fájlok számára?**  
+**Van-e korlátozás a PDF portfólióban lévő fájlok számára?**  
 Nincs szigorú korlát, de a teljesítmény nagyon nagy portfóliók esetén változhat.
 
-**3. kérdés: Hogyan kezelhetem az Aspose.PDF licencelését?**  
+**Hogyan kezelhetem az Aspose.PDF licencelését?**  
 Ingyenes próbaverzióval kezdheted, vagy vásárolhatsz licencet a teljes hozzáférésért.
 
-**4. kérdés: Hozzáadhatok jelszóvédelmet a PDF portfóliómhoz?**  
+**Hozzáadhatok jelszóvédelmet a PDF portfóliómhoz?**  
 Igen, az Aspose.PDF támogatja a jelszavak hozzáadását és a fájlok titkosítását.
 
-**5. kérdés: Melyek a legjobb gyakorlatok nagy portfóliók kezelésekor?**  
+**Melyek a legjobb gyakorlatok nagy portfóliók kezelésekor?**  
 Optimalizálja a fájlméreteket a beillesztés előtt, és hatékonyan kezelje a memória-erőforrásokat a feldolgozás során.
 
 ## Erőforrás

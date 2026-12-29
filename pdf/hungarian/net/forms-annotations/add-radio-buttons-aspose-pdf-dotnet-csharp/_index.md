@@ -156,19 +156,19 @@ Készen állsz a következő lépésre? Próbáld ki ezt egy valós projektben m
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a több oldalnyi űrlapmezőt?**  
+**Hogyan kezelhetem a több oldalnyi űrlapmezőt?**  
 Teremt `RadioButtonField` példányokat minden oldalhoz szükség szerint.
 
-**2. kérdés: Formázhatom a rádiógombjaimat a PDF-ben?**  
+**Formázhatom a rádiógombjaimat a PDF-ben?**  
 Igen, a megjelenés testreszabható olyan tulajdonságokkal, mint a szegélyek és a színek.
 
-**3. kérdés: Az Aspose.PDF kompatibilis más .NET keretrendszerekkel?**  
+**Az Aspose.PDF kompatibilis más .NET keretrendszerekkel?**  
 Több verziót is támogat; a részletekért tekintse meg a kompatibilitási megjegyzéseket.
 
-**4. kérdés: Mi van, ha hibákba ütközöm egy dokumentum mentése közben?**  
+**Mi van, ha hibákba ütközöm egy dokumentum mentése közben?**  
 Győződjön meg arról, hogy a fájlelérési utak helyesek, és hogy a könyvtár létezik.
 
-**5. kérdés: Hogyan kaphatok támogatást összetett problémák esetén?**  
+**Hogyan kaphatok támogatást összetett problémák esetén?**  
 Használd az Aspose támogatási fórumait, vagy vedd fel a kapcsolatot az ügyfélszolgálatukkal.
 
 ## Erőforrás

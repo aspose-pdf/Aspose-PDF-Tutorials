@@ -179,19 +179,19 @@ Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projekt
 
 ## GYIK szekció
 
-**1. kérdés: Frissíthetek egyszerre több választógomb feliratát?**
+**Frissíthetek egyszerre több választógomb feliratát?**  
 Igen, végigmehetsz az összes mezőn, és szükség szerint módosíthatod a beállításokat.
 
-**2. kérdés: Mi van, ha a PDF űrlapom beágyazott struktúrákat tartalmaz?**
+**Mi van, ha a PDF űrlapom beágyazott struktúrákat tartalmaz?**  
 Az Aspose.PDF támogatja az összetett űrlapokat; csak ügyeljen a mezőelnevezési konvenciókra.
 
-**3. kérdés: Hogyan kezeljem a frissítések során fellépő hibákat?**
+**Hogyan kezeljem a frissítések során fellépő hibákat?**  
 Implementáljon try-catch blokkokat a kivételek szabályos kezeléséhez.
 
-**4. kérdés: Az Aspose.PDF más űrlapelemeket is frissíthet?**
+**Az Aspose.PDF más űrlapelemeket is frissíthet?**  
 Abszolút! Szövegmezőket, jelölőnégyzeteket és egyebeket is tud vele manipulálni.
 
-**5. kérdés: Van-e korlátozás a feldolgozható űrlapok számára?**
+**Van-e korlátozás a feldolgozható űrlapok számára?**  
 Nincsenek inherens korlátok; a teljesítmény a rendszer erőforrásaitól és az optimalizálási gyakorlatoktól függ.
 
 ## Erőforrás

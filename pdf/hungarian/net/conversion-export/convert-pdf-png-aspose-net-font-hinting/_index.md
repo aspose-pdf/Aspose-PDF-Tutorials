@@ -128,20 +128,20 @@ Készen áll arra, hogy javítsa dokumentumfeldolgozási munkafolyamatát? Prób
 
 ## GYIK szekció
 
-**1. kérdés: Mi a betűtípus-hitting, és miért fontos?**
-A1: A betűtípus-célzás a karakterek alakját a képpontrácsokhoz igazítja, javítva a szöveg érthetőségét a képernyőn. Ez kulcsfontosságú a dokumentumok konvertálásakor az olvashatóság megőrzése érdekében.
+**Mi a betűtípus-hitting, és miért fontos?**  
+A betűtípus-célzás a karakterek alakját a képpontrácsokhoz igazítja, javítva a szöveg érthetőségét a képernyőn. Ez kulcsfontosságú a dokumentumok konvertálásakor az olvashatóság megőrzése érdekében.
 
-**2. kérdés: Hogyan kezelhetek nagy PDF-fájlokat memóriaproblémák nélkül?**
-A2: Az oldalakat egyenként dolgozza fel, és az erőforrásokat haladéktalanul semmisítse meg. Szükség esetén érdemes lehet optimalizálni a rendszer memóriabeállításait.
+**Hogyan kezelhetek nagy PDF-fájlokat memóriaproblémák nélkül?**  
+Az oldalakat egyenként dolgozza fel, és az erőforrásokat haladéktalanul semmisítse meg. Szükség esetén érdemes lehet optimalizálni a rendszer memóriabeállításait.
 
-**3. kérdés: Beállíthatom a kimeneti PNG-k színmélységét vagy tömörítési szintjét?**
-A3: Bár az Aspose.PDF a minőségre összpontosít, a konvertálás után további képfeldolgozó könyvtárakat is felfedezhet a testreszabáshoz.
+**Beállíthatom a kimeneti PNG-k színmélységét vagy tömörítési szintjét?**  
+Bár az Aspose.PDF a minőségre összpontosít, a konvertálás után további képfeldolgozó könyvtárakat is felfedezhet a testreszabáshoz.
 
-**4. kérdés: Lehetséges egyszerre több PDF fájlt kötegelt konvertálás?**
+**Lehetséges egyszerre több PDF fájlt kötegelt konvertálás?**  
 4. válasz: Igen, végigmegy egy több PDF-et tartalmazó könyvtáron, és minden fájlra ugyanazt a konvertálási logikát alkalmazza.
 
-**5. kérdés: Hol találom az Aspose.PDF .NET további speciális funkcióit?**
-A5: Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) a haladó funkciókkal kapcsolatos átfogó útmutatókért.
+**Hol találom az Aspose.PDF .NET további speciális funkcióit?**  
+Látogatás [Aspose dokumentáció](https://reference.aspose.com/pdf/net/) a haladó funkciókkal kapcsolatos átfogó útmutatókért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes API-referenciákat itt talál: [Aspose PDF dokumentáció](https://reference.aspose.com/pdf/net/).

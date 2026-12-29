@@ -150,19 +150,19 @@ A következő lépések közé tartozik a fejlettebb funkciók feltárása és a
 
 ## GYIK szekció
 
-**1. kérdés: Mi a könyvjelzők fő felhasználási módja a PDF-ekben?**
-A1: A könyvjelzők navigációs segédletként szolgálnak, lehetővé téve a PDF dokumentum különböző szakaszaihoz való gyors hozzáférést.
+**Mi a könyvjelzők fő felhasználási módja a PDF-ekben?**  
+A könyvjelzők navigációs segédletként szolgálnak, lehetővé téve a PDF dokumentum különböző szakaszaihoz való gyors hozzáférést.
 
-**2. kérdés: Létrehozhatok könyvjelzőket csak bizonyos oldalakhoz?**
-A2: Igen, testreszabhatja a könyvjelzők létrehozását oldalszámok vagy tartományok megadásával.
+**Létrehozhatok könyvjelzőket csak bizonyos oldalakhoz?**  
+Igen, testreszabhatja a könyvjelzők létrehozását oldalszámok vagy tartományok megadásával.
 
-**3. kérdés: Hogyan integrálhatom az Aspose.PDF fájlt a meglévő alkalmazásokkal?**
-A3: Az Aspose.PDF zökkenőmentes integrációt kínál a .NET könyvtárán keresztül, lehetővé téve a PDF-funkciók egyszerű hozzáadását az alkalmazásaihoz.
+**Hogyan integrálhatom az Aspose.PDF fájlt a meglévő alkalmazásokkal?**  
+Az Aspose.PDF zökkenőmentes integrációt kínál a .NET könyvtárán keresztül, lehetővé téve a PDF-funkciók egyszerű hozzáadását az alkalmazásaihoz.
 
-**4. kérdés: Van-e korlátozás a létrehozható könyvjelzők számára?**
+**Van-e korlátozás a létrehozható könyvjelzők számára?**  
 4. válasz: Nincs explicit korlát; azonban túl sok könyvjelző befolyásolhatja a teljesítményt és a felhasználói élményt.
 
-**5. kérdés: Mit tegyek, ha az Aspose.PDF hibát jelez a könyvjelző létrehozása során?**
+**Mit tegyek, ha az Aspose.PDF hibát jelez a könyvjelző létrehozása során?**  
 5. válasz: Ellenőrizze a fájlelérési utakat, győződjön meg arról, hogy kompatibilis függvénytár-verziókat használ, és tekintse át az esetleges hibaüzeneteket a hibaelhárítási útmutatásért.
 
 ## Erőforrás

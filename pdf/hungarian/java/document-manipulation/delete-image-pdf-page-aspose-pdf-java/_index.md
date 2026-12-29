@@ -139,20 +139,20 @@ Fedezze fel az Aspose.PDF további funkcióit, például szöveg hozzáadását 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan biztosíthatom a kompatibilitást a régebbi PDF-verziókkal?**
-V1: Használja a `Compatibility` ingatlan a `PdfSaveOptions` osztály a kívánt verzió megadásához.
+**Hogyan biztosíthatom a kompatibilitást a régebbi PDF-verziókkal?**  
+Használja a `Compatibility` ingatlan a `PdfSaveOptions` osztály a kívánt verzió megadásához.
 
-**2. kérdés: Eltávolíthatok képeket több oldalról egyszerre?**
+**Eltávolíthatok képeket több oldalról egyszerre?**  
 2. válasz: Igen, végigmegyek az egyes oldalakon, és alkalmazom a kötegelt feldolgozás képeltávolítási logikáját.
 
-**3. kérdés: Mi van, ha találkozom egy `OutOfMemoryError`?**
-A3: Növelje JVM heap méretét a következővel: `-Xmx` PDF betöltési és kezelési technikák paraméterezése vagy optimalizálása.
+**Mi van, ha találkozom egy `OutOfMemoryError`?**  
+Növelje JVM heap méretét a következővel: `-Xmx` PDF betöltési és kezelési technikák paraméterezése vagy optimalizálása.
 
-**4. kérdés: Van ingyenes alternatívája az Aspose.PDF-nek Java-ra?**
-A4: Bár léteznek nyílt forráskódú könyvtárak, mint például az Apache PDFBox, előfordulhat, hogy nem kínálnak ugyanolyan átfogó funkciókészletet, mint az Aspose.PDF.
+**Van ingyenes alternatívája az Aspose.PDF-nek Java-ra?**  
+Bár léteznek nyílt forráskódú könyvtárak, mint például az Apache PDFBox, előfordulhat, hogy nem kínálnak ugyanolyan átfogó funkciókészletet, mint az Aspose.PDF.
 
-**5. kérdés: Hogyan kezelhetem a titkosított PDF fájlokat?**
-A5: Használja a `decrypt` módszert a jelszavával, mielőtt bármilyen módosítást végrehajtana.
+**Hogyan kezelhetem a titkosított PDF fájlokat?**  
+Használja a `decrypt` módszert a jelszavával, mielőtt bármilyen módosítást végrehajtana.
 
 ## Erőforrás
 

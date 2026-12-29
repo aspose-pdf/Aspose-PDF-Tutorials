@@ -155,20 +155,20 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
 
 ## GYIK szekció
 
-**1. kérdés: Ingyenesen használhatom az Aspose.PDF fájlt?**
-V: Igen, ingyenes próbaverzió áll rendelkezésre. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes licencet beszerezni vagy megvásárolni egyet.
+**Ingyenesen használhatom az Aspose.PDF fájlt?**  
+Igen, ingyenes próbaverzió áll rendelkezésre. A teljes funkcionalitás eléréséhez érdemes lehet ideiglenes licencet beszerezni vagy megvásárolni egyet.
 
-**2. kérdés: Van-e korlátozás a feldolgozható oldalak számára?**
-V: Nincsenek konkrét korlátok; a teljesítmény azonban a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
+**Van-e korlátozás a feldolgozható oldalak számára?**  
+Nincsenek konkrét korlátok; a teljesítmény azonban a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
 
-**3. kérdés: Hogyan szabhatom testre a lábléc szövegének megjelenését?**
-V: Használja a `FormattedText` osztályparaméterek a betűtípus stílusának, méretének, színének stb. megváltoztatásához.
+**Hogyan szabhatom testre a lábléc szövegének megjelenését?**  
+Használja a `FormattedText` osztályparaméterek a betűtípus stílusának, méretének, színének stb. megváltoztatásához.
 
-**4. kérdés: Mit tegyek, ha a PDF-fájlom nem frissül megfelelően?**
-A: Győződjön meg arról, hogy minden fájlútvonal helyes, ellenőrizze az Aspose.PDF telepítését, és ellenőrizze az esetleges egyéni konfigurációkat.
+**Mit tegyek, ha a PDF-fájlom nem frissül megfelelően?**  
+Győződjön meg arról, hogy minden fájlútvonal helyes, ellenőrizze az Aspose.PDF telepítését, és ellenőrizze az esetleges egyéni konfigurációkat.
 
-**5. kérdés: Integrálhatom ezt más dokumentumfeldolgozó eszközökkel?**
-V: Teljesen egyetértek. Az Aspose.PDF számos rendszerrel integrálható a dokumentumkezelési munkafolyamatok fejlesztése érdekében.
+**Integrálhatom ezt más dokumentumfeldolgozó eszközökkel?**  
+Teljesen egyetértek. Az Aspose.PDF számos rendszerrel integrálható a dokumentumkezelési munkafolyamatok fejlesztése érdekében.
 
 ## Erőforrás
 

@@ -144,19 +144,19 @@ Az Aspose.PDF képességeinek további felfedezéséhez érdemes lehet további 
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok vízjelet az összes oldalhoz?**  
+**Hozzáadhatok vízjelet az összes oldalhoz?**  
 Igen, beállítva `aStamp.Pages` egy tömbbe, amely tartalmazza az összes vízjelezni kívánt oldalszámot.
 
-**2. kérdés: Hogyan forgathatom el a vízjelet különböző szögben?**  
+**Hogyan forgathatom el a vízjelet különböző szögben?**  
 Változás `aStamp.Rotation` a kívánt mértékben (pl. 45 átlós hatáshoz).
 
-**3. kérdés: Használhatom ezt a metódust egy .NET Core alkalmazásban?**  
+**Használhatom ezt a metódust egy .NET Core alkalmazásban?**  
 Az Aspose.PDF természetesen mind a .NET Framework, mind a .NET Core környezeteket támogatja.
 
-**4. kérdés: Milyen fájlformátumok támogatottak vízjelként?**  
+**Milyen fájlformátumok támogatottak vízjelként?**  
 JPEG, PNG, BMP, GIF, TIFF és egyebek. Győződjön meg arról, hogy a képformátum kompatibilis a felhasználási esettel.
 
-**5. kérdés: Hogyan oldhatom meg a licencelési problémákat?**  
+**Hogyan oldhatom meg a licencelési problémákat?**  
 Igényeljen ideiglenes licencet, vagy vásároljon egyet az Aspose-tól a próbaverzió korlátozásainak feloldásához.
 
 ## Erőforrás

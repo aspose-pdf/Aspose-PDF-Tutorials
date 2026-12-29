@@ -160,19 +160,19 @@ Az Aspose.PDF Java segítségével a PDF fájlokban a nagyítási szintek beáll
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.PDF?**
-A1: Az Aspose.PDF egy hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
+**Mi az Aspose.PDF?**  
+Az Aspose.PDF egy hatékony könyvtár PDF fájlok létrehozásához, szerkesztéséhez és konvertálásához Java alkalmazásokban.
 
-**2. kérdés: Beállíthatom a nagyítási tényezőt bármilyen értékre?**
-A2: Igen, bármilyen numerikus nagyítási szintet megadhat az igényeinek megfelelően.
+**Beállíthatom a nagyítási tényezőt bármilyen értékre?**  
+Igen, bármilyen numerikus nagyítási szintet megadhat az igényeinek megfelelően.
 
-**3. kérdés: Hogyan kezeljem a hibákat a nagyítási tényező beállításakor?**
-A3: Győződjön meg a helyes fájlelérési utakról, és ellenőrizze a kivételeket, például `FileNotFoundException` vagy `IOException`.
+**Hogyan kezeljem a hibákat a nagyítási tényező beállításakor?**  
+Győződjön meg a helyes fájlelérési utakról, és ellenőrizze a kivételeket, például `FileNotFoundException` vagy `IOException`.
 
-**4. kérdés: Ingyenesen használható az Aspose.PDF?**
-A4: Ingyenes próbaverzióval kezdheti, de kereskedelmi alkalmazásokhoz licenc szükséges.
+**Ingyenesen használható az Aspose.PDF?**  
+Ingyenes próbaverzióval kezdheti, de kereskedelmi alkalmazásokhoz licenc szükséges.
 
-**5. kérdés: Alkalmazhatom a nagyítási beállításokat csak bizonyos oldalakra?**
+**Alkalmazhatom a nagyítási beállításokat csak bizonyos oldalakra?**  
 A megnyitás művelet a dokumentum megnyitásakor alkalmazza a nagyítást. Az oldalspecifikus nagyításhoz manuális navigációra van szükség a megnyitás után.
 
 ## Erőforrás

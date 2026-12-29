@@ -122,19 +122,20 @@ Megtanultad, hogyan törölhetsz bizonyos megjegyzéseket egy PDF-ből az Aspose
 - Integrálja ezt a funkciót nagyobb, automatizált PDF-kezelést igénylő rendszerekbe.
 
 ## GYIK szekció
-**1. kérdés: Hogyan törölhetem egyszerre az összes annotációt az Aspose.PDF for .NET segítségével?**
-V1: Használja a `DeleteAnnotations` metódus típus megadása nélkül az összes annotáció eltávolításához a dokumentumból.
 
-**2. kérdés: Megadhatok több megjegyzéstípust egyszerre törléshez?**
-V2: Igen, annotációtípusok tömbjét adja át a `DeleteAnnotations` módszer egyszerre több típus megcélzására.
+**Hogyan törölhetem egyszerre az összes annotációt az Aspose.PDF for .NET segítségével?**  
+Használja a `DeleteAnnotations` metódus típus megadása nélkül az összes annotáció eltávolításához a dokumentumból.
 
-**3. kérdés: Mi van, ha a PDF-em jelszóval védett, és módosítanom kell a jegyzeteket?**
-A3: Használja a `OpenPassword` tulajdona `PdfAnnotationEditor` a dokumentum jelszavának megadása a kötéshez való hozzárendelés előtt.
+**Megadhatok több megjegyzéstípust egyszerre törléshez?**  
+Igen, annotációtípusok tömbjét adja át a `DeleteAnnotations` módszer egyszerre több típus megcélzására.
 
-**4. kérdés: Hogyan kezelhetem a nagy PDF-fájlokat memóriaproblémák nélkül?**
-A4: A dokumentumot darabokban dolgozza fel, vagy használja az Aspose.PDF streamelési képességeit a nagy fájlok jobb teljesítménye érdekében.
+**Mi van, ha a PDF-em jelszóval védett, és módosítanom kell a jegyzeteket?**  
+Használja a `OpenPassword` tulajdona `PdfAnnotationEditor` a dokumentum jelszavának megadása a kötéshez való hozzárendelés előtt.
 
-**5. kérdés: Van mód a jegyzetek megtekintésére a törlés előtt?**
+**Hogyan kezelhetem a nagy PDF-fájlokat memóriaproblémák nélkül?**  
+A dokumentumot darabokban dolgozza fel, vagy használja az Aspose.PDF streamelési képességeit a nagy fájlok jobb teljesítménye érdekében.
+
+**Van mód a jegyzetek megtekintésére a törlés előtt?**  
 5. válasz: Bár a közvetlen előnézet nem része ennek a funkciónak, programozottan végigböngészheti a jegyzeteket, és naplózhatja azok adatait, mielőtt eldöntené, melyiket törli.
 
 ## Erőforrás

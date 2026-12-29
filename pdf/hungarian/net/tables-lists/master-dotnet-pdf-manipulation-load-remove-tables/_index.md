@@ -186,24 +186,19 @@ Készen állsz arra, hogy PDF-feldolgozási készségeidet a következő szintre
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan állíthatom be az Aspose.PDF for .NET fájlt a projektemben?**
-
+**Hogyan állíthatom be az Aspose.PDF for .NET fájlt a projektemben?**  
 1. válasz: Használja a megadott telepítési parancsokat a .NET CLI-vel, a Package Manager Console-lal vagy a NuGet felhasználói felülettel. Győződjön meg arról, hogy a szükséges környezet és függőségek konfigurálva vannak.
 
-**2. kérdés: Használhatom az Aspose.PDF-et több oldalon lévő PDF-ek kezelésére?**
+**Használhatom az Aspose.PDF-et több oldalon lévő PDF-ek kezelésére?**  
+Igen, ciklus segítségével ismételje meg az egyes oldalakat, és alkalmazza `TableAbsorber` metódusokat a többoldalas dokumentumokhoz szükség szerint.
 
-A2: Igen, ciklus segítségével ismételje meg az egyes oldalakat, és alkalmazza `TableAbsorber` metódusokat a többoldalas dokumentumokhoz szükség szerint.
+**Mi van, ha hibákba ütközöm a tábla eltávolítása során?**  
+Ellenőrizze, hogy a dokumentum elérési útja helyes-e, és győződjön meg arról, hogy érvényes indexeket ér el a `TableList`A további hibaelhárítás érdekében ellenőrizze a naplókat a konkrét hibaüzenetek után.
 
-**3. kérdés: Mi van, ha hibákba ütközöm a tábla eltávolítása során?**
+**Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**  
+A dokumentumokat kisebb részekre bontva dolgozza fel, vagy használjon memóriakezelési technikákat, például az objektumok megsemmisítését, amikor már nincs rájuk szükség.
 
-A3: Ellenőrizze, hogy a dokumentum elérési útja helyes-e, és győződjön meg arról, hogy érvényes indexeket ér el a `TableList`A további hibaelhárítás érdekében ellenőrizze a naplókat a konkrét hibaüzenetek után.
-
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagy PDF fájlokat az Aspose.PDF segítségével?**
-
-A4: A dokumentumokat kisebb részekre bontva dolgozza fel, vagy használjon memóriakezelési technikákat, például az objektumok megsemmisítését, amikor már nincs rájuk szükség.
-
-**5. kérdés: Vannak-e licencelési korlátozások az Aspose.PDF ingyenes próbaverziójához?**
-
+**Vannak-e licencelési korlátozások az Aspose.PDF ingyenes próbaverziójához?**  
 5. válasz: Az ingyenes próbaverzió funkciókra vagy dokumentumméretre vonatkozó korlátozásokkal rendelkezhet. Fontolja meg ideiglenes licenc beszerzését a kiterjesztett tesztelési lehetőségek érdekében.
 
 ## Erőforrás

@@ -137,20 +137,21 @@ Következő lépésként érdemes lehet megfontolni az Aspose.PDF által kínál
 Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat saját projektjeiben. Ha bármilyen kérdése van, tekintse meg az alábbi GYIK részt, vagy kérjen támogatást a következőtől: [Aspose közösségi fórumok](https://forum.aspose.com/c/pdf/10).
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.PDF .NET-hez?**
-A1: Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek PDF dokumentumokat a .NET keretrendszeren belül.
 
-**2. kérdés: Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**
+**Mi az Aspose.PDF .NET-hez?**  
+Az Aspose.PDF for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, módosítsanak és kezeljenek PDF dokumentumokat a .NET keretrendszeren belül.
+
+**Hogyan kezelhetek nagy PDF fájlokat az Aspose.PDF segítségével?**  
 2. válasz: Nagy PDF-ek esetén optimalizálja a memóriahasználatot az objektumok azonnali eltávolításával, és fontolja meg a dokumentumok kötegelt feldolgozását.
 
-**3. kérdés: Hozzáadhatok könyvjelzőket egyszerre több oldalhoz?**
-V3: Igen, több könyvjelzőt is létrehozhat a következő hívásával: `CreateBookmarkOfPage` minden oldalhoz, vagy ciklus használatával, ha automatizálja a folyamatot.
+**Hozzáadhatok könyvjelzőket egyszerre több oldalhoz?**  
+Igen, több könyvjelzőt is létrehozhat a következő hívásával: `CreateBookmarkOfPage` minden oldalhoz, vagy ciklus használatával, ha automatizálja a folyamatot.
 
-**4. kérdés: Ingyenesen használható az Aspose.PDF?**
+**Ingyenesen használható az Aspose.PDF?**  
 4. válasz: Letöltheti és használhatja az Aspose.PDF próbaverzióját. Bővített funkciókért érdemes lehet licencet vásárolni a vásárlási lehetőségeken keresztül.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.PDF-en?**
-A5: Látogassa meg a hivatalos [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és oktatóanyagokért.
+**Hol találok további forrásokat az Aspose.PDF-en?**  
+Látogassa meg a hivatalos [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/) részletes útmutatókért és oktatóanyagokért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.PDF .NET dokumentáció](https://reference.aspose.com/pdf/net/)

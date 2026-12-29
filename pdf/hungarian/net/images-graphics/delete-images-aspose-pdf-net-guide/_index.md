@@ -156,25 +156,20 @@ Készen áll az indulásra? Alkalmazza ezeket a lépéseket projektjeiben, és e
 
 ## GYIK szekció
 
-**1. kérdés: Törölhetem az összes képet egy oldalról egyszerre?**
+**Törölhetem az összes képet egy oldalról egyszerre?**  
+Igen, egy üres tömb átadásával vagy az összes ismert indexen belüli iterációval `DeleteImage`.
 
-V1: Igen, egy üres tömb átadásával vagy az összes ismert indexen belüli iterációval `DeleteImage`.
+**Hogyan biztosíthatom, hogy a képminőség ne romoljon a manipuláció után?**  
+Az Aspose.PDF megőrzi az eredeti képminőséget, hacsak nem módosították kifejezetten; ügyeljen arra, hogy a paraméterek a szerkesztés során változatlanok maradjanak.
 
-**2. kérdés: Hogyan biztosíthatom, hogy a képminőség ne romoljon a manipuláció után?**
+**Mit tegyek, ha a PDF fájl titkosítva van?**  
+Használja a `Decrypt` módszert olyan műveletek végrehajtása előtt, mint a képek törlése, és győződjön meg arról, hogy a helyes jelszóval rendelkezik.
 
-A2: Az Aspose.PDF megőrzi az eredeti képminőséget, hacsak nem módosították kifejezetten; ügyeljen arra, hogy a paraméterek a szerkesztés során változatlanok maradjanak.
-
-**3. kérdés: Mit tegyek, ha a PDF fájl titkosítva van?**
-
-A3: Használja a `Decrypt` módszert olyan műveletek végrehajtása előtt, mint a képek törlése, és győződjön meg arról, hogy a helyes jelszóval rendelkezik.
-
-**4. kérdés: Vannak-e rendszerkövetelmények az Aspose.PDF futtatásához?**
-
+**Vannak-e rendszerkövetelmények az Aspose.PDF futtatásához?**  
 4. válasz: Győződjön meg arról, hogy a fejlesztői környezet támogatja a .NET Core-t vagy újabb verziót. A szabványos számítási képességeken túl nincsenek speciális hardverkorlátozások.
 
-**5. kérdés: Hogyan járulhatok hozzá az Aspose.PDF-fel kapcsolatos közösségi beszélgetésekhez?**
-
-A5: Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért és a meglátások megosztásáért más fejlesztőkkel.
+**Hogyan járulhatok hozzá az Aspose.PDF-fel kapcsolatos közösségi beszélgetésekhez?**  
+Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/pdf/10) támogatásért és a meglátások megosztásáért más fejlesztőkkel.
 
 ## Erőforrás
 

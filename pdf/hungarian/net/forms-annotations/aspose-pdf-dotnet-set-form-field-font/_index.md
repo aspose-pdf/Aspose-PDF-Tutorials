@@ -116,20 +116,21 @@ Ez a funkció sokoldalú, különféle helyzetekben alkalmazható:
 Most már elsajátítottad az űrlapmező betűstílusának beállítását PDF-ekben az Aspose.PDF for .NET segítségével. Kísérletezz különböző betűtípusokkal és megjelenésekkel, hogy lásd, hogyan alakítják át a dokumentumaidat. Készen állsz a továbbiakra? Fedezd fel az Aspose.PDF speciális funkcióit, vagy integráld nagyobb rendszerekbe az automatizált dokumentumfeldolgozás érdekében.
 
 ## GYIK szekció
-**1. kérdés: Mi a teendő, ha a betűtípus nem érhető el a rendszeremen?**
+
+**Mi a teendő, ha a betűtípus nem érhető el a rendszeremen?**  
 1. válasz: Győződjön meg arról, hogy a betűtípus telepítve van, vagy használjon egy webalapú betűtípus-forrást, amely kompatibilis a PDF szabványokkal.
 
-**2. kérdés: Módosíthatom a betűtípusokat a nem szövegdoboz alakú űrlapmezőkben?**
-A2: Igen, de a mező típusa alapján (pl. jelölőnégyzetek, választógombok) módosítania kell a megközelítést.
+**Módosíthatom a betűtípusokat a nem szövegdoboz alakú űrlapmezőkben?**  
+Igen, de a mező típusa alapján (pl. jelölőnégyzetek, választógombok) módosítania kell a megközelítést.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a betűtípusok beállításakor?**
+**Milyen gyakori problémák merülnek fel a betűtípusok beállításakor?**  
 3. válasz: Gyakori problémák a helytelen betűtípusnevek és a fájlelérési útvonal hibák. Mindig ellenőrizze ezeket az elemeket.
 
-**4. kérdés: Hogyan kezelhetem a több, különböző betűtípusokat igénylő űrlapmezőt tartalmazó PDF-fájlokat?**
-A4: Ismételje át az egyes mezőket egyenként, és alkalmazza a kívánt betűtípus-beállításokat.
+**Hogyan kezelhetem a több, különböző betűtípusokat igénylő űrlapmezőt tartalmazó PDF-fájlokat?**  
+Ismételje át az egyes mezőket egyenként, és alkalmazza a kívánt betűtípus-beállításokat.
 
-**K5: Van-e korlátozás arra vonatkozóan, hogy hány űrlapot lehet egyszerre feldolgozni?**
-V5: Bár az Aspose.PDF robusztus, a feldolgozási korlátok a rendszer erőforrásaitól függenek. A kötegelt feldolgozás segít a nagy mennyiségek hatékony kezelésében.
+**Van-e korlátozás arra vonatkozóan, hogy hány űrlapot lehet egyszerre feldolgozni?**  
+Bár az Aspose.PDF robusztus, a feldolgozási korlátok a rendszer erőforrásaitól függenek. A kötegelt feldolgozás segít a nagy mennyiségek hatékony kezelésében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.PDF .NET API referencia](https://reference.aspose.com/pdf/net/)
