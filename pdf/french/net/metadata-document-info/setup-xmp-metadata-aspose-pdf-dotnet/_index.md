@@ -162,7 +162,7 @@ R : Les problèmes courants incluent des chemins de fichiers incorrects et des 
 
 **Q : Aspose.PDF est-il gratuit à utiliser à des fins commerciales ?**
 
-: Vous pouvez commencer avec un essai gratuit, mais une licence est requise pour une utilisation en production dans des applications commerciales.
+R : Vous pouvez commencer avec un essai gratuit, mais une licence est requise pour une utilisation en production dans des applications commerciales.
 
 **Q : Comment gérer des fichiers PDF volumineux avec Aspose.PDF ?**
 

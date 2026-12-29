@@ -149,7 +149,7 @@ R : Oui, Aspose.PDF prend en charge différents formats PDF. Cependant, testez 
 
 **Q : Que faire si la qualité de l’image extraite est mauvaise ?**
 
-: Vérifiez la résolution du document source et envisagez de le prétraiter pour de meilleurs résultats en utilisant les fonctionnalités avancées d'Aspose.PDF.
+R : Vérifiez la résolution du document source et envisagez de le prétraiter pour de meilleurs résultats en utilisant les fonctionnalités avancées d'Aspose.PDF.
 
 **Q : Comment gérer efficacement les fichiers PDF volumineux ?**
 
