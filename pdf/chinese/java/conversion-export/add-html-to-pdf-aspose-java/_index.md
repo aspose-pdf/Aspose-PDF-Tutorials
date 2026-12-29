@@ -81,23 +81,7 @@ weight: 1
 
 在深入实现之前，让我们先了解前提条件。
 
-## 常见问题
-
-**问：如何更改 HTML 片段的字体大小？**  
-答：在将 `HtmlFragment` 附加之前，对 `TextState` 对象调用 `textState.setFontSize(12)`。
-
-**问：如果 PDF 处理超出内存限制该怎么办？**  
-答：将工作负载拆分为更小的批次，增大 JVM 堆内存 (`-Xmx2g`) 或启用 `document.optimizeResources()` 以释放未使用的对象。
-
-**问：Aspose.PDF for Java 能否与其他编程语言一起使用？**  
-答：Aspose 为 .NET、C++、Python 等提供等价库，但 Java API 专为 Java 项目设计。
-
-**问：可以在 HTML 片段中嵌入图像吗？**  
-答：可以——在 HTML 字符串中加入 `<img src="path/to/image.png"/>`，并确保运行时能够访问该文件路径。
-
-**问：Aspose 如何处理复杂的 CSS 样式？**  
-答：支持基本的内联 CSS；对于高级布局，请预处理 HTML 或使用 Aspose 的样式 API 在渲染前应用字体、颜色和间距等属性。
-
+## 常见问题快速解答
 - **Aspose PDF HTML fragment 功能有什么作用？** 它直接将 HTML 标记嵌入 PDF 页面，保留表格、列表和基本 CSS。  
 - **需要哪个 Maven 构件？** `com.aspose:aspose-pdf:25.3`（或更高版本）——即 **Aspose PDF Maven** 包。  
 - **可以用 CSS 为 HTML 设置样式吗？** 支持基本的内联 CSS；对于复杂样式，请预处理 HTML 或使用 Aspose 的样式 API。  
@@ -282,6 +266,23 @@ Document doc = new Document();
 **后续步骤**
 - 试验更复杂的 CSS 和外部样式表。  
 - 浏览 [Aspose Documentation](https://reference.aspose.com/pdf/java/) 了解 PDF/A 合规性、图像提取等高级特性。  
+
+## 常见问题
+
+**问：如何更改 HTML 片段的字体大小？**  
+答：在将 `HtmlFragment` 附加之前，对 `TextState` 对象调用 `textState.setFontSize(12)`。
+
+**问：如果 PDF 处理超出内存限制该怎么办？**  
+答：将工作负载拆分为更小的批次，增大 JVM 堆内存 (`-Xmx2g`) 或启用 `document.optimizeResources()` 以释放未使用的对象。
+
+**问：Aspose.PDF for Java 能否与其他编程语言一起使用？**  
+答：Aspose 为 .NET、C++、Python 等提供等价库，但 Java API 专为 Java 项目设计。
+
+**问：可以在 HTML 片段中嵌入图像吗？**  
+答：可以——在 HTML 字符串中加入 `<img src="path/to/image.png"/>`，并确保运行时能够访问该文件路径。
+
+**问：Aspose 如何处理复杂的 CSS 样式？**  
+答：支持基本的内联 CSS；对于高级布局，请预处理 HTML 或使用 Aspose 的样式 API 在渲染前应用字体、颜色和间距等属性。
 
 ## 资源
 
