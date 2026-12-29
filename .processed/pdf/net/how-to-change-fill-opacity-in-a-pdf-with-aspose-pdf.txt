@@ -1,0 +1,7 @@
+Title: How to change fill opacity in a PDF with Aspose.PDF
+Slug: how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf
+Category: images-graphics
+ProcessedDate: 2026-12-29T03:22:48.126848
+SourceRepo: AI Search API
+Keywords: change fill opacity, save modified pdf, change pdf transparency, apply blend mode, aspose pdf example
+PRNumber: 1131
