@@ -68,6 +68,8 @@ Pelajari cara menambahkan ExtGState kustom ke PDF untuk mengontrol transparansi 
 ### [Menambahkan State Grafik PDF dengan Aspose.PDF di C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Pelajari cara mengelola state grafik dalam PDF menggunakan Aspose.PDF dengan C#.
 
+### [Cara mengubah opacity isi dalam PDF dengan Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
 ### [Identifikasi Gambar PDF yang Efisien dengan Aspose.PDF untuk .NET](./master-image-identification-aspose-pdf-net/)
 Pelajari cara mengidentifikasi gambar skala abu-abu dan RGB dalam PDF menggunakan Aspose.PDF untuk .NET. Tutorial ini mencakup kiat penginstalan, ekstraksi gambar, dan performa.
 

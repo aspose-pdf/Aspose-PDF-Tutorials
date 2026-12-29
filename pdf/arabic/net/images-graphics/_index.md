@@ -21,6 +21,9 @@
 
 
 
+### [How to change fill opacity in a PDF with Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
+
 ### [إضافة طوابع الصور إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](./add-image-stamp-to-pdf-aspose-dotnet/)
 تعرّف على كيفية إضافة طوابع الصور، مثل الشعارات، بسلاسة إلى كل صفحة من ملف PDF باستخدام Aspose.PDF لـ .NET. حسّن مستنداتك بعلامة تجارية احترافية.
 

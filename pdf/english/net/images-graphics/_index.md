@@ -27,6 +27,9 @@ pdfDocument.Save("output.pdf");
 ```
 
 ## Available Tutorials
+### [How to change fill opacity in a PDF with Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
+
 
 
 

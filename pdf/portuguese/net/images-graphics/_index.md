@@ -19,6 +19,9 @@ Descubra como aprimorar documentos PDF com elementos visuais usando nossos tutor
 
 
 
+### [How to change fill opacity in a PDF with Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
+
 ### [Adicionar carimbos de imagem a PDFs usando Aspose.PDF para .NET: um guia passo a passo](./add-image-stamp-to-pdf-aspose-dotnet/)
 Aprenda a adicionar carimbos de imagem, como logotipos, a todas as páginas de um PDF com facilidade usando o Aspose.PDF para .NET. Aprimore seus documentos com uma identidade visual profissional.
 

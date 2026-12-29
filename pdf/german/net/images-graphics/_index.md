@@ -68,6 +68,8 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET Transparenz in PDF-Dokumenten hin
 ### [Wie man Formen zu PDF mit Aspose.PDF in C# hinzufügt – Schritt‑für‑Schritt‑Anleitung](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# Formen zu PDFs hinzufügen und anpassen.
 
+### [Wie man die Füll‑Opazität in einem PDF mit Aspose.PDF ändert – Schritt‑für‑Schritt‑Anleitung](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+Erfahren Sie, wie Sie mit Aspose.PDF für .NET die Füll‑Opazität in PDFs anpassen.
 
 ### [Effiziente PDF-Bildidentifizierung mit Aspose.PDF für .NET](./master-image-identification-aspose-pdf-net/)
 Erfahren Sie, wie Sie Graustufen- und RGB-Bilder in PDFs mit Aspose.PDF für .NET identifizieren. Dieses Tutorial behandelt Installation, Bildextraktion und Performance-Tipps.
@@ -128,8 +130,6 @@ Erfahren Sie, wie Sie mit Aspose.PDF für .NET barrierefreie PDF‑Dateien mit e
 
 ### [So erstellen Sie transparente Rechtecke in PDFs mit Aspose.PDF für .NET](./create-transparent-rectangles-aspose-pdf-dotnet/)
 Erfahren Sie, wie Sie Ihre PDF‑Dokumente verbessern, indem Sie mit Aspose.PDF für .NET Rechtecke mit Alpha‑Transparenz erstellen. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung.
-
-
 
 ### [So fügen Sie mit Aspose.PDF für .NET ein Rechteck zu PDF in C# hinzu](./how-to-add-rectangle-to-pdf-in-c-with-aspose-pdf/)
 Erfahren Sie, wie Sie mit Aspose.PDF für .NET in C# ein Rechteck zu einem PDF hinzufügen.

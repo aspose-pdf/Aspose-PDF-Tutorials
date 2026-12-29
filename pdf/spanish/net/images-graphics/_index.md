@@ -156,6 +156,7 @@ Aprenda a reemplazar imágenes en documentos PDF de forma eficiente con Aspose.P
 ### [Cómo configurar el tamaño de una imagen en un PDF usando Aspose.PDF para .NET](./set-image-size-pdf-aspose-dotnet/)
 Aprenda a ajustar el tamaño de las imágenes en archivos PDF con Aspose.PDF para .NET, perfecto para crear documentos y presentaciones profesionales.
 
+### [Cómo cambiar la opacidad de relleno en un PDF con Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

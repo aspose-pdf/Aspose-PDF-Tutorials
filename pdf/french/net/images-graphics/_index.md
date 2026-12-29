@@ -58,6 +58,8 @@ Apprenez à appliquer la transparence aux éléments PDF en C# avec Aspose.PDF g
 ### [Ajouter l'état graphique PDF avec Aspose.PDF en C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Apprenez à manipuler l'état graphique d'un PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
 
+### [Comment modifier l'opacité de remplissage dans un PDF avec Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+Apprenez à ajuster l'opacité de remplissage des éléments PDF en C# avec Aspose.PDF grâce à ce guide détaillé.
 
 ### [Comment dessiner un rectangle dans un PDF avec C# – Guide étape par étape](./how-to-draw-rectangle-in-pdf-with-c-step-by-step-guide/)
 Apprenez à dessiner un rectangle dans un PDF en C# avec Aspose.PDF .NET grâce à ce guide détaillé étape par étape.

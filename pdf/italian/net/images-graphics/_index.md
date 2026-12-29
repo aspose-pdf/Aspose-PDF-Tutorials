@@ -196,7 +196,7 @@ Scopri come creare e applicare uno stato grafico ExtGState personalizzato nei PD
 ### [Aggiungere lo stato grafico PDF con Aspose.PDF in C#](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 Scopri come gestire lo stato grafico nei PDF usando Aspose.PDF per .NET con C#.
 
-
+### [Come modificare l'opacità di riempimento in un PDF con Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
 
 ## Risorse aggiuntive
 

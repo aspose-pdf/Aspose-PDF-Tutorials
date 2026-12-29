@@ -64,6 +64,8 @@ Aspose.PDF Net 代码教程
 ### [如何使用 Aspose.PDF 在 C# 中为 PDF 添加透明度](./how-to-add-transparency-to-pdf-using-aspose-pdf-in-c/)
 本指南演示如何使用 Aspose.PDF 在 C# 中为 PDF 文档的元素设置透明度，实现更丰富的视觉效果。
 
+### [如何使用 Aspose.PDF for .NET 更改 PDF 中的填充不透明度](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
 ### [使用 Aspose.PDF for .NET 添加图形状态 PDF](./add-graphics-state-pdf-with-aspose-pdf-in-c/)
 
 

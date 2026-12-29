@@ -57,6 +57,7 @@
 ### [Πώς να προσθέσετε σχήμα σε PDF με το Aspose.PDF σε C# – Οδηγός βήμα προς βήμα](./how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
 Μάθετε πώς να προσθέσετε σχήματα σε PDF χρησιμοποιώντας το Aspose.PDF για .NET με παραδείγματα C#.
 
+### [Πώς να αλλάξετε τη διαφάνεια γεμίσματος σε PDF με το Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
 
 Μάθετε πώς να ορίζετε τη διαφάνεια των PDF χρησιμοποιώντας το Aspose.PDF για .NET σε C#.
 

@@ -17,6 +17,9 @@ Ontdek hoe u PDF-documenten kunt verbeteren met visuele elementen met behulp van
 
 ## Beschikbare tutorials
 
+### [How to change fill opacity in a PDF with Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
+
 ### [Afbeeldingsstempels toevoegen aan PDF's met Aspose.PDF voor .NET: een stapsgewijze handleiding](./add-image-stamp-to-pdf-aspose-dotnet/)
 Leer hoe u naadloos beeldstempels, zoals logo's, aan elke pagina van een PDF kunt toevoegen met Aspose.PDF voor .NET. Verfraai uw documenten met professionele branding.
 

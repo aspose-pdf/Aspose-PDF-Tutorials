@@ -17,6 +17,9 @@ Fedezze fel, hogyan gazdagíthatja PDF dokumentumait vizuális elemekkel átfog�
 
 ## Elérhető oktatóanyagok
 
+### [How to change fill opacity in a PDF with Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
+
 ### [Képbélyegzők hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: lépésről lépésre útmutató](./add-image-stamp-to-pdf-aspose-dotnet/)
 Tanuld meg, hogyan adhatsz zökkenőmentesen képbélyegzőket, például logókat, egy PDF minden oldalára az Aspose.PDF for .NET segítségével. Dobd fel dokumentumaidat professzionális arculattervezéssel.
 

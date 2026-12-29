@@ -17,6 +17,9 @@ Khám phá cách tăng cường tài liệu PDF bằng các thành phần trực
 
 ## Hướng dẫn có sẵn
 
+### [How to change fill opacity in a PDF with Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
+
 ### [Thêm tem hình ảnh vào PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](./add-image-stamp-to-pdf-aspose-dotnet/)
 Tìm hiểu cách thêm tem hình ảnh, chẳng hạn như logo, vào mọi trang PDF một cách liền mạch bằng Aspose.PDF cho .NET. Nâng cao tài liệu của bạn bằng thương hiệu chuyên nghiệp.
 

@@ -19,6 +19,9 @@
 
 
 
+### [How to change fill opacity in a PDF with Aspose.PDF](./how-to-change-fill-opacity-in-a-pdf-with-aspose-pdf/)
+
+
 ### [Добавление штампов изображений в PDF-файлы с помощью Aspose.PDF для .NET: пошаговое руководство](./add-image-stamp-to-pdf-aspose-dotnet/)
 Узнайте, как легко добавлять штампы изображений, например логотипы, на каждую страницу PDF-файла с помощью Aspose.PDF для .NET. Улучшите свои документы с помощью профессионального брендинга.
 
