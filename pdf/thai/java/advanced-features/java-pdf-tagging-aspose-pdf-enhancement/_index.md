@@ -352,9 +352,9 @@ A: มีแน่นอน เรียก `document.convertToPdfA()` หลั
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-23  
+**ทดสอบด้วย:** Aspose.PDF for Java 25.3  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

@@ -221,9 +221,9 @@ A: Tegyen fel kérdéseket vagy jelentse a hibákat a [Aspose Support Forum](htt
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-23  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

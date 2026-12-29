@@ -222,9 +222,9 @@ A: Yes, a valid **Aspose PDF Java license** removes evaluation limits and provid
 
 Ξεκινήστε το ταξίδι σας προς την προσβασιμότητα PDF αξιοποιώντας το Aspose.PDF for Java σήμερα!
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-07-08  
+**Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

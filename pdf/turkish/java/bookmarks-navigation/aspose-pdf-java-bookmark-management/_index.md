@@ -244,9 +244,9 @@ C: Ayrıntılı API referansları ve ek örnekler için resmi [Aspose dokümanta
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-08-06  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

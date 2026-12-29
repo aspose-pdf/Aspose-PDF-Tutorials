@@ -155,9 +155,9 @@ PDF‑portefeuilles zijn containers die meerdere PDF’s en andere bestandstypen
 **Q:** *Kan ik dit proces automatiseren voor batches PDF’s?*  
 **A:** Absoluut. Plaats de extractielogica in een lus die elk bestand in een map verwerkt.
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF voor Java 24.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-21  
+**Getest met:** Aspose.PDF voor Java 24.12  
+**Auteur:** Aspose
 
 ## Gerelateerde Tutorials
 

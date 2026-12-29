@@ -226,9 +226,9 @@ O: Tak – Aspose.PDF zapisuje zarówno zaznaczone, jak i niezaznaczone stany, z
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-16  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

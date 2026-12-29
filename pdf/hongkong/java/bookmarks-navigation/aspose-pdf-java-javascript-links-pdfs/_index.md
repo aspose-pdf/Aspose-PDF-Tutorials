@@ -221,9 +221,9 @@ JavaScript 連結可將靜態 PDF 轉變為互動文件，允許在不離開檔�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-05-28  
+**測試環境：** Aspose.PDF 25.3 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

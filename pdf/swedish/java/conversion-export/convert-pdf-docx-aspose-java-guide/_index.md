@@ -277,9 +277,9 @@ Relaterade resurser: [Aspose.PDF Java Reference](https://reference.aspose.com/pd
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-28  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

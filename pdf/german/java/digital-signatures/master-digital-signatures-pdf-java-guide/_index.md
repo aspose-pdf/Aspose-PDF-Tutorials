@@ -303,9 +303,9 @@ Ja, Sie können über die jeweiligen SDKs von AWS S3, Azure Blob Storage oder Go
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-27  
+**Getestet mit:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

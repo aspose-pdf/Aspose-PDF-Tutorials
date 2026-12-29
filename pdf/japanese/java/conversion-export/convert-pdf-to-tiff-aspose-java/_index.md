@@ -177,6 +177,6 @@ A: DPI を下げる、より強力な圧縮（例: カラーの場合は JPEG200
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-04-21  
+**テスト環境:** Aspose.PDF 25.3 for Java  
+**作者:** Aspose  

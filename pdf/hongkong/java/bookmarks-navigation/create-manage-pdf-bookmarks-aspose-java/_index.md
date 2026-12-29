@@ -217,9 +217,9 @@ A5：透過使用串流 I/O、將檔案分成較小批次處理，並確保使�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-05-28  
+**測試環境：** Aspose.PDF 25.3 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

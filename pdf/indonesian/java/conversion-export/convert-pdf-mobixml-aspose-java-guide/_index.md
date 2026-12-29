@@ -168,6 +168,6 @@ A: Buang objek Document dengan cepat dan optimalkan lingkungan Java Anda.
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-18  
+**Diuji Dengan:** Aspose.PDF 25.3 for Java  
+**Penulis:** Aspose

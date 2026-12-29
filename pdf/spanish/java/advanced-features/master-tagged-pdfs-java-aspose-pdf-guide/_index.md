@@ -293,9 +293,9 @@ Ahora tiene una hoja de ruta completa, paso a paso, para proyectos **create acce
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**Última actualización:** 2026-11-03  
+**Probado con:** Aspose.PDF for Java 25.5  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

@@ -184,6 +184,6 @@ Látogasd meg a hivatalos dokumentációt és a közösségi fórumokat, amelyek
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-11  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose  

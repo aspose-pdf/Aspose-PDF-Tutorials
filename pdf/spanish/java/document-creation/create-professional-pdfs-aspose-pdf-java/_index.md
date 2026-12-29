@@ -301,9 +301,9 @@ Para más preguntas o guía detallada, consulte el [foro de soporte](https://for
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última actualización:** 2026-09-27  
+**Probado con:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

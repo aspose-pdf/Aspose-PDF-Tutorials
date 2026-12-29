@@ -219,6 +219,6 @@ A9: JPEG non supporta la trasparenza; passa a PNG o TIFF se ti serve un canale a
 **Q10: La versione di prova aggiunge filigrane?**  
 A10: La prova gratuita aggiunge una piccola filigrana sulla prima pagina di ogni immagine generata. Una versione con licenza rimuove tutte le filigrane.
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-11  
+**Testato con:** Aspose.PDF 25.3 for Java  
+**Autore:** Aspose  

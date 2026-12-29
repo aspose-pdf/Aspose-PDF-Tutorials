@@ -269,9 +269,9 @@ Ready to try it out? Implement this solution in your project today and streamlin
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-22  
+**परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

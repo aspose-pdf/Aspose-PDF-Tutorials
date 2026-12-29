@@ -224,9 +224,9 @@ Vydejte se na cestu k přístupnosti PDF využitím Aspose.PDF for Java ještě 
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-08  
+**Testováno s:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Související tutoriály
 

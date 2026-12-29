@@ -292,9 +292,9 @@ Agora você tem um roteiro completo, passo a passo, para **criar projetos de PDF
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**Última atualização:** 2026-11-03  
+**Testado com:** Aspose.PDF for Java 25.5  
+**Autor:** Aspose  
 
 ## Tutoriais relacionados
 

@@ -223,9 +223,9 @@ A5: Optimalkan lingkungan Anda dengan menggunakan I/O streaming, memproses file 
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-05-28  
+**Diuji Dengan:** Aspose.PDF 25.3 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

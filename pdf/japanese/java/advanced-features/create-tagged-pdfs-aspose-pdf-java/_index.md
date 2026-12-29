@@ -256,9 +256,9 @@ A: はい。Spring、Apache POI、PDFBox などのフレームワークと組み
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**最終更新日:** 2026-10-02  
+**テスト環境:** Aspose.PDF for Java 25.3  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

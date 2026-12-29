@@ -170,9 +170,9 @@ A: Aspose.PDF for Java는 JDK 8 부터 17까지 지원되며 Maven 및 Gra
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-28  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

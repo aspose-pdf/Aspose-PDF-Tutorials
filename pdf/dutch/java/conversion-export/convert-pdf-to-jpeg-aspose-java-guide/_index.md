@@ -224,6 +224,6 @@ De gratis proefversie voegt een klein watermerk toe op de eerste pagina van elke
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-11  
+**Getest met:** Aspose.PDF 25.3 for Java  
+**Auteur:** Aspose  

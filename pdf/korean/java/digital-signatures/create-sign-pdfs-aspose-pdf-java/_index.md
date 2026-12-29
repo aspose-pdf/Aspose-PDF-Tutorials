@@ -254,9 +254,9 @@ A7: 예 – PDF/A‑1b, PDF/A‑2b, PDF/A‑3b 및 접근성 준수를 위한 PD
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-11  
+**테스트 환경:** Aspose.PDF 24.11 for Java  
+**작성자:** Aspose
 
 ```java
 import com.aspose.pdf.Document;

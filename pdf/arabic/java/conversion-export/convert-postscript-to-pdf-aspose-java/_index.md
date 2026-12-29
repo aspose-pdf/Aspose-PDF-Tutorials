@@ -228,9 +228,9 @@ pdfDocument.save(outputDir + "/outPSToPDF_out.pdf");
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-08  
+**تم الاختبار مع:** Aspose.PDF for Java 24.11  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

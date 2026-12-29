@@ -237,9 +237,9 @@ A: After saving, open the PDF in any viewer and check the bookmark pane; program
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose  
+**最終更新日:** 2026-06-17  
+**テスト環境:** Aspose.PDF for Java v25.3  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

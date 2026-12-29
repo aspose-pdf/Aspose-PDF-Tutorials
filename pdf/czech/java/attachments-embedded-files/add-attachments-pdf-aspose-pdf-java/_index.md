@@ -251,9 +251,9 @@ Nyní víte, jak **přidat vložený soubor do PDF** pomocí Aspose.PDF pro Java
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-18  
+**Testováno s:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

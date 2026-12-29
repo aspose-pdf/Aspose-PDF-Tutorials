@@ -214,9 +214,9 @@ Aspose.PDF podporuje více než 50 vstupních a výstupních formátů – včet
 
 ---
 
-**Last Updated:** 2026-09-22  
+**Poslední aktualizace:** 2026-09-22  
 **Testováno s:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Autor:** Aspose
 
 ## Související tutoriály
 

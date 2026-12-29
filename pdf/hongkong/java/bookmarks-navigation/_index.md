@@ -161,9 +161,9 @@ A: 單一授權可覆蓋同一台機器上的所有應用程式，但請檢視�
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-08-06  
+**測試環境：** Aspose.PDF for Java 24.12  
+**作者：** Aspose
 
 ## 相關教學
 

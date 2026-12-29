@@ -251,9 +251,9 @@ A: `ExcelSaveOptions` poskytuje vlastnosti jako `setColumnWidth()` a `setCellFor
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-07  
+**Testováno s:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -215,9 +215,9 @@ A: Aspose.PDF JavaScript को एक्सीक्यूट नहीं क�
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-21  
+**परीक्षित संस्करण:** Aspose.PDF for Java 24.11  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल्स
 

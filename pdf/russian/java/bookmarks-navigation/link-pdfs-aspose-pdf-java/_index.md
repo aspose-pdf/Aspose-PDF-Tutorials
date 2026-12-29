@@ -197,9 +197,9 @@ pdfDocument.save("YOUR_OUTPUT_DIRECTORY/Hyperlink_to_PDF.pdf");
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-02  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose
 
 ## Связанные руководства
 

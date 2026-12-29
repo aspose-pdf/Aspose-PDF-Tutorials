@@ -127,9 +127,9 @@ Po podpisu zavolejte `SignatureField.validate()`, která provádí úplné ově�
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-11  
+**Testováno s:** Aspose.PDF for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 

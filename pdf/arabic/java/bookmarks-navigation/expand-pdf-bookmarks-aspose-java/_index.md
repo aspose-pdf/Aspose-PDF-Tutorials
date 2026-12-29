@@ -185,9 +185,9 @@ A5: بالتأكيد. احصل على ترخيص من [Aspose Purchase page](htt
 - **Temporary License:** احصل على ترخيص مؤقت لتقييم الميزات عبر [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).  
 - **Support:** اطرح أسئلتك في [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) إذا واجهت أي مشاكل.
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-02  
+**تم الاختبار مع:** Aspose.PDF 25.3 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

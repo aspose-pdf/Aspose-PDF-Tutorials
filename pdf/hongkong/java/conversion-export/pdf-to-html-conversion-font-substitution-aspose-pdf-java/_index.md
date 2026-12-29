@@ -207,9 +207,9 @@ license.setLicense("path_to_your_license.lic");
 深入探索 Aspose.PDF for Java 的文件轉換世界，徹底改變您在應用程式中管理 PDF 的方式！
 
 ---
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**最後更新：** 2026-07-27  
+**測試環境：** Aspose.PDF for Java 25.3  
+**作者：** Aspose
 
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/input1.pdf"; // Input PDF path

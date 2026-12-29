@@ -259,9 +259,9 @@ A: Có. Thư viện hoạt động tốt cùng các framework như Spring, Apach
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-02  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

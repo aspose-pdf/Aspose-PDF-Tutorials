@@ -307,9 +307,9 @@ A: 예, AWS S3, Azure Blob Storage, Google Cloud Storage 등 해당 SDK를 사�
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-27  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

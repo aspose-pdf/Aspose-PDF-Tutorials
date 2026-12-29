@@ -251,9 +251,9 @@ Ora sai come **aggiungere un file incorporato a PDF** usando Aspose.PDF per Java
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-05-18  
+**Testato con:** Aspose.PDF 25.3 for Java  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

@@ -195,9 +195,9 @@ license.setLicense("Aspose.PDF.Java.lic");
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-08  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose
 
 ## Связанные руководства
 

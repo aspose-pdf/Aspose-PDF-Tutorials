@@ -349,9 +349,9 @@ Durch Befolgen dieser Anleitung wissen Sie jetzt **wie man PDFs in Java taggt** 
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-23  
+**Getestet mit:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

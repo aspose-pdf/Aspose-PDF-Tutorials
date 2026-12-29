@@ -225,9 +225,9 @@ A: हाँ – Aspose.PDF दोनों चेक्ड और अनचे�
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-16  
+**परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -220,9 +220,9 @@ A: 可以，函式庫可在 AWS Lambda、Azure Functions 與 Google Cloud Run �
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-06-07  
+**測試環境：** Aspose.PDF 25.3 for Java  
+**作者：** Aspose
 
 ## 相關教學
 

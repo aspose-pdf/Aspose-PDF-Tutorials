@@ -234,9 +234,9 @@ A: .ps 소스와 PDF 대상 디렉터리에 대해 Java 프로세스가 읽기/�
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-08  
+**테스트 환경:** Aspose.PDF for Java 24.11  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

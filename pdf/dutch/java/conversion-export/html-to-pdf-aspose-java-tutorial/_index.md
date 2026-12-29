@@ -215,9 +215,9 @@ Met deze tools en inzichten bent u klaar om **HTML naar PDF** efficiënt te conv
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-21  
+**Getest met:** Aspose.PDF for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

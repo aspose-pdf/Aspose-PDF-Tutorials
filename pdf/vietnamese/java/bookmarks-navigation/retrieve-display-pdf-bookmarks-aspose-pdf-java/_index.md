@@ -217,7 +217,7 @@ A: Sử dụng `outlineItem.setTitle("New Title")` và sau đó gọi `document.
 
 **Cập nhật lần cuối:** 2026-06-07  
 **Được kiểm tra với:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

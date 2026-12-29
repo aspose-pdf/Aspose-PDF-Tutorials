@@ -250,9 +250,9 @@ Bạn đã biết cách **thêm tệp nhúng vào PDF** bằng Aspose.PDF cho Ja
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-05-18  
+**Kiểm tra với:** Aspose.PDF 25.3 for Java  
+**Tác giả:** Aspose  
 
 ## Các hướng dẫn liên quan
 

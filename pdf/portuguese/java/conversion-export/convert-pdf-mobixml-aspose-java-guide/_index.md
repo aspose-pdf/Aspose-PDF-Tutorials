@@ -168,6 +168,6 @@ Neste tutorial, você aprendeu **como converter mobixml** convertendo arquivos P
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Última atualização:** 2026-03-18  
+**Testado com:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose

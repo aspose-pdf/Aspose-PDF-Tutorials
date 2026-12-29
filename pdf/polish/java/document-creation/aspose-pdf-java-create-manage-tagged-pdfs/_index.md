@@ -292,9 +292,9 @@ Teraz wiesz, jak **tworzyć PDF w Javie**, dodawać tagi dostępności i struktu
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-12  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

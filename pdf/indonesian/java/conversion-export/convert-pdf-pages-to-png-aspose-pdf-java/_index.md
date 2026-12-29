@@ -247,9 +247,9 @@ A: Ya, ia mendukung berbagai versi JDK—dari Java 8 hingga rilis LTS terbaru�
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-28  
+**Diuji Dengan:** Aspose.PDF 25.3 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

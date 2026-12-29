@@ -267,9 +267,9 @@ Nyugodtan [próbáld ki ezt a megoldást](https://releases.aspose.com/pdf/java/)
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-02  
+**Tesztelve:** Aspose.PDF 25.3 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

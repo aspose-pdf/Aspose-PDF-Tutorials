@@ -245,9 +245,9 @@ A: รองรับช่วงเวอร์ชัน JDK ที่กว้
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-28  
+**ทดสอบด้วย:** Aspose.PDF 25.3 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

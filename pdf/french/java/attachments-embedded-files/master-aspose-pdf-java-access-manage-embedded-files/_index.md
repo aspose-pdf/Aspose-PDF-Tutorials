@@ -258,9 +258,9 @@ R: Visitez le [forum de support d'Aspose](https://forum.aspose.com/c/pdf/10) ou 
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-11  
+**Testé avec :** Aspose.PDF for Java 25.3  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -196,9 +196,9 @@ J: Lihat [dokumentasi resmi](https://reference.aspose.com/pdf/java/) untuk refer
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-08  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

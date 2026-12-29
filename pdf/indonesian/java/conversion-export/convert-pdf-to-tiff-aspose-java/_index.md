@@ -178,6 +178,6 @@ Dengan mengikuti tutorial ini, Anda sekarang siap untuk **mengekspor PDF sebagai
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-21  
+**Diuji Dengan:** Aspose.PDF 25.3 for Java  
+**Penulis:** Aspose  

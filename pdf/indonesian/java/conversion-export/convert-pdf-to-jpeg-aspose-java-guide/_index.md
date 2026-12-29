@@ -223,6 +223,6 @@ A10: Versi percobaan gratis menambahkan watermark kecil pada halaman pertama set
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-11  
+**Diuji Dengan:** Aspose.PDF 25.3 for Java  
+**Penulis:** Aspose  

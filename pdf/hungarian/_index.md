@@ -147,6 +147,6 @@ Itt találhatók néhány hasznos forrás linkjei:
 **Q:** *Rajzolhatok egyedi vonalakat vagy alakzatokat egy PDF oldalra?*  
 **A:** Igen – tekintse meg a „Draw Line PDF” oktatóanyagot a `Line` és `Rectangle` primitívek használatához.  
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-02-14  
+**Tesztelve:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
+**Szerző:** Aspose  

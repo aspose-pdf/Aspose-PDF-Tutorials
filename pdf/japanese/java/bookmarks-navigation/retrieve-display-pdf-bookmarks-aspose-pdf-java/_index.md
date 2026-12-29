@@ -215,9 +215,9 @@ A: `outlineItem.setTitle("New Title")` を使用し、`document.save("updated.pd
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**最終更新日:** 2026-06-07  
+**テスト環境:** Aspose.PDF for Java 25.3  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

@@ -259,9 +259,9 @@ A: Nein. Die visuellen Felder sind unabhängig vom zugrunde liegenden kryptograf
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-08-16  
+**Getestet mit:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

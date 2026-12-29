@@ -222,6 +222,6 @@ A10: The free trial adds a small watermark on the first page of each generated i
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-11  
+**Kiểm tra với:** Aspose.PDF 25.3 for Java  
+**Tác giả:** Aspose  

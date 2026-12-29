@@ -201,9 +201,9 @@ A: [Aspose की आधिकारिक दस्तावेज़ीकर�
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-28  
+**परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

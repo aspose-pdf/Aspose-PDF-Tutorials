@@ -178,6 +178,6 @@ Korzystając z tego samouczka, powinieneś teraz być w stanie **eksportować PD
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-21  
+**Testowano z:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose  

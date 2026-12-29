@@ -266,9 +266,9 @@ A: Giấy phép đầy đủ của Aspose.PDF loại bỏ giới hạn và water
 **Q: Tôi có thể nhận hỗ trợ ở đâu nếu gặp vấn đề?**  
 A: Truy cập cổng tài liệu của Aspose hoặc liên hệ trực tiếp với bộ phận hỗ trợ Aspose để được trợ giúp.
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-27  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

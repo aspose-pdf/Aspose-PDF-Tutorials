@@ -237,9 +237,9 @@ A: The `setSpecialFolderForAllImages` option is supported from version 25.3 on
 - [Đăng ký giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/pdf/10)
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-28  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

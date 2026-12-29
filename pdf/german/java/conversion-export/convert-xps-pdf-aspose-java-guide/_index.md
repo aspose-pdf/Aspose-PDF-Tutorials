@@ -177,9 +177,9 @@ A: Die offizielle Dokumentation und die Aspose‑Foren enthalten Dutzende von Sn
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 23.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-16  
+**Getestet mit:** Aspose.PDF for Java 23.12  
+**Autor:** Aspose
 
 ```xml
 <dependency>

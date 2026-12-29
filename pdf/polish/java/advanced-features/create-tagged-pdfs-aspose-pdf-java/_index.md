@@ -262,9 +262,9 @@ A: Tak. Biblioteka dobrze współpracuje z takimi frameworkami jak Spring, Apach
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-02  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

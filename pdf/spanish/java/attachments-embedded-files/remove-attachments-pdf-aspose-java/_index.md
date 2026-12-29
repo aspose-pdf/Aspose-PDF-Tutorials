@@ -220,9 +220,9 @@ A: Publica preguntas o informes de errores en el [Aspose Support Forum](https://
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última actualización:** 2026-05-23  
+**Probado con:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

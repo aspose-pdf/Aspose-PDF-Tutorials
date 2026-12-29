@@ -237,9 +237,9 @@ Trả lời: Sau khi lưu, mở PDF bằng bất kỳ trình xem nào và kiểm
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-17  
+**Kiểm tra với:** Aspose.PDF for Java v25.3  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

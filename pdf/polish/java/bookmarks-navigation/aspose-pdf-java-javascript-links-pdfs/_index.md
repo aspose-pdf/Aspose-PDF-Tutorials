@@ -222,9 +222,9 @@ Oficjalna dokumentacja i przykłady kodu dostarczają głębszych informacji o o
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-28  
+**Testowano z:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

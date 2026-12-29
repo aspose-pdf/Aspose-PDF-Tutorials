@@ -226,9 +226,9 @@ A: Yes—create a `HeaderFooter` object, attach it to `doc.getPages().addHeaderF
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-07  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

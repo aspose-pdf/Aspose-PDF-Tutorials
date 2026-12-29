@@ -225,9 +225,9 @@ Utnyttja kraften i Aspose.PDF för Java och börja konvertera PDF‑filer till P
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-07  
+**Testad med:** Aspose.PDF 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

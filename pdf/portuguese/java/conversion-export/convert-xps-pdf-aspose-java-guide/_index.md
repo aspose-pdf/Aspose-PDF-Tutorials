@@ -178,9 +178,9 @@ A: A documentação oficial e os fóruns Aspose contêm dezenas de trechos; come
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 23.12  
-**Author:** Aspose
+**Última atualização:** 2026-07-16  
+**Testado com:** Aspose.PDF for Java 23.12  
+**Autor:** Aspose
 
 ```xml
 <dependency>

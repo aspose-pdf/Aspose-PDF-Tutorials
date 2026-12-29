@@ -167,6 +167,6 @@ A: 及时释放 Document 对象并优化 Java 环境。
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**最后更新：** 2026-03-18  
+**测试环境：** Aspose.PDF 25.3 for Java  
+**作者：** Aspose

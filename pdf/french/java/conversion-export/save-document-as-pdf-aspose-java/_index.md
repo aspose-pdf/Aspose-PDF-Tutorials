@@ -223,9 +223,9 @@ Prêt à commencer à enregistrer vos documents en PDF ? Mettez en œuvre cett
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-07-27  
+**Testé avec :** Aspose.PDF 25.3 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

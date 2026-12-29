@@ -264,9 +264,9 @@ form.dispose();
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-07-21  
+**परीक्षित संस्करण:** Aspose.PDF for Java 24.9  
+**लेखक:** Aspose  
 
 ## संसाधन
 - [Aspose.PDF दस्तावेज़ीकरण](https://reference.aspose.com/pdf/java/)

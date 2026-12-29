@@ -142,9 +142,9 @@ A: Ano. Nejprve aplikujte vodoznak a poté podepište dokument; podpis pokryje f
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-17  
+**Testováno s:** Aspose.PDF for Java 24.11 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriály Aspose.PDF pro Javu
 ### [Začínáme](./getting-started/)

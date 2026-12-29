@@ -186,6 +186,6 @@ Kunjungi dokumentasi resmi dan forum komunitas yang ditautkan di bagian Sumber D
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-04-11  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose  

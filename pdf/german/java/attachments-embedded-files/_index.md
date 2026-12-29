@@ -155,9 +155,9 @@ PDF‑Portfolios sind Container, die mehrere PDFs und andere Dateitypen enthalte
 **F:** *Kann ich diesen Vorgang für Stapel von PDFs automatisieren?*  
 **A:** Absolut. Verpacken Sie die Extraktionslogik in einer Schleife, die jede Datei in einem Verzeichnis verarbeitet.
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-21  
+**Getestet mit:** Aspose.PDF for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

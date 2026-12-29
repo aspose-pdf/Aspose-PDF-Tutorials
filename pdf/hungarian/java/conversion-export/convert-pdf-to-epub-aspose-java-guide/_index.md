@@ -206,9 +206,9 @@ A: Győződjön meg róla, hogy minden függőség helyesen hozzá van adva, és
 
 ---  
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-02  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

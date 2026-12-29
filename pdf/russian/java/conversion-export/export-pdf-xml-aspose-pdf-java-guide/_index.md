@@ -265,9 +265,9 @@ A: Пробная версия накладывает скромное огра�
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-21  
+**Тестировано с:** Aspose.PDF for Java 24.9  
+**Автор:** Aspose  
 
 **Ресурсы**
 - [Документация Aspose.PDF](https://reference.aspose.com/pdf/java/)

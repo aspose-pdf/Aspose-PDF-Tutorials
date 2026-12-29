@@ -255,9 +255,9 @@ A: Aspose.PDF for Java 支援 JDK 8 至 JDK 21，涵蓋所有 LTS 版本。
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**最後更新：** 2026-07-16  
+**測試環境：** Aspose.PDF for Java 25.3  
+**作者：** Aspose
 
 ## 相關教學
 

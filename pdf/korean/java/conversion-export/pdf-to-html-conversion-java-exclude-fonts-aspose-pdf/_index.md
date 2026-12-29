@@ -271,9 +271,9 @@ A: 정식 Aspose.PDF 라이선스는 평가 제한 및 워터마크를 제거합
 **Q: 문제가 발생하면 어디에서 지원을 받을 수 있나요?**  
 A: Aspose 문서 포털을 방문하거나 직접 Aspose 지원팀에 문의하세요.
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-27  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

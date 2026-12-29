@@ -229,9 +229,9 @@ C: Aspose.PDF for Java, JDK 8’den JDK 21’e kadar destek sağlar. Kenar�
 **S: Dönüşüm sırasında dosya‑izin hataları alıyorum, ne yapmalıyım?**  
 C: Java sürecinin .ps kaynağı ve PDF hedefi içeren dizinlerde okuma/yazma haklarına sahip olduğundan emin olun.
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-08  
+**Test Edilen Versiyon:** Aspose.PDF for Java 24.11  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

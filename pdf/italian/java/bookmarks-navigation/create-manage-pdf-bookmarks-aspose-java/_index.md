@@ -221,9 +221,9 @@ A5: Ottimizza l'ambiente usando I/O in streaming, elaborando i file in batch pi√
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-28  
+**Testato con:** Aspose.PDF 25.3 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

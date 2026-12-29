@@ -226,9 +226,9 @@ A: Chiama `doc.compress()` prima di salvare, oppure configura la compressione de
 **Q: Posso aggiungere un'intestazione/piè di pagina a ogni pagina durante l'inserimento di HTML?**  
 A: Sì—crea un oggetto `HeaderFooter`, collegalo a `doc.getPages().addHeaderFooter()`, quindi aggiungi il tuo frammento HTML.
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-07  
+**Testato con:** Aspose.PDF for Java 25.3  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

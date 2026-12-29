@@ -172,9 +172,9 @@ A: Aspose.PDF for Java werkt met JDK 8 tot 17 en is volledig compatibel me
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-28  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

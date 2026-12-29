@@ -277,9 +277,9 @@ A: Sí—publique preguntas en el [Support Forum](https://forum.aspose.com/c/pdf
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-08-21  
+**Probado con:** Aspose.PDF 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

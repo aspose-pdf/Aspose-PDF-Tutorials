@@ -178,9 +178,9 @@ A: La documentazione ufficiale e i forum Aspose contengono decine di snippet; in
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 23.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-16  
+**Testato con:** Aspose.PDF for Java 23.12  
+**Autore:** Aspose
 
 ```xml
 <dependency>

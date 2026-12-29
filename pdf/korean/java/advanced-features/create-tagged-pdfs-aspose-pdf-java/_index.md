@@ -260,9 +260,9 @@ A: 예. 이 라이브러리는 Spring, Apache POI, PDFBox와 같은 프레임워
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-02  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

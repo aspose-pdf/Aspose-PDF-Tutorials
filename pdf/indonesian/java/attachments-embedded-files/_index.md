@@ -155,9 +155,9 @@ PDF portfolio adalah kontainer yang dapat menampung beberapa PDF dan tipe file l
 **Q:** *Bisakah saya mengotomatisasi proses ini untuk kumpulan PDF?*  
 **A:** Tentu saja. Bungkus logika ekstraksi dalam loop yang memproses setiap file dalam sebuah direktori.
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-21  
+**Diuji Dengan:** Aspose.PDF for Java 24.12  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

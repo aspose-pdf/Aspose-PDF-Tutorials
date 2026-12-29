@@ -144,9 +144,9 @@ A: Egyetlen licenc lefedi az összes alkalmazást ugyanazon a gépen, de ellenő
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-06  
+**Tesztelve:** Aspose.PDF for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

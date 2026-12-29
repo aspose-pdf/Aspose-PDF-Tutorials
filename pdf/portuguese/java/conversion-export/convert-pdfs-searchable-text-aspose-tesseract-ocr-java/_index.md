@@ -255,9 +255,9 @@ R: O Tesseract funciona em Windows, Linux e macOS. Certifique‑se de que Java 8
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-07-08  
+**Testado com:** Aspose.PDF 24.11 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

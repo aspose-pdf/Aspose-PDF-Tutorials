@@ -206,9 +206,9 @@ A: A permanent license removes evaluation limits, enables multi‑threaded proce
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-03  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

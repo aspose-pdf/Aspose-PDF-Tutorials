@@ -223,6 +223,6 @@ A10: A avaliação gratuita adiciona uma pequena marca d'água na primeira pági
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-04-11  
+**Testado com:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose  

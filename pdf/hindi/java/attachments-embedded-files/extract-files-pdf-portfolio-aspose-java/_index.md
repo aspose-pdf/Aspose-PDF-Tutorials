@@ -289,9 +289,9 @@ A5: बिल्कुल! व्यावसायिक उपयोग मे
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-06  
+**परीक्षित संस्करण:** Aspose.PDF 25.3 for Java  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

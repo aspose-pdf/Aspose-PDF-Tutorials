@@ -277,9 +277,9 @@ A: Абсолютно — посетите [Aspose's Support Forum](https://foru
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-05  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose
 
 ## Связанные руководства
 

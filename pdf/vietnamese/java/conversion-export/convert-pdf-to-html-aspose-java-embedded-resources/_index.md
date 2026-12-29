@@ -241,9 +241,9 @@ A: Tối ưu hoá hình ảnh và nén CSS/JS trước khi nhúng, hoặc chuy�
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-12  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

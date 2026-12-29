@@ -254,9 +254,9 @@ R : `ExcelSaveOptions` fournit des propriétés comme `setColumnWidth()` et `set
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-07  
+**Testé avec :** Aspose.PDF for Java 25.3  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

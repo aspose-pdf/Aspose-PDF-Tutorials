@@ -277,9 +277,9 @@ C: Aspose.PDF OCR içermez, ancak dönüştürmeden önce raster‑to‑text yap
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-28  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

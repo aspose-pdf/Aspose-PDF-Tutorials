@@ -167,6 +167,6 @@ A: Document 객체를 즉시 해제하고 Java 환경을 최적화하십시오.
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-18  
+**테스트 환경:** Aspose.PDF 25.3 for Java  
+**작성자:** Aspose

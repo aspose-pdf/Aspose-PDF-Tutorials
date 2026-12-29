@@ -227,9 +227,9 @@ A: Apache PDFBox và iText có thể thao tác open actions, nhưng chúng có t
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-21  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

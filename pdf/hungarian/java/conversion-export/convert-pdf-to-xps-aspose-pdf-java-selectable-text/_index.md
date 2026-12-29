@@ -192,9 +192,9 @@ A: A könyvtár bármely, kompatibilis JDK-val rendelkező operációs rendszere
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-03  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 

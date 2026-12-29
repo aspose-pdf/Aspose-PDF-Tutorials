@@ -242,9 +242,9 @@ A: Konwersja formularzy jest ograniczona; może być konieczne osobne wyodrębni
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/pdf/10)
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-07  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -263,9 +263,9 @@ A: 체험판은 페이지 수 제한(보통 10페이지)을 두지만, 정식 �
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-07-21  
+**테스트 환경:** Aspose.PDF for Java 24.9  
+**작성자:** Aspose  
 
 ## 리소스
 - [Aspose.PDF 문서](https://reference.aspose.com/pdf/java/)

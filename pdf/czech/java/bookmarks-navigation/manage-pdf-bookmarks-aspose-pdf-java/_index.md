@@ -264,9 +264,9 @@ Neváhejte [try implementing this solution](https://releases.aspose.com/pdf/java
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-02  
+**Testováno s:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

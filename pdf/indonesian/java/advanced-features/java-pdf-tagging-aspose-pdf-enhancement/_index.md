@@ -351,9 +351,9 @@ Dengan mengikuti panduan ini, Anda kini tahu **cara menandai PDF dalam Java** da
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-23  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial terkait
 

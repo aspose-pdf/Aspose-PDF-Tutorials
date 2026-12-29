@@ -260,9 +260,9 @@ doc.save(outputDir + "/renderPDFDataLayersAsSeparateHTMLLayerElement.html", html
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-12-22  
+**テスト環境:** Aspose.PDF 25.3 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

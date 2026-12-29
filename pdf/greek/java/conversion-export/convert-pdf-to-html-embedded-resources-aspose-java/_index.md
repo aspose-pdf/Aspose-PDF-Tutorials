@@ -243,9 +243,9 @@ doc.save(outputDir, options);
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/pdf/10)
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-07  
+**Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

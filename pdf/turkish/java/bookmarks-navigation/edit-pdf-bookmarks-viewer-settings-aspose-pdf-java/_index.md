@@ -238,8 +238,8 @@ C: Yapısal değişikliklerden sonra mevcut sayfa indekslerini kullanarak hedefl
 ---
 
 **Son Güncelleme:** 2026-05-28  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose
+**Test Edilen Versiyon:** Aspose.PDF for Java v25.3  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

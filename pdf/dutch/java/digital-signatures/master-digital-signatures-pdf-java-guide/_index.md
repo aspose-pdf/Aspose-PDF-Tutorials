@@ -304,9 +304,9 @@ A: Ja, je kunt lezen van en schrijven naar AWS S3, Azure Blob Storage of Google 
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-27  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

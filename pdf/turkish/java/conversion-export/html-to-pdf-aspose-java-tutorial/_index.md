@@ -215,9 +215,9 @@ Bu araçlar ve bilgilerle, Aspose.PDF for Java kullanarak **HTML'yi PDF'ye** ver
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-21  
+**Test Edilen Versiyon:** Aspose.PDF for Java 24.11  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

@@ -177,6 +177,6 @@ imageStream.close();
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**最后更新：** 2026-04-21  
+**测试环境：** Aspose.PDF 25.3 for Java  
+**作者：** Aspose  

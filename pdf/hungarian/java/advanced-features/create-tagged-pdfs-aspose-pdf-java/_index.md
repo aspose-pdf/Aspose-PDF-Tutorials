@@ -253,9 +253,9 @@ A: Látogasd meg az [Aspose support forum](https://forum.aspose.com/c/pdf/10) ol
 **Q5: Kombinálhatom az Aspose.PDF-et más Java könyvtárakkal?**  
 A: Igen. A könyvtár jól működik olyan keretrendszerekkel, mint a Spring, Apache POI és PDFBox hibrid munkafolyamatokhoz.
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-02  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

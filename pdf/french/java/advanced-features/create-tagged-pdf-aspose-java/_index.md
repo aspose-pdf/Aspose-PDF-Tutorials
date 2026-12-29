@@ -262,9 +262,9 @@ En suivant ce guide, vous savez maintenant **how to tag pdf** les documents en u
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-12  
+**Testé avec :** Aspose.PDF for Java 25.3  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -258,9 +258,9 @@ Aspose.PDF for Java kullanarak **export pdf bookmarks xml** işlemini, dosya‑t
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-16  
+**Test Edilen Versiyon:** Aspose.PDF 24.11 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 

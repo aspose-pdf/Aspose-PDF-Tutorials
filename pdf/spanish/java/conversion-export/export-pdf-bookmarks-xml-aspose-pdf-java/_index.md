@@ -260,9 +260,9 @@ A: La API exporta nativamente a XML; sin embargo, puede transformar el XML resul
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Última actualización:** 2026-07-16  
+**Probado con:** Aspose.PDF 24.11 for Java  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

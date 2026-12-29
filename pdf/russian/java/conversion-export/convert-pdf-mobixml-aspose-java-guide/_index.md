@@ -165,6 +165,6 @@ A: Java 11 и более новые версии обычно предлагаю
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-18  
+**Тестировано с:** Aspose.PDF 25.3 for Java  
+**Автор:** Aspose

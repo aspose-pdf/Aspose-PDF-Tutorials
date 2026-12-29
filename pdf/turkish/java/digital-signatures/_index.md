@@ -130,8 +130,8 @@ Güvenilir bir Zaman Damgası Yetkilisi (TSA) URL'sine işaret eden bir `Timesta
 ---
 
 **Son Güncelleme:** 2026-08-11  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**Test Edilen Versiyon:** Aspose.PDF for Java 24.12  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

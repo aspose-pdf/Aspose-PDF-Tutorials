@@ -177,6 +177,6 @@ Seguindo este tutorial, você agora deve estar apto a **exportar PDF como TIFF**
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-04-21  
+**Testado com:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose  

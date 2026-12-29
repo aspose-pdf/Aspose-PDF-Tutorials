@@ -230,9 +230,9 @@ A: Apache PDFBox и iText могут манипулировать действи
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-21  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose
 
 ## Связанные руководства
 

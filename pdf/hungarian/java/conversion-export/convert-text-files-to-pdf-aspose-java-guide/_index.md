@@ -257,9 +257,9 @@ Fedezze fel ezeket a linkeket, hogy mélyítse tudását, és felfedezze a fejle
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-16  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

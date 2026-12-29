@@ -255,9 +255,9 @@ Metoda `save` zapisuje PDF do pliku, opcjonalnie określając format wyjściowy.
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-08  
+**Testowano z:** Aspose.PDF 24.11 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

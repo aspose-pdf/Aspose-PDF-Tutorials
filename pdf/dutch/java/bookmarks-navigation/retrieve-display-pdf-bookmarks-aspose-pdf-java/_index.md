@@ -215,9 +215,9 @@ A: Gebruik `outlineItem.setTitle("New Title")` en roep vervolgens `document.save
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-07  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -221,9 +221,9 @@ R: Después de la extracción, use `HttpURLConnection` o un cliente HTTP de terc
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-06-02  
+**Probado con:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -268,9 +268,9 @@ A: Een volledige Aspose.PDF‑licentie verwijdert evaluatielimieten en watermerk
 **Q: Waar kan ik ondersteuning krijgen als ik problemen ondervind?**  
 A: Bezoek het Aspose‑documentatieportaal of neem rechtstreeks contact op met de Aspose‑ondersteuning voor hulp.
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-27  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

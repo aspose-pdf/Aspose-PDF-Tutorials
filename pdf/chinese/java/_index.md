@@ -140,9 +140,9 @@ A: 可以。先添加水印，然后对文档进行签名；签名将覆盖最�
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-06-17  
+**测试环境：** Aspose.PDF for Java 24.11 (latest at time of writing)  
+**作者：** Aspose  
 
 ## Aspose.PDF for Java 教程
 ### [入门指南](./getting-started/)

@@ -215,9 +215,9 @@ Con estas herramientas y conocimientos, está listo para **convertir HTML a PDF*
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Última actualización:** 2026-07-21  
+**Probado con:** Aspose.PDF for Java 24.11  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

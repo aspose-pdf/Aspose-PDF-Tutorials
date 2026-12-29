@@ -243,9 +243,9 @@ A: Việc chuyển đổi biểu mẫu có hạn chế; bạn có thể cần tr
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-07  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

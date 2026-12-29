@@ -266,9 +266,9 @@ Pronto para experimentar? Baixe a biblioteca nos links abaixo e comece a atualiz
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-09-27  
+**Testado com:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

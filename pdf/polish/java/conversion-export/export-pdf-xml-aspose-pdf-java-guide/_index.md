@@ -264,9 +264,9 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla eksportu PDF do XM
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-21  
+**Testowano z:** Aspose.PDF for Java 24.9  
+**Autor:** Aspose  
 
 **Zasoby**
 - [Dokumentacja Aspose.PDF](https://reference.aspose.com/pdf/java/)

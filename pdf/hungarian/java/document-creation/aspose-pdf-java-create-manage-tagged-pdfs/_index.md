@@ -293,9 +293,9 @@ A: Use the tagging API, set the document language, and validate the output with 
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-12  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ## Related Tutorials
 

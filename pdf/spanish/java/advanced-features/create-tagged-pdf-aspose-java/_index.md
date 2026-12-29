@@ -262,9 +262,9 @@ Siguiendo esta guía, ahora sabes **how to tag pdf** documentos usando Aspose.PD
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última actualización:** 2026-06-12  
+**Probado con:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

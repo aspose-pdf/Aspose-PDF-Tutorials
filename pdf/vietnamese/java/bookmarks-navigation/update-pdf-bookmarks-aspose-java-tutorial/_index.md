@@ -264,9 +264,9 @@ Sẵn sàng thử ngay? Tải thư viện từ các liên kết dưới đây v�
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-27  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

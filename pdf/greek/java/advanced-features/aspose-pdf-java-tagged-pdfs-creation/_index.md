@@ -172,9 +172,9 @@ A: Ελέγξτε την επίσημη τεκμηρίωση Aspose.PDF for Java
 - **Προσωρινή άδεια:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)  
 - **Φόρουμ υποστήριξης:** [Aspose Forum](https://forum.aspose.com/c/pdf/10)  
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-12  
+**Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά μαθήματα
 

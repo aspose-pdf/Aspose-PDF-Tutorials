@@ -265,9 +265,9 @@ pdfDocument.save(outputDir + "/ExcludeFontResourcesWithAdditionalOptions.html", 
 **س: أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟**  
 ج: زر بوابة وثائق Aspose أو تواصل مباشرة مع دعم Aspose للحصول على المساعدة.
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**آخر تحديث:** 2026-07-27  
+**تم الاختبار مع:** Aspose.PDF for Java 25.3  
+**المؤلف:** Aspose  
 
 ## دروس ذات صلة
 

@@ -351,9 +351,9 @@ Korzystając z tego przewodnika, wiesz już **jak tagować PDF w Javie** i może
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-23  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -259,9 +259,9 @@ A: Ja. Biblioteket fungerar bra tillsammans med ramverk som Spring, Apache POI o
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-02  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

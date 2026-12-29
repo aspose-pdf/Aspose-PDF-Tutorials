@@ -237,9 +237,9 @@ A: 儲存後，使用任何 PDF 閱讀器檢查書籤窗格；程式上可透過
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose  
+**最後更新：** 2026-06-17  
+**測試環境：** Aspose.PDF for Java v25.3  
+**作者：** Aspose  
 
 ## 相關教學
 

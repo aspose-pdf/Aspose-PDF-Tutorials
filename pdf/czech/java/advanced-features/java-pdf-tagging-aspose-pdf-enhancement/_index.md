@@ -350,7 +350,7 @@ Podle tohoto průvodce nyní víte **jak označit PDF v Javě** a můžete posky
 
 ---
 
-**Last Updated:** 2026-10-23  
+**Poslední aktualizace:** 2026-10-23  
 **Testováno s:** Aspose.PDF for Java 25.3  
 **Autor:** Aspose
 

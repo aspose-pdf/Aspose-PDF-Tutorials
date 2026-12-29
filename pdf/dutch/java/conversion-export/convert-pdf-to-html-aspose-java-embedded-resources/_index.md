@@ -242,9 +242,9 @@ A: Optimaliseer afbeeldingen en comprimeer CSS/JS vóór het insluiten, of schak
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-12  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

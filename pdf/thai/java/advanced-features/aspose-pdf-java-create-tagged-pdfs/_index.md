@@ -281,9 +281,9 @@ document.save(outputDir + "/StructureElementsTree.pdf");
 
 ---
 
-**Last Updated:** 2026-12-05  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-05  
+**ทดสอบด้วย:** Aspose.PDF for Java 25.3  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

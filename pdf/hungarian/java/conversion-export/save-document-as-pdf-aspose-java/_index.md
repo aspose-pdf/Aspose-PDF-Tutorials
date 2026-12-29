@@ -218,9 +218,9 @@ Ready to start saving your documents as PDFs? Implement this solution today and 
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-27  
+**Tesztelve:** Aspose.PDF 25.3 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

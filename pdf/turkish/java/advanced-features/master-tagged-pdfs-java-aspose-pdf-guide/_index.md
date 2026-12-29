@@ -293,9 +293,9 @@ Artık Aspose.PDF kullanarak **Java’da erişilebilir PDF oluşturma** projeler
 
 ---
 
-**Last Updated:** 2026-11-03  
+**Son Güncelleme:** 2026-11-03  
 **Test Edilen Versiyon:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**Yazar:** Aspose  
 
 ## İlgili öğreticiler
 

@@ -158,9 +158,9 @@ A PDF‑portfóliók olyan tárolók, amelyek több PDF‑et és egyéb fájltí
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-21  
+**Tesztelve:** Aspose.PDF for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

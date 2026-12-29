@@ -155,9 +155,9 @@ I PDF portfolio sono contenitori che possono contenere più PDF e altri tipi di 
 **Q:** *Posso automatizzare questo processo per lotti di PDF?*  
 **A:** Assolutamente. Avvolgi la logica di estrazione in un ciclo che processa ogni file in una directory.
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF per Java 24.12  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-21  
+**Testato con:** Aspose.PDF per Java 24.12  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

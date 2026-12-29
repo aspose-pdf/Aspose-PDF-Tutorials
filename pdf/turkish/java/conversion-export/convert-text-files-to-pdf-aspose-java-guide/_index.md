@@ -257,9 +257,9 @@ Bu bağlantıları keşfederek uzmanlığınızı derinleştirebilir ve PDF/A uy
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-16  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -226,9 +226,9 @@ A: Az Aspose.PDF for Java támogatja a JDK 8‑tól a JDK 21‑ig terjedő v
 **Q: Hogyan oldjam meg a fájl‑jogosultsági hibákat a konvertálás során?**  
 A: Győződjön meg róla, hogy a Java folyamat olvasási/írási jogokkal rendelkezik a .ps forrás és a PDF célkönyvtárakhoz.
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-07-08  
+**Tesztelve:** Aspose.PDF for Java 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

@@ -293,9 +293,9 @@ Anda kini memiliki panduan langkah‑demi‑langkah lengkap untuk **create acces
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-11-03  
+**Diuji Dengan:** Aspose.PDF for Java 25.5  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

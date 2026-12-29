@@ -226,9 +226,9 @@ R: Visita la [Documentazione Aspose](https://reference.aspose.com/pdf/java/) o i
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-02  
+**Testato con:** Aspose.PDF 25.3 for Java  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 

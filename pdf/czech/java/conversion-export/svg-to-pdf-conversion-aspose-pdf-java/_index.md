@@ -285,9 +285,9 @@ Neváhejte prozkoumat tyto odkazy, experimentovat s kódem a připojit se ke kom
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-08-01  
+**Testováno s:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

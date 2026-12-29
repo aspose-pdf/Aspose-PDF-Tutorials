@@ -226,9 +226,9 @@ A: Yes, the library works on AWS Lambda, Azure Functions, and Google Cloud Run; 
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-07  
+**Тестировано с:** Aspose.PDF 25.3 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -254,9 +254,9 @@ Ytterligare referenser: [Aspose.PDF Documentation](https://reference.aspose.com/
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-11  
+**Testad med:** Aspose.PDF 24.11 for Java  
+**Författare:** Aspose
 
 ```java
 import com.aspose.pdf.Document;

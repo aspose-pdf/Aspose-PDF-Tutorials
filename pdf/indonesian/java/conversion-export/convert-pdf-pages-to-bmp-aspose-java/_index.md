@@ -284,9 +284,9 @@ A: Kunjungi dokumentasi resmi Aspose di [Aspose Documentation](https://reference
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-28  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

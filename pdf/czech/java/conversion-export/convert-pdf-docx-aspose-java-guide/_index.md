@@ -280,9 +280,9 @@ A: I když Aspose.PDF neobsahuje OCR, můžete jej kombinovat s Aspose.OCR nebo 
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-28  
+**Testováno s:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  
 
 ## Related Tutorials
 

@@ -166,6 +166,6 @@ A: Dispose of Document objects promptly and optimize your Java environment.
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-18  
+**Test Edilen Versiyon:** Aspose.PDF 25.3 for Java  
+**Yazar:** Aspose

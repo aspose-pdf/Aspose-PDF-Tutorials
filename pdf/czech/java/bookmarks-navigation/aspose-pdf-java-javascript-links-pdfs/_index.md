@@ -224,9 +224,9 @@ Oficiální dokumentace a ukázkové kódy poskytují podrobnější informace o
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-28  
+**Testováno s:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

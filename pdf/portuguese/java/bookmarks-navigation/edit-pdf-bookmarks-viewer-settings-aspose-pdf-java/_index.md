@@ -236,9 +236,9 @@ A: Re‑calculate destinations using the current page indices after any structur
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose
+**Última atualização:** 2026-05-28  
+**Testado com:** Aspose.PDF for Java v25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

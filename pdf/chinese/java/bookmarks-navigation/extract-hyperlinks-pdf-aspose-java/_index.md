@@ -220,9 +220,9 @@ A: 提取后，使用 `HttpURLConnection` 或第三方 HTTP 客户端对每个 U
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**最后更新：** 2026-06-02  
+**测试环境：** Aspose.PDF 25.3 for Java  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -275,9 +275,9 @@ A: Die Bibliothek folgt den Standard‑Java‑Konventionen, sodass Sie sie mit S
 
 Fühlen Sie sich frei, diese Links zu erkunden, mit dem Code zu experimentieren und der Community beizutreten, falls Sie auf Herausforderungen stoßen. Viel Spaß beim Coden!
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-08-01  
+**Getestet mit:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

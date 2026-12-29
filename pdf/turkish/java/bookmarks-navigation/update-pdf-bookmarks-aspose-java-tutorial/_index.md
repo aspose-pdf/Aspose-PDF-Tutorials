@@ -266,9 +266,9 @@ Denemeye hazır mısınız? Aşağıdaki bağlantılardan kütüphaneyi indirin 
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-27  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

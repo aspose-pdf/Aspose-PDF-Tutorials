@@ -208,9 +208,9 @@ A: 추출 후 `HttpURLConnection`이나 서드파티 HTTP 클라이언트를 사
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-02  
+**테스트 환경:** Aspose.PDF 25.3 for Java  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 - [Aspose.PDF for Java로 PDF에 링크 추가 – 빠른 가이드](/pdf/java/bookmarks-navigation/link-pdfs-aspose-pdf-java/)

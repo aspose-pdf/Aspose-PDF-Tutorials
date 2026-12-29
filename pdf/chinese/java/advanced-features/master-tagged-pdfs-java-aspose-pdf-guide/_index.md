@@ -291,9 +291,9 @@ A: 可以使用 `document.getTaggedContent().getRootElement()` 导出结构树�
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**最后更新：** 2026-11-03  
+**测试环境：** Aspose.PDF for Java 25.5  
+**作者：** Aspose  
 
 ## 相关教程
 

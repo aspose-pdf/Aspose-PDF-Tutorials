@@ -262,9 +262,9 @@ form.dispose();
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-21  
+**Δοκιμάστηκε με:** Aspose.PDF for Java 24.9  
+**Συγγραφέας:** Aspose  
 
 **Πόροι**
 - [Τεκμηρίωση Aspose.PDF](https://reference.aspose.com/pdf/java/)

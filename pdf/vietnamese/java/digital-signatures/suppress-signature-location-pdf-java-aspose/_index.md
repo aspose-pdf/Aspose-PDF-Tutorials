@@ -258,9 +258,9 @@ Không. Các trường hiển thị độc lập với hàm băm mật mã nền
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-16  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

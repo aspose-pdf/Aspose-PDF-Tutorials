@@ -213,9 +213,9 @@ S těmito nástroji a poznatky jste připraveni efektivně **převést HTML do P
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-07-21  
+**Testováno s:** Aspose.PDF for Java 24.11  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

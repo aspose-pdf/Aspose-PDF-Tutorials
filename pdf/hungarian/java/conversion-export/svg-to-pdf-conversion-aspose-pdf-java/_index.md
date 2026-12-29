@@ -280,9 +280,9 @@ A: A könyvtár a standard Java konvenciókat követi, így könnyen kombinálha
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)  
 - [Support Forum](https://forum.aspose.com/c/pdf/10)
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-01  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

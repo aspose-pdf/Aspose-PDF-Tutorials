@@ -257,9 +257,9 @@ A: Verifique os logs do console para mensagens de erro. Problemas comuns incluem
 **Q: Suprimir a localização afeta a validade criptográfica da assinatura?**  
 A: Não. Os campos visuais são independentes do hash criptográfico subjacente; a assinatura permanece totalmente verificável.
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-08-16  
+**Testado com:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

@@ -353,9 +353,9 @@ A: Absolutely. Call `document.convertToPdfA()` after tagging to generate PDF/A�
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-23  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose
 
 ## Связанные руководства
 

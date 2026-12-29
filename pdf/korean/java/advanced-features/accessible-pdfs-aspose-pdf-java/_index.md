@@ -297,9 +297,9 @@ A: 물론입니다. API는 JDK 8과 하위 호환되며 최신 Java 버전에�
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-12-17  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

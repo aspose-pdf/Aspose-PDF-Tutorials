@@ -184,6 +184,6 @@ PDF पृष्ठों को JPEG छवियों में परिव�
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-04-11  
+**परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
+**लेखक:** Aspose  

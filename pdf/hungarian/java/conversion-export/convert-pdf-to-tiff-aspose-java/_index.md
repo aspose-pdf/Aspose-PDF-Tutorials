@@ -178,6 +178,6 @@ Ezzel az útmutatóval most már fel vagy vértezve, hogy hatékonyan **export P
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-04-21  
+**Tesztelve:** Aspose.PDF 25.3 for Java  
+**Szerző:** Aspose  

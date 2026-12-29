@@ -277,9 +277,9 @@ Kapcsolódó források: [Aspose.PDF Java Reference](https://reference.aspose.com
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-28  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

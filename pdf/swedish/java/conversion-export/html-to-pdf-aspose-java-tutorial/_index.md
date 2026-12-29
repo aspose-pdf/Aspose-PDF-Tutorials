@@ -215,9 +215,9 @@ Med dessa verktyg och insikter är du redo att **konvertera HTML till PDF** effe
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-21  
+**Testad med:** Aspose.PDF for Java 24.11  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

@@ -192,9 +192,9 @@ A: The library runs on any OS with a compatible JDK, including Windows, Linux, a
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-03  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

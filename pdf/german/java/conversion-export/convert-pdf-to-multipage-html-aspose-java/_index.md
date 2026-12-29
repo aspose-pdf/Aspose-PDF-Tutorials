@@ -206,9 +206,9 @@ Eine permanente Lizenz entfernt Evaluationsbeschränkungen, ermöglicht mehr‑t
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-03  
+**Getestet mit:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

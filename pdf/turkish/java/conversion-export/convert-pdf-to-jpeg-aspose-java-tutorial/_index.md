@@ -185,6 +185,6 @@ Kaynaklar bölümünde yer alan resmi dokümantasyon ve topluluk forumlarını z
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-11  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose  

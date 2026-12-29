@@ -208,9 +208,9 @@ A : La documentation d'Aspose.PDF pour Java fournit un riche ensemble d'exempl
 Plongez dans le monde de la conversion de documents avec Aspose.PDF pour Java et révolutionnez la façon dont vous gérez les PDF dans vos applications !
 
 ---
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-27  
+**Testé avec :** Aspose.PDF for Java 25.3  
+**Auteur :** Aspose
 
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/input1.pdf"; // Input PDF path

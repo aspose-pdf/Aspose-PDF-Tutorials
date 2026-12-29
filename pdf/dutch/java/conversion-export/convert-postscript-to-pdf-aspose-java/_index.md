@@ -229,9 +229,9 @@ A: Zorg ervoor dat het Java‑proces lees‑/schrijfrechten heeft op de mappen d
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-08  
+**Getest met:** Aspose.PDF for Java 24.11  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

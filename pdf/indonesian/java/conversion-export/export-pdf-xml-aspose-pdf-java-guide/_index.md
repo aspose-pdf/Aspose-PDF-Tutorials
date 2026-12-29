@@ -267,9 +267,9 @@ Anda kini memiliki alur kerja lengkap, siap produksi untuk mengekspor PDF ke XML
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-21  
+**Diuji Dengan:** Aspose.PDF for Java 24.9  
+**Penulis:** Aspose  
 
 **Sumber Daya**
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

@@ -207,9 +207,9 @@ A: 모든 의존성이 올바르게 추가되었는지 확인하고 해결책은
 
 ---  
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-02  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

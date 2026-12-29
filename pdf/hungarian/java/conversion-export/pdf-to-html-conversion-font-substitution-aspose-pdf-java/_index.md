@@ -211,9 +211,9 @@ V: Az Aspose.PDF for Java dokumentációja gazdag kódmintákat kínál, amelyek
 Merüljön el a dokumentumkonverzió világában az Aspose.PDF for Java-val, és forradalmasítsa a PDF-ek kezelését alkalmazásaiban!
 
 ---
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-27  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ```java
 String dataDir = "YOUR_DOCUMENT_DIRECTORY/input1.pdf"; // Input PDF path

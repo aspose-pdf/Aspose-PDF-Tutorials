@@ -264,9 +264,9 @@ Sentiti libero di [provare a implementare questa soluzione](https://releases.asp
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-02  
+**Testato con:** Aspose.PDF 25.3 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

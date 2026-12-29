@@ -207,9 +207,9 @@ A részletes API dokumentáció a [Aspose website](https://reference.aspose.com/
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-22  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

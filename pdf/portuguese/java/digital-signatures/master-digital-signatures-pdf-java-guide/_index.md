@@ -308,9 +308,9 @@ A: Sim, você pode ler e gravar no AWS S3, Azure Blob Storage ou Google Cloud St
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-09-27  
+**Testado com:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

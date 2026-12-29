@@ -247,9 +247,9 @@ Sie wissen jetzt, wie Sie **eingebettete Datei zu PDF hinzufügen** mit Aspose.P
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-05-18  
+**Getestet mit:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

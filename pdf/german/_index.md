@@ -147,6 +147,6 @@ Erfahren Sie, wie Sie Text in PDF‑Dokumenten mit Aspose.PDF für .NET erstelle
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-02-14  
+**Getestet mit:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
+**Autor:** Aspose  

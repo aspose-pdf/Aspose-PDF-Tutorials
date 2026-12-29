@@ -230,9 +230,9 @@ A: Ja—maak een `HeaderFooter`‑object, koppel het aan `doc.getPages().addHead
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-07  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

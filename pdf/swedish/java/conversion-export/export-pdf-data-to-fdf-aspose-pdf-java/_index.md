@@ -226,9 +226,9 @@ A: Ja – Aspose.PDF registrerar både markerade och omarkerade tillstånd, vilk
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-16  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

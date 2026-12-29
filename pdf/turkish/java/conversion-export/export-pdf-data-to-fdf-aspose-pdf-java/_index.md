@@ -223,9 +223,9 @@ C: Dosya listenizi döngüye alın, her PDF için bir `Form` örneği oluşturun
 **S: Dışa aktarılan FDF onay kutusu durumlarını korur mu?**  
 C: Evet – Aspose.PDF, işaretli ve işaretsiz durumları kaydeder, orijinal kullanıcı girdisini korur.
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-16  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

@@ -215,9 +215,9 @@ Vous avez maintenant maîtrisé comment **convertir pdf en emf** à l'aide d'Asp
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-01  
+**Testé avec :** Aspose.PDF for Java 25.3  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

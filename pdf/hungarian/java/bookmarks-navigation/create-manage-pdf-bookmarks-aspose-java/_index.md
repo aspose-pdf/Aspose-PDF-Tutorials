@@ -222,9 +222,9 @@ A5: Optimize your environment by using streaming I/O, processing files in smalle
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-05-28  
+**Tesztelve:** Aspose.PDF 25.3 for Java  
+**Szerző:** Aspose
 
 ## Related Tutorials
 

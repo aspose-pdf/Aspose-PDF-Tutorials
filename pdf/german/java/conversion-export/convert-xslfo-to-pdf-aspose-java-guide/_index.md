@@ -214,9 +214,9 @@ Die Konvertierung von XSL‑FO zu PDF ist unverzichtbar in:
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-16  
+**Getestet mit:** Aspose.PDF for Java 24.11  
+**Autor:** Aspose
 
 ```xml
 <dependency>

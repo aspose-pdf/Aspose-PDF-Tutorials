@@ -223,9 +223,9 @@ Belgelerinizi PDF olarak kaydetmeye hazır mısınız? Bu çözümü bugün uygu
 
 ---
 
-**Last Updated:** 2026-07-27  
+**Son Güncelleme:** 2026-07-27  
 **Test Edilen Versiyon:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

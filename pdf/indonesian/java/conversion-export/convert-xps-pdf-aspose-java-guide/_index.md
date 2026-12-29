@@ -176,9 +176,9 @@ A: Tentu – Aspose.PDF mendukung konversi ke DOCX, HTML, PNG, dan lainnya denga
 **Q: Di mana saya dapat menemukan contoh kode lebih banyak?**  
 A: Dokumentasi resmi dan forum Aspose berisi puluhan potongan kode; mulailah dengan bagian “Conversion”.
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 23.12  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-16  
+**Diuji Dengan:** Aspose.PDF for Java 23.12  
+**Penulis:** Aspose
 
 ```xml
 <dependency>

@@ -185,6 +185,6 @@ Truy cập tài liệu chính thức và diễn đàn cộng đồng được li
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-11  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose  

@@ -255,9 +255,9 @@ A: Tesseract chạy trên Windows, Linux và macOS. Đảm bảo Java 8+ đã đ
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-08  
+**Kiểm tra với:** Aspose.PDF 24.11 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

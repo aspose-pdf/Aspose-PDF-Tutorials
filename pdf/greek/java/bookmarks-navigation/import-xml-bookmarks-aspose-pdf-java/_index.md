@@ -238,9 +238,9 @@ A: Μετά την αποθήκευση, ανοίξτε το PDF σε οποιο
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-17  
+**Δοκιμάστηκε με:** Aspose.PDF for Java v25.3  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

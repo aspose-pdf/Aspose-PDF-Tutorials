@@ -264,9 +264,9 @@ document.save(outputDir + "/PDF_with_ChildBookmarks.pdf");
 
 جرب تنفيذ هذا الحل [جرب تنفيذ هذا الحل](https://releases.aspose.com/pdf/java/) في مشاريعك اليوم!
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-02  
+**تم الاختبار مع:** Aspose.PDF 25.3 for Java  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

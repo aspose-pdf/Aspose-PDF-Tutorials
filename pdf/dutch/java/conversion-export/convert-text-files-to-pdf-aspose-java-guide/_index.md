@@ -255,9 +255,9 @@ Verken deze links om je expertise te verdiepen en geavanceerde functies te ontde
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-16  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -258,9 +258,9 @@ R: A API exporta nativamente para XML; porém, você pode transformar o XML resu
 - [Obter um Teste Gratuito](https://releases.aspose.com/pdf/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-07-16  
+**Testado com:** Aspose.PDF 24.11 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

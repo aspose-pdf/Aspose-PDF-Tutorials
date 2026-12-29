@@ -194,9 +194,9 @@ A: Bekijk de [officiële documentatie](https://reference.aspose.com/pdf/java/) v
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-08  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 - [PDF-bladwijzers exporteren naar XML met Aspose.PDF for Java: Een uitgebreide gids](/pdf/java/conversion-export/export-pdf-bookmarks-xml-aspose-pdf-java/)

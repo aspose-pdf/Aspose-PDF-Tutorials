@@ -249,9 +249,9 @@ Teraz wiesz, jak **dodać osadzony plik do PDF** przy użyciu Aspose.PDF for Jav
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-05-18  
+**Testowano z:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

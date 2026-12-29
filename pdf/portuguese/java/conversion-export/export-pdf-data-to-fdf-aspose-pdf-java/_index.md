@@ -227,9 +227,9 @@ A: Sim – Aspose.PDF registra tanto os estados marcados quanto os desmarcados, 
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-07-16  
+**Testado com:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

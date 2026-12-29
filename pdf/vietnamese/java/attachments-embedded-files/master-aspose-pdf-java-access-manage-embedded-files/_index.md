@@ -253,9 +253,9 @@ A: Visit the [Aspose's support forum](https://forum.aspose.com/c/pdf/10) or cons
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-11  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

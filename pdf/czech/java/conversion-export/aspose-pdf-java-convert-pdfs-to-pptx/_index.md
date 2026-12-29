@@ -225,9 +225,9 @@ Využijte sílu Aspose.PDF pro Javu a začněte ještě dnes snadno převádět 
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-07  
+**Testováno s:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -265,9 +265,9 @@ Voel je vrij om [deze oplossing te proberen](https://releases.aspose.com/pdf/jav
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-02  
+**Getest met:** Aspose.PDF 25.3 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

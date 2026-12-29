@@ -222,9 +222,9 @@ A: После извлечения используйте `HttpURLConnection` и
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-02  
+**Тестировано с:** Aspose.PDF 25.3 for Java  
+**Автор:** Aspose
 
 ## Связанные учебники
 

@@ -180,9 +180,9 @@ Dengan mengikuti tutorial ini Anda kini tahu cara **add toc to pdf** file menggu
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-05-23  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose  
 
 ```java
 import com.aspose.pdf.Document;

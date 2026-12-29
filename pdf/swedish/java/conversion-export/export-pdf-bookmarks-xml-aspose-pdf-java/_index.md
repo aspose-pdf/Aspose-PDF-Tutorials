@@ -259,9 +259,9 @@ A: API‑et exporterar nativt till XML; du kan dock transformera den resulterand
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-16  
+**Testad med:** Aspose.PDF 24.11 for Java  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

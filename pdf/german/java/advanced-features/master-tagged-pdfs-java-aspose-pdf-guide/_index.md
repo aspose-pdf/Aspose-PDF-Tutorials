@@ -294,9 +294,9 @@ Sie haben nun eine vollständige, Schritt‑für‑Schritt‑Roadmap für **crea
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-11-03  
+**Getestet mit:** Aspose.PDF for Java 25.5  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

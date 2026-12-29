@@ -298,9 +298,9 @@ A: 完全相容。API 向後相容於 JDK 8，且在更新的 Java 版本上�
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**最後更新：** 2026-12-17  
+**測試環境：** Aspose.PDF for Java 25.3  
+**作者：** Aspose  
 
 ## 相關教學
 

@@ -221,9 +221,9 @@ Bạn đã sẵn sàng bắt đầu lưu tài liệu của mình dưới dạng 
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-27  
+**Kiểm tra với:** Aspose.PDF 25.3 for Java  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 

@@ -225,9 +225,9 @@ A: Ano – Aspose.PDF zaznamenává jak zaškrtnuté, tak nezaškrtnuté stavy, 
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-16  
+**Testováno s:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Související tutoriály
 

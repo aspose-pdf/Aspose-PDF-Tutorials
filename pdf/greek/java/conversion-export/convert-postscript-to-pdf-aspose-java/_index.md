@@ -233,9 +233,9 @@ A: Ensure the Java process runs with read/write rights on the directories contai
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-08  
+**Δοκιμάστηκε με:** Aspose.PDF for Java 24.11  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

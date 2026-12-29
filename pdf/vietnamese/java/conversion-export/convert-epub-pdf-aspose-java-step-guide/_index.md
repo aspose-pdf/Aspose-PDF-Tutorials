@@ -189,9 +189,9 @@ A: Chắc chắn—Aspose.PDF có thể xuất ra DOCX, XPS, HTML, SVG và hơn 
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-22  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

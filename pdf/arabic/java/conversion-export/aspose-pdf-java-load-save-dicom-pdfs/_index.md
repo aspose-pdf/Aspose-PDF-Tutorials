@@ -230,9 +230,9 @@ imageStream.close();
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-22  
+**تم الاختبار مع:** Aspose.PDF 25.3 for Java  
+**المؤلف:** Aspose
 
 ```java
     // Initialize Image object with the DICOM file type

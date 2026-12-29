@@ -207,9 +207,9 @@ A5: Documentação detalhada da API está disponível no [Aspose website](https:
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-06-22  
+**Testado com:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

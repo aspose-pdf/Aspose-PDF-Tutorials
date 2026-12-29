@@ -265,9 +265,9 @@ Ora disponi di un flusso di lavoro completo e pronto per la produzione per espor
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-21  
+**Testato con:** Aspose.PDF for Java 24.9  
+**Autore:** Aspose  
 
 **Risorse**
 - [Documentazione Aspose.PDF](https://reference.aspose.com/pdf/java/)

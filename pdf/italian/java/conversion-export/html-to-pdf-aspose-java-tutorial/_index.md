@@ -215,9 +215,9 @@ Con questi strumenti e conoscenze, sei pronto a **convertire HTML in PDF** in mo
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-21  
+**Testato con:** Aspose.PDF for Java 24.11  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

@@ -136,9 +136,9 @@ A: ใช้คลาส `SignatureAppearance` เพื่อตั้งค่
 **Q: Aspose.PDF รองรับการตรวจสอบระยะยาว (LTV) หรือไม่?**  
 A: ใช่, ไลบรารีสามารถฝังข้อมูลการเพิกถอนและ timestamp เพื่อสร้างลายเซ็นที่พร้อมสำหรับ LTV.
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-11  
+**ทดสอบด้วย:** Aspose.PDF for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

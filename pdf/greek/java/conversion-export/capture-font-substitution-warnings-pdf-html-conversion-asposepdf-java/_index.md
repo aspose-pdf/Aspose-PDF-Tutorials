@@ -216,9 +216,9 @@ pdfDoc.save("YOUR_OUTPUT_DIRECTORY/getWarningForFontSubstitution.html\
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-22  
+**Δοκιμάστηκε με:** Aspose.PDF 25.3 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

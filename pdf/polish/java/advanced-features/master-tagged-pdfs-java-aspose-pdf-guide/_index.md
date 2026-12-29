@@ -292,9 +292,9 @@ Masz teraz kompletną, krok po kroku mapę drogową dla projektów **create acce
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-11-03  
+**Testowano z:** Aspose.PDF for Java 25.5  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

@@ -249,9 +249,9 @@ Artık Aspose.PDF for Java kullanarak **add embedded file to PDF** işlemini nas
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-18  
+**Test Edilen Versiyon:** Aspose.PDF 25.3 for Java  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

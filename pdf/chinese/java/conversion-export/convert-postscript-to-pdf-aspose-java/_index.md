@@ -231,9 +231,9 @@ A: 确保 Java 进程对包含 .ps 源文件和 PDF 目标文件的目录拥有�
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**最后更新：** 2026-07-08  
+**测试环境：** Aspose.PDF for Java 24.11  
+**作者：** Aspose  
 
 ## 相关教程
 

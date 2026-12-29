@@ -241,9 +241,9 @@ R: Optimiza las imágenes y comprime CSS/JS antes de incrustarlos, o cambia a un
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última actualización:** 2026-09-12  
+**Probado con:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

@@ -247,9 +247,9 @@ A: Absolutely. PNG output retains alpha channels, allowing transparent backgroun
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-22  
+**Testováno s:** Aspose.PDF 24.11 for Java  
+**Autor:** Aspose
 
 ## Související tutoriály
 

@@ -190,9 +190,9 @@ A: Het verwerkt bestanden op een streaming‑manier, waardoor conversie van PDF�
 **V: Welke platformen worden ondersteund?**  
 A: De bibliotheek draait op elk OS met een compatibele JDK, inclusief Windows, Linux en macOS.
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-03  
+**Getest met:** Aspose.PDF for Java 25.3  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

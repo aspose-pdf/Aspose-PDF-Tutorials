@@ -222,9 +222,9 @@ A: การจัดการ **pdf memory management java** อย่างเ
 **Q: ฉันจะหาแหล่งสนับสนุนหรือทรัพยากรเพิ่มเติมได้จากที่ไหน?**  
 A: เยี่ยมชม [Aspose Documentation](https://reference.aspose.com/pdf/java/) หรือ [support forum](https://forum.aspose.com/c/pdf/10) เพื่อดูคู่มือโดยละเอียดและขอความช่วยเหลือจากชุมชน.
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-02  
+**ทดสอบด้วย:** Aspose.PDF 25.3 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

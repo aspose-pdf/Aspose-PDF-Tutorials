@@ -174,9 +174,9 @@ Besök [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) för hjälp fr�
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-07-21  
+**Testad med:** Aspose.PDF 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

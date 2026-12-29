@@ -228,9 +228,9 @@ A: Apache PDFBox dan iText dapat memanipulasi open actions, tetapi mereka mungki
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-21  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

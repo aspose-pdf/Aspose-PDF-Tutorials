@@ -252,9 +252,9 @@ A: Odwiedź oficjalną [Dokumentację Aspose](https://reference.aspose.com/pdf/j
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-06  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 

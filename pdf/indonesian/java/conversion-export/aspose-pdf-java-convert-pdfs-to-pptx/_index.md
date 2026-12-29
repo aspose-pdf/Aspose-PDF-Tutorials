@@ -226,9 +226,9 @@ Manfaatkan kekuatan Aspose.PDF untuk Java dan mulailah mengonversi PDF ke PPTX d
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-07  
+**Diuji Dengan:** Aspose.PDF 25.3 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

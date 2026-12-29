@@ -288,9 +288,9 @@ A5: Absoluut! Zorg ervoor dat je voldoet aan de licentievoorwaarden bij commerci
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-06  
+**Getest met:** Aspose.PDF 25.3 for Java  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -215,9 +215,9 @@ A: Överheaden för att logga substitutioner är minimal, vanligtvis bara några
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-22  
+**Testad med:** Aspose.PDF 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

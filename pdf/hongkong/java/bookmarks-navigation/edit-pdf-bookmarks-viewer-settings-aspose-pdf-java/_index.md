@@ -235,9 +235,9 @@ A: 在任何結構變更後，使用目前的頁面索引重新計算目的地�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose
+**最後更新：** 2026-05-28  
+**測試環境：** Aspose.PDF for Java v25.3  
+**作者：** Aspose
 
 ## 相關教學
 

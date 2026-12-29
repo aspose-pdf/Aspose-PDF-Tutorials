@@ -123,9 +123,9 @@ A: 使用 `SignatureAppearance` 类设置图像、文本和定位选项；也可
 **Q: Aspose.PDF 能处理长期验证（LTV）吗？**  
 A: 能，库可以嵌入撤销信息和时间戳，以创建符合 LTV 要求的签名。
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-08-11  
+**测试环境：** Aspose.PDF for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 

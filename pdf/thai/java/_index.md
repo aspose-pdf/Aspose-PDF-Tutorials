@@ -142,9 +142,9 @@ A: Yes. Apply the watermark first, then sign the document; the signature will co
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-17  
+**ทดสอบด้วย:** Aspose.PDF for Java 24.11 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียน Aspose.PDF สำหรับ Java
 ### [Getting Started](./getting-started/)

@@ -295,9 +295,9 @@ A: Ja, du kan **add alt text pdf** till bilder genom att använda `Image`‑obje
 **Q: Är detta tillvägagångssätt kompatibelt med Java 11 och nyare?**  
 A: Absolut. API‑et är bakåtkompatibelt med JDK 8 och fungerar sömlöst på nyare Java‑versioner.
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-12-17  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

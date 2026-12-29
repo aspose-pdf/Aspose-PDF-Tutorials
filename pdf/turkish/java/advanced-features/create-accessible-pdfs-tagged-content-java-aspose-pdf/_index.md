@@ -279,9 +279,9 @@ You now have a complete, step‑by‑step guide to **how to tag PDF** documents 
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-28  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

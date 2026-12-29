@@ -176,7 +176,7 @@ R5 : Consultez le [Forum d'assistance Aspose](https://forum.aspose.com/c/pdf/1
 
 ---
 
-**Last Updated:** 2026-07-21  
+**Dernière mise à jour :** 2026-07-21  
 **Testé avec** : Aspose.PDF 25.3 for Java  
 **Auteur** : Aspose
 

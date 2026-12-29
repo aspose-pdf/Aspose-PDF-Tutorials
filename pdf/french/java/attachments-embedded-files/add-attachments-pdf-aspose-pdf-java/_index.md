@@ -251,9 +251,9 @@ Vous savez maintenant comment **add embedded file to PDF** en utilisant Aspose.P
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-05-18  
+**Testé avec :** Aspose.PDF 25.3 for Java  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

@@ -142,9 +142,9 @@ A: Sì. Applica prima la filigrana, poi firma il documento; la firma coprirà il
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-17  
+**Testato con:** Aspose.PDF for Java 24.11 (latest at time of writing)  
+**Autore:** Aspose  
 
 ## Tutorial Aspose.PDF per Java
 ### [Iniziare](./getting-started/)

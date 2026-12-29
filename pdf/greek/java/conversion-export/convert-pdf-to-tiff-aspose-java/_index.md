@@ -178,6 +178,6 @@ A: Μειώστε το DPI, επιλέξτε πιο επιθετική συμπ�
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-04-21  
+**Δοκιμάστηκε με:** Aspose.PDF 25.3 for Java  
+**Συγγραφέας:** Aspose  

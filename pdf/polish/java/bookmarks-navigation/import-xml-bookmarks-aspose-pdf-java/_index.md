@@ -237,9 +237,9 @@ A: Po zapisaniu otwórz PDF w dowolnym przeglądarce i sprawdź panel zakładek;
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-17  
+**Testowano z:** Aspose.PDF for Java v25.3  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

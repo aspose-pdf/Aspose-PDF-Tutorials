@@ -143,8 +143,8 @@ Aspose.PDF, **50+** giriş ve çıkış formatını destekler—DOCX, XLSX, PPTX
 ---
 
 **Son Güncelleme:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Test Edilen Versiyon:** Aspose.PDF for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose  
 
 ## Aspose.PDF for Java Öğreticileri
 ### [Başlarken](./getting-started/)

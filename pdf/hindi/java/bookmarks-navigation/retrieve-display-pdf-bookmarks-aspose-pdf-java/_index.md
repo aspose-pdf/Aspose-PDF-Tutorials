@@ -214,9 +214,9 @@ A: `outlineItem.setTitle("New Title")` का उपयोग करें औ�
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-07  
+**परीक्षित संस्करण:** Aspose.PDF for Java 25.3  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 - [Aspose.PDF for Java के साथ PDF मेटाडेटा एक्सट्रैक्शन और सेविंग में महारत](/pdf/java/metadata-document-info/aspose-pdf-java-metadata-extraction-saves/)

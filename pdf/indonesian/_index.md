@@ -149,6 +149,6 @@ Berikut adalah tautan ke beberapa sumber yang berguna:
 
 ---
 
-**Last Updated:** 2026-02-14  
-**Tested With:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-02-14  
+**Diuji Dengan:** Aspose.PDF 24.11 for .NET & Aspose.PDF 24.11 for Java  
+**Penulis:** Aspose  

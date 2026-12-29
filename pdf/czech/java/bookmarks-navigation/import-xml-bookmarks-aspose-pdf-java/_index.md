@@ -237,9 +237,9 @@ A: Po uložení otevřete PDF v libovolném prohlížeči a zkontrolujte panel z
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-17  
+**Testováno s:** Aspose.PDF for Java v25.3  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

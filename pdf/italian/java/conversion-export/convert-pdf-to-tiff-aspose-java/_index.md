@@ -177,6 +177,6 @@ Seguendo questo tutorial, ora dovresti essere in grado di **esportare PDF come T
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-04-21  
+**Testato con:** Aspose.PDF 25.3 for Java  
+**Autore:** Aspose  

@@ -184,9 +184,9 @@ A5: Absolut. Skaffa en licens från [Aspose Purchase page](https://purchase.aspo
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-02  
+**Testad med:** Aspose.PDF 25.3 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

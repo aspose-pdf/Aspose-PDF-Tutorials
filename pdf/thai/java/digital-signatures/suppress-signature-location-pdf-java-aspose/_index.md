@@ -257,9 +257,9 @@ A: ไม่. ฟิลด์ที่มองเห็นเป็นอิส
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-16  
+**ทดสอบด้วย:** Aspose.PDF for Java 25.3  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

@@ -191,9 +191,9 @@ A: Perpustakaan ini berjalan pada semua OS dengan JDK yang kompatibel, termasuk 
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-03  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

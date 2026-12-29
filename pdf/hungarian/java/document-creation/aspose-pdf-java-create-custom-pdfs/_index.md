@@ -277,9 +277,9 @@ A: Igen—tegyél fel kérdéseket a [Support Forum](https://forum.aspose.com/c/
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-21  
+**Tesztelve:** Aspose.PDF 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

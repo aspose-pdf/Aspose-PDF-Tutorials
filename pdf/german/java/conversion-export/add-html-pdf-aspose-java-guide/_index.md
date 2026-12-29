@@ -226,9 +226,9 @@ A: Ja – erstellen Sie ein `HeaderFooter`‑Objekt, hängen Sie es an `doc.getP
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-07  
+**Getestet mit:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

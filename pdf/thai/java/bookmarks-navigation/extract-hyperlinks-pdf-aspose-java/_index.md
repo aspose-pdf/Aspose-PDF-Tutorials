@@ -221,9 +221,9 @@ A: หลังสกัด ใช้ `HttpURLConnection` หรือไคล�
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-02  
+**ทดสอบด้วย:** Aspose.PDF 25.3 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

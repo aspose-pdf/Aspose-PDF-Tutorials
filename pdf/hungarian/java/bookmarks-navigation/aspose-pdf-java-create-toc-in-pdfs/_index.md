@@ -180,9 +180,9 @@ A tutorial követésével most már tudja, hogyan **add toc to pdf** fájlokhoz 
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-23  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose  
 
 ```java
 import com.aspose.pdf.Document;

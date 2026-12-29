@@ -209,9 +209,9 @@ R: Assicurati che tutte le dipendenze siano aggiunte correttamente e consulta il
 
 ---  
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-02  
+**Testato con:** Aspose.PDF for Java 25.3  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

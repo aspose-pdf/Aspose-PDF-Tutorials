@@ -262,9 +262,9 @@ Postępując zgodnie z tym przewodnikiem, wiesz już **how to tag pdf** przy uż
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-12  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

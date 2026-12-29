@@ -232,9 +232,9 @@ A: 可以——创建 `HeaderFooter` 对象，将其附加到 `doc.getPages().ad
 
 ---
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**最后更新：** 2026-06-07  
+**测试环境：** Aspose.PDF for Java 25.3  
+**作者：** Aspose  
 
 ## 相关教程
 

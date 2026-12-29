@@ -127,9 +127,9 @@ A: 예, 라이브러리는 폐기 정보와 타임스탬프를 삽입하여 LTV�
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-11  
+**테스트 환경:** Aspose.PDF for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

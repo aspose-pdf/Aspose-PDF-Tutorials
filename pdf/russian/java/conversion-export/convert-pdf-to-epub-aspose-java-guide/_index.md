@@ -209,9 +209,9 @@ A: Ensure all dependencies are correctly added and consult the [support forum](h
 
 ---  
 
-**Last Updated:** 2026-09-02  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-02  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose
 
 ## Related Tutorials
 

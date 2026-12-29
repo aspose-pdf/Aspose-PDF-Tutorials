@@ -282,9 +282,9 @@ A: Kapsamlı kılavuzlar, kod örnekleri ve API referansları için resmi Aspose
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-28  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

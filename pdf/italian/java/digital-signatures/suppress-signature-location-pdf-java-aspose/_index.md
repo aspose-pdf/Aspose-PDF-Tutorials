@@ -259,9 +259,9 @@ R: No. I campi visivi sono indipendenti dall'hash crittografico sottostante; la 
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-08-16  
+**Testato con:** Aspose.PDF for Java 25.3  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

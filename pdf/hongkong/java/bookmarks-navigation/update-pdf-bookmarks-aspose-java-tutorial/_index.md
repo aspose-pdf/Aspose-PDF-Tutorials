@@ -263,9 +263,9 @@ A: 它提供 [免費試用](https://releases.aspose.com/pdf/java/)（功能受�
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**最後更新：** 2026-09-27  
+**測試環境：** Aspose.PDF for Java 25.3  
+**作者：** Aspose
 
 ## 相關教學
 

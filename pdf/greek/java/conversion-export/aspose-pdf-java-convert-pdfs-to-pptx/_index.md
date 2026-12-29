@@ -224,9 +224,9 @@ A: Ναι, η βιβλιοθήκη λειτουργεί σε AWS Lambda, Azure F
 
 Αξιοποιήστε τη δύναμη του Aspose.PDF for Java και ξεκινήστε να μετατρέπετε PDF σε PPTX άψογα σήμερα!
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-06-07  
+**Δοκιμάστηκε με:** Aspose.PDF 25.3 for Java  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

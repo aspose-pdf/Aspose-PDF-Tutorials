@@ -177,6 +177,6 @@ Genom att följa den här handledningen bör du nu vara rustad att **exportera P
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-04-21  
+**Testad med:** Aspose.PDF 25.3 for Java  
+**Författare:** Aspose  

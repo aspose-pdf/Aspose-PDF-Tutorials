@@ -292,9 +292,9 @@ R: Usa l'API di tagging, imposta la lingua del documento e valida l'output con s
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-12  
+**Testato con:** Aspose.PDF for Java 25.3  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

@@ -184,6 +184,6 @@ Podle tohoto průvodce máte nyní solidní, připravenou metodu pro převod PDF
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-04-11  
+**Testováno s:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  

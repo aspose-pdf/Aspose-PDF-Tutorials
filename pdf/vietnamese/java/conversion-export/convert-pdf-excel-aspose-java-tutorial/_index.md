@@ -170,9 +170,9 @@ A: Nó giữ nguyên các ô hợp nhất và có thể xuất công thức đơ
 **Q: Các phiên bản Java nào tương thích?**  
 A: Aspose.PDF for Java hoạt động với JDK 8 đến 17 và hoàn toàn tương thích với cả công cụ xây dựng Maven và Gradle.
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-28  
+**Kiểm tra với:** Aspose.PDF for Java 25.3  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

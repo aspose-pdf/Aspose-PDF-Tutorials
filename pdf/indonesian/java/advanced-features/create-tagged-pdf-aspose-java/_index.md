@@ -262,9 +262,9 @@ Dengan mengikuti panduan ini, Anda kini mengetahui cara **how to tag pdf** dokum
 
 ---
 
-**Last Updated:** 2026-06-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-12  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

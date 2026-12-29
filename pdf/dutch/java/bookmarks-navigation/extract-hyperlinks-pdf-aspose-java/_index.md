@@ -210,9 +210,9 @@ A: Na extractie gebruik je `HttpURLConnection` of een externe HTTP‑client om e
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-02  
+**Getest met:** Aspose.PDF 25.3 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde handleidingen
 

@@ -254,9 +254,9 @@ pdfSignSingle.save(outputDir + "signed_document.pdf");
 
 Πρόσθετες αναφορές: [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/) και [Purchase Page](https://purchase.aspose.com/buy) για γρήγορη πρόσβαση.
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-08-11  
+**Δοκιμάστηκε με:** Aspose.PDF 24.11 for Java  
+**Συγγραφέας:** Aspose
 
 ```java
 import com.aspose.pdf.Document;

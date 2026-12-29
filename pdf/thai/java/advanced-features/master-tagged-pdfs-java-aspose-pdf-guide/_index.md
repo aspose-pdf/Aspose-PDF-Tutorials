@@ -292,9 +292,9 @@ implementation 'com.aspose:aspose-pdf:25.3'
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-11-03  
+**ทดสอบด้วย:** Aspose.PDF for Java 25.5  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

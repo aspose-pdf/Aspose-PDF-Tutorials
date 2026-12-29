@@ -276,9 +276,9 @@ A: Ja—posta frågor på [Support Forum](https://forum.aspose.com/c/pdf/10) dä
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-21  
+**Testad med:** Aspose.PDF 24.11 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

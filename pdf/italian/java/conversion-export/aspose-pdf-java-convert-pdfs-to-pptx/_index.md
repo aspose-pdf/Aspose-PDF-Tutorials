@@ -224,9 +224,9 @@ A: Sì, la libreria funziona su AWS Lambda, Azure Functions e Google Cloud Run; 
 
 Sfrutta la potenza di Aspose.PDF per Java e inizia a convertire PDF in PPTX senza sforzo oggi stesso!
 
-**Last Updated:** 2026-06-07  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-07  
+**Testato con:** Aspose.PDF 25.3 for Java  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

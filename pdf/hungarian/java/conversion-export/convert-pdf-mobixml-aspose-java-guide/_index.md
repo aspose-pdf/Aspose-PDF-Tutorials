@@ -169,6 +169,6 @@ A: Szabadítsd fel a Document objektumokat időben, és optimalizáld a Java kö
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-18  
+**Tesztelve:** Aspose.PDF 25.3 for Java  
+**Szerző:** Aspose

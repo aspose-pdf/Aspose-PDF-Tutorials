@@ -257,9 +257,9 @@ A: 아닙니다. 시각적 필드는 기본 암호 해시와 독립적이며, �
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-16  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

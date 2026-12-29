@@ -261,9 +261,9 @@ Bạn đã có quy trình hoàn chỉnh, sẵn sàng cho môi trường sản xu
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-07-21  
+**Kiểm tra với:** Aspose.PDF for Java 24.9  
+**Tác giả:** Aspose  
 
 ## Tài nguyên
 - [Aspose.PDF Documentation](https://reference.aspose.com/pdf/java/)

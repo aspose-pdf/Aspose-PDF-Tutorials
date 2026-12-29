@@ -291,7 +291,7 @@ A5: Tentu saja! Pastikan Anda mematuhi ketentuan lisensi saat menggunakannya sec
 
 **Terakhir Diperbarui:** 2026-08-06  
 **Diuji Dengan:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

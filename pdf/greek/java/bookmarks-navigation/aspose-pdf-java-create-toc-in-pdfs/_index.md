@@ -180,9 +180,9 @@ String[] titles = {"First page\
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-05-23  
+**Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
+**Συγγραφέας:** Aspose  
 
 ```java
 import com.aspose.pdf.Document;

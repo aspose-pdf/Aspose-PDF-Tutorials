@@ -237,9 +237,9 @@ A: Efter sparande, öppna PDF‑filen i en valfri visare och kontrollera bokmär
 
 ---
 
-**Last Updated:** 2026-06-17  
-**Tested With:** Aspose.PDF for Java v25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-17  
+**Testad med:** Aspose.PDF for Java v25.3  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

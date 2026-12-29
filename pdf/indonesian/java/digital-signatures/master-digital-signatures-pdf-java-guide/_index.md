@@ -309,9 +309,9 @@ A: Ya, Anda dapat membaca dan menulis ke AWS S3, Azure Blob Storage, atau Google
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-27  
+**Diuji Dengan:** Aspose.PDF for Java 25.3  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

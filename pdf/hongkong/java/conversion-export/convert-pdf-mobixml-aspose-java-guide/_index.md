@@ -167,6 +167,6 @@ A: 及時釋放 Document 物件，並優化 Java 環境設定。
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**最後更新：** 2026-03-18  
+**測試環境：** Aspose.PDF 25.3 for Java  
+**作者：** Aspose

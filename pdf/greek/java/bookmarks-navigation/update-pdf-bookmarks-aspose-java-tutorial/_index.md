@@ -266,9 +266,9 @@ pdfDocument.save(outputDir + "BookmarkUpdated_output.pdf");
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-09-27  
+**Δοκιμάστηκε με:** Aspose.PDF for Java 25.3  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Σεμινάρια
 

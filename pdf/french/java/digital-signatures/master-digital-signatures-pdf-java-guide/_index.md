@@ -303,9 +303,9 @@ Oui, vous pouvez lire et écrire depuis AWS S3, Azure Blob Storage ou Google Clo
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-27  
+**Testé avec :** Aspose.PDF for Java 25.3  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

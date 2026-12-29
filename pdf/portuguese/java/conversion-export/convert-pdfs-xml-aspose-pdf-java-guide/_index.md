@@ -194,9 +194,9 @@ A: Consulte a [documentação oficial](https://reference.aspose.com/pdf/java/) p
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Última atualização:** 2026-07-08  
+**Testado com:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

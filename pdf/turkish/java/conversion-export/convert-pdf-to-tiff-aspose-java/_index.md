@@ -178,6 +178,6 @@ Bu öğreticiyi izleyerek **PDF'yi TIFF olarak dışa aktarma** işlemini Aspose
 
 ---
 
-**Last Updated:** 2026-04-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-21  
+**Test Edilen Versiyon:** Aspose.PDF 25.3 for Java  
+**Yazar:** Aspose  

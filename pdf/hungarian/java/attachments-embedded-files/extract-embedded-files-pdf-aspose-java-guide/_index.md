@@ -186,9 +186,9 @@ try (java.io.InputStream input = fileSpecification.getContents();
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-23  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose  
 
 ```java
 String fileName = fileSpecification.getName();

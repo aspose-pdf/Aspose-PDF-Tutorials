@@ -179,9 +179,9 @@ A: Aspose.PDF for Java는 Java 8부터 Java 21까지, Oracle 및 OpenJDK 배
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-05-23  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose  
 
 ```java
 import com.aspose.pdf.Document;

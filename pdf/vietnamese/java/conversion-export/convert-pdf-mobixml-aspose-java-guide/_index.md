@@ -167,6 +167,6 @@ Trong tutorial này, bạn đã học **cách chuyển đổi mobixml** bằng c
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-18  
+**Kiểm tra với:** Aspose.PDF 25.3 for Java  
+**Tác giả:** Aspose

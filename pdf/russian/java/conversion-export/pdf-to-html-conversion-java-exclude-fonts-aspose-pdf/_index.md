@@ -270,9 +270,9 @@ A: Посетите портал документации Aspose или напр
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-27  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose  
 
 ## Связанные учебники
 

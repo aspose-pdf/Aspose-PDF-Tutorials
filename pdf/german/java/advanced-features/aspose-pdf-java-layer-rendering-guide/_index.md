@@ -262,9 +262,9 @@ Beginnen Sie noch heute, die Möglichkeiten von Aspose.PDF Java zu erkunden, und
 
 ---
 
-**Last Updated:** 2026-12-22  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-22  
+**Getestet mit:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

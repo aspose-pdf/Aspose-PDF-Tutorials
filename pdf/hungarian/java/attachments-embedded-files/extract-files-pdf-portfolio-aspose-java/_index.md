@@ -289,9 +289,9 @@ A5: Teljes mértékben! Ügyeljen arra, hogy a licencfeltételeket betartsa kere
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-08-06  
+**Tesztelve:** Aspose.PDF 25.3 for Java  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

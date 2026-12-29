@@ -283,9 +283,9 @@ Siéntase libre de explorar estos enlaces, experimentar con el código y unirse 
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Última actualización:** 2026-08-01  
+**Probado con:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

@@ -227,9 +227,9 @@ Aspose.PDF потоково обрабатывает содержимое PDF и
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.PDF for Java 25.3 (latest at time of writing)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-07  
+**Тестировано с:** Aspose.PDF for Java 25.3 (latest at time of writing)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

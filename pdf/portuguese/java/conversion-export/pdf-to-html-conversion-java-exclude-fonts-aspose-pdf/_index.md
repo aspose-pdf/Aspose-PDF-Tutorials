@@ -267,9 +267,9 @@ A: Uma licença completa do Aspose.PDF remove limites de avaliação e marcas d'
 **Q: Onde posso obter suporte se encontrar problemas?**  
 A: Visite o portal de documentação da Aspose ou entre em contato diretamente com o suporte da Aspose para assistência.
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Última atualização:** 2026-07-27  
+**Testado com:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

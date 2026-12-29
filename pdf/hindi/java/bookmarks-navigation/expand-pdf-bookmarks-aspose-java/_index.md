@@ -187,9 +187,9 @@ A5: बिल्कुल। उत्पादन उपयोग के लि
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-02  
+**परीक्षित संस्करण:** Aspose.PDF 25.3 for Java  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

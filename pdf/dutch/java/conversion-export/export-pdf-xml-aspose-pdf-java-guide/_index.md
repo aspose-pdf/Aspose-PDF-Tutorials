@@ -264,9 +264,9 @@ Je hebt nu een volledige, productie‑klare workflow voor het exporteren van PDF
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.9  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-07-21  
+**Getest met:** Aspose.PDF for Java 24.9  
+**Auteur:** Aspose  
 
 **Bronnen**
 - [Aspose.PDF Documentatie](https://reference.aspose.com/pdf/java/)

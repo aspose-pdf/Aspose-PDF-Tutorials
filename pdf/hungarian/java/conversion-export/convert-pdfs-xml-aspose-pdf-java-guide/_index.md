@@ -196,9 +196,9 @@ A: Tekintse meg a [hivatalos dokumentációt](https://reference.aspose.com/pdf/j
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-08  
+**Tesztelve:** Aspose.PDF for Java 25.3  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

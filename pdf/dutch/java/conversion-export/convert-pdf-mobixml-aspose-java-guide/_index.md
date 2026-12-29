@@ -169,6 +169,6 @@ A: Maak Document‑objecten direct vrij en optimaliseer je Java‑omgeving.
 
 ---
 
-**Last Updated:** 2026-03-18  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-18  
+**Getest met:** Aspose.PDF 25.3 for Java  
+**Auteur:** Aspose

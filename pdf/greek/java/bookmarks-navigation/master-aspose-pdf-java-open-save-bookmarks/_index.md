@@ -217,9 +217,9 @@ A: Επισκεφθείτε την [Τεκμηρίωση Aspose](https://referen
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-02  
+**Δοκιμάστηκε με:** Aspose.PDF 25.3 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Σεμινάρια
 

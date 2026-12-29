@@ -215,9 +215,9 @@ Dzięki tym narzędziom i wskazówkom jesteś gotowy, aby **skonwertować HTML d
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-21  
+**Testowano z:** Aspose.PDF for Java 24.11  
+**Autor:** Aspose  
 
 ## Powiązane tutoriale
 

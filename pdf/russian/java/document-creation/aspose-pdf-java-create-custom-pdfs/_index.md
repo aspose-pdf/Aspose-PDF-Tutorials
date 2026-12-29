@@ -277,9 +277,9 @@ Aspose.PDF для Java универсален в различных отрасл
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested with:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-21  
+**Тестировано с:** Aspose.PDF 24.11 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

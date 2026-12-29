@@ -194,9 +194,9 @@ A: Aspose.PDF for Java работает с Java 8, 11 и 17.
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-16  
+**Тестировано с:** Aspose.PDF for Java 25.3  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

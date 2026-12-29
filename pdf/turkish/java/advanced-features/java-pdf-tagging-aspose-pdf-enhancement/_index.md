@@ -353,9 +353,9 @@ Bu kılavuzu izleyerek artık **Java'da PDF'yi nasıl etiketleyeceğinizi** bili
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-23  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 

@@ -187,9 +187,9 @@ O: Zdecydowanie — Aspose.PDF może eksportować do DOCX, XPS, HTML, SVG oraz p
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-22  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

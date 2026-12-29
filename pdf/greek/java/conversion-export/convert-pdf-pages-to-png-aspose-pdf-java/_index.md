@@ -243,9 +243,9 @@ A: Φυσικά. Αντικαταστήστε το `PngDevice` με `BmpDevice` 
 - [Δωρεάν Δοκιμή και Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/pdf/10)
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-28  
+**Δοκιμάστηκε με:** Aspose.PDF 25.3 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

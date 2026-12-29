@@ -245,9 +245,9 @@ R: Sí. Usa `page.save(outputStream, SaveFormat.Png)` para escribir los bytes de
 **P: ¿Aspose.PDF soporta fondos transparentes en PNG?**  
 R: Absolutamente. La salida PNG conserva los canales alfa, permitiendo fondos transparentes cuando el PDF de origen los contiene.
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-09-22  
+**Probado con:** Aspose.PDF 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

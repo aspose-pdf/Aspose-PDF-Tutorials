@@ -247,9 +247,9 @@ R: Sim, ele suporta uma ampla gama de versões do JDK — do Java 8 até as ú
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-06-28  
+**Testado com:** Aspose.PDF 25.3 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

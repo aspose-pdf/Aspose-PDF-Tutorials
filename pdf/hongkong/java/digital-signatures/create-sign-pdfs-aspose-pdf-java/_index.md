@@ -252,9 +252,9 @@ A7：是的，完整支援 PDF/A‑1b、PDF/A‑2b、PDF/A‑3b 以及 PDF/UA，
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**最後更新：** 2026-08-11  
+**測試環境：** Aspose.PDF 24.11 for Java  
+**作者：** Aspose
 
 ```java
 import com.aspose.pdf.Document;

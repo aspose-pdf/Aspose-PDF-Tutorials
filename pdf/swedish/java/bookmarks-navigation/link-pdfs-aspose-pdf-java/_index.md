@@ -197,9 +197,9 @@ Utforska dessa resurser för att fördjupa din kunskap om Aspose.PDF för Java. 
 
 ---
 
-**Last Updated:** 2026-06-02  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-02  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

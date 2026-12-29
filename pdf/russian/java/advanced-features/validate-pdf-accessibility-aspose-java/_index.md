@@ -175,9 +175,9 @@ A: Посетите [Aspose Support Forum](https://forum.aspose.com/c/pdf/10) д
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-21  
+**Тестировано с:** Aspose.PDF 25.3 for Java  
+**Автор:** Aspose
 
 ## Связанные руководства
 

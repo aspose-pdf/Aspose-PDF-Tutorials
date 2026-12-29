@@ -270,9 +270,9 @@ A: Besök Asposes dokumentationsportal eller kontakta Aspose‑support direkt f�
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-07-27  
+**Testad med:** Aspose.PDF for Java 25.3  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

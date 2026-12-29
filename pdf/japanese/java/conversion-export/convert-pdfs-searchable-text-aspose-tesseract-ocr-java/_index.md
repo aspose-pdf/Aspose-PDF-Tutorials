@@ -253,9 +253,9 @@ A: Tesseract は Windows、Linux、macOS 上で動作します。Java 8 以上�
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**最終更新日:** 2026-07-08  
+**テスト環境:** Aspose.PDF 24.11 for Java  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

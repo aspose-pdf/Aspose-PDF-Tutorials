@@ -293,9 +293,9 @@ A: आप `document.getTaggedContent().getRootElement()` के साथ सं
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.PDF for Java 25.5  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-11-03  
+**परीक्षित संस्करण:** Aspose.PDF for Java 25.5  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

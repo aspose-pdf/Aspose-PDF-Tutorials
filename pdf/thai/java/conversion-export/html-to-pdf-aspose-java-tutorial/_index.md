@@ -213,9 +213,9 @@ A: Aspose.PDF ไม่ทำการรัน JavaScript; โปรดตร�
 
 ---
 
-**Last Updated:** 2026-07-21  
-**Tested With:** Aspose.PDF for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-21  
+**ทดสอบด้วย:** Aspose.PDF for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

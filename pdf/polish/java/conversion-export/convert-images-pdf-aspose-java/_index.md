@@ -268,9 +268,9 @@ Gotowy, aby wypróbować? Zaimplementuj to rozwiązanie w swoim projekcie już d
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-22  
+**Testowano z:** Aspose.PDF for Java 25.3  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 

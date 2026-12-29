@@ -241,9 +241,9 @@ A: 폼 변환은 제한적이며, 폼 데이터를 별도로 추출한 뒤 HTML�
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested with:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-07  
+**테스트 환경:** Aspose.PDF for Java 25.3  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -270,9 +270,9 @@ R: Visita il portale di documentazione di Aspose o contatta direttamente il supp
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-27  
+**Testato con:** Aspose.PDF for Java 25.3  
+**Autore:** Aspose  
 
 ## Tutorial Correlati
 

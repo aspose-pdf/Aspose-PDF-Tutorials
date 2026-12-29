@@ -188,9 +188,9 @@ A: Absolutely—Aspose.PDF can export to DOCX, XPS, HTML, SVG, and over **50 ima
 
 ---
 
-**Last Updated:** 2026-06-22  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**Son Güncelleme:** 2026-06-22  
+**Test Edilen Versiyon:** Aspose.PDF for Java 25.3  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

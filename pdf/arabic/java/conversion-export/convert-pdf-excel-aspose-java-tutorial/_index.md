@@ -173,9 +173,9 @@ public class PDFToExcelConverter {
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-28  
+**تم الاختبار مع:** Aspose.PDF for Java 25.3  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

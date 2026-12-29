@@ -239,9 +239,9 @@ A: 画像を最適化し、CSS/JS を埋め込む前に圧縮するか、より�
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.PDF for Java 25.3  
-**Author:** Aspose
+**最終更新日:** 2026-09-12  
+**テスト環境:** Aspose.PDF for Java 25.3  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

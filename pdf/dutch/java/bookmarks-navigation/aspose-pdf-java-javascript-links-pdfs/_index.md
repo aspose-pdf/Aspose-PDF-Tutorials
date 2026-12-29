@@ -224,9 +224,9 @@ De officiële documentatie en code‑samples bieden diepere inzichten in formuli
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-28  
+**Getest met:** Aspose.PDF 25.3 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

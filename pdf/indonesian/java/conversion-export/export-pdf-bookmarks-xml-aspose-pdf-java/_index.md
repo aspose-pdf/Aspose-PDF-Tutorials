@@ -259,9 +259,9 @@ A: API secara native mengekspor ke XML; namun, Anda dapat mengubah XML yang diha
 
 ---
 
-**Last Updated:** 2026-07-16  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-16  
+**Diuji Dengan:** Aspose.PDF 24.11 for Java  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

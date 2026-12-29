@@ -222,9 +222,9 @@ A5: Tối ưu môi trường bằng cách sử dụng I/O streaming, xử lý t�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.PDF 25.3 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-28  
+**Kiểm tra với:** Aspose.PDF 25.3 for Java  
+**Tác giả:** Aspose
 
 ## Hướng Dẫn Liên Quan
 

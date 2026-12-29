@@ -254,9 +254,9 @@ A7: ใช่ – รองรับเต็มรูปแบบ PDF/A‑1b, P
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.PDF 24.11 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-11  
+**ทดสอบด้วย:** Aspose.PDF 24.11 for Java  
+**ผู้เขียน:** Aspose
 
 ```java
 import com.aspose.pdf.Document;
