@@ -81,7 +81,7 @@ weight: 1
 
 在深入实现之前，让我们先了解前提条件。
 
-## 常见问题快速解答
+## 快速答案
 - **Aspose PDF HTML fragment 功能有什么作用？** 它直接将 HTML 标记嵌入 PDF 页面，保留表格、列表和基本 CSS。  
 - **需要哪个 Maven 构件？** `com.aspose:aspose-pdf:25.3`（或更高版本）——即 **Aspose PDF Maven** 包。  
 - **可以用 CSS 为 HTML 设置样式吗？** 支持基本的内联 CSS；对于复杂样式，请预处理 HTML 或使用 Aspose 的样式 API。  
