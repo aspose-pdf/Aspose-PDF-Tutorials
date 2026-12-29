@@ -209,7 +209,7 @@ La versione Aspose.Pdf 23.9 (rilasciata all'inizio del 2026) supporta pienam
 
 ## Riferimento visivo
 
-Di seguito trovi uno screenshot rapido del PDF generato (il rettangolo è evidenziato in grigio chiaro). Il testo alternativo include la parola chiave principale per la SEO.
+Di seguito trovi uno screenshot rapido del PDF generato (il rettangolo è evidenziato in grigio chiaro).
 
 ## Conclusione
 

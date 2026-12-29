@@ -119,8 +119,6 @@ catch (Exception ex)
 
 ![aspose pdf tutorial - converting PDF to PDF/X‑4](/images/aspose-pdf-conversion.png "aspose pdf tutorial showing PDF/X‑4 conversion result")
 
-*이미지 alt 텍스트에 주요 키워드가 포함되어 SEO 요구 사항을 충족합니다.*
-
 ## 전체 엔드‑투‑엔드 예제
 
 모든 것을 종합하면, 새 C# 프로젝트에 복사‑붙여넣기 할 수 있는 독립형 콘솔 앱 예제가 다음과 같습니다:

@@ -223,8 +223,6 @@ Si la firma está dañada, verás una lista de errores como “Certificate is ex
 
 ## Ilustración
 
-*El texto alternativo incluye la palabra clave principal para satisfacer SEO.*
-
 ---
 
 ## Temas relacionados que podrías explorar a continuación

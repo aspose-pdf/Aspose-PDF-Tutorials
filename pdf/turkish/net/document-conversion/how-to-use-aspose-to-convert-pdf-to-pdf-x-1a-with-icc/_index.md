@@ -74,7 +74,7 @@ Bu öğreticinin sonunda siz:
 
 ## Aspose ile ICC profili kullanarak PDF dönüşümü nasıl yapılır
 
-Bu bölüm her adımı ayrıntılı olarak açıklar. Birincil anahtar kelime **how to use Aspose** başlıkta yer alır ve SEO kuralını karşılar: bir H2 içinde bulunması gerekir.
+Bu bölüm her adımı ayrıntılı olarak açıklar.
 
 ### Adım 1 – Kaynak PDF'yi yükle (load pdf aspose)
 

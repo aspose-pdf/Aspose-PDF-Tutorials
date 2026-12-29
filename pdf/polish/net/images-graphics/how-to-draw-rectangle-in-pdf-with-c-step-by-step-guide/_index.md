@@ -209,7 +209,7 @@ Wersja Aspose.Pdf 23.9 (wydana na początku 2026) w pełni obsługuje powyż
 
 ## Referencja wizualna
 
-Poniżej znajduje się szybki zrzut ekranu wygenerowanego PDF (prostokąt jest podświetlony jasnoszarym kolorem). Tekst alternatywny zawiera główne słowo kluczowe dla SEO.
+Poniżej znajduje się szybki zrzut ekranu wygenerowanego PDF (prostokąt jest podświetlony jasnoszarym kolorem).
 
 ## Zakończenie
 

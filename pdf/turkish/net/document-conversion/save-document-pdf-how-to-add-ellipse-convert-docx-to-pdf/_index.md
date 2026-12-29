@@ -108,8 +108,6 @@ class Program
 
 ![İkinci sayfada bir elips gösteren belge PDF kaydetme örneği](save-document-pdf-ellipse.png)
 
-*Yukarıdaki görüntü, son PDF'i gösterir; alt metin SEO için birincil anahtar kelimeyi içerir.*
-
 ## PDF Sayfasına Elips Ekleme
 
 Sadece **how to add ellipse** kısmı sizin için önemliyse, DOCX yüklemeyi atlayıp yeni bir PDF ile çalışabilirsiniz:

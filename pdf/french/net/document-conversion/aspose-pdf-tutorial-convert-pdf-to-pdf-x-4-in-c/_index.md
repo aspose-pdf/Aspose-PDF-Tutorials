@@ -121,8 +121,6 @@ catch (Exception ex)
 
 ![tutoriel aspose pdf - conversion de PDF en PDF/X‑4](/images/aspose-pdf-conversion.png "tutoriel aspose pdf montrant le résultat de la conversion PDF/X‑4")
 
-*Le texte alternatif de l'image inclut le mot‑clé principal, répondant aux exigences SEO.*
-
 ## Exemple complet de bout en bout
 
 En réunissant le tout, voici une application console autonome que vous pouvez copier‑coller dans un nouveau projet C# :

@@ -120,8 +120,6 @@ catch (Exception ex)
 
 ![samouczek aspose pdf - konwersja PDF do PDF/X‑4](/images/aspose-pdf-conversion.png "samouczek aspose pdf pokazujący wynik konwersji PDF/X‑4")
 
-*Tekst alternatywny obrazu zawiera główne słowo kluczowe, spełniając wymagania SEO.*
-
 ## Pełny przykład end‑to‑end
 
 Łącząc wszystko razem, oto samodzielna aplikacja konsolowa, którą możesz skopiować i wkleić do nowego projektu C#:

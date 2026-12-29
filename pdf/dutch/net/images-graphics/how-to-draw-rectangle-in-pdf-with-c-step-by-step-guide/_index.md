@@ -209,7 +209,7 @@ Aspose.Pdf versie 23.9 (uitgebracht begin 2026) ondersteunt volledig de hier
 
 ## Visuele referentie
 
-Hieronder staat een snelle screenshot van de gegenereerde PDF (de rechthoek is gemarkeerd in lichtgrijs). De alt‑tekst bevat het primaire trefwoord voor SEO.
+Hieronder staat een snelle screenshot van de gegenereerde PDF (de rechthoek is gemarkeerd in lichtgrijs).
 
 ## Conclusie
 

@@ -207,8 +207,6 @@ Memahami skenario ini membantu Anda **validate PDF digital signature** secara an
 
 ## Ilustrasi Gambar
 
-*Teks alt mencakup kata kunci utama untuk memenuhi SEO.*
-
 ## Topik Terkait yang Mungkin Anda Jelajahi Selanjutnya
 
 - **How to sign a PDF with Aspose.PDF** – lawan dari tutorial ini.

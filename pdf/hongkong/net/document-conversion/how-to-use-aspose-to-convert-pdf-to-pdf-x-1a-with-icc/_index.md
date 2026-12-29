@@ -70,7 +70,7 @@ url: /zh-hant/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-
 
 ## 如何使用 Aspose 進行 PDF 轉換並套用 ICC 配置檔
 
-本節將逐步說明每個步驟。主要關鍵字 **how to use Aspose** 出現在標題中，符合 SEO 規則：主要關鍵字必須至少出現在一個 H2 中。
+本節將逐步說明每個步驟。
 
 ### 步驟 1 – 載入來源 PDF (load pdf aspose)
 

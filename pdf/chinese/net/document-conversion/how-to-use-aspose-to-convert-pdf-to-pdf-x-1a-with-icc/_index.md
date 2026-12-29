@@ -70,7 +70,7 @@ url: /zh/net/document-conversion/how-to-use-aspose-to-convert-pdf-to-pdf-x-1a-wi
 
 ## 如何使用 Aspose 进行带 ICC 配置文件的 PDF 转换
 
-本节将逐步演示每一步。主要关键词 **how to use Aspose** 出现在标题中，满足 SEO 规则，即主关键词至少出现在一个 H2 中。
+本节将逐步演示每一步。
 
 ### 第一步 – 加载源 PDF (load pdf aspose)
 

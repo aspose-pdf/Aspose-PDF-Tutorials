@@ -73,7 +73,7 @@ By the end of this tutorial you will:
 
 ## How to use Aspose for PDF conversion with an ICC profile
 
-This section walks through each step. The primary keyword **how to use Aspose** appears in the header, satisfying the SEO rule that the primary keyword be in at least one H2.
+This section walks through each step.
 
 ### Step 1 – Load the source PDF (load pdf aspose)
 

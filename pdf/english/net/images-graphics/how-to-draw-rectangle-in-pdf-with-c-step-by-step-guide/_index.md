@@ -214,7 +214,7 @@ If you run into compile errors, verify that you are referencing the correct name
 
 ## Visual Reference
 
-Below is a quick screenshot of the generated PDF (the rectangle is highlighted in light gray). The alt text includes the primary keyword for SEO.
+Below is a quick screenshot of the generated PDF (the rectangle is highlighted in light gray).
 
 ## Conclusion
 

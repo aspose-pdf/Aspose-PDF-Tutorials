@@ -208,7 +208,7 @@ Aspose.Pdf version 23.9 (released early 2026) fully supports the APIs shown 
 
 ## Görsel Referans
 
-Below is a quick screenshot of the generated PDF (the rectangle is highlighted in light gray). The alt text includes the primary keyword for SEO.
+Below is a quick screenshot of the generated PDF (the rectangle is highlighted in light gray).
 
 ## Sonuç
 

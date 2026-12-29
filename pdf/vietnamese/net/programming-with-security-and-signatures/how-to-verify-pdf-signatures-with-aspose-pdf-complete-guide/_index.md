@@ -206,8 +206,6 @@ Hiểu những kịch bản này giúp bạn **validate PDF digital signature** 
 
 ## Minh hoạ hình ảnh
 
-*Văn bản thay thế bao gồm từ khóa chính để đáp ứng SEO.*
-
 ## Các chủ đề liên quan bạn có thể khám phá tiếp theo
 
 - **Cách ký PDF bằng Aspose.PDF** – phần đối lập của hướng dẫn này.

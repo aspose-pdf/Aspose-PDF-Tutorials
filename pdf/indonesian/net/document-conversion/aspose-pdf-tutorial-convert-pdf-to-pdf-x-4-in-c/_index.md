@@ -121,8 +121,6 @@ catch (Exception ex)
 
 ![aspose pdf tutorial - converting PDF to PDF/X‑4](/images/aspose-pdf-conversion.png "aspose pdf tutorial showing PDF/X‑4 conversion result")
 
-*​Teks alt gambar mencakup kata kunci utama, memenuhi persyaratan SEO.*
-
 ## Contoh End‑to‑End Lengkap
 
 Menggabungkan semuanya, berikut adalah aplikasi konsol mandiri yang dapat Anda copy‑paste ke proyek C# baru:

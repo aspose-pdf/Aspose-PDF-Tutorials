@@ -107,8 +107,6 @@ Mở `output.pdf` bằng bất kỳ trình xem nào. Trang 2 sẽ hiển thị
 
 ![Ví dụ lưu tài liệu pdf hiển thị một ellipse trên trang thứ hai](save-document-pdf-ellipse.png)
 
-*Hình ảnh trên minh họa PDF cuối cùng; văn bản thay thế chứa từ khóa chính cho SEO.*
-
 ## Cách thêm Ellipse vào một trang PDF
 
 Nếu bạn chỉ quan tâm đến phần **how to add ellipse**, bạn có thể bỏ qua việc tải DOCX và làm việc với một PDF mới:

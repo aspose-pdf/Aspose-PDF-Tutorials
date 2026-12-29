@@ -72,7 +72,7 @@ Convertir PDFs al estándar PDF/X‑1A es común cuando debe cumplir con los req
 
 ## Cómo usar Aspose para la conversión de PDF con un perfil ICC
 
-Esta sección recorre cada paso. La palabra clave principal **how to use Aspose** aparece en el encabezado, cumpliendo la regla SEO de que la palabra clave principal esté en al menos un H2.
+Esta sección recorre cada paso.
 
 ### Paso 1 – Cargar el PDF de origen (load pdf aspose)
 

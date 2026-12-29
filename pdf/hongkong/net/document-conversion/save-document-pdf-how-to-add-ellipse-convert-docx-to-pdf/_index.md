@@ -105,8 +105,6 @@ class Program
 
 ![Save document pdf example showing an ellipse on the second page](save-document-pdf-ellipse.png)
 
-*上圖說明最終的 PDF；alt 文字已包含主要關鍵字以利 SEO。*
-
 ## 如何在 PDF 頁面加入橢圓
 
 如果你只關心 **how to add ellipse** 的部分，可以省略 DOCX 載入，直接操作全新的 PDF：

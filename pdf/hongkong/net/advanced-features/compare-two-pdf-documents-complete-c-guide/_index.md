@@ -166,7 +166,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## 視覺概覽
 
-以下是並排結果的示意圖。圖片的 **alt 文字** 包含我們的主要關鍵字，兼顧 SEO 與可及性。
+以下是並排結果的示意圖。
 
 ![並排比較兩個 PDF 文件](/images/side-by-side-example.png)
 

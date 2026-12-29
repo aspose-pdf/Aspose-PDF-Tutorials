@@ -109,8 +109,6 @@ Buka `output.pdf` di penampil apa pun. Halaman 2 harus menampilkan elips besar
 
 ![Save document pdf example showing an ellipse on the second page](save-document-pdf-ellipse.png)
 
-*Gambar di atas menggambarkan PDF akhir; teks alt berisi kata kunci utama untuk SEO.*
-
 ## Cara Menambahkan Elips ke Halaman PDF
 
 Jika Anda hanya peduli dengan bagian **how to add ellipse**, Anda dapat melewatkan pemuatan DOCX dan bekerja dengan PDF baru:

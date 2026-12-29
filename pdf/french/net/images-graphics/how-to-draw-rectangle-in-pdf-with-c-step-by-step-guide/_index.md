@@ -209,7 +209,7 @@ Aspose.Pdf version 23.9 (sortie début 2026) prend pleinement en charge les 
 
 ## Référence visuelle
 
-Voici rapidement une capture d'écran du PDF généré (le rectangle est mis en évidence en gris clair). Le texte alternatif inclut le mot‑clé principal pour le SEO.
+Voici rapidement une capture d'écran du PDF généré (le rectangle est mis en évidence en gris clair).
 
 ## Conclusion
 

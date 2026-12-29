@@ -171,7 +171,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## Visuell översikt
 
-Nedan är en mock‑up av hur resultatet sida‑vid‑sida ser ut. Bildens **alt‑text** innehåller vårt primära nyckelord, vilket uppfyller både SEO‑ och tillgänglighetskrav.
+Nedan är en mock‑up av hur resultatet sida‑vid‑sida ser ut.
 
 ![jämför två pdf-dokument sida vid sida](/images/side-by-side-example.png)
 

@@ -108,8 +108,6 @@ class Program
 
 ![Save document pdf example showing an ellipse on the second page](save-document-pdf-ellipse.png)
 
-*Bilden ovan illustrerar den slutgiltiga PDF‑filen; alt‑texten innehåller det primära nyckelordet för SEO.*
-
 ## Hur man lägger till ellips på en PDF‑sida
 
 Om du bara är intresserad av delen **how to add ellipse**, kan du hoppa över DOCX‑laddningen och arbeta med en ny PDF:

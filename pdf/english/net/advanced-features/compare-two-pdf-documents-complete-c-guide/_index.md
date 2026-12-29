@@ -171,7 +171,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## Visual Overview
 
-Below is a mock‑up of what the side‑by‑side result looks like. The image’s **alt text** includes our primary keyword, satisfying both SEO and accessibility.
+Below is a mock‑up of what the side‑by‑side result looks like.
 
 ![compare two pdf documents side by side](/images/side-by-side-example.png)
 

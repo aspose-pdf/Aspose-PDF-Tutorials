@@ -119,8 +119,6 @@ catch (Exception ex)
 
 ![aspose pdf チュートリアル - PDF を PDF/X‑4 に変換](/images/aspose-pdf-conversion.png "aspose pdf チュートリアル：PDF/X‑4 変換結果の表示")
 
-*Image alt text includes the primary keyword, satisfying SEO requirements.*
-
 ## 完全なエンドツーエンド例
 
 すべてをまとめると、以下の自己完結型コンソール アプリを新しい C# プロジェクトにコピー＆ペーストできます：

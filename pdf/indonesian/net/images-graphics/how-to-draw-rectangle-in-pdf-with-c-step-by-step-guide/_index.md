@@ -209,7 +209,7 @@ Aspose.Pdf versi 23.9 (dirilis awal 2026) sepenuhnya mendukung API yang ditu
 
 ## Referensi Visual
 
-Berikut adalah tangkapan layar cepat dari PDF yang dihasilkan (persegi panjang disorot dengan abu‑abu muda). Teks alt mencakup kata kunci utama untuk SEO.
+Berikut adalah tangkapan layar cepat dari PDF yang dihasilkan (persegi panjang disorot dengan abu‑abu muda).
 
 ## Kesimpulan
 

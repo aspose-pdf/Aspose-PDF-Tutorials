@@ -107,8 +107,6 @@ Open `output.pdf` in any viewer. Page 2 should display a big ellipse near the 
 
 ![Save document pdf example showing an ellipse on the second page](save-document-pdf-ellipse.png)
 
-*The image above illustrates the final PDF; the alt text contains the primary keyword for SEO.*
-
 ## How to Add Ellipse to a PDF Page
 
 If you only care about the **how to add ellipse** part, you can skip the DOCX loading and work with a fresh PDF:

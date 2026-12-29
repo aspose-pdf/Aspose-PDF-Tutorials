@@ -223,8 +223,6 @@ Zrozumienie tych scenariuszy pomaga **walidować cyfrowy podpis PDF** niezawodni
 
 ## Ilustracja obrazkowa
 
-*Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.*
-
 ---
 
 ## Powiązane tematy, które możesz zbadać dalej

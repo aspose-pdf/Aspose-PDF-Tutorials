@@ -171,7 +171,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## Gambaran Visual
 
-Di bawah ini adalah contoh tampilan hasil side‑by‑side. **alt text** gambar mencakup kata kunci utama kami, memenuhi kebutuhan SEO dan aksesibilitas.
+Di bawah ini adalah contoh tampilan hasil side‑by‑side. **
 
 ![bandingkan dua dokumen pdf berdampingan](/images/side-by-side-example.png)
 

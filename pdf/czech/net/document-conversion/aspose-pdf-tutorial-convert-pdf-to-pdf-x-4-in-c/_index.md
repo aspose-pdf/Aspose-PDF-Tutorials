@@ -119,8 +119,6 @@ catch (Exception ex)
 
 ![aspose pdf tutorial - converting PDF to PDF/X‑4](/images/aspose-pdf-conversion.png "aspose pdf tutorial showing PDF/X‑4 conversion result")
 
-*Alt text obrázku obsahuje hlavní klíčové slovo, splňující SEO požadavky.*
-
 ## Kompletní příklad od začátku do konce
 
 Spojením všeho dohromady, zde je samostatná konzolová aplikace, kterou můžete zkopírovat a vložit do nového C# projektu:

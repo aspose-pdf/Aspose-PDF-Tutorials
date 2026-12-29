@@ -109,8 +109,6 @@ Apri `output.pdf` in qualsiasi visualizzatore. La pagina 2 dovrebbe mostrare u
 
 ![Esempio di salvataggio PDF del documento che mostra un'ellisse nella seconda pagina](save-document-pdf-ellipse.png)
 
-*L'immagine sopra illustra il PDF finale; il testo alternativo contiene la parola chiave principale per la SEO.*
-
 ## Come aggiungere un'ellisse a una pagina PDF
 
 Se ti interessa solo la parte **how to add ellipse**, puoi saltare il caricamento del DOCX e lavorare con un PDF nuovo:

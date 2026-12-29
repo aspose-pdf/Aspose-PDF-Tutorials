@@ -225,8 +225,6 @@ Comprendre ces scénarios vous aide à **validate PDF digital signature** de man
 
 ## Illustration
 
-*Le texte alternatif inclut le mot‑clé principal pour satisfaire le SEO.*
-
 ---
 
 ## Sujets connexes que vous pourriez explorer ensuite

@@ -120,8 +120,6 @@ catch (Exception ex)
 
 ![hướng dẫn aspose pdf - chuyển PDF sang PDF/X‑4](/images/aspose-pdf-conversion.png "hướng dẫn aspose pdf hiển thị kết quả chuyển đổi PDF/X‑4")
 
-*Văn bản alt của hình ảnh bao gồm từ khóa chính, đáp ứng yêu cầu SEO.*
-
 ## Full End‑to‑End Example
 
 Kết hợp tất cả lại, đây là một ứng dụng console tự chứa mà bạn có thể sao chép‑dán vào dự án C# mới:

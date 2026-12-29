@@ -173,7 +173,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## Aperçu visuel
 
-Ci‑dessous se trouve une maquette de ce à quoi ressemble le résultat côte à côte. Le **texte alt** de l’image inclut notre mot‑clé principal, répondant à la fois aux exigences SEO et d’accessibilité.
+Ci‑dessous se trouve une maquette de ce à quoi ressemble le résultat côte à côte.
 
 ![compare two pdf documents side by side](/images/side-by-side-example.png)
 

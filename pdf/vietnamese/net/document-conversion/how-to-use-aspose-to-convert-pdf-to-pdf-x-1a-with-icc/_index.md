@@ -72,7 +72,7 @@ Việc chuyển đổi PDF sang tiêu chuẩn PDF/X‑1A là phổ biến khi b�
 
 ## Cách sử dụng Aspose để chuyển đổi PDF với hồ sơ ICC
 
-Phần này hướng dẫn chi tiết từng bước. Từ khóa chính **how to use Aspose** xuất hiện trong tiêu đề, đáp ứng quy tắc SEO rằng từ khóa chính phải có trong ít nhất một H2.
+Phần này hướng dẫn chi tiết từng bước.
 
 ### Bước 1 – Tải PDF nguồn (load pdf aspose)
 

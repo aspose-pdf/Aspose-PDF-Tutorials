@@ -172,7 +172,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## Visión general visual
 
-A continuación se muestra una maqueta de cómo se ve el resultado lado a lado. El **texto alternativo** de la imagen incluye nuestra palabra clave principal, cumpliendo tanto con SEO como con accesibilidad.
+A continuación se muestra una maqueta de cómo se ve el resultado lado a lado.
 
 ![comparar dos documentos pdf lado a lado](/images/side-by-side-example.png)
 

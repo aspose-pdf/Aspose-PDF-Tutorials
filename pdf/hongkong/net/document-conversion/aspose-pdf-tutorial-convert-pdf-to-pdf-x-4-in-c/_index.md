@@ -119,8 +119,6 @@ catch (Exception ex)
 
 ![aspose pdf 教學 - 將 PDF 轉換為 PDF/X‑4](/images/aspose-pdf-conversion.png "aspose pdf 教學顯示 PDF/X‑4 轉換結果")
 
-*圖片的 alt 文字包含主要關鍵字，符合 SEO 要求。*
-
 ## 完整端對端範例
 
 將上述步驟整合起來，以下是一個可自行複製貼上至新 C# 專案的完整主控台應用程式：

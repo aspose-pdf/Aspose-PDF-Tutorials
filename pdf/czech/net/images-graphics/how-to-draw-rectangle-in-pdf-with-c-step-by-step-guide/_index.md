@@ -209,7 +209,7 @@ Aspose.Pdf verze 23.9 (vydaná začátkem 2026) plně podporuje výše uvede
 
 ## Vizualizační odkaz
 
-Níže je rychlý snímek vygenerovaného PDF (obdélník je zvýrazněn světle šedě). Alt text obsahuje hlavní klíčové slovo pro SEO.
+Níže je rychlý snímek vygenerovaného PDF (obdélník je zvýrazněn světle šedě).
 
 ## Závěr
 

@@ -110,8 +110,6 @@ Ouvrez `output.pdf` avec n'importe quel lecteur. La page 2 doit afficher une g
 
 ![Exemple d'enregistrement de document pdf montrant une ellipse sur la deuxième page](save-document-pdf-ellipse.png)
 
-*L'image ci‑dessus illustre le PDF final ; le texte alternatif contient le mot‑clé principal pour le SEO.*
-
 ## Comment ajouter une ellipse à une page PDF
 
 Si vous ne vous intéressez qu'à la partie **comment ajouter une ellipse**, vous pouvez ignorer le chargement du DOCX et travailler avec un PDF vierge :

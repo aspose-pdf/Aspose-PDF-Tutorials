@@ -107,8 +107,6 @@ Otwórz `output.pdf` w dowolnym przeglądarce. Strona 2 powinna wyświetlać d
 
 ![Przykład zapisu dokumentu pdf pokazujący elipsę na drugiej stronie](save-document-pdf-ellipse.png)
 
-*Powyższy obraz ilustruje końcowy PDF; tekst alternatywny zawiera główne słowo kluczowe dla SEO.*
-
 ## Jak dodać elipsę do strony PDF
 
 Jeśli interesuje Cię tylko część **how to add ellipse**, możesz pominąć wczytywanie DOCX i pracować z nowym PDF:

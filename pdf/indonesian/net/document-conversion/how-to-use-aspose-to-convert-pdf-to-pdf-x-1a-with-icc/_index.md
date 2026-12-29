@@ -72,7 +72,7 @@ Mengonversi PDF ke standar PDF/X‑1A umum dilakukan ketika Anda harus memenuhi 
 
 ## Cara menggunakan Aspose untuk konversi PDF dengan profil ICC
 
-Bagian ini menjelaskan setiap langkah. Kata kunci utama **how to use Aspose** muncul di header, memenuhi aturan SEO bahwa kata kunci utama harus ada di setidaknya satu H2.
+Bagian ini menjelaskan setiap langkah.
 
 ### Langkah 1 – Muat PDF sumber (load pdf aspose)
 

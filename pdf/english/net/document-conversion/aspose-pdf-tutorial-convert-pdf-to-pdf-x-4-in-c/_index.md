@@ -121,8 +121,6 @@ catch (Exception ex)
 
 ![aspose pdf tutorial - converting PDF to PDF/X‑4](/images/aspose-pdf-conversion.png "aspose pdf tutorial showing PDF/X‑4 conversion result")
 
-*Image alt text includes the primary keyword, satisfying SEO requirements.*
-
 ## Full End‑to‑End Example
 
 Putting it all together, here’s a self‑contained console app you can copy‑paste into a new C# project:

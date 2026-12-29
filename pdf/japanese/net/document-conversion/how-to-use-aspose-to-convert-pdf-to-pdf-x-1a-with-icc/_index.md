@@ -70,7 +70,7 @@ Converting PDFs to the PDF/X‑1A standard is common when you must meet printing
 
 ## ICC プロファイルを使用した PDF 変換に Aspose を利用する方法
 
-This section walks through each step. The primary keyword **how to use Aspose** appears in the header, satisfying the SEO rule that the primary keyword be in at least one H2.
+This section walks through each step.
 
 ### ステップ 1 – ソース PDF をロードする (load pdf aspose)
 

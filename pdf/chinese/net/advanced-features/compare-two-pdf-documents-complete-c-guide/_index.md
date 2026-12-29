@@ -170,7 +170,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## 可视化概览
 
-下面是并排结果的示意图。图像的 **alt 文本** 已包含我们的主要关键词，兼顾 SEO 与可访问性。
+下面是并排结果的示意图。
 
 ![比较两个 pdf 文档并排显示](/images/side-by-side-example.png)
 

@@ -205,8 +205,6 @@ Press any key to exit...
 
 ## 图片示例
 
-*Alt 文本包含主要关键词，以满足 SEO 要求。*
-
 ## 您可能感兴趣的相关主题
 
 - **How to sign a PDF with Aspose.PDF** – 本教程的对应内容。

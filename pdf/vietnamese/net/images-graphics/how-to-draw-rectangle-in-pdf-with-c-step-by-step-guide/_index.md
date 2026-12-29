@@ -209,7 +209,7 @@ Aspose.Pdf phiên bản 23.9 (phát hành đầu năm 2026) hoàn toàn hỗ
 
 ## Tham Chiếu Hình Ảnh
 
-Dưới đây là một ảnh chụp nhanh của PDF đã tạo (hình chữ nhật được tô sáng màu xám nhạt). Văn bản alt bao gồm từ khóa chính cho SEO.
+Dưới đây là một ảnh chụp nhanh của PDF đã tạo (hình chữ nhật được tô sáng màu xám nhạt).
 
 ## Kết Luận
 

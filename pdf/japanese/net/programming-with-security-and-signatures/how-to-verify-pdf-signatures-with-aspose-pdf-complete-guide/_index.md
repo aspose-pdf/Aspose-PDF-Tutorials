@@ -206,8 +206,6 @@ Press any key to exit...
 
 ## 画像イラスト
 
-*Alt テキストには SEO を満たすための主要キーワードが含まれています。*
-
 ## 次に探求できる関連トピック
 
 - **How to sign a PDF with Aspose.PDF** – このチュートリアルの対になる内容です。

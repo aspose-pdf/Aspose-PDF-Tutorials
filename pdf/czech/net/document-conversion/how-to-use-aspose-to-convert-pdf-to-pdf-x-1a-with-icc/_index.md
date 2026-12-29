@@ -73,7 +73,7 @@ Na konci tohoto tutoriálu budete:
 
 ## Jak použít Aspose pro převod PDF s ICC profilem
 
-Tato sekce vás provede každým krokem. Hlavní klíčové slovo **how to use Aspose** se nachází v nadpisu, čímž splňuje SEO pravidlo, že hlavní klíčové slovo musí být alespoň v jednom H2.
+Tato sekce vás provede každým krokem.
 
 ### Krok 1 – Načtěte zdrojový PDF (load pdf aspose)
 

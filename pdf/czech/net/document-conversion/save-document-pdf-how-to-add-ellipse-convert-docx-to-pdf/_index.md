@@ -107,8 +107,6 @@ Otevřete `output.pdf` v libovolném prohlížeči. Stránka 2 by měla zobraz
 
 ![Save document pdf example showing an ellipse on the second page](save-document-pdf-ellipse.png)
 
-*Obrázek výše ilustruje finální PDF; alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Jak přidat elipsu na PDF stránku
 
 Pokud vás zajímá jen část **how to add ellipse**, můžete přeskočit načítání DOCX a pracovat s novým PDF:

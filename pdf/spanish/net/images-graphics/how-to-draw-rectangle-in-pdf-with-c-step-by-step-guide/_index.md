@@ -209,7 +209,7 @@ Aspose.Pdf versión 23.9 (lanzada a principios de 2026) soporta totalmente l
 
 ## Referencia visual
 
-A continuación una captura de pantalla rápida del PDF generado (el rectángulo está resaltado en gris claro). El texto alternativo incluye la palabra clave principal para SEO.
+A continuación una captura de pantalla rápida del PDF generado (el rectángulo está resaltado en gris claro).
 
 ## Conclusión
 

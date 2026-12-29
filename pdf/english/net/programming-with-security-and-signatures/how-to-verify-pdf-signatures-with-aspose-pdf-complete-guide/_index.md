@@ -231,8 +231,6 @@ Understanding these scenarios helps you **validate PDF digital signature** relia
 
 ## Image Illustration
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ---
 
 ## Related Topics You Might Explore Next

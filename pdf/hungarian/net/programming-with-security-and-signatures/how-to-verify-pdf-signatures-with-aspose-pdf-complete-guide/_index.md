@@ -211,8 +211,6 @@ Ezeknek a helyzeteknek a megértése segít megbízhatóan **validate PDF digita
 
 ## Kép illusztráció
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO érdekében.*
-
 ## Kapcsolódó témák, amelyeket érdemes felfedezni
 
 - **Hogyan írjunk alá egy PDF-et az Aspose.PDF segítségével** – ennek az útmutatónak a megfelelője.

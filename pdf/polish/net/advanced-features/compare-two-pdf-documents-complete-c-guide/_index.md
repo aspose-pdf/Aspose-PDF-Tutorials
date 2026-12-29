@@ -173,7 +173,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## Przegląd wizualny
 
-Poniżej znajduje się makieta wyniku porównania obok siebie. **Alt tekst** obrazu zawiera nasze główne słowo kluczowe, spełniając wymogi SEO i dostępności.
+Poniżej znajduje się makieta wyniku porównania obok siebie. **
 
 ![porównaj dwa dokumenty pdf obok siebie](/images/side-by-side-example.png)
 

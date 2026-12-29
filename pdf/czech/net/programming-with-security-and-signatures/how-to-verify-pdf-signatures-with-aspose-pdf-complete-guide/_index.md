@@ -224,8 +224,6 @@ Pochopení těchto scénářů vám pomůže **validate PDF digital signature** 
 
 ## Ilustrace obrázku
 
-*Alt text obsahuje primární klíčové slovo pro SEO.*
-
 ---
 
 ## Související témata, která můžete dále prozkoumat

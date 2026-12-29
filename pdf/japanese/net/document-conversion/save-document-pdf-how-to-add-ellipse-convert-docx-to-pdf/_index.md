@@ -105,7 +105,7 @@ class Program
 
 ![Save document pdf example showing an ellipse on the second page](save-document-pdf-ellipse.png)
 
-*上の画像は最終的な PDF を示しています。alt テキストには SEO 用の主要キーワードが含まれています。*
+*上の画像は最終的な PDF を示しています。
 
 ## PDFページに楕円を追加する方法
 

@@ -203,8 +203,6 @@ Press any key to exit...
 
 ## 圖示說明
 
-*Alt 文字包含主要關鍵字以符合 SEO 需求。*
-
 ## 相關主題你可能想深入了解
 
 - **如何使用 Aspose.PDF 簽署 PDF** – 本教學的對應篇。

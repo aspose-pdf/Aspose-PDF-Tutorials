@@ -237,8 +237,6 @@ Nyní, když ovládáte základy, zvažte rozšíření tutoriálu:
 - **Integrujte** výsledek do webového API, které vrací stav v JSON pro front‑end dashboardy.  
 - **Logujte** podrobné zprávy o ověření (řetězec certifikátů, časové razítka) pro auditní stopy.  
 
-Každé z těchto témat přirozeně zahrnuje naše sekundární klíčová slova – tak si udržíte SEO sílu a zároveň prohloubíte své znalosti.
-
 ---
 
 *Šťastné kódování! Pokud narazíte na problém, zanechte komentář níže nebo mě kontaktujte na Twitteru. Udržujme tyto podpisy důvěryhodné.*

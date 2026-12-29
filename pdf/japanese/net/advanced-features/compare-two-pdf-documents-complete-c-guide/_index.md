@@ -171,7 +171,7 @@ outputDoc.Save(@"C:\Docs\full_side_by_side.pdf");
 
 ## Visual Overview
 
-以下はサイドバイサイド結果のモックアップです。画像の **alt テキスト** には主要キーワードが含まれており、SEO とアクセシビリティの両方に対応しています。
+以下はサイドバイサイド結果のモックアップです。
 
 ![PDFドキュメント2つを並べて比較](/images/side-by-side-example.png)
 
