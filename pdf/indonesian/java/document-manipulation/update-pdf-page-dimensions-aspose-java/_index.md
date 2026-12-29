@@ -155,25 +155,20 @@ Siap untuk mencobanya? Terapkan langkah-langkah ini dalam proyek Anda dan lihat 
 
 ## Bagian FAQ
 
-****  
-Bagaimana cara memastikan pembaruan halaman disimpan dengan benar?
-- **A:** Selalu menelepon `save()` setelah membuat perubahan, menentukan jalur keluaran yang valid.
+**Bagaimana cara memastikan pembaruan halaman disimpan dengan benar?**  
+Selalu menelepon `save()` setelah membuat perubahan, menentukan jalur keluaran yang valid.
 
-****  
-Bisakah saya mengubah ukuran semua halaman sekaligus?
-- **A:** Ya, ulangi melalui halaman-halaman dokumen dan terapkan perubahan ukuran pada masing-masing halaman.
+**Bisakah saya mengubah ukuran semua halaman sekaligus?**  
+Ya, ulangi melalui halaman-halaman dokumen dan terapkan perubahan ukuran pada masing-masing halaman.
 
-****  
-Bagaimana jika perubahan ukuran halaman saya tidak muncul dalam file yang disimpan?
-- **A:** Verifikasi bahwa dokumen Anda dimuat dengan benar dan jalur yang disimpan dapat diakses.
+**Bagaimana jika perubahan ukuran halaman saya tidak muncul dalam file yang disimpan?**  
+Verifikasi bahwa dokumen Anda dimuat dengan benar dan jalur yang disimpan dapat diakses.
 
-****  
-Bagaimana cara mengonversi inci ke poin secara akurat?
-- **A:** Gunakan faktor konversi: 1 inci = 72 poin.
+**Bagaimana cara mengonversi inci ke poin secara akurat?**  
+Gunakan faktor konversi: 1 inci = 72 poin.
 
-****  
-Apakah ada batasan berapa banyak halaman yang dapat diubah ukurannya dalam satu kali proses?
-- **A:** Tidak ada batasan khusus, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
+**Apakah ada batasan berapa banyak halaman yang dapat diubah ukurannya dalam satu kali proses?**  
+Tidak ada batasan khusus, tetapi kinerja dapat bervariasi berdasarkan sumber daya sistem dan ukuran dokumen.
 
 ## Sumber daya
 - **Dokumentasi:** [Referensi Java Aspose PDF](https://reference.aspose.com/pdf/java/)

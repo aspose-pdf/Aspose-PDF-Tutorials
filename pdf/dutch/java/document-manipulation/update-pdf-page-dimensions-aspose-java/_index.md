@@ -155,25 +155,20 @@ Klaar om het uit te proberen? Implementeer deze stappen in uw projecten en zie d
 
 ## FAQ-sectie
 
-****  
-Hoe zorg ik ervoor dat pagina-updates correct worden opgeslagen?
-- **A:** Altijd bellen `save()` Nadat u wijzigingen hebt aangebracht, geeft u een geldig uitvoerpad op.
+**Hoe zorg ik ervoor dat pagina-updates correct worden opgeslagen?**  
+Altijd bellen `save()` Nadat u wijzigingen hebt aangebracht, geeft u een geldig uitvoerpad op.
 
-****  
-Kan ik de grootte van alle pagina's in één keer aanpassen?
-- **A:** Ja, u kunt door de pagina's van het document bladeren en op elke pagina de gewenste grootte toepassen.
+**Kan ik de grootte van alle pagina's in één keer aanpassen?**  
+Ja, u kunt door de pagina's van het document bladeren en op elke pagina de gewenste grootte toepassen.
 
-****  
-Wat moet ik doen als de gewijzigde paginagrootte niet in het opgeslagen bestand verschijnt?
-- **A:** Controleer of uw document correct is geladen en of de opgeslagen paden toegankelijk zijn.
+**Wat moet ik doen als de gewijzigde paginagrootte niet in het opgeslagen bestand verschijnt?**  
+Controleer of uw document correct is geladen en of de opgeslagen paden toegankelijk zijn.
 
-****  
-Hoe kan ik nauwkeurig inches naar punten omrekenen?
-- **A:** Gebruik de omrekeningsfactor: 1 inch = 72 punten.
+**Hoe kan ik nauwkeurig inches naar punten omrekenen?**  
+Gebruik de omrekeningsfactor: 1 inch = 72 punten.
 
-****  
-Bestaat er een limiet aan het aantal pagina's dat in één keer vergroot of verkleind kan worden?
-- **A:** Er is geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de documentgrootte.
+**Bestaat er een limiet aan het aantal pagina's dat in één keer vergroot of verkleind kan worden?**  
+Er is geen specifieke limiet, maar de prestaties kunnen variëren afhankelijk van de systeembronnen en de documentgrootte.
 
 ## Bronnen
 - **Documentatie:** [Aspose PDF Java-referentie](https://reference.aspose.com/pdf/java/)

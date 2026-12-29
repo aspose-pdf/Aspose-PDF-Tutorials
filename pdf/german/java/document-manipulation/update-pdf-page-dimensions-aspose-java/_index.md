@@ -155,25 +155,20 @@ Bereit zum Ausprobieren? Implementieren Sie diese Schritte in Ihren Projekten un
 
 ## FAQ-Bereich
 
-****  
-Wie stelle ich sicher, dass Seitenaktualisierungen korrekt gespeichert werden?
-- **A:** Immer anrufen `save()` Geben Sie nach dem Vornehmen von Änderungen einen gültigen Ausgabepfad an.
+**Wie stelle ich sicher, dass Seitenaktualisierungen korrekt gespeichert werden?**  
+Immer anrufen `save()` Geben Sie nach dem Vornehmen von Änderungen einen gültigen Ausgabepfad an.
 
-****  
-Kann ich die Größe aller Seiten gleichzeitig ändern?
-- **A:** Ja, durchlaufen Sie die Seiten des Dokuments und wenden Sie auf jede Seite Größenänderungen an.
+**Kann ich die Größe aller Seiten gleichzeitig ändern?**  
+Ja, durchlaufen Sie die Seiten des Dokuments und wenden Sie auf jede Seite Größenänderungen an.
 
-****  
-Was passiert, wenn die Größenänderung meiner Seite nicht in der gespeicherten Datei angezeigt wird?
-- **A:** Überprüfen Sie, ob Ihr Dokument korrekt geladen wurde und auf gespeicherte Pfade zugegriffen werden kann.
+**Was passiert, wenn die Größenänderung meiner Seite nicht in der gespeicherten Datei angezeigt wird?**  
+Überprüfen Sie, ob Ihr Dokument korrekt geladen wurde und auf gespeicherte Pfade zugegriffen werden kann.
 
-****  
-Wie rechne ich Zoll genau in Punkte um?
-- **A:** Verwenden Sie den Umrechnungsfaktor: 1 Zoll = 72 Punkte.
+**Wie rechne ich Zoll genau in Punkte um?**  
+Verwenden Sie den Umrechnungsfaktor: 1 Zoll = 72 Punkte.
 
-****  
-Gibt es eine Begrenzung für die Anzahl der Seiten, die in einem Durchgang in der Größe geändert werden können?
-- **A:** Keine spezifische Begrenzung, aber die Leistung kann je nach Systemressourcen und Dokumentgröße variieren.
+**Gibt es eine Begrenzung für die Anzahl der Seiten, die in einem Durchgang in der Größe geändert werden können?**  
+Keine spezifische Begrenzung, aber die Leistung kann je nach Systemressourcen und Dokumentgröße variieren.
 
 ## Ressourcen
 - **Dokumentation:** [Aspose PDF Java-Referenz](https://reference.aspose.com/pdf/java/)

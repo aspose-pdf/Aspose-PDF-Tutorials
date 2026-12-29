@@ -155,25 +155,20 @@ Pronti a provarlo? Implementate questi passaggi nei vostri progetti e osservate 
 
 ## Sezione FAQ
 
-****  
-Come posso assicurarmi che gli aggiornamenti della pagina vengano salvati correttamente?
-- **UN:** Chiama sempre `save()` dopo aver apportato modifiche, specificando un percorso di output valido.
+**Come posso assicurarmi che gli aggiornamenti della pagina vengano salvati correttamente?**  
+Chiama sempre `save()` dopo aver apportato modifiche, specificando un percorso di output valido.
 
-****  
-Posso ridimensionare tutte le pagine contemporaneamente?
-- **UN:** Sì, puoi scorrere le pagine del documento e applicare le modifiche alle dimensioni a ciascuna di esse.
+**Posso ridimensionare tutte le pagine contemporaneamente?**  
+Sì, puoi scorrere le pagine del documento e applicare le modifiche alle dimensioni a ciascuna di esse.
 
-****  
-Cosa succede se il ridimensionamento della pagina non viene visualizzato nel file salvato?
-- **UN:** Verifica che il documento sia caricato correttamente e che i percorsi salvati siano accessibili.
+**Cosa succede se il ridimensionamento della pagina non viene visualizzato nel file salvato?**  
+Verifica che il documento sia caricato correttamente e che i percorsi salvati siano accessibili.
 
-****  
-Come posso convertire con precisione i pollici in punti?
-- **UN:** Utilizzare il fattore di conversione: 1 pollice = 72 punti.
+**Come posso convertire con precisione i pollici in punti?**  
+Utilizzare il fattore di conversione: 1 pollice = 72 punti.
 
-****  
-Esiste un limite al numero di pagine che possono essere ridimensionate in una sola tiratura?
-- **UN:** Nessun limite specifico, ma le prestazioni possono variare in base alle risorse del sistema e alle dimensioni del documento.
+**Esiste un limite al numero di pagine che possono essere ridimensionate in una sola tiratura?**  
+Nessun limite specifico, ma le prestazioni possono variare in base alle risorse del sistema e alle dimensioni del documento.
 
 ## Risorse
 - **Documentazione:** [Riferimento Java per Aspose PDF](https://reference.aspose.com/pdf/java/)

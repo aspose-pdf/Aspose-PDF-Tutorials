@@ -160,25 +160,20 @@ Ready to try it out? Implement these steps in your projects and see the improvem
 
 ## FAQ Section
 
-****  
-How do I ensure page updates are saved correctly?
-- **A:** Always call `save()` after making changes, specifying a valid output path.
+**How do I ensure page updates are saved correctly?**  
+Always call `save()` after making changes, specifying a valid output path.
 
-****  
-Can I resize all pages at once?
-- **A:** Yes, loop through the document's pages and apply size changes to each one.
+**Can I resize all pages at once?**  
+Yes, loop through the document's pages and apply size changes to each one.
 
-****  
-What if my page resizing doesn't appear in the saved file?
-- **A:** Verify that your document is correctly loaded and saved paths are accessible.
+**What if my page resizing doesn't appear in the saved file?**  
+Verify that your document is correctly loaded and saved paths are accessible.
 
-****  
-How do I convert from inches to points accurately?
-- **A:** Use the conversion factor: 1 inch = 72 points.
+**How do I convert from inches to points accurately?**  
+Use the conversion factor: 1 inch = 72 points.
 
-****  
-Is there a limit on how many pages can be resized in one run?
-- **A:** No specific limit, but performance may vary based on system resources and document size.
+**Is there a limit on how many pages can be resized in one run?**  
+No specific limit, but performance may vary based on system resources and document size.
 
 ## Resources
 - **Documentation:** [Aspose PDF Java Reference](https://reference.aspose.com/pdf/java/)

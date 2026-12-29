@@ -151,25 +151,20 @@ Manfaatkan alat ini untuk menyempurnakan aplikasi Java Anda hari ini!
 
 ## Bagian FAQ (H2)
 
-****  
-Bagaimana cara memecahkan masalah lisensi?
-- **A:** Pastikan `.lic` berkas direferensikan dengan benar dan dapat diakses oleh aplikasi Anda.
+**Bagaimana cara memecahkan masalah lisensi?**  
+Pastikan `.lic` berkas direferensikan dengan benar dan dapat diakses oleh aplikasi Anda.
 
-****  
-Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?
-- **A:** Ya, tetapi Anda harus membeli lisensi yang valid untuk penggunaan komersial.
+**Dapatkah saya menggunakan Aspose.PDF untuk proyek komersial?**  
+Ya, tetapi Anda harus membeli lisensi yang valid untuk penggunaan komersial.
 
-****  
-Apa persyaratan sistem untuk menjalankan pustaka Aspose?
-- **A:** Versi JDK yang kompatibel dan alokasi memori yang cukup di lingkungan Java Anda.
+**Apa persyaratan sistem untuk menjalankan pustaka Aspose?**  
+Versi JDK yang kompatibel dan alokasi memori yang cukup di lingkungan Java Anda.
 
-****  
-Bagaimana saya dapat mengoptimalkan kinerja saat membuat PDF berukuran besar?
-- **A:** Manfaatkan metode Aspose.PDF yang hemat sumber daya dan kelola pengaturan tumpukan Java.
+**Bagaimana saya dapat mengoptimalkan kinerja saat membuat PDF berukuran besar?**  
+Manfaatkan metode Aspose.PDF yang hemat sumber daya dan kelola pengaturan tumpukan Java.
 
-****  
-Di mana saya dapat menemukan tutorial lanjutan tentang fitur Aspose?
-- **A:** Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan terperinci.
+**Di mana saya dapat menemukan tutorial lanjutan tentang fitur Aspose?**  
+Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/pdf/java/) untuk panduan terperinci.
 
 ## Sumber daya
 

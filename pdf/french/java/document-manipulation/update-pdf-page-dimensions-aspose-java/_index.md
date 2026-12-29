@@ -155,25 +155,20 @@ Prêt à l'essayer ? Mettez en œuvre ces étapes dans vos projets et constatez
 
 ## Section FAQ
 
-****  
-Comment puis-je m’assurer que les mises à jour des pages sont correctement enregistrées ?
-- **UN:** Appelez toujours `save()` après avoir apporté des modifications, spécifiez un chemin de sortie valide.
+**Comment puis-je m’assurer que les mises à jour des pages sont correctement enregistrées ?**  
+Appelez toujours `save()` après avoir apporté des modifications, spécifiez un chemin de sortie valide.
 
-****  
-Puis-je redimensionner toutes les pages à la fois ?
-- **UN:** Oui, parcourez les pages du document et appliquez des modifications de taille à chacune d'elles.
+**Puis-je redimensionner toutes les pages à la fois ?**  
+Oui, parcourez les pages du document et appliquez des modifications de taille à chacune d'elles.
 
-****  
-Que faire si le redimensionnement de ma page n'apparaît pas dans le fichier enregistré ?
-- **UN:** Vérifiez que votre document est correctement chargé et que les chemins enregistrés sont accessibles.
+**Que faire si le redimensionnement de ma page n'apparaît pas dans le fichier enregistré ?**  
+Vérifiez que votre document est correctement chargé et que les chemins enregistrés sont accessibles.
 
-****  
-Comment convertir des pouces en points avec précision ?
-- **UN:** Utilisez le facteur de conversion : 1 pouce = 72 points.
+**Comment convertir des pouces en points avec précision ?**  
+Utilisez le facteur de conversion : 1 pouce = 72 points.
 
-****  
-Existe-t-il une limite au nombre de pages pouvant être redimensionnées en une seule fois ?
-- **UN:** Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources système et de la taille du document.
+**Existe-t-il une limite au nombre de pages pouvant être redimensionnées en une seule fois ?**  
+Aucune limite spécifique, mais les performances peuvent varier en fonction des ressources système et de la taille du document.
 
 ## Ressources
 - **Documentation:** [Référence PDF Java Aspose](https://reference.aspose.com/pdf/java/)

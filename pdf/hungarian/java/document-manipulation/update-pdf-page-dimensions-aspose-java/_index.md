@@ -155,25 +155,20 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a projektjeidben, é
 
 ## GYIK szekció
 
-****  
-Hogyan biztosíthatom, hogy az oldalfrissítések megfelelően mentésre kerüljenek?
-- **V:** Mindig hívj `save()` a módosítások elvégzése után érvényes kimeneti útvonal megadásával.
+**Hogyan biztosíthatom, hogy az oldalfrissítések megfelelően mentésre kerüljenek?**  
+Mindig hívj `save()` a módosítások elvégzése után érvényes kimeneti útvonal megadásával.
 
-****  
-Átméretezhetem az összes oldalt egyszerre?
-- **V:** Igen, ismételje meg a dokumentum oldalait, és mindegyikre alkalmazza a méretmódosításokat.
+**Átméretezhetem az összes oldalt egyszerre?**  
+Igen, ismételje meg a dokumentum oldalait, és mindegyikre alkalmazza a méretmódosításokat.
 
-****  
-Mi van, ha az oldal átméretezése nem jelenik meg a mentett fájlban?
-- **V:** Ellenőrizze, hogy a dokumentum megfelelően be van-e töltve, és a mentett elérési utak elérhetők-e.
+**Mi van, ha az oldal átméretezése nem jelenik meg a mentett fájlban?**  
+Ellenőrizze, hogy a dokumentum megfelelően be van-e töltve, és a mentett elérési utak elérhetők-e.
 
-****  
-Hogyan válthatok át pontosan hüvelykből pontba?
-- **V:** Használja az átváltási tényezőt: 1 hüvelyk = 72 pont.
+**Hogyan válthatok át pontosan hüvelykből pontba?**  
+Használja az átváltási tényezőt: 1 hüvelyk = 72 pont.
 
-****  
-Van-e korlátozás arra vonatkozóan, hogy hány oldal méretezhető át egyszerre?
-- **V:** Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
+**Van-e korlátozás arra vonatkozóan, hogy hány oldal méretezhető át egyszerre?**  
+Nincs konkrét korlát, de a teljesítmény a rendszer erőforrásaitól és a dokumentum méretétől függően változhat.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose PDF Java referencia](https://reference.aspose.com/pdf/java/)

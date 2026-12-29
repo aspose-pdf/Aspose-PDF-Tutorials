@@ -155,25 +155,20 @@ Gotowy, aby to wypróbować? Wdróż te kroki w swoich projektach i zobacz uleps
 
 ## Sekcja FAQ
 
-****  
-Jak mogę mieć pewność, że aktualizacje strony są zapisywane prawidłowo?
-- **A:** Zawsze dzwoń `save()` po wprowadzeniu zmian należy określić prawidłową ścieżkę wyjściową.
+**Jak mogę mieć pewność, że aktualizacje strony są zapisywane prawidłowo?**  
+Zawsze dzwoń `save()` po wprowadzeniu zmian należy określić prawidłową ścieżkę wyjściową.
 
-****  
-Czy mogę zmienić rozmiar wszystkich stron jednocześnie?
-- **A:** Tak, przejrzyj strony dokumentu i zmień rozmiar każdej z nich.
+**Czy mogę zmienić rozmiar wszystkich stron jednocześnie?**  
+Tak, przejrzyj strony dokumentu i zmień rozmiar każdej z nich.
 
-****  
-Co zrobić, jeśli zmiana rozmiaru strony nie pojawi się w zapisanym pliku?
-- **A:** Sprawdź, czy dokument został prawidłowo załadowany i czy zapisane ścieżki są dostępne.
+**Co zrobić, jeśli zmiana rozmiaru strony nie pojawi się w zapisanym pliku?**  
+Sprawdź, czy dokument został prawidłowo załadowany i czy zapisane ścieżki są dostępne.
 
-****  
-Jak dokładnie przeliczyć cale na punkty?
-- **A:** Użyj współczynnika konwersji: 1 cal = 72 punkty.
+**Jak dokładnie przeliczyć cale na punkty?**  
+Użyj współczynnika konwersji: 1 cal = 72 punkty.
 
-****  
-Czy istnieje limit liczby stron, których rozmiar można zmienić jednorazowo?
-- **A:** Brak konkretnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych i rozmiaru dokumentu.
+**Czy istnieje limit liczby stron, których rozmiar można zmienić jednorazowo?**  
+Brak konkretnego limitu, ale wydajność może się różnić w zależności od zasobów systemowych i rozmiaru dokumentu.
 
 ## Zasoby
 - **Dokumentacja:** [Aspose PDF Java Reference](https://reference.aspose.com/pdf/java/)
