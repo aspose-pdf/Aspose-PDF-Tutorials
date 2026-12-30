@@ -1,38 +1,45 @@
 ---
-date: '2026-05-28'
-description: تعلم كيفية وضع علامات على ملفات PDF لتحسين إمكانية الوصول، إضافة نص بديل،
-  وإنشاء جداول باستخدام Aspose.PDF for Java.
+date: '2026-12-28'
+description: تعلم كيفية وضع علامات على ملفات PDF لتسهيل الوصول، إضافة نص بديل، وإنشاء
+  جداول باستخدام Aspose.PDF for Java.
 keywords:
 - how to tag pdf
 - add alt text pdf
 - accessible PDFs with Java
 - Aspose.PDF for Java
+lastmod: '2026-12-28'
+og_description: تعلم كيفية وضع علامات على ملفات PDF لتسهيل الوصول، إضافة نص بديل،
+  وإنشاء جداول باستخدام Aspose.PDF for Java. اتبع التعليمات البرمجية خطوة بخطوة وأفضل
+  الممارسات.
+og_image_alt: Screenshot of a tagged PDF document generated with Aspose.PDF for Java
+og_title: 'كيفية وضع علامات على ملفات PDF: إنشاء ملفات PDF قابلة للوصول في Java باستخدام
+  Aspose.PDF'
 schemas:
 - author: Aspose
-  dateModified: '2026-05-28'
+  dateModified: '2026-12-28'
   description: Learn how to tag PDF files for accessibility, add alt text, and generate
     tables with Aspose.PDF for Java.
-  headline: 'How to Tag PDF: Create Accessible PDFs in Java Using Aspose.PDF'
+  headline: 'How to tag PDF: create accessible PDFs in Java using Aspose.PDF'
   type: TechArticle
 - description: Learn how to tag PDF files for accessibility, add alt text, and generate
     tables with Aspose.PDF for Java.
-  name: 'How to Tag PDF: Create Accessible PDFs in Java Using Aspose.PDF'
+  name: 'How to tag PDF: create accessible PDFs in Java using Aspose.PDF'
   steps:
-  - name: Initialize the Document and Enable Tagging
+  - name: initialize the document and enable tagging
     text: The `Document` class is Aspose.PDF's top‑level object that represents a
       single PDF file in memory. After instantiation, obtain the `ITaggedContent`
       interface to work with tags, then set the PDF language so screen readers know
       the locale.
-  - name: Add Structure Elements (How to generate PDF table)
-    text: The `ITaggedContent` root element acts as the container for all tags. Create
-      a `Table` object, then add a header row, body rows, and a footer row. `Table`
-      represents a PDF table element that can contain rows and cells. This demonstrates
-      the **generate pdf table** capability while keeping the content
-  - name: Populate Table Elements (Styling rows for screen reader PDF)
+  - name: add structure elements (how to generate PDF table)
+    text: The `ITaggedContent` root element acts as the container for all tags. `Table`
+      is a class that represents a PDF table element. Create a `Table` object, then
+      add a header row, body rows, and a footer row. `Table` represents a PDF table
+      element that can contain rows and cells. This demonstrates the **g
+  - name: populate table elements (styling rows for screen‑reader PDF)
     text: '`TableRow` represents a single row in the table; each cell is a `TableCell`.
-      `TableCell` defines an individual cell within a PDF table, holding content and
-      formatting. Use `setAlternativeText` on each cell to provide descriptive text
-      for screen readers, ensuring the table is understandable even with'
+      `TableCell` is a class that represents a cell within a PDF table. `TableCell`
+      defines an individual cell within a PDF table, holding content and formatting.
+      `setAlternativeText` sets the alternative text for an element. Use'
   type: HowTo
 - questions:
   - answer: Use Adobe Acrobat’s Accessibility Checker or open the file with a screen
@@ -52,37 +59,45 @@ schemas:
       with PDF/UA and should be readable by most major screen readers.
     question: Will the generated PDF work on all screen readers?
   type: FAQPage
+tags:
+- pdf accessibility
+- Aspose.PDF
+- Java PDF tagging
+- add alt text pdf
+- generate pdf table
 title: 'كيفية وضع علامات على ملفات PDF: إنشاء ملفات PDF قابلة للوصول في Java باستخدام
   Aspose.PDF'
 url: /ar/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/
 weight: 1
 ---
 
-# كيفية وضع علامات على PDF: إنشاء ملفات PDF قابلة للوصول في Java باستخدام Aspose.PDF
+# كيفية وضع العلامات على PDF: إنشاء ملفات PDF قابلة للوصول باستخدام Java و Aspose.PDF
 
-إنشاء مستندات **PDF قابلة للوصول** أمر أساسي لضمان أن جميع المستخدمين، بما في ذلك الذين يعتمدون على تقنيات المساعدة، يمكنهم قراءة محتواك والتفاعل معه. في هذا الدرس ستتعلم **كيفية وضع علامات على ملفات PDF** بهيكل منطقي، وإنشاء جداول منسقة، وتعيين لغة المستند، وإضافة نص بديل حتى تفسّر قارئات الشاشة PDF بشكل صحيح.
+إنشاء مستندات **PDF قابلة للوصول** أمر ضروري لضمان أن جميع المستخدمين، بما في ذلك أولئك الذين يعتمدون على تقنيات المساعدة، يمكنهم قراءة محتواك والتفاعل معه. في هذا البرنامج التعليمي ستتعلم **كيفية وضع العلامات على PDF** مع هيكل منطقي، وإنشاء جداول منسقة، وتعيين لغة المستند، وإضافة نص بديل حتى تفسر قارئات الشاشة PDF بشكل صحيح. يدعم Aspose.PDF for Java **أكثر من 50 تنسيقًا للإدخال والإخراج** ويمكنه وضع علامات على ملفات PDF تصل إلى **1,000 صفحة** مع الحفاظ على استهلاك الذاكرة تحت السيطرة.
 
 ## إجابات سريعة
-- **ما المكتبة التي يجب أن أستخدمها؟** Aspose.PDF for Java توفر واجهة برمجة تطبيقات كاملة للوسم.  
-- **كم من الوقت يستغرق التنفيذ؟** حوالي 15‑20 دقيقة لإنشاء PDF معلم أساسي.  
-- **هل أحتاج إلى ترخيص؟** نسخة تجريبية مجانية تكفي للتطوير؛ الترخيص الدائم مطلوب للإنتاج.  
-- **هل يمكنني إنشاء جداول؟** نعم – تتيح لك الواجهة إنشاء وتنسيق جداول PDF مع دعم كامل للوسم.  
-- **كيف أجعل PDF قابلًا للقراءة بواسطة قارئات الشاشة؟** ضع علامات على المحتوى، عيّن اللغة، وأضف نصًا بديلًا للصور وخلايا الجداول.
+- **ما المكتبة التي يجب أن أستخدمها؟** يوفر Aspose.PDF for Java واجهة برمجة تطبيقات (API) كاملة للوسم.  
+- **كم من الوقت يستغرق التنفيذ؟** حوالي 15‑20 دقيقة لإنشاء PDF معلم أساسي.  
+- **هل أحتاج إلى ترخيص؟** الإصدار التجريبي المجاني يكفي للتطوير؛ يلزم الحصول على ترخيص دائم للإنتاج.  
+- **هل يمكنني إنشاء جداول؟** نعم – تتيح لك الواجهة (API) إنشاء وتنسيق جداول PDF مع دعم كامل للوسم.  
+- **كيف أجعل PDF قابلاً للقراءة بواسطة قارئات الشاشة؟** ضع العلامات على المحتوى، عيّن اللغة، وأضف نصًا بديلًا للصور وخلايا الجداول.
 
 ## ما هو “إنشاء PDF قابل للوصول”؟
-PDF القابل للوصول هو ملف يحتوي على تسلسل هرمي منطقي للوسوم يصف العناوين، الجداول، الفقرات، والعناصر الهيكلية الأخرى، مما يمكّن تقنيات المساعدة من نقل معنى المستند بدقة. من خلال توفير هذه المعلومات الدلالية، يصبح PDF قابلًا للتنقل عبر قارئات الشاشة، قابلًا للبحث لمحركات الفهرسة، ومتوافقًا مع معايير الوصول مثل WCAG 2.1 و PDF/UA.
+PDF القابل للوصول هو ملف يحتوي على هيكلية من العلامات المنطقية تصف العناوين والجداول والفقرات والعناصر الهيكلية الأخرى، مما يمكّن تقنيات المساعدة من نقل معنى المستند بدقة. من خلال توفير هذه المعلومات الدلالية، يصبح PDF قابلًا للتنقل بواسطة قارئات الشاشة، وقابلًا للبحث لمحركات الفهرسة، ومتوافقًا مع معايير الوصول مثل WCAG 2.1 و PDF/UA.
 
-## لماذا وضع علامات على PDF؟
-إن وضع علامات على PDF يخلق مخططًا قابلاً للقراءة آليًا يمكن لقارئات الشاشة، محركات البحث، وأدوات التنقل استخدامه. كما يحقق توافقًا مع WCAG 2.1 و PDF/UA، مما يحسن كلًا من قابلية الاستخدام والامتثال القانوني. تمنح الوسوم الصحيحة المستخدمين القدرة على القفز بين الأقسام، وفهم علاقات الجداول، وتلقي معلومات وصفية للعناصر غير النصية، مما يجعل المستند شاملًا حقًا.
+## لماذا نضع علامات على PDF؟
+إن وضع العلامات على PDF ينشئ مخططًا يمكن للآلات قراءته يستخدمه قارئات الشاشة ومحركات البحث وأدوات التنقل. كما يحقق الامتثال لمعايير WCAG 2.1 و PDF/UA، مما يحسن كلًا من قابلية الاستخدام والامتثال القانوني. توفر العلامات الصحيحة للمستخدمين القدرة على الانتقال بين الأقسام، وفهم علاقات الجداول، والحصول على معلومات وصفية للعناصر غير النصية، مما يجعل المستند شاملًا حقًا.
 
-## كيفية وضع علامات على PDF؟
-حمّل كائن `Document`، فعّل واجهة `ITaggedContent`، عيّن لغة المستند، ثم بنِ شجرة وسوم تعكس التخطيط البصري. تقوم الواجهة بكتابة الوسوم تلقائيًا داخل ملف PDF عند استدعاء `save`. يضمن هذا النهج أن كل عنوان، جدول، وصورة موصوفة بشكل صحيح لبرامج المساعدة.  
-`Document` هو الصنف الرئيسي في Aspose.PDF الذي يمثل ملف PDF في الذاكرة.  
-`ITaggedContent` يوفر طرقًا للعمل مع وسوم PDF والهيكل.
+## كيفية وضع العلامات على PDF؟
+**`ITaggedContent` هو الواجهة التي توفر طرقًا لإنشاء ومعالجة علامات PDF والبنية.**  
+حمّل كائن `Document`، فعّل واجهة `ITaggedContent`، عيّن لغة المستند، ثم أنشئ شجرة علامات تعكس التخطيط البصري. تقوم الواجهة (API) تلقائيًا بكتابة العلامات في ملف PDF عند استدعاء `save`. يضمن هذا النهج أن كل عنوان، جدول، وصورة موصوفة بشكل صحيح لبرمجيات المساعدة.
+
+`Document` هي الفئة الرئيسية في Aspose.PDF التي تمثل ملف PDF في الذاكرة.  
+`ITaggedContent` توفر طرقًا للعمل مع علامات PDF والبنية.
 
 ## المتطلبات المسبقة
-- Java Development Kit (JDK) 8 أو أعلى مثبت.  
-- بيئة تطوير متكاملة مثل IntelliJ IDEA أو Eclipse.  
+- تثبيت Java Development Kit (JDK) 8 أو أعلى.  
+- بيئة تطوير متكاملة (IDE) مثل IntelliJ IDEA أو Eclipse.  
 - معرفة أساسية بـ Java وإلمام بمفاهيم PDF.  
 
 ### المكتبات والاعتمادات المطلوبة
@@ -103,12 +118,12 @@ implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
 ### الحصول على الترخيص
-Aspose.PDF for Java تقدم نسخة تجريبية مجانية. يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/). للاستخدام في الإنتاج، اشترِ ترخيصًا كاملاً.
+يوفر Aspose.PDF for Java نسخة تجريبية مجانية. يمكنك الحصول على ترخيص مؤقت من صفحة [temporary license page](https://purchase.aspose.com/temporary-license/). للاستخدام في الإنتاج، اشترِ ترخيصًا كاملاً.
 
-## إعداد Aspose.PDF لـ Java
-إذا لم تكن تستخدم Maven/Gradle، قم بتحميل ملف JAR من [موقع إصدارات Aspose](https://releases.aspose.com/pdf/java/) وأضفه إلى مسار بناء مشروعك.
+## إعداد Aspose.PDF for Java
+إذا لم تكن تستخدم Maven/Gradle، قم بتنزيل ملف JAR من [Aspose release site](https://releases.aspose.com/pdf/java/) وأضفه إلى مسار بناء مشروعك.
 
-إليك مقتطفًا بسيطًا يتحقق من إعدادك بإنشاء PDF فارغ:
+فيما يلي مقتطف بسيط يتحقق من إعدادك بإنشاء PDF فارغ:
 
 ```java
 import com.aspose.pdf.Document;
@@ -129,10 +144,10 @@ public class PdfCreator {
 ## دليل التنفيذ
 
 ### إنشاء PDF جديد مع محتوى معلم
-**نظرة عامة** – المحتوى المعلم يوفر تسلسلًا هرميًا منطقيًا يحسن من إمكانية الوصول. الخطوات أدناه ترشدك إلى إنشاء PDF، تمكين الوسم، وتعبئة جدول منسق.
+**نظرة عامة** – يوفر المحتوى المعلم هيكلًا منطقيًا يحسن إمكانية الوصول. الخطوات أدناه ترشدك عبر إنشاء PDF، وتفعيل الوسم، وتعبئة جدول منسق.
 
-#### الخطوة 1: تهيئة المستند وتمكين وضع العلامات
-الصنف `Document` هو الكائن الأعلى مستوى في Aspose.PDF الذي يمثل ملف PDF واحد في الذاكرة. بعد الإنشاء، احصل على واجهة `ITaggedContent` للعمل مع الوسوم، ثم عيّن لغة PDF حتى تعرف قارئات الشاشة اللغة المستخدمة.
+#### الخطوة 1: تهيئة المستند وتفعيل الوسم
+الفئة `Document` هي الكائن الأعلى مستوى في Aspose.PDF الذي يمثل ملف PDF واحد في الذاكرة. بعد الإنشاء، احصل على واجهة `ITaggedContent` للعمل مع العلامات، ثم عيّن لغة PDF حتى تعرف قارئات الشاشة الإعداد المحلي.
 
 ```java
 import com.aspose.pdf.*;
@@ -156,8 +171,8 @@ public class TaggedPdfCreator {
 }
 ```
 
-#### الخطوة 2: إضافة عناصر الهيكل (كيفية إنشاء جدول PDF)
-العنصر الجذري `ITaggedContent` يعمل كحاوية لجميع الوسوم. أنشئ كائن `Table`، ثم أضف صفًا رأسياً، صفوفًا للجسم، وصفًا تذييليًا. `Table` يمثل عنصر جدول PDF يمكنه احتواء صفوف وخلايا. يوضح هذا القدرة على **إنشاء جدول PDF** مع الحفاظ على المحتوى معلمًا بالكامل.
+#### الخطوة 2: إضافة عناصر هيكلية (كيفية إنشاء جدول PDF)
+العنصر الجذري `ITaggedContent` يعمل كحاوية لجميع العلامات. `Table` هي فئة تمثل عنصر جدول PDF. أنشئ كائن `Table`، ثم أضف صفًا رأسيًا، وصفوفًا للجسم، وصفًا تذييلًا. `Table` تمثل عنصر جدول PDF يمكن أن يحتوي على صفوف وخلايا. يوضح هذا قدرة **generate pdf table** مع الحفاظ على المحتوى معلم بالكامل.
 
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.bls.*;
@@ -175,8 +190,8 @@ TableTBodyElement tableTBodyElement = tableElement.createTBody();
 TableTFootElement tableTFootElement = tableElement.createTFoot();
 ```
 
-#### الخطوة 3: تعبئة عناصر الجدول (تنسيق الصفوف لملف PDF القارئ للشاشة)
-`TableRow` يمثل صفًا واحدًا في الجدول؛ كل خلية هي `TableCell`. `TableCell` يعرّف خلية فردية داخل جدول PDF، يحمل المحتوى والتنسيق. استخدم `setAlternativeText` على كل خلية لتوفير نص وصفي لقارئات الشاشة، مما يضمن أن الجدول مفهوم حتى بدون الإشارات البصرية. `setAlternativeText` يحدد نصًا وصفيًا لعنصر يقرأه قارئ الشاشة.
+#### الخطوة 3: تعبئة عناصر الجدول (تنسيق الصفوف لملف PDF قارئ الشاشة)
+`TableRow` تمثل صفًا واحدًا في الجدول؛ كل خلية هي `TableCell`. `TableCell` هي فئة تمثل خلية داخل جدول PDF. `TableCell` تعرف خلية فردية داخل جدول PDF، تحمل المحتوى والتنسيق. `setAlternativeText` يحدد النص البديل لعنصر ما. استخدم `setAlternativeText` على كل خلية لتوفير نص وصفي لقارئات الشاشة، مما يضمن أن يكون الجدول مفهومًا حتى بدون مؤشرات بصرية.
 
 ```java
 int rowCount = 7;
@@ -224,7 +239,7 @@ for (int colIndex = 0; colIndex < colCount; colIndex++) {
 ```
 
 ### حفظ مستند PDF
-استدعاء `document.save("Accessible.pdf")` يكتب الملف إلى القرص مع جميع الوسوم، إعدادات اللغة، والنص البديل المدمج، مكتملًا عملية **كيفية وضع علامات على PDF**.
+استدعاء `document.save("Accessible.pdf")` يكتب الملف إلى القرص مع تضمين جميع العلامات وإعدادات اللغة والنص البديل، مكملًا عملية **how to tag pdf**.
 
 ```java
 // Save the tagged PDF document
@@ -235,57 +250,57 @@ System.out.println("Document saved successfully.");
 ## التطبيقات العملية
 إنشاء ملفات PDF قابلة للوصول أمر حيوي في العديد من السيناريوهات الواقعية:
 
-1. **المواد التعليمية** – توفير كتب ودلائل شاملة لجميع الطلاب.  
-2. **المطبوعات الحكومية** – تلبية المتطلبات القانونية للوصول للوثائق العامة.  
-3. **التقارير المؤسسية** – ضمان تمكّن المساهمين والموظفين من الوصول إلى البيانات المالية عبر قارئات الشاشة.  
+- **المواد التعليمية** – توفير كتب ومطبوعات شاملة لجميع الطلاب.  
+- **المطبوعات الحكومية** – تلبية المتطلبات القانونية للوصول للوثائق العامة.  
+- **التقارير المؤسسية** – ضمان قدرة المساهمين والموظفين على الوصول إلى القوائم المالية باستخدام قارئات الشاشة.  
 
 ## اعتبارات الأداء
-عند العمل مع ملفات PDF كبيرة:
+عند العمل مع ملفات PDF الكبيرة:
 
-- يمكن لـ Aspose.PDF معالجة مستندات تصل إلى 500 صفحة دون تحميل الملف بالكامل إلى الذاكرة، مما يقلل استهلاك الذاكرة القصوى حتى 70 %.  
-- حرّر الموارد فورًا باستدعاء `document.dispose()`.  
-- استخدم واجهات برمجة التطبيقات المتدفقة للملفات الضخمة للحفاظ على حجم كومة JVM تحت السيطرة.  
+- يمكن لـ Aspose.PDF معالجة مستندات تصل إلى **500 صفحة** دون تحميل الملف بالكامل إلى الذاكرة، مما يقلل من استهلاك الذاكرة القصوى بنسبة تصل إلى **70 %**.  
+- حرّر الموارد بسرعة عن طريق استدعاء `document.dispose()`.  
+- استخدم واجهات برمجة التطبيقات (APIs) المتدفقة للملفات الضخمة للحفاظ على كومة JVM تحت السيطرة.  
 
 ## المشكلات الشائعة والحلول
 | المشكلة | الحل |
 |-------|----------|
-| الوسوم لا تظهر في قارئ PDF | تحقق من الحصول على `taggedContent` واستدعاء `setTitle`/`setLanguage` قبل إضافة العناصر. |
-| خلايا الجدول تفتقد النص البديل | استخدم `setAlternativeText` على كل `TableCell` وعلى الصفوف الرأسية/التذييلية. |
-| الملفات الكبيرة تسبب OutOfMemoryError | عالج المستند على أقسام أو زد حجم كومة JVM (`-Xmx`). |
+| العلامات لا تظهر في قارئ PDF | تحقق من الحصول على `taggedContent` وأنه تم استدعاء `setTitle`/`setLanguage` قبل إضافة العناصر. |
+| خلايا الجدول تفتقر إلى النص البديل | استخدم `setAlternativeText` على كل `TableCell` وعلى صفوف الرأس/التذييل. |
+| الملفات الكبيرة تسبب OutOfMemoryError | عالج المستند في أقسام أو زد حجم كومة JVM (`-Xmx`). |
 
 ## الأسئلة المتكررة
 
-**س: كيف يمكنني التحقق من أن PDF الخاص بي قابل للوصول فعلاً؟**  
+**س: كيف يمكنني التحقق من أن PDF الخاص بي قابل للوصول فعليًا؟**  
 ج: استخدم أداة فحص الوصول في Adobe Acrobat أو افتح الملف باستخدام قارئ شاشة (NVDA، JAWS) لتأكيد التنقل الصحيح والنص البديل.
 
 **س: هل يدعم Aspose.PDF لغات أخرى غير الإنجليزية؟**  
 ج: نعم. عيّن رمز اللغة عبر `taggedContent.setLanguage("fr-FR")` للفرنسية، `es-ES` للإسبانية، إلخ.
 
 **س: هل يمكنني إضافة صور بنص بديل إلى PDF معلم؟**  
-ج: بالتأكيد. استخدم الصنف `Image` وعين خاصية `AlternativeText` لوصف المحتوى البصري. `Image` يُستخدم لإدراج رسومات نقطية في مستند PDF.
+ج: بالتأكيد. استخدم الفئة `Image` وعين خاصية `AlternativeText` لتوضيح المحتوى البصري. تُستخدم `Image` لتضمين الرسومات النقطية في مستند PDF.
 
 **س: هل هناك حد لعدد الصفوف التي يمكنني إنشاؤها في جدول PDF؟**  
-ج: لا حد صريح، لكن الجداول الكبيرة جدًا تزيد من استهلاك الذاكرة؛ فكر في التقسيم إلى صفحات أو تقسيم المستند.
+ج: لا يوجد حد ثابت، لكن الجداول الكبيرة جدًا تزيد من استهلاك الذاكرة؛ فكر في التقسيم إلى صفحات أو تقسيم المستند.
 
 **س: هل سيعمل PDF المُنشأ على جميع قارئات الشاشة؟**  
-ج: عندما تُضبط الوسوم، اللغة، والنص البديل بشكل صحيح، يكون PDF متوافقًا مع PDF/UA ويجب أن يكون قابلًا للقراءة من قبل معظم قارئات الشاشة الرئيسية.
+ج: عندما يتم ضبط العلامات واللغة والنص البديل بشكل صحيح، يتوافق PDF مع PDF/UA ويجب أن يكون قابلًا للقراءة من قبل معظم قارئات الشاشة الرئيسية.
 
 ## الخلاصة
-أصبح لديك الآن دليل كامل خطوة بخطوة حول **كيفية وضع علامات على PDF** باستخدام Aspose.PDF for Java، وإنشاء جداول منسقة، وضمان وصول كامل لمستخدمي قارئات الشاشة. من خلال دمج إمكانية الوصول مباشرةً في خط أنابيب إنشاء PDF، تقدم محتوى شاملًا لكل الجمهور.
+أنت الآن تمتلك دليلًا كاملاً خطوة بخطوة حول **how to tag PDF** باستخدام Aspose.PDF for Java، وإنشاء جداول منسقة، وضمان إمكانية وصول كاملة لمستخدمي قارئات الشاشة. من خلال دمج إمكانية الوصول مباشرة في خط أنابيب إنشاء PDF الخاص بك، تقدم محتوى شاملًا لكل الجمهور.
 
 ### الخطوات التالية
-- استكشف ميزات وسم إضافية مثل العناوين، القوائم، والروابط التشعبية.  
-- دمج هذا التدفق في خدمات Java الحالية أو وظائف المعالجة الدفعية.  
-- شارك تجاربك واطرح أسئلة على [منتدى Aspose PDF](https://forum.aspose.com/c/pdf/10).
+- استكشف ميزات وسم إضافية مثل العناوين والقوائم والروابط التشعبية.  
+- دمج هذا سير العمل في خدمات Java الحالية أو وظائف المعالجة الدفعية.  
+- شارك تجاربك واطرح أسئلة على [Aspose PDF forum](https://forum.aspose.com/c/pdf/10).
 
 ---
 
-**آخر تحديث:** 2026-05-28  
-**تم الاختبار مع:** Aspose.PDF for Java 25.3  
+**آخر تحديث:** 2026-12-28  
+**تم الاختبار باستخدام:** Aspose.PDF for Java 25.3  
 **المؤلف:** Aspose
 
-## الدروس ذات الصلة
+## دروس ذات صلة
 
 - [إنشاء ملفات PDF قابلة للوصول مع الصور باستخدام Aspose.PDF for Java: دليل كامل لإنشاء PDF معلم](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
-- [إنشاء جداول معلمة قابلة للوصول في PDFs باستخدام Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-- [إنشاء وإدارة PDFs معلمة باستخدام Aspose.PDF for Java: تعزيز إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [إنشاء جداول معلمة قابلة للوصول في ملفات PDF باستخدام Aspose.PDF for Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
+- [إنشاء وإدارة ملفات PDF معلمة باستخدام Aspose.PDF for Java: تعزيز إمكانية الوصول في مستنداتك](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)

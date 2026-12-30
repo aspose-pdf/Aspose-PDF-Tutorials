@@ -1,38 +1,44 @@
 ---
-date: '2026-05-28'
+date: '2026-12-28'
 description: Pelajari cara menandai file PDF untuk aksesibilitas, menambahkan teks
-  alternatif, dan menghasilkan tabel dengan Aspose.PDF untuk Java.
+  alt, dan menghasilkan tabel dengan Aspose.PDF untuk Java.
 keywords:
 - how to tag pdf
 - add alt text pdf
 - accessible PDFs with Java
 - Aspose.PDF for Java
+lastmod: '2026-12-28'
+og_description: Pelajari cara menandai file PDF untuk aksesibilitas, menambahkan teks
+  alt, dan menghasilkan tabel dengan Aspose.PDF untuk Java. Ikuti kode langkah demi
+  langkah dan praktik terbaik.
+og_image_alt: Screenshot of a tagged PDF document generated with Aspose.PDF for Java
+og_title: 'Cara menandai PDF: buat PDF yang dapat diakses di Java menggunakan Aspose.PDF'
 schemas:
 - author: Aspose
-  dateModified: '2026-05-28'
+  dateModified: '2026-12-28'
   description: Learn how to tag PDF files for accessibility, add alt text, and generate
     tables with Aspose.PDF for Java.
-  headline: 'How to Tag PDF: Create Accessible PDFs in Java Using Aspose.PDF'
+  headline: 'How to tag PDF: create accessible PDFs in Java using Aspose.PDF'
   type: TechArticle
 - description: Learn how to tag PDF files for accessibility, add alt text, and generate
     tables with Aspose.PDF for Java.
-  name: 'How to Tag PDF: Create Accessible PDFs in Java Using Aspose.PDF'
+  name: 'How to tag PDF: create accessible PDFs in Java using Aspose.PDF'
   steps:
-  - name: Initialize the Document and Enable Tagging
+  - name: initialize the document and enable tagging
     text: The `Document` class is Aspose.PDF's top‑level object that represents a
       single PDF file in memory. After instantiation, obtain the `ITaggedContent`
       interface to work with tags, then set the PDF language so screen readers know
       the locale.
-  - name: Add Structure Elements (How to generate PDF table)
-    text: The `ITaggedContent` root element acts as the container for all tags. Create
-      a `Table` object, then add a header row, body rows, and a footer row. `Table`
-      represents a PDF table element that can contain rows and cells. This demonstrates
-      the **generate pdf table** capability while keeping the content
-  - name: Populate Table Elements (Styling rows for screen reader PDF)
+  - name: add structure elements (how to generate PDF table)
+    text: The `ITaggedContent` root element acts as the container for all tags. `Table`
+      is a class that represents a PDF table element. Create a `Table` object, then
+      add a header row, body rows, and a footer row. `Table` represents a PDF table
+      element that can contain rows and cells. This demonstrates the **g
+  - name: populate table elements (styling rows for screen‑reader PDF)
     text: '`TableRow` represents a single row in the table; each cell is a `TableCell`.
-      `TableCell` defines an individual cell within a PDF table, holding content and
-      formatting. Use `setAlternativeText` on each cell to provide descriptive text
-      for screen readers, ensuring the table is understandable even with'
+      `TableCell` is a class that represents a cell within a PDF table. `TableCell`
+      defines an individual cell within a PDF table, holding content and formatting.
+      `setAlternativeText` sets the alternative text for an element. Use'
   type: HowTo
 - questions:
   - answer: Use Adobe Acrobat’s Accessibility Checker or open the file with a screen
@@ -52,39 +58,47 @@ schemas:
       with PDF/UA and should be readable by most major screen readers.
     question: Will the generated PDF work on all screen readers?
   type: FAQPage
-title: 'Cara Menandai PDF: Membuat PDF yang Aksesibel di Java Menggunakan Aspose.PDF'
+tags:
+- pdf accessibility
+- Aspose.PDF
+- Java PDF tagging
+- add alt text pdf
+- generate pdf table
+title: 'Cara menandai PDF: buat PDF yang dapat diakses di Java menggunakan Aspose.PDF'
 url: /id/java/advanced-features/create-accessible-pdfs-tagged-content-java-aspose-pdf/
 weight: 1
 ---
 
-# Cara Menandai PDF: Membuat PDF yang Dapat Diakses di Java Menggunakan Aspose.PDF
+# Cara menandai PDF: buat PDF yang dapat diakses di Java menggunakan Aspose.PDF
 
-Membuat dokumen **PDF yang dapat diakses** sangat penting untuk memastikan semua pengguna, termasuk mereka yang mengandalkan teknologi bantu, dapat membaca dan berinteraksi dengan konten Anda. Dalam tutorial ini Anda akan belajar **cara menandai PDF** dengan struktur logis, menghasilkan tabel bergaya, mengatur bahasa dokumen, dan menambahkan teks alternatif sehingga pembaca layar menafsirkan PDF dengan benar.
+Membuat dokumen **PDF yang dapat diakses** sangat penting untuk memastikan semua pengguna, termasuk mereka yang mengandalkan teknologi bantu, dapat membaca dan berinteraksi dengan konten Anda. Dalam tutorial ini Anda akan belajar **cara menandai PDF** dengan struktur logis, menghasilkan tabel bergaya, mengatur bahasa dokumen, dan menambahkan teks alternatif sehingga pembaca layar menginterpretasikan PDF dengan benar. Aspose.PDF untuk Java mendukung **lebih dari 50 format input dan output** dan dapat menandai PDF hingga **1.000 halaman** sambil menjaga penggunaan memori tetap terkendali.
 
 ## Jawaban Cepat
-- **Perpustakaan apa yang harus saya gunakan?** Aspose.PDF untuk Java menyediakan API penandaan lengkap.  
-- **Berapa lama waktu yang dibutuhkan untuk mengimplementasikan?** Sekitar 15‑20 menit untuk PDF berlabel dasar.  
+- **Library apa yang harus saya gunakan?** Aspose.PDF untuk Java menyediakan API penandaan lengkap.  
+- **Berapa lama waktu yang dibutuhkan untuk mengimplementasikan?** Sekitar 15‑20 menit untuk PDF berpenanda dasar.  
 - **Apakah saya memerlukan lisensi?** Versi percobaan gratis dapat digunakan untuk pengembangan; lisensi permanen diperlukan untuk produksi.  
 - **Bisakah saya menghasilkan tabel?** Ya – API memungkinkan Anda membuat dan menata tabel PDF dengan dukungan penandaan penuh.  
 - **Bagaimana cara membuat PDF dapat dibaca oleh pembaca layar?** Tandai konten, atur bahasa, dan tambahkan teks alt pada gambar serta sel tabel.
 
-## Apa itu “membuat pdf yang dapat diakses”?
-PDF yang dapat diakses adalah file yang berisi hierarki tag logis yang menggambarkan judul, tabel, paragraf, dan elemen struktural lainnya, memungkinkan teknologi bantu menyampaikan makna dokumen secara akurat. Dengan menyediakan informasi semantik ini, PDF menjadi dapat dinavigasi oleh pembaca layar, dapat diindeks oleh mesin pencari, dan mematuhi standar aksesibilitas seperti WCAG 2.1 dan PDF/UA.
+## Apa itu “membuat PDF yang dapat diakses”?
+PDF yang dapat diakses adalah file yang berisi hierarki tag logis yang menggambarkan judul, tabel, paragraf, dan elemen struktural lainnya, memungkinkan teknologi bantu menyampaikan makna dokumen secara akurat. Dengan menyediakan informasi semantik ini, PDF menjadi dapat dinavigasi oleh pembaca layar, dapat dicari oleh mesin indeks, dan mematuhi standar aksesibilitas seperti WCAG 2.1 dan PDF/UA.
 
 ## Mengapa menandai PDF?
-Menandai PDF menciptakan kerangka kerja yang dapat dibaca mesin yang dapat digunakan oleh pembaca layar, mesin pencari, dan alat navigasi. Ini juga memenuhi kepatuhan WCAG 2.1 dan PDF/UA, meningkatkan kegunaan serta kepatuhan hukum. Tag yang tepat memberi pengguna kemampuan melompat antar bagian, memahami hubungan tabel, dan menerima informasi deskriptif untuk elemen non‑teks, menjadikan dokumen benar‑benar inklusif.
+Menandai PDF membuat kerangka yang dapat dibaca mesin yang dapat digunakan oleh pembaca layar, mesin pencari, dan alat navigasi. Ini juga memenuhi kepatuhan WCAG 2.1 dan PDF/UA, meningkatkan kegunaan serta kepatuhan hukum. Tag yang tepat memberi pengguna kemampuan melompat antar bagian, memahami hubungan tabel, dan menerima informasi deskriptif untuk elemen non‑teks, menjadikan dokumen benar‑benar inklusif.
 
 ## Cara menandai PDF?
-Muat sebuah `Document`, aktifkan antarmuka `ITaggedContent`, atur bahasa dokumen, lalu bangun pohon tag yang mencerminkan tata letak visual. API secara otomatis menulis tag ke dalam file PDF ketika Anda memanggil `save`. Pendekatan ini menjamin setiap judul, tabel, dan gambar dijelaskan dengan tepat untuk perangkat lunak bantu.  
+**`ITaggedContent` adalah antarmuka yang menyediakan metode untuk membuat dan memanipulasi tag serta struktur PDF.**  
+Muat sebuah `Document`, aktifkan antarmuka `ITaggedContent`, atur bahasa dokumen, dan kemudian bangun pohon tag yang mencerminkan tata letak visual. API secara otomatis menulis tag ke dalam file PDF ketika Anda memanggil `save`. Pendekatan ini menjamin setiap judul, tabel, dan gambar dijelaskan dengan tepat untuk perangkat lunak bantu.
+
 `Document` adalah kelas utama Aspose.PDF yang mewakili file PDF dalam memori.  
 `ITaggedContent` menyediakan metode untuk bekerja dengan tag dan struktur PDF.
 
 ## Prasyarat
-- Java Development Kit (JDK) 8 atau lebih tinggi terpasang.  
+- Java Development Kit (JDK) 8 atau lebih tinggi terpasang.  
 - IDE seperti IntelliJ IDEA atau Eclipse.  
 - Pengetahuan dasar Java dan pemahaman tentang konsep PDF.  
 
-### Perpustakaan dan Ketergantungan yang Diperlukan
+### Perpustakaan dan dependensi yang diperlukan
 Tambahkan Aspose.PDF untuk Java ke proyek Anda menggunakan Maven atau Gradle.
 
 **Maven**  
@@ -101,13 +115,13 @@ Tambahkan Aspose.PDF untuk Java ke proyek Anda menggunakan Maven atau Gradle.
 implementation 'com.aspose:aspose-pdf:25.3'
 ```
 
-### Akuisisi Lisensi
-Aspose.PDF untuk Java menawarkan percobaan gratis. Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/). Untuk penggunaan produksi, beli lisensi penuh.
+### Akuisisi lisensi
+Aspose.PDF untuk Java menawarkan percobaan gratis. Anda dapat memperoleh lisensi sementara dari [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/). Untuk penggunaan produksi, beli lisensi penuh.
 
 ## Menyiapkan Aspose.PDF untuk Java
 Jika Anda tidak menggunakan Maven/Gradle, unduh JAR dari [situs rilis Aspose](https://releases.aspose.com/pdf/java/) dan tambahkan ke jalur build proyek Anda.
 
-Berikut contoh potongan kode sederhana yang memverifikasi pengaturan Anda dengan membuat PDF kosong:
+Berikut cuplikan sederhana yang memverifikasi pengaturan Anda dengan membuat PDF kosong:
 
 ```java
 import com.aspose.pdf.Document;
@@ -125,13 +139,13 @@ public class PdfCreator {
 }
 ```
 
-## Panduan Implementasi
+## Panduan implementasi
 
-### Membuat PDF Baru dengan Konten Berlabel
-**Ikhtisar** – Konten berlabel menyediakan hierarki logis yang meningkatkan aksesibilitas. Langkah‑langkah di bawah ini akan memandu Anda membuat PDF, mengaktifkan penandaan, dan mengisi tabel bergaya.
+### Membuat PDF baru dengan konten bertag
+**Gambaran umum** – Konten bertag menyediakan hierarki logis yang meningkatkan aksesibilitas. Langkah‑langkah di bawah ini memandu Anda membuat PDF, mengaktifkan penandaan, dan mengisi tabel bergaya.
 
-#### Langkah 1: Inisialisasi Dokumen dan Aktifkan Penandaan
-Kelas `Document` adalah objek tingkat atas Aspose.PDF yang mewakili satu file PDF dalam memori. Setelah diinstansiasi, peroleh antarmuka `ITaggedContent` untuk bekerja dengan tag, lalu atur bahasa PDF sehingga pembaca layar mengetahui locale.
+#### Langkah 1: inisialisasi dokumen dan aktifkan penandaan
+`Document` adalah objek tingkat‑atas Aspose.PDF yang mewakili satu file PDF dalam memori. Setelah diinstansiasi, dapatkan antarmuka `ITaggedContent` untuk bekerja dengan tag, lalu atur bahasa PDF sehingga pembaca layar mengetahui locale.
 
 ```java
 import com.aspose.pdf.*;
@@ -155,8 +169,8 @@ public class TaggedPdfCreator {
 }
 ```
 
-#### Langkah 2: Tambahkan Elemen Struktur (Cara menghasilkan tabel PDF)
-Elemen akar `ITaggedContent` berfungsi sebagai wadah semua tag. Buat objek `Table`, lalu tambahkan baris header, baris isi, dan baris footer. `Table` mewakili elemen tabel PDF yang dapat berisi baris dan sel. Ini mendemonstrasikan kemampuan **generate pdf table** sambil menjaga konten tetap berlabel sepenuhnya.
+#### Langkah 2: tambahkan elemen struktur (cara menghasilkan tabel PDF)
+Elemen root `ITaggedContent` berfungsi sebagai wadah untuk semua tag. `Table` adalah kelas yang mewakili elemen tabel PDF. Buat objek `Table`, lalu tambahkan baris header, baris isi, dan baris footer. `Table` mewakili elemen tabel PDF yang dapat berisi baris dan sel. Ini menunjukkan kemampuan **menghasilkan tabel pdf** sambil menjaga konten tetap bertag penuh.
 
 ```java
 import com.aspose.pdf.tagged.logicalstructure.elements.bls.*;
@@ -174,8 +188,8 @@ TableTBodyElement tableTBodyElement = tableElement.createTBody();
 TableTFootElement tableTFootElement = tableElement.createTFoot();
 ```
 
-#### Langkah 3: Isi Elemen Tabel (Menata baris untuk PDF pembaca layar)
-`TableRow` mewakili satu baris dalam tabel; setiap sel adalah `TableCell`. `TableCell` mendefinisikan sel individu dalam tabel PDF, menyimpan konten dan format. Gunakan `setAlternativeText` pada setiap sel untuk memberikan teks deskriptif bagi pembaca layar, memastikan tabel dapat dipahami meskipun tanpa petunjuk visual. `setAlternativeText` menetapkan teks deskriptif untuk elemen agar dibaca oleh pembaca layar.
+#### Langkah 3: isi elemen tabel (menata baris untuk PDF pembaca layar)
+`TableRow` mewakili satu baris dalam tabel; setiap sel adalah `TableCell`. `TableCell` adalah kelas yang mewakili sel dalam tabel PDF. `TableCell` mendefinisikan sel individual dalam tabel PDF, menyimpan konten dan pemformatan. `setAlternativeText` menetapkan teks alternatif untuk sebuah elemen. Gunakan `setAlternativeText` pada setiap sel untuk memberikan teks deskriptif bagi pembaca layar, memastikan tabel dapat dipahami bahkan tanpa petunjuk visual.
 
 ```java
 int rowCount = 7;
@@ -222,8 +236,8 @@ for (int colIndex = 0; colIndex < colCount; colIndex++) {
 }
 ```
 
-### Menyimpan Dokumen PDF
-Memanggil `document.save("Accessible.pdf")` menulis file ke disk dengan semua tag, pengaturan bahasa, dan teks alternatif tersemat, menyelesaikan proses **cara menandai pdf**.
+### Menyimpan dokumen PDF
+Memanggil `document.save("Accessible.pdf")` menulis file ke disk dengan semua tag, pengaturan bahasa, dan teks alternatif yang disematkan, menyelesaikan proses **cara menandai pdf**.
 
 ```java
 // Save the tagged PDF document
@@ -231,60 +245,60 @@ document.save(outputDir + "/StyleTableRow.pdf");
 System.out.println("Document saved successfully.");
 ```
 
-## Aplikasi Praktis
+## Aplikasi praktis
 Membuat PDF yang dapat diakses sangat penting dalam banyak skenario dunia nyata:
 
-1. **Materi Pendidikan** – Menyediakan buku teks dan handout inklusif untuk semua siswa.  
-2. **Publikasi Pemerintah** – Memenuhi mandat aksesibilitas hukum untuk dokumen publik.  
-3. **Laporan Korporat** – Memastikan pemegang saham dan karyawan dapat mengakses laporan keuangan dengan pembaca layar.  
+1. **Materi pendidikan** – Menyediakan buku teks dan lembar kerja inklusif untuk semua siswa.  
+2. **Publikasi pemerintah** – Memenuhi mandat aksesibilitas hukum untuk dokumen publik.  
+3. **Laporan korporat** – Memastikan pemegang saham dan karyawan dapat mengakses laporan keuangan dengan pembaca layar.  
 
-## Pertimbangan Kinerja
+## Pertimbangan kinerja
 Saat bekerja dengan PDF besar:
 
-- Aspose.PDF dapat memproses dokumen hingga 500 halaman tanpa memuat seluruh file ke memori, mengurangi penggunaan RAM puncak hingga 70 %.  
-- Lepaskan sumber daya segera dengan memanggil `document.dispose()`.  
-- Gunakan API streaming untuk file masif agar heap JVM tetap terkendali.  
+- Aspose.PDF dapat memproses dokumen hingga **500 halaman** tanpa memuat seluruh file ke memori, mengurangi penggunaan RAM puncak hingga **70 %**.  
+- Lepaskan sumber daya dengan cepat dengan memanggil `document.dispose()`.  
+- Gunakan API streaming untuk file besar agar heap JVM tetap terkendali.  
 
-## Masalah Umum dan Solusinya
+## Masalah umum dan solusi
 | Masalah | Solusi |
 |-------|----------|
 | Tag tidak muncul di pembaca PDF | Pastikan `taggedContent` diperoleh dan `setTitle`/`setLanguage` dipanggil sebelum menambahkan elemen. |
-| Sel tabel tidak memiliki teks alternatif | Gunakan `setAlternativeText` pada setiap `TableCell` serta pada baris header/footer. |
-| File besar menyebabkan OutOfMemoryError | Proses dokumen dalam bagian‑bagian atau tingkatkan ukuran heap JVM (`-Xmx`). |
+| Sel tabel tidak memiliki teks alternatif | Gunakan `setAlternativeText` pada setiap `TableCell` dan pada baris header/footer. |
+| File besar menyebabkan OutOfMemoryError | Proses dokumen dalam bagian-bagian atau tingkatkan ukuran heap JVM (`-Xmx`). |
 
-## Pertanyaan yang Sering Diajukan
+## Pertanyaan yang sering diajukan
 
-**Q: Bagaimana saya dapat memverifikasi bahwa PDF saya benar-benar dapat diakses?**  
-A: Gunakan Accessibility Checker Adobe Acrobat atau buka file dengan pembaca layar (NVDA, JAWS) untuk memastikan navigasi dan teks alt yang tepat.
+**Q: Bagaimana saya dapat memverifikasi bahwa PDF saya benar‑benar dapat diakses?**  
+A: Gunakan Accessibility Checker Adobe Acrobat atau buka file dengan pembaca layar (NVDA, JAWS) untuk mengonfirmasi navigasi yang tepat dan teks alt.
 
 **Q: Apakah Aspose.PDF mendukung bahasa lain selain Bahasa Inggris?**  
 A: Ya. Atur kode bahasa melalui `taggedContent.setLanguage("fr-FR")` untuk bahasa Prancis, `es-ES` untuk bahasa Spanyol, dll.
 
-**Q: Bisakah saya menambahkan gambar dengan teks alt ke PDF berlabel?**  
-A: Tentu saja. Gunakan kelas `Image` dan atur properti `AlternativeText`‑nya untuk mendeskripsikan konten visual. `Image` digunakan untuk menyisipkan grafik raster ke dalam dokumen PDF.
+**Q: Bisakah saya menambahkan gambar dengan teks alt ke PDF bertag?**  
+A: Tentu saja. Gunakan kelas `Image` dan atur properti `AlternativeText`-nya untuk mendeskripsikan konten visual. `Image` digunakan untuk menyematkan grafik raster ke dalam dokumen PDF.
 
 **Q: Apakah ada batas jumlah baris yang dapat saya hasilkan dalam tabel PDF?**  
-A: Tidak ada batas keras, namun tabel sangat besar meningkatkan konsumsi memori; pertimbangkan paginasi atau membagi dokumen.
+A: Tidak ada batas keras, tetapi tabel yang sangat besar meningkatkan konsumsi memori; pertimbangkan paginasi atau membagi dokumen.
 
 **Q: Apakah PDF yang dihasilkan akan bekerja pada semua pembaca layar?**  
 A: Ketika tag, bahasa, dan teks alternatif diatur dengan benar, PDF mematuhi PDF/UA dan seharusnya dapat dibaca oleh sebagian besar pembaca layar utama.
 
 ## Kesimpulan
-Anda kini memiliki panduan lengkap langkah‑demi‑langkah **cara menandai PDF** dengan Aspose.PDF untuk Java, menghasilkan tabel bergaya, dan memastikan aksesibilitas penuh bagi pengguna pembaca layar. Dengan menyematkan aksesibilitas langsung ke dalam alur pembuatan PDF Anda, Anda menyajikan konten inklusif untuk setiap audiens.
+Anda kini memiliki panduan lengkap langkah‑demi‑langkah untuk **cara menandai PDF** dengan Aspose.PDF untuk Java, menghasilkan tabel bergaya, dan memastikan aksesibilitas penuh bagi pengguna pembaca layar. Dengan menyematkan aksesibilitas langsung ke dalam alur pembuatan PDF Anda, Anda menyajikan konten inklusif kepada setiap audiens.
 
-### Langkah Selanjutnya
+### Langkah selanjutnya
 - Jelajahi fitur penandaan tambahan seperti judul, daftar, dan tautan hiperteks.  
 - Integrasikan alur kerja ini ke dalam layanan Java Anda yang ada atau pekerjaan pemrosesan batch.  
 - Bagikan pengalaman Anda dan ajukan pertanyaan di [forum Aspose PDF](https://forum.aspose.com/c/pdf/10).
 
 ---
 
-**Terakhir Diperbarui:** 2026-05-28  
+**Terakhir Diperbarui:** 2026-12-28  
 **Diuji Dengan:** Aspose.PDF for Java 25.3  
 **Penulis:** Aspose
 
-## Tutorial Terkait
+## Tutorial terkait
 
-- [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java: Panduan Lengkap Membuat PDF Berlabel](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
-- [Buat Tabel Berlabel yang Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
-- [Buat dan Kelola PDF Berlabel Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
+- [Buat PDF yang Dapat Diakses dengan Gambar Menggunakan Aspose.PDF untuk Java: Panduan Lengkap Pembuatan PDF Ber-tag](/pdf/java/images-graphics/create-accessible-pdf-images-aspose-pdf-java/)
+- [Buat Tabel Ber-tag yang Dapat Diakses dalam PDF Menggunakan Aspose.PDF untuk Java](/pdf/java/tables-lists/create-tagged-table-aspose-pdf-java/)
+- [Buat dan Kelola PDF Ber-tag Menggunakan Aspose.PDF untuk Java: Tingkatkan Aksesibilitas dalam Dokumen Anda](/pdf/java/document-manipulation/create-manage-tagged-pdfs-aspose-pdf-java/)
